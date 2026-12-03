@@ -26843,6 +26843,516 @@ const ALL_QUESTIONS = [
     expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada mantığa aykırı veya şaşırtıcı bir durumu ('Gel de anla / Akıl sır ermiyor!') yorumlarken kullanılan doğal ünlem öbeğidir.",
     expEN: "'Go figure' functions as a standalone conversational Interjection expressing bemusement at something hard to explain.",
     expUA: "'Go figure' тут вжито як розмовний вигук подиву «Спробуй зрозумій / Диво та й годі!»."
+  },
+// ==================== EK PAKET 58: +50 SORU (GÜNLÜK PİŞMANLIK, KEŞKE & GEÇMİŞ DEĞERLENDİRME KALIPLARI + ZARF/EDAT AYRIMI, A1–C1 — 2.686 SORU) ====================
+  // --- A1 (10 SORU — Temel Günlük Pişmanlık, Özür & Geçmiş Keşke İfadeleri: sorry / wish / too late / forgot) ---
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "I am ", target: "sorry", enAfter: " that I forgot to call you back last night.",
+    phonetic: "ay em <strong>SO-ri</strong> det ay fır-GOT tu kol yuu bek lest nayt",
+    tr: "Dün gece seni geri aramayı unuttuğum için üzgünüm (kusura bakma).",
+    ua: "Мені́ шкода́ (ви́бач), що я забу́в передзвони́ти тобі́ вчо́ра вве́чері.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'am' bağ fiilinden sonra öznenin üzüntü/pişmanlık durumunu niteleyen en temel günlük sıfattır.",
+    expEN: "'sorry' is a predicative Adjective following 'am', expressing regret or apology.",
+    expUA: "'sorry' — предикативний прикметник після 'am', що виражає жаль або вибачення."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "I ", target: "wish", enAfter: " I had more free time to practice English every evening.",
+    phonetic: "ay <strong>viş</strong> ay hed mor frii taym tu PREK-tis İNG-liş EV-ri İİV-ning",
+    tr: "Keşke her akşam İngilizce pratik yapmak için daha fazla boş vaktim olsaydı. (I wish + Past Simple)",
+    ua: "Шкода́ (от би), що в ме́не нема́є бі́льше ві́льного ча́су, щоб практи́кувати англі́йську щове́чора.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Şu anki durumdan duyulan pişmanlığı veya dileği ('keşke ... olsaydı') başlatan ana fiildir.",
+    expEN: "'wish' is the main transitive Verb introducing a present unreal desire or regret.",
+    expUA: "'wish' — головне перехідне дієслово, що вводить бажання або жаль щодо теперішнього."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "We arrived at the train station ten minutes ", target: "late", enAfter: ", so we missed the morning express.",
+    phonetic: "vii ı-RAYVD et dı treyn STEY-şın ten Mİ-nıts <strong>leyt</strong>, sou vii mist dı MOR-ning ik-SPRES",
+    tr: "Tren istasyonuna on dakika geç vardık, bu yüzden sabah ekspresini kaçırdık.",
+    ua: "Ми прибули́ на залізни́чний вокза́л на де́сять хвили́н пі́зно, тому́ запізни́лися на ра́нковий експре́с.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'arrived' fiilinin zamanını niteleyen ('geç / gecikmeli olarak') yüksek frekanslı günlük zaman zarfıdır.",
+    expEN: "'late' modifies the verb 'arrived' to indicate tardiness, functioning as an Adverb.",
+    expUA: "'late' уточнює дієслово 'arrived' (пізно), тому це прислівник."
+  },
+  {
+    level: "A1", type: "Preposition",
+    enBefore: "I left my warm jacket ", target: "at", enAfter: " home, and now it is freezing outside.",
+    phonetic: "ay left may vorm CE-kıt <strong>et</strong> houm, end nau it iz FRİİ-zing aut-SAYD",
+    tr: "Kalın ceketimi evde bıraktım ve şimdi dışarısı dondurucu soğuk.",
+    ua: "Я зали́шив те́плу ку́ртку вдо́ма, а за́раз надво́рі страше́нний моро́з.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'home' isminin önüne gelerek bulunma yeri ('evde') bildiren temel yer edatıdır.",
+    expEN: "'at' precedes 'home' to form a prepositional phrase of location, functioning as a Preposition.",
+    expUA: "'at' стоїть перед іменником 'home', утворюючи обставину місця, тому це прийменник."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "Please come ", target: "back", enAfter: " inside—you forgot your keys on the table.",
+    phonetic: "pliiz kam <strong>bek</strong> in-SAYD — yuu fır-GOT yor kiiz on dı TEY-bıl",
+    tr: "Lütfen içeri geri gel—anahtarlarını masanın üzerinde unutmuşsun.",
+    ua: "Будь ла́ска, поверни́ся назад всере́дину — ти забу́в ключі́ на столі́.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasında isim almadan 'geri / geriye' yönelimi bildiren temel yer-yön zarfıdır.",
+    expEN: "'back' modifies 'come' without a noun object, functioning as an Adverb.",
+    expUA: "'back' уточнює дієслово 'come' без додатка (назад), тому це прислівник."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "Buying that cheap phone charger was a big ", target: "mistake", enAfter: " because it broke in two days.",
+    phonetic: "BAY-ing det çiip foun ÇAR-cır vaz e big <strong>mi-STEYK</strong> bi-KOZ it brouk in tuu deyz",
+    tr: "O ucuz telefon şarj aletini almak büyük bir hataydı çünkü iki günde bozuldu.",
+    ua: "Купі́вля тіє́ї деше́вої заря́дки була́ вели́кою по́милкою, бо вона́ злама́лася за два дні.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a big' sıfat tamlamasından sonra gelen en temel günlük hata/pişmanlık ismidir.",
+    expEN: "'mistake' is a countable Noun modified by 'a big', meaning an error.",
+    expUA: "'mistake' — злічуваний іменник після 'a big' у значенні «помилка»."
+  },
+  {
+    level: "A1", type: "Conjunction",
+    enBefore: "I didn't set my alarm ", target: "before", enAfter: " I went to bed, so I overslept.",
+    phonetic: "ay Dİ-dınt set may ı-LARM <strong>bi-FOR</strong> ay vent tu bed, sou ay ou-vır-SLEPT",
+    tr: "Yatmadan önce alarmımı kurmadım, bu yüzden uyuyakaldım.",
+    ua: "Я не поста́вив буди́льник пе́ред тим, як ліг спа́ти, тому́ проспа́в.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir cümle ('I went to bed') alarak zaman ilişkisi kuran bağlaçtır.",
+    expEN: "'before' introduces a full finite clause ('I went to bed'), functioning as a Conjunction.",
+    expUA: "'before' приєднує підрядне речення ('I went to bed'), тому це сполучник."
+  },
+  {
+    level: "A1", type: "Determiner",
+    enBefore: "I spent ", target: "all", enAfter: " my money on unnecessary snacks at the airport.",
+    phonetic: "ay spent <strong>ol</strong> may MA-ni on an-NE-sı-se-ri sneks et dı ER-port",
+    tr: "Havaalanında tüm paramı gereksiz atıştırmalıklara harcadım.",
+    ua: "Я витра́тив усі́ свої́ гро́ші на непотрі́бні переку́си в аеропорту́.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). 'my money' isim öbeğinin önüne gelerek bütünü kapsayan ön belirteçtir (predeterminer).",
+    expEN: "'all' precedes 'my money' to quantify the whole amount, functioning as a Determiner.",
+    expUA: "'all' стоїть перед групою 'my money', вказуючи на весь обсяг, тому це детермінатив."
+  },
+  {
+    level: "A1", type: "Pronoun",
+    enBefore: "I locked ", target: "myself", enAfter: " out of the apartment without my phone or wallet.",
+    phonetic: "ay lokt <strong>may-SELF</strong> aut ov dı ı-PART-mınt vit-AUT may foun or VO-lıt",
+    tr: "Telefonum ve cüzdanım yanımda olmadan kendimi dairenin dışında kilitli bıraktım (kapıda kaldım).",
+    ua: "Я випадко́во зачини́в сам се́бе зо́вні кварти́ри без телефо́на й гаманця́.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Öznenin ('I') kendi yaptığı eylemden yine kendisinin etkilendiğini gösteren dönüşlülük zamiridir.",
+    expEN: "'myself' reflects the action back onto the subject 'I', functioning as a reflexive Pronoun.",
+    expUA: "'myself' вказує на зворотність дії на підмет 'I', тому це зворотний займенник."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Oops", enAfter: "! I spilled hot tea on my English notebook!",
+    phonetic: "<strong>uups</strong>! ay spilt hot tii on may İNG-liş NOUT-buk",
+    tr: "Eyvah (Tüh)! İngilizce defterimin üzerine sıcak çay döktüm!",
+    ua: "Ой (Упс)! Я розли́в гаря́чий чай на свій зо́шит з англі́йської!",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük hayatta küçük bir sakarlık veya hata yapıldığında söylenen en doğal tepki ünlemidir.",
+    expEN: "'Oops' functions as a standalone conversational Interjection expressing mild dismay over a small mistake.",
+    expUA: "'Oops' тут вжито як розмовний вигук прикрості через дрібну помилку «Ой / Упс!»."
+  },
+
+  // --- A2 (10 SORU — Geçmiş Pişmanlık & Tavsiye: should have V3 / shouldn't have V3 / wished) ---
+  {
+    level: "A2", type: "Verb",
+    enBefore: "We ", target: "should", enAfter: " have left twenty minutes earlier to avoid the rush hour traffic.",
+    phonetic: "vii <strong>şud</strong> hev left TVEN-ti Mİ-nıts ÖR-li-ır tu ı-VOYD dı raş AUR TRE-fik",
+    tr: "İş çıkışı trafiğine yakalanmamak için yirmi dakika daha erken çıkmalıydık. (should have + V3)",
+    ua: "Нам ва́рто бу́ло ви́їхати на два́дцять хвили́н рані́ше, щоб уникну́ти за́торів у годи́ну пік.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Geçmişte yapılmadığı için pişmanlık duyulan doğru eylemi ('çıkmalıydık') bildiren kip yardımcı fiilidir.",
+    expEN: "'should' is a modal auxiliary Verb forming 'should have + past participle' for past regret.",
+    expUA: "'should' — модальне допоміжне дієслово у конструкції жалю про минуле 'should have + V3'."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "I ", target: "shouldn't", enAfter: " have eaten that spicy kebab right before going to sleep.",
+    phonetic: "ay <strong>ŞU-dınt</strong> hev İİ-tın det SPAY-si kı-BAB rayt bi-FOR GOU-ing tu sliip",
+    tr: "Tam uyumadan önce o acılı kebabı yememeliydim. (shouldn't have + V3)",
+    ua: "Мені́ не слід було́ ї́сти той го́стрий кеба́б пря́мо пе́ред сном.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Geçmişte yapıldığı için pişmanlık duyulan hatayı ('yememeliydim') bildiren olumsuz kip fiilidir.",
+    expEN: "'shouldn't' is a negative modal auxiliary Verb expressing regret over a past action.",
+    expUA: "'shouldn't' — заперечне модальне допоміжне дієслово жалю про скоєне в минулому."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "I wish I had studied grammar more ", target: "carefully", enAfter: " before taking the B1 exam.",
+    phonetic: "ay viş ay hed STA-did GRE-mır mor <strong>KER-fı-li</strong> bi-FOR TEY-king dı bii-VAN ig-ZEM",
+    tr: "Keşke B1 sınavına girmeden önce dilbilgisini daha dikkatli çalışsaydım.",
+    ua: "Шкода́, що я не вчив грама́тику ува́жніше пе́ред тим, як склада́ти і́спит B1.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'had studied' fiilinin nasıl yapıldığını niteleyen ('dikkatlice') günlük durum zarfıdır.",
+    expEN: "'carefully' modifies 'had studied' to describe manner, functioning as an Adverb.",
+    expUA: "'carefully' уточнює дієслово 'had studied' (уважно), тому це прислівник."
+  },
+  {
+    level: "A2", type: "Preposition",
+    enBefore: "I forgot to put a stamp ", target: "on", enAfter: " the envelope before dropping it in the mailbox.",
+    phonetic: "ay fır-GOT tu put e stemp <strong>on</strong> dı EN-vı-loup bi-FOR DRO-ping it in dı MEYL-boks",
+    tr: "Posta kutusuna atmadan önce zarfın üzerine pul yapıştırmayı unuttum.",
+    ua: "Я забу́в накле́їти ма́рку на конве́рт, перш ніж ки́нути йо́го в пошто́ву скри́ньку.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the envelope' isim öbeğinin önüne gelerek yüzey temasını kuran edattır.",
+    expEN: "'on' precedes the noun phrase 'the envelope', functioning as a Preposition.",
+    expUA: "'on' стоїть перед іменниковою групою 'the envelope', тому це прийменник."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "The battery ran ", target: "out", enAfter: " because I forgot to plug the charger in last night.",
+    phonetic: "dı BE-tı-ri ren <strong>aut</strong> bi-KOZ ay fır-GOT tu plag dı ÇAR-cır in lest nayt",
+    tr: "Dün gece şarj cihazını prize takmayı unuttuğum için batarya bitti (tükendi). (Phrasal Verb: run out)",
+    ua: "Батаре́я розряди́лася (сі́ла), бо я забу́в увімкну́ти заря́дку вчо́ра вве́чері.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasında isim almadan 'run out' (tükenmek / bitmek) deyimsel fiilini tamamlayan zarf parçacığıdır.",
+    expEN: "'out' completes the intransitive phrasal verb 'ran out', functioning as an Adverb.",
+    expUA: "'out' доповнює фразове дієслово 'ran out' без додатка, тому це прислівник."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "Buying a non-refundable ticket without checking the dates was ", target: "foolish", enAfter: ".",
+    phonetic: "BAY-ing e non-ri-FAN-dı-bıl Tİ-kıt vit-AUT ÇE-king dı deyts vaz <strong>FUU-liş</strong>",
+    tr: "Tarihleri kontrol etmeden iadesiz bilet almak düşüncesizceydi (aptalcaydı).",
+    ua: "Купува́ти квито́к без поверне́ння, не переві́ривши да́ти, бу́ло нерозу́мно.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'was' bağ fiilinden sonra eylemi değerlendiren günlük sıfattır.",
+    expEN: "'foolish' is a predicative Adjective following 'was', evaluating a past decision.",
+    expUA: "'foolish' — предикативний прикметник після 'was', що оцінює минуле рішення."
+  },
+  {
+    level: "A2", type: "Noun",
+    enBefore: "My biggest ", target: "regret", enAfter: " is not starting my English speaking practice five years ago.",
+    phonetic: "may Bİ-gıst <strong>ri-GRET</strong> iz not STAR-ting may İNG-liş SPİİ-king PREK-tis fayv yiirz ı-GOU",
+    tr: "En büyük pişmanlığım beş yıl önce İngilizce konuşma pratiğine başlamamış olmaktır.",
+    ua: "Мій найбі́льший жаль (поми́лка) — що я не поча́в практи́кувати розмо́вну англі́йську п'ять ро́ків тому́.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'My biggest' sıfat tamlamasından sonra özne görevinde kullanılan yüksek frekanslı günlük isimdir.",
+    expEN: "'regret' is a countable Noun modified by 'My biggest', acting as the subject.",
+    expUA: "'regret' — злічуваний іменник після 'My biggest' у ролі підмета."
+  },
+  {
+    level: "A2", type: "Conjunction",
+    enBefore: "I wish I had brought a raincoat, ", target: "because", enAfter: " the weather suddenly turned cold and wet.",
+    phonetic: "ay viş ay hed brot e REYN-kout, <strong>bi-KOZ</strong> dı VE-dır SA-dın-li törnd kould end vet",
+    tr: "Keşke yanıma yağmurluk alsaydım çünkü hava aniden soğudu ve yağışlı hale geldi.",
+    ua: "Шкода́, що я не взяв дощови́к, бо пого́да ра́птом зіпсува́лася й пішо́в дощ.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Pişmanlık cümlesine gerekçe yan cümlesini bağlayan en temel sebep bağlacıdır.",
+    expEN: "'because' introduces a subordinate clause of reason, functioning as a Conjunction.",
+    expUA: "'because' приєднує підрядне речення причини (тому що / бо), тому це сполучник."
+  },
+  {
+    level: "A2", type: "Determiner",
+    enBefore: "If only we had booked ", target: "those", enAfter: " cheaper seats yesterday before the price doubled!",
+    phonetic: "if OUN-li vii hed bukt <strong>douz</strong> Çİİ-pır siits YES-tır-dey bi-FOR dı prays DA-bıld",
+    tr: "Keşke dün fiyat iki katına çıkmadan önce o daha ucuz koltukları ayırtsaydık!",
+    ua: "От би ми забронюва́ли ті деше́вші місця́ вчо́ра, перш ніж ціна́ зросла́ вдві́чі!",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Çoğul 'cheaper seats' isim öbeğinin önüne gelerek işaret bildiren belirteçtir.",
+    expEN: "'those' precedes the plural noun phrase 'cheaper seats', functioning as a demonstrative Determiner.",
+    expUA: "'those' стоїть перед іменниковою групою у множині, тому це вказівний детермінатив."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "Darn", enAfter: "! I left my umbrella on the bus again!",
+    phonetic: "<strong>darn</strong>! ay left may am-BRE-la on dı bas ı-GEN",
+    tr: "Tüh (Kahretsin)! Şemsiyemi yine otobüste unuttum!",
+    ua: "От хале́па (Чорт забира́й)! Я зно́ву забу́в парасо́льку в авто́бусі!",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada bir şeyi unutunca veya aksilik yaşayınca kibar biçimde söylenen hayıflanma ünlemidir.",
+    expEN: "'Darn' functions as a standalone conversational Interjection expressing mild annoyance or regret.",
+    expUA: "'Darn' тут вжито як розмовний вигук досади «От халепа / Тüh!»."
+  },
+
+  // --- B1 (10 SORU — Geçmiş Dilek & Karşı-Gerçeklik: wish + had V3 / if only + had V3 / could have V3) ---
+  {
+    level: "B1", type: "Verb",
+    enBefore: "I really ", target: "wish", enAfter: " I hadn't spoken so harshly during yesterday's team meeting.",
+    phonetic: "ay Rİİ-li <strong>viş</strong> ay HE-dınt SPOU-kın sou HARŞ-li DYU-ring YES-tır-deyz tiim Mİİ-ting",
+    tr: "Dünkü ekip toplantısında bu kadar sert konuşmamış olmayı gerçekten çok isterdim (keşke konuşmasaydım). (wish + had V3)",
+    ua: "Я справді шкоду́ю, що говори́в так різко під час учора́шньої зу́стрічі кома́нди.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Geçmişte gerçekleşmiş bir olaydan duyulan derin pişmanlığı ('wish I hadn't spoken') başlatan ana fiildir.",
+    expEN: "'wish' is the main Verb introducing a past unreal regret ('hadn't spoken').",
+    expUA: "'wish' — головне дієслово, що вводить жаль щодо минулої дії ('hadn't spoken')."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "You ", target: "could", enAfter: " have asked me for help instead of carrying all those heavy boxes alone.",
+    phonetic: "yuu <strong>kud</strong> hev eskt mii for help in-STED ov KE-ri-ing ol douz HE-vi BOK-sız ı-LOUN",
+    tr: "Bütün o ağır kutuları tek başına taşımak yerine benden yardım isteyebilirdin. (could have + V3)",
+    ua: "Ти міг би попроси́ти ме́не про допомо́гу, замість того́ щоб нести́ всі ті важкі́ коро́бки самоту́жки.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Geçmişte yapma imkânı olduğu halde yapılmayan alternatifi ('isteyebilirdin') bildiren kip yardımcı fiilidir.",
+    expEN: "'could' is a modal auxiliary Verb expressing an unfulfilled past option in 'could have asked'.",
+    expUA: "'could' — модальне допоміжне дієслово невикористаної можливості в минулому."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "If ", target: "only", enAfter: " I had backed up my computer files before the hard drive crashed!",
+    phonetic: "if <strong>OUN-li</strong> ay hed bekt ap may kım-PYUU-tır faylz bi-FOR dı hard drayv kreşt",
+    tr: "Keşke sabit disk çökmeden önce bilgisayar dosyalarımı yedekleseydim! (If only)",
+    ua: "От би (якби́ ті́льки) я зроби́в резе́рвну ко́пію фа́йлів до того́, як злама́вся жорстки́й диск!",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'If only' (Keşke!) pişmanlık kalıbında koşulu güçlendiren odak zarfıdır.",
+    expEN: "'only' acts as a focusing Adverb paired with 'If' to express strong regret.",
+    expUA: "'only' виступає підсилювальним прислівником у конструкції сильного жалю 'If only'."
+  },
+  {
+    level: "B1", type: "Preposition",
+    enBefore: "Looking back, I should have saved more money ", target: "for", enAfter: " unexpected travel emergencies.",
+    phonetic: "LU-king bek, ay şud hev seyvd mor MA-ni <strong>for</strong> an-ik-SPEK-tıd TRE-vıl i-MÖR-cın-siiz",
+    tr: "Geriye dönüp baktığımda, beklenmedik seyahat acil durumları için daha fazla para biriktirmeliydim.",
+    ua: "Озира́ючись наза́д, мені́ слід бу́ло відкла́сти бі́льше гро́шей на непередба́чувані витра́ти в подоро́жі.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'unexpected travel emergencies' isim öbeğinin önüne gelerek amaç/karşılık bağı kuran edattır.",
+    expEN: "'for' precedes the noun phrase 'unexpected travel emergencies', functioning as a Preposition.",
+    expUA: "'for' стоїть перед іменниковою групою, вказуючи на призначення, тому це прийменник."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "We put ", target: "off", enAfter: " booking our hotel too long, and now every room is sold out.",
+    phonetic: "vii put <strong>of</strong> BU-king aur hou-TEL tuu long, end nau EV-ri ruum iz sould aut",
+    tr: "Otel rezervasyonumuzu çok uzun süre erteledik ve şimdi bütün odalar tükendi. (Phrasal Verb: put off)",
+    ua: "Ми зана́дто до́вго відклада́ли бронюва́ння готе́лю, і тепе́р усі́ номери́ розпрода́ні.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Günlük konuşmada 'put off' (ertelemek) deyimsel fiilini tamamlayan zarf parçacığıdır.",
+    expEN: "'off' completes the phrasal verb 'put off', functioning as an Adverb.",
+    expUA: "'off' доповнює фразове дієслово 'put off' (відкладати), тому це прислівник."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "She felt ", target: "guilty", enAfter: " about forgetting her close friend's birthday.",
+    phonetic: "şii felt <strong>GİL-ti</strong> ı-BAUT fır-GE-ting hör klous frendz BÖRTH-dey",
+    tr: "Yakın arkadaşının doğum gününü unuttuğu için kendini suçlu (mahcup) hissetti.",
+    ua: "Вона́ почува́лася ви́нною че́рез те, що забу́ла про день наро́дження бли́зької по́други.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu/his fiili 'felt' sonrasında öznenin duygusal durumunu niteleyen günlük sıfattır.",
+    expEN: "'guilty' is a predicative Adjective following the linking verb 'felt'.",
+    expUA: "'guilty' — предикативний прикметник після дієслова-зв'язки 'felt'."
+  },
+  {
+    level: "B1", type: "Noun",
+    enBefore: "With the benefit of ", target: "hindsight", enAfter: ", we can see that taking the highway was a bad idea.",
+    phonetic: "vit dı BE-nı-fit ov <strong>HAYND-sayt</strong>, vii ken sii det TEY-king dı HAY-vey vaz e bed ay-Dİİ-a",
+    tr: "Olay olduktan sonraki akılla (geriye dönüp bakınca), otoyola girmenin kötü bir fikir olduğunu görebiliyoruz.",
+    ua: "Озира́ючись наза́д (заднім ро́зумом), ми ба́чимо, що ви́їхати на шосе́ бу́ло пога́ною іде́єю.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'of' edatından sonra gelen ve 'olay sonrası kavrayış / geçmişe dönük akıl' anlamına gelen yüksek frekanslı günlük isimdir.",
+    expEN: "'hindsight' is an uncountable Noun following the preposition 'of'.",
+    expUA: "'hindsight' — незлічуваний іменник після прийменника 'of' (розуміння заднім числом)."
+  },
+  {
+    level: "B1", type: "Conjunction",
+    enBefore: "I wouldn't have bought that used car ", target: "if", enAfter: " I had known about its engine problem.",
+    phonetic: "ay VU-dınt hev bot det yuuzd kar <strong>if</strong> ay hed noun ı-BAUT its EN-cın PROB-lım",
+    tr: "Motor sorununu bilseydim o ikinci el arabayı satın almazdım. (Third Conditional)",
+    ua: "Я б не купи́в ту вжи́вану маши́ну, якби́ знав про її́ пробле́му з двигуно́м.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Geçmişe dönük pişmanlık ve varsayım (Third Conditional) yan cümlesini başlatan koşul bağlacıdır.",
+    expEN: "'if' introduces a past counterfactual conditional clause, functioning as a Conjunction.",
+    expUA: "'if' приєднує умовне речення нереального минулого, тому це сполучник."
+  },
+  {
+    level: "B1", type: "Determiner",
+    enBefore: "We wasted ", target: "half", enAfter: " the morning looking for a parking space near the stadium.",
+    phonetic: "vii VEYS-tıd <strong>hef</strong> dı MOR-ning LU-king for e PAR-king speys niir dı STEY-di-ım",
+    tr: "Stadyumun yakınında park yeri arayarak sabahın yarısını boşa harcadık.",
+    ua: "Ми змарнува́ли полови́ну ра́нку, шука́ючи мі́сце для паркува́ння бі́ля стадіо́ну.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). 'the morning' isim öbeğinin önüne gelerek kesir/miktar bildiren ön belirteçtir.",
+    expEN: "'half' precedes 'the morning' as a fraction predeterminer, functioning as a Determiner.",
+    expUA: "'half' стоїть перед групою 'the morning' як дробовий детермінатив (половина)."
+  },
+  {
+    level: "B1", type: "Interjection",
+    enBefore: "", target: "What a shame", enAfter: "! You missed the best part of the concert by just five minutes.",
+    phonetic: "<strong>vot e şeym</strong>! yuu mist dı best part ov dı KON-sırt bay cast fayv Mİ-nıts",
+    tr: "Ne yazık (Çok yazık oldu)! Konserin en güzel kısmını sadece beş dakikayla kaçırdın.",
+    ua: "Яка́ при́крість (Як шкода́)! Ти пропусти́в найкра́щу части́ну конце́рту всього́ на п'ять хвили́н.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada kaçırılan bir fırsat veya üzücü durum karşısında kullanılan doğal ünlem öbeğidir.",
+    expEN: "'What a shame' functions as a standalone conversational Interjection expressing sympathy or regret.",
+    expUA: "'What a shame' тут вжито як розмовний вигук співчуття й жалю «Яка прикрість!»."
+  },
+
+  // --- B2 (10 SORU — İleri Geçmiş Değerlendirme & Öz-Eleştiri: ought to have V3 / might have V3 / remorse / retrospectively) ---
+  {
+    level: "B2", type: "Verb",
+    enBefore: "We ", target: "ought", enAfter: " to have double-checked the address before driving across town.",
+    phonetic: "vii <strong>ot</strong> tu hev DA-bıl-çekt dı ı-DRES bi-FOR DRAY-ving ı-KROS taun",
+    tr: "Şehrin öbür ucuna sürmeden önce adresi iki kez kontrol etmeliydik. (ought to have + V3)",
+    ua: "Нам слід бу́ло дві́чі переві́рити адре́су, перш ніж ї́хати че́рез усе́ мі́сто.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Geçmişte yapılmamış sorumluluk veya sağduyulu davranışı ('kontrol etmeliydik') bildiren kip fiilidir.",
+    expEN: "'ought' is a modal Verb paired with 'to have double-checked' to express past obligation or regret.",
+    expUA: "'ought' — модальне дієслово у конструкції минулого обов'язку 'ought to have + V3'."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "I ", target: "foolishly", enAfter: " left my passport in my checked luggage instead of my carry-on bag.",
+    phonetic: "ay <strong>FUU-liş-li</strong> left may PES-port in may çekt LA-gic in-STED ov may KE-ri-on beg",
+    tr: "Pasaportumu el bagajım yerine düşüncesizce (akılsızca) kayıtlı valizimde bıraktım.",
+    ua: "Я нерозу́мно зали́шив па́спорт у багажі́, що здава́вся, замість ручно́ї покла́жі.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Konuşmacının kendi geçmiş eylemini ('left') eleştirdiği yorum zarfıdır.",
+    expEN: "'foolishly' modifies 'left' to evaluate the speaker's past mistake, functioning as an Adverb.",
+    expUA: "'foolishly' оцінює дію 'left' (нерозумно), тому це прислівник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "The repair bill turned ", target: "out", enAfter: " to be twice as expensive as we had expected.",
+    phonetic: "dı ri-PER bil törnd <strong>aut</strong> tu bi tvays ez ik-SPEN-siv ez vii hed ik-SPEK-tıd",
+    tr: "Tamir faturası beklediğimizin iki katı pahalı çıktı (sonuçlandı). (Phrasal Verb: turn out)",
+    ua: "Раху́нок за ремо́нт ви́явився вдві́чі доро́жчим, ніж ми очі́кували.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Günlük dilde 'turn out' (ortaya çıkmak / sonuçlanmak) deyimsel fiilini tamamlayan zarf parçacığıdır.",
+    expEN: "'out' completes the phrasal verb 'turned out', functioning as an Adverb.",
+    expUA: "'out' доповнює фразове дієслово 'turned out' (виявитися), тому це прислівник."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "In ", target: "retrospect", enAfter: ", turning down that job offer was probably the right decision.",
+    phonetic: "in <strong>RET-rı-spekt</strong>, TÖR-ning daun det cob O-fır vaz PRO-bıb-li dı rayt di-Sİ-jın",
+    tr: "Geriye dönüp bakıldığında, o iş teklifini reddetmek muhtemelen doğru karardı. (In retrospect)",
+    ua: "Озира́ючись наза́д, відхи́лити ту пропози́цію робо́ти, ма́буть, бу́ло пра́вильним рі́шенням.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). Not: 'In retrospect' (geriye dönüp bakıldığında) kalıbında 'In' edatından sonra gelen isimdir (1-Noun).",
+    expEN: "'retrospect' is an uncountable Noun following the preposition 'In'.",
+    expUA: "'retrospect' — незлічуваний іменник після прийменника 'In' у виразі 'In retrospect'."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "I regret not learning how to swim properly ", target: "during", enAfter: " my childhood.",
+    phonetic: "ay ri-GRET not LÖR-ning hau tu svim PRO-pır-li <strong>DYU-ring</strong> may ÇAYLD-hud",
+    tr: "Çocukluğum boyunca düzgün yüzmeyi öğrenmediğime pişmanım.",
+    ua: "Я шкоду́ю, що не навчи́вся до́бре пла́вати в дити́нстві.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'my childhood' isim öbeğinin önüne gelerek süreç ilişkisi kuran zaman edatıdır.",
+    expEN: "'during' precedes the noun phrase 'my childhood', functioning as a Preposition.",
+    expUA: "'during' стоїть перед іменниковою групою 'my childhood', тому це прийменник."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "It is ", target: "pointless", enAfter: " to worry about past mistakes that you can no longer change.",
+    phonetic: "it iz <strong>POYNT-lıs</strong> tu VÖ-ri ı-BAUT pest mi-STEYKS det yuu ken nou LONG-gır çeync",
+    tr: "Artık değiştiremeyeceğin geçmiş hatalar için endişelenmek anlamsızdır (boşunadır).",
+    ua: "Безглу́здо хвилюва́тися че́рез мину́лі помилки́, які́ вже неможли́во зміни́ти.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is' fiilinden sonra gelen ve eylemin faydasızlığını ('anlamsız') niteleyen günlük sıfattır.",
+    expEN: "'pointless' is a predicative Adjective following 'is', meaning having no useful purpose.",
+    expUA: "'pointless' — предикативний прикметник після 'is' у значенні «безглуздо, марно»."
+  },
+  {
+    level: "B2", type: "Conjunction",
+    enBefore: "I wish I had taken notes during the lecture ", target: "so that", enAfter: " I wouldn't have to memorize everything tonight.",
+    phonetic: "ay viş ay hed TEY-kın nouts DYU-ring dı LEK-çır <strong>sou det</strong> ay VU-dınt hev tu ME-mı-rayz EV-ri-thing tı-NAYT",
+    tr: "Keşke ders sırasında not alsaydım ki bu gece her şeyi ezberlemek zorunda kalmasaydım.",
+    ua: "Шкода́, що я не роби́в нота́тки під час ле́кції, щоб сього́дні вве́чері не довело́ся все зазу́брювати.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Amaç ve sonuç yan cümlesini ('-sın diye / ki') bağlayan iki kelimeli amaç bağlacıdır.",
+    expEN: "'so that' introduces a clause of purpose/result, functioning as a Conjunction.",
+    expUA: "'so that' приєднує підрядне речення мети (щоб), тому це сполучник."
+  },
+  {
+    level: "B2", type: "Noun",
+    enBefore: "She felt a sudden pang of ", target: "remorse", enAfter: " after realizing her words had hurt his feelings.",
+    phonetic: "şii felt e SA-dın peng ov <strong>ri-MORS</strong> EF-tır Rİİ-ı-lay-zing hör vördz hed hört hiz Fİİ-lings",
+    tr: "Sözlerinin onun duygularını incittiğini fark ettikten sonra ani bir vicdan azabı (pişmanlık) hissetti.",
+    ua: "Вона́ відчу́ла рапто́ві доко́ри сумлі́ння (жаль), зрозумі́вши, що її́ слова́ обра́зили йо́го.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'of' edatından sonra gelen ve 'vicdan azabı / derin pişmanlık' anlamına gelen yüksek frekanslı isimdir.",
+    expEN: "'remorse' is an uncountable Noun following 'of', meaning deep regret for a wrong committed.",
+    expUA: "'remorse' — незлічуваний іменник після 'of' (докори сумління, каяття)."
+  },
+  {
+    level: "B2", type: "Determiner",
+    enBefore: "We could have avoided ", target: "such", enAfter: " a long delay if we had checked the road map earlier.",
+    phonetic: "vii kud hev ı-VOY-dıd <strong>saç</strong> e long di-LEY if vii hed çekt dı roud mep ÖR-li-ır",
+    tr: "Yol haritasını daha erken kontrol etseydik böylesine uzun bir gecikmeden kaçınabilirdik.",
+    ua: "Ми могли́ б уникну́ти тако́ї до́вгої затри́мки, якби́ переві́рили ка́рту дорі́г рані́ше.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). 'a long delay' isim öbeğinin önüne gelerek derece/vurgulama yapan ön belirteçtir.",
+    expEN: "'such' precedes 'a long delay' to intensify the noun phrase, functioning as a Determiner.",
+    expUA: "'such' стоїть перед групою 'a long delay' для підсилення, тому це детермінатив."
+  },
+  {
+    level: "B2", type: "Interjection",
+    enBefore: "", target: "Live and learn", enAfter: "! Next time I will always read the fine print before signing.",
+    phonetic: "<strong>liv end lörn</strong>! nekst taym ay vil OL-veyz riid dı fayn print bi-FOR SAY-ning",
+    tr: "Yaşayarak öğreniyor insan (Olsun, tecrübe oldu)! Bir dahaki sefere imzalamadan önce küçük yazıları mutlaka okuyacağım.",
+    ua: "Вік живи́ — вік учи́сь (Бу́де нау́ка)! Насту́пного ра́зу я завжди́ чита́тиму дрібни́й шрифт пе́ред підписа́нням.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada yaşanan bir hatadan ders çıkarıp kabullenmeyi ifade eden doğal deyimsel ünlemdir.",
+    expEN: "'Live and learn' functions as a standalone conversational Interjection expressing acceptance of a lesson from a mistake.",
+    expUA: "'Live and learn' тут вжито як розмовний вигук прийняття досвіду «Вік живи — вік учись / Буде наука!»."
+  },
+
+  // --- C1 (10 SORU — İncelikli Geçmiş Değerlendirme & Devrik Koşullar: Had I known / regrettably / hindsight / water under the bridge) ---
+  {
+    level: "C1", type: "Verb",
+    enBefore: "", target: "Had", enAfter: " I known the mountain pass was closed, I would have taken the coastal route.",
+    phonetic: "<strong>hed</strong> ay noun dı MAUN-tın pes vaz klouzd, ay vud hev TEY-kın dı KOUS-tıl ruut",
+    tr: "Dağ geçidinin kapalı olduğunu bilseydim, sahil yolunu kullanırdım. (Devrik 3. Koşul: Had I known)",
+    ua: "Якби́ я знав, що гірськи́й перева́л закри́тий, я б пої́хав берегово́ю доро́гою.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'If I had known' yerine kullanılan zarif devrik koşul cümlesinin başına geçen yardımcı fiildir.",
+    expEN: "'Had' is the inverted auxiliary Verb introducing a formal counterfactual conditional clause.",
+    expUA: "'Had' — інвертоване допоміжне дієслово на початку умовного речення нереального минулого."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "", target: "Regrettably", enAfter: ", we didn't notice the billing error until the thirty-day refund window had expired.",
+    phonetic: "<strong>ri-GRE-tıb-li</strong>, vii Dİ-dınt NOU-tis dı Bİ-ling E-rır an-TİL dı THÖR-ti-dey Rİİ-fand VİN-dou hed ik-SPAY-ırd",
+    tr: "Maalesef (ne yazık ki), otuz günlük iade süresi dolana kadar fatura hatasını fark etmedik.",
+    ua: "На жаль, ми не помі́тили поми́лку в раху́нку, по́ки не мину́в тридцятиде́нний термі́н поверне́ння ко́штів.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Cümlenin başında tüm yargıya üzüntü/pişmanlık tonu ('maalesef / ne yazık ki') katan cümle zarfıdır.",
+    expEN: "'Regrettably' modifies the entire clause to express regret, functioning as a sentence Adverb.",
+    expUA: "'Regrettably' уточнює все речення, виражаючи жаль (на жаль), тому це прислівник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "Looking ", target: "back", enAfter: ", I realize that rushing into that contract without legal advice was naive.",
+    phonetic: "LU-king <strong>bek</strong>, ay Rİİ-ı-layz det RA-şing İN-tu det KON-trekt vit-AUT Lİİ-gıl ıd-VAYS vaz na-İİV",
+    tr: "Geriye dönüp baktığımda, hukuki danışmanlık almadan o sözleşmeye aceleyle girmenin saflık olduğunu anlıyorum.",
+    ua: "Озира́ючись наза́д, я розумі́ю, що поспіша́ти з тим контра́ктом без юриди́чної консульта́ції бу́ло наї́вно.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasında isim almadan 'Looking' fiilimsisinin yönünü ('geriye') niteleyen zarftır.",
+    expEN: "'back' modifies 'Looking' without a noun object, functioning as an Adverb.",
+    expUA: "'back' уточнює дієприкметник 'Looking' без додатка (назад), тому це прислівник."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "Spending hours dwelling ", target: "on", enAfter: " past failures only drains your energy for today.",
+    phonetic: "SPEN-ding AURZ DVE-ling <strong>on</strong> pest FEYL-yırz OUN-li dreynz yor E-nır-ci for tı-DEY",
+    tr: "Geçmiş başarısızlıklar üzerinde saatlerce kafa yormak (takılıp kalmak) yalnızca bugünkü enerjini tüketir.",
+    ua: "Витрача́ти годи́ни на розду́ми про мину́лі невда́чі — це лише́ висна́жувати свою́ ене́ргію на сього́дні.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'past failures' isim öbeğinin önüne gelerek 'dwell on' (üzerinde durmak / takılmak) bağı kuran edattır.",
+    expEN: "'on' precedes the noun phrase 'past failures', functioning as a Preposition.",
+    expUA: "'on' стоїть перед іменниковою групою 'past failures', тому це прийменник."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "Although his apology sounded ", target: "sincere", enAfter: ", the broken trust took months to rebuild.",
+    phonetic: "ol-DOU hiz ı-PO-lı-ci SAUN-dıd <strong>sin-SİİR</strong>, dı BROU-kın trast tuk manths tu rii-BİLD",
+    tr: "Özür dilemesi samimi (içten) gelse de, kırılan güvenin yeniden inşa edilmesi aylar sürdü.",
+    ua: "Хоча́ його́ ви́бачення звуча́ло щи́ро, відно́влення втра́ченої дові́ри зайняло́ мі́сяці.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu/algı fiili 'sounded' sonrasında 'his apology' öznesini niteleyen günlük sıfattır.",
+    expEN: "'sincere' is a predicative Adjective following the linking verb 'sounded'.",
+    expUA: "'sincere' — предикативний прикметник після дієслова-зв'язки 'sounded' (щирий)."
+  },
+  {
+    level: "C1", type: "Conjunction",
+    enBefore: "He still blames himself for the missed opportunity, ", target: "even though", enAfter: " the delay was completely beyond his control.",
+    phonetic: "hii stil bleymz him-SELF for dı mist o-pır-TUU-nı-ti, <strong>İİ-vın dou</strong> dı di-LEY vaz kım-PLİİT-li bi-YOND hiz kın-TROUL",
+    tr: "Gecikme tamamen kendi kontrolü dışında olmasına rağmen kaçırılan fırsat için hâlâ kendini suçluyor.",
+    ua: "Він усе́ ще звинува́чує се́бе за втра́чену можли́вість, хоча́ затри́мка бу́ла по́вністю поза́ його́ контро́лем.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Güçlü zıtlık yan cümlesini ('-masına rağmen') ana cümleye bağlayan iki kelimeli bağlaçtır.",
+    expEN: "'even though' introduces a strong concessive clause, functioning as a Conjunction.",
+    expUA: "'even though' приєднує допустове підрядне речення (хоча), тому це сполучник."
+  },
+  {
+    level: "C1", type: "Noun",
+    enBefore: "Ignoring the early warning signs on the dashboard was a costly ", target: "oversight", enAfter: ".",
+    phonetic: "ig-NO-ring dı ÖR-li VOR-ning saynz on dı DEŞ-bord vaz e KOST-li <strong>OU-vır-sayt</strong>",
+    tr: "Gösterge panelindeki erken uyarı işaretlerini görmezden gelmek pahalıya patlayan bir dikkatsizlikti (ihmaldi).",
+    ua: "Ігнорува́ння ра́нніх попере́джувальних зна́ків на пане́лі при́ладів бу́ло дорого́ю недба́лістю (недо́глядом).",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a costly' sıfat tamlamasından sonra gelen ve 'gözden kaçırma / ihmal / dikkatsizlik' anlamına gelen yüksek frekanslı isimdir.",
+    expEN: "'oversight' is a countable Noun modified by 'a costly', meaning an unintentional failure to notice.",
+    expUA: "'oversight' — злічуваний іменник після 'a costly' у значенні «недогляд, помилка через неуважність»."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "You ", target: "needn't", enAfter: " have rushed to the airport so early; the flight was delayed by three hours anyway.",
+    phonetic: "yuu <strong>Nİİ-dınt</strong> hev raşt tu dı ER-port sou ÖR-li; dı flayt vaz di-LEYD bay thrii AURZ E-ni-vey",
+    tr: "Havaalanına bu kadar erken koşturmana gerek yoktu; uçuş zaten üç saat gecikti. (needn't have + V3)",
+    ua: "Тобі́ не обов'язко́во бу́ло так ра́но поспіша́ти в аеропо́рт; рейс усе́ одно́ затрима́ли на три годи́ни.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Geçmişte gereksiz yere yapılmış bir çabayı ('koşturmana gerek yoktu') ifade eden kip yardımcı fiilidir.",
+    expEN: "'needn't' is a negative modal auxiliary Verb expressing unnecessary past action in 'needn't have rushed'.",
+    expUA: "'needn't' — заперечне модальне допоміжне дієслово непотрібної дії в минулому."
+  },
+  {
+    level: "C1", type: "Determiner",
+    enBefore: "No ", target: "amount", enAfter: " of wishing can change what happened yesterday, so let's focus on tomorrow.",
+    phonetic: "nou <strong>ı-MAUNT</strong> ov Vİ-şing ken çeync vot HE-pınd YES-tır-dey, sou lets FOU-kıs on tı-MO-rou",
+    tr: "Hiçbir miktarda keşke (ne kadar dilersen dile) dün olanları değiştiremez, o yüzden yarına odaklanalım.",
+    ua: "Жо́дні жа́лі не мо́жуть зміни́ти те, що ста́лося вчо́ра, тому́ зосере́дьмося на за́втрашньому дні.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). Not: 'No amount of' kalıbında 'No' belirtecinden sonra özne görevinde kullanılan isimdir (1-Noun).",
+    expEN: "'amount' is a Noun preceded by the determiner 'No', acting as the head of the subject.",
+    expUA: "'amount' — іменник після детермінатива 'No', що виступає головним словом підмета."
+  },
+  {
+    level: "C1", type: "Interjection",
+    enBefore: "", target: "Oh well", enAfter: ", it's water under the bridge now—let's just move on and learn from it.",
+    phonetic: "<strong>ou vel</strong>, its VO-tır AN-dır dı bric nau — lets cast muuv on end lörn from it",
+    tr: "Neyse sağlık olsun, artık olan oldu (köprünün altından çok sular aktı)—hadi önümüze bakalım ve bundan ders çıkaralım.",
+    ua: "Ну що ж (бува́є), що було́, те загуло́ — про́сто ру́хаймося да́лі й зро́бимо з цьо́го ви́сновки.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada geçmişteki bir aksiliği kabullenip sayfayı kapatırken ('Neyse, sağlık olsun!') kullanılan en doğal ünlem öbeğidir.",
+    expEN: "'Oh well' functions as a standalone conversational Interjection expressing resigned acceptance of a past situation.",
+    expUA: "'Oh well' тут вжито як розмовний вигук спокійного прийняття «Ну що ж / Буває!»."
   }
 ];
 
