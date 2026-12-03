@@ -26333,6 +26333,516 @@ const ALL_QUESTIONS = [
     expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada bir kuralı veya kısıtlamayı anlayışla kabul edip çözüm üretirken kullanılan doğal ünlem öbeğidir.",
     expEN: "'Fair enough' functions as a standalone conversational Interjection accepting a restriction reasonably.",
     expUA: "'Fair enough' тут вжито як розмовний вигук згоди «Логічно / Гаразд!»."
+  },
+// ==================== EK PAKET 57: +50 SORU (GÜNLÜK OLASILIK, TAHMİN & ÇIKARIM KALIPLARI + ZARF/EDAT AYRIMI, A1–C1 — 2.686 SORU) ====================
+  // --- A1 (10 SORU — Temel Günlük Olasılık & Tahmin: maybe / probably / might / can) ---
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "", target: "Maybe", enAfter: " he is still at the office because his car is outside.",
+    phonetic: "<strong>MEY-bi</strong> hii iz stil et dı O-fis bi-KOZ hiz kar iz aut-SAYD",
+    tr: "Belki hâlâ ofistedir çünkü arabası dışarıda. (Adverb: Maybe)",
+    ua: "Можли́во, він усе́ ще в о́фісі, бо його́ маши́на стої́ть надво́рі.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Cümlenin başında tüm yargıya belirsizlik/olasılık anlamı ('belki') katan en temel cümle zarfıdır.",
+    expEN: "'Maybe' modifies the entire clause to express possibility, functioning as a sentence Adverb.",
+    expUA: "'Maybe' уточнює все речення, виражаючи припущення (можливо), тому це прислівник."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "Take your umbrella because it ", target: "might", enAfter: " rain this afternoon.",
+    phonetic: "teyk yor am-BRE-la bi-KOZ it <strong>mayt</strong> reyn dis ef-tır-NUUN",
+    tr: "Şemsiyeni al çünkü bu öğleden sonra yağmur yağabilir. (Modal: might)",
+    ua: "Візьми́ парасо́льку, бо сього́дні вде́нь мо́же піти́ дощ.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Günlük hayatta düşük veya orta olasılık bildiren temel kip yardımcı fiilidir (Modal Verb).",
+    expEN: "'might' is a modal auxiliary Verb expressing future or present possibility.",
+    expUA: "'might' — модальне допоміжне дієслово, що виражає ймовірність."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "The morning bus is ", target: "probably", enAfter: " stuck in heavy traffic.",
+    phonetic: "dı MOR-ning bas iz <strong>PRO-bıb-li</strong> stak in HE-vi TRE-fik",
+    tr: "Sabah otobüsü muhtemelen yoğun trafikte sıkışmıştır.",
+    ua: "Ра́нковий авто́бус, імові́рно, застря́г у си́льному за́торі.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Güçlü ihtimal ('muhtemelen / büyük olasılıkla') bildiren yüksek frekanslı günlük olasılık zarfıdır.",
+    expEN: "'probably' expresses high probability, functioning as an Adverb.",
+    expUA: "'probably' виражає високу ймовірність (імовірно), тому це прислівник."
+  },
+  {
+    level: "A1", type: "Preposition",
+    enBefore: "My keys are probably ", target: "on", enAfter: " the kitchen table near the coffee mug.",
+    phonetic: "may kiiz ar PRO-bıb-li <strong>on</strong> dı Kİ-çın TEY-bıl niir dı KO-fi mag",
+    tr: "Anahtarlarım muhtemelen kahve kupasının yanındaki mutfak masasının üzerindedir.",
+    ua: "Мої́ ключі́, ма́буть, лежать на ку́хонному столі́ бі́ля ча́шки з ка́вою.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the kitchen table' isim öbeğinin önüne gelerek yüzey ilişkisi kuran en temel edattır.",
+    expEN: "'on' precedes the noun phrase 'the kitchen table', functioning as a Preposition.",
+    expUA: "'on' стоїть перед іменниковою групою 'the kitchen table', тому це прийменник."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "Look ", target: "around", enAfter: "—maybe your wallet fell under the chair.",
+    phonetic: "luk <strong>ı-RAUND</strong> — MEY-bi yor VO-lıt fel AN-dır dı çer",
+    tr: "Etrafına bir bak—belki cüzdanın sandalyenin altına düşmüştür.",
+    ua: "Озирни́ся навко́ло — можли́во, твій гамане́ць упа́в під стіле́ць.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasında isim almadan 'etrafta / çevreye' anlamında kullanılan yer-yön zarfıdır.",
+    expEN: "'around' modifies 'Look' without a noun object, functioning as an Adverb.",
+    expUA: "'around' уточнює дієслово 'Look' без додатка (навколо), тому це прислівник."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "Is it ", target: "possible", enAfter: " to catch the last train if we leave now?",
+    phonetic: "iz it <strong>PO-sı-bıl</strong> tu keç dı lest treyn if vii liiv nau",
+    tr: "Şimdi çıkarsak son trene yetişmemiz mümkün mü?",
+    ua: "Чи можли́во всти́гнути на оста́нній по́їзд, якщо́ ми ви́йдемо за́раз?",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'Is' fiilinden sonra eylemin olasılığını ('mümkün') niteleyen günlük sıfattır.",
+    expEN: "'possible' describes the delayed infinitive subject 'to catch...' after 'Is', functioning as an Adjective.",
+    expUA: "'possible' описує дію після 'Is' (можливо), тому це прикметник."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "There is a good ", target: "chance", enAfter: " of snow in Ankara tonight.",
+    phonetic: "der iz e gud <strong>çens</strong> ov snou in AN-ka-ra tı-NAYT",
+    tr: "Bu gece Ankara'da kar yağma ihtimali (olasılığı) yüksek.",
+    ua: "Сього́дні вночі́ в Анкарі́ є висо́ка ймові́рність сні́гу.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a good' sıfat tamlamasından sonra gelen yüksek frekanslı günlük olasılık ismidir.",
+    expEN: "'chance' is a countable Noun modified by 'a good', meaning probability.",
+    expUA: "'chance' — злічуваний іменник після 'a good' у значенні «ймовірність»."
+  },
+  {
+    level: "A1", type: "Determiner",
+    enBefore: "The package could arrive at ", target: "any", enAfter: " minute now.",
+    phonetic: "dı PE-kic kud ı-RAYV et <strong>E-ni</strong> Mİ-nıt nau",
+    tr: "Paket artık her an (herhangi bir dakikada) gelebilir.",
+    ua: "Поси́лка мо́же прибу́ти будь-яко́ї хвили́ни.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Tekil 'minute' isminin önüne gelerek belirsiz zaman/olasılık bildiren belirteçtir.",
+    expEN: "'any' precedes the singular noun 'minute', functioning as a Determiner.",
+    expUA: "'any' стоїть перед іменником 'minute', тому це детермінатив."
+  },
+  {
+    level: "A1", type: "Pronoun",
+    enBefore: "The lights are off, so ", target: "nobody", enAfter: " is at home right now.",
+    phonetic: "dı layts ar of, sou <strong>NOU-bo-di</strong> iz et houm rayt nau",
+    tr: "Işıklar kapalı, bu yüzden şu an evde kimse yok.",
+    ua: "Сві́тло ви́мкнено, тому́ за́раз вдо́ма ніко́го нема́є.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Tek başına özne görevinde kullanılan olumsuz belgisiz zamirdir.",
+    expEN: "'nobody' acts as the subject of the clause, functioning as an indefinite Pronoun.",
+    expUA: "'nobody' виступає підметом речення, тому це неозначений займенник."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Hmm", enAfter: ", I'm not sure—maybe the store closes at seven on Sundays.",
+    phonetic: "<strong>hım</strong>, aym not şur — MEY-bi dı stor KLOU-zız et SE-vın on SAN-deyz",
+    tr: "Hmm, emin değilim—belki mağaza pazar günleri yedide kapanıyordur.",
+    ua: "Хм, я не впе́внений — можли́во, у неді́лю магази́н зачиня́ється о сьо́мій.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada düşünürken veya tereddütlü tahmin yürütürken kullanılan en doğal ünlemdir.",
+    expEN: "'Hmm' functions as a standalone conversational Interjection expressing hesitation or thought.",
+    expUA: "'Hmm' тут вжито як розмовний вигук вагання та роздумів «Хм»."
+  },
+
+  // --- A2 (10 SORU — Günlük Mantıksal Çıkarım: must be / can't be / look like) ---
+  {
+    level: "A2", type: "Verb",
+    enBefore: "You worked twelve hours today without a break; you ", target: "must", enAfter: " be exhausted.",
+    phonetic: "yuu vörkt tvelv AURZ tı-DEY vit-AUT e breyk; yuu <strong>mast</strong> bi ig-ZOS-tıd",
+    tr: "Bugün hiç mola vermeden on iki saat çalıştın; bitkin düşmüş olmalısın. (Deduction: must be)",
+    ua: "Ти сього́дні працюва́в двана́дцять годи́н без пере́рви; ти, ма́буть (пе́вно), ду́же ви́снажений.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Elimizdeki kanıta dayanarak güçlü mantıksal çıkarım ('-mış olmalısın') yapan kip yardımcı fiilidir.",
+    expEN: "'must' is a modal auxiliary Verb expressing strong logical deduction based on evidence.",
+    expUA: "'must' — модальне допоміжне дієслово логічного висновку на основі фактів."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "That electricity bill ", target: "can't", enAfter: " be right—we were away on vacation all month!",
+    phonetic: "det i-lek-TRİ-sı-ti bil <strong>kent</strong> bi rayt — vii vör ı-VEY on vey-KEY-şın ol manth",
+    tr: "Şu elektrik faturası doğru olamaz—bütün ay tatildeydik! (Negative Deduction: can't be)",
+    ua: "Цей раху́нок за електроене́ргію не мо́же бу́ти пра́вильним — ми весь мі́сяць були́ у відпу́стці!",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Bir durumun imkânsız olduğunu ('olamaz') bildiren olumsuz çıkarım kip fiilidir.",
+    expEN: "'can't' is a negative modal auxiliary Verb expressing logical impossibility.",
+    expUA: "'can't' — заперечне модальне допоміжне дієслово логічної неможливості."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "The package isn't ", target: "here", enAfter: " yet, so the courier might arrive later this evening.",
+    phonetic: "dı PE-kic İ-zınt <strong>hiir</strong> yet, sou dı KU-ri-ır mayt ı-RAYV LEY-tır dis İİV-ning",
+    tr: "Paket henüz burada değil, bu yüzden kurye bu akşam daha geç gelebilir.",
+    ua: "Поси́лки ще нема́є тут, тому́ кур'є́р мо́же приї́хати пізні́ше сього́дні вве́чері.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasında isim almadan yer bildiren ('burada') en temel yer zarfıdır.",
+    expEN: "'here' indicates location without a noun object, functioning as an Adverb.",
+    expUA: "'here' вказує на місце без додатка (тут), тому це прислівник."
+  },
+  {
+    level: "A2", type: "Preposition",
+    enBefore: "Those dark clouds ", target: "above", enAfter: " the hills mean it will probably rain soon.",
+    phonetic: "douz dark klaudz <strong>ı-BAV</strong> dı hilz miin it vil PRO-bıb-li reyn suun",
+    tr: "Tepelerin üzerindeki o kara bulutlar muhtemelen yakında yağmur yağacağı anlamına geliyor.",
+    ua: "Ті те́мні хма́ри над па́горбами означа́ють, що незаба́ром, імові́рно, пі́де дощ.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the hills' isim öbeğinin önüne gelerek yükseklik/konum ilişkisi kuran edattır.",
+    expEN: "'above' precedes the noun phrase 'the hills', functioning as a Preposition.",
+    expUA: "'above' стоїть перед іменниковою групою 'the hills', тому це прийменник."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "She answered the phone ", target: "sleepily", enAfter: ", so she must have been napping.",
+    phonetic: "şii EN-sırd dı foun <strong>SLİİ-pi-li</strong>, sou şii mast hev bin NE-ping",
+    tr: "Telefonu uykulu bir şekilde açtı, o yüzden kestiriyor (uyuyor) olmalı.",
+    ua: "Вона́ відповіла́ на дзвіно́к со́нно, тож, ма́буть, дріма́ла.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'answered' fiilinin nasıl yapıldığını bildiren '-ly' ekli günlük durum zarfıdır.",
+    expEN: "'sleepily' modifies the verb 'answered' to describe manner, functioning as an Adverb.",
+    expUA: "'sleepily' уточнює дієслово 'answered' (сонно), тому це прислівник."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "His explanation sounds ", target: "believable", enAfter: ", even though we have no proof yet.",
+    phonetic: "hiz eks-plı-NEY-şın saundz <strong>bi-Lİİ-vı-bıl</strong>, İİ-vın dou vii hev nou pruuf yet",
+    tr: "Henüz kanıtımız olmasa da açıklaması inandırıcı (akla yatkın) geliyor.",
+    ua: "Його́ поя́снення звучи́ть правдоподі́бно, хоча́ в нас ще нема́є до́казів.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu/algı fiili 'sounds' sonrasında özneyi niteleyen günlük sıfattır.",
+    expEN: "'believable' is a predicative Adjective following the linking verb 'sounds'.",
+    expUA: "'believable' — предикативний прикметник після дієслова-зв'язки 'sounds'."
+  },
+  {
+    level: "A2", type: "Noun",
+    enBefore: "The wet footprints on the hallway floor are clear ", target: "evidence", enAfter: " that someone just came in.",
+    phonetic: "dı vet FUT-prints on dı HOL-vey flor ar kliir <strong>E-vi-dıns</strong> det SAM-van cast keym in",
+    tr: "Koridor zeminindeki ıslak ayak izleri birinin içeri yeni girdiğinin açık kanıtıdır.",
+    ua: "Мо́крі сліди́ на підло́зі в коридо́рі — я́вний до́каз того́, що хтось що́йно зайшо́в.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'clear' (açık) sıfatıyla nitelenen sayılamayan yüksek frekanslı günlük isimdir.",
+    expEN: "'evidence' is an uncountable Noun modified by the adjective 'clear'.",
+    expUA: "'evidence' — незлічуваний іменник, що описується прикметником 'clear'."
+  },
+  {
+    level: "A2", type: "Conjunction",
+    enBefore: "The front door is unlocked, ", target: "so", enAfter: " my sister must already be home.",
+    phonetic: "dı frant dor iz an-LOKT, <strong>sou</strong> may SİS-tır mast ol-RE-di bi houm",
+    tr: "Ön kapının kilidi açık, bu yüzden kız kardeşim çoktan eve gelmiş olmalı.",
+    ua: "Вхідні́ две́рі відчи́нені, тому́ моя́ сестра́, ма́буть, уже́ вдо́ма.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Kanıt cümlesini mantıksal sonuç/çıkarım cümlesine bağlayan sıralama bağlacıdır.",
+    expEN: "'so' connects a piece of evidence to its logical conclusion, functioning as a Conjunction.",
+    expUA: "'so' поєднує факт із логічним висновком (тому), тому це сполучник."
+  },
+  {
+    level: "A2", type: "Determiner",
+    enBefore: "There isn't ", target: "much", enAfter: " doubt that the flight will be delayed due to fog.",
+    phonetic: "der İ-zınt <strong>maç</strong> daut det dı flayt vil bi di-LEYD dyuu tu fog",
+    tr: "Sisten dolayı uçuşun gecikeceğine dair pek şüphe yok.",
+    ua: "Нема́є вели́ких су́мнівів, що рейс затри́мають че́рез тума́н.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Sayılamayan 'doubt' isminin önüne gelerek miktar bildiren belirteçtir.",
+    expEN: "'much' precedes the uncountable noun 'doubt', functioning as a Determiner.",
+    expUA: "'much' стоїть перед незлічуваним іменником 'doubt', тому це детермінатив."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "Aha", enAfter: "! Look at those muddy paw prints—the cat must have jumped through the window.",
+    phonetic: "<strong>a-HA</strong>! luk et douz MA-di po prints — dı ket mast hev campt truu dı VİN-dou",
+    tr: "Aha! Şu çamurlu pati izlerine bak—kedi pencereden içeri atlamış olmalı.",
+    ua: "Ага́! Подиви́ся на ті брудні́ сліди́ лап — кіт, ма́буть, застрибну́в че́рез вікно́.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük hayatta bir ipucunu fark edip sırrı çözerken kullanılan en doğal ünlemdir.",
+    expEN: "'Aha' functions as a standalone conversational Interjection expressing sudden realization or discovery.",
+    expUA: "'Aha' тут вжито як розмовний вигук раптової здогадки «Ага!»."
+  },
+
+  // --- B1 (10 SORU — Geçmiş Zaman Çıkarımları: must have V3 / might have V3 / can't have V3) ---
+  {
+    level: "B1", type: "Verb",
+    enBefore: "I can't find my house keys anywhere; I ", target: "must", enAfter: " have left them on my desk at work.",
+    phonetic: "ay kent faynd may haus kiiz E-ni-ver; ay <strong>mast</strong> hev left dem on may desk et vörk",
+    tr: "Ev anahtarlarımı hiçbir yerde bulamıyorum; onları iş yerindeki masamda unutmuş olmalıyım. (must have + V3)",
+    ua: "Я ніде́ не мо́жу знайти́ ключі́ від до́му; я, ма́буть, зали́шив їх на робо́чому столі́.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Geçmişte gerçekleşmiş güçlü olasılığı ('unutmuş olmalıyım') bildiren kip yardımcı fiilidir.",
+    expEN: "'must' is a modal auxiliary Verb forming 'must have + past participle' for past deduction.",
+    expUA: "'must' — модальне допоміжне дієслово у конструкції припущення про минуле 'must have + V3'."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "She didn't reply to my text message, so she ", target: "might", enAfter: " have been driving.",
+    phonetic: "şii Dİ-dınt ri-PLAY tu may tekst ME-sic, sou şii <strong>mayt</strong> hev bin DRAY-ving",
+    tr: "Mesajıma cevap vermedi, bu yüzden araba kullanıyor olmuş olabilir. (might have been + -ing)",
+    ua: "Вона́ не відповіла́ на моє́ повідо́млення, тож, можли́во, була́ за кермо́м.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Geçmişteki bir an için olasılık tahmini yürüten kip yardımcı fiilidir.",
+    expEN: "'might' is a modal auxiliary Verb expressing possibility about a past action.",
+    expUA: "'might' — модальне допоміжне дієслово припущення про минулу дію."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "He didn't pick ", target: "up", enAfter: " the phone, so he might have left it in another room.",
+    phonetic: "hii Dİ-dınt pik <strong>ap</strong> dı foun, sou hii mayt hev left it in ı-NA-dır ruum",
+    tr: "Telefonu açmadı, o yüzden telefonu başka bir odada bırakmış olabilir. (Phrasal Verb: pick up)",
+    ua: "Він не взяв слу́хавку, тому́, можли́во, зали́шив телефо́н в і́ншій кімна́ті.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Günlük telefon konuşmalarında 'pick up' (telefonu açmak / kaldırmak) deyimsel fiilini tamamlayan zarf parçacığıdır.",
+    expEN: "'up' completes the phrasal verb 'pick up', functioning as an Adverb.",
+    expUA: "'up' доповнює фразове дієслово 'pick up', тому це прислівник."
+  },
+  {
+    level: "B1", type: "Preposition",
+    enBefore: "Your glasses might have slipped ", target: "behind", enAfter: " the living room sofa.",
+    phonetic: "yor GLE-sız mayt hev slipt <strong>bi-HAYND</strong> dı Lİ-ving ruum SOU-fa",
+    tr: "Gözlüğün oturma odasındaki koltuğun arkasına kaymış olabilir.",
+    ua: "Твої́ окуля́ри могли́ впа́сти за дива́н у віта́льні.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the living room sofa' isim öbeğinin önüne gelerek arkada kalma konumu bildiren edattır.",
+    expEN: "'behind' precedes the noun phrase 'the living room sofa', functioning as a Preposition.",
+    expUA: "'behind' стоїть перед іменниковою групою, тому це прийменник."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "The street is ", target: "completely", enAfter: " wet, so it must have rained heavily while we were inside.",
+    phonetic: "dı striit iz <strong>kım-PLİİT-li</strong> vet, sou it mast hev reynd HE-vi-li vayl vii vör in-SAYD",
+    tr: "Cadde tamamen ıslak, demek ki biz içerideyken şiddetli yağmur yağmış olmalı.",
+    ua: "Ву́лиця по́вністю мо́кра, тож, пе́вно, йшов си́льний дощ, по́ки ми були́ всере́дині.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'wet' sıfatını dereceleyen ('tamamen / baştan aşağı') günlük derece zarfıdır.",
+    expEN: "'completely' modifies the adjective 'wet', functioning as an Adverb.",
+    expUA: "'completely' уточнює прикметник 'wet' (повністю), тому це прислівник."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "It is ", target: "unlikely", enAfter: " that the repair technician will arrive before tomorrow morning.",
+    phonetic: "it iz <strong>an-LAYK-li</strong> det dı ri-PER tek-Nİ-şın vil ı-RAYV bi-FOR tı-MO-rou MOR-ning",
+    tr: "Tamir teknisyeninin yarın sabahtan önce gelmesi pek olası değil (muhtemel görünmüyor).",
+    ua: "Малоймові́рно, що ма́йстер із ремо́нту приї́де рані́ше за́втрашнього ра́нку.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Dikkat: '-ly' ile bitmesine rağmen 'is' fiilinden sonra gelen ve düşük ihtimal bildiren günlük sıfattır.",
+    expEN: "'unlikely' ends in -ly but functions as a predicative Adjective after 'is', meaning improbable.",
+    expUA: "'unlikely' закінчується на -ly, але після 'is' є прикметником (малоймовірно)."
+  },
+  {
+    level: "B1", type: "Noun",
+    enBefore: "My best ", target: "guess", enAfter: " is that the package was delivered to our neighbor by mistake.",
+    phonetic: "may best <strong>ges</strong> iz det dı PE-kic vaz di-Lİ-vırd tu aur NEY-bır bay mi-STEYK",
+    tr: "En iyi tahminim paketin yanlışlıkla komşumuza teslim edildiği yönünde.",
+    ua: "Моє́ найвірогідні́ше припу́щення — що поси́лку помилко́во доста́вили на́шому сусі́дові.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'My best' iyelik-sıfat öbeğinden sonra özne görevinde kullanılan yüksek frekanslı günlük isimdir.",
+    expEN: "'guess' is a countable Noun modified by 'My best', acting as the subject.",
+    expUA: "'guess' — злічуваний іменник після 'My best' у ролі підмета."
+  },
+  {
+    level: "B1", type: "Conjunction",
+    enBefore: "He ", target: "couldn't", enAfter: " have seen us at the airport because his flight landed two hours later.",
+    phonetic: "hii <strong>KU-dınt</strong> hev siin as et dı ER-port bi-KOZ hiz flayt LEN-dıd tuu AURZ LEY-tır",
+    tr: "Bizi havaalanında görmüş olamaz çünkü uçağı iki saat sonra indi. (couldn't have + V3)",
+    ua: "Він не міг ба́чити нас в аеропорту́, бо його́ літа́к приземли́вся на дві годи́ни пізні́ше.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Not: Geçmişte bir olayın imkânsız olduğunu ('görmüş olamaz') bildiren olumsuz kip yardımcı fiilidir (2-Verb).",
+    expEN: "'couldn't' is a negative modal auxiliary Verb expressing past impossibility in 'couldn't have seen'.",
+    expUA: "'couldn't' — заперечне модальне допоміжне дієслово неможливості в минулому."
+  },
+  {
+    level: "B1", type: "Determiner",
+    enBefore: "There are ", target: "several", enAfter: " possible reasons why the website is loading slowly today.",
+    phonetic: "der ar <strong>SEV-rıl</strong> PO-sı-bıl Rİİ-zınz vay dı VEB-sayt iz LOU-ding SLOU-li tı-DEY",
+    tr: "Web sitesinin bugün yavaş yüklenmesinin birkaç olası nedeni var.",
+    ua: "Є кі́лька можли́вих причи́н того́, чому́ вебса́йт сього́дні заванта́жується пові́льно.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Çoğul 'possible reasons' isim öbeğinin önüne gelerek belirsiz çokluk ('birkaç') bildiren belirteçtir.",
+    expEN: "'several' precedes the plural noun phrase 'possible reasons', functioning as a Determiner.",
+    expUA: "'several' стоїть перед іменниковою групою у множині, тому це детермінатив."
+  },
+  {
+    level: "B1", type: "Interjection",
+    enBefore: "", target: "Oh no", enAfter: "! The front window is open—the cat might have gone outside!",
+    phonetic: "<strong>ou nou</strong>! dı frant VİN-dou iz OU-pın — dı ket mayt hev gon aut-SAYD",
+    tr: "Olamaz (Eyvah)! Ön pencere açık—kedi dışarı çıkmış olabilir!",
+    ua: "О ні (Ой ли́хо)! Пере́днє вікно́ відчи́нене — кіт міг ви́йти на ву́лицю!",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük hayatta olumsuz bir ihtimali fark edince duyulan endişeyi ifade eden en yaygın ünlem öbeğidir.",
+    expEN: "'Oh no' functions as a standalone conversational Interjection expressing sudden alarm or worry.",
+    expUA: "'Oh no' тут вжито як розмовний вигук тривоги «О ні / Ой лихо!»."
+  },
+
+  // --- B2 (10 SORU — İleri Günlük Olasılık & Beklenti: bound to / likely to / presumably / apparently) ---
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "With this sudden snowstorm, flights out of Ankara are ", target: "bound", enAfter: " to be delayed.",
+    phonetic: "vit dis SA-dın SNOU-storm, flayts aut ov AN-ka-ra ar <strong>baund</strong> tu bi di-LEYD",
+    tr: "Bu ani kar fırtınasıyla Ankara çıkışlı uçuşların gecikmesi kaçınılmaz (kesin gibi). (be bound to)",
+    ua: "Чере́з цю рапто́ву снігову́ бу́рю ре́йси з Анкари́ немину́че затри́маються.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'be bound to' (kesin gözüyle bakılmak / kaçınılmaz olmak) yapısında 'are' fiilinden sonra gelen günlük sıfattır.",
+    expEN: "'bound' is a predicative Adjective in the high-certainty expression 'are bound to'.",
+    expUA: "'bound' — предикативний прикметник у виразі високої впевненості 'are bound to'."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "", target: "Apparently", enAfter: ", the meeting was canceled because the main speaker missed his flight.",
+    phonetic: "<strong>ı-PE-rınt-li</strong>, dı Mİİ-ting vaz KEN-sıld bi-KOZ dı meyn SPİİ-kır mist hiz flayt",
+    tr: "Görünüşe göre (anlaşılan o ki), ana konuşmacı uçağını kaçırdığı için toplantı iptal edilmiş.",
+    ua: "Очеви́дно (як з'ясува́лося), зу́стріч скасува́ли, бо головни́й доповіда́ч запізни́вся на літа́к.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Duyulan veya görülen bilgiye dayanarak yorum katan ('görünüşe göre / anlaşılan') yüksek frekanslı cümle zarfıdır.",
+    expEN: "'Apparently' modifies the entire clause to report an inference, functioning as a sentence Adverb.",
+    expUA: "'Apparently' уточнює все речення (очевидно / як видно), тому це прислівник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "The Wi-Fi router keeps disconnecting; the cable must have come ", target: "loose", enAfter: ".",
+    phonetic: "dı VAY-fay RUU-tır kiips dis-kı-NEK-ting; dı KEY-bıl mast hev kam <strong>luus</strong>",
+    tr: "Wi-Fi yönlendiricisi sürekli kopuyor; kablo gevşemiş (yerinden çıkmış) olmalı. (come loose)",
+    ua: "Wi-Fi ро́утер пості́йно вимика́ється; ка́бель, ма́буть, відійшо́в (розхита́вся).",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Not: 'come loose' (gevşemek / yerinden oynamak) kalıbında 'come' bağ fiilinden sonra durumu niteleyen sıfattır (3-Adjective).",
+    expEN: "'loose' describes the state of 'the cable' after the linking verb 'come', functioning as an Adjective.",
+    expUA: "'loose' описує стан кабелю після дієслова 'come' (розхитаний), тому це прикметник."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "Judging ", target: "from", enAfter: " the empty parking lot, the bank must have already closed.",
+    phonetic: "CA-cing <strong>from</strong> dı EMP-ti PAR-king lot, dı benk mast hev ol-RE-di klouzd",
+    tr: "Boş otoparka bakılırsa (otoparktan anlaşıldığı kadarıyla), banka çoktan kapanmış olmalı.",
+    ua: "Су́дячи з поро́жньої парко́вки, банк, ма́буть, уже́ зачини́вся.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the empty parking lot' isim öbeğinin önüne gelerek çıkarım kaynağını bağlayan edattır.",
+    expEN: "'from' precedes the noun phrase 'the empty parking lot', functioning as a Preposition.",
+    expUA: "'from' стоїть перед іменниковою групою 'the empty parking lot', тому це прийменник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "He ", target: "presumably", enAfter: " took the early train since his suitcase isn't in the hallway.",
+    phonetic: "hii <strong>pri-ZUU-mıb-li</strong> tuk dı ÖR-li treyn sins hiz SUUT-keys İ-zınt in dı HOL-vey",
+    tr: "Bavulu koridorda olmadığına göre muhtemelen (tahminen) erken trene binmiş.",
+    ua: "Він, імові́рно (тре́ба гада́ти), пої́хав ра́ннім по́їздом, оскі́льки його́ валі́зи нема́є в коридо́рі.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Mantıklı varsayım ('tahminen / muhtemelen') bildiren yüksek frekanslı günlük olasılık zarfıdır.",
+    expEN: "'presumably' modifies the verb phrase to indicate a reasonable assumption, functioning as an Adverb.",
+    expUA: "'presumably' виражає логічне припущення (імовірно), тому це прислівник."
+  },
+  {
+    level: "B2", type: "Conjunction",
+    enBefore: "She looks ", target: "as though", enAfter: " she hasn't slept a wink all night.",
+    phonetic: "şii luks <strong>ez dou</strong> şii HE-zınt slept e vink ol nayt",
+    tr: "Bütün gece gözünü bile kırpmamış (hiç uyumamış) gibi görünüyor.",
+    ua: "Вона́ вигляда́є так, ні́би всю ніч не зімкну́ла очей.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Görünüşe dayalı benzetme ve çıkarım yan cümlesini ('-mış gibi') bağlayan iki kelimeli bağlaçtır.",
+    expEN: "'as though' introduces a clause of appearance/inference, functioning as a Conjunction.",
+    expUA: "'as though' приєднує підрядне речення припущення (ніби), тому це сполучник."
+  },
+  {
+    level: "B2", type: "Noun",
+    enBefore: "There is a strong ", target: "likelihood", enAfter: " that fuel prices will rise again next month.",
+    phonetic: "der iz e strong <strong>LAYK-li-hud</strong> det fyuul PRAY-sız vil rayz ı-GEN nekst manth",
+    tr: "Gelecek ay akaryakıt fiyatlarının yeniden artma olasılığı (ihtimali) yüksek.",
+    ua: "Є висо́ка ймові́рність того́, що насту́пного мі́сяця ці́ни на па́льне зно́ву зросту́ть.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a strong' sıfat tamlamasından sonra özne görevinde kullanılan yüksek frekanslı günlük haber/ekonomi ismidir.",
+    expEN: "'likelihood' is a Noun modified by 'a strong', meaning probability.",
+    expUA: "'likelihood' — іменник після 'a strong' у значенні «ймовірність»."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "You ", target: "should", enAfter: " have received the confirmation email by now—check your spam folder.",
+    phonetic: "yuu <strong>şud</strong> hev ri-SİİVD dı kon-fır-MEY-şın İİ-meyl bay nau — çek yor spem FOUL-dır",
+    tr: "Onay e-postasını şimdiye kadar almış olman gerekir (almış olmalısın)—gereksiz kutunu kontrol et. (Expectation: should have + V3)",
+    ua: "Ти вже мав би (пови́нен був) отри́мати лист із підтве́рдженням — переві́р па́пку «Спам».",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Normal akışa göre gerçekleşmiş olması beklenen tahmini ('almış olman gerekir') bildiren kip yardımcı fiilidir.",
+    expEN: "'should' is a modal auxiliary Verb expressing reasonable expectation in 'should have received'.",
+    expUA: "'should' — модальне допоміжне дієслово логічного очікування у виразі 'should have received'."
+  },
+  {
+    level: "B2", type: "Determiner",
+    enBefore: "In ", target: "either", enAfter: " case, we should leave early so we don't miss the connection.",
+    phonetic: "in <strong>İİ-dır</strong> keys, vii şud liiv ÖR-li sou vii dount mis dı kı-NEK-şın",
+    tr: "Her iki durumda da (iki ihtimalde de) aktarmayı kaçırmamak için erken çıkmalıyız.",
+    ua: "У будь-яко́му ра́зі (в обо́х ви́падках) нам ва́рто ви́їхати ра́но, щоб не запізни́тися на переса́дку.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Tekil 'case' isminin önüne gelerek iki olasılığı kapsayan ('her iki') belirteçtir.",
+    expEN: "'either' precedes the singular noun 'case', functioning as a Determiner.",
+    expUA: "'either' стоїть перед іменником 'case' (обидва / будь-який із двох), тому це детермінатив."
+  },
+  {
+    level: "B2", type: "Interjection",
+    enBefore: "", target: "Beats me", enAfter: "! I have no idea why the printer suddenly stopped working.",
+    phonetic: "<strong>biits mii</strong>! ay hev nou ay-Dİİ-a vay dı PRİN-tır SA-dın-li stopt VÖR-king",
+    tr: "Hiçbir fikrim yok (Beni aşar / Bilmem ki)! Yazıcının neden aniden çalışmayı durdurduğunu hiç bilmiyorum.",
+    ua: "Поня́ття не ма́ю (Хто́зна)! Я зо́всім не зна́ю, чому́ при́нтер ра́птом пере́став працюва́ти.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada bir olayın nedenini kesinlikle tahmin edemediğinizi ('Hiçbir fikrim yok!') ifade eden doğal ünlem öbeğidir.",
+    expEN: "'Beats me' functions as a standalone conversational Interjection meaning 'I have no idea'.",
+    expUA: "'Beats me' тут вжито як розмовний вигук незнання «Поняття не маю / Хтозна!»."
+  },
+
+  // --- C1 (10 SORU — İncelikli & Akıcı Çıkarım: conceivably / undeniably / odds / supposition) ---
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "The missing parcel could ", target: "conceivably", enAfter: " have been sent to the wrong sorting center.",
+    phonetic: "dı Mİ-sing PAR-sıl kud <strong>kın-Sİİ-vıb-li</strong> hev bin sent tu dı rong SOR-ting SEN-tır",
+    tr: "Kayıp paket akla yatkın bir şekilde (pekâlâ) yanlış ayrıştırma merkezine gönderilmiş olabilir.",
+    ua: "Зни́клу поси́лку цілко́м імові́рно могли́ відпра́вити не до того́ сортува́льного це́нтру.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'could have been sent' fiil yapısını niteleyerek makul olasılık ('pekâlâ / akla yatkın biçimde') bildiren zarftır.",
+    expEN: "'conceivably' modifies the modal verb phrase to show plausible possibility, functioning as an Adverb.",
+    expUA: "'conceivably' уточнює дієслівну групу, виражаючи правдоподібну можливість, тому це прислівник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "Her quick first-aid response ", target: "undoubtedly", enAfter: " prevented the injury from getting worse.",
+    phonetic: "hör kvik först-EYD ri-SPONS <strong>an-DAU-tıd-li</strong> pri-VEN-tıd dı İN-cı-ri from GE-ting vörs",
+    tr: "Hızlı ilk yardım müdahalesi şüphesiz (kuşkusuz) yaralanmanın kötüleşmesini önledi.",
+    ua: "Її́ швидка́ пе́рша допомо́га, безпере́чно, запобі́гла погі́ршенню тра́вми.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'prevented' fiilini güçlendirerek kesinlik bildiren ('şüphesiz / kuşkusuz') yüksek frekanslı günlük zarftır.",
+    expEN: "'undoubtedly' modifies 'prevented' to express near-certainty, functioning as an Adverb.",
+    expUA: "'undoubtedly' підсилює дієслово 'prevented' (безперечно), тому це прислівник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "The signal dropped ", target: "off", enAfter: " right when we drove into the mountain tunnel.",
+    phonetic: "dı SİG-nıl dropt <strong>of</strong> rayt ven vii drouv İN-tu dı MAUN-tın TA-nıl",
+    tr: "Tam dağ tüneline girdiğimiz anda sinyal kesildi (düştü). (Phrasal Verb: drop off)",
+    ua: "Сигна́л зник (упа́в) са́ме тоді́, коли́ ми в'ї́хали в гірськи́й туне́ль.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Günlük teknik konuşmalarda 'drop off' (azalmak / kesilmek) deyimsel fiilini tamamlayan zarf parçacığıdır.",
+    expEN: "'off' completes the phrasal verb 'drop off' without a noun object, functioning as an Adverb.",
+    expUA: "'off' доповнює фразове дієслово 'drop off' без додатка, тому це прислівник."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "Everything points ", target: "toward", enAfter: " a minor software glitch rather than a hardware failure.",
+    phonetic: "EV-ri-thing poynts <strong>tord</strong> e MAY-nır SOFT-ver gliç RA-dır den e HARD-ver FEYL-yır",
+    tr: "Her şey bir donanım arızasından ziyade küçük bir yazılım aksaklığına işaret ediyor.",
+    ua: "Усе́ вка́зує на незначни́й програ́мний збій, а не на апара́тну поломку.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'a minor software glitch' isim öbeğinin önüne gelerek yönelim/işaret ilişkisi kuran edattır.",
+    expEN: "'toward' precedes the noun phrase 'a minor software glitch', functioning as a Preposition.",
+    expUA: "'toward' стоїть перед іменниковою групою, тому це прийменник."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "Given the lack of witnesses, any explanation at this stage is purely ", target: "speculative", enAfter: ".",
+    phonetic: "Gİ-vın dı lek ov VİT-nı-sız, E-ni eks-plı-NEY-şın et dis steyc iz PYUR-li <strong>SPEK-yu-lı-tiv</strong>",
+    tr: "Tanık eksikliği göz önüne alındığında, bu aşamadaki herhangi bir açıklama tamamen tahmine dayalıdır.",
+    ua: "З о́гляду на брак сві́дків, будь-яке́ поя́снення на цьо́му ета́пі є су́то припу́щенням (спекуляти́вним).",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is purely' yapısından sonra 'any explanation' öznesini niteleyen günlük sıfattır.",
+    expEN: "'speculative' is a predicative Adjective following 'is purely', meaning based on guesswork.",
+    expUA: "'speculative' — предикативний прикметник після 'is purely' (заснований на припущеннях)."
+  },
+  {
+    level: "C1", type: "Conjunction",
+    enBefore: "The flight should arrive on schedule, ", target: "assuming", enAfter: " the weather stays clear in Warsaw.",
+    phonetic: "dı flayt şud ı-RAYV on SKED-yuul, <strong>ı-SUU-ming</strong> dı VE-dır steyz kliir in VOR-so",
+    tr: "Varşova'da havanın açık kalması varsayımıyla (açık kaldığı takdirde) uçuş zamanında varmalıdır.",
+    ua: "Рейс має прибу́ти за ро́зкладом, якщо́ припусти́ти, що пого́да у Варша́ві залиша́тиметься я́сною.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir yan cümle ('the weather stays clear...') alarak varsayıma dayalı koşul bağlayan bağlaçtır.",
+    expEN: "'assuming' introduces a conditional clause, functioning as a subordinating Conjunction.",
+    expUA: "'assuming' приєднує підрядне речення умови/припущення, тому це сполучник."
+  },
+  {
+    level: "C1", type: "Noun",
+    enBefore: "The ", target: "odds", enAfter: " of finding a free parking spot downtown on a Friday evening are very slim.",
+    phonetic: "dı <strong>odz</strong> ov FAYN-ding e frii PAR-king spot daun-TAUN on e FRAY-dey İİV-ning ar VE-ri slim",
+    tr: "Cuma akşamı şehir merkezinde ücretsiz park yeri bulma ihtimali (şansı) çok düşüktür.",
+    ua: "Ша́нси (імові́рність) знайти́ ві́льне паркува́льне мі́сце в це́нтрі мі́ста в п'я́тницю вве́чері ду́же малі́.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'The' belirtecinden sonra özne görevinde kullanılan ('ihtimal / şans') yüksek frekanslı günlük çoğul isimdir.",
+    expEN: "'odds' is a plural Noun preceded by 'The', meaning probability or chances.",
+    expUA: "'odds' — іменник множини після 'The' у значенні «шанси, імовірність»."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Judging by the fresh tire tracks, the delivery truck ", target: "can't", enAfter: " have left more than ten minutes ago.",
+    phonetic: "CA-cing bay dı freş TAY-ır treks, dı di-Lİ-vı-ri trak <strong>kent</strong> hev left mor den ten Mİ-nıts ı-GOU",
+    tr: "Taze lastik izlerine bakılırsa, teslimat kamyonu on dakikadan daha önce ayrılmış olamaz. (can't have + V3)",
+    ua: "Су́дячи зі сві́жих сліді́в шин, вантажі́вка доста́вки не могла́ пої́хати бі́льше ніж де́сять хвили́н тому́.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Geçmiş zamanlı güçlü olumsuz çıkarım ('ayrılmış olamaz') kuran kip yardımcı fiilidir.",
+    expEN: "'can't' is a negative modal auxiliary Verb forming 'can't have + past participle' for past impossibility.",
+    expUA: "'can't' — заперечне модальне допоміжне дієслово неможливості в минулому."
+  },
+  {
+    level: "C1", type: "Determiner",
+    enBefore: "There is ", target: "little", enAfter: " chance that the train will depart before the snow is cleared from the tracks.",
+    phonetic: "der iz <strong>Lİ-tıl</strong> çens det dı treyn vil di-PART bi-FOR dı snou iz kliird from dı treks",
+    tr: "Raylardan kar temizlenmeden trenin kalkma ihtimali neredeyse hiç yok (çok az).",
+    ua: "Ма́ло ша́нсів, що по́їзд виру́шить до того́, як ко́лії очи́стять від сні́гу.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Sayılamayan 'chance' isminin önüne gelerek neredeyse sıfıra yakın miktar ('çok az / neredeyse hiç') bildiren belirteçtir.",
+    expEN: "'little' precedes the uncountable noun 'chance' to indicate scarcity, functioning as a Determiner.",
+    expUA: "'little' стоїть перед незлічуваним іменником 'chance', вказуючи на малу ймовірність, тому це детермінатив."
+  },
+  {
+    level: "C1", type: "Interjection",
+    enBefore: "", target: "Go figure", enAfter: "! The battery died right after we finished charging it.",
+    phonetic: "<strong>gou FİG-yır</strong>! dı BE-tı-ri dayd rayt EF-tır vii Fİ-nişt ÇAR-cing it",
+    tr: "Gel de anla (Akıl sır ermiyor)! Batarya şarj etmeyi bitirir bitirmez bitti.",
+    ua: "Спро́буй зрозумі́й (Ди́во та й го́ді)! Батаре́я розряди́лася одра́зу пі́сля того́, як ми її́ заряди́ли.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada mantığa aykırı veya şaşırtıcı bir durumu ('Gel de anla / Akıl sır ermiyor!') yorumlarken kullanılan doğal ünlem öbeğidir.",
+    expEN: "'Go figure' functions as a standalone conversational Interjection expressing bemusement at something hard to explain.",
+    expUA: "'Go figure' тут вжито як розмовний вигук подиву «Спробуй зрозумій / Диво та й годі!»."
   }
 ];
 
