@@ -21625,6 +21625,6953 @@ const NV_QUESTION_BANK = [
     expTR: "'give' (vermek) bir eylem fiilidir; tekil özne ('This song') ile 'is' almadan '-s' takısıyla çekimlenir.",
     expEN: "'Give' is an action verb taking '-s' with 'this song' without 'is'.",
     expUA: "«Give» (дарува&#769;ти/дава&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 95 (1137 - 1148) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Komşularımız çok nazik.",
+    ua: "На&#769;ші сусі&#769;ди ду&#769;же вві&#769;чливі.",
+    uaPron: "NAşi suSİdı DUje VVİÇlıvi",
+    correctIndex: 2,
+    options: [
+      { en: "Our neighbors very polite.", pron: "aur NEYbırz VEri pəLAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'polite' (nazik) bir sıfattır; İngilizcede 'are' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our neighbors greet us warmly.", pron: "aur NEYbırz griit as VOORMli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşularımız bizi sıcak bir şekilde selamlar' (fiil/eylem) yapısıdır; 'greet' fiil olduğu için 'are' almaz." },
+      { en: "Our neighbors are very polite.", pron: "aur NEYbırz aar VEri pəLAYT", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our neighbors do very polite.", pron: "aur NEYbırz duu VEri pəLAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'polite' fiil değil sıfattır; 'do' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our neighbors were very polite.", pron: "aur NEYbırz vöör VEri pəLAYT", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle komşuların şu anki özelliğini ('çok nazik') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'polite' (nazik) bir sıfat olduğu için çoğul özne ('Our neighbors') ile 'are' kullanılarak kurulur.",
+    expEN: "'Polite' is an adjective, so 'are' is required with the plural subject 'our neighbors'.",
+    expUA: "«Polite» (вві&#769;чливі) — прикме&#769;тник, тому&#769; з множино&#769;ю обов'язко&#769;во вжива&#769;ється «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her gün çiçekleri sularım.",
+    ua: "Я полива&#769;ю кві&#769;ти щодня&#769;.",
+    uaPron: "ya polıVAyu KVİtı şçoDNYA",
+    correctIndex: 0,
+    options: [
+      { en: "I water the flowers every day.", pron: "ay VOOtır dı FLAUırz EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I am water the flowers every day.", pron: "ay em VOOtır dı FLAUırz EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'water' burada 'sulamak' anlamında bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "The flowers are fresh every day.", pron: "dı FLAUırz aar freş EVri dey", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Çiçekler her gün tazedir' (isim/durum) yapısıdır; 'fresh' sıfat olduğu için 'are' ile kurulur." },
+      { en: "I do water the flowers every day.", pron: "ay duu VOOtır dı FLAUırz EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I watered the flowers every day.", pron: "ay VOOtırd dı FLAUırz EVri dey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel günlük alışkanlığı ('sularım') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'water' (sulamak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Water' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Water» (полива&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak çay masanın üstünde.",
+    ua: "Гаря&#769;чий чай на столі&#769;.",
+    uaPron: "haRYAçıy çay na stoLİ",
+    correctIndex: 3,
+    options: [
+      { en: "The hot tea on the table.", pron: "dı hot tii on dı TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'is' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "She puts the hot tea on the table.", pron: "şii puts dı hot tii on dı TEYbıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'O sıcak çayı masanın üstüne koyar' (fiil/eylem) yapısıdır; 'put' fiil olduğu için 'is' almaz." },
+      { en: "The hot tea does on the table.", pron: "dı hot tii daz on dı TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the table') 'does' yardımcı fiili kullanılmaz." },
+      { en: "The hot tea is on the table.", pron: "dı hot tii iz on dı TEYbıl", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The hot tea was on the table.", pron: "dı hot tii vaz on dı TEYbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çayın şu anki konumunu ('üstünde') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'on the table' yer bildirdiği için tekil isim ('The hot tea') ile 'is' kullanılarak kurulur.",
+    expEN: "'On the table' indicates location, requiring 'is' with the singular noun 'tea'.",
+    expUA: "«On the table» (на столі&#769;) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Sana tamamen inanıyoruz.",
+    ua: "Ми по&#769;вністю тобі&#769; ві&#769;римо.",
+    uaPron: "mı POVnistyu toBİ Vİrımo",
+    correctIndex: 1,
+    options: [
+      { en: "We are believe you completely.", pron: "vii aar bıLİİV yuu kəmpLİİTli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'believe' (inanmak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "We believe you completely.", pron: "vii bıLİİV yuu kəmpLİİTli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Your words are completely honest.", pron: "yoor vördz aar kəmpLİİTli Onıst", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sözlerin tamamen dürüst' (isim/durum) yapısıdır; 'honest' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We are believing you completely.", pron: "vii aar bıLİİving yuu kəmpLİİTli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'believe' soyut bir düşünce/inanç fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We believed you completely.", pron: "vii bıLİİvd yuu kəmpLİİTli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki güveni ('inanıyoruz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'believe' (inanmak) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Believe' is a stative verb used directly without 'are'.",
+    expUA: "«Believe» (ві&#769;рити) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu mahalle çok huzurlu.",
+    ua: "Цей райо&#769;н ду&#769;же спокі&#769;йний.",
+    uaPron: "tsey raYON DUje spoKİYnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This neighborhood very peaceful.", pron: "dis NEYbırhud VEri PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'peaceful' (huzurlu) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Birds sing in this neighborhood.", pron: "bördz sing in dis NEYbırhud", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Bu mahallede kuşlar öter' (fiil/eylem) yapısıdır; 'sing' fiil olduğu için 'is' almaz." },
+      { en: "This neighborhood does very peaceful.", pron: "dis NEYbırhud daz VEri PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'peaceful' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This neighborhood was very peaceful.", pron: "dis NEYbırhud vaz VEri PİİSfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle mahallenin şu anki durumunu ('çok huzurlu') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This neighborhood is very peaceful.", pron: "dis NEYbırhud iz VEri PİİSfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'peaceful' (huzurlu) bir sıfattır; isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Peaceful' is an adjective, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Peaceful» (спокі&#769;йний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Yaşlı insanlara sık sık yardım eder misin?",
+    ua: "Ти ча&#769;сто допомага&#769;єш лі&#769;тнім лю&#769;дям?",
+    uaPron: "tı ÇASto dopomaHAyeş LİTnim LYUdyam",
+    correctIndex: 0,
+    options: [
+      { en: "Do you often help elderly people?", pron: "duu yuu Ofın help ELdırli Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are you often help elderly people?", pron: "aar yuu Ofın help ELdırli Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'help' (yardım etmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Are you helpful to elderly people?", pron: "aar yuu HELPfıl tuu ELdırli Pİİpıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yaşlı insanlara karşı yardımsever misin?' (isim/durum) yapısıdır; 'helpful' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You often help elderly people?", pron: "yuu Ofın help ELdırli Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you often help elderly people?", pron: "did yuu Ofın help ELdırli Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir alışkanlığı ('yardım eder misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'help' (yardım etmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Help' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'helpful'.",
+    expUA: "«Help» (допомага&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «helpful»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dün sabah hava güneşliydi.",
+    ua: "Вчо&#769;ра вра&#769;нці пого&#769;да була&#769; со&#769;нячною.",
+    uaPron: "VÇOra VRANtsi poHOda buLA SOnyaçnoyu",
+    correctIndex: 2,
+    options: [
+      { en: "The weather sunny yesterday morning.", pron: "dı VEdır SAni YESTırdey MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sunny' (güneşli) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "The sun shone yesterday morning.", pron: "dı san şoun YESTırdey MOORning", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dün sabah güneş parladı' (fiil/geçmiş) yapısıdır; 'shine/shone' fiil olduğu için 'was' almaz." },
+      { en: "The weather was sunny yesterday morning.", pron: "dı VEdır vaz SAni YESTırdey MOORning", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The weather did sunny yesterday morning.", pron: "dı VEdır did SAni YESTırdey MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sunny' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "The weather is sunny yesterday morning.", pron: "dı VEdır iz SAni YESTırdey MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('yesterday morning / güneşliydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'sunny' (güneşli) bir sıfat olduğu için geçmiş zamanda tekil özne ('The weather') ile 'was' kullanılır.",
+    expEN: "'Sunny' is an adjective, so past weather with 'the weather' requires 'was'.",
+    expUA: "«Sunny» (со&#769;нячна) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «the weather» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O kimseyi asla incitmez.",
+    ua: "Вона&#769; ніко&#769;ли ніко&#769;го не обража&#769;є.",
+    uaPron: "voNA niKOlɪ niKOho ne obraJAye",
+    correctIndex: 1,
+    options: [
+      { en: "She is never hurt anyone.", pron: "şii iz NEvır hört Enivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'hurt' (incitmek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She never hurts anyone.", pron: "şii NEvır hörts Enivan", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is always kind to everyone.", pron: "şii iz OOLveyz kaynd tuu EVrivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O herkese karşı her zaman naziktir' (isim/durum) yapısıdır; 'kind' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never hurt anyone.", pron: "şii NEvır hört Enivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('hurts') eklenmelidir." },
+      { en: "She did not hurt anyone yesterday.", pron: "şii did nat hört Enivan YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel karakter özelliğini ('asla incitmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'hurt' (incitmek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Hurt' is an action verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Hurt» (обража&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Kapı misafirler için açık bırakıldı (açık durumda).",
+    ua: "Две&#769;рі зали&#769;шені відчи&#769;неними для госте&#769;й.",
+    uaPron: "DVErɪ zaLIşeni vidÇInenımı dlya hosTEY",
+    correctIndex: 3,
+    options: [
+      { en: "The door left open for the guests.", pron: "dı door left OUpın foor dı gests", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kapının şu anki açık bırakılmış durumu anlatılıyor; 'is' yardımcı fiili olmadan 'left' edilgen durum kuramaz." },
+      { en: "We left the door open for the guests.", pron: "vii left dı door OUpın foor dı gests", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Kapıyı misafirler için açık bıraktık' (etken eylem) yapısıdır; işi yapan özne vardır ve 'is' kullanılmaz." },
+      { en: "The door does left open for the guests.", pron: "dı door daz left OUpın foor dı gests", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'does' değil 'am/is/are' kullanılır." },
+      { en: "The door is left open for the guests.", pron: "dı door iz left OUpın foor dı gests", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The door was left open for the guests.", pron: "dı door vaz left OUpın foor dı gests", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kapının şu anki durumunu bildirdiği için 'was' yerine 'is' kullanılmalıdır." }
+    ],
+    expTR: "Kapının mevcut açık bırakılmış durumunu ifade ederken 'The door is left open' (durum/edilgen) kullanılır; etken eylem olsaydı 'We left the door open' olurdu.",
+    expEN: "'The door is left open' expresses a current state using 'be + V3', unlike the active verb 'left'.",
+    expUA: "«The door is left open» виража&#769;є стан за допомогою «is + V3», на відмі&#769;ну від ді&#769;ї «We left the door open»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Gerçek dostluk karşılıklı saygıya dayanır.",
+    ua: "Спра&#769;вжня дру&#769;жба ґрунту&#769;ється на взає&#769;мній пова&#769;зі.",
+    uaPron: "SPRAVjnya DRUJba hrunTUyetsya na vzaYEMniy poVAzi",
+    correctIndex: 1,
+    options: [
+      { en: "True friendship is depend on mutual respect.", pron: "truu FRENDşip iz dıPEND on MYUUçuıl rısPEKT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'depend' (dayanmak/bağlı olmak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "True friendship depends on mutual respect.", pron: "truu FRENDşip dıPENDZ on MYUUçuıl rısPEKT", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Mutual respect is essential for true friendship.", pron: "MYUUçuıl rısPEKT iz ıSENşıl foor truu FRENDşip", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Gerçek dostluk için karşılıklı saygı şarttır' (isim/durum) yapısıdır; 'essential' sıfat olduğu için 'is' ile kurulur." },
+      { en: "True friendship depend on mutual respect.", pron: "truu FRENDşip dıPEND on MYUUçuıl rısPEKT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('True friendship') ile fiile '-s' takısı ('depends') eklenmelidir." },
+      { en: "True friendship depended on mutual respect.", pron: "truu FRENDşip dıPENDıd on MYUUçuıl rısPEKT", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir gerçeği ('dayanır') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'depend' (dayanmak) soyut bir eylem fiilidir; 'is' almadan '-s' takısıyla çekimlenir. Sıfat karşılığı 'is essential'dır.",
+    expEN: "'Depend' is a stative verb taking '-s' without 'is', whereas 'is essential' uses an adjective.",
+    expUA: "«Depend» (ґрунтува&#769;тися/зале&#769;жати) — дієсло&#769;во ста&#769;ну без «is», на відмі&#769;ну від прикме&#769;тника «essential»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların gönüllü ekibi çok özverili.",
+    ua: "Ї&#769;хня волонте&#769;рська кома&#769;нда ду&#769;же відда&#769;на спра&#769;ві.",
+    uaPron: "YİHnya volonTERska koMANda DUje VIDdana SPRAvi",
+    correctIndex: 0,
+    options: [
+      { en: "Their volunteer team is very dedicated.", pron: "deer volənTİİR tiim iz VEri DEDıkeytıd", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Their volunteer team very dedicated.", pron: "deer volənTİİR tiim VEri DEDıkeytıd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'dedicated' (özverili/adanmış) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Their volunteer team works tirelessly.", pron: "deer volənTİİR tiim vörks TAYırlıslı", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllü ekipleri yorulmadan çalışır' (fiil/eylem) yapısıdır; 'work' fiil olduğu için 'is' almaz." },
+      { en: "Their volunteer team does very dedicated.", pron: "deer volənTİİR tiim daz VEri DEDıkeytıd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'dedicated' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their volunteer team was very dedicated.", pron: "deer volənTİİR tiim vaz VEri DEDıkeytıd", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle ekibin şu anki niteliğini ('çok özverili') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'dedicated' (özverili) bir sıfat olduğu için tekil topluluk ismi ('Their volunteer team') ile 'is' kullanılarak kurulur.",
+    expEN: "'Dedicated' is an adjective, so 'is' is mandatory with the singular noun 'team'.",
+    expUA: "«Dedicated» (відда&#769;на) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Küçük bir tebessüm birinin gününü aydınlatır.",
+    ua: "Мале&#769;нька усмі&#769;шка ро&#769;бить чийсь день світлі&#769;шим.",
+    uaPron: "maLENka USmişka RObıt çıys den svitLİşim",
+    correctIndex: 4,
+    options: [
+      { en: "A small smile is brighten someone's day.", pron: "ə smool smayl iz BRAYtın SAMvanz dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'brighten' (aydınlatmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "A small smile is warm and encouraging.", pron: "ə smool smayl iz voorm end inKARıcing", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Küçük bir tebessüm sıcak ve cesaret vericidir' (isim/durum) yapısıdır; 'warm' ve 'encouraging' sıfat olduğu için 'is' ile kurulur." },
+      { en: "A small smile brighten someone's day.", pron: "ə smool smayl BRAYtın SAMvanz dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('A small smile') ile fiile '-s' takısı ('brightens') eklenmelidir." },
+      { en: "A small smile brightened someone's day.", pron: "ə smool smayl BRAYtınd SAMvanz dey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir etkiyi ('aydınlatır') bildirdiği için geçmiş zaman (-ed) yanlıştır." },
+      { en: "A small smile brightens someone's day.", pron: "ə smool smayl BRAYtınz SAMvanz dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
+    ],
+    expTR: "'brighten' (aydınlatmak) bir eylem fiilidir; tekil özne ('A small smile') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Brighten' is an action verb taking '-s' with 'a small smile' without 'is'.",
+    expUA: "«Brighten» (роби&#769;ти світлі&#769;шим) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 96 (1149 - 1160) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Büyükannem çok şefkatli.",
+    ua: "Моя&#769; бабу&#769;ся ду&#769;же ла&#769;гідна.",
+    uaPron: "moYA baBUsya DUje LAhidna",
+    correctIndex: 1,
+    options: [
+      { en: "My grandmother very caring.", pron: "may GRENDmadır VEri KEERing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'caring' (şefkatli/ilgili) burada sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "My grandmother is very caring.", pron: "may GRENDmadır iz VEri KEERing", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "My grandmother bakes warm bread.", pron: "may GRENDmadır beyks voorm bred", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Büyükannem sıcak ekmek pişirir' (fiil/eylem) yapısıdır; 'bake' fiil olduğu için 'is' almaz." },
+      { en: "My grandmother does very caring.", pron: "may GRENDmadır daz VEri KEERing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'caring' burada sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "My grandmother was very caring.", pron: "may GRENDmadır vaz VEri KEERing", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki özelliğini ('çok şefkatli') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'caring' (şefkatli) burada sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Caring' functions as an adjective here, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Caring» (ла&#769;гідна) тут є прикме&#769;тником, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her akşam kitap okuruz.",
+    ua: "Ми чита&#769;ємо кни&#769;ги щове&#769;чора.",
+    uaPron: "mı çıTAyemo KNİhı şçoVEçora",
+    correctIndex: 3,
+    options: [
+      { en: "We are read books every evening.", pron: "vii aar riid buks EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'read' (okumak) bir eylem fiilidir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our books are on the shelf.", pron: "aur buks aar on dı şelf", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Kitaplarımız raftadır' (isim/yer) yapısıdır; yer bildirdiği için 'are' ile kurulur." },
+      { en: "We do read books every evening.", pron: "vii duu riid buks EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "We read books every evening.", pron: "vii riid buks EVri İİVning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We read books yesterday evening.", pron: "vii red buks YESTırdey İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel akşam alışkanlığını ('her akşam okuruz') bildirdiği için geçmiş zaman yanlıştır." }
+    ],
+    expTR: "'read' (okumak) hareket bildiren bir fiildir; geniş zamanda 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Read' is an action verb used directly in the present simple without 'are'.",
+    expUA: "«Read» (чита&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sevimli kedi bahçede.",
+    ua: "Ми&#769;лий кіт у саду&#769;.",
+    uaPron: "Mİlıy kit u saDU",
+    correctIndex: 0,
+    options: [
+      { en: "The cute cat is in the garden.", pron: "dı kyuut ket iz in dı GAARdın", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The cute cat in the garden.", pron: "dı kyuut ket in dı GAARdın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'is' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "The cute cat plays in the garden.", pron: "dı kyuut ket pleyz in dı GAARdın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Sevimli kedi bahçede oynar' (fiil/eylem) yapısıdır; 'play' fiil olduğu için 'is' almaz." },
+      { en: "The cute cat does in the garden.", pron: "dı kyuut ket daz in dı GAARdın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the garden') 'does' yardımcı fiili kullanılmaz." },
+      { en: "The cute cat was in the garden.", pron: "dı kyuut ket vaz in dı GAARdın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kedinin şu anki konumunu ('bahçede') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'in the garden' yer bildirdiği için tekil isim ('The cute cat') ile 'is' kullanılarak kurulur.",
+    expEN: "'In the garden' indicates location, requiring 'is' with the singular noun 'cat'.",
+    expUA: "«In the garden» (у саду&#769;) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Sıcak bir gülümsemeyi severiz.",
+    ua: "Ми лю&#769;бимо те&#769;плу усмі&#769;шку.",
+    uaPron: "mı LYUbımo TEPlu USmişku",
+    correctIndex: 2,
+    options: [
+      { en: "We are like a warm smile.", pron: "vii aar layk ə voorm smayl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'like' burada 'sevmek' anlamında bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "A warm smile is very welcome.", pron: "ə voorm smayl iz VEri VELkım", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sıcak bir gülümseme çok hoş karşılanır' (isim/durum) yapısıdır; 'welcome' sıfat olduğu için 'is' ile kurulur." },
+      { en: "We like a warm smile.", pron: "vii layk ə voorm smayl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are liking a warm smile.", pron: "vii aar LAYking ə voorm smayl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'like' soyut bir beğeni fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We liked a warm smile.", pron: "vii laykt ə voorm smayl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel beğeniyi ('severiz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'like' (sevmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Like' is a stative verb used directly without 'are'.",
+    expUA: "«Like» (люби&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu sabah kahvesi çok taze.",
+    ua: "Ця ра&#769;нкова ка&#769;ва ду&#769;же сві&#769;жа.",
+    uaPron: "tsya RANkova KAva DUje SVİja",
+    correctIndex: 1,
+    options: [
+      { en: "This morning coffee very fresh.", pron: "dis MOORning KOfi VEri freş", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'fresh' (taze) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "This morning coffee is very fresh.", pron: "dis MOORning KOfi iz VEri freş", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Fresh coffee smells wonderful.", pron: "freş KOfi smelz VANdırfıl", tag: "Fiil/Duyu", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Taze kahve harika kokar' (fiil/duyu) yapısıdır; 'smell' fiil olduğu için 'is' almaz." },
+      { en: "This morning coffee does very fresh.", pron: "dis MOORning KOfi daz VEri freş", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'fresh' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This morning coffee was very fresh.", pron: "dis MOORning KOfi vaz VEri freş", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kahvenin şu anki durumunu ('çok taze') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'fresh' (taze) bir sıfattır; isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Fresh' is an adjective, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Fresh» (сві&#769;жа) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Arkadaşlarını sık sık ziyaret eder misin?",
+    ua: "Ти ча&#769;сто відві&#769;дуєш свої&#769;х дру&#769;зів?",
+    uaPron: "tı ÇASto vidVİduyeş svoYİH DRUziv",
+    correctIndex: 4,
+    options: [
+      { en: "Are you often visit your friends?", pron: "aar yuu Ofın Vİzit yoor frendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'visit' (ziyaret etmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Are you close to your friends?", pron: "aar yuu klous tuu yoor frendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Arkadaşlarına yakın mısın?' (isim/durum) yapısıdır; 'close' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You often visit your friends?", pron: "yuu Ofın Vİzit yoor frendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you often visit your friends?", pron: "did yuu Ofın Vİzit yoor frendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir alışkanlığı ('ziyaret eder misin') sorduğu için geçmiş zaman ('Did') yanlıştır." },
+      { en: "Do you often visit your friends?", pron: "duu yuu Ofın Vİzit yoor frendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
+    ],
+    expTR: "'visit' (ziyaret etmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Visit' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'close'.",
+    expUA: "«Visit» (відві&#769;дувати) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «close»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dün toplantıda herkes çok sakindi.",
+    ua: "Вчо&#769;ра на зу&#769;стрічі всі були&#769; ду&#769;же спокі&#769;йні.",
+    uaPron: "VÇOra na ZUstriçi vsi buLI DUje spoKİYnı",
+    correctIndex: 0,
+    options: [
+      { en: "Everyone was very calm at the meeting yesterday.", pron: "EVrivan vaz VEri kaam et dı Mİİting YESTırdey", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Everyone very calm at the meeting yesterday.", pron: "EVrivan VEri kaam et dı Mİİting YESTırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'calm' (sakin) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Everyone listened calmly at the meeting yesterday.", pron: "EVrivan Lİsınd KAAMli et dı Mİİting YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dün toplantıda herkes sakince dinledi' (fiil/geçmiş) yapısıdır; 'listen' fiil olduğu için 'was' almaz." },
+      { en: "Everyone did very calm at the meeting yesterday.", pron: "EVrivan did VEri kaam et dı Mİİting YESTırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'calm' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Everyone is very calm at the meeting yesterday.", pron: "EVrivan iz VEri kaam et dı Mİİting YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('yesterday / sakindi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'calm' (sakin) bir sıfattır ve 'everyone' zamiri İngilizcede tekil sayıldığı için geçmiş zamanda 'was' ile kullanılır.",
+    expEN: "'Calm' is an adjective and 'everyone' takes a singular verb, requiring 'was' in the past.",
+    expUA: "«Calm» (спокі&#769;йні) — прикме&#769;тник, а «everyone» узго&#769;джується з однино&#769;ю, тому&#769; в мину&#769;лому ча&#769;сі вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O kötü sözleri hiç hatırlamaz.",
+    ua: "Він зо&#769;всім не пам'ята&#769;є пога&#769;них слів.",
+    uaPron: "vin ZOVsim ne pamyaTAye poHAnıh sliv",
+    correctIndex: 3,
+    options: [
+      { en: "He is not remember bad words at all.", pron: "hii iz nat rıMEMbır bed vördz et ool", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'remember' (hatırlamak) bir fiildir; olumsuz yapılırken 'is not' değil 'does not' kullanılır." },
+      { en: "His mind is full of good memories.", pron: "hiz maynd iz ful ov gud MEMriz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Zihni güzel anılarla doludur' (isim/durum) yapısıdır; 'full' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He not remember bad words at all.", pron: "hii nat rıMEMbır bed vördz et ool", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Fiil cümleleri olumsuz yapılırken 'not' tek başına kullanılmaz; 'does not' yardımcı fiili gerekir." },
+      { en: "He does not remember bad words at all.", pron: "hii daz nat rıMEMbır bed vördz et ool", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He did not remember bad words at all.", pron: "hii did nat rıMEMbır bed vördz et ool", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel karakter özelliğini ('hiç hatırlamaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'remember' (hatırlamak) soyut bir zihinsel eylem fiilidir; tekil öznede 'does not' yardımcı fiiliyle olumsuz yapılır.",
+    expEN: "'Remember' is a stative verb requiring 'does not' in the negative with 'he', never 'is not'.",
+    expUA: "«Remember» (пам'ята&#769;ти) — дієсло&#769;во, тому&#769; в запере&#769;ченні з «he» вжива&#769;ється «does not»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Hediyeler özenle paketlendi (paketlenmiş durumda).",
+    ua: "Подару&#769;нки дба&#769;йливо запако&#769;вані.",
+    uaPron: "podaRUNkı DBAYlıvo zapaKOvani",
+    correctIndex: 1,
+    options: [
+      { en: "The gifts wrapped carefully.", pron: "dı gifts rept KEERfıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hediyelerin şu anki paketlenmiş durumu anlatılıyor; 'are' yardımcı fiili olmadan 'wrapped' edilgen durum kuramaz." },
+      { en: "The gifts are wrapped carefully.", pron: "dı gifts aar rept KEERfıli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "We wrapped the gifts carefully.", pron: "vii rept dı gifts KEERfıli", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Hediyeleri özenle paketledik' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The gifts do wrapped carefully.", pron: "dı gifts duu rept KEERfıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The gifts were wrapped carefully.", pron: "dı gifts vöör rept KEERfıli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle hediyelerin şu anki hazır durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Hediyelerin mevcut paketlenmiş durumunu ifade ederken 'The gifts are wrapped' (durum/edilgen) kullanılır; etken eylem olsaydı 'We wrapped the gifts' olurdu.",
+    expEN: "'The gifts are wrapped' expresses a current state using 'be + V3', unlike the active verb 'wrapped'.",
+    expUA: "«The gifts are wrapped» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «We wrapped the gifts»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Sabır her zorluğun üstesinden gelir.",
+    ua: "Терпі&#769;ння дола&#769;є бу&#769;дь-яку&#769; тру&#769;дність.",
+    uaPron: "terPİNnya doLAye BUD-yaKU TRUDnist",
+    correctIndex: 2,
+    options: [
+      { en: "Patience is overcome every difficulty.", pron: "PEYşıns iz ouvırKAM EVri Dİfıkılti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'overcome' (üstesinden gelmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Patience is stronger than every difficulty.", pron: "PEYşıns iz STRONGgır den EVri Dİfıkılti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sabır her zorluktan daha güçlüdür' (isim/durum) yapısıdır; 'stronger' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Patience overcomes every difficulty.", pron: "PEYşıns ouvırKAMZ EVri Dİfıkılti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Patience overcome every difficulty.", pron: "PEYşıns ouvırKAM EVri Dİfıkılti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Patience') ile fiile '-s' takısı ('overcomes') eklenmelidir." },
+      { en: "Patience overcame every difficulty.", pron: "PEYşıns ouvırKEYM EVri Dİfıkılti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir ilkeyi ('üstesinden gelir') bildirdiği için geçmiş zaman ('overcame') yanlıştır." }
+    ],
+    expTR: "'overcome' (üstesinden gelmek) bir fiildir; tekil özne ('Patience') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Overcome' is a verb taking '-s' with 'patience' without 'is', unlike the adjective 'stronger'.",
+    expUA: "«Overcome» (дола&#769;ти) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «stronger»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onun tavsiyesi her zaman çok yapıcı.",
+    ua: "Його&#769; пора&#769;да завжди&#769; ду&#769;же конструкти&#769;вна.",
+    uaPron: "yoHO poRAda zavjDI DUje konstrukTIVna",
+    correctIndex: 4,
+    options: [
+      { en: "His advice always very constructive.", pron: "hiz edVAYS OOLveyz VEri kənSTRAKtiv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'constructive' (yapıcı) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "His advice always encourages our team.", pron: "hiz edVAYS OOLveyz inKARıcız aur tiim", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Onun tavsiyesi ekibimizi her zaman cesaretlendirir' (fiil/eylem) yapısıdır; 'encourage' fiil olduğu için 'is' almaz." },
+      { en: "His advice does always very constructive.", pron: "hiz edVAYS daz OOLveyz VEri kənSTRAKtiv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'constructive' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "His advice was always very constructive.", pron: "hiz edVAYS vaz OOLveyz VEri kənSTRAKtiv", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle tavsiyenin genel ve mevcut niteliğini ('her zaman çok yapıcı') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "His advice is always very constructive.", pron: "hiz edVAYS iz OOLveyz VEri kənSTRAKtiv", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'constructive' (yapıcı) bir sıfat olduğu için sayılamayan tekil isim ('His advice') ile 'is' kullanılarak kurulur.",
+    expEN: "'Constructive' is an adjective, so 'is' is mandatory with the singular uncountable noun 'advice'.",
+    expUA: "«Constructive» (конструкти&#769;вна) — прикме&#769;тник, тому&#769; зі сло&#769;вом «advice» обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Paylaşmak insanlar arasında güven oluşturur.",
+    ua: "Взаємодопомо&#769;га форму&#769;є дові&#769;ру між людьми&#769;.",
+    uaPron: "vzayemodopoMOha forMUye doVIru mij lyudMI",
+    correctIndex: 0,
+    options: [
+      { en: "Sharing builds trust among people.", pron: "ŞEERing bildz trast əMANG Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Sharing is build trust among people.", pron: "ŞEERing iz bild trast əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'build' (oluşturmak/inşa etmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Trust is strong among caring people.", pron: "trast iz strong əMANG KEERing Pİİpıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Şefkatli insanlar arasında güven güçlüdür' (isim/durum) yapısıdır; 'strong' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Sharing build trust among people.", pron: "ŞEERing bild trast əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Sharing') ile fiile '-s' takısı ('builds') eklenmelidir." },
+      { en: "Sharing built trust among people.", pron: "ŞEERing bilt trast əMANG Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('oluşturur') bildirdiği için geçmiş zaman ('built') yanlıştır." }
+    ],
+    expTR: "'build' (oluşturmak) bir eylem fiilidir; tekil özne ('Sharing') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Build' is an action verb taking '-s' with 'sharing' without 'is'.",
+    expUA: "«Build» (формува&#769;ти/будува&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 97 (1161 - 1172) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu ekmek çok taze ve sıcak.",
+    ua: "Цей хліб ду&#769;же сві&#769;жий і те&#769;плий.",
+    uaPron: "tsey hlib DUje SVİjıy i TEPlıy",
+    correctIndex: 3,
+    options: [
+      { en: "This bread very fresh and warm.", pron: "dis bred VEri freş end voorm", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'fresh' (taze) ve 'warm' (sıcak) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Fresh bread smells wonderful here.", pron: "freş bred smelz VANdırfıl hiir", tag: "Fiil/Duyu", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Taze ekmek burada harika kokar' (fiil/duyu) yapısıdır; 'smell' fiil olduğu için 'is' almaz." },
+      { en: "This bread does very fresh and warm.", pron: "dis bred daz VEri freş end voorm", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'fresh' ve 'warm' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "This bread is very fresh and warm.", pron: "dis bred iz VEri freş end voorm", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "This bread was very fresh and warm.", pron: "dis bred vaz VEri freş end voorm", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle ekmeğin şu anki durumunu ('çok taze ve sıcak') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'fresh' ve 'warm' sıfat olduğu için sayılamayan tekil isim ('This bread') ile 'is' kullanılarak kurulur.",
+    expEN: "'Fresh' and 'warm' are adjectives, requiring 'is' with the singular uncountable noun 'bread'.",
+    expUA: "«Fresh» і «warm» — прикме&#769;тники, тому&#769; зі сло&#769;вом «bread» обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her hafta sonu ailemi ziyaret ederim.",
+    ua: "Я відві&#769;дую свою&#769; сім'ю&#769; щовихідни&#769;х.",
+    uaPron: "ya vidVİduyu svoYU simYU şçovıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "I am visit my family every weekend.", pron: "ay em Vİzit may FEMıli EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'visit' (ziyaret etmek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "I visit my family every weekend.", pron: "ay Vİzit may FEMıli EVri VİİKend", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "My family is happy every weekend.", pron: "may FEMıli iz HEpi EVri VİİKend", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Ailem her hafta sonu mutludur' (isim/durum) yapısıdır; 'happy' sıfat olduğu için 'is' ile kurulur." },
+      { en: "I do visit my family every weekend.", pron: "ay duu Vİzit may FEMıli EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I visited my family every weekend.", pron: "ay Vİzitıd may FEMıli EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('ziyaret ederim') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'visit' (ziyaret etmek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Visit' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Visit» (відві&#769;дувати) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Temiz havlular dolapta.",
+    ua: "Чи&#769;сті рушники&#769; у ша&#769;фі.",
+    uaPron: "ÇISti ruşnıKI u ŞAfi",
+    correctIndex: 0,
+    options: [
+      { en: "The clean towels are in the closet.", pron: "dı kliin TAUılz aar in dı KLOzıt", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The clean towels in the closet.", pron: "dı kliin TAUılz in dı KLOzıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "She folds the clean towels neatly.", pron: "şii fouldz dı kliin TAUılz NİİTli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'O temiz havluları düzgünce katlar' (fiil/eylem) yapısıdır; 'fold' fiil olduğu için 'are' almaz." },
+      { en: "The clean towels do in the closet.", pron: "dı kliin TAUılz duu in dı KLOzıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the closet') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The clean towels were in the closet.", pron: "dı kliin TAUılz vöör in dı KLOzıt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle havluların şu anki konumunu ('dolapta') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'in the closet' yer bildirdiği için çoğul özne ('The clean towels') ile 'are' kullanılarak kurulur.",
+    expEN: "'In the closet' indicates location, requiring 'are' with the plural noun 'towels'.",
+    expUA: "«In the closet» (у ша&#769;фі) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyi niyetini anlıyoruz.",
+    ua: "Ми розумі&#769;ємо твої&#769; до&#769;брі на&#769;міри.",
+    uaPron: "mı rozuMİyemo tvoYİ DObri NAmirı",
+    correctIndex: 2,
+    options: [
+      { en: "We are understand your good intentions.", pron: "vii aar andırSTEND yoor gud inTENşınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'understand' (anlamak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Your intentions are very clear.", pron: "yoor inTENşınz aar VEri kliir", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Niyetlerin çok açık' (isim/durum) yapısıdır; 'clear' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We understand your good intentions.", pron: "vii andırSTEND yoor gud inTENşınz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are understanding your good intentions.", pron: "vii aar andırSTENding yoor gud inTENşınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'understand' soyut bir zihinsel fiildir; '-ing' takısıyla kullanılmaz." },
+      { en: "We understood your good intentions.", pron: "vii andırSTUD yoor gud inTENşınz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki anlayışı ('anlıyoruz') bildirdiği için geçmiş zaman ('understood') yanlıştır." }
+    ],
+    expTR: "'understand' (anlamak) soyut bir zihinsel eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Understand' is a stative verb used directly without 'are'.",
+    expUA: "«Understand» (розумі&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu gönüllü proje çok faydalı.",
+    ua: "Цей волонте&#769;рський проє&#769;кт ду&#769;же кори&#769;сний.",
+    uaPron: "tsey volonTERskıy proYEKT DUje koRIsnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This volunteer project very useful.", pron: "dis volənTİİR PROcekt VEri YUUSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'useful' (faydalı) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "This project helps many families.", pron: "dis PROcekt helps MEni FEMıliz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Bu proje birçok aileye yardım eder' (fiil/eylem) yapısıdır; 'help' fiil olduğu için 'is' almaz." },
+      { en: "This volunteer project does very useful.", pron: "dis volənTİİR PROcekt daz VEri YUUSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'useful' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This volunteer project was very useful.", pron: "dis volənTİİR PROcekt vaz VEri YUUSfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle projenin şu anki niteliğini ('çok faydalı') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This volunteer project is very useful.", pron: "dis volənTİİR PROcekt iz VEri YUUSfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'useful' (faydalı) bir sıfattır; isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Useful' is an adjective, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Useful» (кори&#769;сний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Sokak hayvanlarını düzenli olarak besler misin?",
+    ua: "Ти регуля&#769;рно году&#769;єш ву&#769;личних твари&#769;н?",
+    uaPron: "tı rehuLYARno hoDUyeş VUlıçnıh tvaRIN",
+    correctIndex: 1,
+    options: [
+      { en: "Are you regularly feed stray animals?", pron: "aar yuu REGyulırli fiid strey ENımılz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'feed' (beslemek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you regularly feed stray animals?", pron: "duu yuu REGyulırli fiid strey ENımılz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are stray animals safe in your street?", pron: "aar strey ENımılz seyf in yoor striit", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sokağınızda sokak hayvanları güvende mi?' (isim/durum) yapısıdır; 'safe' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You regularly feed stray animals?", pron: "yuu REGyulırli fiid strey ENımılz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you regularly feed stray animals?", pron: "did yuu REGyulırli fiid strey ENımılz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir alışkanlığı ('besler misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'feed' (beslemek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Feed' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'safe'.",
+    expUA: "«Feed» (годува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «safe»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dün sahildeki gün batımı muhteşemdi.",
+    ua: "Вчо&#769;ра за&#769;хід со&#769;нця на у&#769;збережжі був чудо&#769;вим.",
+    uaPron: "VÇOra ZAhid SONtsya na uzbeREJji buv çuDOvım",
+    correctIndex: 3,
+    options: [
+      { en: "The sunset at the beach wonderful yesterday.", pron: "dı SANset et dı biiç VANdırfıl YESTırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'wonderful' (muhteşem) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "We watched the sunset at the beach yesterday.", pron: "vii voçt dı SANset et dı biiç YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dün sahilde gün batımını izledik' (fiil/geçmiş) yapısıdır; 'watch' fiil olduğu için 'was' almaz." },
+      { en: "The sunset at the beach did wonderful yesterday.", pron: "dı SANset et dı biiç did VANdırfıl YESTırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'wonderful' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "The sunset at the beach was wonderful yesterday.", pron: "dı SANset et dı biiç vaz VANdırfıl YESTırdey", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The sunset at the beach is wonderful yesterday.", pron: "dı SANset et dı biiç iz VANdırfıl YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('yesterday / muhteşemdi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'wonderful' (muhteşem) bir sıfattır; geçmiş zamanda tekil özne ('The sunset') ile 'was' kullanılır.",
+    expEN: "'Wonderful' is an adjective, so past description with 'the sunset' requires 'was'.",
+    expUA: "«Wonderful» (чудо&#769;вий) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «the sunset» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O verdiği sözleri asla unutmaz.",
+    ua: "Вона&#769; ніко&#769;ли не забува&#769;є свої&#769;х обіця&#769;нок.",
+    uaPron: "voNA niKOlɪ ne zabuVAye svoYİH obiTSYAnok",
+    correctIndex: 0,
+    options: [
+      { en: "She never forgets her promises.", pron: "şii NEvır fırGETS hör PROmısız", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never forget her promises.", pron: "şii iz NEvır fırGET hör PROmısız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'forget' (unutmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always faithful to her promises.", pron: "şii iz OOLveyz FEYTfıl tuu hör PROmısız", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O sözlerine her zaman sadıktır' (isim/durum) yapısıdır; 'faithful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never forget her promises.", pron: "şii NEvır fırGET hör PROmısız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('forgets') eklenmelidir." },
+      { en: "She did not forget her promises yesterday.", pron: "şii did nat fırGET hör PROmısız YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel güvenilirliğini ('asla unutmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'forget' (unutmak) bir fiildir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Forget' is a verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Forget» (забува&#769;ти) — дієсло&#769;во, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Kitaplar çocuklara dağıtıldı (dağıtılmış durumda).",
+    ua: "Книги&#769; ро&#769;здані ді&#769;тям.",
+    uaPron: "knıHI ROzdanı Dİtyam",
+    correctIndex: 2,
+    options: [
+      { en: "The books distributed to the children.", pron: "dı buks dısTRİByutıd tuu dı ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kitapların şu anki dağıtılmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'distributed' edilgen durum kuramaz." },
+      { en: "Teachers distributed the books to the children.", pron: "Tİİçırz dısTRİByutıd dı buks tuu dı ÇİLdrın", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Öğretmenler kitapları çocuklara dağıttı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The books are distributed to the children.", pron: "dı buks aar dısTRİByutıd tuu dı ÇİLdrın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The books do distributed to the children.", pron: "dı buks duu dısTRİByutıd tuu dı ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The books were distributed to the children.", pron: "dı buks vöör dısTRİByutıd tuu dı ÇİLdrın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kitapların şu anki dağıtılmış durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Kitapların mevcut dağıtılmış durumunu ifade ederken 'The books are distributed' (durum/edilgen) kullanılır; etken eylem olsaydı 'Teachers distributed the books' olurdu.",
+    expEN: "'The books are distributed' expresses a current state using 'be + V3', unlike the active verb 'distributed'.",
+    expUA: "«The books are distributed» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Teachers distributed the books»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyilik toplumda umut yeşertir.",
+    ua: "Доброта&#769; плека&#769;є наді&#769;ю в суспі&#769;льстві.",
+    uaPron: "dobroTA pleKAye naDİyu v susPİLstvi",
+    correctIndex: 1,
+    options: [
+      { en: "Kindness is nurture hope in society.", pron: "KAYNDnıs iz NÖRçır houp in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'nurture' (beslemek/yeşertmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Kindness nurtures hope in society.", pron: "KAYNDnıs NÖRçırz houp in səSAYıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Kindness is vital for hope in society.", pron: "KAYNDnıs iz VAYtıl foor houp in səSAYıti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Toplumdaki umut için iyilik hayati önem taşır' (isim/durum) yapısıdır; 'vital' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Kindness nurture hope in society.", pron: "KAYNDnıs NÖRçır houp in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Kindness') ile fiile '-s' takısı ('nurtures') eklenmelidir." },
+      { en: "Kindness nurtured hope in society.", pron: "KAYNDnıs NÖRçırd houp in səSAYıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('yeşertir') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'nurture' (yeşertmek/beslemek) bir fiildir; tekil özne ('Kindness') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Nurture' is a verb taking '-s' with 'kindness' without 'is', unlike the adjective 'vital'.",
+    expUA: "«Nurture» (плека&#769;ти) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «vital»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların yeni kütüphanesi herkes için erişilebilir durumda.",
+    ua: "Ї&#769;хня нова&#769; бібліоте&#769;ка досту&#769;пна для всіх.",
+    uaPron: "YİHnya noVA biblioTEka dosTUPna dlya vsih",
+    correctIndex: 4,
+    options: [
+      { en: "Their new library accessible to everyone.", pron: "deer nyuu LAYbreri ekSESıbıl tuu EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'accessible' (erişilebilir) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Their new library welcomes everyone warmly.", pron: "deer nyuu LAYbreri VELkımz EVrivan VOORMli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yeni kütüphaneleri herkesi sıcak bir şekilde karşılar' (fiil/eylem) yapısıdır; 'welcome' fiil olduğu için 'is' almaz." },
+      { en: "Their new library does accessible to everyone.", pron: "deer nyuu LAYbreri daz ekSESıbıl tuu EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'accessible' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their new library was accessible to everyone.", pron: "deer nyuu LAYbreri vaz ekSESıbıl tuu EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kütüphanenin şu anki durumunu ('erişilebilir durumda') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their new library is accessible to everyone.", pron: "deer nyuu LAYbreri iz ekSESıbıl tuu EVrivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'accessible' (erişilebilir) bir sıfat olduğu için tekil özne ('Their new library') ile 'is' kullanılarak kurulur.",
+    expEN: "'Accessible' is an adjective, so 'is' is mandatory with the singular noun 'library'.",
+    expUA: "«Accessible» (досту&#769;пна) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Empati insanlar arasındaki bağları güçlendirir.",
+    ua: "Емпа&#769;тія змі&#769;цнює зв'язки&#769; між людьми&#769;.",
+    uaPron: "emPAtiya ZMİTsnyuye zvyazKI mij lyudMI",
+    correctIndex: 0,
+    options: [
+      { en: "Empathy strengthens bonds among people.", pron: "EMpıti STRENGtınz bondz əMANG Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Empathy is strengthen bonds among people.", pron: "EMpıti iz STRENGtın bondz əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'strengthen' (güçlendirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Bonds are stronger with genuine empathy.", pron: "bondz aar STRONGgır vid CENyuın EMpıti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Samimi empatiyle bağlar daha güçlüdür' (isim/durum) yapısıdır; 'stronger' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Empathy strengthen bonds among people.", pron: "EMpıti STRENGtın bondz əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Empathy') ile fiile '-s' takısı ('strengthens') eklenmelidir." },
+      { en: "Empathy strengthened bonds among people.", pron: "EMpıti STRENGtınd bondz əMANG Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('güçlendirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'strengthen' (güçlendirmek) bir eylem fiilidir; tekil özne ('Empathy') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Strengthen' is an action verb taking '-s' with 'empathy' without 'is'.",
+    expUA: "«Strengthen» (змі&#769;цнювати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 98 (1173 - 1184) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Yeni öğretmenimiz çok sabırlı.",
+    ua: "Наш нови&#769;й вчи&#769;тель ду&#769;же терпля&#769;чий.",
+    uaPron: "naş noVIY VÇItel DUje terpLYAçıy",
+    correctIndex: 2,
+    options: [
+      { en: "Our new teacher very patient.", pron: "aur nyuu Tİİçır VEri PEYşınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' (sabırlı) bir sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our new teacher explains lessons clearly.", pron: "aur nyuu Tİİçır iksPLEYNZ LEsınz KLİİRli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yeni öğretmenimiz dersleri açıkça anlatır' (fiil/eylem) yapısıdır; 'explain' fiil olduğu için 'is' almaz." },
+      { en: "Our new teacher is very patient.", pron: "aur nyuu Tİİçır iz VEri PEYşınt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our new teacher does very patient.", pron: "aur nyuu Tİİçır daz VEri PEYşınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our new teacher was very patient.", pron: "aur nyuu Tİİçır vaz VEri PEYşınt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle öğretmenin şu anki özelliğini ('çok sabırlı') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'patient' (sabırlı) bir sıfat olduğu için tekil özne ('Our new teacher') ile 'is' kullanılarak kurulur.",
+    expEN: "'Patient' is an adjective, so 'is' is mandatory with the singular subject 'our new teacher'.",
+    expUA: "«Patient» (терпля&#769;чий) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah kuşlara ekmek kırıntısı veririm.",
+    ua: "Я даю&#769; птаха&#769;м кри&#769;хти хлі&#769;ба щора&#769;нку.",
+    uaPron: "ya daYU ptaHAM KRIhtı HLIba şçoRANku",
+    correctIndex: 0,
+    options: [
+      { en: "I give bread crumbs to the birds every morning.", pron: "ay giv bred kramz tuu dı bördz EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I am give bread crumbs to the birds every morning.", pron: "ay em giv bred kramz tuu dı bördz EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'give' (vermek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "The little birds are happy every morning.", pron: "dı Lİtıl bördz aar HEpi EVri MOORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Küçük kuşlar her sabah mutludur' (isim/durum) yapısıdır; 'happy' sıfat olduğu için 'are' ile kurulur." },
+      { en: "I do give bread crumbs to the birds every morning.", pron: "ay duu giv bred kramz tuu dı bördz EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I gave bread crumbs to the birds every morning.", pron: "ay geyv bred kramz tuu dı bördz EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('veririm') bildirdiği için geçmiş zaman ('gave') yanlıştır." }
+    ],
+    expTR: "'give' (vermek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Give' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Give» (дава&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Çocuklar oyun parkında.",
+    ua: "Ді&#769;ти на дитя&#769;чому майда&#769;нчику.",
+    uaPron: "Dİtı na dıTYAçomu mayDANçıku",
+    correctIndex: 3,
+    options: [
+      { en: "The children at the playground.", pron: "dı ÇİLdrın et dı PLEYgraund", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "The children play together happily.", pron: "dı ÇİLdrın pley təGEdır HEpıli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çocuklar birlikte mutlulukla oynar' (fiil/eylem) yapısıdır; 'play' fiil olduğu için 'are' almaz." },
+      { en: "The children do at the playground.", pron: "dı ÇİLdrın duu et dı PLEYgraund", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('at the playground') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The children are at the playground.", pron: "dı ÇİLdrın aar et dı PLEYgraund", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The children were at the playground.", pron: "dı ÇİLdrın vöör et dı PLEYgraund", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çocukların şu anki konumunu ('oyun parkında') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'at the playground' yer bildirdiği için çoğul özne ('The children') ile 'are' kullanılarak kurulur.",
+    expEN: "'At the playground' indicates location, requiring 'are' with the plural noun 'children'.",
+    expUA: "«At the playground» (на дитя&#769;чому майда&#769;нчику) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Huzurlu bir hafta sonu istiyoruz.",
+    ua: "Ми хо&#769;чемо спокі&#769;йних вихідни&#769;х.",
+    uaPron: "mı HOçemo spoKİYnıh vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "We are want a peaceful weekend.", pron: "vii aar vont ə PİİSfıl VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'want' (istemek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "We want a peaceful weekend.", pron: "vii vont ə PİİSfıl VİİKend", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "A peaceful weekend is wonderful for everyone.", pron: "ə PİİSfıl VİİKend iz VANdırfıl foor EVrivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Huzurlu bir hafta sonu herkes için harikadır' (isim/durum) yapısıdır; 'wonderful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "We are wanting a peaceful weekend.", pron: "vii aar VONting ə PİİSfıl VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'want' soyut bir istek fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We wanted a peaceful weekend.", pron: "vii VONtıd ə PİİSfıl VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki isteği ('istiyoruz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'want' (istemek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Want' is a stative verb used directly without 'are'.",
+    expUA: "«Want» (хоті&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni park çok temiz ve güvenli.",
+    ua: "Цей нови&#769;й парк ду&#769;же чи&#769;стий і безпе&#769;чний.",
+    uaPron: "tsey noVIY park DUje ÇIStıy i bezPEÇnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new park very clean and safe.", pron: "dis nyuu paark VEri kliin end seyf", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'clean' (temiz) ve 'safe' (güvenli) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Families walk in this new park.", pron: "FEMıliz vook in dis nyuu paark", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Aileler bu yeni parkta yürüyüş yapar' (fiil/eylem) yapısıdır; 'walk' fiil olduğu için 'is' almaz." },
+      { en: "This new park does very clean and safe.", pron: "dis nyuu paark daz VEri kliin end seyf", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'clean' ve 'safe' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new park was very clean and safe.", pron: "dis nyuu paark vaz VEri kliin end seyf", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle parkın şu anki durumunu ('çok temiz ve güvenli') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new park is very clean and safe.", pron: "dis nyuu paark iz VEri kliin end seyf", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'clean' ve 'safe' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Clean' and 'safe' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Clean» і «safe» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Komşularınla sık sık sohbet eder misin?",
+    ua: "Ти ча&#769;сто спілку&#769;єшся зі свої&#769;ми сусі&#769;дами?",
+    uaPron: "tı ÇASto spilKUyeşsya zi svoYİmı suSİdamı",
+    correctIndex: 0,
+    options: [
+      { en: "Do you often chat with your neighbors?", pron: "duu yuu Ofın çet vid yoor NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are you often chat with your neighbors?", pron: "aar yuu Ofın çet vid yoor NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'chat' (sohbet etmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Are you friendly with your neighbors?", pron: "aar yuu FRENDli vid yoor NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Komşularına karşı cana yakın mısın?' (isim/durum) yapısıdır; 'friendly' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You often chat with your neighbors?", pron: "yuu Ofın çet vid yoor NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you often chat with your neighbors?", pron: "did yuu Ofın çet vid yoor NEYbırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir alışkanlığı ('sohbet eder misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'chat' (sohbet etmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Chat' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'friendly'.",
+    expUA: "«Chat» (спілкува&#769;тися) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «friendly»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dün akşamki yemek çok lezzetliydi.",
+    ua: "Вчо&#769;рашня вече&#769;ря була&#769; ду&#769;же смачно&#769;ю.",
+    uaPron: "VÇOraşnya veÇErya buLA DUje smaçNOyu",
+    correctIndex: 2,
+    options: [
+      { en: "Dinner last night very delicious.", pron: "Dİnır lest nayt VEri dıLİşıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'delicious' (lezzetli) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "We enjoyed dinner together last night.", pron: "vii inCOYD Dİnır təGEdır lest nayt", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dün akşam yemeğin keyfini birlikte çıkardık' (fiil/geçmiş) yapısıdır; 'enjoy' fiil olduğu için 'was' almaz." },
+      { en: "Dinner last night was very delicious.", pron: "Dİnır lest nayt vaz VEri dıLİşıs", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Dinner last night did very delicious.", pron: "Dİnır lest nayt did VEri dıLİşıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'delicious' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Dinner last night is very delicious.", pron: "Dİnır lest nayt iz VEri dıLİşıs", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('last night / lezzetliydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'delicious' (lezzetli) bir sıfattır; geçmiş zamanda tekil özne ('Dinner') ile 'was' kullanılır.",
+    expEN: "'Delicious' is an adjective, so past description with 'dinner' requires 'was'.",
+    expUA: "«Delicious» (смачна&#769;) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «dinner» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O zor günlerde arkadaşlarını asla yalnız bırakmaz.",
+    ua: "Він ніко&#769;ли не залиша&#769;є дру&#769;зів у скру&#769;тні дні.",
+    uaPron: "vin niKOlɪ ne zalıŞAye DRUziv u SKRUTni dni",
+    correctIndex: 1,
+    options: [
+      { en: "He is never leave his friends alone in hard days.", pron: "hii iz NEvır liiv hiz frendz əLOUN in haard deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'leave' (bırakmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He never leaves his friends alone in hard days.", pron: "hii NEvır liivz hiz frendz əLOUN in haard deyz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is always loyal to his friends.", pron: "hii iz OOLveyz LOYıl tuu hiz frendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O arkadaşlarına her zaman sadıktır' (isim/durum) yapısıdır; 'loyal' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never leave his friends alone in hard days.", pron: "hii NEvır liiv hiz frendz əLOUN in haard deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('leaves') eklenmelidir." },
+      { en: "He did not leave his friends alone yesterday.", pron: "hii did nat liiv hiz frendz əLOUN YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel vefasını ('asla yalnız bırakmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'leave' (bırakmak) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Leave' is an action verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Leave» (залиша&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Fidanlar bahçeye özenle dikildi (dikilmiş durumda).",
+    ua: "Са&#769;джанці дба&#769;йливо поса&#769;джені в саду&#769;.",
+    uaPron: "SAdjantsi DBAYlıvo poSAdjeni v saDU",
+    correctIndex: 3,
+    options: [
+      { en: "The saplings planted carefully in the garden.", pron: "dı SEPlingz PLENtıd KEERfıli in dı GAARdın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Fidanların şu anki dikilmiş durumu anlatılıyor; 'are' yardımcı fiili olmadan 'planted' edilgen durum kuramaz." },
+      { en: "Volunteers planted the saplings carefully in the garden.", pron: "volənTİİRZ PLENtıd dı SEPlingz KEERfıli in dı GAARdın", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler fidanları bahçeye özenle dikti' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The saplings do planted carefully in the garden.", pron: "dı SEPlingz duu PLENtıd KEERfıli in dı GAARdın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The saplings are planted carefully in the garden.", pron: "dı SEPlingz aar PLENtıd KEERfıli in dı GAARdın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The saplings were planted carefully in the garden.", pron: "dı SEPlingz vöör PLENtıd KEERfıli in dı GAARdın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle fidanların şu anki dikilmiş durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Fidanların mevcut dikilmiş durumunu ifade ederken 'The saplings are planted' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers planted the saplings' olurdu.",
+    expEN: "'The saplings are planted' expresses a current state using 'be + V3', unlike the active verb 'planted'.",
+    expUA: "«The saplings are planted» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Volunteers planted the saplings»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Cömertlik kalplere gerçek mutluluk getirir.",
+    ua: "Ще&#769;дрість прино&#769;сить у серця&#769; спра&#769;вжню ра&#769;дість.",
+    uaPron: "ŞÇEDrist prıNOsıt u serTSYA SPRAVjnyu RAdist",
+    correctIndex: 1,
+    options: [
+      { en: "Generosity is bring true joy to hearts.", pron: "cenəROsıti iz bring truu coy tuu haarts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bring' (getirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Generosity brings true joy to hearts.", pron: "cenəROsıti bringz truu coy tuu haarts", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Generosity is the source of true joy.", pron: "cenəROsıti iz dı soors ov truu coy", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Cömertlik gerçek mutluluğun kaynağıdır' (isim/durum) yapısıdır; isim yüklemi olduğu için 'is' ile kurulur." },
+      { en: "Generosity bring true joy to hearts.", pron: "cenəROsıti bring truu coy tuu haarts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Generosity') ile fiile '-s' takısı ('brings') eklenmelidir." },
+      { en: "Generosity brought true joy to hearts.", pron: "cenəROsıti broot truu coy tuu haarts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insanlık gerçeğini ('getirir') bildirdiği için geçmiş zaman ('brought') yanlıştır." }
+    ],
+    expTR: "'bring' (getirmek) bir fiildir; tekil özne ('Generosity') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Bring' is a verb taking '-s' with 'generosity' without 'is', unlike the nominal predicate 'is the source'.",
+    expUA: "«Bring» (прино&#769;сити) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від іменно&#769;го прису&#769;дка «is the source»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu toplum merkezi her yaştan insan için açık.",
+    ua: "Цей грома&#769;дський центр відкри&#769;тий для люде&#769;й будь-яко&#769;го ві&#769;ку.",
+    uaPron: "tsey hroMADskıy tsentr vidKRItıy dlya lyuDEY bud-yaKOho Vİku",
+    correctIndex: 4,
+    options: [
+      { en: "This community center open to people of all ages.", pron: "dis kəMYUUnıti SENtır OUpın tuu Pİİpıl ov ool EYcız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' (açık) burada sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "This community center hosts workshops every week.", pron: "dis kəMYUUnıti SENtır housts VÖRKşops EVri viik", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Bu toplum merkezi her hafta atölyeler düzenler' (fiil/eylem) yapısıdır; 'host' fiil olduğu için 'is' almaz." },
+      { en: "This community center does open to people of all ages.", pron: "dis kəMYUUnıti SENtır daz OUpın tuu Pİİpıl ov ool EYcız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' burada sıfat görevindedir; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This community center was open to people of all ages.", pron: "dis kəMYUUnıti SENtır vaz OUpın tuu Pİİpıl ov ool EYcız", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle merkezin şu anki durumunu ('açık') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This community center is open to people of all ages.", pron: "dis kəMYUUnıti SENtır iz OUpın tuu Pİİpıl ov ool EYcız", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'open' (açık) burada sıfat olduğu için tekil özne ('This community center') ile 'is' kullanılarak kurulur.",
+    expEN: "'Open' functions as an adjective here, requiring 'is' with the singular noun 'center'.",
+    expUA: "«Open» (відкри&#769;тий) тут є прикме&#769;тником, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Hoşgörü farklı kültürleri bir araya getirir.",
+    ua: "Толера&#769;нтність об'є&#769;днує рі&#769;зні культу&#769;ри.",
+    uaPron: "toleRANTnist obYEDnuye Rİzni kulTUrı",
+    correctIndex: 0,
+    options: [
+      { en: "Tolerance unites different cultures.", pron: "TOlırıns yuNAYTS Dİfırınt KALçırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Tolerance is unite different cultures.", pron: "TOlırıns iz yuNAYT Dİfırınt KALçırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'unite' (birleştirmek/bir araya getirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Different cultures are harmonious with tolerance.", pron: "Dİfırınt KALçırz aar haarMOUniıs vid TOlırıns", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Farklı kültürler hoşgörüyle uyumludur' (isim/durum) yapısıdır; 'harmonious' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Tolerance unite different cultures.", pron: "TOlırıns yuNAYT Dİfırınt KALçırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Tolerance') ile fiile '-s' takısı ('unites') eklenmelidir." },
+      { en: "Tolerance united different cultures.", pron: "TOlırıns yuNAYtıd Dİfırınt KALçırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('bir araya getirir') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'unite' (birleştirmek) bir eylem fiilidir; tekil özne ('Tolerance') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Unite' is an action verb taking '-s' with 'tolerance' without 'is'.",
+    expUA: "«Unite» (об'є&#769;днувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 99 (1185 - 1196) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Sabah havası çok temiz ve serin.",
+    ua: "Ра&#769;нкове пові&#769;тря ду&#769;же сві&#769;же й прохоло&#769;дне.",
+    uaPron: "RANkove poVİtrya DUje SVİje y prohoLOdne",
+    correctIndex: 1,
+    options: [
+      { en: "The morning air very clean and cool.", pron: "dı MOORning eer VEri kliin end kuul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'clean' (temiz) ve 'cool' (serin) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "The morning air is very clean and cool.", pron: "dı MOORning eer iz VEri kliin end kuul", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "A gentle breeze blows every morning.", pron: "ə CENtıl briiz blouz EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Her sabah hafif bir esinti eser' (fiil/eylem) yapısıdır; 'blow' fiil olduğu için 'is' almaz." },
+      { en: "The morning air does very clean and cool.", pron: "dı MOORning eer daz VEri kliin end kuul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'clean' ve 'cool' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "The morning air was very clean and cool.", pron: "dı MOORning eer vaz VEri kliin end kuul", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle havanın şu anki durumunu ('çok temiz ve serin') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'clean' ve 'cool' sıfat olduğu için sayılamayan tekil isim ('The morning air') ile 'is' kullanılarak kurulur.",
+    expEN: "'Clean' and 'cool' are adjectives, requiring 'is' with the singular uncountable noun 'air'.",
+    expUA: "«Clean» і «cool» — прикме&#769;тники, тому&#769; зі сло&#769;вом «air» обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her gün arkadaşımla yemek paylaşırım.",
+    ua: "Я ділю&#769;ся ї&#769;жею зі свої&#769;м дру&#769;гом щодня&#769;.",
+    uaPron: "ya diLYUsya Yİjeyu zi svoYİM DRUhom şçoDNYA",
+    correctIndex: 3,
+    options: [
+      { en: "I am share food with my friend every day.", pron: "ay em şeer fuud vid may frend EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'share' (paylaşmak) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Lunch with my friend is always enjoyable.", pron: "lanç vid may frend iz OOLveyz inCOYıbıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Arkadaşımla öğle yemeği her zaman keyiflidir' (isim/durum) yapısıdır; 'enjoyable' sıfat olduğu için 'is' ile kurulur." },
+      { en: "I do share food with my friend every day.", pron: "ay duu şeer fuud vid may frend EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I share food with my friend every day.", pron: "ay şeer fuud vid may frend EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I shared food with my friend every day.", pron: "ay şeerd fuud vid may frend EVri dey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel günlük alışkanlığı ('paylaşırım') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'share' (paylaşmak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Share' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Share» (діли&#769;тися) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze meyveler sepette.",
+    ua: "Сві&#769;жі фру&#769;кти у ко&#769;шику.",
+    uaPron: "SVİji FRUKtı u KOşıku",
+    correctIndex: 0,
+    options: [
+      { en: "The fresh fruits are in the basket.", pron: "dı freş fruuts aar in dı BESkıt", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh fruits in the basket.", pron: "dı freş fruuts in dı BESkıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Mom puts fresh fruits in the basket.", pron: "mom puts freş fruuts in dı BESkıt", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Annem sepete taze meyveler koyar' (fiil/eylem) yapısıdır; 'put' fiil olduğu için 'are' almaz." },
+      { en: "The fresh fruits do in the basket.", pron: "dı freş fruuts duu in dı BESkıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the basket') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh fruits were in the basket.", pron: "dı freş fruuts vöör in dı BESkıt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle meyvelerin şu anki konumunu ('sepette') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'in the basket' yer bildirdiği için çoğul özne ('The fresh fruits') ile 'are' kullanılarak kurulur.",
+    expEN: "'In the basket' indicates location, requiring 'are' with the plural noun 'fruits'.",
+    expUA: "«In the basket» (у ко&#769;шику) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Bu nazik cevabı biliyoruz.",
+    ua: "Ми зна&#769;ємо цю вві&#769;чливу ві&#769;дповідь.",
+    uaPron: "mı ZNAyemo tsyu VVİÇlıvu VİDpovid",
+    correctIndex: 2,
+    options: [
+      { en: "We are know this polite answer.", pron: "vii aar nou dis pəLAYT ENsır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'know' (bilmek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "This polite answer is very helpful.", pron: "dis pəLAYT ENsır iz VEri HELPfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Bu nazik cevap çok faydalıdır' (isim/durum) yapısıdır; 'helpful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "We know this polite answer.", pron: "vii nou dis pəLAYT ENsır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are knowing this polite answer.", pron: "vii aar NOUing dis pəLAYT ENsır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'know' soyut bir bilgi fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We knew this polite answer.", pron: "vii nyuu dis pəLAYT ENsır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki bilgiyi ('biliyoruz') bildirdiği için geçmiş zaman ('knew') yanlıştır." }
+    ],
+    expTR: "'know' (bilmek) soyut bir zihinsel eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Know' is a stative verb used directly without 'are'.",
+    expUA: "«Know» (зна&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu köy evi çok sıcak ve davetkar.",
+    ua: "Цей сільськи&#769;й буди&#769;нок ду&#769;же те&#769;плий і гости&#769;нний.",
+    uaPron: "tsey silSKIY buDInok DUje TEPlıy i hosTINnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This village house very warm and welcoming.", pron: "dis Vİlıc haus VEri voorm end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'warm' (sıcak) ve 'welcoming' (davetkar) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "The host greets guests at the door.", pron: "dı houst griits gests et dı door", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Ev sahibi misafirleri kapıda karşılar' (fiil/eylem) yapısıdır; 'greet' fiil olduğu için 'is' almaz." },
+      { en: "This village house does very warm and welcoming.", pron: "dis Vİlıc haus daz VEri voorm end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'warm' ve 'welcoming' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This village house was very warm and welcoming.", pron: "dis Vİlıc haus vaz VEri voorm end VELkıming", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle evin şu anki atmosferini ('çok sıcak ve davetkar') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This village house is very warm and welcoming.", pron: "dis Vİlıc haus iz VEri voorm end VELkıming", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'warm' ve 'welcoming' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Warm' and 'welcoming' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Warm» і «welcoming» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "İhtiyaç sahiplerine sık sık bağış yapar mısın?",
+    ua: "Ти ча&#769;сто ро&#769;биш пожертвува&#769;ння нужде&#769;нним?",
+    uaPron: "tı ÇASto RObış pojertvuVANnya nujDENnım",
+    correctIndex: 1,
+    options: [
+      { en: "Are you often donate to people in need?", pron: "aar yuu Ofın DOUneyt tuu Pİİpıl in niid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'donate' (bağış yapmak) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you often donate to people in need?", pron: "duu yuu Ofın DOUneyt tuu Pİİpıl in niid", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are you generous to people in need?", pron: "aar yuu CENırıs tuu Pİİpıl in niid", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İhtiyaç sahiplerine karşı cömert misin?' (isim/durum) yapısıdır; 'generous' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You often donate to people in need?", pron: "yuu Ofın DOUneyt tuu Pİİpıl in niid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you often donate to people in need?", pron: "did yuu Ofın DOUneyt tuu Pİİpıl in niid", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir alışkanlığı ('bağış yapar mısın') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'donate' (bağış yapmak) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Donate' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'generous'.",
+    expUA: "«Donate» (жертвува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «generous»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dün öğleden sonra deniz çok sakindi.",
+    ua: "Вчо&#769;ра пі&#769;сля обі&#769;ду мо&#769;ре було&#769; ду&#769;же спокі&#769;йним.",
+    uaPron: "VÇOra Pİslya oBİdu MOre buLO DUje spoKİYnım",
+    correctIndex: 3,
+    options: [
+      { en: "The sea very calm yesterday afternoon.", pron: "dı sii VEri kaam YESTırdey eftırNUUN", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'calm' (sakin) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Gentle waves touched the shore yesterday afternoon.", pron: "CENtıl veyvz taçt dı şoor YESTırdey eftırNUUN", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dün öğleden sonra hafif dalgalar kıyıya vurdu' (fiil/geçmiş) yapısıdır; 'touch' fiil olduğu için 'was' almaz." },
+      { en: "The sea did very calm yesterday afternoon.", pron: "dı sii did VEri kaam YESTırdey eftırNUUN", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'calm' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "The sea was very calm yesterday afternoon.", pron: "dı sii vaz VEri kaam YESTırdey eftırNUUN", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The sea is very calm yesterday afternoon.", pron: "dı sii iz VEri kaam YESTırdey eftırNUUN", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('yesterday afternoon / sakindi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'calm' (sakin) bir sıfattır; geçmiş zamanda tekil özne ('The sea') ile 'was' kullanılır.",
+    expEN: "'Calm' is an adjective, so past description with 'the sea' requires 'was'.",
+    expUA: "«Calm» (спокі&#769;йне) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «the sea» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O hayvanlara asla kötü davranmaz.",
+    ua: "Вона&#769; ніко&#769;ли не кри&#769;вдить твари&#769;н.",
+    uaPron: "voNA niKOlɪ ne KRIVdıt tvaRIN",
+    correctIndex: 0,
+    options: [
+      { en: "She never mistreats animals.", pron: "şii NEvır misTRİİTS ENımılz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never mistreat animals.", pron: "şii iz NEvır misTRİİT ENımılz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'mistreat' (kötü davranmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always gentle with animals.", pron: "şii iz OOLveyz CENtıl vid ENımılz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O hayvanlara karşı her zaman naziktir' (isim/durum) yapısıdır; 'gentle' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never mistreat animals.", pron: "şii NEvır misTRİİT ENımılz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('mistreats') eklenmelidir." },
+      { en: "She did not mistreat animals yesterday.", pron: "şii did nat misTRİİT ENımılz YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel merhametini ('asla kötü davranmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'mistreat' (kötü davranmak) bir fiildir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Mistreat' is an action verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Mistreat» (кри&#769;вдити) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Sıcak yemekler yaşlılara ulaştırıldı (ulaştırılmış durumda).",
+    ua: "Гаря&#769;чі обі&#769;ди доста&#769;влені лі&#769;тнім лю&#769;дям.",
+    uaPron: "haRYAçi oBİdı dosTAvleni LİTnim LYUdyam",
+    correctIndex: 2,
+    options: [
+      { en: "The hot meals delivered to the elderly.", pron: "dı hot miilz dıLİvırd tuu dı ELdırli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yemeklerin şu anki ulaştırılmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'delivered' edilgen durum kuramaz." },
+      { en: "Volunteers delivered the hot meals to the elderly.", pron: "volənTİİRZ dıLİvırd dı hot miilz tuu dı ELdırli", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler sıcak yemekleri yaşlılara ulaştırdı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The hot meals are delivered to the elderly.", pron: "dı hot miilz aar dıLİvırd tuu dı ELdırli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The hot meals do delivered to the elderly.", pron: "dı hot miilz duu dıLİvırd tuu dı ELdırli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The hot meals were delivered to the elderly.", pron: "dı hot miilz vöör dıLİvırd tuu dı ELdırli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle yemeklerin şu anki ulaştırılmış durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Yemeklerin mevcut ulaştırılmış durumunu ifade ederken 'The hot meals are delivered' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers delivered the hot meals' olurdu.",
+    expEN: "'The hot meals are delivered' expresses a current state using 'be + V3', unlike the active verb 'delivered'.",
+    expUA: "«The hot meals are delivered» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Volunteers delivered the hot meals»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Minnettarlık günlük hayatı zenginleştirir.",
+    ua: "Вдя&#769;чність збага&#769;чує повсякде&#769;нне життя&#769;.",
+    uaPron: "VDYAÇnist zbaHAçuye povsyakDENne jıtTYA",
+    correctIndex: 1,
+    options: [
+      { en: "Gratitude is enrich daily life.", pron: "GREtıtuud iz inRİÇ DEYli layf", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'enrich' (zenginleştirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Gratitude enriches daily life.", pron: "GREtıtuud inRİÇız DEYli layf", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Daily life is richer with gratitude.", pron: "DEYli layf iz Rİçır vid GREtıtuud", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Günlük hayat minnettarlıkla daha zengindir' (isim/durum) yapısıdır; 'richer' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Gratitude enrich daily life.", pron: "GREtıtuud inRİÇ DEYli layf", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Gratitude') ile fiile '-es' takısı ('enriches') eklenmelidir." },
+      { en: "Gratitude enriched daily life.", pron: "GREtıtuud inRİÇT DEYli layf", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir yaşam gerçeğini ('zenginleştirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'enrich' (zenginleştirmek) bir fiildir; tekil özne ('Gratitude') ile 'is' almadan '-es' takısıyla çekimlenir.",
+    expEN: "'Enrich' is a verb taking '-es' with 'gratitude' without 'is', unlike the adjective 'richer'.",
+    expUA: "«Enrich» (збага&#769;чувати) — дієсло&#769;во без «is» із закінченням «-es», на відмі&#769;ну від прикме&#769;тника «richer»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların çabaları herkes için ilham verici.",
+    ua: "Ї&#769;хні зуси&#769;лля надиха&#769;ючі для всіх.",
+    uaPron: "YİHni zuSILlya nadıHAyuçi dlya vsih",
+    correctIndex: 4,
+    options: [
+      { en: "Their efforts inspiring to everyone.", pron: "deer Efırts inSPAYıring tuu EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'inspiring' (ilham verici) burada sıfattır; 'are' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Their efforts motivate young people every day.", pron: "deer Efırts MOUtıveyt yang Pİİpıl EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çabaları her gün gençleri motive eder' (fiil/eylem) yapısıdır; 'motivate' fiil olduğu için 'are' almaz." },
+      { en: "Their efforts do inspiring to everyone.", pron: "deer Efırts duu inSPAYıring tuu EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'inspiring' burada sıfat görevindedir; 'do' yardımcı fiiliyle kurulmaz." },
+      { en: "Their efforts were inspiring to everyone.", pron: "deer Efırts vöör inSPAYıring tuu EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çabaların şu anki etkisini ('ilham verici') bildirdiği için geçmiş zaman ('were') yanlıştır." },
+      { en: "Their efforts are inspiring to everyone.", pron: "deer Efırts aar inSPAYıring tuu EVrivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'inspiring' (ilham verici) burada sıfat olduğu için çoğul özne ('Their efforts') ile 'are' kullanılarak kurulur.",
+    expEN: "'Inspiring' functions as an adjective here, requiring 'are' with the plural noun 'efforts'.",
+    expUA: "«Inspiring» (надиха&#769;ючі) тут є прикме&#769;тником, тому&#769; з множино&#769;ю обов'язко&#769;во вжива&#769;ється «are»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Dayanışma zor zamanlarda toplulukları korur.",
+    ua: "Соліда&#769;рність захища&#769;є грома&#769;ди у скру&#769;тні часи&#769;.",
+    uaPron: "soliDARnist zahışÇAye hroMAdı u SKRUTni çaSI",
+    correctIndex: 0,
+    options: [
+      { en: "Solidarity protects communities in hard times.", pron: "solıDERıti prəTEKTS kəMYUUnıtiz in haard taymz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Solidarity is protect communities in hard times.", pron: "solıDERıti iz prəTEKT kəMYUUnıtiz in haard taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'protect' (korumak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Communities are resilient in hard times.", pron: "kəMYUUnıtiz aar rıZİLyınt in haard taymz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Topluluklar zor zamanlarda dirençlidir' (isim/durum) yapısıdır; 'resilient' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Solidarity protect communities in hard times.", pron: "solıDERıti prəTEKT kəMYUUnıtiz in haard taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Solidarity') ile fiile '-s' takısı ('protects') eklenmelidir." },
+      { en: "Solidarity protected communities in hard times.", pron: "solıDERıti prəTEKtıd kəMYUUnıtiz in haard taymz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal gerçeği ('korur') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'protect' (korumak) bir eylem fiilidir; tekil özne ('Solidarity') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Protect' is an action verb taking '-s' with 'solidarity' without 'is'.",
+    expUA: "«Protect» (захища&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 100 (1197 - 1208) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Küçük köpek yavrusu çok oyuncu.",
+    ua: "Мале&#769;ньке цуценя&#769; ду&#769;же грайли&#769;ве.",
+    uaPron: "maLENke tsutseNYA DUje hrayLIve",
+    correctIndex: 2,
+    options: [
+      { en: "The little puppy very playful.", pron: "dı Lİtıl PApi VEri PLEYfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'playful' (oyuncu) bir sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "The little puppy wags its tail happily.", pron: "dı Lİtıl PApi vegz its teyl HEpıli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Küçük köpek yavrusu kuyruğunu mutlulukla sallar' (fiil/eylem) yapısıdır; 'wag' fiil olduğu için 'is' almaz." },
+      { en: "The little puppy is very playful.", pron: "dı Lİtıl PApi iz VEri PLEYfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The little puppy does very playful.", pron: "dı Lİtıl PApi daz VEri PLEYfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'playful' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "The little puppy was very playful.", pron: "dı Lİtıl PApi vaz VEri PLEYfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle yavru köpeğin şu anki özelliğini ('çok oyuncu') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'playful' (oyuncu) bir sıfat olduğu için tekil özne ('The little puppy') ile 'is' kullanılarak kurulur.",
+    expEN: "'Playful' is an adjective, so 'is' is mandatory with the singular subject 'the little puppy'.",
+    expUA: "«Playful» (грайли&#769;ве) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah komşularımıza gülümseriz.",
+    ua: "Ми усміха&#769;ємося на&#769;шим сусі&#769;дам щора&#769;нку.",
+    uaPron: "mı usmiHAyemosya NAşim suSİdam şçoRANku",
+    correctIndex: 0,
+    options: [
+      { en: "We smile at our neighbors every morning.", pron: "vii smayl et aur NEYbırz EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are smile at our neighbors every morning.", pron: "vii aar smayl et aur NEYbırz EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'smile' (gülümsemek) bir eylem fiilidir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our neighbors are always friendly every morning.", pron: "aur NEYbırz aar OOLveyz FRENDli EVri MOORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Komşularımız her sabah cana yakındır' (isim/durum) yapısıdır; 'friendly' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We do smile at our neighbors every morning.", pron: "vii duu smayl et aur NEYbırz EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "We smiled at our neighbors every morning.", pron: "vii smayld et aur NEYbırz EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('gülümseriz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'smile' (gülümsemek) hareket bildiren bir fiildir; geniş zamanda 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Smile' is an action verb used directly in the present simple without 'are'.",
+    expUA: "«Smile» (усміха&#769;тися) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze ekmekler fırında.",
+    ua: "Сві&#769;жий хліб у пека&#769;рні.",
+    uaPron: "SVİjıy hlib u peKARni",
+    correctIndex: 3,
+    options: [
+      { en: "The fresh loaves in the bakery.", pron: "dı freş louvz in dı BEYkıri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "The baker makes fresh bread early.", pron: "dı BEYkır meyks freş bred ÖRli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Fırıncı erken saatte taze ekmek yapar' (fiil/eylem) yapısıdır; 'make' fiil olduğu için 'are' almaz." },
+      { en: "The fresh loaves do in the bakery.", pron: "dı freş louvz duu in dı BEYkıri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the bakery') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh loaves are in the bakery.", pron: "dı freş louvz aar in dı BEYkıri", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh loaves were in the bakery.", pron: "dı freş louvz vöör in dı BEYkıri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle ekmeklerin şu anki konumunu ('fırında') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'in the bakery' yer bildirdiği için çoğul özne ('The fresh loaves') ile 'are' kullanılarak kurulur.",
+    expEN: "'In the bakery' indicates location, requiring 'are' with the plural noun 'loaves'.",
+    expUA: "«In the bakery» (у пека&#769;рні) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Ailemize değer veriyoruz.",
+    ua: "Ми ціну&#769;ємо на&#769;шу сім'ю&#769;.",
+    uaPron: "mı tsiNUyemo NAşu simYU",
+    correctIndex: 1,
+    options: [
+      { en: "We are value our family.", pron: "vii aar VELyuu aur FEMıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'value' (değer vermek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "We value our family.", pron: "vii VELyuu aur FEMıli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Our family is very precious to us.", pron: "aur FEMıli iz VEri PREşıs tuu as", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Ailemiz bizim için çok değerlidir' (isim/durum) yapısıdır; 'precious' sıfat olduğu için 'is' ile kurulur." },
+      { en: "We are valuing our family.", pron: "vii aar VELyuing aur FEMıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'value' soyut bir duygu/değer fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We valued our family.", pron: "vii VELyuud aur FEMıli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki değeri ('değer veriyoruz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'value' (değer vermek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Value' is a stative verb used directly without 'are'.",
+    expUA: "«Value» (цінува&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu sahil yolu sabahları çok sakin.",
+    ua: "Ця берегова&#769; доро&#769;га вранці&#769; ду&#769;же спокі&#769;йна.",
+    uaPron: "tsya berehoVA doROha vranTSİ DUje spoKİXna",
+    correctIndex: 4,
+    options: [
+      { en: "This coastal road very quiet in the mornings.", pron: "dis KOUStıl roud VEri KVAYıt in dı MOORningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'quiet' (sakin/sessiz) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "People jog along this coastal road in the mornings.", pron: "Pİİpıl cog əLONG dis KOUStıl roud in dı MOORningz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'İnsanlar sabahları bu sahil yolu boyunca koşar' (fiil/eylem) yapısıdır; 'jog' fiil olduğu için 'is' almaz." },
+      { en: "This coastal road does very quiet in the mornings.", pron: "dis KOUStıl roud daz VEri KVAYıt in dı MOORningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'quiet' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This coastal road was very quiet in the mornings.", pron: "dis KOUStıl roud vaz VEri KVAYıt in dı MOORningz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle yolun genel ve mevcut durumunu ('sabahları çok sakin') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This coastal road is very quiet in the mornings.", pron: "dis KOUStıl roud iz VEri KVAYıt in dı MOORningz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'quiet' (sakin) bir sıfattır; isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Quiet' is an adjective, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Quiet» (спокі&#769;йна/ти&#769;ха) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Yaşlı komşuna alışverişte yardım eder misin?",
+    ua: "Ти допомага&#769;єш своє&#769;му лі&#769;тньому сусі&#769;дові з поку&#769;пками?",
+    uaPron: "tı dopomaHAyeş svoYEmu LİTnyomu suSİdovi z poKUPkamı",
+    correctIndex: 0,
+    options: [
+      { en: "Do you help your elderly neighbor with shopping?", pron: "duu yuu help yoor ELdırli NEYbır vid ŞOping", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are you help your elderly neighbor with shopping?", pron: "aar yuu help yoor ELdırli NEYbır vid ŞOping", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'help' (yardım etmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Are you kind to your elderly neighbor?", pron: "aar yuu kaynd tuu yoor ELdırli NEYbır", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yaşlı komşuna karşı nazik misin?' (isim/durum) yapısıdır; 'kind' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You help your elderly neighbor with shopping?", pron: "yuu help yoor ELdırli NEYbır vid ŞOping", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you help your elderly neighbor with shopping?", pron: "did yuu help yoor ELdırli NEYbır vid ŞOping", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir davranışı ('yardım eder misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'help' (yardım etmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Help' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'kind'.",
+    expUA: "«Help» (допомага&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «kind»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü piknik hepimiz için çok keyifliydi.",
+    ua: "Вчо&#769;рашній пікні&#769;к був ду&#769;же приє&#769;мним для всіх нас.",
+    uaPron: "VÇOraşniy pikNİK buv DUje prıYEMnım dlya vsih nas",
+    correctIndex: 2,
+    options: [
+      { en: "Yesterday's picnic very enjoyable for all of us.", pron: "YESTırdeyz PİKnik VEri inCOYıbıl foor ool ov as", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'enjoyable' (keyifli) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "We laughed and talked at yesterday's picnic.", pron: "vii laaft end tookt et YESTırdeyz PİKnik", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dünkü piknikte güldük ve sohbet ettik' (fiil/geçmiş) yapısıdır; 'laugh' ve 'talk' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's picnic was very enjoyable for all of us.", pron: "YESTırdeyz PİKnik vaz VEri inCOYıbıl foor ool ov as", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's picnic did very enjoyable for all of us.", pron: "YESTırdeyz PİKnik did VEri inCOYıbıl foor ool ov as", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'enjoyable' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's picnic is very enjoyable for all of us.", pron: "YESTırdeyz PİKnik iz VEri inCOYıbıl foor ool ov as", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's picnic / keyifliydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'enjoyable' (keyifli) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's picnic') ile 'was' kullanılır.",
+    expEN: "'Enjoyable' is an adjective, so past description with 'picnic' requires 'was'.",
+    expUA: "«Enjoyable» (приє&#769;мний) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «picnic» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O hiç kimseyi küçümsemez.",
+    ua: "Він ніко&#769;ли ніко&#769;го не прини&#769;жує.",
+    uaPron: "vin niKOlɪ niKOho ne prıNIjuye",
+    correctIndex: 1,
+    options: [
+      { en: "He is never look down on anyone.", pron: "hii iz NEvır luk daun on Enivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'look down on' (küçümsemek) bir deyimsel fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He never looks down on anyone.", pron: "hii NEvır luks daun on Enivan", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is always respectful to everyone.", pron: "hii iz OOLveyz rısPEKTfıl tuu EVrivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O herkese karşı her zaman saygılıdır' (isim/durum) yapısıdır; 'respectful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never look down on anyone.", pron: "hii NEvır luk daun on Enivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('looks') eklenmelidir." },
+      { en: "He did not look down on anyone yesterday.", pron: "hii did nat luk daun on Enivan YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel alçakgönüllülüğünü ('hiç kimseyi küçümsemez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'look down on' (küçümsemek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Look down on' is a phrasal verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Look down on» (прини&#769;жувати/диви&#769;тися згори&#769;) — дієсло&#769;во, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Kuş yuvaları ağaçlara özenle asıldı (asılmış durumda).",
+    ua: "Шпакі&#769;вні дба&#769;йливо розві&#769;шані на дере&#769;вах.",
+    uaPron: "şpaKİVni DBAYlıvo rozVİşani na deREvah",
+    correctIndex: 3,
+    options: [
+      { en: "The birdhouses hung carefully on the trees.", pron: "dı BÖRDhauzız hang KEERfıli on dı triiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kuş yuvalarının şu anki asılmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'hung' edilgen durum kuramaz." },
+      { en: "Students hung the birdhouses carefully on the trees.", pron: "STUUdınts hang dı BÖRDhauzız KEERfıli on dı triiz", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Öğrenciler kuş yuvalarını ağaçlara özenle astı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The birdhouses do hung carefully on the trees.", pron: "dı BÖRDhauzız duu hang KEERfıli on dı triiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The birdhouses are hung carefully on the trees.", pron: "dı BÖRDhauzız aar hang KEERfıli on dı triiz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The birdhouses were hung carefully on the trees.", pron: "dı BÖRDhauzız vöör hang KEERfıli on dı triiz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kuş yuvalarının şu anki asılı durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Kuş yuvalarının mevcut asılmış durumunu ifade ederken 'The birdhouses are hung' (durum/edilgen) kullanılır; etken eylem olsaydı 'Students hung the birdhouses' olurdu.",
+    expEN: "'The birdhouses are hung' expresses a current state using 'be + V3', unlike the active verb 'hung'.",
+    expUA: "«The birdhouses are hung» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Students hung the birdhouses»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyimserlik zorluklarla başa çıkmamızı kolaylaştırır.",
+    ua: "Оптимі&#769;зм поле&#769;гшує подола&#769;ння тру&#769;днощів.",
+    uaPron: "optıMİZM poLEHşuye podoLANnya TRUDnoşçiv",
+    correctIndex: 1,
+    options: [
+      { en: "Optimism is ease overcoming difficulties.", pron: "OPtımızım iz iiz ouvırKAming Dİfıkıltiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'ease' (kolaylaştırmak) burada bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Optimism eases overcoming difficulties.", pron: "OPtımızım İİzız ouvırKAming Dİfıkıltiz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Overcoming difficulties is easier with optimism.", pron: "ouvırKAming Dİfıkıltiz iz İİziır vid OPtımızım", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Zorlukların üstesinden gelmek iyimserlikle daha kolaydır' (isim/durum) yapısıdır; 'easier' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Optimism ease overcoming difficulties.", pron: "OPtımızım iiz ouvırKAming Dİfıkıltiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Optimism') ile fiile '-s' takısı ('eases') eklenmelidir." },
+      { en: "Optimism eased overcoming difficulties.", pron: "OPtımızım iizd ouvırKAming Dİfıkıltiz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir psikolojik gerçeği ('kolaylaştırır') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'ease' (kolaylaştırmak) bir fiildir; tekil özne ('Optimism') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Ease' is a verb taking '-s' with 'optimism' without 'is', unlike the adjective 'easier'.",
+    expUA: "«Ease» (поле&#769;гшувати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «easier»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni eğitim programı herkes için çok kapsamlı.",
+    ua: "Ця нова&#769; навча&#769;льна програ&#769;ма ду&#769;же всебі&#769;чна для всіх.",
+    uaPron: "tsya noVA navÇALna proHRAma DUje vseBİÇna dlya vsih",
+    correctIndex: 4,
+    options: [
+      { en: "This new training program very comprehensive for everyone.", pron: "dis nyuu TREYning PROUgrem VEri komprıHENsiv foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'comprehensive' (kapsamlı) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "This new training program covers every essential skill.", pron: "dis nyuu TREYning PROUgrem KAvırz EVri ıSENşıl skil", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Bu yeni eğitim programı her temel beceriyi kapsar' (fiil/eylem) yapısıdır; 'cover' fiil olduğu için 'is' almaz." },
+      { en: "This new training program does very comprehensive for everyone.", pron: "dis nyuu TREYning PROUgrem daz VEri komprıHENsiv foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'comprehensive' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new training program was very comprehensive for everyone.", pron: "dis nyuu TREYning PROUgrem vaz VEri komprıHENsiv foor EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle programın şu anki niteliğini ('çok kapsamlı') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new training program is very comprehensive for everyone.", pron: "dis nyuu TREYning PROUgrem iz VEri komprıHENsiv foor EVrivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'comprehensive' (kapsamlı) bir sıfat olduğu için tekil özne ('This new training program') ile 'is' kullanılarak kurulur.",
+    expEN: "'Comprehensive' is an adjective, so 'is' is mandatory with the singular noun 'program'.",
+    expUA: "«Comprehensive» (всебі&#769;чна) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Gönüllü hizmet gençlerde sorumluluk bilincini geliştirir.",
+    ua: "Волонте&#769;рська дія&#769;льність розвива&#769;є почуття&#769; відповіда&#769;льності в мо&#769;лоді.",
+    uaPron: "volonTERska diYALnist rozvıVAye poçutTYA vidpoviDALnosti v MOlodi",
+    correctIndex: 0,
+    options: [
+      { en: "Volunteer service develops a sense of responsibility in young people.", pron: "volənTİİR SÖRvis dıVELıps ə sens ov rısponsıBİLıti in yang Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Volunteer service is develop a sense of responsibility in young people.", pron: "volənTİİR SÖRvis iz dıVELıp ə sens ov rısponsıBİLıti in yang Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'develop' (geliştirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Young people are more responsible through volunteer service.", pron: "yang Pİİpıl aar moor rısPONsıbıl thruu volənTİİR SÖRvis", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Gençler gönüllü hizmet sayesinde daha sorumludur' (isim/durum) yapısıdır; 'responsible' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Volunteer service develop a sense of responsibility in young people.", pron: "volənTİİR SÖRvis dıVELıp ə sens ov rısponsıBİLıti in yang Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Volunteer service') ile fiile '-s' takısı ('develops') eklenmelidir." },
+      { en: "Volunteer service developed a sense of responsibility in young people.", pron: "volənTİİR SÖRvis dıVELıpt ə sens ov rısponsıBİLıti in yang Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('geliştirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'develop' (geliştirmek) bir eylem fiilidir; tekil özne ('Volunteer service') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Develop' is an action verb taking '-s' with 'volunteer service' without 'is'.",
+    expUA: "«Develop» (розвива&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 101 (1209 - 1220) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Gönüllü rehberimiz çok enerjik.",
+    ua: "Наш волонте&#769;р-гід ду&#769;же енергі&#769;йний.",
+    uaPron: "naş volonTER-hid DUje enerHİYnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our volunteer guide very energetic.", pron: "aur volənTİİR gayd VEri enırCEtik", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'energetic' (enerjik) bir sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our volunteer guide is very energetic.", pron: "aur volənTİİR gayd iz VEri enırCEtik", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our volunteer guide leads the group happily.", pron: "aur volənTİİR gayd liidz dı gruup HEpıli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllü rehberimiz gruba mutlulukla öncülük eder' (fiil/eylem) yapısıdır; 'lead' fiil olduğu için 'is' almaz." },
+      { en: "Our volunteer guide does very energetic.", pron: "aur volənTİİR gayd daz VEri enırCEtik", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'energetic' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our volunteer guide was very energetic.", pron: "aur volənTİİR gayd vaz VEri enırCEtik", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle rehberin şu anki niteliğini ('çok enerjik') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'energetic' (enerjik) bir sıfat olduğu için tekil özne ('Our volunteer guide') ile 'is' kullanılarak kurulur.",
+    expEN: "'Energetic' is an adjective, so 'is' is mandatory with the singular subject 'our volunteer guide'.",
+    expUA: "«Energetic» (енергі&#769;йний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her hafta sonu sahili temizleriz.",
+    ua: "Ми прибира&#769;ємо пляж щовихідни&#769;х.",
+    uaPron: "mı prıbıRAyemo plyaj şçovıhidNIH",
+    correctIndex: 3,
+    options: [
+      { en: "We are clean the beach every weekend.", pron: "vii aar kliin dı biiç EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'clean' burada 'temizlemek' anlamında bir eylem fiilidir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "The beach is very clean every weekend.", pron: "dı biiç iz VEri kliin EVri VİİKend", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sahil her hafta sonu çok temizdir' (isim/durum) yapısıdır; 'clean' sıfat olduğu için 'is' ile kurulur." },
+      { en: "We do clean the beach every weekend.", pron: "vii duu kliin dı biiç EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "We clean the beach every weekend.", pron: "vii kliin dı biiç EVri VİİKend", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We cleaned the beach every weekend.", pron: "vii kliind dı biiç EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('temizleriz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'clean' (temizlemek) hareket bildiren bir fiildir; geniş zamanda 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Clean' is an action verb used directly in the present simple without 'are'.",
+    expUA: "«Clean» (прибира&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak battaniyeler koltukta.",
+    ua: "Те&#769;плі ко&#769;вдри на дива&#769;ні.",
+    uaPron: "TEPli KOVdrı na dıVAni",
+    correctIndex: 0,
+    options: [
+      { en: "The warm blankets are on the sofa.", pron: "dı voorm BLENkıts aar on dı SOUfə", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The warm blankets on the sofa.", pron: "dı voorm BLENkıts on dı SOUfə", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "She folds the warm blankets neatly.", pron: "şii fouldz dı voorm BLENkıts NİİTli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'O sıcak battaniyeleri düzgünce katlar' (fiil/eylem) yapısıdır; 'fold' fiil olduğu için 'are' almaz." },
+      { en: "The warm blankets do on the sofa.", pron: "dı voorm BLENkıts duu on dı SOUfə", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the sofa') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The warm blankets were on the sofa.", pron: "dı voorm BLENkıts vöör on dı SOUfə", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle battaniyelerin şu anki konumunu ('koltukta') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the sofa' yer bildirdiği için çoğul özne ('The warm blankets') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the sofa' indicates location, requiring 'are' with the plural noun 'blankets'.",
+    expUA: "«On the sofa» (на дива&#769;ні) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyi kalpli insanlara güveniyoruz.",
+    ua: "Ми довіря&#769;ємо добрози&#769;чливим лю&#769;дям.",
+    uaPron: "mı doviRYAyemo dobroZIÇlıvım LYUdyam",
+    correctIndex: 2,
+    options: [
+      { en: "We are trust kind-hearted people.", pron: "vii aar trast KAYND-haartıd Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' (güvenmek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Kind-hearted people are always reliable.", pron: "KAYND-haartıd Pİİpıl aar OOLveyz rıLAYıbıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İyi kalpli insanlar her zaman güvenilirdir' (isim/durum) yapısıdır; 'reliable' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We trust kind-hearted people.", pron: "vii trast KAYND-haartıd Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are trusting kind-hearted people.", pron: "vii aar TRASting KAYND-haartıd Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' soyut bir güven/inanç fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We trusted kind-hearted people.", pron: "vii TRAStıd KAYND-haartıd Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki güveni ('güveniyoruz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'trust' (güvenmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Trust' is a stative verb used directly without 'are'.",
+    expUA: "«Trust» (довіря&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu çocuk hastanesi çok modern ve ferah.",
+    ua: "Ця дитя&#769;ча ліка&#769;рня ду&#769;же суча&#769;сна і просто&#769;ра.",
+    uaPron: "tsya dıTYAça liKARnya DUje suÇASna i proSTOra",
+    correctIndex: 4,
+    options: [
+      { en: "This children's hospital very modern and spacious.", pron: "dis ÇİLdrınz HOSpitıl VEri MOdırn end SPEYşıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'modern' (modern) ve 'spacious' (ferah) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Doctors care for young patients warmly here.", pron: "DOKtırz keer foor yang PEYşınts VOORMli hiir", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Doktorlar burada küçük hastalarla sıcak bir şekilde ilgilenir' (fiil/eylem) yapısıdır; 'care' fiil olduğu için 'is' almaz." },
+      { en: "This children's hospital does very modern and spacious.", pron: "dis ÇİLdrınz HOSpitıl daz VEri MOdırn end SPEYşıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'modern' ve 'spacious' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This children's hospital was very modern and spacious.", pron: "dis ÇİLdrınz HOSpitıl vaz VEri MOdırn end SPEYşıs", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle hastanenin şu anki durumunu ('çok modern ve ferah') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This children's hospital is very modern and spacious.", pron: "dis ÇİLdrınz HOSpitıl iz VEri MOdırn end SPEYşıs", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'modern' ve 'spacious' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Modern' and 'spacious' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Modern» і «spacious» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Aile üyelerini her gün arar mısın?",
+    ua: "Ти телефону&#769;єш члена&#769;м своєї&#769; сім'ї&#769; щодня&#769;?",
+    uaPron: "tı telefoNUyeş çleNAM svoYEyi simYİ şçoDNYA",
+    correctIndex: 1,
+    options: [
+      { en: "Are you call your family members every day?", pron: "aar yuu kool yoor FEMıli MEMbırz EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'call' (aramak) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you call your family members every day?", pron: "duu yuu kool yoor FEMıli MEMbırz EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are your family members well today?", pron: "aar yoor FEMıli MEMbırz vel təDEY", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Aile üyelerin bugün iyi mi?' (isim/durum) yapısıdır; 'well' (sağlıklı/iyi) sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You call your family members every day?", pron: "yuu kool yoor FEMıli MEMbırz EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you call your family members every day?", pron: "did yuu kool yoor FEMıli MEMbırz EVri dey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel günlük alışkanlığı ('her gün arar mısın') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'call' (telefonla aramak) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Call' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'well'.",
+    expUA: "«Call» (телефонува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «well»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü yardım konseri çok etkileyiciydi.",
+    ua: "Вчо&#769;рашній благоді&#769;йний конце&#769;рт був ду&#769;же звору&#769;шливим.",
+    uaPron: "VÇOraşniy blahoDİYnıy konTSERT buv DUje zvoRUşlıvım",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's charity concert very touching.", pron: "YESTırdeyz ÇERıti KONsırt VEri TAçing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'touching' (etkileyici/duygulandırıcı) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Musicians played for charity yesterday.", pron: "myuZİşınz pleyd foor ÇERıti YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Müzisyenler dün hayır işi için çaldı' (fiil/geçmiş) yapısıdır; 'play' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's charity concert did very touching.", pron: "YESTırdeyz ÇERıti KONsırt did VEri TAçing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'touching' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's charity concert was very touching.", pron: "YESTırdeyz ÇERıti KONsırt vaz VEri TAçing", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's charity concert is very touching.", pron: "YESTırdeyz ÇERıti KONsırt iz VEri TAçing", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's concert / etkileyiciydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'touching' (etkileyici) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's charity concert') ile 'was' kullanılır.",
+    expEN: "'Touching' is an adjective, so past description with 'concert' requires 'was'.",
+    expUA: "«Touching» (звору&#769;шливий) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «concert» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O zor zamanlarda umudunu asla kaybetmez.",
+    ua: "Вона&#769; ніко&#769;ли не втрача&#769;є наді&#769;ї у важкі&#769; часи&#769;.",
+    uaPron: "voNA niKOlɪ ne vtraÇAye naDİyi u vajKİ çaSI",
+    correctIndex: 0,
+    options: [
+      { en: "She never loses hope in difficult times.", pron: "şii NEvır LUUzız houp in Dİfıkılt taymz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never lose hope in difficult times.", pron: "şii iz NEvır luuz houp in Dİfıkılt taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'lose' (kaybetmek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always hopeful in difficult times.", pron: "şii iz OOLveyz HOUPfıl in Dİfıkılt taymz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O zor zamanlarda her zaman umutludur' (isim/durum) yapısıdır; 'hopeful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never lose hope in difficult times.", pron: "şii NEvır luuz houp in Dİfıkılt taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('loses') eklenmelidir." },
+      { en: "She did not lose hope yesterday.", pron: "şii did nat luuz houp YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel dayanıklılığını ('asla kaybetmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'lose' (kaybetmek) bir fiildir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Lose' is a verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Lose» (втрача&#769;ти) — дієсло&#769;во, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Yardım kolileri gönüllüler tarafından hazırlandı (hazır durumda).",
+    ua: "Коро&#769;бки з допомо&#769;гою підгото&#769;влені волонте&#769;рами.",
+    uaPron: "koROBkı z dopoMOhoyu pidhoTOvleni volonTEramı",
+    correctIndex: 2,
+    options: [
+      { en: "The aid boxes prepared by volunteers.", pron: "dı eyd BOKsız prıPEERD bay volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kolilerin şu anki hazırlanmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'prepared' edilgen durum kuramaz." },
+      { en: "Volunteers prepared the aid boxes carefully.", pron: "volənTİİRZ prıPEERD dı eyd BOKsız KEERfıli", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler yardım kolilerini özenle hazırladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The aid boxes are prepared by volunteers.", pron: "dı eyd BOKsız aar prıPEERD bay volənTİİRZ", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The aid boxes do prepared by volunteers.", pron: "dı eyd BOKsız duu prıPEERD bay volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The aid boxes were prepared by volunteers.", pron: "dı eyd BOKsız vöör prıPEERD bay volənTİİRZ", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kolilerin şu anki hazır durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Kolilerin mevcut hazırlanmış durumunu ifade ederken 'The aid boxes are prepared' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers prepared the aid boxes' olurdu.",
+    expEN: "'The aid boxes are prepared' expresses a current state using 'be + V3', unlike the active verb 'prepared'.",
+    expUA: "«The aid boxes are prepared» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Volunteers prepared the aid boxes»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Dürüstlük her ilişkide kalıcı güven yaratır.",
+    ua: "Че&#769;сність ство&#769;рює трива&#769;лу дові&#769;ру в бу&#769;дь-яки&#769;х стосу&#769;нках.",
+    uaPron: "ÇESnist STVOryuye trıVAlu doVIru v BUD-yaKIH stoSUNkah",
+    correctIndex: 1,
+    options: [
+      { en: "Honesty is create lasting trust in every relationship.", pron: "Onısti iz kriEYT LESting trast in EVri rıLEYşınşip", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'create' (yaratmak/oluşturmak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Honesty creates lasting trust in every relationship.", pron: "Onısti kriEYTS LESting trast in EVri rıLEYşınşip", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Trust is solid in every honest relationship.", pron: "trast iz SOlıd in EVri Onıst rıLEYşınşip", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her dürüst ilişkide güven sağlamdır' (isim/durum) yapısıdır; 'solid' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Honesty create lasting trust in every relationship.", pron: "Onısti kriEYT LESting trast in EVri rıLEYşınşip", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Honesty') ile fiile '-s' takısı ('creates') eklenmelidir." },
+      { en: "Honesty created lasting trust in every relationship.", pron: "Onısti kriEYtıd LESting trast in EVri rıLEYşınşip", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal gerçeği ('yaratır') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'create' (yaratmak) bir fiildir; tekil özne ('Honesty') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Create' is a verb taking '-s' with 'honesty' without 'is', unlike the adjective 'solid'.",
+    expUA: "«Create» (ство&#769;рювати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «solid»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle bahçesi herkes için çok huzur verici.",
+    ua: "Ї&#769;хній грома&#769;дський сад ду&#769;же заспокі&#769;йливий для всіх.",
+    uaPron: "YİHniy hroMADskıy sad DUje zaspoKİYlɪvıy dlya vsih",
+    correctIndex: 4,
+    options: [
+      { en: "Their community garden very soothing for everyone.", pron: "deer kəMYUUnıti GAARdın VEri SUUding foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'soothing' (huzur verici/yatıştırıcı) burada sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Neighbors grow fresh vegetables in their community garden.", pron: "NEYbırz grou freş VECtıbılz in deer kəMYUUnıti GAARdın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular mahalle bahçelerinde taze sebzeler yetiştirir' (fiil/eylem) yapısıdır; 'grow' fiil olduğu için 'is' almaz." },
+      { en: "Their community garden does very soothing for everyone.", pron: "deer kəMYUUnıti GAARdın daz VEri SUUding foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'soothing' burada sıfat görevindedir; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their community garden was very soothing for everyone.", pron: "deer kəMYUUnıti GAARdın vaz VEri SUUding foor EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bahçenin şu anki etkisini ('huzur verici') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their community garden is very soothing for everyone.", pron: "deer kəMYUUnıti GAARdın iz VEri SUUding foor EVrivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'soothing' (huzur verici) burada sıfat olduğu için tekil özne ('Their community garden') ile 'is' kullanılarak kurulur.",
+    expEN: "'Soothing' functions as an adjective here, requiring 'is' with the singular noun 'garden'.",
+    expUA: "«Soothing» (заспокі&#769;йливий) тут є прикме&#769;тником, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İş birliği zor görevleri daha kolay hale getirir.",
+    ua: "Співпра&#769;ця ро&#769;бить скла&#769;дні завда&#769;ння прості&#769;шими.",
+    uaPron: "spivPRAtsya RObıt skladNİ zavDANnya prosTİşımı",
+    correctIndex: 0,
+    options: [
+      { en: "Cooperation makes difficult tasks easier.", pron: "kouopəREYşın meyks Dİfıkılt tesks İİziır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Cooperation is make difficult tasks easier.", pron: "kouopəREYşın iz meyk Dİfıkılt tesks İİziır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'make' (yapmak/hale getirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Difficult tasks are much easier with cooperation.", pron: "Dİfıkılt tesks aar maç İİziır vid kouopəREYşın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Zor görevler iş birliğiyle çok daha kolaydır' (isim/durum) yapısıdır; 'easier' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Cooperation make difficult tasks easier.", pron: "kouopəREYşın meyk Dİfıkılt tesks İİziır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Cooperation') ile fiile '-s' takısı ('makes') eklenmelidir." },
+      { en: "Cooperation made difficult tasks easier.", pron: "kouopəREYşın meyd Dİfıkılt tesks İİziır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir gerçeği ('hale getirir') bildirdiği için geçmiş zaman ('made') yanlıştır." }
+    ],
+    expTR: "'make' (hale getirmek) bir eylem fiilidir; tekil özne ('Cooperation') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Make' is an action verb taking '-s' with 'cooperation' without 'is'.",
+    expUA: "«Make» (роби&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 102 (1221 - 1232) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Gönüllü doktor çok nazik ve yardımsever.",
+    ua: "Лі&#769;кар-волонте&#769;р ду&#769;же до&#769;брий і чу&#769;йний.",
+    uaPron: "Lİkar-volonTER DUje DObrıy i ÇUYnıy",
+    correctIndex: 1,
+    options: [
+      { en: "The volunteer doctor very kind and helpful.", pron: "dı volənTİİR DOKtır VEri kaynd end HELPfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'kind' (nazik) ve 'helpful' (yardımsever) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "The volunteer doctor is very kind and helpful.", pron: "dı volənTİİR DOKtır iz VEri kaynd end HELPfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The volunteer doctor examines patients gently.", pron: "dı volənTİİR DOKtır igZEMınz PEYşınts CENTli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllü doktor hastaları nazikçe muayene eder' (fiil/eylem) yapısıdır; 'examine' fiil olduğu için 'is' almaz." },
+      { en: "The volunteer doctor does very kind and helpful.", pron: "dı volənTİİR DOKtır daz VEri kaynd end HELPfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'kind' ve 'helpful' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "The volunteer doctor was very kind and helpful.", pron: "dı volənTİİR DOKtır vaz VEri kaynd end HELPfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle doktorun şu anki niteliğini ('çok nazik ve yardımsever') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'kind' ve 'helpful' sıfat olduğu için tekil özne ('The volunteer doctor') ile 'is' kullanılarak kurulur.",
+    expEN: "'Kind' and 'helpful' are adjectives, so 'is' is mandatory with the singular subject 'the volunteer doctor'.",
+    expUA: "«Kind» і «helpful» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah yaşlı teyzeme çay yaparım.",
+    ua: "Я зава&#769;рюю чай для своєї&#769; лі&#769;тньої ті&#769;тки щора&#769;нку.",
+    uaPron: "ya zaVAryuyu çay dlya svoYEyi LİTnyoyi TİTkı şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am make tea for my elderly aunt every morning.", pron: "ay em meyk tii foor may ELdırli ent EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'make' (yapmak/hazırlamak) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Warm tea is ready for my aunt every morning.", pron: "voorm tii iz REdi foor may ent EVri MOORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Teyzem için her sabah sıcak çay hazırdır' (isim/durum) yapısıdır; 'ready' sıfat olduğu için 'is' ile kurulur." },
+      { en: "I do make tea for my elderly aunt every morning.", pron: "ay duu meyk tii foor may ELdırli ent EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I make tea for my elderly aunt every morning.", pron: "ay meyk tii foor may ELdırli ent EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I made tea for my elderly aunt every morning.", pron: "ay meyd tii foor may ELdırli ent EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('çay yaparım') bildirdiği için geçmiş zaman ('made') yanlıştır." }
+    ],
+    expTR: "'make' (yapmak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Make' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Make» (роби&#769;ти/зава&#769;рювати) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze çiçekler vazoda.",
+    ua: "Сві&#769;жі кві&#769;ти у ва&#769;зі.",
+    uaPron: "SVİji KVİtı u VAzi",
+    correctIndex: 0,
+    options: [
+      { en: "The fresh flowers are in the vase.", pron: "dı freş FLAUırz aar in dı veys", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh flowers in the vase.", pron: "dı freş FLAUırz in dı veys", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "She arranges the fresh flowers in the vase.", pron: "şii əREYNcız dı freş FLAUırz in dı veys", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'O taze çiçekleri vazoya yerleştirir' (fiil/eylem) yapısıdır; 'arrange' fiil olduğu için 'are' almaz." },
+      { en: "The fresh flowers do in the vase.", pron: "dı freş FLAUırz duu in dı veys", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the vase') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh flowers were in the vase.", pron: "dı freş FLAUırz vöör in dı veys", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çiçeklerin şu anki konumunu ('vazoda') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'in the vase' yer bildirdiği için çoğul özne ('The fresh flowers') ile 'are' kullanılarak kurulur.",
+    expEN: "'In the vase' indicates location, requiring 'are' with the plural noun 'flowers'.",
+    expUA: "«In the vase» (у ва&#769;зі) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Bu güzel şarkıyı hatırlıyoruz.",
+    ua: "Ми пам'ята&#769;ємо цю га&#769;рну пі&#769;сню.",
+    uaPron: "mı pamyaTAyemo tsyu HARnu Pİsnyu",
+    correctIndex: 2,
+    options: [
+      { en: "We are remember this lovely song.", pron: "vii aar rıMEMbır dis LAVli song", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'remember' (hatırlamak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "This lovely song is very familiar to us.", pron: "dis LAVli song iz VEri fəMİLyır tuu as", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Bu güzel şarkı bize çok tanıdıktır' (isim/durum) yapısıdır; 'familiar' sıfat olduğu için 'is' ile kurulur." },
+      { en: "We remember this lovely song.", pron: "vii rıMEMbır dis LAVli song", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are remembering this lovely song.", pron: "vii aar rıMEMbıring dis LAVli song", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'remember' soyut bir zihinsel fiildir; '-ing' takısıyla kullanılmaz." },
+      { en: "We remembered this lovely song.", pron: "vii rıMEMbırd dis LAVli song", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki hatırlamayı ('hatırlıyoruz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'remember' (hatırlamak) soyut bir zihinsel eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Remember' is a stative verb used directly without 'are'.",
+    expUA: "«Remember» (пам'ята&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu kasabadaki insanlar çok misafirperver.",
+    ua: "Лю&#769;ди в цьо&#769;му місте&#769;чку ду&#769;же гости&#769;нні.",
+    uaPron: "LYUdı v TSYOmu misTEÇku DUje hosTINni",
+    correctIndex: 4,
+    options: [
+      { en: "The people in this town very hospitable.", pron: "dı Pİİpıl in dis taun VEri hosPİtıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'hospitable' (misafirperver) bir sıfattır; 'are' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Local families welcome visitors with warm tea.", pron: "LOUkıl FEMıliz VELkım Vİzitırz vid voorm tii", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yerel aileler ziyaretçileri sıcak çayla karşılar' (fiil/eylem) yapısıdır; 'welcome' fiil olduğu için 'are' almaz." },
+      { en: "The people in this town do very hospitable.", pron: "dı Pİİpıl in dis taun duu VEri hosPİtıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'hospitable' fiil değil sıfattır; 'do' yardımcı fiiliyle kurulmaz." },
+      { en: "The people in this town were very hospitable.", pron: "dı Pİİpıl in dis taun vöör VEri hosPİtıbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kasaba halkının şu anki niteliğini ('çok misafirperver') bildirdiği için geçmiş zaman ('were') yanlıştır." },
+      { en: "The people in this town are very hospitable.", pron: "dı Pİİpıl in dis taun aar VEri hosPİtıbıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'hospitable' (misafirperver) bir sıfat olduğu için çoğul özne ('The people') ile 'are' kullanılarak kurulur.",
+    expEN: "'Hospitable' is an adjective, so 'are' is mandatory with the plural noun 'people'.",
+    expUA: "«Hospitable» (гости&#769;нні) — прикме&#769;тник, тому&#769; з множино&#769;ю «people» обов'язко&#769;во вжива&#769;ється «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Çocuklara hikaye okumayı sever misin?",
+    ua: "Ти лю&#769;биш чита&#769;ти казки&#769; ді&#769;тям?",
+    uaPron: "tı LYUbış çıTAtı kazKI Dİtyam",
+    correctIndex: 1,
+    options: [
+      { en: "Are you enjoy reading stories to children?", pron: "aar yuu inCOY Rİİding STOOriz tuu ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'enjoy' (sevmek/keyif almak) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you enjoy reading stories to children?", pron: "duu yuu inCOY Rİİding STOOriz tuu ÇİLdrın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are storybooks popular among children?", pron: "aar STOOribuks POPyulır əMANG ÇİLdrın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hikaye kitapları çocuklar arasında popüler midir?' (isim/durum) yapısıdır; 'popular' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You enjoy reading stories to children?", pron: "yuu inCOY Rİİding STOOriz tuu ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you enjoy reading stories to children?", pron: "did yuu inCOY Rİİding STOOriz tuu ÇİLdrın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir beğeniyi ('sever misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'enjoy' (keyif almak) bir fiildir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Enjoy' is a verb requiring 'Do' in present simple questions, unlike the adjective 'popular'.",
+    expUA: "«Enjoy» (люби&#769;ти/отри&#769;мувати задово&#769;лення) — дієсло&#769;во, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «popular»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dün geceki hava çok ılıktı.",
+    ua: "Вчо&#769;ра вночі&#769; пого&#769;да була&#769; ду&#769;же м'яко&#769;ю.",
+    uaPron: "VÇOra vnoÇİ poHOda buLA DUje myaKOyu",
+    correctIndex: 3,
+    options: [
+      { en: "The weather last night very mild.", pron: "dı VEdır lest nayt VEri mayld", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'mild' (ılık/yumuşak) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "A gentle wind blew all night.", pron: "ə CENtıl vind bluu ool nayt", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gece boyunca hafif bir rüzgar esti' (fiil/geçmiş) yapısıdır; 'blow/blew' fiil olduğu için 'was' almaz." },
+      { en: "The weather last night did very mild.", pron: "dı VEdır lest nayt did VEri mayld", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'mild' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "The weather last night was very mild.", pron: "dı VEdır lest nayt vaz VEri mayld", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The weather last night is very mild.", pron: "dı VEdır lest nayt iz VEri mayld", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('last night / ılıktı') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'mild' (ılık) bir sıfattır; geçmiş zamanda tekil özne ('The weather') ile 'was' kullanılır.",
+    expEN: "'Mild' is an adjective, so past description with 'the weather' requires 'was'.",
+    expUA: "«Mild» (м'яка&#769;/те&#769;пла) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «the weather» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O komşularına asla yüksek sesle bağırmaz.",
+    ua: "Він ніко&#769;ли не кричи&#769;ть го&#769;лосно на сусі&#769;дів.",
+    uaPron: "vin niKOlɪ ne krıÇIT HOlosno na suSİdiv",
+    correctIndex: 0,
+    options: [
+      { en: "He never shouts loudly at his neighbors.", pron: "hii NEvır şauts LAUDli et hiz NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is never shout loudly at his neighbors.", pron: "hii iz NEvır şaut LAUDli et hiz NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'shout' (bağırmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "His voice is always calm and gentle.", pron: "hiz voys iz OOLveyz kaam end CENtıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sesi her zaman sakin ve yumuşaktır' (isim/durum) yapısıdır; 'calm' ve 'gentle' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never shout loudly at his neighbors.", pron: "hii NEvır şaut LAUDli et hiz NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('shouts') eklenmelidir." },
+      { en: "He did not shout loudly yesterday.", pron: "hii did nat şaut LAUDli YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel nezaketini ('asla bağırmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'shout' (bağırmak) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Shout' is an action verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Shout» (крича&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Okul bahçesi çocuklar için güvenli hale getirildi (güvenli durumda).",
+    ua: "Шкі&#769;льне подві&#769;р'я убезпе&#769;чене для діте&#769;й.",
+    uaPron: "ŞKİLne podVİRya ubezPEçene dlya diTEY",
+    correctIndex: 2,
+    options: [
+      { en: "The schoolyard secured for the children.", pron: "dı SKUULyaard sıKYUURD foor dı ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Okul bahçesinin şu anki güvenli hale getirilmiş durumu anlatılıyor; 'is' yardımcı fiili olmadan 'secured' edilgen durum kuramaz." },
+      { en: "Workers secured the schoolyard for the children.", pron: "VÖRkırz sıKYUURD dı SKUULyaard foor dı ÇİLdrın", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çalışanlar okul bahçesini çocuklar için güvenli hale getirdi' (etken eylem) yapısıdır; işi yapan özne vardır ve 'is' kullanılmaz." },
+      { en: "The schoolyard is secured for the children.", pron: "dı SKUULyaard iz sıKYUURD foor dı ÇİLdrın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The schoolyard does secured for the children.", pron: "dı SKUULyaard daz sıKYUURD foor dı ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'does' değil 'am/is/are' kullanılır." },
+      { en: "The schoolyard was secured for the children.", pron: "dı SKUULyaard vaz sıKYUURD foor dı ÇİLdrın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle okul bahçesinin şu anki güvenli durumunu bildirdiği için 'was' yerine 'is' kullanılmalıdır." }
+    ],
+    expTR: "Okul bahçesinin mevcut güvenli durumunu ifade ederken 'The schoolyard is secured' (durum/edilgen) kullanılır; etken eylem olsaydı 'Workers secured the schoolyard' olurdu.",
+    expEN: "'The schoolyard is secured' expresses a current state using 'be + V3', unlike the active verb 'secured'.",
+    expUA: "«The schoolyard is secured» виража&#769;є стан за допомогою «is + V3», на відмі&#769;ну від ді&#769;ї «Workers secured the schoolyard»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Nezaket insanlar arasındaki gerginliği azaltır.",
+    ua: "Вві&#769;чливість зме&#769;ншує напру&#769;гу між людьми&#769;.",
+    uaPron: "VVİÇlıvist ZMENşuye naPRUhu mij lyudMI",
+    correctIndex: 1,
+    options: [
+      { en: "Politeness is reduce tension among people.", pron: "pəLAYTnıs iz rıDYUUS TENşın əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'reduce' (azaltmak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Politeness reduces tension among people.", pron: "pəLAYTnıs rıDYUUsız TENşın əMANG Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Atmosphere is calmer with genuine politeness.", pron: "ETməsfiir iz KAAMır vid CENyuın pəLAYTnıs", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Samimi nezaketle ortam daha sakindir' (isim/durum) yapısıdır; 'calmer' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Politeness reduce tension among people.", pron: "pəLAYTnıs rıDYUUS TENşın əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Politeness') ile fiile '-s' takısı ('reduces') eklenmelidir." },
+      { en: "Politeness reduced tension among people.", pron: "pəLAYTnıs rıDYUUST TENşın əMANG Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('azaltır') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'reduce' (azaltmak) bir fiildir; tekil özne ('Politeness') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Reduce' is a verb taking '-s' with 'politeness' without 'is', unlike the adjective 'calmer'.",
+    expUA: "«Reduce» (зме&#769;ншувати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «calmer»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni okuma köşesi öğrenciler için çok rahat.",
+    ua: "Цей нови&#769;й куто&#769;чок для чита&#769;ння ду&#769;же зру&#769;чний для студе&#769;нтів.",
+    uaPron: "tsey noVIY kuTOçok dlya çıTANnya DUje ZRUÇnıy dlya stuDENtiv",
+    correctIndex: 4,
+    options: [
+      { en: "This new reading corner very comfortable for students.", pron: "dis nyuu Rİİding KOORnır VEri KAMftıbıl foor STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'comfortable' (rahat) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Students enjoy quiet reading in this corner.", pron: "STUUdınts inCOY KVAYıt Rİİding in dis KOORnır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Öğrenciler bu köşede sessiz okumanın tadını çıkarır' (fiil/eylem) yapısıdır; 'enjoy' fiil olduğu için 'is' almaz." },
+      { en: "This new reading corner does very comfortable for students.", pron: "dis nyuu Rİİding KOORnır daz VEri KAMftıbıl foor STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'comfortable' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new reading corner was very comfortable for students.", pron: "dis nyuu Rİİding KOORnır vaz VEri KAMftıbıl foor STUUdınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle okuma köşesinin şu anki durumunu ('çok rahat') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new reading corner is very comfortable for students.", pron: "dis nyuu Rİİding KOORnır iz VEri KAMftıbıl foor STUUdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'comfortable' (rahat) bir sıfat olduğu için tekil özne ('This new reading corner') ile 'is' kullanılarak kurulur.",
+    expEN: "'Comfortable' is an adjective, so 'is' is mandatory with the singular noun 'corner'.",
+    expUA: "«Comfortable» (зру&#769;чний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Gönüllü çalışmalar topluma umut ve neşe katar.",
+    ua: "Волонте&#769;рська пра&#769;ця додає&#769; грома&#769;ді наді&#769;ї та ра&#769;дості.",
+    uaPron: "volonTERska PRAtsya dodaYE hroMAdi naDİyi ta RAdosti",
+    correctIndex: 0,
+    options: [
+      { en: "Volunteer work adds hope and joy to the community.", pron: "volənTİİR vörk edz houp end coy tuu dı kəMYUUnıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Volunteer work is add hope and joy to the community.", pron: "volənTİİR vörk iz ed houp end coy tuu dı kəMYUUnıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'add' (katmak/eklemek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "The community is brighter with volunteer work.", pron: "dı kəMYUUnıti iz BRAYtır vid volənTİİR vörk", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Toplum gönüllü çalışmalarla daha aydınlıktır' (isim/durum) yapısıdır; 'brighter' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Volunteer work add hope and joy to the community.", pron: "volənTİİR vörk ed houp end coy tuu dı kəMYUUnıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Volunteer work') ile fiile '-s' takısı ('adds') eklenmelidir." },
+      { en: "Volunteer work added hope and joy to the community.", pron: "volənTİİR vörk Edıd houp end coy tuu dı kəMYUUnıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('katar') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'add' (katmak/eklemek) bir eylem fiilidir; tekil özne ('Volunteer work') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Add' is an action verb taking '-s' with 'volunteer work' without 'is'.",
+    expUA: "«Add» (додава&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 103 (1233 - 1244) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle fırıncımız çok cömert.",
+    ua: "Наш місце&#769;вий пе&#769;кар ду&#769;же ще&#769;дрий.",
+    uaPron: "naş misTSEvıy PEkar DUje ŞÇEDrıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local baker very generous.", pron: "aur LOUkıl BEYkır VEri CENırıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'generous' (cömert) bir sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local baker is very generous.", pron: "aur LOUkıl BEYkır iz VEri CENırıs", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local baker shares warm loaves every day.", pron: "aur LOUkıl BEYkır şeerz voorm louvz EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle fırıncımız her gün sıcak ekmekler paylaşır' (fiil/eylem) yapısıdır; 'share' fiil olduğu için 'is' almaz." },
+      { en: "Our local baker does very generous.", pron: "aur LOUkıl BEYkır daz VEri CENırıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'generous' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local baker was very generous.", pron: "aur LOUkıl BEYkır vaz VEri CENırıs", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle fırıncının şu anki özelliğini ('çok cömert') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'generous' (cömert) bir sıfat olduğu için tekil özne ('Our local baker') ile 'is' kullanılarak kurulur.",
+    expEN: "'Generous' is an adjective, so 'is' is mandatory with the singular subject 'our local baker'.",
+    expUA: "«Generous» (ще&#769;дрий) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah balkondaki kuşlara su koyarım.",
+    ua: "Я ста&#769;влю во&#769;ду для пта&#769;хів на балко&#769;ні щора&#769;нку.",
+    uaPron: "ya STAVlyu VOdu dlya PTAhiv na balKOni şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am put water for the birds on the balcony every morning.", pron: "ay em put VOOtır foor dı bördz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'put' (koymak) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Fresh water is on the balcony every morning.", pron: "freş VOOtır iz on dı BELkıni EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah balkonda taze su vardır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
+      { en: "I do put water for the birds on the balcony every morning.", pron: "ay duu put VOOtır foor dı bördz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I put water for the birds on the balcony every morning.", pron: "ay put VOOtır foor dı bördz on dı BELkıni EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I put water for the birds yesterday morning.", pron: "ay put VOOtır foor dı bördz YESTırdey MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('her sabah koyarım') bildirdiği için geçmiş zaman ifadesi yanlıştır." }
+    ],
+    expTR: "'put' (koymak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Put' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Put» (ста&#769;вити/кла&#769;сти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak çorbalar tencerede.",
+    ua: "Гаря&#769;чий суп у кастру&#769;лі.",
+    uaPron: "haRYAçıy sup u kasTRUli",
+    correctIndex: 0,
+    options: [
+      { en: "The hot soup is in the pot.", pron: "dı hot suup iz in dı pot", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The hot soup in the pot.", pron: "dı hot suup in dı pot", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'is' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Mom cooks hot soup in the pot.", pron: "mom kuks hot suup in dı pot", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Annem tencerede sıcak çorba pişirir' (fiil/eylem) yapısıdır; 'cook' fiil olduğu için 'is' almaz." },
+      { en: "The hot soup does in the pot.", pron: "dı hot suup daz in dı pot", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the pot') 'does' yardımcı fiili kullanılmaz." },
+      { en: "The hot soup was in the pot.", pron: "dı hot suup vaz in dı pot", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çorbanın şu anki konumunu ('tencerede') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'in the pot' yer bildirdiği için sayılamayan tekil isim ('The hot soup') ile 'is' kullanılarak kurulur.",
+    expEN: "'In the pot' indicates location, requiring 'is' with the singular uncountable noun 'soup'.",
+    expUA: "«In the pot» (у кастру&#769;лі) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Komşularımıza saygı duyuyoruz.",
+    ua: "Ми поважа&#769;ємо на&#769;ших сусі&#769;дів.",
+    uaPron: "mı povaJAyemo NAşıh suSİdiv",
+    correctIndex: 2,
+    options: [
+      { en: "We are respect our neighbors.", pron: "vii aar rısPEKT aur NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'respect' (saygı duymak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our neighbors are very polite and kind.", pron: "aur NEYbırz aar VEri pəLAYT end kaynd", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Komşularımız çok nazik ve iyi kalplidir' (isim/durum) yapısıdır; 'polite' ve 'kind' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We respect our neighbors.", pron: "vii rısPEKT aur NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are respecting our neighbors.", pron: "vii aar rısPEKting aur NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'respect' soyut bir tutum fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We respected our neighbors.", pron: "vii rısPEKtıd aur NEYbırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki saygıyı ('saygı duyuyoruz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'respect' (saygı duymak) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Respect' is a stative verb used directly without 'are'.",
+    expUA: "«Respect» (поважа&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni kütüphane çok sessiz ve düzenli.",
+    ua: "Ця нова&#769; бібліоте&#769;ка ду&#769;же ти&#769;ха й оха&#769;йна.",
+    uaPron: "tsya noVA biblioTEka DUje TIha y oHAYna",
+    correctIndex: 4,
+    options: [
+      { en: "This new library very quiet and tidy.", pron: "dis nyuu LAYbreri VEri KVAYıt end TAYdi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'quiet' (sessiz) ve 'tidy' (düzenli) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Students study peacefully in this new library.", pron: "STUUdınts STAdi PİİSfıli in dis nyuu LAYbreri", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Öğrenciler bu yeni kütüphanede huzurla ders çalışır' (fiil/eylem) yapısıdır; 'study' fiil olduğu için 'is' almaz." },
+      { en: "This new library does very quiet and tidy.", pron: "dis nyuu LAYbreri daz VEri KVAYıt end TAYdi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'quiet' ve 'tidy' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new library was very quiet and tidy.", pron: "dis nyuu LAYbreri vaz VEri KVAYıt end TAYdi", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kütüphanenin şu anki durumunu ('çok sessiz ve düzenli') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new library is very quiet and tidy.", pron: "dis nyuu LAYbreri iz VEri KVAYıt end TAYdi", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'quiet' ve 'tidy' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Quiet' and 'tidy' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Quiet» і «tidy» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları parkta ağaç diker misiniz?",
+    ua: "Ви са&#769;дите дере&#769;ва в па&#769;рку на вихідни&#769;х?",
+    uaPron: "vı SAdıte deREva v PARku na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you plant trees in the park on weekends?", pron: "aar yuu plent triiz in dı paark on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'plant' (dikmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you plant trees in the park on weekends?", pron: "duu yuu plent triiz in dı paark on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the young trees healthy in the park?", pron: "aar dı yang triiz HELti in dı paark", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Parktaki genç ağaçlar sağlıklı mı?' (isim/durum) yapısıdır; 'healthy' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You plant trees in the park on weekends?", pron: "yuu plent triiz in dı paark on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you plant trees in the park on weekends?", pron: "did yuu plent triiz in dı paark on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('diker misiniz') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'plant' (ağaç dikmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Plant' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'healthy'.",
+    expUA: "«Plant» (сади&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «healthy»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dün sabahki yürüyüş çok ferahlatıcıydı.",
+    ua: "Вчо&#769;рашня ра&#769;нкова прогу&#769;лянка була&#769; ду&#769;же освіжа&#769;ючою.",
+    uaPron: "VÇOraşnya RANkova proHUlyanka buLA DUje osviJAyuçoyu",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday morning's walk very refreshing.", pron: "YESTırdey MOORningz vook VEri rıFREşing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'refreshing' (ferahlatıcı) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "We breathed fresh air yesterday morning.", pron: "vii briidd freş eer YESTırdey MOORning", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dün sabah temiz hava soluduk' (fiil/geçmiş) yapısıdır; 'breathe' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday morning's walk did very refreshing.", pron: "YESTırdey MOORningz vook did VEri rıFREşing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'refreshing' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday morning's walk was very refreshing.", pron: "YESTırdey MOORningz vook vaz VEri rıFREşing", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday morning's walk is very refreshing.", pron: "YESTırdey MOORningz vook iz VEri rıFREşing", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday morning's walk / ferahlatıcıydı') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'refreshing' (ferahlatıcı) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday morning's walk') ile 'was' kullanılır.",
+    expEN: "'Refreshing' is an adjective, so past description with 'walk' requires 'was'.",
+    expUA: "«Refreshing» (освіжа&#769;юча) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «walk» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O hiç kimsenin kalbini kırmaz.",
+    ua: "Вона&#769; ніко&#769;ли ніко&#769;му не розбива&#769;є се&#769;рце.",
+    uaPron: "voNA niKOlɪ niKOmu ne rozbıVAye SERtse",
+    correctIndex: 0,
+    options: [
+      { en: "She never breaks anyone's heart.", pron: "şii NEvır breyks Enivanz haart", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never break anyone's heart.", pron: "şii iz NEvır breyk Enivanz haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'break' (kırmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always thoughtful toward everyone.", pron: "şii iz OOLveyz TOOTfıl toord EVrivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O herkese karşı her zaman düşüncelidir' (isim/durum) yapısıdır; 'thoughtful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never break anyone's heart.", pron: "şii NEvır breyk Enivanz haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('breaks') eklenmelidir." },
+      { en: "She did not break anyone's heart yesterday.", pron: "şii did nat breyk Enivanz haart YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel nezaketini ('hiç kimsenin kalbini kırmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'break' (kırmak) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Break' is an action verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Break» (розбива&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Sokak lambaları mahalle güvenliği için onarıldı (onarılmış durumda).",
+    ua: "Ву&#769;личні ліхтарі&#769; відремонто&#769;вані для безпе&#769;ки райо&#769;ну.",
+    uaPron: "VUlıçni lihtaRİ vidremonTOvani dlya bezPEkı raYOnu",
+    correctIndex: 2,
+    options: [
+      { en: "The streetlamps repaired for neighborhood safety.", pron: "dı STRİİTlemps rıPEERD foor NEYbırhud SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sokak lambalarının şu anki onarılmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'repaired' edilgen durum kuramaz." },
+      { en: "Technicians repaired the streetlamps yesterday.", pron: "tekNİşınz rıPEERD dı STRİİTlemps YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Teknisyenler dün sokak lambalarını onardı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The streetlamps are repaired for neighborhood safety.", pron: "dı STRİİTlemps aar rıPEERD foor NEYbırhud SEYFti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The streetlamps do repaired for neighborhood safety.", pron: "dı STRİİTlemps duu rıPEERD foor NEYbırhud SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The streetlamps were repaired for neighborhood safety.", pron: "dı STRİİTlemps vöör rıPEERD foor NEYbırhud SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle lambaların şu anki sağlam durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Sokak lambalarının mevcut onarılmış durumunu ifade ederken 'The streetlamps are repaired' (durum/edilgen) kullanılır; etken eylem olsaydı 'Technicians repaired the streetlamps' olurdu.",
+    expEN: "'The streetlamps are repaired' expresses a current state using 'be + V3', unlike the active verb 'repaired'.",
+    expUA: "«The streetlamps are repaired» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Technicians repaired the streetlamps»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Saygı her ailede uyumu korur.",
+    ua: "Пова&#769;га зберіга&#769;є гармо&#769;нію в ко&#769;жній роди&#769;ні.",
+    uaPron: "poVAha zberiHAye harMOniyu v KOJniy roDİni",
+    correctIndex: 1,
+    options: [
+      { en: "Respect is preserve harmony in every family.", pron: "rısPEKT iz prıZÖRV HAARmıni in EVri FEMıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'preserve' (korumak/sürdürmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Respect preserves harmony in every family.", pron: "rısPEKT prıZÖRVZ HAARmıni in EVri FEMıli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Harmony is natural in every respectful family.", pron: "HAARmıni iz NEçırıl in EVri rısPEKTfıl FEMıli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her saygılı ailede uyum doğaldır' (isim/durum) yapısıdır; 'natural' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Respect preserve harmony in every family.", pron: "rısPEKT prıZÖRV HAARmıni in EVri FEMıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Respect') ile fiile '-s' takısı ('preserves') eklenmelidir." },
+      { en: "Respect preserved harmony in every family.", pron: "rısPEKT prıZÖRVD HAARmıni in EVri FEMıli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal gerçeği ('korur') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'preserve' (korumak) bir fiildir; tekil özne ('Respect') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Preserve' is a verb taking '-s' with 'respect' without 'is', unlike the adjective 'natural'.",
+    expUA: "«Preserve» (зберіга&#769;ти) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «natural»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle kliniği herkes için güvenilir.",
+    ua: "Ї&#769;хня місце&#769;ва клі&#769;ніка наді&#769;йна для всіх.",
+    uaPron: "YİHnya misTSEva KLİnika naDİYna dlya vsih",
+    correctIndex: 4,
+    options: [
+      { en: "Their local clinic reliable for everyone.", pron: "deer LOUkıl KLİnik rıLAYıbıl foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'reliable' (güvenilir) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Their local clinic serves hundreds of families.", pron: "deer LOUkıl KLİnik sörvz HANDrıdz ov FEMıliz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle klinikleri yüzlerce aileye hizmet verir' (fiil/eylem) yapısıdır; 'serve' fiil olduğu için 'is' almaz." },
+      { en: "Their local clinic does reliable for everyone.", pron: "deer LOUkıl KLİnik daz rıLAYıbıl foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'reliable' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their local clinic was reliable for everyone.", pron: "deer LOUkıl KLİnik vaz rıLAYıbıl foor EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kliniğin şu anki niteliğini ('güvenilir') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their local clinic is reliable for everyone.", pron: "deer LOUkıl KLİnik iz rıLAYıbıl foor EVrivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'reliable' (güvenilir) bir sıfat olduğu için tekil özne ('Their local clinic') ile 'is' kullanılarak kurulur.",
+    expEN: "'Reliable' is an adjective, so 'is' is mandatory with the singular noun 'clinic'.",
+    expUA: "«Reliable» (наді&#769;йна) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Gönüllülük insanların birbirine yaklaşmasını sağlar.",
+    ua: "Волонте&#769;рство збли&#769;жує люде&#769;й одне&#769; з о&#769;дним.",
+    uaPron: "volonTERstvo ZBLIjuye lyuDEY odNE z ODnım",
+    correctIndex: 0,
+    options: [
+      { en: "Volunteering brings people closer together.", pron: "volənTİİring bringz Pİİpıl KLOUsır təGEdır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Volunteering is bring people closer together.", pron: "volənTİİring iz bring Pİİpıl KLOUsır təGEdır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bring' (getirmek/yaklaştırmak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "People are much closer through volunteering.", pron: "Pİİpıl aar maç KLOUsır thruu volənTİİring", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar gönüllülük sayesinde birbirine çok daha yakındır' (isim/durum) yapısıdır; 'closer' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Volunteering bring people closer together.", pron: "volənTİİring bring Pİİpıl KLOUsır təGEdır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Volunteering') ile fiile '-s' takısı ('brings') eklenmelidir." },
+      { en: "Volunteering brought people closer together.", pron: "volənTİİring broot Pİİpıl KLOUsır təGEdır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('yaklaşmasını sağlar') bildirdiği için geçmiş zaman ('brought') yanlıştır." }
+    ],
+    expTR: "'bring' (yaklaştırmak) bir eylem fiilidir; tekil özne ('Volunteering') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Bring' is an action verb taking '-s' with 'volunteering' without 'is'.",
+    expUA: "«Bring» (збли&#769;жувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 104 (1245 - 1256) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Gönüllü aşçı çok neşeli.",
+    ua: "Ку&#769;хар-волонте&#769;р ду&#769;же життєра&#769;дісний.",
+    uaPron: "KUhar-volonTER DUje jıttyeRAdisnıy",
+    correctIndex: 1,
+    options: [
+      { en: "The volunteer cook very cheerful.", pron: "dı volənTİİR kuk VEri ÇİİRfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'cheerful' (neşeli) bir sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "The volunteer cook is very cheerful.", pron: "dı volənTİİR kuk iz VEri ÇİİRfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The volunteer cook prepares warm meals every day.", pron: "dı volənTİİR kuk prıPEERZ voorm miilz EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllü aşçı her gün sıcak yemekler hazırlar' (fiil/eylem) yapısıdır; 'prepare' fiil olduğu için 'is' almaz." },
+      { en: "The volunteer cook does very cheerful.", pron: "dı volənTİİR kuk daz VEri ÇİİRfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'cheerful' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "The volunteer cook was very cheerful.", pron: "dı volənTİİR kuk vaz VEri ÇİİRfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle aşçının şu anki özelliğini ('çok neşeli') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'cheerful' (neşeli) bir sıfat olduğu için tekil özne ('The volunteer cook') ile 'is' kullanılarak kurulur.",
+    expEN: "'Cheerful' is an adjective, so 'is' is mandatory with the singular subject 'the volunteer cook'.",
+    expUA: "«Cheerful» (життєра&#769;дісний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah sokak kedilerine su veririm.",
+    ua: "Я даю&#769; во&#769;ду ву&#769;личним кота&#769;м щора&#769;нку.",
+    uaPron: "ya daYU VOdu VUlıçnım koTAM şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am give water to the stray cats every morning.", pron: "ay em giv VOOtır tuu dı strey kets EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'give' (vermek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Fresh water is ready for the stray cats.", pron: "freş VOOtır iz REdi foor dı strey kets", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sokak kedileri için taze su hazırdır' (isim/durum) yapısıdır; 'ready' sıfat olduğu için 'is' ile kurulur." },
+      { en: "I do give water to the stray cats every morning.", pron: "ay duu giv VOOtır tuu dı strey kets EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I give water to the stray cats every morning.", pron: "ay giv VOOtır tuu dı strey kets EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I gave water to the stray cats every morning.", pron: "ay geyv VOOtır tuu dı strey kets EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('veririm') bildirdiği için geçmiş zaman ('gave') yanlıştır." }
+    ],
+    expTR: "'give' (vermek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Give' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Give» (дава&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze poğaçalar tabakta.",
+    ua: "Сві&#769;жі бу&#769;лочки на тарі&#769;лці.",
+    uaPron: "SVİji BUloçkı na taRİLtsi",
+    correctIndex: 0,
+    options: [
+      { en: "The fresh buns are on the plate.", pron: "dı freş banz aar on dı pleyt", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh buns on the plate.", pron: "dı freş banz on dı pleyt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Mom puts the fresh buns on the plate.", pron: "mom puts dı freş banz on dı pleyt", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Annem taze poğaçaları tabağa koyar' (fiil/eylem) yapısıdır; 'put' fiil olduğu için 'are' almaz." },
+      { en: "The fresh buns do on the plate.", pron: "dı freş banz duu on dı pleyt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the plate') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh buns were on the plate.", pron: "dı freş banz vöör on dı pleyt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle poğaçaların şu anki konumunu ('tabakta') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the plate' yer bildirdiği için çoğul özne ('The fresh buns') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the plate' indicates location, requiring 'are' with the plural noun 'buns'.",
+    expUA: "«On the plate» (на тарі&#769;лці) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Yardımsever komşularımızı takdir ediyoruz.",
+    ua: "Ми ціну&#769;ємо на&#769;ших чу&#769;йних сусі&#769;дів.",
+    uaPron: "mı tsiNUyemo NAşıh ÇUYnıh suSİdiv",
+    correctIndex: 2,
+    options: [
+      { en: "We are appreciate our helpful neighbors.", pron: "vii aar əPRİİşi-eyt aur HELPfıl NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'appreciate' (takdir etmek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our helpful neighbors are very kind to us.", pron: "aur HELPfıl NEYbırz aar VEri kaynd tuu as", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yardımsever komşularımız bize karşı çok naziktir' (isim/durum) yapısıdır; 'kind' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We appreciate our helpful neighbors.", pron: "vii əPRİİşi-eyt aur HELPfıl NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are appreciating our helpful neighbors.", pron: "vii aar əPRİİşi-eyting aur HELPfıl NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'appreciate' soyut bir takdir/duygu fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We appreciated our helpful neighbors.", pron: "vii əPRİİşi-eytıd aur HELPfıl NEYbırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki takdiri ('takdir ediyoruz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'appreciate' (takdir etmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Appreciate' is a stative verb used directly without 'are'.",
+    expUA: "«Appreciate» (цінува&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni çocuk parkı çok renkli ve güvenli.",
+    ua: "Цей нови&#769;й дитя&#769;чий майда&#769;нчик ду&#769;же барви&#769;стий і безпе&#769;чний.",
+    uaPron: "tsey noVIY dıTYAçıy mayDANçık DUje barVIstıy i bezPEÇnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new playground very colorful and safe.", pron: "dis nyuu PLEYgraund VEri KAlırfıl end seyf", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'colorful' (renkli) ve 'safe' (güvenli) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Children play happily in this new playground.", pron: "ÇİLdrın pley HEpıli in dis nyuu PLEYgraund", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çocuklar bu yeni oyun parkında mutlulukla oynar' (fiil/eylem) yapısıdır; 'play' fiil olduğu için 'is' almaz." },
+      { en: "This new playground does very colorful and safe.", pron: "dis nyuu PLEYgraund daz VEri KAlırfıl end seyf", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'colorful' ve 'safe' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new playground was very colorful and safe.", pron: "dis nyuu PLEYgraund vaz VEri KAlırfıl end seyf", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle parkın şu anki durumunu ('çok renkli ve güvenli') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new playground is very colorful and safe.", pron: "dis nyuu PLEYgraund iz VEri KAlırfıl end seyf", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'colorful' ve 'safe' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Colorful' and 'safe' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Colorful» і «safe» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları kütüphanede gönüllü olarak çalışır mısın?",
+    ua: "Ти волонте&#769;риш у бібліоте&#769;ці на вихідни&#769;х?",
+    uaPron: "tı volonTErış u biblioTEtsi na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you volunteer at the library on weekends?", pron: "aar yuu volənTİİR et dı LAYbreri on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'volunteer' burada 'gönüllü çalışmak' anlamında bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you volunteer at the library on weekends?", pron: "duu yuu volənTİİR et dı LAYbreri on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are you busy at the library on weekends?", pron: "aar yuu Bİzi et dı LAYbreri on VİİKendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hafta sonları kütüphanede meşgul müsün?' (isim/durum) yapısıdır; 'busy' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You volunteer at the library on weekends?", pron: "yuu volənTİİR et dı LAYbreri on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you volunteer at the library on weekends?", pron: "did yuu volənTİİR et dı LAYbreri on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('gönüllü çalışır mısın') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'volunteer' (gönüllü çalışmak) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Volunteer' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'busy'.",
+    expUA: "«Volunteer» (волонте&#769;рити) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «busy»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dün akşamki çay saati çok huzurluydu.",
+    ua: "Вчо&#769;рашнє вечі&#769;рнє чаюва&#769;ння було&#769; ду&#769;же спокі&#769;йним.",
+    uaPron: "VÇOraşnye veÇİRnye çayuVANnya buLO DUje spoKİYnım",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday evening's tea time very peaceful.", pron: "YESTırdey İİVningz tii taym VEri PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'peaceful' (huzurlu) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "We drank herbal tea together yesterday evening.", pron: "vii drenk HÖRbl tii təGEdır YESTırdey İİVning", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dün akşam birlikte bitki çayı içtik' (fiil/geçmiş) yapısıdır; 'drink/drank' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday evening's tea time did very peaceful.", pron: "YESTırdey İİVningz tii taym did VEri PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'peaceful' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday evening's tea time was very peaceful.", pron: "YESTırdey İİVningz tii taym vaz VEri PİİSfıl", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday evening's tea time is very peaceful.", pron: "YESTırdey İİVningz tii taym iz VEri PİİSfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday evening's tea time / huzurluydu') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'peaceful' (huzurlu) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday evening's tea time') ile 'was' kullanılır.",
+    expEN: "'Peaceful' is an adjective, so past description with 'tea time' requires 'was'.",
+    expUA: "«Peaceful» (спокі&#769;йне) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «tea time» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O yaşlı komşularının ricasını asla geri çevirmez.",
+    ua: "Вона&#769; ніко&#769;ли не відмовля&#769;є у проха&#769;ннях лі&#769;тніх сусі&#769;дів.",
+    uaPron: "voNA niKOlɪ ne vidmovLYAye u proHANnyah LİTnih suSİdiv",
+    correctIndex: 0,
+    options: [
+      { en: "She never refuses her elderly neighbors' requests.", pron: "şii NEvır rıFYUUzız hör ELdırli NEYbırz rıKVESTS", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never refuse her elderly neighbors' requests.", pron: "şii iz NEvır rıFYUUZ hör ELdırli NEYbırz rıKVESTS", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'refuse' (geri çevirmek/reddetmek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always helpful to her elderly neighbors.", pron: "şii iz OOLveyz HELPfıl tuu hör ELdırli NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O yaşlı komşularına karşı her zaman yardımseverdir' (isim/durum) yapısıdır; 'helpful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never refuse her elderly neighbors' requests.", pron: "şii NEvır rıFYUUZ hör ELdırli NEYbırz rıKVESTS", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('refuses') eklenmelidir." },
+      { en: "She did not refuse their request yesterday.", pron: "şii did nat rıFYUUZ deer rıKVEST YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel yardımseverliğini ('asla geri çevirmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'refuse' (geri çevirmek) bir fiildir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Refuse' is a verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Refuse» (відмовля&#769;ти) — дієсло&#769;во, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Kışlık montlar ihtiyaç sahipleri için toplandı (toplanmış durumda).",
+    ua: "Зимо&#769;ві па&#769;льта зі&#769;брані для нужде&#769;нних.",
+    uaPron: "zıMOvi PALta Zİbrani dlya nujDENnıh",
+    correctIndex: 2,
+    options: [
+      { en: "The winter coats collected for people in need.", pron: "dı VİNtır kouts kəLEKtıd foor Pİİpıl in niid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Montların şu anki toplanmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'collected' edilgen durum kuramaz." },
+      { en: "Neighbors collected the winter coats for people in need.", pron: "NEYbırz kəLEKtıd dı VİNtır kouts foor Pİİpıl in niid", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular ihtiyaç sahipleri için kışlık montları topladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The winter coats are collected for people in need.", pron: "dı VİNtır kouts aar kəLEKtıd foor Pİİpıl in niid", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The winter coats do collected for people in need.", pron: "dı VİNtır kouts duu kəLEKtıd foor Pİİpıl in niid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The winter coats were collected for people in need.", pron: "dı VİNtır kouts vöör kəLEKtıd foor Pİİpıl in niid", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle montların şu anki toplanmış durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Montların mevcut toplanmış durumunu ifade ederken 'The winter coats are collected' (durum/edilgen) kullanılır; etken eylem olsaydı 'Neighbors collected the winter coats' olurdu.",
+    expEN: "'The winter coats are collected' expresses a current state using 'be + V3', unlike the active verb 'collected'.",
+    expUA: "«The winter coats are collected» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Neighbors collected the winter coats»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Şefkat zor zamanlarda kırgın kalpleri iyileştirir.",
+    ua: "Співчуття&#769; зці&#769;лює пора&#769;нені серця&#769; у скру&#769;тні часи&#769;.",
+    uaPron: "spivçutTYA ZTSİlyuye poRAneni serTSYA u SKRUTni çaSI",
+    correctIndex: 1,
+    options: [
+      { en: "Compassion is heal wounded hearts in hard times.", pron: "kəmPEşın iz hiil VUUNdıd haarts in haard taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'heal' (iyileştirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Compassion heals wounded hearts in hard times.", pron: "kəmPEşın hiilz VUUNdıd haarts in haard taymz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Compassion is essential for healing in hard times.", pron: "kəmPEşın iz ıSENşıl foor Hİİling in haard taymz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Zor zamanlarda iyileşme için şefkat şarttır' (isim/durum) yapısıdır; 'essential' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Compassion heal wounded hearts in hard times.", pron: "kəmPEşın hiil VUUNdıd haarts in haard taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Compassion') ile fiile '-s' takısı ('heals') eklenmelidir." },
+      { en: "Compassion healed wounded hearts in hard times.", pron: "kəmPEşın hiild VUUNdıd haarts in haard taymz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani gerçeği ('iyileştirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'heal' (iyileştirmek) bir fiildir; tekil özne ('Compassion') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Heal' is a verb taking '-s' with 'compassion' without 'is', unlike the adjective 'essential'.",
+    expUA: "«Heal» (зці&#769;лювати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «essential»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların yeni eğitim atölyesi tüm gençler için ücretsiz.",
+    ua: "Ї&#769;хній нови&#769;й навча&#769;льний семіна&#769;р безкошто&#769;вний для всіє&#769;ї мо&#769;лоді.",
+    uaPron: "YİHniy noVIY navÇALnıy semiNAR bezkoşTOVnıy dlya vsiYEyi MOlodi",
+    correctIndex: 4,
+    options: [
+      { en: "Their new training workshop free for all young people.", pron: "deer nyuu TREYning VÖRKşop frii foor ool yang Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' (ücretsiz) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Their new training workshop teaches practical skills.", pron: "deer nyuu TREYning VÖRKşop Tİİçız PREKtikıl skilz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yeni eğitim atölyeleri pratik beceriler öğretir' (fiil/eylem) yapısıdır; 'teach' fiil olduğu için 'is' almaz." },
+      { en: "Their new training workshop does free for all young people.", pron: "deer nyuu TREYning VÖRKşop daz frii foor ool yang Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their new training workshop was free for all young people.", pron: "deer nyuu TREYning VÖRKşop vaz frii foor ool yang Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle atölyenin şu anki durumunu ('ücretsiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their new training workshop is free for all young people.", pron: "deer nyuu TREYning VÖRKşop iz frii foor ool yang Pİİpıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'free' (ücretsiz) bir sıfat olduğu için tekil özne ('Their new training workshop') ile 'is' kullanılarak kurulur.",
+    expEN: "'Free' is an adjective, so 'is' is mandatory with the singular noun 'workshop'.",
+    expUA: "«Free» (безкошто&#769;вний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Gönüllülük insanların birbirini daha iyi anlamasını sağlar.",
+    ua: "Волонте&#769;рство допомага&#769;є лю&#769;дям кра&#769;ще розумі&#769;ти одне&#769; о&#769;дного.",
+    uaPron: "volonTERstvo dopomaHAye LYUdyam KRAşçe rozuMİtı odNE ODnoho",
+    correctIndex: 0,
+    options: [
+      { en: "Volunteering helps people understand each other better.", pron: "volənTİİring helps Pİİpıl andırSTEND iiç Adır BEtır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Volunteering is help people understand each other better.", pron: "volənTİİring iz help Pİİpıl andırSTEND iiç Adır BEtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'help' (yardım etmek/sağlamak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Mutual understanding is stronger through volunteering.", pron: "MYUUçuıl andırSTENding iz STRONGgır thruu volənTİİring", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Karşılıklı anlayış gönüllülük sayesinde daha güçlüdür' (isim/durum) yapısıdır; 'stronger' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Volunteering help people understand each other better.", pron: "volənTİİring help Pİİpıl andırSTEND iiç Adır BEtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Volunteering') ile fiile '-s' takısı ('helps') eklenmelidir." },
+      { en: "Volunteering helped people understand each other better.", pron: "volənTİİring helpt Pİİpıl andırSTEND iiç Adır BEtır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('sağlar') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'help' (yardım etmek/sağlamak) bir eylem fiilidir; tekil özne ('Volunteering') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Help' is an action verb taking '-s' with 'volunteering' without 'is'.",
+    expUA: "«Help» (допомага&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 105 (1257 - 1268) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle hemşiremiz çok sabırlı ve nazik.",
+    ua: "На&#769;ша місце&#769;ва медсестра&#769; ду&#769;же терпля&#769;ча і до&#769;бра.",
+    uaPron: "NAşa misTSEva medsestRA DUje terpLYAça i DObra",
+    correctIndex: 1,
+    options: [
+      { en: "Our local nurse very patient and kind.", pron: "aur LOUkıl nörs VEri PEYşınt end kaynd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' (sabırlı) ve 'kind' (nazik) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local nurse is very patient and kind.", pron: "aur LOUkıl nörs iz VEri PEYşınt end kaynd", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local nurse helps elderly neighbors every day.", pron: "aur LOUkıl nörs helps ELdırli NEYbırz EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle hemşiremiz her gün yaşlı komşulara yardım eder' (fiil/eylem) yapısıdır; 'help' fiil olduğu için 'is' almaz." },
+      { en: "Our local nurse does very patient and kind.", pron: "aur LOUkıl nörs daz VEri PEYşınt end kaynd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' ve 'kind' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local nurse was very patient and kind.", pron: "aur LOUkıl nörs vaz VEri PEYşınt end kaynd", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle hemşirenin şu anki niteliğini ('çok sabırlı ve nazik') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'patient' ve 'kind' sıfat olduğu için tekil özne ('Our local nurse') ile 'is' kullanılarak kurulur.",
+    expEN: "'Patient' and 'kind' are adjectives, so 'is' is mandatory with the singular subject 'our local nurse'.",
+    expUA: "«Patient» і «kind» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her hafta sonu yaşlı komşumun bahçesini sularım.",
+    ua: "Я полива&#769;ю сад мого&#769; лі&#769;тнього сусі&#769;да щовихідни&#769;х.",
+    uaPron: "ya polıVAyu sad moHO LİTnyoho suSİda şçovıhidNIH",
+    correctIndex: 3,
+    options: [
+      { en: "I am water my elderly neighbor's garden every weekend.", pron: "ay em VOOtır may ELdırli NEYbırz GAARdın EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'water' burada 'sulamak' anlamında bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "My neighbor's garden is very green every weekend.", pron: "may NEYbırz GAARdın iz VEri griin EVri VİİKend", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Komşumun bahçesi her hafta sonu çok yeşildir' (isim/durum) yapısıdır; 'green' sıfat olduğu için 'is' ile kurulur." },
+      { en: "I do water my elderly neighbor's garden every weekend.", pron: "ay duu VOOtır may ELdırli NEYbırz GAARdın EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I water my elderly neighbor's garden every weekend.", pron: "ay VOOtır may ELdırli NEYbırz GAARdın EVri VİİKend", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I watered my elderly neighbor's garden every weekend.", pron: "ay VOOtırd may ELdırli NEYbırz GAARdın EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('sularım') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'water' (sulamak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Water' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Water» (полива&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze elmalar mutfak masasında.",
+    ua: "Сві&#769;жі я&#769;блука на ку&#769;хонному столі&#769;.",
+    uaPron: "SVİji YAbluka na KUhennomu stoLİ",
+    correctIndex: 0,
+    options: [
+      { en: "The fresh apples are on the kitchen table.", pron: "dı freş Epılz aar on dı Kİçın TEYbıl", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh apples on the kitchen table.", pron: "dı freş Epılz on dı Kİçın TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Grandma washes the fresh apples in the kitchen.", pron: "GRENDmaa VOşız dı freş Epılz in dı Kİçın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Büyükanne taze elmaları mutfakta yıkar' (fiil/eylem) yapısıdır; 'wash' fiil olduğu için 'are' almaz." },
+      { en: "The fresh apples do on the kitchen table.", pron: "dı freş Epılz duu on dı Kİçın TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the kitchen table') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh apples were on the kitchen table.", pron: "dı freş Epılz vöör on dı Kİçın TEYbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle elmaların şu anki konumunu ('mutfak masasında') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the kitchen table' yer bildirdiği için çoğul özne ('The fresh apples') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the kitchen table' indicates location, requiring 'are' with the plural noun 'apples'.",
+    expUA: "«On the kitchen table» (на ку&#769;хонному столі&#769;) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyi arkadaşlarımızı seviyoruz.",
+    ua: "Ми лю&#769;бимо на&#769;ших до&#769;брих дру&#769;зів.",
+    uaPron: "mı LYUbımo NAşıh DObrıh DRUziv",
+    correctIndex: 2,
+    options: [
+      { en: "We are love our good friends.", pron: "vii aar lav aur gud frendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'love' (sevmek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our good friends are always loyal to us.", pron: "aur gud frendz aar OOLveyz LOYıl tuu as", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İyi arkadaşlarımız bize her zaman sadıktır' (isim/durum) yapısıdır; 'loyal' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We love our good friends.", pron: "vii lav aur gud frendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are loving our good friends.", pron: "vii aar LAving aur gud frendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'love' soyut bir duygu fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We loved our good friends.", pron: "vii lavd aur gud frendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki sevgiyi ('seviyoruz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'love' (sevmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Love' is a stative verb used directly without 'are'.",
+    expUA: "«Love» (люби&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni yürüyüş parkuru çok güvenli ve aydınlık.",
+    ua: "Ця нова&#769; пішохі&#769;дна дорі&#769;жка ду&#769;же безпе&#769;чна і світла&#769;.",
+    uaPron: "tsya noVA pişoHİDna doRİJka DUje bezPEÇna i svitLA",
+    correctIndex: 4,
+    options: [
+      { en: "This new walking path very safe and bright.", pron: "dis nyuu VOOking pet VEri seyf end brayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'safe' (güvenli) ve 'bright' (aydınlık) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Neighbors walk together along this new path.", pron: "NEYbırz vook təGEdır əLONG dis nyuu pet", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular bu yeni parkur boyunca birlikte yürür' (fiil/eylem) yapısıdır; 'walk' fiil olduğu için 'is' almaz." },
+      { en: "This new walking path does very safe and bright.", pron: "dis nyuu VOOking pet daz VEri seyf end brayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'safe' ve 'bright' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new walking path was very safe and bright.", pron: "dis nyuu VOOking pet vaz VEri seyf end brayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle parkurun şu anki durumunu ('çok güvenli ve aydınlık') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new walking path is very safe and bright.", pron: "dis nyuu VOOking pet iz VEri seyf end brayt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'safe' ve 'bright' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Safe' and 'bright' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Safe» і «bright» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları hayvan barınağını ziyaret eder misin?",
+    ua: "Ти відві&#769;дуєш приту&#769;лок для твари&#769;н на вихідни&#769;х?",
+    uaPron: "tı vidVİduyeş prıTUlok dlya tvaRIN na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you visit the animal shelter on weekends?", pron: "aar yuu Vİzit dı ENımıl ŞELtır on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'visit' (ziyaret etmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you visit the animal shelter on weekends?", pron: "duu yuu Vİzit dı ENımıl ŞELtır on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the animals healthy at the shelter?", pron: "aar dı ENımılz HELti et dı ŞELtır", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Barınaktaki hayvanlar sağlıklı mı?' (isim/durum) yapısıdır; 'healthy' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You visit the animal shelter on weekends?", pron: "yuu Vİzit dı ENımıl ŞELtır on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you visit the animal shelter on weekends?", pron: "did yuu Vİzit dı ENımıl ŞELtır on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('ziyaret eder misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'visit' (ziyaret etmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Visit' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'healthy'.",
+    expUA: "«Visit» (відві&#769;дувати) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «healthy»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dün akşamki komşu ziyareti çok samimiydi.",
+    ua: "Вчо&#769;рашній візи&#769;т сусі&#769;дів був ду&#769;же щи&#769;рим.",
+    uaPron: "VÇOraşniy viZIT suSİdiv buv DUje ŞÇIrım",
+    correctIndex: 3,
+    options: [
+      { en: "The neighbors' visit last night very sincere.", pron: "dı NEYbırz Vİzit lest nayt VEri sınSİİR", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sincere' (samimi/içten) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Our neighbors brought homemade cake last night.", pron: "aur NEYbırz broot HOUMmeyd keyk lest nayt", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşularımız dün akşam ev yapımı kek getirdi' (fiil/geçmiş) yapısıdır; 'bring/brought' fiil olduğu için 'was' almaz." },
+      { en: "The neighbors' visit last night did very sincere.", pron: "dı NEYbırz Vİzit lest nayt did VEri sınSİİR", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sincere' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "The neighbors' visit last night was very sincere.", pron: "dı NEYbırz Vİzit lest nayt vaz VEri sınSİİR", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The neighbors' visit last night is very sincere.", pron: "dı NEYbırz Vİzit lest nayt iz VEri sınSİİR", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('last night / samimiydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'sincere' (samimi) bir sıfattır; geçmiş zamanda tekil özne ('The neighbors' visit') ile 'was' kullanılır.",
+    expEN: "'Sincere' is an adjective, so past description with 'visit' requires 'was'.",
+    expUA: "«Sincere» (щи&#769;рий) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «visit» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O yardıma ihtiyacı olan birini asla görmezden gelmez.",
+    ua: "Він ніко&#769;ли не ігнору&#769;є того&#769;, хто потребу&#769;є допомо&#769;ги.",
+    uaPron: "vin niKOlɪ ne ihnoRUye toHO, hto potreBUye dopoMOhi",
+    correctIndex: 0,
+    options: [
+      { en: "He never ignores someone who needs help.", pron: "hii NEvır igNOORZ SAMvan huu niidz help", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is never ignore someone who needs help.", pron: "hii iz NEvır igNOOR SAMvan huu niidz help", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'ignore' (görmezden gelmek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He is always attentive to people in need.", pron: "hii iz OOLveyz əTENtiv tuu Pİİpıl in niid", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O ihtiyaç sahiplerine karşı her zaman ilgilidir' (isim/durum) yapısıdır; 'attentive' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never ignore someone who needs help.", pron: "hii NEvır igNOOR SAMvan huu niidz help", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('ignores') eklenmelidir." },
+      { en: "He did not ignore anyone yesterday.", pron: "hii did nat igNOOR Enivan YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel duyarlılığını ('asla görmezden gelmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'ignore' (görmezden gelmek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Ignore' is an action verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Ignore» (ігнорува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Sağlık malzemeleri yerel kliniğe teslim edildi (teslim edilmiş durumda).",
+    ua: "Меди&#769;чні за&#769;соби доста&#769;влені до місце&#769;вої клі&#769;ніки.",
+    uaPron: "meDIÇni ZAsobı dosTAvleni do misTSEvoyi KLİnikı",
+    correctIndex: 2,
+    options: [
+      { en: "The medical supplies delivered to the local clinic.", pron: "dı MEdikıl səPLAYZ dıLİvırd tuu dı LOUkıl KLİnik", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Malzemelerin şu anki teslim edilmiş durumu anlatılıyor; 'are' yardımcı fiili olmadan 'delivered' edilgen durum kuramaz." },
+      { en: "Volunteers delivered the medical supplies to the clinic.", pron: "volənTİİRZ dıLİvırd dı MEdikıl səPLAYZ tuu dı KLİnik", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler sağlık malzemelerini kliniğe teslim etti' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The medical supplies are delivered to the local clinic.", pron: "dı MEdikıl səPLAYZ aar dıLİvırd tuu dı LOUkıl KLİnik", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The medical supplies do delivered to the local clinic.", pron: "dı MEdikıl səPLAYZ duu dıLİvırd tuu dı LOUkıl KLİnik", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The medical supplies were delivered to the local clinic.", pron: "dı MEdikıl səPLAYZ vöör dıLİvırd tuu dı LOUkıl KLİnik", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle malzemelerin şu anki teslim edilmiş durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Malzemelerin mevcut teslim edilmiş durumunu ifade ederken 'The medical supplies are delivered' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers delivered the medical supplies' olurdu.",
+    expEN: "'The medical supplies are delivered' expresses a current state using 'be + V3', unlike the active verb 'delivered'.",
+    expUA: "«The medical supplies are delivered» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Volunteers delivered the medical supplies»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Affetmek ruhu ağır yüklerden kurtarır.",
+    ua: "Проба&#769;чення звільня&#769;є ду&#769;шу від важко&#769;го тягаря&#769;.",
+    uaPron: "proBAçennya zvilNYAye DUşu vid vajKOho tyahaRYA",
+    correctIndex: 1,
+    options: [
+      { en: "Forgiveness is free the soul from heavy burdens.", pron: "fırGİVnıs iz frii dı soul from HEvi BÖRdınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' (kurtarmak/özgür bırakmak) burada fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Forgiveness frees the soul from heavy burdens.", pron: "fırGİVnıs friiz dı soul from HEvi BÖRdınz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "The soul is lighter through genuine forgiveness.", pron: "dı soul iz LAYtır thruu CENyuın fırGİVnıs", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Samimi affetmeyle ruh daha hafiftir' (isim/durum) yapısıdır; 'lighter' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Forgiveness free the soul from heavy burdens.", pron: "fırGİVnıs frii dı soul from HEvi BÖRdınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Forgiveness') ile fiile '-s' takısı ('frees') eklenmelidir." },
+      { en: "Forgiveness freed the soul from heavy burdens.", pron: "fırGİVnıs friid dı soul from HEvi BÖRdınz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani gerçeği ('kurtarır') bildirdiği için geçmiş zaman ('freed') yanlıştır." }
+    ],
+    expTR: "'free' (kurtarmak) burada fiildir; tekil özne ('Forgiveness') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Free' functions as a verb here taking '-s' with 'forgiveness' without 'is', unlike the adjective 'lighter'.",
+    expUA: "«Free» (звільня&#769;ти) тут є дієсло&#769;вом без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «lighter»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle mutfağı tüm ihtiyaç sahipleri için açık.",
+    ua: "Ї&#769;хня грома&#769;дська ку&#769;хня відкри&#769;та для всіх нужде&#769;нних.",
+    uaPron: "YİHnya hroMADska KUHnya vidKRIta dlya vsih nujDENnıh",
+    correctIndex: 4,
+    options: [
+      { en: "Their community kitchen open for all people in need.", pron: "deer kəMYUUnıti Kİçın OUpın foor ool Pİİpıl in niid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' (açık) burada sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Their community kitchen serves hot meals every day.", pron: "deer kəMYUUnıti Kİçın sörvz hot miilz EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle mutfakları her gün sıcak yemekler sunar' (fiil/eylem) yapısıdır; 'serve' fiil olduğu için 'is' almaz." },
+      { en: "Their community kitchen does open for all people in need.", pron: "deer kəMYUUnıti Kİçın daz OUpın foor ool Pİİpıl in niid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' burada sıfat görevindedir; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their community kitchen was open for all people in need.", pron: "deer kəMYUUnıti Kİçın vaz OUpın foor ool Pİİpıl in niid", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle mutfağın şu anki durumunu ('açık') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their community kitchen is open for all people in need.", pron: "deer kəMYUUnıti Kİçın iz OUpın foor ool Pİİpıl in niid", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'open' (açık) burada sıfat olduğu için tekil özne ('Their community kitchen') ile 'is' kullanılarak kurulur.",
+    expEN: "'Open' functions as an adjective here, requiring 'is' with the singular noun 'kitchen'.",
+    expUA: "«Open» (відкри&#769;та) тут є прикме&#769;тником, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Dayanışma toplumda güven duygusunu pekiştirir.",
+    ua: "Соліда&#769;рність змі&#769;цнює почуття&#769; дові&#769;ри в суспі&#769;льстві.",
+    uaPron: "soliDARnist ZMİTsnyuye poçutTYA doVIrı v susPİLstvi",
+    correctIndex: 0,
+    options: [
+      { en: "Solidarity reinforces the sense of trust in society.", pron: "solıDERıti rii-inFOORSız dı sens ov trast in səSAYıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Solidarity is reinforce the sense of trust in society.", pron: "solıDERıti iz rii-inFOORS dı sens ov trast in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'reinforce' (pekiştirmek/güçlendirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Trust is widespread in a supportive society.", pron: "trast iz VAYDspred in ə səPOORtiv səSAYıti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Destekleyici bir toplumda güven yaygındır' (isim/durum) yapısıdır; 'widespread' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Solidarity reinforce the sense of trust in society.", pron: "solıDERıti rii-inFOORS dı sens ov trast in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Solidarity') ile fiile '-s' takısı ('reinforces') eklenmelidir." },
+      { en: "Solidarity reinforced the sense of trust in society.", pron: "solıDERıti rii-inFOORST dı sens ov trast in səSAYıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('pekiştirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'reinforce' (pekiştirmek) bir eylem fiilidir; tekil özne ('Solidarity') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Reinforce' is an action verb taking '-s' with 'solidarity' without 'is'.",
+    expUA: "«Reinforce» (змі&#769;цнювати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 106 (1269 - 1280) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle bakkalımız çok güler yüzlü.",
+    ua: "Наш місце&#769;вий продаве&#769;ць ду&#769;же приві&#769;тний.",
+    uaPron: "naş misTSEvıy prodaVETS DUje prıVİTnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local grocer very friendly.", pron: "aur LOUkıl GROUsır VEri FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'friendly' (güler yüzlü/cana yakın) bir sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local grocer is very friendly.", pron: "aur LOUkıl GROUsır iz VEri FRENDli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local grocer greets everyone with a smile.", pron: "aur LOUkıl GROUsır griits EVrivan vid ə smayl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle bakkalımız herkesi gülümseyerek karşılar' (fiil/eylem) yapısıdır; 'greet' fiil olduğu için 'is' almaz." },
+      { en: "Our local grocer does very friendly.", pron: "aur LOUkıl GROUsır daz VEri FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'friendly' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local grocer was very friendly.", pron: "aur LOUkıl GROUsır vaz VEri FRENDli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bakkalın şu anki niteliğini ('çok güler yüzlü') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'friendly' (güler yüzlü) bir sıfat olduğu için tekil özne ('Our local grocer') ile 'is' kullanılarak kurulur.",
+    expEN: "'Friendly' is an adjective, so 'is' is mandatory with the singular subject 'our local grocer'.",
+    expUA: "«Friendly» (приві&#769;тний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her akşam kardeşime ödevinde yardım ederim.",
+    ua: "Я допомага&#769;ю своє&#769;му бра&#769;тові з дома&#769;шнім завда&#769;нням щове&#769;чора.",
+    uaPron: "ya dopomaHAyu svoYEmu BRAtovi z doMAŞnim zavDANnyam şçoVEçora",
+    correctIndex: 3,
+    options: [
+      { en: "I am help my brother with his homework every evening.", pron: "ay em help may BRAdır vid hiz HOUMvörk EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'help' (yardım etmek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "My brother is ready for school every evening.", pron: "may BRAdır iz REdi foor skuul EVri İİVning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Kardeşim her akşam okul için hazırdır' (isim/durum) yapısıdır; 'ready' sıfat olduğu için 'is' ile kurulur." },
+      { en: "I do help my brother with his homework every evening.", pron: "ay duu help may BRAdır vid hiz HOUMvörk EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I help my brother with his homework every evening.", pron: "ay help may BRAdır vid hiz HOUMvörk EVri İİVning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I helped my brother with his homework every evening.", pron: "ay helpt may BRAdır vid hiz HOUMvörk EVri İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel akşam alışkanlığını ('yardım ederim') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'help' (yardım etmek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Help' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Help» (допомага&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Yeni hikaye kitapları masanın üstünde.",
+    ua: "Нові&#769; книжки&#769; з казка&#769;ми на столі&#769;.",
+    uaPron: "noVİ knıjKI z kazKAmı na stoLİ",
+    correctIndex: 0,
+    options: [
+      { en: "The new storybooks are on the table.", pron: "dı nyuu STOOribuks aar on dı TEYbıl", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The new storybooks on the table.", pron: "dı nyuu STOOribuks on dı TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "The teacher puts the storybooks on the table.", pron: "dı Tİİçır puts dı STOOribuks on dı TEYbıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Öğretmen hikaye kitaplarını masanın üstüne koyar' (fiil/eylem) yapısıdır; 'put' fiil olduğu için 'are' almaz." },
+      { en: "The new storybooks do on the table.", pron: "dı nyuu STOOribuks duu on dı TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the table') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The new storybooks were on the table.", pron: "dı nyuu STOOribuks vöör on dı TEYbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kitapların şu anki konumunu ('masanın üstünde') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the table' yer bildirdiği için çoğul özne ('The new storybooks') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the table' indicates location, requiring 'are' with the plural noun 'storybooks'.",
+    expUA: "«On the table» (на столі&#769;) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Yaşlılarımıza derin saygı duyuyoruz.",
+    ua: "Ми глибоко&#769; поважа&#769;ємо на&#769;ших ста&#769;рших.",
+    uaPron: "mı hlıboKO povaJAyemo NAşıh STARşıh",
+    correctIndex: 2,
+    options: [
+      { en: "We are respect our elders deeply.", pron: "vii aar rısPEKT aur ELdırz DİİPli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'respect' (saygı duymak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our elders are very wise and kind.", pron: "aur ELdırz aar VEri vayz end kaynd", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yaşlılarımız çok bilge ve naziktir' (isim/durum) yapısıdır; 'wise' ve 'kind' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We respect our elders deeply.", pron: "vii rısPEKT aur ELdırz DİİPli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are respecting our elders deeply.", pron: "vii aar rısPEKting aur ELdırz DİİPli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'respect' soyut bir tutum fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We respected our elders deeply.", pron: "vii rısPEKtıd aur ELdırz DİİPli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki saygıyı ('saygı duyuyoruz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'respect' (saygı duymak) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Respect' is a stative verb used directly without 'are'.",
+    expUA: "«Respect» (поважа&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni huzurevi çok aydınlık ve konforlu.",
+    ua: "Цей нови&#769;й буди&#769;нок для лі&#769;тніх люде&#769;й ду&#769;же світли&#769;й і комфор&#769;тний.",
+    uaPron: "tsey noVIY buDInok dlya LİTnih lyuDEY DUje SVİTlɪy i komFORTnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new nursing home very bright and comfortable.", pron: "dis nyuu NÖRsing houm VEri brayt end KAMftıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' (aydınlık) ve 'comfortable' (konforlu) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Caregivers support residents warmly in this home.", pron: "KEERgivırz səPOORT REzıdınts VOORMli in dis houm", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Bakıcılar bu evde sakinlere sıcak bir şekilde destek olur' (fiil/eylem) yapısıdır; 'support' fiil olduğu için 'is' almaz." },
+      { en: "This new nursing home does very bright and comfortable.", pron: "dis nyuu NÖRsing houm daz VEri brayt end KAMftıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' ve 'comfortable' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new nursing home was very bright and comfortable.", pron: "dis nyuu NÖRsing houm vaz VEri brayt end KAMftıbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle huzurevinin şu anki durumunu ('çok aydınlık ve konforlu') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new nursing home is very bright and comfortable.", pron: "dis nyuu NÖRsing houm iz VEri brayt end KAMftıbıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'bright' ve 'comfortable' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Bright' and 'comfortable' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Bright» і «comfortable» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları mahalle parkında temizlik yapar mısınız?",
+    ua: "Ви прибира&#769;єте в місце&#769;вому па&#769;рку на вихідни&#769;х?",
+    uaPron: "vı prıbıRAyete v misTSEvomu PARku na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you clean up the neighborhood park on weekends?", pron: "aar yuu kliin ap dı NEYbırhud paark on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'clean up' (temizlik yapmak) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you clean up the neighborhood park on weekends?", pron: "duu yuu kliin ap dı NEYbırhud paark on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the paths clean in the neighborhood park?", pron: "aar dı pedz kliin in dı NEYbırhud paark", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Mahalle parkındaki yollar temiz mi?' (isim/durum) yapısıdır; 'clean' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You clean up the neighborhood park on weekends?", pron: "yuu kliin ap dı NEYbırhud paark on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you clean up the neighborhood park on weekends?", pron: "did yuu kliin ap dı NEYbırhud paark on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('temizlik yapar mısınız') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'clean up' (temizlik yapmak) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Clean up' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'clean'.",
+    expUA: "«Clean up» (прибира&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «clean»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü gönüllü buluşması çok verimliydi.",
+    ua: "Вчо&#769;рашня зу&#769;стріч волонте&#769;рів була&#769; ду&#769;же продуктивною.",
+    uaPron: "VÇOraşnya ZUstriç volonTEriv buLA DUje produkTIVnoyu",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's volunteer meeting very productive.", pron: "YESTırdeyz volənTİİR Mİİting VEri prəDAKtiv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'productive' (verimli) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Volunteers shared great ideas yesterday.", pron: "volənTİİRZ şeerd greyt ayDİİəz YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler dün harika fikirler paylaştı' (fiil/geçmiş) yapısıdır; 'share' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's volunteer meeting did very productive.", pron: "YESTırdeyz volənTİİR Mİİting did VEri prəDAKtiv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'productive' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's volunteer meeting was very productive.", pron: "YESTırdeyz volənTİİR Mİİting vaz VEri prəDAKtiv", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's volunteer meeting is very productive.", pron: "YESTırdeyz volənTİİR Mİİting iz VEri prəDAKtiv", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's meeting / verimliydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'productive' (verimli) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's volunteer meeting') ile 'was' kullanılır.",
+    expEN: "'Productive' is an adjective, so past description with 'meeting' requires 'was'.",
+    expUA: "«Productive» (продуктивною) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «meeting» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O verdiği sözleri asla geciktirmez.",
+    ua: "Він ніко&#769;ли не затри&#769;мує викона&#769;ння свої&#769;х обіця&#769;нок.",
+    uaPron: "vin niKOlɪ ne zaTRImuye vıkoNANnya svoYİH obiTSYAnok",
+    correctIndex: 0,
+    options: [
+      { en: "He never delays keeping his promises.", pron: "hii NEvır dıLEYZ Kİİping hiz PROmısız", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is never delay keeping his promises.", pron: "hii iz NEvır dıLEY Kİİping hiz PROmısız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'delay' (geciktirmek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He is always punctual and trustworthy.", pron: "hii iz OOLveyz PANKçuıl end TRASTvördi", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O her zaman dakik ve güvenilirdir' (isim/durum) yapısıdır; 'punctual' ve 'trustworthy' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never delay keeping his promises.", pron: "hii NEvır dıLEY Kİİping hiz PROmısız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('delays') eklenmelidir." },
+      { en: "He did not delay keeping his promise yesterday.", pron: "hii did nat dıLEY Kİİping hiz PROmıs YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel güvenilirliğini ('asla geciktirmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'delay' (geciktirmek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Delay' is an action verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Delay» (затри&#769;мувати) — дієсло&#769;во ді&#769;ї, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Temiz içme suyu köylülere sağlandı (sağlanmış durumda).",
+    ua: "Чи&#769;ста питна&#769; вода&#769; забезпе&#769;чена для селя&#769;н.",
+    uaPron: "ÇISta pıtNA voDA zabezPEçena dlya seLYAN",
+    correctIndex: 2,
+    options: [
+      { en: "Clean drinking water provided for the villagers.", pron: "kliin DRİNking VOOtır prəVAYdıd foor dı Vİlıcırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Suyun şu anki sağlanmış durumu anlatılıyor; 'is' yardımcı fiili olmadan 'provided' edilgen durum kuramaz." },
+      { en: "Engineers provided clean drinking water for the villagers.", pron: "encıNİİRZ prəVAYdıd kliin DRİNking VOOtır foor dı Vİlıcırz", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mühendisler köylülere temiz içme suyu sağladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'is' kullanılmaz." },
+      { en: "Clean drinking water is provided for the villagers.", pron: "kliin DRİNking VOOtır iz prəVAYdıd foor dı Vİlıcırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Clean drinking water does provided for the villagers.", pron: "kliin DRİNking VOOtır daz prəVAYdıd foor dı Vİlıcırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'does' değil 'am/is/are' kullanılır." },
+      { en: "Clean drinking water was provided for the villagers.", pron: "kliin DRİNking VOOtır vaz prəVAYdıd foor dı Vİlıcırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle temiz suyun şu anki sağlanmış durumunu bildirdiği için 'was' yerine 'is' kullanılmalıdır." }
+    ],
+    expTR: "Temiz suyun mevcut sağlanmış durumunu ifade ederken 'Clean drinking water is provided' (durum/edilgen) kullanılır; etken eylem olsaydı 'Engineers provided clean drinking water' olurdu.",
+    expEN: "'Clean drinking water is provided' expresses a current state using 'be + V3', unlike the active verb 'provided'.",
+    expUA: "«Clean drinking water is provided» виража&#769;є стан за допомогою «is + V3», на відмі&#769;ну від ді&#769;ї «Engineers provided clean drinking water»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Anlayış her ailede huzuru besler.",
+    ua: "Взаєморозумі&#769;ння жи&#769;вить спо&#769;кій у ко&#769;жній роди&#769;ні.",
+    uaPron: "vzayemorozuMİNnya JIvıt SPOkiy u KOJniy roDİni",
+    correctIndex: 1,
+    options: [
+      { en: "Understanding is nourish peace in every family.", pron: "andırSTENding iz NArış piis in EVri FEMıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'nourish' (beslemek/büyütmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Understanding nourishes peace in every family.", pron: "andırSTENding NArışız piis in EVri FEMıli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Peace is lasting in an understanding family.", pron: "piis iz LESting in en andırSTENding FEMıli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Anlayışlı bir ailede huzur kalıcıdır' (isim/durum) yapısıdır; 'lasting' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Understanding nourish peace in every family.", pron: "andırSTENding NArış piis in EVri FEMıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Understanding') ile fiile '-es' takısı ('nourishes') eklenmelidir." },
+      { en: "Understanding nourished peace in every family.", pron: "andırSTENding NArışt piis in EVri FEMıli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani gerçeği ('besler') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'nourish' (beslemek) bir fiildir; tekil özne ('Understanding') ile 'is' almadan '-es' takısıyla çekimlenir.",
+    expEN: "'Nourish' is a verb taking '-es' with 'understanding' without 'is', unlike the adjective 'lasting'.",
+    expUA: "«Nourish» (живи&#769;ти) — дієсло&#769;во без «is» із закінченням «-es», на відмі&#769;ну від прикме&#769;тника «lasting»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların yeni danışma hattı herkes için açık ve ücretsiz.",
+    ua: "Ї&#769;хня нова&#769; лі&#769;нія підтри&#769;мки відкри&#769;та і безкошто&#769;вна для всіх.",
+    uaPron: "YİHnya noVA Lİniya pidTRIMkı vidKRIta i bezkoşTOVna dlya vsih",
+    correctIndex: 4,
+    options: [
+      { en: "Their new helpline open and free for everyone.", pron: "deer nyuu HELPlayn OUpın end frii foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' (açık) ve 'free' (ücretsiz) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Trained volunteers answer every call kindly.", pron: "treynd volənTİİRZ ENsır EVri kool KAYNDli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Eğitimli gönüllüler her aramayı nazikçe yanıtlar' (fiil/eylem) yapısıdır; 'answer' fiil olduğu için 'is' almaz." },
+      { en: "Their new helpline does open and free for everyone.", pron: "deer nyuu HELPlayn daz OUpın end frii foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' ve 'free' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their new helpline was open and free for everyone.", pron: "deer nyuu HELPlayn vaz OUpın end frii foor EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle hattın şu anki durumunu ('açık ve ücretsiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their new helpline is open and free for everyone.", pron: "deer nyuu HELPlayn iz OUpın end frii foor EVrivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'open' ve 'free' sıfat olduğu için tekil özne ('Their new helpline') ile 'is' kullanılarak kurulur.",
+    expEN: "'Open' and 'free' are adjectives, so 'is' is mandatory with the singular noun 'helpline'.",
+    expUA: "«Open» і «free» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyi niyetli çabalar toplumda kalıcı değişim yaratır.",
+    ua: "Добрози&#769;чливі зуси&#769;лля ство&#769;рюють трива&#769;лі змі&#769;ни в суспі&#769;льстві.",
+    uaPron: "dobroZIÇlıvi zuSILlya STVOryuyut trıVAli ZMİnı v susPİLstvi",
+    correctIndex: 0,
+    options: [
+      { en: "Well-meaning efforts create lasting change in society.", pron: "vel-Mİİning Efırts kriEYT LESting çeync in səSAYıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Well-meaning efforts are create lasting change in society.", pron: "vel-Mİİning Efırts aar kriEYT LESting çeync in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'create' (yaratmak/oluşturmak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Positive change is possible through kind efforts.", pron: "POzıtiv çeync iz POsıbıl thruu kaynd Efırts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Nazik çabalar sayesinde olumlu değişim mümkündür' (isim/durum) yapısıdır; 'possible' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Well-meaning efforts creates lasting change in society.", pron: "vel-Mİİning Efırts kriEYTS LESting çeync in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne ('Well-meaning efforts') ile geniş zamanda fiile '-s' takısı eklenmez." },
+      { en: "Well-meaning efforts created lasting change in society.", pron: "vel-Mİİning Efırts kriEYtıd LESting çeync in səSAYıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('yaratır') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'create' (yaratmak) bir eylem fiilidir; çoğul özne ('Well-meaning efforts') ile 'are' almadan yalın halde kullanılır.",
+    expEN: "'Create' is an action verb used in its base form with the plural subject 'efforts' without 'are'.",
+    expUA: "«Create» (ство&#769;рювати) — дієсло&#769;во ді&#769;ї без «are» у початко&#769;вій фо&#769;рмі з множино&#769;ю."
+  },
+// === EK PAKET 107 (1281 - 1292) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Yeni sınıf arkadaşımız çok cana yakın.",
+    ua: "Наш нови&#769;й однокла&#769;сник ду&#769;же приві&#769;тний.",
+    uaPron: "naş noVIY odnoKLASnık DUje prıVİTnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our new classmate very sociable.", pron: "aur nyuu KLESmeyt VEri SOUşıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sociable' (cana yakın/sosyal) bir sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our new classmate is very sociable.", pron: "aur nyuu KLESmeyt iz VEri SOUşıbıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our new classmate talks warmly with everyone.", pron: "aur nyuu KLESmeyt tooks VOORMli vid EVrivan", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yeni sınıf arkadaşımız herkesle sıcak bir şekilde konuşur' (fiil/eylem) yapısıdır; 'talk' fiil olduğu için 'is' almaz." },
+      { en: "Our new classmate does very sociable.", pron: "aur nyuu KLESmeyt daz VEri SOUşıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sociable' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our new classmate was very sociable.", pron: "aur nyuu KLESmeyt vaz VEri SOUşıbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle sınıf arkadaşının şu anki niteliğini ('çok cana yakın') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'sociable' (cana yakın) bir sıfat olduğu için tekil özne ('Our new classmate') ile 'is' kullanılarak kurulur.",
+    expEN: "'Sociable' is an adjective, so 'is' is mandatory with the singular subject 'our new classmate'.",
+    expUA: "«Sociable» (приві&#769;тний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah anneme kahvaltıda yardım ederim.",
+    ua: "Я допомага&#769;ю ма&#769;мі зі сніда&#769;нком щора&#769;нку.",
+    uaPron: "ya dopomaHAyu MAmi zi sniDANkom şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am help my mom with breakfast every morning.", pron: "ay em help may mom vid BREKfıst EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'help' (yardım etmek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Breakfast is ready on the table every morning.", pron: "BREKfıst iz REdi on dı TEYbıl EVri MOORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah masada kahvaltı hazırdır' (isim/durum) yapısıdır; 'ready' sıfat olduğu için 'is' ile kurulur." },
+      { en: "I do help my mom with breakfast every morning.", pron: "ay duu help may mom vid BREKfıst EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I help my mom with breakfast every morning.", pron: "ay help may mom vid BREKfıst EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I helped my mom with breakfast every morning.", pron: "ay helpt may mom vid BREKfıst EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('yardım ederim') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'help' (yardım etmek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Help' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Help» (допомага&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak kurabiyeler fırın tepsisinde.",
+    ua: "Те&#769;пле пе&#769;чиво на де&#769;ку.",
+    uaPron: "TEPle PEçıvo na DEku",
+    correctIndex: 0,
+    options: [
+      { en: "The warm cookies are on the baking tray.", pron: "dı voorm KUKiz aar on dı BEYking trey", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The warm cookies on the baking tray.", pron: "dı voorm KUKiz on dı BEYking trey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Grandma bakes warm cookies on the tray.", pron: "GRENDmaa beyks voorm KUKiz on dı trey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Büyükanne tepside sıcak kurabiyeler pişirir' (fiil/eylem) yapısıdır; 'bake' fiil olduğu için 'are' almaz." },
+      { en: "The warm cookies do on the baking tray.", pron: "dı voorm KUKiz duu on dı BEYking trey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the baking tray') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The warm cookies were on the baking tray.", pron: "dı voorm KUKiz vöör on dı BEYking trey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kurabiyelerin şu anki konumunu ('tepsisinde') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the baking tray' yer bildirdiği için çoğul özne ('The warm cookies') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the baking tray' indicates location, requiring 'are' with the plural noun 'cookies'.",
+    expUA: "«On the baking tray» (на де&#769;ку) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Güzel bir geleceğe inanıyoruz.",
+    ua: "Ми ві&#769;римо у світле&#769; майбу&#769;тнє.",
+    uaPron: "mı Vİrımo u svitLE mayBUTnye",
+    correctIndex: 2,
+    options: [
+      { en: "We are believe in a bright future.", pron: "vii aar bıLİİV in ə brayt FYUUçır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'believe' (inanmak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "The future is full of hope for us.", pron: "dı FYUUçır iz ful ov houp foor as", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Gelecek bizim için umut doludur' (isim/durum) yapısıdır; 'full' sıfat olduğu için 'is' ile kurulur." },
+      { en: "We believe in a bright future.", pron: "vii bıLİİV in ə brayt FYUUçır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are believing in a bright future.", pron: "vii aar bıLİİving in ə brayt FYUUçır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'believe' soyut bir inanç fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We believed in a bright future.", pron: "vii bıLİİvd in ə brayt FYUUçır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki inancı ('inanıyoruz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'believe' (inanmak) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Believe' is a stative verb used directly without 'are'.",
+    expUA: "«Believe» (ві&#769;рити) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni çocuk kütüphanesi çok renkli ve ferah.",
+    ua: "Ця нова&#769; дитя&#769;ча бібліоте&#769;ка ду&#769;же барви&#769;ста і просто&#769;ра.",
+    uaPron: "tsya noVA dıTYAça biblioTEka DUje barVIsta i proSTOra",
+    correctIndex: 4,
+    options: [
+      { en: "This new children's library very colorful and airy.", pron: "dis nyuu ÇİLdrınz LAYbreri VEri KAlırfıl end EERi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'colorful' (renkli) ve 'airy' (ferah) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Children read exciting books in this library.", pron: "ÇİLdrın riid ikSAYting buks in dis LAYbreri", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çocuklar bu kütüphanede heyecan verici kitaplar okur' (fiil/eylem) yapısıdır; 'read' fiil olduğu için 'is' almaz." },
+      { en: "This new children's library does very colorful and airy.", pron: "dis nyuu ÇİLdrınz LAYbreri daz VEri KAlırfıl end EERi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'colorful' ve 'airy' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new children's library was very colorful and airy.", pron: "dis nyuu ÇİLdrınz LAYbreri vaz VEri KAlırfıl end EERi", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kütüphanenin şu anki durumunu ('çok renkli ve ferah') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new children's library is very colorful and airy.", pron: "dis nyuu ÇİLdrınz LAYbreri iz VEri KAlırfıl end EERi", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'colorful' ve 'airy' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Colorful' and 'airy' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Colorful» і «airy» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Her hafta sonu yaşlı komşularını ziyaret eder misin?",
+    ua: "Ти відві&#769;дуєш свої&#769;х лі&#769;тніх сусі&#769;дів щовихідни&#769;х?",
+    uaPron: "tı vidVİduyeş svoYİH LİTnih suSİdiv şçovıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you visit your elderly neighbors every weekend?", pron: "aar yuu Vİzit yoor ELdırli NEYbırz EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'visit' (ziyaret etmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you visit your elderly neighbors every weekend?", pron: "duu yuu Vİzit yoor ELdırli NEYbırz EVri VİİKend", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are your elderly neighbors happy with your visits?", pron: "aar yoor ELdırli NEYbırz HEpi vid yoor Vİzits", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yaşlı komşuların ziyaretlerinden memnun mu?' (isim/durum) yapısıdır; 'happy' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You visit your elderly neighbors every weekend?", pron: "yuu Vİzit yoor ELdırli NEYbırz EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you visit your elderly neighbors every weekend?", pron: "did yuu Vİzit yoor ELdırli NEYbırz EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('ziyaret eder misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'visit' (ziyaret etmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Visit' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'happy'.",
+    expUA: "«Visit» (відві&#769;дувати) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «happy»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü okul şenliği herkes için çok neşeliydi.",
+    ua: "Вчо&#769;рашнє шкі&#769;льне свя&#769;то було&#769; ду&#769;же ве&#769;селим для всіх.",
+    uaPron: "VÇOraşnye ŞKİLne SVYAto buLO DUje VEselım dlya vsih",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's school festival very joyful for everyone.", pron: "YESTırdeyz skuul FEStıvıl VEri COYfıl foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'joyful' (neşeli) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Students sang and danced at yesterday's festival.", pron: "STUUdınts seng end denst et YESTırdeyz FEStıvıl", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Öğrenciler dünkü şenlikte şarkı söyledi ve dans etti' (fiil/geçmiş) yapısıdır; 'sing' ve 'dance' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's school festival did very joyful for everyone.", pron: "YESTırdeyz skuul FEStıvıl did VEri COYfıl foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'joyful' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's school festival was very joyful for everyone.", pron: "YESTırdeyz skuul FEStıvıl vaz VEri COYfıl foor EVrivan", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's school festival is very joyful for everyone.", pron: "YESTırdeyz skuul FEStıvıl iz VEri COYfıl foor EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's festival / neşeliydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'joyful' (neşeli) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's school festival') ile 'was' kullanılır.",
+    expEN: "'Joyful' is an adjective, so past description with 'festival' requires 'was'.",
+    expUA: "«Joyful» (ве&#769;селим) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «festival» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O zor durumdaki arkadaşlarını asla unutmaz.",
+    ua: "Вона&#769; ніко&#769;ли не забува&#769;є дру&#769;зів у скру&#769;тному стано&#769;вищі.",
+    uaPron: "voNA niKOlɪ ne zabuVAye DRUziv u SKRUTnomu staNOvışçi",
+    correctIndex: 0,
+    options: [
+      { en: "She never forgets her friends in difficult situations.", pron: "şii NEvır fırGETS hör frendz in Dİfıkılt siçuEYşınz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never forget her friends in difficult situations.", pron: "şii iz NEvır fırGET hör frendz in Dİfıkılt siçuEYşınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'forget' (unutmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always supportive of her friends.", pron: "şii iz OOLveyz səPOORtiv ov hör frendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O arkadaşlarına her zaman destekleyicidir' (isim/durum) yapısıdır; 'supportive' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never forget her friends in difficult situations.", pron: "şii NEvır fırGET hör frendz in Dİfıkılt siçuEYşınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('forgets') eklenmelidir." },
+      { en: "She did not forget her friends yesterday.", pron: "şii did nat fırGET hör frendz YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel vefasını ('asla unutmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'forget' (unutmak) bir fiildir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Forget' is a verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Forget» (забува&#769;ти) — дієсло&#769;во, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Gıda paketleri gönüllüler tarafından ailelere ulaştırıldı (ulaştırılmış durumda).",
+    ua: "Продукто&#769;ві набо&#769;ри доста&#769;влені ро&#769;динам волонте&#769;рами.",
+    uaPron: "produkTOvi naBOrı dosTAvleni ROdınam volonTEramı",
+    correctIndex: 2,
+    options: [
+      { en: "The food packages delivered to families by volunteers.", pron: "dı fuud PEkıcız dıLİvırd tuu FEMıliz bay volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Paketlerin şu anki ulaştırılmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'delivered' edilgen durum kuramaz." },
+      { en: "Volunteers delivered the food packages to families.", pron: "volənTİİRZ dıLİvırd dı fuud PEkıcız tuu FEMıliz", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler gıda paketlerini ailelere ulaştırdı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The food packages are delivered to families by volunteers.", pron: "dı fuud PEkıcız aar dıLİvırd tuu FEMıliz bay volənTİİRZ", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The food packages do delivered to families by volunteers.", pron: "dı fuud PEkıcız duu dıLİvırd tuu FEMıliz bay volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The food packages were delivered to families by volunteers.", pron: "dı fuud PEkıcız vöör dıLİvırd tuu FEMıliz bay volənTİİRZ", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle paketlerin şu anki ulaştırılmış durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Paketlerin mevcut ulaştırılmış durumunu ifade ederken 'The food packages are delivered' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers delivered the food packages' olurdu.",
+    expEN: "'The food packages are delivered' expresses a current state using 'be + V3', unlike the active verb 'delivered'.",
+    expUA: "«The food packages are delivered» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Volunteers delivered the food packages»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyilik yapmak hem vereni hem alanı mutlu eder.",
+    ua: "Творі&#769;ння добра&#769; ро&#769;бить щасли&#769;вим і того&#769;, хто дає&#769;, і того&#769;, хто прийма&#769;є.",
+    uaPron: "tvoRİNnya dobRA RObıt şçasLIvım i toHO, hto daYE, i toHO, hto prıyMAye",
+    correctIndex: 1,
+    options: [
+      { en: "Doing good is make both the giver and the receiver happy.", pron: "DUUing gud iz meyk bout dı Gİvır end dı rıSİİvır HEpi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'make' (yapmak/etmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Doing good makes both the giver and the receiver happy.", pron: "DUUing gud meyks bout dı Gİvır end dı rıSİİvır HEpi", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Both the giver and the receiver are happy through kindness.", pron: "bout dı Gİvır end dı rıSİİvır aar HEpi thruu KAYNDnıs", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hem veren hem alan iyilik sayesinde mutludur' (isim/durum) yapısıdır; 'happy' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Doing good make both the giver and the receiver happy.", pron: "DUUing gud meyk bout dı Gİvır end dı rıSİİvır HEpi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Doing good') ile fiile '-s' takısı ('makes') eklenmelidir." },
+      { en: "Doing good made both the giver and the receiver happy.", pron: "DUUing gud meyd bout dı Gİvır end dı rıSİİvır HEpi", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani gerçeği ('mutlu eder') bildirdiği için geçmiş zaman ('made') yanlıştır." }
+    ],
+    expTR: "'make' (mutlu etmek) bir fiildir; tekil özne ('Doing good') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Make' is a verb taking '-s' with 'doing good' without 'is', unlike the adjective 'happy'.",
+    expUA: "«Make» (роби&#769;ти) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «happy»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle okuma kulübü tüm komşular için açık.",
+    ua: "Ї&#769;хній сусі&#769;дський чита&#769;цький клуб відкри&#769;тий для всіх сусі&#769;дів.",
+    uaPron: "YİHniy suSİDskıy çıTATskıy klub vidKRItıy dlya vsih suSİdiv",
+    correctIndex: 4,
+    options: [
+      { en: "Their neighborhood reading club open to all neighbors.", pron: "deer NEYbırhud Rİİding klab OUpın tuu ool NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' (açık) burada sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Neighbors discuss inspiring books every Sunday evening.", pron: "NEYbırz dısKAS inSPAYıring buks EVri SANdey İİVning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular her pazar akşamı ilham verici kitapları tartışır' (fiil/eylem) yapısıdır; 'discuss' fiil olduğu için 'is' almaz." },
+      { en: "Their neighborhood reading club does open to all neighbors.", pron: "deer NEYbırhud Rİİding klab daz OUpın tuu ool NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' burada sıfat görevindedir; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their neighborhood reading club was open to all neighbors.", pron: "deer NEYbırhud Rİİding klab vaz OUpın tuu ool NEYbırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kulübün şu anki durumunu ('açık') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their neighborhood reading club is open to all neighbors.", pron: "deer NEYbırhud Rİİding klab iz OUpın tuu ool NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'open' (açık) burada sıfat olduğu için tekil özne ('Their neighborhood reading club') ile 'is' kullanılarak kurulur.",
+    expEN: "'Open' functions as an adjective here, requiring 'is' with the singular noun 'club'.",
+    expUA: "«Open» (відкри&#769;тий) тут є прикме&#769;тником, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Samimi destek zor zamanlarda insanlara cesaret verir.",
+    ua: "Щи&#769;ра підтри&#769;мка дає&#769; лю&#769;дям сміли&#769;вість у скру&#769;тні часи&#769;.",
+    uaPron: "ŞÇIra pidTRIMka daYE LYUdyam smiLIvist u SKRUTni çaSI",
+    correctIndex: 0,
+    options: [
+      { en: "Sincere support gives people courage in hard times.", pron: "sınSİİR səPOORT givz Pİİpıl KArıc in haard taymz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Sincere support is give people courage in hard times.", pron: "sınSİİR səPOORT iz giv Pİİpıl KArıc in haard taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'give' (vermek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "People are braver with sincere support from friends.", pron: "Pİİpıl aar BREYvır vid sınSİİR səPOORT from frendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar arkadaşlarının samimi desteğiyle daha cesurdur' (isim/durum) yapısıdır; 'braver' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Sincere support give people courage in hard times.", pron: "sınSİİR səPOORT giv Pİİpıl KArıc in haard taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Sincere support') ile fiile '-s' takısı ('gives') eklenmelidir." },
+      { en: "Sincere support gave people courage in hard times.", pron: "sınSİİR səPOORT geyv Pİİpıl KArıc in haard taymz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('cesaret verir') bildirdiği için geçmiş zaman ('gave') yanlıştır." }
+    ],
+    expTR: "'give' (vermek) bir eylem fiilidir; tekil özne ('Sincere support') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Give' is an action verb taking '-s' with 'sincere support' without 'is'.",
+    expUA: "«Give» (дава&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 108 (1293 - 1304) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Gönüllü antrenörümüz çok sabırlı ve destekleyici.",
+    ua: "Наш тре&#769;нер-волонте&#769;р ду&#769;же терпля&#769;чий і чу&#769;йний.",
+    uaPron: "naş TREner-volonTER DUje terpLYAçıy i ÇUYnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our volunteer coach very patient and supportive.", pron: "aur volənTİİR kouç VEri PEYşınt end səPOORtiv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' (sabırlı) ve 'supportive' (destekleyici) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our volunteer coach is very patient and supportive.", pron: "aur volənTİİR kouç iz VEri PEYşınt end səPOORtiv", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our volunteer coach encourages every young player.", pron: "aur volənTİİR kouç inKARıcız EVri yang PLEYır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllü antrenörümüz her genç oyuncuyu cesaretlendirir' (fiil/eylem) yapısıdır; 'encourage' fiil olduğu için 'is' almaz." },
+      { en: "Our volunteer coach does very patient and supportive.", pron: "aur volənTİİR kouç daz VEri PEYşınt end səPOORtiv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' ve 'supportive' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our volunteer coach was very patient and supportive.", pron: "aur volənTİİR kouç vaz VEri PEYşınt end səPOORtiv", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle antrenörün şu anki niteliğini ('çok sabırlı ve destekleyici') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'patient' ve 'supportive' sıfat olduğu için tekil özne ('Our volunteer coach') ile 'is' kullanılarak kurulur.",
+    expEN: "'Patient' and 'supportive' are adjectives, so 'is' is mandatory with the singular subject 'our volunteer coach'.",
+    expUA: "«Patient» і «supportive» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah komşumun köpeğini parkta gezdiririm.",
+    ua: "Я вигу&#769;люю соба&#769;ку мого&#769; сусі&#769;да в па&#769;рку щора&#769;нку.",
+    uaPron: "ya vıHUlyuyu soBAku moHO suSİda v PARku şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am walk my neighbor's dog in the park every morning.", pron: "ay em vook may NEYbırz dog in dı paark EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'walk' (gezdirmek/yürütmek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "My neighbor's dog is very cheerful in the park.", pron: "may NEYbırz dog iz VEri ÇİİRfıl in dı paark", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Komşumun köpeği parkta çok neşelidir' (isim/durum) yapısıdır; 'cheerful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "I do walk my neighbor's dog in the park every morning.", pron: "ay duu vook may NEYbırz dog in dı paark EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I walk my neighbor's dog in the park every morning.", pron: "ay vook may NEYbırz dog in dı paark EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I walked my neighbor's dog in the park every morning.", pron: "ay vookt may NEYbırz dog in dı paark EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('gezdiririm') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'walk' (gezdirmek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Walk' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Walk» (вигу&#769;лювати) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze meyve suları buzdolabında.",
+    ua: "Сві&#769;жі фру&#769;ктові со&#769;ки в холоди&#769;льнику.",
+    uaPron: "SVİji FRUKtovi SOkı v holoDİLniku",
+    correctIndex: 0,
+    options: [
+      { en: "The fresh fruit juices are in the fridge.", pron: "dı freş fruut CUUsız aar in dı fric", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh fruit juices in the fridge.", pron: "dı freş fruut CUUsız in dı fric", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Dad squeezes fresh oranges every morning.", pron: "ded SKVİİzız freş Orıncız EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Babam her sabah taze portakal sıkar' (fiil/eylem) yapısıdır; 'squeeze' fiil olduğu için 'are' almaz." },
+      { en: "The fresh fruit juices do in the fridge.", pron: "dı freş fruut CUUsız duu in dı fric", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the fridge') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh fruit juices were in the fridge.", pron: "dı freş fruut CUUsız vöör in dı fric", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle meyve sularının şu anki konumunu ('buzdolabında') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'in the fridge' yer bildirdiği için çoğul özne ('The fresh fruit juices') ile 'are' kullanılarak kurulur.",
+    expEN: "'In the fridge' indicates location, requiring 'are' with the plural noun 'juices'.",
+    expUA: "«In the fridge» (у холоди&#769;льнику) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Doğayı ve hayvanları önemsiyoruz.",
+    ua: "Ми піклу&#769;ємося про приро&#769;ду та твари&#769;н.",
+    uaPron: "mı pikLUyemosya pro prıROdu ta tvaRIN",
+    correctIndex: 2,
+    options: [
+      { en: "We are care about nature and animals.", pron: "vii aar keer əBAUT NEYçır end ENımılz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'care about' (önemsemek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Nature and animals are very important to us.", pron: "NEYçır end ENımılz aar VEri imPOORtınt tuu as", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Doğa ve hayvanlar bizim için çok önemlidir' (isim/durum) yapısıdır; 'important' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We care about nature and animals.", pron: "vii keer əBAUT NEYçır end ENımılz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are caring about nature and animals.", pron: "vii aar KEERing əBAUT NEYçır end ENımılz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'care about' soyut bir duygu/değer fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We cared about nature and animals.", pron: "vii keerd əBAUT NEYçır end ENımılz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki duyarlılığı ('önemsiyoruz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'care about' (önemsemek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Care about' is a stative verb used directly without 'are'.",
+    expUA: "«Care about» (піклува&#769;тися/дба&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni gençlik merkezi çok modern ve davetkar.",
+    ua: "Цей нови&#769;й молоді&#769;жний центр ду&#769;же суча&#769;сний і гости&#769;нний.",
+    uaPron: "tsey noVIY moloDİJnıy tsentr DUje suÇASnıy i hosTINnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new youth center very modern and welcoming.", pron: "dis nyuu yuut SENtır VEri MOdırn end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'modern' (modern) ve 'welcoming' (davetkar) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Young people learn new hobbies in this center.", pron: "yang Pİİpıl lörn nyuu HObiz in dis SENtır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gençler bu merkezde yeni hobiler öğrenir' (fiil/eylem) yapısıdır; 'learn' fiil olduğu için 'is' almaz." },
+      { en: "This new youth center does very modern and welcoming.", pron: "dis nyuu yuut SENtır daz VEri MOdırn end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'modern' ve 'welcoming' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new youth center was very modern and welcoming.", pron: "dis nyuu yuut SENtır vaz VEri MOdırn end VELkıming", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle merkezin şu anki durumunu ('çok modern ve davetkar') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new youth center is very modern and welcoming.", pron: "dis nyuu yuut SENtır iz VEri MOdırn end VELkıming", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'modern' ve 'welcoming' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Modern' and 'welcoming' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Modern» і «welcoming» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları yaşlı komşularına kitap okur musun?",
+    ua: "Ти чита&#769;єш кни&#769;ги свої&#769;м лі&#769;тнім сусі&#769;дам на вихідни&#769;х?",
+    uaPron: "tı çıTAyeş KNİhı svoYİM LİTnim suSİdam na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you read books to your elderly neighbors on weekends?", pron: "aar yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'read' (okumak) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you read books to your elderly neighbors on weekends?", pron: "duu yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the stories interesting to your elderly neighbors?", pron: "aar dı STOOriz İNtrısting tuu yoor ELdırli NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hikayeler yaşlı komşularına ilginç geliyor mu?' (isim/durum) yapısıdır; 'interesting' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You read books to your elderly neighbors on weekends?", pron: "yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you read books to your elderly neighbors on weekends?", pron: "did yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('okur musun') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'read' (okumak) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Read' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'interesting'.",
+    expUA: "«Read» (чита&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «interesting»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü dayanışma yemeği çok samimiydi.",
+    ua: "Вчо&#769;рашня вече&#769;ря соліда&#769;рності була&#769; ду&#769;же те&#769;плою.",
+    uaPron: "VÇOraşnya veÇErya soliDARnosti buLA DUje TEployu",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's solidarity dinner very warm.", pron: "YESTırdeyz solıDERıti Dİnır VEri voorm", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'warm' (samimi/sıcak) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Neighbors shared homemade dishes at yesterday's dinner.", pron: "NEYbırz şeerd HOUMmeyd Dİşız et YESTırdeyz Dİnır", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular dünkü yemekte ev yapımı yemekleri paylaştı' (fiil/geçmiş) yapısıdır; 'share' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's solidarity dinner did very warm.", pron: "YESTırdeyz solıDERıti Dİnır did VEri voorm", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'warm' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's solidarity dinner was very warm.", pron: "YESTırdeyz solıDERıti Dİnır vaz VEri voorm", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's solidarity dinner is very warm.", pron: "YESTırdeyz solıDERıti Dİnır iz VEri voorm", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's dinner / samimiydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'warm' (samimi) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's solidarity dinner') ile 'was' kullanılır.",
+    expEN: "'Warm' is an adjective, so past description with 'dinner' requires 'was'.",
+    expUA: "«Warm» (те&#769;плою) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «dinner» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O zorluklar karşısında asla pes etmez.",
+    ua: "Він ніко&#769;ли не здає&#769;ться пе&#769;ред тру&#769;днощами.",
+    uaPron: "vin niKOlɪ ne zdaYETsya PEred TRUDnoşçamı",
+    correctIndex: 0,
+    options: [
+      { en: "He never gives up in the face of difficulties.", pron: "hii NEvır givz ap in dı feys ov Dİfıkıltiz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is never give up in the face of difficulties.", pron: "hii iz NEvır giv ap in dı feys ov Dİfıkıltiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'give up' (pes etmek) bir deyimsel fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He is always determined in the face of difficulties.", pron: "hii iz OOLveyz dıTÖRmınd in dı feys ov Dİfıkıltiz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O zorluklar karşısında her zaman kararlıdır' (isim/durum) yapısıdır; 'determined' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never give up in the face of difficulties.", pron: "hii NEvır giv ap in dı feys ov Dİfıkıltiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('gives') eklenmelidir." },
+      { en: "He did not give up yesterday.", pron: "hii did nat giv ap YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel azmini ('asla pes etmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'give up' (pes etmek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Give up' is a phrasal verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Give up» (здава&#769;тися) — дієсло&#769;во, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Yeni banklar yaşlılar için parka yerleştirildi (yerleştirilmiş durumda).",
+    ua: "Нові&#769; ла&#769;вки встано&#769;влені в па&#769;рку для лі&#769;тніх люде&#769;й.",
+    uaPron: "noVİ LAVkı vstaNOvleni v PARku dlya LİTnih lyuDEY",
+    correctIndex: 2,
+    options: [
+      { en: "New benches placed in the park for the elderly.", pron: "nyuu BENçız pleyst in dı paark foor dı ELdırli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Bankların şu anki yerleştirilmiş durumu anlatılıyor; 'are' yardımcı fiili olmadan 'placed' edilgen durum kuramaz." },
+      { en: "Workers placed new benches in the park for the elderly.", pron: "VÖRkırz pleyst nyuu BENçız in dı paark foor dı ELdırli", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çalışanlar yaşlılar için parka yeni banklar yerleştirdi' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "New benches are placed in the park for the elderly.", pron: "nyuu BENçız aar pleyst in dı paark foor dı ELdırli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "New benches do placed in the park for the elderly.", pron: "nyuu BENçız duu pleyst in dı paark foor dı ELdırli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "New benches were placed in the park for the elderly.", pron: "nyuu BENçız vöör pleyst in dı paark foor dı ELdırli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bankların şu anki mevcut durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Bankların mevcut yerleştirilmiş durumunu ifade ederken 'New benches are placed' (durum/edilgen) kullanılır; etken eylem olsaydı 'Workers placed new benches' olurdu.",
+    expEN: "'New benches are placed' expresses a current state using 'be + V3', unlike the active verb 'placed'.",
+    expUA: "«New benches are placed» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Workers placed new benches»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Karşılıklı saygı toplumda uyumu teşvik eder.",
+    ua: "Взає&#769;мна пова&#769;га сприя&#769;є гармо&#769;нії в суспі&#769;льстві.",
+    uaPron: "vzaYEMna poVAha sprıYAye harMOniyi v susPİLstvi",
+    correctIndex: 1,
+    options: [
+      { en: "Mutual respect is foster harmony in society.", pron: "MYUUçuıl rısPEKT iz FOStır HAARmıni in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'foster' (teşvik etmek/geliştirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Mutual respect fosters harmony in society.", pron: "MYUUçuıl rısPEKT FOStırz HAARmıni in səSAYıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Harmony is achievable through mutual respect.", pron: "HAARmıni iz əÇİİvıbıl thruu MYUUçuıl rısPEKT", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Karşılıklı saygı sayesinde uyum ulaşılabilirdir' (isim/durum) yapısıdır; 'achievable' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Mutual respect foster harmony in society.", pron: "MYUUçuıl rısPEKT FOStır HAARmıni in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Mutual respect') ile fiile '-s' takısı ('fosters') eklenmelidir." },
+      { en: "Mutual respect fostered harmony in society.", pron: "MYUUçuıl rısPEKT FOStırd HAARmıni in səSAYıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal gerçeği ('teşvik eder') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'foster' (teşvik etmek) bir fiildir; tekil özne ('Mutual respect') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Foster' is a verb taking '-s' with 'mutual respect' without 'is', unlike the adjective 'achievable'.",
+    expUA: "«Foster» (сприя&#769;ти) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «achievable»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların yeni toplum bahçesi tüm mahalle sakinleri için erişilebilir.",
+    ua: "Ї&#769;хній нови&#769;й грома&#769;дський сад досту&#769;пний для всіх ме&#769;шканців.",
+    uaPron: "YİHniy noVIY hroMADskıy sad dosTUPnıy dlya vsih MEŞkantsiv",
+    correctIndex: 4,
+    options: [
+      { en: "Their new community garden accessible to all residents.", pron: "deer nyuu kəMYUUnıti GAARdın ekSESıbıl tuu ool REzıdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'accessible' (erişilebilir) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Residents plant flowers together in their community garden.", pron: "REzıdınts plent FLAUırz təGEdır in deer kəMYUUnıti GAARdın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle sakinleri toplum bahçelerinde birlikte çiçek diker' (fiil/eylem) yapısıdır; 'plant' fiil olduğu için 'is' almaz." },
+      { en: "Their new community garden does accessible to all residents.", pron: "deer nyuu kəMYUUnıti GAARdın daz ekSESıbıl tuu ool REzıdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'accessible' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their new community garden was accessible to all residents.", pron: "deer nyuu kəMYUUnıti GAARdın vaz ekSESıbıl tuu ool REzıdınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bahçenin şu anki durumunu ('erişilebilir') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their new community garden is accessible to all residents.", pron: "deer nyuu kəMYUUnıti GAARdın iz ekSESıbıl tuu ool REzıdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'accessible' (erişilebilir) bir sıfat olduğu için tekil özne ('Their new community garden') ile 'is' kullanılarak kurulur.",
+    expEN: "'Accessible' is an adjective, so 'is' is mandatory with the singular noun 'garden'.",
+    expUA: "«Accessible» (досту&#769;пний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Nazik bir söz birinin moralini yükseltir.",
+    ua: "До&#769;бре сло&#769;во підніма&#769;є кому&#769;сь на&#769;стрій.",
+    uaPron: "DObre SLOvo pidniMAye koMUS NAstriy",
+    correctIndex: 0,
+    options: [
+      { en: "A kind word lifts someone's spirits.", pron: "ə kaynd vörd lifts SAMvanz SPİrits", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "A kind word is lift someone's spirits.", pron: "ə kaynd vörd iz lift SAMvanz SPİrits", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'lift' (yükseltmek/kaldırmak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "A kind word is deeply comforting to anyone.", pron: "ə kaynd vörd iz DİİPli KAMfırting tuu Enivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Nazik bir söz herkes için derinden rahatlatıcıdır' (isim/durum) yapısıdır; 'comforting' sıfat olduğu için 'is' ile kurulur." },
+      { en: "A kind word lift someone's spirits.", pron: "ə kaynd vörd lift SAMvanz SPİrits", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('A kind word') ile fiile '-s' takısı ('lifts') eklenmelidir." },
+      { en: "A kind word lifted someone's spirits.", pron: "ə kaynd vörd LİFtıd SAMvanz SPİrits", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani etkiyi ('moralini yükseltir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'lift' (yükseltmek) bir eylem fiilidir; tekil özne ('A kind word') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Lift' is an action verb taking '-s' with 'a kind word' without 'is'.",
+    expUA: "«Lift» (підніма&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 109 (1305 - 1316) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle kütüphanecimiz çok yardımsever ve güler yüzlü.",
+    ua: "Наш місце&#769;вий бібліоте&#769;кар ду&#769;же чу&#769;йний і приві&#769;тний.",
+    uaPron: "naş misTSEvıy biblioTEkar DUje ÇUYnıy i prıVİTnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local librarian very helpful and friendly.", pron: "aur LOUkıl layBREERi-ın VEri HELPfıl end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'helpful' (yardımsever) ve 'friendly' (güler yüzlü) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local librarian is very helpful and friendly.", pron: "aur LOUkıl layBREERi-ın iz VEri HELPfıl end FRENDli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local librarian recommends great books to children.", pron: "aur LOUkıl layBREERi-ın rekəMENDZ greyt buks tuu ÇİLdrın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle kütüphanecimiz çocuklara harika kitaplar önerir' (fiil/eylem) yapısıdır; 'recommend' fiil olduğu için 'is' almaz." },
+      { en: "Our local librarian does very helpful and friendly.", pron: "aur LOUkıl layBREERi-ın daz VEri HELPfıl end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'helpful' ve 'friendly' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local librarian was very helpful and friendly.", pron: "aur LOUkıl layBREERi-ın vaz VEri HELPfıl end FRENDli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kütüphanecinin şu anki niteliğini ('çok yardımsever ve güler yüzlü') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'helpful' ve 'friendly' sıfat olduğu için tekil özne ('Our local librarian') ile 'is' kullanılarak kurulur.",
+    expEN: "'Helpful' and 'friendly' are adjectives, so 'is' is mandatory with the singular subject 'our local librarian'.",
+    expUA: "«Helpful» і «friendly» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her hafta sonu yaşlı komşuma market alışverişinde yardım ederim.",
+    ua: "Я допомага&#769;ю мої&#769;й лі&#769;тній сусі&#769;дці з поку&#769;пками щовихідни&#769;х.",
+    uaPron: "ya dopomaHAyu moYİY LİTniy suSİdtsi z poKUPkamı şçovıhidNIH",
+    correctIndex: 3,
+    options: [
+      { en: "I am help my elderly neighbor with groceries every weekend.", pron: "ay em help may ELdırli NEYbır vid GROUsıriz EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'help' (yardım etmek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "My elderly neighbor is always grateful every weekend.", pron: "may ELdırli NEYbır iz OOLveyz GREYTfıl EVri VİİKend", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yaşlı komşum her hafta sonu minnettardır' (isim/durum) yapısıdır; 'grateful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "I do help my elderly neighbor with groceries every weekend.", pron: "ay duu help may ELdırli NEYbır vid GROUsıriz EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I help my elderly neighbor with groceries every weekend.", pron: "ay help may ELdırli NEYbır vid GROUsıriz EVri VİİKend", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I helped my elderly neighbor with groceries every weekend.", pron: "ay helpt may ELdırli NEYbır vid GROUsıriz EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('yardım ederim') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'help' (yardım etmek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Help' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Help» (допомага&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak börekler mutfak tezgahında.",
+    ua: "Те&#769;плі пироги&#769; на ку&#769;хонному столі&#769;.",
+    uaPron: "TEPli pıroHI na KUhennomu stoLİ",
+    correctIndex: 0,
+    options: [
+      { en: "The warm pastries are on the kitchen counter.", pron: "dı voorm PEYStriz aar on dı Kİçın KAUNtır", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The warm pastries on the kitchen counter.", pron: "dı voorm PEYStriz on dı Kİçın KAUNtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Grandma serves warm pastries to the guests.", pron: "GRENDmaa sörvz voorm PEYStriz tuu dı gests", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Büyükanne misafirlere sıcak börekler ikram eder' (fiil/eylem) yapısıdır; 'serve' fiil olduğu için 'are' almaz." },
+      { en: "The warm pastries do on the kitchen counter.", pron: "dı voorm PEYStriz duu on dı Kİçın KAUNtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the kitchen counter') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The warm pastries were on the kitchen counter.", pron: "dı voorm PEYStriz vöör on dı Kİçın KAUNtır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle böreklerin şu anki konumunu ('mutfak tezgahında') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the kitchen counter' yer bildirdiği için çoğul özne ('The warm pastries') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the kitchen counter' indicates location, requiring 'are' with the plural noun 'pastries'.",
+    expUA: "«On the kitchen counter» (на ку&#769;хонному столі&#769;) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Yardımsever dostlarımızı çok seviyoruz.",
+    ua: "Ми ду&#769;же лю&#769;бимо на&#769;ших чу&#769;йних дру&#769;зів.",
+    uaPron: "mı DUje LYUbımo NAşıh ÇUYnıh DRUziv",
+    correctIndex: 2,
+    options: [
+      { en: "We are love our helpful friends very much.", pron: "vii aar lav aur HELPfıl frendz VEri maç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'love' (sevmek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our helpful friends are always dear to us.", pron: "aur HELPfıl frendz aar OOLveyz diir tuu as", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yardımsever dostlarımız bizim için her zaman değerlidir' (isim/durum) yapısıdır; 'dear' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We love our helpful friends very much.", pron: "vii lav aur HELPfıl frendz VEri maç", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are loving our helpful friends very much.", pron: "vii aar LAving aur HELPfıl frendz VEri maç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'love' soyut bir duygu fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We loved our helpful friends very much.", pron: "vii lavd aur HELPfıl frendz VEri maç", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki sevgiyi ('seviyoruz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'love' (sevmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Love' is a stative verb used directly without 'are'.",
+    expUA: "«Love» (люби&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni kültür merkezi çok aydınlık ve ferah.",
+    ua: "Цей нови&#769;й культу&#769;рний центр ду&#769;же світли&#769;й і просто&#769;рий.",
+    uaPron: "tsey noVIY kulTURnıy tsentr DUje SVİTlɪy i proSTOrıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new cultural center very bright and spacious.", pron: "dis nyuu KALçırıl SENtır VEri brayt end SPEYşıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' (aydınlık) ve 'spacious' (ferah) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Local artists exhibit paintings in this center.", pron: "LOUkıl AARtists igZİbıt PEYNtingz in dis SENtır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yerel sanatçılar bu merkezde tablolar sergiler' (fiil/eylem) yapısıdır; 'exhibit' fiil olduğu için 'is' almaz." },
+      { en: "This new cultural center does very bright and spacious.", pron: "dis nyuu KALçırıl SENtır daz VEri brayt end SPEYşıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' ve 'spacious' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new cultural center was very bright and spacious.", pron: "dis nyuu KALçırıl SENtır vaz VEri brayt end SPEYşıs", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle merkezin şu anki durumunu ('çok aydınlık ve ferah') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new cultural center is very bright and spacious.", pron: "dis nyuu KALçırıl SENtır iz VEri brayt end SPEYşıs", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'bright' ve 'spacious' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Bright' and 'spacious' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Bright» і «spacious» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları mahalle okulunda gönüllü ders verir misin?",
+    ua: "Ти проводи&#769;ш волонте&#769;рські уро&#769;ки в місце&#769;вій шко&#769;лі на вихідни&#769;х?",
+    uaPron: "tı provoDIŞ volonTERski uROkı v misTSEviy ŞKOli na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you teach volunteer classes at the local school on weekends?", pron: "aar yuu tiiç volənTİİR KLESız et dı LOUkıl skuul on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'teach' (ders vermek/öğretmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you teach volunteer classes at the local school on weekends?", pron: "duu yuu tiiç volənTİİR KLESız et dı LOUkıl skuul on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the students eager to learn on weekends?", pron: "aar dı STUUdınts İİgır tuu lörn on VİİKendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Öğrenciler hafta sonları öğrenmeye istekli mi?' (isim/durum) yapısıdır; 'eager' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You teach volunteer classes at the local school on weekends?", pron: "yuu tiiç volənTİİR KLESız et dı LOUkıl skuul on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you teach volunteer classes at the local school on weekends?", pron: "did yuu tiiç volənTİİR KLESız et dı LOUkıl skuul on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('ders verir misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'teach' (ders vermek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Teach' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'eager'.",
+    expUA: "«Teach» (навча&#769;ти/проводи&#769;ти уро&#769;ки) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «eager»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü yardım kermesi çok başarılıydı.",
+    ua: "Вчо&#769;рашній благоді&#769;йний я&#769;рмарок був ду&#769;же успі&#769;шним.",
+    uaPron: "VÇOraşniy blahoDİYnıy YARmarok buv DUje usPİŞnım",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's charity fair very successful.", pron: "YESTırdeyz ÇERıti feer VEri sıkSESfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'successful' (başarılı) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Neighbors raised funds for the local school yesterday.", pron: "NEYbırz reyzd fandz foor dı LOUkıl skuul YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular dün mahalle okulu için bağış topladı' (fiil/geçmiş) yapısıdır; 'raise' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's charity fair did very successful.", pron: "YESTırdeyz ÇERıti feer did VEri sıkSESfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'successful' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's charity fair was very successful.", pron: "YESTırdeyz ÇERıti feer vaz VEri sıkSESfıl", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's charity fair is very successful.", pron: "YESTırdeyz ÇERıti feer iz VEri sıkSESfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's fair / başarılıydı') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'successful' (başarılı) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's charity fair') ile 'was' kullanılır.",
+    expEN: "'Successful' is an adjective, so past description with 'fair' requires 'was'.",
+    expUA: "«Successful» (успі&#769;шним) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «fair» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O zor durumdaki komşularını asla yalnız bırakmaz.",
+    ua: "Вона&#769; ніко&#769;ли не покида&#769;є сусі&#769;дів у скру&#769;ті.",
+    uaPron: "voNA niKOlɪ ne pokıDAye suSİdiv u SKRUti",
+    correctIndex: 0,
+    options: [
+      { en: "She never abandons her neighbors in trouble.", pron: "şii NEvır əBENDınz hör NEYbırz in TRAbıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never abandon her neighbors in trouble.", pron: "şii iz NEvır əBENDın hör NEYbırz in TRAbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'abandon' (terk etmek/yalnız bırakmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always compassionate toward her neighbors.", pron: "şii iz OOLveyz kəmPEşınıt toord hör NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O komşularına karşı her zaman şefkatlidir' (isim/durum) yapısıdır; 'compassionate' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never abandon her neighbors in trouble.", pron: "şii NEvır əBENDın hör NEYbırz in TRAbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('abandons') eklenmelidir." },
+      { en: "She did not abandon her neighbors yesterday.", pron: "şii did nat əBENDın hör NEYbırz YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel dayanışmasını ('asla yalnız bırakmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'abandon' (yalnız bırakmak) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Abandon' is an action verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Abandon» (покида&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Okul kitapları kırsal kesimdeki öğrencilere bağışlandı (bağışlanmış durumda).",
+    ua: "Шкі&#769;льні підру&#769;чники подаро&#769;вані у&#769;чням у сільські&#769;й місце&#769;вості.",
+    uaPron: "ŞKİLni pidRUÇnıkı podaROvani UÇnyam u silSKİY misTSEvosti",
+    correctIndex: 2,
+    options: [
+      { en: "The schoolbooks donated to students in rural areas.", pron: "dı SKUULbuks DOUneytıd tuu STUUdınts in RUUrıl EERi-əz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kitapların şu anki bağışlanmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'donated' edilgen durum kuramaz." },
+      { en: "Kind donors donated the schoolbooks to rural students.", pron: "kaynd DOUnırz DOUneytıd dı SKUULbuks tuu RUUrıl STUUdınts", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'İyi kalpli bağışçılar okul kitaplarını kırsaldaki öğrencilere bağışladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The schoolbooks are donated to students in rural areas.", pron: "dı SKUULbuks aar DOUneytıd tuu STUUdınts in RUUrıl EERi-əz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The schoolbooks do donated to students in rural areas.", pron: "dı SKUULbuks duu DOUneytıd tuu STUUdınts in RUUrıl EERi-əz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The schoolbooks were donated to students in rural areas.", pron: "dı SKUULbuks vöör DOUneytıd tuu STUUdınts in RUUrıl EERi-əz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kitapların şu anki bağışlanmış durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Kitapların mevcut bağışlanmış durumunu ifade ederken 'The schoolbooks are donated' (durum/edilgen) kullanılır; etken eylem olsaydı 'Kind donors donated the schoolbooks' olurdu.",
+    expEN: "'The schoolbooks are donated' expresses a current state using 'be + V3', unlike the active verb 'donated'.",
+    expUA: "«The schoolbooks are donated» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Kind donors donated the schoolbooks»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Sabırlı dinlemek insanlar arasındaki güveni derinleştirir.",
+    ua: "Терпля&#769;че слу&#769;хання погли&#769;блює дові&#769;ру між людьми&#769;.",
+    uaPron: "terpLYAçе SLUhan­nya pohLIblyuye doVIru mij lyudMI",
+    correctIndex: 1,
+    options: [
+      { en: "Patient listening is deepen trust among people.", pron: "PEYşınt Lİsınıng iz Dİİpın trast əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'deepen' (derinleştirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Patient listening deepens trust among people.", pron: "PEYşınt Lİsınıng Dİİpınz trast əMANG Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Trust is deeper when people listen patiently.", pron: "trast iz Dİİpır ven Pİİpıl Lİsın PEYşıntli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar sabırla dinlediğinde güven daha derindir' (isim/durum) yapısıdır; 'deeper' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Patient listening deepen trust among people.", pron: "PEYşınt Lİsınıng Dİİpın trast əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Patient listening') ile fiile '-s' takısı ('deepens') eklenmelidir." },
+      { en: "Patient listening deepened trust among people.", pron: "PEYşınt Lİsınıng Dİİpınd trast əMANG Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir iletişim gerçeğini ('derinleştirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'deepen' (derinleştirmek) bir fiildir; tekil özne ('Patient listening') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Deepen' is a verb taking '-s' with 'patient listening' without 'is', unlike the adjective 'deeper'.",
+    expUA: "«Deepen» (погли&#769;блювати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «deeper»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle spor sahası tüm gençler için ücretsiz.",
+    ua: "Ї&#769;хній місце&#769;вий спорти&#769;вний майда&#769;нчик безкошто&#769;вний для всіє&#769;ї мо&#769;лоді.",
+    uaPron: "YİHniy misTSEvıy sporTIVnıy mayDANçık bezkoşTOVnıy dlya vsiYEyi MOlodi",
+    correctIndex: 4,
+    options: [
+      { en: "Their local sports field free for all young people.", pron: "deer LOUkıl spoorts fiild frii foor ool yang Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' (ücretsiz) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Young people play football together on this field.", pron: "yang Pİİpıl pley FUTbool təGEdır on dis fiild", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gençler bu sahada birlikte futbol oynar' (fiil/eylem) yapısıdır; 'play' fiil olduğu için 'is' almaz." },
+      { en: "Their local sports field does free for all young people.", pron: "deer LOUkıl spoorts fiild daz frii foor ool yang Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their local sports field was free for all young people.", pron: "deer LOUkıl spoorts fiild vaz frii foor ool yang Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle sahanın şu anki durumunu ('ücretsiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their local sports field is free for all young people.", pron: "deer LOUkıl spoorts fiild iz frii foor ool yang Pİİpıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'free' (ücretsiz) bir sıfat olduğu için tekil özne ('Their local sports field') ile 'is' kullanılarak kurulur.",
+    expEN: "'Free' is an adjective, so 'is' is mandatory with the singular noun 'field'.",
+    expUA: "«Free» (безкошто&#769;вний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Gönüllü dayanışma topluma kalıcı huzur getirir.",
+    ua: "Волонте&#769;рська соліда&#769;рність прино&#769;сить грома&#769;ді трива&#769;лий спо&#769;кій.",
+    uaPron: "volonTERska soliDARnist prıNOsıt hroMAdi trıVAlıy SPOkiy",
+    correctIndex: 0,
+    options: [
+      { en: "Voluntary solidarity brings lasting peace to the community.", pron: "VOlınteri solıDERıti bringz LESting piis tuu dı kəMYUUnıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Voluntary solidarity is bring lasting peace to the community.", pron: "VOlınteri solıDERıti iz bring LESting piis tuu dı kəMYUUnıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bring' (getirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "The community is peaceful thanks to voluntary solidarity.", pron: "dı kəMYUUnıti iz PİİSfıl tenks tuu VOlınteri solıDERıti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Gönüllü dayanışma sayesinde toplum huzurludur' (isim/durum) yapısıdır; 'peaceful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Voluntary solidarity bring lasting peace to the community.", pron: "VOlınteri solıDERıti bring LESting piis tuu dı kəMYUUnıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Voluntary solidarity') ile fiile '-s' takısı ('brings') eklenmelidir." },
+      { en: "Voluntary solidarity brought lasting peace to the community.", pron: "VOlınteri solıDERıti broot LESting piis tuu dı kəMYUUnıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('huzur getirir') bildirdiği için geçmiş zaman ('brought') yanlıştır." }
+    ],
+    expTR: "'bring' (getirmek) bir eylem fiilidir; tekil özne ('Voluntary solidarity') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Bring' is an action verb taking '-s' with 'voluntary solidarity' without 'is'.",
+    expUA: "«Bring» (прино&#769;сити) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 110 (1317 - 1328) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle veterinerimiz çok şefkatli ve ilgili.",
+    ua: "Наш місце&#769;вий ветерина&#769;р ду&#769;же турбо&#769;тливий і ува&#769;жний.",
+    uaPron: "naş misTSEvıy veterıNAR DUje turBOTlıvıy i uVAjnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local vet very caring and attentive.", pron: "aur LOUkıl vet VEri KEERing end əTENtiv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'caring' (şefkatli) ve 'attentive' (ilgili) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local vet is very caring and attentive.", pron: "aur LOUkıl vet iz VEri KEERing end əTENtiv", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local vet treats stray animals gently.", pron: "aur LOUkıl vet triits strey ENımılz CENTli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle veterinerimiz sokak hayvanlarını nazikçe tedavi eder' (fiil/eylem) yapısıdır; 'treat' fiil olduğu için 'is' almaz." },
+      { en: "Our local vet does very caring and attentive.", pron: "aur LOUkıl vet daz VEri KEERing end əTENtiv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'caring' ve 'attentive' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local vet was very caring and attentive.", pron: "aur LOUkıl vet vaz VEri KEERing end əTENtiv", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle veterinerin şu anki niteliğini ('çok şefkatli ve ilgili') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'caring' ve 'attentive' sıfat olduğu için tekil özne ('Our local vet') ile 'is' kullanılarak kurulur.",
+    expEN: "'Caring' and 'attentive' are adjectives, so 'is' is mandatory with the singular subject 'our local vet'.",
+    expUA: "«Caring» і «attentive» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah balkondaki çiçekleri sularım.",
+    ua: "Я полива&#769;ю кві&#769;ти на балко&#769;ні щора&#769;нку.",
+    uaPron: "ya polıVAyu KVİtı na balKOni şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am water the flowers on the balcony every morning.", pron: "ay em VOOtır dı FLAUırz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'water' burada 'sulamak' anlamında bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "The flowers on the balcony are colorful every morning.", pron: "dı FLAUırz on dı BELkıni aar KAlırfıl EVri MOORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Balkondaki çiçekler her sabah renklidir' (isim/durum) yapısıdır; 'colorful' sıfat olduğu için 'are' ile kurulur." },
+      { en: "I do water the flowers on the balcony every morning.", pron: "ay duu VOOtır dı FLAUırz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I water the flowers on the balcony every morning.", pron: "ay VOOtır dı FLAUırz on dı BELkıni EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I watered the flowers on the balcony every morning.", pron: "ay VOOtırd dı FLAUırz on dı BELkıni EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('sularım') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'water' (sulamak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Water' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Water» (полива&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak çaylar termosta.",
+    ua: "Гаря&#769;чий чай у те&#769;рмосі.",
+    uaPron: "haRYAçıy çay u TERmosi",
+    correctIndex: 0,
+    options: [
+      { en: "The hot tea is in the thermos.", pron: "dı hot tii iz in dı TÖRmıs", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The hot tea in the thermos.", pron: "dı hot tii in dı TÖRmıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'is' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Dad pours hot tea from the thermos.", pron: "ded poorz hot tii from dı TÖRmıs", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Babam termostan sıcak çay döker' (fiil/eylem) yapısıdır; 'pour' fiil olduğu için 'is' almaz." },
+      { en: "The hot tea does in the thermos.", pron: "dı hot tii daz in dı TÖRmıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the thermos') 'does' yardımcı fiili kullanılmaz." },
+      { en: "The hot tea was in the thermos.", pron: "dı hot tii vaz in dı TÖRmıs", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çayın şu anki konumunu ('termosta') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'in the thermos' yer bildirdiği için sayılamayan tekil isim ('The hot tea') ile 'is' kullanılarak kurulur.",
+    expEN: "'In the thermos' indicates location, requiring 'is' with the singular uncountable noun 'tea'.",
+    expUA: "«In the thermos» (у те&#769;рмосі) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyi niyetli insanlara inanıyoruz.",
+    ua: "Ми ві&#769;римо добрози&#769;чливим лю&#769;дям.",
+    uaPron: "mı Vİrımo dobroZIÇlıvım LYUdyam",
+    correctIndex: 2,
+    options: [
+      { en: "We are believe well-meaning people.", pron: "vii aar bıLİİV vel-Mİİning Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'believe' (inanmak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Well-meaning people are always sincere.", pron: "vel-Mİİning Pİİpıl aar OOLveyz sınSİİR", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İyi niyetli insanlar her zaman samimidir' (isim/durum) yapısıdır; 'sincere' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We believe well-meaning people.", pron: "vii bıLİİV vel-Mİİning Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are believing well-meaning people.", pron: "vii aar bıLİİving vel-Mİİning Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'believe' soyut bir inanç fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We believed well-meaning people.", pron: "vii bıLİİvd vel-Mİİning Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki güveni ('inanıyoruz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'believe' (inanmak) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Believe' is a stative verb used directly without 'are'.",
+    expUA: "«Believe» (ві&#769;рити) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni çocuk yuvası çok sıcak ve güvenli.",
+    ua: "Цей нови&#769;й дитя&#769;чий садо&#769;к ду&#769;же те&#769;плий і безпе&#769;чний.",
+    uaPron: "tsey noVIY dıTYAçıy saDOK DUje TEPlıy i bezPEÇnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new kindergarten very warm and safe.", pron: "dis nyuu KİNdırgaartın VEri voorm end seyf", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'warm' (sıcak) ve 'safe' (güvenli) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Teachers sing cheerful songs in this kindergarten.", pron: "Tİİçırz sing ÇİİRfıl songz in dis KİNdırgaartın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Öğretmenler bu çocuk yuvasında neşeli şarkılar söyler' (fiil/eylem) yapısıdır; 'sing' fiil olduğu için 'is' almaz." },
+      { en: "This new kindergarten does very warm and safe.", pron: "dis nyuu KİNdırgaartın daz VEri voorm end seyf", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'warm' ve 'safe' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new kindergarten was very warm and safe.", pron: "dis nyuu KİNdırgaartın vaz VEri voorm end seyf", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çocuk yuvasının şu anki durumunu ('çok sıcak ve güvenli') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new kindergarten is very warm and safe.", pron: "dis nyuu KİNdırgaartın iz VEri voorm end seyf", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'warm' ve 'safe' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Warm' and 'safe' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Warm» і «safe» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları yaşlı komşularına yemek götürür müsün?",
+    ua: "Ти прино&#769;сиш ї&#769;жу свої&#769;м лі&#769;тнім сусі&#769;дам на вихідни&#769;х?",
+    uaPron: "tı prıNOsış Yİju svoYİM LİTnim suSİdam na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you bring food to your elderly neighbors on weekends?", pron: "aar yuu bring fuud tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bring' (getirmek/götürmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you bring food to your elderly neighbors on weekends?", pron: "duu yuu bring fuud tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the meals warm for your elderly neighbors?", pron: "aar dı miilz voorm foor yoor ELdırli NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yaşlı komşuların için yemekler sıcak mı?' (isim/durum) yapısıdır; 'warm' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You bring food to your elderly neighbors on weekends?", pron: "yuu bring fuud tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you bring food to your elderly neighbors on weekends?", pron: "did yuu bring fuud tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('götürür müsün') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'bring' (götürmek/getirmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Bring' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'warm'.",
+    expUA: "«Bring» (прино&#769;сити) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «warm»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü ağaç dikme etkinliği çok anlamlıydı.",
+    ua: "Вчо&#769;рашня а&#769;кція з поса&#769;дки дере&#769;в була&#769; ду&#769;же змісто&#769;вною.",
+    uaPron: "VÇOraşnya AKtsiya z poSADkı deREV buLA DUje zmisTOVnoyu",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's tree-planting event very meaningful.", pron: "YESTırdeyz trii-PLENting ıVENT VEri Mİİningfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'meaningful' (anlamlı) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Students planted young trees on the hill yesterday.", pron: "STUUdınts PLENtıd yang triiz on dı hil YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Öğrenciler dün tepeye genç ağaçlar dikti' (fiil/geçmiş) yapısıdır; 'plant' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's tree-planting event did very meaningful.", pron: "YESTırdeyz trii-PLENting ıVENT did VEri Mİİningfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'meaningful' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's tree-planting event was very meaningful.", pron: "YESTırdeyz trii-PLENting ıVENT vaz VEri Mİİningfıl", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's tree-planting event is very meaningful.", pron: "YESTırdeyz trii-PLENting ıVENT iz VEri Mİİningfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's event / anlamlıydı') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'meaningful' (anlamlı) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's tree-planting event') ile 'was' kullanılır.",
+    expEN: "'Meaningful' is an adjective, so past description with 'event' requires 'was'.",
+    expUA: "«Meaningful» (змісто&#769;вною) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «event» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O arkadaşlarının sırrını asla başkalarına söylemez.",
+    ua: "Вона&#769; ніко&#769;ли не розповіда&#769;є секре&#769;ти дру&#769;зів і&#769;ншим.",
+    uaPron: "voNA niKOlɪ ne rozpoviDAye sekREtı DRUziv İNşim",
+    correctIndex: 0,
+    options: [
+      { en: "She never tells her friends' secrets to others.", pron: "şii NEvır telz hör frendz Sİİkrıts tuu Adırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never tell her friends' secrets to others.", pron: "şii iz NEvır tel hör frendz Sİİkrıts tuu Adırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'tell' (söylemek/anlatmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always discreet and trustworthy.", pron: "şii iz OOLveyz dısKRİİT end TRASTvördi", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O her zaman ketum ve güvenilirdir' (isim/durum) yapısıdır; 'discreet' ve 'trustworthy' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never tell her friends' secrets to others.", pron: "şii NEvır tel hör frendz Sİİkrıts tuu Adırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('tells') eklenmelidir." },
+      { en: "She did not tell their secret yesterday.", pron: "şii did nat tel deer Sİİkrıt YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel güvenilirliğini ('asla söylemez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'tell' (söylemek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Tell' is an action verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Tell» (розповіда&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Yeni yürüyüş köprüsü köylüler için inşa edildi (inşa edilmiş durumda).",
+    ua: "Нови&#769;й пішохі&#769;дний міст збудо&#769;ваний для селя&#769;н.",
+    uaPron: "noVIY pişoHİDnıy mist zbuDOvanıy dlya seLYAN",
+    correctIndex: 2,
+    options: [
+      { en: "The new footbridge built for the villagers.", pron: "dı nyuu FUTbric bilt foor dı Vİlıcırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Köprünün şu anki inşa edilmiş durumu anlatılıyor; 'is' yardımcı fiili olmadan 'built' edilgen durum kuramaz." },
+      { en: "Builders built the new footbridge for the villagers.", pron: "BİLdılrz bilt dı nyuu FUTbric foor dı Vİlıcırz", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'İnşaatçılar köylüler için yeni yürüyüş köprüsünü inşa etti' (etken eylem) yapısıdır; işi yapan özne vardır ve 'is' kullanılmaz." },
+      { en: "The new footbridge is built for the villagers.", pron: "dı nyuu FUTbric iz bilt foor dı Vİlıcırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The new footbridge does built for the villagers.", pron: "dı nyuu FUTbric daz bilt foor dı Vİlıcırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'does' değil 'am/is/are' kullanılır." },
+      { en: "The new footbridge was built for the villagers.", pron: "dı nyuu FUTbric vaz bilt foor dı Vİlıcırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle köprünün şu anki mevcut durumunu bildirdiği için 'was' yerine 'is' kullanılmalıdır." }
+    ],
+    expTR: "Köprünün mevcut inşa edilmiş durumunu ifade ederken 'The new footbridge is built' (durum/edilgen) kullanılır; etken eylem olsaydı 'Builders built the new footbridge' olurdu.",
+    expEN: "'The new footbridge is built' expresses a current state using 'be + V3', unlike the active verb 'built'.",
+    expUA: "«The new footbridge is built» виража&#769;є стан за допомогою «is + V3», на відмі&#769;ну від ді&#769;ї «Builders built the new footbridge»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Teşekkür etmek insanlar arasında sıcaklık yaratır.",
+    ua: "Подя&#769;ка ство&#769;рює теплоту&#769; між людьми&#769;.",
+    uaPron: "poDYAka STVOryuye teploTU mij lyudMI",
+    correctIndex: 1,
+    options: [
+      { en: "Saying thank you is create warmth among people.", pron: "SEYing tenk yuu iz kriEYT voormt əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'create' (yaratmak/oluşturmak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Saying thank you creates warmth among people.", pron: "SEYing tenk yuu kriEYTS voormt əMANG Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Atmosphere is warmer when people say thank you.", pron: "ETməsfiir iz VOORmır ven Pİİpıl sey tenk yuu", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar teşekkür ettiğinde ortam daha sıcaktır' (isim/durum) yapısıdır; 'warmer' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Saying thank you create warmth among people.", pron: "SEYing tenk yuu kriEYT voormt əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Saying thank you') ile fiile '-s' takısı ('creates') eklenmelidir." },
+      { en: "Saying thank you created warmth among people.", pron: "SEYing tenk yuu kriEYtıd voormt əMANG Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir iletişim gerçeğini ('sıcaklık yaratır') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'create' (yaratmak) bir fiildir; tekil özne ('Saying thank you') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Create' is a verb taking '-s' with 'saying thank you' without 'is', unlike the adjective 'warmer'.",
+    expUA: "«Create» (ство&#769;рювати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «warmer»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle okuma salonu tüm öğrenciler için sessiz ve ferah.",
+    ua: "Ї&#769;хня місце&#769;ва чита&#769;льна за&#769;ла ти&#769;ха і просто&#769;ра для всіх у&#769;чнів.",
+    uaPron: "YİHnya misTSEva çıTALna ZAla TIha i proSTOra dlya vsih UÇniv",
+    correctIndex: 4,
+    options: [
+      { en: "Their local reading hall quiet and airy for all students.", pron: "deer LOUkıl Rİİding hool KVAYıt end EERi foor ool STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'quiet' (sessiz) ve 'airy' (ferah) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Students prepare for exams peacefully in this hall.", pron: "STUUdınts prıPEER foor igZEMZ PİİSfıli in dis hool", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Öğrenciler bu salonda sınavlara huzurla hazırlanır' (fiil/eylem) yapısıdır; 'prepare' fiil olduğu için 'is' almaz." },
+      { en: "Their local reading hall does quiet and airy for all students.", pron: "deer LOUkıl Rİİding hool daz KVAYıt end EERi foor ool STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'quiet' ve 'airy' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their local reading hall was quiet and airy for all students.", pron: "deer LOUkıl Rİİding hool vaz KVAYıt end EERi foor ool STUUdınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle salonun şu anki durumunu ('sessiz ve ferah') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their local reading hall is quiet and airy for all students.", pron: "deer LOUkıl Rİİding hool iz KVAYıt end EERi foor ool STUUdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'quiet' ve 'airy' sıfat olduğu için tekil özne ('Their local reading hall') ile 'is' kullanılarak kurulur.",
+    expEN: "'Quiet' and 'airy' are adjectives, so 'is' is mandatory with the singular noun 'hall'.",
+    expUA: "«Quiet» і «airy» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Gönüllü destek ailelerin yükünü hafifletir.",
+    ua: "Волонте&#769;рська підтри&#769;мка поле&#769;гшує тяга&#769;р ро&#769;дин.",
+    uaPron: "volonTERska pidTRIMka poLEHşuye tyaHAR ROdın",
+    correctIndex: 0,
+    options: [
+      { en: "Volunteer support lightens the burden of families.", pron: "volənTİİR səPOORT LAYtınz dı BÖRdın ov FEMıliz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Volunteer support is lighten the burden of families.", pron: "volənTİİR səPOORT iz LAYtın dı BÖRdın ov FEMıliz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'lighten' (hafifletmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Families are more relieved with volunteer support.", pron: "FEMıliz aar moor rıLİİVD vid volənTİİR səPOORT", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Aileler gönüllü destekle daha rahattır' (isim/durum) yapısıdır; 'relieved' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Volunteer support lighten the burden of families.", pron: "volənTİİR səPOORT LAYtın dı BÖRdın ov FEMıliz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Volunteer support') ile fiile '-s' takısı ('lightens') eklenmelidir." },
+      { en: "Volunteer support lightened the burden of families.", pron: "volənTİİR səPOORT LAYtınd dı BÖRdın ov FEMıliz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('yükünü hafifletir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'lighten' (hafifletmek) bir eylem fiilidir; tekil özne ('Volunteer support') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Lighten' is an action verb taking '-s' with 'volunteer support' without 'is'.",
+    expUA: "«Lighten» (поле&#769;гшувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 111 (1329 - 1340) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Gönüllü rehberimiz çok sabırlı ve nazik.",
+    ua: "Наш гід-волонте&#769;р ду&#769;же терпля&#769;чий і вві&#769;чливий.",
+    uaPron: "naş hid-volonTER DUje terpLYAçıy i VVİÇlıvıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our volunteer guide very patient and polite.", pron: "aur volənTİİR gayd VEri PEYşınt end pəLAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' (sabırlı) ve 'polite' (nazik) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our volunteer guide is very patient and polite.", pron: "aur volənTİİR gayd iz VEri PEYşınt end pəLAYT", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our volunteer guide answers every question kindly.", pron: "aur volənTİİR gayd ENsırz EVri KVESçın KAYNDli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllü rehberimiz her soruyu nazikçe yanıtlar' (fiil/eylem) yapısıdır; 'answer' fiil olduğu için 'is' almaz." },
+      { en: "Our volunteer guide does very patient and polite.", pron: "aur volənTİİR gayd daz VEri PEYşınt end pəLAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' ve 'polite' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our volunteer guide was very patient and polite.", pron: "aur volənTİİR gayd vaz VEri PEYşınt end pəLAYT", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle rehberin şu anki niteliğini ('çok sabırlı ve nazik') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'patient' ve 'polite' sıfat olduğu için tekil özne ('Our volunteer guide') ile 'is' kullanılarak kurulur.",
+    expEN: "'Patient' and 'polite' are adjectives, so 'is' is mandatory with the singular subject 'our volunteer guide'.",
+    expUA: "«Patient» і «polite» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah küçük kardeşimi okula bırakırım.",
+    ua: "Я відво&#769;джу моло&#769;дшого бра&#769;та до шко&#769;ли щора&#769;нку.",
+    uaPron: "ya vidVOju moLODşoho BRAta do ŞKOlı şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am walk my little brother to school every morning.", pron: "ay em vook may Lİtıl BRAdır tuu skuul EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'walk' (yürüyerek götürmek/bırakmak) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "My little brother is ready for school every morning.", pron: "may Lİtıl BRAdır iz REdi foor skuul EVri MOORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Küçük kardeşim her sabah okul için hazırdır' (isim/durum) yapısıdır; 'ready' sıfat olduğu için 'is' ile kurulur." },
+      { en: "I do walk my little brother to school every morning.", pron: "ay duu vook may Lİtıl BRAdır tuu skuul EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I walk my little brother to school every morning.", pron: "ay vook may Lİtıl BRAdır tuu skuul EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I walked my little brother to school every morning.", pron: "ay vookt may Lİtıl BRAdır tuu skuul EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('bırakırım') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'walk' (yürüyerek eşlik etmek/bırakmak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Walk' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Walk» (супроводжува&#769;ти пі&#769;шки) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze çörekler sepetin içinde.",
+    ua: "Сві&#769;жі бу&#769;лочки в ко&#769;шику.",
+    uaPron: "SVİji BUloçkı v KOşıku",
+    correctIndex: 0,
+    options: [
+      { en: "The fresh rolls are in the basket.", pron: "dı freş roulz aar in dı BESkıt", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh rolls in the basket.", pron: "dı freş roulz in dı BESkıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Grandma puts fresh rolls in the basket.", pron: "GRENDmaa puts freş roulz in dı BESkıt", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Büyükanne sepete taze çörekler koyar' (fiil/eylem) yapısıdır; 'put' fiil olduğu için 'are' almaz." },
+      { en: "The fresh rolls do in the basket.", pron: "dı freş roulz duu in dı BESkıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the basket') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh rolls were in the basket.", pron: "dı freş roulz vöör in dı BESkıt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çöreklerin şu anki konumunu ('sepetin içinde') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'in the basket' yer bildirdiği için çoğul özne ('The fresh rolls') ile 'are' kullanılarak kurulur.",
+    expEN: "'In the basket' indicates location, requiring 'are' with the plural noun 'rolls'.",
+    expUA: "«In the basket» (в ко&#769;шику) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Dürüst insanlara her zaman saygı duyarız.",
+    ua: "Ми завжди&#769; поважа&#769;ємо че&#769;сних люде&#769;й.",
+    uaPron: "mı zavjDI povaJAyemo ÇESnıh lyuDEY",
+    correctIndex: 2,
+    options: [
+      { en: "We are always respect honest people.", pron: "vii aar OOLveyz rısPEKT Onıst Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'respect' (saygı duymak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Honest people are always trustworthy.", pron: "Onıst Pİİpıl aar OOLveyz TRASTvördi", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Dürüst insanlar her zaman güvenilirdir' (isim/durum) yapısıdır; 'trustworthy' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We always respect honest people.", pron: "vii OOLveyz rısPEKT Onıst Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are always respecting honest people.", pron: "vii aar OOLveyz rısPEKting Onıst Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'respect' soyut bir tutum fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We always respected honest people.", pron: "vii OOLveyz rısPEKtıd Onıst Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel ilkeyi ('her zaman saygı duyarız') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'respect' (saygı duymak) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Respect' is a stative verb used directly without 'are'.",
+    expUA: "«Respect» (поважа&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni köy okulu çok aydınlık ve düzenli.",
+    ua: "Ця нова&#769; сільська&#769; шко&#769;ла ду&#769;же світла&#769; й оха&#769;йна.",
+    uaPron: "tsya noVA silSKA ŞKOla DUje svitLA y oHAYna",
+    correctIndex: 4,
+    options: [
+      { en: "This new village school very bright and tidy.", pron: "dis nyuu Vİlıc skuul VEri brayt end TAYdi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' (aydınlık) ve 'tidy' (düzenli) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Children learn happily in this village school.", pron: "ÇİLdrın lörn HEpıli in dis Vİlıc skuul", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çocuklar bu köy okulunda mutlulukla öğrenir' (fiil/eylem) yapısıdır; 'learn' fiil olduğu için 'is' almaz." },
+      { en: "This new village school does very bright and tidy.", pron: "dis nyuu Vİlıc skuul daz VEri brayt end TAYdi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' ve 'tidy' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new village school was very bright and tidy.", pron: "dis nyuu Vİlıc skuul vaz VEri brayt end TAYdi", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle okulun şu anki durumunu ('çok aydınlık ve düzenli') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new village school is very bright and tidy.", pron: "dis nyuu Vİlıc skuul iz VEri brayt end TAYdi", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'bright' ve 'tidy' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Bright' and 'tidy' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Bright» і «tidy» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları mahalle bahçesinde çiçek diker misin?",
+    ua: "Ти са&#769;диш кві&#769;ти в місце&#769;вому саду&#769; на вихідни&#769;х?",
+    uaPron: "tı SAdış KVİtı v misTSEvomu saDU na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you plant flowers in the community garden on weekends?", pron: "aar yuu plent FLAUırz in dı kəMYUUnıti GAARdın on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'plant' (dikmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you plant flowers in the community garden on weekends?", pron: "duu yuu plent FLAUırz in dı kəMYUUnıti GAARdın on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the flowers colorful in the community garden?", pron: "aar dı FLAUırz KAlırfıl in dı kəMYUUnıti GAARdın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Mahalle bahçesindeki çiçekler renkli mi?' (isim/durum) yapısıdır; 'colorful' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You plant flowers in the community garden on weekends?", pron: "yuu plent FLAUırz in dı kəMYUUnıti GAARdın on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you plant flowers in the community garden on weekends?", pron: "did yuu plent FLAUırz in dı kəMYUUnıti GAARdın on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('diker misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'plant' (çiçek dikmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Plant' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'colorful'.",
+    expUA: "«Plant» (сади&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «colorful»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü kitap bağışı kampanyası çok etkileyiciydi.",
+    ua: "Вчо&#769;рашня акція збору кни&#769;жок була&#769; ду&#769;же звору&#769;шливою.",
+    uaPron: "VÇOraşnya AKtsiya ZBOru knıJOK buLA DUje zvoRUşlıvoyu",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's book drive very inspiring.", pron: "YESTırdeyz buk drayv VEri inSPAYıring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'inspiring' (ilham verici/etkileyici) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Neighbors donated hundreds of books yesterday.", pron: "NEYbırz DOUneytıd HANDrıdz ov buks YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular dün yüzlerce kitap bağışladı' (fiil/geçmiş) yapısıdır; 'donate' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's book drive did very inspiring.", pron: "YESTırdeyz buk drayv did VEri inSPAYıring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'inspiring' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's book drive was very inspiring.", pron: "YESTırdeyz buk drayv vaz VEri inSPAYıring", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's book drive is very inspiring.", pron: "YESTırdeyz buk drayv iz VEri inSPAYıring", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's book drive / etkileyiciydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'inspiring' (ilham verici) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's book drive') ile 'was' kullanılır.",
+    expEN: "'Inspiring' is an adjective, so past description with 'book drive' requires 'was'.",
+    expUA: "«Inspiring» (звору&#769;шливою/надиха&#769;ючою) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «book drive» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O komşularına yardım etme fırsatını asla kaçırmaz.",
+    ua: "Вона&#769; ніко&#769;ли не втрача&#769;є наго&#769;ди допомогти&#769; сусі&#769;дам.",
+    uaPron: "voNA niKOlɪ ne vtraÇAye naHOdı dopomohTI suSİdam",
+    correctIndex: 0,
+    options: [
+      { en: "She never misses a chance to help her neighbors.", pron: "şii NEvır Mİsız ə çens tuu help hör NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never miss a chance to help her neighbors.", pron: "şii iz NEvır mis ə çens tuu help hör NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'miss' (kaçırmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always eager to help her neighbors.", pron: "şii iz OOLveyz İİgır tuu help hör NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O komşularına yardım etmeye her zaman isteklidir' (isim/durum) yapısıdır; 'eager' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never miss a chance to help her neighbors.", pron: "şii NEvır mis ə çens tuu help hör NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-es' takısı ('misses') eklenmelidir." },
+      { en: "She did not miss the chance yesterday.", pron: "şii did nat mis dı çens YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel yardımseverliğini ('asla kaçırmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'miss' (kaçırmak) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-es' takısıyla çekimlenir.",
+    expEN: "'Miss' is an action verb taking '-es' with 'she' and 'never', without 'is'.",
+    expUA: "«Miss» (втрача&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-es»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "İlk yardım çantaları gönüllü ekipler için hazırlandı (hazır durumda).",
+    ua: "Апте&#769;чки пе&#769;ршої допомо&#769;ги підгото&#769;влені для волонте&#769;рських груп.",
+    uaPron: "apTEÇkı PERşoyi dopoMOhi pidhoTOvleni dlya volonTERskıh hrup",
+    correctIndex: 2,
+    options: [
+      { en: "The first-aid kits prepared for the volunteer teams.", pron: "dı först-eyd kits prıPEERD foor dı volənTİİR tiimz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çantaların şu anki hazırlanmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'prepared' edilgen durum kuramaz." },
+      { en: "Medics prepared the first-aid kits for the volunteer teams.", pron: "MEdiks prıPEERD dı först-eyd kits foor dı volənTİİR tiimz", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Sağlık görevlileri gönüllü ekipler için ilk yardım çantalarını hazırladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The first-aid kits are prepared for the volunteer teams.", pron: "dı först-eyd kits aar prıPEERD foor dı volənTİİR tiimz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The first-aid kits do prepared for the volunteer teams.", pron: "dı först-eyd kits duu prıPEERD foor dı volənTİİR tiimz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The first-aid kits were prepared for the volunteer teams.", pron: "dı först-eyd kits vöör prıPEERD foor dı volənTİİR tiimz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çantaların şu anki hazır durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Çantaların mevcut hazırlanmış durumunu ifade ederken 'The first-aid kits are prepared' (durum/edilgen) kullanılır; etken eylem olsaydı 'Medics prepared the first-aid kits' olurdu.",
+    expEN: "'The first-aid kits are prepared' expresses a current state using 'be + V3', unlike the active verb 'prepared'.",
+    expUA: "«The first-aid kits are prepared» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Medics prepared the first-aid kits»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Cömertlik toplumda dayanışma ruhunu canlandırır.",
+    ua: "Ще&#769;дрість оживля&#769;є дух соліда&#769;рності в суспі&#769;льстві.",
+    uaPron: "ŞÇEDrist ojıvLYAye duh soliDARnosti v susPİLstvi",
+    correctIndex: 1,
+    options: [
+      { en: "Generosity is revive the spirit of solidarity in society.", pron: "cenəROsıti iz rıVAYV dı SPİrit ov solıDERıti in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'revive' (canlandırmak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Generosity revives the spirit of solidarity in society.", pron: "cenəROsıti rıVAYVZ dı SPİrit ov solıDERıti in səSAYıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Solidarity is alive in a generous society.", pron: "solıDERıti iz əLAYV in ə CENırıs səSAYıti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Cömert bir toplumda dayanışma canlıdır' (isim/durum) yapısıdır; 'alive' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Generosity revive the spirit of solidarity in society.", pron: "cenəROsıti rıVAYV dı SPİrit ov solıDERıti in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Generosity') ile fiile '-s' takısı ('revives') eklenmelidir." },
+      { en: "Generosity revived the spirit of solidarity in society.", pron: "cenəROsıti rıVAYVD dı SPİrit ov solıDERıti in səSAYıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('canlandırır') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'revive' (canlandırmak) bir fiildir; tekil özne ('Generosity') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Revive' is a verb taking '-s' with 'generosity' without 'is', unlike the adjective 'alive'.",
+    expUA: "«Revive» (оживля&#769;ти) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «alive»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle kreşi çalışan ebeveynler için çok güvenilir.",
+    ua: "Ї&#769;хній місце&#769;вий дитсадо&#769;к ду&#769;же наді&#769;йний для працю&#769;ючих батькі&#769;в.",
+    uaPron: "YİHniy misTSEvıy dıtsaDOK DUje naDİYnıy dlya praTSYUyuçıh batKİV",
+    correctIndex: 4,
+    options: [
+      { en: "Their local daycare very reliable for working parents.", pron: "deer LOUkıl DEYkeer VEri rıLAYıbıl foor VÖRking PEErınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'reliable' (güvenilir) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Caring teachers look after young children all day.", pron: "KEERing Tİİçırz luk EFtır yang ÇİLdrın ool dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Şefkatli öğretmenler gün boyu küçük çocuklara bakar' (fiil/eylem) yapısıdır; 'look after' fiil olduğu için 'is' almaz." },
+      { en: "Their local daycare does very reliable for working parents.", pron: "deer LOUkıl DEYkeer daz VEri rıLAYıbıl foor VÖRking PEErınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'reliable' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their local daycare was very reliable for working parents.", pron: "deer LOUkıl DEYkeer vaz VEri rıLAYıbıl foor VÖRking PEErınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kreşin şu anki niteliğini ('çok güvenilir') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their local daycare is very reliable for working parents.", pron: "deer LOUkıl DEYkeer iz VEri rıLAYıbıl foor VÖRking PEErınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'reliable' (güvenilir) bir sıfat olduğu için tekil özne ('Their local daycare') ile 'is' kullanılarak kurulur.",
+    expEN: "'Reliable' is an adjective, so 'is' is mandatory with the singular noun 'daycare'.",
+    expUA: "«Reliable» (наді&#769;йний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Paylaşılan sevinç insanların kalbindeki umudu büyütür.",
+    ua: "Розді&#769;лена ра&#769;дість примно&#769;жує наді&#769;ю в серця&#769;х люде&#769;й.",
+    uaPron: "rozDİlena RAdist prımNOjuye naDİyu v serTSYAH lyuDEY",
+    correctIndex: 0,
+    options: [
+      { en: "Shared joy multiplies hope in people's hearts.", pron: "şeerd coy MALtıplayz houp in Pİİpılz haarts", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Shared joy is multiply hope in people's hearts.", pron: "şeerd coy iz MALtıplay houp in Pİİpılz haarts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'multiply' (çoğaltmak/büyütmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Hope is abundant when people share their joy.", pron: "houp iz əBANdınt ven Pİİpıl şeer deer coy", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar sevinçlerini paylaştığında umut boldur' (isim/durum) yapısıdır; 'abundant' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Shared joy multiply hope in people's hearts.", pron: "şeerd coy MALtıplay houp in Pİİpılz haarts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Shared joy') ile fiile '-ies' takısı ('multiplies') eklenmelidir." },
+      { en: "Shared joy multiplied hope in people's hearts.", pron: "şeerd coy MALtıplayd houp in Pİİpılz haarts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani gerçeği ('umudu büyütür') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'multiply' (büyütmek/çoğaltmak) bir fiildir; tekil özne ('Shared joy') ile 'is' almadan '-ies' takısıyla çekimlenir.",
+    expEN: "'Multiply' is an action verb taking '-ies' with 'shared joy' without 'is'.",
+    expUA: "«Multiply» (примно&#769;жувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-ies»."
+  },
+// === EK PAKET 112 (1341 - 1352) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle eczacımız çok bilgili ve güler yüzlü.",
+    ua: "Наш місце&#769;вий апте&#769;кар ду&#769;же обі&#769;знаний і приві&#769;тний.",
+    uaPron: "naş misTSEvıy apTEkar DUje oBİznanıy i prıVİTnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local pharmacist very knowledgeable and friendly.", pron: "aur LOUkıl FAARmısist VEri NOlıcıbıl end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'knowledgeable' (bilgili) ve 'friendly' (güler yüzlü) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local pharmacist is very knowledgeable and friendly.", pron: "aur LOUkıl FAARmısist iz VEri NOlıcıbıl end FRENDli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local pharmacist explains medicines clearly.", pron: "aur LOUkıl FAARmısist iksPLEYNZ MEdısınz KLİİRli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle eczacımız ilaçları açıkça anlatır' (fiil/eylem) yapısıdır; 'explain' fiil olduğu için 'is' almaz." },
+      { en: "Our local pharmacist does very knowledgeable and friendly.", pron: "aur LOUkıl FAARmısist daz VEri NOlıcıbıl end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'knowledgeable' ve 'friendly' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local pharmacist was very knowledgeable and friendly.", pron: "aur LOUkıl FAARmısist vaz VEri NOlıcıbıl end FRENDli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle eczacının şu anki niteliğini ('çok bilgili ve güler yüzlü') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'knowledgeable' ve 'friendly' sıfat olduğu için tekil özne ('Our local pharmacist') ile 'is' kullanılarak kurulur.",
+    expEN: "'Knowledgeable' and 'friendly' are adjectives, so 'is' is mandatory with the singular subject 'our local pharmacist'.",
+    expUA: "«Knowledgeable» і «friendly» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah pencere önündeki kuşlara yem koyarım.",
+    ua: "Я насипа&#769;ю зерно&#769; птаха&#769;м на підвіко&#769;нні щора&#769;нку.",
+    uaPron: "ya nasıPAyu zerNO ptaHAM na pidviKOnni şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am put seeds for the birds on the windowsill every morning.", pron: "ay em put siidz foor dı bördz on dı VİNdou-sil EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'put' (koymak) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Fresh bird seeds are on the windowsill every morning.", pron: "freş börd siidz aar on dı VİNdou-sil EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah pencere önünde taze kuş yemleri vardır' (isim/yer) yapısıdır; yer bildirdiği için 'are' ile kurulur." },
+      { en: "I do put seeds for the birds on the windowsill every morning.", pron: "ay duu put siidz foor dı bördz on dı VİNdou-sil EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I put seeds for the birds on the windowsill every morning.", pron: "ay put siidz foor dı bördz on dı VİNdou-sil EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I put seeds for the birds yesterday morning.", pron: "ay put siidz foor dı bördz YESTırdey MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('her sabah koyarım') bildirdiği için geçmiş zaman ifadesi yanlıştır." }
+    ],
+    expTR: "'put' (koymak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Put' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Put» (кла&#769;сти/насипа&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak çorba kaseleri yemek masasında.",
+    ua: "Тарі&#769;лки з гаря&#769;чим су&#769;пом на обі&#769;дньому столі&#769;.",
+    uaPron: "taRİLkı z haRYAçım SUpom na oBİDnyomu stoLİ",
+    correctIndex: 0,
+    options: [
+      { en: "The warm soup bowls are on the dining table.", pron: "dı voorm suup boulz aar on dı DAYning TEYbıl", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The warm soup bowls on the dining table.", pron: "dı voorm suup boulz on dı DAYning TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Mom carries the warm soup bowls to the table.", pron: "mom KERiz dı voorm suup boulz tuu dı TEYbıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Annem sıcak çorba kaselerini masaya taşır' (fiil/eylem) yapısıdır; 'carry' fiil olduğu için 'are' almaz." },
+      { en: "The warm soup bowls do on the dining table.", pron: "dı voorm suup boulz duu on dı DAYning TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the dining table') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The warm soup bowls were on the dining table.", pron: "dı voorm suup boulz vöör on dı DAYning TEYbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kaselerin şu anki konumunu ('yemek masasında') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the dining table' yer bildirdiği için çoğul özne ('The warm soup bowls') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the dining table' indicates location, requiring 'are' with the plural noun 'bowls'.",
+    expUA: "«On the dining table» (на обі&#769;дньому столі&#769;) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyi kalpli komşularımıza her zaman güveniriz.",
+    ua: "Ми завжди&#769; довіря&#769;ємо на&#769;шим добрози&#769;чливим сусі&#769;дам.",
+    uaPron: "mı zavjDI doviRYAyemo NAşim dobroZIÇlıvım suSİdam",
+    correctIndex: 2,
+    options: [
+      { en: "We are always trust our kind-hearted neighbors.", pron: "vii aar OOLveyz trast aur KAYND-haartıd NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' (güvenmek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our kind-hearted neighbors are always reliable.", pron: "aur KAYND-haartıd NEYbırz aar OOLveyz rıLAYıbıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İyi kalpli komşularımız her zaman güvenilirdir' (isim/durum) yapısıdır; 'reliable' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We always trust our kind-hearted neighbors.", pron: "vii OOLveyz trast aur KAYND-haartıd NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are always trusting our kind-hearted neighbors.", pron: "vii aar OOLveyz TRASting aur KAYND-haartıd NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' soyut bir inanç/güven fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We always trusted our kind-hearted neighbors.", pron: "vii OOLveyz TRAStıd aur KAYND-haartıd NEYbırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki güveni ('her zaman güveniriz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'trust' (güvenmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Trust' is a stative verb used directly without 'are'.",
+    expUA: "«Trust» (довіря&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni botanik bahçesi çok renkli ve huzurlu.",
+    ua: "Цей нови&#769;й ботані&#769;чний сад ду&#769;же барви&#769;стий і спокі&#769;йний.",
+    uaPron: "tsey noVIY botaNİÇnıy sad DUje barVIstıy i spoKİYnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new botanical garden very colorful and peaceful.", pron: "dis nyuu bəTENikıl GAARdın VEri KAlırfıl end PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'colorful' (renkli) ve 'peaceful' (huzurlu) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Visitors admire rare flowers in this garden.", pron: "Vİzitırz edMAYır reer FLAUırz in dis GAARdın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Ziyaretçiler bu bahçede nadir çiçeklere hayran kalır' (fiil/eylem) yapısıdır; 'admire' fiil olduğu için 'is' almaz." },
+      { en: "This new botanical garden does very colorful and peaceful.", pron: "dis nyuu bəTENikıl GAARdın daz VEri KAlırfıl end PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'colorful' ve 'peaceful' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new botanical garden was very colorful and peaceful.", pron: "dis nyuu bəTENikıl GAARdın vaz VEri KAlırfıl end PİİSfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bahçenin şu anki durumunu ('çok renkli ve huzurlu') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new botanical garden is very colorful and peaceful.", pron: "dis nyuu bəTENikıl GAARdın iz VEri KAlırfıl end PİİSfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'colorful' ve 'peaceful' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Colorful' and 'peaceful' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Colorful» і «peaceful» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları yaşlı komşularının bahçesini düzenler misin?",
+    ua: "Ти впорядко&#769;вуєш сад свої&#769;х лі&#769;тніх сусі&#769;дів на вихідни&#769;х?",
+    uaPron: "tı vporyadKOvuyeş sad svoYİH LİTnih suSİdiv na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you tidy your elderly neighbors' garden on weekends?", pron: "aar yuu TAYdi yoor ELdırli NEYbırz GAARdın on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'tidy' burada 'düzenlemek' anlamında bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you tidy your elderly neighbors' garden on weekends?", pron: "duu yuu TAYdi yoor ELdırli NEYbırz GAARdın on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Is your elderly neighbors' garden neat on weekends?", pron: "iz yoor ELdırli NEYbırz GAARdın niit on VİİKendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hafta sonları yaşlı komşularının bahçesi düzenli midir?' (isim/durum) yapısıdır; 'neat' sıfat olduğu için 'Is' ile kurulur." },
+      { en: "You tidy your elderly neighbors' garden on weekends?", pron: "yuu TAYdi yoor ELdırli NEYbırz GAARdın on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you tidy your elderly neighbors' garden on weekends?", pron: "did yuu TAYdi yoor ELdırli NEYbırz GAARdın on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('düzenler misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'tidy' (düzenlemek) burada bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Tidy' functions as an action verb here requiring 'Do' in present simple questions, unlike the adjective 'neat'.",
+    expUA: "«Tidy» (впорядко&#769;вувати) тут є дієсло&#769;вом ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «neat»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü aile pikniği hepimiz için çok dinlendiriciydi.",
+    ua: "Вчо&#769;рашній сіме&#769;йний пікні&#769;к був ду&#769;же заспокі&#769;йливим для всіх нас.",
+    uaPron: "VÇOraşniy siMEYnıy pikNİK buv DUje zaspoKİYlɪvım dlya vsih nas",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's family picnic very relaxing for all of us.", pron: "YESTırdeyz FEMıli PİKnik VEri rıLEKsing foor ool ov as", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'relaxing' (dinlendirici) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "We enjoyed fresh air and games at yesterday's picnic.", pron: "vii inCOYD freş eer end geymz et YESTırdeyz PİKnik", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dünkü piknikte temiz havanın ve oyunların tadını çıkardık' (fiil/geçmiş) yapısıdır; 'enjoy' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's family picnic did very relaxing for all of us.", pron: "YESTırdeyz FEMıli PİKnik did VEri rıLEKsing foor ool ov as", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'relaxing' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's family picnic was very relaxing for all of us.", pron: "YESTırdeyz FEMıli PİKnik vaz VEri rıLEKsing foor ool ov as", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's family picnic is very relaxing for all of us.", pron: "YESTırdeyz FEMıli PİKnik iz VEri rıLEKsing foor ool ov as", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's picnic / dinlendiriciydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'relaxing' (dinlendirici) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's family picnic') ile 'was' kullanılır.",
+    expEN: "'Relaxing' is an adjective, so past description with 'picnic' requires 'was'.",
+    expUA: "«Relaxing» (заспокі&#769;йливим) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «picnic» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O arkadaşlarının doğum günlerini asla unutmaz.",
+    ua: "Вона&#769; ніко&#769;ли не забува&#769;є дні наро&#769;дження свої&#769;х дру&#769;зів.",
+    uaPron: "voNA niKOlɪ ne zabuVAye dni naROdjennya svoYİH DRUziv",
+    correctIndex: 0,
+    options: [
+      { en: "She never forgets her friends' birthdays.", pron: "şii NEvır fırGETS hör frendz BÖRTdeyz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never forget her friends' birthdays.", pron: "şii iz NEvır fırGET hör frendz BÖRTdeyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'forget' (unutmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always thoughtful on her friends' birthdays.", pron: "şii iz OOLveyz TOOTfıl on hör frendz BÖRTdeyz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O arkadaşlarının doğum günlerinde her zaman düşüncelidir' (isim/durum) yapısıdır; 'thoughtful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never forget her friends' birthdays.", pron: "şii NEvır fırGET hör frendz BÖRTdeyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('forgets') eklenmelidir." },
+      { en: "She did not forget her friend's birthday yesterday.", pron: "şii did nat fırGET hör frendz BÖRTdey YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel özenini ('asla unutmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'forget' (unutmak) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Forget' is an action verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Forget» (забува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Sıcak yemek paketleri gönüllüler tarafından hazırlandı (hazır durumda).",
+    ua: "Набо&#769;ри з гаря&#769;чою ї&#769;жею підгото&#769;влені волонте&#769;рами.",
+    uaPron: "naBOrı z haRYAçoyu Yİjeyu pidhoTOvleni volonTEramı",
+    correctIndex: 2,
+    options: [
+      { en: "The hot meal packages prepared by volunteers.", pron: "dı hot miil PEkıcız prıPEERD bay volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Paketlerin şu anki hazırlanmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'prepared' edilgen durum kuramaz." },
+      { en: "Volunteers prepared the hot meal packages early.", pron: "volənTİİRZ prıPEERD dı hot miil PEkıcız ÖRli", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler sıcak yemek paketlerini erkenden hazırladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The hot meal packages are prepared by volunteers.", pron: "dı hot miil PEkıcız aar prıPEERD bay volənTİİRZ", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The hot meal packages do prepared by volunteers.", pron: "dı hot miil PEkıcız duu prıPEERD bay volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The hot meal packages were prepared by volunteers.", pron: "dı hot miil PEkıcız vöör prıPEERD bay volənTİİRZ", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle paketlerin şu anki hazır durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Paketlerin mevcut hazırlanmış durumunu ifade ederken 'The hot meal packages are prepared' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers prepared the hot meal packages' olurdu.",
+    expEN: "'The hot meal packages are prepared' expresses a current state using 'be + V3', unlike the active verb 'prepared'.",
+    expUA: "«The hot meal packages are prepared» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Volunteers prepared the hot meal packages»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Sabırlı dinlemek insanlar arasındaki anlayışı güçlendirir.",
+    ua: "Терпля&#769;че слу&#769;хання змі&#769;цнює взаєморозумі&#769;ння між людьми&#769;.",
+    uaPron: "terpLYAçe SLUhannya ZMİTsnyuye vzayemorozuMİNnya mij lyudMI",
+    correctIndex: 1,
+    options: [
+      { en: "Patient listening is strengthen understanding among people.", pron: "PEYşınt Lİsınıng iz STRENGtın andırSTENding əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'strengthen' (güçlendirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Patient listening strengthens understanding among people.", pron: "PEYşınt Lİsınıng STRENGtınz andırSTENding əMANG Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Understanding is stronger when people listen patiently.", pron: "andırSTENding iz STRONGgır ven Pİİpıl Lİsın PEYşıntli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar sabırla dinlediğinde anlayış daha güçlüdür' (isim/durum) yapısıdır; 'stronger' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Patient listening strengthen understanding among people.", pron: "PEYşınt Lİsınıng STRENGtın andırSTENding əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Patient listening') ile fiile '-s' takısı ('strengthens') eklenmelidir." },
+      { en: "Patient listening strengthened understanding among people.", pron: "PEYşınt Lİsınıng STRENGtınd andırSTENding əMANG Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir iletişim gerçeğini ('güçlendirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'strengthen' (güçlendirmek) bir fiildir; tekil özne ('Patient listening') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Strengthen' is a verb taking '-s' with 'patient listening' without 'is', unlike the adjective 'stronger'.",
+    expUA: "«Strengthen» (змі&#769;цнювати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «stronger»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların yeni okuma atölyesi tüm çocuklar için ücretsiz.",
+    ua: "Ї&#769;хня нова&#769; чита&#769;цька майсте&#769;рня безкошто&#769;вна для всіх діте&#769;й.",
+    uaPron: "YİHnya noVA çıTATska maySTERnya bezkoşTOVna dlya vsih diTEY",
+    correctIndex: 4,
+    options: [
+      { en: "Their new reading workshop free for all children.", pron: "deer nyuu Rİİding VÖRKşop frii foor ool ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' (ücretsiz) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Children write creative stories in this workshop.", pron: "ÇİLdrın rayt kriEYtiv STOOriz in dis VÖRKşop", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çocuklar bu atölyede yaratıcı hikayeler yazar' (fiil/eylem) yapısıdır; 'write' fiil olduğu için 'is' almaz." },
+      { en: "Their new reading workshop does free for all children.", pron: "deer nyuu Rİİding VÖRKşop daz frii foor ool ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their new reading workshop was free for all children.", pron: "deer nyuu Rİİding VÖRKşop vaz frii foor ool ÇİLdrın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle atölyenin şu anki durumunu ('ücretsiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their new reading workshop is free for all children.", pron: "deer nyuu Rİİding VÖRKşop iz frii foor ool ÇİLdrın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'free' (ücretsiz) bir sıfat olduğu için tekil özne ('Their new reading workshop') ile 'is' kullanılarak kurulur.",
+    expEN: "'Free' is an adjective, so 'is' is mandatory with the singular noun 'workshop'.",
+    expUA: "«Free» (безкошто&#769;вна) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Küçük bir iyilik birinin kalbine umut verir.",
+    ua: "Мале&#769;нька до&#769;бра спра&#769;ва дару&#769;є наді&#769;ю чийо&#769;мусь се&#769;рцю.",
+    uaPron: "maLENka DObra SPRAva daRUye naDİyu çıYOmus SERtsyu",
+    correctIndex: 0,
+    options: [
+      { en: "A small act of kindness brings hope to someone's heart.", pron: "ə smool ekt ov KAYNDnıs bringz houp tuu SAMvanz haart", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "A small act of kindness is bring hope to someone's heart.", pron: "ə smool ekt ov KAYNDnıs iz bring houp tuu SAMvanz haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bring' (getirmek/vermek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Someone's heart is full of hope after a kind act.", pron: "SAMvanz haart iz ful ov houp EFtır ə kaynd ekt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Nazik bir davranıştan sonra birinin kalbi umutla doludur' (isim/durum) yapısıdır; 'full' sıfat olduğu için 'is' ile kurulur." },
+      { en: "A small act of kindness bring hope to someone's heart.", pron: "ə smool ekt ov KAYNDnıs bring houp tuu SAMvanz haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('A small act of kindness') ile fiile '-s' takısı ('brings') eklenmelidir." },
+      { en: "A small act of kindness brought hope to someone's heart.", pron: "ə smool ekt ov KAYNDnıs broot houp tuu SAMvanz haart", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani etkiyi ('umut verir') bildirdiği için geçmiş zaman ('brought') yanlıştır." }
+    ],
+    expTR: "'bring' (getirmek/vermek) bir eylem fiilidir; tekil özne ('A small act of kindness') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Bring' is an action verb taking '-s' with 'a small act of kindness' without 'is'.",
+    expUA: "«Bring» (дарува&#769;ти/прино&#769;сити) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 113 (1353 - 1364) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Gönüllü sağlık görevlimiz çok sakin ve yardımsever.",
+    ua: "Наш медик-волонте&#769;р ду&#769;же спокі&#769;йний і чу&#769;йний.",
+    uaPron: "naş MEdık-volonTER DUje spoKİYnıy i ÇUYnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our volunteer medic very calm and helpful.", pron: "aur volənTİİR MEdik VEri kaam end HELPfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'calm' (sakin) ve 'helpful' (yardımsever) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our volunteer medic is very calm and helpful.", pron: "aur volənTİİR MEdik iz VEri kaam end HELPfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our volunteer medic helps injured people gently.", pron: "aur volənTİİR MEdik helps İNcırd Pİİpıl CENTli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllü sağlık görevlimiz yaralı insanlara nazikçe yardım eder' (fiil/eylem) yapısıdır; 'help' fiil olduğu için 'is' almaz." },
+      { en: "Our volunteer medic does very calm and helpful.", pron: "aur volənTİİR MEdik daz VEri kaam end HELPfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'calm' ve 'helpful' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our volunteer medic was very calm and helpful.", pron: "aur volənTİİR MEdik vaz VEri kaam end HELPfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle sağlık görevlisinin şu anki niteliğini ('çok sakin ve yardımsever') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'calm' ve 'helpful' sıfat olduğu için tekil özne ('Our volunteer medic') ile 'is' kullanılarak kurulur.",
+    expEN: "'Calm' and 'helpful' are adjectives, so 'is' is mandatory with the singular subject 'our volunteer medic'.",
+    expUA: "«Calm» і «helpful» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah yaşlı komşuma taze ekmek alırım.",
+    ua: "Я купу&#769;ю сві&#769;жий хліб для мого&#769; лі&#769;тнього сусі&#769;да щора&#769;нку.",
+    uaPron: "ya kuPUyu SVİjıy hlib dlya moHO LİTnyoho suSİda şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am buy fresh bread for my elderly neighbor every morning.", pron: "ay em bay freş bred foor may ELdırli NEYbır EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'buy' (satın almak) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Fresh bread is on the table every morning.", pron: "freş bred iz on dı TEYbıl EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah masada taze ekmek vardır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
+      { en: "I do buy fresh bread for my elderly neighbor every morning.", pron: "ay duu bay freş bred foor may ELdırli NEYbır EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I buy fresh bread for my elderly neighbor every morning.", pron: "ay bay freş bred foor may ELdırli NEYbır EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I bought fresh bread for my elderly neighbor every morning.", pron: "ay boot freş bred foor may ELdırli NEYbır EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('alırım') bildirdiği için geçmiş zaman ('bought') yanlıştır." }
+    ],
+    expTR: "'buy' (satın almak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Buy' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Buy» (купува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak çay bardakları tepside.",
+    ua: "Склянки&#769; з гаря&#769;чим ча&#769;єм на та&#769;ці.",
+    uaPron: "sklyanKI z haRYAçım ÇAyem na TAtsi",
+    correctIndex: 0,
+    options: [
+      { en: "The hot tea glasses are on the tray.", pron: "dı hot tii GLESız aar on dı trey", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The hot tea glasses on the tray.", pron: "dı hot tii GLESız on dı trey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Dad carries the hot tea glasses to the guests.", pron: "ded KERiz dı hot tii GLESız tuu dı gests", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Babam sıcak çay bardaklarını misafirlere taşır' (fiil/eylem) yapısıdır; 'carry' fiil olduğu için 'are' almaz." },
+      { en: "The hot tea glasses do on the tray.", pron: "dı hot tii GLESız duu on dı trey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the tray') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The hot tea glasses were on the tray.", pron: "dı hot tii GLESız vöör on dı trey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bardakların şu anki konumunu ('tepside') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the tray' yer bildirdiği için çoğul özne ('The hot tea glasses') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the tray' indicates location, requiring 'are' with the plural noun 'glasses'.",
+    expUA: "«On the tray» (на та&#769;ці) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Dürüst dostluklara her zaman değer veririz.",
+    ua: "Ми завжди&#769; ціну&#769;ємо че&#769;сну дру&#769;жбу.",
+    uaPron: "mı zavjDI tsiNUyemo ÇESnu DRUJbu",
+    correctIndex: 2,
+    options: [
+      { en: "We are always value honest friendships.", pron: "vii aar OOLveyz VELyuu Onıst FRENDşips", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'value' (değer vermek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Honest friendships are always precious to us.", pron: "Onıst FRENDşips aar OOLveyz PREşıs tuu as", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Dürüst dostluklar bizim için her zaman değerlidir' (isim/durum) yapısıdır; 'precious' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We always value honest friendships.", pron: "vii OOLveyz VELyuu Onıst FRENDşips", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are always valuing honest friendships.", pron: "vii aar OOLveyz VELyuing Onıst FRENDşips", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'value' soyut bir değer/duygu fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We always valued honest friendships.", pron: "vii OOLveyz VELyuud Onıst FRENDşips", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki tutumu ('her zaman değer veririz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'value' (değer vermek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Value' is a stative verb used directly without 'are'.",
+    expUA: "«Value» (цінува&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni rehabilitasyon merkezi çok modern ve huzurlu.",
+    ua: "Цей нови&#769;й реабілітаці&#769;йний центр ду&#769;же суча&#769;сний і спокі&#769;йний.",
+    uaPron: "tsey noVIY reabilitaTSİYnıy tsentr DUje suÇASnıy i spoKİYnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new rehabilitation center very modern and peaceful.", pron: "dis nyuu rii-əbılıTEYşın SENtır VEri MOdırn end PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'modern' (modern) ve 'peaceful' (huzurlu) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Specialists support patients patiently in this center.", pron: "SPEşılısts səPOORT PEYşınts PEYşıntli in dis SENtır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Uzmanlar bu merkezde hastalara sabırla destek olur' (fiil/eylem) yapısıdır; 'support' fiil olduğu için 'is' almaz." },
+      { en: "This new rehabilitation center does very modern and peaceful.", pron: "dis nyuu rii-əbılıTEYşın SENtır daz VEri MOdırn end PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'modern' ve 'peaceful' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new rehabilitation center was very modern and peaceful.", pron: "dis nyuu rii-əbılıTEYşın SENtır vaz VEri MOdırn end PİİSfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle merkezin şu anki durumunu ('çok modern ve huzurlu') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new rehabilitation center is very modern and peaceful.", pron: "dis nyuu rii-əbılıTEYşın SENtır iz VEri MOdırn end PİİSfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'modern' ve 'peaceful' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Modern' and 'peaceful' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Modern» і «peaceful» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları köy okuluna kitap bağışlar mısın?",
+    ua: "Ти дару&#769;єш книжки&#769; сільські&#769;й шко&#769;лі на вихідни&#769;х?",
+    uaPron: "tı daRUyeş knıjKI silSKİY ŞKOli na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you donate books to the village school on weekends?", pron: "aar yuu DOUneyt buks tuu dı Vİlıc skuul on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'donate' (bağışlamak) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you donate books to the village school on weekends?", pron: "duu yuu DOUneyt buks tuu dı Vİlıc skuul on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the storybooks helpful for the village students?", pron: "aar dı STOOribuks HELPfıl foor dı Vİlıc STUUdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hikaye kitapları köy öğrencileri için faydalı mı?' (isim/durum) yapısıdır; 'helpful' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You donate books to the village school on weekends?", pron: "yuu DOUneyt buks tuu dı Vİlıc skuul on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you donate books to the village school on weekends?", pron: "did yuu DOUneyt buks tuu dı Vİlıc skuul on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('bağışlar mısın') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'donate' (bağışlamak) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Donate' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'helpful'.",
+    expUA: "«Donate» (дарува&#769;ти/жертвува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «helpful»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü mahalle buluşması herkes için çok samimiydi.",
+    ua: "Вчо&#769;рашня зу&#769;стріч сусі&#769;дів була&#769; ду&#769;же щи&#769;рою для всіх.",
+    uaPron: "VÇOraşnya ZUstriç suSİdiv buLA DUje ŞÇIroyu dlya vsih",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's neighborhood gathering very sincere for everyone.", pron: "YESTırdeyz NEYbırhud GEDıring VEri sınSİİR foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sincere' (samimi) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Neighbors shared tea and stories yesterday evening.", pron: "NEYbırz şeerd tii end STOOriz YESTırdey İİVning", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular dün akşam çay ve hikayeler paylaştı' (fiil/geçmiş) yapısıdır; 'share' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's neighborhood gathering did very sincere for everyone.", pron: "YESTırdeyz NEYbırhud GEDıring did VEri sınSİİR foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sincere' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's neighborhood gathering was very sincere for everyone.", pron: "YESTırdeyz NEYbırhud GEDıring vaz VEri sınSİİR foor EVrivan", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's neighborhood gathering is very sincere for everyone.", pron: "YESTırdeyz NEYbırhud GEDıring iz VEri sınSİİR foor EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's gathering / samimiydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'sincere' (samimi) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's neighborhood gathering') ile 'was' kullanılır.",
+    expEN: "'Sincere' is an adjective, so past description with 'gathering' requires 'was'.",
+    expUA: "«Sincere» (щи&#769;рою) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «gathering» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O komşularının ihtiyaçlarını asla görmezden gelmez.",
+    ua: "Вона&#769; ніко&#769;ли не ігнору&#769;є потре&#769;би свої&#769;х сусі&#769;дів.",
+    uaPron: "voNA niKOlɪ ne ihnoRUye poTREbı svoYİH suSİdiv",
+    correctIndex: 0,
+    options: [
+      { en: "She never ignores her neighbors' needs.", pron: "şii NEvır igNOORZ hör NEYbırz niidz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never ignore her neighbors' needs.", pron: "şii iz NEvır igNOOR hör NEYbırz niidz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'ignore' (görmezden gelmek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always attentive to her neighbors' needs.", pron: "şii iz OOLveyz əTENtiv tuu hör NEYbırz niidz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O komşularının ihtiyaçlarına karşı her zaman ilgilidir' (isim/durum) yapısıdır; 'attentive' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never ignore her neighbors' needs.", pron: "şii NEvır igNOOR hör NEYbırz niidz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('ignores') eklenmelidir." },
+      { en: "She did not ignore her neighbor yesterday.", pron: "şii did nat igNOOR hör NEYbır YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel duyarlılığını ('asla görmezden gelmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'ignore' (görmezden gelmek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Ignore' is an action verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Ignore» (ігнорува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Eğitici oyuncaklar köy anaokuluna bağışlandı (bağışlanmış durumda).",
+    ua: "Розвива&#769;льні і&#769;грашки подаро&#769;вані сільсько&#769;му дитсадку&#769;.",
+    uaPron: "rozvıVALni İhraşkı podaROvani silSKOmu dıtsadKU",
+    correctIndex: 2,
+    options: [
+      { en: "The educational toys donated to the village kindergarten.", pron: "dı ecuKEYşınıl toyz DOUneytıd tuu dı Vİlıc KİNdırgaartın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Oyuncakların şu anki bağışlanmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'donated' edilgen durum kuramaz." },
+      { en: "Parents donated educational toys to the village kindergarten.", pron: "PEErınts DOUneytıd ecuKEYşınıl toyz tuu dı Vİlıc KİNdırgaartın", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Ebeveynler köy anaokuluna eğitici oyuncaklar bağışladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The educational toys are donated to the village kindergarten.", pron: "dı ecuKEYşınıl toyz aar DOUneytıd tuu dı Vİlıc KİNdırgaartın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The educational toys do donated to the village kindergarten.", pron: "dı ecuKEYşınıl toyz duu DOUneytıd tuu dı Vİlıc KİNdırgaartın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The educational toys were donated to the village kindergarten.", pron: "dı ecuKEYşınıl toyz vöör DOUneytıd tuu dı Vİlıc KİNdırgaartın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle oyuncakların şu anki bağışlanmış durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Oyuncakların mevcut bağışlanmış durumunu ifade ederken 'The educational toys are donated' (durum/edilgen) kullanılır; etken eylem olsaydı 'Parents donated educational toys' olurdu.",
+    expEN: "'The educational toys are donated' expresses a current state using 'be + V3', unlike the active verb 'donated'.",
+    expUA: "«The educational toys are donated» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Parents donated educational toys»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Karşılıklı güven komşular arasındaki bağları güçlendirir.",
+    ua: "Взає&#769;мна дові&#769;ра змі&#769;цнює зв'язки&#769; між сусі&#769;дами.",
+    uaPron: "vzaYEMna doVIra ZMİTsnyuye zvyazKI mij suSİdamı",
+    correctIndex: 1,
+    options: [
+      { en: "Mutual trust is strengthen bonds among neighbors.", pron: "MYUUçuıl trast iz STRENGtın bondz əMANG NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'strengthen' (güçlendirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Mutual trust strengthens bonds among neighbors.", pron: "MYUUçuıl trast STRENGtınz bondz əMANG NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Bonds are stronger when neighbors trust each other.", pron: "bondz aar STRONGgır ven NEYbırz trast iiç Adır", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Komşular birbirine güvendiğinde bağlar daha güçlüdür' (isim/durum) yapısıdır; 'stronger' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Mutual trust strengthen bonds among neighbors.", pron: "MYUUçuıl trast STRENGtın bondz əMANG NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Mutual trust') ile fiile '-s' takısı ('strengthens') eklenmelidir." },
+      { en: "Mutual trust strengthened bonds among neighbors.", pron: "MYUUçuıl trast STRENGtınd bondz əMANG NEYbırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal gerçeği ('güçlendirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'strengthen' (güçlendirmek) bir fiildir; tekil özne ('Mutual trust') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Strengthen' is a verb taking '-s' with 'mutual trust' without 'is', unlike the adjective 'stronger'.",
+    expUA: "«Strengthen» (змі&#769;цнювати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «stronger»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle sanat atölyesi tüm gençler için açık.",
+    ua: "Ї&#769;хня місце&#769;ва худо&#769;жня майсте&#769;рня відкри&#769;та для всіє&#769;ї мо&#769;лоді.",
+    uaPron: "YİHnya misTSEva huDOJnya maySTERnya vidKRIta dlya vsiYEyi MOlodi",
+    correctIndex: 4,
+    options: [
+      { en: "Their local art studio open to all young people.", pron: "deer LOUkıl aart STUUdiou OUpın tuu ool yang Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' (açık) burada sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Young artists paint colorful murals in this studio.", pron: "yang AARtists peynt KAlırfıl MYUUrılz in dis STUUdiou", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Genç sanatçılar bu atölyede renkli duvar resimleri yapar' (fiil/eylem) yapısıdır; 'paint' fiil olduğu için 'is' almaz." },
+      { en: "Their local art studio does open to all young people.", pron: "deer LOUkıl aart STUUdiou daz OUpın tuu ool yang Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' burada sıfat görevindedir; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their local art studio was open to all young people.", pron: "deer LOUkıl aart STUUdiou vaz OUpın tuu ool yang Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle atölyenin şu anki durumunu ('açık') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their local art studio is open to all young people.", pron: "deer LOUkıl aart STUUdiou iz OUpın tuu ool yang Pİİpıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'open' (açık) burada sıfat olduğu için tekil özne ('Their local art studio') ile 'is' kullanılarak kurulur.",
+    expEN: "'Open' functions as an adjective here, requiring 'is' with the singular noun 'studio'.",
+    expUA: "«Open» (відкри&#769;та) тут є прикме&#769;тником, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyilik zor zamanlarda umut aşılar.",
+    ua: "Доброта&#769; вселя&#769;є наді&#769;ю у важкі&#769; часи&#769;.",
+    uaPron: "dobroTA vseLYAye naDİyu u vajKİ çaSI",
+    correctIndex: 0,
+    options: [
+      { en: "Kindness inspires hope in difficult times.", pron: "KAYNDnıs inSPAYırz houp in Dİfıkılt taymz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Kindness is inspire hope in difficult times.", pron: "KAYNDnıs iz inSPAYır houp in Dİfıkılt taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'inspire' (ilham vermek/aşılamak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "People are more hopeful when kindness surrounds them.", pron: "Pİİpıl aar moor HOUPfıl ven KAYNDnıs səRAUNDZ dem", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İyilik onları sardığında insanlar daha umutludur' (isim/durum) yapısıdır; 'hopeful' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Kindness inspire hope in difficult times.", pron: "KAYNDnıs inSPAYır houp in Dİfıkılt taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Kindness') ile fiile '-s' takısı ('inspires') eklenmelidir." },
+      { en: "Kindness inspired hope in difficult times.", pron: "KAYNDnıs inSPAYırd houp in Dİfıkılt taymz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani gerçeği ('umut aşılar') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'inspire' (aşılamak/ilham vermek) bir eylem fiilidir; tekil özne ('Kindness') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Inspire' is an action verb taking '-s' with 'kindness' without 'is'.",
+    expUA: "«Inspire» (вселя&#769;ти/надиха&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 114 (1365 - 1376) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Gönüllü itfaiyecimiz çok cesur ve sakin.",
+    ua: "Наш поже&#769;жник-волонте&#769;р ду&#769;же сміли&#769;вий і спокі&#769;йний.",
+    uaPron: "naş poJEJnık-volonTER DUje smiLIvıy i spoKİYnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our volunteer firefighter very brave and calm.", pron: "aur volənTİİR FAYırfaytır VEri breyv end kaam", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'brave' (cesur) ve 'calm' (sakin) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our volunteer firefighter is very brave and calm.", pron: "aur volənTİİR FAYırfaytır iz VEri breyv end kaam", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our volunteer firefighter protects the forest every summer.", pron: "aur volənTİİR FAYırfaytır prəTEKTS dı FOrıst EVri SAmır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllü itfaiyecimiz her yaz ormanı korur' (fiil/eylem) yapısıdır; 'protect' fiil olduğu için 'is' almaz." },
+      { en: "Our volunteer firefighter does very brave and calm.", pron: "aur volənTİİR FAYırfaytır daz VEri breyv end kaam", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'brave' ve 'calm' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our volunteer firefighter was very brave and calm.", pron: "aur volənTİİR FAYırfaytır vaz VEri breyv end kaam", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle itfaiyecinin şu anki niteliğini ('çok cesur ve sakin') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'brave' ve 'calm' sıfat olduğu için tekil özne ('Our volunteer firefighter') ile 'is' kullanılarak kurulur.",
+    expEN: "'Brave' and 'calm' are adjectives, so 'is' is mandatory with the singular subject 'our volunteer firefighter'.",
+    expUA: "«Brave» і «calm» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah sokak köpeklerine taze su veririm.",
+    ua: "Я даю&#769; сві&#769;жу во&#769;ду ву&#769;личним соба&#769;кам щора&#769;нку.",
+    uaPron: "ya daYU SVİju VOdu VUlıçnım soBAkam şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am give fresh water to the stray dogs every morning.", pron: "ay em giv freş VOOtır tuu dı strey dogz EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'give' (vermek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Fresh water is in the bowl every morning.", pron: "freş VOOtır iz in dı boul EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah kasede taze su vardır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
+      { en: "I do give fresh water to the stray dogs every morning.", pron: "ay duu giv freş VOOtır tuu dı strey dogz EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I give fresh water to the stray dogs every morning.", pron: "ay giv freş VOOtır tuu dı strey dogz EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I gave fresh water to the stray dogs every morning.", pron: "ay geyv freş VOOtır tuu dı strey dogz EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('veririm') bildirdiği için geçmiş zaman ('gave') yanlıştır." }
+    ],
+    expTR: "'give' (vermek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Give' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Give» (дава&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze simitler kahvaltı masasında.",
+    ua: "Сві&#769;жі бу&#769;блики на столі&#769; для сніда&#769;нку.",
+    uaPron: "SVİji BUblıkı na stoLİ dlya sniDANku",
+    correctIndex: 0,
+    options: [
+      { en: "The fresh bagels are on the breakfast table.", pron: "dı freş BEYgılz aar on dı BREKfıst TEYbıl", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh bagels on the breakfast table.", pron: "dı freş BEYgılz on dı BREKfıst TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Dad brings fresh bagels to the breakfast table.", pron: "ded bringz freş BEYgılz tuu dı BREKfıst TEYbıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Babam kahvaltı masasına taze simitler getirir' (fiil/eylem) yapısıdır; 'bring' fiil olduğu için 'are' almaz." },
+      { en: "The fresh bagels do on the breakfast table.", pron: "dı freş BEYgılz duu on dı BREKfıst TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the breakfast table') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh bagels were on the breakfast table.", pron: "dı freş BEYgılz vöör on dı BREKfıst TEYbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle simitlerin şu anki konumunu ('kahvaltı masasında') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the breakfast table' yer bildirdiği için çoğul özne ('The fresh bagels') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the breakfast table' indicates location, requiring 'are' with the plural noun 'bagels'.",
+    expUA: "«On the breakfast table» (на столі&#769; для сніда&#769;нку) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyi kalpli dostlarımıza her zaman inanırız.",
+    ua: "Ми завжди&#769; ві&#769;римо на&#769;шим добрози&#769;чливим дру&#769;зям.",
+    uaPron: "mı zavjDI Vİrımo NAşim dobroZIÇlıvım DRUzyam",
+    correctIndex: 2,
+    options: [
+      { en: "We are always believe our kind-hearted friends.", pron: "vii aar OOLveyz bıLİİV aur KAYND-haartıd frendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'believe' (inanmak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our kind-hearted friends are always honest with us.", pron: "aur KAYND-haartıd frendz aar OOLveyz Onıst vid as", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İyi kalpli dostlarımız bize karşı her zaman dürüsttür' (isim/durum) yapısıdır; 'honest' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We always believe our kind-hearted friends.", pron: "vii OOLveyz bıLİİV aur KAYND-haartıd frendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are always believing our kind-hearted friends.", pron: "vii aar OOLveyz bıLİİving aur KAYND-haartıd frendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'believe' soyut bir inanç fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We always believed our kind-hearted friends.", pron: "vii OOLveyz bıLİİvd aur KAYND-haartıd frendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki güveni ('her zaman inanırız') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'believe' (inanmak) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Believe' is a stative verb used directly without 'are'.",
+    expUA: "«Believe» (ві&#769;рити) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni halk kütüphanesi çok aydınlık ve sessiz.",
+    ua: "Ця нова&#769; публі&#769;чна бібліоте&#769;ка ду&#769;же світла&#769; і ти&#769;ха.",
+    uaPron: "tsya noVA pubLİÇna biblioTEka DUje svitLA i TIha",
+    correctIndex: 4,
+    options: [
+      { en: "This new public library very bright and quiet.", pron: "dis nyuu PAblik LAYbreri VEri brayt end KVAYıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' (aydınlık) ve 'quiet' (sessiz) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Visitors read books peacefully in this public library.", pron: "Vİzitırz riid buks PİİSfıli in dis PAblik LAYbreri", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Ziyaretçiler bu halk kütüphanesinde huzurla kitap okur' (fiil/eylem) yapısıdır; 'read' fiil olduğu için 'is' almaz." },
+      { en: "This new public library does very bright and quiet.", pron: "dis nyuu PAblik LAYbreri daz VEri brayt end KVAYıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' ve 'quiet' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new public library was very bright and quiet.", pron: "dis nyuu PAblik LAYbreri vaz VEri brayt end KVAYıt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kütüphanenin şu anki durumunu ('çok aydınlık ve sessiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new public library is very bright and quiet.", pron: "dis nyuu PAblik LAYbreri iz VEri brayt end KVAYıt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'bright' ve 'quiet' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Bright' and 'quiet' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Bright» і «quiet» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları yaşlı komşularına sıcak çorba pişirir misin?",
+    ua: "Ти ва&#769;риш гаря&#769;чий суп для свої&#769;х лі&#769;тніх сусі&#769;дів на вихідни&#769;х?",
+    uaPron: "tı VArış haRYAçıy sup dlya svoYİH LİTnih suSİdiv na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you cook warm soup for your elderly neighbors on weekends?", pron: "aar yuu kuk voorm suup foor yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'cook' (pişirmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you cook warm soup for your elderly neighbors on weekends?", pron: "duu yuu kuk voorm suup foor yoor ELdırli NEYbırz on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Is the homemade soup delicious for your elderly neighbors?", pron: "iz dı HOUMmeyd suup dıLİşıs foor yoor ELdırli NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Ev yapımı çorba yaşlı komşuların için lezzetli mi?' (isim/durum) yapısıdır; 'delicious' sıfat olduğu için 'Is' ile kurulur." },
+      { en: "You cook warm soup for your elderly neighbors on weekends?", pron: "yuu kuk voorm suup foor yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you cook warm soup for your elderly neighbors on weekends?", pron: "did yuu kuk voorm suup foor yoor ELdırli NEYbırz on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('pişirir misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'cook' (pişirmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Cook' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'delicious'.",
+    expUA: "«Cook» (вари&#769;ти/готува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «delicious»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü fidan dikme şenliği çok neşeliydi.",
+    ua: "Вчо&#769;рашнє свя&#769;то поса&#769;дки са&#769;джанців було&#769; ду&#769;же ве&#769;селим.",
+    uaPron: "VÇOraşnye SVYAto poSADkı SAdjantsiv buLO DUje VEselım",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's sapling-planting festival very joyful.", pron: "YESTırdeyz SEPling-PLENting FEStıvıl VEri COYfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'joyful' (neşeli) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Families planted young saplings together yesterday.", pron: "FEMıliz PLENtıd yang SEPlingz təGEdır YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Aileler dün birlikte genç fidanlar dikti' (fiil/geçmiş) yapısıdır; 'plant' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's sapling-planting festival did very joyful.", pron: "YESTırdeyz SEPling-PLENting FEStıvıl did VEri COYfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'joyful' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's sapling-planting festival was very joyful.", pron: "YESTırdeyz SEPling-PLENting FEStıvıl vaz VEri COYfıl", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's sapling-planting festival is very joyful.", pron: "YESTırdeyz SEPling-PLENting FEStıvıl iz VEri COYfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's festival / neşeliydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'joyful' (neşeli) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's sapling-planting festival') ile 'was' kullanılır.",
+    expEN: "'Joyful' is an adjective, so past description with 'festival' requires 'was'.",
+    expUA: "«Joyful» (ве&#769;селим) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «festival» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O komşularının ricasını asla unutmaz.",
+    ua: "Вона&#769; ніко&#769;ли не забува&#769;є проха&#769;ння свої&#769;х сусі&#769;дів.",
+    uaPron: "voNA niKOlɪ ne zabuVAye proHANnya svoYİH suSİdiv",
+    correctIndex: 0,
+    options: [
+      { en: "She never forgets her neighbors' request.", pron: "şii NEvır fırGETS hör NEYbırz rıKVEST", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never forget her neighbors' request.", pron: "şii iz NEvır fırGET hör NEYbırz rıKVEST", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'forget' (unutmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always helpful to her neighbors.", pron: "şii iz OOLveyz HELPfıl tuu hör NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O komşularına karşı her zaman yardımseverdir' (isim/durum) yapısıdır; 'helpful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never forget her neighbors' request.", pron: "şii NEvır fırGET hör NEYbırz rıKVEST", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('forgets') eklenmelidir." },
+      { en: "She did not forget her neighbor's request yesterday.", pron: "şii did nat fırGET hör NEYbırz rıKVEST YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel özenini ('asla unutmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'forget' (unutmak) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Forget' is an action verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Forget» (забува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Kışlık battaniyeler ihtiyaç sahiplerine dağıtıldı (dağıtılmış durumda).",
+    ua: "Зимо&#769;ві ко&#769;вдри ро&#769;здані нужде&#769;нним.",
+    uaPron: "zıMOvi KOVdrı ROzdanı nujDENnım",
+    correctIndex: 2,
+    options: [
+      { en: "The winter blankets distributed to people in need.", pron: "dı VİNtır BLENkıts dısTRİByutıd tuu Pİİpıl in niid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Battaniyelerin şu anki dağıtılmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'distributed' edilgen durum kuramaz." },
+      { en: "Volunteers distributed the winter blankets to families.", pron: "volənTİİRZ dısTRİByutıd dı VİNtır BLENkıts tuu FEMıliz", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler kışlık battaniyeleri ailelere dağıttı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The winter blankets are distributed to people in need.", pron: "dı VİNtır BLENkıts aar dısTRİByutıd tuu Pİİpıl in niid", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The winter blankets do distributed to people in need.", pron: "dı VİNtır BLENkıts duu dısTRİByutıd tuu Pİİpıl in niid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The winter blankets were distributed to people in need.", pron: "dı VİNtır BLENkıts vöör dısTRİByutıd tuu Pİİpıl in niid", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle battaniyelerin şu anki dağıtılmış durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Battaniyelerin mevcut dağıtılmış durumunu ifade ederken 'The winter blankets are distributed' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers distributed the winter blankets' olurdu.",
+    expEN: "'The winter blankets are distributed' expresses a current state using 'be + V3', unlike the active verb 'distributed'.",
+    expUA: "«The winter blankets are distributed» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Volunteers distributed the winter blankets»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Karşılıklı anlayış her toplumda barışı korur.",
+    ua: "Взаєморозумі&#769;ння зберіга&#769;є мир у ко&#769;жному суспі&#769;льстві.",
+    uaPron: "vzayemorozuMİNnya zberiHAye mır u KOJnomu susPİLstvi",
+    correctIndex: 1,
+    options: [
+      { en: "Mutual understanding is preserve peace in every society.", pron: "MYUUçuıl andırSTENding iz prıZÖRV piis in EVri səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'preserve' (korumak/sürdürmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Mutual understanding preserves peace in every society.", pron: "MYUUçuıl andırSTENding prıZÖRVZ piis in EVri səSAYıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Peace is secure in an understanding society.", pron: "piis iz sıKYUUR in en andırSTENding səSAYıti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Anlayışlı bir toplumda barış güvendedir' (isim/durum) yapısıdır; 'secure' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Mutual understanding preserve peace in every society.", pron: "MYUUçuıl andırSTENding prıZÖRV piis in EVri səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Mutual understanding') ile fiile '-s' takısı ('preserves') eklenmelidir." },
+      { en: "Mutual understanding preserved peace in every society.", pron: "MYUUçuıl andırSTENding prıZÖRVD piis in EVri səSAYıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal gerçeği ('barışı korur') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'preserve' (korumak) bir fiildir; tekil özne ('Mutual understanding') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Preserve' is a verb taking '-s' with 'mutual understanding' without 'is', unlike the adjective 'secure'.",
+    expUA: "«Preserve» (зберіга&#769;ти) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «secure»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların yeni toplum merkezi tüm yaşlılar için erişilebilir.",
+    ua: "Ї&#769;хній нови&#769;й грома&#769;дський центр досту&#769;пний для всіх лі&#769;тніх люде&#769;й.",
+    uaPron: "YİHniy noVIY hroMADskıy tsentr dosTUPnıy dlya vsih LİTnih lyuDEY",
+    correctIndex: 4,
+    options: [
+      { en: "Their new community center accessible to all elderly people.", pron: "deer nyuu kəMYUUnıti SENtır ekSESıbıl tuu ool ELdırli Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'accessible' (erişilebilir) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Elderly residents enjoy social activities in this center.", pron: "ELdırli REzıdınts inCOY SOUşıl ekTİvıtiz in dis SENtır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yaşlı sakinler bu merkezde sosyal etkinliklerin tadını çıkarır' (fiil/eylem) yapısıdır; 'enjoy' fiil olduğu için 'is' almaz." },
+      { en: "Their new community center does accessible to all elderly people.", pron: "deer nyuu kəMYUUnıti SENtır daz ekSESıbıl tuu ool ELdırli Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'accessible' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their new community center was accessible to all elderly people.", pron: "deer nyuu kəMYUUnıti SENtır vaz ekSESıbıl tuu ool ELdırli Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle merkezin şu anki durumunu ('erişilebilir') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their new community center is accessible to all elderly people.", pron: "deer nyuu kəMYUUnıti SENtır iz ekSESıbıl tuu ool ELdırli Pİİpıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'accessible' (erişilebilir) bir sıfat olduğu için tekil özne ('Their new community center') ile 'is' kullanılarak kurulur.",
+    expEN: "'Accessible' is an adjective, so 'is' is mandatory with the singular noun 'center'.",
+    expUA: "«Accessible» (досту&#769;пний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Samimi bir gülümseme insanlar arasındaki buzları eritir.",
+    ua: "Щи&#769;ра усмі&#769;шка то&#769;пить лід між людьми&#769;.",
+    uaPron: "ŞÇIra USmişka TOpıt lid mij lyudMI",
+    correctIndex: 0,
+    options: [
+      { en: "A sincere smile melts the ice between people.", pron: "ə sınSİİR smayl melts dı ays bıtVİİN Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "A sincere smile is melt the ice between people.", pron: "ə sınSİİR smayl iz melt dı ays bıtVİİN Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'melt' (eritmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Conversations are warmer after a sincere smile.", pron: "konvırSEYşınz aar VOORmır EFtır ə sınSİİR smayl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Samimi bir gülümsemeden sonra sohbetler daha sıcaktır' (isim/durum) yapısıdır; 'warmer' sıfat olduğu için 'are' ile kurulur." },
+      { en: "A sincere smile melt the ice between people.", pron: "ə sınSİİR smayl melt dı ays bıtVİİN Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('A sincere smile') ile fiile '-s' takısı ('melts') eklenmelidir." },
+      { en: "A sincere smile melted the ice between people.", pron: "ə sınSİİR smayl MELtıd dı ays bıtVİİN Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani etkiyi ('buzları eritir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'melt' (eritmek) bir eylem fiilidir; tekil özne ('A sincere smile') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Melt' is an action verb taking '-s' with 'a sincere smile' without 'is'.",
+    expUA: "«Melt» (топи&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 115 (1377 - 1388) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle terzimiz çok titiz ve güler yüzlü.",
+    ua: "Наш місце&#769;вий краве&#769;ць ду&#769;же акура&#769;тний і приві&#769;тний.",
+    uaPron: "naş misTSEvıy kraVETS DUje akuRATnıy i prıVİTnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local tailor very careful and friendly.", pron: "aur LOUkıl TEYlır VEri KEERfıl end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'careful' (titiz/dikkatli) ve 'friendly' (güler yüzlü) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local tailor is very careful and friendly.", pron: "aur LOUkıl TEYlır iz VEri KEERfıl end FRENDli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local tailor mends old coats neatly.", pron: "aur LOUkıl TEYlır mendz ould kouts NİİTli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle terzimiz eski paltoları düzgünce onarır' (fiil/eylem) yapısıdır; 'mend' fiil olduğu için 'is' almaz." },
+      { en: "Our local tailor does very careful and friendly.", pron: "aur LOUkıl TEYlır daz VEri KEERfıl end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'careful' ve 'friendly' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local tailor was very careful and friendly.", pron: "aur LOUkıl TEYlır vaz VEri KEERfıl end FRENDli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle terzinin şu anki niteliğini ('çok titiz ve güler yüzlü') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'careful' ve 'friendly' sıfat olduğu için tekil özne ('Our local tailor') ile 'is' kullanılarak kurulur.",
+    expEN: "'Careful' and 'friendly' are adjectives, so 'is' is mandatory with the singular subject 'our local tailor'.",
+    expUA: "«Careful» і «friendly» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah bahçedeki kedilere süt veririm.",
+    ua: "Я даю&#769; молоко&#769; кота&#769;м у саду&#769; щора&#769;нку.",
+    uaPron: "ya daYU moloKO koTAM u saDU şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am give milk to the cats in the garden every morning.", pron: "ay em giv milk tuu dı kets in dı GAARdın EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'give' (vermek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Warm milk is in the small bowl every morning.", pron: "voorm milk iz in dı smool boul EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah küçük kasede ılık süt vardır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
+      { en: "I do give milk to the cats in the garden every morning.", pron: "ay duu giv milk tuu dı kets in dı GAARdın EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I give milk to the cats in the garden every morning.", pron: "ay giv milk tuu dı kets in dı GAARdın EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I gave milk to the cats in the garden every morning.", pron: "ay geyv milk tuu dı kets in dı GAARdın EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('veririm') bildirdiği için geçmiş zaman ('gave') yanlıştır." }
+    ],
+    expTR: "'give' (vermek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Give' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Give» (дава&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak çaydanlık ocağın üstünde.",
+    ua: "Гаря&#769;чий ча&#769;йник на плиті&#769;.",
+    uaPron: "haRYAçıy ÇAYnık na plıTİ",
+    correctIndex: 0,
+    options: [
+      { en: "The hot teapot is on the stove.", pron: "dı hot Tİİpot iz on dı stouv", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The hot teapot on the stove.", pron: "dı hot Tİİpot on dı stouv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'is' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Grandpa brews herbal tea on the stove.", pron: "GRENDpaa bruuz HÖRbl tii on dı stouv", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Büyükbaba ocakta bitki çayı demler' (fiil/eylem) yapısıdır; 'brew' fiil olduğu için 'is' almaz." },
+      { en: "The hot teapot does on the stove.", pron: "dı hot Tİİpot daz on dı stouv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the stove') 'does' yardımcı fiili kullanılmaz." },
+      { en: "The hot teapot was on the stove.", pron: "dı hot Tİİpot vaz on dı stouv", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çaydanlığın şu anki konumunu ('ocağın üstünde') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'on the stove' yer bildirdiği için tekil özne ('The hot teapot') ile 'is' kullanılarak kurulur.",
+    expEN: "'On the stove' indicates location, requiring 'is' with the singular noun 'teapot'.",
+    expUA: "«On the stove» (на плиті&#769;) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Gönüllü komşularımıza minnettarlık duyuyoruz.",
+    ua: "Ми ціну&#769;ємо на&#769;ших сусі&#769;дів-волонте&#769;рів.",
+    uaPron: "mı tsiNUyemo NAşıh suSİdiv-volonTEriv",
+    correctIndex: 2,
+    options: [
+      { en: "We are appreciate our volunteer neighbors.", pron: "vii aar əPRİİşi-eyt aur volənTİİR NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'appreciate' (takdir etmek/minnettar olmak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our volunteer neighbors are always generous.", pron: "aur volənTİİR NEYbırz aar OOLveyz CENırıs", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Gönüllü komşularımız her zaman cömerttir' (isim/durum) yapısıdır; 'generous' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We appreciate our volunteer neighbors.", pron: "vii əPRİİşi-eyt aur volənTİİR NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are appreciating our volunteer neighbors.", pron: "vii aar əPRİİşi-eyting aur volənTİİR NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'appreciate' soyut bir duygu/takdir fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We appreciated our volunteer neighbors.", pron: "vii əPRİİşi-eytıd aur volənTİİR NEYbırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki takdiri ('minnettarlık duyuyoruz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'appreciate' (takdir etmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Appreciate' is a stative verb used directly without 'are'.",
+    expUA: "«Appreciate» (цінува&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni doğa parkı çok huzurlu ve temiz.",
+    ua: "Цей нови&#769;й приро&#769;дний парк ду&#769;же спокі&#769;йний і чи&#769;стий.",
+    uaPron: "tsey noVIY prıRODnıy park DUje spoKİYnıy i ÇIStıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new nature park very peaceful and clean.", pron: "dis nyuu NEYçır paark VEri PİİSfıl end kliin", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'peaceful' (huzurlu) ve 'clean' (temiz) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Families enjoy quiet walks in this nature park.", pron: "FEMıliz inCOY KVAYıt vooks in dis NEYçır paark", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Aileler bu doğa parkında sessiz yürüyüşlerin tadını çıkarır' (fiil/eylem) yapısıdır; 'enjoy' fiil olduğu için 'is' almaz." },
+      { en: "This new nature park does very peaceful and clean.", pron: "dis nyuu NEYçır paark daz VEri PİİSfıl end kliin", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'peaceful' ve 'clean' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new nature park was very peaceful and clean.", pron: "dis nyuu NEYçır paark vaz VEri PİİSfıl end kliin", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle parkın şu anki durumunu ('çok huzurlu ve temiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new nature park is very peaceful and clean.", pron: "dis nyuu NEYçır paark iz VEri PİİSfıl end kliin", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'peaceful' ve 'clean' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Peaceful' and 'clean' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Peaceful» і «clean» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları yaşlı komşularının evini temizler misin?",
+    ua: "Ти прибира&#769;єш у будин&#769;ку свої&#769;х лі&#769;тніх сусі&#769;дів на вихідни&#769;х?",
+    uaPron: "tı prıbıRAyeş u buDINku svoYİH LİTnih suSİdiv na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you clean your elderly neighbors' house on weekends?", pron: "aar yuu kliin yoor ELdırli NEYbırz haus on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'clean' burada 'temizlemek' anlamında bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you clean your elderly neighbors' house on weekends?", pron: "duu yuu kliin yoor ELdırli NEYbırz haus on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Is your elderly neighbors' house tidy on weekends?", pron: "iz yoor ELdırli NEYbırz haus TAYdi on VİİKendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hafta sonları yaşlı komşularının evi düzenli midir?' (isim/durum) yapısıdır; 'tidy' sıfat olduğu için 'Is' ile kurulur." },
+      { en: "You clean your elderly neighbors' house on weekends?", pron: "yuu kliin yoor ELdırli NEYbırz haus on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you clean your elderly neighbors' house on weekends?", pron: "did yuu kliin yoor ELdırli NEYbırz haus on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('temizler misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'clean' (temizlemek) burada bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Clean' functions as an action verb here requiring 'Do' in present simple questions, unlike the adjective 'tidy'.",
+    expUA: "«Clean» (прибира&#769;ти) тут є дієсло&#769;вом ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «tidy»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü gönüllü koşusu çok heyecan vericiydi.",
+    ua: "Вчо&#769;рашній благоді&#769;йний забі&#769;г був ду&#769;же захо&#769;пливим.",
+    uaPron: "VÇOraşniy blahoDİYnıy zaBİH buv DUje zaHOplıvım",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's charity run very exciting.", pron: "YESTırdeyz ÇERıti ran VEri ikSAYting", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'exciting' (heyecan verici) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Hundreds of runners supported the local hospital yesterday.", pron: "HANDrıdz ov RAnırz səPOORtıd dı LOUkıl HOSpitıl YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yüzlerce koşucu dün mahalle hastanesine destek oldu' (fiil/geçmiş) yapısıdır; 'support' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's charity run did very exciting.", pron: "YESTırdeyz ÇERıti ran did VEri ikSAYting", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'exciting' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's charity run was very exciting.", pron: "YESTırdeyz ÇERıti ran vaz VEri ikSAYting", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's charity run is very exciting.", pron: "YESTırdeyz ÇERıti ran iz VEri ikSAYting", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's run / heyecan vericiydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'exciting' (heyecan verici) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's charity run') ile 'was' kullanılır.",
+    expEN: "'Exciting' is an adjective, so past description with 'charity run' requires 'was'.",
+    expUA: "«Exciting» (захо&#769;пливим) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «charity run» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O yeni komşularına yardım etmeyi asla ihmal etmez.",
+    ua: "Він ніко&#769;ли не не&#769;хтує допомо&#769;гою нови&#769;м сусі&#769;дам.",
+    uaPron: "vin niKOlɪ ne NEHtuye dopoMOhoyu noVIM suSİdam",
+    correctIndex: 0,
+    options: [
+      { en: "He never neglects helping his new neighbors.", pron: "hii NEvır nıGLEKTS HELping hiz nyuu NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is never neglect helping his new neighbors.", pron: "hii iz NEvır nıGLEKT HELping hiz nyuu NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'neglect' (ihmal etmek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He is always welcoming to his new neighbors.", pron: "hii iz OOLveyz VELkıming tuu hiz nyuu NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O yeni komşularına karşı her zaman misafirperverdir' (isim/durum) yapısıdır; 'welcoming' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never neglect helping his new neighbors.", pron: "hii NEvır nıGLEKT HELping hiz nyuu NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('neglects') eklenmelidir." },
+      { en: "He did not neglect his neighbor yesterday.", pron: "hii did nat nıGLEKT hiz NEYbır YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel yardımseverliğini ('asla ihmal etmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'neglect' (ihmal etmek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Neglect' is an action verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Neglect» (не&#769;хтувати) — дієсло&#769;во ді&#769;ї, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Sıcak yemekler gönüllüler tarafından yaşlılara servis edildi (servis edilmiş durumda).",
+    ua: "Гаря&#769;чі стра&#769;ви пода&#769;ні лі&#769;тнім лю&#769;дям волонте&#769;рами.",
+    uaPron: "haRYAçi STRAvı poDAni LİTnim LYUdyam volonTEramı",
+    correctIndex: 2,
+    options: [
+      { en: "The hot meals served to the elderly by volunteers.", pron: "dı hot miilz sörvd tuu dı ELdırli bay volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yemeklerin şu anki servis edilmiş durumu anlatılıyor; 'are' yardımcı fiili olmadan 'served' edilgen durum kuramaz." },
+      { en: "Volunteers served the hot meals to the elderly warmly.", pron: "volənTİİRZ sörvd dı hot miilz tuu dı ELdırli VOORMli", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler yaşlılara sıcak yemekleri sıcak bir şekilde servis etti' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The hot meals are served to the elderly by volunteers.", pron: "dı hot miilz aar sörvd tuu dı ELdırli bay volənTİİRZ", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The hot meals do served to the elderly by volunteers.", pron: "dı hot miilz duu sörvd tuu dı ELdırli bay volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The hot meals were served to the elderly by volunteers.", pron: "dı hot miilz vöör sörvd tuu dı ELdırli bay volənTİİRZ", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle yemeklerin şu anki servis edilmiş durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Yemeklerin mevcut servis edilmiş durumunu ifade ederken 'The hot meals are served' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers served the hot meals' olurdu.",
+    expEN: "'The hot meals are served' expresses a current state using 'be + V3', unlike the active verb 'served'.",
+    expUA: "«The hot meals are served» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Volunteers served the hot meals»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Sabır insanlar arasındaki anlaşmazlıkları yatıştırır.",
+    ua: "Терпі&#769;ння заспоко&#769;ює супере&#769;чки між людьми&#769;.",
+    uaPron: "terPİNnya zaspoKOyuye supeREÇkı mij lyudMI",
+    correctIndex: 1,
+    options: [
+      { en: "Patience is calm disagreements among people.", pron: "PEYşıns iz kaam disəGRİİmınts əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'calm' (yatıştırmak/sakinleştirmek) burada fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Patience calms disagreements among people.", pron: "PEYşıns kaamz disəGRİİmınts əMANG Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Discussions are calmer when people remain patient.", pron: "dısKAşınz aar KAAMır ven Pİİpıl rıMEYN PEYşınt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar sabırlı kaldığında tartışmalar daha sakindir' (isim/durum) yapısıdır; 'calmer' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Patience calm disagreements among people.", pron: "PEYşıns kaam disəGRİİmınts əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Patience') ile fiile '-s' takısı ('calms') eklenmelidir." },
+      { en: "Patience calmed disagreements among people.", pron: "PEYşıns kaamd disəGRİİmınts əMANG Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani etkiyi ('yatıştırır') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'calm' (yatıştırmak) burada bir fiildir; tekil özne ('Patience') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Calm' functions as a verb here taking '-s' with 'patience' without 'is', unlike the adjective 'calmer'.",
+    expUA: "«Calm» (заспоко&#769;ювати) тут є дієсло&#769;вом без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «calmer»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle okuma bahçesi tüm ziyaretçiler için huzurlu.",
+    ua: "Ї&#769;хній місце&#769;вий сад для чита&#769;ння спокі&#769;йний для всіх відві&#769;дувачів.",
+    uaPron: "YİHniy misTSEvıy sad dlya çıTANnya spoKİYnıy dlya vsih vidVİduvaçiv",
+    correctIndex: 4,
+    options: [
+      { en: "Their local reading garden peaceful for all visitors.", pron: "deer LOUkıl Rİİding GAARdın PİİSfıl foor ool Vİzitırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'peaceful' (huzurlu) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Visitors enjoy quiet afternoons in this reading garden.", pron: "Vİzitırz inCOY KVAYıt eftırNUUNZ in dis Rİİding GAARdın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Ziyaretçiler bu okuma bahçesinde sakin öğleden sonralarının tadını çıkarır' (fiil/eylem) yapısıdır; 'enjoy' fiil olduğu için 'is' almaz." },
+      { en: "Their local reading garden does peaceful for all visitors.", pron: "deer LOUkıl Rİİding GAARdın daz PİİSfıl foor ool Vİzitırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'peaceful' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their local reading garden was peaceful for all visitors.", pron: "deer LOUkıl Rİİding GAARdın vaz PİİSfıl foor ool Vİzitırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bahçenin şu anki atmosferini ('huzurlu') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their local reading garden is peaceful for all visitors.", pron: "deer LOUkıl Rİİding GAARdın iz PİİSfıl foor ool Vİzitırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'peaceful' (huzurlu) bir sıfat olduğu için tekil özne ('Their local reading garden') ile 'is' kullanılarak kurulur.",
+    expEN: "'Peaceful' is an adjective, so 'is' is mandatory with the singular noun 'garden'.",
+    expUA: "«Peaceful» (спокі&#769;йний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Yardımseverlik toplumdaki dayanışma duygusunu güçlendirir.",
+    ua: "Добрози&#769;чливість змі&#769;цнює почуття&#769; соліда&#769;рності в грома&#769;ді.",
+    uaPron: "dobroZIÇlıvist ZMİTsnyuye poçutTYA soliDARnosti v hroMAdi",
+    correctIndex: 0,
+    options: [
+      { en: "Helpfulness strengthens the sense of solidarity in the community.", pron: "HELPfılnıs STRENGtınz dı sens ov solıDERıti in dı kəMYUUnıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Helpfulness is strengthen the sense of solidarity in the community.", pron: "HELPfılnıs iz STRENGtın dı sens ov solıDERıti in dı kəMYUUnıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'strengthen' (güçlendirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Solidarity is much stronger in a helpful community.", pron: "solıDERıti iz maç STRONGgır in ə HELPfıl kəMYUUnıti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yardımsever bir toplumda dayanışma çok daha güçlüdür' (isim/durum) yapısıdır; 'stronger' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Helpfulness strengthen the sense of solidarity in the community.", pron: "HELPfılnıs STRENGtın dı sens ov solıDERıti in dı kəMYUUnıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Helpfulness') ile fiile '-s' takısı ('strengthens') eklenmelidir." },
+      { en: "Helpfulness strengthened the sense of solidarity in the community.", pron: "HELPfılnıs STRENGtınd dı sens ov solıDERıti in dı kəMYUUnıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('güçlendirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'strengthen' (güçlendirmek) bir eylem fiilidir; tekil özne ('Helpfulness') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Strengthen' is an action verb taking '-s' with 'helpfulness' without 'is'.",
+    expUA: "«Strengthen» (змі&#769;цнювати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 116 (1389 - 1400) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle marangozumuz çok yetenekli ve nazik.",
+    ua: "Наш місце&#769;вий те&#769;сля ду&#769;же таланови&#769;тий і вві&#769;чливий.",
+    uaPron: "naş misTSEvıy TESlya DUje talanoVItıy i VVİÇlıvıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local carpenter very talented and polite.", pron: "aur LOUkıl KAARpıntır VEri TElıntıd end pəLAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'talented' (yetenekli) ve 'polite' (nazik) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local carpenter is very talented and polite.", pron: "aur LOUkıl KAARpıntır iz VEri TElıntıd end pəLAYT", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local carpenter repairs wooden benches for the park.", pron: "aur LOUkıl KAARpıntır rıPEERZ VUdın BENçız foor dı paark", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle marangozumuz park için ahşap bankları onarır' (fiil/eylem) yapısıdır; 'repair' fiil olduğu için 'is' almaz." },
+      { en: "Our local carpenter does very talented and polite.", pron: "aur LOUkıl KAARpıntır daz VEri TElıntıd end pəLAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'talented' ve 'polite' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local carpenter was very talented and polite.", pron: "aur LOUkıl KAARpıntır vaz VEri TElıntıd end pəLAYT", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle marangozun şu anki niteliğini ('çok yetenekli ve nazik') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'talented' ve 'polite' sıfat olduğu için tekil özne ('Our local carpenter') ile 'is' kullanılarak kurulur.",
+    expEN: "'Talented' and 'polite' are adjectives, so 'is' is mandatory with the singular subject 'our local carpenter'.",
+    expUA: "«Talented» і «polite» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah bahçedeki kirpilere taze su bırakırım.",
+    ua: "Я залиша&#769;ю сві&#769;жу во&#769;ду для їжакі&#769;в у саду&#769; щора&#769;нку.",
+    uaPron: "ya zalıŞAyu SVİju VOdu dlya yijaKİV u saDU şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am leave fresh water for the hedgehogs in the garden every morning.", pron: "ay em liiv freş VOOtır foor dı HEChogz in dı GAARdın EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'leave' (bırakmak) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Clean water is near the bushes every morning.", pron: "kliin VOOtır iz niir dı BUşız EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah çalıların yanında temiz su vardır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
+      { en: "I do leave fresh water for the hedgehogs in the garden every morning.", pron: "ay duu liiv freş VOOtır foor dı HEChogz in dı GAARdın EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I leave fresh water for the hedgehogs in the garden every morning.", pron: "ay liiv freş VOOtır foor dı HEChogz in dı GAARdın EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I left fresh water for the hedgehogs in the garden every morning.", pron: "ay left freş VOOtır foor dı HEChogz in dı GAARdın EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('bırakırım') bildirdiği için geçmiş zaman ('left') yanlıştır." }
+    ],
+    expTR: "'leave' (bırakmak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Leave' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Leave» (залиша&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak örgü atkılar ahşap sandıkta.",
+    ua: "Те&#769;плі в'я&#769;зані ша&#769;рфи у дерев'я&#769;ній скри&#769;ні.",
+    uaPron: "TEPli VYAzani ŞARfı u derevYAniy SKRİni",
+    correctIndex: 0,
+    options: [
+      { en: "The warm knitted scarves are in the wooden chest.", pron: "dı voorm Nİtıd skaarvz aar in dı VUdın çest", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The warm knitted scarves in the wooden chest.", pron: "dı voorm Nİtıd skaarvz in dı VUdın çest", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Grandma knits warm scarves for the children.", pron: "GRENDmaa nits voorm skaarvz foor dı ÇİLdrın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Büyükanne çocuklar için sıcak atkılar örer' (fiil/eylem) yapısıdır; 'knit' fiil olduğu için 'are' almaz." },
+      { en: "The warm knitted scarves do in the wooden chest.", pron: "dı voorm Nİtıd skaarvz duu in dı VUdın çest", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the wooden chest') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The warm knitted scarves were in the wooden chest.", pron: "dı voorm Nİtıd skaarvz vöör in dı VUdın çest", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle atkıların şu anki konumunu ('ahşap sandıkta') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'in the wooden chest' yer bildirdiği için çoğul özne ('The warm knitted scarves') ile 'are' kullanılarak kurulur.",
+    expEN: "'In the wooden chest' indicates location, requiring 'are' with the plural noun 'scarves'.",
+    expUA: "«In the wooden chest» (у дерев'я&#769;ній скри&#769;ні) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Yaşlı büyüklerimizi her zaman dikkatle dinleriz.",
+    ua: "Ми завжди&#769; ува&#769;жно слу&#769;хаємо на&#769;ших ста&#769;рших.",
+    uaPron: "mı zavjDI uVAjno SLUhayemo NAşıh STARşıh",
+    correctIndex: 2,
+    options: [
+      { en: "We are always listen carefully to our elders.", pron: "vii aar OOLveyz Lİsın KEERfıli tuu aur ELdırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'listen' (dinlemek) bir eylem fiilidir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our elders are full of wisdom and kindness.", pron: "aur ELdırz aar ful ov VİZdım end KAYNDnıs", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yaşlı büyüklerimiz bilgelik ve iyilik doludur' (isim/durum) yapısıdır; 'full' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We always listen carefully to our elders.", pron: "vii OOLveyz Lİsın KEERfıli tuu aur ELdırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We do always listen carefully to our elders.", pron: "vii duu OOLveyz Lİsın KEERfıli tuu aur ELdırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "We always listened carefully to our elders.", pron: "vii OOLveyz Lİsınd KEERfıli tuu aur ELdırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel tutumu ('her zaman dinleriz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'listen' (dinlemek) bir eylem fiilidir; geniş zamanda 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Listen' is an action verb used directly in the present simple without 'are'.",
+    expUA: "«Listen» (слу&#769;хати) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni mahalle fırını çok sıcak ve davetkar.",
+    ua: "Ця нова&#769; місце&#769;ва пека&#769;рня ду&#769;же те&#769;пла і гости&#769;нна.",
+    uaPron: "tsya noVA misTSEva peKARnya DUje TEpla i hosTINna",
+    correctIndex: 4,
+    options: [
+      { en: "This new neighborhood bakery very warm and welcoming.", pron: "dis nyuu NEYbırhud BEYkıri VEri voorm end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'warm' (sıcak) ve 'welcoming' (davetkar) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Bakers offer fresh bread to neighbors every morning.", pron: "BEYkırz Ofır freş bred tuu NEYbırz EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Fırıncılar her sabah komşulara taze ekmek sunar' (fiil/eylem) yapısıdır; 'offer' fiil olduğu için 'is' almaz." },
+      { en: "This new neighborhood bakery does very warm and welcoming.", pron: "dis nyuu NEYbırhud BEYkıri daz VEri voorm end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'warm' ve 'welcoming' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new neighborhood bakery was very warm and welcoming.", pron: "dis nyuu NEYbırhud BEYkıri vaz VEri voorm end VELkıming", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle fırının şu anki durumunu ('çok sıcak ve davetkar') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new neighborhood bakery is very warm and welcoming.", pron: "dis nyuu NEYbırhud BEYkıri iz VEri voorm end VELkıming", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'warm' ve 'welcoming' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Warm' and 'welcoming' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Warm» і «welcoming» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Yaşlı komşularının ağır alışveriş poşetlerini taşır mısın?",
+    ua: "Ти но&#769;сиш важкі&#769; су&#769;мки з поку&#769;пками свої&#769;х лі&#769;тніх сусі&#769;дів?",
+    uaPron: "tı NOsış vajKİ SUMkı z poKUPkamı svoYİH LİTnih suSİdiv",
+    correctIndex: 1,
+    options: [
+      { en: "Are you carry your elderly neighbors' heavy shopping bags?", pron: "aar yuu KERi yoor ELdırli NEYbırz HEvi ŞOping begz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'carry' (taşımak) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you carry your elderly neighbors' heavy shopping bags?", pron: "duu yuu KERi yoor ELdırli NEYbırz HEvi ŞOping begz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the shopping bags heavy for your elderly neighbors?", pron: "aar dı ŞOping begz HEvi foor yoor ELdırli NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Alışveriş poşetleri yaşlı komşuların için ağır mı?' (isim/durum) yapısıdır; 'heavy' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You carry your elderly neighbors' heavy shopping bags?", pron: "yuu KERi yoor ELdırli NEYbırz HEvi ŞOping begz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you carry your elderly neighbors' heavy shopping bags?", pron: "did yuu KERi yoor ELdırli NEYbırz HEvi ŞOping begz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir davranışı ('taşır mısın') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'carry' (taşımak) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Carry' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'heavy'.",
+    expUA: "«Carry» (носи&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «heavy»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü gönüllü sahil temizliği çok başarılıydı.",
+    ua: "Вчо&#769;рашнє волонте&#769;рське прибира&#769;ння пля&#769;жу було&#769; ду&#769;же успі&#769;шним.",
+    uaPron: "VÇOraşnye volonTERske prıbıRANnya PLYAju buLO DUje usPİŞnım",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's volunteer beach cleanup very successful.", pron: "YESTırdeyz volənTİİR biiç KLİİNap VEri sıkSESfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'successful' (başarılı) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Volunteers collected plastic bottles along the beach yesterday.", pron: "volənTİİRZ kəLEKtıd PLEStik BOtılz əLONG dı biiç YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler dün sahil boyunca plastik şişeleri topladı' (fiil/geçmiş) yapısıdır; 'collect' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's volunteer beach cleanup did very successful.", pron: "YESTırdeyz volənTİİR biiç KLİİNap did VEri sıkSESfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'successful' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's volunteer beach cleanup was very successful.", pron: "YESTırdeyz volənTİİR biiç KLİİNap vaz VEri sıkSESfıl", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's volunteer beach cleanup is very successful.", pron: "YESTırdeyz volənTİİR biiç KLİİNap iz VEri sıkSESfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's cleanup / başarılıydı') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'successful' (başarılı) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's volunteer beach cleanup') ile 'was' kullanılır.",
+    expEN: "'Successful' is an adjective, so past description with 'cleanup' requires 'was'.",
+    expUA: "«Successful» (успі&#769;шним) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «cleanup» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O yaşlı komşularını ziyaret etmeyi asla ertelemez.",
+    ua: "Він ніко&#769;ли не відклада&#769;є візи&#769;ти до лі&#769;тніх сусі&#769;дів.",
+    uaPron: "vin niKOlɪ ne vidklaDAye viZItı do LİTnih suSİdiv",
+    correctIndex: 0,
+    options: [
+      { en: "He never postpones visiting his elderly neighbors.", pron: "hii NEvır poustPOUNZ Vİziting hiz ELdırli NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is never postpone visiting his elderly neighbors.", pron: "hii iz NEvır poustPOUN Vİziting hiz ELdırli NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'postpone' (ertelemek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He is always punctual for his visits.", pron: "hii iz OOLveyz PANKçuıl foor hiz Vİzits", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O ziyaretlerinde her zaman dakiktir' (isim/durum) yapısıdır; 'punctual' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never postpone visiting his elderly neighbors.", pron: "hii NEvır poustPOUN Vİziting hiz ELdırli NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('postpones') eklenmelidir." },
+      { en: "He did not postpone his visit yesterday.", pron: "hii did nat poustPOUN hiz Vİzit YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel özenini ('asla ertelemez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'postpone' (ertelemek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Postpone' is an action verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Postpone» (відклада&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Çocuk kitapları köy kütüphanesi için düzenlendi (düzenlenmiş durumda).",
+    ua: "Дитя&#769;чі книжки&#769; впорядко&#769;вані для сільсько&#769;ї бібліоте&#769;ки.",
+    uaPron: "dıTYAçi knıjKI vporyadKOvani dlya silSKOyi biblioTEkı",
+    correctIndex: 2,
+    options: [
+      { en: "The children's books arranged for the village library.", pron: "dı ÇİLdrınz buks əREYNCd foor dı Vİlıc LAYbreri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kitapların şu anki düzenlenmiş durumu anlatılıyor; 'are' yardımcı fiili olmadan 'arranged' edilgen durum kuramaz." },
+      { en: "Volunteers arranged the children's books on the shelves.", pron: "volənTİİRZ əREYNCd dı ÇİLdrınz buks on dı şelvz", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler çocuk kitaplarını raflara düzenledi' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The children's books are arranged for the village library.", pron: "dı ÇİLdrınz buks aar əREYNCd foor dı Vİlıc LAYbreri", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The children's books do arranged for the village library.", pron: "dı ÇİLdrınz buks duu əREYNCd foor dı Vİlıc LAYbreri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The children's books were arranged for the village library.", pron: "dı ÇİLdrınz buks vöör əREYNCd foor dı Vİlıc LAYbreri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kitapların şu anki düzenlenmiş durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Kitapların mevcut düzenlenmiş durumunu ifade ederken 'The children's books are arranged' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers arranged the children's books' olurdu.",
+    expEN: "'The children's books are arranged' expresses a current state using 'be + V3', unlike the active verb 'arranged'.",
+    expUA: "«The children's books are arranged» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Volunteers arranged the children's books»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Sabırlı rehberlik gençlerin özgüvenini artırır.",
+    ua: "Терпля&#769;че наста&#769;вництво підви&#769;щує впе&#769;вненість мо&#769;лоді.",
+    uaPron: "terpLYAçe naSTAVnıtstvo pidVIşçuye VPEvnenist MOlodi",
+    correctIndex: 1,
+    options: [
+      { en: "Patient mentorship is boost young people's confidence.", pron: "PEYşınt MENtoorşip iz buust yang Pİİpılz KONfıdıns", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'boost' (artırmak/yükseltmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Patient mentorship boosts young people's confidence.", pron: "PEYşınt MENtoorşip buusts yang Pİİpılz KONfıdıns", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Young people are more confident with patient mentorship.", pron: "yang Pİİpıl aar moor KONfıdınt vid PEYşınt MENtoorşip", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Gençler sabırlı rehberlikle daha özgüvenlidir' (isim/durum) yapısıdır; 'confident' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Patient mentorship boost young people's confidence.", pron: "PEYşınt MENtoorşip buust yang Pİİpılz KONfıdıns", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Patient mentorship') ile fiile '-s' takısı ('boosts') eklenmelidir." },
+      { en: "Patient mentorship boosted young people's confidence.", pron: "PEYşınt MENtoorşip BUUStıd yang Pİİpılz KONfıdıns", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir gelişim etkisini ('özgüvenini artırır') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'boost' (artırmak) bir eylem fiilidir; tekil özne ('Patient mentorship') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Boost' is an action verb taking '-s' with 'patient mentorship' without 'is', unlike the adjective 'confident'.",
+    expUA: "«Boost» (підви&#769;щувати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «confident»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle yemekhanesi tüm öğrenciler için ücretsiz.",
+    ua: "Ї&#769;хня місце&#769;ва їда&#769;льня безкошто&#769;вна для всіх студе&#769;нтів.",
+    uaPron: "YİHnya misTSEva yiDALnya bezkoşTOVna dlya vsih stuDENtiv",
+    correctIndex: 4,
+    options: [
+      { en: "Their neighborhood dining hall free for all students.", pron: "deer NEYbırhud DAYning hool frii foor ool STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' (ücretsiz) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Volunteers serve nutritious lunches to students every day.", pron: "volənTİİRZ sörv nyuuTRİşıs LANçız tuu STUUdınts EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler her gün öğrencilere besleyici öğle yemekleri sunar' (fiil/eylem) yapısıdır; 'serve' fiil olduğu için 'is' almaz." },
+      { en: "Their neighborhood dining hall does free for all students.", pron: "deer NEYbırhud DAYning hool daz frii foor ool STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their neighborhood dining hall was free for all students.", pron: "deer NEYbırhud DAYning hool vaz frii foor ool STUUdınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle yemekhanenin şu anki durumunu ('ücretsiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their neighborhood dining hall is free for all students.", pron: "deer NEYbırhud DAYning hool iz frii foor ool STUUdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'free' (ücretsiz) bir sıfat olduğu için tekil özne ('Their neighborhood dining hall') ile 'is' kullanılarak kurulur.",
+    expEN: "'Free' is an adjective, so 'is' is mandatory with the singular noun 'dining hall'.",
+    expUA: "«Free» (безкошто&#769;вна) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İçten bir teşekkür birinin yorgunluğunu hafifletir.",
+    ua: "Щи&#769;ра подя&#769;ка поле&#769;гшує чию&#769;сь вто&#769;му.",
+    uaPron: "ŞÇIra poDYAka poLEHşuye çıYUS VTOmu",
+    correctIndex: 0,
+    options: [
+      { en: "A heartfelt thank-you relieves someone's tiredness.", pron: "ə HAARTfelt tenk-yuu rıLİİVZ SAMvanz TAYırdnıs", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "A heartfelt thank-you is relieve someone's tiredness.", pron: "ə HAARTfelt tenk-yuu iz rıLİİV SAMvanz TAYırdnıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'relieve' (hafifletmek/rahatlatmak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "People feel energized after a heartfelt thank-you.", pron: "Pİİpıl fiil Enırcayzd EFtır ə HAARTfelt tenk-yuu", tag: "Fiil/Duyu", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'İnsanlar içten bir teşekkürden sonra enerjik hisseder' (fiil/duyu) yapısıdır; 'feel' fiil olduğu için 'are' almaz." },
+      { en: "A heartfelt thank-you relieve someone's tiredness.", pron: "ə HAARTfelt tenk-yuu rıLİİV SAMvanz TAYırdnıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('A heartfelt thank-you') ile fiile '-s' takısı ('relieves') eklenmelidir." },
+      { en: "A heartfelt thank-you relieved someone's tiredness.", pron: "ə HAARTfelt tenk-yuu rıLİİVD SAMvanz TAYırdnıs", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani etkiyi ('yorgunluğunu hafifletir') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'relieve' (hafifletmek) bir eylem fiilidir; tekil özne ('A heartfelt thank-you') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Relieve' is an action verb taking '-s' with 'a heartfelt thank-you' without 'is'.",
+    expUA: "«Relieve» (поле&#769;гшувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 117 (1401 - 1412) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle postacımız çok kibar ve dakik.",
+    ua: "Наш місце&#769;вий листоно&#769;ша ду&#769;же вві&#769;чливий і пунктуа&#769;льний.",
+    uaPron: "naş misTSEvıy lıstoNOşa DUje VVİÇlıvıy i punktuALnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local mail carrier very polite and punctual.", pron: "aur LOUkıl meyl KERi-ır VEri pəLAYT end PANKçuıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'polite' (kibar) ve 'punctual' (dakik) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local mail carrier is very polite and punctual.", pron: "aur LOUkıl meyl KERi-ır iz VEri pəLAYT end PANKçuıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local mail carrier delivers letters with a smile.", pron: "aur LOUkıl meyl KERi-ır dıLİvırz LEtırz vid ə smayl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle postacımız mektupları gülümseyerek teslim eder' (fiil/eylem) yapısıdır; 'deliver' fiil olduğu için 'is' almaz." },
+      { en: "Our local mail carrier does very polite and punctual.", pron: "aur LOUkıl meyl KERi-ır daz VEri pəLAYT end PANKçuıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'polite' ve 'punctual' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local mail carrier was very polite and punctual.", pron: "aur LOUkıl meyl KERi-ır vaz VEri pəLAYT end PANKçuıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle postacının şu anki niteliğini ('çok kibar ve dakik') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'polite' ve 'punctual' sıfat olduğu için tekil özne ('Our local mail carrier') ile 'is' kullanılarak kurulur.",
+    expEN: "'Polite' and 'punctual' are adjectives, so 'is' is mandatory with the singular subject 'our local mail carrier'.",
+    expUA: "«Polite» і «punctual» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah yaşlı teyzeme gazetesini götürürüm.",
+    ua: "Я прино&#769;шу газе&#769;ту мої&#769;й лі&#769;тній ті&#769;тці щора&#769;нку.",
+    uaPron: "ya prıNOşu haZEtu moYİY LİTniy TİTtsi şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am bring my elderly aunt her newspaper every morning.", pron: "ay em bring may ELdırli ent hör NUUSpeypır EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bring' (getirmek/götürmek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "The morning newspaper is on her table every day.", pron: "dı MOORning NUUSpeypır iz on hör TEYbıl EVri dey", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sabah gazetesi her gün onun masasındadır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
+      { en: "I do bring my elderly aunt her newspaper every morning.", pron: "ay duu bring may ELdırli ent hör NUUSpeypır EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I bring my elderly aunt her newspaper every morning.", pron: "ay bring may ELdırli ent hör NUUSpeypır EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I brought my elderly aunt her newspaper every morning.", pron: "ay broot may ELdırli ent hör NUUSpeypır EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('götürürüm') bildirdiği için geçmiş zaman ('brought') yanlıştır." }
+    ],
+    expTR: "'bring' (götürmek/getirmek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Bring' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Bring» (прино&#769;сити) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze meyve tabakları bahçe masasında.",
+    ua: "Тарі&#769;лки зі сві&#769;жими фру&#769;ктами на садо&#769;вому столі&#769;.",
+    uaPron: "taRİLkı zi SVİjımı FRUKtamı na saDOvomu stoLİ",
+    correctIndex: 0,
+    options: [
+      { en: "The fresh fruit plates are on the garden table.", pron: "dı freş fruut pleyts aar on dı GAARdın TEYbıl", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh fruit plates on the garden table.", pron: "dı freş fruut pleyts on dı GAARdın TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Mom serves fresh fruits to the guests in the garden.", pron: "mom sörvz freş fruuts tuu dı gests in dı GAARdın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Annem bahçede misafirlere taze meyveler ikram eder' (fiil/eylem) yapısıdır; 'serve' fiil olduğu için 'are' almaz." },
+      { en: "The fresh fruit plates do on the garden table.", pron: "dı freş fruut pleyts duu on dı GAARdın TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the garden table') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh fruit plates were on the garden table.", pron: "dı freş fruut pleyts vöör on dı GAARdın TEYbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle tabakların şu anki konumunu ('bahçe masasında') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the garden table' yer bildirdiği için çoğul özne ('The fresh fruit plates') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the garden table' indicates location, requiring 'are' with the plural noun 'plates'.",
+    expUA: "«On the garden table» (на садо&#769;вому столі&#769;) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Sabırlı öğretmenlerimizi çok takdir ederiz.",
+    ua: "Ми ду&#769;же ціну&#769;ємо на&#769;ших терпля&#769;чих учителі&#769;в.",
+    uaPron: "mı DUje tsiNUyemo NAşıh terpLYAçih uçıteLİV",
+    correctIndex: 2,
+    options: [
+      { en: "We are appreciate our patient teachers very much.", pron: "vii aar əPRİİşi-eyt aur PEYşınt Tİİçırz VEri maç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'appreciate' (takdir etmek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our patient teachers are always kind and helpful.", pron: "aur PEYşınt Tİİçırz aar OOLveyz kaynd end HELPfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sabırlı öğretmenlerimiz her zaman nazik ve yardımseverdir' (isim/durum) yapısıdır; 'kind' ve 'helpful' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We appreciate our patient teachers very much.", pron: "vii əPRİİşi-eyt aur PEYşınt Tİİçırz VEri maç", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are appreciating our patient teachers very much.", pron: "vii aar əPRİİşi-eyting aur PEYşınt Tİİçırz VEri maç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'appreciate' soyut bir takdir/duygu fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We appreciated our patient teachers very much.", pron: "vii əPRİİşi-eytıd aur PEYşınt Tİİçırz VEri maç", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki takdiri ('takdir ederiz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'appreciate' (takdir etmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Appreciate' is a stative verb used directly without 'are'.",
+    expUA: "«Appreciate» (цінува&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni mahalle korusu çok yeşil ve huzurlu.",
+    ua: "Цей нови&#769;й місце&#769;вий гай ду&#769;же зеле&#769;ний і спокі&#769;йний.",
+    uaPron: "tsey noVIY misTSEvıy hay DUje zeLEnıy i spoKİYnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new neighborhood grove very green and peaceful.", pron: "dis nyuu NEYbırhud grouv VEri griin end PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'green' (yeşil) ve 'peaceful' (huzurlu) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Birds sing cheerfully in this neighborhood grove.", pron: "bördz sing ÇİİRfıli in dis NEYbırhud grouv", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Bu mahalle korusunda kuşlar neşeyle öter' (fiil/eylem) yapısıdır; 'sing' fiil olduğu için 'is' almaz." },
+      { en: "This new neighborhood grove does very green and peaceful.", pron: "dis nyuu NEYbırhud grouv daz VEri griin end PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'green' ve 'peaceful' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new neighborhood grove was very green and peaceful.", pron: "dis nyuu NEYbırhud grouv vaz VEri griin end PİİSfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle korunun şu anki durumunu ('çok yeşil ve huzurlu') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new neighborhood grove is very green and peaceful.", pron: "dis nyuu NEYbırhud grouv iz VEri griin end PİİSfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'green' ve 'peaceful' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Green' and 'peaceful' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Green» і «peaceful» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları barınaktaki köpekleri gezdirir misin?",
+    ua: "Ти вигу&#769;люєш соба&#769;к у приту&#769;лку на вихідни&#769;х?",
+    uaPron: "tı vıHUlyuyeş soBAK u prıTULku na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you walk the dogs at the shelter on weekends?", pron: "aar yuu vook dı dogz et dı ŞELtır on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'walk' (gezdirmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you walk the dogs at the shelter on weekends?", pron: "duu yuu vook dı dogz et dı ŞELtır on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the dogs playful at the shelter on weekends?", pron: "aar dı dogz PLEYfıl et dı ŞELtır on VİİKendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hafta sonları barınaktaki köpekler oyuncu mudur?' (isim/durum) yapısıdır; 'playful' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You walk the dogs at the shelter on weekends?", pron: "yuu vook dı dogz et dı ŞELtır on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you walk the dogs at the shelter on weekends?", pron: "did yuu vook dı dogz et dı ŞELtır on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('gezdirir misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'walk' (gezdirmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Walk' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'playful'.",
+    expUA: "«Walk» (вигу&#769;лювати) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «playful»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü mahalle temizliği etkinliği çok düzenliydi.",
+    ua: "Вчо&#769;рашнє прибира&#769;ння райо&#769;ну було&#769; ду&#769;же організо&#769;ваним.",
+    uaPron: "VÇOraşnye prıbıRANnya raYOnu buLO DUje orhaniZOvanım",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's neighborhood cleanup very organized.", pron: "YESTırdeyz NEYbırhud KLİİNap VEri OORgınayzd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'organized' (düzenli/organize) burada sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Neighbors cleaned the streets and parks together yesterday.", pron: "NEYbırz kliind dı striits end paarks təGEdır YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular dün sokakları ve parkları birlikte temizledi' (fiil/geçmiş) yapısıdır; 'clean' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's neighborhood cleanup did very organized.", pron: "YESTırdeyz NEYbırhud KLİİNap did VEri OORgınayzd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'organized' burada sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's neighborhood cleanup was very organized.", pron: "YESTırdeyz NEYbırhud KLİİNap vaz VEri OORgınayzd", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's neighborhood cleanup is very organized.", pron: "YESTırdeyz NEYbırhud KLİİNap iz VEri OORgınayzd", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's cleanup / düzenliydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'organized' (düzenli) burada sıfat olduğu için geçmiş zamanda tekil özne ('Yesterday's neighborhood cleanup') ile 'was' kullanılır.",
+    expEN: "'Organized' functions as an adjective here, requiring 'was' in the past with 'cleanup'.",
+    expUA: "«Organized» (організо&#769;ваним) тут є прикме&#769;тником, тому&#769; в мину&#769;лому ча&#769;сі з «cleanup» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O komşularına yardım etmeyi asla reddetmez.",
+    ua: "Він ніко&#769;ли не відмовля&#769;ється допомогти&#769; свої&#769;м сусі&#769;дам.",
+    uaPron: "vin niKOlɪ ne vidmovLYAyetsya dopomohTI svoYİM suSİdam",
+    correctIndex: 0,
+    options: [
+      { en: "He never refuses to help his neighbors.", pron: "hii NEvır rıFYUUzız tuu help hiz NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is never refuse to help his neighbors.", pron: "hii iz NEvır rıFYUUZ tuu help hiz NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'refuse' (reddetmek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He is always willing to help his neighbors.", pron: "hii iz OOLveyz Vİling tuu help hiz NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O komşularına yardım etmeye her zaman isteklidir' (isim/durum) yapısıdır; 'willing' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never refuse to help his neighbors.", pron: "hii NEvır rıFYUUZ tuu help hiz NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('refuses') eklenmelidir." },
+      { en: "He did not refuse to help yesterday.", pron: "hii did nat rıFYUUZ tuu help YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel yardımseverliğini ('asla reddetmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'refuse' (reddetmek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Refuse' is an action verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Refuse» (відмовля&#769;тися) — дієсло&#769;во ді&#769;ї, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Temiz okul çantaları öğrenciler için hazırlandı (hazır durumda).",
+    ua: "Чи&#769;сті шкі&#769;льні рюкзаки&#769; підгото&#769;влені для у&#769;чнів.",
+    uaPron: "ÇISti ŞKİLni ryukzaKI pidhoTOvleni dlya UÇniv",
+    correctIndex: 2,
+    options: [
+      { en: "The clean school bags prepared for the students.", pron: "dı kliin skuul begz prıPEERD foor dı STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çantaların şu anki hazırlanmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'prepared' edilgen durum kuramaz." },
+      { en: "Donors prepared the clean school bags for the students.", pron: "DOUnırz prıPEERD dı kliin skuul begz foor dı STUUdınts", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Bağışçılar öğrenciler için temiz okul çantalarını hazırladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The clean school bags are prepared for the students.", pron: "dı kliin skuul begz aar prıPEERD foor dı STUUdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The clean school bags do prepared for the students.", pron: "dı kliin skuul begz duu prıPEERD foor dı STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The clean school bags were prepared for the students.", pron: "dı kliin skuul begz vöör prıPEERD foor dı STUUdınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çantaların şu anki hazır durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Çantaların mevcut hazırlanmış durumunu ifade ederken 'The clean school bags are prepared' (durum/edilgen) kullanılır; etken eylem olsaydı 'Donors prepared the clean school bags' olurdu.",
+    expEN: "'The clean school bags are prepared' expresses a current state using 'be + V3', unlike the active verb 'prepared'.",
+    expUA: "«The clean school bags are prepared» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Donors prepared the clean school bags»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Affetmek kırgın kalplere huzur getirir.",
+    ua: "Проба&#769;чення прино&#769;сить спо&#769;кій пора&#769;неним серця&#769;м.",
+    uaPron: "proBAçennya prıNOsıt SPOkiy poRAnenım serTSYAM",
+    correctIndex: 1,
+    options: [
+      { en: "Forgiveness is bring peace to broken hearts.", pron: "fırGİVnıs iz bring piis tuu BROUkın haarts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bring' (getirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Forgiveness brings peace to broken hearts.", pron: "fırGİVnıs bringz piis tuu BROUkın haarts", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Hearts are peaceful when people forgive each other.", pron: "haarts aar PİİSfıl ven Pİİpıl fırGİV iiç Adır", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar birbirini affettiğinde kalpler huzurludur' (isim/durum) yapısıdır; 'peaceful' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Forgiveness bring peace to broken hearts.", pron: "fırGİVnıs bring piis tuu BROUkın haarts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Forgiveness') ile fiile '-s' takısı ('brings') eklenmelidir." },
+      { en: "Forgiveness brought peace to broken hearts.", pron: "fırGİVnıs broot piis tuu BROUkın haarts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani gerçeği ('huzur getirir') bildirdiği için geçmiş zaman ('brought') yanlıştır." }
+    ],
+    expTR: "'bring' (getirmek) bir fiildir; tekil özne ('Forgiveness') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Bring' is a verb taking '-s' with 'forgiveness' without 'is', unlike the adjective 'peaceful'.",
+    expUA: "«Bring» (прино&#769;сити) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «peaceful»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların yeni toplum kütüphanesi tüm mahalle sakinleri için ücretsiz.",
+    ua: "Ї&#769;хня нова&#769; грома&#769;дська бібліоте&#769;ка безкошто&#769;вна для всіх ме&#769;шканців.",
+    uaPron: "YİHnya noVA hroMADska biblioTEka bezkoşTOVna dlya vsih MEŞkantsiv",
+    correctIndex: 4,
+    options: [
+      { en: "Their new community library free for all neighborhood residents.", pron: "deer nyuu kəMYUUnıti LAYbreri frii foor ool NEYbırhud REzıdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' (ücretsiz) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Residents borrow books from their community library every week.", pron: "REzıdınts BOrou buks from deer kəMYUUnıti LAYbreri EVri viik", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle sakinleri her hafta toplum kütüphanesinden kitap ödünç alır' (fiil/eylem) yapısıdır; 'borrow' fiil olduğu için 'is' almaz." },
+      { en: "Their new community library does free for all neighborhood residents.", pron: "deer nyuu kəMYUUnıti LAYbreri daz frii foor ool NEYbırhud REzıdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their new community library was free for all neighborhood residents.", pron: "deer nyuu kəMYUUnıti LAYbreri vaz frii foor ool NEYbırhud REzıdınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kütüphanenin şu anki durumunu ('ücretsiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their new community library is free for all neighborhood residents.", pron: "deer nyuu kəMYUUnıti LAYbreri iz frii foor ool NEYbırhud REzıdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'free' (ücretsiz) bir sıfat olduğu için tekil özne ('Their new community library') ile 'is' kullanılarak kurulur.",
+    expEN: "'Free' is an adjective, so 'is' is mandatory with the singular noun 'library'.",
+    expUA: "«Free» (безкошто&#769;вна) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Paylaşılan iyilik toplumda umudu canlı tutar.",
+    ua: "Поши&#769;рена доброта&#769; підтри&#769;мує наді&#769;ю живо&#769;ю в суспі&#769;льстві.",
+    uaPron: "poŞIrena dobroTA pidTRImuye naDİyu jıVOyu v susPİLstvi",
+    correctIndex: 0,
+    options: [
+      { en: "Shared kindness keeps hope alive in society.", pron: "şeerd KAYNDnıs kiips houp əLAYV in səSAYıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Shared kindness is keep hope alive in society.", pron: "şeerd KAYNDnıs iz kiip houp əLAYV in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'keep' (tutmak/sürdürmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Hope is alive when people share kindness.", pron: "houp iz əLAYV ven Pİİpıl şeer KAYNDnıs", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar iyiliği paylaştığında umut canlıdır' (isim/durum) yapısıdır; 'alive' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Shared kindness keep hope alive in society.", pron: "şeerd KAYNDnıs kiip houp əLAYV in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Shared kindness') ile fiile '-s' takısı ('keeps') eklenmelidir." },
+      { en: "Shared kindness kept hope alive in society.", pron: "şeerd KAYNDnıs kept houp əLAYV in səSAYıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('canlı tutar') bildirdiği için geçmiş zaman ('kept') yanlıştır." }
+    ],
+    expTR: "'keep' (tutmak/korumak) bir eylem fiilidir; tekil özne ('Shared kindness') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Keep' is an action verb taking '-s' with 'shared kindness' without 'is'.",
+    expUA: "«Keep» (підтри&#769;мувати/зберіга&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 118 (1413 - 1424) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle diş hekimimiz çok nazik ve sabırlı.",
+    ua: "Наш місце&#769;вий стомато&#769;лог ду&#769;же вві&#769;чливий і терпля&#769;чий.",
+    uaPron: "naş misTSEvıy stomaTOloh DUje VVİÇlıvıy i terpLYAçıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local dentist very polite and patient.", pron: "aur LOUkıl DENtist VEri pəLAYT end PEYşınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'polite' (nazik) ve 'patient' (sabırlı) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local dentist is very polite and patient.", pron: "aur LOUkıl DENtist iz VEri pəLAYT end PEYşınt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local dentist treats young children gently.", pron: "aur LOUkıl DENtist triits yang ÇİLdrın CENTli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle diş hekimimiz küçük çocukları nazikçe tedavi eder' (fiil/eylem) yapısıdır; 'treat' fiil olduğu için 'is' almaz." },
+      { en: "Our local dentist does very polite and patient.", pron: "aur LOUkıl DENtist daz VEri pəLAYT end PEYşınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'polite' ve 'patient' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local dentist was very polite and patient.", pron: "aur LOUkıl DENtist vaz VEri pəLAYT end PEYşınt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle diş hekiminin şu anki niteliğini ('çok nazik ve sabırlı') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'polite' ve 'patient' sıfat olduğu için tekil özne ('Our local dentist') ile 'is' kullanılarak kurulur.",
+    expEN: "'Polite' and 'patient' are adjectives, so 'is' is mandatory with the singular subject 'our local dentist'.",
+    expUA: "«Polite» і «patient» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her akşam küçük kardeşime masal okurum.",
+    ua: "Я чита&#769;ю ка&#769;зку моло&#769;дшому бра&#769;тові щове&#769;чора.",
+    uaPron: "ya çıTAyu KAZku moLODşomu BRAtovi şçoVEçora",
+    correctIndex: 3,
+    options: [
+      { en: "I am read a fairy tale to my little brother every evening.", pron: "ay em riid ə FEERi teyl tuu may Lİtıl BRAdır EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'read' (okumak) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "My little brother is sleepy every evening.", pron: "may Lİtıl BRAdır iz SLİİpi EVri İİVning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Küçük kardeşim her akşam uykuludur' (isim/durum) yapısıdır; 'sleepy' sıfat olduğu için 'is' ile kurulur." },
+      { en: "I do read a fairy tale to my little brother every evening.", pron: "ay duu riid ə FEERi teyl tuu may Lİtıl BRAdır EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I read a fairy tale to my little brother every evening.", pron: "ay riid ə FEERi teyl tuu may Lİtıl BRAdır EVri İİVning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I read a fairy tale to my little brother yesterday evening.", pron: "ay red ə FEERi teyl tuu may Lİtıl BRAdır YESTırdey İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel akşam alışkanlığını ('her akşam okurum') bildirdiği için geçmiş zaman ifadesi yanlıştır." }
+    ],
+    expTR: "'read' (okumak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Read' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Read» (чита&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze kurabiyeler cam kavanozda.",
+    ua: "Сві&#769;же пе&#769;чиво у скляні&#769;й ба&#769;нці.",
+    uaPron: "SVİje PEçıvo u sklyaNİY BANtsi",
+    correctIndex: 0,
+    options: [
+      { en: "The fresh cookies are in the glass jar.", pron: "dı freş KUKiz aar in dı gles caar", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh cookies in the glass jar.", pron: "dı freş KUKiz in dı gles caar", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Mom puts fresh cookies in the glass jar.", pron: "mom puts freş KUKiz in dı gles caar", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Annem cam kavanoza taze kurabiyeler koyar' (fiil/eylem) yapısıdır; 'put' fiil olduğu için 'are' almaz." },
+      { en: "The fresh cookies do in the glass jar.", pron: "dı freş KUKiz duu in dı gles caar", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the glass jar') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh cookies were in the glass jar.", pron: "dı freş KUKiz vöör in dı gles caar", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kurabiyelerin şu anki konumunu ('cam kavanozda') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'in the glass jar' yer bildirdiği için çoğul özne ('The fresh cookies') ile 'are' kullanılarak kurulur.",
+    expEN: "'In the glass jar' indicates location, requiring 'are' with the plural noun 'cookies'.",
+    expUA: "«In the glass jar» (у скляні&#769;й ба&#769;нці) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Huzurlu ve mutlu bir mahalle istiyoruz.",
+    ua: "Ми хо&#769;чемо спокі&#769;йного та щасли&#769;вого райо&#769;ну.",
+    uaPron: "mı HOçemo spoKİYnogo ta şçasLIvoho raYOnu",
+    correctIndex: 2,
+    options: [
+      { en: "We are want a peaceful and happy neighborhood.", pron: "vii aar vont ə PİİSfıl end HEpi NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'want' (istemek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our neighborhood is very peaceful and happy.", pron: "aur NEYbırhud iz VEri PİİSfıl end HEpi", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Mahallemiz çok huzurlu ve mutludur' (isim/durum) yapısıdır; 'peaceful' ve 'happy' sıfat olduğu için 'is' ile kurulur." },
+      { en: "We want a peaceful and happy neighborhood.", pron: "vii vont ə PİİSfıl end HEpi NEYbırhud", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are wanting a peaceful and happy neighborhood.", pron: "vii aar VONting ə PİİSfıl end HEpi NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'want' soyut bir istek fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We wanted a peaceful and happy neighborhood.", pron: "vii VONtıd ə PİİSfıl end HEpi NEYbırhud", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki isteği ('istiyoruz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'want' (istemek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Want' is a stative verb used directly without 'are'.",
+    expUA: "«Want» (хоті&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni çocuk hastanesi çok aydınlık ve neşeli.",
+    ua: "Ця нова&#769; дитя&#769;ча ліка&#769;рня ду&#769;же світла&#769; і життєра&#769;дісна.",
+    uaPron: "tsya noVA dıTYAça liKARnya DUje svitLA i jıttyeRAdisna",
+    correctIndex: 4,
+    options: [
+      { en: "This new children's hospital very bright and cheerful.", pron: "dis nyuu ÇİLdrınz HOSpitıl VEri brayt end ÇİİRfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' (aydınlık) ve 'cheerful' (neşeli) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Nurses comfort young patients warmly in this hospital.", pron: "NÖRsız KAMfırt yang PEYşınts VOORMli in dis HOSpitıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Hemşireler bu hastanede küçük hastaları sıcak bir şekilde teselli eder' (fiil/eylem) yapısıdır; 'comfort' fiil olduğu için 'is' almaz." },
+      { en: "This new children's hospital does very bright and cheerful.", pron: "dis nyuu ÇİLdrınz HOSpitıl daz VEri brayt end ÇİİRfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' ve 'cheerful' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new children's hospital was very bright and cheerful.", pron: "dis nyuu ÇİLdrınz HOSpitıl vaz VEri brayt end ÇİİRfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle hastanenin şu anki atmosferini ('çok aydınlık ve neşeli') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new children's hospital is very bright and cheerful.", pron: "dis nyuu ÇİLdrınz HOSpitıl iz VEri brayt end ÇİİRfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'bright' ve 'cheerful' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Bright' and 'cheerful' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Bright» і «cheerful» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları mahalle okulunun bahçesini temizler misin?",
+    ua: "Ти прибира&#769;єш шкі&#769;льне подві&#769;р'я на вихідни&#769;х?",
+    uaPron: "tı prıbıRAyeş ŞKİLne podVİRya na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you clean the local schoolyard on weekends?", pron: "aar yuu kliin dı LOUkıl SKUULyaard on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'clean' burada 'temizlemek' anlamında bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you clean the local schoolyard on weekends?", pron: "duu yuu kliin dı LOUkıl SKUULyaard on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Is the local schoolyard clean on weekends?", pron: "iz dı LOUkıl SKUULyaard kliin on VİİKendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hafta sonları mahalle okulunun bahçesi temiz midir?' (isim/durum) yapısıdır; 'clean' sıfat olduğu için 'Is' ile kurulur." },
+      { en: "You clean the local schoolyard on weekends?", pron: "yuu kliin dı LOUkıl SKUULyaard on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you clean the local schoolyard on weekends?", pron: "did yuu kliin dı LOUkıl SKUULyaard on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('temizler misin') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'clean' (temizlemek) burada bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Clean' functions as an action verb here requiring 'Do' in present simple questions, unlike the adjective 'clean'.",
+    expUA: "«Clean» (прибира&#769;ти) тут є дієсло&#769;вом ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «clean»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü mahalle pikniği herkes için çok huzurluydu.",
+    ua: "Вчо&#769;рашній сусі&#769;дський пікні&#769;к був ду&#769;же спокі&#769;йним для всіх.",
+    uaPron: "VÇOraşniy suSİDskıy pikNİK buv DUje spoKİYnım dlya vsih",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's neighborhood picnic very peaceful for everyone.", pron: "YESTırdeyz NEYbırhud PİKnik VEri PİİSfıl foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'peaceful' (huzurlu) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Neighbors shared homemade food at yesterday's picnic.", pron: "NEYbırz şeerd HOUMmeyd fuud et YESTırdeyz PİKnik", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular dünkü piknikte ev yapımı yemekleri paylaştı' (fiil/geçmiş) yapısıdır; 'share' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's neighborhood picnic did very peaceful for everyone.", pron: "YESTırdeyz NEYbırhud PİKnik did VEri PİİSfıl foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'peaceful' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's neighborhood picnic was very peaceful for everyone.", pron: "YESTırdeyz NEYbırhud PİKnik vaz VEri PİİSfıl foor EVrivan", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's neighborhood picnic is very peaceful for everyone.", pron: "YESTırdeyz NEYbırhud PİKnik iz VEri PİİSfıl foor EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's picnic / huzurluydu') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'peaceful' (huzurlu) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's neighborhood picnic') ile 'was' kullanılır.",
+    expEN: "'Peaceful' is an adjective, so past description with 'picnic' requires 'was'.",
+    expUA: "«Peaceful» (спокі&#769;йним) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «picnic» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O arkadaşlarını zor zamanlarda asla hayal kırıklığına uğratmaz.",
+    ua: "Він ніко&#769;ли не підво&#769;дить дру&#769;зів у скру&#769;тні часи&#769;.",
+    uaPron: "vin niKOlɪ ne pidVOdıt DRUziv u SKRUTni çaSI",
+    correctIndex: 0,
+    options: [
+      { en: "He never disappoints his friends in hard times.", pron: "hii NEvır disəPOYNTS hiz frendz in haard taymz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is never disappoint his friends in hard times.", pron: "hii iz NEvır disəPOYNT hiz frendz in haard taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'disappoint' (hayal kırıklığına uğratmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He is always dependable in hard times.", pron: "hii iz OOLveyz dıPENdıbıl in haard taymz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O zor zamanlarda her zaman güvenilirdir' (isim/durum) yapısıdır; 'dependable' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never disappoint his friends in hard times.", pron: "hii NEvır disəPOYNT hiz frendz in haard taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('disappoints') eklenmelidir." },
+      { en: "He did not disappoint his friends yesterday.", pron: "hii did nat disəPOYNT hiz frendz YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel vefasını ('asla hayal kırıklığına uğratmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'disappoint' (hayal kırıklığına uğratmak) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Disappoint' is an action verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Disappoint» (підво&#769;дити) — дієсло&#769;во ді&#769;ї, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Yeni oyun alanı çocuklar için özenle hazırlandı (hazır durumda).",
+    ua: "Нови&#769;й ігрови&#769;й майда&#769;нчик дба&#769;йливо підгото&#769;влений для діте&#769;й.",
+    uaPron: "noVIY ihroVIY mayDANçık DBAYlıvo pidhoTOvlenıy dlya diTEY",
+    correctIndex: 2,
+    options: [
+      { en: "The new play area carefully prepared for the children.", pron: "dı nyuu pley EERi-ə KEERfıli prıPEERD foor dı ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Oyun alanının şu anki hazırlanmış durumu anlatılıyor; 'is' yardımcı fiili olmadan 'prepared' edilgen durum kuramaz." },
+      { en: "Volunteers prepared the new play area for the children.", pron: "volənTİİRZ prıPEERD dı nyuu pley EERi-ə foor dı ÇİLdrın", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler çocuklar için yeni oyun alanını hazırladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'is' kullanılmaz." },
+      { en: "The new play area is carefully prepared for the children.", pron: "dı nyuu pley EERi-ə iz KEERfıli prıPEERD foor dı ÇİLdrın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The new play area does carefully prepared for the children.", pron: "dı nyuu pley EERi-ə daz KEERfıli prıPEERD foor dı ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'does' değil 'am/is/are' kullanılır." },
+      { en: "The new play area was carefully prepared for the children.", pron: "dı nyuu pley EERi-ə vaz KEERfıli prıPEERD foor dı ÇİLdrın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle oyun alanının şu anki hazır durumunu bildirdiği için 'was' yerine 'is' kullanılmalıdır." }
+    ],
+    expTR: "Oyun alanının mevcut hazırlanmış durumunu ifade ederken 'The new play area is carefully prepared' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers prepared the new play area' olurdu.",
+    expEN: "'The new play area is carefully prepared' expresses a current state using 'be + V3', unlike the active verb 'prepared'.",
+    expUA: "«The new play area is carefully prepared» виража&#769;є стан за допомогою «is + V3», на відмі&#769;ну від ді&#769;ї «Volunteers prepared the new play area»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Samimi bir özür kırgın kalpleri onarır.",
+    ua: "Щи&#769;ре ви&#769;бачення зці&#769;лює пора&#769;нені серця&#769;.",
+    uaPron: "ŞÇIre VIbaçennya ZTSİlyuye poRAneni serTSYA",
+    correctIndex: 1,
+    options: [
+      { en: "A sincere apology is mend broken hearts.", pron: "ə sınSİİR əPOlıci iz mend BROUkın haarts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'mend' (onarmak/iyileştirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "A sincere apology mends broken hearts.", pron: "ə sınSİİR əPOlıci mendz BROUkın haarts", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Broken hearts are calmer after a sincere apology.", pron: "BROUkın haarts aar KAAMır EFtır ə sınSİİR əPOlıci", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Samimi bir özürden sonra kırgın kalpler daha sakindir' (isim/durum) yapısıdır; 'calmer' sıfat olduğu için 'are' ile kurulur." },
+      { en: "A sincere apology mend broken hearts.", pron: "ə sınSİİR əPOlıci mend BROUkın haarts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('A sincere apology') ile fiile '-s' takısı ('mends') eklenmelidir." },
+      { en: "A sincere apology mended broken hearts.", pron: "ə sınSİİR əPOlıci MENdıd BROUkın haarts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani etkiyi ('onarır') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'mend' (onarmak/iyileştirmek) bir eylem fiilidir; tekil özne ('A sincere apology') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Mend' is an action verb taking '-s' with 'a sincere apology' without 'is', unlike the adjective 'calmer'.",
+    expUA: "«Mend» (ла&#769;годити/зці&#769;лювати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «calmer»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle gençlik kulübü tüm öğrenciler için açık.",
+    ua: "Ї&#769;хній місце&#769;вий молоді&#769;жний клуб відкри&#769;тий для всіх студе&#769;нтів.",
+    uaPron: "YİHniy misTSEvıy moloDİJnıy klub vidKRItıy dlya vsih stuDENtiv",
+    correctIndex: 4,
+    options: [
+      { en: "Their neighborhood youth club open to all students.", pron: "deer NEYbırhud yuut klab OUpın tuu ool STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' (açık) burada sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Students organize helpful community projects in this club.", pron: "STUUdınts OORgınayz HELPfıl kəMYUUnıti PROcekts in dis klab", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Öğrenciler bu kulüpte faydalı toplum projeleri düzenler' (fiil/eylem) yapısıdır; 'organize' fiil olduğu için 'is' almaz." },
+      { en: "Their neighborhood youth club does open to all students.", pron: "deer NEYbırhud yuut klab daz OUpın tuu ool STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' burada sıfat görevindedir; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their neighborhood youth club was open to all students.", pron: "deer NEYbırhud yuut klab vaz OUpın tuu ool STUUdınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kulübün şu anki durumunu ('açık') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their neighborhood youth club is open to all students.", pron: "deer NEYbırhud yuut klab iz OUpın tuu ool STUUdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'open' (açık) burada sıfat olduğu için tekil özne ('Their neighborhood youth club') ile 'is' kullanılarak kurulur.",
+    expEN: "'Open' functions as an adjective here, requiring 'is' with the singular noun 'club'.",
+    expUA: "«Open» (відкри&#769;тий) тут є прикме&#769;тником, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Karşılıklı dayanışma her toplumu daha güçlü kılar.",
+    ua: "Взає&#769;мна соліда&#769;рність ро&#769;бить ко&#769;жну грома&#769;ду сильні&#769;шою.",
+    uaPron: "vzaYEMna soliDARnist RObıt KOJnu hroMAdu sılNİşoyu",
+    correctIndex: 0,
+    options: [
+      { en: "Mutual solidarity makes every community stronger.", pron: "MYUUçuıl solıDERıti meyks EVri kəMYUUnıti STRONGgır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Mutual solidarity is make every community stronger.", pron: "MYUUçuıl solıDERıti iz meyk EVri kəMYUUnıti STRONGgır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'make' (yapmak/kılmak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Every community is stronger with mutual solidarity.", pron: "EVri kəMYUUnıti iz STRONGgır vid MYUUçuıl solıDERıti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her toplum karşılıklı dayanışmayla daha güçlüdür' (isim/durum) yapısıdır; 'stronger' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Mutual solidarity make every community stronger.", pron: "MYUUçuıl solıDERıti meyk EVri kəMYUUnıti STRONGgır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Mutual solidarity') ile fiile '-s' takısı ('makes') eklenmelidir." },
+      { en: "Mutual solidarity made every community stronger.", pron: "MYUUçuıl solıDERıti meyd EVri kəMYUUnıti STRONGgır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('daha güçlü kılar') bildirdiği için geçmiş zaman ('made') yanlıştır." }
+    ],
+    expTR: "'make' (kılmak/yapmak) bir eylem fiilidir; tekil özne ('Mutual solidarity') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Make' is an action verb taking '-s' with 'mutual solidarity' without 'is'.",
+    expUA: "«Make» (роби&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 119 (1425 - 1436) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle çiçekçimiz çok yaratıcı ve güler yüzlü.",
+    ua: "Наш місце&#769;вий флори&#769;ст ду&#769;же тво&#769;рчий і приві&#769;тний.",
+    uaPron: "naş misTSEvıy floRIST DUje TVORçıy i prıVİTnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local florist very creative and friendly.", pron: "aur LOUkıl FLOrist VEri kriEYtiv end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'creative' (yaratıcı) ve 'friendly' (güler yüzlü) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local florist is very creative and friendly.", pron: "aur LOUkıl FLOrist iz VEri kriEYtiv end FRENDli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local florist arranges colorful bouquets every morning.", pron: "aur LOUkıl FLOrist əREYNcız KAlırfıl buKEYZ EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle çiçekçimiz her sabah renkli buketler düzenler' (fiil/eylem) yapısıdır; 'arrange' fiil olduğu için 'is' almaz." },
+      { en: "Our local florist does very creative and friendly.", pron: "aur LOUkıl FLOrist daz VEri kriEYtiv end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'creative' ve 'friendly' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local florist was very creative and friendly.", pron: "aur LOUkıl FLOrist vaz VEri kriEYtiv end FRENDli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çiçekçinin şu anki niteliğini ('çok yaratıcı ve güler yüzlü') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'creative' ve 'friendly' sıfat olduğu için tekil özne ('Our local florist') ile 'is' kullanılarak kurulur.",
+    expEN: "'Creative' and 'friendly' are adjectives, so 'is' is mandatory with the singular subject 'our local florist'.",
+    expUA: "«Creative» і «friendly» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah bahçedeki kuşlara taze su koyarım.",
+    ua: "Я ста&#769;влю сві&#769;жу во&#769;ду для пта&#769;хів у саду&#769; щора&#769;нку.",
+    uaPron: "ya STAVlyu SVİju VOdu dlya PTAhiv u saDU şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am put fresh water for the birds in the garden every morning.", pron: "ay em put freş VOOtır foor dı bördz in dı GAARdın EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'put' (koymak) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Fresh water is in the birdbath every morning.", pron: "freş VOOtır iz in dı BÖRDbet EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah kuş banyosunda taze su vardır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
+      { en: "I do put fresh water for the birds in the garden every morning.", pron: "ay duu put freş VOOtır foor dı bördz in dı GAARdın EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I put fresh water for the birds in the garden every morning.", pron: "ay put freş VOOtır foor dı bördz in dı GAARdın EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I put fresh water for the birds yesterday morning.", pron: "ay put freş VOOtır foor dı bördz YESTırdey MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('her sabah koyarım') bildirdiği için geçmiş zaman ifadesi yanlıştır." }
+    ],
+    expTR: "'put' (koymak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Put' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Put» (ста&#769;вити) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak ekmek sepetleri masanın ortasında.",
+    ua: "Ко&#769;шики з те&#769;плим хлі&#769;бом посере&#769;дині сто&#769;лу.",
+    uaPron: "KOşıkı z TEplım HLIbom poseREdıni STOlu",
+    correctIndex: 0,
+    options: [
+      { en: "The warm bread baskets are in the middle of the table.", pron: "dı voorm bred BESkıts aar in dı Mİdıl ov dı TEYbıl", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The warm bread baskets in the middle of the table.", pron: "dı voorm bred BESkıts in dı Mİdıl ov dı TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Dad places the warm bread baskets on the table.", pron: "ded PLEYsız dı voorm bred BESkıts on dı TEYbıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Babam sıcak ekmek sepetlerini masaya koyar' (fiil/eylem) yapısıdır; 'place' fiil olduğu için 'are' almaz." },
+      { en: "The warm bread baskets do in the middle of the table.", pron: "dı voorm bred BESkıts duu in dı Mİdıl ov dı TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the middle of the table') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The warm bread baskets were in the middle of the table.", pron: "dı voorm bred BESkıts vöör in dı Mİdıl ov dı TEYbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle sepetlerin şu anki konumunu ('masanın ortasında') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'in the middle of the table' yer bildirdiği için çoğul özne ('The warm bread baskets') ile 'are' kullanılarak kurulur.",
+    expEN: "'In the middle of the table' indicates location, requiring 'are' with the plural noun 'baskets'.",
+    expUA: "«In the middle of the table» (посере&#769;дині сто&#769;лу) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Mahallemizdeki yaşlı büyüklerimizi çok seviyoruz.",
+    ua: "Ми ду&#769;же лю&#769;бимо лі&#769;тніх люде&#769;й у на&#769;шому райо&#769;ні.",
+    uaPron: "mı DUje LYUbımo LİTnih lyuDEY u NAşomu raYOni",
+    correctIndex: 2,
+    options: [
+      { en: "We are love the elderly people in our neighborhood.", pron: "vii aar lav dı ELdırli Pİİpıl in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'love' (sevmek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "The elderly people in our neighborhood are very wise.", pron: "dı ELdırli Pİİpıl in aur NEYbırhud aar VEri vayz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Mahallemizdeki yaşlı insanlar çok bilgedir' (isim/durum) yapısıdır; 'wise' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We love the elderly people in our neighborhood.", pron: "vii lav dı ELdırli Pİİpıl in aur NEYbırhud", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are loving the elderly people in our neighborhood.", pron: "vii aar LAving dı ELdırli Pİİpıl in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'love' soyut bir duygu fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We loved the elderly people in our neighborhood.", pron: "vii lavd dı ELdırli Pİİpıl in aur NEYbırhud", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki sevgiyi ('seviyoruz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'love' (sevmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Love' is a stative verb used directly without 'are'.",
+    expUA: "«Love» (люби&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni toplum bahçesi çok yeşil ve davetkar.",
+    ua: "Цей нови&#769;й грома&#769;дський сад ду&#769;же зеле&#769;ний і гости&#769;нний.",
+    uaPron: "tsey noVIY hroMADskıy sad DUje zeLEnıy i hosTINnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new community garden very green and welcoming.", pron: "dis nyuu kəMYUUnıti GAARdın VEri griin end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'green' (yeşil) ve 'welcoming' (davetkar) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Neighbors share fresh herbs from this community garden.", pron: "NEYbırz şeer freş hörbz from dis kəMYUUnıti GAARdın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular bu toplum bahçesinden taze otlar paylaşır' (fiil/eylem) yapısıdır; 'share' fiil olduğu için 'is' almaz." },
+      { en: "This new community garden does very green and welcoming.", pron: "dis nyuu kəMYUUnıti GAARdın daz VEri griin end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'green' ve 'welcoming' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new community garden was very green and welcoming.", pron: "dis nyuu kəMYUUnıti GAARdın vaz VEri griin end VELkıming", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bahçenin şu anki durumunu ('çok yeşil ve davetkar') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new community garden is very green and welcoming.", pron: "dis nyuu kəMYUUnıti GAARdın iz VEri griin end VELkıming", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'green' ve 'welcoming' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Green' and 'welcoming' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Green» і «welcoming» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları yerel hayvan barınağına mama götürür müsün?",
+    ua: "Ти прино&#769;сиш корм до місце&#769;вого приту&#769;лку для твари&#769;н на вихідни&#769;х?",
+    uaPron: "tı prıNOsış korm do misTSEvoho prıTULku dlya tvaRIN na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you bring food to the local animal shelter on weekends?", pron: "aar yuu bring fuud tuu dı LOUkıl ENımıl ŞELtır on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bring' (götürmek/getirmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you bring food to the local animal shelter on weekends?", pron: "duu yuu bring fuud tuu dı LOUkıl ENımıl ŞELtır on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the volunteers friendly at the local animal shelter?", pron: "aar dı volənTİİRZ FRENDli et dı LOUkıl ENımıl ŞELtır", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yerel hayvan barınağındaki gönüllüler cana yakın mı?' (isim/durum) yapısıdır; 'friendly' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You bring food to the local animal shelter on weekends?", pron: "yuu bring fuud tuu dı LOUkıl ENımıl ŞELtır on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you bring food to the local animal shelter on weekends?", pron: "did yuu bring fuud tuu dı LOUkıl ENımıl ŞELtır on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('götürür müsün') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'bring' (götürmek/getirmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Bring' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'friendly'.",
+    expUA: "«Bring» (прино&#769;сити) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «friendly»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü mahalle kahvaltısı herkes için çok keyifliydi.",
+    ua: "Вчо&#769;рашній сусі&#769;дський сніда&#769;нок був ду&#769;же приє&#769;мним для всіх.",
+    uaPron: "VÇOraşniy suSİDskıy sniDAnok buv DUje prıYEMnım dlya vsih",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's neighborhood breakfast very pleasant for everyone.", pron: "YESTırdeyz NEYbırhud BREKfıst VEri PLEzınt foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'pleasant' (keyifli/hoş) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Neighbors shared fresh bread and jam yesterday morning.", pron: "NEYbırz şeerd freş bred end cem YESTırdey MOORning", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular dün sabah taze ekmek ve reçel paylaştı' (fiil/geçmiş) yapısıdır; 'share' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's neighborhood breakfast did very pleasant for everyone.", pron: "YESTırdeyz NEYbırhud BREKfıst did VEri PLEzınt foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'pleasant' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's neighborhood breakfast was very pleasant for everyone.", pron: "YESTırdeyz NEYbırhud BREKfıst vaz VEri PLEzınt foor EVrivan", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's neighborhood breakfast is very pleasant for everyone.", pron: "YESTırdeyz NEYbırhud BREKfıst iz VEri PLEzınt foor EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's breakfast / keyifliydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'pleasant' (keyifli) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's neighborhood breakfast') ile 'was' kullanılır.",
+    expEN: "'Pleasant' is an adjective, so past description with 'breakfast' requires 'was'.",
+    expUA: "«Pleasant» (приє&#769;мним) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «breakfast» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O yeni komşularını selamlamayı asla unutmaz.",
+    ua: "Вона&#769; ніко&#769;ли не забува&#769;є привіта&#769;тися з нови&#769;ми сусі&#769;дами.",
+    uaPron: "voNA niKOlɪ ne zabuVAye prıviTAtısya z noVImı suSİdamı",
+    correctIndex: 0,
+    options: [
+      { en: "She never forgets to greet her new neighbors.", pron: "şii NEvır fırGETS tuu griit hör nyuu NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never forget to greet her new neighbors.", pron: "şii iz NEvır fırGET tuu griit hör nyuu NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'forget' (unutmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always warm toward her new neighbors.", pron: "şii iz OOLveyz voorm toord hör nyuu NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O yeni komşularına karşı her zaman sıcaktır' (isim/durum) yapısıdır; 'warm' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never forget to greet her new neighbors.", pron: "şii NEvır fırGET tuu griit hör nyuu NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('forgets') eklenmelidir." },
+      { en: "She did not forget to greet them yesterday.", pron: "şii did nat fırGET tuu griit dem YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel nezaketini ('asla unutmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'forget' (unutmak) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Forget' is an action verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Forget» (забува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Temiz içme suyu çeşmeleri mahalle parkına kuruldu (kurulmuş durumda).",
+    ua: "Фонта&#769;нчики з чистою питно&#769;ю водо&#769;ю встано&#769;влені в місце&#769;вому па&#769;рку.",
+    uaPron: "fonTANçıkı z ÇIStoyu pıtNOyu voDOyu vstaNOvleni v misTSEvomu PARku",
+    correctIndex: 2,
+    options: [
+      { en: "Clean drinking fountains installed in the neighborhood park.", pron: "kliin DRİNking FAUNtınz inSTOOLD in dı NEYbırhud paark", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çeşmelerin şu anki kurulmuş durumu anlatılıyor; 'are' yardımcı fiili olmadan 'installed' edilgen durum kuramaz." },
+      { en: "Workers installed clean drinking fountains in the park.", pron: "VÖRkırz inSTOOLD kliin DRİNking FAUNtınz in dı paark", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çalışanlar parka temiz içme suyu çeşmeleri kurdu' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "Clean drinking fountains are installed in the neighborhood park.", pron: "kliin DRİNking FAUNtınz aar inSTOOLD in dı NEYbırhud paark", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Clean drinking fountains do installed in the neighborhood park.", pron: "kliin DRİNking FAUNtınz duu inSTOOLD in dı NEYbırhud paark", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "Clean drinking fountains were installed in the neighborhood park.", pron: "kliin DRİNking FAUNtınz vöör inSTOOLD in dı NEYbırhud paark", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çeşmelerin şu anki kurulu durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Çeşmelerin mevcut kurulmuş durumunu ifade ederken 'Clean drinking fountains are installed' (durum/edilgen) kullanılır; etken eylem olsaydı 'Workers installed clean drinking fountains' olurdu.",
+    expEN: "'Clean drinking fountains are installed' expresses a current state using 'be + V3', unlike the active verb 'installed'.",
+    expUA: "«Clean drinking fountains are installed» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Workers installed clean drinking fountains»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Samimi bir dinleme insanlara anlaşıldıklarını hissettirir.",
+    ua: "Щи&#769;ре вислухо&#769;вування дає&#769; лю&#769;дям відчуття&#769;, що їх розумі&#769;ють.",
+    uaPron: "ŞÇIre vısluHOvuvannya daYE LYUdyam vidçutTYA, şço yih rozuMİyut",
+    correctIndex: 1,
+    options: [
+      { en: "Sincere listening is make people feel understood.", pron: "sınSİİR Lİsınıng iz meyk Pİİpıl fiil andırSTUD", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'make' (hissettirmek/sağlamak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Sincere listening makes people feel understood.", pron: "sınSİİR Lİsınıng meyks Pİİpıl fiil andırSTUD", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "People feel valued when someone listens sincerely.", pron: "Pİİpıl fiil VELyuud ven SAMvan Lİsınz sınSİİRli", tag: "Fiil/Duyu", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Birisi samimiyetle dinlediğinde insanlar değerli hisseder' (fiil/duyu) yapısıdır; 'feel' fiil olduğu için 'are' almaz." },
+      { en: "Sincere listening make people feel understood.", pron: "sınSİİR Lİsınıng meyk Pİİpıl fiil andırSTUD", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Sincere listening') ile fiile '-s' takısı ('makes') eklenmelidir." },
+      { en: "Sincere listening made people feel understood.", pron: "sınSİİR Lİsınıng meyd Pİİpıl fiil andırSTUD", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir iletişim gerçeğini ('hissettirir') bildirdiği için geçmiş zaman ('made') yanlıştır." }
+    ],
+    expTR: "'make' (hissettirmek/sağlamak) bir fiildir; tekil özne ('Sincere listening') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Make' is an action verb taking '-s' with 'sincere listening' without 'is'.",
+    expUA: "«Make» (дава&#769;ти/роби&#769;ти) — дієсло&#769;во без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle okuma salonu tüm yaş grupları için açık.",
+    ua: "Ї&#769;хня місце&#769;ва чита&#769;льна за&#769;ла відкри&#769;та для всіх вікови&#769;х груп.",
+    uaPron: "YİHnya misTSEva çıTALna ZAla vidKRIta dlya vsih vikoVIH hrup",
+    correctIndex: 4,
+    options: [
+      { en: "Their local reading room open to all age groups.", pron: "deer LOUkıl Rİİding ruum OUpın tuu ool eyc gruups", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' (açık) burada sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Neighbors read newspapers quietly in this reading room.", pron: "NEYbırz riid NUUSpeypırz KVAYıtli in dis Rİİding ruum", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular bu okuma salonunda sessizce gazete okur' (fiil/eylem) yapısıdır; 'read' fiil olduğu için 'is' almaz." },
+      { en: "Their local reading room does open to all age groups.", pron: "deer LOUkıl Rİİding ruum daz OUpın tuu ool eyc gruups", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'open' burada sıfat görevindedir; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their local reading room was open to all age groups.", pron: "deer LOUkıl Rİİding ruum vaz OUpın tuu ool eyc gruups", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle salonun şu anki durumunu ('açık') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their local reading room is open to all age groups.", pron: "deer LOUkıl Rİİding ruum iz OUpın tuu ool eyc gruups", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'open' (açık) burada sıfat olduğu için tekil özne ('Their local reading room') ile 'is' kullanılarak kurulur.",
+    expEN: "'Open' functions as an adjective here, requiring 'is' with the singular noun 'reading room'.",
+    expUA: "«Open» (відкри&#769;та) тут є прикме&#769;тником, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Gönüllü yardımlaşma toplumda güven duygusunu artırır.",
+    ua: "Волонте&#769;рська взаємодопомо&#769;га підви&#769;щує почуття&#769; дові&#769;ри в суспі&#769;льстві.",
+    uaPron: "volonTERska vzayemodopoMOha pidVIşçuye poçutTYA doVIrı v susPİLstvi",
+    correctIndex: 0,
+    options: [
+      { en: "Voluntary cooperation increases the sense of trust in society.", pron: "VOlınteri kouopəREYşın inKRİİsız dı sens ov trast in səSAYıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Voluntary cooperation is increase the sense of trust in society.", pron: "VOlınteri kouopəREYşın iz inKRİİS dı sens ov trast in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'increase' (artırmak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Trust is stronger when communities cooperate voluntarily.", pron: "trast iz STRONGgır ven kəMYUUnıtiz kouOpəreyt VOlınterıli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Topluluklar gönüllü olarak iş birliği yaptığında güven daha güçlüdür' (isim/durum) yapısıdır; 'stronger' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Voluntary cooperation increase the sense of trust in society.", pron: "VOlınteri kouopəREYşın inKRİİS dı sens ov trast in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Voluntary cooperation') ile fiile '-s' takısı ('increases') eklenmelidir." },
+      { en: "Voluntary cooperation increased the sense of trust in society.", pron: "VOlınteri kouopəREYşın inKRİİST dı sens ov trast in səSAYıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('artırır') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'increase' (artırmak) bir eylem fiilidir; tekil özne ('Voluntary cooperation') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Increase' is an action verb taking '-s' with 'voluntary cooperation' without 'is'.",
+    expUA: "«Increase» (підви&#769;щувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 120 (1437 - 1448) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle manavımız çok dürüst ve neşeli.",
+    ua: "Наш місце&#769;вий продаве&#769;ць овочі&#769;в ду&#769;же че&#769;сний і ве&#769;селий.",
+    uaPron: "naş misTSEvıy prodaVETS ovoÇİV DUje ÇESnıy i VEselıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local greengrocer very honest and cheerful.", pron: "aur LOUkıl GRİİNgrouser VEri Onıst end ÇİİRfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'honest' (dürüst) ve 'cheerful' (neşeli) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local greengrocer is very honest and cheerful.", pron: "aur LOUkıl GRİİNgrouser iz VEri Onıst end ÇİİRfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local greengrocer selects fresh fruits for neighbors.", pron: "aur LOUkıl GRİİNgrouser sıLEKTS freş fruuts foor NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle manavımız komşular için taze meyveler seçer' (fiil/eylem) yapısıdır; 'select' fiil olduğu için 'is' almaz." },
+      { en: "Our local greengrocer does very honest and cheerful.", pron: "aur LOUkıl GRİİNgrouser daz VEri Onıst end ÇİİRfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'honest' ve 'cheerful' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local greengrocer was very honest and cheerful.", pron: "aur LOUkıl GRİİNgrouser vaz VEri Onıst end ÇİİRfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle manavın şu anki niteliğini ('çok dürüst ve neşeli') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'honest' ve 'cheerful' sıfat olduğu için tekil özne ('Our local greengrocer') ile 'is' kullanılarak kurulur.",
+    expEN: "'Honest' and 'cheerful' are adjectives, so 'is' is mandatory with the singular subject 'our local greengrocer'.",
+    expUA: "«Honest» і «cheerful» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah yaşlı komşuma taze süt getiririm.",
+    ua: "Я прино&#769;шу сві&#769;же молоко&#769; моє&#769;му лі&#769;тньому сусі&#769;дові щора&#769;нку.",
+    uaPron: "ya prıNOşu SVİje moloKO moYEmu LİTnyomu suSİdovi şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am bring fresh milk to my elderly neighbor every morning.", pron: "ay em bring freş milk tuu may ELdırli NEYbır EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bring' (getirmek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Fresh milk is on the doorstep every morning.", pron: "freş milk iz on dı DOORstep EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah kapı eşiğinde taze süt vardır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
+      { en: "I do bring fresh milk to my elderly neighbor every morning.", pron: "ay duu bring freş milk tuu may ELdırli NEYbır EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I bring fresh milk to my elderly neighbor every morning.", pron: "ay bring freş milk tuu may ELdırli NEYbır EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I brought fresh milk to my elderly neighbor every morning.", pron: "ay broot freş milk tuu may ELdırli NEYbır EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('getiririm') bildirdiği için geçmiş zaman ('brought') yanlıştır." }
+    ],
+    expTR: "'bring' (getirmek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Bring' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Bring» (прино&#769;сити) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak ekmekler fırın tepsisinde.",
+    ua: "Те&#769;плі хліби&#769;ни на де&#769;ку.",
+    uaPron: "TEPli hliBInı na DEku",
+    correctIndex: 0,
+    options: [
+      { en: "The warm loaves are on the baking sheet.", pron: "dı voorm louvz aar on dı BEYking şiit", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The warm loaves on the baking sheet.", pron: "dı voorm louvz on dı BEYking şiit", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Mom takes the warm loaves out of the oven.", pron: "mom teyks dı voorm louvz aut ov dı Avın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Annem sıcak ekmekleri fırından çıkarır' (fiil/eylem) yapısıdır; 'take' fiil olduğu için 'are' almaz." },
+      { en: "The warm loaves do on the baking sheet.", pron: "dı voorm louvz duu on dı BEYking şiit", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the baking sheet') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The warm loaves were on the baking sheet.", pron: "dı voorm louvz vöör on dı BEYking şiit", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle ekmeklerin şu anki konumunu ('fırın tepsisinde') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the baking sheet' yer bildirdiği için çoğul özne ('The warm loaves') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the baking sheet' indicates location, requiring 'are' with the plural noun 'loaves'.",
+    expUA: "«On the baking sheet» (на де&#769;ку) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Sabırlı doktorlarımıza çok güveniriz.",
+    ua: "Ми ду&#769;же довіря&#769;ємо на&#769;шим терпля&#769;чим лікаря&#769;м.",
+    uaPron: "mı DUje doviRYAyemo NAşim terpLYAçim likaRYAM",
+    correctIndex: 2,
+    options: [
+      { en: "We are trust our patient doctors very much.", pron: "vii aar trast aur PEYşınt DOKtırz VEri maç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' (güvenmek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our patient doctors are always caring and kind.", pron: "aur PEYşınt DOKtırz aar OOLveyz KEERing end kaynd", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sabırlı doktorlarımız her zaman şefkatli ve naziktir' (isim/durum) yapısıdır; 'caring' ve 'kind' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We trust our patient doctors very much.", pron: "vii trast aur PEYşınt DOKtırz VEri maç", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are trusting our patient doctors very much.", pron: "vii aar TRASting aur PEYşınt DOKtırz VEri maç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' soyut bir güven fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We trusted our patient doctors very much.", pron: "vii TRAStıd aur PEYşınt DOKtırz VEri maç", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki güveni ('çok güveniriz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'trust' (güvenmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Trust' is a stative verb used directly without 'are'.",
+    expUA: "«Trust» (довіря&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni toplum merkezi çok aydınlık ve davetkar.",
+    ua: "Цей нови&#769;й грома&#769;дський центр ду&#769;же світли&#769;й і гости&#769;нний.",
+    uaPron: "tsey noVIY hroMADskıy tsentr DUje SVİTlɪy i hosTINnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new community center very bright and welcoming.", pron: "dis nyuu kəMYUUnıti SENtır VEri brayt end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' (aydınlık) ve 'welcoming' (davetkar) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Volunteers organize helpful workshops in this center.", pron: "volənTİİRZ OORgınayz HELPfıl VÖRKşops in dis SENtır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler bu merkezde faydalı atölyeler düzenler' (fiil/eylem) yapısıdır; 'organize' fiil olduğu için 'is' almaz." },
+      { en: "This new community center does very bright and welcoming.", pron: "dis nyuu kəMYUUnıti SENtır daz VEri brayt end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' ve 'welcoming' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new community center was very bright and welcoming.", pron: "dis nyuu kəMYUUnıti SENtır vaz VEri brayt end VELkıming", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle merkezin şu anki durumunu ('çok aydınlık ve davetkar') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new community center is very bright and welcoming.", pron: "dis nyuu kəMYUUnıti SENtır iz VEri brayt end VELkıming", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'bright' ve 'welcoming' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Bright' and 'welcoming' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Bright» і «welcoming» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları yaşlı komşularının bahçesini sular mısın?",
+    ua: "Ти полива&#769;єш сад свої&#769;х лі&#769;тніх сусі&#769;дів на вихідни&#769;х?",
+    uaPron: "tı polıVAyeş sad svoYİH LİTnih suSİdiv na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you water your elderly neighbors' garden on weekends?", pron: "aar yuu VOOtır yoor ELdırli NEYbırz GAARdın on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'water' burada 'sulamak' anlamında bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you water your elderly neighbors' garden on weekends?", pron: "duu yuu VOOtır yoor ELdırli NEYbırz GAARdın on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are the flowers fresh in your neighbors' garden?", pron: "aar dı FLAUırz freş in yoor NEYbırz GAARdın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Komşularının bahçesindeki çiçekler taze mi?' (isim/durum) yapısıdır; 'fresh' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You water your elderly neighbors' garden on weekends?", pron: "yuu VOOtır yoor ELdırli NEYbırz GAARdın on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you water your elderly neighbors' garden on weekends?", pron: "did yuu VOOtır yoor ELdırli NEYbırz GAARdın on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('sular mısın') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'water' (sulamak) burada bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Water' functions as an action verb here requiring 'Do' in present simple questions, unlike the adjective 'fresh'.",
+    expUA: "«Water» (полива&#769;ти) тут є дієсло&#769;вом ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «fresh»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü mahalle şenliği herkes için çok keyifliydi.",
+    ua: "Вчо&#769;рашнє свя&#769;то райо&#769;ну було&#769; ду&#769;же приє&#769;мним для всіх.",
+    uaPron: "VÇOraşnye SVYAto raYOnu buLO DUje prıYEMnım dlya vsih",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's neighborhood festival very enjoyable for everyone.", pron: "YESTırdeyz NEYbırhud FEStıvıl VEri inCOYıbıl foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'enjoyable' (keyifli) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Children played music and danced together yesterday.", pron: "ÇİLdrın pleyd MYUUzik end denst təGEdır YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çocuklar dün birlikte müzik çaldı ve dans etti' (fiil/geçmiş) yapısıdır; 'play' ve 'dance' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's neighborhood festival did very enjoyable for everyone.", pron: "YESTırdeyz NEYbırhud FEStıvıl did VEri inCOYıbıl foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'enjoyable' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's neighborhood festival was very enjoyable for everyone.", pron: "YESTırdeyz NEYbırhud FEStıvıl vaz VEri inCOYıbıl foor EVrivan", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's neighborhood festival is very enjoyable for everyone.", pron: "YESTırdeyz NEYbırhud FEStıvıl iz VEri inCOYıbıl foor EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's festival / keyifliydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'enjoyable' (keyifli) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's neighborhood festival') ile 'was' kullanılır.",
+    expEN: "'Enjoyable' is an adjective, so past description with 'festival' requires 'was'.",
+    expUA: "«Enjoyable» (приє&#769;мним) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «festival» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O yaşlı insanların sözünü asla kesmez.",
+    ua: "Він ніко&#769;ли не перебива&#769;є лі&#769;тніх люде&#769;й.",
+    uaPron: "vin niKOlɪ ne perebıVAye LİTnih lyuDEY",
+    correctIndex: 0,
+    options: [
+      { en: "He never interrupts elderly people.", pron: "hii NEvır intəRAPTS ELdırli Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is never interrupt elderly people.", pron: "hii iz NEvır intəRAPT ELdırli Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'interrupt' (sözünü kesmek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He is always respectful toward elderly people.", pron: "hii iz OOLveyz rısPEKTfıl toord ELdırli Pİİpıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O yaşlı insanlara karşı her zaman saygılıdır' (isim/durum) yapısıdır; 'respectful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never interrupt elderly people.", pron: "hii NEvır intəRAPT ELdırli Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('interrupts') eklenmelidir." },
+      { en: "He did not interrupt anyone yesterday.", pron: "hii did nat intəRAPT Enivan YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel nezaketini ('asla sözünü kesmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'interrupt' (sözünü kesmek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Interrupt' is an action verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Interrupt» (перебива&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Temiz içme suyu şişeleri gönüllüler için hazırlandı (hazır durumda).",
+    ua: "Пляшки&#769; з чистою питно&#769;ю водо&#769;ю підгото&#769;влені для волонте&#769;рів.",
+    uaPron: "plyaşKI z ÇIStoyu pıtNOyu voDOyu pidhoTOvleni dlya volonTEriv",
+    correctIndex: 2,
+    options: [
+      { en: "Clean drinking water bottles prepared for the volunteers.", pron: "kliin DRİNking VOOtır BOtılz prıPEERD foor dı volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şişelerin şu anki hazırlanmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'prepared' edilgen durum kuramaz." },
+      { en: "Organizers prepared clean water bottles for the volunteers.", pron: "OORgınayzırz prıPEERD kliin VOOtır BOtılz foor dı volənTİİRZ", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Düzenleyiciler gönüllüler için temiz su şişeleri hazırladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "Clean drinking water bottles are prepared for the volunteers.", pron: "kliin DRİNking VOOtır BOtılz aar prıPEERD foor dı volənTİİRZ", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Clean drinking water bottles do prepared for the volunteers.", pron: "kliin DRİNking VOOtır BOtılz duu prıPEERD foor dı volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "Clean drinking water bottles were prepared for the volunteers.", pron: "kliin DRİNking VOOtır BOtılz vöör prıPEERD foor dı volənTİİRZ", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şişelerin şu anki hazır durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Şişelerin mevcut hazırlanmış durumunu ifade ederken 'Clean drinking water bottles are prepared' (durum/edilgen) kullanılır; etken eylem olsaydı 'Organizers prepared clean water bottles' olurdu.",
+    expEN: "'Clean drinking water bottles are prepared' expresses a current state using 'be + V3', unlike the active verb 'prepared'.",
+    expUA: "«Clean drinking water bottles are prepared» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Organizers prepared clean water bottles»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Karşılıklı saygı her ailede sevgiyi büyütür.",
+    ua: "Взає&#769;мна пова&#769;га плека&#769;є любо&#769;в у ко&#769;жній роди&#769;ні.",
+    uaPron: "vzaYEMna poVAha pleKAye lyuBOV u KOJniy roDİni",
+    correctIndex: 1,
+    options: [
+      { en: "Mutual respect is nurture love in every family.", pron: "MYUUçuıl rısPEKT iz NÖRçır lav in EVri FEMıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'nurture' (büyütmek/beslemek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Mutual respect nurtures love in every family.", pron: "MYUUçuıl rısPEKT NÖRçırz lav in EVri FEMıli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Love is strong in a mutually respectful family.", pron: "lav iz strong in ə MYUUçuıli rısPEKTfıl FEMıli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Karşılıklı saygılı bir ailede sevgi güçlüdür' (isim/durum) yapısıdır; 'strong' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Mutual respect nurture love in every family.", pron: "MYUUçuıl rısPEKT NÖRçır lav in EVri FEMıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Mutual respect') ile fiile '-s' takısı ('nurtures') eklenmelidir." },
+      { en: "Mutual respect nurtured love in every family.", pron: "MYUUçuıl rısPEKT NÖRçırd lav in EVri FEMıli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir aile gerçeğini ('sevgiyi büyütür') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'nurture' (büyütmek/beslemek) bir fiildir; tekil özne ('Mutual respect') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Nurture' is a verb taking '-s' with 'mutual respect' without 'is', unlike the adjective 'strong'.",
+    expUA: "«Nurture» (плека&#769;ти) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «strong»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle çocuk kulübü tüm öğrenciler için ücretsiz.",
+    ua: "Ї&#769;хній місце&#769;вий дитя&#769;чий клуб безкошто&#769;вний для всіх у&#769;чнів.",
+    uaPron: "YİHniy misTSEvıy dıTYAçıy klub bezkoşTOVnıy dlya vsih UÇniv",
+    correctIndex: 4,
+    options: [
+      { en: "Their neighborhood children's club free for all students.", pron: "deer NEYbırhud ÇİLdrınz klab frii foor ool STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' (ücretsiz) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Children learn painting and music in this club.", pron: "ÇİLdrın lörn PEYNting end MYUUzik in dis klab", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çocuklar bu kulüpte resim ve müzik öğrenir' (fiil/eylem) yapısıdır; 'learn' fiil olduğu için 'is' almaz." },
+      { en: "Their neighborhood children's club does free for all students.", pron: "deer NEYbırhud ÇİLdrınz klab daz frii foor ool STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their neighborhood children's club was free for all students.", pron: "deer NEYbırhud ÇİLdrınz klab vaz frii foor ool STUUdınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kulübün şu anki durumunu ('ücretsiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their neighborhood children's club is free for all students.", pron: "deer NEYbırhud ÇİLdrınz klab iz frii foor ool STUUdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'free' (ücretsiz) bir sıfat olduğu için tekil özne ('Their neighborhood children's club') ile 'is' kullanılarak kurulur.",
+    expEN: "'Free' is an adjective, so 'is' is mandatory with the singular noun 'club'.",
+    expUA: "«Free» (безкошто&#769;вний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Samimi bir gülümseme insanların kalbindeki kaygıyı azaltır.",
+    ua: "Щи&#769;ра усмі&#769;шка зме&#769;ншує триво&#769;гу в серця&#769;х люде&#769;й.",
+    uaPron: "ŞÇIra USmişka ZMENşuye trıVOhu v serTSYAH lyuDEY",
+    correctIndex: 0,
+    options: [
+      { en: "A sincere smile reduces anxiety in people's hearts.", pron: "ə sınSİİR smayl rıDYUUsız engZAYıti in Pİİpılz haarts", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "A sincere smile is reduce anxiety in people's hearts.", pron: "ə sınSİİR smayl iz rıDYUUS engZAYıti in Pİİpılz haarts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'reduce' (azaltmak) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "People feel calmer after a sincere smile.", pron: "Pİİpıl fiil KAAMır EFtır ə sınSİİR smayl", tag: "Fiil/Duyu", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'İnsanlar samimi bir gülümsemeden sonra daha sakin hisseder' (fiil/duyu) yapısıdır; 'feel' fiil olduğu için 'are' almaz." },
+      { en: "A sincere smile reduce anxiety in people's hearts.", pron: "ə sınSİİR smayl rıDYUUS engZAYıti in Pİİpılz haarts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('A sincere smile') ile fiile '-s' takısı ('reduces') eklenmelidir." },
+      { en: "A sincere smile reduced anxiety in people's hearts.", pron: "ə sınSİİR smayl rıDYUUST engZAYıti in Pİİpılz haarts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani etkiyi ('kaygıyı azaltır') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'reduce' (azaltmak) bir eylem fiilidir; tekil özne ('A sincere smile') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Reduce' is an action verb taking '-s' with 'a sincere smile' without 'is'.",
+    expUA: "«Reduce» (зме&#769;ншувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 121 (1449 - 1460) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle berberimiz çok sabırlı ve güler yüzlü.",
+    ua: "Наш місце&#769;вий перука&#769;р ду&#769;же терпля&#769;чий і приві&#769;тний.",
+    uaPron: "naş misTSEvıy peruKAR DUje terpLYAçıy i prıVİTnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local barber very patient and friendly.", pron: "aur LOUkıl BAARbır VEri PEYşınt end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' (sabırlı) ve 'friendly' (güler yüzlü) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local barber is very patient and friendly.", pron: "aur LOUkıl BAARbır iz VEri PEYşınt end FRENDli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local barber chats warmly with every customer.", pron: "aur LOUkıl BAARbır çets VOORMli vid EVri KAStımır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle berberimiz her müşteriyle sıcak bir şekilde sohbet eder' (fiil/eylem) yapısıdır; 'chat' fiil olduğu için 'is' almaz." },
+      { en: "Our local barber does very patient and friendly.", pron: "aur LOUkıl BAARbır daz VEri PEYşınt end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' ve 'friendly' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local barber was very patient and friendly.", pron: "aur LOUkıl BAARbır vaz VEri PEYşınt end FRENDli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle berberin şu anki niteliğini ('çok sabırlı ve güler yüzlü') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'patient' ve 'friendly' sıfat olduğu için tekil özne ('Our local barber') ile 'is' kullanılarak kurulur.",
+    expEN: "'Patient' and 'friendly' are adjectives, so 'is' is mandatory with the singular subject 'our local barber'.",
+    expUA: "«Patient» і «friendly» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah bahçedeki gülleri sularım.",
+    ua: "Я полива&#769;ю троя&#769;нди в саду&#769; щора&#769;нку.",
+    uaPron: "ya polıVAyu troYANdı v saDU şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am water the roses in the garden every morning.", pron: "ay em VOOtır dı ROUzız in dı GAARdın EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'water' burada 'sulamak' anlamında bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "The red roses are fresh in the garden every morning.", pron: "dı red ROUzız aar freş in dı GAARdın EVri MOORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Kırmızı güller her sabah bahçede tazedir' (isim/durum) yapısıdır; 'fresh' sıfat olduğu için 'are' ile kurulur." },
+      { en: "I do water the roses in the garden every morning.", pron: "ay duu VOOtır dı ROUzız in dı GAARdın EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I water the roses in the garden every morning.", pron: "ay VOOtır dı ROUzız in dı GAARdın EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I watered the roses in the garden every morning.", pron: "ay VOOtırd dı ROUzız in dı GAARdın EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('sularım') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'water' (sulamak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Water' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Water» (полива&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak kurabiye tabağı ahşap masada.",
+    ua: "Тарі&#769;лка з те&#769;плим пе&#769;чивом на дерев'я&#769;ному столі&#769;.",
+    uaPron: "taRİLka z TEplım PEçıvom na derevYAnomu stoLİ",
+    correctIndex: 0,
+    options: [
+      { en: "The warm cookie plate is on the wooden table.", pron: "dı voorm KUKi pleyt iz on dı VUdın TEYbıl", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The warm cookie plate on the wooden table.", pron: "dı voorm KUKi pleyt on dı VUdın TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'is' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Grandma places the warm cookie plate on the table.", pron: "GRENDmaa PLEYsız dı voorm KUKi pleyt on dı TEYbıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Büyükanne sıcak kurabiye tabağını masaya koyar' (fiil/eylem) yapısıdır; 'place' fiil olduğu için 'is' almaz." },
+      { en: "The warm cookie plate does on the wooden table.", pron: "dı voorm KUKi pleyt daz on dı VUdın TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the wooden table') 'does' yardımcı fiili kullanılmaz." },
+      { en: "The warm cookie plate was on the wooden table.", pron: "dı voorm KUKi pleyt vaz on dı VUdın TEYbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle tabağın şu anki konumunu ('ahşap masada') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'on the wooden table' yer bildirdiği için tekil özne ('The warm cookie plate') ile 'is' kullanılarak kurulur.",
+    expEN: "'On the wooden table' indicates location, requiring 'is' with the singular noun 'plate'.",
+    expUA: "«On the wooden table» (на дерев'я&#769;ному столі&#769;) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Yardımsever komşularımıza çok güveniriz.",
+    ua: "Ми ду&#769;же довіря&#769;ємо на&#769;шим чу&#769;йним сусі&#769;дам.",
+    uaPron: "mı DUje doviRYAyemo NAşim ÇUYnım suSİdam",
+    correctIndex: 2,
+    options: [
+      { en: "We are trust our helpful neighbors very much.", pron: "vii aar trast aur HELPfıl NEYbırz VEri maç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' (güvenmek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our helpful neighbors are always honest and kind.", pron: "aur HELPfıl NEYbırz aar OOLveyz Onıst end kaynd", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yardımsever komşularımız her zaman dürüst ve naziktir' (isim/durum) yapısıdır; 'honest' ve 'kind' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We trust our helpful neighbors very much.", pron: "vii trast aur HELPfıl NEYbırz VEri maç", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are trusting our helpful neighbors very much.", pron: "vii aar TRASting aur HELPfıl NEYbırz VEri maç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' soyut bir güven fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We trusted our helpful neighbors very much.", pron: "vii TRAStıd aur HELPfıl NEYbırz VEri maç", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki güveni ('çok güveniriz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'trust' (güvenmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Trust' is a stative verb used directly without 'are'.",
+    expUA: "«Trust» (довіря&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni çocuk parkı çok temiz ve düzenli.",
+    ua: "Цей нови&#769;й дитя&#769;чий парк ду&#769;же чи&#769;стий і оха&#769;йний.",
+    uaPron: "tsey noVIY dıTYAçıy park DUje ÇIStıy i oHAYnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new children's park very clean and tidy.", pron: "dis nyuu ÇİLdrınz paark VEri kliin end TAYdi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'clean' (temiz) ve 'tidy' (düzenli) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Families enjoy sunny afternoons in this children's park.", pron: "FEMıliz inCOY SAni eftırNUUNZ in dis ÇİLdrınz paark", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Aileler bu çocuk parkında güneşli öğleden sonralarının tadını çıkarır' (fiil/eylem) yapısıdır; 'enjoy' fiil olduğu için 'is' almaz." },
+      { en: "This new children's park does very clean and tidy.", pron: "dis nyuu ÇİLdrınz paark daz VEri kliin end TAYdi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'clean' ve 'tidy' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new children's park was very clean and tidy.", pron: "dis nyuu ÇİLdrınz paark vaz VEri kliin end TAYdi", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle parkın şu anki durumunu ('çok temiz ve düzenli') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new children's park is very clean and tidy.", pron: "dis nyuu ÇİLdrınz paark iz VEri kliin end TAYdi", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'clean' ve 'tidy' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Clean' and 'tidy' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Clean» і «tidy» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları yaşlı komşularına gazete alır mısın?",
+    ua: "Ти купу&#769;єш газе&#769;ти для свої&#769;х лі&#769;тніх сусі&#769;дів на вихідни&#769;х?",
+    uaPron: "tı kuPUyeş haZEtı dlya svoYİH LİTnih suSİdiv na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you buy newspapers for your elderly neighbors on weekends?", pron: "aar yuu bay NUUSpeypırz foor yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'buy' (satın almak) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you buy newspapers for your elderly neighbors on weekends?", pron: "duu yuu bay NUUSpeypırz foor yoor ELdırli NEYbırz on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are your elderly neighbors grateful for your help?", pron: "aar yoor ELdırli NEYbırz GREYTfıl foor yoor help", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yaşlı komşuların yardımın için minnettar mı?' (isim/durum) yapısıdır; 'grateful' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You buy newspapers for your elderly neighbors on weekends?", pron: "yuu bay NUUSpeypırz foor yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you buy newspapers for your elderly neighbors on weekends?", pron: "did yuu bay NUUSpeypırz foor yoor ELdırli NEYbırz on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('alır mısın') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'buy' (satın almak) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Buy' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'grateful'.",
+    expUA: "«Buy» (купува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «grateful»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü gönüllü bahçe temizliği çok verimliydi.",
+    ua: "Вчо&#769;рашнє волонте&#769;рське прибира&#769;ння са&#769;ду було&#769; ду&#769;же продуктивним.",
+    uaPron: "VÇOraşnye volonTERske prıbıRANnya SAdu buLO DUje produkTIVnım",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's volunteer garden cleanup very productive.", pron: "YESTırdeyz volənTİİR GAARdın KLİİNap VEri prəDAKtiv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'productive' (verimli) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Neighbors planted colorful flowers in the garden yesterday.", pron: "NEYbırz PLENtıd KAlırfıl FLAUırz in dı GAARdın YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular dün bahçeye renkli çiçekler dikti' (fiil/geçmiş) yapısıdır; 'plant' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's volunteer garden cleanup did very productive.", pron: "YESTırdeyz volənTİİR GAARdın KLİİNap did VEri prəDAKtiv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'productive' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's volunteer garden cleanup was very productive.", pron: "YESTırdeyz volənTİİR GAARdın KLİİNap vaz VEri prəDAKtiv", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's volunteer garden cleanup is very productive.", pron: "YESTırdeyz volənTİİR GAARdın KLİİNap iz VEri prəDAKtiv", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's cleanup / verimliydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'productive' (verimli) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's volunteer garden cleanup') ile 'was' kullanılır.",
+    expEN: "'Productive' is an adjective, so past description with 'cleanup' requires 'was'.",
+    expUA: "«Productive» (продуктивним) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «cleanup» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O zor zamanlarda arkadaşlarını asla yalnız bırakmaz.",
+    ua: "Вона&#769; ніко&#769;ли не залиша&#769;є дру&#769;зів на самоті&#769; у важкі&#769; часи&#769;.",
+    uaPron: "voNA niKOlɪ ne zalıŞAye DRUziv na samoTİ u vajKİ çaSI",
+    correctIndex: 0,
+    options: [
+      { en: "She never leaves her friends alone in hard times.", pron: "şii NEvır liivz hör frendz əLOUN in haard taymz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never leave her friends alone in hard times.", pron: "şii iz NEvır liiv hör frendz əLOUN in haard taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'leave' (bırakmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always loyal and supportive in hard times.", pron: "şii iz OOLveyz LOYıl end səPOORtiv in haard taymz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O zor zamanlarda her zaman sadık ve destekleyicidir' (isim/durum) yapısıdır; 'loyal' ve 'supportive' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never leave her friends alone in hard times.", pron: "şii NEvır liiv hör frendz əLOUN in haard taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('leaves') eklenmelidir." },
+      { en: "She did not leave her friend alone yesterday.", pron: "şii did nat liiv hör frend əLOUN YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel vefasını ('asla yalnız bırakmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'leave' (bırakmak) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Leave' is an action verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Leave» (залиша&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Yeni kitaplıklar köy okulu için monte edildi (monte edilmiş durumda).",
+    ua: "Нові&#769; книжко&#769;ві поли&#769;ці зі&#769;брані для сільсько&#769;ї шко&#769;ли.",
+    uaPron: "noVİ knıjKOvi poLItsi Zİbrani dlya silSKOyi ŞKOlı",
+    correctIndex: 2,
+    options: [
+      { en: "The new bookshelves assembled for the village school.", pron: "dı nyuu BUKşelvz əSEMbıld foor dı Vİlıc skuul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kitaplıkların şu anki monte edilmiş durumu anlatılıyor; 'are' yardımcı fiili olmadan 'assembled' edilgen durum kuramaz." },
+      { en: "Volunteers assembled the new bookshelves for the village school.", pron: "volənTİİRZ əSEMbıld dı nyuu BUKşelvz foor dı Vİlıc skuul", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler köy okulu için yeni kitaplıkları monte etti' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The new bookshelves are assembled for the village school.", pron: "dı nyuu BUKşelvz aar əSEMbıld foor dı Vİlıc skuul", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The new bookshelves do assembled for the village school.", pron: "dı nyuu BUKşelvz duu əSEMbıld foor dı Vİlıc skuul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The new bookshelves were assembled for the village school.", pron: "dı nyuu BUKşelvz vöör əSEMbıld foor dı Vİlıc skuul", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kitaplıkların şu anki hazır durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Kitaplıkların mevcut monte edilmiş durumunu ifade ederken 'The new bookshelves are assembled' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers assembled the new bookshelves' olurdu.",
+    expEN: "'The new bookshelves are assembled' expresses a current state using 'be + V3', unlike the active verb 'assembled'.",
+    expUA: "«The new bookshelves are assembled» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Volunteers assembled the new bookshelves»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Hoşgörü insanlar arasındaki dostluğu derinleştirir.",
+    ua: "Толера&#769;нтність погли&#769;блює дру&#769;жбу між людьми&#769;.",
+    uaPron: "toleRANTnist pohLIblyuye DRUJbu mij lyudMI",
+    correctIndex: 1,
+    options: [
+      { en: "Tolerance is deepen friendship among people.", pron: "TOlırıns iz Dİİpın FRENDşip əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'deepen' (derinleştirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Tolerance deepens friendship among people.", pron: "TOlırıns Dİİpınz FRENDşip əMANG Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Friendship is deeper when people practice tolerance.", pron: "FRENDşip iz Dİİpır ven Pİİpıl PREKtis TOlırıns", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar hoşgörü gösterdiğinde dostluk daha derindir' (isim/durum) yapısıdır; 'deeper' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Tolerance deepen friendship among people.", pron: "TOlırıns Dİİpın FRENDşip əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Tolerance') ile fiile '-s' takısı ('deepens') eklenmelidir." },
+      { en: "Tolerance deepened friendship among people.", pron: "TOlırıns Dİİpınd FRENDşip əMANG Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('derinleştirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'deepen' (derinleştirmek) bir fiildir; tekil özne ('Tolerance') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Deepen' is a verb taking '-s' with 'tolerance' without 'is', unlike the adjective 'deeper'.",
+    expUA: "«Deepen» (погли&#769;блювати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «deeper»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle sanat galerisi tüm ziyaretçiler için ücretsiz.",
+    ua: "Ї&#769;хня місце&#769;ва худо&#769;жня галере&#769;я безкошто&#769;вна для всіх відві&#769;дувачів.",
+    uaPron: "YİHnya misTSEva huDOJnya haleREya bezkoşTOVna dlya vsih vidVİduvaçiv",
+    correctIndex: 4,
+    options: [
+      { en: "Their neighborhood art gallery free for all visitors.", pron: "deer NEYbırhud aart GELıri frii foor ool Vİzitırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' (ücretsiz) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Local artists display inspiring paintings in this gallery.", pron: "LOUkıl AARtists dısPLEY inSPAYıring PEYNtingz in dis GELıri", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yerel sanatçılar bu galeride ilham verici tablolar sergiler' (fiil/eylem) yapısıdır; 'display' fiil olduğu için 'is' almaz." },
+      { en: "Their neighborhood art gallery does free for all visitors.", pron: "deer NEYbırhud aart GELıri daz frii foor ool Vİzitırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their neighborhood art gallery was free for all visitors.", pron: "deer NEYbırhud aart GELıri vaz frii foor ool Vİzitırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle galerinin şu anki durumunu ('ücretsiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their neighborhood art gallery is free for all visitors.", pron: "deer NEYbırhud aart GELıri iz frii foor ool Vİzitırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'free' (ücretsiz) bir sıfat olduğu için tekil özne ('Their neighborhood art gallery') ile 'is' kullanılarak kurulur.",
+    expEN: "'Free' is an adjective, so 'is' is mandatory with the singular noun 'gallery'.",
+    expUA: "«Free» (безкошто&#769;вна) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Karşılıklı anlayış her ailede huzuru geliştirir.",
+    ua: "Взаєморозумі&#769;ння сприя&#769;є спо&#769;кою в ко&#769;жній роди&#769;ні.",
+    uaPron: "vzayemorozuMİNnya sprıYAye SPOkoyu v KOJniy roDİni",
+    correctIndex: 0,
+    options: [
+      { en: "Mutual understanding promotes peace in every family.", pron: "MYUUçuıl andırSTENding prəMOUTS piis in EVri FEMıli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Mutual understanding is promote peace in every family.", pron: "MYUUçuıl andırSTENding iz prəMOUT piis in EVri FEMıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'promote' (teşvik etmek/geliştirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Peace is lasting in an understanding family.", pron: "piis iz LESting in en andırSTENding FEMıli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Anlayışlı bir ailede huzur kalıcıdır' (isim/durum) yapısıdır; 'lasting' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Mutual understanding promote peace in every family.", pron: "MYUUçuıl andırSTENding prəMOUT piis in EVri FEMıli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Mutual understanding') ile fiile '-s' takısı ('promotes') eklenmelidir." },
+      { en: "Mutual understanding promoted peace in every family.", pron: "MYUUçuıl andırSTENding prəMOUtıd piis in EVri FEMıli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir aile gerçeğini ('huzuru geliştirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'promote' (geliştirmek/teşvik etmek) bir eylem fiilidir; tekil özne ('Mutual understanding') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Promote' is an action verb taking '-s' with 'mutual understanding' without 'is'.",
+    expUA: "«Promote» (сприя&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 122 (1461 - 1472) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle saatçimiz çok sabırlı ve nazik.",
+    ua: "Наш місце&#769;вий годинника&#769;р ду&#769;же терпля&#769;чий і вві&#769;чливий.",
+    uaPron: "naş misTSEvıy hodınnıKAR DUje terpLYAçıy i VVİÇlıvıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local watchmaker very patient and polite.", pron: "aur LOUkıl VOÇmeykır VEri PEYşınt end pəLAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' (sabırlı) ve 'polite' (nazik) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local watchmaker is very patient and polite.", pron: "aur LOUkıl VOÇmeykır iz VEri PEYşınt end pəLAYT", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local watchmaker repairs old clocks carefully.", pron: "aur LOUkıl VOÇmeykır rıPEERZ ould kloks KEERfıli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle saatçimiz eski saatleri dikkatlice onarır' (fiil/eylem) yapısıdır; 'repair' fiil olduğu için 'is' almaz." },
+      { en: "Our local watchmaker does very patient and polite.", pron: "aur LOUkıl VOÇmeykır daz VEri PEYşınt end pəLAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' ve 'polite' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local watchmaker was very patient and polite.", pron: "aur LOUkıl VOÇmeykır vaz VEri PEYşınt end pəLAYT", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle saatçinin şu anki niteliğini ('çok sabırlı ve nazik') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'patient' ve 'polite' sıfat olduğu için tekil özne ('Our local watchmaker') ile 'is' kullanılarak kurulur.",
+    expEN: "'Patient' and 'polite' are adjectives, so 'is' is mandatory with the singular subject 'our local watchmaker'.",
+    expUA: "«Patient» і «polite» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah yaşlı komşuma sıcak süt götürürüm.",
+    ua: "Я відно&#769;шу те&#769;пле молоко&#769; моє&#769;му лі&#769;тньому сусі&#769;дові щора&#769;нку.",
+    uaPron: "ya vidNOşu TEple moloKO moYEmu LİTnyomu suSİdovi şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am take warm milk to my elderly neighbor every morning.", pron: "ay em teyk voorm milk tuu may ELdırli NEYbır EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'take' (götürmek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Warm milk is on the kitchen counter every morning.", pron: "voorm milk iz on dı Kİçın KAUNtır EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah mutfak tezgahında sıcak süt vardır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
+      { en: "I do take warm milk to my elderly neighbor every morning.", pron: "ay duu teyk voorm milk tuu may ELdırli NEYbır EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I take warm milk to my elderly neighbor every morning.", pron: "ay teyk voorm milk tuu may ELdırli NEYbır EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I took warm milk to my elderly neighbor every morning.", pron: "ay tuk voorm milk tuu may ELdırli NEYbır EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('götürürüm') bildirdiği için geçmiş zaman ('took') yanlıştır." }
+    ],
+    expTR: "'take' (götürmek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Take' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Take» (відно&#769;сити) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze börekler fırın tepsisinde.",
+    ua: "Сві&#769;жі пироги&#769; на де&#769;ку.",
+    uaPron: "SVİji pıroHI na DEku",
+    correctIndex: 0,
+    options: [
+      { en: "The fresh pastries are on the baking tray.", pron: "dı freş PEYStriz aar on dı BEYking trey", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh pastries on the baking tray.", pron: "dı freş PEYStriz on dı BEYking trey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Grandma bakes fresh pastries on the tray.", pron: "GRENDmaa beyks freş PEYStriz on dı trey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Büyükanne tepside taze börekler pişirir' (fiil/eylem) yapısıdır; 'bake' fiil olduğu için 'are' almaz." },
+      { en: "The fresh pastries do on the baking tray.", pron: "dı freş PEYStriz duu on dı BEYking trey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the baking tray') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh pastries were on the baking tray.", pron: "dı freş PEYStriz vöör on dı BEYking trey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle böreklerin şu anki konumunu ('fırın tepsisinde') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the baking tray' yer bildirdiği için çoğul özne ('The fresh pastries') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the baking tray' indicates location, requiring 'are' with the plural noun 'pastries'.",
+    expUA: "«On the baking tray» (на де&#769;ку) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Cömert ve dürüst komşularımıza değer veririz.",
+    ua: "Ми ціну&#769;ємо на&#769;ших ще&#769;дрих і че&#769;сних сусі&#769;дів.",
+    uaPron: "mı tsiNUyemo NAşıh ŞÇEDrıh i ÇESnıh suSİdiv",
+    correctIndex: 2,
+    options: [
+      { en: "We are value our generous and honest neighbors.", pron: "vii aar VELyuu aur CENırıs end Onıst NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'value' (değer vermek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our generous neighbors are always kind to us.", pron: "aur CENırıs NEYbırz aar OOLveyz kaynd tuu as", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Cömert komşularımız bize karşı her zaman naziktir' (isim/durum) yapısıdır; 'kind' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We value our generous and honest neighbors.", pron: "vii VELyuu aur CENırıs end Onıst NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are valuing our generous and honest neighbors.", pron: "vii aar VELyuing aur CENırıs end Onıst NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'value' soyut bir değer/duygu fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We valued our generous and honest neighbors.", pron: "vii VELyuud aur CENırıs end Onıst NEYbırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki değeri ('değer veririz') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'value' (değer vermek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Value' is a stative verb used directly without 'are'.",
+    expUA: "«Value» (цінува&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni toplum kütüphanesi çok aydınlık ve davetkar.",
+    ua: "Ця нова&#769; грома&#769;дська бібліоте&#769;ка ду&#769;же світла&#769; і гости&#769;нна.",
+    uaPron: "tsya noVA hroMADska biblioTEka DUje svitLA i hosTINna",
+    correctIndex: 4,
+    options: [
+      { en: "This new community library very bright and welcoming.", pron: "dis nyuu kəMYUUnıti LAYbreri VEri brayt end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' (aydınlık) ve 'welcoming' (davetkar) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Volunteers organize reading hours in this library.", pron: "volənTİİRZ OORgınayz Rİİding aurz in dis LAYbreri", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler bu kütüphanede okuma saatleri düzenler' (fiil/eylem) yapısıdır; 'organize' fiil olduğu için 'is' almaz." },
+      { en: "This new community library does very bright and welcoming.", pron: "dis nyuu kəMYUUnıti LAYbreri daz VEri brayt end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' ve 'welcoming' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new community library was very bright and welcoming.", pron: "dis nyuu kəMYUUnıti LAYbreri vaz VEri brayt end VELkıming", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kütüphanenin şu anki durumunu ('çok aydınlık ve davetkar') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new community library is very bright and welcoming.", pron: "dis nyuu kəMYUUnıti LAYbreri iz VEri brayt end VELkıming", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'bright' ve 'welcoming' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Bright' and 'welcoming' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Bright» і «welcoming» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları yaşlı komşularının evini süpürür müsün?",
+    ua: "Ти підміта&#769;єш у будин&#769;ку свої&#769;х лі&#769;тніх сусі&#769;дів на вихідни&#769;х?",
+    uaPron: "tı pidmiTAyeş u buDINku svoYİH LİTnih suSİdiv na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you sweep your elderly neighbors' house on weekends?", pron: "aar yuu sviip yoor ELdırli NEYbırz haus on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sweep' (süpürmek) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you sweep your elderly neighbors' house on weekends?", pron: "duu yuu sviip yoor ELdırli NEYbırz haus on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Is your elderly neighbors' house clean on weekends?", pron: "iz yoor ELdırli NEYbırz haus kliin on VİİKendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hafta sonları yaşlı komşularının evi temiz midir?' (isim/durum) yapısıdır; 'clean' sıfat olduğu için 'Is' ile kurulur." },
+      { en: "You sweep your elderly neighbors' house on weekends?", pron: "yuu sviip yoor ELdırli NEYbırz haus on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you sweep your elderly neighbors' house on weekends?", pron: "did yuu sviip yoor ELdırli NEYbırz haus on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('süpürür müsün') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'sweep' (süpürmek) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Sweep' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'clean'.",
+    expUA: "«Sweep» (підміта&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «clean»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü mahalle kahvaltısı herkes için çok samimiydi.",
+    ua: "Вчо&#769;рашній сусі&#769;дський сніда&#769;нок був ду&#769;же щи&#769;рим для всіх.",
+    uaPron: "VÇOraşniy suSİDskıy sniDAnok buv DUje ŞÇIrım dlya vsih",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's neighborhood breakfast very sincere for everyone.", pron: "YESTırdeyz NEYbırhud BREKfıst VEri sınSİİR foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sincere' (samimi) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Neighbors shared warm bread and tea yesterday morning.", pron: "NEYbırz şeerd voorm bred end tii YESTırdey MOORning", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular dün sabah sıcak ekmek ve çay paylaştı' (fiil/geçmiş) yapısıdır; 'share' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's neighborhood breakfast did very sincere for everyone.", pron: "YESTırdeyz NEYbırhud BREKfıst did VEri sınSİİR foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sincere' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's neighborhood breakfast was very sincere for everyone.", pron: "YESTırdeyz NEYbırhud BREKfıst vaz VEri sınSİİR foor EVrivan", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's neighborhood breakfast is very sincere for everyone.", pron: "YESTırdeyz NEYbırhud BREKfıst iz VEri sınSİİR foor EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's breakfast / samimiydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'sincere' (samimi) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's neighborhood breakfast') ile 'was' kullanılır.",
+    expEN: "'Sincere' is an adjective, so past description with 'breakfast' requires 'was'.",
+    expUA: "«Sincere» (щи&#769;рим) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «breakfast» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O yardıma ihtiyacı olan komşularını asla unutmaz.",
+    ua: "Він ніко&#769;ли не забува&#769;є сусі&#769;дів, які&#769; потребу&#769;ють допомо&#769;ги.",
+    uaPron: "vin niKOlɪ ne zabuVAye suSİdiv, yaKİ potreBUyut dopoMOhi",
+    correctIndex: 0,
+    options: [
+      { en: "He never forgets his neighbors who need help.", pron: "hii NEvır fırGETS hiz NEYbırz huu niid help", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is never forget his neighbors who need help.", pron: "hii iz NEvır fırGET hiz NEYbırz huu niid help", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'forget' (unutmak) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He is always caring toward his elderly neighbors.", pron: "hii iz OOLveyz KEERing toord hiz ELdırli NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O yaşlı komşularına karşı her zaman şefkatlidir' (isim/durum) yapısıdır; 'caring' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never forget his neighbors who need help.", pron: "hii NEvır fırGET hiz NEYbırz huu niid help", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('forgets') eklenmelidir." },
+      { en: "He did not forget his neighbor yesterday.", pron: "hii did nat fırGET hiz NEYbır YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel duyarlılığını ('asla unutmaz') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'forget' (unutmak) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Forget' is an action verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Forget» (забува&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Kışlık uyku tulumları gönüllüler için hazırlandı (hazır durumda).",
+    ua: "Зимо&#769;ві спа&#769;льні мішки&#769; підгото&#769;влені для волонте&#769;рів.",
+    uaPron: "zıMOvi SPALni mişKI pidhoTOvleni dlya volonTEriv",
+    correctIndex: 2,
+    options: [
+      { en: "The winter sleeping bags prepared for the volunteers.", pron: "dı VİNtır SLİİping begz prıPEERD foor dı volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Uyku tulumlarının şu anki hazırlanmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'prepared' edilgen durum kuramaz." },
+      { en: "Organizers prepared winter sleeping bags for the volunteers.", pron: "OORgınayzırz prıPEERD VİNtır SLİİping begz foor dı volənTİİRZ", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Düzenleyiciler gönüllüler için kışlık uyku tulumları hazırladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The winter sleeping bags are prepared for the volunteers.", pron: "dı VİNtır SLİİping begz aar prıPEERD foor dı volənTİİRZ", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The winter sleeping bags do prepared for the volunteers.", pron: "dı VİNtır SLİİping begz duu prıPEERD foor dı volənTİİRZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The winter sleeping bags were prepared for the volunteers.", pron: "dı VİNtır SLİİping begz vöör prıPEERD foor dı volənTİİRZ", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle tulumların şu anki hazır durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Uyku tulumlarının mevcut hazırlanmış durumunu ifade ederken 'The winter sleeping bags are prepared' (durum/edilgen) kullanılır; etken eylem olsaydı 'Organizers prepared winter sleeping bags' olurdu.",
+    expEN: "'The winter sleeping bags are prepared' expresses a current state using 'be + V3', unlike the active verb 'prepared'.",
+    expUA: "«The winter sleeping bags are prepared» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Organizers prepared winter sleeping bags»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Sabır insanlar arasındaki güveni sağlamlaştırır.",
+    ua: "Терпі&#769;ння змі&#769;цнює дові&#769;ру між людьми&#769;.",
+    uaPron: "terPİNnya ZMİTsnyuye doVIru mij lyudMI",
+    correctIndex: 1,
+    options: [
+      { en: "Patience is strengthen trust among people.", pron: "PEYşıns iz STRENGtın trast əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'strengthen' (sağlamlaştırmak/güçlendirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Patience strengthens trust among people.", pron: "PEYşıns STRENGtınz trast əMANG Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Trust is stronger when people show patience.", pron: "trast iz STRONGgır ven Pİİpıl şou PEYşıns", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar sabır gösterdiğinde güven daha güçlüdür' (isim/durum) yapısıdır; 'stronger' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Patience strengthen trust among people.", pron: "PEYşıns STRENGtın trast əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Patience') ile fiile '-s' takısı ('strengthens') eklenmelidir." },
+      { en: "Patience strengthened trust among people.", pron: "PEYşıns STRENGtınd trast əMANG Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal gerçeği ('güveni sağlamlaştırır') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'strengthen' (sağlamlaştırmak) bir fiildir; tekil özne ('Patience') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Strengthen' is a verb taking '-s' with 'patience' without 'is', unlike the adjective 'stronger'.",
+    expUA: "«Strengthen» (змі&#769;цнювати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «stronger»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle etüt salonu tüm öğrenciler için ücretsiz.",
+    ua: "Ї&#769;хній місце&#769;вий навча&#769;льний зал безкошто&#769;вний для всіх у&#769;чнів.",
+    uaPron: "YİHniy misTSEvıy navÇALnıy zal bezkoşTOVnıy dlya vsih UÇniv",
+    correctIndex: 4,
+    options: [
+      { en: "Their neighborhood study hall free for all students.", pron: "deer NEYbırhud STAdi hool frii foor ool STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' (ücretsiz) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Volunteer teachers help students with homework every afternoon.", pron: "volənTİİR Tİİçırz help STUUdınts vid HOUMvörk EVri eftırNUUN", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllü öğretmenler her öğleden sonra öğrencilere ödevlerinde yardım eder' (fiil/eylem) yapısıdır; 'help' fiil olduğu için 'is' almaz." },
+      { en: "Their neighborhood study hall does free for all students.", pron: "deer NEYbırhud STAdi hool daz frii foor ool STUUdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their neighborhood study hall was free for all students.", pron: "deer NEYbırhud STAdi hool vaz frii foor ool STUUdınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle salonun şu anki durumunu ('ücretsiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their neighborhood study hall is free for all students.", pron: "deer NEYbırhud STAdi hool iz frii foor ool STUUdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'free' (ücretsiz) bir sıfat olduğu için tekil özne ('Their neighborhood study hall') ile 'is' kullanılarak kurulur.",
+    expEN: "'Free' is an adjective, so 'is' is mandatory with the singular noun 'study hall'.",
+    expUA: "«Free» (безкошто&#769;вний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Samimi bir destek zor günlerde insanlara umut verir.",
+    ua: "Щи&#769;ра підтри&#769;мка дару&#769;є лю&#769;дям наді&#769;ю у важкі&#769; дні.",
+    uaPron: "ŞÇIra pidTRIMka daRUye LYUdyam naDİyu u vajKİ dni",
+    correctIndex: 0,
+    options: [
+      { en: "Sincere support gives people hope in hard days.", pron: "sınSİİR səPOORT givz Pİİpıl houp in haard deyz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Sincere support is give people hope in hard days.", pron: "sınSİİR səPOORT iz giv Pİİpıl houp in haard deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'give' (vermek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "People are more hopeful with sincere support.", pron: "Pİİpıl aar moor HOUPfıl vid sınSİİR səPOORT", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar samimi destekle daha umutludur' (isim/durum) yapısıdır; 'hopeful' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Sincere support give people hope in hard days.", pron: "sınSİİR səPOORT giv Pİİpıl houp in haard deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Sincere support') ile fiile '-s' takısı ('gives') eklenmelidir." },
+      { en: "Sincere support gave people hope in hard days.", pron: "sınSİİR səPOORT geyv Pİİpıl houp in haard deyz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('umut verir') bildirdiği için geçmiş zaman ('gave') yanlıştır." }
+    ],
+    expTR: "'give' (vermek) bir eylem fiilidir; tekil özne ('Sincere support') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Give' is an action verb taking '-s' with 'sincere support' without 'is'.",
+    expUA: "«Give» (дарува&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 123 (1473 - 1484) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle fırıncımız çok cömert ve güler yüzlü.",
+    ua: "Наш місце&#769;вий пе&#769;кар ду&#769;же ще&#769;дрий і приві&#769;тний.",
+    uaPron: "naş misTSEvıy PEkar DUje ŞÇEDrıy i prıVİTnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local baker very generous and friendly.", pron: "aur LOUkıl BEYkır VEri CENırıs end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'generous' (cömert) ve 'friendly' (güler yüzlü) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local baker is very generous and friendly.", pron: "aur LOUkıl BEYkır iz VEri CENırıs end FRENDli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local baker shares fresh bread with neighbors.", pron: "aur LOUkıl BEYkır şeerz freş bred vid NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle fırıncımız komşularla taze ekmek paylaşır' (fiil/eylem) yapısıdır; 'share' fiil olduğu için 'is' almaz." },
+      { en: "Our local baker does very generous and friendly.", pron: "aur LOUkıl BEYkır daz VEri CENırıs end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'generous' ve 'friendly' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local baker was very generous and friendly.", pron: "aur LOUkıl BEYkır vaz VEri CENırıs end FRENDli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle fırıncının şu anki niteliğini ('çok cömert ve güler yüzlü') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'generous' ve 'friendly' sıfat olduğu için tekil özne ('Our local baker') ile 'is' kullanılarak kurulur.",
+    expEN: "'Generous' and 'friendly' are adjectives, so 'is' is mandatory with the singular subject 'our local baker'.",
+    expUA: "«Generous» і «friendly» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah balkondaki kuşlara su koyarım.",
+    ua: "Я ста&#769;влю во&#769;ду для пта&#769;хів на балко&#769;ні щора&#769;нку.",
+    uaPron: "ya STAVlyu VOdu dlya PTAhiv na balKOni şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am put water for the birds on the balcony every morning.", pron: "ay em put VOOtır foor dı bördz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'put' (koymak) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Fresh water is on the balcony every morning.", pron: "freş VOOtır iz on dı BELkıni EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah balkonda taze su vardır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
+      { en: "I do put water for the birds on the balcony every morning.", pron: "ay duu put VOOtır foor dı bördz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I put water for the birds on the balcony every morning.", pron: "ay put VOOtır foor dı bördz on dı BELkıni EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I put water for the birds yesterday morning.", pron: "ay put VOOtır foor dı bördz YESTırdey MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('her sabah koyarım') bildirdiği için geçmiş zaman ifadesi yanlıştır." }
+    ],
+    expTR: "'put' (koymak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Put' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Put» (ста&#769;вити) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak çay bardakları ahşap tepside.",
+    ua: "Склянки&#769; з гаря&#769;чим ча&#769;єм на дерев'я&#769;ній та&#769;ці.",
+    uaPron: "sklyanKI z haRYAçım ÇAyem na derevYAniy TAtsi",
+    correctIndex: 0,
+    options: [
+      { en: "The warm tea glasses are on the wooden tray.", pron: "dı voorm tii GLESız aar on dı VUdın trey", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The warm tea glasses on the wooden tray.", pron: "dı voorm tii GLESız on dı VUdın trey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Dad carries the wooden tray to the living room.", pron: "ded KERiz dı VUdın trey tuu dı Lİving ruum", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Babam ahşap tepsiyi oturma odasına taşır' (fiil/eylem) yapısıdır; 'carry' fiil olduğu için 'are' almaz." },
+      { en: "The warm tea glasses do on the wooden tray.", pron: "dı voorm tii GLESız duu on dı VUdın trey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the wooden tray') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The warm tea glasses were on the wooden tray.", pron: "dı voorm tii GLESız vöör on dı VUdın trey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bardakların şu anki konumunu ('ahşap tepside') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the wooden tray' yer bildirdiği için çoğul özne ('The warm tea glasses') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the wooden tray' indicates location, requiring 'are' with the plural noun 'glasses'.",
+    expUA: "«On the wooden tray» (на дерев'я&#769;ній та&#769;ці) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Yardımsever komşularımıza çok inanırız.",
+    ua: "Ми ду&#769;же ві&#769;римо на&#769;шим чу&#769;йним сусі&#769;дам.",
+    uaPron: "mı DUje Vİrımo NAşim ÇUYnım suSİdam",
+    correctIndex: 2,
+    options: [
+      { en: "We are believe our helpful neighbors very much.", pron: "vii aar bıLİİV aur HELPfıl NEYbırz VEri maç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'believe' (inanmak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our helpful neighbors are always honest and kind.", pron: "aur HELPfıl NEYbırz aar OOLveyz Onıst end kaynd", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yardımsever komşularımız her zaman dürüst ve naziktir' (isim/durum) yapısıdır; 'honest' ve 'kind' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We believe our helpful neighbors very much.", pron: "vii bıLİİV aur HELPfıl NEYbırz VEri maç", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are believing our helpful neighbors very much.", pron: "vii aar bıLİİving aur HELPfıl NEYbırz VEri maç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'believe' soyut bir inanç fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We believed our helpful neighbors very much.", pron: "vii bıLİİvd aur HELPfıl NEYbırz VEri maç", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki güveni ('çok inanırız') bildirdiği için geçmiş zaman (-d) yanlıştır." }
+    ],
+    expTR: "'believe' (inanmak) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Believe' is a stative verb used directly without 'are'.",
+    expUA: "«Believe» (ві&#769;рити) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni halk bahçesi çok yeşil ve huzurlu.",
+    ua: "Цей нови&#769;й грома&#769;дський сад ду&#769;же зеле&#769;ний і спокі&#769;йний.",
+    uaPron: "tsey noVIY hroMADskıy sad DUje zeLEnıy i spoKİYnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This new public garden very green and peaceful.", pron: "dis nyuu PAblik GAARdın VEri griin end PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'green' (yeşil) ve 'peaceful' (huzurlu) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Families walk happily in this public garden.", pron: "FEMıliz vook HEpıli in dis PAblik GAARdın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Aileler bu halk bahçesinde mutlulukla yürür' (fiil/eylem) yapısıdır; 'walk' fiil olduğu için 'is' almaz." },
+      { en: "This new public garden does very green and peaceful.", pron: "dis nyuu PAblik GAARdın daz VEri griin end PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'green' ve 'peaceful' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new public garden was very green and peaceful.", pron: "dis nyuu PAblik GAARdın vaz VEri griin end PİİSfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bahçenin şu anki durumunu ('çok yeşil ve huzurlu') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new public garden is very green and peaceful.", pron: "dis nyuu PAblik GAARdın iz VEri griin end PİİSfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'green' ve 'peaceful' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Green' and 'peaceful' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Green» і «peaceful» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları yaşlı komşularına kitap okur musun?",
+    ua: "Ти чита&#769;єш книжки&#769; свої&#769;м лі&#769;тнім сусі&#769;дам на вихідни&#769;х?",
+    uaPron: "tı çıTAyeş knıjKI svoYİM LİTnim suSİdam na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you read books to your elderly neighbors on weekends?", pron: "aar yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'read' (okumak) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you read books to your elderly neighbors on weekends?", pron: "duu yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are your elderly neighbors happy on weekends?", pron: "aar yoor ELdırli NEYbırz HEpi on VİİKendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yaşlı komşuların hafta sonları mutlu mu?' (isim/durum) yapısıdır; 'happy' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You read books to your elderly neighbors on weekends?", pron: "yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you read books to your elderly neighbors on weekends?", pron: "did yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('okur musun') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'read' (okumak) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Read' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'happy'.",
+    expUA: "«Read» (чита&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «happy»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü mahalle konserimiz herkes için çok neşeliydi.",
+    ua: "Вчо&#769;рашній конце&#769;рт у на&#769;шому райо&#769;ні був ду&#769;же ве&#769;селим для всіх.",
+    uaPron: "VÇOraşniy konTSERT u NAşomu raYOni buv DUje VEselım dlya vsih",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's neighborhood concert very joyful for everyone.", pron: "YESTırdeyz NEYbırhud KONsırt VEri COYfıl foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'joyful' (neşeli) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Local musicians played cheerful songs yesterday evening.", pron: "LOUkıl myuZİşınz pleyd ÇİİRfıl songz YESTırdey İİVning", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yerel müzisyenler dün akşam neşeli şarkılar çaldı' (fiil/geçmiş) yapısıdır; 'play' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's neighborhood concert did very joyful for everyone.", pron: "YESTırdeyz NEYbırhud KONsırt did VEri COYfıl foor EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'joyful' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's neighborhood concert was very joyful for everyone.", pron: "YESTırdeyz NEYbırhud KONsırt vaz VEri COYfıl foor EVrivan", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's neighborhood concert is very joyful for everyone.", pron: "YESTırdeyz NEYbırhud KONsırt iz VEri COYfıl foor EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's concert / neşeliydi') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'joyful' (neşeli) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's neighborhood concert') ile 'was' kullanılır.",
+    expEN: "'Joyful' is an adjective, so past description with 'concert' requires 'was'.",
+    expUA: "«Joyful» (ве&#769;селим) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «concert» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O zor durumdaki dostlarına yardım etmeyi asla geciktirmez.",
+    ua: "Він ніко&#769;ли не затри&#769;мує допомо&#769;гу дру&#769;зям у біді&#769;.",
+    uaPron: "vin niKOlɪ ne zaTRImuye dopoMOhu DRUzyam u biDİ",
+    correctIndex: 0,
+    options: [
+      { en: "He never delays helping his friends in need.", pron: "hii NEvır dıLEYZ HELping hiz frendz in niid", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "He is never delay helping his friends in need.", pron: "hii iz NEvır dıLEY HELping hiz frendz in niid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'delay' (geciktirmek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "He is always ready to help his friends in need.", pron: "hii iz OOLveyz REdi tuu help hiz frendz in niid", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'O zor durumdaki dostlarına yardım etmeye her zaman hazırdır' (isim/durum) yapısıdır; 'ready' sıfat olduğu için 'is' ile kurulur." },
+      { en: "He never delay helping his friends in need.", pron: "hii NEvır dıLEY HELping hiz frendz in niid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('He') ile olumlu cümlede fiile '-s' takısı ('delays') eklenmelidir." },
+      { en: "He did not delay helping his friend yesterday.", pron: "hii did nat dıLEY HELping hiz frend YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel dayanışmasını ('asla geciktirmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'delay' (geciktirmek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Delay' is an action verb taking '-s' with 'he' and 'never', without 'is'.",
+    expUA: "«Delay» (затри&#769;мувати) — дієсло&#769;во ді&#769;ї, тому&#769; з «he» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Yeni yürüyüş yolları yaşlılar için güvenli hale getirildi (güvenli durumda).",
+    ua: "Нові&#769; пішохі&#769;дні дорі&#769;жки убезпе&#769;чені для лі&#769;тніх люде&#769;й.",
+    uaPron: "noVİ pişoHİDni doRİJkı ubezPEçeni dlya LİTnih lyuDEY",
+    correctIndex: 2,
+    options: [
+      { en: "The new walking paths secured for elderly residents.", pron: "dı nyuu VOOking pedz sıKYUURD foor ELdırli REzıdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yolların şu anki güvenli hale getirilmiş durumu anlatılıyor; 'are' yardımcı fiili olmadan 'secured' edilgen durum kuramaz." },
+      { en: "Workers secured the new walking paths for elderly residents.", pron: "VÖRkırz sıKYUURD dı nyuu VOOking pedz foor ELdırli REzıdınts", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çalışanlar yaşlı sakinler için yeni yürüyüş yollarını güvenli hale getirdi' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The new walking paths are secured for elderly residents.", pron: "dı nyuu VOOking pedz aar sıKYUURD foor ELdırli REzıdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The new walking paths do secured for elderly residents.", pron: "dı nyuu VOOking pedz duu sıKYUURD foor ELdırli REzıdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The new walking paths were secured for elderly residents.", pron: "dı nyuu VOOking pedz vöör sıKYUURD foor ELdırli REzıdınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle yolların şu anki mevcut güvenli durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Yolların mevcut güvenli durumunu ifade ederken 'The new walking paths are secured' (durum/edilgen) kullanılır; etken eylem olsaydı 'Workers secured the new walking paths' olurdu.",
+    expEN: "'The new walking paths are secured' expresses a current state using 'be + V3', unlike the active verb 'secured'.",
+    expUA: "«The new walking paths are secured» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Workers secured the new walking paths»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Cömertlik toplumda karşılıklı güveni besler.",
+    ua: "Ще&#769;дрість жи&#769;вить взає&#769;мну дові&#769;ру в суспі&#769;льстві.",
+    uaPron: "ŞÇEDrist JIvıt vzaYEMnu doVIru v susPİLstvi",
+    correctIndex: 1,
+    options: [
+      { en: "Generosity is nourish mutual trust in society.", pron: "cenəROsıti iz NArış MYUUçuıl trast in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'nourish' (beslemek/büyütmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Generosity nourishes mutual trust in society.", pron: "cenəROsıti NArışız MYUUçuıl trast in səSAYıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Mutual trust is strong in a generous society.", pron: "MYUUçuıl trast iz strong in ə CENırıs səSAYıti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Cömert bir toplumda karşılıklı güven güçlüdür' (isim/durum) yapısıdır; 'strong' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Generosity nourish mutual trust in society.", pron: "cenəROsıti NArış MYUUçuıl trast in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Generosity') ile fiile '-es' takısı ('nourishes') eklenmelidir." },
+      { en: "Generosity nourished mutual trust in society.", pron: "cenəROsıti NArışt MYUUçuıl trast in səSAYıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('güveni besler') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'nourish' (beslemek) bir fiildir; tekil özne ('Generosity') ile 'is' almadan '-es' takısıyla çekimlenir.",
+    expEN: "'Nourish' is a verb taking '-es' with 'generosity' without 'is', unlike the adjective 'strong'.",
+    expUA: "«Nourish» (живи&#769;ти) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «strong»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle okuma bahçesi tüm çocuklar için ücretsiz.",
+    ua: "Ї&#769;хній місце&#769;вий сад для чита&#769;ння безкошто&#769;вний для всіх діте&#769;й.",
+    uaPron: "YİHniy misTSEvıy sad dlya çıTANnya bezkoşTOVnıy dlya vsih diTEY",
+    correctIndex: 4,
+    options: [
+      { en: "Their neighborhood reading garden free for all children.", pron: "deer NEYbırhud Rİİding GAARdın frii foor ool ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' (ücretsiz) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Children read adventure stories under the trees.", pron: "ÇİLdrın riid edVENçır STOOriz ANdır dı triiz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çocuklar ağaçların altında macera hikayeleri okur' (fiil/eylem) yapısıdır; 'read' fiil olduğu için 'is' almaz." },
+      { en: "Their neighborhood reading garden does free for all children.", pron: "deer NEYbırhud Rİİding GAARdın daz frii foor ool ÇİLdrın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their neighborhood reading garden was free for all children.", pron: "deer NEYbırhud Rİİding GAARdın vaz frii foor ool ÇİLdrın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bahçenin şu anki durumunu ('ücretsiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their neighborhood reading garden is free for all children.", pron: "deer NEYbırhud Rİİding GAARdın iz frii foor ool ÇİLdrın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'free' (ücretsiz) bir sıfat olduğu için tekil özne ('Their neighborhood reading garden') ile 'is' kullanılarak kurulur.",
+    expEN: "'Free' is an adjective, so 'is' is mandatory with the singular noun 'garden'.",
+    expUA: "«Free» (безкошто&#769;вний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Samimi bir yardım zor zamanlarda insanlara güç verir.",
+    ua: "Щи&#769;ра допомо&#769;га дає&#769; лю&#769;дям си&#769;лу у важкі&#769; часи&#769;.",
+    uaPron: "ŞÇIra dopoMOha daYE LYUdyam SIlu u vajKİ çaSI",
+    correctIndex: 0,
+    options: [
+      { en: "Sincere help gives people strength in difficult times.", pron: "sınSİİR help givz Pİİpıl strengt in Dİfıkılt taymz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Sincere help is give people strength in difficult times.", pron: "sınSİİR help iz giv Pİİpıl strengt in Dİfıkılt taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'give' (vermek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "People are stronger with sincere help from neighbors.", pron: "Pİİpıl aar STRONGgır vid sınSİİR help from NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar komşularının samimi yardımıyla daha güçlüdür' (isim/durum) yapısıdır; 'stronger' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Sincere help give people strength in difficult times.", pron: "sınSİİR help giv Pİİpıl strengt in Dİfıkılt taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Sincere help') ile fiile '-s' takısı ('gives') eklenmelidir." },
+      { en: "Sincere help gave people strength in difficult times.", pron: "sınSİİR help geyv Pİİpıl strengt in Dİfıkılt taymz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('güç verir') bildirdiği için geçmiş zaman ('gave') yanlıştır." }
+    ],
+    expTR: "'give' (vermek) bir eylem fiilidir; tekil özne ('Sincere help') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Give' is an action verb taking '-s' with 'sincere help' without 'is'.",
+    expUA: "«Give» (дава&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 124 (1485 - 1496) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Gönüllü veterinerimiz çok şefkatli ve sabırlı.",
+    ua: "Наш ветерина&#769;р-волонте&#769;р ду&#769;же турбо&#769;тливий і терпля&#769;чий.",
+    uaPron: "naş veterıNAR-volonTER DUje turBOTlıvıy i terpLYAçıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our volunteer vet very caring and patient.", pron: "aur volənTİİR vet VEri KEERing end PEYşınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'caring' (şefkatli) ve 'patient' (sabırlı) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our volunteer vet is very caring and patient.", pron: "aur volənTİİR vet iz VEri KEERing end PEYşınt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our volunteer vet helps stray cats gently.", pron: "aur volənTİİR vet helps strey kets CENTli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllü veterinerimiz sokak kedilerine nazikçe yardım eder' (fiil/eylem) yapısıdır; 'help' fiil olduğu için 'is' almaz." },
+      { en: "Our volunteer vet does very caring and patient.", pron: "aur volənTİİR vet daz VEri KEERing end PEYşınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'caring' ve 'patient' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our volunteer vet was very caring and patient.", pron: "aur volənTİİR vet vaz VEri KEERing end PEYşınt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle veterinerin şu anki niteliğini ('çok şefkatli ve sabırlı') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'caring' ve 'patient' sıfat olduğu için tekil özne ('Our volunteer vet') ile 'is' kullanılarak kurulur.",
+    expEN: "'Caring' and 'patient' are adjectives, so 'is' is mandatory with the singular subject 'our volunteer vet'.",
+    expUA: "«Caring» і «patient» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah yaşlı komşuma sıcak ekmek götürürüm.",
+    ua: "Я відно&#769;шу те&#769;плий хліб моє&#769;му лі&#769;тньому сусі&#769;дові щора&#769;нку.",
+    uaPron: "ya vidNOşu TEplıy hlib moYEmu LİTnyomu suSİdovi şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am take warm bread to my elderly neighbor every morning.", pron: "ay em teyk voorm bred tuu may ELdırli NEYbır EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'take' (götürmek) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "Warm bread is on the kitchen table every morning.", pron: "voorm bred iz on dı Kİçın TEYbıl EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah mutfak masasında sıcak ekmek vardır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
+      { en: "I do take warm bread to my elderly neighbor every morning.", pron: "ay duu teyk voorm bred tuu may ELdırli NEYbır EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I take warm bread to my elderly neighbor every morning.", pron: "ay teyk voorm bred tuu may ELdırli NEYbır EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I took warm bread to my elderly neighbor every morning.", pron: "ay tuk voorm bred tuu may ELdırli NEYbır EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('götürürüm') bildirdiği için geçmiş zaman ('took') yanlıştır." }
+    ],
+    expTR: "'take' (götürmek) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Take' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Take» (відно&#769;сити) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Taze çilekler cam kasede.",
+    ua: "Сві&#769;жа полуни&#769;ця у скляні&#769;й ми&#769;сці.",
+    uaPron: "SVİja poluNItsya u sklyaNİY MIstsi",
+    correctIndex: 0,
+    options: [
+      { en: "The fresh strawberries are in the glass bowl.", pron: "dı freş STROOberiz aar in dı gles boul", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The fresh strawberries in the glass bowl.", pron: "dı freş STROOberiz in dı gles boul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Mom washes fresh strawberries in the kitchen.", pron: "mom VOşız freş STROOberiz in dı Kİçın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Annem mutfakta taze çilekleri yıkar' (fiil/eylem) yapısıdır; 'wash' fiil olduğu için 'are' almaz." },
+      { en: "The fresh strawberries do in the glass bowl.", pron: "dı freş STROOberiz duu in dı gles boul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('in the glass bowl') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The fresh strawberries were in the glass bowl.", pron: "dı freş STROOberiz vöör in dı gles boul", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle çileklerin şu anki konumunu ('cam kasede') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'in the glass bowl' yer bildirdiği için çoğul özne ('The fresh strawberries') ile 'are' kullanılarak kurulur.",
+    expEN: "'In the glass bowl' indicates location, requiring 'are' with the plural noun 'strawberries'.",
+    expUA: "«In the glass bowl» (у скляні&#769;й ми&#769;сці) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyi kalpli dostlarımıza her zaman saygı duyarız.",
+    ua: "Ми завжди&#769; поважа&#769;ємо на&#769;ших добрози&#769;чливих дру&#769;зів.",
+    uaPron: "mı zavjDI povaJAyemo NAşim dobroZIÇlıvıh DRUziv",
+    correctIndex: 2,
+    options: [
+      { en: "We are always respect our kind-hearted friends.", pron: "vii aar OOLveyz rısPEKT aur KAYND-haartıd frendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'respect' (saygı duymak) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our kind-hearted friends are always loyal and honest.", pron: "aur KAYND-haartıd frendz aar OOLveyz LOYıl end Onıst", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İyi kalpli dostlarımız her zaman sadık ve dürüsttür' (isim/durum) yapısıdır; 'loyal' ve 'honest' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We always respect our kind-hearted friends.", pron: "vii OOLveyz rısPEKT aur KAYND-haartıd frendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are always respecting our kind-hearted friends.", pron: "vii aar OOLveyz rısPEKting aur KAYND-haartıd frendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'respect' soyut bir tutum fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We always respected our kind-hearted friends.", pron: "vii OOLveyz rısPEKtıd aur KAYND-haartıd frendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki saygıyı ('her zaman saygı duyarız') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'respect' (saygı duymak) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Respect' is a stative verb used directly without 'are'.",
+    expUA: "«Respect» (поважа&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu yeni çocuk kütüphanesi çok aydınlık ve huzurlu.",
+    ua: "Ця нова&#769; дитя&#769;ча бібліоте&#769;ка ду&#769;же світла&#769; і спокі&#769;йна.",
+    uaPron: "tsya noVA dıTYAça biblioTEka DUje svitLA i spoKİXna",
+    correctIndex: 4,
+    options: [
+      { en: "This new children's library very bright and peaceful.", pron: "dis nyuu ÇİLdrınz LAYbreri VEri brayt end PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' (aydınlık) ve 'peaceful' (huzurlu) sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Children read fairy tales peacefully in this library.", pron: "ÇİLdrın riid FEERi teylz PİİSfıli in dis LAYbreri", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çocuklar bu kütüphanede huzurla masallar okur' (fiil/eylem) yapısıdır; 'read' fiil olduğu için 'is' almaz." },
+      { en: "This new children's library does very bright and peaceful.", pron: "dis nyuu ÇİLdrınz LAYbreri daz VEri brayt end PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' ve 'peaceful' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "This new children's library was very bright and peaceful.", pron: "dis nyuu ÇİLdrınz LAYbreri vaz VEri brayt end PİİSfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kütüphanenin şu anki durumunu ('çok aydınlık ve huzurlu') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "This new children's library is very bright and peaceful.", pron: "dis nyuu ÇİLdrınz LAYbreri iz VEri brayt end PİİSfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'bright' ve 'peaceful' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Bright' and 'peaceful' are adjectives, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Bright» і «peaceful» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Hafta sonları yaşlı komşularının çiçeklerini sular mısın?",
+    ua: "Ти полива&#769;єш кві&#769;ти свої&#769;х лі&#769;тніх сусі&#769;дів на вихідни&#769;х?",
+    uaPron: "tı polıVAyeş KVİtı svoYİH LİTnih suSİdiv na vıhidNIH",
+    correctIndex: 1,
+    options: [
+      { en: "Are you water your elderly neighbors' flowers on weekends?", pron: "aar yuu VOOtır yoor ELdırli NEYbırz FLAUırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'water' burada 'sulamak' anlamında bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
+      { en: "Do you water your elderly neighbors' flowers on weekends?", pron: "duu yuu VOOtır yoor ELdırli NEYbırz FLAUırz on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Are your elderly neighbors' flowers colorful on weekends?", pron: "aar yoor ELdırli NEYbırz FLAUırz KAlırfıl on VİİKendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hafta sonları yaşlı komşularının çiçekleri renkli midir?' (isim/durum) yapısıdır; 'colorful' sıfat olduğu için 'Are' ile kurulur." },
+      { en: "You water your elderly neighbors' flowers on weekends?", pron: "yuu VOOtır yoor ELdırli NEYbırz FLAUırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
+      { en: "Did you water your elderly neighbors' flowers on weekends?", pron: "did yuu VOOtır yoor ELdırli NEYbırz FLAUırz on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('sular mısın') sorduğu için geçmiş zaman ('Did') yanlıştır." }
+    ],
+    expTR: "'water' (sulamak) burada bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
+    expEN: "'Water' functions as an action verb here requiring 'Do' in present simple questions, unlike the adjective 'colorful'.",
+    expUA: "«Water» (полива&#769;ти) тут є дієсло&#769;вом ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «colorful»."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dünkü gönüllü fidan dikimi çok anlamlıydı.",
+    ua: "Вчо&#769;рашня волонте&#769;рська поса&#769;дка са&#769;джанців була&#769; ду&#769;же змісто&#769;вною.",
+    uaPron: "VÇOraşnya volonTERska poSADka SAdjantsiv buLA DUje zmisTOVnoyu",
+    correctIndex: 3,
+    options: [
+      { en: "Yesterday's volunteer tree planting very meaningful.", pron: "YESTırdeyz volənTİİR trii PLENting VEri Mİİningfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'meaningful' (anlamlı) bir sıfattır; geçmiş zaman yardımcı fiili ('was') olmadan kullanılamaz." },
+      { en: "Volunteers planted dozens of young trees yesterday.", pron: "volənTİİRZ PLENtıd DAzınz ov yang triiz YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler dün onlarca genç ağaç dikti' (fiil/geçmiş) yapısıdır; 'plant' fiil olduğu için 'was' almaz." },
+      { en: "Yesterday's volunteer tree planting did very meaningful.", pron: "YESTırdeyz volənTİİR trii PLENting did VEri Mİİningfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'meaningful' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
+      { en: "Yesterday's volunteer tree planting was very meaningful.", pron: "YESTırdeyz volənTİİR trii PLENting vaz VEri Mİİningfıl", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Yesterday's volunteer tree planting is very meaningful.", pron: "YESTırdeyz volənTİİR trii PLENting iz VEri Mİİningfıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('Yesterday's planting / anlamlıydı') bildirdiği için 'is' yerine 'was' kullanılmalıdır." }
+    ],
+    expTR: "'meaningful' (anlamlı) bir sıfattır; geçmiş zamanda tekil özne ('Yesterday's volunteer tree planting') ile 'was' kullanılır.",
+    expEN: "'Meaningful' is an adjective, so past description with 'tree planting' requires 'was'.",
+    expUA: "«Meaningful» (змісто&#769;вною) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «tree planting» вжива&#769;ється «was»."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "O komşularına güzel haberler vermeyi asla ertelemez.",
+    ua: "Вона&#769; ніко&#769;ли не відклада&#769;є до&#769;брі нови&#769;ни для сусі&#769;дів.",
+    uaPron: "voNA niKOlɪ ne vidklaDAye DObri noVInı dlya suSİdiv",
+    correctIndex: 0,
+    options: [
+      { en: "She never delays sharing good news with her neighbors.", pron: "şii NEvır dıLEYZ ŞEERing gud nyuuz vid hör NEYbırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "She is never delay sharing good news with her neighbors.", pron: "şii iz NEvır dıLEY ŞEERing gud nyuuz vid hör NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'delay' (ertelemek) bir eylem fiilidir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "She is always cheerful when she visits her neighbors.", pron: "şii iz OOLveyz ÇİİRfıl ven şii Vİzits hör NEYbırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Komşularını ziyaret ettiğinde her zaman neşelidir' (isim/durum) yapısıdır; 'cheerful' sıfat olduğu için 'is' ile kurulur." },
+      { en: "She never delay sharing good news with her neighbors.", pron: "şii NEvır dıLEY ŞEERing gud nyuuz vid hör NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('She') ile olumlu cümlede fiile '-s' takısı ('delays') eklenmelidir." },
+      { en: "She did not delay sharing the news yesterday.", pron: "şii did nat dıLEY ŞEERing dı nyuuz YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel nezaketini ('asla ertelemez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
+    ],
+    expTR: "'delay' (ertelemek) bir eylem fiilidir; 'never' ile olumsuz anlam taşırken 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Delay' is an action verb taking '-s' with 'she' and 'never', without 'is'.",
+    expUA: "«Delay» (відклада&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; з «she» та «never» вжива&#769;ється без «is» із закінченням «-s»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Sıcak çay ve kurabiyeler misafirler için hazırlandı (hazır durumda).",
+    ua: "Гаря&#769;чий чай і пе&#769;чиво підгото&#769;влені для госте&#769;й.",
+    uaPron: "haRYAçıy çay i PEçıvo pidhoTOvleni dlya hosTEY",
+    correctIndex: 2,
+    options: [
+      { en: "Hot tea and cookies prepared for the guests.", pron: "hot tii end KUKiz prıPEERD foor dı gests", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çay ve kurabiyelerin şu anki hazırlanmış durumu anlatılıyor; 'are' yardımcı fiili olmadan 'prepared' edilgen durum kuramaz." },
+      { en: "Hosts prepared hot tea and cookies for the guests.", pron: "housts prıPEERD hot tii end KUKiz foor dı gests", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Ev sahipleri misafirler için sıcak çay ve kurabiye hazırladı' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "Hot tea and cookies are prepared for the guests.", pron: "hot tii end KUKiz aar prıPEERD foor dı gests", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Hot tea and cookies do prepared for the guests.", pron: "hot tii end KUKiz duu prıPEERD foor dı gests", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "Hot tea and cookies were prepared for the guests.", pron: "hot tii end KUKiz vöör prıPEERD foor dı gests", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle ikramların şu anki hazır durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "İkramların mevcut hazırlanmış durumunu ifade ederken 'Hot tea and cookies are prepared' (durum/edilgen) kullanılır; etken eylem olsaydı 'Hosts prepared hot tea and cookies' olurdu.",
+    expEN: "'Hot tea and cookies are prepared' expresses a current state using 'be + V3', unlike the active verb 'prepared'.",
+    expUA: "«Hot tea and cookies are prepared» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Hosts prepared hot tea and cookies»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İçtenlik insanlar arasındaki güveni büyütür.",
+    ua: "Щи&#769;рість змі&#769;цнює дові&#769;ру між людьми&#769;.",
+    uaPron: "ŞÇİrist ZMİTsnyuye doVIru mij lyudMI",
+    correctIndex: 1,
+    options: [
+      { en: "Sincerity is strengthen trust among people.", pron: "sınSERıti iz STRENGtın trast əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'strengthen' (büyütmek/güçlendirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Sincerity strengthens trust among people.", pron: "sınSERıti STRENGtınz trast əMANG Pİİpıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Trust is deeper when people speak with sincerity.", pron: "trast iz Dİİpır ven Pİİpıl spiik vid sınSERıti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İnsanlar içtenlikle konuştuğunda güven daha derindir' (isim/durum) yapısıdır; 'deeper' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Sincerity strengthen trust among people.", pron: "sınSERıti STRENGtın trast əMANG Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Sincerity') ile fiile '-s' takısı ('strengthens') eklenmelidir." },
+      { en: "Sincerity strengthened trust among people.", pron: "sınSERıti STRENGtınd trast əMANG Pİİpıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('güveni büyütür') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'strengthen' (büyütmek/güçlendirmek) bir fiildir; tekil özne ('Sincerity') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Strengthen' is a verb taking '-s' with 'sincerity' without 'is', unlike the adjective 'deeper'.",
+    expUA: "«Strengthen» (змі&#769;цнювати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «deeper»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Onların mahalle okuma salonu tüm yaşlılar için ücretsiz.",
+    ua: "Ї&#769;хня місце&#769;ва чита&#769;льна за&#769;ла безкошто&#769;вна для всіх лі&#769;тніх люде&#769;й.",
+    uaPron: "YİHnya misTSEva çıTALna ZAla bezkoşTOVna dlya vsih LİTnih lyuDEY",
+    correctIndex: 4,
+    options: [
+      { en: "Their neighborhood reading hall free for all elderly residents.", pron: "deer NEYbırhud Rİİding hool frii foor ool ELdırli REzıdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' (ücretsiz) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
+      { en: "Elderly residents read newspapers together every morning.", pron: "ELdırli REzıdınts riid NUUSpeypırz təGEdır EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yaşlı sakinler her sabah birlikte gazete okur' (fiil/eylem) yapısıdır; 'read' fiil olduğu için 'is' almaz." },
+      { en: "Their neighborhood reading hall does free for all elderly residents.", pron: "deer NEYbırhud Rİİding hool daz frii foor ool ELdırli REzıdınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'free' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Their neighborhood reading hall was free for all elderly residents.", pron: "deer NEYbırhud Rİİding hool vaz frii foor ool ELdırli REzıdınts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle salonun şu anki durumunu ('ücretsiz') bildirdiği için geçmiş zaman ('was') yanlıştır." },
+      { en: "Their neighborhood reading hall is free for all elderly residents.", pron: "deer NEYbırhud Rİİding hool iz frii foor ool ELdırli REzıdınts", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'free' (ücretsiz) bir sıfat olduğu için tekil özne ('Their neighborhood reading hall') ile 'is' kullanılarak kurulur.",
+    expEN: "'Free' is an adjective, so 'is' is mandatory with the singular noun 'reading hall'.",
+    expUA: "«Free» (безкошто&#769;вна) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Gönüllü destek zor zamanlarda ailelere umut verir.",
+    ua: "Волонте&#769;рська підтри&#769;мка дару&#769;є ро&#769;динам наді&#769;ю у важкі&#769; часи&#769;.",
+    uaPron: "volonTERska pidTRIMka daRUye ROdınam naDİyu u vajKİ çaSI",
+    correctIndex: 0,
+    options: [
+      { en: "Volunteer support gives families hope in difficult times.", pron: "volənTİİR səPOORT givz FEMıliz houp in Dİfıkılt taymz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Volunteer support is give families hope in difficult times.", pron: "volənTİİR səPOORT iz giv FEMıliz houp in Dİfıkılt taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'give' (vermek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Families are more hopeful with volunteer support.", pron: "FEMıliz aar moor HOUPfıl vid volənTİİR səPOORT", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Aileler gönüllü destekle daha umutludur' (isim/durum) yapısıdır; 'hopeful' sıfat olduğu için 'are' ile kurulur." },
+      { en: "Volunteer support give families hope in difficult times.", pron: "volənTİİR səPOORT giv FEMıliz houp in Dİfıkılt taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Volunteer support') ile fiile '-s' takısı ('gives') eklenmelidir." },
+      { en: "Volunteer support gave families hope in difficult times.", pron: "volənTİİR səPOORT geyv FEMıliz houp in Dİfıkılt taymz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal etkiyi ('umut verir') bildirdiği için geçmiş zaman ('gave') yanlıştır." }
+    ],
+    expTR: "'give' (vermek) bir eylem fiilidir; tekil özne ('Volunteer support') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Give' is an action verb taking '-s' with 'volunteer support' without 'is'.",
+    expUA: "«Give» (дарува&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
+  },
+// === EK PAKET 125 (1497 - 1500) ===
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Mahalle kütüphanecimiz çok sabırlı ve güler yüzlü.",
+    ua: "Наш місце&#769;вий бібліоте&#769;кар ду&#769;же терпля&#769;чий і приві&#769;тний.",
+    uaPron: "naş misTSEvıy biblioTEkar DUje terpLYAçıy i prıVİTnıy",
+    correctIndex: 1,
+    options: [
+      { en: "Our local librarian very patient and friendly.", pron: "aur LOUkıl layBREERi-ın VEri PEYşınt end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' (sabırlı) ve 'friendly' (güler yüzlü) sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our local librarian is very patient and friendly.", pron: "aur LOUkıl layBREERi-ın iz VEri PEYşınt end FRENDli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Our local librarian helps young readers every day.", pron: "aur LOUkıl layBREERi-ın helps yang Rİİdırz EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Mahalle kütüphanecimiz her gün genç okurlara yardım eder' (fiil/eylem) yapısıdır; 'help' fiil olduğu için 'is' almaz." },
+      { en: "Our local librarian does very patient and friendly.", pron: "aur LOUkıl layBREERi-ın daz VEri PEYşınt end FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' ve 'friendly' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
+      { en: "Our local librarian was very patient and friendly.", pron: "aur LOUkıl layBREERi-ın vaz VEri PEYşınt end FRENDli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kütüphanecinin şu anki niteliğini ('çok sabırlı ve güler yüzlü') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'patient' ve 'friendly' sıfat olduğu için tekil özne ('Our local librarian') ile 'is' kullanılarak kurulur.",
+    expEN: "'Patient' and 'friendly' are adjectives, so 'is' is mandatory with the singular subject 'our local librarian'.",
+    expUA: "«Patient» і «friendly» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her sabah balkondaki çiçekleri sularım.",
+    ua: "Я полива&#769;ю кві&#769;ти на балко&#769;ні щора&#769;нку.",
+    uaPron: "ya polıVAyu KVİtı na balKOni şçoRANku",
+    correctIndex: 3,
+    options: [
+      { en: "I am water the flowers on the balcony every morning.", pron: "ay em VOOtır dı FLAUırz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'water' burada 'sulamak' anlamında bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
+      { en: "The flowers on the balcony are fresh every morning.", pron: "dı FLAUırz on dı BELkıni aar freş EVri MOORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Balkondaki çiçekler her sabah tazedir' (isim/durum) yapısıdır; 'fresh' sıfat olduğu için 'are' ile kurulur." },
+      { en: "I do water the flowers on the balcony every morning.", pron: "ay duu VOOtır dı FLAUırz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
+      { en: "I water the flowers on the balcony every morning.", pron: "ay VOOtır dı FLAUırz on dı BELkıni EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I watered the flowers on the balcony every morning.", pron: "ay VOOtırd dı FLAUırz on dı BELkıni EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('sularım') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'water' (sulamak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Water' is an action verb used directly in the present simple without 'am'.",
+    expUA: "«Water» (полива&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Sıcak çay bardakları masanın üzerinde.",
+    ua: "Склянки&#769; з гаря&#769;чим ча&#769;єм на столі&#769;.",
+    uaPron: "sklyanKI z haRYAçım ÇAyem na stoLİ",
+    correctIndex: 0,
+    options: [
+      { en: "The warm tea glasses are on the table.", pron: "dı voorm tii GLESız aar on dı TEYbıl", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The warm tea glasses on the table.", pron: "dı voorm tii GLESız on dı TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "Mom puts the warm tea glasses on the table.", pron: "mom puts dı voorm tii GLESız on dı TEYbıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Annem sıcak çay bardaklarını masanın üzerine koyar' (fiil/eylem) yapısıdır; 'put' fiil olduğu için 'are' almaz." },
+      { en: "The warm tea glasses do on the table.", pron: "dı voorm tii GLESız duu on dı TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('on the table') 'do' yardımcı fiili kullanılmaz." },
+      { en: "The warm tea glasses were on the table.", pron: "dı voorm tii GLESız vöör on dı TEYbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bardakların şu anki konumunu ('masanın üzerinde') bildirdiği için geçmiş zaman ('were') yanlıştır." }
+    ],
+    expTR: "'on the table' yer bildirdiği için çoğul özne ('The warm tea glasses') ile 'are' kullanılarak kurulur.",
+    expEN: "'On the table' indicates location, requiring 'are' with the plural noun 'glasses'.",
+    expUA: "«On the table» (на столі&#769;) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «are»."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "İyi kalpli dostlarımıza her zaman güveniriz.",
+    ua: "Ми завжди&#769; довіря&#769;ємо на&#769;шим добрози&#769;чливим дру&#769;зям.",
+    uaPron: "mı zavjDI doviRYAyemo NAşim dobroZIÇlıvım DRUzyam",
+    correctIndex: 2,
+    options: [
+      { en: "We are always trust our kind-hearted friends.", pron: "vii aar OOLveyz trast aur KAYND-haartıd frendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' (güvenmek) bir fiildir; önüne 'are' yardımcı fiili gelmez." },
+      { en: "Our kind-hearted friends are always honest.", pron: "aur KAYND-haartıd frendz aar OOLveyz Onıst", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İyi kalpli dostlarımız her zaman dürüsttür' (isim/durum) yapısıdır; 'honest' sıfat olduğu için 'are' ile kurulur." },
+      { en: "We always trust our kind-hearted friends.", pron: "vii OOLveyz trast aur KAYND-haartıd frendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "We are always trusting our kind-hearted friends.", pron: "vii aar OOLveyz TRASting aur KAYND-haartıd frendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' soyut bir güven fiilidir; '-ing' takısıyla kullanılmaz." },
+      { en: "We always trusted our kind-hearted friends.", pron: "vii OOLveyz TRAStıd aur KAYND-haartıd frendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki güveni ('her zaman güveniriz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'trust' (güvenmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
+    expEN: "'Trust' is a stative verb used directly without 'are'.",
+    expUA: "«Trust» (довіря&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
   }
 
   ];
