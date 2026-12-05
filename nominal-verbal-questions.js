@@ -28572,6 +28572,83 @@ const NV_QUESTION_BANK = [
     expTR: "'trust' (güvenmek) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
     expEN: "'Trust' is a stative verb used directly without 'are'.",
     expUA: "«Trust» (довіря&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
+  },
+// === TAMAMLAMA PAKETİ (1501 - 1504: A2 +1, B1 +3) ===
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Yeni toplum bahçemiz herkes için çok davetkar.",
+    ua: "Наш нови&#769;й грома&#769;дський сад ду&#769;же гости&#769;нний для всіх.",
+    uaPron: "naş noVIY hroMADskıy sad DUje hosTINnıy dlya vsih",
+    correctIndex: 1,
+    options: [
+      { en: "Our new community garden very welcoming to everyone.", pron: "aur nyuu kəMYUUnıti GAARdın VEri VELkıming tuu EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'welcoming' (davetkar/misafirperver) bir sıfattır; İngilizcede 'is' yardımcı fiili olmadan yüklem olamaz." },
+      { en: "Our new community garden is very welcoming to everyone.", pron: "aur nyuu kəMYUUnıti GAARdın iz VEri VELkıming tuu EVrivan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Neighbors plant fresh vegetables in this community garden.", pron: "NEYbırz plent freş VECtıbılz in dis kəMYUUnıti GAARdın", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Komşular bu toplum bahçesinde taze sebzeler diker' (fiil/eylem) yapısıdır; 'plant' fiil olduğu için 'is' almaz." },
+      { en: "Our new community garden does very welcoming to everyone.", pron: "aur nyuu kəMYUUnıti GAARdın daz VEri VELkıming tuu EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'welcoming' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
+      { en: "Our new community garden was very welcoming to everyone.", pron: "aur nyuu kəMYUUnıti GAARdın vaz VEri VELkıming tuu EVrivan", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle bahçenin şu anki durumunu ('çok davetkar') bildirdiği için geçmiş zaman ('was') yanlıştır." }
+    ],
+    expTR: "'welcoming' (davetkar) bir sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
+    expEN: "'Welcoming' is an adjective, so 'is' is mandatory in a nominal state sentence.",
+    expUA: "«Welcoming» (гости&#769;нний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Karşılıklı saygı toplumda huzuru güçlendirir.",
+    ua: "Взає&#769;мна пова&#769;га змі&#769;цнює спо&#769;кій у суспі&#769;льстві.",
+    uaPron: "vzaYEMna poVAha ZMİTsnyuye SPOkiy u susPİLstvi",
+    correctIndex: 2,
+    options: [
+      { en: "Mutual respect is strengthen peace in society.", pron: "MYUUçuıl rısPEKT iz STRENGtın piis in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'strengthen' (güçlendirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "Peace is lasting in a mutually respectful society.", pron: "piis iz LESting in ə MYUUçuıli rısPEKTfıl səSAYıti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Karşılıklı saygılı bir toplumda huzur kalıcıdır' (isim/durum) yapısıdır; 'lasting' sıfat olduğu için 'is' ile kurulur." },
+      { en: "Mutual respect strengthens peace in society.", pron: "MYUUçuıl rısPEKT STRENGtınz piis in səSAYıti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Mutual respect strengthen peace in society.", pron: "MYUUçuıl rısPEKT STRENGtın piis in səSAYıti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('Mutual respect') ile fiile '-s' takısı ('strengthens') eklenmelidir." },
+      { en: "Mutual respect strengthened peace in society.", pron: "MYUUçuıl rısPEKT STRENGtınd piis in səSAYıti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir toplumsal gerçeği ('huzuru güçlendirir') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
+    ],
+    expTR: "'strengthen' (güçlendirmek) bir fiildir; tekil özne ('Mutual respect') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Strengthen' is a verb taking '-s' with 'mutual respect' without 'is', unlike the adjective 'lasting'.",
+    expUA: "«Strengthen» (змі&#769;цнювати) — дієсло&#769;во без «is» із закінченням «-s», на відмі&#769;ну від прикме&#769;тника «lasting»."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Yeni kitaplar köy okulunun kütüphanesine yerleştirildi (yerleştirilmiş durumda).",
+    ua: "Нові&#769; книжки&#769; розмі&#769;щені в бібліоте&#769;ці сільсько&#769;ї шко&#769;ли.",
+    uaPron: "noVİ knıjKI rozMİşçeni v biblioTEtsi silSKOyi ŞKOlı",
+    correctIndex: 0,
+    options: [
+      { en: "The new books are placed in the village school library.", pron: "dı nyuu buks aar pleyst in dı Vİlıc skuul LAYbreri", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The new books placed in the village school library.", pron: "dı nyuu buks pleyst in dı Vİlıc skuul LAYbreri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kitapların şu anki yerleştirilmiş durumu anlatılıyor; 'are' yardımcı fiili olmadan 'placed' edilgen durum kuramaz." },
+      { en: "Volunteers placed the new books on the library shelves.", pron: "volənTİİRZ pleyst dı nyuu buks on dı LAYbreri şelvz", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Gönüllüler yeni kitapları kütüphane raflarına yerleştirdi' (etken eylem) yapısıdır; işi yapan özne vardır ve 'are' kullanılmaz." },
+      { en: "The new books do placed in the village school library.", pron: "dı nyuu buks duu pleyst in dı Vİlıc skuul LAYbreri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'do' değil 'am/is/are' kullanılır." },
+      { en: "The new books were placed in the village school library.", pron: "dı nyuu buks vöör pleyst in dı Vİlıc skuul LAYbreri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle kitapların şu anki mevcut durumunu bildirdiği için 'were' yerine 'are' kullanılmalıdır." }
+    ],
+    expTR: "Kitapların mevcut yerleştirilmiş durumunu ifade ederken 'The new books are placed' (durum/edilgen) kullanılır; etken eylem olsaydı 'Volunteers placed the new books' olurdu.",
+    expEN: "'The new books are placed' expresses a current state using 'be + V3', unlike the active verb 'placed'.",
+    expUA: "«The new books are placed» виража&#769;є стан за допомогою «are + V3», на відмі&#769;ну від ді&#769;ї «Volunteers placed the new books»."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Samimi bir teşekkür zor bir günde insanlara umut verir.",
+    ua: "Щи&#769;ра подя&#769;ка дару&#769;є лю&#769;дям наді&#769;ю у важки&#769;й день.",
+    uaPron: "ŞÇIra poDYAka daRUye LYUdyam naDİyu u vajKIY den",
+    correctIndex: 4,
+    options: [
+      { en: "A sincere thank-you is give people hope on a hard day.", pron: "ə sınSİİR tenk-yuu iz giv Pİİpıl houp on ə haard dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'give' (vermek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
+      { en: "People feel more hopeful after a sincere thank-you.", pron: "Pİİpıl fiil moor HOUPfıl EFtır ə sınSİİR tenk-yuu", tag: "Fiil/Duyu", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'İnsanlar samimi bir teşekkürden sonra daha umutlu hisseder' (fiil/duyu) yapısıdır; 'feel' fiil olduğu için 'are' almaz." },
+      { en: "A sincere thank-you give people hope on a hard day.", pron: "ə sınSİİR tenk-yuu giv Pİİpıl houp on ə haard dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('A sincere thank-you') ile fiile '-s' takısı ('gives') eklenmelidir." },
+      { en: "A sincere thank-you gave people hope on a hard day.", pron: "ə sınSİİR tenk-yuu geyv Pİİpıl houp on ə haard dey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir insani etkiyi ('umut verir') bildirdiği için geçmiş zaman ('gave') yanlıştır." },
+      { en: "A sincere thank-you gives people hope on a hard day.", pron: "ə sınSİİR tenk-yuu givz Pİİpıl houp on ə haard dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
+    ],
+    expTR: "'give' (vermek) bir eylem fiilidir; tekil özne ('A sincere thank-you') ile 'is' almadan '-s' takısıyla çekimlenir.",
+    expEN: "'Give' is an action verb taking '-s' with 'a sincere thank-you' without 'is'.",
+    expUA: "«Give» (дарува&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   }
 
   ];
