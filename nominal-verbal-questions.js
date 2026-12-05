@@ -1,5 +1,5 @@
 const NV_QUESTION_BANK = [
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Yer Bloğu (BE)",
@@ -18,7 +18,7 @@ const NV_QUESTION_BANK = [
         { en: "We went to school.", pron: "vii vent tuu SKUUL", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "'We went to school' 'Okula gittik' (geçmiş eylem) anlamındadır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Genel Eylem (DO/Verb)",
@@ -37,7 +37,7 @@ const NV_QUESTION_BANK = [
         { en: "Are we go to school.", pron: "aar vii GOU tuu skuul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Fiil cümlesinde soru bile olsa 'Are' kullanılmaz ('Do we go' gerekir)." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Edat Bloğu (about)",
@@ -56,7 +56,7 @@ const NV_QUESTION_BANK = [
         { en: "The meeting was about health.", pron: "dı Mİİting vaz ıBAUT helt", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "'was' geçmiş zaman ('hakkındaydı') bildirir." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Sıfat vs. Fiil Tuzağı",
@@ -75,7 +75,7 @@ const NV_QUESTION_BANK = [
         { en: "I was agree with you.", pron: "ay vaz ıGRİİ vit yuu", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geçmişte bile 'was agree' denmez ('I agreed' denir)." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Olumsuz Cümle Ayrımı",
@@ -94,7 +94,7 @@ const NV_QUESTION_BANK = [
         { en: "She does not know the answer.", pron: "şii daz nat NOU dı ENsır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Zaman Bloğu (until)",
@@ -113,7 +113,7 @@ const NV_QUESTION_BANK = [
         { en: "He was at work until 11.", pron: "hii vaz et VÖRK anTİL iLEvın", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "'was' geçmiş zaman ('işteydi') bildirir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Soru Cümlesi Ayrımı",
@@ -132,7 +132,7 @@ const NV_QUESTION_BANK = [
         { en: "Is you work here?", pron: "iz yuu VÖRK hiır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'you' öznesi için 'Is' kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Geçmiş Zaman Köprüsü",
@@ -151,7 +151,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday we are very tired, but we wake up early.", pron: "YEStırdey vii aar VEri TAYırd, bat vii VEYK ap ÖRLi", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday' (Dün) zaman zarfı olduğu için geniş zaman kullanılamaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Kimlik & Meslek (BE)",
@@ -170,7 +170,7 @@ const NV_QUESTION_BANK = [
         { en: "I was a driver.", pron: "ay vaz ı DRAYvır", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "'was' geçmiş zaman ('şofördüm') bildirir." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Kimlik & Meslek (DO/Verb)",
@@ -189,7 +189,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I drive a car every day.", pron: "duu ay DRAYV ı kaar EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Yaş & Fiziksel Durum (BE)",
@@ -208,7 +208,7 @@ const NV_QUESTION_BANK = [
         { en: "My brother are twenty years old.", pron: "may BRAdır aar TVENti yiırz ould", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My brother' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Duygu & Sıfat (BE)",
@@ -227,7 +227,7 @@ const NV_QUESTION_BANK = [
         { en: "She was afraid of dogs.", pron: "şii vaz ıFREYD ov dogz", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "'was' geçmiş zaman ('korkuyordu') bildirir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Sıfat Sanılan Fiiller (DO)",
@@ -246,7 +246,7 @@ const NV_QUESTION_BANK = [
         { en: "I understand you very well.", pron: "ay andırSTEND yuu VEri vel", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Soru Cümlesi Tuzağı (DO)",
@@ -265,7 +265,7 @@ const NV_QUESTION_BANK = [
         { en: "Do he live in Ankara?", pron: "duu hii LİV in ANkara", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'he' öznesi 'Do' değil 'Does' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Edat Bloğu (during)",
@@ -284,7 +284,7 @@ const NV_QUESTION_BANK = [
         { en: "They was in the village during the summer holiday.", pron: "dey vaz in dı Vİlıc DYUring dı SAmır HOlıdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'They' çoğul öznesi 'was' değil 'were' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Olumsuz Geçmiş Zaman (DO)",
@@ -303,7 +303,7 @@ const NV_QUESTION_BANK = [
         { en: "We not attended the meeting yesterday.", pron: "vii nat ıTENdıd dı Mİİting YEStırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('didn't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Soyut Fiiller (believe / need)",
@@ -322,7 +322,7 @@ const NV_QUESTION_BANK = [
         { en: "I believed you and I needed help.", pron: "ay bıLİİVD yuu end ay Nİİdıd help", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek geçmiş zaman ('inandım ve ihtiyacım oldu') bildirir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "İsim & Sıfat Bloğu (BE)",
@@ -341,7 +341,7 @@ const NV_QUESTION_BANK = [
         { en: "This decision is very important for our team.", pron: "dis dıSİjın iz VEri imPORtınt for aur TİİM", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -360,7 +360,7 @@ const NV_QUESTION_BANK = [
         { en: "He was usually calm, but he reacted immediately when he saw a mistake.", pron: "hii vaz YUUjuıli kaam, bat hii riEKtıd iMİİdiıtli ven hii SOO ı misTEYK", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "Bu cümle geçmiş zaman ('sakindi ve tepki verdi') anlamındadır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Olumsuz + Soru Ayrımı (DO)",
@@ -379,7 +379,7 @@ const NV_QUESTION_BANK = [
         { en: "Why aren't you honest with me?", pron: "vay aarnt yuu Onıst vit mii", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu cümle 'Neden bana karşı dürüst değilsin?' (sıfat/durum) anlamına gelir." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Fiziksel Durum (BE)",
@@ -398,7 +398,7 @@ const NV_QUESTION_BANK = [
         { en: "I eat very fast now.", pron: "ay İİT VEri fest nau", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu cümle 'Şu an çok hızlı yiyorum' (eylem) anlamına gelir." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "İstek & Eylem (DO/Verb)",
@@ -417,7 +417,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I want a hot coffee.", pron: "duu ay VANT ı hat KOfi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Hava & Ortam Durumu (BE)",
@@ -436,7 +436,7 @@ const NV_QUESTION_BANK = [
         { en: "It snows outside today.", pron: "it SNOUZ autSAYD tuDEY", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu cümle 'Bugün dışarıda kar yağıyor' (eylem) anlamına gelir." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Sahiplik Sorusu (DO/Verb)",
@@ -455,7 +455,7 @@ const NV_QUESTION_BANK = [
         { en: "Is you have a car?", pron: "iz yuu HEV ı kaar", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'you' öznesi için 'Is' kullanılmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Sıfat vs. Fiil Ayrımı (BE)",
@@ -474,7 +474,7 @@ const NV_QUESTION_BANK = [
         { en: "Why are you late again?", pron: "vay aar yuu LEYT ıGEN", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Sıfat vs. Fiil Ayrımı (DO)",
@@ -493,7 +493,7 @@ const NV_QUESTION_BANK = [
         { en: "He does arrive at work late every morning.", pron: "hii daz ıRAYV et vörk LEYT EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlede vurgu dışında 'does' kullanılmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Medeni Durum & Sıfat (BE)",
@@ -512,7 +512,7 @@ const NV_QUESTION_BANK = [
         { en: "Has your sister married?", pron: "hez yor SİStır MErid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Medeni durum sorarken 'Is your sister married?' kalıbı kullanılır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Zihinsel Fiiller (DO)",
@@ -531,7 +531,7 @@ const NV_QUESTION_BANK = [
         { en: "I am not sure about his name.", pron: "ay em nat şuur ıBAUT hiz neym", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu cümle 'Adından emin değilim' (sıfat/durum) anlamına gelir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Edatlı Sıfat Yapısı (BE)",
@@ -550,7 +550,7 @@ const NV_QUESTION_BANK = [
         { en: "We support you.", pron: "vii sıPORT yuu", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Seni destekliyoruz' (fiil/eylem) anlamına gelir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Sıfat Sanılan Fiiller (DO)",
@@ -569,7 +569,7 @@ const NV_QUESTION_BANK = [
         { en: "It does depends completely on the weather.", pron: "it daz dıPENDZ kompLİİTli on dı VEdır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Gelecek Zaman Köprüsü (will be vs. will)",
@@ -588,7 +588,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday I was at the office, so I called you.", pron: "YEStırdey ay vaz et dı Ofis, sou ay KOOLD yuu", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "Bu cümle geçmiş zaman ('Dün ofisteydim, aradım') anlamındadır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Geçmiş Zaman Soru Ayrımı (DO)",
@@ -607,7 +607,7 @@ const NV_QUESTION_BANK = [
         { en: "Did you see him at the station yesterday?", pron: "did yuu Sİİ him et dı STEYşın YEStırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Durum & Meşguliyet (BE)",
@@ -626,7 +626,7 @@ const NV_QUESTION_BANK = [
         { en: "I was very busy yesterday.", pron: "ay vaz VEri Bİzi YEStırdey", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "Bu seçenek geçmiş zaman ('Dün çok meşguldüm') anlamındadır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Genel Eylem & İşlev (DO/Verb)",
@@ -645,7 +645,7 @@ const NV_QUESTION_BANK = [
         { en: "This phone not works properly.", pron: "dis foun nat VÖRKS PRApırli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('doesn't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Fiziksel İhtiyaç & Sıfat (BE)",
@@ -664,7 +664,7 @@ const NV_QUESTION_BANK = [
         { en: "Have the children thirsty?", pron: "hev dı ÇİLdrın TÖRSti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Susama durumu 'have' ile değil 'are' ile sorulur." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Günlük Eylem (DO/Verb)",
@@ -683,7 +683,7 @@ const NV_QUESTION_BANK = [
         { en: "I drink two glasses of water every morning.", pron: "ay DRİNK tuu GLAsız ov VOtır EVri MORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Duygu Durumu & Sıfat (BE)",
@@ -702,7 +702,7 @@ const NV_QUESTION_BANK = [
         { en: "My mother are worried about me.", pron: "may MAdır aar VÖrid ıBAUT mii", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My mother' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Olumsuz Fiil Tuzağı (DO)",
@@ -721,7 +721,7 @@ const NV_QUESTION_BANK = [
         { en: "I doesn't agree with you on this issue.", pron: "ay DAzınt ıGRİİ vit yuu on dis İŞuu", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'I' öznesi 'doesn't' değil 'don't' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Canlılık & Durum vs. Yaşam Eylemi (BE)",
@@ -740,7 +740,7 @@ const NV_QUESTION_BANK = [
         { en: "His grandfather is still live.", pron: "hiz GRENDfadır iz stil LİV", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'live' fiilinin önüne 'is' gelmez; sıfat olan 'alive' kullanılmalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Aitlik Fiili (DO/Verb)",
@@ -759,7 +759,7 @@ const NV_QUESTION_BANK = [
         { en: "This bag does belongs to me.", pron: "dis beg daz bıLONGZ tuu mii", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Müsaitlik & Sıfat (BE)",
@@ -778,7 +778,7 @@ const NV_QUESTION_BANK = [
         { en: "The manager isn't available for a meeting right now.", pron: "dı MEnıcır İzınt ıVEYlıbıl for ı Mİİting rayt nau", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Oluşum & Zamanlama Fiili (DO)",
@@ -797,7 +797,7 @@ const NV_QUESTION_BANK = [
         { en: "The journey does takes about two hours.", pron: "dı CÖRni daz TEYKS ıBAUT tuu AUırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -816,7 +816,7 @@ const NV_QUESTION_BANK = [
         { en: "It was dark, but we didn't continue walking.", pron: "it vaz DAARK, bat vii Dİdınt kınTİNyu VOOking", tag: "Anlam Hatası", tagClass: "kt-trap", whyNotTR: "Bu seçenek 'devam etmedik' (olumsuz) anlamındadır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Maliyet & Değer Fiili (DO)",
@@ -835,7 +835,7 @@ const NV_QUESTION_BANK = [
         { en: "How much these tickets cost?", pron: "hau maç diiz Tİkıts kost", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesinde 'do' yardımcı fiili eksik bırakılmıştır." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Durum & Yalnızlık (BE)",
@@ -854,7 +854,7 @@ const NV_QUESTION_BANK = [
         { en: "My mother are alone at home.", pron: "may MAdır aar ıLOUN et houm", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My mother' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Hava Olayı & Eylem (DO/Verb)",
@@ -873,7 +873,7 @@ const NV_QUESTION_BANK = [
         { en: "Does it often rains in this city.", pron: "daz it Ofın REYNZ in dis Sİti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğruluk & Durum (BE)",
@@ -892,7 +892,7 @@ const NV_QUESTION_BANK = [
         { en: "Was this story true?", pron: "vaz dis STOri truu", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "'Was' geçmiş zaman ('doğru muydu?') bildirir." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Günlük Eylem & Ulaşım (DO/Verb)",
@@ -911,7 +911,7 @@ const NV_QUESTION_BANK = [
         { en: "They go to work by bus.", pron: "dey GOU tuu vörk bay bas", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Duygu Durumu & Sıfat (BE)",
@@ -930,7 +930,7 @@ const NV_QUESTION_BANK = [
         { en: "I wasn't scared of loud noises.", pron: "ay VAzınt SKERD ov laud NOYzız", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "'wasn't' geçmiş zaman ('korkmuyordum') bildirir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Özlem & Kayıp Fiili (DO)",
@@ -949,7 +949,7 @@ const NV_QUESTION_BANK = [
         { en: "I missed my family very much.", pron: "ay MİST may FEMıli VEri maç", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "'missed' geçmiş zaman ('özledim') bildirir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Özür & Üzüntü Durumu (BE)",
@@ -968,7 +968,7 @@ const NV_QUESTION_BANK = [
         { en: "I was very sorry for the delay.", pron: "ay vaz VEri SOri for dı dıLEY", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "'was' geçmiş zaman ('üzgündüm') bildirir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Pişmanlık Fiili (DO/Verb)",
@@ -987,7 +987,7 @@ const NV_QUESTION_BANK = [
         { en: "Will you regret this decision?", pron: "vil yuu riGRET dis dıSİjın", tag: "Fiil/Gelecek", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Sorumluluk & Sıfat (BE)",
@@ -1006,7 +1006,7 @@ const NV_QUESTION_BANK = [
         { en: "Who are responsible for this project?", pron: "huu aar riSPONsıbıl for dis PRAdjekt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' özne sorusunda tekil kabul edilip 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Tercih & Eylem Fiili (DO)",
@@ -1025,7 +1025,7 @@ const NV_QUESTION_BANK = [
         { en: "She does prefers drinking coffee instead of tea.", pron: "şii daz prıFÖRZ DRİNking KOfi inSTED ov tii", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Gelecek Zaman Olumsuz (won't be vs. won't)",
@@ -1044,7 +1044,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday it didn't rain and it wasn't cold.", pron: "YEStırdey it Dİdınt REYN end it VAzınt KOULD", tag: "Fiil + İsim (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "Bu seçenek geçmiş zaman ('Dün yağmur yağmadı ve soğuk değildi') anlamındadır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Fark Etmek & Zihinsel Eylem (DO)",
@@ -1063,7 +1063,7 @@ const NV_QUESTION_BANK = [
         { en: "He realizes his mistake too late.", pron: "hii Rİılayzız hiz misTEYK tuu leyt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'realizes' geniş zaman ('fark eder') bildirir; geçmiş zaman için 'realized' gerekir." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Durum & Açıklık (BE)",
@@ -1082,7 +1082,7 @@ const NV_QUESTION_BANK = [
         { en: "The library are closed on Sundays.", pron: "dı LAYbreri aar klouzd on SANdeyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The library' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Günlük Eylem (DO/Verb)",
@@ -1101,7 +1101,7 @@ const NV_QUESTION_BANK = [
         { en: "Does he opens the shop at eight every morning.", pron: "daz hii OUpınz dı şap et eyt EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Haklılık & Doğruluk Durumu (BE)",
@@ -1120,7 +1120,7 @@ const NV_QUESTION_BANK = [
         { en: "You tell the truth.", pron: "yuu TEL dı truut", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Doğruyu söylüyorsun' (fiil/eylem) anlamına gelir." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Okuma & Öğrenme Eylemi (DO/Verb)",
@@ -1139,7 +1139,7 @@ const NV_QUESTION_BANK = [
         { en: "She reads a book every evening.", pron: "şii RİİDZ ı buk EVri İİVning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Emin Olma Durumu (BE)",
@@ -1158,7 +1158,7 @@ const NV_QUESTION_BANK = [
         { en: "You sure about this address?", pron: "yuu şuur ıBAUT dis ıDRES", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Resmi soru cümlesinde 'Are' yardımcı fiili başta yer almalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Başarı Fiili vs. Sıfat (DO)",
@@ -1177,7 +1177,7 @@ const NV_QUESTION_BANK = [
         { en: "He does always succeeds in his exams.", pron: "hii daz OOLveyz sıkSİİDZ in hiz igZEMZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Üşüme & Sıcaklama Durumu (BE)",
@@ -1196,7 +1196,7 @@ const NV_QUESTION_BANK = [
         { en: "Can you close the window? I do very cold.", pron: "ken yuu klouz dı VİNdou? ay duu VEri kould", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'cold' fiil değil sıfattır; 'do' almaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Endişelenme Fiili (DO/Verb)",
@@ -1215,7 +1215,7 @@ const NV_QUESTION_BANK = [
         { en: "Don't worry so much about the future.", pron: "dount VÖri sou maç ıBAUT dı FYUUçır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Geçmiş Alışkanlık & Durum (used to be vs. used to)",
@@ -1234,7 +1234,7 @@ const NV_QUESTION_BANK = [
         { en: "This building used to be a school, but now it a museum.", pron: "dis BİLding yuust tuu bii ı skuul, bat nau it ı myuuZİım", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İkinci kısımda 'it is a museum' şeklinde 'is' unutulmuştur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Geçmiş Alışkanlık Eylemi (used to + Verb)",
@@ -1253,7 +1253,7 @@ const NV_QUESTION_BANK = [
         { en: "When I was young, I used to played ice hockey every weekend.", pron: "ven ay vaz yang, ay yuust tuu PLEYD ays HAki EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'used to' kalıbından sonra fiil 2. hâle ('played') geçmez, yalın kalır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Memnuniyet & Sıfat (BE)",
@@ -1272,7 +1272,7 @@ const NV_QUESTION_BANK = [
         { en: "Have you satisfied with your new job?", pron: "hev yuu SAtısfayd vit yor nyuu cab", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum bildiren sıfatlarda 'Are you satisfied' kalıbı kullanılır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Uyum & Yakışma Fiili (DO)",
@@ -1291,7 +1291,7 @@ const NV_QUESTION_BANK = [
         { en: "This jacket does suits you very well.", pron: "dis CEkıt daz SUUTS yuu VEri vel", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Hazırlık & Durum (BE)",
@@ -1310,7 +1310,7 @@ const NV_QUESTION_BANK = [
         { en: "You ready for the trip?", pron: "yuu REdi for dı trip", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesinde 'Are' yardımcı fiili başta yer almalıdır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Sabah Rutini & Eylem (DO/Verb)",
@@ -1329,7 +1329,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I wake up at seven every morning.", pron: "duu ay VEYK ap et SEvın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Duygu Durumu & Sıfat (BE)",
@@ -1348,7 +1348,7 @@ const NV_QUESTION_BANK = [
         { en: "My father aren't angry with me.", pron: "may FAdır aarnt ENGri vit mii", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My father' tekil olduğu için 'aren't' değil 'isn't' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Dil & Konuşma Eylemi (DO/Verb)",
@@ -1367,7 +1367,7 @@ const NV_QUESTION_BANK = [
         { en: "Do they speak Turkish at home.", pron: "duu dey SPİİK TÖRkiş et houm", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "İlgi & Sıfat Yapısı (BE)",
@@ -1386,7 +1386,7 @@ const NV_QUESTION_BANK = [
         { en: "My brother is interested in amateur radio.", pron: "may BRAdır iz İNtrıstıd in Emıtör REYdiou", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Şikâyet Etme Fiili (DO/Verb)",
@@ -1405,7 +1405,7 @@ const NV_QUESTION_BANK = [
         { en: "He does always complains about the weather.", pron: "hii daz OOLveyz kompLEYNZ ıBAUT dı VEdır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Korku & Endişe Durumu (BE)",
@@ -1424,7 +1424,7 @@ const NV_QUESTION_BANK = [
         { en: "We aren't afraid of the dark last night.", pron: "vii aarnt ıFREYD ov dı daark lest nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'last night' (dün gece) geçmiş zaman olduğu için 'aren't' değil 'weren't' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Borçlu Olma Fiili (DO/Verb)",
@@ -1443,7 +1443,7 @@ const NV_QUESTION_BANK = [
         { en: "How much does I owe you?", pron: "hau maç daz ay OU yuu", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'I' öznesi 'does' değil 'do' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Zorunluluk & Durum (have to be vs. have to)",
@@ -1462,7 +1462,7 @@ const NV_QUESTION_BANK = [
         { en: "I had to be at the airport at eight tomorrow morning.", pron: "ay hed tuu bii et dı ERport et eyt tuMOrou MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'tomorrow' (yarın) gelecek zaman olduğu için geçmiş zaman ('had to') kullanılamaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Zorunluluk & Eylem (have to + Verb)",
@@ -1481,7 +1481,7 @@ const NV_QUESTION_BANK = [
         { en: "We have to finished this report tonight.", pron: "vii hev tuu Fİnişt dis riPORT tuNAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'have to' kalıbından sonra fiil 2. hâle ('finished') geçmez, yalın kalır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -1500,7 +1500,7 @@ const NV_QUESTION_BANK = [
         { en: "The exam is very difficult, but we don't give up.", pron: "dı igZEM iz VEri Dİfıkılt, bat vii dount GİV ap", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('zordu ve pes etmedik') anlamındadır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Gelişme & İlerleme Fiili (DO)",
@@ -1519,7 +1519,7 @@ const NV_QUESTION_BANK = [
         { en: "Your English improves quickly if you practice regularly.", pron: "yor İNGliş imPRUUVZ KVİKli if yuu PREKtıs REgyulırli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Duygu & Heyecan Durumu (BE)",
@@ -1538,7 +1538,7 @@ const NV_QUESTION_BANK = [
         { en: "We is very excited about tomorrow's trip.", pron: "vii iz VEri ikSAYtıd ıBAUT tuMOrouz trip", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Spor & Günlük Eylem (DO/Verb)",
@@ -1557,7 +1557,7 @@ const NV_QUESTION_BANK = [
         { en: "Do they run in the park every weekend.", pron: "duu dey RAN in dı paark EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Kişilik & Sıfat (BE)",
@@ -1576,7 +1576,7 @@ const NV_QUESTION_BANK = [
         { en: "Our new neighbor aren't very shy.", pron: "aur nyuu NEYbır aarnt VEri şay", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our new neighbor' tekil olduğu için 'aren't' değil 'isn't' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Unutma & Zihinsel Eylem (DO/Verb)",
@@ -1595,7 +1595,7 @@ const NV_QUESTION_BANK = [
         { en: "Do you often forget your keys?", pron: "duu yuu Ofın forGET yor kiiz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Şaşkınlık & Duygu Durumu (BE)",
@@ -1614,7 +1614,7 @@ const NV_QUESTION_BANK = [
         { en: "I am not surprised at this news at all.", pron: "ay em nat sırPRAYZD et dis nyuuz et ool", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'am not' geniş zaman ('şaşırmıyorum') bildirir; geçmiş zaman için 'wasn't' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Karar Verme Fiili (DO/Verb)",
@@ -1633,7 +1633,7 @@ const NV_QUESTION_BANK = [
         { en: "We not decided what to do yet.", pron: "vii nat dıSAYdıd vat tuu duu yet", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('didn't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Sağlık & Fiziksel Durum (BE)",
@@ -1652,7 +1652,7 @@ const NV_QUESTION_BANK = [
         { en: "He are very fit because he exercises regularly.", pron: "hii aar VEri fit bıKOZ hii EKsırsayzız REgyulırli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'He' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Söz Verme Fiili (DO/Verb)",
@@ -1671,7 +1671,7 @@ const NV_QUESTION_BANK = [
         { en: "I promise that I am help you.", pron: "ay PRAmıs det ay em help yuu", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İkinci kısımda 'am help' değil 'will help' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Şart Cümlesi: Durum + Eylem (If + BE)",
@@ -1690,7 +1690,7 @@ const NV_QUESTION_BANK = [
         { en: "If you is very tired, you should rest a little.", pron: "if yuu iz VEri TAYırd, yuu şud rest ı Lİtıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'you' öznesi 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Şart Cümlesi: Eylem + Eylem (If + DO)",
@@ -1709,7 +1709,7 @@ const NV_QUESTION_BANK = [
         { en: "If you will work regularly, you achieve your goal.", pron: "if yuu vil VÖRK REgyulırli, yuu ıÇİİV yor goul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'If' (şart) yan cümlesinde 'will' kullanılmaz; geniş zaman ('If you work') kullanılır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Hayal Kırıklığı & Sıfat (BE)",
@@ -1728,7 +1728,7 @@ const NV_QUESTION_BANK = [
         { en: "We weren't disappointed with the results.", pron: "vii vörnt dısıPOYNtıd vit dı riZALTS", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Hak Etmek & Değer Fiili (DO)",
@@ -1747,7 +1747,7 @@ const NV_QUESTION_BANK = [
         { en: "He does deserves this success after so much effort.", pron: "hii daz dıZÖRVZ dis sıkSES EFtır sou maç Efırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Kişilik & Durum (BE)",
@@ -1766,7 +1766,7 @@ const NV_QUESTION_BANK = [
         { en: "My cat are very lazy.", pron: "may ket aar VEri LEYzi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My cat' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Günlük Eylem (DO/Verb)",
@@ -1785,7 +1785,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my cat sleeps all day.", pron: "daz may ket SLİİPS ool dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Yer & Bulunma Olumsuzu (BE)",
@@ -1804,7 +1804,7 @@ const NV_QUESTION_BANK = [
         { en: "They isn't at home today.", pron: "dey İzınt et houm tuDEY", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'They' çoğul öznesi 'isn't' değil 'aren't' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Olumsuz Eylem (DO/Verb)",
@@ -1823,7 +1823,7 @@ const NV_QUESTION_BANK = [
         { en: "We aren't at home on weekends.", pron: "vii aarnt et houm on VİİKendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hafta sonları evde değiliz' (yer/durum) yapısıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Korku & Durum Sorusu (BE)",
@@ -1842,7 +1842,7 @@ const NV_QUESTION_BANK = [
         { en: "Have you afraid of the dark?", pron: "hev yuu ıFREYD ov dı daark", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Korku durumu 'have' ile değil 'are' ile sorulur." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Anlam & Fiil Sorusu (DO/Verb)",
@@ -1861,7 +1861,7 @@ const NV_QUESTION_BANK = [
         { en: "What this word means?", pron: "vat dis vörd MİİNZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesinde 'does' yardımcı fiili eksik bırakılmıştır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Hava Durumu Geçmiş Olumsuz (BE)",
@@ -1880,7 +1880,7 @@ const NV_QUESTION_BANK = [
         { en: "It wasn't sunny yesterday.", pron: "it VAzınt SAni YEStırdey", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "İletişim & Geçmiş Eylem (DO/Verb)",
@@ -1899,7 +1899,7 @@ const NV_QUESTION_BANK = [
         { en: "He not sent me any messages yesterday.", pron: "hii nat SENT mii Eni MEsıcız YEStırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('didn't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Zorunluluk & Sıfat (must be + Adj)",
@@ -1918,7 +1918,7 @@ const NV_QUESTION_BANK = [
         { en: "You must do careful when using this medicine.", pron: "yuu mast duu KERfıl ven YUUzing dis MEdısın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'careful' sıfattır; 'do' ile değil 'be' ile kullanılır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Uyum Sağlama Fiili (DO/Verb)",
@@ -1937,7 +1937,7 @@ const NV_QUESTION_BANK = [
         { en: "She does adapts quickly to a new environment.", pron: "şii daz ıDEPTS KVİKli tuu ı nyuu inVAYrınmınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -1956,7 +1956,7 @@ const NV_QUESTION_BANK = [
         { en: "The movie is boring, but we watch it until the end.", pron: "dı MUUvi iz BOring, bat vii VAÇ it anTİL dı end", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('sıkıcıydı ve izledik') anlamındadır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Güvenme Fiili (DO/Verb)",
@@ -1975,7 +1975,7 @@ const NV_QUESTION_BANK = [
         { en: "I completely trust you on this matter.", pron: "ay kompLİİTli TRAST yuu on dis MEtır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Fiyat & Değer Durumu (BE)",
@@ -1994,7 +1994,7 @@ const NV_QUESTION_BANK = [
         { en: "This phone aren't very expensive.", pron: "dis foun aarnt VEri ikSPENsiv", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This phone' tekil olduğu için 'aren't' değil 'isn't' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Mutfak & Günlük Eylem (DO/Verb)",
@@ -2013,7 +2013,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my father cooks breakfast on Sundays.", pron: "daz may FAdır KUKS BREKfıst on SANdeyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Ortam & Ses Durumu (BE)",
@@ -2032,7 +2032,7 @@ const NV_QUESTION_BANK = [
         { en: "The library are very quiet right now.", pron: "dı LAYbreri aar VEri KVAYıt rayt nau", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The library' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Yardımlaşma Eylemi (DO/Verb)",
@@ -2051,7 +2051,7 @@ const NV_QUESTION_BANK = [
         { en: "She does always helps her elderly neighbors.", pron: "şii daz OOLveyz HELPS hör ELdırli NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Duygu Durumu & Sıfat (BE)",
@@ -2070,7 +2070,7 @@ const NV_QUESTION_BANK = [
         { en: "He was very embarrassed because of his mistake.", pron: "hii vaz VEri imBErıst bıKOZ ov hiz misTEYK", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Zihinsel Odaklanma Fiili (DO/Verb)",
@@ -2089,7 +2089,7 @@ const NV_QUESTION_BANK = [
         { en: "I can't focus on my lessons when it noisy.", pron: "ay kent FOUkıs on may LEsınz ven it NOYzi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İkinci kısımda 'when it is noisy' şeklinde 'is' unutulmuştur." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Şaşkınlık & Merak Durumu (BE)",
@@ -2108,7 +2108,7 @@ const NV_QUESTION_BANK = [
         { en: "Are you surprised by these results?", pron: "aar yuu sırPRAYZD bay diiz riZALTS", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Are' geniş zaman bildirir; geçmiş zaman sorusu için 'Were' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Açıklama & İletişim Fiili (DO/Verb)",
@@ -2127,7 +2127,7 @@ const NV_QUESTION_BANK = [
         { en: "The teacher explains the rule very clearly.", pron: "dı Tİİçır ikSPLEYNZ dı ruul VEri KLİIRli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'explains' geniş zaman ('açıklar') bildirir; geçmiş zaman için 'explained' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -2146,7 +2146,7 @@ const NV_QUESTION_BANK = [
         { en: "My old phone broken, so I bought a new one.", pron: "may ould foun BROUkın, sou ay BOOT ı nyuu van", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İlk kısımda 'was broken' şeklinde 'was' unutulmuştur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "İtiraz Etme Fiili (DO/Verb)",
@@ -2165,7 +2165,7 @@ const NV_QUESTION_BANK = [
         { en: "Nobody objects to this proposal.", pron: "NOUbıdi ıbCEKTS tuu dis prıPOUzıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'objects' geniş zaman ('itiraz etmez') bildirir; geçmiş zaman için 'objected' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Uygunluk & Durum (BE)",
@@ -2184,7 +2184,7 @@ const NV_QUESTION_BANK = [
         { en: "Is this water safe to drink?", pron: "iz dis VOtır seyf tuu drink", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Gelişme & Değişim Fiili (DO/Verb)",
@@ -2203,7 +2203,7 @@ const NV_QUESTION_BANK = [
         { en: "The climate does changes rapidly in recent years.", pron: "dı KLAYmıt daz ÇEYNCIZ REpıdli in Rİİsınt yiırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Düzen & Temizlik Durumu (BE)",
@@ -2222,7 +2222,7 @@ const NV_QUESTION_BANK = [
         { en: "My room are always clean.", pron: "may ruum aar OOLveyz kliin", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My room' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Temizlik & Ev İşi Eylemi (DO/Verb)",
@@ -2241,7 +2241,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I clean my room every weekend.", pron: "duu ay KLİİN may ruum EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Sağlık & Hastalık Durumu (BE)",
@@ -2260,7 +2260,7 @@ const NV_QUESTION_BANK = [
         { en: "My brother are a bit sick today.", pron: "may BRAdır aar ı bit sik tuDEY", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My brother' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Müzik & Dinleme Eylemi (DO/Verb)",
@@ -2279,7 +2279,7 @@ const NV_QUESTION_BANK = [
         { en: "She does listens to classical music every evening.", pron: "şii daz Lİsınz tuu KLEsıkıl MYUUzik EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Nezaket & Tavır Durumu (BE)",
@@ -2298,7 +2298,7 @@ const NV_QUESTION_BANK = [
         { en: "The new assistant is very polite to customers.", pron: "dı nyuu ıSİStınt iz VEri pıLAYT tuu KAStımırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Özür Dileme Fiili (DO/Verb)",
@@ -2317,7 +2317,7 @@ const NV_QUESTION_BANK = [
         { en: "He does apologizes immediately when he makes a mistake.", pron: "hii daz ıPAlıcayzız iMİİdiıtli ven hii MEYKS ı misTEYK", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Geçmiş Yer Sorusu (BE)",
@@ -2336,7 +2336,7 @@ const NV_QUESTION_BANK = [
         { en: "Are you at the hospital yesterday morning?", pron: "aar yuu et dı HAspıtıl YEStırdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday morning' geçmiş zaman olduğu için 'Are' değil 'Were' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Geçmiş Ziyaret Sorusu (DO/Verb)",
@@ -2355,7 +2355,7 @@ const NV_QUESTION_BANK = [
         { en: "Do you visit the doctor yesterday morning?", pron: "duu yuu Vİzıt dı DAKtır YEStırdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday morning' geçmiş zaman olduğu için 'Do' değil 'Did' kullanılır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Tavsiye & Sıfat Durumu (should be + Adj)",
@@ -2374,7 +2374,7 @@ const NV_QUESTION_BANK = [
         { en: "You should do patient when learning a new language.", pron: "yuu şud duu PEYşınt ven LÖRning ı nyuu LENGvic", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' sıfattır; 'do' ile değil 'be' ile kullanılır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Tavsiye & Eylem (should + Verb)",
@@ -2393,7 +2393,7 @@ const NV_QUESTION_BANK = [
         { en: "You should practiced speaking regularly every day.", pron: "yuu şud PREKtıst SPİİking REgyulırli EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'should' modal fiilinden sonra fiil 2. hâle ('practiced') geçmez, yalın kalır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -2412,7 +2412,7 @@ const NV_QUESTION_BANK = [
         { en: "The hotel was very expensive, so we didn't stay there.", pron: "dı houTEL vaz VEri ikSPENsiv, sou vii Dİdınt STEY der", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Oluşum & İçerik Fiili (DO/Verb)",
@@ -2431,7 +2431,7 @@ const NV_QUESTION_BANK = [
         { en: "This course does consists of twelve basic lessons.", pron: "dis kors daz kınSİSTS ov tvelv BEYsik LEsınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Fayda & Durum (BE)",
@@ -2450,7 +2450,7 @@ const NV_QUESTION_BANK = [
         { en: "This book are very useful for beginners.", pron: "dis buk aar VEri YUUSfıl for bıGİnırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This book' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Yazma & Çalışma Eylemi (DO/Verb)",
@@ -2469,7 +2469,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I write new words in my notebook every evening.", pron: "duu ay RAYT nyuu vördz in may NOUTbuk EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doluluk & Boşluk Durumu (BE)",
@@ -2488,7 +2488,7 @@ const NV_QUESTION_BANK = [
         { en: "The bus empty right now?", pron: "dı bas EMPti rayt nau", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesinde 'Is' yardımcı fiili başta yer almalıdır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Yüzme & Spor Eylemi (DO/Verb)",
@@ -2507,7 +2507,7 @@ const NV_QUESTION_BANK = [
         { en: "She not swims in the sea in summer.", pron: "şii nat SVİMZ in dı sii in SAmır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('doesn't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Memnuniyet & Durum (BE)",
@@ -2526,7 +2526,7 @@ const NV_QUESTION_BANK = [
         { en: "The teacher was very pleased with my homework.", pron: "dı Tİİçır vaz VEri PLİİZD vit may HOUMvörk", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Fark Etme & Algı Fiili (DO/Verb)",
@@ -2545,7 +2545,7 @@ const NV_QUESTION_BANK = [
         { en: "Don't you notice the change on the door yesterday?", pron: "dount yuu NOUtıs dı çeync on dı door YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş zaman için 'Don't' değil 'Didn't' kullanılır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Sıfat & Durum Sorusu (BE)",
@@ -2564,7 +2564,7 @@ const NV_QUESTION_BANK = [
         { en: "Your new teammates helpful?", pron: "yor nyuu TİİMmeyts HELPfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesinde 'Are' yardımcı fiili başta yer almalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kontrol & Bakım Fiili (DO/Verb)",
@@ -2583,7 +2583,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I carefully check my equipment before every training.", pron: "duu ay KERfıli ÇEK may iKVİPmint bıFOR EVri TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Hazırlık & Sıfat Durumu (BE)",
@@ -2602,7 +2602,7 @@ const NV_QUESTION_BANK = [
         { en: "Our team are prepared for any emergency.", pron: "aur tiim aar prıPERD for Eni iMÖRcınsi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our team' tekil yapı olarak 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Başarı & Ulaşma Fiili (DO/Verb)",
@@ -2621,7 +2621,7 @@ const NV_QUESTION_BANK = [
         { en: "If you will be patient, you reach your goals.", pron: "if yuu vil bii PEYşınt, yuu RİİÇ yor goulz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'If' (şart) yan cümlesinde 'will' kullanılmaz; geniş zaman ('If you are') kullanılır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -2640,7 +2640,7 @@ const NV_QUESTION_BANK = [
         { en: "The road closed, so we didn't choose another route.", pron: "dı roud klouzd, sou vii Dİdınt ÇUUZ ıNAdır ruut", tag: "Anlam Hatası", tagClass: "kt-trap", whyNotTR: "Bu seçenek 'başka rota seçmedik' (olumsuz) anlamındadır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Tahmin & Beklenti Fiili (DO/Verb)",
@@ -2659,7 +2659,7 @@ const NV_QUESTION_BANK = [
         { en: "I expect to pass the exam this year.", pron: "ay ikSPEKT tuu pes dı igZEM dis yiır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Fiyat & Durum Sorusu (BE)",
@@ -2678,7 +2678,7 @@ const NV_QUESTION_BANK = [
         { en: "How much this fresh bread?", pron: "hau maç dis freş bred", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('is') eksik bırakılmıştır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Yürüyüş & Günlük Eylem (DO/Verb)",
@@ -2697,7 +2697,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I walk two kilometers after work every evening.", pron: "duu ay VOOK tuu kıLAmıtırz EFtır vörk EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Hava & Sıcaklık Durumu (BE)",
@@ -2716,7 +2716,7 @@ const NV_QUESTION_BANK = [
         { en: "The room were very hot last night.", pron: "dı ruum vöör VEri hat lest nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The room' tekil olduğu için 'were' değil 'was' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Öğrenme & Dil Eylemi (DO/Verb)",
@@ -2735,7 +2735,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we learn new words every day.", pron: "duu vii LÖRN nyuu vördz EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Şok & Şaşkınlık Durumu (BE)",
@@ -2754,7 +2754,7 @@ const NV_QUESTION_BANK = [
         { en: "She was very shocked when she heard the news.", pron: "şii vaz VEri şakt ven şii hörd dı nyuuz", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Tamir & Onarım Fiili (DO/Verb)",
@@ -2773,7 +2773,7 @@ const NV_QUESTION_BANK = [
         { en: "My father fixes my old bicycle yesterday.", pron: "may FAdır FİKsız may ould BAYsıkıl YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday' (dün) geçmiş zaman olduğu için 'fixes' değil 'fixed' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Dikkatsizlik & Sıfat Durumu (BE)",
@@ -2792,7 +2792,7 @@ const NV_QUESTION_BANK = [
         { en: "He aren't careless during exams.", pron: "hii aarnt KERlıs DYUring igZEMZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'He' tekil olduğu için 'aren't' değil 'isn't' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Soru Cümlesi & Seçim Fiili (DO/Verb)",
@@ -2811,7 +2811,7 @@ const NV_QUESTION_BANK = [
         { en: "What kind of books you usually read?", pron: "vat kaynd ov buks yuu YUUjuıli RİİD", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesinde 'do' yardımcı fiili eksik bırakılmıştır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -2830,7 +2830,7 @@ const NV_QUESTION_BANK = [
         { en: "The room was very dark, so we didn't turn on the light.", pron: "dı ruum vaz VEri daark, sou vii Dİdınt TÖRN on dı layt", tag: "Anlam Hatası", tagClass: "kt-trap", whyNotTR: "Bu seçenek 'ışığı açmadık' (olumsuz) anlamındadır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Kaçınma & Uzak Durma Fiili (DO/Verb)",
@@ -2849,7 +2849,7 @@ const NV_QUESTION_BANK = [
         { en: "He does avoids refined sugar for his health.", pron: "hii daz ıVOYDZ riFAYND ŞUgır for hiz helt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Olasılık & Durum (may be / might be + Adj)",
@@ -2868,7 +2868,7 @@ const NV_QUESTION_BANK = [
         { en: "Traffic might be heavy tomorrow, so we should leave early.", pron: "TREfik mayt bii HEvi tuMOrou, sou vii şud LİİV ÖRLi", tag: "İsim + Fiil", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "İtiraf & Kabul Etme Fiili (DO/Verb)",
@@ -2887,7 +2887,7 @@ const NV_QUESTION_BANK = [
         { en: "He accepts full responsibility yesterday.", pron: "hii ikSEPTS ful rispansəBİLəti YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş zaman için geniş zaman ('accepts') yerine 'accepted' gerekir." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Durum & Açıklık (BE)",
@@ -2906,7 +2906,7 @@ const NV_QUESTION_BANK = [
         { en: "The bank are open right now.", pron: "dı benk aar OUpın rayt nau", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The bank' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Alışveriş & Ödeme Eylemi (DO/Verb)",
@@ -2925,7 +2925,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I pay the bills online every month.", pron: "duu ay PEY dı bilz onLAYN EVri mant", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Fiziksel Güç & Sıfat (BE)",
@@ -2944,7 +2944,7 @@ const NV_QUESTION_BANK = [
         { en: "These boxes not very heavy.", pron: "diiz BAKsız nat VEri HEvi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('aren't') olmadan 'not' tek başına kullanılamaz." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Yemek & Sipariş Eylemi (DO/Verb)",
@@ -2963,7 +2963,7 @@ const NV_QUESTION_BANK = [
         { en: "When we don't cook at home, do we order food.", pron: "ven vii dount KUK et houm, duu vii ORdır fuud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlede özne önüne 'do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Üzüntü & Moral Durumu (BE)",
@@ -2982,7 +2982,7 @@ const NV_QUESTION_BANK = [
         { en: "Why is she upset today?", pron: "vay iz şii apSET tuDEY", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Başarısızlık & Sınav Fiili (DO/Verb)",
@@ -3001,7 +3001,7 @@ const NV_QUESTION_BANK = [
         { en: "He fails the driving test last year.", pron: "hii FEYLZ dı DRAYving test lest yiır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'last year' geçmiş zaman olduğu için 'fails' değil 'failed' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Memnuniyet & Rahatlama Durumu (BE)",
@@ -3020,7 +3020,7 @@ const NV_QUESTION_BANK = [
         { en: "I do glad that you arrived safely.", pron: "ay duu gled det yuu ıRAYVD SEYFli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'glad' fiil değil sıfattır; 'do' almaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Dinlenme & Ara Verme Fiili (DO/Verb)",
@@ -3039,7 +3039,7 @@ const NV_QUESTION_BANK = [
         { en: "We rest for a while after the long walk yesterday.", pron: "vii REST for ı vayl EFtır dı long vook YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş zaman için 'rested' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -3058,7 +3058,7 @@ const NV_QUESTION_BANK = [
         { en: "We late, so we took a taxi to the airport.", pron: "vii leyt, sou vii TUK ı TEKsi tuu dı ERport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İlk kısımda 'We were late' şeklinde 'were' unutulmuştur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Tahmin & Görüş Fiili (DO/Verb)",
@@ -3077,7 +3077,7 @@ const NV_QUESTION_BANK = [
         { en: "According to the weather forecast, it didn't snow tomorrow.", pron: "ıKORding tuu dı VEdır FORkest, it Dİdınt SNOU tuMOrou", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'tomorrow' (yarın) gelecek zaman olduğu için 'didn't' kullanılamaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Farkındalık & Sıfat Yapısı (BE)",
@@ -3096,7 +3096,7 @@ const NV_QUESTION_BANK = [
         { en: "We are fully aware of the risks of this decision.", pron: "vii aar FUli ıVER ov dı risks ov dis dıSİjın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Başarı & Katkı Sağlama Fiili (DO/Verb)",
@@ -3115,7 +3115,7 @@ const NV_QUESTION_BANK = [
         { en: "Every team member does contributes significantly to this project.", pron: "EVri tiim MEMbır daz kınTRİbyuuts sigNİfıkıntli tuu dis PRAdjekt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Hız & Nitelik Durumu (BE)",
@@ -3134,7 +3134,7 @@ const NV_QUESTION_BANK = [
         { en: "This new train are very fast.", pron: "dis nyuu treyn aar VEri fest", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This new train' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ulaşım & Hareket Eylemi (DO/Verb)",
@@ -3153,7 +3153,7 @@ const NV_QUESTION_BANK = [
         { en: "Does the train leaves the station at nine every morning.", pron: "daz dı treyn LİİVZ dı STEYşın et nayn EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Fiyat & Çoğul Durum (BE)",
@@ -3172,7 +3172,7 @@ const NV_QUESTION_BANK = [
         { en: "These fresh apples do very cheap.", pron: "diiz freş Epılz duu VEri çiip", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'cheap' fiil değil sıfattır; 'do' almaz." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Alışveriş & Günlük Eylem (DO/Verb)",
@@ -3191,7 +3191,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I buy fresh fruit at the market every weekend.", pron: "duu ay BAY freş fruut et dı MAARkıt EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Heyecan & Gerginlik Durumu (BE)",
@@ -3210,7 +3210,7 @@ const NV_QUESTION_BANK = [
         { en: "I was a bit nervous before the interview.", pron: "ay vaz ı bit NÖRvis bıFOR dı İNtırvyuu", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Hazırlık & Çalışma Fiili (DO/Verb)",
@@ -3229,7 +3229,7 @@ const NV_QUESTION_BANK = [
         { en: "I prepare short notes for the presentation last night.", pron: "ay prıPER şort nouts for dı prezınTEYşın lest nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'last night' geçmiş zaman olduğu için 'prepare' değil 'prepared' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Bulunma & Devamsızlık Durumu (BE)",
@@ -3248,7 +3248,7 @@ const NV_QUESTION_BANK = [
         { en: "He is absent from class yesterday.", pron: "hii iz EBsınt from kles YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday' (dün) geçmiş zaman olduğu için 'is' değil 'was' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kaçırma & Ulaşım Fiili (DO/Verb)",
@@ -3267,7 +3267,7 @@ const NV_QUESTION_BANK = [
         { en: "I miss the first bus yesterday morning.", pron: "ay MİS dı först bas YEStırdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday morning' geçmiş zaman olduğu için 'miss' değil 'missed' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Özgüven & Sıfat Durumu (BE)",
@@ -3286,7 +3286,7 @@ const NV_QUESTION_BANK = [
         { en: "Our team are confident about completing this task.", pron: "aur tiim aar KANfıdınt ıBAUT kompLİİting dis tesk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our team' tekil birim olarak 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Başarma & Üstesinden Gelme Fiili (DO/Verb)",
@@ -3305,7 +3305,7 @@ const NV_QUESTION_BANK = [
         { en: "We finally manage to carry the heavy box upstairs.", pron: "vii FAYnıli MEnıc tuu KEri dı HEvi baks apSTERZ", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş eylem için 'manage' değil 'managed' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -3324,7 +3324,7 @@ const NV_QUESTION_BANK = [
         { en: "The cafe was very noisy, so we moved to a quieter table.", pron: "dı keFEY vaz VEri NOYzi, sou vii MUUVD tuu ı KVAYıtır TEYbıl", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Gereklilik & Koşul Fiili (DO/Verb)",
@@ -3343,7 +3343,7 @@ const NV_QUESTION_BANK = [
         { en: "This task does requires a high level of attention.", pron: "dis tesk daz riKVAYırz ı hay LEvıl ov ıTENşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Ortam & Kalabalık Durumu (BE)",
@@ -3362,7 +3362,7 @@ const NV_QUESTION_BANK = [
         { en: "The city center are very crowded on weekends.", pron: "dı Sİti SENtır aar VEri KRAUdıd on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The city center' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ulaşım & Varış Eylemi (DO/Verb)",
@@ -3381,7 +3381,7 @@ const NV_QUESTION_BANK = [
         { en: "Does the bus arrives at the stop at eight every morning.", pron: "daz dı bas ıRAYVZ et dı stap et eyt EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Müsaitlik & Zaman Durumu (BE)",
@@ -3400,7 +3400,7 @@ const NV_QUESTION_BANK = [
         { en: "You free at seven this evening?", pron: "yuu frii et SEvın dis İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesinde 'Are' yardımcı fiili başta yer almalıdır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Soru & İletişim Eylemi (DO/Verb)",
@@ -3419,7 +3419,7 @@ const NV_QUESTION_BANK = [
         { en: "Do students often ask questions in class.", pron: "duu STYUUdınts Ofın ESK KVESçınz in kles", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Utanç & Duygu Durumu (BE)",
@@ -3438,7 +3438,7 @@ const NV_QUESTION_BANK = [
         { en: "He was ashamed of his behavior.", pron: "hii vaz ıŞEYMD ov hiz bıHEYvyır", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Sahiplik & İşletme Fiili (DO/Verb)",
@@ -3457,7 +3457,7 @@ const NV_QUESTION_BANK = [
         { en: "My uncle does owns a small bakery in this neighborhood.", pron: "may ANkıl daz OUNZ ı smool BEYkıri in dis NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Dil Becerisi & Sıfat Durumu (BE)",
@@ -3476,7 +3476,7 @@ const NV_QUESTION_BANK = [
         { en: "She are fluent in two foreign languages.", pron: "şii aar FLUUınt in tuu FOrın LENGvicız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'She' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Cevaplama & İletişim Fiili (DO/Verb)",
@@ -3495,7 +3495,7 @@ const NV_QUESTION_BANK = [
         { en: "I answer all my emails yesterday.", pron: "ay ENsır ool may İİmeylz YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday' (dün) geçmiş zaman olduğu için 'answer' değil 'answered' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Minnettarlık & Sıfat Durumu (BE)",
@@ -3514,7 +3514,7 @@ const NV_QUESTION_BANK = [
         { en: "We is very grateful for all the support you gave us.", pron: "vii iz VEri GREYTfıl for ool dı sıPORT yuu geyv as", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Reddetme & Karar Fiili (DO/Verb)",
@@ -3533,7 +3533,7 @@ const NV_QUESTION_BANK = [
         { en: "He refuses this offer yesterday.", pron: "hii riFYUUZız dis Ofır YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş zaman için geniş zaman ('refuses') yerine 'refused' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -3552,7 +3552,7 @@ const NV_QUESTION_BANK = [
         { en: "The restaurant was very crowded, so we left early.", pron: "dı REstırant vaz VEri KRAUdıd, sou vii left ÖRLi", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Takdir & Değer Verme Fiili (DO/Verb)",
@@ -3571,7 +3571,7 @@ const NV_QUESTION_BANK = [
         { en: "I do really appreciate not your honesty and help.", pron: "ay duu Rİıli ıPRİİşiyt nat yor Onısti end help", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu cümleye 'not' eklenmiştir." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Konum & Mesafe Durumu (BE)",
@@ -3590,7 +3590,7 @@ const NV_QUESTION_BANK = [
         { en: "The airport aren't very far from the city center.", pron: "dı ERport aarnt VEri faar from dı Sİti SENtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The airport' tekil olduğu için 'aren't' değil 'isn't' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Günlük Eylem & Kapatma (DO/Verb)",
@@ -3609,7 +3609,7 @@ const NV_QUESTION_BANK = [
         { en: "Does he closes the shop at seven every evening.", pron: "daz hii KLOUzız dı şap et SEvın EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Üyelik & Kimlik Durumu (BE)",
@@ -3628,7 +3628,7 @@ const NV_QUESTION_BANK = [
         { en: "My brother are a member of this sports club.", pron: "may BRAdır aar ı MEMbır ov dis sports klab", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My brother' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Paylaşım & Verme Eylemi (DO/Verb)",
@@ -3647,7 +3647,7 @@ const NV_QUESTION_BANK = [
         { en: "She does always gives useful advice to her friends.", pron: "şii daz OOLveyz GİVZ YUUSfıl ıdVAYS tuu hör frendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Yön & Kaybolma Durumu (BE)",
@@ -3666,7 +3666,7 @@ const NV_QUESTION_BANK = [
         { en: "We were lost in the big city because we had no map.", pron: "vii vöör lost in dı big Sİti bıKOZ vii hed nou mep", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kaybetme Fiili (DO/Verb)",
@@ -3685,7 +3685,7 @@ const NV_QUESTION_BANK = [
         { en: "I lose my wallet on the bus yesterday.", pron: "ay LUUZ may VAlıt on dı bas YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday' (dün) geçmiş zaman olduğu için 'lose' değil 'lost' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Kıskançlık & Duygu Durumu (BE)",
@@ -3704,7 +3704,7 @@ const NV_QUESTION_BANK = [
         { en: "He aren't jealous of his friend's success.", pron: "hii aarnt CElıs ov hiz frendz sıkSES", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'He' tekil olduğu için 'aren't' değil 'isn't' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Katılım & Üyelik Fiili (DO/Verb)",
@@ -3723,7 +3723,7 @@ const NV_QUESTION_BANK = [
         { en: "I join a new language course last month.", pron: "ay COYN ı nyuu LENGvic kors lest mant", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'last month' geçmiş zaman olduğu için 'join' değil 'joined' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "İkna & Kanaat Durumu (BE)",
@@ -3742,7 +3742,7 @@ const NV_QUESTION_BANK = [
         { en: "I am completely convinced that this plan will be work.", pron: "ay em kompLİİTli kınVİNST det dis plen vil bii vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İkinci kısımda 'work' fiildir; 'will be work' değil 'will work' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "İkna Etme Fiili (DO/Verb)",
@@ -3761,7 +3761,7 @@ const NV_QUESTION_BANK = [
         { en: "We finally convince him to come with us.", pron: "vii FAYnıli kınVİNS him tuu kam vit as", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş eylem için 'convince' değil 'convinced' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -3780,7 +3780,7 @@ const NV_QUESTION_BANK = [
         { en: "It was cold, so we put on our warm jackets.", pron: "it vaz kould, sou vii PUT on aur vorm CEkıts", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Başarı & Hedef Fiili (DO/Verb)",
@@ -3799,7 +3799,7 @@ const NV_QUESTION_BANK = [
         { en: "After years of hard work, he achieves his dream.", pron: "EFtır yiırz ov haard vörk, hii ıÇİİVZ hiz driim", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş eylem için geniş zaman ('achieves') yerine 'achieved' gerekir." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Çoğul Kimlik & Meslek (BE)",
@@ -3818,7 +3818,7 @@ const NV_QUESTION_BANK = [
         { en: "My sister and my cousin do nurses at this hospital.", pron: "may SİStır end may KAzın duu NÖRsız et dis HAspıtıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İsim/kimlik cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Eğitim & Öğretme Eylemi (DO/Verb)",
@@ -3837,7 +3837,7 @@ const NV_QUESTION_BANK = [
         { en: "Does he teaches history at a local school.", pron: "daz hii Tİİçız HİStıri et ı LOUkıl skuul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Tat & Lezzet Durumu (BE)",
@@ -3856,7 +3856,7 @@ const NV_QUESTION_BANK = [
         { en: "This homemade soup are very delicious.", pron: "dis HOUMmeyd suup aar VEri dıLİşıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'soup' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Beslenme & Günlük Eylem (DO/Verb)",
@@ -3875,7 +3875,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we usually eat dinner at seven o'clock.", pron: "duu vii YUUjuıli İİT Dİnır et SEvın əKLAK", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Güvenlik & Kilit Durumu (BE)",
@@ -3894,7 +3894,7 @@ const NV_QUESTION_BANK = [
         { en: "Is the front door locked right now?", pron: "iz dı frant door lakt rayt nau", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Güvenlik & Kilitleme Eylemi (DO/Verb)",
@@ -3913,7 +3913,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I lock the door before going to bed every night.", pron: "duu ay LAK dı door bıFOR GOUing tuu bed EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Hayranlık & Şaşkınlık Durumu (BE)",
@@ -3932,7 +3932,7 @@ const NV_QUESTION_BANK = [
         { en: "We was really amazed by his memory.", pron: "vii vaz Rİıli ıMEYZD bay hiz MEMıri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi 'was' değil 'were' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Sosyal İletişim & Davet Fiili (DO/Verb)",
@@ -3951,7 +3951,7 @@ const NV_QUESTION_BANK = [
         { en: "We invite our close friends to dinner last night.", pron: "vii inVAYT aur klous frendz tuu Dİnır lest nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'last night' geçmiş zaman olduğu için 'invite' değil 'invited' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Ciddiyet & Durum Değerlendirmesi (BE)",
@@ -3970,7 +3970,7 @@ const NV_QUESTION_BANK = [
         { en: "This situation are much more serious than we thought.", pron: "dis sıçuEYşın aar maç mor Sİriıs den vii toot", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This situation' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Sağlık & İyileşme Fiili (DO/Verb)",
@@ -3989,7 +3989,7 @@ const NV_QUESTION_BANK = [
         { en: "He recovers faster than expected after the surgery.", pron: "hii riKAvırz FEStır den ikSPEKtıd EFtır dı SÖRcıri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş eylem için geniş zaman ('recovers') yerine 'recovered' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -4008,7 +4008,7 @@ const NV_QUESTION_BANK = [
         { en: "The player was injured, so he couldn't play in the final match.", pron: "dı PLEYır vaz İNcırd, sou hii KUdınt pley in dı FAYnıl meç", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Tavsiye & Öneri Fiili (DO/Verb)",
@@ -4027,7 +4027,7 @@ const NV_QUESTION_BANK = [
         { en: "My doctor recommends that I drink plenty of water yesterday.", pron: "may DAKtır rekəMENDZ det ay drink PLENti ov VOtır YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş zaman için 'recommends' değil 'recommended' gerekir." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Sıcaklık & Durum (BE)",
@@ -4046,7 +4046,7 @@ const NV_QUESTION_BANK = [
         { en: "The tea are very hot right now.", pron: "dı tii aar VEri hat rayt nau", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The tea' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Günlük Eylem & Yürüyüş (DO/Verb)",
@@ -4065,7 +4065,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we walk in the park every morning.", pron: "duu vii VOOK in dı paark EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Çoğul Kimlik & Nitelik (BE)",
@@ -4084,7 +4084,7 @@ const NV_QUESTION_BANK = [
         { en: "They do very good neighbors.", pron: "dey duu VEri gud NEYbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İsim/kimlik cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ulaşım & Günlük Eylem (DO/Verb)",
@@ -4103,7 +4103,7 @@ const NV_QUESTION_BANK = [
         { en: "Does he rides a bicycle to work every day.", pron: "daz hii RAYDZ ı BAYsıkıl tuu vörk EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Memnuniyet & Durum (BE)",
@@ -4122,7 +4122,7 @@ const NV_QUESTION_BANK = [
         { en: "We are very happy with our new house.", pron: "vii aar VEri HEpi vit aur nyuu haus", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "İletişim & Geçmiş Eylem (DO/Verb)",
@@ -4141,7 +4141,7 @@ const NV_QUESTION_BANK = [
         { en: "I call an old friend last night.", pron: "ay KOOL en ould frend lest nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'last night' geçmiş zaman olduğu için 'call' değil 'called' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Ağırlık & Sıfat Sorusu (BE)",
@@ -4160,7 +4160,7 @@ const NV_QUESTION_BANK = [
         { en: "This bag too heavy for you?", pron: "dis beg tuu HEvi for yuu", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesinde 'Is' yardımcı fiili başta yer almalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Olumsuz Alışkanlık Eylemi (DO/Verb)",
@@ -4179,7 +4179,7 @@ const NV_QUESTION_BANK = [
         { en: "She not wakes up early on weekends.", pron: "şii nat VEYKS ap ÖRLi on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('doesn't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Ün & Kültürel Özellik Durumu (BE)",
@@ -4198,7 +4198,7 @@ const NV_QUESTION_BANK = [
         { en: "The people in this region do famous for their hospitality.", pron: "dı Pİİpıl in dis Rİİcın duu FEYmıs for der haspıTEləti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'famous' fiil değil sıfattır; 'do' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Dayanışma & Destek Fiili (DO/Verb)",
@@ -4217,7 +4217,7 @@ const NV_QUESTION_BANK = [
         { en: "A reliable team does always supports each other.", pron: "ı riLAYıbıl tiim daz OOLveyz sıPORTS iiç Adır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -4236,7 +4236,7 @@ const NV_QUESTION_BANK = [
         { en: "It was rainy, so we stayed at home and read books.", pron: "it vaz REYni, sou vii STEYD et houm end red buks", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Zorunluluk & Dayanışma Fiili (must + Verb)",
@@ -4255,7 +4255,7 @@ const NV_QUESTION_BANK = [
         { en: "We must helped each other in difficult times.", pron: "vii mast HELPT iiç Adır in Dİfıkılt taymz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'must' modal fiilinden sonra fiil 2. hâle ('helped') geçmez, yalın kalır." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Zaman & Saat Durumu (BE)",
@@ -4274,7 +4274,7 @@ const NV_QUESTION_BANK = [
         { en: "It are very late right now.", pron: "it aar VEri leyt rayt nau", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'It' tekil öznesi 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Günlük Eylem & Uyku (DO/Verb)",
@@ -4293,7 +4293,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I sleep at eleven every weekday night.", pron: "duu ay SLİİP et iLEvın EVri VİİKdey nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Tazelik & İçecek Durumu (BE)",
@@ -4312,7 +4312,7 @@ const NV_QUESTION_BANK = [
         { en: "This orange juice are very cold and fresh.", pron: "dis Orınc cuus aar VEri kould end freş", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'orange juice' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "İletişim & Yazışma Eylemi (DO/Verb)",
@@ -4331,7 +4331,7 @@ const NV_QUESTION_BANK = [
         { en: "Does she writes a long letter to her family every week.", pron: "daz şii RAYTS ı long LEtır tuu hör FEMıli EVri viik", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Kafa Karışıklığı & Durum (BE)",
@@ -4350,7 +4350,7 @@ const NV_QUESTION_BANK = [
         { en: "I was a bit confused when I read the instructions.", pron: "ay vaz ı bit kınFYUUZD ven ay red dı inSTRAKşınz", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Onarım & Bakım Fiili (DO/Verb)",
@@ -4369,7 +4369,7 @@ const NV_QUESTION_BANK = [
         { en: "The technician repairs the broken radio yesterday morning.", pron: "dı tekNİşın riPERZ dı BROUkın REYdiou YEStırdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday morning' geçmiş zaman olduğu için 'repairs' değil 'repaired' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Adalet & Eşitlik Durumu (BE)",
@@ -4388,7 +4388,7 @@ const NV_QUESTION_BANK = [
         { en: "This rule aren't fair for everyone.", pron: "dis ruul aarnt fer for EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This rule' tekil olduğu için 'aren't' değil 'isn't' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Söz & Sadakat Fiili (DO/Verb)",
@@ -4407,7 +4407,7 @@ const NV_QUESTION_BANK = [
         { en: "He does always keeps his promises.", pron: "hii daz OOLveyz KİİPS hiz PRAmısız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -4426,7 +4426,7 @@ const NV_QUESTION_BANK = [
         { en: "He very tired, so he went to sleep without dinner.", pron: "hii VEri TAYırd, sou hii vent tuu sliip vitAUT Dİnır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İlk kısımda 'He was very tired' şeklinde 'was' unutulmuştur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Saygı & Değer Verme Fiili (DO/Verb)",
@@ -4445,7 +4445,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we respect nature and all living creatures.", pron: "duu vii riSPEKT NEYçır end ool Lİving KRİİçırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Mükemmeliyet & Nitelik Durumu (BE)",
@@ -4464,7 +4464,7 @@ const NV_QUESTION_BANK = [
         { en: "These conditions aren't ideal for training.", pron: "diiz kınDİşınz aarnt ayDİIl for TREYning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Koruma & Sorumluluk Fiili (DO/Verb)",
@@ -4483,7 +4483,7 @@ const NV_QUESTION_BANK = [
         { en: "A helmet does protects your head from serious injuries.", pron: "ı HELmıt daz prıTEKTS yor hed from Sİriıs İNcıriz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Hava & Doğa Durumu (BE)",
@@ -4502,7 +4502,7 @@ const NV_QUESTION_BANK = [
         { en: "It are very windy today.", pron: "it aar VEri VİNdi tuDEY", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'It' tekil öznesi 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Günlük Eylem & Dinleme (DO/Verb)",
@@ -4521,7 +4521,7 @@ const NV_QUESTION_BANK = [
         { en: "Does he listens to the radio at breakfast every morning.", pron: "daz hii Lİsınz tuu dı REYdiou et BREKfıst EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Yaş & Kimlik Durumu (BE)",
@@ -4540,7 +4540,7 @@ const NV_QUESTION_BANK = [
         { en: "My nephew are nineteen years old.", pron: "may NEFyuu aar naynTİİN yiırz ould", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My nephew' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Mutfak & Günlük Eylem (DO/Verb)",
@@ -4559,7 +4559,7 @@ const NV_QUESTION_BANK = [
         { en: "Does she makes fresh tea every afternoon.", pron: "daz şii MEYKS freş tii EVri eftırNUUN", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Merak & İlgi Durumu (BE)",
@@ -4578,7 +4578,7 @@ const NV_QUESTION_BANK = [
         { en: "Are you curious about the exam results?", pron: "aar yuu KYUUriıs ıBAUT dı igZEM riZALTS", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arama & Bulma Fiili (DO/Verb)",
@@ -4597,7 +4597,7 @@ const NV_QUESTION_BANK = [
         { en: "We search for the address yesterday.", pron: "vii SÖRÇ for dı ıDRES YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş eylem için 'search' değil 'searched' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Hava & Fiziksel Durum (BE)",
@@ -4616,7 +4616,7 @@ const NV_QUESTION_BANK = [
         { en: "My jacket were completely wet after the rain.", pron: "may CEkıt vöör kompLİİTli vet EFtır dı reyn", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My jacket' tekil olduğu için 'were' değil 'was' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Bakım & Değiştirme Fiili (DO/Verb)",
@@ -4635,7 +4635,7 @@ const NV_QUESTION_BANK = [
         { en: "He changes the flat tire yesterday.", pron: "hii ÇEYNCIZ dı flet TAYır YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş zaman için 'changes' değil 'changed' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Önem & Hayatiyet Durumu (BE)",
@@ -4654,7 +4654,7 @@ const NV_QUESTION_BANK = [
         { en: "First aid knowledge are vital in emergencies.", pron: "först eyd NAlıc aar VAYtıl in iMÖRcınsiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'knowledge' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Koruma & Önleme Fiili (DO/Verb)",
@@ -4673,7 +4673,7 @@ const NV_QUESTION_BANK = [
         { en: "Regular maintenance does prevents sudden breakdowns.", pron: "REgyulır MEYNtınıns daz prıVENTS SAdın BREYKdaunz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -4692,7 +4692,7 @@ const NV_QUESTION_BANK = [
         { en: "The bridge was damaged, so they built a new one.", pron: "dı bric vaz DEmıcd, sou dey BİLT ı nyuu van", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Düşünce & Varsayım Fiili (DO/Verb)",
@@ -4711,7 +4711,7 @@ const NV_QUESTION_BANK = [
         { en: "I do assume not that everyone is ready for departure.", pron: "ay duu ıSUUM nat det EVrivan iz REdi for dıPAARçır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu cümleye 'not' eklenmiştir." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Konfor & Çoğul Durum (BE)",
@@ -4730,7 +4730,7 @@ const NV_QUESTION_BANK = [
         { en: "My new shoes do very comfortable.", pron: "may nyuu şuuz duu VEri KAMftıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'comfortable' fiil değil sıfattır; 'do' almaz." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Günlük Eylem & Bakım (DO/Verb)",
@@ -4749,7 +4749,7 @@ const NV_QUESTION_BANK = [
         { en: "Does he walks his dog in the park every morning.", pron: "daz hii VOOKS hiz dog in dı paark EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Güvenlik & Ortam Durumu (BE)",
@@ -4768,7 +4768,7 @@ const NV_QUESTION_BANK = [
         { en: "This street aren't dangerous at night.", pron: "dis striit aarnt DEYNcırıs et nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This street' tekil olduğu için 'aren't' değil 'isn't' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Öğün & Günlük Eylem Sorusu (DO/Verb)",
@@ -4787,7 +4787,7 @@ const NV_QUESTION_BANK = [
         { en: "You have breakfast early on weekends?", pron: "yuu HEV BREKfıst ÖRLi on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Resmi soru cümlesinde 'Do' yardımcı fiili başta yer almalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Verimlilik & Geçmiş Durum (BE)",
@@ -4806,7 +4806,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night's meeting was very productive.", pron: "lest nayts Mİİting vaz VEri prıDAKtiv", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Bulma & Geçmiş Eylem (DO/Verb)",
@@ -4825,7 +4825,7 @@ const NV_QUESTION_BANK = [
         { en: "We find our old photos last weekend.", pron: "vii FAYND aur ould FOUtouz lest VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'last weekend' geçmiş zaman olduğu için 'find' değil 'found' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Olumsuz Sıfat Sorusu (BE)",
@@ -4844,7 +4844,7 @@ const NV_QUESTION_BANK = [
         { en: "You not happy with the exam results?", pron: "yuu nat HEpi vit dı igZEM riZALTS", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Aren't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Not Alma & Geçmiş Olumsuz Eylem (DO/Verb)",
@@ -4863,7 +4863,7 @@ const NV_QUESTION_BANK = [
         { en: "He not took any notes during the meeting.", pron: "hii nat TUK Eni nouts DYUring dı Mİİting", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('didn't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Kullanım Kolaylığı & Sıfat Durumu (BE)",
@@ -4882,7 +4882,7 @@ const NV_QUESTION_BANK = [
         { en: "Using this device are quite simple.", pron: "YUUzing dis dıVAYS aar kvayt SİMpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Performans & Artış Fiili (DO/Verb)",
@@ -4901,7 +4901,7 @@ const NV_QUESTION_BANK = [
         { en: "The new software does significantly increases the speed.", pron: "dı nyuu SOFTver daz sigNİfıkıntli inKRİİsız dı spiid", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -4920,7 +4920,7 @@ const NV_QUESTION_BANK = [
         { en: "The road was icy and slippery, so we drove very slowly.", pron: "dı roud vaz AYsi end SLİpıri, sou vii DROUV VEri SLOUli", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Tavsiye & Kontrol Fiili (should + Verb)",
@@ -4939,7 +4939,7 @@ const NV_QUESTION_BANK = [
         { en: "You should reviewed this document carefully before sending it.", pron: "yuu şud riVYUUD dis DAKyumınt KERfıli bıFOR SENding it", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'should' modal fiilinden sonra fiil 2. hâle ('reviewed') geçmez, yalın kalır." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Anlaşılırlık & Durum (BE)",
@@ -4958,7 +4958,7 @@ const NV_QUESTION_BANK = [
         { en: "These instructions do very clear and simple.", pron: "diiz inSTRAKşınz duu VEri kliır end SİMpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Hizmet & Dağıtım Eylemi (DO/Verb)",
@@ -4977,7 +4977,7 @@ const NV_QUESTION_BANK = [
         { en: "Does the courier delivers the packages at ten every morning.", pron: "daz dı KUriır dıLİvırz dı PEkıcız et ten EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Kapasite & Doluluk Durumu (BE)",
@@ -4996,7 +4996,7 @@ const NV_QUESTION_BANK = [
         { en: "The train are usually completely full in the morning.", pron: "dı treyn aar YUUjuıli kompLİİTli ful in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The train' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Olumsuz Alışkanlık Eylemi (DO/Verb)",
@@ -5015,7 +5015,7 @@ const NV_QUESTION_BANK = [
         { en: "We not eat heavy meals late at night.", pron: "vii nat İİT HEvi miilz leyt et nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('don't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Soğukkanlılık & Tavır Durumu (BE)",
@@ -5034,7 +5034,7 @@ const NV_QUESTION_BANK = [
         { en: "He is always calm even in difficult situations.", pron: "hii iz OOLveyz kaam İİvın in Dİfıkılt sıçuEYşınz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kutlama & Sosyal Eylem (DO/Verb)",
@@ -5053,7 +5053,7 @@ const NV_QUESTION_BANK = [
         { en: "We celebrate our team's victory last weekend.", pron: "vii SElıbreyt aur tiimz VİKtıri lest VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'last weekend' geçmiş zaman olduğu için 'celebrate' değil 'celebrated' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Gurur & Duygu Durumu (BE)",
@@ -5072,7 +5072,7 @@ const NV_QUESTION_BANK = [
         { en: "My family are always proud of my achievements.", pron: "may FEMıli aar OOLveyz praud ov may ıÇİİVmınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My family' tekil birim olarak burada 'is' ile uyumludur." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Maliyet & Tasarruf Fiili (DO/Verb)",
@@ -5091,7 +5091,7 @@ const NV_QUESTION_BANK = [
         { en: "Using public transport does saves us a lot of money.", pron: "YUUzing PAblik TRENsport daz SEYVZ as ı lat ov MAni", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Uygunluk & Yeterlilik Durumu (BE)",
@@ -5110,7 +5110,7 @@ const NV_QUESTION_BANK = [
         { en: "This equipment are suitable for harsh winter conditions.", pron: "dis iKVİPmint aar SUUtıbıl for haarş VİNtır kınDİşınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'equipment' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Bağlılık & Koşul Fiili (DO/Verb)",
@@ -5129,7 +5129,7 @@ const NV_QUESTION_BANK = [
         { en: "Our success does directly depends on our discipline.", pron: "aur sıkSES daz dıREKTli dıPENDZ on aur Dİsıplın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -5148,7 +5148,7 @@ const NV_QUESTION_BANK = [
         { en: "It was very foggy, so we postponed the trip until the next day.", pron: "it vaz VEri FAgi, sou vii poustPOUND dı trip anTİL dı nekst dey", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "İyileştirme & Geliştirme Fiili (DO/Verb)",
@@ -5167,7 +5167,7 @@ const NV_QUESTION_BANK = [
         { en: "This new method does rapidly develops our communication skills.", pron: "dis nyuu MEtıd daz REpıdli dıVElıps aur kəmyuunıKEYşın skilz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Zaman & Dakiklik Durumu (BE)",
@@ -5186,7 +5186,7 @@ const NV_QUESTION_BANK = [
         { en: "They do always punctual for meetings.", pron: "dey duu OOLveyz PANKçuıl for Mİİtingz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'punctual' fiil değil sıfattır; 'do' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Hobi & Günlük Eylem (DO/Verb)",
@@ -5205,7 +5205,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my brother plays the guitar every evening.", pron: "daz may BRAdır PLEYZ dı gıTAAR EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Kişilik & Sabır Durumu (BE)",
@@ -5224,7 +5224,7 @@ const NV_QUESTION_BANK = [
         { en: "Our new English teacher are very patient.", pron: "aur nyuu İNGliş Tİİçır aar VEri PEYşınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our new English teacher' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Olumsuz Temizlik Eylemi (DO/Verb)",
@@ -5243,7 +5243,7 @@ const NV_QUESTION_BANK = [
         { en: "We not wash the car outside in winter.", pron: "vii nat VAŞ dı kaar autSAYD in VİNtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('don't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Aşinalık & Bilgi Durumu (BE)",
@@ -5262,7 +5262,7 @@ const NV_QUESTION_BANK = [
         { en: "Are you familiar with the streets of this city?", pron: "aar yuu fəMİLyır vit dı striits ov dis Sİti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Deneme & Mutfak Fiili (DO/Verb)",
@@ -5281,7 +5281,7 @@ const NV_QUESTION_BANK = [
         { en: "We try a new recipe last weekend.", pron: "vii TRAY ı nyuu REsıpi lest VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'last weekend' geçmiş zaman olduğu için 'try' değil 'tried' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Heyecan & Geçmiş Durum (BE)",
@@ -5300,7 +5300,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night's documentary were really interesting.", pron: "lest nayts dakyuMENtıri vöör Rİıli İNtrısting", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Last night's documentary' tekil olduğu için 'were' değil 'was' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Katılım & Geçmiş Olumsuz Eylem (DO/Verb)",
@@ -5319,7 +5319,7 @@ const NV_QUESTION_BANK = [
         { en: "He not attended the afternoon meeting yesterday.", pron: "hii nat ıTENdıd dı eftırNUUN Mİİting YEStırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('didn't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Değişkenlik & Hava Durumu (BE)",
@@ -5338,7 +5338,7 @@ const NV_QUESTION_BANK = [
         { en: "Weather conditions in the mountains do quite unpredictable.", pron: "VEdır kınDİşınz in dı MAUNtınz duu kvayt anprıDİKtıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'unpredictable' fiil değil sıfattır; 'do' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Sağlık & Azaltma Fiili (DO/Verb)",
@@ -5357,7 +5357,7 @@ const NV_QUESTION_BANK = [
         { en: "Regular physical exercise does significantly reduces stress levels.", pron: "REgyulır Fİzıkıl EKsırsayz daz sigNİfıkıntli riDUUsız stres LEvılz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -5376,7 +5376,7 @@ const NV_QUESTION_BANK = [
         { en: "The battery was low, so we charged the radio immediately.", pron: "dı BEtıri vaz lou, sou vii ÇAARCD dı REYdiou iMİİdiıtli", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Tavır & Israr Fiili (DO/Verb)",
@@ -5395,7 +5395,7 @@ const NV_QUESTION_BANK = [
         { en: "He does always insists on honesty and open communication.", pron: "hii daz OOLveyz inSİSTS on Onısti end OUpın kəmyuunıKEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Tazelik & Nitelik Durumu (BE)",
@@ -5414,7 +5414,7 @@ const NV_QUESTION_BANK = [
         { en: "The bread at the bakery are very fresh this morning.", pron: "dı bred et dı BEYkıri aar VEri freş dis MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bread' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Günlük Eylem & Pişirme (DO/Verb)",
@@ -5433,7 +5433,7 @@ const NV_QUESTION_BANK = [
         { en: "Does the baker bakes fresh bread at five every morning.", pron: "daz dı BEYkır BEYKS freş bred et fayv EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Ortam & Sessizlik Durumu (BE)",
@@ -5452,7 +5452,7 @@ const NV_QUESTION_BANK = [
         { en: "Our neighborhood are very quiet and peaceful at night.", pron: "aur NEYbırhud aar VEri KVAYıt end PİİSfıl et nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our neighborhood' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Olumsuz Alışkanlık Eylemi (DO/Verb)",
@@ -5471,7 +5471,7 @@ const NV_QUESTION_BANK = [
         { en: "He not watches TV late on weekdays.", pron: "hii nat VAÇIZ tii-vii leyt on VİİKdeyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('doesn't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Deneyim & Uzmanlık Durumu (BE)",
@@ -5490,7 +5490,7 @@ const NV_QUESTION_BANK = [
         { en: "Our instructor is very experienced in mountain rescue.", pron: "aur inSTRAKtır iz VEri ikSPİriınst in MAUNtın RESkyuu", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Gösterme & Uygulama Fiili (DO/Verb)",
@@ -5509,7 +5509,7 @@ const NV_QUESTION_BANK = [
         { en: "The instructor demonstrates basic knot techniques yesterday.", pron: "dı inSTRAKtır DEmınstreyts BEYsik nat tekNİİKS YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday' geçmiş zaman olduğu için 'demonstrates' değil 'demonstrated' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Geçmiş Hazırlık Durumu Sorusu (BE)",
@@ -5528,7 +5528,7 @@ const NV_QUESTION_BANK = [
         { en: "Everyone was ready for yesterday morning's drill?", pron: "EVrivan vaz REdi for YEStırdey MORningz dril", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Resmi soru cümlesinde 'Was' yardımcı fiili başta yer almalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kontrol & Güvenlik Fiili (DO/Verb)",
@@ -5547,7 +5547,7 @@ const NV_QUESTION_BANK = [
         { en: "We check all connections again before leaving yesterday.", pron: "vii ÇEK ool kəNEKşınz əGEN bıFOR Lİİving YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş eylem için 'check' değil 'checked' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Tutarlılık & Nitelik Durumu (BE)",
@@ -5566,7 +5566,7 @@ const NV_QUESTION_BANK = [
         { en: "His actions do always consistent with his words.", pron: "hiz EKşınz duu OOLveyz kınSİStınt vit hiz vördz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'consistent' fiil değil sıfattır; 'do' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Uyarı & Güvenlik Fiili (DO/Verb)",
@@ -5585,7 +5585,7 @@ const NV_QUESTION_BANK = [
         { en: "The authorities warn residents about the approaching storm yesterday.", pron: "dı əTOrıtiz VORN REzıdınts əBAUT dı əPROUçing storm YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş eylem için 'warn' değil 'warned' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -5604,7 +5604,7 @@ const NV_QUESTION_BANK = [
         { en: "The sidewalk was very slippery, so we took every step carefully.", pron: "dı SAYDvook vaz VEri SLİpıri, sou vii TUK EVri step KERfıli", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Planlama & Düzenleme Fiili (DO/Verb)",
@@ -5623,7 +5623,7 @@ const NV_QUESTION_BANK = [
         { en: "The team leader does organizes weekly tasks every Monday.", pron: "dı tiim Lİİdır daz ORgənayzız VİİKli tesks EVri MANdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Konum & Yakınlık Durumu (BE)",
@@ -5642,7 +5642,7 @@ const NV_QUESTION_BANK = [
         { en: "The train station are very close to the hotel.", pron: "dı treyn STEYşın aar VEri klous tuu dı houTEL", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The train station' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Hobi & Günlük Eylem (DO/Verb)",
@@ -5661,7 +5661,7 @@ const NV_QUESTION_BANK = [
         { en: "Does he often takes photos when he travels.", pron: "daz hii Ofın TEYKS FOUtouz ven hii TREvılz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Kimlik & Görev Durumu (BE)",
@@ -5680,7 +5680,7 @@ const NV_QUESTION_BANK = [
         { en: "He are an experienced volunteer in this organization.", pron: "hii aar en ikSPİriınst valınTİİR in dis orgənəZEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'He' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Soru Cümlesi & İçecek Eylemi (DO/Verb)",
@@ -5699,7 +5699,7 @@ const NV_QUESTION_BANK = [
         { en: "You add sugar to your coffee in the morning?", pron: "yuu ED ŞUgır tuu yor KOfi in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Resmi soru cümlesinde 'Do' yardımcı fiili başta yer almalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Dikkat & Tetikte Olma Durumu (BE)",
@@ -5718,7 +5718,7 @@ const NV_QUESTION_BANK = [
         { en: "Everyone was awake and alert during the shift.", pron: "EVrivan vaz ıVEYK end ıLÖRT DYUring dı şift", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Ulaşım & Yetişme Fiili (DO/Verb)",
@@ -5737,7 +5737,7 @@ const NV_QUESTION_BANK = [
         { en: "Because we walked fast, we catch the last train yesterday.", pron: "bıKOZ vii vookt fest, vii KEÇ dı lest treyn YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş eylem için 'catch' değil 'caught' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Memnuniyet & Geçmiş Olumsuz Durum (BE)",
@@ -5756,7 +5756,7 @@ const NV_QUESTION_BANK = [
         { en: "They aren't satisfied with the service quality last week.", pron: "dey aarnt SAtısfayd vit dı SÖRvıs KVAlıti lest viik", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş zaman için 'aren't' değil 'weren't' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Paylaşım & İletişim Fiili (DO/Verb)",
@@ -5775,7 +5775,7 @@ const NV_QUESTION_BANK = [
         { en: "He shares his lecture notes with his classmates yesterday.", pron: "hii ŞERZ hiz LEKçır nouts vit hiz KLESmeyts YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday' geçmiş zaman olduğu için 'shares' değil 'shared' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Gereklilik & Önem Durumu (BE)",
@@ -5794,7 +5794,7 @@ const NV_QUESTION_BANK = [
         { en: "Carrying a spare battery are necessary before long trips.", pron: "KEriing ı sper BEtıri aar NEsıseri bıFOR long trips", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Tedbir & Önlem Alma Fiili (DO/Verb)",
@@ -5813,7 +5813,7 @@ const NV_QUESTION_BANK = [
         { en: "Do experienced climbers always take necessary precautions.", pron: "duu ikSPİriınst KLAYmırz OOLveyz TEYK NEsıseri prıKOOşınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -5832,7 +5832,7 @@ const NV_QUESTION_BANK = [
         { en: "The forest was dark, so we used a flashlight to find our way.", pron: "dı FOrıst vaz daark, sou vii YUUZD ı FLEŞlayt tuu faynd aur vey", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "İlerleme & Gelişim Fiili (DO/Verb)",
@@ -5851,7 +5851,7 @@ const NV_QUESTION_BANK = [
         { en: "Because he is study every day, he steadily progresses.", pron: "bıKOZ hii iz STAdi EVri dey, hii STEdıli prıGRESız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İlk kısımda 'study' fiildir; 'he is study' değil 'he studies' gerekir." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Fiziksel Durum (BE)",
@@ -5870,7 +5870,7 @@ const NV_QUESTION_BANK = [
         { en: "The river aren't very deep here.", pron: "dı Rİvır aarnt VEri diip hiır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The river' tekil olduğu için 'aren't' değil 'isn't' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Sanat & Günlük Eylem (DO/Verb)",
@@ -5889,7 +5889,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my sister draws landscapes in her free time.", pron: "daz may SİStır DROOZ LENDskeyps in hör frii taym", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Nesne & Nitelik Durumu (BE)",
@@ -5908,7 +5908,7 @@ const NV_QUESTION_BANK = [
         { en: "This kitchen knife are very sharp.", pron: "dis Kİçın nayf aar VEri şaarp", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This kitchen knife' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Günlük Eylem (DO/Verb)",
@@ -5927,7 +5927,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my mother waters the flowers every morning.", pron: "daz may MAdır VOtırz dı FLAUırz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Yorgunluk & Geçmiş Durum (BE)",
@@ -5946,7 +5946,7 @@ const NV_QUESTION_BANK = [
         { en: "We were completely exhausted after the long climb.", pron: "vii vöör kompLİİTli igZOOStıd EFtır dı long klaym", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kütüphane & Geçmiş Eylem (DO/Verb)",
@@ -5965,7 +5965,7 @@ const NV_QUESTION_BANK = [
         { en: "I borrow three history books from the library yesterday.", pron: "ay BArou trii HİStıri buks from dı LAYbreri YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday' geçmiş zaman olduğu için 'borrow' değil 'borrowed' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Sağlık & Hassasiyet Durumu (BE)",
@@ -5984,7 +5984,7 @@ const NV_QUESTION_BANK = [
         { en: "My brother are allergic to peanuts.", pron: "may BRAdır aar əLÖRcik tuu Pİİnats", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My brother' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Paylaşım & Geçmiş Olumsuz Eylem (DO/Verb)",
@@ -6003,7 +6003,7 @@ const NV_QUESTION_BANK = [
         { en: "He not lent me his car yesterday.", pron: "hii nat LENT mii hiz kaar YEStırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('didn't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Yeterlilik & Kapasite Durumu (BE)",
@@ -6022,7 +6022,7 @@ const NV_QUESTION_BANK = [
         { en: "Our team are capable of completing this challenging task.", pron: "aur tiim aar KEYpıbıl ov kompLİİting dis ÇElıncing tesk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our team' tekil yapı olarak 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Mücadele & Başarı Fiili (DO/Verb)",
@@ -6041,7 +6041,7 @@ const NV_QUESTION_BANK = [
         { en: "We overcomed all obstacles with patience and determination.", pron: "vii ouvırKAMD ool ABstıkılz vit PEYşıns end ditörməNEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'overcome' düzensiz bir fiildir; 2. hâli 'overcomed' değil 'overcame' olur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -6060,7 +6060,7 @@ const NV_QUESTION_BANK = [
         { en: "The message was urgent, so we sent it immediately.", pron: "dı MEsıc vaz ÖRcınt, sou vii SENT it iMİİdiıtli", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Sağlık & Koruma Fiili (DO/Verb)",
@@ -6079,7 +6079,7 @@ const NV_QUESTION_BANK = [
         { en: "Regular training does maintains muscle strength and endurance.", pron: "REgyulır TREYning daz meynTEYNZ MAsıl strengt end inDYUUrıns", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Mekân & Genişlik Durumu (BE)",
@@ -6098,7 +6098,7 @@ const NV_QUESTION_BANK = [
         { en: "Our new classroom are very spacious and bright.", pron: "aur nyuu KLESruum aar VEri SPEYşıs end brayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our new classroom' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Müzik & Günlük Eylem (DO/Verb)",
@@ -6117,7 +6117,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my sister practices the piano every day.", pron: "daz may SİStır PREKtısız dı piEnou EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Kişilik & Nezaket Durumu (BE)",
@@ -6136,7 +6136,7 @@ const NV_QUESTION_BANK = [
         { en: "The people in this village do very kind and welcoming.", pron: "dı Pİİpıl in dis Vİlıc duu VEri kaynd end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Mutfak & Günlük Eylem (DO/Verb)",
@@ -6155,7 +6155,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we make a fresh salad every evening.", pron: "duu vii MEYK ı freş SElıd EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Endişe & Bekleyiş Durumu (BE)",
@@ -6174,7 +6174,7 @@ const NV_QUESTION_BANK = [
         { en: "While we waited for the results, we were all a bit anxious.", pron: "vayl vii VEYtıd for dı riZALTS, vii vöör ool ı bit ENKşıs", tag: "Fiil + İsim (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Teslim Alma & İletişim Fiili (DO/Verb)",
@@ -6193,7 +6193,7 @@ const NV_QUESTION_BANK = [
         { en: "I receive an important package yesterday morning.", pron: "ay riSİİV en imPORtınt PEkıc YEStırdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday morning' geçmiş zaman olduğu için 'receive' değil 'received' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Sabırsızlık & Olumsuz Sıfat Sorusu (BE)",
@@ -6212,7 +6212,7 @@ const NV_QUESTION_BANK = [
         { en: "You impatient about the results?", pron: "yuu imPEYşınt ıBAUT dı riZALTS", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesinde 'Are' yardımcı fiili başta yer almalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Bakım & Temizlik Fiili (DO/Verb)",
@@ -6231,7 +6231,7 @@ const NV_QUESTION_BANK = [
         { en: "We clean and dry all our equipment yesterday afternoon.", pron: "vii KLİİN end dray ool aur iKVİPmint YEStırdey eftırNUUN", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday afternoon' geçmiş zaman olduğu için 'cleaned and dried' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Güvenilirlik & Karakter Durumu (BE)",
@@ -6250,7 +6250,7 @@ const NV_QUESTION_BANK = [
         { en: "A true friend are trustworthy even in difficult days.", pron: "ı truu frend aar TRASTvördi İİvın in Dİfıkılt deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'A true friend' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Bilgi & Deneyim Aktarımı Fiili (DO/Verb)",
@@ -6269,7 +6269,7 @@ const NV_QUESTION_BANK = [
         { en: "Do experienced volunteers share their knowledge with new members.", pron: "duu ikSPİriınst valınTİİRZ ŞER der NAlıc vit nyuu MEMbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -6288,7 +6288,7 @@ const NV_QUESTION_BANK = [
         { en: "The main radio was faulty, so we used the backup receiver.", pron: "dı meyn REYdiou vaz FOOLti, sou vii YUUZD dı BEkap riSİİvır", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Planlama & Gelecek Eylem (will + Verb)",
@@ -6307,7 +6307,7 @@ const NV_QUESTION_BANK = [
         { en: "We will tested our new route early tomorrow morning.", pron: "vii vil TEStıd aur nyuu ruut ÖRLi tuMOrou MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'will' yardımcı fiilinden sonra fiil 2. hâle ('tested') geçmez, yalın kalır." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Ağırlık & Nesne Durumu (BE)",
@@ -6326,7 +6326,7 @@ const NV_QUESTION_BANK = [
         { en: "This new backpack are very light.", pron: "dis nyuu BEKpek aar VEri layt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This new backpack' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Spor & Günlük Eylem (DO/Verb)",
@@ -6345,7 +6345,7 @@ const NV_QUESTION_BANK = [
         { en: "Does he jogs along the river every morning.", pron: "daz hii CAGZ əLONG dı Rİvır EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Tat & Yiyecek Durumu (BE)",
@@ -6364,7 +6364,7 @@ const NV_QUESTION_BANK = [
         { en: "This soup aren't very salty.", pron: "dis suup aarnt VEri SOOLti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This soup' tekil olduğu için 'aren't' değil 'isn't' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Soru Cümlesi & Spor Eylemi (DO/Verb)",
@@ -6383,7 +6383,7 @@ const NV_QUESTION_BANK = [
         { en: "You exercise regularly four days a week?", pron: "yuu EKsırsayz REgyulırli for deyz ı viik", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Resmi soru cümlesinde 'Do' yardımcı fiili başta yer almalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Hayranlık & Etkilenme Durumu (BE)",
@@ -6402,7 +6402,7 @@ const NV_QUESTION_BANK = [
         { en: "The jury was very impressed by his calm attitude.", pron: "dı CUri vaz VEri imPREST bay hiz kaam Etıtuud", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Resmî İşlem & İmzalama Fiili (DO/Verb)",
@@ -6421,7 +6421,7 @@ const NV_QUESTION_BANK = [
         { en: "I sign the necessary documents at the bank yesterday morning.", pron: "ay SAYN dı NEsıseri DAKyumınts et dı benk YEStırdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday morning' geçmiş zaman olduğu için 'sign' değil 'signed' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Yorgunluk & Olumsuz Geçmiş Durum (BE)",
@@ -6440,7 +6440,7 @@ const NV_QUESTION_BANK = [
         { en: "I am not tired at all after yesterday's workout.", pron: "ay em nat TAYırd et ool EFtır YEStırdeyz VÖRKaut", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş zaman için 'am not' değil 'wasn't' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kayıt & Saklama Fiili (DO/Verb)",
@@ -6459,7 +6459,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we regularly back up important files every month.", pron: "duu vii REgyulırli BEK ap imPORtınt faylz EVri mant", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Açıklık & Belirginlik Durumu (BE)",
@@ -6478,7 +6478,7 @@ const NV_QUESTION_BANK = [
         { en: "The reason for this mistake are obvious to everyone.", pron: "dı Rİİzın for dis misTEYK aar ABviıs tuu EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The reason' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "İkna & İletişim Fiili (DO/Verb)",
@@ -6497,7 +6497,7 @@ const NV_QUESTION_BANK = [
         { en: "He finally persuades his teammates yesterday.", pron: "hii FAYnıli pırSVEYDZ hiz TİİMmeyts YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş eylem için 'persuades' değil 'persuaded' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -6516,7 +6516,7 @@ const NV_QUESTION_BANK = [
         { en: "The first aid supplies were expired, so we replaced them.", pron: "dı först eyd səPLAYZ vöör ikSPAYırd, sou vii riPLEYST dem", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Sorumluluk & Üstlenme Fiili (DO/Verb)",
@@ -6535,7 +6535,7 @@ const NV_QUESTION_BANK = [
         { en: "He does always takes responsibility for his own decisions.", pron: "hii daz OOLveyz TEYKS rispansəBİLəti for hiz oun dıSİjınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Sıcaklık & Ortam Durumu (BE)",
@@ -6554,7 +6554,7 @@ const NV_QUESTION_BANK = [
         { en: "The living room are very warm and cozy today.", pron: "dı Lİving ruum aar VEri vorm end KOUzi tuDEY", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The living room' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Doğa & Bahçe Eylemi (DO/Verb)",
@@ -6573,7 +6573,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my grandfather plants new trees every spring.", pron: "daz may GRENDfadır PLENTS nyuu triiz EVri spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Düzen & Eşya Durumu (BE)",
@@ -6592,7 +6592,7 @@ const NV_QUESTION_BANK = [
         { en: "My desk are never messy.", pron: "may desk aar NEvır MEsi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My desk' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Mutfak & Olumsuz Eylem (DO/Verb)",
@@ -6611,7 +6611,7 @@ const NV_QUESTION_BANK = [
         { en: "They not cook at home on weekends.", pron: "dey nat KUK et houm on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yardımcı fiil ('don't') olmadan fiilin önüne tek başına 'not' konmaz." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Heves & İstek Durumu (BE)",
@@ -6630,7 +6630,7 @@ const NV_QUESTION_BANK = [
         { en: "The students are very eager to start the new project.", pron: "dı STYUUdınts aar VEri İİgır tuu staart dı nyuu PRAdjekt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "İnceleme & Kontrol Fiili (DO/Verb)",
@@ -6649,7 +6649,7 @@ const NV_QUESTION_BANK = [
         { en: "The doctor examines the patient carefully yesterday morning.", pron: "dı DAKtır igZEmınz dı PEYşınt KERfıli YEStırdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday morning' geçmiş zaman olduğu için 'examines' değil 'examined' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Memnuniyet & Minnettarlık Durumu (BE)",
@@ -6668,7 +6668,7 @@ const NV_QUESTION_BANK = [
         { en: "We is truly thankful to you for your help.", pron: "vii iz TRUUli TENKfıl tuu yuu for yor help", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Teslim Etme & Başvuru Fiili (DO/Verb)",
@@ -6687,7 +6687,7 @@ const NV_QUESTION_BANK = [
         { en: "We submit the application form before the deadline last week.", pron: "vii səbMİT dı eplıKEYşın form bıFOR dı DEDlayn lest viik", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş zaman için 'submit' değil 'submitted' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Kritik Önem & Durum (BE)",
@@ -6706,7 +6706,7 @@ const NV_QUESTION_BANK = [
         { en: "Accurate communication are crucial during field operations.", pron: "EKyurıt kəmyuunıKEYşın aar KRUUşıl DYUring fiild apəREYşınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'communication' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Gecikme & Engelleme Fiili (DO/Verb)",
@@ -6725,7 +6725,7 @@ const NV_QUESTION_BANK = [
         { en: "Heavy snowfall delays all flights yesterday morning.", pron: "HEvi SNOUfool dıLEYZ ool flayts YEStırdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geçmiş eylem için 'delays' değil 'delayed' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -6744,7 +6744,7 @@ const NV_QUESTION_BANK = [
         { en: "The mountain road was very narrow, so we slowed down.", pron: "dı MAUNtın roud vaz VEri NErou, sou vii SLOUD daun", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Tahmin & Değerlendirme Fiili (DO/Verb)",
@@ -6763,7 +6763,7 @@ const NV_QUESTION_BANK = [
         { en: "Experts estimates that this construction project will take about six months.", pron: "EKspörts EStımeyts det dis kınSTRAKşın PRAdjekt vil teyk ıBAUT siks mants", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Experts' çoğul olduğu için fiile '-s' takısı gelmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -6782,7 +6782,7 @@ const NV_QUESTION_BANK = [
         { en: "The smell of soil after spring rain are wonderful.", pron: "dı smel ov soyl EFtır spring reyn aar VANdırfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The smell' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Doğa & Sabah Eylemi (DO/Verb)",
@@ -6801,7 +6801,7 @@ const NV_QUESTION_BANK = [
         { en: "Do birds sing outside my window every morning.", pron: "duu bördz SİNG autSAYD may VİNdou EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Sıcaklık Durumu (BE)",
@@ -6820,7 +6820,7 @@ const NV_QUESTION_BANK = [
         { en: "Your smile are very warm and sincere today.", pron: "yor smayl aar VEri vorm end sinSİİR tuDEY", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Your smile' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Buluşma & Günlük Eylem (DO/Verb)",
@@ -6839,7 +6839,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we drink coffee by the sea every Sunday.", pron: "duu vii DRİNK KOfi bay dı sii EVri SANdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Atmosfer Durumu (BE)",
@@ -6858,7 +6858,7 @@ const NV_QUESTION_BANK = [
         { en: "The yellow leaves in the park were very romantic in autumn.", pron: "dı YElou liivz in dı paark vöör VEri rouMENtik in OOtım", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kış & Oyun Eylemi (DO/Verb)",
@@ -6877,7 +6877,7 @@ const NV_QUESTION_BANK = [
         { en: "The kids slided down the snowy hill yesterday.", pron: "dı kidz SLAYdıd daun dı SNOUi hil YEStırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'slide' düzensiz bir fiildir; 2. hâli 'slided' değil 'slid' olur." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Kış & Eğlence Sorusu (BE)",
@@ -6896,7 +6896,7 @@ const NV_QUESTION_BANK = [
         { en: "Making a snowman not fun in winter?", pron: "MEYking ı SNOUmən nat fan in VİNtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Dostluk & Paylaşım Fiili (DO/Verb)",
@@ -6915,7 +6915,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night, we share sweet memories with an old friend.", pron: "lest nayt, vii ŞER sviit MEMıriz vit en ould frend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Last night' geçmiş zaman olduğu için 'share' değil 'shared' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Doğa Durumu (BE)",
@@ -6934,7 +6934,7 @@ const NV_QUESTION_BANK = [
         { en: "The sound of the sea are very peaceful after a tiring day.", pron: "dı saund ov dı sii aar VEri PİİSfıl EFtır ı TAYıring dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The sound' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "İltifat & Pozitif Etki Fiili (DO/Verb)",
@@ -6953,7 +6953,7 @@ const NV_QUESTION_BANK = [
         { en: "A sincere compliment does brightens someone's whole day.", pron: "ı sinSİİR KAMplımint daz BRAYtınz SAMvanz houl dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -6972,7 +6972,7 @@ const NV_QUESTION_BANK = [
         { en: "The weather was mild, so we took a long walk by the sea.", pron: "dı VEdır vaz mayld, sou vii TUK ı long vook bay dı sii", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İletişim Fiili (DO/Verb)",
@@ -6991,7 +6991,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we still smile at each other even after a friendly debate.", pron: "duu vii stil SMAYL et iiç Adır İİvın EFtır ı FRENDli dıBEYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Gün Batımı Durumu (BE)",
@@ -7010,7 +7010,7 @@ const NV_QUESTION_BANK = [
         { en: "The sky are pink and orange at sunset.", pron: "dı skay aar pink end Orınc et SANset", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The sky' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Sevimli Dostlar Eylemi (DO/Verb)",
@@ -7029,7 +7029,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my cat sleeps in the sun every morning.", pron: "daz may ket SLİİPS in dı san EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Ev & Lezzet Durumu (BE)",
@@ -7048,7 +7048,7 @@ const NV_QUESTION_BANK = [
         { en: "These homemade cookies do very crispy and tasty.", pron: "diiz HOUMmeyd KUkiz duu VEri KRİSpi end TEYSti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Buluşma & Sohbet Eylemi (DO/Verb)",
@@ -7067,7 +7067,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we drink tea and chat on the balcony in the evenings.", pron: "duu vii DRİNK tii end ÇET on dı BELkəni in dı İİVningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Ferahlık Durumu (BE)",
@@ -7086,7 +7086,7 @@ const NV_QUESTION_BANK = [
         { en: "The light breeze by the sea was very refreshing last night.", pron: "dı layt briiz bay dı sii vaz VEri riFREşing lest nayt", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Dostluk & Hediye Fiili (DO/Verb)",
@@ -7105,7 +7105,7 @@ const NV_QUESTION_BANK = [
         { en: "My close friend gives me a lovely flower yesterday.", pron: "may klous frend GİVZ mii ı LAVli FLAUır YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday' geçmiş zaman olduğu için 'gives' değil 'gave' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Müzik & Neşe Durumu Sorusu (BE)",
@@ -7124,7 +7124,7 @@ const NV_QUESTION_BANK = [
         { en: "The rhythm of this melody not cheerful and lively?", pron: "dı Rİdım ov dis MElədi nat ÇİİRfıl end LAYVli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Sosyal Karşılaşma & Neşe Fiili (DO/Verb)",
@@ -7143,7 +7143,7 @@ const NV_QUESTION_BANK = [
         { en: "We meet an old neighbor in the park yesterday and laugh a lot.", pron: "vii MİİT en ould NEYbır in dı paark YEStırdey end LEF ı lat", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday' geçmiş zaman olduğu için 'met... and laughed' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Hafta Sonu & Huzur Durumu (BE)",
@@ -7162,7 +7162,7 @@ const NV_QUESTION_BANK = [
         { en: "Waking up to birdsong on a sunny Sunday morning are a wonderful feeling.", pron: "VEYking ap tuu BÖRD-song on ı SAni SANdey MORning aar ı VANdırfıl Fİİling", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "İnsan İlişkileri & Pozitif Etki Fiili (DO/Verb)",
@@ -7181,7 +7181,7 @@ const NV_QUESTION_BANK = [
         { en: "A warm smile does quickly melts the ice between people.", pron: "ı vorm smayl daz KVİKli MELTS dı ays bıtVİİN Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -7200,7 +7200,7 @@ const NV_QUESTION_BANK = [
         { en: "The evening air was cool, so we lit a small fire in the garden.", pron: "dı İİVning er vaz kuul, sou vii LİT ı smool fayr in dı GAARdın", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Dostluk & Moral Verme Fiili (DO/Verb)",
@@ -7219,7 +7219,7 @@ const NV_QUESTION_BANK = [
         { en: "Do good friends always cheer each other up even on cloudy days.", pron: "duu gud frendz OOLveyz ÇİİR iiç Adır ap İİvın on KLAUdi deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Ev & Huzur Durumu (BE)",
@@ -7238,7 +7238,7 @@ const NV_QUESTION_BANK = [
         { en: "Our home are very quiet and warm on weekend mornings.", pron: "aur houm aar VEri KVAYıt end vorm on VİİKend MORningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our home' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Günlük Eylem (DO/Verb)",
@@ -7257,7 +7257,7 @@ const NV_QUESTION_BANK = [
         { en: "Do I open the curtains when I wake up every morning.", pron: "duu ay OUpın dı KÖRtınz ven ay veyk ap EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Arkadaşlık & İltifat Durumu (BE)",
@@ -7276,7 +7276,7 @@ const NV_QUESTION_BANK = [
         { en: "Your new shirt are very stylish and colorful.", pron: "yor nyuu şört aar VEri STAYlış end KAlırfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Your new shirt' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Doğa & Akşam Eylemi (DO/Verb)",
@@ -7295,7 +7295,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we walk along the shore and listen to the waves after dinner.", pron: "duu vii VOOK əLONG dı şor end Lİsın tuu dı veyvz EFtır Dİnır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Buluşma & Neşe Durumu (BE)",
@@ -7314,7 +7314,7 @@ const NV_QUESTION_BANK = [
         { en: "Everyone was very cheerful and energetic at yesterday's picnic.", pron: "EVrivan vaz VEri ÇİİRfıl end enırCEtik et YEStırdeyz PİKnik", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İkram Fiili (DO/Verb)",
@@ -7333,7 +7333,7 @@ const NV_QUESTION_BANK = [
         { en: "Our neighbor brings us fresh cherries yesterday.", pron: "aur NEYbır BRİNGZ as freş ÇEriz YEStırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday' geçmiş zaman olduğu için 'brings' değil 'brought' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Koku Sorusu (BE)",
@@ -7352,7 +7352,7 @@ const NV_QUESTION_BANK = [
         { en: "The scent of these flowers not wonderful?", pron: "dı sent ov diiz FLAUırz nat VANdırfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kış & Oyun Eylemi (DO/Verb)",
@@ -7371,7 +7371,7 @@ const NV_QUESTION_BANK = [
         { en: "We builded a big snowman in the park yesterday morning.", pron: "vii BİLdıt ı big SNOUmən in dı paark YEStırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'build' düzensiz bir fiildir; 2. hâli 'builded' değil 'built' olur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Yaşam & Pozitif Bakış Durumu (BE)",
@@ -7390,7 +7390,7 @@ const NV_QUESTION_BANK = [
         { en: "Sharing happy moments with loved ones are always precious.", pron: "ŞEring HEpi MOUmınts vit lavd vanz aar OOLveyz PREşıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Sağlık & Yaşam Tarzı Fiili (DO/Verb)",
@@ -7409,7 +7409,7 @@ const NV_QUESTION_BANK = [
         { en: "Healthy and fresh food does directly affects our mood.", pron: "HELti end freş fuud daz dıREKTli əFEKTS aur muud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -7428,7 +7428,7 @@ const NV_QUESTION_BANK = [
         { en: "The morning air was crisp, so we opened the window and listened to the birds.", pron: "dı MORning er vaz krisp, sou vii OUpınd dı VİNdou end Lİsınd tuu dı bördz", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Pozitif Bakış & İletişim Fiili (DO/Verb)",
@@ -7447,7 +7447,7 @@ const NV_QUESTION_BANK = [
         { en: "Does reading positive sentences relaxes and uplifts our mind.", pron: "daz Rİİding PAzıtiv SENtınsız riLEKsız end apLİFTS aur maynd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & İlkbahar Durumu (BE)",
@@ -7466,7 +7466,7 @@ const NV_QUESTION_BANK = [
         { en: "The cherry trees in the garden do white and lovely in spring.", pron: "dı ÇEri triiz in dı GAARdın duu vayt end LAVli in spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Sıcaklık Eylemi (DO/Verb)",
@@ -7485,7 +7485,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my mother makes fresh pancakes every Sunday morning.", pron: "daz may MAdır MEYKS freş PENkeyks EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Arkadaşlık & İltifat Durumu (BE)",
@@ -7504,7 +7504,7 @@ const NV_QUESTION_BANK = [
         { en: "Your laugh are very joyful and contagious.", pron: "yor lef aar VEri COYfıl end kınTEYcıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Your laugh' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Doğa & Akşam Eylemi (DO/Verb)",
@@ -7523,7 +7523,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we watch the stars from the balcony on clear summer nights.", pron: "duu vii VAÇ dı staarz from dı BELkəni on kliır SAmır nayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -7542,7 +7542,7 @@ const NV_QUESTION_BANK = [
         { en: "The air in the park was cool and refreshing yesterday morning.", pron: "dı er in dı paark vaz kuul end riFREşing YEStırdey MORning", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Sohbet Fiili (DO/Verb)",
@@ -7561,7 +7561,7 @@ const NV_QUESTION_BANK = [
         { en: "We sit in a cozy cafe yesterday afternoon and chat for hours.", pron: "vii SİT in ı KOUzi keFEY YEStırdey eftırNUUN end ÇET for AUırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday afternoon' geçmiş zaman olduğu için 'sat... and chatted' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Arkadaşlık & İltifat Sorusu (BE)",
@@ -7580,7 +7580,7 @@ const NV_QUESTION_BANK = [
         { en: "The people in this small town not friendly?", pron: "dı Pİİpıl in dis smool taun nat FRENDli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Aren't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Doğa & Yağmur Eylemi (DO/Verb)",
@@ -7599,7 +7599,7 @@ const NV_QUESTION_BANK = [
         { en: "It rains yesterday afternoon, and then a rainbow appears in the sky.", pron: "it REYNZ YEStırdey eftırNUUN, end den ı REYNbou əPİİRZ in dı skay", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday afternoon' geçmiş zaman olduğu için 'rained... and appeared' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Doğa & Huzur Durumu (BE)",
@@ -7618,7 +7618,7 @@ const NV_QUESTION_BANK = [
         { en: "Walking on fallen leaves in autumn are very relaxing.", pron: "VOOking on FOOLın liivz in OOtım aar VEri riLEKsing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İletişim Fiili (DO/Verb)",
@@ -7637,7 +7637,7 @@ const NV_QUESTION_BANK = [
         { en: "A kind conversation does easily resolves small misunderstandings.", pron: "ı kaynd kanvırSEYşın daz İİzıli riZOLVZ smool mısandırSTENDingz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' ve '-s' birlikte kullanılmaz." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -7656,7 +7656,7 @@ const NV_QUESTION_BANK = [
         { en: "The weather was sunny, so we filled our thermos with tea and climbed the hill.", pron: "dı VEdır vaz SAni, sou vii FİLD aur TÖRmıs vit tii end klaymd dı hil", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Mutluluk & Paylaşım Fiili (DO/Verb)",
@@ -7675,7 +7675,7 @@ const NV_QUESTION_BANK = [
         { en: "Does noticing small joys adds fresh energy to our soul every day.", pron: "daz NOUtısing smool coyz EDZ freş ENırci tuu aur soul EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Sabah Durumu (BE)",
@@ -7694,7 +7694,7 @@ const NV_QUESTION_BANK = [
         { en: "The morning sun are very bright and warm in my room.", pron: "dı MORning san aar VEri brayt end vorm in may ruum", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The morning sun' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Müzik Eylemi (DO/Verb)",
@@ -7713,7 +7713,7 @@ const NV_QUESTION_BANK = [
         { en: "Do my friends and I listen to music together every Friday.", pron: "duu may frendz end ay Lİsın tuu MYUUzik tuGEdır EVri FRAYdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Günlük Hayat & Yer Durumu (BE)",
@@ -7732,7 +7732,7 @@ const NV_QUESTION_BANK = [
         { en: "The bakery in this small town are open every morning.", pron: "dı BEYkıri in dis smool taun aar OUpın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The bakery' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Doğa & İlkbahar Eylemi (DO/Verb)",
@@ -7751,7 +7751,7 @@ const NV_QUESTION_BANK = [
         { en: "Do birds build lovely nests in the trees in spring.", pron: "duu bördz BİLD LAVli nests in dı triiz in spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Buluşma & Mutluluk Durumu (BE)",
@@ -7770,7 +7770,7 @@ const NV_QUESTION_BANK = [
         { en: "Everyone was very happy around last night's campfire.", pron: "EVrivan vaz VEri HEpi əRAUND lest nayts KEMP-fayr", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Doğa & Toplama Fiili (DO/Verb)",
@@ -7789,7 +7789,7 @@ const NV_QUESTION_BANK = [
         { en: "We pick sweet blackberries while walking in the forest last Sunday.", pron: "vii PİK sviit BLEKberiz vayl VOOking in dı FOrıst lest SANdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'last Sunday' geçmiş zaman olduğu için 'pick' değil 'picked' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Huzur Sorusu (BE)",
@@ -7808,7 +7808,7 @@ const NV_QUESTION_BANK = [
         { en: "This walking path by the sea not peaceful?", pron: "dis VOOking pet bay dı sii nat PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Dostluk & İletişim Fiili (DO/Verb)",
@@ -7827,7 +7827,7 @@ const NV_QUESTION_BANK = [
         { en: "I sended a warm thank-you message to an old friend yesterday.", pron: "ay SENdıd ı vorm TENK-yuu MEsıc tuu en ould frend YEStırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'send' düzensiz bir fiildir; 2. hâli 'sended' değil 'sent' olur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Mutluluk & Aile Durumu (BE)",
@@ -7846,7 +7846,7 @@ const NV_QUESTION_BANK = [
         { en: "Laughing at the same table with our loved ones are priceless.", pron: "LEfing et dı seym TEYbıl vit aur lavd vanz aar PRAYSlıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Huzur Fiili (DO/Verb)",
@@ -7865,7 +7865,7 @@ const NV_QUESTION_BANK = [
         { en: "Does a quiet hour spent in nature refreshes and calms our mind.", pron: "daz ı KVAYıt AUır spent in NEYçır riFREşız end KAAMZ aur maynd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -7884,7 +7884,7 @@ const NV_QUESTION_BANK = [
         { en: "The evening breeze was gentle, so we sat on the balcony and watched the stars.", pron: "dı İİVning briiz vaz CENtıl, sou vii SET on dı BELkəni end VAÇT dı staarz", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Dostluk & Güven Fiili (DO/Verb)",
@@ -7903,7 +7903,7 @@ const NV_QUESTION_BANK = [
         { en: "Does an honest conversation quietly strengthens the trust between two people.", pron: "daz en Onıst kanvırSEYşın KVAYıtli STRENGtınz dı trast bıtVİİN tuu Pİİpıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahçe Durumu (BE)",
@@ -7922,7 +7922,7 @@ const NV_QUESTION_BANK = [
         { en: "The fresh roses in the garden do fragrant and colorful.", pron: "dı freş ROUzız in dı GAARdın duu FREYgrınt end KAlırfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Buluşma Eylemi (DO/Verb)",
@@ -7941,7 +7941,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we have breakfast at the neighborhood cafe every Saturday morning.", pron: "duu vii HEV BREKfıst et dı NEYbırhud keFEY EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Nezaket Durumu (BE)",
@@ -7960,7 +7960,7 @@ const NV_QUESTION_BANK = [
         { en: "Your advice are always very thoughtful and helpful.", pron: "yor ıdVAYS aar OOLveyz VEri TOOTfıl end HELPfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'advice' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Hobi Eylemi (DO/Verb)",
@@ -7979,7 +7979,7 @@ const NV_QUESTION_BANK = [
         { en: "Does she reads a book and drinks tea on rainy days.", pron: "daz şii RİİDZ ı buk end DRİNKS tii on REYni deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Kış Durumu (BE)",
@@ -7998,7 +7998,7 @@ const NV_QUESTION_BANK = [
         { en: "The trees in the park were pure white with fresh snow yesterday morning.", pron: "dı triiz in dı paark vöör pyuur vayt vit freş snou YEStırdey MORning", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Aile & Kutlama Fiili (DO/Verb)",
@@ -8017,7 +8017,7 @@ const NV_QUESTION_BANK = [
         { en: "We celebrate our friend's birthday with a small cake last night.", pron: "vii SElıbreyt aur frendz BÖRTdey vit ı smool keyk lest nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'last night' geçmiş zaman olduğu için 'celebrate' değil 'celebrated' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Deniz Sorusu (BE)",
@@ -8036,7 +8036,7 @@ const NV_QUESTION_BANK = [
         { en: "The sea water not clear and cool in the morning?", pron: "dı sii VOtır nat kliır end kuul in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Günlük Yaşam & Paylaşım Fiili (DO/Verb)",
@@ -8055,7 +8055,7 @@ const NV_QUESTION_BANK = [
         { en: "We feeded the pigeons some bread crumbs yesterday morning.", pron: "vii Fİİdıd dı Pİcınz sam bred kramz YEStırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'feed' düzensiz bir fiildir; 2. hâli 'feeded' değil 'fed' olur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Doğa Durumu (BE)",
@@ -8074,7 +8074,7 @@ const NV_QUESTION_BANK = [
         { en: "The scent of fresh pine in the forest are enchanting after the rain.", pron: "dı sent ov freş payn in dı FOrıst aar inÇENting EFtır dı reyn", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The scent' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Dostluk & Pozitif Etki Fiili (DO/Verb)",
@@ -8093,7 +8093,7 @@ const NV_QUESTION_BANK = [
         { en: "Does a sincere thank-you makes the other person feel valued.", pron: "daz ı sinSİİR TENK-yuu MEYKS dı Adır PÖRsın fiil VELyuud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -8112,7 +8112,7 @@ const NV_QUESTION_BANK = [
         { en: "The sea was calm, so we took a walk on the beach and took plenty of photos at sunset.", pron: "dı sii vaz kaam, sou vii TUK ı vook on dı biiç end tuk PLENti ov FOUtouz et SANset", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Mutluluk & Yaşama Sevinci Fiili (DO/Verb)",
@@ -8131,7 +8131,7 @@ const NV_QUESTION_BANK = [
         { en: "Does appreciating the small beauties of nature brings meaning and joy.", pron: "daz əPRİİşi-eyting dı smool BYUUdiz ov NEYçır BRİNGZ Mİİning end coy", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -8150,7 +8150,7 @@ const NV_QUESTION_BANK = [
         { en: "The air in the forest are very fresh and cool after the spring rain.", pron: "dı er in dı FOrıst aar VEri freş end kuul EFtır dı spring reyn", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The air' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Buluşma Eylemi (DO/Verb)",
@@ -8169,7 +8169,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we meet and walk in the park every Friday afternoon.", pron: "duu vii MİİT end VOOK in dı paark EVri FRAYdey eftırNUUN", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Nezaket Durumu (BE)",
@@ -8188,7 +8188,7 @@ const NV_QUESTION_BANK = [
         { en: "Your new bag are very stylish and practical.", pron: "yor nyuu beg aar VEri STAYlış end PREKtıkıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Your new bag' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Huzur Eylemi (DO/Verb)",
@@ -8207,7 +8207,7 @@ const NV_QUESTION_BANK = [
         { en: "Does she drinks herbal tea and listens to calm music before bed.", pron: "daz şii DRİNKS ÖRbıl tii end Lİsınz tuu kaam MYUUzik bıFOR bed", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -8226,7 +8226,7 @@ const NV_QUESTION_BANK = [
         { en: "The mist over the lake was very soft and magical yesterday morning.", pron: "dı mist OUvır dı leyk vaz VEri soft end MEcikıl YEStırdey MORning", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Sohbet Fiili (DO/Verb)",
@@ -8245,7 +8245,7 @@ const NV_QUESTION_BANK = [
         { en: "We sit on the beach at sunset yesterday and drink hot coffee.", pron: "vii SİT on dı biiç et SANset YEStırdey end DRİNK hat KOfi", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'yesterday' geçmiş zaman olduğu için 'sat... and drank' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Arkadaşlık & İltifat Sorusu (BE)",
@@ -8264,7 +8264,7 @@ const NV_QUESTION_BANK = [
         { en: "The cookies in this little bakery not fresh and delicious?", pron: "dı KUkiz in dis Lİtıl BEYkıri nat freş end dıLİşıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Aren't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kış & Oyun Eylemi (DO/Verb)",
@@ -8283,7 +8283,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday afternoon, the children slided down the hill and laughed.", pron: "YEStırdey eftırNUUN, dı ÇİLdrın SLAYdıd daun dı hil end left", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'slide' düzensiz bir fiildir; 2. hâli 'slided' değil 'slid' olur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -8302,7 +8302,7 @@ const NV_QUESTION_BANK = [
         { en: "Singing a favorite song with friends are truly delightful.", pron: "SİNGing ı FEYvrıt song vit frendz aar TRUUli dıLAYTfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -8321,7 +8321,7 @@ const NV_QUESTION_BANK = [
         { en: "Does a morning walk energizes our body and clears our mind.", pron: "daz ı MORning vook ENırcayzız aur BAdi end KLİİRZ aur maynd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -8340,7 +8340,7 @@ const NV_QUESTION_BANK = [
         { en: "The garden was sunny, so we brought our chairs outside and drank coffee.", pron: "dı GAARdın vaz SAni, sou vii BROOT aur çerz autSAYD end DRENK KOfi", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "İnsan İlişkileri & Nezaket Fiili (DO/Verb)",
@@ -8359,7 +8359,7 @@ const NV_QUESTION_BANK = [
         { en: "Do small gestures of kindness make even an ordinary day special.", pron: "duu smool CESçırz ov KAYNDnıs MEYK İİvın en ORdıneri dey SPEşıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Sabah Durumu (BE)",
@@ -8378,7 +8378,7 @@ const NV_QUESTION_BANK = [
         { en: "The grass in the garden are wet and fresh in the morning.", pron: "dı gres in dı GAARdın aar vet end freş in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'grass' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Sıcaklık Eylemi (DO/Verb)",
@@ -8397,7 +8397,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we roast chestnuts by the stove every evening.", pron: "duu vii ROUST ÇESnats bay dı stouv EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Arkadaşlık & İltifat Durumu (BE)",
@@ -8416,7 +8416,7 @@ const NV_QUESTION_BANK = [
         { en: "Your voice are very calming and sincere.", pron: "yor voys aar VEri KAAming end sinSİİR", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Your voice' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Doğa & Sabah Eylemi (DO/Verb)",
@@ -8435,7 +8435,7 @@ const NV_QUESTION_BANK = [
         { en: "Does our neighbor gives fresh water and food every morning.", pron: "daz aur NEYbır GİVZ freş VOtır end fuud EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -8454,7 +8454,7 @@ const NV_QUESTION_BANK = [
         { en: "The hills were golden at sunset yesterday afternoon.", pron: "dı hilz vöör GOULdın et SANset YEStırdey eftırNUUN", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Yemek Fiili (DO/Verb)",
@@ -8473,7 +8473,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night, we roast fresh corn in the garden and chat together.", pron: "lest nayt, vii ROUST freş korn in dı GAARdın end ÇET tuGEdır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Last night' geçmiş zaman olduğu için 'roasted... and chatted' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Sorusu (BE)",
@@ -8492,7 +8492,7 @@ const NV_QUESTION_BANK = [
         { en: "The scent of the earth after spring rain not soothing?", pron: "dı sent ov dı ört EFtır spring reyn nat SUUding", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -8511,7 +8511,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend gived me a new book and writed a warm note.", pron: "YEStırdey, may frend GİVdıd mii ı nyuu buk end RAYtıd ı vorm nout", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'give' ve 'write' düzensiz fiillerdir; 2. hâlleri 'gave' ve 'wrote' olur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -8530,7 +8530,7 @@ const NV_QUESTION_BANK = [
         { en: "Being able to share even silence with loved ones are a rare happiness.", pron: "Bİİing EYbıl tuu şer İİvın SAYlıns vit lavd vanz aar ı rer HEpinıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -8549,7 +8549,7 @@ const NV_QUESTION_BANK = [
         { en: "Does taking a deep breath by the sea soothes and renews our soul.", pron: "daz TEYking ı diip bret bay dı sii SUUDZ end riNYUUZ aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -8568,7 +8568,7 @@ const NV_QUESTION_BANK = [
         { en: "The autumn evening was cool, so we brewed hot tea and chatted on the balcony.", pron: "dı OOtım İİVning vaz kuul, sou vii BRUUD hat tii end ÇEtıd on dı BELkəni", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Mutluluk & İyilik Fiili (DO/Verb)",
@@ -8587,7 +8587,7 @@ const NV_QUESTION_BANK = [
         { en: "Does a kind word warms and encourages even a discouraged heart.", pron: "daz ı kaynd vörd VORMZ end inKArıcız İİvın ı disKArıcd haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Sabah Durumu (BE)",
@@ -8606,7 +8606,7 @@ const NV_QUESTION_BANK = [
         { en: "The fresh flowers in the garden do very vibrant in the morning sun.", pron: "dı freş FLAUırz in dı GAARdın duu VEri VAYbrınt in dı MORning san", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Sabah Eylemi (DO/Verb)",
@@ -8625,7 +8625,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we send each other a good-morning message before work every day.", pron: "duu vii SEND iiç Adır ı gud MORning MEsıc bıFOR vörk EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Karakter Durumu (BE)",
@@ -8644,7 +8644,7 @@ const NV_QUESTION_BANK = [
         { en: "Your patience and kindness is very inspiring for everyone.", pron: "yor PEYşıns end KAYNDnıs iz VEri inSPAYıring for EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patience and kindness' iki kavramdan oluşan çoğul özne olduğu için 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Huzur Eylemi (DO/Verb)",
@@ -8663,7 +8663,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my cat curls up on the sofa and purrs every evening.", pron: "daz may ket KÖRLZ ap on dı SOUfə end PÖRZ EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Kış Durumu (BE)",
@@ -8682,7 +8682,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night's full moon was very bright over the snowy hills.", pron: "lest nayts ful muun vaz VEri brayt OUvır dı SNOUi hilz", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -8701,7 +8701,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night, we buyed warm bagels from the bakery and eated them.", pron: "lest nayt, vii BAYD vorm BEYgılz from dı BEYkıri end İİtıd dem", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'buy' ve 'eat' düzensiz fiillerdir; 2. hâlleri 'bought' ve 'ate' olur." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Sonbahar Sorusu (BE)",
@@ -8720,7 +8720,7 @@ const NV_QUESTION_BANK = [
         { en: "The rustle of fallen leaves in autumn not peaceful?", pron: "dı RAsıl ov FOOLın liivz in OOtım nat PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -8739,7 +8739,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend bringed me a slice of homemade apple pie.", pron: "YEStırdey, may frend BRİNGD mii ı slays ov HOUMmeyd Epıl pay", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bring' düzensiz bir fiildir; 2. hâli 'bringed' değil 'brought' olur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Mutluluk & Yaşam Sevinci Durumu (BE)",
@@ -8758,7 +8758,7 @@ const NV_QUESTION_BANK = [
         { en: "Making our loved ones smile are the best feeling in life.", pron: "MEYking aur lavd vanz smayl aar dı best Fİİling in layf", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Huzur Fiili (DO/Verb)",
@@ -8777,7 +8777,7 @@ const NV_QUESTION_BANK = [
         { en: "Does a calm morning starting with birdsong brings joy to our whole day.", pron: "daz ı kaam MORning STAARting vit BÖRD-song BRİNGZ coy tuu aur houl dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -8796,7 +8796,7 @@ const NV_QUESTION_BANK = [
         { en: "The weather was clear, so we sat by the lake and watched the sunset.", pron: "dı VEdır vaz kliır, sou vii SET bay dı leyk end VAÇT dı SANset", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İyilik Fiili (DO/Verb)",
@@ -8815,7 +8815,7 @@ const NV_QUESTION_BANK = [
         { en: "Does genuine laughter lightens and brightens even the most stressful moments.", pron: "daz CENyuın LEFtır LAYtınz end BRAYtınz İİvın dı moust STRESfıl MOUmınts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -8834,7 +8834,7 @@ const NV_QUESTION_BANK = [
         { en: "The water in the lake are very clear and bright blue in spring.", pron: "dı VOtır in dı leyk aar VEri kliır end brayt bluu in spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'water' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Sabah Eylemi (DO/Verb)",
@@ -8853,7 +8853,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we walk to work and chat together every morning.", pron: "duu vii VOOK tuu vörk end ÇET tuGEdır EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Nezaket Durumu (BE)",
@@ -8872,7 +8872,7 @@ const NV_QUESTION_BANK = [
         { en: "The flowers in your garden is very healthy in every season.", pron: "dı FLAUırz in yor GAARdın iz VEri HELti in EVri Sİİzın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'flowers' çoğul olduğu için 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Aile Eylemi (DO/Verb)",
@@ -8891,7 +8891,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my father squeezes fresh orange juice every Sunday morning.", pron: "daz may FAdır SKVİİzız freş Orınc cuus EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -8910,7 +8910,7 @@ const NV_QUESTION_BANK = [
         { en: "The maple leaves in the park were bright red yesterday afternoon.", pron: "dı MEYpıl liivz in dı paark vöör brayt red YEStırdey eftırNUUN", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -8929,7 +8929,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night, we played the guitar on the beach and singed old songs.", pron: "lest nayt, vii PLEYD dı gıTAAR on dı biiç end SİNGD ould songz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sing' düzensiz bir fiildir; 2. hâli 'singed' değil 'sang' olur." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Kış & Atmosfer Sorusu (BE)",
@@ -8948,7 +8948,7 @@ const NV_QUESTION_BANK = [
         { en: "The aroma of fresh coffee on winter mornings not inviting?", pron: "dı əROUmə ov freş KOfi on VİNtır MORningz nat inVAYting", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Doğa & Bahçe Fiili (DO/Verb)",
@@ -8967,7 +8967,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday morning, we plant colorful spring flowers on our balcony.", pron: "YEStırdey MORning, vii PLENT KAlırfıl spring FLAUırz on aur BELkəni", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday morning' geçmiş zaman olduğu için 'plant' değil 'planted' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Dostluk & Huzur Durumu (BE)",
@@ -8986,7 +8986,7 @@ const NV_QUESTION_BANK = [
         { en: "Talking with a friend who truly understands us are very healing for the soul.", pron: "TOOking vit ı frend huu TRUUli andırSTENDZ as aar VEri Hİİling for dı soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -9005,7 +9005,7 @@ const NV_QUESTION_BANK = [
         { en: "Does a gentle spring rain nourishes the thirsty soil and awakens nature.", pron: "daz ı CENtıl spring reyn NÖrışız dı TÖRSti soyl end əVEYkınz NEYçır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -9024,7 +9024,7 @@ const NV_QUESTION_BANK = [
         { en: "The weather was warm and sunny, so we opened the windows and aired out the house.", pron: "dı VEdır vaz vorm end SAni, sou vii OUpınd dı VİNdouz end ERD aut dı haus", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Mutluluk & Paylaşım Fiili (DO/Verb)",
@@ -9043,7 +9043,7 @@ const NV_QUESTION_BANK = [
         { en: "Does sharing our joy with loved ones always doubles our happiness.", pron: "daz ŞEring aur coy vit lavd vanz OOLveyz DAbılz aur HEpinıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -9062,7 +9062,7 @@ const NV_QUESTION_BANK = [
         { en: "The fruit trees in the garden do full of blossoms in spring.", pron: "dı fruut triiz in dı GAARdın duu ful ov BLAsımz in spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Sabah Eylemi (DO/Verb)",
@@ -9081,7 +9081,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we walk our dogs in the park and chat every morning.", pron: "duu vii VOOK aur dogz in dı paark end ÇET EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Sıcaklık Durumu (BE)",
@@ -9100,7 +9100,7 @@ const NV_QUESTION_BANK = [
         { en: "Your home are always very tidy, bright, and welcoming.", pron: "yor houm aar OOLveyz VEri TAYdi, brayt, end VELkıming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Your home' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Hobi Eylemi (DO/Verb)",
@@ -9119,7 +9119,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my grandfather drinks tea and tells old stories every evening.", pron: "daz may GRENDfadır DRİNKS tii end TELZ ould STOriz EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -9138,7 +9138,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday afternoon, the wind was light and the weather was very mild.", pron: "YEStırdey eftırNUUN, dı vind vaz layt end dı VEdır vaz VEri mayld", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -9157,7 +9157,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night, we sit by the sea, eat fresh figs, and watch the sunset.", pron: "lest nayt, vii SİT bay dı sii, İİT freş figz, end VAÇ dı SANset", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Last night' geçmiş zaman olduğu için 'sat, ate, and watched' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Kış & Eğlence Sorusu (BE)",
@@ -9176,7 +9176,7 @@ const NV_QUESTION_BANK = [
         { en: "The children sliding down the hill not joyful?", pron: "dı ÇİLdrın SLAYding daun dı hil nat COYfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Aren't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -9195,7 +9195,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend shows me a sunset photo that he takes.", pron: "YEStırdey, may frend ŞOUZ mii ı SANset FOUtou det hii teyks", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday' geçmiş zaman olduğu için 'showed' ve 'took' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -9214,7 +9214,7 @@ const NV_QUESTION_BANK = [
         { en: "Enjoying a sunny morning without rushing are a great joy.", pron: "inCOYing ı SAni MORning vitAUT RAşing aar ı greyt coy", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -9233,7 +9233,7 @@ const NV_QUESTION_BANK = [
         { en: "Does walking in the forest in autumn awakens our senses and rests our mind.", pron: "daz VOOking in dı FOrıst in OOtım əVEYkınz aur SENsız end RESTS aur maynd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -9252,7 +9252,7 @@ const NV_QUESTION_BANK = [
         { en: "The air was crystal clear, so we climbed the hill and admired the city view.", pron: "dı er vaz KRİStıl kliır, sou vii KLAYMD dı hil end ədMAYırd dı Sİti vyuu", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İyilik Fiili (DO/Verb)",
@@ -9271,7 +9271,7 @@ const NV_QUESTION_BANK = [
         { en: "Does a sincere compliment boosts our friend's confidence and brightens their day.", pron: "daz ı sinSİİR KAMplımint BUUSTS aur frendz KANfıdıns end BRAYtınz der dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -9290,7 +9290,7 @@ const NV_QUESTION_BANK = [
         { en: "The air in the park are very soft and sweet on spring mornings.", pron: "dı er in dı paark aar VEri soft end sviit on spring MORningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The air' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Huzur Eylemi (DO/Verb)",
@@ -9309,7 +9309,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we open the window and listen to the birds every morning.", pron: "duu vii OUpın dı VİNdou end Lİsın tuu dı bördz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Arkadaşlık & İltifat Durumu (BE)",
@@ -9328,7 +9328,7 @@ const NV_QUESTION_BANK = [
         { en: "Your laughter and positive energy is very precious to everyone.", pron: "yor LEFtır end PAzıtiv ENırci iz VEri PREşıs tuu EVrivan", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki unsurdan oluşan çoğul özne 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Buluşma & Sohbet Eylemi (DO/Verb)",
@@ -9347,7 +9347,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we meet with friends and drink hot tea every Friday evening.", pron: "duu vii MİİT vit frendz end DRİNK hat tii EVri FRAYdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -9366,7 +9366,7 @@ const NV_QUESTION_BANK = [
         { en: "The path in the park was covered with golden leaves yesterday morning.", pron: "dı pet in dı paark vaz KAvırd vit GOULdın liivz YEStırdey MORning", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kış & Oyun Eylemi (DO/Verb)",
@@ -9385,7 +9385,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday afternoon, we play with snowballs and laugh out loud.", pron: "YEStırdey eftırNUUN, vii PLEY vit SNOUboolz end LEF aut laud", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday afternoon' geçmiş zaman olduğu için 'played... and laughed' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Koku Sorusu (BE)",
@@ -9404,7 +9404,7 @@ const NV_QUESTION_BANK = [
         { en: "The scent of fresh earth after morning rain not lovely?", pron: "dı sent ov freş ört EFtır MORning reyn nat LAVli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -9423,7 +9423,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend brings me hot soup that he cooks himself.", pron: "YEStırdey, may frend BRİNGZ mii hat suup det hii kuks himSELF", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday' geçmiş zaman olduğu için 'brought' ve 'cooked' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -9442,7 +9442,7 @@ const NV_QUESTION_BANK = [
         { en: "Listening to the sounds of nature without rushing are very healing for our soul.", pron: "Lİsınıng tuu dı saundz ov NEYçır vitAUT RAşing aar VEri Hİİling for aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Pozitif Etki Fiili (DO/Verb)",
@@ -9461,7 +9461,7 @@ const NV_QUESTION_BANK = [
         { en: "Do a warm smile and a kind greeting brighten everyone's day.", pron: "duu ı vorm smayl end ı kaynd GRİİting BRAYtın EVrivanz dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -9480,7 +9480,7 @@ const NV_QUESTION_BANK = [
         { en: "The evening air was mild, so we walked by the sea and listened to the waves.", pron: "dı İİVning er vaz mayld, sou vii VOOKT bay dı sii end Lİsınd tuu dı veyvz", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Mutluluk & Yaşama Sevinci Fiili (DO/Verb)",
@@ -9499,7 +9499,7 @@ const NV_QUESTION_BANK = [
         { en: "Do positive thoughts and happy memories warm our heart and bring peace.", pron: "duu PAzıtiv toots end HEpi MEMıriz VORM aur haart end BRİNG piis", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -9518,7 +9518,7 @@ const NV_QUESTION_BANK = [
         { en: "The sky are bright blue and clear in spring.", pron: "dı skay aar brayt bluu end kliır in spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The sky' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Sabah Eylemi (DO/Verb)",
@@ -9537,7 +9537,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we walk in the park and drink fresh coffee every morning.", pron: "duu vii VOOK in dı paark end DRİNK freş KOfi EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Nezaket Durumu (BE)",
@@ -9556,7 +9556,7 @@ const NV_QUESTION_BANK = [
         { en: "Your smile and warm greeting is very sincere.", pron: "yor smayl end vorm GRİİting iz VEri sinSİİR", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki unsurdan oluşan çoğul özne 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Hobi Eylemi (DO/Verb)",
@@ -9575,7 +9575,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my mother waters the flowers and talks to them every evening.", pron: "daz may MAdır VOtırz dı FLAUırz end TOOKS tuu dem EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -9594,7 +9594,7 @@ const NV_QUESTION_BANK = [
         { en: "The benches in the park were decorated with golden leaves yesterday morning.", pron: "dı BENçız in dı paark vöör DEkəreytıd vit GOULdın liivz YEStırdey MORning", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -9613,7 +9613,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night, we sit by the sea, eat fresh corn, and sing songs.", pron: "lest nayt, vii SİT bay dı sii, İİT freş korn, end SİNG songz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Last night' geçmiş zaman olduğu için 'sat, ate, and sang' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Kış & Atmosfer Sorusu (BE)",
@@ -9632,7 +9632,7 @@ const NV_QUESTION_BANK = [
         { en: "A warm cup of linden tea on winter nights not soothing?", pron: "ı vorm kap ov LİNdin tii on VİNtır nayts nat SUUding", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -9651,7 +9651,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend bringed me fresh mint and lemons from his garden.", pron: "YEStırdey, may frend BRİNGD mii freş mint end LEmınz from hiz GAARdın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bring' düzensiz bir fiildir; 2. hâli 'bringed' değil 'brought' olur." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -9670,7 +9670,7 @@ const NV_QUESTION_BANK = [
         { en: "Having coffee outdoors with close friends are always enjoyable.", pron: "HEving KOfi autDORZ vit klous frendz aar OOLveyz inCOYıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -9689,7 +9689,7 @@ const NV_QUESTION_BANK = [
         { en: "Does watching the sunrise by the sea brings peace and hope to our soul.", pron: "daz VAçing dı SANrayz bay dı sii BRİNGZ piis end houp tuu aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -9708,7 +9708,7 @@ const NV_QUESTION_BANK = [
         { en: "The weather was clear and cool, so we sat under the stars and drank hot tea.", pron: "dı VEdır vaz kliır end kuul, sou vii SET ANdır dı staarz end DRENK hat tii", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İyilik Fiili (DO/Verb)",
@@ -9727,7 +9727,7 @@ const NV_QUESTION_BANK = [
         { en: "Does being a sincere listener comforts our friends and strengthens our bond.", pron: "daz Bİİing ı sinSİİR Lİsınır KAMfırts aur frendz end STRENGtınz aur band", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Yaz Durumu (BE)",
@@ -9746,7 +9746,7 @@ const NV_QUESTION_BANK = [
         { en: "The sand by the sea are still warm on summer evenings.", pron: "dı send bay dı sii aar stil vorm on SAmır İİVningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'sand' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Akşam Eylemi (DO/Verb)",
@@ -9765,7 +9765,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we cook dinner and laugh together every Friday evening.", pron: "duu vii KUK Dİnır end LEF tuGEdır EVri FRAYdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Karakter Durumu (BE)",
@@ -9784,7 +9784,7 @@ const NV_QUESTION_BANK = [
         { en: "Your ideas is always very creative and inspiring.", pron: "yor ayDİız iz OOLveyz VEri kriEYtiv end inSPAYıring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Your ideas' çoğul olduğu için 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Huzur Eylemi (DO/Verb)",
@@ -9803,7 +9803,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my brother feeds the birds and waters the flowers every morning.", pron: "daz may BRAdır FİİDZ dı bördz end VOtırz dı FLAUırz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Bahar Durumu (BE)",
@@ -9822,7 +9822,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday morning, the rainbow was very bright and clear after the rain.", pron: "YEStırdey MORning, dı REYNbou vaz VEri brayt end kliır EFtır dı reyn", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -9841,7 +9841,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday afternoon, we meet in the park, eat fresh strawberries, and chat.", pron: "YEStırdey eftırNUUN, vii MİİT in dı paark, İİT freş STROOberiz, end ÇET", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday afternoon' geçmiş zaman olduğu için 'met, ate, and chatted' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Deniz Sorusu (BE)",
@@ -9860,7 +9860,7 @@ const NV_QUESTION_BANK = [
         { en: "The breeze on the beach at sunset not soft and refreshing?", pron: "dı briiz on dı biiç et SANset nat soft end riFREşing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kış & Aile Fiili (DO/Verb)",
@@ -9879,7 +9879,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night, we roast chestnuts by the stove and look at old photos.", pron: "lest nayt, vii ROUST ÇESnats bay dı stouv end LUK et ould FOUtouz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Last night' geçmiş zaman olduğu için 'roasted... and looked at' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -9898,7 +9898,7 @@ const NV_QUESTION_BANK = [
         { en: "Watching raindrops through the window in autumn are very peaceful.", pron: "VAçing REYNdraps truu dı VİNdou in OOtım aar VEri PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Pozitif Etki Fiili (DO/Verb)",
@@ -9917,7 +9917,7 @@ const NV_QUESTION_BANK = [
         { en: "Do genuine laughter and warm conversations nourish and uplift our soul.", pron: "duu CENyuın LEFtır end vorm kanvırSEYşınz NÖrış end apLİFT aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -9936,7 +9936,7 @@ const NV_QUESTION_BANK = [
         { en: "The morning sun was warm, so we had breakfast in the garden and listened to the birds.", pron: "dı MORning san vaz vorm, sou vii HED BREKfıst in dı GAARdın end Lİsınd tuu dı bördz", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -9955,7 +9955,7 @@ const NV_QUESTION_BANK = [
         { en: "Does walking among green trees reduces stress and refreshes our mind.", pron: "daz VOOking əMANG griin triiz riDUUsız stres end riFREşız aur maynd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & İlkbahar Durumu (BE)",
@@ -9974,7 +9974,7 @@ const NV_QUESTION_BANK = [
         { en: "The fresh mint in the garden are very green and fragrant.", pron: "dı freş mint in dı GAARdın aar VEri griin end FREYgrınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'mint' sayılamayan tekil isim olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Sabah Eylemi (DO/Verb)",
@@ -9993,7 +9993,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we watch the birds on the balcony and drink fresh tea every morning.", pron: "duu vii VAÇ dı bördz on dı BELkəni end DRİNK freş tii EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Nezaket Durumu (BE)",
@@ -10012,7 +10012,7 @@ const NV_QUESTION_BANK = [
         { en: "Your smile and kind words is very sincere and warm.", pron: "yor smayl end kaynd vördz iz VEri sinSİİR end vorm", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki unsurdan oluşan çoğul özne 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Hobi Eylemi (DO/Verb)",
@@ -10031,7 +10031,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my sister plays the guitar and sings every evening.", pron: "daz may SİStır PLEYZ dı gıTAAR end SİNGZ EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -10050,7 +10050,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday morning, the pond in the park was clear and calm like a mirror.", pron: "YEStırdey MORning, dı pand in dı paark vaz kliır end kaam layk ı Mİrır", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -10069,7 +10069,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday afternoon, we walk on the beach, collect seashells, and laugh.", pron: "YEStırdey eftırNUUN, vii VOOK on dı biiç, kəLEKT Sİİşelz, end LEF", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday afternoon' geçmiş zaman olduğu için 'walked, collected, and laughed' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Sorusu (BE)",
@@ -10088,7 +10088,7 @@ const NV_QUESTION_BANK = [
         { en: "The blooming fruit trees in spring not gorgeous?", pron: "dı BLUUming fruut triiz in spring nat GORcıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Aren't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Kış & Oyun Fiili (DO/Verb)",
@@ -10107,7 +10107,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday morning, we putted a carrot nose on our snowman and wraped a scarf.", pron: "YEStırdey MORning, vii PUtıd ı KErıt nouz on aur SNOUmən end REYPT ı skaarf", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'put' fiilinin 2. hâli yine 'put' olur ('putted' yanlıştır)." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -10126,7 +10126,7 @@ const NV_QUESTION_BANK = [
         { en: "Sharing a sunny afternoon with loved ones are very peaceful.", pron: "ŞEring ı SAni eftırNUUN vit lavd vanz aar VEri PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -10145,7 +10145,7 @@ const NV_QUESTION_BANK = [
         { en: "Does the scent of earth after spring rain awakens our senses and brings joy.", pron: "daz dı sent ov ört EFtır spring reyn əVEYkınz aur SENsız end BRİNGZ coy", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -10164,7 +10164,7 @@ const NV_QUESTION_BANK = [
         { en: "The autumn morning was cool, so we made hot coffee and watched the falling leaves.", pron: "dı OOtım MORning vaz kuul, sou vii MEYD hat KOfi end VAÇT dı FOOLing liivz", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İyilik Fiili (DO/Verb)",
@@ -10183,7 +10183,7 @@ const NV_QUESTION_BANK = [
         { en: "Do a sincere chat and a warm laugh warm our heart and brighten our day.", pron: "duu ı sinSİİR çet end ı vorm lef VORM aur haart end BRAYtın aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -10202,7 +10202,7 @@ const NV_QUESTION_BANK = [
         { en: "The Judas trees in the garden do pink and very vibrant in spring.", pron: "dı CUUdıs triiz in dı GAARdın duu pink end VEri VAYbrınt in spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Sabah Eylemi (DO/Verb)",
@@ -10221,7 +10221,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we buy warm bread from the bakery and prepare breakfast every Sunday.", pron: "duu vii BAY vorm bred from dı BEYkıri end prıPER BREKfıst EVri SANdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Karakter Durumu (BE)",
@@ -10240,7 +10240,7 @@ const NV_QUESTION_BANK = [
         { en: "Your smile and positive outlook is very uplifting.", pron: "yor smayl end PAzıtiv AUTluk iz VEri apLİFting", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki unsurdan oluşan çoğul özne 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Hobi Eylemi (DO/Verb)",
@@ -10259,7 +10259,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my sister writes in her journal and drinks herbal tea every evening.", pron: "daz may SİStır RAYTS in hör CÖRnıl end DRİNKS ÖRbıl tii EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -10278,7 +10278,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday morning, the trees in the park were gold and copper.", pron: "YEStırdey MORning, dı triiz in dı paark vöör gould end KApır", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -10297,7 +10297,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night, we sit by the sea, eat fresh bagels, and toss bread to the seagulls.", pron: "lest nayt, vii SİT bay dı sii, İİT freş BEYgılz, end TOS bred tuu dı Sİİgalz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Last night' geçmiş zaman olduğu için 'sat, ate, and tossed' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Kış & Atmosfer Sorusu (BE)",
@@ -10316,7 +10316,7 @@ const NV_QUESTION_BANK = [
         { en: "Watching the snowy garden from the window not peaceful?", pron: "VAçing dı SNOUi GAARdın from dı VİNdou nat PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -10335,7 +10335,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend brings me fresh linden blossoms that he picks himself.", pron: "YEStırdey, may frend BRİNGZ mii freş LİNdin BLAsımz det hii piks himSELF", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday' geçmiş zaman olduğu için 'brought' ve 'picked' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -10354,7 +10354,7 @@ const NV_QUESTION_BANK = [
         { en: "Sharing a sunny morning breakfast with loved ones are very delightful.", pron: "ŞEring ı SAni MORning BREKfıst vit lavd vanz aar VEri dıLAYTfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -10373,7 +10373,7 @@ const NV_QUESTION_BANK = [
         { en: "Does the sea breeze cools our body and relaxes our soul on a summer evening.", pron: "daz dı sii briiz KUULZ aur BAdi end riLEKsız aur soul on ı SAmır İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -10392,7 +10392,7 @@ const NV_QUESTION_BANK = [
         { en: "The air was fresh and sunny, so we walked by the sea and watched the seagulls.", pron: "dı er vaz freş end SAni, sou vii VOOKT bay dı sii end VAÇT dı Sİİgalz", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İyilik Fiili (DO/Verb)",
@@ -10411,7 +10411,7 @@ const NV_QUESTION_BANK = [
         { en: "Do a sincere compliment and a kind gesture warm our heart and brighten our day.", pron: "duu ı sinSİİR KAMplımint end ı kaynd CESçır VORM aur haart end BRAYtın aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Sabah Durumu (BE)",
@@ -10430,7 +10430,7 @@ const NV_QUESTION_BANK = [
         { en: "The jasmine flowers in the garden do pure white and fragrant in the morning.", pron: "dı CEZmın FLAUırz in dı GAARdın duu pyuur vayt end FREYgrınt in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Sabah Eylemi (DO/Verb)",
@@ -10449,7 +10449,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we run in the park and drink fresh juice every Saturday morning.", pron: "duu vii RAN in dı paark end DRİNK freş cuus EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Sıcaklık Durumu (BE)",
@@ -10468,7 +10468,7 @@ const NV_QUESTION_BANK = [
         { en: "Your coffee and homemade cake is always very delicious.", pron: "yor KOfi end HOUMmeyd keyk iz OOLveyz VEri dıLİşıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki unsurdan oluşan çoğul özne 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Hobi Eylemi (DO/Verb)",
@@ -10487,7 +10487,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my father reads a book and drinks tea every evening.", pron: "daz may FAdır RİİDZ ı buk end DRİNKS tii EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Bahar Durumu (BE)",
@@ -10506,7 +10506,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday morning, the dewdrops on the grass were bright like diamonds in the sunlight.", pron: "YEStırdey MORning, dı DYUUdraps on dı gres vöör brayt layk DAYmındz in dı SANlayt", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -10525,7 +10525,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday afternoon, we sit by the lake, eat fresh peaches, and laugh a lot.", pron: "YEStırdey eftırNUUN, vii SİT bay dı leyk, İİT freş Pİİçız, end LEF ı lat", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday afternoon' geçmiş zaman olduğu için 'sat, ate, and laughed' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Atmosfer Sorusu (BE)",
@@ -10544,7 +10544,7 @@ const NV_QUESTION_BANK = [
         { en: "The paths in the park not romantic with golden leaves?", pron: "dı petz in dı paark nat rouMENtik vit GOULdın liivz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Aren't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -10563,7 +10563,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend gives me a warm wool scarf that he knits himself.", pron: "YEStırdey, may frend GİVZ mii ı vorm vul skaarf det hii nits himSELF", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday' geçmiş zaman olduğu için 'gave' ve 'knitted' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -10582,7 +10582,7 @@ const NV_QUESTION_BANK = [
         { en: "Chatting under the stars with loved ones are truly unforgettable.", pron: "ÇEting ANdır dı staarz vit lavd vanz aar TRUUli anfırGEtıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -10601,7 +10601,7 @@ const NV_QUESTION_BANK = [
         { en: "Do birdsong and fresh spring air nourish our soul and bring joy to our day.", pron: "duu BÖRD-song end freş spring er NÖrış aur soul end BRİNG coy tuu aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -10620,7 +10620,7 @@ const NV_QUESTION_BANK = [
         { en: "The weather was sunny, so we got on our bicycles and rode around the lake.", pron: "dı VEdır vaz SAni, sou vii GAT on aur BAYsıkılz end ROUD əRAUND dı leyk", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İyilik Fiili (DO/Verb)",
@@ -10639,7 +10639,7 @@ const NV_QUESTION_BANK = [
         { en: "Do a warm smile and a heartfelt hug take away all our tiredness and give us strength.", pron: "duu ı vorm smayl end ı HAARTfelt hag TEYK əVEY ool aur TAYırdnıs end GİV as strengt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -10658,7 +10658,7 @@ const NV_QUESTION_BANK = [
         { en: "The fresh strawberries in the garden do bright red and very sweet.", pron: "dı freş STROOberiz in dı GAARdın duu brayt red end VEri sviit", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Akşam Eylemi (DO/Verb)",
@@ -10677,7 +10677,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we walk in the park and drink coffee every Wednesday evening.", pron: "duu vii VOOK in dı paark end DRİNK KOfi EVri VENZdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Karakter Durumu (BE)",
@@ -10696,7 +10696,7 @@ const NV_QUESTION_BANK = [
         { en: "Your joy and generosity is very wonderful for everyone around you.", pron: "yor coy end cenəRAsəti iz VEri VANdırfıl for EVrivan əRAUND yuu", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki unsurdan oluşan çoğul özne 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Hobi Eylemi (DO/Verb)",
@@ -10715,7 +10715,7 @@ const NV_QUESTION_BANK = [
         { en: "Does he watches the birds and brews fresh tea every morning.", pron: "daz hii VAÇIZ dı bördz end BRUUZ freş tii EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -10734,7 +10734,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday morning, the chestnut trees in the park were golden yellow and orange.", pron: "YEStırdey MORning, dı ÇESnat triiz in dı paark vöör GOULdın YElou end Orınc", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -10753,7 +10753,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday afternoon, we sit by the sea, eat fresh grapes, and watch the sunset.", pron: "YEStırdey eftırNUUN, vii SİT bay dı sii, İİT freş greyps, end VAÇ dı SANset", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday afternoon' geçmiş zaman olduğu için 'sat, ate, and watched' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Kış & Oyun Sorusu (BE)",
@@ -10772,7 +10772,7 @@ const NV_QUESTION_BANK = [
         { en: "The kids sliding down the hill not happy and energetic?", pron: "dı kidz SLAYding daun dı hil nat HEpi end enırCEtik", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Aren't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -10791,7 +10791,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend brings me fresh cinnamon cookies that he bakes himself.", pron: "YEStırdey, may frend BRİNGZ mii freş Sİnəmın KUkiz det hii beyks himSELF", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday' geçmiş zaman olduğu için 'brought' ve 'baked' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -10810,7 +10810,7 @@ const NV_QUESTION_BANK = [
         { en: "Taking a sunny afternoon walk with loved ones are very relaxing.", pron: "TEYking ı SAni eftırNUUN vook vit lavd vanz aar VEri riLEKsing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -10829,7 +10829,7 @@ const NV_QUESTION_BANK = [
         { en: "Do the sound of the sea and the warm summer wind calm our mind and cheer our heart.", pron: "duu dı saund ov dı sii end dı vorm SAmır vind kaam aur maynd end çiir aur haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -10848,7 +10848,7 @@ const NV_QUESTION_BANK = [
         { en: "The weather was mild and clear, so we sat on the balcony and ate fresh fruit.", pron: "dı VEdır vaz mayld end kliır, sou vii SET on dı BELkəni end EYT freş fruut", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İyilik Fiili (DO/Verb)",
@@ -10867,7 +10867,7 @@ const NV_QUESTION_BANK = [
         { en: "Do a sincere compliment and a warm smile brighten our soul and energize our day.", pron: "duu ı sinSİİR KAMplımint end ı vorm smayl BRAYtın aur soul end ENırcayz aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -10886,7 +10886,7 @@ const NV_QUESTION_BANK = [
         { en: "The fresh lavender flowers in the garden do purple and very fragrant.", pron: "dı freş LEvındır FLAUırz in dı GAARdın duu PÖRpıl end VEri FREYgrınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Sabah Eylemi (DO/Verb)",
@@ -10905,7 +10905,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we have breakfast on the balcony and listen to the birds every morning.", pron: "duu vii HEV BREKfıst on dı BELkəni end Lİsın tuu dı bördz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Karakter Durumu (BE)",
@@ -10924,7 +10924,7 @@ const NV_QUESTION_BANK = [
         { en: "Your joy and sincerity is very valuable and lovely in every gathering.", pron: "yor coy end sinSErəti iz VEri VELyuıbıl end LAVli in EVri GEdıring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki unsurdan oluşan çoğul özne 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Hobi Eylemi (DO/Verb)",
@@ -10943,7 +10943,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my grandfather waters the flowers and listens to calm music every evening.", pron: "daz may GRENDfadır VOtırz dı FLAUırz end Lİsınz tuu kaam MYUUzik EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -10962,7 +10962,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday morning, the linden trees in the park were bright yellow and eye-catching.", pron: "YEStırdey MORning, dı LİNdin triiz in dı paark vöör brayt YElou end AY-keçing", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -10981,7 +10981,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night, we sit in the garden, eat fresh watermelon, and watch the stars.", pron: "lest nayt, vii SİT in dı GAARdın, İİT freş VOtırmelın, end VAÇ dı staarz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Last night' geçmiş zaman olduğu için 'sat, ate, and watched' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Atmosfer Sorusu (BE)",
@@ -11000,7 +11000,7 @@ const NV_QUESTION_BANK = [
         { en: "The little pebbles by the sea not shiny in the sunlight?", pron: "dı Lİtıl PEbılz bay dı sii nat ŞAYni in dı SANlayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Aren't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -11019,7 +11019,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend brings me a jar of fresh jam that he makes himself.", pron: "YEStırdey, may frend BRİNGZ mii ı caar ov freş cem det hii meyks himSELF", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday' geçmiş zaman olduğu için 'brought' ve 'made' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -11038,7 +11038,7 @@ const NV_QUESTION_BANK = [
         { en: "Walking in the morning sun with loved ones are wonderful for the whole day.", pron: "VOOking in dı MORning san vit lavd vanz aar VANdırfıl for dı houl dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -11057,7 +11057,7 @@ const NV_QUESTION_BANK = [
         { en: "Does a gentle summer rain cleans the air and brings freshness to the garden.", pron: "daz ı CENtıl SAmır reyn KLİİNZ dı er end BRİNGZ FREŞnıs tuu dı GAARdın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -11076,7 +11076,7 @@ const NV_QUESTION_BANK = [
         { en: "The weather was clear and mild, so we sat on the hill and watched the sunset.", pron: "dı VEdır vaz kliır end mayld, sou vii SET on dı hil end VAÇT dı SANset", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İyilik Fiili (DO/Verb)",
@@ -11095,7 +11095,7 @@ const NV_QUESTION_BANK = [
         { en: "Do a sincere conversation and a warm smile rest our soul and give us hope.", pron: "duu ı sinSİİR kanvırSEYşın end ı vorm smayl rest aur soul end GİV as houp", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -11114,7 +11114,7 @@ const NV_QUESTION_BANK = [
         { en: "The fresh daisies in the garden do pure white and very delicate.", pron: "dı freş DEYziz in dı GAARdın duu pyuur vayt end VEri DElıkıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Sabah Eylemi (DO/Verb)",
@@ -11133,7 +11133,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we walk by the sea and eat warm bagels every Sunday morning.", pron: "duu vii VOOK bay dı sii end İİT vorm BEYgılz EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Karakter Durumu (BE)",
@@ -11152,7 +11152,7 @@ const NV_QUESTION_BANK = [
         { en: "Your smile and sweet words is always very uplifting.", pron: "yor smayl end sviit vördz iz OOLveyz VEri apLİFting", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki unsurdan oluşan çoğul özne 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Hobi Eylemi (DO/Verb)",
@@ -11171,7 +11171,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my mother waters the flowers and listens to the birds every evening.", pron: "daz may MAdır VOtırz dı FLAUırz end Lİsınz tuu dı bördz EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -11190,7 +11190,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday morning, the walking path in the park was enchanting with golden leaves.", pron: "YEStırdey MORning, dı VOOking pet in dı paark vaz inÇENting vit GOULdın liivz", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -11209,7 +11209,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday afternoon, we sit by the sea, eat fresh figs, and laugh a lot.", pron: "YEStırdey eftırNUUN, vii SİT bay dı sii, İİT freş figz, end LEF ı lat", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday afternoon' geçmiş zaman olduğu için 'sat, ate, and laughed' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Kış & Oyun Sorusu (BE)",
@@ -11228,7 +11228,7 @@ const NV_QUESTION_BANK = [
         { en: "The children sliding down the hill not cheerful?", pron: "dı ÇİLdrın SLAYding daun dı hil nat ÇİİRfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Aren't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -11247,7 +11247,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend brings me fresh blackberries that he picks from his garden.", pron: "YEStırdey, may frend BRİNGZ mii freş BLEKberiz det hii piks from hiz GAARdın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday' geçmiş zaman olduğu için 'brought' ve 'picked' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -11266,7 +11266,7 @@ const NV_QUESTION_BANK = [
         { en: "Drinking tea on a sunny afternoon with loved ones are truly peaceful.", pron: "DRİNking tii on ı SAni eftırNUUN vit lavd vanz aar TRUUli PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -11285,7 +11285,7 @@ const NV_QUESTION_BANK = [
         { en: "Does the scent of earth after spring rain awakens our senses and brings peace.", pron: "daz dı sent ov ört EFtır spring reyn əVEYkınz aur SENsız end BRİNGZ piis", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -11304,7 +11304,7 @@ const NV_QUESTION_BANK = [
         { en: "The weather was clear, so we walked by the sea and watched the sunrise.", pron: "dı VEdır vaz kliır, sou vii VOOKT bay dı sii end VAÇT dı SANrayz", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İyilik Fiili (DO/Verb)",
@@ -11323,7 +11323,7 @@ const NV_QUESTION_BANK = [
         { en: "Do a sincere compliment and a kind greeting warm our heart and brighten our day.", pron: "duu ı sinSİİR KAMplımint end ı kaynd GRİİting VORM aur haart end BRAYtın aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -11342,7 +11342,7 @@ const NV_QUESTION_BANK = [
         { en: "The fresh daffodils in the garden do yellow and very graceful.", pron: "dı freş DEfədilz in dı GAARdın duu YElou end VEri GREYSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sıfat cümlesinde 'do' değil 'are' kullanılır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Sabah Eylemi (DO/Verb)",
@@ -11361,7 +11361,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we walk in the park and drink fresh orange juice every morning.", pron: "duu vii VOOK in dı paark end DRİNK freş Orınc cuus EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Karakter Durumu (BE)",
@@ -11380,7 +11380,7 @@ const NV_QUESTION_BANK = [
         { en: "Your smile and sincere support is always very precious.", pron: "yor smayl end sinSİİR sıPORT iz OOLveyz VEri PREşıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki unsurdan oluşan çoğul özne 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Hobi Eylemi (DO/Verb)",
@@ -11399,7 +11399,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my brother drinks tea and watches the stars every evening.", pron: "daz may BRAdır DRİNKS tii end VAÇIZ dı staarz EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -11418,7 +11418,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday morning, the plane trees in the park were gold and amber.", pron: "YEStırdey MORning, dı pleyn triiz in dı paark vöör gould end EMbır", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -11437,7 +11437,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday afternoon, we sit in the garden, eat fresh cherries, and talk about old times.", pron: "YEStırdey eftırNUUN, vii SİT in dı GAARdın, İİT freş ÇEriz, end TOOK əBAUT ould taymz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday afternoon' geçmiş zaman olduğu için 'sat, ate, and talked' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Atmosfer Sorusu (BE)",
@@ -11456,7 +11456,7 @@ const NV_QUESTION_BANK = [
         { en: "The little pier by the sea on summer evenings not peaceful?", pron: "dı Lİtıl piır bay dı sii on SAmır İİVningz nat PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Isn't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -11475,7 +11475,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend brings me a bunch of fresh mint that he picks from his garden.", pron: "YEStırdey, may frend BRİNGZ mii ı banç ov freş mint det hii piks from hiz GAARdın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday' geçmiş zaman olduğu için 'brought' ve 'picked' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -11494,7 +11494,7 @@ const NV_QUESTION_BANK = [
         { en: "Having breakfast on a sunny Sunday morning with loved ones are truly very delightful.", pron: "HEving BREKfıst on ı SAni SANdey MORning vit lavd vanz aar TRUUli VEri dıLAYTfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -11513,7 +11513,7 @@ const NV_QUESTION_BANK = [
         { en: "Do birdsong and warm morning sunlight energize our mind and bring joy to our soul.", pron: "duu BÖRD-song end vorm MORning SANlayt ENırcayz aur maynd end BRİNG coy tuu aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -11532,7 +11532,7 @@ const NV_QUESTION_BANK = [
         { en: "The weather was clear and calm, so we sat by the lake and fed the ducks.", pron: "dı VEdır vaz kliır end kaam, sou vii SET bay dı leyk end FED dı daks", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İyilik Fiili (DO/Verb)",
@@ -11551,7 +11551,7 @@ const NV_QUESTION_BANK = [
         { en: "Do a sincere conversation and a warm smile lift our tiredness and brighten our day.", pron: "duu ı sinSİİR kanvırSEYşın end ı vorm smayl lift aur TAYırdnıs end BRAYtın aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-{
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "Doğa & Bahar Durumu (BE)",
@@ -11570,7 +11570,7 @@ const NV_QUESTION_BANK = [
         { en: "The fresh lilac in the garden are purple and very fragrant.", pron: "dı freş LAYlək in dı GAARdın aar PÖRpıl end VEri FREYgrınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The fresh lilac' tekil olduğu için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & Sabah Eylemi (DO/Verb)",
@@ -11589,7 +11589,7 @@ const NV_QUESTION_BANK = [
         { en: "Do we meet in the park and drink fresh tea every Saturday morning.", pron: "duu vii MİİT in dı paark end DRİNK freş tii EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "NOMINAL",
       category: "İltifat & Karakter Durumu (BE)",
@@ -11608,7 +11608,7 @@ const NV_QUESTION_BANK = [
         { en: "Your patience and warm smile is always very valuable.", pron: "yor PEYşıns end vorm smayl iz OOLveyz VEri VELyuıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki unsurdan oluşan çoğul özne 'is' değil 'are' alır." }
       ]
     },
-    {
+  {
       level: "A1",
       sentenceType: "VERBAL",
       category: "Ev & Hobi Eylemi (DO/Verb)",
@@ -11627,7 +11627,7 @@ const NV_QUESTION_BANK = [
         { en: "Does my father sits in the garden and listens to the radio every evening.", pron: "daz may FAdır SİTS in dı GAARdın end Lİsınz tuu dı REYdiou EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Does' getirilmez." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Mevsim & Sonbahar Durumu (BE)",
@@ -11646,7 +11646,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday morning, the birch trees in the park were bright yellow and luminous.", pron: "YEStırdey MORning, dı börç triiz in dı paark vöör brayt YElou end LUUmənıs", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Buluşma & Neşe Fiili (DO/Verb)",
@@ -11665,7 +11665,7 @@ const NV_QUESTION_BANK = [
         { en: "Last night, we sit by the sea, eat hot chestnuts, and talk about old memories.", pron: "lest nayt, vii SİT bay dı sii, İİT hat ÇESnats, end TOOK əBAUT ould MEMıriz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Last night' geçmiş zaman olduğu için 'sat, ate, and talked' gerekir." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "NOMINAL",
       category: "Doğa & Atmosfer Sorusu (BE)",
@@ -11684,7 +11684,7 @@ const NV_QUESTION_BANK = [
         { en: "The dewdrops sparkling in the morning sun not lovely?", pron: "dı DYUUdraps SPAARkling in dı MORning san nat LAVli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesi 'Aren't' yardımcı fiiliyle başlamalıdır." }
       ]
     },
-    {
+  {
       level: "A2",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İltifat Fiili (DO/Verb)",
@@ -11703,7 +11703,7 @@ const NV_QUESTION_BANK = [
         { en: "Yesterday, my friend brings me a pitcher of fresh lemonade that he makes himself.", pron: "YEStırdey, may frend BRİNGZ mii ı Pİçır ov freş leməNEYD det hii meyks himSELF", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday' geçmiş zaman olduğu için 'brought' ve 'made' gerekir." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Huzur & Yaşam Sevinci Durumu (BE)",
@@ -11722,7 +11722,7 @@ const NV_QUESTION_BANK = [
         { en: "Sitting by the sea on a sunny afternoon with loved ones are very peaceful.", pron: "Sİting bay dı sii on ı SAni eftırNUUN vit lavd vanz aar VEri PİİSfıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gerund (-ing) özneler tekil kabul edildiği için 'are' değil 'is' alır." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Doğa & Yenilenme Fiili (DO/Verb)",
@@ -11741,7 +11741,7 @@ const NV_QUESTION_BANK = [
         { en: "Do a gentle spring breeze and birdsong relax our mind and cheer our heart.", pron: "duu ı CENtıl spring briiz end BÖRD-song riLEKS aur maynd end ÇİİR aur haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "NOMINAL",
       category: "Çift Yapılı Cümle (BE + DO)",
@@ -11760,7 +11760,7 @@ const NV_QUESTION_BANK = [
         { en: "The air was crystal clear, so we walked along the forest path and breathed in the fresh air.", pron: "dı er vaz KRİStıl kliır, sou vii VOOKT əLONG dı FOrıst pet end BRİİDD in dı freş er", tag: "İsim + Fiil (Geçmiş)", tagClass: "kt-nominal", whyNotTR: "" }
       ]
     },
-    {
+  {
       level: "B1",
       sentenceType: "VERBAL",
       category: "Arkadaşlık & İyilik Fiili (DO/Verb)",
@@ -11779,7 +11779,6 @@ const NV_QUESTION_BANK = [
         { en: "Do a sincere smile and a heartfelt thank-you warm our soul and brighten our day.", pron: "duu ı sinSİİR smayl end ı HAARTfelt TENK-yuu VORM aur soul end BRAYtın aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
-// === EK PAKET 52 (621 - 632) ===
   {
     level: "A1",
     sentenceType: "VERBAL",
@@ -12008,7 +12007,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Trust' is a main verb used directly without 'am', whereas 'confident' is the adjective form.",
     expUA: "«Trust» (довіря&#769;ти) — дієсло&#769;во, яке&#769; вжива&#769;ється без «am», на відмі&#769;ну від прикме&#769;тника «confident»."
   },
-// === EK PAKET 53 (633 - 644) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -12237,7 +12235,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Mean' is a verb used without 'am', whereas 'I am serious' expresses the same idea as a nominal state.",
     expUA: "«Mean» (ма&#769;ти на ува&#769;зі) — дієсло&#769;во без «am», тоді&#769; як «I am serious» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 55 (657 - 668) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -12466,7 +12463,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'is full of' is the nominal state form.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», на відмі&#769;ну від прикме&#769;тника «full of»."
   },
-// === EK PAKET 56 (669 - 680) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -12695,7 +12691,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Mean' is a stative verb taking '-s' without 'is', whereas 'dangerous' is the adjective form.",
     expUA: "«Mean» (означа&#769;ти) — дієсло&#769;во ста&#769;ну без «is», на відмі&#769;ну від прикме&#769;тника «dangerous»."
   },
-// === EK PAKET 57 (681 - 692) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -12924,7 +12919,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Deserve' is a stative verb used directly without 'are', whereas 'worthy of' is the adjective form.",
     expUA: "«Deserve» (заслуго&#769;вувати) — дієсло&#769;во ста&#769;ну без «are», на відмі&#769;ну від прикме&#769;тника «worthy»."
   },
-// === EK PAKET 58 (693 - 704) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -13153,7 +13147,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Matter' is a stative verb taking '-s' without 'is', whereas 'Time is important' uses an adjective.",
     expUA: "«Matter» (ма&#769;ти зна&#769;чення) — дієсло&#769;во без «is», тоді&#769; як «Time is important» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 59 (705 - 716) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -13382,7 +13375,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Rely on' is a verb used without 'are', whereas 'dependent on' is the corresponding adjective.",
     expUA: "«Rely on» (поклада&#769;тися) — дієсло&#769;во без «are», на відмі&#769;ну від прикме&#769;тника «dependent»."
   },
-// === EK PAKET 60 (717 - 728) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -13611,7 +13603,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Exist' is a stative verb taking '-s' without 'is', whereas 'There is such a chance' is the nominal existential form.",
     expUA: "«Exist» (існува&#769;ти) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «There is such a chance» — іменна&#769; конструкція."
   },
-// === EK PAKET 61 (729 - 740) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -13840,7 +13831,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Suspect' is a stative verb used directly without 'am', whereas 'suspicious' is the adjective form.",
     expUA: "«Suspect» (підо&#769;зрювати) — дієсло&#769;во ста&#769;ну без «am», на відмі&#769;ну від прикме&#769;тника «suspicious»."
   },
-// === EK PAKET 62 (741 - 752) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -14069,7 +14059,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Belong to' is a stative verb taking '-s' without 'is', whereas 'This device is ours' is a nominal sentence.",
     expUA: "«Belong to» (нале&#769;жати) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «This device is ours» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 63 (753 - 764) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -14298,7 +14287,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Make sense' uses an action/idiomatic verb taking '-s' without 'is', whereas 'is logical' uses an adjective.",
     expUA: "«Make sense» (ма&#769;ти сенс) — дієслі&#769;вний ви&#769;раз без «is», на відмі&#769;ну від прикме&#769;тника «logical»."
   },
-// === EK PAKET 64 (765 - 776) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -14527,7 +14515,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Lack' is a stative verb taking '-s' without 'is', whereas 'is scarce' is the nominal state form.",
     expUA: "В англі&#769;йській мо&#769;ві «lack» (бракува&#769;ти) є дієсло&#769;вом без «is», на відмі&#769;ну від прикме&#769;тника «scarce»."
   },
-// === EK PAKET 65 (777 - 788) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -14756,7 +14743,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'is urgent' uses an adjective.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», на відмі&#769;ну від прикме&#769;тника «urgent»."
   },
-// === EK PAKET 66 (789 - 800) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -14985,7 +14971,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Match' is a stative verb taking '-es' without 'is', whereas 'is right for' uses an adjective.",
     expUA: "«Match» (підхо&#769;дити) — дієсло&#769;во ста&#769;ну без «is», на відмі&#769;ну від прикме&#769;тника «right»."
   },
-// === EK PAKET 67 (801 - 812) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -15214,7 +15199,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Remain' is a stative linking verb used without 'are', whereas 'We are calm' is a direct nominal sentence.",
     expUA: "«Remain» (залиша&#769;тися) — дієсло&#769;во ста&#769;ну без «are», тоді&#769; як «We are calm» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 68 (813 - 824) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -15443,7 +15427,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Mean' is a stative verb taking '-s' without 'is', whereas 'This is an exit sign' is a nominal sentence.",
     expUA: "«Mean» (означа&#769;ти) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «This is an exit sign» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 69 (825 - 836) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -15672,7 +15655,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Seem' is a stative verb taking '-s' without 'is', whereas 'This sound is strange' is a nominal state sentence.",
     expUA: "«Seem» (здава&#769;тися) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «This sound is strange» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 70 (837 - 848) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -15901,7 +15883,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Trust' is a stative verb used directly without 'are', whereas 'honest' is the adjective form.",
     expUA: "«Trust» (ві&#769;рити) — дієсло&#769;во ста&#769;ну без «are», на відмі&#769;ну від прикме&#769;тника «honest»."
   },
-// === EK PAKET 71 (849 - 860) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -16130,7 +16111,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'are inside' is a nominal location sentence.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «are inside» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 72 (861 - 872) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -16359,7 +16339,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'is inside' is a nominal location sentence.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «is inside» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 73 (873 - 884) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -16588,7 +16567,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Involve' is a stative verb taking '-s' without 'is', whereas 'are part of' is a nominal structure.",
     expUA: "«Involve» (включа&#769;ти) — дієсло&#769;во ста&#769;ну без «is», на відмі&#769;ну від конструкції «are part of»."
   },
-// === EK PAKET 74 (885 - 896) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -16645,25 +16623,6 @@ const NV_QUESTION_BANK = [
     expTR: "'on the notebook' yer bildirdiği için tekil özne ('The pen') ile 'is' kullanılarak kurulur.",
     expEN: "'On the notebook' indicates location, requiring 'is' with the singular noun 'pen'.",
     expUA: "«On the notebook» (на зо&#769;шиті) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «is»."
-  },
-  {
-    level: "A1",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO - Soyut Eylem)",
-    tr: "Sana güveniyorum.",
-    ua: "Я довіря&#769;ю тобі&#769;.",
-    uaPron: "ya doviRYAyu toBİ",
-    correctIndex: 3,
-    options: [
-      { en: "I am trust you.", pron: "ay em trast YUU", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' (güvenmek) bir fiildir; önüne 'am' yardımcı fiili gelmez." },
-      { en: "You are reliable.", pron: "yuu aar rıLAYıbıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sen güvenilirsin' (isim/durum) yapısıdır; 'reliable' sıfat olduğu için 'are' ile kurulur." },
-      { en: "I am trusting you.", pron: "ay em TRASting yuu", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'trust' soyut bir güven fiilidir; '-ing' takısıyla kullanılmaz." },
-      { en: "I trust you.", pron: "ay trast YUU", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "I trusted you.", pron: "ay TRAStıd yuu", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki güveni ('güveniyorum') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
-    ],
-    expTR: "'trust' (güvenmek) soyut bir eylem fiilidir; 'am' almadan doğrudan özneyle kullanılır. Sıfat karşılığı 'reliable'dır.",
-    expEN: "'Trust' is a stative verb used directly without 'am', whereas 'reliable' is an adjective.",
-    expUA: "«Trust» (довіря&#769;ти) — дієсло&#769;во ста&#769;ну без «am», на відмі&#769;ну від прикме&#769;тника «reliable»."
   },
   {
     level: "A2",
@@ -16817,7 +16776,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Include' is a stative verb taking '-s' without 'is', whereas 'are part of' is a nominal structure.",
     expUA: "«Include» (охо&#769;плювати) — дієсло&#769;во ста&#769;ну без «is», на відмі&#769;ну від конструкції «are part of»."
   },
-// === EK PAKET 75 (897 - 908) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -16912,25 +16870,6 @@ const NV_QUESTION_BANK = [
     expTR: "'cold' (soğuk) bir sıfattır; isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
     expEN: "'Cold' is an adjective, so 'is' is mandatory in a nominal state sentence.",
     expUA: "«Cold» (холо&#769;дна) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
-  {
-    level: "A2",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO - Soyut Eylem)",
-    tr: "Bu sesi tanıyorum.",
-    ua: "Я впізнаю&#769; цей звук.",
-    uaPron: "ya vpiznaYU tsey zvuk",
-    correctIndex: 1,
-    options: [
-      { en: "I am recognize this sound.", pron: "ay em REkıgnayz dis SAVND", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'recognize' (tanımak/ayırt etmek) bir fiildir; önüne 'am' yardımcı fiili gelmez." },
-      { en: "I recognize this sound.", pron: "ay REkıgnayz dis SAVND", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "This sound is familiar to me.", pron: "dis savnd iz fəMİLyer tuu mii", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Bu ses bana tanıdık geliyor' (isim/durum) yapısıdır; 'familiar' sıfat olduğu için 'is' ile kurulur." },
-      { en: "I am recognizing this sound.", pron: "ay em REkıgnayzing dis savnd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'recognize' zihinsel bir tanıma fiilidir; '-ing' takısıyla kullanılmaz." },
-      { en: "I recognized this sound.", pron: "ay REkıgnayzd dis savnd", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki durumu ('tanıyorum') bildirdiği için geçmiş zaman (-d) yanlıştır." }
-    ],
-    expTR: "'recognize' (tanımak) soyut bir zihinsel fiildir; 'am' almadan doğrudan özneyle kullanılır. Sıfat karşılığı 'familiar'dır.",
-    expEN: "'Recognize' is a stative verb used directly without 'am', whereas 'familiar' is the adjective form.",
-    expUA: "«Recognize» (впізнава&#769;ти) — дієсло&#769;во ста&#769;ну без «am», на відмі&#769;ну від прикме&#769;тника «familiar»."
   },
   {
     level: "A2",
@@ -17046,236 +16985,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'are inside' is a nominal location sentence.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «are inside» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 75 (897 - 908) ===
-  {
-    level: "A1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "O çok mutlu.",
-    ua: "Вона&#769; ду&#769;же щасли&#769;ва.",
-    uaPron: "voNA DUje şçasLIva",
-    correctIndex: 1,
-    options: [
-      { en: "She very happy.", pron: "şii VEri HEpi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'happy' (mutlu) bir sıfattır; İngilizcede 'is' olmadan tek başına yüklem olamaz." },
-      { en: "She is very happy.", pron: "şii iz VEri HEpi", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "She does very happy.", pron: "şii daz VEri HEpi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'happy' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
-      { en: "She smiles every day.", pron: "şii smaylz EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Her gün gülümser' (fiil/eylem) yapısıdır; 'smile' fiil olduğu için 'is' almaz." },
-      { en: "She was very happy.", pron: "şii vaz VEri HEpi", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki duyguyu ('çok mutlu') bildirdiği için geçmiş zaman ('was') yanlıştır." }
-    ],
-    expTR: "'happy' (mutlu) bir sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
-    expEN: "'Happy' is an adjective, so 'is' is mandatory in a nominal state sentence.",
-    expUA: "«Happy» (щасли&#769;ва) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
-  {
-    level: "A1",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO)",
-    tr: "Her akşam müzik dinleriz.",
-    ua: "Ми слу&#769;хаємо му&#769;зику щове&#769;чора.",
-    uaPron: "mı SLUhayemo MUzıku şçoVEçora",
-    correctIndex: 2,
-    options: [
-      { en: "We are listen to music every evening.", pron: "vii aar Lİsın tuu MYUUzik EVri İİvning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'listen' (dinlemek) bir eylem fiilidir; önüne 'are' yardımcı fiili gelmez." },
-      { en: "Music is relaxing for us.", pron: "MYUUzik iz rıLEKsing foor as", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Müzik bizim için dinlendiricidir' (isim/durum) yapısıdır; 'relaxing' sıfat olduğu için 'is' ile kurulur." },
-      { en: "We listen to music every evening.", pron: "vii Lİsın tuu MYUUzik EVri İİvning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "We do listen to music every evening.", pron: "vii duu Lİsın tuu MYUUzik EVri İİvning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
-      { en: "We listened to music every evening.", pron: "vii Lİsınd tuu MYUUzik EVri İİvning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel alışkanlığı ('dinleriz') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
-    ],
-    expTR: "'listen' (dinlemek) hareket/eylem bildiren bir fiildir; geniş zamanda 'are' almadan doğrudan özneyle kullanılır.",
-    expEN: "'Listen' is an action verb used directly in the present simple without 'are'.",
-    expUA: "«Listen» (слу&#769;хати) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «are»."
-  },
-  {
-    level: "A1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Yer (BE)",
-    tr: "Telefon çantanın içinde.",
-    ua: "Телефо&#769;н усере&#769;дині су&#769;мки.",
-    uaPron: "teleFON useREdıni SUMkı",
-    correctIndex: 0,
-    options: [
-      { en: "The phone is inside the bag.", pron: "dı foun iz inSAYD dı beg", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "The phone inside the bag.", pron: "dı foun inSAYD dı beg", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlelerde İngilizcede 'is' yardımcı fiili olmadan cümle kurulamaz." },
-      { en: "The bag holds the phone.", pron: "dı beg houldz dı FOUN", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Çanta telefonu içinde tutuyor' (fiil/eylem) yapısıdır; 'hold' fiil olduğu için 'is' almaz." },
-      { en: "The phone does inside the bag.", pron: "dı foun daz inSAYD dı beg", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiili olmayan yer ifadelerinde ('inside the bag') 'does' yardımcı fiili kullanılmaz." },
-      { en: "The phone was inside the bag.", pron: "dı foun vaz inSAYD dı beg", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki konumu ('içinde') bildirdiği için geçmiş zaman ('was') yanlıştır." }
-    ],
-    expTR: "'inside the bag' yer bildirdiği için tekil özne ('The phone') ile 'is' kullanılarak kurulur.",
-    expEN: "'Inside the bag' indicates location, requiring 'is' with the singular noun 'phone'.",
-    expUA: "«Inside the bag» (усере&#769;дині су&#769;мки) вка&#769;зує на мі&#769;сце, тому&#769; вжива&#769;ється зв'я&#769;зка «is»."
-  },
-  {
-    level: "A1",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO - Soyut Eylem)",
-    tr: "Yeni bir saate ihtiyacım var.",
-    ua: "Мені&#769; потрі&#769;бен нови&#769;й годи&#769;нник.",
-    uaPron: "meNİ poTRİben noVIY hoDINnık",
-    correctIndex: 3,
-    options: [
-      { en: "I am need a new watch.", pron: "ay em niid ə nyuu VOÇ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'need' (ihtiyaç duymak) bir fiildir; önüne 'am' yardımcı fiili gelmez." },
-      { en: "My old watch is broken.", pron: "may ould voç iz BROUkın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Eski saatim bozuk' (isim/durum) yapısıdır; 'broken' sıfat/durum olduğu için 'is' ile kurulur." },
-      { en: "I am needing a new watch.", pron: "ay em Nİİding ə nyuu voç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'need' soyut bir ihtiyaç fiilidir; '-ing' takısıyla kullanılmaz." },
-      { en: "I need a new watch.", pron: "ay niid ə nyuu VOÇ", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "I needed a new watch.", pron: "ay Nİİdıd ə nyuu voç", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki ihtiyacı ('ihtiyacım var') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
-    ],
-    expTR: "'need' (ihtiyaç duymak) soyut bir eylem fiilidir; 'am' almadan doğrudan özneyle kullanılır.",
-    expEN: "'Need' is a stative verb used directly without 'am'.",
-    expUA: "«Need» (потребува&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «am»."
-  },
-  {
-    level: "A2",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "Bu oda çok soğuk.",
-    ua: "Ця кімна&#769;та ду&#769;же холо&#769;дна.",
-    uaPron: "tsya kimNAta DUje hoLODna",
-    correctIndex: 2,
-    options: [
-      { en: "This room very cold.", pron: "dis ruum VEri KOULD", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'cold' (soğuk) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
-      { en: "Cold air enters this room.", pron: "kould eer ENtırz dis ruum", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Soğuk hava bu odaya giriyor' (fiil/eylem) yapısıdır; 'enter' fiil olduğu için 'is' almaz." },
-      { en: "This room is very cold.", pron: "dis ruum iz VEri KOULD", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "This room does very cold.", pron: "dis ruum daz VEri KOULD", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'cold' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
-      { en: "This room was very cold.", pron: "dis ruum vaz VEri KOULD", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle odanın şu anki durumunu ('çok soğuk') bildirdiği için geçmiş zaman ('was') yanlıştır." }
-    ],
-    expTR: "'cold' (soğuk) bir sıfattır; isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
-    expEN: "'Cold' is an adjective, so 'is' is mandatory in a nominal state sentence.",
-    expUA: "«Cold» (холо&#769;дна) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
-  {
-    level: "A2",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO - Soyut Eylem)",
-    tr: "Bu sesi tanıyorum.",
-    ua: "Я впізнаю&#769; цей звук.",
-    uaPron: "ya vpiznaYU tsey zvuk",
-    correctIndex: 1,
-    options: [
-      { en: "I am recognize this sound.", pron: "ay em REkıgnayz dis SAVND", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'recognize' (tanımak/ayırt etmek) bir fiildir; önüne 'am' yardımcı fiili gelmez." },
-      { en: "I recognize this sound.", pron: "ay REkıgnayz dis SAVND", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "This sound is familiar to me.", pron: "dis savnd iz fəMİLyer tuu mii", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Bu ses bana tanıdık geliyor' (isim/durum) yapısıdır; 'familiar' sıfat olduğu için 'is' ile kurulur." },
-      { en: "I am recognizing this sound.", pron: "ay em REkıgnayzing dis savnd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'recognize' zihinsel bir tanıma fiilidir; '-ing' takısıyla kullanılmaz." },
-      { en: "I recognized this sound.", pron: "ay REkıgnayzd dis savnd", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki durumu ('tanıyorum') bildirdiği için geçmiş zaman (-d) yanlıştır." }
-    ],
-    expTR: "'recognize' (tanımak) soyut bir zihinsel fiildir; 'am' almadan doğrudan özneyle kullanılır. Sıfat karşılığı 'familiar'dır.",
-    expEN: "'Recognize' is a stative verb used directly without 'am', whereas 'familiar' is the adjective form.",
-    expUA: "«Recognize» (впізнава&#769;ти) — дієсло&#769;во ста&#769;ну без «am», на відмі&#769;ну від прикме&#769;тника «familiar»."
-  },
-  {
-    level: "A2",
-    sentenceType: "NOMINAL",
-    category: "İsim/Geçmiş (BE)",
-    tr: "Dün akşam çok yorgundular.",
-    ua: "Вчо&#769;ра вве&#769;чері вони&#769; були&#769; ду&#769;же вто&#769;млені.",
-    uaPron: "VÇOra VVEçeri voNI buLI DUje VTOMleni",
-    correctIndex: 4,
-    options: [
-      { en: "They very tired last night.", pron: "dey VEri TAYırd lest nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'tired' (yorgun) bir sıfattır; geçmiş zaman yardımcı fiili ('were') olmadan kullanılamaz." },
-      { en: "They worked hard last night.", pron: "dey vörkt haard lest nayt", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dün akşam çok çalıştılar' (fiil/geçmiş) yapısıdır; 'work' fiil olduğu için 'were' almaz." },
-      { en: "They did very tired last night.", pron: "dey did VEri TAYırd lest nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'tired' fiil değil sıfattır; 'did' yardımcı fiiliyle kurulmaz." },
-      { en: "They are very tired last night.", pron: "dey aar VEri TAYırd lest nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle geçmiş zaman ('last night / yorgundular') bildirdiği için 'are' yerine 'were' kullanılmalıdır." },
-      { en: "They were very tired last night.", pron: "dey vöör VEri TAYırd lest nayt", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" }
-    ],
-    expTR: "'tired' (yorgun) sıfat olduğu için geçmiş zamanda çoğul özne ('They') ile 'were' kullanılır.",
-    expEN: "'Tired' is an adjective, so past state with 'they' requires 'were'.",
-    expUA: "«Tired» (вто&#769;млені) — прикме&#769;тник, тому&#769; в мину&#769;лому ча&#769;сі з «they» вжива&#769;ється «were»."
-  },
-  {
-    level: "A2",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO - Olumsuz)",
-    tr: "O kahveyi sevmez.",
-    ua: "Він не лю&#769;бить ка&#769;ву.",
-    uaPron: "vin ne LYUbıt KAvu",
-    correctIndex: 0,
-    options: [
-      { en: "He does not like coffee.", pron: "hii daz nat layk KOfi", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "He is not like coffee.", pron: "hii iz nat layk KOfi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'like' (sevmek) bir fiildir; olumsuz yapılırken 'is not' değil 'does not' kullanılır." },
-      { en: "Coffee is bad for him.", pron: "KOfi iz bed foor him", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Kahve onun için kötüdür' (isim/durum) yapısıdır; 'bad' sıfat olduğu için 'is' ile kurulur." },
-      { en: "He do not like coffee.", pron: "hii duu nat layk KOfi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne ('He') ile geniş zaman olumsuz yapıda 'do not' değil 'does not' kullanılır." },
-      { en: "He did not like coffee.", pron: "hii did nat layk KOfi", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel tercihini ('sevmez') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
-    ],
-    expTR: "'like' (sevmek) soyut bir eylem fiili olduğu için tekil öznede 'does not' yardımcı fiiliyle olumsuz yapılır.",
-    expEN: "'Like' is a stative verb requiring 'does not' in the negative with 'he', never 'is not'.",
-    expUA: "«Like» (люби&#769;ти) — дієсло&#769;во, тому&#769; в запере&#769;ченні з «he» вжива&#769;ється «does not»."
-  },
-  {
-    level: "B1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE - Edilgen Durum)",
-    tr: "Ekipman kontrol edildi (hazır).",
-    ua: "Споря&#769;дження переві&#769;рено.",
-    uaPron: "spoRYAdjennya pereVİreno",
-    correctIndex: 2,
-    options: [
-      { en: "The equipment checked.", pron: "dı iKVİPmınt ÇEKT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Ekipmanın şu anki kontrol edilmiş durumu anlatılıyor; 'is' yardımcı fiili olmadan 'checked' yüklem olamaz." },
-      { en: "The team checked the equipment.", pron: "dı tiim çekt dı iKVİPmınt", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Ekip ekipmanı kontrol etti' (etken eylem) yapısıdır; işi yapan özne vardır ve 'is' kullanılmaz." },
-      { en: "The equipment is checked.", pron: "dı iKVİPmınt iz ÇEKT", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "The equipment does checked.", pron: "dı iKVİPmınt daz ÇEKT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum/edilgen yapılarda 'does' değil 'am/is/are' kullanılır." },
-      { en: "The equipment was checked.", pron: "dı iKVİPmınt vaz ÇEKT", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle ekipmanın şu anki hazır durumunu bildirdiği için 'was' yerine 'is' kullanılmalıdır." }
-    ],
-    expTR: "Ekipmanın mevcut kontrol edilmiş durumunu ifade ederken 'The equipment is checked' (durum/edilgen) kullanılır; eylem olsaydı 'The team checked the equipment' olurdu.",
-    expEN: "'The equipment is checked' expresses a current state using 'be + V3', unlike the active verb 'checked'.",
-    expUA: "«The equipment is checked» виража&#769;є стан за допомогою «is + V3», на відмі&#769;ну від ді&#769;ї «The team checked the equipment»."
-  },
-  {
-    level: "B1",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO - Soyut Eylem)",
-    tr: "Bu görev tam odaklanma gerektirir.",
-    ua: "Це завда&#769;ння потребу&#769;є по&#769;вної зосере&#769;дженості.",
-    uaPron: "tse zavDANnya potreBUye POVnoyi zoseREdjenosti",
-    correctIndex: 1,
-    options: [
-      { en: "This task is require full focus.", pron: "dis tesk iz rıKVAYır ful FOUkıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'require' (gerektirmek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
-      { en: "This task requires full focus.", pron: "dis tesk rıKVAYırz ful FOUkıs", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "Full focus is necessary for this task.", pron: "ful FOUkıs iz NEsıseri foor dis tesk", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Bu görev için tam odaklanma gereklidir' (isim/durum) yapısıdır; 'necessary' sıfat olduğu için 'is' ile kurulur." },
-      { en: "This task require full focus.", pron: "dis tesk rıKVAYır ful FOUkıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('This task') ile fiile '-s' takısı ('requires') eklenmelidir." },
-      { en: "This task required full focus.", pron: "dis tesk rıKVAYırd ful FOUkıs", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel bir gerekliliği ('gerektirir') bildirdiği için geçmiş zaman (-d) yanlıştır." }
-    ],
-    expTR: "'require' (gerektirmek) soyut bir eylem fiilidir; 'is' almadan '-s' takısıyla çekimlenir. Sıfat karşılığı 'is necessary'dir.",
-    expEN: "'Require' is a stative verb taking '-s' without 'is', whereas 'is necessary' uses an adjective.",
-    expUA: "«Require» (потребува&#769;ти) — дієсло&#769;во ста&#769;ну без «is», на відмі&#769;ну від прикме&#769;тника «necessary»."
-  },
-  {
-    level: "B1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "Hava durumu uygun.",
-    ua: "Пого&#769;да сприятли&#769;ва.",
-    uaPron: "poHOda sprıyatLIva",
-    correctIndex: 3,
-    options: [
-      { en: "The weather suitable.", pron: "dı VEdır SUUtıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'suitable' (uygun) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
-      { en: "The weather allows travel.", pron: "dı VEdır əLAVZ TREvıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Hava seyahate izin veriyor' (fiil/eylem) yapısıdır; 'allow' fiil olduğu için 'is' almaz." },
-      { en: "The weather does suitable.", pron: "dı VEdır daz SUUtıbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'suitable' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
-      { en: "The weather is suitable.", pron: "dı VEdır iz SUUtıbıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "The weather was suitable.", pron: "dı VEdır vaz SUUtıbıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle havanın şu anki durumunu ('uygun') bildirdiği için geçmiş zaman ('was') yanlıştır." }
-    ],
-    expTR: "'suitable' (uygun) bir sıfattır; isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
-    expEN: "'Suitable' is an adjective, so 'is' is mandatory in a nominal state sentence.",
-    expUA: "«Suitable» (сприятли&#769;ва) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
-  {
-    level: "B1",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO - Soyut Eylem)",
-    tr: "Bu paket acil durum malzemeleri içeriyor.",
-    ua: "Цей паке&#769;т мі&#769;стить аварі&#769;йні припа&#769;си.",
-    uaPron: "tsey paKET MİStıt avaRİYni prıPAsı",
-    correctIndex: 0,
-    options: [
-      { en: "This pack contains emergency supplies.", pron: "dis pek kınTEYNZ iMÖRcınsi sıPLAYZ", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "This pack is contain emergency supplies.", pron: "dis pek iz kınTEYN iMÖRcınsi sıPLAYZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'contain' (içermek) bir fiildir; önüne 'is' yardımcı fiili gelmez." },
-      { en: "Emergency supplies are inside this pack.", pron: "iMÖRcınsi sıPLAYZ aar inSAYD dis pek", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Acil durum malzemeleri bu paketin içindedir' (isim/yer) yapısıdır; yer bildirdiği için 'are' ile kurulur." },
-      { en: "This pack contain emergency supplies.", pron: "dis pek kınTEYN iMÖRcınsi sıPLAYZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zamanda tekil özne ('This pack') ile fiile '-s' takısı ('contains') eklenmelidir." },
-      { en: "This pack contained emergency supplies.", pron: "dis pek kınTEYND iMÖRcınsi sıPLAYZ", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle paketin şu anki içeriğini ('içeriyor') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
-    ],
-    expTR: "'contain' (içermek) soyut bir eylem fiilidir; 'is' almadan '-s' takısıyla çekimlenir. Yer yapısıyla kurulsaydı 'Emergency supplies are inside' olurdu.",
-    expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'are inside' is a nominal location sentence.",
-    expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «are inside» — іменне&#769; ре&#769;чення."
-  },
-// === EK PAKET 76 (909 - 920) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -17504,26 +17213,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Cover' is a stative verb taking '-s' without 'is', whereas 'are subject to' is a nominal structure.",
     expUA: "«Cover» (охо&#769;плювати) — дієсло&#769;во ста&#769;ну без «is», на відмі&#769;ну від конструкції «are subject to»."
   },
-// === EK PAKET 77 (921 - 932) ===
-  {
-    level: "A1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "O çok sessiz.",
-    ua: "Вона&#769; ду&#769;же ти&#769;ха.",
-    uaPron: "voNA DUje TIha",
-    correctIndex: 1,
-    options: [
-      { en: "She very quiet.", pron: "şii VEri KVAYıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'quiet' (sessiz) bir sıfattır; İngilizcede 'is' olmadan tek başına yüklem olamaz." },
-      { en: "She is very quiet.", pron: "şii iz VEri KVAYıt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "She does very quiet.", pron: "şii daz VEri KVAYıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'quiet' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
-      { en: "She speaks softly.", pron: "şii spiiks SOFTli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yumuşak/alçak sesle konuşur' (fiil/eylem) yapısıdır; 'speak' fiil olduğu için 'is' almaz." },
-      { en: "She was very quiet.", pron: "şii vaz VEri KVAYıt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki durumu ('çok sessiz') bildirdiği için geçmiş zaman ('was') yanlıştır." }
-    ],
-    expTR: "'quiet' (sessiz) bir sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
-    expEN: "'Quiet' is an adjective, so 'is' is mandatory in a nominal state sentence.",
-    expUA: "«Quiet» (ти&#769;ха) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
   {
     level: "A1",
     sentenceType: "VERBAL",
@@ -17639,25 +17328,6 @@ const NV_QUESTION_BANK = [
     expUA: "В англі&#769;йській мо&#769;ві «спізни&#769;тися» передає&#769;ться прикме&#769;тником «late» зі зв'я&#769;зкою «were»."
   },
   {
-    level: "A2",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO - Olumsuz)",
-    tr: "O cevabı bilmiyor.",
-    ua: "Вона&#769; не зна&#769;є ві&#769;дповіді.",
-    uaPron: "voNA ne ZNAye VİDpovidi",
-    correctIndex: 0,
-    options: [
-      { en: "She does not know the answer.", pron: "şii daz nat nou dı ENsır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "She is not know the answer.", pron: "şii iz nat nou dı ENsır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'know' (bilmek) bir fiildir; olumsuz yapılırken 'is not' değil 'does not' kullanılır." },
-      { en: "She is unsure about the answer.", pron: "şii iz anŞUUR əbaut dı ensır", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Cevaptan emin değil' (isim/durum) yapısıdır; 'unsure' sıfat olduğu için 'is' ile kurulur." },
-      { en: "She not know the answer.", pron: "şii nat nou dı ENsır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Fiil cümleleri olumsuz yapılırken 'not' tek başına kullanılmaz; 'does not' yardımcı fiili gerekir." },
-      { en: "She did not know the answer.", pron: "şii did nat nou dı ENsır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki durumu ('bilmiyor') bildirdiği için geçmiş zaman ('did not') yanlıştır." }
-    ],
-    expTR: "'know' (bilmek) soyut bir eylem fiili olduğu için tekil öznede 'does not' yardımcı fiiliyle olumsuz yapılır.",
-    expEN: "'Know' is a stative verb requiring 'does not' in the negative with 'she', never 'is not'.",
-    expUA: "«Know» (зна&#769;ти) — дієсло&#769;во, тому&#769; в запере&#769;ченні з «she» вжива&#769;ється «does not»."
-  },
-  {
     level: "B1",
     sentenceType: "NOMINAL",
     category: "İsim/Durum (BE - Edilgen Durum)",
@@ -17732,26 +17402,6 @@ const NV_QUESTION_BANK = [
     expTR: "'involve' (içermek/kapsamak) soyut bir eylem fiilidir; 'is' almadan '-s' takısıyla çekimlenir. İsim cümlesi karşılığı 'is part of' kalıbıdır.",
     expEN: "'Involve' is a stative verb taking '-s' without 'is', whereas 'is part of' is a nominal structure.",
     expUA: "«Involve» (включа&#769;ти) — дієсло&#769;во ста&#769;ну без «is», на відмі&#769;ну від конструкції «is part of»."
-  },
-// === EK PAKET 78 (933 - 944) ===
-  {
-    level: "A1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "O çok kibar.",
-    ua: "Він ду&#769;же вві&#769;чливий.",
-    uaPron: "vin DUje VVİÇlıvıy",
-    correctIndex: 1,
-    options: [
-      { en: "He very polite.", pron: "hii VEri pəLAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'polite' (kibar) bir sıfattır; İngilizcede 'is' olmadan tek başına yüklem olamaz." },
-      { en: "He is very polite.", pron: "hii iz VEri pəLAYT", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "He does very polite.", pron: "hii daz VEri pəLAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'polite' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
-      { en: "He greets everyone warmly.", pron: "hii griits EVrivan VOORMli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Herkesi sıcak karşılar' (fiil/eylem) yapısıdır; 'greet' fiil olduğu için 'is' almaz." },
-      { en: "He was very polite.", pron: "hii vaz VEri pəLAYT", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki özelliğini ('çok kibar') bildirdiği için geçmiş zaman ('was') yanlıştır." }
-    ],
-    expTR: "'polite' (kibar) bir sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
-    expEN: "'Polite' is an adjective, so 'is' is mandatory in a nominal state sentence.",
-    expUA: "«Polite» (вві&#769;чливий) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
   },
   {
     level: "A1",
@@ -17962,7 +17612,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Protect' is a verb taking '-s' without 'is', whereas 'is protective' uses an adjective.",
     expUA: "«Protect» (захища&#769;ти) — дієсло&#769;во без «is», на відмі&#769;ну від прикме&#769;тника «protective»."
   },
-// === EK PAKET 79 (945 - 956) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -18191,7 +17840,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Support' is a verb taking '-s' without 'is', whereas 'is helpful' uses an adjective.",
     expUA: "«Support» (підтри&#769;мувати) — дієсло&#769;во без «is», на відмі&#769;ну від прикме&#769;тника «helpful»."
   },
-// === EK PAKET 80 (957 - 968) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -18420,26 +18068,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'are inside' is a nominal location sentence.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «are inside» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 81 (969 - 980) ===
-  {
-    level: "A1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "O çok sakin.",
-    ua: "Він ду&#769;же спокі&#769;йний.",
-    uaPron: "vin DUje spoKİYnıy",
-    correctIndex: 1,
-    options: [
-      { en: "He very calm.", pron: "hii VEri KAAM", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'calm' (sakin) bir sıfattır; İngilizcede 'is' olmadan tek başına yüklem olamaz." },
-      { en: "He is very calm.", pron: "hii iz VEri KAAM", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "He does very calm.", pron: "hii daz VEri KAAM", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'calm' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
-      { en: "He speaks slowly.", pron: "hii spiiks SLOUli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yavaş konuşur' (fiil/eylem) yapısıdır; 'speak' fiil olduğu için 'is' almaz." },
-      { en: "He was very calm.", pron: "hii vaz VEri KAAM", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki durumunu ('çok sakin') bildirdiği için geçmiş zaman ('was') yanlıştır." }
-    ],
-    expTR: "'calm' (sakin) bir sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
-    expEN: "'Calm' is an adjective, so 'is' is mandatory in a nominal state sentence.",
-    expUA: "«Calm» (спокі&#769;йний) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
   {
     level: "A1",
     sentenceType: "VERBAL",
@@ -18648,26 +18276,6 @@ const NV_QUESTION_BANK = [
     expTR: "'belong to' (ait olmak) soyut bir sahiplik fiilidir; 'is' almadan '-s' takısıyla çekimlenir. İsim cümlesi karşılığı 'is team property'dir.",
     expEN: "'Belong to' is a stative verb taking '-s' without 'is', whereas 'is team property' is a nominal sentence.",
     expUA: "«Belong to» (нале&#769;жати) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «is team property» — іменне&#769; ре&#769;чення."
-  },
-// === EK PAKET 82 (981 - 992) ===
-  {
-    level: "A1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "Onlar çok nazik.",
-    ua: "Вони&#769; ду&#769;же до&#769;брі.",
-    uaPron: "voNI DUje DOBri",
-    correctIndex: 1,
-    options: [
-      { en: "They very kind.", pron: "dey VEri KAYND", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'kind' (nazik/iyi kalpli) bir sıfattır; İngilizcede 'are' olmadan tek başına yüklem olamaz." },
-      { en: "They are very kind.", pron: "dey aar VEri KAYND", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "They do very kind.", pron: "dey duu VEri KAYND", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'kind' fiil değil sıfattır; 'do' yardımcı fiiliyle kullanılmaz." },
-      { en: "They help guests warmly.", pron: "dey help gests VOORMli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Misafirlere içtenlikle yardım ederler' (fiil/eylem) yapısıdır; 'help' fiil olduğu için 'are' almaz." },
-      { en: "They were very kind.", pron: "dey vöör VEri KAYND", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki özelliği ('çok nazik') bildirdiği için geçmiş zaman ('were') yanlıştır." }
-    ],
-    expTR: "'kind' (nazik/iyi kalpli) bir sıfat olduğu için isim/durum cümlesi kuralına göre 'are' ile kullanılır.",
-    expEN: "'Kind' is an adjective, so 'are' is mandatory in a nominal state sentence.",
-    expUA: "«Kind» (до&#769;брі) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «are»."
   },
   {
     level: "A1",
@@ -18878,7 +18486,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'is inside' is a nominal location sentence.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «is inside» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 83 (993 - 1004) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -18973,25 +18580,6 @@ const NV_QUESTION_BANK = [
     expTR: "'comfortable' (rahat) bir sıfattır; çoğul özne ('These chairs') ile 'are' alır.",
     expEN: "'Comfortable' is an adjective requiring 'are' with the plural noun 'chairs'.",
     expUA: "«Comfortable» (зручні&#769;) — прикме&#769;тник, тому&#769; з множино&#769;ю «chairs» вжива&#769;ється «are»."
-  },
-  {
-    level: "A2",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO - Soyut Eylem)",
-    tr: "Bu şarkıyı çok seviyorum.",
-    ua: "Мені&#769; ду&#769;же подо&#769;бається ця пі&#769;сня.",
-    uaPron: "meNİ DUje poDObayetsya tsya Pİsnya",
-    correctIndex: 1,
-    options: [
-      { en: "I am like this song a lot.", pron: "ay em layk dis song ə LAT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'like' (sevmek/beğenmek) bir fiildir; önüne 'am' yardımcı fiili gelmez." },
-      { en: "I like this song a lot.", pron: "ay layk dis song ə LAT", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "This song is popular now.", pron: "dis song iz POPyulır nav", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Bu şarkı şu an popüler' (isim/durum) yapısıdır; 'popular' sıfat olduğu için 'is' ile kurulur." },
-      { en: "I am liking this song a lot.", pron: "ay em LAYking dis song ə lat", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'like' soyut bir beğeni fiilidir; '-ing' takısıyla kullanılmaz." },
-      { en: "I liked this song a lot.", pron: "ay laykt dis song ə lat", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki beğeniyi ('seviyorum') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
-    ],
-    expTR: "'like' (sevmek/beğenmek) soyut bir eylem fiilidir; 'am' almadan doğrudan özneyle kullanılır.",
-    expEN: "'Like' is a stative verb used directly without 'am'.",
-    expUA: "«Like» (подо&#769;батися) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «am»."
   },
   {
     level: "A2",
@@ -19107,7 +18695,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'are inside' is a nominal location sentence.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «are inside» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 84 (1005 - 1016) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -19336,7 +18923,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Include' is a stative verb taking '-s' without 'is', whereas 'is happy' uses an adjective.",
     expUA: "«Include» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», на відмі&#769;ну від прикме&#769;тника «happy»."
   },
-// === EK PAKET 85 (1017 - 1028) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -19565,7 +19151,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Hold' is used here as a stative verb taking '-s' without 'is'.",
     expUA: "«Hold» (мі&#769;стити/зберіга&#769;ти) тут вжива&#769;ється як дієсло&#769;во без «is» із закінченням «-s»."
   },
-// === EK PAKET 86 (1029 - 1040) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -19794,7 +19379,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'are inside' is a nominal location sentence.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «are inside» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 87 (1041 - 1052) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -20023,7 +19607,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Bring' is an action verb taking '-s' without 'is', whereas 'is part of' is a nominal structure.",
     expUA: "«Bring» (прино&#769;сити) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 88 (1053 - 1064) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -20252,26 +19835,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'are inside' is a nominal location sentence.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «are inside» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 89 (1065 - 1076) ===
-  {
-    level: "A1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "O çok sabırlı.",
-    ua: "Вона&#769; ду&#769;же терпля&#769;ча.",
-    uaPron: "voNA DUje terpLYAça",
-    correctIndex: 1,
-    options: [
-      { en: "She very patient.", pron: "şii VEri PEYşınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' (sabırlı) bir sıfattır; İngilizcede 'is' olmadan tek başına yüklem olamaz." },
-      { en: "She is very patient.", pron: "şii iz VEri PEYşınt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "She does very patient.", pron: "şii daz VEri PEYşınt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'patient' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
-      { en: "She listens to everyone calmly.", pron: "şii Lİsınz tuu EVrivan KAAMli", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Herkesi sakince dinler' (fiil/eylem) yapısıdır; 'listen' fiil olduğu için 'is' almaz." },
-      { en: "She was very patient.", pron: "şii vaz VEri PEYşınt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki özelliğini ('çok sabırlı') bildirdiği için geçmiş zaman ('was') yanlıştır." }
-    ],
-    expTR: "'patient' (sabırlı) bir sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
-    expEN: "'Patient' is an adjective, so 'is' is mandatory in a nominal state sentence.",
-    expUA: "«Patient» (терпля&#769;ча) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
   {
     level: "A1",
     sentenceType: "VERBAL",
@@ -20481,7 +20044,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'are inside' is a nominal location sentence.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «are inside» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 90 (1077 - 1088) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -20710,26 +20272,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Contain' is a stative verb taking '-s' without 'is', whereas 'are inside' is a nominal location sentence.",
     expUA: "«Contain» (мі&#769;стити) — дієсло&#769;во ста&#769;ну без «is», тоді&#769; як «are inside» — іменне&#769; ре&#769;чення."
   },
-// === EK PAKET 91 (1089 - 1100) ===
-  {
-    level: "A1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "O çok cömert.",
-    ua: "Вона&#769; ду&#769;же ще&#769;дра.",
-    uaPron: "voNA DUje ŞÇEdra",
-    correctIndex: 1,
-    options: [
-      { en: "She very generous.", pron: "şii VEri CEnırıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'generous' (cömert) bir sıfattır; İngilizcede 'is' olmadan tek başına yüklem olamaz." },
-      { en: "She is very generous.", pron: "şii iz VEri CEnırıs", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "She does very generous.", pron: "şii daz VEri CEnırıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'generous' fiil değil sıfattır; 'does' yardımcı fiiliyle kullanılmaz." },
-      { en: "She shares everything with friends.", pron: "şii şeerz EVrithing vid FRENDZ", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Her şeyi arkadaşlarıyla paylaşır' (fiil/eylem) yapısıdır; 'share' fiil olduğu için 'is' almaz." },
-      { en: "She was very generous.", pron: "şii vaz VEri CEnırıs", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki özelliğini ('çok cömert') bildirdiği için geçmiş zaman ('was') yanlıştır." }
-    ],
-    expTR: "'generous' (cömert) bir sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
-    expEN: "'Generous' is an adjective, so 'is' is mandatory in a nominal state sentence.",
-    expUA: "«Generous» (ще&#769;дра) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
   {
     level: "A1",
     sentenceType: "VERBAL",
@@ -20938,26 +20480,6 @@ const NV_QUESTION_BANK = [
     expTR: "'create' (yaratmak/oluşturmak) bir eylem fiilidir; çoğul özne ('Small acts') ile 'are' almadan yalın halde kullanılır.",
     expEN: "'Create' is an action verb used directly with the plural subject 'small acts' without 'are'.",
     expUA: "«Create» (ство&#769;рювати) — дієсло&#769;во ді&#769;ї без «are» з підметом у множині&#769;."
-  },
-// === EK PAKET 92 (1101 - 1112) ===
-  {
-    level: "A1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "Onlar çok neşeli.",
-    ua: "Вони&#769; ду&#769;же життєра&#769;дісні.",
-    uaPron: "voNI DUje jıttyeRAdisni",
-    correctIndex: 1,
-    options: [
-      { en: "They very lively.", pron: "dey VEri LAYVli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'lively' (neşeli/hayat dolu) '-ly' ile bitmesine rağmen bir sıfattır; 'are' olmadan yüklem olamaz." },
-      { en: "They are very lively.", pron: "dey aar VEri LAYVli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "They do very lively.", pron: "dey duu VEri LAYVli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'lively' fiil değil sıfattır; 'do' yardımcı fiiliyle kullanılmaz." },
-      { en: "They dance and laugh together.", pron: "dey dens end laaf təGEdır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Birlikte dans eder ve gülerler' (fiil/eylem) yapısıdır; 'are' kullanılmaz." },
-      { en: "They were very lively.", pron: "dey vöör VEri LAYVli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki enerjilerini ('çok neşeli') bildirdiği için geçmiş zaman ('were') yanlıştır." }
-    ],
-    expTR: "'lively' (neşeli/hayat dolu) '-ly' ekiyle biten bir sıfattır ve 'are' ile kullanılır.",
-    expEN: "'Lively' is an adjective (despite ending in '-ly'), so 'are' is mandatory in a nominal state sentence.",
-    expUA: "«Lively» (життєра&#769;дісні) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «are»."
   },
   {
     level: "A1",
@@ -21168,26 +20690,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Bring' is an action verb taking '-s' without 'is', whereas 'are united' is a nominal state sentence.",
     expUA: "«Bring» (об'є&#769;днувати/прино&#769;сити) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 93 (1113 - 1124) ===
-  {
-    level: "A1",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "Onlar çok neşeli.",
-    ua: "Вони&#769; ду&#769;же ра&#769;дісні.",
-    uaPron: "voNI DUje RAdisni",
-    correctIndex: 1,
-    options: [
-      { en: "They very happy.", pron: "dey VEri HEpi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'happy' (mutlu/neşeli) bir sıfattır; İngilizcede 'are' olmadan tek başına yüklem olamaz." },
-      { en: "They are very happy.", pron: "dey aar VEri HEpi", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "They do very happy.", pron: "dey duu VEri HEpi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'happy' fiil değil sıfattır; 'do' yardımcı fiiliyle kullanılmaz." },
-      { en: "They smile at everyone.", pron: "dey smayl et EVrivan", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Herkese gülümserler' (fiil/eylem) yapısıdır; 'smile' fiil olduğu için 'are' almaz." },
-      { en: "They were very happy.", pron: "dey vöör VEri HEpi", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki ruh hallerini ('çok neşeli') bildirdiği için geçmiş zaman ('were') yanlıştır." }
-    ],
-    expTR: "'happy' (mutlu/neşeli) bir sıfat olduğu için isim/durum cümlesi kuralına göre 'are' ile kullanılır.",
-    expEN: "'Happy' is an adjective, so 'are' is mandatory in a nominal state sentence.",
-    expUA: "«Happy» (ра&#769;дісні) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «are»."
-  },
   {
     level: "A1",
     sentenceType: "VERBAL",
@@ -21397,7 +20899,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Connect' is an action verb taking '-s' without 'is', whereas 'are closer' is a nominal state sentence.",
     expUA: "«Connect» (об'є&#769;днувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 94 (1125 - 1136) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -21473,25 +20974,6 @@ const NV_QUESTION_BANK = [
     expTR: "'need' (ihtiyaç duymak) soyut bir eylem fiilidir; 'are' almadan doğrudan özneyle kullanılır.",
     expEN: "'Need' is a stative verb used directly without 'are'.",
     expUA: "«Need» (потребува&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
-  },
-  {
-    level: "A2",
-    sentenceType: "NOMINAL",
-    category: "İsim/Durum (BE)",
-    tr: "Bu oda çok aydınlık.",
-    ua: "Ця кімна&#769;та ду&#769;же світла&#769;.",
-    uaPron: "tsya kimNAta DUje svitLA",
-    correctIndex: 2,
-    options: [
-      { en: "This room very bright.", pron: "dis ruum VEri BRAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' (aydınlık/parlak) bir sıfattır; 'is' yardımcı fiili olmadan kullanılamaz." },
-      { en: "Sunlight enters through this window.", pron: "SANlayt ENtırz thruu dis VİNdou", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Güneş ışığı bu pencereden giriyor' (fiil/eylem) yapısıdır; 'enter' fiil olduğu için 'is' almaz." },
-      { en: "This room is very bright.", pron: "dis ruum iz VEri BRAYT", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
-      { en: "This room does very bright.", pron: "dis ruum daz VEri BRAYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'bright' fiil değil sıfattır; 'does' yardımcı fiiliyle kurulmaz." },
-      { en: "This room was very bright.", pron: "dis ruum vaz VEri BRAYT", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle odanın şu anki durumunu ('çok aydınlık') bildirdiği için geçmiş zaman ('was') yanlıştır." }
-    ],
-    expTR: "'bright' (aydınlık/parlak) bir sıfattır; isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
-    expEN: "'Bright' is an adjective, so 'is' is mandatory in a nominal state sentence.",
-    expUA: "«Bright» (світла&#769;) — прикме&#769;тник, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
   },
   {
     level: "A2",
@@ -21626,7 +21108,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Give' is an action verb taking '-s' with 'this song' without 'is'.",
     expUA: "«Give» (дарува&#769;ти/дава&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 95 (1137 - 1148) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -21855,7 +21336,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Brighten' is an action verb taking '-s' with 'a small smile' without 'is'.",
     expUA: "«Brighten» (роби&#769;ти світлі&#769;шим) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 96 (1149 - 1160) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -21874,25 +21354,6 @@ const NV_QUESTION_BANK = [
     expTR: "'caring' (şefkatli) burada sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
     expEN: "'Caring' functions as an adjective here, so 'is' is mandatory in a nominal state sentence.",
     expUA: "«Caring» (ла&#769;гідна) тут є прикме&#769;тником, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
-  {
-    level: "A1",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO)",
-    tr: "Her akşam kitap okuruz.",
-    ua: "Ми чита&#769;ємо кни&#769;ги щове&#769;чора.",
-    uaPron: "mı çıTAyemo KNİhı şçoVEçora",
-    correctIndex: 3,
-    options: [
-      { en: "We are read books every evening.", pron: "vii aar riid buks EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'read' (okumak) bir eylem fiilidir; önüne 'are' yardımcı fiili gelmez." },
-      { en: "Our books are on the shelf.", pron: "aur buks aar on dı şelf", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Kitaplarımız raftadır' (isim/yer) yapısıdır; yer bildirdiği için 'are' ile kurulur." },
-      { en: "We do read books every evening.", pron: "vii duu riid buks EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
-      { en: "We read books every evening.", pron: "vii riid buks EVri İİVning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "We read books yesterday evening.", pron: "vii red buks YESTırdey İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel akşam alışkanlığını ('her akşam okuruz') bildirdiği için geçmiş zaman yanlıştır." }
-    ],
-    expTR: "'read' (okumak) hareket bildiren bir fiildir; geniş zamanda 'are' almadan doğrudan özneyle kullanılır.",
-    expEN: "'Read' is an action verb used directly in the present simple without 'are'.",
-    expUA: "«Read» (чита&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «are»."
   },
   {
     level: "A1",
@@ -22084,7 +21545,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Build' is an action verb taking '-s' with 'sharing' without 'is'.",
     expUA: "«Build» (формува&#769;ти/будува&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 97 (1161 - 1172) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -22313,7 +21773,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Strengthen' is an action verb taking '-s' with 'empathy' without 'is'.",
     expUA: "«Strengthen» (змі&#769;цнювати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 98 (1173 - 1184) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -22542,7 +22001,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Unite' is an action verb taking '-s' with 'tolerance' without 'is'.",
     expUA: "«Unite» (об'є&#769;днувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 99 (1185 - 1196) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -22771,7 +22229,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Protect' is an action verb taking '-s' with 'solidarity' without 'is'.",
     expUA: "«Protect» (захища&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 100 (1197 - 1208) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -23000,7 +22457,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Develop' is an action verb taking '-s' with 'volunteer service' without 'is'.",
     expUA: "«Develop» (розвива&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 101 (1209 - 1220) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -23229,7 +22685,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Make' is an action verb taking '-s' with 'cooperation' without 'is'.",
     expUA: "«Make» (роби&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 102 (1221 - 1232) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -23458,7 +22913,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Add' is an action verb taking '-s' with 'volunteer work' without 'is'.",
     expUA: "«Add» (додава&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 103 (1233 - 1244) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -23687,7 +23141,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Bring' is an action verb taking '-s' with 'volunteering' without 'is'.",
     expUA: "«Bring» (збли&#769;жувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 104 (1245 - 1256) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -23916,7 +23369,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Help' is an action verb taking '-s' with 'volunteering' without 'is'.",
     expUA: "«Help» (допомага&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 105 (1257 - 1268) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -24145,7 +23597,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Reinforce' is an action verb taking '-s' with 'solidarity' without 'is'.",
     expUA: "«Reinforce» (змі&#769;цнювати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 106 (1269 - 1280) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -24374,7 +23825,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Create' is an action verb used in its base form with the plural subject 'efforts' without 'are'.",
     expUA: "«Create» (ство&#769;рювати) — дієсло&#769;во ді&#769;ї без «are» у початко&#769;вій фо&#769;рмі з множино&#769;ю."
   },
-// === EK PAKET 107 (1281 - 1292) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -24603,7 +24053,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Give' is an action verb taking '-s' with 'sincere support' without 'is'.",
     expUA: "«Give» (дава&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 108 (1293 - 1304) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -24832,7 +24281,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Lift' is an action verb taking '-s' with 'a kind word' without 'is'.",
     expUA: "«Lift» (підніма&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 109 (1305 - 1316) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -25061,7 +24509,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Bring' is an action verb taking '-s' with 'voluntary solidarity' without 'is'.",
     expUA: "«Bring» (прино&#769;сити) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 110 (1317 - 1328) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -25290,7 +24737,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Lighten' is an action verb taking '-s' with 'volunteer support' without 'is'.",
     expUA: "«Lighten» (поле&#769;гшувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 111 (1329 - 1340) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -25519,7 +24965,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Multiply' is an action verb taking '-ies' with 'shared joy' without 'is'.",
     expUA: "«Multiply» (примно&#769;жувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-ies»."
   },
-// === EK PAKET 112 (1341 - 1352) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -25748,7 +25193,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Bring' is an action verb taking '-s' with 'a small act of kindness' without 'is'.",
     expUA: "«Bring» (дарува&#769;ти/прино&#769;сити) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 113 (1353 - 1364) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -25977,7 +25421,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Inspire' is an action verb taking '-s' with 'kindness' without 'is'.",
     expUA: "«Inspire» (вселя&#769;ти/надиха&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 114 (1365 - 1376) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -26206,7 +25649,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Melt' is an action verb taking '-s' with 'a sincere smile' without 'is'.",
     expUA: "«Melt» (топи&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 115 (1377 - 1388) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -26435,7 +25877,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Strengthen' is an action verb taking '-s' with 'helpfulness' without 'is'.",
     expUA: "«Strengthen» (змі&#769;цнювати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 116 (1389 - 1400) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -26664,7 +26105,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Relieve' is an action verb taking '-s' with 'a heartfelt thank-you' without 'is'.",
     expUA: "«Relieve» (поле&#769;гшувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 117 (1401 - 1412) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -26893,7 +26333,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Keep' is an action verb taking '-s' with 'shared kindness' without 'is'.",
     expUA: "«Keep» (підтри&#769;мувати/зберіга&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 118 (1413 - 1424) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -27122,7 +26561,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Make' is an action verb taking '-s' with 'mutual solidarity' without 'is'.",
     expUA: "«Make» (роби&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 119 (1425 - 1436) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -27351,7 +26789,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Increase' is an action verb taking '-s' with 'voluntary cooperation' without 'is'.",
     expUA: "«Increase» (підви&#769;щувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 120 (1437 - 1448) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -27580,7 +27017,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Reduce' is an action verb taking '-s' with 'a sincere smile' without 'is'.",
     expUA: "«Reduce» (зме&#769;ншувати) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 121 (1449 - 1460) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -27809,7 +27245,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Promote' is an action verb taking '-s' with 'mutual understanding' without 'is'.",
     expUA: "«Promote» (сприя&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 122 (1461 - 1472) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -28038,7 +27473,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Give' is an action verb taking '-s' with 'sincere support' without 'is'.",
     expUA: "«Give» (дарува&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 123 (1473 - 1484) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -28057,25 +27491,6 @@ const NV_QUESTION_BANK = [
     expTR: "'generous' ve 'friendly' sıfat olduğu için tekil özne ('Our local baker') ile 'is' kullanılarak kurulur.",
     expEN: "'Generous' and 'friendly' are adjectives, so 'is' is mandatory with the singular subject 'our local baker'.",
     expUA: "«Generous» і «friendly» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
-  {
-    level: "A1",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO)",
-    tr: "Her sabah balkondaki kuşlara su koyarım.",
-    ua: "Я ста&#769;влю во&#769;ду для пта&#769;хів на балко&#769;ні щора&#769;нку.",
-    uaPron: "ya STAVlyu VOdu dlya PTAhiv na balKOni şçoRANku",
-    correctIndex: 3,
-    options: [
-      { en: "I am put water for the birds on the balcony every morning.", pron: "ay em put VOOtır foor dı bördz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'put' (koymak) bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
-      { en: "Fresh water is on the balcony every morning.", pron: "freş VOOtır iz on dı BELkıni EVri MOORning", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah balkonda taze su vardır' (isim/yer) yapısıdır; yer bildirdiği için 'is' ile kurulur." },
-      { en: "I do put water for the birds on the balcony every morning.", pron: "ay duu put VOOtır foor dı bördz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
-      { en: "I put water for the birds on the balcony every morning.", pron: "ay put VOOtır foor dı bördz on dı BELkıni EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "I put water for the birds yesterday morning.", pron: "ay put VOOtır foor dı bördz YESTırdey MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('her sabah koyarım') bildirdiği için geçmiş zaman ifadesi yanlıştır." }
-    ],
-    expTR: "'put' (koymak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
-    expEN: "'Put' is an action verb used directly in the present simple without 'am'.",
-    expUA: "«Put» (ста&#769;вити) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
   },
   {
     level: "A1",
@@ -28133,25 +27548,6 @@ const NV_QUESTION_BANK = [
     expTR: "'green' ve 'peaceful' sıfat olduğu için isim/durum cümlesi kuralına göre 'is' ile kullanılır.",
     expEN: "'Green' and 'peaceful' are adjectives, so 'is' is mandatory in a nominal state sentence.",
     expUA: "«Green» і «peaceful» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
-  {
-    level: "A2",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO - Soru)",
-    tr: "Hafta sonları yaşlı komşularına kitap okur musun?",
-    ua: "Ти чита&#769;єш книжки&#769; свої&#769;м лі&#769;тнім сусі&#769;дам на вихідни&#769;х?",
-    uaPron: "tı çıTAyeş knıjKI svoYİM LİTnim suSİdam na vıhidNIH",
-    correctIndex: 1,
-    options: [
-      { en: "Are you read books to your elderly neighbors on weekends?", pron: "aar yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'read' (okumak) bir eylem fiilidir; geniş zaman sorusu 'Are' ile değil 'Do' ile yapılır." },
-      { en: "Do you read books to your elderly neighbors on weekends?", pron: "duu yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "Are your elderly neighbors happy on weekends?", pron: "aar yoor ELdırli NEYbırz HEpi on VİİKendz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yaşlı komşuların hafta sonları mutlu mu?' (isim/durum) yapısıdır; 'happy' sıfat olduğu için 'Are' ile kurulur." },
-      { en: "You read books to your elderly neighbors on weekends?", pron: "yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede fiil cümlelerinde soru oluşturmak için cümle başına 'Do' yardımcı fiili getirilmelidir." },
-      { en: "Did you read books to your elderly neighbors on weekends?", pron: "did yuu riid buks tuu yoor ELdırli NEYbırz on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel hafta sonu alışkanlığını ('okur musun') sorduğu için geçmiş zaman ('Did') yanlıştır." }
-    ],
-    expTR: "'read' (okumak) bir eylem fiilidir; geniş zamanda soru sorarken 'Are' değil 'Do' kullanılır.",
-    expEN: "'Read' is an action verb requiring 'Do' in present simple questions, unlike the adjective 'happy'.",
-    expUA: "«Read» (чита&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; питан&#769;ня ста&#769;виться через «Do», на відмі&#769;ну від прикме&#769;тника «happy»."
   },
   {
     level: "A2",
@@ -28267,7 +27663,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Give' is an action verb taking '-s' with 'sincere help' without 'is'.",
     expUA: "«Give» (дава&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 124 (1485 - 1496) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -28496,7 +27891,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Give' is an action verb taking '-s' with 'volunteer support' without 'is'.",
     expUA: "«Give» (дарува&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
   },
-// === EK PAKET 125 (1497 - 1500) ===
   {
     level: "A1",
     sentenceType: "NOMINAL",
@@ -28515,25 +27909,6 @@ const NV_QUESTION_BANK = [
     expTR: "'patient' ve 'friendly' sıfat olduğu için tekil özne ('Our local librarian') ile 'is' kullanılarak kurulur.",
     expEN: "'Patient' and 'friendly' are adjectives, so 'is' is mandatory with the singular subject 'our local librarian'.",
     expUA: "«Patient» і «friendly» — прикме&#769;тники, тому&#769; в іменно&#769;му ре&#769;ченні обов'язко&#769;во вжива&#769;ється «is»."
-  },
-  {
-    level: "A1",
-    sentenceType: "VERBAL",
-    category: "Fiil/Eylem (DO)",
-    tr: "Her sabah balkondaki çiçekleri sularım.",
-    ua: "Я полива&#769;ю кві&#769;ти на балко&#769;ні щора&#769;нку.",
-    uaPron: "ya polıVAyu KVİtı na balKOni şçoRANku",
-    correctIndex: 3,
-    options: [
-      { en: "I am water the flowers on the balcony every morning.", pron: "ay em VOOtır dı FLAUırz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'water' burada 'sulamak' anlamında bir eylem fiilidir; önüne 'am' yardımcı fiili gelmez." },
-      { en: "The flowers on the balcony are fresh every morning.", pron: "dı FLAUırz on dı BELkıni aar freş EVri MOORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Balkondaki çiçekler her sabah tazedir' (isim/durum) yapısıdır; 'fresh' sıfat olduğu için 'are' ile kurulur." },
-      { en: "I do water the flowers on the balcony every morning.", pron: "ay duu VOOtır dı FLAUırz on dı BELkıni EVri MOORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Standart olumlu geniş zaman cümlesinde 'do' yardımcı fiili kullanılmaz." },
-      { en: "I water the flowers on the balcony every morning.", pron: "ay VOOtır dı FLAUırz on dı BELkıni EVri MOORning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-      { en: "I watered the flowers on the balcony every morning.", pron: "ay VOOtırd dı FLAUırz on dı BELkıni EVri MOORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle genel sabah alışkanlığını ('sularım') bildirdiği için geçmiş zaman (-ed) yanlıştır." }
-    ],
-    expTR: "'water' (sulamak) hareket bildiren bir fiildir; geniş zamanda 'am' almadan doğrudan özneyle kullanılır.",
-    expEN: "'Water' is an action verb used directly in the present simple without 'am'.",
-    expUA: "«Water» (полива&#769;ти) — дієсло&#769;во ді&#769;ї, тому&#769; вжива&#769;ється без «am»."
   },
   {
     level: "A1",
@@ -28573,7 +27948,6 @@ const NV_QUESTION_BANK = [
     expEN: "'Trust' is a stative verb used directly without 'are'.",
     expUA: "«Trust» (довіря&#769;ти) — дієсло&#769;во ста&#769;ну, яке&#769; вжива&#769;ється без «are»."
   },
-// === TAMAMLAMA PAKETİ (1501 - 1504: A2 +1, B1 +3) ===
   {
     level: "A2",
     sentenceType: "NOMINAL",
@@ -28649,6 +28023,563 @@ const NV_QUESTION_BANK = [
     expTR: "'give' (vermek) bir eylem fiilidir; tekil özne ('A sincere thank-you') ile 'is' almadan '-s' takısıyla çekimlenir.",
     expEN: "'Give' is an action verb taking '-s' with 'a sincere thank-you' without 'is'.",
     expUA: "«Give» (дарува&#769;ти) — дієсло&#769;во ді&#769;ї без «is» із закінченням «-s»."
-  }
+  },
+// === EK PAKET 126: TAMAMLAMA PAKETİ (1476 - 1504 | 16 A1 + 9 A2 + 4 B1) ===
 
-  ];
+  // --- A1 SEVİYESİ (16 SORU: 1476 - 1491) ---
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Meslek (BE)",
+    tr: "Amcam deneyimli bir itfaiyecidir.",
+    ua: "Мій дя́дько — до́свідчений поже́жник.",
+    uaPron: "miy DYADko DOsvidçenıy poJEJnık",
+    correctIndex: 1,
+    options: [
+      { en: "My uncle an experienced firefighter.", pron: "may ANkıl en iksPİriınst FAYırfaytır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede meslek ve kimlik bildirilirken 'is' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "My uncle is an experienced firefighter.", pron: "may ANkıl iz en iksPİriınst FAYırfaytır", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "My uncle does an experienced firefighter.", pron: "may ANkıl daz en iksPİriınst FAYırfaytır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Firefighter' (itfaiyeci) bir isimdir; eylem olmadığı için 'does' kullanılmaz." },
+      { en: "My uncle was an experienced firefighter.", pron: "may ANkıl vaz en iksPİriınst FAYırfaytır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Cümle şu anki mesleği bildiriyor; 'was' geçmiş zaman ('idi') anlamı verir." },
+      { en: "My uncle rescues people from fires.", pron: "may ANkıl RESkyuuz Pİİpıl from FAYırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Amcam insanları yangınlardan kurtarır' (Fiil/eylem) yapısıdır." }
+    ],
+    expTR: "Meslek ve kimlik bildiren isim cümlelerinde tekil özne ('My uncle') için 'is' zorunludur.",
+    expEN: "Nominal sentences stating profession or identity require 'is' with a singular subject.",
+    expUA: "В іменних реченнях, що вказують на професію, вживається 'is'."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Fırıncı her sabah taze ekmek pişirir.",
+    ua: "Пе́кар щора́нку пече́ сві́жий хліб.",
+    uaPron: "PEkar şçoRANku peÇE SVİjıy hlib",
+    correctIndex: 2,
+    options: [
+      { en: "The baker is bake fresh bread every morning.", pron: "dı BEYkır iz beyk freş bred EVri MORNing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Bake' (pişirmek) bir eylem fiilidir; geniş zamanda önüne 'is' gelmez." },
+      { en: "The baker bake fresh bread every morning.", pron: "dı BEYkır beyk freş bred EVri MORNing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne ('The baker') ile geniş zamanda fiil '-s' takısı ('bakes') almalıdır." },
+      { en: "The baker bakes fresh bread every morning.", pron: "dı BEYkır beyks freş bred EVri MORNing", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "The baker baked fresh bread every morning.", pron: "dı BEYkır beykt freş bred EVri MORNing", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Her sabah' düzenli alışkanlık bildirir; 'baked' geçmiş zaman çekimidir." },
+      { en: "The baker is in the bakery every morning.", pron: "dı BEYkır iz in dı BEYkıri EVri MORNing", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Fırıncı her sabah fırındadır' (İsim/yer) yapısıdır." }
+    ],
+    expTR: "'Pişirmek' (bake) bir eylem fiilidir; 'is' kullanılmaz, tekil özneyle '-s' takısı alır.",
+    expEN: "'Bake' is an action verb; 'is' is not used, and third-person singular takes '-s'.",
+    expUA: "'Bake' — це дієслово дії, тому 'is' не вживається, а в 3-й особі однини додається '-s'."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Anahtarlar mutfak masasının üzerinde.",
+    ua: "Ключі́ на ку́хонному столі́.",
+    uaPron: "klyuÇİ na KUhonnomu stoLİ",
+    correctIndex: 0,
+    options: [
+      { en: "The keys are on the kitchen table.", pron: "dı kiiz aar on dı KİÇın TEYbıl", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The keys on the kitchen table.", pron: "dı kiiz on dı KİÇın TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede yer bildirilirken 'are' yardımcı fiili olmadan cümle kurulamaz." },
+      { en: "The keys is on the kitchen table.", pron: "dı kiiz iz on dı KİÇın TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The keys' (anahtarlar) çoğul olduğu için 'is' değil 'are' kullanılır." },
+      { en: "The keys do on the kitchen table.", pron: "dı kiiz duu on dı KİÇın TEYbıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Cümlede eylem yoktur; yer bildiren isim cümlesinde 'do' kullanılmaz." },
+      { en: "The keys lie on the kitchen table.", pron: "dı kiiz lay on dı KİÇın TEYbıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Anahtarlar mutfak masasının üzerinde durur/yatar' (Fiil) yapısıdır." }
+    ],
+    expTR: "Çoğul nesnelerin ('The keys') yerini bildirirken 'are' yardımcı fiili zorunludur.",
+    expEN: "Stating the location of plural objects ('The keys') requires 'are'.",
+    expUA: "Для вказівки місця розташування предметів у множині обов'язково вживається 'are'."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "Kardeşim sabahları çay içmez.",
+    ua: "Мій брат не п’є чай ура́нці.",
+    uaPron: "miy brat ne pye çay uRANtsi",
+    correctIndex: 3,
+    options: [
+      { en: "My brother is not drink tea in the mornings.", pron: "may BRADır iz nat drink tii in dı MORNingz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Drink' (içmek) eylem fiilidir; olumsuz yaparken 'is not' kullanılmaz." },
+      { en: "My brother not drinks tea in the mornings.", pron: "may BRADır nat drinks tii in dı MORNingz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Fiil cümlelerinde olumsuzluk tek başına 'not' ile değil 'does not' ile yapılır." },
+      { en: "My brother do not drink tea in the mornings.", pron: "may BRADır duu nat drink tii in dı MORNingz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My brother' tekil özne olduğu için 'do not' yerine 'does not' kullanılır." },
+      { en: "My brother does not drink tea in the mornings.", pron: "may BRADır daz nat drink tii in dı MORNingz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "My brother is not fond of tea in the mornings.", pron: "may BRADır iz nat fond ov tii in dı MORNingz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Kardeşim sabahları çaya düşkün değildir' (İsim/durum) yapısıdır." }
+    ],
+    expTR: "'İçmek' (drink) bir eylemdir; tekil öznede olumsuz cümle 'does not drink' ile kurulur.",
+    expEN: "'Drink' is an action verb; negative sentences with a singular subject use 'does not drink'.",
+    expUA: "'Drink' — це дієслово дії; заперечення в 3-й особі однини утворюється за допомогою 'does not'."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu çorba biraz tuzlu.",
+    ua: "Цей суп тро́хи соло́ний.",
+    uaPron: "tsey sup TROhı soLOnıy",
+    correctIndex: 4,
+    options: [
+      { en: "This soup a little salty.", pron: "dis suup e Lİtıl SOLti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Salty' (tuzlu) sıfattır; İngilizcede 'is' olmadan yüklem olamaz." },
+      { en: "This soup does a little salty.", pron: "dis suup daz e Lİtıl SOLti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Cümlede eylem yoktur; sıfat cümlelerinde 'does' kullanılmaz." },
+      { en: "This soup are a little salty.", pron: "dis suup aar e Lİtıl SOLti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This soup' tekil olduğu için 'are' değil 'is' kullanılır." },
+      { en: "This soup tastes a little salty.", pron: "dis suup teysts e Lİtıl SOLti", tag: "Fiil/Duyu", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Bu çorbanın tadı biraz tuzlu geliyor' (Duyu fiili) yapısıdır." },
+      { en: "This soup is a little salty.", pron: "dis suup iz e Lİtıl SOLti", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'Tuzlu' (salty) bir sıfat ve durum bildirdiği için tekil öznede 'is' zorunludur.",
+    expEN: "'Salty' is an adjective describing state, so 'is' is required with a singular subject.",
+    expUA: "'Salty' — це прикметник, тому в іменному реченні обов'язково вживається 'is'."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soru)",
+    tr: "Komşuların büyük bir köpeğe mi sahip?",
+    ua: "У твої́х сусі́дів є вели́кий соба́ка?",
+    uaPron: "u tvoYİH suSİdiv ye veLIkıy soBAka",
+    correctIndex: 1,
+    options: [
+      { en: "Are your neighbors have a big dog?", pron: "aar yoor NEYbırz hev e big dog", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Have' (sahip olmak) fiiliyle geniş zamanda soru sorarken 'Are' kullanılmaz." },
+      { en: "Do your neighbors have a big dog?", pron: "duu yoor NEYbırz hev e big dog", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Does your neighbors have a big dog?", pron: "daz yoor NEYbırz hev e big dog", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Your neighbors' (komşuların) çoğul olduğu için 'Does' değil 'Do' kullanılır." },
+      { en: "Your neighbors have a big dog?", pron: "yoor NEYbırz hev e big dog", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizce soru cümlelerinde cümle başına yardımcı fiil ('Do') getirilmelidir." },
+      { en: "Is there a big dog in your neighbors' yard?", pron: "iz deer e big dog in yoor NEYbırz yard", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Komşularının bahçesinde büyük bir köpek var mı?' (İsim/yer) yapısıdır." }
+    ],
+    expTR: "Çoğul öznelerde ('your neighbors') 'sahip olmak' (have) fiiliyle soru 'Do' ile sorulur.",
+    expEN: "Questions with 'have' and a plural subject ('your neighbors') are formed with 'Do'.",
+    expUA: "Питальне речення з дієсловом 'have' у множині утворюється за допомогою 'Do'."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE)",
+    tr: "Dün hava açık ve güneşliydi.",
+    ua: "Учо́ра пого́да була́ я́сною та со́нячною.",
+    uaPron: "uÇOra poHOda buLA YASnoyu ta SOnyaçnoyu",
+    correctIndex: 2,
+    options: [
+      { en: "The weather did clear and sunny yesterday.", pron: "dı WEDır did kliir end SAni YESTırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Clear' ve 'sunny' sıfattır; geçmiş zaman durum cümlesinde 'did' kullanılmaz." },
+      { en: "The weather is clear and sunny yesterday.", pron: "dı WEDır iz kliir end SAni YESTırdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Yesterday' (dün) geçmiş zaman belirtir; 'is' yerine 'was' kullanılmalıdır." },
+      { en: "The weather was clear and sunny yesterday.", pron: "dı WEDır vaz kliir end SAni YESTırdey", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The weather were clear and sunny yesterday.", pron: "dı WEDır vöör kliir end SAni YESTırdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The weather' tekil özne olduğu için 'were' değil 'was' kullanılır." },
+      { en: "The sun shone brightly all day yesterday.", pron: "dı san şoun BRAYTli ool dey YESTırdey", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dün bütün gün güneş parlak bir şekilde parladı' (Fiil/geçmiş) yapısıdır." }
+    ],
+    expTR: "Geçmişteki hava durumunu ('açık ve güneşliydi') anlatırken tekil öznede 'was' kullanılır.",
+    expEN: "Describing past weather states with a singular subject requires 'was'.",
+    expUA: "Для опису погоди в минулому часі в однині вживається 'was'."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Geçmiş (DO)",
+    tr: "Geçen hafta sonu eski bir arkadaşımı ziyaret ettim.",
+    ua: "Мину́лих вихідни́х я відві́дав ста́рого дру́га.",
+    uaPron: "mıNULıh vıhidNIH ya vidVİdav STAroho DRUha",
+    correctIndex: 0,
+    options: [
+      { en: "I visited an old friend last weekend.", pron: "ay VİZitıd en ould frend lest VİİKend", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I was visit an old friend last weekend.", pron: "ay vaz VİZit en ould frend lest VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Visit' (ziyaret etmek) eylem fiilidir; geçmiş zamanda önüne 'was' gelmez." },
+      { en: "I visit an old friend last weekend.", pron: "ay VİZit en ould frend lest VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Last weekend' (geçen hafta sonu) geçmiş zaman olduğu için fiil '-ed' ('visited') almalıdır." },
+      { en: "I did visited an old friend last weekend.", pron: "ay did VİZitıd en ould frend lest VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu geçmiş zaman cümlesinde 'did' ve '-ed' aynı anda kullanılmaz." },
+      { en: "I was at an old friend's house last weekend.", pron: "ay vaz et en ould frendz haus lest VİİKend", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Geçen hafta sonu eski bir arkadaşımın evindeydim' (İsim/yer) yapısıdır." }
+    ],
+    expTR: "'Ziyaret etmek' (visit) bir eylem fiilidir; geçmiş zaman olumluda doğrudan 'visited' kullanılır.",
+    expEN: "'Visit' is an action verb; affirmative past simple uses 'visited' directly without 'was'.",
+    expUA: "'Visit' — дієслово дії; у стверджувальному минулому часі вживається 'visited' без 'was'."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Olumsuz)",
+    tr: "Bu yeni ayakkabılar hiç rahat değil.",
+    ua: "Це нове́ взуття́ зо́всім не зручне́.",
+    uaPron: "tse noVE vzutTYA ZOVsim ne zruçNE",
+    correctIndex: 3,
+    options: [
+      { en: "These new shoes do not comfortable at all.", pron: "diiz nyuu şuuz duu nat KAMFırtıbıl et ool", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Comfortable' (rahat) bir sıfattır; olumsuz yaparken 'do not' kullanılmaz." },
+      { en: "These new shoes is not comfortable at all.", pron: "diiz nyuu şuuz iz nat KAMFırtıbıl et ool", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'These new shoes' çoğul olduğu için 'is not' değil 'are not' kullanılır." },
+      { en: "These new shoes not comfortable at all.", pron: "diiz nyuu şuuz nat KAMFırtıbıl et ool", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede yardımcı fiil ('are') olmadan olumsuz sıfat cümlesi kurulamaz." },
+      { en: "These new shoes are not comfortable at all.", pron: "diiz nyuu şuuz aar nat KAMFırtıbıl et ool", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "These new shoes hurt my feet.", pron: "diiz nyuu şuuz hört may fiit", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Bu yeni ayakkabılar ayaklarımı acıtıyor' (Fiil/eylem) yapısıdır." }
+    ],
+    expTR: "'Rahat değil' bir sıfat durumudur; çoğul özne ('These new shoes') ile 'are not' kullanılır.",
+    expEN: "'Not comfortable' describes a state; plural subjects require 'are not'.",
+    expUA: "'Comfortable' — це прикметник, тому у множині вживається 'are not'."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Öğrenciler kütüphanede sessizce ders çalışır.",
+    ua: "Студе́нти ти́хо вча́ться в бібліоте́ці.",
+    uaPron: "stuDENtı TIho VÇATsya v biblioTEtsi",
+    correctIndex: 1,
+    options: [
+      { en: "The students are study quietly in the library.", pron: "dı STYUUDınts aar STAdi KWAYıtli in dı LAYbreri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Study' (ders çalışmak) fiiliyle geniş zamanda 'are' kullanılmaz." },
+      { en: "The students study quietly in the library.", pron: "dı STYUUDınts STAdi KWAYıtli in dı LAYbreri", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "The students studies quietly in the library.", pron: "dı STYUUDınts STAdiz KWAYıtli in dı LAYbreri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The students' çoğul olduğu için fiil '-s' takısı almaz, yalın ('study') kalır." },
+      { en: "The students do quietly in the library.", pron: "dı STYUUDınts duu KWAYıtli in dı LAYbreri", tag: "Anlam Hatası", tagClass: "kt-trap", whyNotTR: "Ana fiil ('study') eksik bırakılmış; cümle anlamsız kalmıştır." },
+      { en: "The students are quiet in the library.", pron: "dı STYUUDınts aar KWAYıt in dı LAYbreri", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Öğrenciler kütüphanede sessizdir' (İsim/durum) yapısıdır." }
+    ],
+    expTR: "'Ders çalışmak' (study) eylem fiilidir; çoğul özneyle 'are' olmadan yalın kullanılır.",
+    expEN: "'Study' is an action verb; with a plural subject it is used directly without 'are'.",
+    expUA: "'Study' — це дієслово дії; у множині воно вживається без 'are'."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Soru)",
+    tr: "Toplantı için hazır mısınız?",
+    ua: "Ви гото́ві до зу́стрічі?",
+    uaPron: "vı hoTOvi do ZUstriçi",
+    correctIndex: 4,
+    options: [
+      { en: "Do you ready for the meeting?", pron: "duu yuu REdi for dı Mİİting", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Ready' (hazır) bir sıfattır; soru sorarken 'Do' değil 'Are' kullanılır." },
+      { en: "You are ready for the meeting?", pron: "yuu aar REdi for dı Mİİting", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Soru cümlesinde 'Are' yardımcı fiili özneden ('you') önce gelmelidir." },
+      { en: "Is you ready for the meeting?", pron: "iz yuu REdi for dı Mİİting", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'You' öznesi ile 'Is' değil her zaman 'Are' kullanılır." },
+      { en: "Do you prepare for the meeting?", pron: "duu yuu priPEER for dı Mİİting", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Toplantıya hazırlanır mısınız?' (Fiil/eylem) yapısıdır." },
+      { en: "Are you ready for the meeting?", pron: "aar yuu REdi for dı Mİİting", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" }
+    ],
+    expTR: "'Hazır' (ready) bir sıfattır; 'you' öznesiyle soru cümlesi 'Are you ready' şeklinde kurulur.",
+    expEN: "'Ready' is an adjective; questions with 'you' are formed with 'Are you ready'.",
+    expUA: "'Ready' — це прикметник, тому питання утворюється за допомогою 'Are you ready'."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Bu kelimenin anlamını biliyorum.",
+    ua: "Я зна́ю зна́чення цьо́го сло́ва.",
+    uaPron: "ya ZNAyu ZNAçennya TSYOho SLOva",
+    correctIndex: 2,
+    options: [
+      { en: "I am know the meaning of this word.", pron: "ay em nou dı Mİİning ov dis vörd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Know' (bilmek) bir fiildir; önüne kesinlikle 'am' getirilmez." },
+      { en: "I knows the meaning of this word.", pron: "ay nouz dı Mİİning ov dis vörd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'I' öznesi ile fiil '-s' takısı almaz, yalın ('know') kullanılır." },
+      { en: "I know the meaning of this word.", pron: "ay nou dı Mİİning ov dis vörd", tag: "Fiil/Duyu", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "I do knowing the meaning of this word.", pron: "ay duu NOUing dı Mİİning ov dis vörd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Know' soyut durum fiilidir; '-ing' takısı ve 'do' ile bu şekilde kullanılmaz." },
+      { en: "The meaning of this word is clear to me.", pron: "dı Mİİning ov dis vörd iz kliir tuu mii", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Bu kelimenin anlamı benim için açık' (İsim/durum) yapısıdır." }
+    ],
+    expTR: "'Bilmek' (know) soyut bir eylem fiilidir; İngilizcede 'am' olmadan doğrudan 'I know' denir.",
+    expEN: "'Know' is a stative verb; in English it is used directly as 'I know' without 'am'.",
+    expUA: "'Know' — дієслово стану; в англійській мові вживається без 'am' ('I know')."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Yer (BE)",
+    tr: "Postane bankanın hemen yanında.",
+    ua: "Пошто́ве відді́лення по́руч із ба́нком.",
+    uaPron: "poşTOve vidDİlennya POruç iz BANkom",
+    correctIndex: 0,
+    options: [
+      { en: "The post office is right next to the bank.", pron: "dı poust Ofis iz rayt nekst tuu dı benk", tag: "İsim/Yer", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The post office right next to the bank.", pron: "dı poust Ofis rayt nekst tuu dı benk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yer bildiren cümlede 'is' yardımcı fiili eksik bırakılamaz." },
+      { en: "The post office does right next to the bank.", pron: "dı poust Ofis daz rayt nekst tuu dı benk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Cümlede eylem yoktur; yer bildiren isim cümlesinde 'does' kullanılmaz." },
+      { en: "The post office are right next to the bank.", pron: "dı poust Ofis aar rayt nekst tuu dı benk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The post office' tekil özne olduğu için 'are' değil 'is' kullanılır." },
+      { en: "The post office opens right next to the bank.", pron: "dı poust Ofis OUpınz rayt nekst tuu dı benk", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Postane bankanın hemen yanında açılır' (Fiil/eylem) yapısıdır." }
+    ],
+    expTR: "Bir binanın konumunu ('yanında') bildirirken tekil öznede 'is' yardımcı fiili zorunludur.",
+    expEN: "Stating the location of a building requires 'is' with a singular subject.",
+    expUA: "Для вказівки місцезнаходження будівлі в однині обов'язково вживається 'is'."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Her akşam yatmadan önce dişlerimizi fırçalarız.",
+    ua: "Щове́чора пе́ред сном ми чи́стимо зу́би.",
+    uaPron: "şçoVEçora PEred snom mı ÇIStımo ZUbı",
+    correctIndex: 3,
+    options: [
+      { en: "We are brush our teeth before bed every evening.", pron: "vii aar braş aur tiit biFOR bed EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Brush' (fırçalamak) eylem fiilidir; geniş zamanda önüne 'are' gelmez." },
+      { en: "We brushes our teeth before bed every evening.", pron: "vii BRAŞız aur tiit biFOR bed EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul özne olduğu için fiil '-es' takısı almaz, yalın ('brush') kalır." },
+      { en: "We brushed our teeth before bed every evening.", pron: "vii braşt aur tiit biFOR bed EVri İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Her akşam' düzenli alışkanlıktır; 'brushed' geçmiş zaman çekimidir." },
+      { en: "We brush our teeth before bed every evening.", pron: "vii braş aur tiit biFOR bed EVri İİVning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Our teeth are clean before bed every evening.", pron: "aur tiit aar kliin biFOR bed EVri İİVning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her akşam yatmadan önce dişlerimiz temizdir' (İsim/durum) yapısıdır." }
+    ],
+    expTR: "'Fırçalamak' (brush) bir eylemdir; 'We' öznesiyle 'are' olmadan yalın kullanılır.",
+    expEN: "'Brush' is an action verb; with 'We' it is used directly without 'are'.",
+    expUA: "'Brush' — це дієслово дії; із займенником 'We' воно вживається без 'are'."
+  },
+  {
+    level: "A1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu kutu boş değil, kitaplarla dolu.",
+    ua: "Ця коро́бка не поро́жня, вона́ по́вна книг.",
+    uaPron: "tsya koROBka ne poROJnya voNA POVna knıh",
+    correctIndex: 1,
+    options: [
+      { en: "This box does not empty, it full of books.", pron: "dis baks daz nat EMPti it ful ov buks", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Empty' ve 'full' sıfattır; 'does not' ile değil 'is not' ve 'is' ile kurulur." },
+      { en: "This box is not empty, it is full of books.", pron: "dis baks iz nat EMPti it iz ful ov buks", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "This box not empty, it is full of books.", pron: "dis baks nat EMPti it iz ful ov buks", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İlk kısımda 'is' yardımcı fiili eksik bırakılmıştır." },
+      { en: "This box are not empty, it are full of books.", pron: "dis baks aar nat EMPti it aar ful ov buks", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This box' ve 'it' tekil olduğu için 'are' değil 'is' kullanılır." },
+      { en: "This box holds many heavy books.", pron: "dis baks houldz MEni HEvi buks", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Bu kutu birçok ağır kitap alır/taşır' (Fiil/eylem) yapısıdır." }
+    ],
+    expTR: "'Boş' (empty) ve 'dolu' (full) sıfat oldukları için her iki kısımda da 'is' zorunludur.",
+    expEN: "Both 'empty' and 'full' are adjectives, requiring 'is' in both clauses.",
+    expUA: "'Empty' і 'full' — прикметники, тому в обох частинах речення вживається 'is'."
+  },
+  {
+    level: "A1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Olumsuz)",
+    tr: "Köpeğimiz yabancılara havlamaz.",
+    ua: "Наш соба́ка не га́вкає на незнайо́мців.",
+    uaPron: "naş soBAka ne HAVkaye na neznaYOMtsiv",
+    correctIndex: 2,
+    options: [
+      { en: "Our dog is not bark at strangers.", pron: "aur dog iz nat bark et STREYNcırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Bark' (havlamak) eylem fiilidir; olumsuz yaparken 'is not' kullanılmaz." },
+      { en: "Our dog not barks at strangers.", pron: "aur dog nat barks et STREYNcırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem fiillerinde olumsuzluk 'does not + yalın fiil' ile kurulur." },
+      { en: "Our dog does not bark at strangers.", pron: "aur dog daz nat bark et STREYNcırz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Our dog do not bark at strangers.", pron: "aur dog duu nat bark et STREYNcırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our dog' tekil özne olduğu için 'do not' değil 'does not' kullanılır." },
+      { en: "Our dog is friendly with strangers.", pron: "aur dog iz FRENDli vit STREYNcırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Köpeğimiz yabancılara karşı dost canlısıdır' (İsim/durum) yapısıdır." }
+    ],
+    expTR: "'Havlamak' (bark) bir eylem fiilidir; tekil öznede olumsuz cümle 'does not bark' ile kurulur.",
+    expEN: "'Bark' is an action verb; negative sentences with a singular subject use 'does not bark'.",
+    expUA: "'Bark' — дієслово дії; заперечення в однині утворюється через 'does not bark'."
+  },
+
+  // --- A2 SEVİYESİ (9 SORU: 1492 - 1500) ---
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE)",
+    tr: "Bu dar sokak geceleyin çok karanlık oluyor.",
+    ua: "Ця вузька́ ву́лиця вночі́ ду́же те́мна.",
+    uaPron: "tsya vuzKA VUlıtsya vnoÇİ DUje TEMna",
+    correctIndex: 1,
+    options: [
+      { en: "This narrow street does very dark at night.", pron: "dis NErou striit daz VEri dark et nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Dark' (karanlık) sıfattır; durum cümlesinde 'does' kullanılmaz." },
+      { en: "This narrow street is very dark at night.", pron: "dis NErou striit iz VEri dark et nayt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "This narrow street very dark at night.", pron: "dis NErou striit VEri dark et nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede 'is' yardımcı fiili olmadan sıfat yüklem olamaz." },
+      { en: "This narrow street were very dark at night.", pron: "dis NErou striit vöör VEri dark et nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This narrow street' tekildir ve cümle genel bir durumu anlatır; 'is' gerekir." },
+      { en: "Streetlights turn off in this narrow street at night.", pron: "STRİİTlayts törn of in dis NErou striit et nayt", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Geceleyin bu dar sokakta sokak lambaları kapanır' (Fiil/eylem) yapısıdır." }
+    ],
+    expTR: "Türkçede 'karanlık oluyor' diye çevrilse de sokağın niteliğini ('karanlık') bildirdiği için 'is' kullanılır.",
+    expEN: "Describing the state of the street ('dark') requires 'is' in English.",
+    expUA: "Оскільки йдеться про ознаку вулиці ('темна'), в англійській мові вживається 'is'."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Bu çanta ağır değil, sadece üç kitap içeriyor.",
+    ua: "Ця су́мка не важка́, вона́ мі́стить лише́ три кни́ги.",
+    uaPron: "tsya SUMka ne vajKA voNA MİStıt lıŞE trı KNIhı",
+    correctIndex: 3,
+    options: [
+      { en: "This bag is not heavy, it is contain only three books.", pron: "dis beg iz nat HEvi it iz kınTEYN OUNli trii buks", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Contain' (içermek) soyut bir fiildir; önüne 'is' gelmez, tekil öznede '-s' ('contains') alır." },
+      { en: "This bag does not heavy, it contains only three books.", pron: "dis beg daz nat HEvi it kınTEYNZ OUNli trii buks", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İlk kısımda 'heavy' sıfat olduğu için 'does not' değil 'is not' kullanılmalıdır." },
+      { en: "This bag is not heavy, it contain only three books.", pron: "dis beg iz nat HEvi it kınTEYN OUNli trii buks", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İkinci kısımda 'it' öznesiyle fiil '-s' takısı ('contains') almalıdır." },
+      { en: "This bag is not heavy, it contains only three books.", pron: "dis beg iz nat HEvi it kınTEYNZ OUNli trii buks", tag: "İsim + Fiil", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "This bag is not heavy, only three books are inside.", pron: "dis beg iz nat HEvi OUNli trii buks aar inSAYD", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Bu çanta ağır değil, içinde sadece üç kitap var' (Tamamen isim cümlesi) yapısıdır." }
+    ],
+    expTR: "İlk cümle sıfat olduğu için 'is not heavy', ikinci cümle fiil olduğu için 'contains' kullanılır.",
+    expEN: "The first clause uses 'is not' with an adjective ('heavy'), while the second uses the verb 'contains'.",
+    expUA: "Перша частина містить прикметник ('is not heavy'), а друга — дієслово ('contains')."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Geçmiş (BE - Soru)",
+    tr: "Dün geceki konser kalabalık mıydı?",
+    ua: "Конце́рт мину́лої но́чі був багатолю́дним?",
+    uaPron: "konTSERT mıNUloї NOçi buv bahatoLYUDnım",
+    correctIndex: 0,
+    options: [
+      { en: "Was the concert crowded last night?", pron: "vaz dı KANsırt KRAUdıd lest nayt", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Did the concert crowded last night?", pron: "did dı KANsırt KRAUdıd lest nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Crowded' (kalabalık) bir sıfattır; geçmiş zaman sıfat sorusunda 'Did' değil 'Was' kullanılır." },
+      { en: "Were the concert crowded last night?", pron: "vöör dı KANsırt KRAUdıd lest nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The concert' tekil olduğu için 'Were' değil 'Was' kullanılır." },
+      { en: "Is the concert crowded last night?", pron: "iz dı KANsırt KRAUdıd lest nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Last night' (dün gece) geçmiş zaman olduğu için 'Is' yerine 'Was' gerekir." },
+      { en: "Did many people attend the concert last night?", pron: "did MEni Pİİpıl ıTEND dı KANsırt lest nayt", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Dün gece konsere çok kişi katıldı mı?' (Fiil/geçmiş) yapısıdır." }
+    ],
+    expTR: "'Kalabalık mıydı?' sorusu geçmişteki bir durumu ('crowded') sorduğu için 'Was' ile başlar.",
+    expEN: "Asking about a past state ('crowded') with a singular subject starts with 'Was'.",
+    expUA: "Питання про стан у минулому часі ('crowded') в однині починається з 'Was'."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Geçmiş (DO - Olumsuz)",
+    tr: "Yolcular fırtına yüzünden zamanında varamadı.",
+    ua: "Пасажи́ри не прибули́ вча́сно че́рез шторм.",
+    uaPron: "pasaJIrı ne prıbuLI VÇASno ÇErez ştorm",
+    correctIndex: 4,
+    options: [
+      { en: "The passengers were not arrive on time due to the storm.", pron: "dı PESıncırz vöör nat ıRAYV on taym dyuu tuu dı storm", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Arrive' (varmak) bir eylem fiilidir; geçmiş zaman olumsuzda 'were not' kullanılmaz." },
+      { en: "The passengers did not arrived on time due to the storm.", pron: "dı PESıncırz did nat ıRAYVD on taym dyuu tuu dı storm", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Did not' yardımcı fiilinden sonra gelen fiil '-ed' almaz, yalın ('arrive') kalır." },
+      { en: "The passengers do not arrive on time due to the storm.", pron: "dı PESıncırz duu nat ıRAYV on taym dyuu tuu dı storm", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Olay geçmişte gerçekleştiği için 'do not' yerine 'did not' kullanılmalıdır." },
+      { en: "The passengers were late because of the storm.", pron: "dı PESıncırz vöör leyt biKOZ ov dı storm", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yolcular fırtına yüzünden geç kaldı' (İsim/durum) yapısıdır." },
+      { en: "The passengers did not arrive on time due to the storm.", pron: "dı PESıncırz did nat ıRAYV on taym dyuu tuu dı storm", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "" }
+    ],
+    expTR: "'Varmak' (arrive) bir eylem fiilidir; geçmiş zamanda olumsuzluk 'did not arrive' ile yapılır.",
+    expEN: "'Arrive' is an action verb; past simple negation uses 'did not arrive' instead of 'were not'.",
+    expUA: "'Arrive' — дієслово дії; заперечення в минулому часі утворюється через 'did not arrive'."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Edilgen Durum)",
+    tr: "Müzenin giriş kapısı tadilat nedeniyle kapalı.",
+    ua: "Вхідні́ две́рі музе́ю зачи́нені че́рез ремо́нт.",
+    uaPron: "vhidNİ DVErı muZEyu zaÇIneni ÇErez reMONT",
+    correctIndex: 2,
+    options: [
+      { en: "The entrance gate of the museum closed for renovation.", pron: "dı ENtrıns geyt ov dı myuuZİım klouzd for renıVEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kapının şu anki durumunu ('kapalı') bildirirken 'is' yardımcı fiili eksik bırakılamaz." },
+      { en: "The entrance gate of the museum does closed for renovation.", pron: "dı ENtrıns geyt ov dı myuuZİım daz klouzd for renıVEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Durum bildiren sıfat/edilgen yapılarda 'does' kullanılmaz." },
+      { en: "The entrance gate of the museum is closed for renovation.", pron: "dı ENtrıns geyt ov dı myuuZİım iz klouzd for renıVEYşın", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The entrance gate of the museum are closed for renovation.", pron: "dı ENtrıns geyt ov dı myuuZİım aar klouzd for renıVEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Özne ('The entrance gate') tekil olduğu için 'are' değil 'is' kullanılır." },
+      { en: "Workers are repairing the museum's entrance gate.", pron: "VÖRkırz aar riPEERing dı myuuZİımz ENtrıns geyt", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'İşçiler müzenin giriş kapısını onarıyor' (Fiil/eylem) yapısıdır." }
+    ],
+    expTR: "Kapının kapalı olma durumunu ('closed') belirtirken tekil özneyle 'is closed' kullanılır.",
+    expEN: "Describing the current state of the gate ('closed') requires 'is closed'.",
+    expUA: "Для опису стану воріт ('closed') в однині вживається 'is closed'."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO)",
+    tr: "Bu cihaz çok fazla elektrik harcamaz.",
+    ua: "Цей при́стрій не спожива́є багато електроене́ргії.",
+    uaPron: "tsey PRIstriy ne spojiVAye baHAto elektroenerHİyi",
+    correctIndex: 1,
+    options: [
+      { en: "This device is not consume much electricity.", pron: "dis diVAYS iz nat kınSUUM maç ilekTRİsiti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Consume' (tüketmek/harcamak) eylem fiilidir; olumsuzda 'is not' kullanılmaz." },
+      { en: "This device does not consume much electricity.", pron: "dis diVAYS daz nat kınSUUM maç ilekTRİsiti", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "This device does not consumes much electricity.", pron: "dis diVAYS daz nat kınSUUMZ maç ilekTRİsiti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Does not' kullanıldığında ana fiildeki '-s' takısı düşer, 'consume' yalın kalır." },
+      { en: "This device do not consume much electricity.", pron: "dis diVAYS duu nat kınSUUM maç ilekTRİsiti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'This device' tekil özne olduğu için 'do not' yerine 'does not' kullanılır." },
+      { en: "This device is energy-efficient.", pron: "dis diVAYS iz ENırci iFİşınt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Bu cihaz enerji tasarrufludur' (İsim/durum) yapısıdır." }
+    ],
+    expTR: "'Harcamak/tüketmek' (consume) bir eylem fiilidir; tekil öznede 'does not consume' kullanılır.",
+    expEN: "'Consume' is an action verb; negative sentences with a singular subject use 'does not consume'.",
+    expUA: "'Consume' — дієслово дії; заперечення в однині утворюється через 'does not consume'."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "Gelecek Zaman Köprüsü (will be vs. will)",
+    tr: "Yarın öğleden sonra ofiste olacağım.",
+    ua: "За́втра пі́сля обі́ду я бу́ду в о́фісі.",
+    uaPron: "ZAVtra PİSlya oBİdu ya BUdu v Ofisi",
+    correctIndex: 3,
+    options: [
+      { en: "I will at the office tomorrow afternoon.", pron: "ay vil et dı Ofis tuMOrou eftırNUUN", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Will' tek başına yer bildirmez; gelecekte isim/yer cümlesi için 'will be' şarttır." },
+      { en: "I am be at the office tomorrow afternoon.", pron: "ay em bii et dı Ofis tuMOrou eftırNUUN", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gelecek zaman 'am be' ile değil 'will be' ile kurulur." },
+      { en: "I will work at the office tomorrow afternoon.", pron: "ay vil vörk et dı Ofis tuMOrou eftırNUUN", tag: "Fiil/Gelecek", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Yarın öğleden sonra ofiste çalışacağım' (Fiil/gelecek) yapısıdır." },
+      { en: "I will be at the office tomorrow afternoon.", pron: "ay vil bii et dı Ofis tuMOrou eftırNUUN", tag: "İsim/Gelecek", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "I was at the office tomorrow afternoon.", pron: "ay vaz et dı Ofis tuMOrou eftırNUUN", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Tomorrow' (yarın) gelecek zamandır; 'was' geçmiş zaman yardımcı fiilidir." }
+    ],
+    expTR: "Gelecek zamanda bir yerde bulunmayı ('olacağım') ifade ederken 'will be' zorunludur.",
+    expEN: "Expressing future location ('will be at...') requires 'will be', not 'will' alone.",
+    expUA: "Для вираження майбутнього місцезнаходження ('буду') обов'язково вживається 'will be'."
+  },
+  {
+    level: "A2",
+    sentenceType: "VERBAL",
+    category: "Fiil/Geçmiş (DO - Soru)",
+    tr: "Dün akşamki haberi duydun mu?",
+    ua: "Ти чув учо́рашні нови́ни?",
+    uaPron: "tı çuv uÇOraşni noVInı",
+    correctIndex: 0,
+    options: [
+      { en: "Did you hear the news last night?", pron: "did yuu hiir dı nyuuz lest nayt", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "Were you hear the news last night?", pron: "vöör yuu hiir dı nyuuz lest nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Hear' (duymak) bir fiildir; geçmiş zaman sorusunda 'Were' değil 'Did' kullanılır." },
+      { en: "Did you heard the news last night?", pron: "did yuu hörd dı nyuuz lest nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Did' yardımcı fiili kullanıldığında ana fiil 2. hale ('heard') geçmez, yalın ('hear') kalır." },
+      { en: "Do you hear the news last night?", pron: "duu yuu hiir dı nyuuz lest nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'Last night' (dün gece) geçmiş zaman olduğu için 'Do' yerine 'Did' gerekir." },
+      { en: "Were you aware of the news last night?", pron: "vöör yuu ıVEER ov dı nyuuz lest nayt", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Dün akşamki haberden haberdar mıydın?' (İsim/durum) yapısıdır." }
+    ],
+    expTR: "'Duymak' (hear) bir fiildir; geçmiş zaman sorusu 'Did you + yalın fiil (hear)' ile kurulur.",
+    expEN: "'Hear' is a verb; past simple questions use 'Did you + base verb (hear)'.",
+    expUA: "'Hear' — це дієслово; питання в минулому часі утворюється за допомогою 'Did you hear'."
+  },
+  {
+    level: "A2",
+    sentenceType: "NOMINAL",
+    category: "Çift Yapılı Cümle (BE + DO)",
+    tr: "Hava dondurucu ama rüzgar esmiyor.",
+    ua: "Пого́да моро́зна, але́ ві́тер не дме.",
+    uaPron: "poHOda moROZna aLE Vİter ne dme",
+    correctIndex: 2,
+    options: [
+      { en: "The weather does freezing, but the wind is not blow.", pron: "dı WEDır daz FRİİzing bat dı vind iz nat blou", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki yapı ters kurulmuş: 'freezing' sıfat olduğu için 'is', 'blow' fiil olduğu için 'does not' gerekir." },
+      { en: "The weather freezing, but the wind does not blow.", pron: "dı WEDır FRİİzing bat dı vind daz nat blou", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İlk kısımda 'is' yardımcı fiili eksik bırakılmıştır." },
+      { en: "The weather is freezing, but the wind does not blow.", pron: "dı WEDır iz FRİİzing bat dı vind daz nat blou", tag: "İsim + Fiil", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The weather is freezing, but the wind not blows.", pron: "dı WEDır iz FRİİzing bat dı vind nat blouz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İkinci kısımda olumsuzluk 'not blows' ile değil 'does not blow' ile yapılır." },
+      { en: "The temperature drops, and a cold wind blows.", pron: "dı TEMPırıçır draps end e kould vind blouz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Sıcaklık düşer ve soğuk bir rüzgar eser' (Tamamen fiil cümlesi) yapısıdır." }
+    ],
+    expTR: "İlk kısım sıfat durumu ('is freezing'), ikinci kısım eylem ('does not blow') olduğu için iki yapı bir arada kullanılır.",
+    expEN: "The first clause describes a state ('is freezing'), while the second expresses an action ('does not blow').",
+    expUA: "Перша частина описує стан ('is freezing'), а друга — дію ('does not blow')."
+  },
+
+  // --- B1 SEVİYESİ (4 SORU: 1501 - 1504) ---
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "İsim/Durum (BE - Soyut Durum)",
+    tr: "Bu belgelerin gizliliği şirketimiz için son derece önemlidir.",
+    ua: "Конфіденці́йність цих докуме́нтів є надзвича́йно важливою для на́шої компа́нії.",
+    uaPron: "konfidenTSİYnist tsıh dokuMENtiv ye nadzvıÇAYno vajLIvoyu dlya NAşoї komPAniyi",
+    correctIndex: 1,
+    options: [
+      { en: "The confidentiality of these documents are crucial for our company.", pron: "dı kanfidenşiEliti ov diiz DAKyumınts aar KRUUşıl for aur KAMPıni", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Asıl özne tekil olan 'The confidentiality' (gizlilik) kelimesidir; 'are' değil 'is' kullanılır." },
+      { en: "The confidentiality of these documents is crucial for our company.", pron: "dı kanfidenşiEliti ov diiz DAKyumınts iz KRUUşıl for aur KAMPıni", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "The confidentiality of these documents does crucial for our company.", pron: "dı kanfidenşiEliti ov diiz DAKyumınts daz KRUUşıl for aur KAMPıni", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Crucial' (son derece önemli) bir sıfattır; durum cümlesinde 'does' kullanılmaz." },
+      { en: "The confidentiality of these documents crucial for our company.", pron: "dı kanfidenşiEliti ov diiz DAKyumınts KRUUşıl for aur KAMPıni", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede 'is' yardımcı fiili olmadan sıfat yüklem olamaz." },
+      { en: "Our company strictly protects the confidentiality of these documents.", pron: "aur KAMPıni STRİKTli prıTEKTS dı kanfidenşiEliti ov diiz DAKyumınts", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Şirketimiz bu belgelerin gizliliğini sıkıca korur' (Fiil/eylem) yapısıdır." }
+    ],
+    expTR: "Cümlenin asıl öznesi tekil isim ('The confidentiality') ve yüklemi sıfat ('crucial') olduğu için 'is' kullanılır.",
+    expEN: "The head subject 'The confidentiality' is singular and 'crucial' is an adjective, requiring 'is'.",
+    expUA: "Головний підмет 'The confidentiality' в однині, а 'crucial' — прикметник, тому вживається 'is'."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Eylem (DO - Soyut Eylem)",
+    tr: "Yeni yönetim stratejisi tüm çalışanların iş birliğini gerektiriyor.",
+    ua: "Нова́ страте́гія управлі́ння вимага́є співпра́ці всіх працівникі́в.",
+    uaPron: "noVA straTEhiya upravLİNnya vımaHAye spivPRAtsi vsih pratsivnıKİV",
+    correctIndex: 3,
+    options: [
+      { en: "The new management strategy is require the cooperation of all employees.", pron: "dı nyuu MENıcmınt STREtıci iz riKWAYır dı kouapıREYşın ov ool emploYİİZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Require' (gerektirmek) soyut bir fiildir; önüne 'is' gelmez, tekil öznede '-s' ('requires') alır." },
+      { en: "The new management strategy require the cooperation of all employees.", pron: "dı nyuu MENıcmınt STREtıci riKWAYır dı kouapıREYşın ov ool emploYİİZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Strategy' tekil özne olduğu için geniş zamanda fiil '-s' takısı ('requires') almalıdır." },
+      { en: "The new management strategy is requiring the cooperation of all employees.", pron: "dı nyuu MENıcmınt STREtıci iz riKWAYıring dı kouapıREYşın ov ool emploYİİZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Require' soyut durum fiili olduğu için genelde '-ing' ile değil geniş zamanla kullanılır." },
+      { en: "The new management strategy requires the cooperation of all employees.", pron: "dı nyuu MENıcmınt STREtıci riKWAYırz dı kouapıREYşın ov ool emploYİİZ", tag: "Fiil/Duyu", tagClass: "kt-verbal", whyNotTR: "" },
+      { en: "The cooperation of all employees is essential for the new strategy.", pron: "dı kouapıREYşın ov ool emploYİİZ iz iSENşıl for dı nyuu STREtıci", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Tüm çalışanların iş birliği yeni strateji için gereklidir' (İsim/durum) yapısıdır." }
+    ],
+    expTR: "'Gerektirmek' (require) soyut bir eylem fiilidir; 'is' olmadan tekil öznede 'requires' şeklinde çekimlenir.",
+    expEN: "'Require' is a stative verb; it takes '-s' ('requires') with a singular subject without 'is'.",
+    expUA: "'Require' — дієслово стану; в однині вживається 'requires' без 'is'."
+  },
+  {
+    level: "B1",
+    sentenceType: "NOMINAL",
+    category: "Çift Yapılı Cümle (BE + DO)",
+    tr: "Talimatlar açık olsa da bazı katılımcılar kuralları anlamıyor.",
+    ua: "Хоча́ інстру́кції зрозумі́лі, де́які уча́сники не розумі́ють пра́вил.",
+    uaPron: "hoÇA inSTRUKtsiyi zrozuMİli DEyaki uÇASnıkı ne rozuMİyut PRAvıl",
+    correctIndex: 0,
+    options: [
+      { en: "Although the instructions are clear, some participants do not understand the rules.", pron: "olDOU dı inSTRAKşınz aar kliir sam parTİsıpınts duu nat andırSTEND dı ruulz", tag: "İsim + Fiil", tagClass: "kt-nominal", whyNotTR: "" },
+      { en: "Although the instructions do clear, some participants are not understand the rules.", pron: "olDOU dı inSTRAKşınz duu kliir sam parTİsıpınts aar nat andırSTEND dı ruulz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki yapı ters kullanılmış: 'clear' sıfat olduğu için 'are', 'understand' fiil olduğu için 'do not' gerekir." },
+      { en: "Although the instructions is clear, some participants does not understand the rules.", pron: "olDOU dı inSTRAKşınz iz kliir sam parTİsıpınts daz nat andırSTEND dı ruulz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Instructions' ve 'participants' çoğul olduğu için 'are' ve 'do not' kullanılmalıdır." },
+      { en: "Although the instructions clear, some participants do not understand the rules.", pron: "olDOU dı inSTRAKşınz kliir sam parTİsıpınts duu nat andırSTEND dı ruulz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İlk yan cümlede 'are' yardımcı fiili eksik bırakılmıştır." },
+      { en: "Some participants misinterpret the clear instructions.", pron: "sam parTİsıpınts misinTÖRprıt dı kliir inSTRAKşınz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "Bu seçenek 'Bazı katılımcılar açık talimatları yanlış yorumlar' (Tamamen fiil cümlesi) yapısıdır." }
+    ],
+    expTR: "İlk yan cümle sıfat durumu ('are clear'), ana cümle soyut fiil ('do not understand') yapısındadır.",
+    expEN: "The subordinate clause expresses a state ('are clear'), while the main clause uses a stative verb ('do not understand').",
+    expUA: "Підрядне речення виражає стан ('are clear'), а головне — дієслово ('do not understand')."
+  },
+  {
+    level: "B1",
+    sentenceType: "VERBAL",
+    category: "Fiil/Geçmiş (DO - Olumsuz)",
+    tr: "Komite bütçe kısıtlamaları nedeniyle teklifi onaylamadı.",
+    ua: "Коміте́т не схвали́в пропози́цію че́рез бюдже́тні обме́ження.",
+    uaPron: "komiTET ne shvaLIV propoZItsiyu ÇErez byudJETni obMEjennya",
+    correctIndex: 4,
+    options: [
+      { en: "The committee was not approve the proposal due to budget constraints.", pron: "dı kıMİti vaz nat ıPRUUV dı prıPOUzıl dyuu tuu BAcıt kınSTREYNTZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Approve' (onaylamak) bir eylem fiilidir; geçmiş zamanda 'was not' ile olumsuz yapılmaz." },
+      { en: "The committee did not approved the proposal due to budget constraints.", pron: "dı kıMİti did nat ıPRUUVD dı prıPOUzıl dyuu tuu BAcıt kınSTREYNTZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Did not' yardımcı fiilinden sonra gelen fiil '-d' almaz, yalın ('approve') kalır." },
+      { en: "The committee not approved the proposal due to budget constraints.", pron: "dı kıMİti nat ıPRUUVD dı prıPOUzıl dyuu tuu BAcıt kınSTREYNTZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İngilizcede geçmiş zaman olumsuz cümlesi 'did not + yalın fiil' ile kurulmalıdır." },
+      { en: "The proposal was unacceptable due to budget constraints.", pron: "dı prıPOUzıl vaz anıkSEPTıbıl dyuu tuu BAcıt kınSTREYNTZ", tag: "İsim/Geçmiş", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Bütçe kısıtlamaları nedeniyle teklif kabul edilemezdi' (İsim/durum) yapısıdır." },
+      { en: "The committee did not approve the proposal due to budget constraints.", pron: "dı kıMİti did nat ıPRUUV dı prıPOUzıl dyuu tuu BAcıt kınSTREYNTZ", tag: "Fiil/Geçmiş", tagClass: "kt-verbal", whyNotTR: "" }
+    ],
+    expTR: "'Onaylamak' (approve) bir eylem fiilidir; geçmiş zamanda olumsuzluk 'did not approve' ile kurulur.",
+    expEN: "'Approve' is an action verb; past simple negation requires 'did not approve'.",
+    expUA: "'Approve' — дієслово дії; заперечення в минулому часі утворюється через 'did not approve'."
+  }
+];
