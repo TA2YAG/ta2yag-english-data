@@ -3316,6 +3316,5788 @@
       expTR: "Çoğul özne (all train bridges) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked) + by' edilgen yapısı kullanılır.",
       expEN: "The plural subject 'all train bridges' receives the action, requiring 'are + V3 (checked) + by'.",
       expUA: "Підмет у множині «all train bridges» зазнає дії, тому вживається «are + V3 (checked) + by»."
+    },
+// ==================== A1 PAKET 3 (50 SORU) ====================
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Yolcular feribottan indikten sonra taksi durağını nerede buluyor?",
+      ua: "Де пасажи&#769;ри знахо&#769;дять стоя&#769;нку таксі&#769; пі&#769;сля ви&#769;ходу з поро&#769;ма?",
+      uaPron: "de pasaJIrı znaHOdyat stoYANku takSİ PİSlya VIhodu z poROma",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers find the taxi stand after getting off the ferry?", pron: "veer duu PEsıncırz faynd dı TEKsi stend EFtır GEting of dı FEri", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers find the taxi stand after getting off the ferry?", pron: "veer aar PEsıncırz faynd dı TEKsi stend EFtır GEting of dı FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers find the taxi stand after getting off the ferry?", pron: "veer daz PEsıncırz faynd dı TEKsi stend EFtır GEting of dı FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers find the taxi stand after getting off the ferry?", pron: "veer did PEsıncırz faynd dı TEKsi stend EFtır GEting of dı FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nerede buluyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where is the taxi stand found by passengers after getting off the ferry?", pron: "veer iz dı TEKsi stend faund bay PEsıncırz EFtır GEting of dı FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) sorudur; Türkçe cümle ise Etken yapıdadır." }
+      ],
+      expTR: "Çoğul özne (passengers) bulma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah tren garında yaşlı yolculara sıcak çay ikram edilir.",
+      ua: "Щора&#769;нку на залізни&#769;чному вокза&#769;лі лі&#769;тнім пасажи&#769;рам подаю&#769;ть гаря&#769;чий чай.",
+      uaPron: "şçoRANku na zalizNIÇnomu vokZAli LİTnim pasaJIram podaYUT haRYAçıy çay",
+      correctIndex: 0,
+      options: [
+        { en: "Hot tea is served to elderly passengers at the train station every morning.", pron: "hat tii iz söörvd tuu ELdırli PEsıncırz et dı treyn STEYşın EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Hot tea serves to elderly passengers at the train station every morning.", pron: "hat tii söörvz tuu ELdırli PEsıncırz et dı treyn STEYşın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çay kendi kendini ikram etmez; tekil özneyle 'is served' edilgen yapısı gerekir." },
+        { en: "Hot tea are served to elderly passengers at the train station every morning.", pron: "hat tii aar söörvd tuu ELdırli PEsıncırz et dı treyn STEYşın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Hot tea' sayılamayan tekil isim olduğu için 'are' yerine 'is' kullanılır." },
+        { en: "Hot tea was served to elderly passengers at the train station every morning.", pron: "hat tii vaz söörvd tuu ELdırli PEsıncırz et dı treyn STEYşın EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'was' yerine 'is' kullanılır." },
+        { en: "Station volunteers serve hot tea to elderly passengers every morning.", pron: "STEYşın valınTİRZ söörv hat tii tuu ELdırli PEsıncırz EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'istasyon gönüllüleri' yapılmıştır." }
+      ],
+      expTR: "Sayılamayan tekil isim olan 'hot tea' ikram edilme eyleminden etkilendiği için 'is + V3 (served)' edilgen yapısı kullanılır.",
+      expEN: "'Hot tea' is a singular uncountable subject receiving the action, requiring 'is + V3 (served)'.",
+      expUA: "«Hot tea» — незлічуваний підмет в однині, над яким виконується дія, тому вживається «is + V3 (served)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Komşun sabah sporundan sonra kahvaltıda ne yiyor?",
+      ua: "Що їсть твій сусі&#769;д на сніда&#769;нок пі&#769;сля ра&#769;нкового тренува&#769;ння?",
+      uaPron: "şço yist tviy suSİD na sniDAnok PİSlya RANkovoho trenuVANnya",
+      correctIndex: 0,
+      options: [
+        { en: "What does your neighbor eat for breakfast after his morning workout?", pron: "vat daz yoor NEYbır iit for BREKfıst EFtır hiz MORning VÖRKaut", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What is your neighbor eat for breakfast after his morning workout?", pron: "vat iz yoor NEYbır iit for BREKfıst EFtır hiz MORning VÖRKaut", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "What do your neighbor eat for breakfast after his morning workout?", pron: "vat duu yoor NEYbır iit for BREKfıst EFtır hiz MORning VÖRKaut", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your neighbor' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "What did your neighbor eat for breakfast after his morning workout?", pron: "vat did yoor NEYbır iit for BREKfıst EFtır hiz MORning VÖRKaut", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne yiyor) sorulduğu için 'did' yerine 'does' kullanılır." },
+        { en: "What is eaten for breakfast by your neighbor after his morning workout?", pron: "vat iz İİtın for BREKfıst bay yoor NEYbır EFtır hiz MORning VÖRKaut", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (your neighbor) yeme eylemini yaptığı için geniş zaman Etken soruda 'What + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'your neighbor' performs the action, use 'What + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «your neighbor», вживається «What + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Havaalanı otobüs durakları her gece ne zaman yıkanır?",
+      ua: "Коли&#769; щоно&#769;чі ми&#769;ють авто&#769;бусні зупи&#769;нки в аеропорту&#769;?",
+      uaPron: "koLI şçoNOçi MIyut avTObusni zuPINkı v aeroporTU",
+      correctIndex: 0,
+      options: [
+        { en: "When are the airport bus stops washed every night?", pron: "ven aar dı EİRport bas staps vaşt EVri nayt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "When do the airport bus stops washed every night?", pron: "ven duu dı EİRport bas staps vaşt EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "When are the airport bus stops wash every night?", pron: "ven aar dı EİRport bas staps vaş EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (washed) gelmelidir." },
+        { en: "When were the airport bus stops washed every night?", pron: "ven vöör dı EİRport bas staps vaşt EVri nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every night' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "When do cleaning teams wash the airport bus stops every night?", pron: "ven duu KLİİning tiimz vaş dı EİRport bas staps EVri nayt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'temizlik ekipleri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the airport bus stops) yıkanma eyleminden etkilendiği için 'When + are + özne + V3 (washed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the airport bus stops' receives the action, requiring 'When + are + subject + V3 (washed)'.",
+      expUA: "Підмет у множині «the airport bus stops» зазнає дії, тому вживається «When + are + підмет + V3 (washed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Dostluk (Etken)",
+      tr: "Annem her hafta sonu komşumuzun küçük kızına piyano çalmayı öğretir.",
+      ua: "Моя&#769; ма&#769;ма щовихідни&#769;х навча&#769;є мале&#769;ньку доньку&#769; на&#769;шого сусі&#769;да гра&#769;ти на піані&#769;но.",
+      uaPron: "moYA MAma şçovıhidNIH navÇAye maLENku donKU NAşoho suSİda HRAtı na piaNİno",
+      correctIndex: 0,
+      options: [
+        { en: "My mother teaches our neighbor's little daughter to play the piano every weekend.", pron: "may MADır Tİİçız aur NEYbırz Lİtıl DOOtır tuu pley dı piEnou EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My mother is taught our neighbor's little daughter to play the piano every weekend.", pron: "may MADır iz toot aur NEYbırz Lİtıl DOOtır tuu pley dı piEnou EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Annem öğreten (etken) kişidir; 'is taught' anlamı bozar." },
+        { en: "My mother teach our neighbor's little daughter to play the piano every weekend.", pron: "may MADır tiiç aur NEYbırz Lİtıl DOOtır tuu pley dı piEnou EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my mother) için fiile -es takısı (teaches) eklenir." },
+        { en: "My mother taught our neighbor's little daughter to play the piano every weekend.", pron: "may MADır toot aur NEYbırz Lİtıl DOOtır tuu pley dı piEnou EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'taught' yerine 'teaches' kullanılır." },
+        { en: "Our neighbor's little daughter is taught to play the piano by my mother every weekend.", pron: "aur NEYbırz Lİtıl DOOtır iz toot tuu pley dı piEnou bay may MADır EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'komşumuzun küçük kızı' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my mother) öğretme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'teaches' kullanılır.",
+      expEN: "Since the singular subject 'my mother' performs the action, use the active verb 'teaches'.",
+      expUA: "Оскільки дію виконує підмет в однині «my mother», вживається активне дієслово «teaches»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Sabah feribotunda can yelekleri koltukların altında neden saklanır?",
+      ua: "Чому&#769; на ра&#769;нковому поро&#769;мі рятува&#769;льні жиле&#769;ти зберіга&#769;ють під сиді&#769;ннями?",
+      uaPron: "çoMU na RANkovomu poROmi ryatuVALni jıLEtı zberiHAyut pid sıDİNnyamı",
+      correctIndex: 0,
+      options: [
+        { en: "Why are life jackets kept under the seats on the morning ferry?", pron: "vay aar layf CEkıts kept ANdır dı siits on dı MORning FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do life jackets kept under the seats on the morning ferry?", pron: "vay duu layf CEkıts kept ANdır dı siits on dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are life jackets keep under the seats on the morning ferry?", pron: "vay aar layf CEkıts kiip ANdır dı siits on dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (kept) gelmelidir." },
+        { en: "Why were life jackets kept under the seats on the morning ferry?", pron: "vay vöör layf CEkıts kept ANdır dı siits on dı MORning FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel düzen (neden saklanır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Why do ferry crews keep life jackets under the seats on the ferry?", pron: "vay duu FEri kruuz kiip layf CEkıts ANdır dı siits on dı FEri", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'feribot mürettebatı' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (life jackets) saklanma eyleminden etkilendiği için 'Why + are + özne + V3 (kept)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'life jackets' receives the action, requiring 'Why + are + subject + V3 (kept)'.",
+      expUA: "Підмет у множині «life jackets» зазнає дії, тому вживається «Why + are + підмет + V3 (kept)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Havaalanı çıkışında yaşlı yolculara taksi bulmada kim yardım ediyor?",
+      ua: "Хто допомага&#769;є лі&#769;тнім пасажи&#769;рам знайти&#769; таксі&#769; бі&#769;ля ви&#769;ходу з аеропо&#769;рту?",
+      uaPron: "hto dopomaHAye LİTnim pasaJIram znayTI takSİ Bİlya VIhodu z aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "Who helps elderly passengers find a taxi at the airport exit?", pron: "huu helps ELdırli PEsıncırz faynd ı TEKsi et dı EİRport EGzıt", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is help elderly passengers find a taxi at the airport exit?", pron: "huu iz help ELdırli PEsıncırz faynd ı TEKsi et dı EİRport EGzıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who help elderly passengers find a taxi at the airport exit?", pron: "huu help ELdırli PEsıncırz faynd ı TEKsi et dı EİRport EGzıt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (helps) eklenir." },
+        { en: "Who helped elderly passengers find a taxi at the airport exit?", pron: "huu helpt ELdırli PEsıncırz faynd ı TEKsi et dı EİRport EGzıt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (yardım ediyor) sorulduğu için 'helped' yerine 'helps' kullanılır." },
+        { en: "Who are elderly passengers helped by to find a taxi at the airport?", pron: "huu aar ELdırli PEsıncırz helpt bay tuu faynd ı TEKsi et dı EİRport", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'helps' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'helps'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «helps»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah spor salonunda temiz havlular giriş masasına bırakılır.",
+      ua: "Щора&#769;нку в спортза&#769;лі чи&#769;сті рушники&#769; кладу&#769;ть на стіл бі&#769;ля вхо&#769;ду.",
+      uaPron: "şçoRANku v sportZAli ÇISti ruşnıKI klaDUT na stil Bİlya VHOdu",
+      correctIndex: 0,
+      options: [
+        { en: "Clean towels are placed on the front desk at the gym every morning.", pron: "kliin TAUılz aar pleyst on dı frant desk et dı cim EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Clean towels place on the front desk at the gym every morning.", pron: "kliin TAUılz pleys on dı frant desk et dı cim EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Havlular kendi kendini bırakmaz; çoğul özneyle 'are placed' edilgen yapısı gerekir." },
+        { en: "Clean towels is placed on the front desk at the gym every morning.", pron: "kliin TAUılz iz pleyst on dı frant desk et dı cim EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Clean towels' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Clean towels were placed on the front desk at the gym every morning.", pron: "kliin TAUılz vöör pleyst on dı frant desk et dı cim EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Gym workers place clean towels on the front desk every morning.", pron: "cim VÖRkırz pleys kliin TAUılz on dı frant desk EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'spor salonu çalışanları' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (clean towels) bırakılma eyleminden etkilendiği için 'are + V3 (placed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'clean towels' receives the action, requiring 'are + V3 (placed)'.",
+      expUA: "Підмет у множині «clean towels» зазнає дії, тому вживається «are + V3 (placed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Arkadaşların hafta sonu şehir dışındaki göle trenle nasıl gidiyor?",
+      ua: "Як твої&#769; дру&#769;зі ї&#769;дуть по&#769;тягом до о&#769;зера за мі&#769;стом на вихідни&#769;х?",
+      uaPron: "yak tvoYİ DRUzi Yİdut POtyahom do Ozera za MİStom na vıhidNIH",
+      correctIndex: 0,
+      options: [
+        { en: "How do your friends go by train to the lake outside the city on weekends?", pron: "hau duu yoor frendz gou bay treyn tuu dı leyk autSAYD dı Sİti on VİİKendz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are your friends go by train to the lake outside the city on weekends?", pron: "hau aar yoor frendz gou bay treyn tuu dı leyk autSAYD dı Sİti on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does your friends go by train to the lake outside the city on weekends?", pron: "hau daz yoor frendz gou bay treyn tuu dı leyk autSAYD dı Sİti on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your friends' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did your friends go by train to the lake outside the city on weekends?", pron: "hau did yoor frendz gou bay treyn tuu dı leyk autSAYD dı Sİti on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'on weekends' geniş zaman alışkanlığı bildirir; 'did' yerine 'do' kullanılır." },
+        { en: "How is the lake outside the city reached by your friends on weekends?", pron: "hau iz dı leyk autSAYD dı Sİti riiçt bay yoor frendz on VİİKendz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (your friends) gitme eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'your friends' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «your friends», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların güvenliği için uçuş öncesinde hangi çantalar kontrol edilir?",
+      ua: "Які&#769; су&#769;мки перевіря&#769;ють пе&#769;ред польо&#769;том зара&#769;ди безпе&#769;ки пасажи&#769;рів?",
+      uaPron: "yaKİ SUMkı pereviRYAyut PEred poLYOtom zaRAdı bezPEkı pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which bags are checked before the flight for the safety of passengers?", pron: "viç begz aar çekt biFOR dı flayt for dı SEYFti av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which bags do checked before the flight for the safety of passengers?", pron: "viç begz duu çekt biFOR dı flayt for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which bags are check before the flight for the safety of passengers?", pron: "viç begz aar çek biFOR dı flayt for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (checked) gelmelidir." },
+        { en: "Which bags were checked before the flight for the safety of passengers?", pron: "viç begz vöör çekt biFOR dı flayt for dı SEYFti av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel kural (kontrol edilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which bags do security officers check before the flight for safety?", pron: "viç begz duu siKYUUrıti Ofısırz çek biFOR dı flayt for SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'güvenlik görevlileri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which bags) kontrol edilme eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which bags' receives the action, requiring 'Which + plural noun + are + V3 (checked)'.",
+      expUA: "Підмет у множині «which bags» зазнає дії, тому вживається «Which + іменник + are + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Günlük Nezaket ve Yardımlaşma (Etken)",
+      tr: "Minibüs şoförü yaşlı yolcular inerken kapıyı dikkatle açık tutar.",
+      ua: "Воді&#769;й маршру&#769;тки ува&#769;жно трима&#769;є две&#769;рі відчи&#769;неними, коли&#769; вихо&#769;дять лі&#769;тні пасажи&#769;ри.",
+      uaPron: "voDİY marŞRUTkı uVAjno trıMAye DVErı vidÇInenımı koLI vıHOdyat LİTni pasaJIrı",
+      correctIndex: 0,
+      options: [
+        { en: "The minibus driver carefully holds the door open when elderly passengers get off.", pron: "dı Mİnibas DRAYvır KEİRfuli houldz dı door OUpın ven ELdırli PEsıncırz get of", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The minibus driver is carefully held the door open when elderly passengers get off.", pron: "dı Mİnibas DRAYvır iz KEİRfuli held dı door OUpın ven ELdırli PEsıncırz get of", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför kapıyı tutan (etken) kişidir; 'is held' anlamı bozar." },
+        { en: "The minibus driver carefully hold the door open when elderly passengers get off.", pron: "dı Mİnibas DRAYvır KEİRfuli hould dı door OUpın ven ELdırli PEsıncırz get of", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (holds) eklenir." },
+        { en: "The minibus driver carefully held the door open when elderly passengers get off.", pron: "dı Mİnibas DRAYvır KEİRfuli held dı door OUpın ven ELdırli PEsıncırz get of", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (get off) olduğu için 'held' yerine 'holds' kullanılır." },
+        { en: "The door is carefully held open by the minibus driver when elderly passengers exit.", pron: "dı door iz KEİRfuli held OUpın bay dı Mİnibas DRAYvır ven ELdırli PEsıncırz EGzıt", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'kapı' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the minibus driver) kapıyı tutma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'holds' kullanılır.",
+      expEN: "Since the singular subject 'the minibus driver' performs the action, use the active verb 'holds'.",
+      expUA: "Оскільки дію виконує підмет в однині «the minibus driver», вживається активне дієслово «holds»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahat etmesi için tren biletleri internetten kolayca alınır.",
+      ua: "Для зру&#769;чності пасажи&#769;рів квитки&#769; на по&#769;тяг ле&#769;гко купу&#769;ють в інтерне&#769;ті.",
+      uaPron: "dlya ZRUÇnosti pasaJİriv kvıtKI na POtyah LEHko kuPUyut v interNEti",
+      correctIndex: 0,
+      options: [
+        { en: "Train tickets are easily bought online for the convenience of passengers.", pron: "treyn Tİkıts aar İİzıli boot onLAYN for dı kınVİİnyıns av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Train tickets easily buy online for the convenience of passengers.", pron: "treyn Tİkıts İİzıli bay onLAYN for dı kınVİİnyıns av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Biletler kendi kendini satın almaz; çoğul özneyle 'are bought' edilgen yapısı gerekir." },
+        { en: "Train tickets is easily bought online for the convenience of passengers.", pron: "treyn Tİkıts iz İİzıli boot onLAYN for dı kınVİİnyıns av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Train tickets' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Train tickets were easily bought online for the convenience of passengers.", pron: "treyn Tİkıts vöör İİzıli boot onLAYN for dı kınVİİnyıns av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (alınır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Passengers easily buy train tickets online for their convenience.", pron: "PEsıncırz İİzıli bay treyn Tİkıts onLAYN for deir kınVİİnyıns", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'yolcular' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (train tickets) satın alınma eyleminden etkilendiği için 'are + V3 (bought)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'train tickets' receives the action, requiring 'are + V3 (bought)'.",
+      expUA: "Підмет у множині «train tickets» зазнає дії, тому вживається «are + V3 (bought)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Spor salonundaki arkadaşların antrenmandan sonra sağlıklı meyve suyunu nereden alıyor?",
+      ua: "Де твої&#769; дру&#769;зі зі спортза&#769;лу купу&#769;ють кори&#769;сний сік пі&#769;сля тренува&#769;ння?",
+      uaPron: "de tvoYİ DRUzi zi sportZAlu kuPUyut koRIsnıy sik PİSlya trenuVANnya",
+      correctIndex: 0,
+      options: [
+        { en: "Where do your friends from the gym buy healthy juice after their workout?", pron: "veer duu yoor frendz fram dı cim bay HELthi cuus EFtır deir VÖRKaut", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are your friends from the gym buy healthy juice after their workout?", pron: "veer aar yoor frendz fram dı cim bay HELthi cuus EFtır deir VÖRKaut", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does your friends from the gym buy healthy juice after their workout?", pron: "veer daz yoor frendz fram dı cim bay HELthi cuus EFtır deir VÖRKaut", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your friends' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did your friends from the gym buy healthy juice after their workout?", pron: "veer did yoor frendz fram dı cim bay HELthi cuus EFtır deir VÖRKaut", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nereden alıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where is healthy juice bought by your friends after their gym workout?", pron: "veer iz HELthi cuus boot bay yoor frendz EFtır deir cim VÖRKaut", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (your friends) alma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'your friends' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «your friends», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Nesne Sorusu (Edilgen - What)",
+      tr: "Havaalanında uçuşu bekleyen çocuklara oyun alanında ne dağıtılır?",
+      ua: "Що роздаю&#769;ть ді&#769;тям в ігрово&#769;му куто&#769;чку в аеропорту&#769;, поки&#769; вони&#769; чека&#769;ють на рейс?",
+      uaPron: "şço rozdaYUT Dİtyam v ihroVOmu kuTOÇku v aeroporTU POkı voNI çeKAyut na reys",
+      correctIndex: 0,
+      options: [
+        { en: "What is given out to children in the play area at the airport while they wait for their flight?", pron: "vat iz Gİvın aut tuu ÇİLdrın in dı pley Eİriı et dı EİRport vayl dey veyt for deir flayt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What does given out to children in the play area at the airport while they wait for their flight?", pron: "vat daz Gİvın aut tuu ÇİLdrın in dı pley Eİriı et dı EİRport vayl dey veyt for deir flayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'does' değil 'is' yardımcı fiili kullanılır." },
+        { en: "What is give out to children in the play area at the airport while they wait for their flight?", pron: "vat iz giv aut tuu ÇİLdrın in dı pley Eİriı et dı EİRport vayl dey veyt for deir flayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'is' sonrasında fiilin 3. hâli (given out) gelmelidir." },
+        { en: "What was given out to children in the play area at the airport while they wait for their flight?", pron: "vat vaz Gİvın aut tuu ÇİLdrın in dı pley Eİriı et dı EİRport vayl dey veyt for deir flayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (wait) olduğu için 'was' yerine 'is' gerekir." },
+        { en: "What do airport staff give out to children in the play area before flights?", pron: "vat duu EİRport stef giv aut tuu ÇİLdrın in dı pley Eİriı biFOR flayts", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'havaalanı personeli' eklenmiştir." }
+      ],
+      expTR: "Özneyi soran edilgen 'What' sorularında tekil yapıyla 'What + is + V3 (given out)' kullanılır.",
+      expEN: "In passive 'What' questions, use the singular passive 'What + is + V3 (given out)'.",
+      expUA: "У пасивних питаннях зі словом «What» використовується форма однини «What + is + V3 (given out)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Komşuluk ve Yardımlaşma (Etken)",
+      tr: "Babam her kış sabahı yaşlı komşumuzun kapısının önündeki karı temizler.",
+      ua: "Мій та&#769;то щозимо&#769;вого ра&#769;нку розчища&#769;є сніг пе&#769;ред двери&#769;ма на&#769;шого лі&#769;тнього сусі&#769;да.",
+      uaPron: "miy TAto şçozıMOvoho RANku rozçıŞÇAye snih PEred dveRIma NAşoho LİTnyoho suSİda",
+      correctIndex: 0,
+      options: [
+        { en: "My father clears the snow in front of our elderly neighbor's door every winter morning.", pron: "may FADır kliirz dı snou in frant av aur ELdırli NEYbırz door EVri VİNtır MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My father is cleared the snow in front of our elderly neighbor's door every winter morning.", pron: "may FADır iz kliird dı snou in frant av aur ELdırli NEYbırz door EVri VİNtır MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Babam karı temizleyen (etken) kişidir; 'is cleared' anlamı bozar." },
+        { en: "My father clear the snow in front of our elderly neighbor's door every winter morning.", pron: "may FADır kliir dı snou in frant av aur ELdırli NEYbırz door EVri VİNtır MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my father) için fiile -s takısı (clears) eklenir." },
+        { en: "My father cleared the snow in front of our elderly neighbor's door every winter morning.", pron: "may FADır kliird dı snou in frant av aur ELdırli NEYbırz door EVri VİNtır MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every winter morning' geniş zaman alışkanlığı bildirir; 'cleared' yerine 'clears' kullanılır." },
+        { en: "The snow in front of our elderly neighbor's door is cleared by my father every winter morning.", pron: "dı snou in frant av aur ELdırli NEYbırz door iz kliird bay may FADır EVri VİNtır MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'kar' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my father) temizleme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'clears' kullanılır.",
+      expEN: "Since the singular subject 'my father' performs the action, use the active verb 'clears'.",
+      expUA: "Оскільки дію виконує підмет в однині «my father», вживається активне дієслово «clears»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Adadaki deniz fenerinin ışıkları akşamları saat kaçta yakılır?",
+      ua: "О ко&#769;трій годи&#769;ні вве&#769;чері вмика&#769;ють вогні&#769; маяка&#769; на о&#769;строві?",
+      uaPron: "o KOtriy hoDIni VVEçeri vmıKAyut vohNİ mayaKA na OStrovi",
+      correctIndex: 0,
+      options: [
+        { en: "What time are the lighthouse lights turned on in the evening on the island?", pron: "vat taym aar dı LAYThaus layts törnd on in dı İİVning on dı AYlınd", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What time do the lighthouse lights turned on in the evening on the island?", pron: "vat taym duu dı LAYThaus layts törnd on in dı İİVning on dı AYlınd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "What time are the lighthouse lights turn on in the evening on the island?", pron: "vat taym aar dı LAYThaus layts törn on in dı İİVning on dı AYlınd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (turned on) gelmelidir." },
+        { en: "What time were the lighthouse lights turned on in the evening on the island?", pron: "vat taym vöör dı LAYThaus layts törnd on in dı İİVning on dı AYlınd", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel düzen (yakılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "What time does the keeper turn on the lighthouse lights in the evening?", pron: "vat taym daz dı Kİİpır törn on dı LAYThaus layts in dı İİVning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'fener bekçisi' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the lighthouse lights) yakılma eyleminden etkilendiği için 'What time + are + özne + V3 (turned on)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the lighthouse lights' receives the action, requiring 'What time + are + subject + V3 (turned on)'.",
+      expUA: "Підмет у множині «the lighthouse lights» зазнає дії, тому вживається «What time + are + підмет + V3 (turned on)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Sabah feribotunda yaşlı yolculara koltuk bulmada kim yardımcı oluyor?",
+      ua: "Хто допомага&#769;є лі&#769;тнім пасажи&#769;рам знайти&#769; мі&#769;сце на ра&#769;нковому поро&#769;мі?",
+      uaPron: "hto dopomaHAye LİTnim pasaJIram znayTI MİStse na RANkovomu poROmi",
+      correctIndex: 0,
+      options: [
+        { en: "Who helps elderly passengers find a seat on the morning ferry?", pron: "huu helps ELdırli PEsıncırz faynd ı siit on dı MORning FEri", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is help elderly passengers find a seat on the morning ferry?", pron: "huu iz help ELdırli PEsıncırz faynd ı siit on dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who help elderly passengers find a seat on the morning ferry?", pron: "huu help ELdırli PEsıncırz faynd ı siit on dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (helps) eklenir." },
+        { en: "Who helped elderly passengers find a seat on the morning ferry?", pron: "huu helpt ELdırli PEsıncırz faynd ı siit on dı MORning FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (yardımcı oluyor) sorulduğu için 'helped' yerine 'helps' kullanılır." },
+        { en: "Who are elderly passengers helped by to find a seat on the ferry?", pron: "huu aar ELdırli PEsıncırz helpt bay tuu faynd ı siit on dı FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'helps' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'helps'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «helps»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı terminalinde yolculara ücretsiz şehir haritaları verilir.",
+      ua: "У терміна&#769;лі аеропо&#769;рту пасажи&#769;рам даю&#769;ть безкошто&#769;вні ма&#769;пи мі&#769;ста.",
+      uaPron: "u termiNAli aeroPORTu pasaJIram daYUT bezkoşTOVni MApı MİSta",
+      correctIndex: 0,
+      options: [
+        { en: "Free city maps are given to passengers at the airport terminal.", pron: "frii Sİti meps aar Gİvın tuu PEsıncırz et dı EİRport TÖRmınıl", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Free city maps give to passengers at the airport terminal.", pron: "frii Sİti meps giv tuu PEsıncırz et dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Haritalar kendi kendini vermez; çoğul özneyle 'are given' edilgen yapısı gerekir." },
+        { en: "Free city maps is given to passengers at the airport terminal.", pron: "frii Sİti meps iz Gİvın tuu PEsıncırz et dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Free city maps' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Free city maps were given to passengers at the airport terminal.", pron: "frii Sİti meps vöör Gİvın tuu PEsıncırz et dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel hizmet (verilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Information desks give free city maps to passengers at the airport.", pron: "infırMEYşın desks giv frii Sİti meps tuu PEsıncırz et dı EİRport", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'danışma masaları' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (free city maps) verilme eyleminden etkilendiği için 'are + V3 (given)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'free city maps' receives the action, requiring 'are + V3 (given)'.",
+      expUA: "Підмет у множині «free city maps» зазнає дії, тому вживається «are + V3 (given)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Öğrenciler sabahları yağmurlu havalarda okula minibüsle nasıl gidiyor?",
+      ua: "Як студе&#769;нти ї&#769;дуть маршру&#769;ткою до шко&#769;ли в дощову&#769; пого&#769;ду вра&#769;нці?",
+      uaPron: "yak stuDENtı Yİdut marŞRUTkoyu do ŞKOlI v doşçoVU poHOdu VRANtsi",
+      correctIndex: 0,
+      options: [
+        { en: "How do students travel to school by minibus in rainy weather in the morning?", pron: "hau duu STUUdınts TREvıl tuu skuul bay Mİnibas in REYni VEdır in dı MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are students travel to school by minibus in rainy weather in the morning?", pron: "hau aar STUUdınts TREvıl tuu skuul bay Mİnibas in REYni VEdır in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does students travel to school by minibus in rainy weather in the morning?", pron: "hau daz STUUdınts TREvıl tuu skuul bay Mİnibas in REYni VEdır in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'students' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did students travel to school by minibus in rainy weather in the morning?", pron: "hau did STUUdınts TREvıl tuu skuul bay Mİnibas in REYni VEdır in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl gidiyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How is the school reached by students in rainy weather in the morning?", pron: "hau iz dı skuul riiçt bay STUUdınts in REYni VEdır in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (students) seyahat etme eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'students' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «students», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Tren yolculuklarında büyük valizler özel raflara neden yerleştirilir?",
+      ua: "Чому&#769; під час по&#769;їздок по&#769;тягом вели&#769;кі валі&#769;зи кладу&#769;ть на спеціа&#769;льні поли&#769;ці?",
+      uaPron: "çoMU pid ças POyizdok POtyahom veLIki vaLİzı klaDUT na spetsiALni poLItsi",
+      correctIndex: 0,
+      options: [
+        { en: "Why are large suitcases placed on special racks during train journeys?", pron: "vay aar laarc SUUTkeysız pleyst on SPEşıl reks DURing treyn CÖÖRniiz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do large suitcases placed on special racks during train journeys?", pron: "vay duu laarc SUUTkeysız pleyst on SPEşıl reks DURing treyn CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are large suitcases place on special racks during train journeys?", pron: "vay aar laarc SUUTkeysız pleys on SPEşıl reks DURing treyn CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (placed) gelmelidir." },
+        { en: "Why were large suitcases placed on special racks during train journeys?", pron: "vay vöör laarc SUUTkeysız pleyst on SPEşıl reks DURing treyn CÖÖRniiz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel kural (neden yerleştirilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Why do passengers place large suitcases on special racks on trains?", pron: "vay duu PEsıncırz pleys laarc SUUTkeysız on SPEşıl reks on treynz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'yolcular' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (large suitcases) yerleştirilme eyleminden etkilendiği için 'Why + are + özne + V3 (placed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'large suitcases' receives the action, requiring 'Why + are + subject + V3 (placed)'.",
+      expUA: "Підмет у множині «large suitcases» зазнає дії, тому вживається «Why + are + підмет + V3 (placed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Dostluk ve Paylaşım (Etken)",
+      tr: "Kardeşim her akşam antrenmandan sonra arkadaşlarıyla parkta sohbet eder.",
+      ua: "Мій брат щове&#769;чора пі&#769;сля тренува&#769;ння спілку&#769;ється з дру&#769;зями в па&#769;рку.",
+      uaPron: "miy brat şçoVEçora PİSlya trenuVANnya spilKUyetsya z DRUzyamı v PARku",
+      correctIndex: 0,
+      options: [
+        { en: "My brother chats with his friends in the park after training every evening.", pron: "may BRADır çets vid hiz frendz in dı park EFtır TREYning EVri İİVning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My brother is chatted with his friends in the park after training every evening.", pron: "may BRADır iz ÇEtıd vid hiz frendz in dı park EFtır TREYning EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kardeşim sohbet eden (etken) kişidir; 'is chatted' anlamı bozar." },
+        { en: "My brother chat with his friends in the park after training every evening.", pron: "may BRADır çet vid hiz frendz in dı park EFtır TREYning EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my brother) için fiile -s takısı (chats) eklenir." },
+        { en: "My brother chatted with his friends in the park after training every evening.", pron: "may BRADır ÇEtıd vid hiz frendz in dı park EFtır TREYning EVri İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every evening' geniş zaman alışkanlığı bildirir; 'chatted' yerine 'chats' kullanılır." },
+        { en: "Friendly conversations are enjoyed by my brother and his friends in the park every evening.", pron: "FRENDli kanvırSEYşınz aar inCOYD bay may BRADır end hiz frendz in dı park EVri İİVning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (my brother) sohbet etme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'chats' kullanılır.",
+      expEN: "Since the singular subject 'my brother' performs the action, use the active verb 'chats'.",
+      expUA: "Оскільки дію виконує підмет в однині «my brother», вживається активне дієслово «chats»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahatlığı için feribot koltukları her seferden sonra düzenlenir.",
+      ua: "Для ко&#769;мфорту пасажи&#769;рів сиді&#769;ння на поро&#769;мі впорядко&#769;вують пі&#769;сля ко&#769;жного ре&#769;йсу.",
+      uaPron: "dlya komFORtu pasaJİriv sıDİNnya na poROmi vporyadKOvuyut PİSlya KOJnoho REYsu",
+      correctIndex: 0,
+      options: [
+        { en: "Ferry seats are arranged after every trip for the comfort of passengers.", pron: "FEri siits aar ıREYNCd EFtır EVri trip for dı KAMfırt av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Ferry seats arrange after every trip for the comfort of passengers.", pron: "FEri siits ıREYNC EFtır EVri trip for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Koltuklar kendi kendini düzenlemez; çoğul özneyle 'are arranged' edilgen yapısı gerekir." },
+        { en: "Ferry seats is arranged after every trip for the comfort of passengers.", pron: "FEri siits iz ıREYNCd EFtır EVri trip for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Ferry seats' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Ferry seats were arranged after every trip for the comfort of passengers.", pron: "FEri siits vöör ıREYNCd EFtır EVri trip for dı KAMfırt av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (düzenlenir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Crew members arrange the ferry seats after every trip for passenger comfort.", pron: "kruu MEMbırz ıREYNC dı FEri siits EFtır EVri trip for PEsıncır KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'mürettebat' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (ferry seats) düzenlenme eyleminden etkilendiği için 'are + V3 (arranged)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'ferry seats' receives the action, requiring 'are + V3 (arranged)'.",
+      expUA: "Підмет у множині «ferry seats» зазнає дії, тому вживається «are + V3 (arranged)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Seçim Sorusu (Etken - Which)",
+      tr: "Yolcular havaalanından şehir merkezine giderken hangi otobüs hattını seçiyor?",
+      ua: "Яку&#769; авто&#769;бусну лі&#769;нію обира&#769;ють пасажи&#769;ри, коли&#769; ї&#769;дуть з аеропо&#769;рту до це&#769;нтру мі&#769;ста?",
+      uaPron: "yaKU avTObusnu Lİniyu obıRAyut pasaJIrı koLI Yİdut z aeroPORTu do TSENtru MİSta",
+      correctIndex: 0,
+      options: [
+        { en: "Which bus line do passengers choose when they travel from the airport to the city center?", pron: "viç bas layn duu PEsıncırz çuuz ven dey TREvıl fram dı EİRport tuu dı Sİti SENtır", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Which bus line are passengers choose when they travel from the airport to the city center?", pron: "viç bas layn aar PEsıncırz çuuz ven dey TREvıl fram dı EİRport tuu dı Sİti SENtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Which bus line does passengers choose when they travel from the airport to the city center?", pron: "viç bas layn daz PEsıncırz çuuz ven dey TREvıl fram dı EİRport tuu dı Sİti SENtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Which bus line did passengers choose when they travel from the airport to the city center?", pron: "viç bas layn did PEsıncırz çuuz ven dey TREvıl fram dı EİRport tuu dı Sİti SENtır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (travel) olduğu için soruda 'did' yerine 'do' kullanılır." },
+        { en: "Which bus line is chosen by passengers traveling from the airport to downtown?", pron: "viç bas layn iz ÇOUzın bay PEsıncırz TREvıling fram dı EİRport tuu daunTAUN", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) seçme eylemini yaptığı için geniş zaman Etken soruda 'Which + isim + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Which + noun + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Which + іменник + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yer Sorusu (Edilgen - Where)",
+      tr: "Mahallemizde taze süt ve yumurta sabahları nerede satılır?",
+      ua: "Де в на&#769;шому райо&#769;ні вра&#769;нці продаю&#769;ть сві&#769;же молоко&#769; та я&#769;йця?",
+      uaPron: "de v NAşomu raYOni VRANtsi prodaYUT SVİje moloKO ta YAYtsya",
+      correctIndex: 0,
+      options: [
+        { en: "Where are fresh milk and eggs sold in the morning in our neighborhood?", pron: "veer aar freş milk end egz sould in dı MORning in aur NEYbırhud", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Where do fresh milk and eggs sold in the morning in our neighborhood?", pron: "veer duu freş milk end egz sould in dı MORning in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Where are fresh milk and eggs sell in the morning in our neighborhood?", pron: "veer aar freş milk end egz sel in dı MORning in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (sold) gelmelidir." },
+        { en: "Where were fresh milk and eggs sold in the morning in our neighborhood?", pron: "veer vöör freş milk end egz sould in dı MORning in aur NEYbırhud", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (satılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Where do local grocers sell fresh milk and eggs in the morning?", pron: "veer duu LOUkıl GROUsırz sel freş milk end egz in dı MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'yerel bakkallar' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (fresh milk and eggs) satılma eyleminden etkilendiği için 'Where + are + özne + V3 (sold)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'fresh milk and eggs' receives the action, requiring 'Where + are + subject + V3 (sold)'.",
+      expUA: "Підмет у множині «fresh milk and eggs» зазнає дії, тому вживається «Where + are + підмет + V3 (sold)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Uçak ve Yolculuk Nezaketi (Etken)",
+      tr: "Kabin ekibi uçuş boyunca yaşlı yolculara sık sık su ve battaniye teklif eder.",
+      ua: "Бортпровідники&#769; про&#769;тягом усього&#769; польо&#769;ту ча&#769;сто пропону&#769;ють лі&#769;тнім пасажи&#769;рам во&#769;ду та ко&#769;вдри.",
+      uaPron: "bortprovidnıKI PROtyahom uSYOho poLYOtu ÇASto propoNUyut LİTnim pasaJIram VOdu ta KOVdrı",
+      correctIndex: 0,
+      options: [
+        { en: "Flight attendants often offer water and blankets to elderly passengers during the flight.", pron: "flayt ıTENdınts Ofın Ofır VOdır end BLENkıts tuu ELdırli PEsıncırz DURing dı flayt", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Flight attendants are often offered water and blankets to elderly passengers during the flight.", pron: "flayt ıTENdınts aar Ofın Ofırd VOdır end BLENkıts tuu ELdırli PEsıncırz DURing dı flayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kabin ekibi teklif eden (etken) taraftır; 'are offered' anlamı bozar." },
+        { en: "Flight attendants often offers water and blankets to elderly passengers during the flight.", pron: "flayt ıTENdınts Ofın Ofırz VOdır end BLENkıts tuu ELdırli PEsıncırz DURing dı flayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Flight attendants' çoğul özne olduğu için fiile -s takısı eklenmez." },
+        { en: "Flight attendants often offered water and blankets to elderly passengers during the flight.", pron: "flayt ıTENdınts Ofın Ofırd VOdır end BLENkıts tuu ELdırli PEsıncırz DURing dı flayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'often' geniş zaman alışkanlığı bildirir; 'offered' yerine 'offer' kullanılır." },
+        { en: "Water and blankets are often offered to elderly passengers by flight attendants.", pron: "VOdır end BLENkıts aar Ofın Ofırd tuu ELdırli PEsıncırz bay flayt ıTENdınts", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'su ve battaniyeler' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (flight attendants) teklif etme eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'offer' kullanılır.",
+      expEN: "Since the plural subject 'flight attendants' performs the action, use the base active verb 'offer'.",
+      expUA: "Оскільки дію виконує підмет у множині «flight attendants», вживається активне дієслово «offer»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her pazar sabahı mahalle meydanında çiftçi pazarı kurulur.",
+      ua: "Щоро&#769;ку в неді&#769;лю вра&#769;нці на райо&#769;нній пло&#769;щі відкрива&#769;ють фе&#769;рмерський ри&#769;нок.",
+      uaPron: "şçoROku v neDİlyu VRANtsi na raYONniy PLOşçi vidkrıVAyut FERmerskıy RInok",
+      correctIndex: 0,
+      options: [
+        { en: "A farmers' market is set up in the neighborhood square every Sunday morning.", pron: "ı FAARmırz MARkıt iz set ap in dı NEYbırhud skveir EVri SANdey MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "A farmers' market sets up in the neighborhood square every Sunday morning.", pron: "ı FAARmırz MARkıt sets ap in dı NEYbırhud skveir EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Pazar kendi kendini kurmaz; tekil özneyle 'is set up' edilgen yapısı gerekir." },
+        { en: "A farmers' market are set up in the neighborhood square every Sunday morning.", pron: "ı FAARmırz MARkıt aar set ap in dı NEYbırhud skveir EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'A farmers' market' tekil özne olduğu için 'are' yerine 'is' kullanılır." },
+        { en: "A farmers' market was set up in the neighborhood square every Sunday morning.", pron: "ı FAARmırz MARkıt vaz set ap in dı NEYbırhud skveir EVri SANdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every Sunday' geniş zaman alışkanlığı bildirir; 'was' yerine 'is' kullanılır." },
+        { en: "Local farmers set up a market in the neighborhood square every Sunday morning.", pron: "LOUkıl FAARmırz set ap ı MARkıt in dı NEYbırhud skveir EVri SANdey MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'yerel çiftçiler' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (a farmers' market) kurulma eyleminden etkilendiği için 'is + V3 (set up)' edilgen yapısı kullanılır.",
+      expEN: "The singular subject 'a farmers' market' receives the action, requiring 'is + V3 (set up)'.",
+      expUA: "Підмет в однині «a farmers' market» зазнає дії, тому вживається «is + V3 (set up)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Yolcular uzun tren yolculuklarında vakit geçirmek için ne okuyor?",
+      ua: "Що чита&#769;ють пасажи&#769;ри, щоб зга&#769;яти час під час до&#769;вгих по&#769;їздок по&#769;тягом?",
+      uaPron: "şço çıTAyut pasaJIrı şçob ZHAyatı ças pid ças DOVhıh POyizdok POtyahom",
+      correctIndex: 0,
+      options: [
+        { en: "What do passengers read to pass the time on long train journeys?", pron: "vat duu PEsıncırz riid tuu pes dı taym on long treyn CÖÖRniiz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are passengers read to pass the time on long train journeys?", pron: "vat aar PEsıncırz riid tuu pes dı taym on long treyn CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does passengers read to pass the time on long train journeys?", pron: "vat daz PEsıncırz riid tuu pes dı taym on long treyn CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did passengers read to pass the time on long train journeys?", pron: "vat did PEsıncırz riid tuu pes dı taym on long treyn CÖÖRniiz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne okuyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "What is read by passengers to pass the time on long train journeys?", pron: "vat iz red bay PEsıncırz tuu pes dı taym on long treyn CÖÖRniiz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) okuma eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Kişi Sorusu (Edilgen - Who ... by)",
+      tr: "Havaalanında kayıp valizler yolculara kimin tarafından teslim edilir?",
+      ua: "Ким поверта&#769;ють загу&#769;блені валі&#769;зи пасажи&#769;рам в аеропорту&#769;?",
+      uaPron: "kım poverTAyut zaHUbleni vaLİzı pasaJIram v aeroporTU",
+      correctIndex: 0,
+      options: [
+        { en: "Who are lost suitcases returned to passengers by at the airport?", pron: "huu aar lost SUUTkeysız riTÖÖRND tuu PEsıncırz bay et dı EİRport", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Who do lost suitcases returned to passengers by at the airport?", pron: "huu duu lost SUUTkeysız riTÖÖRND tuu PEsıncırz bay et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Who are lost suitcases return to passengers by at the airport?", pron: "huu aar lost SUUTkeysız riTÖÖRN tuu PEsıncırz bay et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (returned) gelmelidir." },
+        { en: "Who were lost suitcases returned to passengers by at the airport?", pron: "huu vöör lost SUUTkeysız riTÖÖRND tuu PEsıncırz bay et dı EİRport", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (teslim edilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Who returns lost suitcases to passengers at the airport?", pron: "huu riTÖÖRNZ lost SUUTkeysız tuu PEsıncırz et dı EİRport", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) sorudur (kim teslim eder); Türkçe soru ise Edilgendir." }
+      ],
+      expTR: "'Kimin tarafından' anlamındaki geniş zaman edilgen soru çoğul özneyle 'Who + are + özne + V3 (returned) + by' şeklinde kurulur.",
+      expEN: "To ask 'by whom' in the present passive with a plural subject, use 'Who + are + subject + V3 (returned) + by'.",
+      expUA: "Щоб запитати «ким» у теперішньому пасивному стані з множиною, вживається «Who + are + підмет + V3 (returned) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Sağlıklı Yaşam (Etken)",
+      tr: "Genç sporcular her sabah sahilde koşu yaptıktan sonra soğuk duş alır.",
+      ua: "Молоді&#769; спортсме&#769;ни щора&#769;нку прийма&#769;ють холо&#769;дний душ пі&#769;сля пробі&#769;жки на бе&#769;резі.",
+      uaPron: "moloDİ sportsMEnı şçoRANku prıyMAyut hoLODnıy duş PİSlya proBİJkı na BErezi",
+      correctIndex: 0,
+      options: [
+        { en: "Young athletes take a cold shower every morning after jogging on the beach.", pron: "yang EThliits teyk ı kould ŞAUır EVri MORning EFtır CAging on dı biiç", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Young athletes are taken a cold shower every morning after jogging on the beach.", pron: "yang EThliits aar TEYkın ı kould ŞAUır EVri MORning EFtır CAging on dı biiç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Sporcular duş alan (etken) taraftır; 'are taken' anlamı bozar." },
+        { en: "Young athletes takes a cold shower every morning after jogging on the beach.", pron: "yang EThliits teyks ı kould ŞAUır EVri MORning EFtır CAging on dı biiç", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Young athletes' çoğul özne olduğu için fiile -s takısı eklenmez." },
+        { en: "Young athletes took a cold shower every morning after jogging on the beach.", pron: "yang EThliits tuk ı kould ŞAUır EVri MORning EFtır CAging on dı biiç", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'took' yerine 'take' kullanılır." },
+        { en: "A cold shower is taken by young athletes every morning after jogging on the beach.", pron: "ı kould ŞAUır iz TEYkın bay yang EThliits EVri MORning EFtır CAging on dı biiç", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'soğuk duş' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (young athletes) duş alma eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'take' kullanılır.",
+      expEN: "Since the plural subject 'young athletes' performs the action, use the base active verb 'take'.",
+      expUA: "Оскільки дію виконує підмет у множині «young athletes», вживається активне дієслово «take»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Şehir merkezine giden minibüsler her on dakikada bir duraktan kaldırılır.",
+      ua: "Маршру&#769;тки до це&#769;нтру мі&#769;ста відправля&#769;ють із зупи&#769;нки ко&#769;жні де&#769;сять хвили&#769;н.",
+      uaPron: "marŞRUTkı do TSENtru MİSta vidpravLYAyut iz zuPINkı KOJni DEsyat hvıLIN",
+      correctIndex: 0,
+      options: [
+        { en: "Minibuses to the city center are dispatched from the stop every ten minutes.", pron: "Mİnibasız tuu dı Sİti SENtır aar disPEÇT fram dı stap EVri ten Mİnıts", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Minibuses to the city center dispatch from the stop every ten minutes.", pron: "Mİnibasız tuu dı Sİti SENtır disPEÇ fram dı stap EVri ten Mİnıts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Minibüsler görevlilerce kaldırılır; çoğul özneyle 'are dispatched' edilgen yapısı gerekir." },
+        { en: "Minibuses to the city center is dispatched from the stop every ten minutes.", pron: "Mİnibasız tuu dı Sİti SENtır iz disPEÇT fram dı stap EVri ten Mİnıts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Minibuses' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Minibuses to the city center were dispatched from the stop every ten minutes.", pron: "Mİnibasız tuu dı Sİti SENtır vöör disPEÇT fram dı stap EVri ten Mİnıts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Güncel tarife düzeni anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Station dispatchers send minibuses to the city center every ten minutes.", pron: "STEYşın disPEÇırz send Mİnibasız tuu dı Sİti SENtır EVri ten Mİnıts", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'durak görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (minibuses) sefere çıkarılma eyleminden etkilendiği için 'are + V3 (dispatched)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'minibuses' receives the action, requiring 'are + V3 (dispatched)'.",
+      expUA: "Підмет у множині «minibuses» зазнає дії, тому вживається «are + V3 (dispatched)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Zaman Sorusu (Etken - When)",
+      tr: "Komşumuz akşamüstü işten döndüğünde bahçede çocuklarıyla ne zaman oynuyor?",
+      ua: "Коли&#769; наш сусі&#769;д гра&#769;ється зі свої&#769;ми ді&#769;тьми в саду&#769;, коли&#769; поверта&#769;ється з робо&#769;ти надвечі&#769;р?",
+      uaPron: "koLI naş suSİD HRAyetsya zi svoYİmı DİTmi v saDU koLI poverTAyetsya z roBOtı nadveÇİR",
+      correctIndex: 0,
+      options: [
+        { en: "When does our neighbor play with his children in the yard after returning from work?", pron: "ven daz aur NEYbır pley vid hiz ÇİLdrın in dı yaard EFtır riTÖRning fram vörk", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "When is our neighbor play with his children in the yard after returning from work?", pron: "ven iz aur NEYbır pley vid hiz ÇİLdrın in dı yaard EFtır riTÖRning fram vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "When do our neighbor play with his children in the yard after returning from work?", pron: "ven duu aur NEYbır pley vid hiz ÇİLdrın in dı yaard EFtır riTÖRning fram vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'our neighbor' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "When did our neighbor play with his children in the yard after returning from work?", pron: "ven did aur NEYbır pley vid hiz ÇİLdrın in dı yaard EFtır riTÖRning fram vörk", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne zaman oynuyor) sorulduğu için 'did' yerine 'does' kullanılır." },
+        { en: "When are games played by our neighbor with his children in the yard?", pron: "ven aar geymz pleyd bay aur NEYbır vid hiz ÇİLdrın in dı yaard", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (our neighbor) oyun oynama eylemini yaptığı için geniş zaman Etken soruda 'When + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'our neighbor' performs the action, use 'When + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «our neighbor», вживається «When + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların güvenliği için feribotta hangi kapılar yolculuk boyunca kilitli tutulur?",
+      ua: "Які&#769; две&#769;рі на поро&#769;мі трима&#769;ють замкнени&#769;ми про&#769;тягом усьо&#769;го ре&#769;йсу зара&#769;ди безпе&#769;ки пасажи&#769;рів?",
+      uaPron: "yaKİ DVErı na poROmi trıMAyut ZAMknenımı PROtyahom uSYOho REYsu zaRAdı bezPEkı pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which doors on the ferry are kept locked during the trip for passenger safety?", pron: "viç doorz on dı FEri aar kept lakt DURing dı trip for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which doors on the ferry do kept locked during the trip for passenger safety?", pron: "viç doorz on dı FEri duu kept lakt DURing dı trip for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which doors on the ferry are keep locked during the trip for passenger safety?", pron: "viç doorz on dı FEri aar kiip lakt DURing dı trip for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (kept) gelmelidir." },
+        { en: "Which doors on the ferry were kept locked during the trip for passenger safety?", pron: "viç doorz on dı FEri vöör kept lakt DURing dı trip for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman kuralı (kilitli tutulur) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which doors does the crew keep locked on the ferry for passenger safety?", pron: "viç doorz daz dı kruu kiip lakt on dı FEri for PEsıncır SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'mürettebat' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which doors) kilitli tutulma eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (kept)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which doors' receives the action, requiring 'Which + plural noun + are + V3 (kept)'.",
+      expUA: "Підмет у множині «which doors» зазнає дії, тому вживається «Which + іменник + are + V3 (kept)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Taksi ve Günlük Nezaket (Etken)",
+      tr: "Taksi şoförü havaalanına yetişmeye çalışan yolcuya sakin olmasını söyler.",
+      ua: "Воді&#769;й таксі&#769; ка&#769;же пасажи&#769;рові, яки&#769;й поспіша&#769;є в аеропо&#769;рт, зберіга&#769;ти спо&#769;кій.",
+      uaPron: "voDİY takSİ KAje pasaJIrovi yaKIY pospiŞAye v aeroPORT zberiHAtı SPOkiy",
+      correctIndex: 0,
+      options: [
+        { en: "The taxi driver tells the passenger rushing to the airport to stay calm.", pron: "dı TEKsi DRAYvır telz dı PEsıncır RAşing tuu dı EİRport tuu stey kaam", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The taxi driver is told the passenger rushing to the airport to stay calm.", pron: "dı TEKsi DRAYvır iz tould dı PEsıncır RAşing tuu dı EİRport tuu stey kaam", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför söyleyen (etken) kişidir; 'is told' anlamı bozar." },
+        { en: "The taxi driver tell the passenger rushing to the airport to stay calm.", pron: "dı TEKsi DRAYvır tel dı PEsıncır RAşing tuu dı EİRport tuu stey kaam", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (tells) eklenir." },
+        { en: "The taxi driver told the passenger rushing to the airport to stay calm.", pron: "dı TEKsi DRAYvır tould dı PEsıncır RAşing tuu dı EİRport tuu stey kaam", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (söyler) anlatıldığı için 'told' yerine 'tells' kullanılır." },
+        { en: "The passenger rushing to the airport is told to stay calm by the taxi driver.", pron: "dı PEsıncır RAşing tuu dı EİRport iz tould tuu stey kaam bay dı TEKsi DRAYvır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'yolcu' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the taxi driver) söyleme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'tells' kullanılır.",
+      expEN: "Since the singular subject 'the taxi driver' performs the action, use the active verb 'tells'.",
+      expUA: "Оскільки дію виконує підмет в однині «the taxi driver», вживається активне дієслово «tells»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah tren garının bekleme salonunda taze gazeteler dağıtılır.",
+      ua: "Щора&#769;нку в за&#769;лі очі&#769;кування залізни&#769;чного вокза&#769;лу роздаю&#769;ть сві&#769;жі газе&#769;ти.",
+      uaPron: "şçoRANku v ZAli oÇİkuvannya zalizNIÇnoho vokZAlu rozdaYUT SVİji haZEtı",
+      correctIndex: 0,
+      options: [
+        { en: "Fresh newspapers are handed out in the train station waiting room every morning.", pron: "freş NUUZpeypırz aar HENdıd aut in dı treyn STEYşın VEYting ruum EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Fresh newspapers hand out in the train station waiting room every morning.", pron: "freş NUUZpeypırz hend aut in dı treyn STEYşın VEYting ruum EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Gazeteler kendi kendini dağıtmaz; çoğul özneyle 'are handed out' edilgen yapısı gerekir." },
+        { en: "Fresh newspapers is handed out in the train station waiting room every morning.", pron: "freş NUUZpeypırz iz HENdıd aut in dı treyn STEYşın VEYting ruum EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Fresh newspapers' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Fresh newspapers were handed out in the train station waiting room every morning.", pron: "freş NUUZpeypırz vöör HENdıd aut in dı treyn STEYşın VEYting ruum EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Station staff members hand out fresh newspapers in the waiting room every morning.", pron: "STEYşın stef MEMbırz hend aut freş NUUZpeypırz in dı VEYting ruum EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'istasyon personeli' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (fresh newspapers) dağıtılma eyleminden etkilendiği için 'are + V3 (handed out)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'fresh newspapers' receives the action, requiring 'are + V3 (handed out)'.",
+      expUA: "Підмет у множині «fresh newspapers» зазнає дії, тому вживається «are + V3 (handed out)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Sebep Sorusu (Etken - Why)",
+      tr: "Yolcular uçak inmeden önce neden emniyet kemerlerini bağlıyor?",
+      ua: "Чому&#769; пасажи&#769;ри пристіба&#769;ють ре&#769;мені безпе&#769;ки пе&#769;ред поса&#769;дкою літака&#769;?",
+      uaPron: "çoMU pasaJIrı prıstiBAyut REmeni bezPEkı PEred poSADkoyu litaKA",
+      correctIndex: 0,
+      options: [
+        { en: "Why do passengers fasten their seat belts before the plane lands?", pron: "vay duu PEsıncırz FEsın deir siit belts biFOR dı pleyn lendz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Why are passengers fasten their seat belts before the plane lands?", pron: "vay aar PEsıncırz FEsın deir siit belts biFOR dı pleyn lendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Why does passengers fasten their seat belts before the plane lands?", pron: "vay daz PEsıncırz FEsın deir siit belts biFOR dı pleyn lendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Why did passengers fasten their seat belts before the plane lands?", pron: "vay did PEsıncırz FEsın deir siit belts biFOR dı pleyn lendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (lands) olduğu için soruda 'did' yerine 'do' kullanılır." },
+        { en: "Why are seat belts fastened by passengers before the plane lands?", pron: "vay aar siit belts FEsınd bay PEsıncırz biFOR dı pleyn lendz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) kemer bağlama eylemini yaptığı için geniş zaman Etken soruda 'Why + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Why + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Why + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yöntem Sorusu (Edilgen - How)",
+      tr: "Mahalle parkındaki çiçekler yaz sıcaklarında her gün nasıl sulanır?",
+      ua: "Як щодня&#769; полива&#769;ють кві&#769;ти в райо&#769;нному па&#769;рку в лі&#769;тню спе&#769;ку?",
+      uaPron: "yak şçoDNYA polıVAyut KVİtı v raYONnomu PARku v LİTnyu SPEku",
+      correctIndex: 0,
+      options: [
+        { en: "How are the flowers in the neighborhood park watered every day in the summer heat?", pron: "hau aar dı FLAUırz in dı NEYbırhud park VOdırd EVri dey in dı SAmır hiit", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "How do the flowers in the neighborhood park watered every day in the summer heat?", pron: "hau duu dı FLAUırz in dı NEYbırhud park VOdırd EVri dey in dı SAmır hiit", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "How are the flowers in the neighborhood park water every day in the summer heat?", pron: "hau aar dı FLAUırz in dı NEYbırhud park VOdır EVri dey in dı SAmır hiit", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (watered) gelmelidir." },
+        { en: "How were the flowers in the neighborhood park watered every day in the summer heat?", pron: "hau vöör dı FLAUırz in dı NEYbırhud park VOdırd EVri dey in dı SAmır hiit", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl sulanır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "How do gardeners water the flowers in the park every day in summer?", pron: "hau duu GAARdınırz VOdır dı FLAUırz in dı park EVri dey in SAmır", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'bahçıvanlar' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the flowers) sulanma eyleminden etkilendiği için 'How + are + özne + V3 (watered)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the flowers' receives the action, requiring 'How + are + subject + V3 (watered)'.",
+      expUA: "Підмет у множині «the flowers» зазнає дії, тому вживається «How + are + підмет + V3 (watered)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Misafirperverlik (Etken)",
+      tr: "Dedem her hafta sonu torunlarına kendi bahçesinden taze elma toplar.",
+      ua: "Мій діду&#769;сь щовихідни&#769;х збира&#769;є сві&#769;жі я&#769;блука зі свого&#769; са&#769;ду для ону&#769;ків.",
+      uaPron: "miy diDUS şçovıhidNIH zbıRAye SVİji YAbluka zi svoHO SAdu dlya oNUkiv",
+      correctIndex: 0,
+      options: [
+        { en: "My grandfather picks fresh apples from his garden for his grandchildren every weekend.", pron: "may GRENDfadır piks freş Epılz fram hiz GAARdın for hiz GRENDçildrın EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My grandfather is picked fresh apples from his garden for his grandchildren every weekend.", pron: "may GRENDfadır iz pikt freş Epılz fram hiz GAARdın for hiz GRENDçildrın EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Dedem elma toplayan (etken) kişidir; 'is picked' anlamı bozar." },
+        { en: "My grandfather pick fresh apples from his garden for his grandchildren every weekend.", pron: "may GRENDfadır pik freş Epılz fram hiz GAARdın for hiz GRENDçildrın EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (grandfather) için fiile -s takısı (picks) eklenir." },
+        { en: "My grandfather picked fresh apples from his garden for his grandchildren every weekend.", pron: "may GRENDfadır pikt freş Epılz fram hiz GAARdın for hiz GRENDçildrın EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'picked' yerine 'picks' kullanılır." },
+        { en: "Fresh apples are picked from the garden by my grandfather for his grandchildren every weekend.", pron: "freş Epılz aar pikt fram dı GAARdın bay may GRENDfadır for hiz GRENDçildrın EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'taze elmalar' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my grandfather) toplama eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'picks' kullanılır.",
+      expEN: "Since the singular subject 'my grandfather' performs the action, use the active verb 'picks'.",
+      expUA: "Оскільки дію виконує підмет в однині «my grandfather», вживається активне дієслово «picks»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı servisinde tüm yolcuların çantaları bagaj bölümüne yerleştirilir.",
+      ua: "У трансфе&#769;рному авто&#769;бусі аеропо&#769;рту су&#769;мки всіх пасажи&#769;рів кладу&#769;ть у бага&#769;жне відді&#769;лення.",
+      uaPron: "u transFERnomu avTObusi aeroPORTu SUMkı vsih pasaJİriv klaDUT u baHAJne vidDİlennya",
+      correctIndex: 0,
+      options: [
+        { en: "All passengers' bags are placed in the luggage area on the airport shuttle.", pron: "ool PEsıncırz begz aar pleyst in dı LAgıc Eİriı on dı EİRport ŞAtıl", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "All passengers' bags place in the luggage area on the airport shuttle.", pron: "ool PEsıncırz begz pleys in dı LAgıc Eİriı on dı EİRport ŞAtıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çantalar kendi kendini yerleştirmez; çoğul özneyle 'are placed' edilgen yapısı gerekir." },
+        { en: "All passengers' bags is placed in the luggage area on the airport shuttle.", pron: "ool PEsıncırz begz iz pleyst in dı LAgıc Eİriı on dı EİRport ŞAtıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'All passengers' bags' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "All passengers' bags were placed in the luggage area on the airport shuttle.", pron: "ool PEsıncırz begz vöör pleyst in dı LAgıc Eİriı on dı EİRport ŞAtıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (yerleştirilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Shuttle drivers place all passengers' bags in the luggage area.", pron: "ŞAtıl DRAYvırz pleys ool PEsıncırz begz in dı LAgıc Eİriı", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'servis şoförleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (all passengers' bags) yerleştirilme eyleminden etkilendiği için 'are + V3 (placed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'all passengers' bags' receives the action, requiring 'are + V3 (placed)'.",
+      expUA: "Підмет у множині «all passengers' bags» зазнає дії, тому вживається «are + V3 (placed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Mahalledeki spor kulübünde yeni üyelere kuralları kim açıklıyor?",
+      ua: "Хто поясню&#769;є пра&#769;вила нови&#769;м уча&#769;сникам у райо&#769;нному спорти&#769;вному клу&#769;бі?",
+      uaPron: "hto poYASnyuye PRAvıla noVIM uÇASnıkam u raYONnomu sporTIVnomu KLUbi",
+      correctIndex: 0,
+      options: [
+        { en: "Who explains the rules to new members at the neighborhood sports club?", pron: "huu ikSPLAYNZ dı ruulz tuu nuu MEMbırz et dı NEYbırhud sports klab", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is explain the rules to new members at the neighborhood sports club?", pron: "huu iz ikSPLAYN dı ruulz tuu nuu MEMbırz et dı NEYbırhud sports klab", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who explain the rules to new members at the neighborhood sports club?", pron: "huu ikSPLAYN dı ruulz tuu nuu MEMbırz et dı NEYbırhud sports klab", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (explains) eklenir." },
+        { en: "Who explained the rules to new members at the neighborhood sports club?", pron: "huu ikSPLAYND dı ruulz tuu nuu MEMbırz et dı NEYbırhud sports klab", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim açıklıyor) sorulduğu için 'explained' yerine 'explains' kullanılır." },
+        { en: "Who are the rules explained by to new members at the sports club?", pron: "huu aar dı ruulz ikSPLAYND bay tuu nuu MEMbırz et dı sports klab", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'explains' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'explains'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «explains»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yer Sorusu (Edilgen - Where)",
+      tr: "Limandaki feribot yolcuları için sıcak simitler nerede satılır?",
+      ua: "Де в порту&#769; продаю&#769;ть гаря&#769;чі бу&#769;блики для пасажи&#769;рів поро&#769;ма?",
+      uaPron: "de v porTU prodaYUT haRYAçi BUblıkı dlya pasaJİriv poROma",
+      correctIndex: 0,
+      options: [
+        { en: "Where are warm bagels sold for ferry passengers at the port?", pron: "veer aar vorm BEYgılz sould for FEri PEsıncırz et dı port", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Where do warm bagels sold for ferry passengers at the port?", pron: "veer duu vorm BEYgılz sould for FEri PEsıncırz et dı port", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Where are warm bagels sell for ferry passengers at the port?", pron: "veer aar vorm BEYgılz sel for FEri PEsıncırz et dı port", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (sold) gelmelidir." },
+        { en: "Where were warm bagels sold for ferry passengers at the port?", pron: "veer vöör vorm BEYgılz sould for FEri PEsıncırz et dı port", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nerede satılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Where do street vendors sell warm bagels for ferry passengers at the port?", pron: "veer duu striit VENdırz sel vorm BEYgılz for FEri PEsıncırz et dı port", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'sokak satıcıları' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (warm bagels) satılma eyleminden etkilendiği için 'Where + are + özne + V3 (sold)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'warm bagels' receives the action, requiring 'Where + are + subject + V3 (sold)'.",
+      expUA: "Підмет у множині «warm bagels» зазнає дії, тому вживається «Where + are + підмет + V3 (sold)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Günlük Nezaket ve Dostluk (Etken)",
+      tr: "Komşumuz her sabah işe giderken bize neşeyle el sallar ve günaydın der.",
+      ua: "Наш сусі&#769;д щора&#769;нку весе&#769;ло маха&#769;є нам руко&#769;ю і бажа&#769;є до&#769;брого ра&#769;нку, коли&#769; йде на робо&#769;ту.",
+      uaPron: "naş suSİD şçoRANku VEseLo maHAye nam ruKOyu i baJAye DOBroho RANku koLI yde na roBOtu",
+      correctIndex: 0,
+      options: [
+        { en: "Our neighbor cheerfully waves to us and says good morning every day on his way to work.", pron: "aur NEYbır ÇİİRfıli veyvz tuu as end sez gud MORning EVri dey on hiz vey tuu vörk", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our neighbor is cheerfully waved to us and said good morning every day on his way to work.", pron: "aur NEYbır iz ÇİİRfıli veyvd tuu as end sed gud MORning EVri dey on hiz vey tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Komşumuz el sallayan (etken) kişidir; 'is waved' anlamı bozar." },
+        { en: "Our neighbor cheerfully wave to us and say good morning every day on his way to work.", pron: "aur NEYbır ÇİİRfıli veyv tuu as end sey gud MORning EVri dey on hiz vey tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (neighbor) için fiillere -s takısı (waves / says) eklenir." },
+        { en: "Our neighbor cheerfully waved to us and said good morning every day on his way to work.", pron: "aur NEYbır ÇİİRfıli veyvd tuu as end sed gud MORning EVri dey on hiz vey tuu vörk", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every day' geniş zaman alışkanlığı bildirir; geçmiş zaman kullanılmaz." },
+        { en: "We are cheerfully greeted with a wave by our neighbor every morning on his way to work.", pron: "vii aar ÇİİRfıli GRİİtıd vid ı veyv bay aur NEYbır EVri MORning on hiz vey tuu vörk", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'biz (We)' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (our neighbor) eylemleri doğrudan yaptığı için geniş zamanda Etken fiiller 'waves' ve 'says' kullanılır.",
+      expEN: "Since the singular subject 'our neighbor' performs the actions, use 'waves' and 'says'.",
+      expUA: "Оскільки дію виконує підмет в однині «our neighbor», вживаються дієслова «waves» та «says»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahatlığı için tüm tren istasyonlarında yön tabelaları açıkça asılır.",
+      ua: "Для зру&#769;чності пасажи&#769;рів на всіх залізни&#769;чних ста&#769;нціях чі&#769;тко розмі&#769;щують вказівники&#769;.",
+      uaPron: "dlya ZRUÇnosti pasaJİriv na vsih zalizNIÇnıh STANtsiyah ÇİTko rozMİŞçuyut vkazivnıKI",
+      correctIndex: 0,
+      options: [
+        { en: "Direction signs are clearly posted at all train stations for the convenience of passengers.", pron: "dıREKşın saynz aar KLİİRli POUStıd et ool treyn STEYşınz for dı kınVİİnyıns av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Direction signs clearly post at all train stations for the convenience of passengers.", pron: "dıREKşın saynz KLİİRli poust et ool treyn STEYşınz for dı kınVİİnyıns av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tabelalar kendi kendini asmaz; çoğul özneyle 'are posted' edilgen yapısı gerekir." },
+        { en: "Direction signs is clearly posted at all train stations for the convenience of passengers.", pron: "dıREKşın saynz iz KLİİRli POUStıd et ool treyn STEYşınz for dı kınVİİnyıns av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Direction signs' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Direction signs were clearly posted at all train stations for the convenience of passengers.", pron: "dıREKşın saynz vöör KLİİRli POUStıd et ool treyn STEYşınz for dı kınVİİnyıns av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (asılır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Station staff clearly post direction signs for the convenience of passengers.", pron: "STEYşın stef KLİİRli poust dıREKşın saynz for dı kınVİİnyıns av PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'istasyon personeli' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (direction signs) asılma eyleminden etkilendiği için 'are + V3 (posted)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'direction signs' receives the action, requiring 'are + V3 (posted)'.",
+      expUA: "Підмет у множині «direction signs» зазнає дії, тому вживається «are + V3 (posted)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Zaman Sorusu (Etken - When)",
+      tr: "Havaalanı otobüsü sabah saat kaçta mahalle meydanından hareket ediyor?",
+      ua: "О ко&#769;трій годи&#769;ні вра&#769;нці авто&#769;бус до аеропо&#769;рту відправля&#769;ється з райо&#769;нної пло&#769;щі?",
+      uaPron: "o KOtriy hoDIni VRANtsi avTObus do aeroPORTu vidpravLYAyetsya z raYONnoyi PLOşçi",
+      correctIndex: 0,
+      options: [
+        { en: "What time does the airport bus depart from the neighborhood square in the morning?", pron: "vat taym daz dı EİRport bas diPART fram dı NEYbırhud skveir in dı MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What time is the airport bus depart from the neighborhood square in the morning?", pron: "vat taym iz dı EİRport bas diPART fram dı NEYbırhud skveir in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "What time do the airport bus depart from the neighborhood square in the morning?", pron: "vat taym duu dı EİRport bas diPART fram dı NEYbırhud skveir in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'the airport bus' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "What time did the airport bus depart from the neighborhood square in the morning?", pron: "vat taym did dı EİRport bas diPART fram dı NEYbırhud skveir in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel tarife saati (geniş zaman) sorulduğu için 'did' yerine 'does' kullanılır." },
+        { en: "What time is the neighborhood square left by the airport bus in the morning?", pron: "vat taym iz dı NEYbırhud skveir left bay dı EİRport bas in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (the airport bus) hareket etme eylemini yaptığı için geniş zaman Etken soruda 'What time + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'the airport bus' performs the action, use 'What time + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «the airport bus», вживається «What time + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yağmurlu günlerde yolcuları korumak için hangi vapur iskeleleri kullanılır?",
+      ua: "Які&#769; поро&#769;мні прича&#769;ли використову&#769;ють у дощові&#769; дні, щоб за&#769;хистити пасажи&#769;рів?",
+      uaPron: "yaKİ poROMni prıÇAlı vıkorısTOvuyut u doşçoVİ dni şçob zahıSTItı pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which ferry docks are used on rainy days to protect passengers?", pron: "viç FEri daks aar yuuzd on REYni deyz tuu prıTEKT PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which ferry docks do used on rainy days to protect passengers?", pron: "viç FEri daks duu yuuzd on REYni deyz tuu prıTEKT PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which ferry docks are use on rainy days to protect passengers?", pron: "viç FEri daks aar yuuz on REYni deyz tuu prıTEKT PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (used) gelmelidir." },
+        { en: "Which ferry docks were used on rainy days to protect passengers?", pron: "viç FEri daks vöör yuuzd on REYni deyz tuu prıTEKT PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (kullanılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which ferry docks do captains use on rainy days to protect passengers?", pron: "viç FEri daks duu KEPtınz yuuz on REYni deyz tuu prıTEKT PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'kaptanlar' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which ferry docks) kullanılma eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (used)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which ferry docks' receives the action, requiring 'Which + plural noun + are + V3 (used)'.",
+      expUA: "Підмет у множині «which ferry docks» зазнає дії, тому вживається «Which + іменник + are + V3 (used)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Sağlıklı Yaşam (Etken)",
+      tr: "Kardeşim ve ben her akşam yemekten sonra mahallede otuz dakika yürürüz.",
+      ua: "Мій брат і я щове&#769;чора пі&#769;сля вече&#769;рі гуля&#769;ємо в райо&#769;ні три&#769;дцять хвили&#769;н.",
+      uaPron: "miy brat i ya şçoVEçora PİSlya veÇEri huLYAyemo v raYOni TRIDtsyat hvıLIN",
+      correctIndex: 0,
+      options: [
+        { en: "My brother and I walk in the neighborhood for thirty minutes after dinner every evening.", pron: "may BRADır end ay vook in dı NEYbırhud for THÖRti Mİnıts EFtır Dİnır EVri İİVning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My brother and I are walked in the neighborhood for thirty minutes after dinner every evening.", pron: "may BRADır end ay aar vookt in dı NEYbırhud for THÖRti Mİnıts EFtır Dİnır EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yürüme eylemini yapan özne biziz; 'are walked' edilgen kalıbı yanlıştır." },
+        { en: "My brother and I walks in the neighborhood for thirty minutes after dinner every evening.", pron: "may BRADır end ay vooks in dı NEYbırhud for THÖRti Mİnıts EFtır Dİnır EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My brother and I' çoğul özne (biz) olduğu için fiile -s takısı eklenmez." },
+        { en: "My brother and I walked in the neighborhood for thirty minutes after dinner every evening.", pron: "may BRADır end ay vookt in dı NEYbırhud for THÖRti Mİnıts EFtır Dİnır EVri İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every evening' geniş zaman alışkanlığı bildirir; 'walked' yerine 'walk' kullanılır." },
+        { en: "A thirty-minute walk in the neighborhood is taken by my brother and me every evening.", pron: "ı THÖRti Mİnıt vook in dı NEYbırhud iz TEYkın bay may BRADır end mii EVri İİVning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (My brother and I) yürüme eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'walk' kullanılır.",
+      expEN: "Since the plural subject 'My brother and I' performs the action, use the base active verb 'walk'.",
+      expUA: "Оскільки дію виконує підмет у множині «My brother and I», вживається активне дієслово «walk»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanında yolcuların güvenliği için tüm çantalar tarayıcıdan geçirilir.",
+      ua: "В аеропорту&#769; зара&#769;ди безпе&#769;ки пасажи&#769;рів усі&#769; су&#769;мки перевіря&#769;ють на ска&#769;нері.",
+      uaPron: "v aeroporTU zaRAdı bezPEkı pasaJİriv uSİ SUMkı pereviRYAyut na SKAneri",
+      correctIndex: 0,
+      options: [
+        { en: "All bags are scanned at the airport for the safety of passengers.", pron: "ool begz aar skend et dı EİRport for dı SEYFti av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "All bags scan at the airport for the safety of passengers.", pron: "ool begz sken et dı EİRport for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çantalar kendi kendini taramaz; çoğul özneyle 'are scanned' edilgen yapısı gerekir." },
+        { en: "All bags is scanned at the airport for the safety of passengers.", pron: "ool begz iz skend et dı EİRport for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'All bags' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "All bags were scanned at the airport for the safety of passengers.", pron: "ool begz vöör skend et dı EİRport for dı SEYFti av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel kural (tarayıcıdan geçirilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Security officers scan all bags at the airport for passenger safety.", pron: "siKYUUrıti Ofısırz sken ool begz et dı EİRport for PEsıncır SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'güvenlik görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (all bags) taranma eyleminden etkilendiği için 'are + V3 (scanned)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'all bags' receives the action, requiring 'are + V3 (scanned)'.",
+      expUA: "Підмет у множині «all bags» зазнає дії, тому вживається «are + V3 (scanned)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Turistler küçük sahil kasabasından eve dönerken hediye olarak ne alıyor?",
+      ua: "Що купу&#769;ють тури&#769;сти на подару&#769;нок, коли&#769; поверта&#769;ються додо&#769;му з мале&#769;нького прибере&#769;жного місте&#769;чка?",
+      uaPron: "şço kuPUyut tuRIStı na podaRUnok koLI poverTAyutsya doDOmu z maLENkoho prıbeREJnoho misTEÇka",
+      correctIndex: 0,
+      options: [
+        { en: "What do tourists buy as gifts when they return home from the small coastal town?", pron: "vat duu TURısts bay ez gifts ven dey riTÖÖRN houm fram dı smool KOUstıl taun", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are tourists buy as gifts when they return home from the small coastal town?", pron: "vat aar TURısts bay ez gifts ven dey riTÖÖRN houm fram dı smool KOUstıl taun", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does tourists buy as gifts when they return home from the small coastal town?", pron: "vat daz TURısts bay ez gifts ven dey riTÖÖRN houm fram dı smool KOUstıl taun", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'tourists' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did tourists buy as gifts when they return home from the small coastal town?", pron: "vat did TURısts bay ez gifts ven dey riTÖÖRN houm fram dı smool KOUstıl taun", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (return) olduğu için soruda 'did' yerine 'do' kullanılır." },
+        { en: "What is bought as gifts by tourists returning home from the coastal town?", pron: "vat iz boot ez gifts bay TURısts riTÖRning houm fram dı KOUstıl taun", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (tourists) satın alma eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'tourists' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «tourists», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Mahalledeki okul servisi durakları her yıl yaz tatilinde neden boyanır?",
+      ua: "Чому&#769; зупи&#769;нки шкільно&#769;го авто&#769;буса в райо&#769;ні щоро&#769;ку фарбу&#769;ють під час лі&#769;тніх кані&#769;кул?",
+      uaPron: "çoMU zuPINkı şkilNOho avTObusa v raYOni şçoROku farBUyut pid ças LİTnih kaNİkul",
+      correctIndex: 0,
+      options: [
+        { en: "Why are the school bus stops in the neighborhood painted during summer vacation every year?", pron: "vay aar dı skuul bas staps in dı NEYbırhud PEYNtıd DURing SAmır veyKEYşın EVri yiir", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do the school bus stops in the neighborhood painted during summer vacation every year?", pron: "vay duu dı skuul bas staps in dı NEYbırhud PEYNtıd DURing SAmır veyKEYşın EVri yiir", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are the school bus stops in the neighborhood paint during summer vacation every year?", pron: "vay aar dı skuul bas staps in dı NEYbırhud peynt DURing SAmır veyKEYşın EVri yiir", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (painted) gelmelidir." },
+        { en: "Why were the school bus stops in the neighborhood painted during summer vacation every year?", pron: "vay vöör dı skuul bas staps in dı NEYbırhud PEYNtıd DURing SAmır veyKEYşın EVri yiir", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every year' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "Why do city workers paint the school bus stops every summer vacation?", pron: "vay duu Sİti VÖRkırz peynt dı skuul bas staps EVri SAmır veyKEYşın", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'belediye işçileri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the school bus stops) boyanma eyleminden etkilendiği için 'Why + are + özne + V3 (painted)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'school bus stops' receives the action, requiring 'Why + are + subject + V3 (painted)'.",
+      expUA: "Підмет у множині «school bus stops» зазнає дії, тому вживається «Why + are + підмет + V3 (painted)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Günlük Yaşam ve İyilik (Etken)",
+      tr: "İyi kalpli taksi şoförü unutulan telefonları hemen sahiplerine geri verir.",
+      ua: "Добрози&#769;чливий воді&#769;й таксі&#769; одра&#769;зу поверта&#769;є забу&#769;ті телефо&#769;ни ї&#769;хнім вла&#769;сникам.",
+      uaPron: "dobroZIÇlıvıy voDİY takSİ odRAzu poverTAye zaBUti teleFOnı YİHnim VLASnıkam",
+      correctIndex: 0,
+      options: [
+        { en: "The kind taxi driver immediately returns forgotten phones to their owners.", pron: "dı kaynd TEKsi DRAYvır iMİİdiıtli riTÖÖRNZ fırGAtın founz tuu deir OUnırz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The kind taxi driver is immediately returned forgotten phones to their owners.", pron: "dı kaynd TEKsi DRAYvır iz iMİİdiıtli riTÖÖRND fırGAtın founz tuu deir OUnırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför telefonları geri veren (etken) kişidir; 'is returned' anlamı bozar." },
+        { en: "The kind taxi driver immediately return forgotten phones to their owners.", pron: "dı kaynd TEKsi DRAYvır iMİİdiıtli riTÖÖRN fırGAtın founz tuu deir OUnırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (returns) eklenir." },
+        { en: "The kind taxi driver immediately returned forgotten phones to their owners.", pron: "dı kaynd TEKsi DRAYvır iMİİdiıtli riTÖÖRND fırGAtın founz tuu deir OUnırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel dürüstlük tutumu (geri verir) anlatıldığı için 'returned' yerine 'returns' kullanılır." },
+        { en: "Forgotten phones are immediately returned to their owners by the kind taxi driver.", pron: "fırGAtın founz aar iMİİdiıtli riTÖÖRND tuu deir OUnırz bay dı kaynd TEKsi DRAYvır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'unutulan telefonlar' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the kind taxi driver) geri verme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'returns' kullanılır.",
+      expEN: "Since the singular subject 'the kind taxi driver' performs the action, use the active verb 'returns'.",
+      expUA: "Оскільки дію виконує підмет в однині «the kind taxi driver», вживається активне дієслово «returns»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Uzun uçuşlarda tüm yolculara kulaklık ve yumuşak yastık sağlanır.",
+      ua: "На до&#769;вгих ре&#769;йсах усі&#769;м пасажи&#769;рам надаю&#769;ть наву&#769;шники та м’які&#769; поду&#769;шки.",
+      uaPron: "na DOVhıh REYsah uSİM pasaJIram nadaYUT naVUŞnıkı ta myaKİ poDUŞkı",
+      correctIndex: 0,
+      options: [
+        { en: "Headphones and soft pillows are provided to all passengers on long flights.", pron: "HEDfounz end soft Pİlouz aar prıVAYdıd tuu ool PEsıncırz on long flayts", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Headphones and soft pillows provide to all passengers on long flights.", pron: "HEDfounz end soft Pİlouz prıVAYD tuu ool PEsıncırz on long flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kulaklık ve yastık kendi kendini sağlamaz; çoğul özneyle 'are provided' edilgen yapısı gerekir." },
+        { en: "Headphones and soft pillows is provided to all passengers on long flights.", pron: "HEDfounz end soft Pİlouz iz prıVAYdıd tuu ool PEsıncırz on long flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Headphones and soft pillows' çoğul özne olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Headphones and soft pillows were provided to all passengers on long flights.", pron: "HEDfounz end soft Pİlouz vöör prıVAYdıd tuu ool PEsıncırz on long flayts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uçuş hizmeti (sağlanır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Airlines provide headphones and soft pillows to all passengers on long flights.", pron: "EİRlaynz prıVAYD HEDfounz end soft Pİlouz tuu ool PEsıncırz on long flayts", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'havayolları' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (headphones and soft pillows) sağlanma eyleminden etkilendiği için 'are + V3 (provided)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'headphones and soft pillows' receives the action, requiring 'are + V3 (provided)'.",
+      expUA: "Підмет у множині «headphones and soft pillows» зазнає дії, тому вживається «are + V3 (provided)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Yolcular limandan şehir merkezine otobüsle ne kadar sürede ulaşıyor?",
+      ua: "Як пасажи&#769;ри добира&#769;ються авто&#769;бусом із по&#769;рту до це&#769;нтру мі&#769;ста?",
+      uaPron: "yak pasaJIrı dobıRAyutsya avTObusom iz PORtu do TSENtru MİSta",
+      correctIndex: 0,
+      options: [
+        { en: "How do passengers get from the port to the city center by bus?", pron: "hau duu PEsıncırz get fram dı port tuu dı Sİti SENtır bay bas", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are passengers get from the port to the city center by bus?", pron: "hau aar PEsıncırz get fram dı port tuu dı Sİti SENtır bay bas", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does passengers get from the port to the city center by bus?", pron: "hau daz PEsıncırz get fram dı port tuu dı Sİti SENtır bay bas", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did passengers get from the port to the city center by bus?", pron: "hau did PEsıncırz get fram dı port tuu dı Sİti SENtır bay bas", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl ulaşıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How is the city center reached by passengers from the port by bus?", pron: "hau iz dı Sİti SENtır riiçt bay PEsıncırz fram dı port bay bas", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) ulaşma eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Kişi Sorusu (Edilgen - Who ... by)",
+      tr: "Spor salonundaki koşu bantları her akşam kimin tarafından kontrol edilir?",
+      ua: "Ким щове&#769;чора перевіря&#769;ють бігові&#769; дорі&#769;жки в спортза&#769;лі?",
+      uaPron: "kım şçoVEçora pereviRYAyut bihoVİ doRİJkı v sportZAli",
+      correctIndex: 0,
+      options: [
+        { en: "Who are the treadmills at the gym checked by every evening?", pron: "huu aar dı TREDmilz et dı cim çekt bay EVri İİVning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Who do the treadmills at the gym checked by every evening?", pron: "huu duu dı TREDmilz et dı cim çekt bay EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Who are the treadmills at the gym check by every evening?", pron: "huu aar dı TREDmilz et dı cim çek bay EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (checked) gelmelidir." },
+        { en: "Who were the treadmills at the gym checked by every evening?", pron: "huu vöör dı TREDmilz et dı cim çekt bay EVri İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every evening' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "Who checks the treadmills at the gym every evening?", pron: "huu çeks dı TREDmilz et dı cim EVri İİVning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) sorudur (kim kontrol eder); Türkçe soru ise Edilgendir." }
+      ],
+      expTR: "'Kimin tarafından' anlamındaki geniş zaman edilgen soru çoğul özneyle 'Who + are + özne + V3 (checked) + by' şeklinde kurulur.",
+      expEN: "To ask 'by whom' in the present passive with a plural subject, use 'Who + are + subject + V3 (checked) + by'.",
+      expUA: "Щоб запитати «ким» у теперішньому пасивному стані з множиною, вживається «Who + are + підмет + V3 (checked) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Dostluk (Etken)",
+      tr: "İyi arkadaşım her sabah bana yürüyüş parkında eşlik eder.",
+      ua: "Мій до&#769;брий друг щора&#769;нку супрово&#769;джує ме&#769;не на прогу&#769;лянці в па&#769;рку.",
+      uaPron: "miy DObrıy druh şçoRANku suproVODjuye meNE na proHUlyantsi v PARku",
+      correctIndex: 0,
+      options: [
+        { en: "My good friend accompanies me on my walk in the park every morning.", pron: "may gud frend ıKAMpıniiz mii on may vook in dı park EVri MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My good friend is accompanied me on my walk in the park every morning.", pron: "may gud frend iz ıKAMpıniid mii on may vook in dı park EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Arkadaşım eşlik eden (etken) kişidir; 'is accompanied' anlamı bozar." },
+        { en: "My good friend accompany me on my walk in the park every morning.", pron: "may gud frend ıKAMpıni mii on may vook in dı park EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my good friend) için fiile -ies takısı (accompanies) eklenir." },
+        { en: "My good friend accompanied me on my walk in the park every morning.", pron: "may gud frend ıKAMpıniid mii on may vook in dı park EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'accompanied' yerine 'accompanies' kullanılır." },
+        { en: "I am accompanied by my good friend on my walk in the park every morning.", pron: "ay em ıKAMpıniid bay may gud frend on may vook in dı park EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'ben (I)' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my good friend) eşlik etme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'accompanies' kullanılır.",
+      expEN: "Since the singular subject 'my good friend' performs the action, use the active verb 'accompanies'.",
+      expUA: "Оскільки дію виконує підмет в однині «my good friend», вживається активне дієслово «accompanies»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için tren kapıları tren hareket etmeden önce kapatılır.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів две&#769;рі по&#769;тяга зачиня&#769;ють пе&#769;ред відпра&#769;вленням.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv DVErı POtyaha zaçıNYAyut PEred vidPRAVlennyam",
+      correctIndex: 0,
+      options: [
+        { en: "Train doors are closed before the train moves for the safety of passengers.", pron: "treyn doorz aar klouzd biFOR dı treyn muuvz for dı SEYFti av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Train doors close before the train moves for the safety of passengers.", pron: "treyn doorz klouz biFOR dı treyn muuvz for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Güvenlik kuralı olarak kapatılır; çoğul özneyle 'are closed' edilgen yapısı gerekir." },
+        { en: "Train doors is closed before the train moves for the safety of passengers.", pron: "treyn doorz iz klouzd biFOR dı treyn muuvz for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Train doors' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Train doors were closed before the train moves for the safety of passengers.", pron: "treyn doorz vöör klouzd biFOR dı treyn muuvz for dı SEYFti av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (moves) olduğu için 'were' yerine 'are' kullanılır." },
+        { en: "The train conductor closes the doors before the train moves for safety.", pron: "dı treyn kınDAKtır KLOUzız dı doorz biFOR dı treyn muuvz for SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'tren kondüktörü' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (train doors) kapatılma eyleminden etkilendiği için 'are + V3 (closed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'train doors' receives the action, requiring 'are + V3 (closed)'.",
+      expUA: "Підмет у множині «train doors» зазнає дії, тому вживається «are + V3 (closed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Seçim Sorusu (Etken - Which)",
+      tr: "Komşun hafta sonları sabah koşusu için hangi ayakkabıları giyiyor?",
+      ua: "Яке&#769; взуття&#769; взува&#769;є твій сусі&#769;д для ра&#769;нкової пробі&#769;жки на вихідни&#769;х?",
+      uaPron: "yaKE vzutTYA vzuVAye tviy suSİD dlya RANkovoyi proBİJkı na vıhidNIH",
+      correctIndex: 0,
+      options: [
+        { en: "Which shoes does your neighbor wear for his morning run on weekends?", pron: "viç şuuz daz yoor NEYbır veir for hiz MORning ran on VİİKendz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Which shoes is your neighbor wear for his morning run on weekends?", pron: "viç şuuz iz yoor NEYbır veir for hiz MORning ran on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "Which shoes do your neighbor wear for his morning run on weekends?", pron: "viç şuuz duu yoor NEYbır veir for hiz MORning ran on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your neighbor' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "Which shoes did your neighbor wear for his morning run on weekends?", pron: "viç şuuz did yoor NEYbır veir for hiz MORning ran on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'on weekends' geniş zaman alışkanlığı bildirir; 'did' yerine 'does' kullanılır." },
+        { en: "Which shoes are worn by your neighbor for his morning run on weekends?", pron: "viç şuuz aar voorn bay yoor NEYbır for hiz MORning ran on VİİKendz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (your neighbor) giyme eylemini yaptığı için geniş zaman Etken soruda 'Which + isim + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'your neighbor' performs the action, use 'Which + noun + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «your neighbor», вживається «Which + іменник + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yer Sorusu (Edilgen - Where)",
+      tr: "Havaalanı terminalinde yaşlı yolcular için danışma broşürleri nerede tutulur?",
+      ua: "Де в терміна&#769;лі аеропо&#769;рту зберіга&#769;ють інформаці&#769;йні брошу&#769;ри для лі&#769;тніх пасажи&#769;рів?",
+      uaPron: "de v termiNAli aeroPORTu zberiHAyut informaTSİYni broŞUrı dlya LİTnih pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Where are information brochures kept for elderly passengers in the airport terminal?", pron: "veer aar infırMEYşın brouŞUURZ kept for ELdırli PEsıncırz in dı EİRport TÖRmınıl", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Where do information brochures kept for elderly passengers in the airport terminal?", pron: "veer duu infırMEYşın brouŞUURZ kept for ELdırli PEsıncırz in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Where are information brochures keep for elderly passengers in the airport terminal?", pron: "veer aar infırMEYşın brouŞUURZ kiip for ELdırli PEsıncırz in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (kept) gelmelidir." },
+        { en: "Where were information brochures kept for elderly passengers in the airport terminal?", pron: "veer vöör infırMEYşın brouŞUURZ kept for ELdırli PEsıncırz in dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel düzen (nerede tutulur) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Where do airport staff keep information brochures for elderly passengers?", pron: "veer duu EİRport stef kiip infırMEYşın brouŞUURZ for ELdırli PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'havaalanı personeli' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (information brochures) tutulma eyleminden etkilendiği için 'Where + are + özne + V3 (kept)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'information brochures' receives the action, requiring 'Where + are + subject + V3 (kept)'.",
+      expUA: "Підмет у множині «information brochures» зазнає дії, тому вживається «Where + are + підмет + V3 (kept)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Yardımlaşma ve Günlük Yaşam (Etken)",
+      tr: "Genç öğrenci otobüs durağında bekleyen yaşlı kadının alışveriş çantasını taşır.",
+      ua: "Молоди&#769;й студе&#769;нт несе&#769; су&#769;мку з поку&#769;пками лі&#769;тньої жі&#769;нки, яка&#769; чека&#769;є на авто&#769;бусній зупи&#769;нці.",
+      uaPron: "moloDIY stuDENT neSE SUMku z poKUPkamı LİTnyoyi JİNkı yaKA çeKAye na avTObusniy zuPINtsi",
+      correctIndex: 0,
+      options: [
+        { en: "The young student carries the shopping bag of the elderly woman waiting at the bus stop.", pron: "dı yang STUUdınt KErİİZ dı ŞAping beg av dı ELdırli VUmın VEYting et dı bas stap", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The young student is carried the shopping bag of the elderly woman waiting at the bus stop.", pron: "dı yang STUUdınt iz KErİd dı ŞAping beg av dı ELdırli VUmın VEYting et dı bas stap", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Öğrenci çantayı taşıyan (etken) kişidir; 'is carried' anlamı bozar." },
+        { en: "The young student carry the shopping bag of the elderly woman waiting at the bus stop.", pron: "dı yang STUUdınt KEri dı ŞAping beg av dı ELdırli VUmın VEYting et dı bas stap", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (student) için fiile -ies takısı (carries) eklenir." },
+        { en: "The young student carried the shopping bag of the elderly woman waiting at the bus stop.", pron: "dı yang STUUdınt KErİd dı ŞAping beg av dı ELdırli VUmın VEYting et dı bas stap", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (taşır) anlatıldığı için 'carried' yerine 'carries' kullanılır." },
+        { en: "The elderly woman's shopping bag is carried by the young student at the bus stop.", pron: "dı ELdırli VUmınz ŞAping beg iz KErİd bay dı yang STUUdınt et dı bas stap", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'alışveriş çantası' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the young student) taşıma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'carries' kullanılır.",
+      expEN: "Since the singular subject 'the young student' performs the action, use the active verb 'carries'.",
+      expUA: "Оскільки дію виконує підмет в однині «the young student», вживається активне дієслово «carries»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her akşam mahalle parkındaki yürüyüş lambaları hava kararınca yakılır.",
+      ua: "Щове&#769;чора ліхтарі&#769; вздовж дорі&#769;жок у райо&#769;нному па&#769;рку вмика&#769;ють, коли&#769; темні&#769;є.",
+      uaPron: "şçoVEçora lihtaRİ vzdovj doRİJok u raYONnomu PARku vmıKAyut koLI temNİye",
+      correctIndex: 0,
+      options: [
+        { en: "The path lights in the neighborhood park are turned on when it gets dark every evening.", pron: "dı peth layts in dı NEYbırhud park aar törnd on ven it gets daark EVri İİVning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The path lights in the neighborhood park turn on when it gets dark every evening.", pron: "dı peth layts in dı NEYbırhud park törn on ven it gets daark EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Lambalar görevlilerce yakılır; çoğul özneyle 'are turned on' edilgen yapısı gerekir." },
+        { en: "The path lights in the neighborhood park is turned on when it gets dark every evening.", pron: "dı peth layts in dı NEYbırhud park iz törnd on ven it gets daark EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The path lights' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The path lights in the neighborhood park were turned on when it gets dark every evening.", pron: "dı peth layts in dı NEYbırhud park vöör törnd on ven it gets daark EVri İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (gets) olduğu için 'were' yerine 'are' gerekir." },
+        { en: "Park workers turn on the path lights when it gets dark every evening.", pron: "park VÖRkırz törn on dı peth layts ven it gets daark EVri İİVning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'park görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the path lights) yakılma eyleminden etkilendiği için 'are + V3 (turned on)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the path lights' receives the action, requiring 'are + V3 (turned on)'.",
+      expUA: "Підмет у множині «the path lights» зазнає дії, тому вживається «are + V3 (turned on)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Zaman Sorusu (Etken - When)",
+      tr: "Yolcular sabah feribotuna binmek için iskeleye ne zaman geliyor?",
+      ua: "Коли&#769; пасажи&#769;ри прихо&#769;дять на прича&#769;л, щоб сі&#769;сти на ра&#769;нковий поро&#769;м?",
+      uaPron: "koLI pasaJIrı prıHOdyat na prıÇAL şçob SİStı na RANkovıy poROM",
+      correctIndex: 0,
+      options: [
+        { en: "When do passengers arrive at the dock to board the morning ferry?", pron: "ven duu PEsıncırz ıRAYV et dı dak tuu boord dı MORning FEri", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "When are passengers arrive at the dock to board the morning ferry?", pron: "ven aar PEsıncırz ıRAYV et dı dak tuu boord dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "When does passengers arrive at the dock to board the morning ferry?", pron: "ven daz PEsıncırz ıRAYV et dı dak tuu boord dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "When did passengers arrive at the dock to board the morning ferry?", pron: "ven did PEsıncırz ıRAYV et dı dak tuu boord dı MORning FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne zaman geliyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "When is the dock reached by passengers to board the morning ferry?", pron: "ven iz dı dak riiçt bay PEsıncırz tuu boord dı MORning FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) gelme eylemini yaptığı için geniş zaman Etken soruda 'When + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'When + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «When + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Havaalanındaki hızlı tren biletleri makinelerde neden kolayca basılır?",
+      ua: "Чому&#769; квитки&#769; на швидкісни&#769;й по&#769;тяг в аеропорту&#769; ле&#769;гко друку&#769;ють в автома&#769;тах?",
+      uaPron: "çoMU kvıtKI na şvıdkisNIY POtyah v aeroporTU LEHko druKUyut v avtoMAtah",
+      correctIndex: 0,
+      options: [
+        { en: "Why are express train tickets easily printed at machines at the airport?", pron: "vay aar ikSPRES treyn Tİkıts İİzıli PRİNtıd et mıŞİİNZ et dı EİRport", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do express train tickets easily printed at machines at the airport?", pron: "vay duu ikSPRES treyn Tİkıts İİzıli PRİNtıd et mıŞİİNZ et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are express train tickets easily print at machines at the airport?", pron: "vay aar ikSPRES treyn Tİkıts İİzıli print et mıŞİİNZ et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (printed) gelmelidir." },
+        { en: "Why were express train tickets easily printed at machines at the airport?", pron: "vay vöör ikSPRES treyn Tİkıts İİzıli PRİNtıd et mıŞİİNZ et dı EİRport", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (neden basılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Why do ticket machines easily print express train tickets at the airport?", pron: "vay duu Tİkıt mıŞİİNZ İİzıli print ikSPRES treyn Tİkıts et dı EİRport", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'bilet makineleri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (express train tickets) basılma eyleminden etkilendiği için 'Why + are + özne + V3 (printed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'express train tickets' receives the action, requiring 'Why + are + subject + V3 (printed)'.",
+      expUA: "Підмет у множині «express train tickets» зазнає дії, тому вживається «Why + are + підмет + V3 (printed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Dostluk ve Spor (Etken)",
+      tr: "Antrenman arkadaşım her sabah koşudan sonra bana soğuk bir şişe su getirir.",
+      ua: "Мій напарник по тренува&#769;ннях щора&#769;нку прино&#769;сить мені&#769; пля&#769;шку холо&#769;дної води&#769; пі&#769;сля бі&#769;гу.",
+      uaPron: "miy naPARnık po trenuVANnyah şçoRANku prıNOsıt meNİ PLYAşku hoLODnoyi voDI PİSlya Bİhu",
+      correctIndex: 0,
+      options: [
+        { en: "My workout partner brings me a cold bottle of water after our run every morning.", pron: "may VÖRKaut PARTnır bringz mii ı kould BAtıl av VOdır EFtır aur ran EVri MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My workout partner is brought me a cold bottle of water after our run every morning.", pron: "may VÖRKaut PARTnır iz broot mii ı kould BAtıl av VOdır EFtır aur ran EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Arkadaşım suyu getiren (etken) kişidir; 'is brought' anlamı bozar." },
+        { en: "My workout partner bring me a cold bottle of water after our run every morning.", pron: "may VÖRKaut PARTnır bring mii ı kould BAtıl av VOdır EFtır aur ran EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (partner) için fiile -s takısı (brings) eklenir." },
+        { en: "My workout partner brought me a cold bottle of water after our run every morning.", pron: "may VÖRKaut PARTnır broot mii ı kould BAtıl av VOdır EFtır aur ran EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'brought' yerine 'brings' kullanılır." },
+        { en: "A cold bottle of water is brought to me by my workout partner every morning.", pron: "ı kould BAtıl av VOdır iz broot tuu mii bay may VÖRKaut PARTnır EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'soğuk bir şişe su' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my workout partner) getirme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'brings' kullanılır.",
+      expEN: "Since the singular subject 'my workout partner' performs the action, use the active verb 'brings'.",
+      expUA: "Оскільки дію виконує підмет в однині «my workout partner», вживається активне дієслово «brings»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için gece otobüslerinde tüm çantalar bagaja konur.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів у нічни&#769;х авто&#769;бусах усі&#769; су&#769;мки кладу&#769;ть у бага&#769;жник.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv u niçNIH avTObusah uSİ SUMkı klaDUT u baHAJnık",
+      correctIndex: 0,
+      options: [
+        { en: "All bags are put in the luggage compartment on night buses for passenger safety.", pron: "ool begz aar put in dı LAgıc kımPARTmınt on nayt BAsız for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "All bags puts in the luggage compartment on night buses for passenger safety.", pron: "ool begz puts in dı LAgıc kımPARTmınt on nayt BAsız for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çantalar kendi kendini koymaz; çoğul özneyle 'are put' edilgen yapısı gerekir." },
+        { en: "All bags is put in the luggage compartment on night buses for passenger safety.", pron: "ool begz iz put in dı LAgıc kımPARTmınt on nayt BAsız for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'All bags' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "All bags were put in the luggage compartment on night buses for passenger safety.", pron: "ool begz vöör put in dı LAgıc kımPARTmınt on nayt BAsız for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (bagaja konur) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Bus drivers put all bags in the luggage compartment on night trips for safety.", pron: "bas DRAYvırz put ool begz in dı LAgıc kımPARTmınt on nayt trips for SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'otobüs şoförleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (all bags) konulma eyleminden etkilendiği için 'are + V3 (put)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'all bags' receives the action, requiring 'are + V3 (put)'.",
+      expUA: "Підмет у множині «all bags» зазнає дії, тому вживається «are + V3 (put)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Yolcular feribot limandan ayrılırken güverteden ne izliyor?",
+      ua: "Що спостеріга&#769;ють пасажи&#769;ри з па&#769;луби, коли&#769; поро&#769;м відплива&#769;є з по&#769;рту?",
+      uaPron: "şço sposteriHAyut pasaJIrı z PAlubı koLI poROM vidplıVAye z PORtu",
+      correctIndex: 0,
+      options: [
+        { en: "What do passengers watch from the deck when the ferry leaves the port?", pron: "vat duu PEsıncırz vaç fram dı dek ven dı FEri liivz dı port", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are passengers watch from the deck when the ferry leaves the port?", pron: "vat aar PEsıncırz vaç fram dı dek ven dı FEri liivz dı port", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does passengers watch from the deck when the ferry leaves the port?", pron: "vat daz PEsıncırz vaç fram dı dek ven dı FEri liivz dı port", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did passengers watch from the deck when the ferry leaves the port?", pron: "vat did PEsıncırz vaç fram dı dek ven dı FEri liivz dı port", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (leaves) olduğu için soruda 'did' yerine 'do' kullanılır." },
+        { en: "What is watched from the deck by passengers when the ferry leaves the port?", pron: "vat iz vaçt fram dı dek bay PEsıncırz ven dı FEri liivz dı port", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) izleme eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yöntem Sorusu (Edilgen - How)",
+      tr: "Tren garında yaşlı yolculara bilet gişesinde nasıl yardım edilir?",
+      ua: "Як допомага&#769;ють лі&#769;тнім пасажи&#769;рам бі&#769;ля квитко&#769;вої ка&#769;си на вокза&#769;лі?",
+      uaPron: "yak dopomaHAyut LİTnim pasaJIram Bİlya kvıtKOvoyi KAsı na vokZAli",
+      correctIndex: 0,
+      options: [
+        { en: "How are elderly passengers helped at the ticket counter at the train station?", pron: "hau aar ELdırli PEsıncırz helpt et dı Tİkıt KAUNtır et dı treyn STEYşın", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "How do elderly passengers helped at the ticket counter at the train station?", pron: "hau duu ELdırli PEsıncırz helpt et dı Tİkıt KAUNtır et dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "How are elderly passengers help at the ticket counter at the train station?", pron: "hau aar ELdırli PEsıncırz help et dı Tİkıt KAUNtır et dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (helped) gelmelidir." },
+        { en: "How were elderly passengers helped at the ticket counter at the train station?", pron: "hau vöör ELdırli PEsıncırz helpt et dı Tİkıt KAUNtır et dı treyn STEYşın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl yardım edilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "How do ticket clerks help elderly passengers at the train station?", pron: "hau duu Tİkıt klörks help ELdırli PEsıncırz et dı treyn STEYşın", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'bilet memurları' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (elderly passengers) yardım edilme eyleminden etkilendiği için 'How + are + özne + V3 (helped)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'elderly passengers' receives help, requiring 'How + are + subject + V3 (helped)'.",
+      expUA: "Підмет у множині «elderly passengers» отримує допомогу, тому вживається «How + are + підмет + V3 (helped)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Komşuluk ve Dayanışma (Etken)",
+      tr: "Mahalledeki çocuklar her hafta sonu yaşlı komşularının bahçesindeki yaprakları toplar.",
+      ua: "Ді&#769;ти з райо&#769;ну щовихідни&#769;х збира&#769;ють ли&#769;стя в саду&#769; своїх лі&#769;тніх сусі&#769;дів.",
+      uaPron: "Dİtı z raYOnu şçovıhidNIH zbıRAyut LIStya v saDU svoyih LİTnih suSİdiv",
+      correctIndex: 0,
+      options: [
+        { en: "The children in the neighborhood collect leaves in their elderly neighbors' yard every weekend.", pron: "dı ÇİLdrın in dı NEYbırhud kıLEKT liivz in deir ELdırli NEYbırz yaard EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The children in the neighborhood are collected leaves in their elderly neighbors' yard every weekend.", pron: "dı ÇİLdrın in dı NEYbırhud aar kıLEKtıd liivz in deir ELdırli NEYbırz yaard EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çocuklar yaprakları toplayan (etken) taraftır; 'are collected' anlamı bozar." },
+        { en: "The children in the neighborhood collects leaves in their elderly neighbors' yard every weekend.", pron: "dı ÇİLdrın in dı NEYbırhud kıLEKTS liivz in deir ELdırli NEYbırz yaard EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The children' çoğul özne olduğu için fiile -s takısı eklenmez." },
+        { en: "The children in the neighborhood collected leaves in their elderly neighbors' yard every weekend.", pron: "dı ÇİLdrın in dı NEYbırhud kıLEKtıd liivz in deir ELdırli NEYbırz yaard EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'collected' yerine 'collect' kullanılır." },
+        { en: "Leaves in the elderly neighbors' yard are collected by the neighborhood children every weekend.", pron: "liivz in dı ELdırli NEYbırz yaard aar kıLEKtıd bay dı NEYbırhud ÇİLdrın EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'yapraklar' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the children) toplama eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'collect' kullanılır.",
+      expEN: "Since the plural subject 'the children' performs the action, use the base active verb 'collect'.",
+      expUA: "Оскільки дію виконує підмет у множині «the children», вживається активне дієслово «collect»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı bekleme alanında yolculara taze kahve ve kurabiye sunulur.",
+      ua: "У зо&#769;ні очі&#769;кування аеропо&#769;рту пасажи&#769;рам пропону&#769;ють сві&#769;жу ка&#769;ву та пе&#769;чиво.",
+      uaPron: "u ZOni oÇİkuvannya aeroPORTu pasaJIram propoNUyut SVİju KAvu ta PEçıvo",
+      correctIndex: 0,
+      options: [
+        { en: "Fresh coffee and cookies are offered to passengers in the airport waiting area.", pron: "freş KOfi end KUkiiz aar Ofırd tuu PEsıncırz in dı EİRport VEYting Eİriı", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Fresh coffee and cookies offer to passengers in the airport waiting area.", pron: "freş KOfi end KUkiiz Ofır tuu PEsıncırz in dı EİRport VEYting Eİriı", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kahve ve kurabiye kendi kendini sunmaz; çoğul özneyle 'are offered' edilgen yapısı gerekir." },
+        { en: "Fresh coffee and cookies is offered to passengers in the airport waiting area.", pron: "freş KOfi end KUkiiz iz Ofırd tuu PEsıncırz in dı EİRport VEYting Eİriı", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Fresh coffee and cookies' çoğul özne olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Fresh coffee and cookies were offered to passengers in the airport waiting area.", pron: "freş KOfi end KUkiiz vöör Ofırd tuu PEsıncırz in dı EİRport VEYting Eİriı", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel hizmet (sunulur) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Lounge staff offer fresh coffee and cookies to passengers at the airport.", pron: "launc stef Ofır freş KOfi end KUkiiz tuu PEsıncırz et dı EİRport", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'salon personeli' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (fresh coffee and cookies) sunulma eyleminden etkilendiği için 'are + V3 (offered)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'fresh coffee and cookies' receives the action, requiring 'are + V3 (offered)'.",
+      expUA: "Підмет у множині «fresh coffee and cookies» зазнає дії, тому вживається «are + V3 (offered)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Seçim Sorusu (Etken - Which)",
+      tr: "Arkadaşların hafta sonları spor salonunda hangi grup dersine katılıyor?",
+      ua: "Яке&#769; групове&#769; заня&#769;ття в спортза&#769;лі відві&#769;дують твої&#769; дру&#769;зі на вихідни&#769;х?",
+      uaPron: "yaKE hrupoVE zaNYAttya v sportZAli vidVİduyut tvoYİ DRUzi na vıhidNIH",
+      correctIndex: 0,
+      options: [
+        { en: "Which group class do your friends join at the gym on weekends?", pron: "viç gruup kles duu yoor frendz coyn et dı cim on VİİKendz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Which group class are your friends join at the gym on weekends?", pron: "viç gruup kles aar yoor frendz coyn et dı cim on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Which group class does your friends join at the gym on weekends?", pron: "viç gruup kles daz yoor frendz coyn et dı cim on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your friends' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Which group class did your friends join at the gym on weekends?", pron: "viç gruup kles did yoor frendz coyn et dı cim on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'on weekends' geniş zaman alışkanlığı bildirir; 'did' yerine 'do' kullanılır." },
+        { en: "Which group class is joined by your friends at the gym on weekends?", pron: "viç gruup kles iz coynd bay yoor frendz et dı cim on VİİKendz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (your friends) katılma eylemini yaptığı için geniş zaman Etken soruda 'Which + isim + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'your friends' performs the action, use 'Which + noun + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «your friends», вживається «Which + іменник + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Kişi Sorusu (Edilgen - Who ... by)",
+      tr: "Mahalledeki bisiklet yolları her bahar kimin tarafından boyanır?",
+      ua: "Ким щовесни&#769; фарбу&#769;ють велосипе&#769;дні дорі&#769;жки в на&#769;шому райо&#769;ні?",
+      uaPron: "kım şçovesNI farBUyut velosıPEDni doRİJkı v NAşomu raYOni",
+      correctIndex: 0,
+      options: [
+        { en: "Who are the bike lanes in the neighborhood painted by every spring?", pron: "huu aar dı bayk leynz in dı NEYbırhud PEYNtıd bay EVri spring", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Who do the bike lanes in the neighborhood painted by every spring?", pron: "huu duu dı bayk leynz in dı NEYbırhud PEYNtıd bay EVri spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Who are the bike lanes in the neighborhood paint by every spring?", pron: "huu aar dı bayk leynz in dı NEYbırhud peynt bay EVri spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (painted) gelmelidir." },
+        { en: "Who were the bike lanes in the neighborhood painted by every spring?", pron: "huu vöör dı bayk leynz in dı NEYbırhud PEYNtıd bay EVri spring", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every spring' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "Who paints the bike lanes in the neighborhood every spring?", pron: "huu peynts dı bayk leynz in dı NEYbırhud EVri spring", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) sorudur (kim boyar); Türkçe soru ise Edilgendir." }
+      ],
+      expTR: "'Kimin tarafından' anlamındaki geniş zaman edilgen soru çoğul özneyle 'Who + are + özne + V3 (painted) + by' şeklinde kurulur.",
+      expEN: "To ask 'by whom' in the present passive with a plural subject, use 'Who + are + subject + V3 (painted) + by'.",
+      expUA: "Щоб запитати «ким» у теперішньому пасивному стані з множиною, вживається «Who + are + підмет + V3 (painted) + by»."
+    },
+// ==================== A1 PAKET 4 (25 SORU) ====================
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Yolcular sabah feribotuna binmeden önce sıcak çaylarını nereden alıyor?",
+      ua: "Де пасажи&#769;ри купу&#769;ють гаря&#769;чий чай пе&#769;ред поса&#769;дкою на ра&#769;нковий поро&#769;м?",
+      uaPron: "de pasaJIrı kuPUyut haRYAçıy çay PEred poSADkoyu na RANkovıy poROM",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers buy their hot tea before boarding the morning ferry?", pron: "veer duu PEsıncırz bay deir hat tii biFOR BORding dı MORning FEri", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers buy their hot tea before boarding the morning ferry?", pron: "veer aar PEsıncırz bay deir hat tii biFOR BORding dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers buy their hot tea before boarding the morning ferry?", pron: "veer daz PEsıncırz bay deir hat tii biFOR BORding dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers buy their hot tea before boarding the morning ferry?", pron: "veer did PEsıncırz bay deir hat tii biFOR BORding dı MORning FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nereden alıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where is hot tea bought by passengers before boarding the morning ferry?", pron: "veer iz hat tii boot bay PEsıncırz biFOR BORding dı MORning FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) satın alma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah mahalle okulunun önündeki yaya geçidi görevlilerce korunur.",
+      ua: "Щора&#769;нку пішохі&#769;дний перехі&#769;д пе&#769;ред райо&#769;нною шко&#769;лою охороня&#769;ється чергови&#769;ми.",
+      uaPron: "şçoRANku pişoHİDnıy pereHİD PEred raYONnoyu ŞKOloyu ohoroNYAyetsya çerhoVImı",
+      correctIndex: 0,
+      options: [
+        { en: "The crosswalk in front of the neighborhood school is guarded by crossing guards every morning.", pron: "dı KROSvook in frant av dı NEYbırhud skuul iz GAARdıd bay KROsing gaardz EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The crosswalk in front of the neighborhood school guards by crossing guards every morning.", pron: "dı KROSvook in frant av dı NEYbırhud skuul gaardz bay KROsing gaardz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yaya geçidi kendi kendini korumaz; tekil özneyle 'is guarded' edilgen yapısı gerekir." },
+        { en: "The crosswalk in front of the neighborhood school are guarded by crossing guards every morning.", pron: "dı KROSvook in frant av dı NEYbırhud skuul aar GAARdıd bay KROsing gaardz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The crosswalk' tekil özne olduğu için 'are' yerine 'is' kullanılır." },
+        { en: "The crosswalk in front of the neighborhood school was guarded by crossing guards every morning.", pron: "dı KROSvook in frant av dı NEYbırhud skuul vaz GAARdıd bay KROsing gaardz EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'was' yerine 'is' kullanılır." },
+        { en: "Crossing guards guard the crosswalk in front of the school every morning.", pron: "KROsing gaardz gaard dı KROSvook in frant av dı skuul EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'geçit görevlileri' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the crosswalk) korunma eyleminden etkilendiği için 'is + V3 (guarded) + by' edilgen yapısı kullanılır.",
+      expEN: "The singular subject 'the crosswalk' receives the action, requiring 'is + V3 (guarded) + by'.",
+      expUA: "Підмет в однині «the crosswalk» зазнає дії, тому вживається «is + V3 (guarded) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Arkadaşların hafta sonu sabah koşusundan sonra parkta kahvaltı için ne getiriyor?",
+      ua: "Що прино&#769;сять твої&#769; дру&#769;зі на сніда&#769;нок у па&#769;рку пі&#769;сля субо&#769;тньої пробі&#769;жки?",
+      uaPron: "şço prıNOsyat tvoYİ DRUzi na sniDAnok u PARku PİSlya suBOTnyoyi proBİJkı",
+      correctIndex: 0,
+      options: [
+        { en: "What do your friends bring for breakfast in the park after their weekend run?", pron: "vat duu yoor frendz bring for BREKfıst in dı park EFtır deir VİİKend ran", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are your friends bring for breakfast in the park after their weekend run?", pron: "vat aar yoor frendz bring for BREKfıst in dı park EFtır deir VİİKend ran", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does your friends bring for breakfast in the park after their weekend run?", pron: "vat daz yoor frendz bring for BREKfıst in dı park EFtır deir VİİKend ran", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your friends' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did your friends bring for breakfast in the park after their weekend run?", pron: "vat did yoor frendz bring for BREKfıst in dı park EFtır deir VİİKend ran", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne getiriyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "What is brought for breakfast by your friends in the park after their run?", pron: "vat iz broot for BREKfıst bay yoor frendz in dı park EFtır deir ran", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (your friends) getirme eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'your friends' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «your friends», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Tren garındaki büyük bekleme salonu her gece ne zaman temizlenir?",
+      ua: "Коли&#769; щоно&#769;чі прибира&#769;ють вели&#769;ку за&#769;лу очі&#769;кування на залізни&#769;чному вокза&#769;лі?",
+      uaPron: "koLI şçoNOçi prıbıRAyut veLIku ZAlu oÇİkuvannya na zalizNIÇnomu vokZAli",
+      correctIndex: 0,
+      options: [
+        { en: "When is the main waiting hall at the train station cleaned every night?", pron: "ven iz dı meyn VEYting hool et dı treyn STEYşın kliind EVri nayt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "When does the main waiting hall at the train station cleaned every night?", pron: "ven daz dı meyn VEYting hool et dı treyn STEYşın kliind EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'does' değil 'is' yardımcı fiili kullanılır." },
+        { en: "When is the main waiting hall at the train station clean every night?", pron: "ven iz dı meyn VEYting hool et dı treyn STEYşın kliin EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'is' sonrasında fiilin 3. hâli (cleaned) gelmelidir." },
+        { en: "When was the main waiting hall at the train station cleaned every night?", pron: "ven vaz dı meyn VEYting hool et dı treyn STEYşın kliind EVri nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every night' geniş zaman alışkanlığı bildirir; 'was' yerine 'is' gerekir." },
+        { en: "When do station cleaners clean the main waiting hall every night?", pron: "ven duu STEYşın KLİİnırz kliin dı meyn VEYting hool EVri nayt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'istasyon temizlikçileri' eklenmiştir." }
+      ],
+      expTR: "Tekil özne (the main waiting hall) temizlenme eyleminden etkilendiği için 'When + is + özne + V3 (cleaned)' edilgen yapısı kullanılır.",
+      expEN: "The singular subject 'the main waiting hall' receives the action, requiring 'When + is + subject + V3 (cleaned)'.",
+      expUA: "Підмет в однині «the main waiting hall» зазнає дії, тому вживається «When + is + підмет + V3 (cleaned)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Günlük İyilik (Etken)",
+      tr: "Babam her pazar sabahı yaşlı komşumuza taze gazete ve ekmek alır.",
+      ua: "Мій та&#769;то щонеді&#769;лі вра&#769;нці купу&#769;є сві&#769;жу газе&#769;ту та хліб для на&#769;шого лі&#769;тнього сусі&#769;да.",
+      uaPron: "miy TAto şçoneDİli VRANtsi kuPUye SVİju haZEtU ta hlib dlya NAşoho LİTnyoho suSİda",
+      correctIndex: 0,
+      options: [
+        { en: "My father buys a fresh newspaper and bread for our elderly neighbor every Sunday morning.", pron: "may FADır bayz ı freş NUUZpeypır end bred for aur ELdırli NEYbır EVri SANdey MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My father is bought a fresh newspaper and bread for our elderly neighbor every Sunday morning.", pron: "may FADır iz boot ı freş NUUZpeypır end bred for aur ELdırli NEYbır EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Babam satın alan (etken) kişidir; 'is bought' anlamı bozar." },
+        { en: "My father buy a fresh newspaper and bread for our elderly neighbor every Sunday morning.", pron: "may FADır bay ı freş NUUZpeypır end bred for aur ELdırli NEYbır EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my father) için fiile -s takısı (buys) eklenir." },
+        { en: "My father bought a fresh newspaper and bread for our elderly neighbor every Sunday morning.", pron: "may FADır boot ı freş NUUZpeypır end bred for aur ELdırli NEYbır EVri SANdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every Sunday' geniş zaman alışkanlığı bildirir; 'bought' yerine 'buys' kullanılır." },
+        { en: "A fresh newspaper and bread are bought for our elderly neighbor by my father every Sunday.", pron: "ı freş NUUZpeypır end bred aar boot for aur ELdırli NEYbır bay may FADır EVri SANdey", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'taze gazete ve ekmek' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my father) satın alma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'buys' kullanılır.",
+      expEN: "Since the singular subject 'my father' performs the action, use the active verb 'buys'.",
+      expUA: "Оскільки дію виконує підмет в однині «my father», вживається активне дієслово «buys»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Havaalanındaki hızlı tren kapıları kalkıştan iki dakika önce neden kapatılır?",
+      ua: "Чому&#769; две&#769;рі швидкісно&#769;го по&#769;тяга в аеропорту&#769; зачиня&#769;ють за дві хвили&#769;ни до відпра&#769;влення?",
+      uaPron: "çoMU DVErı şvıdkisNOho POtyaha v aeroporTU zaçıNYAyut za dvi hvıLInı do vidPRAVlennya",
+      correctIndex: 0,
+      options: [
+        { en: "Why are the express train doors at the airport closed two minutes before departure?", pron: "vay aar dı ikSPRES treyn doorz et dı EİRport klouzd tuu Mİnıts biFOR diPARçır", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do the express train doors at the airport closed two minutes before departure?", pron: "vay duu dı ikSPRES treyn doorz et dı EİRport klouzd tuu Mİnıts biFOR diPARçır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are the express train doors at the airport close two minutes before departure?", pron: "vay aar dı ikSPRES treyn doorz et dı EİRport klouz tuu Mİnıts biFOR diPARçır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (closed) gelmelidir." },
+        { en: "Why were the express train doors at the airport closed two minutes before departure?", pron: "vay vöör dı ikSPRES treyn doorz et dı EİRport klouzd tuu Mİnıts biFOR diPARçır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel kural (neden kapatılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Why do train operators close the doors two minutes before departure?", pron: "vay duu treyn Apıreytırz klouz dı doorz tuu Mİnıts biFOR diPARçır", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'tren operatörleri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the express train doors) kapatılma eyleminden etkilendiği için 'Why + are + özne + V3 (closed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'express train doors' receives the action, requiring 'Why + are + subject + V3 (closed)'.",
+      expUA: "Підмет у множині «express train doors» зазнає дії, тому вживається «Why + are + підмет + V3 (closed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Mahalle parkında sabah koşusundan sonra esneme hareketlerini kim gösteriyor?",
+      ua: "Хто пока&#769;зує впра&#769;ви на розтя&#769;жку в райо&#769;нному па&#769;рку пі&#769;сля ра&#769;нкової пробі&#769;жки?",
+      uaPron: "hto poKAzuYe VPRAvı na rozTYAJku v raYONnomu PARku PİSlya RANkovoyi proBİJkı",
+      correctIndex: 0,
+      options: [
+        { en: "Who demonstrates stretching exercises in the neighborhood park after the morning run?", pron: "huu DEmınstreyts STREçing EKşırsayzız in dı NEYbırhud park EFtır dı MORning ran", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is demonstrate stretching exercises in the neighborhood park after the morning run?", pron: "huu iz DEmınstreyt STREçing EKşırsayzız in dı NEYbırhud park EFtır dı MORning ran", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who demonstrate stretching exercises in the neighborhood park after the morning run?", pron: "huu DEmınstreyt STREçing EKşırsayzız in dı NEYbırhud park EFtır dı MORning ran", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (demonstrates) eklenir." },
+        { en: "Who demonstrated stretching exercises in the neighborhood park after the morning run?", pron: "huu DEmınstreytıd STREçing EKşırsayzız in dı NEYbırhud park EFtır dı MORning ran", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim gösteriyor) sorulduğu için 'demonstrated' yerine 'demonstrates' kullanılır." },
+        { en: "Who are stretching exercises demonstrated by in the neighborhood park?", pron: "huu aar STREçing EKşırsayzız DEmınstreytıd bay in dı NEYbırhud park", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'demonstrates' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'demonstrates'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «demonstrates»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Uzun tren yolculuklarında yaşlı yolculara sıcak battaniyeler dağıtılır.",
+      ua: "Під час до&#769;вгих по&#769;їздок по&#769;тягом лі&#769;тнім пасажи&#769;рам роздаю&#769;ть те&#769;плі ко&#769;вдри.",
+      uaPron: "pid ças DOVhıh POyizdok POtyahom LİTnim pasaJIram rozdaYUT TEPli KOVdrı",
+      correctIndex: 0,
+      options: [
+        { en: "Warm blankets are handed out to elderly passengers on long train journeys.", pron: "vorm BLENkıts aar HENdıd aut tuu ELdırli PEsıncırz on long treyn CÖÖRniiz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Warm blankets hand out to elderly passengers on long train journeys.", pron: "vorm BLENkıts hend aut tuu ELdırli PEsıncırz on long treyn CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Battaniyeler kendi kendini dağıtmaz; çoğul özneyle 'are handed out' edilgen yapısı gerekir." },
+        { en: "Warm blankets is handed out to elderly passengers on long train journeys.", pron: "vorm BLENkıts iz HENdıd aut tuu ELdırli PEsıncırz on long treyn CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Warm blankets' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Warm blankets were handed out to elderly passengers on long train journeys.", pron: "vorm BLENkıts vöör HENdıd aut tuu ELdırli PEsıncırz on long treyn CÖÖRniiz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel hizmet (dağıtılır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Train attendants hand out warm blankets to elderly passengers on long journeys.", pron: "treyn ıTENdınts hend aut vorm BLENkıts tuu ELdırli PEsıncırz on long CÖÖRniiz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'tren görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (warm blankets) dağıtılma eyleminden etkilendiği için 'are + V3 (handed out)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'warm blankets' receives the action, requiring 'are + V3 (handed out)'.",
+      expUA: "Підмет у множині «warm blankets» зазнає дії, тому вживається «are + V3 (handed out)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Turistler adadaki küçük köye limandan minibüsle nasıl ulaşıyor?",
+      ua: "Як тури&#769;сти добира&#769;ються маршру&#769;ткою з по&#769;рту до мале&#769;нького села&#769; на о&#769;строві?",
+      uaPron: "yak tuRIStı dobıRAyutsya marŞRUTkoyu z PORtu do maLENkoho seLA na OStrovi",
+      correctIndex: 0,
+      options: [
+        { en: "How do tourists get from the port to the small village on the island by minibus?", pron: "hau duu TURısts get fram dı port tuu dı smool Vİlıc on dı AYlınd bay Mİnibas", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are tourists get from the port to the small village on the island by minibus?", pron: "hau aar TURısts get fram dı port tuu dı smool Vİlıc on dı AYlınd bay Mİnibas", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does tourists get from the port to the small village on the island by minibus?", pron: "hau daz TURısts get fram dı port tuu dı smool Vİlıc on dı AYlınd bay Mİnibas", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'tourists' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did tourists get from the port to the small village on the island by minibus?", pron: "hau did TURısts get fram dı port tuu dı smool Vİlıc on dı AYlınd bay Mİnibas", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl ulaşıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How is the small village reached by tourists from the port by minibus?", pron: "hau iz dı smool Vİlıc riiçt bay TURısts fram dı port bay Mİnibas", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (tourists) ulaşma eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'tourists' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «tourists», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Havaalanı terminalinde yolcuların dinlenmesi için hangi alanlar açık tutulur?",
+      ua: "Які&#769; зо&#769;ни в терміна&#769;лі аеропо&#769;рту трима&#769;ють відчи&#769;неними для відпочи&#769;нку пасажи&#769;рів?",
+      uaPron: "yaKİ ZOnı v termiNAli aeroPORTu trıMAyut vidÇInenımı dlya vidpoÇINku pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which areas in the airport terminal are kept open for passengers to rest?", pron: "viç Eİriız in dı EİRport TÖRmınıl aar kept OUpın for PEsıncırz tuu rest", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which areas in the airport terminal do kept open for passengers to rest?", pron: "viç Eİriız in dı EİRport TÖRmınıl duu kept OUpın for PEsıncırz tuu rest", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which areas in the airport terminal are keep open for passengers to rest?", pron: "viç Eİriız in dı EİRport TÖRmınıl aar kiip OUpın for PEsıncırz tuu rest", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (kept) gelmelidir." },
+        { en: "Which areas in the airport terminal were kept open for passengers to rest?", pron: "viç Eİriız in dı EİRport TÖRmınıl vöör kept OUpın for PEsıncırz tuu rest", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman kuralı (açık tutulur) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which areas does the airport keep open for passengers to rest?", pron: "viç Eİriız daz dı EİRport kiip OUpın for PEsıncırz tuu rest", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'havaalanı' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which areas) açık tutulma eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (kept)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which areas' receives the action, requiring 'Which + plural noun + are + V3 (kept)'.",
+      expUA: "Підмет у множині «which areas» зазнає дії, тому вживається «Which + іменник + are + V3 (kept)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Taksi ve Günlük Nezaket (Etken)",
+      tr: "Nazik taksi şoförü yaşlı yolcunun bastonunu arka koltuktan dikkatle alır ve ona uzatır.",
+      ua: "Ві&#769;чливий воді&#769;й таксі&#769; обере&#769;жно бере&#769; трости&#769;ну лі&#769;тнього пасажи&#769;ра із за&#769;днього сиді&#769;ння і подає&#769; йому&#769;.",
+      uaPron: "VİÇlıvıy voDİY takSİ obeREJno beRE trosTInu LİTnyoho pasaJIra iz ZADnyoho sıDİNnya i podaYE yoMU",
+      correctIndex: 0,
+      options: [
+        { en: "The polite taxi driver carefully takes the elderly passenger's cane from the back seat and hands it to him.", pron: "dı pıLAYT TEKsi DRAYvır KEİRfuli teyks dı ELdırli PEsıncırz keyn fram dı bek siit end hendz it tuu him", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The polite taxi driver is carefully taken the elderly passenger's cane from the back seat and handed it to him.", pron: "dı pıLAYT TEKsi DRAYvır iz KEİRfuli TEYkın dı ELdırli PEsıncırz keyn fram dı bek siit end HENdıd it tuu him", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför bastonu alan ve uzatan (etken) kişidir; 'is taken' anlamı bozar." },
+        { en: "The polite taxi driver carefully take the elderly passenger's cane from the back seat and hand it to him.", pron: "dı pıLAYT TEKsi DRAYvır KEİRfuli teyk dı ELdırli PEsıncırz keyn fram dı bek siit end hend it tuu him", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiillere -s takısı (takes / hands) eklenir." },
+        { en: "The polite taxi driver carefully took the elderly passenger's cane from the back seat and handed it to him.", pron: "dı pıLAYT TEKsi DRAYvır KEİRfuli tuk dı ELdırli PEsıncırz keyn fram dı bek siit end HENdıd it tuu him", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (alır ve uzatır) anlatıldığı için geçmiş zaman kullanılmaz." },
+        { en: "The elderly passenger's cane is carefully handed to him by the polite taxi driver.", pron: "dı ELdırli PEsıncırz keyn iz KEİRfuli HENdıd tuu him bay dı pıLAYT TEKsi DRAYvır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'baston' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the polite taxi driver) eylemleri doğrudan yaptığı için geniş zamanda Etken fiiller 'takes' ve 'hands' kullanılır.",
+      expEN: "Since the singular subject 'the polite taxi driver' performs the actions, use 'takes' and 'hands'.",
+      expUA: "Оскільки дію виконує підмет в однині «the polite taxi driver», вживаються дієслова «takes» та «hands»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah feribot kalkmadan önce güverte korkulukları ıslak bezle silinir.",
+      ua: "Щора&#769;нку пе&#769;ред відпра&#769;вленням поро&#769;ма пору&#769;чні на па&#769;лубі протира&#769;ють вологою ганчі&#769;ркою.",
+      uaPron: "şçoRANku PEred vidPRAVlennyam poROma poRUÇni na PAlubi protıRAyut voLOhoyu hanÇİRkoyu",
+      correctIndex: 0,
+      options: [
+        { en: "The deck railings are wiped with a wet cloth every morning before the ferry departs.", pron: "dı dek REYlingz aar vaypt vid ı vet kloth EVri MORning biFOR dı FEri diPARTS", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The deck railings wipe with a wet cloth every morning before the ferry departs.", pron: "dı dek REYlingz vayp vid ı vet kloth EVri MORning biFOR dı FEri diPARTS", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Korkuluklar kendi kendini silmez; çoğul özneyle 'are wiped' edilgen yapısı gerekir." },
+        { en: "The deck railings is wiped with a wet cloth every morning before the ferry departs.", pron: "dı dek REYlingz iz vaypt vid ı vet kloth EVri MORning biFOR dı FEri diPARTS", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The deck railings' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The deck railings were wiped with a wet cloth every morning before the ferry departs.", pron: "dı dek REYlingz vöör vaypt vid ı vet kloth EVri MORning biFOR dı FEri diPARTS", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (departs) olduğu için 'were' yerine 'are' kullanılır." },
+        { en: "Crew members wipe the deck railings with a wet cloth before the ferry departs.", pron: "kruu MEMbırz vayp dı dek REYlingz vid ı vet kloth biFOR dı FEri diPARTS", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'mürettebat' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the deck railings) silinme eyleminden etkilendiği için 'are + V3 (wiped)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the deck railings' receives the action, requiring 'are + V3 (wiped)'.",
+      expUA: "Підмет у множині «the deck railings» зазнає дії, тому вживається «are + V3 (wiped)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Zaman Sorusu (Etken - When)",
+      tr: "Kardeşin ve arkadaşları hafta sonları yüzme havuzuna ne zaman gidiyor?",
+      ua: "Коли&#769; твій брат і його&#769; дру&#769;зі хо&#769;дять у басе&#769;йн на вихідни&#769;х?",
+      uaPron: "koLI tviy brat i yoHO DRUzi HOdyat u baSEYN na vıhidNIH",
+      correctIndex: 0,
+      options: [
+        { en: "When do your brother and his friends go to the swimming pool on weekends?", pron: "ven duu yoor BRADır end hiz frendz gou tuu dı SVİming puul on VİİKendz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "When are your brother and his friends go to the swimming pool on weekends?", pron: "ven aar yoor BRADır end hiz frendz gou tuu dı SVİming puul on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "When does your brother and his friends go to the swimming pool on weekends?", pron: "ven daz yoor BRADır end hiz frendz gou tuu dı SVİming puul on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your brother and his friends' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "When did your brother and his friends go to the swimming pool on weekends?", pron: "ven did yoor BRADır end hiz frendz gou tuu dı SVİming puul on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'on weekends' geniş zaman alışkanlığı bildirir; 'did' yerine 'do' kullanılır." },
+        { en: "When is the swimming pool visited by your brother and his friends on weekends?", pron: "ven iz dı SVİming puul Vİzıtıd bay yoor BRADır end hiz frendz on VİİKendz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (your brother and his friends) gitme eylemini yaptığı için geniş zaman Etken soruda 'When + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'your brother and his friends' performs the action, use 'When + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «your brother and his friends», вживається «When + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Kişi Sorusu (Edilgen - Who ... by)",
+      tr: "Havaalanı terminalindeki çiçekler her sabah kimin tarafından sulanır?",
+      ua: "Ким щора&#769;нку полива&#769;ють кві&#769;ти в терміна&#769;лі аеропо&#769;рту?",
+      uaPron: "kım şçoRANku polıVAyut KVİtı v termiNAli aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "Who are the flowers in the airport terminal watered by every morning?", pron: "huu aar dı FLAUırz in dı EİRport TÖRmınıl VOdırd bay EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Who do the flowers in the airport terminal watered by every morning?", pron: "huu duu dı FLAUırz in dı EİRport TÖRmınıl VOdırd bay EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Who are the flowers in the airport terminal water by every morning?", pron: "huu aar dı FLAUırz in dı EİRport TÖRmınıl VOdır bay EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (watered) gelmelidir." },
+        { en: "Who were the flowers in the airport terminal watered by every morning?", pron: "huu vöör dı FLAUırz in dı EİRport TÖRmınıl VOdırd bay EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "Who waters the flowers in the airport terminal every morning?", pron: "huu VOdırz dı FLAUırz in dı EİRport TÖRmınıl EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) sorudur (kim sular); Türkçe soru ise Edilgendir." }
+      ],
+      expTR: "'Kimin tarafından' anlamındaki geniş zaman edilgen soru çoğul özneyle 'Who + are + özne + V3 (watered) + by' şeklinde kurulur.",
+      expEN: "To ask 'by whom' in the present passive with a plural subject, use 'Who + are + subject + V3 (watered) + by'.",
+      expUA: "Щоб запитати «ким» у теперішньому пасивному стані з множиною, вживається «Who + are + підмет + V3 (watered) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Komşuluk ve Dostluk (Etken)",
+      tr: "Komşumuz her akşam işten dönünce apartman girişindeki ışıkları yakar.",
+      ua: "Наш сусі&#769;д щове&#769;чора, поверта&#769;ючись із робо&#769;ти, вмика&#769;є сві&#769;тло в під’ї&#769;зді.",
+      uaPron: "naş suSİD şçoVEçora poverTAyuçıs iz roBOtı vmıKAye SVİTlo v pidYİZdi",
+      correctIndex: 0,
+      options: [
+        { en: "Our neighbor turns on the hallway lights every evening when he returns from work.", pron: "aur NEYbır törnz on dı HOOLvey layts EVri İİVning ven hii riTÖÖRNZ fram vörk", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our neighbor is turned on the hallway lights every evening when he returns from work.", pron: "aur NEYbır iz törnd on dı HOOLvey layts EVri İİVning ven hii riTÖÖRNZ fram vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Komşumuz ışıkları yakan (etken) kişidir; 'is turned on' anlamı bozar." },
+        { en: "Our neighbor turn on the hallway lights every evening when he returns from work.", pron: "aur NEYbır törn on dı HOOLvey layts EVri İİVning ven hii riTÖÖRNZ fram vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (neighbor) için fiile -s takısı (turns on) eklenir." },
+        { en: "Our neighbor turned on the hallway lights every evening when he returns from work.", pron: "aur NEYbır törnd on dı HOOLvey layts EVri İİVning ven hii riTÖÖRNZ fram vörk", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (returns) olduğu için 'turns on' kullanılır." },
+        { en: "The hallway lights are turned on by our neighbor every evening after work.", pron: "dı HOOLvey layts aar törnd on bay aur NEYbır EVri İİVning EFtır vörk", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'giriş ışıkları' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (our neighbor) yakma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'turns on' kullanılır.",
+      expEN: "Since the singular subject 'our neighbor' performs the action, use the active phrasal verb 'turns on'.",
+      expUA: "Оскільки дію виконує підмет в однині «our neighbor», вживається активне дієслово «turns on»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için gece trenlerinde kompartıman kapıları içeriden kilitlenir.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів у нічни&#769;х по&#769;тягах две&#769;рі купе&#769; замика&#769;ються зсере&#769;дини.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv u niçNIH POtyahah DVErı kuPE zamıKAyutsya zseREdını",
+      correctIndex: 0,
+      options: [
+        { en: "Compartment doors are locked from the inside on night trains for passenger safety.", pron: "kımPARTmınt doorz aar lakt fram dı inSAYD on nayt treynz for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Compartment doors lock from the inside on night trains for passenger safety.", pron: "kımPARTmınt doorz lak fram dı inSAYD on nayt treynz for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kapılar yolcularca kilitlenir; çoğul özneyle 'are locked' edilgen yapısı gerekir." },
+        { en: "Compartment doors is locked from the inside on night trains for passenger safety.", pron: "kımPARTmınt doorz iz lakt fram dı inSAYD on nayt treynz for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Compartment doors' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Compartment doors were locked from the inside on night trains for passenger safety.", pron: "kımPARTmınt doorz vöör lakt fram dı inSAYD on nayt treynz for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (kilitlenir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Passengers lock compartment doors from the inside on night trains for safety.", pron: "PEsıncırz lak kımPARTmınt doorz fram dı inSAYD on nayt treynz for SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'yolcular' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (compartment doors) kilitlenme eyleminden etkilendiği için 'are + V3 (locked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'compartment doors' receives the action, requiring 'are + V3 (locked)'.",
+      expUA: "Підмет у множині «compartment doors» зазнає дії, тому вживається «are + V3 (locked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Seçim Sorusu (Etken - Which)",
+      tr: "Yolcular sabah erken uçuşları için havaalanına giderken hangi ulaşım aracını seçiyor?",
+      ua: "Яки&#769;й вид тра&#769;нспорту обира&#769;ють пасажи&#769;ри, коли&#769; ї&#769;дуть в аеропо&#769;рт на ра&#769;нкові ре&#769;йси?",
+      uaPron: "yaKIY vıd TRANsportu obıRAyut pasaJIrı koLI Yİdut v aeroPORT na RANkovi REYsı",
+      correctIndex: 0,
+      options: [
+        { en: "Which transport option do passengers choose when going to the airport for early flights?", pron: "viç TRENSport Apşın duu PEsıncırz çuuz ven GOUing tuu dı EİRport for ÖÖRli flayts", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Which transport option are passengers choose when going to the airport for early flights?", pron: "viç TRENSport Apşın aar PEsıncırz çuuz ven GOUing tuu dı EİRport for ÖÖRli flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Which transport option does passengers choose when going to the airport for early flights?", pron: "viç TRENSport Apşın daz PEsıncırz çuuz ven GOUing tuu dı EİRport for ÖÖRli flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Which transport option did passengers choose when going to the airport for early flights?", pron: "viç TRENSport Apşın did PEsıncırz çuuz ven GOUing tuu dı EİRport for ÖÖRli flayts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (seçiyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Which transport option is chosen by passengers for early morning airport trips?", pron: "viç TRENSport Apşın iz ÇOUzın bay PEsıncırz for ÖÖRli MORning EİRport trips", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) seçme eylemini yaptığı için geniş zaman Etken soruda 'Which + isim + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Which + noun + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Which + іменник + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yer Sorusu (Edilgen - Where)",
+      tr: "Şehir merkezindeki tren garında turist danışma masası nerede bulunur?",
+      ua: "Де на центра&#769;льному залізни&#769;чному вокза&#769;лі розмі&#769;щується сті&#769;йка інформа&#769;ції для тури&#769;стів?",
+      uaPron: "de na tsenTRALnomu zalizNIÇnomu vokZAli rozMİŞçuyetsya STİYka inforMAtsiyi dlya tuRIStiv",
+      correctIndex: 0,
+      options: [
+        { en: "Where is the tourist information desk located at the downtown train station?", pron: "veer iz dı TURıst infırMEYşın desk LOUkeytıd et dı daunTAUN treyn STEYşın", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Where does the tourist information desk located at the downtown train station?", pron: "veer daz dı TURıst infırMEYşın desk LOUkeytıd et dı daunTAUN treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen konum sorusunda 'does' değil 'is' yardımcı fiili kullanılır." },
+        { en: "Where is the tourist information desk locate at the downtown train station?", pron: "veer iz dı TURıst infırMEYşın desk LOUkeyt et dı daunTAUN treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'is' sonrasında fiilin 3. hâli (located) gelmelidir." },
+        { en: "Where was the tourist information desk located at the downtown train station?", pron: "veer vaz dı TURıst infırMEYşın desk LOUkeytıd et dı daunTAUN treyn STEYşın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Güncel konum (nerede bulunur) sorulduğu için 'was' yerine 'is' gerekir." },
+        { en: "Where do tourists find the information desk at the downtown train station?", pron: "veer duu TURısts faynd dı infırMEYşın desk et dı daunTAUN treyn STEYşın", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'turistler' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the tourist information desk) için konum bildiren edilgen soruda 'Where + is + özne + V3 (located)' kullanılır.",
+      expEN: "For a singular subject's location in the passive, use 'Where + is + subject + V3 (located)'.",
+      expUA: "Для запитання про розташування об'єкта в однині вживається пасивна форма «Where + is + підмет + V3 (located)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Dayanışma (Etken)",
+      tr: "Antrenman arkadaşım her hafta sonu bana yüzme teknikleri konusunda yardımcı olur.",
+      ua: "Мій напарник по тренува&#769;ннях щовихідни&#769;х допомага&#769;є мені&#769; з те&#769;хнікою пла&#769;вання.",
+      uaPron: "miy naPARnık po trenuVANnyah şçovıhidNIH dopomaHAye meNİ z TEHnikoyu PLAvannya",
+      correctIndex: 0,
+      options: [
+        { en: "My training partner helps me with swimming techniques every weekend.", pron: "may TREYning PARTnır helps mii vid SVİming tekNİİKS EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My training partner is helped me with swimming techniques every weekend.", pron: "may TREYning PARTnır iz helpt mii vid SVİming tekNİİKS EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Arkadaşım yardım eden (etken) kişidir; 'is helped' anlamı bozar." },
+        { en: "My training partner help me with swimming techniques every weekend.", pron: "may TREYning PARTnır help mii vid SVİming tekNİİKS EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (partner) için fiile -s takısı (helps) eklenir." },
+        { en: "My training partner helped me with swimming techniques every weekend.", pron: "may TREYning PARTnır helpt mii vid SVİming tekNİİKS EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'helped' yerine 'helps' kullanılır." },
+        { en: "I am helped with swimming techniques by my training partner every weekend.", pron: "ay em helpt vid SVİming tekNİİKS bay may TREYning PARTnır EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'ben (I)' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my training partner) yardım etme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'helps' kullanılır.",
+      expEN: "Since the singular subject 'my training partner' performs the action, use the active verb 'helps'.",
+      expUA: "Оскільки дію виконує підмет в однині «my training partner», вживається активне дієслово «helps»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için tüm feribot rampaları seferden önce kontrol edilir.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів усі&#769; поро&#769;мні ра&#769;мпи перевіря&#769;ють пе&#769;ред ре&#769;йсом.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv uSİ poROMni RAMpı pereviRYAyut PEred REYsom",
+      correctIndex: 0,
+      options: [
+        { en: "All ferry ramps are checked before departure for the safety of passengers.", pron: "ool FEri remps aar çekt biFOR diPARçır for dı SEYFti av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "All ferry ramps check before departure for the safety of passengers.", pron: "ool FEri remps çek biFOR diPARçır for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Rampalar kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "All ferry ramps is checked before departure for the safety of passengers.", pron: "ool FEri remps iz çekt biFOR diPARçır for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'All ferry ramps' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "All ferry ramps were checked before departure for the safety of passengers.", pron: "ool FEri remps vöör çekt biFOR diPARçır for dı SEYFti av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (kontrol edilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Port workers check all ferry ramps before departure for passenger safety.", pron: "port VÖRkırz çek ool FEri remps biFOR diPARçır for PEsıncır SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'liman işçileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (all ferry ramps) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'all ferry ramps' receives the action, requiring 'are + V3 (checked)'.",
+      expUA: "Підмет у множині «all ferry ramps» зазнає дії, тому вживається «are + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Sebep Sorusu (Etken - Why)",
+      tr: "Komşumuz her sabah parkta yürüyüş yaparken neden yanına bir termos çay alıyor?",
+      ua: "Чому&#769; наш сусі&#769;д щора&#769;нку бере&#769; із собо&#769;ю те&#769;рмос ча&#769;ю на прогу&#769;лянку в парк?",
+      uaPron: "çoMU naş suSİD şçoRANku beRE iz soBOyu TERmos ÇAyu na proHUlyanku v park",
+      correctIndex: 0,
+      options: [
+        { en: "Why does our neighbor bring a thermos of tea on his walk in the park every morning?", pron: "vay daz aur NEYbır bring ı THÖRmıs av tii on hiz vook in dı park EVri MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Why is our neighbor bring a thermos of tea on his walk in the park every morning?", pron: "vay iz aur NEYbır bring ı THÖRmıs av tii on hiz vook in dı park EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "Why do our neighbor bring a thermos of tea on his walk in the park every morning?", pron: "vay duu aur NEYbır bring ı THÖRmıs av tii on hiz vook in dı park EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'our neighbor' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "Why did our neighbor bring a thermos of tea on his walk in the park every morning?", pron: "vay did aur NEYbır bring ı THÖRmıs av tii on hiz vook in dı park EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'did' yerine 'does' kullanılır." },
+        { en: "Why is a thermos of tea brought by our neighbor on his morning walk?", pron: "vay iz ı THÖRmıs av tii broot bay aur NEYbır on hiz MORning vook", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (our neighbor) getirme eylemini yaptığı için geniş zaman Etken soruda 'Why + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'our neighbor' performs the action, use 'Why + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «our neighbor», вживається «Why + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yöntem Sorusu (Edilgen - How)",
+      tr: "Tren garında yaşlı yolcuların ağır valizleri perona nasıl taşınır?",
+      ua: "Як важкі&#769; валі&#769;зи лі&#769;тніх пасажи&#769;рів доставля&#769;ють на платфо&#769;рму на вокза&#769;лі?",
+      uaPron: "yak vajKİ vaLİzı LİTnih pasaJİriv dostavLYAyut na platFORmu na vokZAli",
+      correctIndex: 0,
+      options: [
+        { en: "How are the heavy suitcases of elderly passengers carried to the platform at the train station?", pron: "hau aar dı HEvi SUUTkeysız av ELdırli PEsıncırz KErİd tuu dı PLETform et dı treyn STEYşın", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "How do the heavy suitcases of elderly passengers carried to the platform at the train station?", pron: "hau duu dı HEvi SUUTkeysız av ELdırli PEsıncırz KErİd tuu dı PLETform et dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "How are the heavy suitcases of elderly passengers carry to the platform at the train station?", pron: "hau aar dı HEvi SUUTkeysız av ELdırli PEsıncırz KEri tuu dı PLETform et dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (carried) gelmelidir." },
+        { en: "How were the heavy suitcases of elderly passengers carried to the platform at the train station?", pron: "hau vöör dı HEvi SUUTkeysız av ELdırli PEsıncırz KErİd tuu dı PLETform et dı treyn STEYşın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl taşınır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "How do porters carry elderly passengers' heavy suitcases to the platform?", pron: "hau duu PORtırz KEri ELdırli PEsıncırz HEvi SUUTkeysız tuu dı PLETform", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'hamallar/taşıyıcılar' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the heavy suitcases) taşınma eyleminden etkilendiği için 'How + are + özne + V3 (carried)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the heavy suitcases' receives the action, requiring 'How + are + subject + V3 (carried)'.",
+      expUA: "Підмет у множині «the heavy suitcases» зазнає дії, тому вживається «How + are + підмет + V3 (carried)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Misafirperverlik (Etken)",
+      tr: "Annem her hafta sonu mahalledeki çocuklara taze elmalı turta pişirir.",
+      ua: "Моя&#769; ма&#769;ма щовихідни&#769;х пече&#769; сві&#769;жий я&#769;блучний пирі&#769;г для діте&#769;й із райо&#769;ну.",
+      uaPron: "moYA MAma şçovıhidNIH peÇE SVİjıy YAbluçnıy pıRİH dlya diTEY iz raYOnu",
+      correctIndex: 0,
+      options: [
+        { en: "My mother bakes a fresh apple pie for the neighborhood children every weekend.", pron: "may MADır beyks ı freş Epıl pay for dı NEYbırhud ÇİLdrın EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My mother is baked a fresh apple pie for the neighborhood children every weekend.", pron: "may MADır iz beykt ı freş Epıl pay for dı NEYbırhud ÇİLdrın EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Annem turtayı pişiren (etken) kişidir; 'is baked' anlamı bozar." },
+        { en: "My mother bake a fresh apple pie for the neighborhood children every weekend.", pron: "may MADır beyk ı freş Epıl pay for dı NEYbırhud ÇİLdrın EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my mother) için fiile -s takısı (bakes) eklenir." },
+        { en: "My mother baked a fresh apple pie for the neighborhood children every weekend.", pron: "may MADır beykt ı freş Epıl pay for dı NEYbırhud ÇİLdrın EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'baked' yerine 'bakes' kullanılır." },
+        { en: "A fresh apple pie is baked for the neighborhood children by my mother every weekend.", pron: "ı freş Epıl pay iz beykt for dı NEYbırhud ÇİLdrın bay may MADır EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'taze elmalı turta' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my mother) pişirme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'bakes' kullanılır.",
+      expEN: "Since the singular subject 'my mother' performs the action, use the active verb 'bakes'.",
+      expUA: "Оскільки дію виконує підмет в однині «my mother», вживається активне дієслово «bakes»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı servis otobüslerinde tüm yolcuların biletleri binişte kontrol edilir.",
+      ua: "В авто&#769;бусах-ша&#769;тлах аеропо&#769;рту квитки&#769; всіх пасажи&#769;рів перевіря&#769;ють під час поса&#769;дки.",
+      uaPron: "v avTObusah-ŞATlah aeroPORTu kvıtKI vsih pasaJİriv pereviRYAyut pid ças poSADkı",
+      correctIndex: 0,
+      options: [
+        { en: "All passengers' tickets are checked upon boarding on airport shuttle buses.", pron: "ool PEsıncırz Tİkıts aar çekt ıPAN BORding on EİRport ŞAtıl BAsız", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "All passengers' tickets check upon boarding on airport shuttle buses.", pron: "ool PEsıncırz Tİkıts çek ıPAN BORding on EİRport ŞAtıl BAsız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Biletler kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "All passengers' tickets is checked upon boarding on airport shuttle buses.", pron: "ool PEsıncırz Tİkıts iz çekt ıPAN BORding on EİRport ŞAtıl BAsız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'All passengers' tickets' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "All passengers' tickets were checked upon boarding on airport shuttle buses.", pron: "ool PEsıncırz Tİkıts vöör çekt ıPAN BORding on EİRport ŞAtıl BAsız", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel kural (kontrol edilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Shuttle drivers check all passengers' tickets upon boarding.", pron: "ŞAtıl DRAYvırz çek ool PEsıncırz Tİkıts ıPAN BORding", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'servis şoförleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (all passengers' tickets) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'all passengers' tickets' receives the action, requiring 'are + V3 (checked)'.",
+      expUA: "Підмет у множині «all passengers' tickets» зазнає дії, тому вживається «are + V3 (checked)»."
+    },
+// ==================== A1 PAKET 5 (45 SORU) ====================
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Sabah feribotuna yetişmek isteyen yolcular biletlerini limanda nereden alıyor?",
+      ua: "Де пасажи&#769;ри, які&#769; хо&#769;чуть всти&#769;гнути на ра&#769;нковий поро&#769;м, купу&#769;ють квитки&#769; в порту&#769;?",
+      uaPron: "de pasaJIrı yaKİ HOçut VSTIHnutı na RANkovıy poROM kuPUyut kvıtKI v porTU",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers who want to catch the morning ferry buy their tickets at the port?", pron: "veer duu PEsıncırz huu vant tuu keç dı MORning FEri bay deir Tİkıts et dı port", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers who want to catch the morning ferry buy their tickets at the port?", pron: "veer aar PEsıncırz huu vant tuu keç dı MORning FEri bay deir Tİkıts et dı port", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers who want to catch the morning ferry buy their tickets at the port?", pron: "veer daz PEsıncırz huu vant tuu keç dı MORning FEri bay deir Tİkıts et dı port", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers who want to catch the morning ferry buy their tickets at the port?", pron: "veer did PEsıncırz huu vant tuu keç dı MORning FEri bay deir Tİkıts et dı port", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nereden alıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where are ferry tickets bought by passengers at the port in the morning?", pron: "veer aar FEri Tİkıts boot bay PEsıncırz et dı port in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) bilet alma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Mahalle parkındaki çocuk salıncakları her hafta görevlilerce kontrol edilir.",
+      ua: "Дитя&#769;чі го&#769;йдалки в райо&#769;нному па&#769;рку щоти&#769;жня перевіря&#769;ються працівника&#769;ми.",
+      uaPron: "dıTYAçi HOYdalkı v raYONnomu PARku şçoTIJnya pereviRYAyutsya pratsivnıKAmı",
+      correctIndex: 0,
+      options: [
+        { en: "The swings in the neighborhood park are checked by workers every week.", pron: "dı svingz in dı NEYbırhud park aar çekt bay VÖRkırz EVri viik", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The swings in the neighborhood park check by workers every week.", pron: "dı svingz in dı NEYbırhud park çek bay VÖRkırz EVri viik", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Salıncaklar kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "The swings in the neighborhood park is checked by workers every week.", pron: "dı svingz in dı NEYbırhud park iz çekt bay VÖRkırz EVri viik", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The swings' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The swings in the neighborhood park were checked by workers every week.", pron: "dı svingz in dı NEYbırhud park vöör çekt bay VÖRkırz EVri viik", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every week' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Park workers check the swings in the neighborhood park every week.", pron: "park VÖRkırz çek dı svingz in dı NEYbırhud park EVri viik", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'park görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the swings) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked) + by' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the swings' receives the action, requiring 'are + V3 (checked) + by'.",
+      expUA: "Підмет у множині «the swings» зазнає дії, тому вживається «are + V3 (checked) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Yolcular uzun tren yolculuklarından sonra gardaki küçük kafede ne içiyor?",
+      ua: "Що п’ють пасажи&#769;ри в мале&#769;нькому кафе&#769; на вокза&#769;лі пі&#769;сля до&#769;вгих по&#769;їздок по&#769;тягом?",
+      uaPron: "şço pyut pasaJIrı v maLENkomu kaFE na vokZAli PİSlya DOVhıh POyizdok POtyahom",
+      correctIndex: 0,
+      options: [
+        { en: "What do passengers drink at the small cafe at the station after long train journeys?", pron: "vat duu PEsıncırz drink et dı smool keFEY et dı STEYşın EFtır long treyn CÖÖRniiz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are passengers drink at the small cafe at the station after long train journeys?", pron: "vat aar PEsıncırz drink et dı smool keFEY et dı STEYşın EFtır long treyn CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does passengers drink at the small cafe at the station after long train journeys?", pron: "vat daz PEsıncırz drink et dı smool keFEY et dı STEYşın EFtır long treyn CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did passengers drink at the small cafe at the station after long train journeys?", pron: "vat did PEsıncırz drink et dı smool keFEY et dı STEYşın EFtır long treyn CÖÖRniiz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne içiyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "What is drunk by passengers at the small station cafe after long train trips?", pron: "vat iz drank bay PEsıncırz et dı smool STEYşın keFEY EFtır long treyn trips", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) içme eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Havaalanındaki hızlı tren bilet gişeleri sabah saat kaçta açılır?",
+      ua: "О ко&#769;трій годи&#769;ні вра&#769;нці відчиня&#769;ються квитко&#769;ві ка&#769;си швидкісно&#769;го по&#769;тяга в аеропорту&#769;?",
+      uaPron: "o KOtriy hoDIni VRANtsi vidçıNYAyutsya kvıtKOvi KAsı şvıdkisNOho POtyaha v aeroporTU",
+      correctIndex: 0,
+      options: [
+        { en: "What time are the express train ticket counters at the airport opened in the morning?", pron: "vat taym aar dı ikSPRES treyn Tİkıt KAUNtırz et dı EİRport OUpınd in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What time do the express train ticket counters at the airport opened in the morning?", pron: "vat taym duu dı ikSPRES treyn Tİkıt KAUNtırz et dı EİRport OUpınd in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "What time are the express train ticket counters at the airport open in the morning?", pron: "vat taym aar dı ikSPRES treyn Tİkıt KAUNtırz et dı EİRport OUpın in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem bildiren edilgen soruda 'are' sonrasında fiilin 3. hâli (opened) gelmelidir." },
+        { en: "What time were the express train ticket counters at the airport opened in the morning?", pron: "vat taym vöör dı ikSPRES treyn Tİkıt KAUNtırz et dı EİRport OUpınd in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel düzen (açılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "What time do clerks open the express train ticket counters at the airport?", pron: "vat taym duu klörks OUpın dı ikSPRES treyn Tİkıt KAUNtırz et dı EİRport", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'memurlar' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the express train ticket counters) açılma eyleminden etkilendiği için 'What time + are + özne + V3 (opened)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'ticket counters' receives the action, requiring 'What time + are + subject + V3 (opened)'.",
+      expUA: "Підмет у множині «ticket counters» зазнає дії, тому вживається «What time + are + підмет + V3 (opened)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Komşuluk ve Dayanışma (Etken)",
+      tr: "Genç komşumuz her sabah işe giderken yaşlı teyzenin çöpünü dışarı çıkarır.",
+      ua: "Наш молоди&#769;й сусі&#769;д щора&#769;нку, йдучи&#769; на робо&#769;ту, вино&#769;сить сміття&#769; лі&#769;тньої сусі&#769;дки.",
+      uaPron: "naş moloDIY suSİD şçoRANku yduÇI na roBOtu vıNOsıt smitTYA LİTnyoyi suSİDkı",
+      correctIndex: 0,
+      options: [
+        { en: "Our young neighbor takes out the elderly woman's trash every morning on his way to work.", pron: "aur yang NEYbır teyks aut dı ELdırli VUmınz treş EVri MORning on hiz vey tuu vörk", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our young neighbor is taken out the elderly woman's trash every morning on his way to work.", pron: "aur yang NEYbır iz TEYkın aut dı ELdırli VUmınz treş EVri MORning on hiz vey tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Komşumuz çöpü çıkaran (etken) kişidir; 'is taken out' anlamı bozar." },
+        { en: "Our young neighbor take out the elderly woman's trash every morning on his way to work.", pron: "aur yang NEYbır teyk aut dı ELdırli VUmınz treş EVri MORning on hiz vey tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (neighbor) için fiile -s takısı (takes out) eklenir." },
+        { en: "Our young neighbor took out the elderly woman's trash every morning on his way to work.", pron: "aur yang NEYbır tuk aut dı ELdırli VUmınz treş EVri MORning on hiz vey tuu vörk", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'took out' yerine 'takes out' kullanılır." },
+        { en: "The elderly woman's trash is taken out by our young neighbor every morning.", pron: "dı ELdırli VUmınz treş iz TEYkın aut bay aur yang NEYbır EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'çöp' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (our young neighbor) eylemi doğrudan yaptığı için geniş zamanda Etken fiil 'takes out' kullanılır.",
+      expEN: "Since the singular subject 'our young neighbor' performs the action, use the active phrasal verb 'takes out'.",
+      expUA: "Оскільки дію виконує підмет в однині «our young neighbor», вживається активне дієслово «takes out»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Yolcuların rahatlığı için sabah trenlerinde sessiz vagonlar neden ayrılır?",
+      ua: "Чому&#769; в ра&#769;нкових по&#769;тягах виділя&#769;ють ти&#769;хі ваго&#769;ни для спо&#769;кою пасажи&#769;рів?",
+      uaPron: "çoMU v RANkovıh POtyahah vıdiLYAyut TIhi vaHOnı dlya SPOkoyu pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Why are quiet cars reserved on morning trains for the comfort of passengers?", pron: "vay aar KVAYıt kaarz riZÖÖRVD on MORning treynz for dı KAMfırt av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do quiet cars reserved on morning trains for the comfort of passengers?", pron: "vay duu KVAYıt kaarz riZÖÖRVD on MORning treynz for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are quiet cars reserve on morning trains for the comfort of passengers?", pron: "vay aar KVAYıt kaarz riZÖÖRV on MORning treynz for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (reserved) gelmelidir." },
+        { en: "Why were quiet cars reserved on morning trains for the comfort of passengers?", pron: "vay vöör KVAYıt kaarz riZÖÖRVD on MORning treynz for dı KAMfırt av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel kural (neden ayrılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Why do train companies reserve quiet cars on morning trains for passengers?", pron: "vay duu treyn KAMpıniiz riZÖÖRV KVAYıt kaarz on MORning treynz for PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'tren şirketleri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (quiet cars) ayrılma eyleminden etkilendiği için 'Why + are + özne + V3 (reserved)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'quiet cars' receives the action, requiring 'Why + are + subject + V3 (reserved)'.",
+      expUA: "Підмет у множині «quiet cars» зазнає дії, тому вживається «Why + are + підмет + V3 (reserved)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Havaalanı servis durağında yolcuların valizlerini araca kim yerleştiriyor?",
+      ua: "Хто заванта&#769;жує валі&#769;зи пасажи&#769;рів в авто&#769;бус на зупи&#769;нці аеропо&#769;рту?",
+      uaPron: "hto zavanTAjuye vaLİzı pasaJİriv v avTObus na zuPINtsi aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "Who loads passengers' suitcases into the shuttle bus at the airport stop?", pron: "huu loudz PEsıncırz SUUTkeysız INtuu dı ŞAtıl bas et dı EİRport stap", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is load passengers' suitcases into the shuttle bus at the airport stop?", pron: "huu iz loud PEsıncırz SUUTkeysız INtuu dı ŞAtıl bas et dı EİRport stap", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who load passengers' suitcases into the shuttle bus at the airport stop?", pron: "huu loud PEsıncırz SUUTkeysız INtuu dı ŞAtıl bas et dı EİRport stap", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (loads) eklenir." },
+        { en: "Who loaded passengers' suitcases into the shuttle bus at the airport stop?", pron: "huu LOUdıd PEsıncırz SUUTkeysız INtuu dı ŞAtıl bas et dı EİRport stap", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim yerleştiriyor) sorulduğu için 'loaded' yerine 'loads' kullanılır." },
+        { en: "Who are passengers' suitcases loaded by into the shuttle bus at the stop?", pron: "huu aar PEsıncırz SUUTkeysız LOUdıd bay INtuu dı ŞAtıl bas et dı stap", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'loads' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'loads'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «loads»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her hafta sonu mahalle spor salonunda çocuklar için yüzme dersleri verilir.",
+      ua: "Щовихідни&#769;х у райо&#769;нному спортза&#769;лі для діте&#769;й прово&#769;дять уро&#769;ки пла&#769;вання.",
+      uaPron: "şçovıhidNIH u raYONnomu sportZAli dlya diTEY proVOdyat uROkı PLAvannya",
+      correctIndex: 0,
+      options: [
+        { en: "Swimming lessons for children are given at the neighborhood gym every weekend.", pron: "SVİming LEsınz for ÇİLdrın aar Gİvın et dı NEYbırhud cim EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Swimming lessons for children give at the neighborhood gym every weekend.", pron: "SVİming LEsınz for ÇİLdrın giv et dı NEYbırhud cim EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Dersler kendi kendini vermez; çoğul özneyle 'are given' edilgen yapısı gerekir." },
+        { en: "Swimming lessons for children is given at the neighborhood gym every weekend.", pron: "SVİming LEsınz for ÇİLdrın iz Gİvın et dı NEYbırhud cim EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Swimming lessons' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Swimming lessons for children were given at the neighborhood gym every weekend.", pron: "SVİming LEsınz for ÇİLdrın vöör Gİvın et dı NEYbırhud cim EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Certified instructors give swimming lessons for children at the gym every weekend.", pron: "SÖRtıfayd inSTRAKtırz giv SVİming LEsınz for ÇİLdrın et dı cim EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'sertifikalı eğitmenler' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (swimming lessons) verilme eyleminden etkilendiği için 'are + V3 (given)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'swimming lessons' receives the action, requiring 'are + V3 (given)'.",
+      expUA: "Підмет у множині «swimming lessons» зазнає дії, тому вживається «are + V3 (given)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Yolcular fırtınalı havalarda adadan ana karaya feribotla nasıl geçiyor?",
+      ua: "Як пасажи&#769;ри переправля&#769;ються поро&#769;мом з о&#769;строва на матери&#769;к у штормову&#769; пого&#769;ду?",
+      uaPron: "yak pasaJIrı perepravLYAyutsya poROmom z OStrova na mateRIK u ştormoVU poHOdu",
+      correctIndex: 0,
+      options: [
+        { en: "How do passengers cross from the island to the mainland by ferry in stormy weather?", pron: "hau duu PEsıncırz kros fram dı AYlınd tuu dı MEYNlend bay FEri in STORmi VEdır", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are passengers cross from the island to the mainland by ferry in stormy weather?", pron: "hau aar PEsıncırz kros fram dı AYlınd tuu dı MEYNlend bay FEri in STORmi VEdır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does passengers cross from the island to the mainland by ferry in stormy weather?", pron: "hau daz PEsıncırz kros fram dı AYlınd tuu dı MEYNlend bay FEri in STORmi VEdır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did passengers cross from the island to the mainland by ferry in stormy weather?", pron: "hau did PEsıncırz kros fram dı AYlınd tuu dı MEYNlend bay FEri in STORmi VEdır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl geçiyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How is the crossing from the island to the mainland made by passengers in stormy weather?", pron: "hau iz dı KROsing fram dı AYlınd tuu dı MEYNlend meyd bay PEsıncırz in STORmi VEdır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) geçme eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Sabah saatlerinde şehir merkezine giden hangi otobüs durakları daha sık temizlenir?",
+      ua: "Які&#769; авто&#769;бусні зупи&#769;нки в напрямку це&#769;нтру мі&#769;ста прибира&#769;ють часті&#769;ше вра&#769;нці?",
+      uaPron: "yaKİ avTObusni zuPINkı v NAPryamku TSENtru MİSta prıbıRAyut çasTİşe VRANtsi",
+      correctIndex: 0,
+      options: [
+        { en: "Which bus stops toward the city center are cleaned more often in the morning?", pron: "viç bas staps tord dı Sİti SENtır aar kliind moor Ofın in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which bus stops toward the city center do cleaned more often in the morning?", pron: "viç bas staps tord dı Sİti SENtır duu kliind moor Ofın in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which bus stops toward the city center are clean more often in the morning?", pron: "viç bas staps tord dı Sİti SENtır aar kliin moor Ofın in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (cleaned) gelmelidir." },
+        { en: "Which bus stops toward the city center were cleaned more often in the morning?", pron: "viç bas staps tord dı Sİti SENtır vöör kliind moor Ofın in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (temizlenir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which bus stops do city workers clean more often in the morning?", pron: "viç bas staps duu Sİti VÖRkırz kliin moor Ofın in dı MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'belediye işçileri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which bus stops) temizlenme eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (cleaned)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which bus stops' receives the action, requiring 'Which + plural noun + are + V3 (cleaned)'.",
+      expUA: "Підмет у множині «which bus stops» зазнає дії, тому вживається «Which + іменник + are + V3 (cleaned)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Taksi ve Günlük İletişim (Etken)",
+      tr: "Güler yüzlü taksi şoförü turistlere şehirdeki en güzel yürüyüş parkını önerir.",
+      ua: "Приві&#769;тний воді&#769;й таксі&#769; ра&#769;дить тури&#769;стам найгарні&#769;ший парк для прогу&#769;лянок у мі&#769;сті.",
+      uaPron: "prıVİTniy voDİY takSİ RAdıt tuRIStam nayharNİşıy park dlya proHUlyanok u MİSti",
+      correctIndex: 0,
+      options: [
+        { en: "The cheerful taxi driver recommends the nicest walking park in the city to tourists.", pron: "dı ÇİİRfıl TEKsi DRAYvır rekıMENDZ dı NAYsıst VOOking park in dı Sİti tuu TURısts", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The cheerful taxi driver is recommended the nicest walking park in the city to tourists.", pron: "dı ÇİİRfıl TEKsi DRAYvır iz rekıMENdıd dı NAYsıst VOOking park in dı Sİti tuu TURısts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför öneren (etken) kişidir; 'is recommended' anlamı bozar." },
+        { en: "The cheerful taxi driver recommend the nicest walking park in the city to tourists.", pron: "dı ÇİİRfıl TEKsi DRAYvır rekıMEND dı NAYsıst VOOking park in dı Sİti tuu TURısts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (recommends) eklenir." },
+        { en: "The cheerful taxi driver recommended the nicest walking park in the city to tourists.", pron: "dı ÇİİRfıl TEKsi DRAYvır rekıMENdıd dı NAYsıst VOOking park in dı Sİti tuu TURısts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (önerir) anlatıldığı için 'recommended' yerine 'recommends' kullanılır." },
+        { en: "The nicest walking park in the city is recommended to tourists by the taxi driver.", pron: "dı NAYsıst VOOking park in dı Sİti iz rekıMENdıd tuu TURısts bay dı TEKsi DRAYvır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'en güzel park' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the cheerful taxi driver) önerme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'recommends' kullanılır.",
+      expEN: "Since the singular subject 'the cheerful taxi driver' performs the action, use the active verb 'recommends'.",
+      expUA: "Оскільки дію виконує підмет в однині «the cheerful taxi driver», вживається активне дієслово «recommends»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için uçak koltuk kemerleri her uçuştan önce kontrol edilir.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів ре&#769;мені безпе&#769;ки в літаку&#769; перевіря&#769;ють пе&#769;ред ко&#769;жним польо&#769;том.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv REmeni bezPEkı v litaKU pereviRYAyut PEred KOJnım poLYOtom",
+      correctIndex: 0,
+      options: [
+        { en: "Airplane seat belts are checked before every flight for the safety of passengers.", pron: "EİRpleyn siit belts aar çekt biFOR EVri flayt for dı SEYFti av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Airplane seat belts check before every flight for the safety of passengers.", pron: "EİRpleyn siit belts çek biFOR EVri flayt for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kemerler kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "Airplane seat belts is checked before every flight for the safety of passengers.", pron: "EİRpleyn siit belts iz çekt biFOR EVri flayt for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Airplane seat belts' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Airplane seat belts were checked before every flight for the safety of passengers.", pron: "EİRpleyn siit belts vöör çekt biFOR EVri flayt for dı SEYFti av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uçuş kuralı (kontrol edilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Flight crew members check airplane seat belts before every flight for safety.", pron: "flayt kruu MEMbırz çek EİRpleyn siit belts biFOR EVri flayt for SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'uçuş ekibi' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (airplane seat belts) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'airplane seat belts' receives the action, requiring 'are + V3 (checked)'.",
+      expUA: "Підмет у множині «airplane seat belts» зазнає дії, тому вживається «are + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Sabah spor yapan komşularımız antrenmandan sonra taze meyve suyunu nerede içiyor?",
+      ua: "Де на&#769;ші сусі&#769;ди, які&#769; займа&#769;ються спо&#769;ртом вра&#769;нці, п’ють сві&#769;жий сік пі&#769;сля тренува&#769;ння?",
+      uaPron: "de NAşi suSİdı yaKİ zayMAyutsya SPORtom VRANtsi pyut SVİjıy sik PİSlya trenuVANnya",
+      correctIndex: 0,
+      options: [
+        { en: "Where do our neighbors who exercise in the morning drink fresh juice after training?", pron: "veer duu aur NEYbırz huu EKşırsayz in dı MORning drink freş cuus EFtır TREYning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are our neighbors who exercise in the morning drink fresh juice after training?", pron: "veer aar aur NEYbırz huu EKşırsayz in dı MORning drink freş cuus EFtır TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does our neighbors who exercise in the morning drink fresh juice after training?", pron: "veer daz aur NEYbırz huu EKşırsayz in dı MORning drink freş cuus EFtır TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'our neighbors' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did our neighbors who exercise in the morning drink fresh juice after training?", pron: "veer did aur NEYbırz huu EKşırsayz in dı MORning drink freş cuus EFtır TREYning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nerede içiyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where is fresh juice drunk by our neighbors after their morning training?", pron: "veer iz freş cuus drank bay aur NEYbırz EFtır deir MORning TREYning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (our neighbors) içme eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'our neighbors' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «our neighbors», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Nesne Sorusu (Edilgen - What)",
+      tr: "Uzun feribot seferlerinde yaşlı yolculara dinlenme salonunda ne ikram edilir?",
+      ua: "Що подаю&#769;ть лі&#769;тнім пасажи&#769;рам у за&#769;лі відпочи&#769;нку під час до&#769;вгих ре&#769;йсів поро&#769;мом?",
+      uaPron: "şço podaYUT LİTnim pasaJIram u ZAli vidpoÇINku pid ças DOVhıh REYsiv poROmom",
+      correctIndex: 0,
+      options: [
+        { en: "What is served to elderly passengers in the lounge on long ferry trips?", pron: "vat iz söörvd tuu ELdırli PEsıncırz in dı launc on long FEri trips", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What does served to elderly passengers in the lounge on long ferry trips?", pron: "vat daz söörvd tuu ELdırli PEsıncırz in dı launc on long FEri trips", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'does' değil 'is' yardımcı fiili kullanılır." },
+        { en: "What is serve to elderly passengers in the lounge on long ferry trips?", pron: "vat iz söörv tuu ELdırli PEsıncırz in dı launc on long FEri trips", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'is' sonrasında fiilin 3. hâli (served) gelmelidir." },
+        { en: "What was served to elderly passengers in the lounge on long ferry trips?", pron: "vat vaz söörvd tuu ELdırli PEsıncırz in dı launc on long FEri trips", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne ikram edilir) sorulduğu için 'was' yerine 'is' gerekir." },
+        { en: "What do ferry attendants serve to elderly passengers in the lounge?", pron: "vat duu FEri ıTENdınts söörv tuu ELdırli PEsıncırz in dı launc", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'feribot görevlileri' eklenmiştir." }
+      ],
+      expTR: "Özneyi soran edilgen 'What' sorularında tekil yapıyla 'What + is + V3 (served)' kullanılır.",
+      expEN: "In passive 'What' questions, use the singular passive 'What + is + V3 (served)'.",
+      expUA: "У пасивних питаннях зі словом «What» використовується форма однини «What + is + V3 (served)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Dostluk (Etken)",
+      tr: "Kardeşim her hafta sonu mahalledeki gençlere parkta ücretsiz futbol dersi verir.",
+      ua: "Мій брат щовихідни&#769;х прово&#769;дить безкошто&#769;вні тренува&#769;ння з футбо&#769;лу для мо&#769;лоді в па&#769;рку.",
+      uaPron: "miy brat şçovıhidNIH proVOdıt bezkoşTOVni trenuVANnya z futBOlu dlya MOlodi v PARku",
+      correctIndex: 0,
+      options: [
+        { en: "My brother gives free soccer lessons to young people in the park every weekend.", pron: "may BRADır givz frii SAkır LEsınz tuu yang Pİİpıl in dı park EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My brother is given free soccer lessons to young people in the park every weekend.", pron: "may BRADır iz Gİvın frii SAkır LEsınz tuu yang Pİİpıl in dı park EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kardeşim ders veren (etken) kişidir; 'is given' anlamı bozar." },
+        { en: "My brother give free soccer lessons to young people in the park every weekend.", pron: "may BRADır giv frii SAkır LEsınz tuu yang Pİİpıl in dı park EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my brother) için fiile -s takısı (gives) eklenir." },
+        { en: "My brother gave free soccer lessons to young people in the park every weekend.", pron: "may BRADır geyv frii SAkır LEsınz tuu yang Pİİpıl in dı park EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'gave' yerine 'gives' kullanılır." },
+        { en: "Free soccer lessons are given to young people in the park by my brother every weekend.", pron: "frii SAkır LEsınz aar Gİvın tuu yang Pİİpıl in dı park bay may BRADır EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'ücretsiz futbol dersleri' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my brother) ders verme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'gives' kullanılır.",
+      expEN: "Since the singular subject 'my brother' performs the action, use the active verb 'gives'.",
+      expUA: "Оскільки дію виконує підмет в однині «my brother», вживається активне дієслово «gives»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Havaalanı servis otobüslerinin lastikleri her ay ne zaman kontrol edilir?",
+      ua: "Коли&#769; щомі&#769;сяця перевіря&#769;ють ши&#769;ни трансфе&#769;рних авто&#769;бусів аеропо&#769;рту?",
+      uaPron: "koLI şçoMİsyatsya pereviRYAyut ŞInı transFERnıh avTObusiv aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "When are the tires of the airport shuttle buses checked every month?", pron: "ven aar dı TAYırz av dı EİRport ŞAtıl BAsız çekt EVri manth", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "When do the tires of the airport shuttle buses checked every month?", pron: "ven duu dı TAYırz av dı EİRport ŞAtıl BAsız çekt EVri manth", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "When are the tires of the airport shuttle buses check every month?", pron: "ven aar dı TAYırz av dı EİRport ŞAtıl BAsız çek EVri manth", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (checked) gelmelidir." },
+        { en: "When were the tires of the airport shuttle buses checked every month?", pron: "ven vöör dı TAYırz av dı EİRport ŞAtıl BAsız çekt EVri manth", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every month' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "When do safety teams check the tires of the airport shuttle buses every month?", pron: "ven duu SEYFti tiimz çek dı TAYırz av dı EİRport ŞAtıl BAsız EVri manth", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'güvenlik ekipleri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the tires) kontrol edilme eyleminden etkilendiği için 'When + are + özne + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the tires' receives the action, requiring 'When + are + subject + V3 (checked)'.",
+      expUA: "Підмет у множині «the tires» зазнає дії, тому вживається «When + are + підмет + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Tren garında yaşlı yolculara doğru perona kadar kim eşlik ediyor?",
+      ua: "Хто супрово&#769;джує лі&#769;тніх пасажи&#769;рів до пра&#769;вильної платфо&#769;рми на залізни&#769;чному вокза&#769;лі?",
+      uaPron: "hto suproVODjuye LİTnih pasaJİriv do PRAvılnoyi platFORmı na zalizNIÇnomu vokZAli",
+      correctIndex: 0,
+      options: [
+        { en: "Who accompanies elderly passengers to the right platform at the train station?", pron: "huu ıKAMpıniiz ELdırli PEsıncırz tuu dı rayt PLETform et dı treyn STEYşın", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is accompany elderly passengers to the right platform at the train station?", pron: "huu iz ıKAMpıni ELdırli PEsıncırz tuu dı rayt PLETform et dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who accompany elderly passengers to the right platform at the train station?", pron: "huu ıKAMpıni ELdırli PEsıncırz tuu dı rayt PLETform et dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -ies takısı (accompanies) eklenir." },
+        { en: "Who accompanied elderly passengers to the right platform at the train station?", pron: "huu ıKAMpıniid ELdırli PEsıncırz tuu dı rayt PLETform et dı treyn STEYşın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim eşlik ediyor) sorulduğu için 'accompanied' yerine 'accompanies' kullanılır." },
+        { en: "Who are elderly passengers accompanied by to the platform at the station?", pron: "huu aar ELdırli PEsıncırz ıKAMpıniid bay tuu dı PLETform et dı STEYşın", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'accompanies' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'accompanies'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «accompanies»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahat etmesi için şehirlerarası otobüslerde her durakta kısa molalar verilir.",
+      ua: "Для зру&#769;чності пасажи&#769;рів у міжміськи&#769;х авто&#769;бусах на ко&#769;жній зупи&#769;нці ро&#769;блять коро&#769;ткі зупи&#769;нки.",
+      uaPron: "dlya ZRUÇnosti pasaJİriv u mijmisKIH avTObusah na KOJniy zuPINtsi ROblyat koROTkı zuPINkı",
+      correctIndex: 0,
+      options: [
+        { en: "Short breaks are taken at every stop on intercity buses for passenger comfort.", pron: "şort breyks aar TEYkın et EVri stap on INtırsiti BAsız for PEsıncır KAMfırt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Short breaks take at every stop on intercity buses for passenger comfort.", pron: "şort breyks teyk et EVri stap on INtırsiti BAsız for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Molalar kendi kendini vermez; çoğul özneyle 'are taken' edilgen yapısı gerekir." },
+        { en: "Short breaks is taken at every stop on intercity buses for passenger comfort.", pron: "şort breyks iz TEYkın et EVri stap on INtırsiti BAsız for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Short breaks' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Short breaks were taken at every stop on intercity buses for passenger comfort.", pron: "şort breyks vöör TEYkın et EVri stap on INtırsiti BAsız for PEsıncır KAMfırt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (molalar verilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Bus drivers take short breaks at every stop for passenger comfort.", pron: "bas DRAYvırz teyk şort breyks et EVri stap for PEsıncır KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'otobüs şoförleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (short breaks) eylemden etkilendiği için 'are + V3 (taken)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'short breaks' receives the action, requiring 'are + V3 (taken)'.",
+      expUA: "Підмет у множині «short breaks» зазнає дії, тому вживається «are + V3 (taken)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Yabancı turistler küçük adadaki sahil köylerini bisikletle nasıl geziyor?",
+      ua: "Як інозе&#769;мні тури&#769;сти об’їжджа&#769;ють прибере&#769;жні се&#769;ла на мале&#769;нькому о&#769;строві на велосипе&#769;дах?",
+      uaPron: "yak inoZEMni tuRIStı obyijdJAyut prıbeREJni SEla na maLENkomu OStrovi na velosıPEdah",
+      correctIndex: 0,
+      options: [
+        { en: "How do foreign tourists explore the coastal villages on the small island by bike?", pron: "hau duu FORın TURısts ikSPLOOR dı KOUstıl Vİlıcız on dı smool AYlınd bay bayk", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are foreign tourists explore the coastal villages on the small island by bike?", pron: "hau aar FORın TURısts ikSPLOOR dı KOUstıl Vİlıcız on dı smool AYlınd bay bayk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does foreign tourists explore the coastal villages on the small island by bike?", pron: "hau daz FORın TURısts ikSPLOOR dı KOUstıl Vİlıcız on dı smool AYlınd bay bayk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'foreign tourists' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did foreign tourists explore the coastal villages on the small island by bike?", pron: "hau did FORın TURısts ikSPLOOR dı KOUstıl Vİlıcız on dı smool AYlınd bay bayk", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl geziyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How are the coastal villages explored by foreign tourists on the island by bike?", pron: "hau aar dı KOUstıl Vİlıcız ikSPLOORD bay FORın TURısts on dı AYlınd bay bayk", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (foreign tourists) gezme eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'foreign tourists' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «foreign tourists», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Havaalanında yolcuların pasaport işlemleri için hangi gişeler açık tutulur?",
+      ua: "Які&#769; сті&#769;йки трима&#769;ють відчи&#769;неними для па&#769;спортного контро&#769;лю пасажи&#769;рів в аеропорту&#769;?",
+      uaPron: "yaKİ STİYkı trıMAyut vidÇInenımı dlya PASportnoho konTROlyu pasaJİriv v aeroporTU",
+      correctIndex: 0,
+      options: [
+        { en: "Which desks are kept open for passengers' passport checks at the airport?", pron: "viç desks aar kept OUpın for PEsıncırz PESport çeks et dı EİRport", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which desks do kept open for passengers' passport checks at the airport?", pron: "viç desks duu kept OUpın for PEsıncırz PESport çeks et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which desks are keep open for passengers' passport checks at the airport?", pron: "viç desks aar kiip OUpın for PEsıncırz PESport çeks et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (kept) gelmelidir." },
+        { en: "Which desks were kept open for passengers' passport checks at the airport?", pron: "viç desks vöör kept OUpın for PEsıncırz PESport çeks et dı EİRport", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman kuralı (açık tutulur) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which desks do border officers keep open for passport checks at the airport?", pron: "viç desks duu BORdır Ofısırz kiip OUpın for PESport çeks et dı EİRport", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'sınır görevlileri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which desks) açık tutulma eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (kept)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which desks' receives the action, requiring 'Which + plural noun + are + V3 (kept)'.",
+      expUA: "Підмет у множині «which desks» зазнає дії, тому вживається «Which + іменник + are + V3 (kept)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Günlük Nezaket ve Yardımlaşma (Etken)",
+      tr: "Otobüs şoförü durağa geç kalan öğrenciyi görünce kapıyı tekrar açar.",
+      ua: "Коли&#769; воді&#769;й авто&#769;буса ба&#769;чить студе&#769;нта, яки&#769;й запі&#769;знюється на зупи&#769;нку, він зно&#769;ву відчиня&#769;є две&#769;рі.",
+      uaPron: "koLI voDİY avTObusa BAçıt stuDENta yaKIY zaPİZnyuyetsya na zuPINku vin ZNOvu vidçıNYAye DVErı",
+      correctIndex: 0,
+      options: [
+        { en: "When the bus driver sees the student running late to the stop, he opens the door again.", pron: "ven dı bas DRAYvır siiz dı STUUdınt RAning leyt tuu dı stap hii OUpınz dı door ıGEN", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "When the bus driver sees the student running late to the stop, he is opened the door again.", pron: "ven dı bas DRAYvır siiz dı STUUdınt RAning leyt tuu dı stap hii iz OUpınd dı door ıGEN", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför kapıyı açan (etken) kişidir; 'is opened' anlamı bozar." },
+        { en: "When the bus driver sees the student running late to the stop, he open the door again.", pron: "ven dı bas DRAYvır siiz dı STUUdınt RAning leyt tuu dı stap hii OUpın dı door ıGEN", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'he' tekil öznesi için fiile -s takısı (opens) eklenir." },
+        { en: "When the bus driver sees the student running late to the stop, he opened the door again.", pron: "ven dı bas DRAYvır siiz dı STUUdınt RAning leyt tuu dı stap hii OUpınd dı door ıGEN", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (sees) olduğu için 'opens' kullanılır." },
+        { en: "The bus door is opened again by the driver when a student runs late to the stop.", pron: "dı bas door iz OUpınd ıGEN bay dı DRAYvır ven ı STUUdınt ranz leyt tuu dı stap", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'otobüs kapısı' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (he) kapıyı açma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'opens' kullanılır.",
+      expEN: "Since the singular subject 'he' performs the action, use the active verb 'opens'.",
+      expUA: "Оскільки дію виконує підмет в однині «he», вживається активне дієслово «opens»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her akşam tren garındaki danışma panoları ertesi günün seferleriyle güncellenir.",
+      ua: "Щове&#769;чора інформаці&#769;йні табло&#769; на вокза&#769;лі оновлю&#769;ють ро&#769;зкладом на насту&#769;пний день.",
+      uaPron: "şçoVEçora informaTSİYni tabLO na vokZAli oNOVlyuyut ROZkladom na naSTUPnıy den",
+      correctIndex: 0,
+      options: [
+        { en: "The information boards at the train station are updated every evening with the next day's trips.", pron: "dı infırMEYşın boordz et dı treyn STEYşın aar apDEYtıd EVri İİVning vid dı nekst deyz trips", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The information boards at the train station update every evening with the next day's trips.", pron: "dı infırMEYşın boordz et dı treyn STEYşın apDEYT EVri İİVning vid dı nekst deyz trips", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Panolar kendi kendini güncellemez; çoğul özneyle 'are updated' edilgen yapısı gerekir." },
+        { en: "The information boards at the train station is updated every evening with the next day's trips.", pron: "dı infırMEYşın boordz et dı treyn STEYşın iz apDEYtıd EVri İİVning vid dı nekst deyz trips", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The information boards' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The information boards at the train station were updated every evening with the next day's trips.", pron: "dı infırMEYşın boordz et dı treyn STEYşın vöör apDEYtıd EVri İİVning vid dı nekst deyz trips", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every evening' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Station staff update the information boards every evening with the next day's trips.", pron: "STEYşın stef apDEYT dı infırMEYşın boordz EVri İİVning vid dı nekst deyz trips", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'istasyon personeli' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the information boards) güncellenme eyleminden etkilendiği için 'are + V3 (updated)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the information boards' receives the action, requiring 'are + V3 (updated)'.",
+      expUA: "Підмет у множині «the information boards» зазнає дії, тому вживається «are + V3 (updated)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Sebep Sorusu (Etken - Why)",
+      tr: "Yolcular uzun uçuşlardan önce neden rahat kıyafetler giyiyor?",
+      ua: "Чому&#769; пасажи&#769;ри одяга&#769;ють зру&#769;чний о&#769;дяг пе&#769;ред до&#769;вгими перельо&#769;тами?",
+      uaPron: "çoMU pasaJIrı odyaHAyut ZRUÇnıy Odyah PEred DOVhımı pereLYOtamı",
+      correctIndex: 0,
+      options: [
+        { en: "Why do passengers wear comfortable clothes before long flights?", pron: "vay duu PEsıncırz veir KAMfırtıbıl kloudz biFOR long flayts", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Why are passengers wear comfortable clothes before long flights?", pron: "vay aar PEsıncırz veir KAMfırtıbıl kloudz biFOR long flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Why does passengers wear comfortable clothes before long flights?", pron: "vay daz PEsıncırz veir KAMfırtıbıl kloudz biFOR long flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Why did passengers wear comfortable clothes before long flights?", pron: "vay did PEsıncırz veir KAMfırtıbıl kloudz biFOR long flayts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (neden giyiyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Why are comfortable clothes worn by passengers before long flights?", pron: "vay aar KAMfırtıbıl kloudz voorn bay PEsıncırz biFOR long flayts", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) giyme eylemini yaptığı için geniş zaman Etken soruda 'Why + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Why + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Why + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yer Sorusu (Edilgen - Where)",
+      tr: "Mahallemizdeki spor merkezinde bisikletler güvenli olarak nereye park edilir?",
+      ua: "Де безпе&#769;чно парку&#769;ють велосипе&#769;ди в спорти&#769;вному це&#769;нтрі на&#769;шого райо&#769;ну?",
+      uaPron: "de bezPEÇno parKUyut velosıPEdı v sporTIVnomu TSENtri NAşoho raYOnu",
+      correctIndex: 0,
+      options: [
+        { en: "Where are bicycles parked safely at the sports center in our neighborhood?", pron: "veer aar BAYsıkılz parkt SEYFli et dı sports SENtır in aur NEYbırhud", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Where do bicycles parked safely at the sports center in our neighborhood?", pron: "veer duu BAYsıkılz parkt SEYFli et dı sports SENtır in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Where are bicycles park safely at the sports center in our neighborhood?", pron: "veer aar BAYsıkılz park SEYFli et dı sports SENtır in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (parked) gelmelidir." },
+        { en: "Where were bicycles parked safely at the sports center in our neighborhood?", pron: "veer vöör BAYsıkılz parkt SEYFli et dı sports SENtır in aur NEYbırhud", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nereye park edilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Where do cyclists park their bicycles safely at our neighborhood sports center?", pron: "veer duu SAYklısts park deir BAYsıkılz SEYFli et aur NEYbırhud sports SENtır", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'bisikletçiler' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (bicycles) park edilme eyleminden etkilendiği için 'Where + are + özne + V3 (parked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'bicycles' receives the action, requiring 'Where + are + subject + V3 (parked)'.",
+      expUA: "Підмет у множині «bicycles» зазнає дії, тому вживається «Where + are + підмет + V3 (parked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Dostluk ve Paylaşım (Etken)",
+      tr: "İyi arkadaşım ve ben her cuma akşamı sahil kenarında birlikte balık tutarız.",
+      ua: "Мій до&#769;брий друг і я щоп’я&#769;тниці вве&#769;чері ра&#769;зом ло&#769;вимо ри&#769;бу на бе&#769;резі.",
+      uaPron: "miy DObrıy druh i ya şçoPYATnıtsi VVEçeri RAzom LOvımo RIbu na BErezi",
+      correctIndex: 0,
+      options: [
+        { en: "My good friend and I go fishing together by the shore every Friday evening.", pron: "may gud frend end ay gou Fİşing tıGEdır bay dı şoor EVri FRAYdey İİVning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My good friend and I are gone fishing together by the shore every Friday evening.", pron: "may gud frend end ay aar gon Fİşing tıGEdır bay dı şoor EVri FRAYdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Balık tutmaya giden özne biziz; 'are gone' edilgen kalıbı yanlıştır." },
+        { en: "My good friend and I goes fishing together by the shore every Friday evening.", pron: "may gud frend end ay gouz Fİşing tıGEdır bay dı şoor EVri FRAYdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My good friend and I' çoğul özne (biz) olduğu için fiile -es takısı eklenmez." },
+        { en: "My good friend and I went fishing together by the shore every Friday evening.", pron: "may gud frend end ay vent Fİşing tıGEdır bay dı şoor EVri FRAYdey İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every Friday' geniş zaman alışkanlığı bildirir; 'went' yerine 'go' kullanılır." },
+        { en: "Friday evening fishing trips are enjoyed together by my good friend and me.", pron: "FRAYdey İİVning Fİşing trips aar inCOYD tıGEdır bay may gud frend end mii", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (My good friend and I) eylemi doğrudan yaptığı için geniş zamanda yalın Etken fiil 'go' kullanılır.",
+      expEN: "Since the plural subject 'My good friend and I' performs the action, use the base active verb 'go'.",
+      expUA: "Оскільки дію виконує підмет у множині «My good friend and I», вживається активне дієслово «go»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahat seyahat etmesi için feribot biletleri limanda üç gişeden satılır.",
+      ua: "Для зру&#769;чності пасажи&#769;рів квитки&#769; на поро&#769;м у порту&#769; продаю&#769;ть у трьох ка&#769;сах.",
+      uaPron: "dlya ZRUÇnosti pasaJİriv kvıtKI na poROM u porTU prodaYUT u tryoh KAsah",
+      correctIndex: 0,
+      options: [
+        { en: "Ferry tickets are sold at three counters at the port for passengers' convenience.", pron: "FEri Tİkıts aar sould et thrii KAUNtırz et dı port for PEsıncırz kınVİİnyıns", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Ferry tickets sell at three counters at the port for passengers' convenience.", pron: "FEri Tİkıts sel et thrii KAUNtırz et dı port for PEsıncırz kınVİİnyıns", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Biletler kendi kendini satmaz; çoğul özneyle 'are sold' edilgen yapısı gerekir." },
+        { en: "Ferry tickets is sold at three counters at the port for passengers' convenience.", pron: "FEri Tİkıts iz sould et thrii KAUNtırz et dı port for PEsıncırz kınVİİnyıns", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Ferry tickets' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Ferry tickets were sold at three counters at the port for passengers' convenience.", pron: "FEri Tİkıts vöör sould et thrii KAUNtırz et dı port for PEsıncırz kınVİİnyıns", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel hizmet (satılır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Ticket agents sell ferry tickets at three counters at the port for convenience.", pron: "Tİkıt EYcınts sel FEri Tİkıts et thrii KAUNtırz et dı port for kınVİİnyıns", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'bilet görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (ferry tickets) satılma eyleminden etkilendiği için 'are + V3 (sold)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'ferry tickets' receives the action, requiring 'are + V3 (sold)'.",
+      expUA: "Підмет у множині «ferry tickets» зазнає дії, тому вживається «are + V3 (sold)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Annem misafirlerimiz gelmeden önce mutfakta ne hazırlıyor?",
+      ua: "Що готу&#769;є моя&#769; ма&#769;ма на ку&#769;хні пе&#769;ред прихо&#769;дом на&#769;ших госте&#769;й?",
+      uaPron: "şço hoTUye moYA MAma na KUHni PEred prıHOdom NAşıh hosTEY",
+      correctIndex: 0,
+      options: [
+        { en: "What does my mother prepare in the kitchen before our guests arrive?", pron: "vat daz may MADır priPEİR in dı Kİçın biFOR aur gests ıRAYV", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What is my mother prepare in the kitchen before our guests arrive?", pron: "vat iz may MADır priPEİR in dı Kİçın biFOR aur gests ıRAYV", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "What do my mother prepare in the kitchen before our guests arrive?", pron: "vat duu may MADır priPEİR in dı Kİçın biFOR aur gests ıRAYV", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'my mother' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "What did my mother prepare in the kitchen before our guests arrive?", pron: "vat did may MADır priPEİR in dı Kİçın biFOR aur gests ıRAYV", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (arrive) olduğu için soruda 'did' yerine 'does' kullanılır." },
+        { en: "What is prepared in the kitchen by my mother before our guests arrive?", pron: "vat iz priPEİRD in dı Kİçın bay may MADır biFOR aur gests ıRAYV", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (my mother) hazırlama eylemini yaptığı için geniş zaman Etken soruda 'What + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'my mother' performs the action, use 'What + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «my mother», вживається «What + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Kişi Sorusu (Edilgen - Who ... by)",
+      tr: "Havaalanı servis araçları her gece kimin tarafından yıkanır?",
+      ua: "Ким щоно&#769;чі ми&#769;ють трансфе&#769;рні авто&#769;буси аеропо&#769;рту?",
+      uaPron: "kım şçoNOçi MIyut transFERni avTObusı aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "Who are the airport shuttle buses washed by every night?", pron: "huu aar dı EİRport ŞAtıl BAsız vaşt bay EVri nayt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Who do the airport shuttle buses washed by every night?", pron: "huu duu dı EİRport ŞAtıl BAsız vaşt bay EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Who are the airport shuttle buses wash by every night?", pron: "huu aar dı EİRport ŞAtıl BAsız vaş bay EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (washed) gelmelidir." },
+        { en: "Who were the airport shuttle buses washed by every night?", pron: "huu vöör dı EİRport ŞAtıl BAsız vaşt bay EVri nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every night' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "Who washes the airport shuttle buses every night?", pron: "huu VAşız dı EİRport ŞAtıl BAsız EVri nayt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) sorudur (kim yıkar); Türkçe soru ise Edilgendir." }
+      ],
+      expTR: "'Kimin tarafından' anlamındaki geniş zaman edilgen soru çoğul özneyle 'Who + are + özne + V3 (washed) + by' şeklinde kurulur.",
+      expEN: "To ask 'by whom' in the present passive with a plural subject, use 'Who + are + subject + V3 (washed) + by'.",
+      expUA: "Щоб запитати «ким» у теперішньому пасивному стані з множиною, вживається «Who + are + підмет + V3 (washed) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Günlük Nezaket ve Yardımlaşma (Etken)",
+      tr: "Tren kondüktörü yaşlı yolculara koltuklarına yerleşirken güler yüzle yardım eder.",
+      ua: "Конду&#769;ктор по&#769;тяга з у&#769;смішкою допомага&#769;є лі&#769;тнім пасажи&#769;рам зайня&#769;ти свої&#769; місця&#769;.",
+      uaPron: "konDUKtor POtyaha z USmişkoyu dopomaHAye LİTnim pasaJIram zayNYAtı svoYİ misTSYA",
+      correctIndex: 0,
+      options: [
+        { en: "The train conductor smiles and helps elderly passengers settle into their seats.", pron: "dı treyn kınDAKtır smaylz end helps ELdırli PEsıncırz SEtıl INtuu deir siits", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The train conductor is smiled and helped elderly passengers settle into their seats.", pron: "dı treyn kınDAKtır iz smayld end helpt ELdırli PEsıncırz SEtıl INtuu deir siits", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kondüktör yardım eden (etken) kişidir; 'is helped' anlamı bozar." },
+        { en: "The train conductor smile and help elderly passengers settle into their seats.", pron: "dı treyn kınDAKtır smayl end help ELdırli PEsıncırz SEtıl INtuu deir siits", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (conductor) için fiillere -s takısı (smiles / helps) eklenir." },
+        { en: "The train conductor smiled and helped elderly passengers settle into their seats.", pron: "dı treyn kınDAKtır smayld end helpt ELdırli PEsıncırz SEtıl INtuu deir siits", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (yardım eder) anlatıldığı için geçmiş zaman kullanılmaz." },
+        { en: "Elderly passengers are helped into their seats with a smile by the train conductor.", pron: "ELdırli PEsıncırz aar helpt INtuu deir siits vid ı smayl bay dı treyn kınDAKtır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'yaşlı yolcular' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the train conductor) eylemleri doğrudan yaptığı için geniş zamanda Etken fiiller 'smiles' ve 'helps' kullanılır.",
+      expEN: "Since the singular subject 'the train conductor' performs the actions, use 'smiles' and 'helps'.",
+      expUA: "Оскільки дію виконує підмет в однині «the train conductor», вживаються дієслова «smiles» та «helps»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için feribot güvertesindeki can simitleri her gün kontrol edilir.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів рятува&#769;льні круги&#769; на па&#769;лубі поро&#769;ма перевіря&#769;ють щодня&#769;.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv ryatuVALni kruHI na PAlubi poROma pereviRYAyut şçoDNYA",
+      correctIndex: 0,
+      options: [
+        { en: "Life rings on the ferry deck are checked every day for the safety of passengers.", pron: "layf ringz on dı FEri dek aar çekt EVri dey for dı SEYFti av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Life rings on the ferry deck check every day for the safety of passengers.", pron: "layf ringz on dı FEri dek çek EVri dey for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Can simitleri kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "Life rings on the ferry deck is checked every day for the safety of passengers.", pron: "layf ringz on dı FEri dek iz çekt EVri dey for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Life rings' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Life rings on the ferry deck were checked every day for the safety of passengers.", pron: "layf ringz on dı FEri dek vöör çekt EVri dey for dı SEYFti av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every day' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Crew members check the life rings on the ferry deck every day for safety.", pron: "kruu MEMbırz çek dı layf ringz on dı FEri dek EVri dey for SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'mürettebat' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (life rings) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'life rings' receives the action, requiring 'are + V3 (checked)'.",
+      expUA: "Підмет у множині «life rings» зазнає дії, тому вживається «are + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Zaman Sorusu (Etken - When)",
+      tr: "Yolcular sabah uçağına binmek için havaalanına ne zaman geliyor?",
+      ua: "Коли&#769; пасажи&#769;ри приїжджа&#769;ють в аеропо&#769;рт, щоб сі&#769;сти на ра&#769;нковий рейс?",
+      uaPron: "koLI pasaJIrı prıyijdJAyut v aeroPORT şçob SİStı na RANkovıy reys",
+      correctIndex: 0,
+      options: [
+        { en: "When do passengers arrive at the airport to board the morning flight?", pron: "ven duu PEsıncırz ıRAYV et dı EİRport tuu boord dı MORning flayt", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "When are passengers arrive at the airport to board the morning flight?", pron: "ven aar PEsıncırz ıRAYV et dı EİRport tuu boord dı MORning flayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "When does passengers arrive at the airport to board the morning flight?", pron: "ven daz PEsıncırz ıRAYV et dı EİRport tuu boord dı MORning flayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "When did passengers arrive at the airport to board the morning flight?", pron: "ven did PEsıncırz ıRAYV et dı EİRport tuu boord dı MORning flayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne zaman geliyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "When is the airport reached by passengers for the morning flight?", pron: "ven iz dı EİRport riiçt bay PEsıncırz for dı MORning flayt", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) gelme eylemini yaptığı için geniş zaman Etken soruda 'When + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'When + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «When + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların rahat etmesi için uzun tren yolculuklarında hangi yastıklar verilir?",
+      ua: "Які&#769; поду&#769;шки видаю&#769;ть під час до&#769;вгих по&#769;їздок по&#769;тягом для ко&#769;мфорту пасажи&#769;рів?",
+      uaPron: "yaKİ poDUŞkı vıdaYUT pid ças DOVhıh POyizdok POtyahom dlya komFORtu pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which pillows are given out on long train journeys for passenger comfort?", pron: "viç Pİlouz aar Gİvın aut on long treyn CÖÖRniiz for PEsıncır KAMfırt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which pillows do given out on long train journeys for passenger comfort?", pron: "viç Pİlouz duu Gİvın aut on long treyn CÖÖRniiz for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which pillows are give out on long train journeys for passenger comfort?", pron: "viç Pİlouz aar giv aut on long treyn CÖÖRniiz for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (given out) gelmelidir." },
+        { en: "Which pillows were given out on long train journeys for passenger comfort?", pron: "viç Pİlouz vöör Gİvın aut on long treyn CÖÖRniiz for PEsıncır KAMfırt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (verilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which pillows do attendants give out on long train journeys for comfort?", pron: "viç Pİlouz duu ıTENdınts giv aut on long treyn CÖÖRniiz for KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'görevliler' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which pillows) verilme eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (given out)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which pillows' receives the action, requiring 'Which + plural noun + are + V3 (given out)'.",
+      expUA: "Підмет у множині «which pillows» зазнає дії, тому вживається «Which + іменник + are + V3 (given out)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Sağlıklı Yaşam (Etken)",
+      tr: "Babam ve ben her sabah yürüyüşten sonra parkta bir bardak taze portakal suyu içeriz.",
+      ua: "Ми з та&#769;том щора&#769;нку п’ємо&#769; скля&#769;нку сві&#769;жого апельси&#769;нового со&#769;ку в па&#769;рку пі&#769;сля прогу&#769;лянки.",
+      uaPron: "mı z TAtom şçoRANku pyeMO SKLYANku SVİjoho apelSInovoho SOku v PARku PİSlya proHUlyankı",
+      correctIndex: 0,
+      options: [
+        { en: "My father and I drink a glass of fresh orange juice in the park after our walk every morning.", pron: "may FADır end ay drink ı gles av freş ORınc cuus in dı park EFtır aur vook EVri MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My father and I are drunk a glass of fresh orange juice in the park after our walk every morning.", pron: "may FADır end ay aar drank ı gles av freş ORınc cuus in dı park EFtır aur vook EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Portakal suyunu içen özne biziz; 'are drunk' edilgen kalıbı yanlıştır." },
+        { en: "My father and I drinks a glass of fresh orange juice in the park after our walk every morning.", pron: "may FADır end ay drinks ı gles av freş ORınc cuus in dı park EFtır aur vook EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My father and I' çoğul özne (biz) olduğu için fiile -s takısı eklenmez." },
+        { en: "My father and I drank a glass of fresh orange juice in the park after our walk every morning.", pron: "may FADır end ay drenk ı gles av freş ORınc cuus in dı park EFtır aur vook EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'drank' yerine 'drink' kullanılır." },
+        { en: "A glass of fresh orange juice is drunk by my father and me in the park every morning.", pron: "ı gles av freş ORınc cuus iz drank bay may FADır end mii in dı park EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (My father and I) içme eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'drink' kullanılır.",
+      expEN: "Since the plural subject 'My father and I' performs the action, use the base active verb 'drink'.",
+      expUA: "Оскільки дію виконує підмет у множині «My father and I», вживається активне дієслово «drink»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı terminalinde yaşlı yolcular için özel bekleme koltukları ayrılır.",
+      ua: "У терміна&#769;лі аеропо&#769;рту спеціа&#769;льні крі&#769;сла очі&#769;кування виділя&#769;ють для лі&#769;тніх пасажи&#769;рів.",
+      uaPron: "u termiNAli aeroPORTu spetsiALni KRİsla oÇİkuvannya vıdiLYAyut dlya LİTnih pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Special waiting chairs are reserved for elderly passengers in the airport terminal.", pron: "SPEşıl VEYting çeirz aar riZÖÖRVD for ELdırli PEsıncırz in dı EİRport TÖRmınıl", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Special waiting chairs reserve for elderly passengers in the airport terminal.", pron: "SPEşıl VEYting çeirz riZÖÖRV for ELdırli PEsıncırz in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Koltuklar kendi kendini ayırmaz; çoğul özneyle 'are reserved' edilgen yapısı gerekir." },
+        { en: "Special waiting chairs is reserved for elderly passengers in the airport terminal.", pron: "SPEşıl VEYting çeirz iz riZÖÖRVD for ELdırli PEsıncırz in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Special waiting chairs' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Special waiting chairs were reserved for elderly passengers in the airport terminal.", pron: "SPEşıl VEYting çeirz vöör riZÖÖRVD for ELdırli PEsıncırz in dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (ayrılır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Airport managers reserve special waiting chairs for elderly passengers.", pron: "EİRport MEnıcırz riZÖÖRV SPEşıl VEYting çeirz for ELdırli PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'havaalanı yöneticileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (special waiting chairs) ayrılma eyleminden etkilendiği için 'are + V3 (reserved)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'special waiting chairs' receives the action, requiring 'are + V3 (reserved)'.",
+      expUA: "Підмет у множині «special waiting chairs» зазнає дії, тому вживається «are + V3 (reserved)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Yolcular tren istasyonundan şehir merkezindeki müzeye yürüyerek nasıl gidiyor?",
+      ua: "Як пасажи&#769;ри йдуть пі&#769;шки від залізни&#769;чної ста&#769;нції до музе&#769;ю в це&#769;нтрі мі&#769;ста?",
+      uaPron: "yak pasaJIrı ydut PİŞkı vid zalizNIÇnoyi STANtsiyi do muZEyu v TSENtri MİSta",
+      correctIndex: 0,
+      options: [
+        { en: "How do passengers walk from the train station to the museum in the city center?", pron: "hau duu PEsıncırz vook fram dı treyn STEYşın tuu dı myuuZİİım in dı Sİti SENtır", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are passengers walk from the train station to the museum in the city center?", pron: "hau aar PEsıncırz vook fram dı treyn STEYşın tuu dı myuuZİİım in dı Sİti SENtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does passengers walk from the train station to the museum in the city center?", pron: "hau daz PEsıncırz vook fram dı treyn STEYşın tuu dı myuuZİİım in dı Sİti SENtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did passengers walk from the train station to the museum in the city center?", pron: "hau did PEsıncırz vook fram dı treyn STEYşın tuu dı myuuZİİım in dı Sİti SENtır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl gidiyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How is the museum in the city center reached on foot by passengers?", pron: "hau iz dı myuuZİİım in dı Sİti SENtır riiçt on fut bay PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) yürüme eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Mahalle parkındaki çeşmeler kış aylarında donmayı önlemek için neden kapatılır?",
+      ua: "Чому&#769; фонта&#769;нчики в райо&#769;нному па&#769;рку вимика&#769;ють узи&#769;мку, щоб уникну&#769;ти замерза&#769;ння?",
+      uaPron: "çoMU fonTANçıkı v raYONnomu PARku vımıKAyut uZIMku şçob uNIKnutı zamerZAnnya",
+      correctIndex: 0,
+      options: [
+        { en: "Why are the water fountains in the neighborhood park shut off in winter to prevent freezing?", pron: "vay aar dı VOdır FAUNtınz in dı NEYbırhud park şat of in VİNtır tuu priVENT FRİİzing", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do the water fountains in the neighborhood park shut off in winter to prevent freezing?", pron: "vay duu dı VOdır FAUNtınz in dı NEYbırhud park şat of in VİNtır tuu priVENT FRİİzing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are the water fountains in the neighborhood park shutting off in winter to prevent freezing?", pron: "vay aar dı VOdır FAUNtınz in dı NEYbırhud park ŞAting of in VİNtır tuu priVENT FRİİzing", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Genel kural bildiren edilgen soruda 'are + V3 (shut off)' yapısı gerekir." },
+        { en: "Why were the water fountains in the neighborhood park shut off in winter to prevent freezing?", pron: "vay vöör dı VOdır FAUNtınz in dı NEYbırhud park şat of in VİNtır tuu priVENT FRİİzing", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (neden kapatılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Why do park workers shut off the water fountains in winter to prevent freezing?", pron: "vay duu park VÖRkırz şat of dı VOdır FAUNtınz in VİNtır tuu priVENT FRİİzing", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'park görevlileri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the water fountains) kapatılma eyleminden etkilendiği için 'Why + are + özne + V3 (shut off)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the water fountains' receives the action, requiring 'Why + are + subject + V3 (shut off)'.",
+      expUA: "Підмет у множині «the water fountains» зазнає дії, тому вживається «Why + are + підмет + V3 (shut off)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Taksi ve Günlük İyilik (Etken)",
+      tr: "Taksi şoförü yağmurlu akşamda yaşlı adamın şemsiyesini açmasına yardımcı olur.",
+      ua: "Воді&#769;й таксі&#769; дощово&#769;го ве&#769;чора допомага&#769;є лі&#769;тньому чолові&#769;кові відкри&#769;ти парасо&#769;льку.",
+      uaPron: "voDİY takSİ doşçoVOho VEçora dopomaHAye LİTnyomu çoloVİkovi vidKRItı paraSOLku",
+      correctIndex: 0,
+      options: [
+        { en: "The taxi driver helps the elderly man open his umbrella on a rainy evening.", pron: "dı TEKsi DRAYvır helps dı ELdırli men OUpın hiz amBRElı on ı REYni İİVning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The taxi driver is helped the elderly man open his umbrella on a rainy evening.", pron: "dı TEKsi DRAYvır iz helpt dı ELdırli men OUpın hiz amBRElı on ı REYni İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför yardım eden (etken) kişidir; 'is helped' anlamı bozar." },
+        { en: "The taxi driver help the elderly man open his umbrella on a rainy evening.", pron: "dı TEKsi DRAYvır help dı ELdırli men OUpın hiz amBRElı on ı REYni İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (helps) eklenir." },
+        { en: "The taxi driver helped the elderly man open his umbrella on a rainy evening.", pron: "dı TEKsi DRAYvır helpt dı ELdırli men OUpın hiz amBRElı on ı REYni İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (yardımcı olur) anlatıldığı için 'helped' yerine 'helps' kullanılır." },
+        { en: "The elderly man is helped to open his umbrella by the taxi driver on a rainy evening.", pron: "dı ELdırli men iz helpt tuu OUpın hiz amBRElı bay dı TEKsi DRAYvır on ı REYni İİVning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'yaşlı adam' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the taxi driver) yardım etme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'helps' kullanılır.",
+      expEN: "Since the singular subject 'the taxi driver' performs the action, use the active verb 'helps'.",
+      expUA: "Оскільки дію виконує підмет в однині «the taxi driver», вживається активне дієслово «helps»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için sabah feribotunda tüm araçlar dikkatle yönlendirilir.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів на ра&#769;нковому поро&#769;мі всі автомобі&#769;лі ува&#769;жно спрямо&#769;вують на місця&#769;.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv na RANkovomu poROmi vsi avtoMObiLi uVAjno spryaMOvuyut na misTSYA",
+      correctIndex: 0,
+      options: [
+        { en: "All vehicles are guided carefully onto the morning ferry for the safety of passengers.", pron: "ool Vİİıkılz aar GAYdıd KEİRfuli ONtuu dı MORning FEri for dı SEYFti av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "All vehicles guide carefully onto the morning ferry for the safety of passengers.", pron: "ool Vİİıkılz gayd KEİRfuli ONtuu dı MORning FEri for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Araçlar kendi kendini yönlendirmez; çoğul özneyle 'are guided' edilgen yapısı gerekir." },
+        { en: "All vehicles is guided carefully onto the morning ferry for the safety of passengers.", pron: "ool Vİİıkılz iz GAYdıd KEİRfuli ONtuu dı MORning FEri for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'All vehicles' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "All vehicles were guided carefully onto the morning ferry for the safety of passengers.", pron: "ool Vİİıkılz vöör GAYdıd KEİRfuli ONtuu dı MORning FEri for dı SEYFti av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (yönlendirilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Deck crew members guide all vehicles carefully onto the morning ferry.", pron: "dek kruu MEMbırz gayd ool Vİİıkılz KEİRfuli ONtuu dı MORning FEri", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'güverte ekibi' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (all vehicles) yönlendirilme eyleminden etkilendiği için 'are + V3 (guided)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'all vehicles' receives the action, requiring 'are + V3 (guided)'.",
+      expUA: "Підмет у множині «all vehicles» зазнає дії, тому вживається «are + V3 (guided)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Yolcular tren yolculuğundan önce istasyondaki büfeden ne satın alıyor?",
+      ua: "Що купу&#769;ють пасажи&#769;ри в кіо&#769;ску на ста&#769;нції пе&#769;ред по&#769;їздкою по&#769;тягом?",
+      uaPron: "şço kuPUyut pasaJIrı v kiOSku na STANtsiyi PEred POyizdkoyu POtyahom",
+      correctIndex: 0,
+      options: [
+        { en: "What do passengers buy at the station stand before their train journey?", pron: "vat duu PEsıncırz bay et dı STEYşın stend biFOR deir treyn CÖÖRni", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are passengers buy at the station stand before their train journey?", pron: "vat aar PEsıncırz bay et dı STEYşın stend biFOR deir treyn CÖÖRni", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does passengers buy at the station stand before their train journey?", pron: "vat daz PEsıncırz bay et dı STEYşın stend biFOR deir treyn CÖÖRni", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did passengers buy at the station stand before their train journey?", pron: "vat did PEsıncırz bay et dı STEYşın stend biFOR deir treyn CÖÖRni", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne satın alıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "What is bought by passengers at the station stand before their train trip?", pron: "vat iz boot bay PEsıncırz et dı STEYşın stend biFOR deir treyn trip", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) satın alma eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Kişi Sorusu (Edilgen - Who ... by)",
+      tr: "Mahalledeki yaşlı komşuların mektupları kimin tarafından teslim edilir?",
+      ua: "Ким доставля&#769;ють листи&#769; лі&#769;тнім сусі&#769;дам у на&#769;шому райо&#769;ні?",
+      uaPron: "kım dostavLYAyut lısTI LİTnim suSİdam u NAşomu raYOni",
+      correctIndex: 0,
+      options: [
+        { en: "Who are the letters of elderly neighbors delivered by in our neighborhood?", pron: "huu aar dı LEtırz av ELdırli NEYbırz diLİvırd bay in aur NEYbırhud", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Who do the letters of elderly neighbors delivered by in our neighborhood?", pron: "huu duu dı LEtırz av ELdırli NEYbırz diLİvırd bay in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Who are the letters of elderly neighbors deliver by in our neighborhood?", pron: "huu aar dı LEtırz av ELdırli NEYbırz diLİvır bay in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (delivered) gelmelidir." },
+        { en: "Who were the letters of elderly neighbors delivered by in our neighborhood?", pron: "huu vöör dı LEtırz av ELdırli NEYbırz diLİvırd bay in aur NEYbırhud", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (teslim edilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Who delivers the letters of elderly neighbors in our neighborhood?", pron: "huu diLİvırz dı LEtırz av ELdırli NEYbırz in aur NEYbırhud", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) sorudur (kim teslim eder); Türkçe soru ise Edilgendir." }
+      ],
+      expTR: "'Kimin tarafından' anlamındaki geniş zaman edilgen soru çoğul özneyle 'Who + are + özne + V3 (delivered) + by' şeklinde kurulur.",
+      expEN: "To ask 'by whom' in the present passive with a plural subject, use 'Who + are + subject + V3 (delivered) + by'.",
+      expUA: "Щоб запитати «ким» у теперішньому пасивному стані з множиною, вживається «Who + are + підмет + V3 (delivered) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Dostluk (Etken)",
+      tr: "Kız kardeşim her akşam yatmadan önce küçük kardeşimize güzel bir masal anlatır.",
+      ua: "Моя&#769; сестра&#769; щове&#769;чора пе&#769;ред сном розповіда&#769;є на&#769;шому моло&#769;дшому бра&#769;тові га&#769;рну ка&#769;зку.",
+      uaPron: "moYA sesTRA şçoVEçora PEred snom rozpoviDAye NAşomu moLODşomu BRAtoVi HARnu KAZku",
+      correctIndex: 0,
+      options: [
+        { en: "My sister tells a lovely story to our little brother before bedtime every evening.", pron: "may SİStır telz ı LAVli STORi tuu aur Lİtıl BRADır biFOR BEDtaym EVri İİVning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My sister is told a lovely story to our little brother before bedtime every evening.", pron: "may SİStır iz tould ı LAVli STORi tuu aur Lİtıl BRADır biFOR BEDtaym EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kız kardeşim masalı anlatan (etken) kişidir; 'is told' anlamı bozar." },
+        { en: "My sister tell a lovely story to our little brother before bedtime every evening.", pron: "may SİStır tel ı LAVli STORi tuu aur Lİtıl BRADır biFOR BEDtaym EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my sister) için fiile -s takısı (tells) eklenir." },
+        { en: "My sister told a lovely story to our little brother before bedtime every evening.", pron: "may SİStır tould ı LAVli STORi tuu aur Lİtıl BRADır biFOR BEDtaym EVri İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every evening' geniş zaman alışkanlığı bildirir; 'told' yerine 'tells' kullanılır." },
+        { en: "A lovely story is told to our little brother by my sister every evening.", pron: "ı LAVli STORi iz tould tuu aur Lİtıl BRADır bay may SİStır EVri İİVning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'güzel bir masal' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my sister) anlatma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'tells' kullanılır.",
+      expEN: "Since the singular subject 'my sister' performs the action, use the active verb 'tells'.",
+      expUA: "Оскільки дію виконує підмет в однині «my sister», вживається активне дієслово «tells»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanında yolcuların bagaj etiketleri uçağa yüklemeden önce taranır.",
+      ua: "В аеропорту&#769; бага&#769;жні би&#769;рки пасажи&#769;рів скану&#769;ють пе&#769;ред заванта&#769;женням у літа&#769;к.",
+      uaPron: "v aeroporTU baHAJni BIRkı pasaJİriv skaNUyut PEred zavanTAjennyam u liTAK",
+      correctIndex: 0,
+      options: [
+        { en: "Passengers' luggage tags are scanned before loading onto the plane at the airport.", pron: "PEsıncırz LAgıc tegz aar skend biFOR LOUding ONtuu dı pleyn et dı EİRport", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Passengers' luggage tags scan before loading onto the plane at the airport.", pron: "PEsıncırz LAgıc tegz sken biFOR LOUding ONtuu dı pleyn et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etiketler kendi kendini taramaz; çoğul özneyle 'are scanned' edilgen yapısı gerekir." },
+        { en: "Passengers' luggage tags is scanned before loading onto the plane at the airport.", pron: "PEsıncırz LAgıc tegz iz skend biFOR LOUding ONtuu dı pleyn et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'luggage tags' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Passengers' luggage tags were scanned before loading onto the plane at the airport.", pron: "PEsıncırz LAgıc tegz vöör skend biFOR LOUding ONtuu dı pleyn et dı EİRport", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel işlem (taranır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Ground handlers scan passengers' luggage tags before loading onto the plane.", pron: "graund HENDlırz sken PEsıncırz LAgıc tegz biFOR LOUding ONtuu dı pleyn", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'yer görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (luggage tags) taranma eyleminden etkilendiği için 'are + V3 (scanned)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'luggage tags' receives the action, requiring 'are + V3 (scanned)'.",
+      expUA: "Підмет у множині «luggage tags» зазнає дії, тому вживається «are + V3 (scanned)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Zaman Sorusu (Etken - When)",
+      tr: "Komşularımız hafta sonları mahalle pazarından eve ne zaman dönüyor?",
+      ua: "Коли&#769; на&#769;ші сусі&#769;ди поверта&#769;ються додо&#769;му з райо&#769;нного ри&#769;нку на вихідни&#769;х?",
+      uaPron: "koLI NAşi suSİdı poverTAyutsya doDOmu z raYONnoho RINKu na vıhidNIH",
+      correctIndex: 0,
+      options: [
+        { en: "When do our neighbors return home from the neighborhood market on weekends?", pron: "ven duu aur NEYbırz riTÖÖRN houm fram dı NEYbırhud MARkıt on VİİKendz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "When are our neighbors return home from the neighborhood market on weekends?", pron: "ven aar aur NEYbırz riTÖÖRN houm fram dı NEYbırhud MARkıt on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "When does our neighbors return home from the neighborhood market on weekends?", pron: "ven daz aur NEYbırz riTÖÖRN houm fram dı NEYbırhud MARkıt on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'our neighbors' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "When did our neighbors return home from the neighborhood market on weekends?", pron: "ven did aur NEYbırz riTÖÖRN houm fram dı NEYbırhud MARkıt on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'on weekends' geniş zaman alışkanlığı bildirir; 'did' yerine 'do' kullanılır." },
+        { en: "When is the neighborhood market left by our neighbors on weekends?", pron: "ven iz dı NEYbırhud MARkıt left bay aur NEYbırz on VİİKendz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (our neighbors) dönme eylemini yaptığı için geniş zaman Etken soruda 'When + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'our neighbors' performs the action, use 'When + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «our neighbors», вживається «When + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların rahatlığı için gece trenlerinde hangi içecekler ücretsiz sunulur?",
+      ua: "Які&#769; напо&#769;ї пропону&#769;ють безкошто&#769;вно в нічни&#769;х по&#769;тягах для ко&#769;мфорту пасажи&#769;рів?",
+      uaPron: "yaKİ naPOyi propoNUyut bezkoşTOVno v niçNIH POtyahah dlya komFORtu pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which drinks are offered for free on night trains for passenger comfort?", pron: "viç drinks aar Ofırd for frii on nayt treynz for PEsıncır KAMfırt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which drinks do offered for free on night trains for passenger comfort?", pron: "viç drinks duu Ofırd for frii on nayt treynz for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which drinks are offer for free on night trains for passenger comfort?", pron: "viç drinks aar Ofır for frii on nayt treynz for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (offered) gelmelidir." },
+        { en: "Which drinks were offered for free on night trains for passenger comfort?", pron: "viç drinks vöör Ofırd for frii on nayt treynz for PEsıncır KAMfırt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (sunulur) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which drinks do train staff offer for free on night trains for comfort?", pron: "viç drinks duu treyn stef Ofır for frii on nayt treynz for KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'tren personeli' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which drinks) sunulma eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (offered)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which drinks' receives the action, requiring 'Which + plural noun + are + V3 (offered)'.",
+      expUA: "Підмет у множині «which drinks» зазнає дії, тому вживається «Which + іменник + are + V3 (offered)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Sağlıklı Yaşam (Etken)",
+      tr: "Genç sporcular her sabah antrenmandan önce parkta iki kilometre koşar.",
+      ua: "Молоді&#769; спортсме&#769;ни щора&#769;нку пробіга&#769;ють два кіломе&#769;три в па&#769;рку пе&#769;ред тренува&#769;нням.",
+      uaPron: "moloDİ sportsMEnı şçoRANku probiHAyut dva kiloMEtrı v PARku PEred trenuVANnyam",
+      correctIndex: 0,
+      options: [
+        { en: "Young athletes run two kilometers in the park every morning before training.", pron: "yang EThliits ran tuu kıLAmıtırz in dı park EVri MORning biFOR TREYning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Young athletes are run two kilometers in the park every morning before training.", pron: "yang EThliits aar ran tuu kıLAmıtırz in dı park EVri MORning biFOR TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken cümlede 'are' yardımcı fiili kullanılmaz." },
+        { en: "Young athletes runs two kilometers in the park every morning before training.", pron: "yang EThliits ranz tuu kıLAmıtırz in dı park EVri MORning biFOR TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Young athletes' çoğul özne olduğu için fiile -s takısı eklenmez." },
+        { en: "Young athletes ran two kilometers in the park every morning before training.", pron: "yang EThliits ren tuu kıLAmıtırz in dı park EVri MORning biFOR TREYning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'ran' yerine 'run' kullanılır." },
+        { en: "Two kilometers are run by young athletes in the park every morning before training.", pron: "tuu kıLAmıtırz aar ran bay yang EThliits in dı park EVri MORning biFOR TREYning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (young athletes) koşma eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'run' kullanılır.",
+      expEN: "Since the plural subject 'young athletes' performs the action, use the base active verb 'run'.",
+      expUA: "Оскільки дію виконує підмет у множині «young athletes», вживається активне дієслово «run»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah limanda feribot yolcularına güncel hava durumu bilgisi verilir.",
+      ua: "Щора&#769;нку в порту&#769; пасажи&#769;рам поро&#769;ма надаю&#769;ть актуа&#769;льний прогно&#769;з пого&#769;ди.",
+      uaPron: "şçoRANku v porTU pasaJIram poROma nadaYUT akTUALnıy prohNOZ poHOdı",
+      correctIndex: 0,
+      options: [
+        { en: "Updated weather information is given to ferry passengers at the port every morning.", pron: "apDEYtıd VEdır infırMEYşın iz Gİvın tuu FEri PEsıncırz et dı port EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Updated weather information gives to ferry passengers at the port every morning.", pron: "apDEYtıd VEdır infırMEYşın givz tuu FEri PEsıncırz et dı port EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Bilgi kendi kendini vermez; tekil özneyle 'is given' edilgen yapısı gerekir." },
+        { en: "Updated weather information are given to ferry passengers at the port every morning.", pron: "apDEYtıd VEdır infırMEYşın aar Gİvın tuu FEri PEsıncırz et dı port EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'information' sayılamayan tekil isim olduğu için 'are' yerine 'is' kullanılır." },
+        { en: "Updated weather information was given to ferry passengers at the port every morning.", pron: "apDEYtıd VEdır infırMEYşın vaz Gİvın tuu FEri PEsıncırz et dı port EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'was' yerine 'is' kullanılır." },
+        { en: "Port officers give updated weather information to ferry passengers every morning.", pron: "port Ofısırz giv apDEYtıd VEdır infırMEYşın tuu FEri PEsıncırz EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'liman görevlileri' yapılmıştır." }
+      ],
+      expTR: "Sayılamayan tekil isim olan 'updated weather information' verilme eyleminden etkilendiği için 'is + V3 (given)' edilgen yapısı kullanılır.",
+      expEN: "'Updated weather information' is a singular uncountable subject receiving the action, requiring 'is + V3 (given)'.",
+      expUA: "«Updated weather information» — незлічуваний підмет в однині, над яким виконується дія, тому вживається «is + V3 (given)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Yolcular otobüsten indikten sonra şehir haritasını danışmada nereden alıyor?",
+      ua: "Де пасажи&#769;ри беру&#769;ть ма&#769;пу мі&#769;ста в дові&#769;дковому бюро&#769; пі&#769;сля ви&#769;ходу з авто&#769;буса?",
+      uaPron: "de pasaJIrı beRUT MApu MİSta v doVİDkovomu byuRO PİSlya VIhodu z avTObusa",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers get the city map at the information desk after getting off the bus?", pron: "veer duu PEsıncırz get dı Sİti mep et dı infırMEYşın desk EFtır GEting of dı bas", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers get the city map at the information desk after getting off the bus?", pron: "veer aar PEsıncırz get dı Sİti mep et dı infırMEYşın desk EFtır GEting of dı bas", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers get the city map at the information desk after getting off the bus?", pron: "veer daz PEsıncırz get dı Sİti mep et dı infırMEYşın desk EFtır GEting of dı bas", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers get the city map at the information desk after getting off the bus?", pron: "veer did PEsıncırz get dı Sİti mep et dı infırMEYşın desk EFtır GEting of dı bas", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nereden alıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where is the city map picked up by passengers after getting off the bus?", pron: "veer iz dı Sİti mep pikt ap bay PEsıncırz EFtır GEting of dı bas", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) alma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yöntem Sorusu (Edilgen - How)",
+      tr: "Havaalanında küçük çocukların bebek arabaları uçağa nasıl taşınır?",
+      ua: "Як дитя&#769;чі візо&#769;чки мале&#769;ньких діте&#769;й доставля&#769;ють до літака&#769; в аеропорту&#769;?",
+      uaPron: "yak dıTYAçi viZOÇkı maLENkıh diTEY dostavLYAyut do litaKA v aeroporTU",
+      correctIndex: 0,
+      options: [
+        { en: "How are young children's strollers carried to the plane at the airport?", pron: "hau aar yang ÇİLdrınz STROUlırz KErİd tuu dı pleyn et dı EİRport", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "How do young children's strollers carried to the plane at the airport?", pron: "hau duu yang ÇİLdrınz STROUlırz KErİd tuu dı pleyn et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "How are young children's strollers carry to the plane at the airport?", pron: "hau aar yang ÇİLdrınz STROUlırz KEri tuu dı pleyn et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (carried) gelmelidir." },
+        { en: "How were young children's strollers carried to the plane at the airport?", pron: "hau vöör yang ÇİLdrınz STROUlırz KErİd tuu dı pleyn et dı EİRport", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl taşınır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "How do ground workers carry young children's strollers to the plane?", pron: "hau duu graund VÖRkırz KEri yang ÇİLdrınz STROUlırz tuu dı pleyn", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'yer görevlileri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (young children's strollers) taşınma eyleminden etkilendiği için 'How + are + özne + V3 (carried)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'strollers' receives the action, requiring 'How + are + subject + V3 (carried)'.",
+      expUA: "Підмет у множині «strollers» зазнає дії, тому вживається «How + are + підмет + V3 (carried)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Komşuluk ve Misafirperverlik (Etken)",
+      tr: "Komşumuz her pazar günü bahçesinde arkadaşlarıyla taze demlenmiş çay paylaşır.",
+      ua: "Наш сусі&#769;д щонеді&#769;лі ді&#769;литься сві&#769;жозавареним ча&#769;єм зі свої&#769;ми дру&#769;зями у своє&#769;му саду&#769;.",
+      uaPron: "naş suSİD şçoneDİli Dİlıtsya sviJOzavarenım ÇAyem zi svoYİmı DRUzyamı u svoYEmu saDU",
+      correctIndex: 0,
+      options: [
+        { en: "Our neighbor shares freshly brewed tea with his friends in his garden every Sunday.", pron: "aur NEYbır şeirz FREŞli bruud tii vid hiz frendz in hiz GAARdın EVri SANdey", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our neighbor is shared freshly brewed tea with his friends in his garden every Sunday.", pron: "aur NEYbır iz şeird FREŞli bruud tii vid hiz frendz in hiz GAARdın EVri SANdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Komşumuz paylaşan (etken) kişidir; 'is shared' anlamı bozar." },
+        { en: "Our neighbor share freshly brewed tea with his friends in his garden every Sunday.", pron: "aur NEYbır şeir FREŞli bruud tii vid hiz frendz in hiz GAARdın EVri SANdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (neighbor) için fiile -s takısı (shares) eklenir." },
+        { en: "Our neighbor shared freshly brewed tea with his friends in his garden every Sunday.", pron: "aur NEYbır şeird FREŞli bruud tii vid hiz frendz in hiz GAARdın EVri SANdey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every Sunday' geniş zaman alışkanlığı bildirir; 'shared' yerine 'shares' kullanılır." },
+        { en: "Freshly brewed tea is shared with friends by our neighbor in his garden every Sunday.", pron: "FREŞli bruud tii iz şeird vid frendz bay aur NEYbır in hiz GAARdın EVri SANdey", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'taze demlenmiş çay' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (our neighbor) paylaşma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'shares' kullanılır.",
+      expEN: "Since the singular subject 'our neighbor' performs the action, use the active verb 'shares'.",
+      expUA: "Оскільки дію виконує підмет в однині «our neighbor», вживається активне дієслово «shares»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için tren garındaki yürüyen merdivenler her sabah kontrol edilir.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів ескала&#769;тори на залізни&#769;чному вокза&#769;лі перевіря&#769;ють щора&#769;нку.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv eskaLAtorı na zalizNIÇnomu vokZAli pereviRYAyut şçoRANku",
+      correctIndex: 0,
+      options: [
+        { en: "The escalators at the train station are checked every morning for passenger safety.", pron: "dı ESkıleytırz et dı treyn STEYşın aar çekt EVri MORning for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The escalators at the train station check every morning for passenger safety.", pron: "dı ESkıleytırz et dı treyn STEYşın çek EVri MORning for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yürüyen merdivenler kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "The escalators at the train station is checked every morning for passenger safety.", pron: "dı ESkıleytırz et dı treyn STEYşın iz çekt EVri MORning for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The escalators' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The escalators at the train station were checked every morning for passenger safety.", pron: "dı ESkıleytırz et dı treyn STEYşın vöör çekt EVri MORning for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Station technicians check the escalators every morning for passenger safety.", pron: "STEYşın tekNİşınz çek dı ESkıleytırz EVri MORning for PEsıncır SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'istasyon teknisyenleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the escalators) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the escalators' receives the action, requiring 'are + V3 (checked)'.",
+      expUA: "Підмет у множині «the escalators» зазнає дії, тому вживається «are + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Yolcular feribotta güneşli günlerde açık güvertede otururken ne okuyor?",
+      ua: "Що чита&#769;ють пасажи&#769;ри, коли&#769; сидя&#769;ть на відкри&#769;тій па&#769;лубі поро&#769;ма в со&#769;нячні дні?",
+      uaPron: "şço çıTAyut pasaJIrı koLI sıDYAT na vidKRİtiy PAlubi poROma v SOnyaçni dni",
+      correctIndex: 0,
+      options: [
+        { en: "What do passengers read when they sit on the open ferry deck on sunny days?", pron: "vat duu PEsıncırz riid ven dey sit on dı OUpın FEri dek on SAni deyz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are passengers read when they sit on the open ferry deck on sunny days?", pron: "vat aar PEsıncırz riid ven dey sit on dı OUpın FEri dek on SAni deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does passengers read when they sit on the open ferry deck on sunny days?", pron: "vat daz PEsıncırz riid ven dey sit on dı OUpın FEri dek on SAni deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did passengers read when they sit on the open ferry deck on sunny days?", pron: "vat did PEsıncırz riid ven dey sit on dı OUpın FEri dek on SAni deyz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (sit) olduğu için soruda 'did' yerine 'do' kullanılır." },
+        { en: "What is read by passengers sitting on the open ferry deck on sunny days?", pron: "vat iz red bay PEsıncırz Sİting on dı OUpın FEri dek on SAni deyz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) okuma eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Havaalanı otobüs duraklarında bekleme bankları yolcular için neden gölgelik altına konur?",
+      ua: "Чому&#769; ла&#769;вки очі&#769;кування на авто&#769;бусних зупи&#769;нках аеропо&#769;рту ста&#769;влять під наві&#769;сом для пасажи&#769;рів?",
+      uaPron: "çoMU LAVkı oÇİkuvannya na avTObusnıh zuPINkah aeroPORTu STAVlyat pid naVİsom dlya pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Why are waiting benches placed under a canopy at airport bus stops for passengers?", pron: "vay aar VEYting BENçız pleyst ANdır ı KEnıpi et EİRport bas staps for PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do waiting benches placed under a canopy at airport bus stops for passengers?", pron: "vay duu VEYting BENçız pleyst ANdır ı KEnıpi et EİRport bas staps for PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are waiting benches place under a canopy at airport bus stops for passengers?", pron: "vay aar VEYting BENçız pleys ANdır ı KEnıpi et EİRport bas staps for PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (placed) gelmelidir." },
+        { en: "Why were waiting benches placed under a canopy at airport bus stops for passengers?", pron: "vay vöör VEYting BENçız pleyst ANdır ı KEnıpi et EİRport bas staps for PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (neden konur) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Why do airport planners place waiting benches under a canopy for passengers?", pron: "vay duu EİRport PLEnırz pleys VEYting BENçız ANdır ı KEnıpi for PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'havaalanı planlamacıları' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (waiting benches) konulma eyleminden etkilendiği için 'Why + are + özne + V3 (placed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'waiting benches' receives the action, requiring 'Why + are + subject + V3 (placed)'.",
+      expUA: "Підмет у множині «waiting benches» зазнає дії, тому вживається «Why + are + підмет + V3 (placed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Taksi ve Günlük Nezaket (Etken)",
+      tr: "Nazik taksi şoförü yaşlı yolcuyu beklerken radyonun sesini kısar.",
+      ua: "Ві&#769;чливий воді&#769;й таксі&#769; зменшує гу&#769;чність ра&#769;діо, поки&#769; чека&#769;є на лі&#769;тнього пасажи&#769;ра.",
+      uaPron: "VİÇlıvıy voDİY takSİ ZMENşuye HUÇnist RAdio POkı çeKAye na LİTnyoho pasaJIra",
+      correctIndex: 0,
+      options: [
+        { en: "The polite taxi driver turns down the radio while waiting for the elderly passenger.", pron: "dı pıLAYT TEKsi DRAYvır törnz daun dı REYdiou vayl VEYting for dı ELdırli PEsıncır", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The polite taxi driver is turned down the radio while waiting for the elderly passenger.", pron: "dı pıLAYT TEKsi DRAYvır iz törnd daun dı REYdiou vayl VEYting for dı ELdırli PEsıncır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför radyonun sesini kısan (etken) kişidir; 'is turned down' anlamı bozar." },
+        { en: "The polite taxi driver turn down the radio while waiting for the elderly passenger.", pron: "dı pıLAYT TEKsi DRAYvır törn daun dı REYdiou vayl VEYting for dı ELdırli PEsıncır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (turns down) eklenir." },
+        { en: "The polite taxi driver turned down the radio while waiting for the elderly passenger.", pron: "dı pıLAYT TEKsi DRAYvır törnd daun dı REYdiou vayl VEYting for dı ELdırli PEsıncır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kısar) anlatıldığı için 'turned down' yerine 'turns down' kullanılır." },
+        { en: "The radio is turned down by the polite taxi driver while waiting for the elderly passenger.", pron: "dı REYdiou iz törnd daun bay dı pıLAYT TEKsi DRAYvır vayl VEYting for dı ELdırli PEsıncır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'radyo' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the polite taxi driver) kısma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'turns down' kullanılır.",
+      expEN: "Since the singular subject 'the polite taxi driver' performs the action, use the active phrasal verb 'turns down'.",
+      expUA: "Оскільки дію виконує підмет в однині «the polite taxi driver», вживається активне дієслово «turns down»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için gece seferlerinde otobüs koridorları hafif ışıkla aydınlatılır.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів під час нічни&#769;х ре&#769;йсів прохо&#769;ди в авто&#769;бусах освітлю&#769;ють м’яки&#769;м сві&#769;тлом.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv pid ças niçNIH REYsiv proHOdı v avTObusah osVİTlyuyut myaKIM SVİTlom",
+      correctIndex: 0,
+      options: [
+        { en: "Bus aisles are lit with soft lights on night trips for passenger safety.", pron: "bas aylz aar lit vid soft layts on nayt trips for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Bus aisles light with soft lights on night trips for passenger safety.", pron: "bas aylz layt vid soft layts on nayt trips for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Koridorlar kendi kendini aydınlatmaz; çoğul özneyle 'are lit' edilgen yapısı gerekir." },
+        { en: "Bus aisles is lit with soft lights on night trips for passenger safety.", pron: "bas aylz iz lit vid soft layts on nayt trips for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Bus aisles' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Bus aisles were lit with soft lights on night trips for passenger safety.", pron: "bas aylz vöör lit vid soft layts on nayt trips for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (aydınlatılır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Night bus drivers light the aisles softly for the safety of passengers.", pron: "nayt bas DRAYvırz layt dı aylz SOFTli for dı SEYFti av PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'gece otobüsü şoförleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (bus aisles) aydınlatılma eyleminden etkilendiği için 'are + V3 (lit)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'bus aisles' receives the action, requiring 'are + V3 (lit)'.",
+      expUA: "Підмет у множині «bus aisles» зазнає дії, тому вживається «are + V3 (lit)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Mahallemizdeki spor salonunda sabah derslerini kim yönetiyor?",
+      ua: "Хто прово&#769;дить ра&#769;нкові заня&#769;ття в спортза&#769;лі на&#769;шого райо&#769;ну?",
+      uaPron: "hto proVOdıt RANkovi zaNYAttya v sportZAli NAşoho raYOnu",
+      correctIndex: 0,
+      options: [
+        { en: "Who leads the morning classes at the gym in our neighborhood?", pron: "huu liidz dı MORning KLEsız et dı cim in aur NEYbırhud", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is lead the morning classes at the gym in our neighborhood?", pron: "huu iz liid dı MORning KLEsız et dı cim in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who lead the morning classes at the gym in our neighborhood?", pron: "huu liid dı MORning KLEsız et dı cim in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (leads) eklenir." },
+        { en: "Who led the morning classes at the gym in our neighborhood?", pron: "huu led dı MORning KLEsız et dı cim in aur NEYbırhud", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim yönetiyor) sorulduğu için 'led' yerine 'leads' kullanılır." },
+        { en: "Who are the morning classes led by at the gym in our neighborhood?", pron: "huu aar dı MORning KLEsız led bay et dı cim in aur NEYbırhud", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'leads' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'leads'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «leads»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Havaalanı terminalinde yolcuların valizlerini tartmak için hangi teraziler kullanılır?",
+      ua: "Які&#769; ва&#769;ги використову&#769;ють для зва&#769;жування валі&#769;з пасажи&#769;рів у терміна&#769;лі аеропо&#769;рту?",
+      uaPron: "yaKİ VAhi vıkorısTOvuyut dlya ZVAjuvannya vaLİZ pasaJİriv u termiNAli aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "Which scales are used to weigh passengers' suitcases in the airport terminal?", pron: "viç skeylz aar yuuzd tuu vey PEsıncırz SUUTkeysız in dı EİRport TÖRmınıl", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which scales do used to weigh passengers' suitcases in the airport terminal?", pron: "viç skeylz duu yuuzd tuu vey PEsıncırz SUUTkeysız in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which scales are use to weigh passengers' suitcases in the airport terminal?", pron: "viç skeylz aar yuuz tuu vey PEsıncırz SUUTkeysız in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (used) gelmelidir." },
+        { en: "Which scales were used to weigh passengers' suitcases in the airport terminal?", pron: "viç skeylz vöör yuuzd tuu vey PEsıncırz SUUTkeysız in dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kullanılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which scales do check-in agents use to weigh suitcases at the airport?", pron: "viç skeylz duu ÇEK in EYcınts yuuz tuu vey SUUTkeysız et dı EİRport", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'check-in görevlileri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which scales) kullanılma eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (used)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which scales' receives the action, requiring 'Which + plural noun + are + V3 (used)'.",
+      expUA: "Підмет у множині «which scales» зазнає дії, тому вживається «Which + іменник + are + V3 (used)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Günlük İyilik (Etken)",
+      tr: "Dedem her sabah bahçedeki kuşlar için su kabını taze suyla doldurur.",
+      ua: "Мій діду&#769;сь щора&#769;нку наповню&#769;є ми&#769;сочку сві&#769;жою водо&#769;ю для пта&#769;хів у саду&#769;.",
+      uaPron: "miy diDUS şçoRANku naPOVnyuye MIsoçku SVİjoyu voDOyu dlya ptaHİV u saDU",
+      correctIndex: 0,
+      options: [
+        { en: "My grandfather fills the water bowl with fresh water for the birds in the garden every morning.", pron: "may GRENDfadır filz dı VOdır boul vid freş VOdır for dı bördz in dı GAARdın EVri MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My grandfather is filled the water bowl with fresh water for the birds in the garden every morning.", pron: "may GRENDfadır iz fild dı VOdır boul vid freş VOdır for dı bördz in dı GAARdın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Dedem kabı dolduran (etken) kişidir; 'is filled' anlamı bozar." },
+        { en: "My grandfather fill the water bowl with fresh water for the birds in the garden every morning.", pron: "may GRENDfadır fil dı VOdır boul vid freş VOdır for dı bördz in dı GAARdın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (grandfather) için fiile -s takısı (fills) eklenir." },
+        { en: "My grandfather filled the water bowl with fresh water for the birds in the garden every morning.", pron: "may GRENDfadır fild dı VOdır boul vid freş VOdır for dı bördz in dı GAARdın EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'filled' yerine 'fills' kullanılır." },
+        { en: "The water bowl is filled with fresh water by my grandfather for the birds every morning.", pron: "dı VOdır boul iz fild vid freş VOdır bay may GRENDfadır for dı bördz EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'su kabı' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my grandfather) doldurma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'fills' kullanılır.",
+      expEN: "Since the singular subject 'my grandfather' performs the action, use the active verb 'fills'.",
+      expUA: "Оскільки дію виконує підмет в однині «my grandfather», вживається активне дієслово «fills»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahatlığı için feribot biletleri telefon uygulamasıyla kolayca taranır.",
+      ua: "Для зру&#769;чності пасажи&#769;рів квитки&#769; на поро&#769;м ле&#769;гко скану&#769;ють через мобі&#769;льний дода&#769;ток.",
+      uaPron: "dlya ZRUÇnosti pasaJİriv kvıtKI na poROM LEHko skaNUyut ÇErez moBİLniy doDAtok",
+      correctIndex: 0,
+      options: [
+        { en: "Ferry tickets are easily scanned with a phone app for the convenience of passengers.", pron: "FEri Tİkıts aar İİzıli skend vid ı foun ep for dı kınVİİnyıns av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Ferry tickets easily scan with a phone app for the convenience of passengers.", pron: "FEri Tİkıts İİzıli sken vid ı foun ep for dı kınVİİnyıns av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Biletler kendi kendini taramaz; çoğul özneyle 'are scanned' edilgen yapısı gerekir." },
+        { en: "Ferry tickets is easily scanned with a phone app for the convenience of passengers.", pron: "FEri Tİkıts iz İİzıli skend vid ı foun ep for dı kınVİİnyıns av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Ferry tickets' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Ferry tickets were easily scanned with a phone app for the convenience of passengers.", pron: "FEri Tİkıts vöör İİzıli skend vid ı foun ep for dı kınVİİnyıns av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (taranır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Crew members easily scan ferry tickets with a phone app for passengers.", pron: "kruu MEMbırz İİzıli sken FEri Tİkıts vid ı foun ep for PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'mürettebat' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (ferry tickets) taranma eyleminden etkilendiği için 'are + V3 (scanned)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'ferry tickets' receives the action, requiring 'are + V3 (scanned)'.",
+      expUA: "Підмет у множині «ferry tickets» зазнає дії, тому вживається «are + V3 (scanned)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Yolcular sabah uçağından indikten sonra valizlerini terminalde nereden alıyor?",
+      ua: "Де пасажи&#769;ри забира&#769;ють свої&#769; валі&#769;зи в терміна&#769;лі пі&#769;сля прильо&#769;ту ра&#769;нкового ре&#769;йсу?",
+      uaPron: "de pasaJIrı zabıRAyut svoYİ vaLİzı v termiNAli PİSlya prıLYOtu RANkovoho REYsu",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers pick up their suitcases in the terminal after the morning flight lands?", pron: "veer duu PEsıncırz pik ap deir SUUTkeysız in dı TÖRmınıl EFtır dı MORning flayt lendz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers pick up their suitcases in the terminal after the morning flight lands?", pron: "veer aar PEsıncırz pik ap deir SUUTkeysız in dı TÖRmınıl EFtır dı MORning flayt lendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers pick up their suitcases in the terminal after the morning flight lands?", pron: "veer daz PEsıncırz pik ap deir SUUTkeysız in dı TÖRmınıl EFtır dı MORning flayt lendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers pick up their suitcases in the terminal after the morning flight lands?", pron: "veer did PEsıncırz pik ap deir SUUTkeysız in dı TÖRmınıl EFtır dı MORning flayt lendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (lands) olduğu için soruda 'did' yerine 'do' kullanılır." },
+        { en: "Where are suitcases picked up by passengers in the terminal after the flight?", pron: "veer aar SUUTkeysız pikt ap bay PEsıncırz in dı TÖRmınıl EFtır dı flayt", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) alma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Mahalledeki çocuk kütüphanesi yaz tatilinde sabah saat kaçta açılır?",
+      ua: "О ко&#769;трій годи&#769;ні вра&#769;нці відчиня&#769;ється райо&#769;нна дитя&#769;ча бібліоте&#769;ка під час лі&#769;тніх кані&#769;кул?",
+      uaPron: "o KOtriy hoDIni VRANtsi vidçıNYAyetsya raYONna dıTYAça biblioTEka pid ças LİTnih kaNİkul",
+      correctIndex: 0,
+      options: [
+        { en: "What time is the neighborhood children's library opened in the morning during summer vacation?", pron: "vat taym iz dı NEYbırhud ÇİLdrınz LAYbreri OUpınd in dı MORning DURing SAmır veyKEYşın", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What time does the neighborhood children's library opened in the morning during summer vacation?", pron: "vat taym daz dı NEYbırhud ÇİLdrınz LAYbreri OUpınd in dı MORning DURing SAmır veyKEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'does' değil 'is' yardımcı fiili kullanılır." },
+        { en: "What time is the neighborhood children's library open in the morning during summer vacation?", pron: "vat taym iz dı NEYbırhud ÇİLdrınz LAYbreri OUpın in dı MORning DURing SAmır veyKEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem bildiren edilgen soruda 'is' sonrasında fiilin 3. hâli (opened) gelmelidir." },
+        { en: "What time was the neighborhood children's library opened in the morning during summer vacation?", pron: "vat taym vaz dı NEYbırhud ÇİLdrınz LAYbreri OUpınd in dı MORning DURing SAmır veyKEYşın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman düzeni (açılır) sorulduğu için 'was' yerine 'is' gerekir." },
+        { en: "What time do librarians open the children's library during summer vacation?", pron: "vat taym duu layBREİRiyınz OUpın dı ÇİLdrınz LAYbreri DURing SAmır veyKEYşın", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'kütüphaneciler' eklenmiştir." }
+      ],
+      expTR: "Tekil özne (the neighborhood children's library) açılma eyleminden etkilendiği için 'What time + is + özne + V3 (opened)' edilgen yapısı kullanılır.",
+      expEN: "The singular subject 'children's library' receives the action, requiring 'What time + is + subject + V3 (opened)'.",
+      expUA: "Підмет в однині «children's library» зазнає дії, тому вживається «What time + is + підмет + V3 (opened)»."
+    },
+// ==================== A1 PAKET 6 (45 SORU) ====================
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Sabah feribotundan inen yolcular otobüs durağını limanda nerede buluyor?",
+      ua: "Де пасажи&#769;ри, які&#769; сходя&#769;ть із ра&#769;нкового поро&#769;ма, знахо&#769;дять авто&#769;бусну зупи&#769;нку в порту&#769;?",
+      uaPron: "de pasaJIrı yaKİ SHOdyat iz RANkovoho poROma znaHOdyat avTObusnu zuPINku v porTU",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers getting off the morning ferry find the bus stop at the port?", pron: "veer duu PEsıncırz GEting of dı MORning FEri faynd dı bas stap et dı port", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers getting off the morning ferry find the bus stop at the port?", pron: "veer aar PEsıncırz GEting of dı MORning FEri faynd dı bas stap et dı port", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers getting off the morning ferry find the bus stop at the port?", pron: "veer daz PEsıncırz GEting of dı MORning FEri faynd dı bas stap et dı port", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers getting off the morning ferry find the bus stop at the port?", pron: "veer did PEsıncırz GEting of dı MORning FEri faynd dı bas stap et dı port", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nerede buluyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where is the bus stop found by passengers getting off the morning ferry?", pron: "veer iz dı bas stap faund bay PEsıncırz GEting of dı MORning FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) bulma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah mahalle fırınında yaşlı komşularımız için sıcak çörekler ayrılır.",
+      ua: "Щора&#769;нку в райо&#769;нній пека&#769;рні відклада&#769;ють те&#769;плі бу&#769;лочки для на&#769;ших лі&#769;тніх сусі&#769;дів.",
+      uaPron: "şçoRANku v raYONniy peKARni vidklaDAyut TEPli BUloçkı dlya NAşıh LİTnih suSİdiv",
+      correctIndex: 0,
+      options: [
+        { en: "Warm buns are set aside at the neighborhood bakery for our elderly neighbors every morning.", pron: "vorm banz aar set ıSAYD et dı NEYbırhud BEYkıri for aur ELdırli NEYbırz EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Warm buns set aside at the neighborhood bakery for our elderly neighbors every morning.", pron: "vorm banz set ıSAYD et dı NEYbırhud BEYkıri for aur ELdırli NEYbırz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çörekler kendi kendini ayırmaz; çoğul özneyle 'are set aside' edilgen yapısı gerekir." },
+        { en: "Warm buns is set aside at the neighborhood bakery for our elderly neighbors every morning.", pron: "vorm banz iz set ıSAYD et dı NEYbırhud BEYkıri for aur ELdırli NEYbırz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Warm buns' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Warm buns were set aside at the neighborhood bakery for our elderly neighbors every morning.", pron: "vorm banz vöör set ıSAYD et dı NEYbırhud BEYkıri for aur ELdırli NEYbırz EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Our friendly baker sets aside warm buns for elderly neighbors every morning.", pron: "aur FRENDli BEYkır sets ıSAYD vorm banz for ELdırli NEYbırz EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'fırıncımız' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (warm buns) ayrılma eyleminden etkilendiği için 'are + V3 (set aside)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'warm buns' receives the action, requiring 'are + V3 (set aside)'.",
+      expUA: "Підмет у множині «warm buns» зазнає дії, тому вживається «are + V3 (set aside)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Kardeşin hafta sonu antrenmanından sonra parkta arkadaşlarıyla ne oynuyor?",
+      ua: "У що гра&#769;є твій брат із дру&#769;зями в па&#769;рку пі&#769;сля вихідно&#769;го тренува&#769;ння?",
+      uaPron: "u şço HRAye tviy brat iz DRUzyamı v PARku PİSlya vıhidNOho trenuVANnya",
+      correctIndex: 0,
+      options: [
+        { en: "What does your brother play with his friends in the park after weekend training?", pron: "vat daz yoor BRADır pley vid hiz frendz in dı park EFtır VİİKend TREYning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What is your brother play with his friends in the park after weekend training?", pron: "vat iz yoor BRADır pley vid hiz frendz in dı park EFtır VİİKend TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "What do your brother play with his friends in the park after weekend training?", pron: "vat duu yoor BRADır pley vid hiz frendz in dı park EFtır VİİKend TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your brother' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "What did your brother play with his friends in the park after weekend training?", pron: "vat did yoor BRADır pley vid hiz frendz in dı park EFtır VİİKend TREYning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne oynuyor) sorulduğu için 'did' yerine 'does' kullanılır." },
+        { en: "What is played by your brother and his friends in the park on weekends?", pron: "vat iz pleyd bay yoor BRADır end hiz frendz in dı park on VİİKendz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (your brother) oynama eylemini yaptığı için geniş zaman Etken soruda 'What + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'your brother' performs the action, use 'What + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «your brother», вживається «What + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Tren garındaki danışma gişeleri sabahları saat kaçta açılır?",
+      ua: "О ко&#769;трій годи&#769;ні вра&#769;нці відчиня&#769;ються дові&#769;дкові віко&#769;нця на вокза&#769;лі?",
+      uaPron: "o KOtriy hoDIni VRANtsi vidçıNYAyutsya doVİDkovi viKONtsya na vokZAli",
+      correctIndex: 0,
+      options: [
+        { en: "What time are the information windows at the train station opened in the morning?", pron: "vat taym aar dı infırMEYşın VİNdouz et dı treyn STEYşın OUpınd in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What time do the information windows at the train station opened in the morning?", pron: "vat taym duu dı infırMEYşın VİNdouz et dı treyn STEYşın OUpınd in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "What time are the information windows at the train station open in the morning?", pron: "vat taym aar dı infırMEYşın VİNdouz et dı treyn STEYşın OUpın in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem bildiren edilgen soruda 'are' sonrasında fiilin 3. hâli (opened) gelmelidir." },
+        { en: "What time were the information windows at the train station opened in the morning?", pron: "vat taym vöör dı infırMEYşın VİNdouz et dı treyn STEYşın OUpınd in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman düzeni (açılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "What time do clerks open the information windows at the train station?", pron: "vat taym duu klörks OUpın dı infırMEYşın VİNdouz et dı treyn STEYşın", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'memurlar' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the information windows) açılma eyleminden etkilendiği için 'What time + are + özne + V3 (opened)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'information windows' receives the action, requiring 'What time + are + subject + V3 (opened)'.",
+      expUA: "Підмет у множині «information windows» зазнає дії, тому вживається «What time + are + підмет + V3 (opened)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Taksi ve Günlük Nezaket (Etken)",
+      tr: "Nazik taksi şoförü yaşlı yolcunun kapısını açar ve inmesine yardım eder.",
+      ua: "Ві&#769;чливий воді&#769;й таксі&#769; відчиня&#769;є две&#769;рі лі&#769;тньому пасажи&#769;рові і допомага&#769;є йо&#769;му ви&#769;йти.",
+      uaPron: "VİÇlıvıy voDİY takSİ vidçıNYAye DVErı LİTnyomu pasaJIrovi i dopomaHAye yoMU VIYtı",
+      correctIndex: 0,
+      options: [
+        { en: "The polite taxi driver opens the door for the elderly passenger and helps him get out.", pron: "dı pıLAYT TEKsi DRAYvır OUpınz dı door for dı ELdırli PEsıncır end helps him get aut", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The polite taxi driver is opened the door for the elderly passenger and helped him get out.", pron: "dı pıLAYT TEKsi DRAYvır iz OUpınd dı door for dı ELdırli PEsıncır end helpt him get aut", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför kapıyı açan ve yardım eden (etken) kişidir; 'is opened' anlamı bozar." },
+        { en: "The polite taxi driver open the door for the elderly passenger and help him get out.", pron: "dı pıLAYT TEKsi DRAYvır OUpın dı door for dı ELdırli PEsıncır end help him get aut", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiillere -s takısı (opens / helps) eklenir." },
+        { en: "The polite taxi driver opened the door for the elderly passenger and helped him get out.", pron: "dı pıLAYT TEKsi DRAYvır OUpınd dı door for dı ELdırli PEsıncır end helpt him get aut", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (açar ve yardım eder) anlatıldığı için geçmiş zaman kullanılmaz." },
+        { en: "The elderly passenger is helped out of the cab by the polite taxi driver.", pron: "dı ELdırli PEsıncır iz helpt aut av dı keb bay dı pıLAYT TEKsi DRAYvır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'yaşlı yolcu' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the polite taxi driver) eylemleri doğrudan yaptığı için geniş zamanda Etken fiiller 'opens' ve 'helps' kullanılır.",
+      expEN: "Since the singular subject 'the polite taxi driver' performs the actions, use 'opens' and 'helps'.",
+      expUA: "Оскільки дію виконує підмет в однині «the polite taxi driver», вживаються дієслова «opens» та «helps»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Havaalanı servis otobüsleri yoğun saatlerde neden daha sık kaldırılır?",
+      ua: "Чому&#769; трансфе&#769;рні авто&#769;буси аеропо&#769;рту відправля&#769;ють часті&#769;ше в годи&#769;ни пік?",
+      uaPron: "çoMU transFERni avTObusı aeroPORTu vidpravLYAyut çasTİşe v hoDInı pik",
+      correctIndex: 0,
+      options: [
+        { en: "Why are airport shuttle buses dispatched more often during busy hours?", pron: "vay aar EİRport ŞAtıl BAsız disPEÇT moor Ofın DURing Bİzi AURz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do airport shuttle buses dispatched more often during busy hours?", pron: "vay duu EİRport ŞAtıl BAsız disPEÇT moor Ofın DURing Bİzi AURz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are airport shuttle buses dispatch more often during busy hours?", pron: "vay aar EİRport ŞAtıl BAsız disPEÇ moor Ofın DURing Bİzi AURz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (dispatched) gelmelidir." },
+        { en: "Why were airport shuttle buses dispatched more often during busy hours?", pron: "vay vöör EİRport ŞAtıl BAsız disPEÇT moor Ofın DURing Bİzi AURz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (neden kaldırılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Why do dispatchers send airport shuttle buses more often during busy hours?", pron: "vay duu disPEÇırz send EİRport ŞAtıl BAsız moor Ofın DURing Bİzi AURz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'hareket memurları' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (airport shuttle buses) sefere çıkarılma eyleminden etkilendiği için 'Why + are + özne + V3 (dispatched)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'airport shuttle buses' receives the action, requiring 'Why + are + subject + V3 (dispatched)'.",
+      expUA: "Підмет у множині «airport shuttle buses» зазнає дії, тому вживається «Why + are + підмет + V3 (dispatched)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Mahalle parkında sabah koşusundan sonra çocuklara ücretsiz su şişelerini kim dağıtıyor?",
+      ua: "Хто роздає&#769; ді&#769;тям безкошто&#769;вні пля&#769;шки води&#769; в райо&#769;нному па&#769;рку пі&#769;сля ра&#769;нкової пробі&#769;жки?",
+      uaPron: "hto rozdaYE Dİtyam bezkoşTOVni PLYAşkı voDI v raYONnomu PARku PİSlya RANkovoyi proBİJkı",
+      correctIndex: 0,
+      options: [
+        { en: "Who hands out free water bottles to children in the neighborhood park after the morning run?", pron: "huu hendz aut frii VOdır BAtılz tuu ÇİLdrın in dı NEYbırhud park EFtır dı MORning ran", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is hand out free water bottles to children in the neighborhood park after the morning run?", pron: "huu iz hend aut frii VOdır BAtılz tuu ÇİLdrın in dı NEYbırhud park EFtır dı MORning ran", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who hand out free water bottles to children in the neighborhood park after the morning run?", pron: "huu hend aut frii VOdır BAtılz tuu ÇİLdrın in dı NEYbırhud park EFtır dı MORning ran", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (hands out) eklenir." },
+        { en: "Who handed out free water bottles to children in the neighborhood park after the morning run?", pron: "huu HENdıd aut frii VOdır BAtılz tuu ÇİLdrın in dı NEYbırhud park EFtır dı MORning ran", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim dağıtıyor) sorulduğu için 'handed out' yerine 'hands out' kullanılır." },
+        { en: "Who are free water bottles handed out by to children in the park?", pron: "huu aar frii VOdır BAtılz HENdıd aut bay tuu ÇİLdrın in dı park", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'hands out' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'hands out'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «hands out»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Uzun uçuşlarda bebekli yolcular için ön sıradaki geniş koltuklar ayrılır.",
+      ua: "На до&#769;вгих ре&#769;йсах просто&#769;рі місця&#769; в пе&#769;ршому ряду&#769; виділя&#769;ють для пасажи&#769;рів із немовля&#769;тами.",
+      uaPron: "na DOVhıh REYsah prosTOri misTSYA v PERşomu ryaDU vıdiLYAyut dlya pasaJİriv iz nemovLYAtamı",
+      correctIndex: 0,
+      options: [
+        { en: "Wide seats in the front row are reserved for passengers with babies on long flights.", pron: "vayd siits in dı frant rou aar riZÖÖRVD for PEsıncırz vid BEYbiiz on long flayts", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Wide seats in the front row reserve for passengers with babies on long flights.", pron: "vayd siits in dı frant rou riZÖÖRV for PEsıncırz vid BEYbiiz on long flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Koltuklar kendi kendini ayırmaz; çoğul özneyle 'are reserved' edilgen yapısı gerekir." },
+        { en: "Wide seats in the front row is reserved for passengers with babies on long flights.", pron: "vayd siits in dı frant rou iz riZÖÖRVD for PEsıncırz vid BEYbiiz on long flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Wide seats' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Wide seats in the front row were reserved for passengers with babies on long flights.", pron: "vayd siits in dı frant rou vöör riZÖÖRVD for PEsıncırz vid BEYbiiz on long flayts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uçuş kuralı (ayrılır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Airlines reserve wide front-row seats for passengers with babies on long flights.", pron: "EİRlaynz riZÖÖRV vayd frant rou siits for PEsıncırz vid BEYbiiz on long flayts", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'havayolları' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (wide seats) ayrılma eyleminden etkilendiği için 'are + V3 (reserved)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'wide seats' receives the action, requiring 'are + V3 (reserved)'.",
+      expUA: "Підмет у множині «wide seats» зазнає дії, тому вживається «are + V3 (reserved)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Yolcular sabah erken saatte şehir merkezinden tren garına otobüsle nasıl gidiyor?",
+      ua: "Як пасажи&#769;ри ї&#769;дуть авто&#769;бусом із це&#769;нтру мі&#769;ста на вокза&#769;л ра&#769;но-вра&#769;нці?",
+      uaPron: "yak pasaJIrı Yİdut avTObusom iz TSENtru MİSta na vokZAL RAno-VRANtsi",
+      correctIndex: 0,
+      options: [
+        { en: "How do passengers travel by bus from the city center to the train station early in the morning?", pron: "hau duu PEsıncırz TREvıl bay bas fram dı Sİti SENtır tuu dı treyn STEYşın ÖÖRli in dı MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are passengers travel by bus from the city center to the train station early in the morning?", pron: "hau aar PEsıncırz TREvıl bay bas fram dı Sİti SENtır tuu dı treyn STEYşın ÖÖRli in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does passengers travel by bus from the city center to the train station early in the morning?", pron: "hau daz PEsıncırz TREvıl bay bas fram dı Sİti SENtır tuu dı treyn STEYşın ÖÖRli in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did passengers travel by bus from the city center to the train station early in the morning?", pron: "hau did PEsıncırz TREvıl bay bas fram dı Sİti SENtır tuu dı treyn STEYşın ÖÖRli in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl gidiyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How is the train station reached by bus from the city center early in the morning?", pron: "hau iz dı treyn STEYşın riiçt bay bas fram dı Sİti SENtır ÖÖRli in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) seyahat etme eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların rahatlığı için feribot limanında hangi bekleme salonları ısıtılır?",
+      ua: "Які&#769; за&#769;ли очі&#769;кування в поро&#769;мному порту&#769; обігріва&#769;ють для ко&#769;мфорту пасажи&#769;рів?",
+      uaPron: "yaKİ ZAlı oÇİkuvannya v poROMnomu porTU obihriVAyut dlya komFORtu pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which waiting lounges at the ferry port are heated for the comfort of passengers?", pron: "viç VEYting LAUNCız et dı FEri port aar Hİİtıd for dı KAMfırt av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which waiting lounges at the ferry port do heated for the comfort of passengers?", pron: "viç VEYting LAUNCız et dı FEri port duu Hİİtıd for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which waiting lounges at the ferry port are heat for the comfort of passengers?", pron: "viç VEYting LAUNCız et dı FEri port aar hiit for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (heated) gelmelidir." },
+        { en: "Which waiting lounges at the ferry port were heated for the comfort of passengers?", pron: "viç VEYting LAUNCız et dı FEri port vöör Hİİtıd for dı KAMfırt av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ısıtılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which waiting lounges does the port heat for the comfort of passengers?", pron: "viç VEYting LAUNCız daz dı port hiit for dı KAMfırt av PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'liman' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which waiting lounges) ısıtılma eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (heated)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which waiting lounges' receives the action, requiring 'Which + plural noun + are + V3 (heated)'.",
+      expUA: "Підмет у множині «which waiting lounges» зазнає дії, тому вживається «Which + іменник + are + V3 (heated)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Komşuluk ve Dostluk (Etken)",
+      tr: "Komşumuzun oğlu her akşam okuldan dönünce mahalledeki sokak köpeklerini besler.",
+      ua: "Син на&#769;шого сусі&#769;да щове&#769;чора, поверта&#769;ючись зі шко&#769;ли, году&#769;є ву&#769;личних соба&#769;к у райо&#769;ні.",
+      uaPron: "sın NAşoho suSİda şçoVEçora poverTAyuçıs zi ŞKOlI hoDUye VUlıçnıh soBAK u raYOni",
+      correctIndex: 0,
+      options: [
+        { en: "Our neighbor's son feeds the street dogs in the neighborhood every evening after school.", pron: "aur NEYbırz san fiidz dı striit dogz in dı NEYbırhud EVri İİVning EFtır skuul", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our neighbor's son is fed the street dogs in the neighborhood every evening after school.", pron: "aur NEYbırz san iz fed dı striit dogz in dı NEYbırhud EVri İİVning EFtır skuul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Komşunun oğlu köpekleri besleyen (etken) kişidir; 'is fed' anlamı bozar." },
+        { en: "Our neighbor's son feed the street dogs in the neighborhood every evening after school.", pron: "aur NEYbırz san fiid dı striit dogz in dı NEYbırhud EVri İİVning EFtır skuul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (son) için fiile -s takısı (feeds) eklenir." },
+        { en: "Our neighbor's son fed the street dogs in the neighborhood every evening after school.", pron: "aur NEYbırz san fed dı striit dogz in dı NEYbırhud EVri İİVning EFtır skuul", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every evening' geniş zaman alışkanlığı bildirir; 'fed' yerine 'feeds' kullanılır." },
+        { en: "The street dogs in the neighborhood are fed by our neighbor's son every evening.", pron: "dı striit dogz in dı NEYbırhud aar fed bay aur NEYbırz san EVri İİVning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'sokak köpekleri' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (our neighbor's son) besleme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'feeds' kullanılır.",
+      expEN: "Since the singular subject 'our neighbor's son' performs the action, use the active verb 'feeds'.",
+      expUA: "Оскільки дію виконує підмет в однині «our neighbor's son», вживається активне дієслово «feeds»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı terminalinde kaybolan şemsiyeler danışma odasında düzenli saklanır.",
+      ua: "У терміна&#769;лі аеропо&#769;рту загу&#769;блені парасо&#769;льки оха&#769;йно зберіга&#769;ють у кімна&#769;ті знахі&#769;док.",
+      uaPron: "u termiNAli aeroPORTu zaHUbleni paraSOLkı oHAYno zberiHAyut u kimNAti znaHİdok",
+      correctIndex: 0,
+      options: [
+        { en: "Lost umbrellas are neatly kept in the lost-and-found room at the airport terminal.", pron: "lost amBRElız aar NİİTli kept in dı lost end faund ruum et dı EİRport TÖRmınıl", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Lost umbrellas neatly keep in the lost-and-found room at the airport terminal.", pron: "lost amBRElız NİİTli kiip in dı lost end faund ruum et dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şemsiyeler kendi kendini saklamaz; çoğul özneyle 'are kept' edilgen yapısı gerekir." },
+        { en: "Lost umbrellas is neatly kept in the lost-and-found room at the airport terminal.", pron: "lost amBRElız iz NİİTli kept in dı lost end faund ruum et dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Lost umbrellas' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Lost umbrellas were neatly kept in the lost-and-found room at the airport terminal.", pron: "lost amBRElız vöör NİİTli kept in dı lost end faund ruum et dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (saklanır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Airport staff neatly keep lost umbrellas in the lost-and-found room.", pron: "EİRport stef NİİTli kiip lost amBRElız in dı lost end faund ruum", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'havaalanı personeli' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (lost umbrellas) saklanma eyleminden etkilendiği için 'are + V3 (kept)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'lost umbrellas' receives the action, requiring 'are + V3 (kept)'.",
+      expUA: "Підмет у множині «lost umbrellas» зазнає дії, тому вживається «are + V3 (kept)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Yolcular sabah treninde işe giderken kulaklıklarıyla ne dinliyor?",
+      ua: "Що слу&#769;хають пасажи&#769;ри в наву&#769;шниках у ра&#769;нковому по&#769;тязі по доро&#769;зі на робо&#769;ту?",
+      uaPron: "şço SLUhayut pasaJIrı v naVUŞnıkah u RANkovomu POtyazi po doROzi na roBOtu",
+      correctIndex: 0,
+      options: [
+        { en: "What do passengers listen to with their headphones on the morning train to work?", pron: "vat duu PEsıncırz Lİsın tuu vid deir HEDfounz on dı MORning treyn tuu vörk", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are passengers listen to with their headphones on the morning train to work?", pron: "vat aar PEsıncırz Lİsın tuu vid deir HEDfounz on dı MORning treyn tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does passengers listen to with their headphones on the morning train to work?", pron: "vat daz PEsıncırz Lİsın tuu vid deir HEDfounz on dı MORning treyn tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did passengers listen to with their headphones on the morning train to work?", pron: "vat did PEsıncırz Lİsın tuu vid deir HEDfounz on dı MORning treyn tuu vörk", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne dinliyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "What is listened to by passengers on the morning train to work?", pron: "vat iz Lİsınd tuu bay PEsıncırz on dı MORning treyn tuu vörk", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) dinleme eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Kişi Sorusu (Edilgen - Who ... by)",
+      tr: "Mahalledeki spor sahasının çimleri her hafta kimin tarafından biçilir?",
+      ua: "Ким щоти&#769;жня стрижу&#769;ть газо&#769;н на райо&#769;нному спорти&#769;вному майда&#769;нчику?",
+      uaPron: "kım şçoTIJnya strıJUT haZON na raYONnomu sporTIVnomu mayDANçıku",
+      correctIndex: 0,
+      options: [
+        { en: "Who is the grass on the neighborhood sports field cut by every week?", pron: "huu iz dı gres on dı NEYbırhud sports fiild kat bay EVri viik", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Who does the grass on the neighborhood sports field cut by every week?", pron: "huu daz dı gres on dı NEYbırhud sports fiild kat bay EVri viik", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'does' değil 'is' yardımcı fiili kullanılır." },
+        { en: "Who is the grass on the neighborhood sports field cutting by every week?", pron: "huu iz dı gres on dı NEYbırhud sports fiild KAting bay EVri viik", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'is' sonrasında fiilin 3. hâli (cut) gelmelidir." },
+        { en: "Who was the grass on the neighborhood sports field cut by every week?", pron: "huu vaz dı gres on dı NEYbırhud sports fiild kat bay EVri viik", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every week' geniş zaman alışkanlığı bildirir; 'was' yerine 'is' gerekir." },
+        { en: "Who cuts the grass on the neighborhood sports field every week?", pron: "huu kats dı gres on dı NEYbırhud sports fiild EVri viik", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) sorudur (kim biçer); Türkçe soru ise Edilgendir." }
+      ],
+      expTR: "'Kimin tarafından' anlamındaki geniş zaman edilgen soru tekil özneyle (the grass) 'Who + is + özne + V3 (cut) + by' şeklinde kurulur.",
+      expEN: "To ask 'by whom' in the present passive with a singular subject, use 'Who + is + subject + V3 (cut) + by'.",
+      expUA: "Щоб запитати «ким» у теперішньому пасивному стані з одниною, вживається «Who + is + підмет + V3 (cut) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Sabah Rutini (Etken)",
+      tr: "Annem her sabah işe gitmeden önce mutfak masasına taze meyve koyar.",
+      ua: "Моя&#769; ма&#769;ма щора&#769;нку кладе&#769; сві&#769;жі фру&#769;кти на ку&#769;хонний стіл пе&#769;ред тим, як піти&#769; на робо&#769;ту.",
+      uaPron: "moYA MAma şçoRANku klaDE SVİji FRUKtı na KUHonnıy stil PEred tım yak piTI na roBOtu",
+      correctIndex: 0,
+      options: [
+        { en: "My mother puts fresh fruit on the kitchen table every morning before going to work.", pron: "may MADır puts freş fruut on dı Kİçın TEYbıl EVri MORning biFOR GOUing tuu vörk", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My mother is put fresh fruit on the kitchen table every morning before going to work.", pron: "may MADır iz put freş fruut on dı Kİçın TEYbıl EVri MORning biFOR GOUing tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Annem meyveyi koyan (etken) kişidir; 'is put' anlamı bozar." },
+        { en: "My mother put fresh fruit on the kitchen table every morning before going to work.", pron: "may MADır put freş fruut on dı Kİçın TEYbıl EVri MORning biFOR GOUing tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my mother) için geniş zamanda fiile -s takısı (puts) eklenir." },
+        { en: "My mother was putting fresh fruit on the kitchen table every morning before going to work.", pron: "may MADır vaz PUting freş fruut on dı Kİçın TEYbıl EVri MORning biFOR GOUing tuu vörk", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'puts' kullanılır." },
+        { en: "Fresh fruit is put on the kitchen table by my mother every morning before work.", pron: "freş fruut iz put on dı Kİçın TEYbıl bay may MADır EVri MORning biFOR vörk", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'taze meyve' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my mother) koyma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'puts' kullanılır.",
+      expEN: "Since the singular subject 'my mother' performs the action, use the active verb 'puts'.",
+      expUA: "Оскільки дію виконує підмет в однині «my mother», вживається активне дієслово «puts»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahat etmesi için şehirlerarası trenlerde sıcak yemek servis edilir.",
+      ua: "Для зру&#769;чності пасажи&#769;рів у міжміськи&#769;х по&#769;тягах подаю&#769;ть гаря&#769;чі стра&#769;ви.",
+      uaPron: "dlya ZRUÇnosti pasaJİriv u mijmisKIH POtyahah podaYUT haRYAçi STRAvı",
+      correctIndex: 0,
+      options: [
+        { en: "Hot food is served on intercity trains for the comfort of passengers.", pron: "hat fuud iz söörvd on INtırsiti treynz for dı KAMfırt av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Hot food serves on intercity trains for the comfort of passengers.", pron: "hat fuud söörvz on INtırsiti treynz for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yemek kendi kendini servis etmez; tekil özneyle 'is served' edilgen yapısı gerekir." },
+        { en: "Hot food are served on intercity trains for the comfort of passengers.", pron: "hat fuud aar söörvd on INtırsiti treynz for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Hot food' sayılamayan tekil isim olduğu için 'are' yerine 'is' kullanılır." },
+        { en: "Hot food was served on intercity trains for the comfort of passengers.", pron: "hat fuud vaz söörvd on INtırsiti treynz for dı KAMfırt av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel hizmet (servis edilir) anlatıldığı için 'was' yerine 'is' kullanılır." },
+        { en: "Train staff serve hot food on intercity trains for passenger comfort.", pron: "treyn stef söörv hat fuud on INtırsiti treynz for PEsıncır KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'tren personeli' yapılmıştır." }
+      ],
+      expTR: "Sayılamayan tekil isim olan 'hot food' servis edilme eyleminden etkilendiği için 'is + V3 (served)' edilgen yapısı kullanılır.",
+      expEN: "'Hot food' is a singular uncountable subject receiving the action, requiring 'is + V3 (served)'.",
+      expUA: "«Hot food» — незлічуваний підмет в однині, над яким виконується дія, тому вживається «is + V3 (served)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Arkadaşların hafta sonu sabah yürüyüşünden sonra kahvaltı için nerede toplanıyor?",
+      ua: "Де збира&#769;ються твої&#769; дру&#769;зі на сніда&#769;нок пі&#769;сля субо&#769;тньої ра&#769;нкової прогу&#769;лянки?",
+      uaPron: "de zbıRAyutsya tvoYİ DRUzi na sniDAnok PİSlya suBOTnyoyi RANkovoyi proHUlyankı",
+      correctIndex: 0,
+      options: [
+        { en: "Where do your friends gather for breakfast after their weekend morning walk?", pron: "veer duu yoor frendz GEdır for BREKfıst EFtır deir VİİKend MORning vook", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are your friends gather for breakfast after their weekend morning walk?", pron: "veer aar yoor frendz GEdır for BREKfıst EFtır deir VİİKend MORning vook", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does your friends gather for breakfast after their weekend morning walk?", pron: "veer daz yoor frendz GEdır for BREKfıst EFtır deir VİİKend MORning vook", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your friends' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did your friends gather for breakfast after their weekend morning walk?", pron: "veer did yoor frendz GEdır for BREKfıst EFtır deir VİİKend MORning vook", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nerede toplanıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where is breakfast shared by your friends after their weekend morning walk?", pron: "veer iz BREKfıst şeird bay yoor frendz EFtır deir VİİKend MORning vook", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (your friends) toplanma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'your friends' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «your friends», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Havaalanı bekleme salonundaki televizyonlar sabahları ne zaman açılır?",
+      ua: "Коли&#769; вра&#769;нці вмика&#769;ють телеві&#769;зори в за&#769;лі очі&#769;кування аеропо&#769;рту?",
+      uaPron: "koLI VRANtsi vmıKAyut teleVİzorı v ZAli oÇİkuvannya aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "When are the televisions in the airport waiting lounge turned on in the morning?", pron: "ven aar dı TElıvijınz in dı EİRport VEYting launc törnd on in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "When do the televisions in the airport waiting lounge turned on in the morning?", pron: "ven duu dı TElıvijınz in dı EİRport VEYting launc törnd on in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "When are the televisions in the airport waiting lounge turn on in the morning?", pron: "ven aar dı TElıvijınz in dı EİRport VEYting launc törn on in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (turned on) gelmelidir." },
+        { en: "When were the televisions in the airport waiting lounge turned on in the morning?", pron: "ven vöör dı TElıvijınz in dı EİRport VEYting launc törnd on in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (açılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "When do airport staff turn on the televisions in the waiting lounge?", pron: "ven duu EİRport stef törn on dı TElıvijınz in dı VEYting launc", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'havaalanı personeli' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the televisions) açılma eyleminden etkilendiği için 'When + are + özne + V3 (turned on)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the televisions' receives the action, requiring 'When + are + subject + V3 (turned on)'.",
+      expUA: "Підмет у множині «the televisions» зазнає дії, тому вживається «When + are + підмет + V3 (turned on)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Günlük Nezaket ve Yardımlaşma (Etken)",
+      tr: "Minibüs şoförü yaşlı kadının pazar arabasını aracın içine dikkatle kaldırır.",
+      ua: "Воді&#769;й маршру&#769;тки обере&#769;жно зано&#769;сить візо&#769;к для поку&#769;пок лі&#769;тньої жі&#769;нки в са&#769;лон.",
+      uaPron: "voDİY marŞRUTkı obeREJno zaNOsıt viZOK dlya poKUPok LİTnyoyi JİNkı v saLON",
+      correctIndex: 0,
+      options: [
+        { en: "The minibus driver carefully lifts the elderly woman's shopping cart into the vehicle.", pron: "dı Mİnibas DRAYvır KEİRfuli lifts dı ELdırli VUmınz ŞAping kaart INtuu dı Vİİıkıl", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The minibus driver is carefully lifted the elderly woman's shopping cart into the vehicle.", pron: "dı Mİnibas DRAYvır iz KEİRfuli LİFtıd dı ELdırli VUmınz ŞAping kaart INtuu dı Vİİıkıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför pazar arabasını kaldıran (etken) kişidir; 'is lifted' anlamı bozar." },
+        { en: "The minibus driver carefully lift the elderly woman's shopping cart into the vehicle.", pron: "dı Mİnibas DRAYvır KEİRfuli lift dı ELdırli VUmınz ŞAping kaart INtuu dı Vİİıkıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (lifts) eklenir." },
+        { en: "The minibus driver carefully lifted the elderly woman's shopping cart into the vehicle.", pron: "dı Mİnibas DRAYvır KEİRfuli LİFtıd dı ELdırli VUmınz ŞAping kaart INtuu dı Vİİıkıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kaldırır) anlatıldığı için 'lifted' yerine 'lifts' kullanılır." },
+        { en: "The elderly woman's shopping cart is carefully lifted into the vehicle by the driver.", pron: "dı ELdırli VUmınz ŞAping kaart iz KEİRfuli LİFtıd INtuu dı Vİİıkıl bay dı DRAYvır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'pazar arabası' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the minibus driver) kaldırma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'lifts' kullanılır.",
+      expEN: "Since the singular subject 'the minibus driver' performs the action, use the active verb 'lifts'.",
+      expUA: "Оскільки дію виконує підмет в однині «the minibus driver», вживається активне дієслово «lifts»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için tüm feribot biletleri iskele kapısında kontrol edilir.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів усі&#769; квитки&#769; на поро&#769;м перевіря&#769;ють бі&#769;ля ви&#769;ходу на прича&#769;л.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv uSİ kvıtKI na poROM pereviRYAyut Bİlya VIhodu na prıÇAL",
+      correctIndex: 0,
+      options: [
+        { en: "All ferry tickets are checked at the dock gate for the safety of passengers.", pron: "ool FEri Tİkıts aar çekt et dı dak geyt for dı SEYFti av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "All ferry tickets check at the dock gate for the safety of passengers.", pron: "ool FEri Tİkıts çek et dı dak geyt for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Biletler kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "All ferry tickets is checked at the dock gate for the safety of passengers.", pron: "ool FEri Tİkıts iz çekt et dı dak geyt for dı SEYFti av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'All ferry tickets' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "All ferry tickets were checked at the dock gate for the safety of passengers.", pron: "ool FEri Tİkıts vöör çekt et dı dak geyt for dı SEYFti av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (kontrol edilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Port guards check all ferry tickets at the dock gate for safety.", pron: "port gaardz çek ool FEri Tİkıts et dı dak geyt for SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'liman görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (all ferry tickets) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'all ferry tickets' receives the action, requiring 'are + V3 (checked)'.",
+      expUA: "Підмет у множині «all ferry tickets» зазнає дії, тому вживається «are + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Seçim Sorusu (Etken - Which)",
+      tr: "Komşun hafta sonları sabah antrenmanı için hangi spor salonuna gidiyor?",
+      ua: "До яко&#769;го спортза&#769;лу хо&#769;дить твій сусі&#769;д на ра&#769;нкове тренува&#769;ння на вихідни&#769;х?",
+      uaPron: "do yaKOho sportZAlu HOdıt tviy suSİD na RANkove trenuVANnya na vıhidNIH",
+      correctIndex: 0,
+      options: [
+        { en: "Which gym does your neighbor go to for his morning workout on weekends?", pron: "viç cim daz yoor NEYbır gou tuu for hiz MORning VÖRKaut on VİİKendz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Which gym is your neighbor go to for his morning workout on weekends?", pron: "viç cim iz yoor NEYbır gou tuu for hiz MORning VÖRKaut on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "Which gym do your neighbor go to for his morning workout on weekends?", pron: "viç cim duu yoor NEYbır gou tuu for hiz MORning VÖRKaut on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your neighbor' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "Which gym did your neighbor go to for his morning workout on weekends?", pron: "viç cim did yoor NEYbır gou tuu for hiz MORning VÖRKaut on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'on weekends' geniş zaman alışkanlığı bildirir; 'did' yerine 'does' kullanılır." },
+        { en: "Which gym is visited by your neighbor for his morning workout on weekends?", pron: "viç cim iz Vİzıtıd bay yoor NEYbır for hiz MORning VÖRKaut on VİİKendz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (your neighbor) gitme eylemini yaptığı için geniş zaman Etken soruda 'Which + isim + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'your neighbor' performs the action, use 'Which + noun + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «your neighbor», вживається «Which + іменник + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Tren garındaki büyük bekleme salonunun kapıları gece yarısından sonra neden kilitlenir?",
+      ua: "Чому&#769; две&#769;рі вели&#769;кої за&#769;ли очі&#769;кування на вокза&#769;лі замика&#769;ють пі&#769;сля півно&#769;чі?",
+      uaPron: "çoMU DVErı veLIkoyi ZAlı oÇİkuvannya na vokZAli zamıKAyut PİSlya pivNOçi",
+      correctIndex: 0,
+      options: [
+        { en: "Why are the doors of the main waiting hall at the train station locked after midnight?", pron: "vay aar dı doorz av dı meyn VEYting hool et dı treyn STEYşın lakt EFtır MİDnayt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do the doors of the main waiting hall at the train station locked after midnight?", pron: "vay duu dı doorz av dı meyn VEYting hool et dı treyn STEYşın lakt EFtır MİDnayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are the doors of the main waiting hall at the train station lock after midnight?", pron: "vay aar dı doorz av dı meyn VEYting hool et dı treyn STEYşın lak EFtır MİDnayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (locked) gelmelidir." },
+        { en: "Why were the doors of the main waiting hall at the train station locked after midnight?", pron: "vay vöör dı doorz av dı meyn VEYting hool et dı treyn STEYşın lakt EFtır MİDnayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman düzeni (kilitlenir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Why do night guards lock the main waiting hall doors after midnight?", pron: "vay duu nayt gaardz lak dı meyn VEYting hool doorz EFtır MİDnayt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'gece bekçileri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the doors) kilitlenme eyleminden etkilendiği için 'Why + are + özne + V3 (locked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the doors' receives the action, requiring 'Why + are + subject + V3 (locked)'.",
+      expUA: "Підмет у множині «the doors» зазнає дії, тому вживається «Why + are + підмет + V3 (locked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Dostluk ve Paylaşım (Etken)",
+      tr: "İyi arkadaşım ve ben her pazar akşamı mahalle kafesinde satranç oynarız.",
+      ua: "Мій до&#769;брий друг і я щонеді&#769;лі вве&#769;чері гра&#769;ємо в ша&#769;хи в райо&#769;нному кафе&#769;.",
+      uaPron: "miy DObrıy druh i ya şçoneDİli VVEçeri HRAyemo v ŞAhı v raYONnomu kaFE",
+      correctIndex: 0,
+      options: [
+        { en: "My good friend and I play chess at the neighborhood cafe every Sunday evening.", pron: "may gud frend end ay pley çes et dı NEYbırhud keFEY EVri SANdey İİVning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My good friend and I are played chess at the neighborhood cafe every Sunday evening.", pron: "may gud frend end ay aar pleyd çes et dı NEYbırhud keFEY EVri SANdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Satranç oynayan özne biziz; 'are played' edilgen kalıbı yanlıştır." },
+        { en: "My good friend and I plays chess at the neighborhood cafe every Sunday evening.", pron: "may gud frend end ay pleyz çes et dı NEYbırhud keFEY EVri SANdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My good friend and I' çoğul özne (biz) olduğu için fiile -s takısı eklenmez." },
+        { en: "My good friend and I played chess at the neighborhood cafe every Sunday evening.", pron: "may gud frend end ay pleyd çes et dı NEYbırhud keFEY EVri SANdey İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every Sunday' geniş zaman alışkanlığı bildirir; 'played' yerine 'play' kullanılır." },
+        { en: "Chess is played by my good friend and me at the neighborhood cafe every Sunday.", pron: "çes iz pleyd bay may gud frend end mii et dı NEYbırhud keFEY EVri SANdey", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (My good friend and I) oynama eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'play' kullanılır.",
+      expEN: "Since the plural subject 'My good friend and I' performs the action, use the base active verb 'play'.",
+      expUA: "Оскільки дію виконує підмет у множині «My good friend and I», вживається активне дієслово «play»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı terminalinde yolculara uçuş kapısı değişiklikleri hoparlörden duyurulur.",
+      ua: "У терміна&#769;лі аеропо&#769;рту пасажи&#769;рам оголо&#769;шують по гучномо&#769;вцю про змі&#769;ни ви&#769;ходу на поса&#769;дку.",
+      uaPron: "u termiNAli aeroPORTu pasaJIram ohoLOşuyut po huçnoMOVtsyu pro ZMİnı VIhodu na poSADku",
+      correctIndex: 0,
+      options: [
+        { en: "Gate changes are announced to passengers over the speaker in the airport terminal.", pron: "geyt ÇEYNcız aar ıNAUNST tuu PEsıncırz OUvır dı SPİİkır in dı EİRport TÖRmınıl", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Gate changes announce to passengers over the speaker in the airport terminal.", pron: "geyt ÇEYNcız ıNAUNS tuu PEsıncırz OUvır dı SPİİkır in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Değişiklikler kendi kendini duyurmaz; çoğul özneyle 'are announced' edilgen yapısı gerekir." },
+        { en: "Gate changes is announced to passengers over the speaker in the airport terminal.", pron: "geyt ÇEYNcız iz ıNAUNST tuu PEsıncırz OUvır dı SPİİkır in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Gate changes' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Gate changes were announced to passengers over the speaker in the airport terminal.", pron: "geyt ÇEYNcız vöör ıNAUNST tuu PEsıncırz OUvır dı SPİİkır in dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (duyurulur) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Airport announcers share gate changes with passengers over the speaker.", pron: "EİRport ıNAUNsırz şeir geyt ÇEYNcız vid PEsıncırz OUvır dı SPİİkır", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'havaalanı anonsörleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (gate changes) duyurulma eyleminden etkilendiği için 'are + V3 (announced)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'gate changes' receives the action, requiring 'are + V3 (announced)'.",
+      expUA: "Підмет у множині «gate changes» зазнає дії, тому вживається «are + V3 (announced)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Yolcular fırtınalı havalarda havaalanından şehir merkezine trenle nasıl ulaşıyor?",
+      ua: "Як пасажи&#769;ри добира&#769;ються по&#769;тягом з аеропо&#769;рту до це&#769;нтру мі&#769;ста в штормову&#769; пого&#769;ду?",
+      uaPron: "yak pasaJIrı dobıRAyutsya POtyahom z aeroPORTu do TSENtru MİSta v ştormoVU poHOdu",
+      correctIndex: 0,
+      options: [
+        { en: "How do passengers get from the airport to the city center by train in stormy weather?", pron: "hau duu PEsıncırz get fram dı EİRport tuu dı Sİti SENtır bay treyn in STORmi VEdır", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are passengers get from the airport to the city center by train in stormy weather?", pron: "hau aar PEsıncırz get fram dı EİRport tuu dı Sİti SENtır bay treyn in STORmi VEdır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does passengers get from the airport to the city center by train in stormy weather?", pron: "hau daz PEsıncırz get fram dı EİRport tuu dı Sİti SENtır bay treyn in STORmi VEdır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did passengers get from the airport to the city center by train in stormy weather?", pron: "hau did PEsıncırz get fram dı EİRport tuu dı Sİti SENtır bay treyn in STORmi VEdır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl ulaşıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How is the city center reached by train by passengers in stormy weather?", pron: "hau iz dı Sİti SENtır riiçt bay treyn bay PEsıncırz in STORmi VEdır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) ulaşma eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Kişi Sorusu (Edilgen - Who ... by)",
+      tr: "Mahalle parkındaki ahşap çardaklar her yaz kimin tarafından onarılır?",
+      ua: "Ким щолі&#769;та ремонту&#769;ють дерев’я&#769;ні альта&#769;нки в райо&#769;нному па&#769;рку?",
+      uaPron: "kım şçoLİta remonTUyut derevYAni alTANkı v raYONnomu PARku",
+      correctIndex: 0,
+      options: [
+        { en: "Who are the wooden gazebos in the neighborhood park repaired by every summer?", pron: "huu aar dı VUdın gıZİİbouz in dı NEYbırhud park riPEİRD bay EVri SAmır", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Who do the wooden gazebos in the neighborhood park repaired by every summer?", pron: "huu duu dı VUdın gıZİİbouz in dı NEYbırhud park riPEİRD bay EVri SAmır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Who are the wooden gazebos in the neighborhood park repair by every summer?", pron: "huu aar dı VUdın gıZİİbouz in dı NEYbırhud park riPEİR bay EVri SAmır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (repaired) gelmelidir." },
+        { en: "Who were the wooden gazebos in the neighborhood park repaired by every summer?", pron: "huu vöör dı VUdın gıZİİbouz in dı NEYbırhud park riPEİRD bay EVri SAmır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every summer' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "Who repairs the wooden gazebos in the neighborhood park every summer?", pron: "huu riPEİRZ dı VUdın gıZİİbouz in dı NEYbırhud park EVri SAmır", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) sorudur (kim onarır); Türkçe soru ise Edilgendir." }
+      ],
+      expTR: "'Kimin tarafından' anlamındaki geniş zaman edilgen soru çoğul özneyle 'Who + are + özne + V3 (repaired) + by' şeklinde kurulur.",
+      expEN: "To ask 'by whom' in the present passive with a plural subject, use 'Who + are + subject + V3 (repaired) + by'.",
+      expUA: "Щоб запитати «ким» у теперішньому пасивному стані з множиною, вживається «Who + are + підмет + V3 (repaired) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Günlük İyilik (Etken)",
+      tr: "Dedem her sabah kahvaltıdan sonra bahçedeki gül fidanlarını sevgiyle budar.",
+      ua: "Мій діду&#769;сь щора&#769;нку пі&#769;сля сніда&#769;нку з любо&#769;в’ю обріза&#769;є троя&#769;ндові кущі&#769; в саду&#769;.",
+      uaPron: "miy diDUS şçoRANku PİSlya sniDANku z lyuBOVyu obriZAye troYANdovi kuŞÇİ v saDU",
+      correctIndex: 0,
+      options: [
+        { en: "My grandfather lovingly trims the rose bushes in the garden after breakfast every morning.", pron: "may GRENDfadır LAVingli trimz dı rouz BUşız in dı GAARdın EFtır BREKfıst EVri MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My grandfather is lovingly trimmed the rose bushes in the garden after breakfast every morning.", pron: "may GRENDfadır iz LAVingli trimd dı rouz BUşız in dı GAARdın EFtır BREKfıst EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Dedem gül fidanlarını budayan (etken) kişidir; 'is trimmed' anlamı bozar." },
+        { en: "My grandfather lovingly trim the rose bushes in the garden after breakfast every morning.", pron: "may GRENDfadır LAVingli trim dı rouz BUşız in dı GAARdın EFtır BREKfıst EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (grandfather) için fiile -s takısı (trims) eklenir." },
+        { en: "My grandfather lovingly trimmed the rose bushes in the garden after breakfast every morning.", pron: "may GRENDfadır LAVingli trimd dı rouz BUşız in dı GAARdın EFtır BREKfıst EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'trimmed' yerine 'trims' kullanılır." },
+        { en: "The rose bushes in the garden are lovingly trimmed by my grandfather every morning.", pron: "dı rouz BUşız in dı GAARdın aar LAVingli trimd bay may GRENDfadır EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'gül fidanları' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my grandfather) budama eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'trims' kullanılır.",
+      expEN: "Since the singular subject 'my grandfather' performs the action, use the active verb 'trims'.",
+      expUA: "Оскільки дію виконує підмет в однині «my grandfather», вживається активне дієслово «trims»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Sabah feribotunda yolcuların güvenliği için can yeleği dolapları açık tutulur.",
+      ua: "На ра&#769;нковому поро&#769;мі ша&#769;фи з рятува&#769;льними жиле&#769;тами трима&#769;ють відчи&#769;неними для безпе&#769;ки пасажи&#769;рів.",
+      uaPron: "na RANkovomu poROmi ŞAfı z ryatuVALnımı jıLEtamı trıMAyut vidÇInenımı dlya bezPEkı pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Life jacket lockers are kept unlocked on the morning ferry for passenger safety.", pron: "layf CEkıt LAkırz aar kept anLAKT on dı MORning FEri for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Life jacket lockers keep unlocked on the morning ferry for passenger safety.", pron: "layf CEkıt LAkırz kiip anLAKT on dı MORning FEri for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Dolaplar kendi kendini açık tutmaz; çoğul özneyle 'are kept' edilgen yapısı gerekir." },
+        { en: "Life jacket lockers is kept unlocked on the morning ferry for passenger safety.", pron: "layf CEkıt LAkırz iz kept anLAKT on dı MORning FEri for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Life jacket lockers' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Life jacket lockers were kept unlocked on the morning ferry for passenger safety.", pron: "layf CEkıt LAkırz vöör kept anLAKT on dı MORning FEri for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel kural (açık tutulur) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Ferry crew members keep life jacket lockers unlocked for passenger safety.", pron: "FEri kruu MEMbırz kiip layf CEkıt LAkırz anLAKT for PEsıncır SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'feribot mürettebatı' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (life jacket lockers) açık tutulma eyleminden etkilendiği için 'are + V3 (kept)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'life jacket lockers' receives the action, requiring 'are + V3 (kept)'.",
+      expUA: "Підмет у множині «life jacket lockers» зазнає дії, тому вживається «are + V3 (kept)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Yolcular akşam treninden indikten sonra taksi fişlerini istasyonda nereden alıyor?",
+      ua: "Де пасажи&#769;ри беру&#769;ть квита&#769;нції на таксі&#769; на ста&#769;нції пі&#769;сля прибуття&#769; вечі&#769;рнього по&#769;тяга?",
+      uaPron: "de pasaJIrı beRUT kvıTANtsiyi na takSİ na STANtsiyi PİSlya prıbutTYA veÇİRnyoho POtyaha",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers get taxi receipts at the station after the evening train arrives?", pron: "veer duu PEsıncırz get TEKsi riSİİTS et dı STEYşın EFtır dı İİVning treyn ıRAYVZ", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers get taxi receipts at the station after the evening train arrives?", pron: "veer aar PEsıncırz get TEKsi riSİİTS et dı STEYşın EFtır dı İİVning treyn ıRAYVZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers get taxi receipts at the station after the evening train arrives?", pron: "veer daz PEsıncırz get TEKsi riSİİTS et dı STEYşın EFtır dı İİVning treyn ıRAYVZ", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers get taxi receipts at the station after the evening train arrives?", pron: "veer did PEsıncırz get TEKsi riSİİTS et dı STEYşın EFtır dı İİVning treyn ıRAYVZ", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (arrives) olduğu için soruda 'did' yerine 'do' kullanılır." },
+        { en: "Where are taxi receipts picked up by passengers at the train station?", pron: "veer aar TEKsi riSİİTS pikt ap bay PEsıncırz et dı treyn STEYşın", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) alma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Nesne Sorusu (Edilgen - What)",
+      tr: "Havaalanı bekleme salonunda uzun aktarma bekleyen yolculara ne ikram edilir?",
+      ua: "Чим пригоща&#769;ють пасажи&#769;рів, які&#769; чека&#769;ють на до&#769;вгу переса&#769;дку в за&#769;лі очі&#769;кування аеропо&#769;рту?",
+      uaPron: "çım prıhoşÇAyut pasaJİriv yaKİ çeKAyut na DOVhu pereSADku v ZAli oÇİkuvannya aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "What is offered to passengers waiting for a long connection in the airport lounge?", pron: "vat iz Ofırd tuu PEsıncırz VEYting for ı long kıNEKşın in dı EİRport launc", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What does offered to passengers waiting for a long connection in the airport lounge?", pron: "vat daz Ofırd tuu PEsıncırz VEYting for ı long kıNEKşın in dı EİRport launc", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'does' değil 'is' yardımcı fiili kullanılır." },
+        { en: "What is offer to passengers waiting for a long connection in the airport lounge?", pron: "vat iz Ofır tuu PEsıncırz VEYting for ı long kıNEKşın in dı EİRport launc", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'is' sonrasında fiilin 3. hâli (offered) gelmelidir." },
+        { en: "What was offered to passengers waiting for a long connection in the airport lounge?", pron: "vat vaz Ofırd tuu PEsıncırz VEYting for ı long kıNEKşın in dı EİRport launc", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne ikram edilir) sorulduğu için 'was' yerine 'is' gerekir." },
+        { en: "What do lounge attendants offer to passengers waiting for a long connection?", pron: "vat duu launc ıTENdınts Ofır tuu PEsıncırz VEYting for ı long kıNEKşın", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'salon görevlileri' eklenmiştir." }
+      ],
+      expTR: "Özneyi soran edilgen 'What' sorularında tekil yapıyla 'What + is + V3 (offered)' kullanılır.",
+      expEN: "In passive 'What' questions, use the singular passive 'What + is + V3 (offered)'.",
+      expUA: "У пасивних питаннях зі словом «What» використовується форма однини «What + is + V3 (offered)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Takım Arkadaşlığı (Etken)",
+      tr: "Takım arkadaşlarımız her antrenmandan sonra spor malzemelerini birlikte toplar.",
+      ua: "На&#769;ші товари&#769;ші по кома&#769;нді ра&#769;зом збира&#769;ють спорти&#769;вне споря&#769;дження пі&#769;сля ко&#769;жного тренува&#769;ння.",
+      uaPron: "NAşi tovaRIşı po koMANdi RAzom zbıRAyut sporTIVne spoRYADjennya PİSlya KOJnoho trenuVANnya",
+      correctIndex: 0,
+      options: [
+        { en: "Our teammates pack up the sports equipment together after every practice.", pron: "aur TİİMmeyts pek ap dı sports iKVİPmınt tıGEdır EFtır EVri PREKtıs", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our teammates are packed up the sports equipment together after every practice.", pron: "aur TİİMmeyts aar pekt ap dı sports iKVİPmınt tıGEdır EFtır EVri PREKtıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Takım arkadaşlarımız malzemeleri toplayan (etken) taraftır; 'are packed up' anlamı bozar." },
+        { en: "Our teammates packs up the sports equipment together after every practice.", pron: "aur TİİMmeyts peks ap dı sports iKVİPmınt tıGEdır EFtır EVri PREKtıs", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our teammates' çoğul özne olduğu için fiile -s takısı eklenmez." },
+        { en: "Our teammates packed up the sports equipment together after every practice.", pron: "aur TİİMmeyts pekt ap dı sports iKVİPmınt tıGEdır EFtır EVri PREKtıs", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'after every practice' geniş zaman alışkanlığı bildirir; 'packed up' yerine 'pack up' kullanılır." },
+        { en: "The sports equipment is packed up together by our teammates after every practice.", pron: "dı sports iKVİPmınt iz pekt ap tıGEdır bay aur TİİMmeyts EFtır EVri PREKtıs", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'spor malzemeleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (our teammates) toplama eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'pack up' kullanılır.",
+      expEN: "Since the plural subject 'our teammates' performs the action, use the base active phrasal verb 'pack up'.",
+      expUA: "Оскільки дію виконує підмет у множині «our teammates», вживається активне дієслово «pack up»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için gece otobüslerinin ön camları her durakta silinir.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів лобове&#769; скло нічни&#769;х авто&#769;бусів протира&#769;ють на ко&#769;жній зупи&#769;нці.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv loboVE sklo niçNIH avTObusiv protıRAyut na KOJniy zuPINtsi",
+      correctIndex: 0,
+      options: [
+        { en: "The windshields of night buses are wiped at every stop for passenger safety.", pron: "dı VİNDşiildz av nayt BAsız aar vaypt et EVri stap for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The windshields of night buses wipe at every stop for passenger safety.", pron: "dı VİNDşiildz av nayt BAsız vayp et EVri stap for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Ön camlar kendi kendini silmez; çoğul özneyle 'are wiped' edilgen yapısı gerekir." },
+        { en: "The windshields of night buses is wiped at every stop for passenger safety.", pron: "dı VİNDşiildz av nayt BAsız iz vaypt et EVri stap for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The windshields' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The windshields of night buses were wiped at every stop for passenger safety.", pron: "dı VİNDşiildz av nayt BAsız vöör vaypt et EVri stap for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (silinir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Bus drivers wipe the windshields at every stop for passenger safety.", pron: "bas DRAYvırz vayp dı VİNDşiildz et EVri stap for PEsıncır SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'otobüs şoförleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the windshields) silinme eyleminden etkilendiği için 'are + V3 (wiped)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the windshields' receives the action, requiring 'are + V3 (wiped)'.",
+      expUA: "Підмет у множині «the windshields» зазнає дії, тому вживається «are + V3 (wiped)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Zaman Sorusu (Etken - When)",
+      tr: "Yolcular sabah feribotuna yetişmek için limandaki otoparka ne zaman varıyor?",
+      ua: "Коли&#769; пасажи&#769;ри приїжджа&#769;ють на парко&#769;вку в порту&#769;, щоб всти&#769;гнути на ра&#769;нковий поро&#769;м?",
+      uaPron: "koLI pasaJIrı prıyijdJAyut na parKOVku v porTU şçob VSTIHnutı na RANkovıy poROM",
+      correctIndex: 0,
+      options: [
+        { en: "When do passengers arrive at the port parking lot to catch the morning ferry?", pron: "ven duu PEsıncırz ıRAYV et dı port PARking lat tuu keç dı MORning FEri", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "When are passengers arrive at the port parking lot to catch the morning ferry?", pron: "ven aar PEsıncırz ıRAYV et dı port PARking lat tuu keç dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "When does passengers arrive at the port parking lot to catch the morning ferry?", pron: "ven daz PEsıncırz ıRAYV et dı port PARking lat tuu keç dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "When did passengers arrive at the port parking lot to catch the morning ferry?", pron: "ven did PEsıncırz ıRAYV et dı port PARking lat tuu keç dı MORning FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne zaman varıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "When is the port parking lot reached by passengers for the morning ferry?", pron: "ven iz dı port PARking lat riiçt bay PEsıncırz for dı MORning FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) varma eylemini yaptığı için geniş zaman Etken soruda 'When + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'When + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «When + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların rahat etmesi için uzun tren yolculuklarında hangi gazeteler dağıtılır?",
+      ua: "Які&#769; газе&#769;ти роздаю&#769;ть під час до&#769;вгих по&#769;їздок по&#769;тягом для ко&#769;мфорту пасажи&#769;рів?",
+      uaPron: "yaKİ haZEtı rozdaYUT pid ças DOVhıh POyizdok POtyahom dlya komFORtu pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which newspapers are handed out on long train journeys for passenger comfort?", pron: "viç NUUZpeypırz aar HENdıd aut on long treyn CÖÖRniiz for PEsıncır KAMfırt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which newspapers do handed out on long train journeys for passenger comfort?", pron: "viç NUUZpeypırz duu HENdıd aut on long treyn CÖÖRniiz for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which newspapers are hand out on long train journeys for passenger comfort?", pron: "viç NUUZpeypırz aar hend aut on long treyn CÖÖRniiz for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (handed out) gelmelidir." },
+        { en: "Which newspapers were handed out on long train journeys for passenger comfort?", pron: "viç NUUZpeypırz vöör HENdıd aut on long treyn CÖÖRniiz for PEsıncır KAMfırt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (dağıtılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which newspapers do attendants hand out on long train journeys for comfort?", pron: "viç NUUZpeypırz duu ıTENdınts hend aut on long treyn CÖÖRniiz for KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'görevliler' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which newspapers) dağıtılma eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (handed out)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which newspapers' receives the action, requiring 'Which + plural noun + are + V3 (handed out)'.",
+      expUA: "Підмет у множині «which newspapers» зазнає дії, тому вживається «Which + іменник + are + V3 (handed out)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Komşuluk ve Dayanışma (Etken)",
+      tr: "Komşumuz her hafta sonu yaşlı teyzenin bahçesindeki elma ağaçlarını sular.",
+      ua: "Наш сусі&#769;д щовихідни&#769;х полива&#769;є яблуне&#769;ві дере&#769;ва в саду&#769; лі&#769;тньої сусі&#769;дки.",
+      uaPron: "naş suSİD şçovıhidNIH polıVAye yabluneVİ deREva v saDU LİTnyoyi suSİDkı",
+      correctIndex: 0,
+      options: [
+        { en: "Our neighbor waters the apple trees in the elderly woman's yard every weekend.", pron: "aur NEYbır VOdırz dı Epıl triiz in dı ELdırli VUmınz yaard EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our neighbor is watered the apple trees in the elderly woman's yard every weekend.", pron: "aur NEYbır iz VOdırd dı Epıl triiz in dı ELdırli VUmınz yaard EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Komşumuz ağaçları sulayan (etken) kişidir; 'is watered' anlamı bozar." },
+        { en: "Our neighbor water the apple trees in the elderly woman's yard every weekend.", pron: "aur NEYbır VOdır dı Epıl triiz in dı ELdırli VUmınz yaard EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (neighbor) için fiile -s takısı (waters) eklenir." },
+        { en: "Our neighbor watered the apple trees in the elderly woman's yard every weekend.", pron: "aur NEYbır VOdırd dı Epıl triiz in dı ELdırli VUmınz yaard EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'watered' yerine 'waters' kullanılır." },
+        { en: "The apple trees in the elderly woman's yard are watered by our neighbor every weekend.", pron: "dı Epıl triiz in dı ELdırli VUmınz yaard aar VOdırd bay aur NEYbır EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'elma ağaçları' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (our neighbor) sulama eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'waters' kullanılır.",
+      expEN: "Since the singular subject 'our neighbor' performs the action, use the active verb 'waters'.",
+      expUA: "Оскільки дію виконує підмет в однині «our neighbor», вживається активне дієслово «waters»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı terminalinde yolcuların bagaj arabaları her saat başı toplanır.",
+      ua: "У терміна&#769;лі аеропо&#769;рту бага&#769;жні візки&#769; пасажи&#769;рів збира&#769;ють щогоди&#769;ни.",
+      uaPron: "u termiNAli aeroPORTu baHAJni vizKI pasaJİriv zbıRAyut şçohoDInı",
+      correctIndex: 0,
+      options: [
+        { en: "Passengers' luggage carts are collected every hour in the airport terminal.", pron: "PEsıncırz LAgıc kaarts aar kıLEKtıd EVri AUR in dı EİRport TÖRmınıl", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Passengers' luggage carts collect every hour in the airport terminal.", pron: "PEsıncırz LAgıc kaarts kıLEKT EVri AUR in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Bagaj arabaları kendi kendini toplamaz; çoğul özneyle 'are collected' edilgen yapısı gerekir." },
+        { en: "Passengers' luggage carts is collected every hour in the airport terminal.", pron: "PEsıncırz LAgıc kaarts iz kıLEKtıd EVri AUR in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'luggage carts' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Passengers' luggage carts were collected every hour in the airport terminal.", pron: "PEsıncırz LAgıc kaarts vöör kıLEKtıd EVri AUR in dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every hour' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Airport workers collect passengers' luggage carts every hour in the terminal.", pron: "EİRport VÖRkırz kıLEKT PEsıncırz LAgıc kaarts EVri AUR in dı TÖRmınıl", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'havaalanı çalışanları' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (luggage carts) toplanma eyleminden etkilendiği için 'are + V3 (collected)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'luggage carts' receives the action, requiring 'are + V3 (collected)'.",
+      expUA: "Підмет у множині «luggage carts» зазнає дії, тому вживається «are + V3 (collected)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Sebep Sorusu (Etken - Why)",
+      tr: "Yolcular feribot iskeleye yaklaşırken neden can yeleklerini çıkarıp yerlerine koyuyor?",
+      ua: "Чому&#769; пасажи&#769;ри зніма&#769;ють рятува&#769;льні жиле&#769;ти і кладу&#769;ть їх на мі&#769;сце, коли&#769; поро&#769;м підплива&#769;є до прича&#769;лу?",
+      uaPron: "çoMU pasaJIrı zniMAyut ryatuVALni jıLEtı i klaDUT yih na MİStse koLI poROM pidplıVAye do prıÇAlu",
+      correctIndex: 0,
+      options: [
+        { en: "Why do passengers take off their life jackets and put them back when the ferry nears the dock?", pron: "vay duu PEsıncırz teyk of deir layf CEkıts end put dem bek ven dı FEri niirz dı dak", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Why are passengers take off their life jackets and put them back when the ferry nears the dock?", pron: "vay aar PEsıncırz teyk of deir layf CEkıts end put dem bek ven dı FEri niirz dı dak", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Why does passengers take off their life jackets and put them back when the ferry nears the dock?", pron: "vay daz PEsıncırz teyk of deir layf CEkıts end put dem bek ven dı FEri niirz dı dak", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Why did passengers take off their life jackets and put them back when the ferry nears the dock?", pron: "vay did PEsıncırz teyk of deir layf CEkıts end put dem bek ven dı FEri niirz dı dak", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (nears) olduğu için soruda 'did' yerine 'do' kullanılır." },
+        { en: "Why are life jackets put back by passengers when the ferry nears the dock?", pron: "vay aar layf CEkıts put bek bay PEsıncırz ven dı FEri niirz dı dak", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) eylemleri yaptığı için geniş zaman Etken soruda 'Why + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the actions, use 'Why + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Why + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yöntem Sorusu (Edilgen - How)",
+      tr: "Tren garında yaşlı yolcuların ağır sandıkları perona nasıl taşınır?",
+      ua: "Як важкі&#769; скри&#769;ні лі&#769;тніх пасажи&#769;рів доставля&#769;ють на платфо&#769;рму на вокза&#769;лі?",
+      uaPron: "yak vajKİ SKRIni LİTnih pasaJİriv dostavLYAyut na platFORmu na vokZAli",
+      correctIndex: 0,
+      options: [
+        { en: "How are the heavy trunks of elderly passengers moved to the platform at the train station?", pron: "hau aar dı HEvi tranks av ELdırli PEsıncırz muuvd tuu dı PLETform et dı treyn STEYşın", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "How do the heavy trunks of elderly passengers moved to the platform at the train station?", pron: "hau duu dı HEvi tranks av ELdırli PEsıncırz muuvd tuu dı PLETform et dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "How are the heavy trunks of elderly passengers move to the platform at the train station?", pron: "hau aar dı HEvi tranks av ELdırli PEsıncırz muuv tuu dı PLETform et dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (moved) gelmelidir." },
+        { en: "How were the heavy trunks of elderly passengers moved to the platform at the train station?", pron: "hau vöör dı HEvi tranks av ELdırli PEsıncırz muuvd tuu dı PLETform et dı treyn STEYşın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl taşınır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "How do station porters move elderly passengers' heavy trunks to the platform?", pron: "hau duu STEYşın PORtırz muuv ELdırli PEsıncırz HEvi tranks tuu dı PLETform", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'istasyon taşıyıcıları' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the heavy trunks) taşınma eyleminden etkilendiği için 'How + are + özne + V3 (moved)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the heavy trunks' receives the action, requiring 'How + are + subject + V3 (moved)'.",
+      expUA: "Підмет у множині «the heavy trunks» зазнає дії, тому вживається «How + are + підмет + V3 (moved)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Misafirperverlik (Etken)",
+      tr: "Babam her hafta sonu aile dostlarımızı bahçede akşam yemeğine davet eder.",
+      ua: "Мій та&#769;то щовихідни&#769;х запро&#769;шує дру&#769;зів на&#769;шої роди&#769;ни на вече&#769;рю в саду&#769;.",
+      uaPron: "miy TAto şçovıhidNIH zapROşuye DRUziv NAşoyi roDInı na veÇEryu v saDU",
+      correctIndex: 0,
+      options: [
+        { en: "My father invites our family friends for dinner in the backyard every weekend.", pron: "may FADır inVAYTS aur FEMli frendz for Dİnır in dı BEKyaard EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My father is invited our family friends for dinner in the backyard every weekend.", pron: "may FADır iz inVAYtıd aur FEMli frendz for Dİnır in dı BEKyaard EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Babam davet eden (etken) kişidir; 'is invited' anlamı bozar." },
+        { en: "My father invite our family friends for dinner in the backyard every weekend.", pron: "may FADır inVAYT aur FEMli frendz for Dİnır in dı BEKyaard EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my father) için fiile -s takısı (invites) eklenir." },
+        { en: "My father invited our family friends for dinner in the backyard every weekend.", pron: "may FADır inVAYtıd aur FEMli frendz for Dİnır in dı BEKyaard EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'invited' yerine 'invites' kullanılır." },
+        { en: "Our family friends are invited for dinner in the backyard by my father every weekend.", pron: "aur FEMli frendz aar inVAYtıd for Dİnır in dı BEKyaard bay may FADır EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'aile dostlarımız' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my father) davet etme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'invites' kullanılır.",
+      expEN: "Since the singular subject 'my father' performs the action, use the active verb 'invites'.",
+      expUA: "Оскільки дію виконує підмет в однині «my father», вживається активне дієслово «invites»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahat etmesi için şehirlerarası otobüslerde her koltuğa küçük su şişeleri konur.",
+      ua: "Для зру&#769;чності пасажи&#769;рів у міжміськи&#769;х авто&#769;бусах на ко&#769;жне сиді&#769;ння кладу&#769;ть мале&#769;нькі пля&#769;шки води&#769;.",
+      uaPron: "dlya ZRUÇnosti pasaJİriv u mijmisKIH avTObusah na KOJne sıDİNnya klaDUT maLENki PLYAşkı voDI",
+      correctIndex: 0,
+      options: [
+        { en: "Small water bottles are placed on every seat on intercity buses for passenger comfort.", pron: "smool VOdır BAtılz aar pleyst on EVri siit on INtırsiti BAsız for PEsıncır KAMfırt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Small water bottles place on every seat on intercity buses for passenger comfort.", pron: "smool VOdır BAtılz pleys on EVri siit on INtırsiti BAsız for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Su şişeleri kendi kendini koymaz; çoğul özneyle 'are placed' edilgen yapısı gerekir." },
+        { en: "Small water bottles is placed on every seat on intercity buses for passenger comfort.", pron: "smool VOdır BAtılz iz pleyst on EVri siit on INtırsiti BAsız for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Small water bottles' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Small water bottles were placed on every seat on intercity buses for passenger comfort.", pron: "smool VOdır BAtılz vöör pleyst on EVri siit on INtırsiti BAsız for PEsıncır KAMfırt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (konur) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Bus attendants place small water bottles on every seat for passenger comfort.", pron: "bas ıTENdınts pleys smool VOdır BAtılz on EVri siit for PEsıncır KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'otobüs görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (small water bottles) konulma eyleminden etkilendiği için 'are + V3 (placed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'small water bottles' receives the action, requiring 'are + V3 (placed)'.",
+      expUA: "Підмет у множині «small water bottles» зазнає дії, тому вживається «are + V3 (placed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Havaalanı servis durağında yaşlı yolcuların biletlerini kim kontrol ediyor?",
+      ua: "Хто перевіря&#769;є квитки&#769; лі&#769;тніх пасажи&#769;рів на зупи&#769;нці ша&#769;тлу в аеропорту&#769;?",
+      uaPron: "hto pereviRYAye kvıtKI LİTnih pasaJİriv na zuPINtsi ŞATlu v aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "Who checks the tickets of elderly passengers at the airport shuttle stop?", pron: "huu çeks dı Tİkıts av ELdırli PEsıncırz et dı EİRport ŞAtıl stap", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is check the tickets of elderly passengers at the airport shuttle stop?", pron: "huu iz çek dı Tİkıts av ELdırli PEsıncırz et dı EİRport ŞAtıl stap", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who check the tickets of elderly passengers at the airport shuttle stop?", pron: "huu çek dı Tİkıts av ELdırli PEsıncırz et dı EİRport ŞAtıl stap", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (checks) eklenir." },
+        { en: "Who checked the tickets of elderly passengers at the airport shuttle stop?", pron: "huu çekt dı Tİkıts av ELdırli PEsıncırz et dı EİRport ŞAtıl stap", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim kontrol ediyor) sorulduğu için 'checked' yerine 'checks' kullanılır." },
+        { en: "Who are the tickets of elderly passengers checked by at the shuttle stop?", pron: "huu aar dı Tİkıts av ELdırli PEsıncırz çekt bay et dı ŞAtıl stap", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'checks' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'checks'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «checks»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yer Sorusu (Edilgen - Where)",
+      tr: "Mahallemizde kayıp evcil hayvan ilanları nereye asılır?",
+      ua: "Де в на&#769;шому райо&#769;ні ві&#769;шають оголо&#769;шення про загу&#769;блених дома&#769;шніх твари&#769;н?",
+      uaPron: "de v NAşomu raYOni Vİşayut ohoLOşennya pro zaHUblenıh doMAŞnih tvaRIN",
+      correctIndex: 0,
+      options: [
+        { en: "Where are lost pet notices posted in our neighborhood?", pron: "veer aar lost pet NOUtısız POUStıd in aur NEYbırhud", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Where do lost pet notices posted in our neighborhood?", pron: "veer duu lost pet NOUtısız POUStıd in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Where are lost pet notices post in our neighborhood?", pron: "veer aar lost pet NOUtısız poust in aur NEYbırhud", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (posted) gelmelidir." },
+        { en: "Where were lost pet notices posted in our neighborhood?", pron: "veer vöör lost pet NOUtısız POUStıd in aur NEYbırhud", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nereye asılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Where do neighbors post lost pet notices in our neighborhood?", pron: "veer duu NEYbırz poust lost pet NOUtısız in aur NEYbırhud", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'komşular' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (lost pet notices) asılma eyleminden etkilendiği için 'Where + are + özne + V3 (posted)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'lost pet notices' receives the action, requiring 'Where + are + subject + V3 (posted)'.",
+      expUA: "Підмет у множині «lost pet notices» зазнає дії, тому вживається «Where + are + підмет + V3 (posted)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Sağlıklı Yaşam (Etken)",
+      tr: "Kardeşim ve arkadaşları her cumartesi sabahı parkta iki saat tenis oynar.",
+      ua: "Мій брат і його&#769; дру&#769;зі щосубо&#769;ти вра&#769;нці гра&#769;ють у те&#769;ніс у па&#769;рку дві годи&#769;ни.",
+      uaPron: "miy brat i yoHO DRUzi şçosuBOtı VRANtsi HRAyut u TEnis u PARku dvi hoDInı",
+      correctIndex: 0,
+      options: [
+        { en: "My brother and his friends play tennis in the park for two hours every Saturday morning.", pron: "may BRADır end hiz frendz pley TEnıs in dı park for tuu AURz EVri SEtırdey MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My brother and his friends are played tennis in the park for two hours every Saturday morning.", pron: "may BRADır end hiz frendz aar pleyd TEnıs in dı park for tuu AURz EVri SEtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tenis oynayan özne çoğul olarak başta yer aldığı için 'are played' edilgen kalıbı yanlıştır." },
+        { en: "My brother and his friends plays tennis in the park for two hours every Saturday morning.", pron: "may BRADır end hiz frendz pleyz TEnıs in dı park for tuu AURz EVri SEtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My brother and his friends' çoğul özne olduğu için fiile -s takısı eklenmez." },
+        { en: "My brother and his friends played tennis in the park for two hours every Saturday morning.", pron: "may BRADır end hiz frendz pleyd TEnıs in dı park for tuu AURz EVri SEtırdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every Saturday' geniş zaman alışkanlığı bildirir; 'played' yerine 'play' kullanılır." },
+        { en: "Tennis is played in the park by my brother and his friends every Saturday morning.", pron: "TEnıs iz pleyd in dı park bay may BRADır end hiz frendz EVri SEtırdey MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'tenis' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (My brother and his friends) oynama eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'play' kullanılır.",
+      expEN: "Since the plural subject 'My brother and his friends' performs the action, use the base active verb 'play'.",
+      expUA: "Оскільки дію виконує підмет у множині «My brother and his friends», вживається активне дієслово «play»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Sabah feribotunda yolculara güvenli iniş için merdivenler dikkatle yerleştirilir.",
+      ua: "На ра&#769;нковому поро&#769;мі тра&#769;пи ува&#769;жно встановлю&#769;ють для безпе&#769;чного ви&#769;ходу пасажи&#769;рів.",
+      uaPron: "na RANkovomu poROmi TRApı uVAjno vstaNOVlyuyut dlya bezPEÇnoho VIhodu pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Boarding stairs are placed carefully on the morning ferry for the safe exit of passengers.", pron: "BORding steirz aar pleyst KEİRfuli on dı MORning FEri for dı seyf EGzıt av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Boarding stairs place carefully on the morning ferry for the safe exit of passengers.", pron: "BORding steirz pleys KEİRfuli on dı MORning FEri for dı seyf EGzıt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Merdivenler kendi kendini yerleştirmez; çoğul özneyle 'are placed' edilgen yapısı gerekir." },
+        { en: "Boarding stairs is placed carefully on the morning ferry for the safe exit of passengers.", pron: "BORding steirz iz pleyst KEİRfuli on dı MORning FEri for dı seyf EGzıt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Boarding stairs' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Boarding stairs were placed carefully on the morning ferry for the safe exit of passengers.", pron: "BORding steirz vöör pleyst KEİRfuli on dı MORning FEri for dı seyf EGzıt av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (yerleştirilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Deck workers place boarding stairs carefully on the morning ferry for passengers.", pron: "dek VÖRkırz pleys BORding steirz KEİRfuli on dı MORning FEri for PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'güverte çalışanları' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (boarding stairs) yerleştirilme eyleminden etkilendiği için 'are + V3 (placed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'boarding stairs' receives the action, requiring 'are + V3 (placed)'.",
+      expUA: "Підмет у множині «boarding stairs» зазнає дії, тому вживається «are + V3 (placed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Yolcular uzun uçuşlarda dinlenmek için yanlarına çantalarına ne alıyor?",
+      ua: "Що беру&#769;ть пасажи&#769;ри в су&#769;мки, щоб відпочи&#769;ти під час до&#769;вгих перельо&#769;тів?",
+      uaPron: "şço beRUT pasaJIrı v SUMkı şçob vidpoÇItı pid ças DOVhıh pereLYOtiv",
+      correctIndex: 0,
+      options: [
+        { en: "What do passengers pack in their bags to rest during long flights?", pron: "vat duu PEsıncırz pek in deir begz tuu rest DURing long flayts", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are passengers pack in their bags to rest during long flights?", pron: "vat aar PEsıncırz pek in deir begz tuu rest DURing long flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does passengers pack in their bags to rest during long flights?", pron: "vat daz PEsıncırz pek in deir begz tuu rest DURing long flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did passengers pack in their bags to rest during long flights?", pron: "vat did PEsıncırz pek in deir begz tuu rest DURing long flayts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne alıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "What is packed in bags by passengers to rest during long flights?", pron: "vat iz pekt in begz bay PEsıncırz tuu rest DURing long flayts", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) çantaya koyma eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların rahat etmesi için tren garında hangi peronlar asansörle bağlanır?",
+      ua: "Які&#769; платфо&#769;рми на вокза&#769;лі з’є&#769;днують лі&#769;фтами для зру&#769;чності пасажи&#769;рів?",
+      uaPron: "yaKİ platFORmı na vokZAli ZYEDnuyut LİFtamı dlya ZRUÇnosti pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which platforms at the train station are connected by elevators for passenger convenience?", pron: "viç PLETformz et dı treyn STEYşın aar kıNEKtıd bay Elıveytırz for PEsıncır kınVİİnyıns", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which platforms at the train station do connected by elevators for passenger convenience?", pron: "viç PLETformz et dı treyn STEYşın duu kıNEKtıd bay Elıveytırz for PEsıncır kınVİİnyıns", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which platforms at the train station are connect by elevators for passenger convenience?", pron: "viç PLETformz et dı treyn STEYşın aar kıNEKT bay Elıveytırz for PEsıncır kınVİİnyıns", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (connected) gelmelidir." },
+        { en: "Which platforms at the train station were connected by elevators for passenger convenience?", pron: "viç PLETformz et dı treyn STEYşın vöör kıNEKtıd bay Elıveytırz for PEsıncır kınVİİnyıns", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (bağlanır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which platforms do elevators connect at the train station for passengers?", pron: "viç PLETformz duu Elıveytırz kıNEKT et dı treyn STEYşın for PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'asansörler' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (which platforms) bağlanma eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (connected)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which platforms' receives the action, requiring 'Which + plural noun + are + V3 (connected)'.",
+      expUA: "Підмет у множині «which platforms» зазнає дії, тому вживається «Which + іменник + are + V3 (connected)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Taksi ve Günlük İletişim (Etken)",
+      tr: "Güler yüzlü taksi şoförü turistlere şehirdeki en güzel sahil yolunu gösterir.",
+      ua: "Приві&#769;тний воді&#769;й таксі&#769; пока&#769;зує тури&#769;стам найгарні&#769;шу берегову&#769; доро&#769;гу в мі&#769;сті.",
+      uaPron: "prıVİTniy voDİY takSİ poKAzuYe tuRIStam nayharNİşu berehoVU doROhu v MİSti",
+      correctIndex: 0,
+      options: [
+        { en: "The cheerful taxi driver shows tourists the prettiest coastal road in the city.", pron: "dı ÇİİRfıl TEKsi DRAYvır şouz TURısts dı PRİtiıst KOUstıl roud in dı Sİti", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The cheerful taxi driver is shown tourists the prettiest coastal road in the city.", pron: "dı ÇİİRfıl TEKsi DRAYvır iz şoun TURısts dı PRİtiıst KOUstıl roud in dı Sİti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför yolu gösteren (etken) kişidir; 'is shown' anlamı bozar." },
+        { en: "The cheerful taxi driver show tourists the prettiest coastal road in the city.", pron: "dı ÇİİRfıl TEKsi DRAYvır şou TURısts dı PRİtiıst KOUstıl roud in dı Sİti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (shows) eklenir." },
+        { en: "The cheerful taxi driver showed tourists the prettiest coastal road in the city.", pron: "dı ÇİİRfıl TEKsi DRAYvır şoud TURısts dı PRİtiıst KOUstıl roud in dı Sİti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (gösterir) anlatıldığı için 'showed' yerine 'shows' kullanılır." },
+        { en: "Tourists are shown the prettiest coastal road in the city by the taxi driver.", pron: "TURısts aar şoun dı PRİtiıst KOUstıl roud in dı Sİti bay dı TEKsi DRAYvır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'turistler' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the cheerful taxi driver) gösterme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'shows' kullanılır.",
+      expEN: "Since the singular subject 'the cheerful taxi driver' performs the action, use the active verb 'shows'.",
+      expUA: "Оскільки дію виконує підмет в однині «the cheerful taxi driver», вживається активне дієслово «shows»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah mahalle okulunun bahçesindeki bayrak törenle göndere çekilir.",
+      ua: "Щора&#769;нку на подві&#769;р’ї райо&#769;нної шко&#769;ли урочи&#769;сто підніма&#769;ють пра&#769;пор.",
+      uaPron: "şçoRANku na podVİRyi raYONnoyi ŞKOlI uroÇIsto pidniMAyut PRApor",
+      correctIndex: 0,
+      options: [
+        { en: "The flag in the neighborhood schoolyard is raised in a ceremony every morning.", pron: "dı fleg in dı NEYbırhud SKUULyaard iz reyzd in ı SErımouni EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The flag in the neighborhood schoolyard raises in a ceremony every morning.", pron: "dı fleg in dı NEYbırhud SKUULyaard REYzız in ı SErımouni EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Bayrak kendi kendini göndere çekmez; tekil özneyle 'is raised' edilgen yapısı gerekir." },
+        { en: "The flag in the neighborhood schoolyard are raised in a ceremony every morning.", pron: "dı fleg in dı NEYbırhud SKUULyaard aar reyzd in ı SErımouni EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The flag' tekil özne olduğu için 'are' yerine 'is' kullanılır." },
+        { en: "The flag in the neighborhood schoolyard was raised in a ceremony every morning.", pron: "dı fleg in dı NEYbırhud SKUULyaard vaz reyzd in ı SErımouni EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'was' yerine 'is' kullanılır." },
+        { en: "Students raise the flag in the schoolyard in a ceremony every morning.", pron: "STUUdınts reyz dı fleg in dı SKUULyaard in ı SErımouni EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'öğrenciler' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the flag) göndere çekilme eyleminden etkilendiği için 'is + V3 (raised)' edilgen yapısı kullanılır.",
+      expEN: "The singular subject 'the flag' receives the action, requiring 'is + V3 (raised)'.",
+      expUA: "Підмет в однині «the flag» зазнає дії, тому вживається «is + V3 (raised)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Sebep Sorusu (Etken - Why)",
+      tr: "Komşumuz her akşam parktan dönerken neden mahalle fırınına uğruyor?",
+      ua: "Чому&#769; наш сусі&#769;д щове&#769;чора за&#769;ходить у райо&#769;нну пека&#769;рню, коли&#769; поверта&#769;ється з па&#769;рку?",
+      uaPron: "çoMU naş suSİD şçoVEçora zaHOdıt u raYONnu peKARnyu koLI poverTAyetsya z PARku",
+      correctIndex: 0,
+      options: [
+        { en: "Why does our neighbor stop by the neighborhood bakery every evening on his way back from the park?", pron: "vay daz aur NEYbır stap bay dı NEYbırhud BEYkıri EVri İİVning on hiz vey bek fram dı park", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Why is our neighbor stop by the neighborhood bakery every evening on his way back from the park?", pron: "vay iz aur NEYbır stap bay dı NEYbırhud BEYkıri EVri İİVning on hiz vey bek fram dı park", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "Why do our neighbor stop by the neighborhood bakery every evening on his way back from the park?", pron: "vay duu aur NEYbır stap bay dı NEYbırhud BEYkıri EVri İİVning on hiz vey bek fram dı park", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'our neighbor' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "Why did our neighbor stop by the neighborhood bakery every evening on his way back from the park?", pron: "vay did aur NEYbır stap bay dı NEYbırhud BEYkıri EVri İİVning on hiz vey bek fram dı park", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every evening' geniş zaman alışkanlığı bildirir; 'did' yerine 'does' kullanılır." },
+        { en: "Why is the neighborhood bakery visited by our neighbor every evening?", pron: "vay iz dı NEYbırhud BEYkıri Vİzıtıd bay aur NEYbır EVri İİVning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (our neighbor) uğrama eylemini yaptığı için geniş zaman Etken soruda 'Why + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'our neighbor' performs the action, use 'Why + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «our neighbor», вживається «Why + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yöntem Sorusu (Edilgen - How)",
+      tr: "Havaalanı terminalinde yolcuların kayıp cüzdanları sahiplerine nasıl ulaştırılır?",
+      ua: "Як поверта&#769;ють вла&#769;сникам загу&#769;блені гаманці&#769; пасажи&#769;рів у терміна&#769;лі аеропо&#769;рту?",
+      uaPron: "yak poverTAyut VLASnıkam zaHUbleni hamanTSİ pasaJİriv u termiNAli aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "How are passengers' lost wallets returned to their owners at the airport terminal?", pron: "hau aar PEsıncırz lost VAlıts riTÖÖRND tuu deir OUnırz et dı EİRport TÖRmınıl", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "How do passengers' lost wallets returned to their owners at the airport terminal?", pron: "hau duu PEsıncırz lost VAlıts riTÖÖRND tuu deir OUnırz et dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "How are passengers' lost wallets return to their owners at the airport terminal?", pron: "hau aar PEsıncırz lost VAlıts riTÖÖRN tuu deir OUnırz et dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (returned) gelmelidir." },
+        { en: "How were passengers' lost wallets returned to their owners at the airport terminal?", pron: "hau vöör PEsıncırz lost VAlıts riTÖÖRND tuu deir OUnırz et dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl ulaştırılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "How do airport staff return lost wallets to their owners in the terminal?", pron: "hau duu EİRport stef riTÖÖRN lost VAlıts tuu deir OUnırz in dı TÖRmınıl", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'havaalanı personeli' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (lost wallets) ulaştırılma eyleminden etkilendiği için 'How + are + özne + V3 (returned)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'lost wallets' receives the action, requiring 'How + are + subject + V3 (returned)'.",
+      expUA: "Підмет у множині «lost wallets» зазнає дії, тому вживається «How + are + підмет + V3 (returned)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Dostluk (Etken)",
+      tr: "Kız kardeşim ve ben her pazar sabahı mahalle parkında bisiklete bineriz.",
+      ua: "Моя&#769; сестра&#769; і я щонеді&#769;лі вра&#769;нці ката&#769;ємося на велосипе&#769;дах у райо&#769;нному па&#769;рку.",
+      uaPron: "moYA sesTRA i ya şçoneDİli VRANtsi kaTAyemosya na velosıPEdah u raYONnomu PARku",
+      correctIndex: 0,
+      options: [
+        { en: "My sister and I ride our bikes in the neighborhood park every Sunday morning.", pron: "may SİStır end ay rayd aur bayks in dı NEYbırhud park EVri SANdey MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My sister and I are ridden our bikes in the neighborhood park every Sunday morning.", pron: "may SİStır end ay aar Rİdın aur bayks in dı NEYbırhud park EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Bisiklete binen özne biziz; 'are ridden' edilgen kalıbı yanlıştır." },
+        { en: "My sister and I rides our bikes in the neighborhood park every Sunday morning.", pron: "may SİStır end ay raydz aur bayks in dı NEYbırhud park EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My sister and I' çoğul özne (biz) olduğu için fiile -s takısı eklenmez." },
+        { en: "My sister and I rode our bikes in the neighborhood park every Sunday morning.", pron: "may SİStır end ay roud aur bayks in dı NEYbırhud park EVri SANdey MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every Sunday' geniş zaman alışkanlığı bildirir; 'rode' yerine 'ride' kullanılır." },
+        { en: "Our bikes are ridden in the neighborhood park by my sister and me every Sunday.", pron: "aur bayks aar Rİdın in dı NEYbırhud park bay may SİStır end mii EVri SANdey", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (My sister and I) sürme eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'ride' kullanılır.",
+      expEN: "Since the plural subject 'My sister and I' performs the action, use the base active verb 'ride'.",
+      expUA: "Оскільки дію виконує підмет у множині «My sister and I», вживається активне дієслово «ride»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Uzun feribot yolculuklarında yolculara taze meyve tabakları ikram edilir.",
+      ua: "Під час до&#769;вгих по&#769;їздок поро&#769;мом пасажи&#769;рам подаю&#769;ть тарі&#769;лки зі сві&#769;жими фру&#769;ктами.",
+      uaPron: "pid ças DOVhıh POyizdok poROmom pasaJIram podaYUT taRİLkı zi SVİjımı FRUKtamı",
+      correctIndex: 0,
+      options: [
+        { en: "Fresh fruit plates are served to passengers on long ferry journeys.", pron: "freş fruut pleyts aar söörvd tuu PEsıncırz on long FEri CÖÖRniiz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Fresh fruit plates serve to passengers on long ferry journeys.", pron: "freş fruut pleyts söörv tuu PEsıncırz on long FEri CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Meyve tabakları kendi kendini ikram etmez; çoğul özneyle 'are served' edilgen yapısı gerekir." },
+        { en: "Fresh fruit plates is served to passengers on long ferry journeys.", pron: "freş fruut pleyts iz söörvd tuu PEsıncırz on long FEri CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Fresh fruit plates' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Fresh fruit plates were served to passengers on long ferry journeys.", pron: "freş fruut pleyts vöör söörvd tuu PEsıncırz on long FEri CÖÖRniiz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel hizmet (ikram edilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Ferry staff serve fresh fruit plates to passengers on long journeys.", pron: "FEri stef söörv freş fruut pleyts tuu PEsıncırz on long CÖÖRniiz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'feribot personeli' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (fresh fruit plates) ikram edilme eyleminden etkilendiği için 'are + V3 (served)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'fresh fruit plates' receives the action, requiring 'are + V3 (served)'.",
+      expUA: "Підмет у множині «fresh fruit plates» зазнає дії, тому вживається «are + V3 (served)»."
+    },
+// ==================== A1 PAKET 7 (35 SORU) ====================
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Sabah feribotuna yetişmek isteyen yolcular arabalarını limanda nereye park ediyor?",
+      ua: "Де пасажи&#769;ри, які&#769; хо&#769;чуть всти&#769;гнути на ра&#769;нковий поро&#769;м, парку&#769;ють свої&#769; маши&#769;ни в порту&#769;?",
+      uaPron: "de pasaJIrı yaKİ HOçut VSTIHnutı na RANkovıy poROM parKUyut svoYİ maŞInı v porTU",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers who want to catch the morning ferry park their cars at the port?", pron: "veer duu PEsıncırz huu vant tuu keç dı MORning FEri park deir kaarz et dı port", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers who want to catch the morning ferry park their cars at the port?", pron: "veer aar PEsıncırz huu vant tuu keç dı MORning FEri park deir kaarz et dı port", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers who want to catch the morning ferry park their cars at the port?", pron: "veer daz PEsıncırz huu vant tuu keç dı MORning FEri park deir kaarz et dı port", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers who want to catch the morning ferry park their cars at the port?", pron: "veer did PEsıncırz huu vant tuu keç dı MORning FEri park deir kaarz et dı port", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nereye park ediyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where are cars parked by passengers who want to catch the morning ferry?", pron: "veer aar kaarz parkt bay PEsıncırz huu vant tuu keç dı MORning FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) park etme eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah mahalledeki yürüyüş yolları temizlik ekipleri tarafından süpürülür.",
+      ua: "Щора&#769;нку пішохі&#769;дні дорі&#769;жки в райо&#769;ні підміта&#769;ють прибира&#769;льники.",
+      uaPron: "şçoRANku pişoHİDni doRİJkı v raYOni pidmiTAyut prıbıRALnıkı",
+      correctIndex: 0,
+      options: [
+        { en: "The walking paths in the neighborhood are swept by cleaning crews every morning.", pron: "dı VOOking pethz in dı NEYbırhud aar svept bay KLİİning kruuz EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The walking paths in the neighborhood sweep by cleaning crews every morning.", pron: "dı VOOking pethz in dı NEYbırhud sviip bay KLİİning kruuz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yürüyüş yolları kendi kendini süpürmez; çoğul özneyle 'are swept' edilgen yapısı gerekir." },
+        { en: "The walking paths in the neighborhood is swept by cleaning crews every morning.", pron: "dı VOOking pethz in dı NEYbırhud iz svept bay KLİİning kruuz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The walking paths' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The walking paths in the neighborhood were swept by cleaning crews every morning.", pron: "dı VOOking pethz in dı NEYbırhud vöör svept bay KLİİning kruuz EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Cleaning crews sweep the walking paths in the neighborhood every morning.", pron: "KLİİning kruuz sviip dı VOOking pethz in dı NEYbırhud EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'temizlik ekipleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the walking paths) süpürülme eyleminden etkilendiği için 'are + V3 (swept) + by' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the walking paths' receives the action, requiring 'are + V3 (swept) + by'.",
+      expUA: "Підмет у множині «the walking paths» зазнає дії, тому вживається «are + V3 (swept) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Kardeşin antrenmandan önce spor çantasının içine ne yerleştiriyor?",
+      ua: "Що кладе&#769; твій брат у спорти&#769;вну су&#769;мку пе&#769;ред тренува&#769;нням?",
+      uaPron: "şço klaDE tviy brat u sporTIVnu SUMku PEred trenuVANnyam",
+      correctIndex: 0,
+      options: [
+        { en: "What does your brother pack inside his gym bag before training?", pron: "vat daz yoor BRADır pek inSAYD hiz cim beg biFOR TREYning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What is your brother pack inside his gym bag before training?", pron: "vat iz yoor BRADır pek inSAYD hiz cim beg biFOR TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "What do your brother pack inside his gym bag before training?", pron: "vat duu yoor BRADır pek inSAYD hiz cim beg biFOR TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your brother' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "What did your brother pack inside his gym bag before training?", pron: "vat did yoor BRADır pek inSAYD hiz cim beg biFOR TREYning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne yerleştiriyor) sorulduğu için 'did' yerine 'does' kullanılır." },
+        { en: "What is packed inside the gym bag by your brother before training?", pron: "vat iz pekt inSAYD dı cim beg bay yoor BRADır biFOR TREYning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (your brother) yerleştirme eylemini yaptığı için geniş zaman Etken soruda 'What + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'your brother' performs the action, use 'What + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «your brother», вживається «What + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Havaalanı otobüs duraklarındaki bilet makineleri her sabah saat kaçta açılır?",
+      ua: "О ко&#769;трій годи&#769;ні вра&#769;нці вмика&#769;ють квитко&#769;ві автома&#769;ти на авто&#769;бусних зупи&#769;нках аеропо&#769;рту?",
+      uaPron: "o KOtriy hoDIni VRANtsi vmıKAyut kvıtKOvi avtoMAtı na avTObusnıh zuPINkah aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "What time are the ticket machines at the airport bus stops turned on every morning?", pron: "vat taym aar dı Tİkıt mıŞİİNZ et dı EİRport bas staps törnd on EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What time do the ticket machines at the airport bus stops turned on every morning?", pron: "vat taym duu dı Tİkıt mıŞİİNZ et dı EİRport bas staps törnd on EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "What time are the ticket machines at the airport bus stops turn on every morning?", pron: "vat taym aar dı Tİkıt mıŞİİNZ et dı EİRport bas staps törn on EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (turned on) gelmelidir." },
+        { en: "What time were the ticket machines at the airport bus stops turned on every morning?", pron: "vat taym vöör dı Tİkıt mıŞİİNZ et dı EİRport bas staps törnd on EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "What time do airport staff turn on the ticket machines at the bus stops?", pron: "vat taym duu EİRport stef törn on dı Tİkıt mıŞİİNZ et dı bas staps", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'havaalanı personeli' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the ticket machines) açılma eyleminden etkilendiği için 'What time + are + özne + V3 (turned on)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'ticket machines' receives the action, requiring 'What time + are + subject + V3 (turned on)'.",
+      expUA: "Підмет у множині «ticket machines» зазнає дії, тому вживається «What time + are + підмет + V3 (turned on)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Taksi ve Günlük Nezaket (Etken)",
+      tr: "Güler yüzlü taksi şoförü yaşlı kadının bavulunu kapısına kadar taşır.",
+      ua: "Приві&#769;тний воді&#769;й таксі&#769; несе&#769; валі&#769;зу лі&#769;тньої жі&#769;нки пря&#769;мо до її&#769; двере&#769;й.",
+      uaPron: "prıVİTniy voDİY takSİ neSE vaLİzu LİTnyoyi JİNkı PRYAmo do yiYİ dveREY",
+      correctIndex: 0,
+      options: [
+        { en: "The cheerful taxi driver carries the elderly woman's suitcase right up to her door.", pron: "dı ÇİİRfıl TEKsi DRAYvır KErİİZ dı ELdırli VUmınz SUUTkeys rayt ap tuu hör door", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The cheerful taxi driver is carried the elderly woman's suitcase right up to her door.", pron: "dı ÇİİRfıl TEKsi DRAYvır iz KErİd dı ELdırli VUmınz SUUTkeys rayt ap tuu hör door", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför bavulu taşıyan (etken) kişidir; 'is carried' anlamı bozar." },
+        { en: "The cheerful taxi driver carry the elderly woman's suitcase right up to her door.", pron: "dı ÇİİRfıl TEKsi DRAYvır KEri dı ELdırli VUmınz SUUTkeys rayt ap tuu hör door", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -ies takısı (carries) eklenir." },
+        { en: "The cheerful taxi driver carried the elderly woman's suitcase right up to her door.", pron: "dı ÇİİRfıl TEKsi DRAYvır KErİd dı ELdırli VUmınz SUUTkeys rayt ap tuu hör door", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (taşır) anlatıldığı için 'carried' yerine 'carries' kullanılır." },
+        { en: "The elderly woman's suitcase is carried to her door by the cheerful taxi driver.", pron: "dı ELdırli VUmınz SUUTkeys iz KErİd tuu hör door bay dı ÇİİRfıl TEKsi DRAYvır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'bavul' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the cheerful taxi driver) taşıma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'carries' kullanılır.",
+      expEN: "Since the singular subject 'the cheerful taxi driver' performs the action, use the active verb 'carries'.",
+      expUA: "Оскільки дію виконує підмет в однині «the cheerful taxi driver», вживається активне дієслово «carries»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Tren garındaki bekleme salonu pencereleri temiz hava için her sabah neden açılır?",
+      ua: "Чому&#769; щора&#769;нку відчиня&#769;ють ві&#769;кна в за&#769;лі очі&#769;кування вокза&#769;лу для сві&#769;жого пові&#769;тря?",
+      uaPron: "çoMU şçoRANku vidçıNYAyut VİKna v ZAli oÇİkuvannya vokZAlu dlya SVİjoho poVİTrya",
+      correctIndex: 0,
+      options: [
+        { en: "Why are the waiting room windows at the train station opened every morning for fresh air?", pron: "vay aar dı VEYting ruum VİNdouz et dı treyn STEYşın OUpınd EVri MORning for freş eir", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do the waiting room windows at the train station opened every morning for fresh air?", pron: "vay duu dı VEYting ruum VİNdouz et dı treyn STEYşın OUpınd EVri MORning for freş eir", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are the waiting room windows at the train station open every morning for fresh air?", pron: "vay aar dı VEYting ruum VİNdouz et dı treyn STEYşın OUpın EVri MORning for freş eir", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem bildiren edilgen soruda 'are' sonrasında fiilin 3. hâli (opened) gelmelidir." },
+        { en: "Why were the waiting room windows at the train station opened every morning for fresh air?", pron: "vay vöör dı VEYting ruum VİNdouz et dı treyn STEYşın OUpınd EVri MORning for freş eir", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "Why do station cleaners open the waiting room windows every morning for fresh air?", pron: "vay duu STEYşın KLİİnırz OUpın dı VEYting ruum VİNdouz EVri MORning for freş eir", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'istasyon temizlikçileri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the waiting room windows) açılma eyleminden etkilendiği için 'Why + are + özne + V3 (opened)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'waiting room windows' receives the action, requiring 'Why + are + subject + V3 (opened)'.",
+      expUA: "Підмет у множині «waiting room windows» зазнає дії, тому вживається «Why + are + підмет + V3 (opened)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Mahalledeki spor parkında sabahları yaşlı komşulara yürüyüş egzersizlerini kim öğretiyor?",
+      ua: "Хто навча&#769;є лі&#769;тніх сусі&#769;дів впра&#769;вам для ходьби&#769; в райо&#769;нному спорти&#769;вному па&#769;рку вра&#769;нці?",
+      uaPron: "hto navÇAye LİTnih suSİdiv VPRAvam dlya hodBI v raYONnomu sporTIVnomu PARku VRANtsi",
+      correctIndex: 0,
+      options: [
+        { en: "Who teaches walking exercises to elderly neighbors in the neighborhood sports park in the morning?", pron: "huu Tİİçız VOOking EKşırsayzız tuu ELdırli NEYbırz in dı NEYbırhud sports park in dı MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is teach walking exercises to elderly neighbors in the neighborhood sports park in the morning?", pron: "huu iz tiiç VOOking EKşırsayzız tuu ELdırli NEYbırz in dı NEYbırhud sports park in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who teach walking exercises to elderly neighbors in the neighborhood sports park in the morning?", pron: "huu tiiç VOOking EKşırsayzız tuu ELdırli NEYbırz in dı NEYbırhud sports park in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -es takısı (teaches) eklenir." },
+        { en: "Who taught walking exercises to elderly neighbors in the neighborhood sports park in the morning?", pron: "huu toot VOOking EKşırsayzız tuu ELdırli NEYbırz in dı NEYbırhud sports park in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim öğretiyor) sorulduğu için 'taught' yerine 'teaches' kullanılır." },
+        { en: "Who are elderly neighbors taught walking exercises by in the park?", pron: "huu aar ELdırli NEYbırz toot VOOking EKşırsayzız bay in dı park", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'teaches' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'teaches'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «teaches»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Uzun uçuşlarda çocuk yolculara boyama kalemleri ve resimli kitaplar verilir.",
+      ua: "На до&#769;вгих ре&#769;йсах ді&#769;тям-пасажи&#769;рам даю&#769;ть кольоро&#769;ві олівці&#769; та книжки&#769; з малю&#769;нками.",
+      uaPron: "na DOVhıh REYsah Dİtyam-pasaJIram daYUT kolyoROvi olivTSİ ta knıJKI z maLYUNkamı",
+      correctIndex: 0,
+      options: [
+        { en: "Colored pencils and picture books are given to child passengers on long flights.", pron: "KAlırd PENsılz end PİKçır buks aar Gİvın tuu çayld PEsıncırz on long flayts", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Colored pencils and picture books give to child passengers on long flights.", pron: "KAlırd PENsılz end PİKçır buks giv tuu çayld PEsıncırz on long flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kalemler ve kitaplar kendi kendini vermez; çoğul özneyle 'are given' edilgen yapısı gerekir." },
+        { en: "Colored pencils and picture books is given to child passengers on long flights.", pron: "KAlırd PENsılz end PİKçır buks iz Gİvın tuu çayld PEsıncırz on long flayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Colored pencils and picture books' çoğul özne olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Colored pencils and picture books were given to child passengers on long flights.", pron: "KAlırd PENsılz end PİKçır buks vöör Gİvın tuu çayld PEsıncırz on long flayts", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uçuş hizmeti (verilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Flight attendants give colored pencils and picture books to child passengers.", pron: "flayt ıTENdınts giv KAlırd PENsılz end PİKçır buks tuu çayld PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'kabin görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (colored pencils and picture books) verilme eyleminden etkilendiği için 'are + V3 (given)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'colored pencils and picture books' receives the action, requiring 'are + V3 (given)'.",
+      expUA: "Підмет у множині «colored pencils and picture books» зазнає дії, тому вживається «are + V3 (given)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Yolcular sabah erken saatte limandan adadaki otele feribotla nasıl ulaşıyor?",
+      ua: "Як пасажи&#769;ри добира&#769;ються поро&#769;мом із по&#769;рту до готе&#769;лю на о&#769;строві ра&#769;но-вра&#769;нці?",
+      uaPron: "yak pasaJIrı dobıRAyutsya poROmom iz PORtu do hoTElyu na OStrovi RAno-VRANtsi",
+      correctIndex: 0,
+      options: [
+        { en: "How do passengers reach the island hotel from the port by ferry early in the morning?", pron: "hau duu PEsıncırz riiç dı AYlınd houTEL fram dı port bay FEri ÖÖRli in dı MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are passengers reach the island hotel from the port by ferry early in the morning?", pron: "hau aar PEsıncırz riiç dı AYlınd houTEL fram dı port bay FEri ÖÖRli in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does passengers reach the island hotel from the port by ferry early in the morning?", pron: "hau daz PEsıncırz riiç dı AYlınd houTEL fram dı port bay FEri ÖÖRli in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did passengers reach the island hotel from the port by ferry early in the morning?", pron: "hau did PEsıncırz riiç dı AYlınd houTEL fram dı port bay FEri ÖÖRli in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl ulaşıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How is the island hotel reached by passengers from the port by ferry?", pron: "hau iz dı AYlınd houTEL riiçt bay PEsıncırz fram dı port bay FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) ulaşma eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların rahatlığı için gece otobüslerinde hangi koltuklar daha fazla yatırılır?",
+      ua: "Які&#769; сиді&#769;ння в нічни&#769;х авто&#769;бусах відкида&#769;ються бі&#769;льше для ко&#769;мфорту пасажи&#769;рів?",
+      uaPron: "yaKİ sıDİNnya v niçNIH avTObusah vidkıDAyutsya BİLşe dlya komFORtu pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which seats on night buses are reclined further for the comfort of passengers?", pron: "viç siits on nayt BAsız aar riKLAYND FÖRdIr for dı KAMfırt av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which seats on night buses do reclined further for the comfort of passengers?", pron: "viç siits on nayt BAsız duu riKLAYND FÖRdIr for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which seats on night buses are recline further for the comfort of passengers?", pron: "viç siits on nayt BAsız aar riKLAYN FÖRdIr for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (reclined) gelmelidir." },
+        { en: "Which seats on night buses were reclined further for the comfort of passengers?", pron: "viç siits on nayt BAsız vöör riKLAYND FÖRdIr for dı KAMfırt av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (yatırılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which seats do passengers recline further on night buses for comfort?", pron: "viç siits duu PEsıncırz riKLAYN FÖRdIr on nayt BAsız for KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'yolcular' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which seats) yatırılma eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (reclined)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which seats' receives the action, requiring 'Which + plural noun + are + V3 (reclined)'.",
+      expUA: "Підмет у множині «which seats» зазнає дії, тому вживається «Which + іменник + are + V3 (reclined)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Günlük Yaşam (Etken)",
+      tr: "Annem her akşam işten dönünce mutfakta bizim için taze meyve suyu sıkar.",
+      ua: "Моя&#769; ма&#769;ма щове&#769;чора, поверта&#769;ючись із робо&#769;ти, вича&#769;влює для нас сві&#769;жий сік на ку&#769;хні.",
+      uaPron: "moYA MAma şçoVEçora poverTAyuçıs iz roBOtı vıÇAVlyuye dlya nas SVİjıy sik na KUHni",
+      correctIndex: 0,
+      options: [
+        { en: "My mother squeezes fresh juice for us in the kitchen every evening after returning from work.", pron: "may MADır SKVİİzız freş cuus for as in dı Kİçın EVri İİVning EFtır riTÖRning fram vörk", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My mother is squeezed fresh juice for us in the kitchen every evening after returning from work.", pron: "may MADır iz skviizd freş cuus for as in dı Kİçın EVri İİVning EFtır riTÖRning fram vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Annem meyve suyunu sıkan (etken) kişidir; 'is squeezed' anlamı bozar." },
+        { en: "My mother squeeze fresh juice for us in the kitchen every evening after returning from work.", pron: "may MADır skviiz freş cuus for as in dı Kİçın EVri İİVning EFtır riTÖRning fram vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my mother) için fiile -s takısı (squeezes) eklenir." },
+        { en: "My mother squeezed fresh juice for us in the kitchen every evening after returning from work.", pron: "may MADır skviizd freş cuus for as in dı Kİçın EVri İİVning EFtır riTÖRning fram vörk", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every evening' geniş zaman alışkanlığı bildirir; 'squeezed' yerine 'squeezes' kullanılır." },
+        { en: "Fresh juice is squeezed for us by my mother in the kitchen every evening.", pron: "freş cuus iz skviizd for as bay may MADır in dı Kİçın EVri İİVning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'taze meyve suyu' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my mother) sıkma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'squeezes' kullanılır.",
+      expEN: "Since the singular subject 'my mother' performs the action, use the active verb 'squeezes'.",
+      expUA: "Оскільки дію виконує підмет в однині «my mother», вживається активне дієслово «squeezes»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı terminalinde yolcuların valizleri güvenli taşıma bantlarına konur.",
+      ua: "У терміна&#769;лі аеропо&#769;рту валі&#769;зи пасажи&#769;рів кладу&#769;ть на безпе&#769;чні бага&#769;жні стрі&#769;чки.",
+      uaPron: "u termiNAli aeroPORTu vaLİzı pasaJİriv klaDUT na bezPEÇni baHAJni STRİÇkı",
+      correctIndex: 0,
+      options: [
+        { en: "Passengers' suitcases are placed on safe conveyor belts in the airport terminal.", pron: "PEsıncırz SUUTkeysız aar pleyst on seyf kınVEYır belts in dı EİRport TÖRmınıl", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Passengers' suitcases place on safe conveyor belts in the airport terminal.", pron: "PEsıncırz SUUTkeysız pleys on seyf kınVEYır belts in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Valizler kendi kendini koymaz; çoğul özneyle 'are placed' edilgen yapısı gerekir." },
+        { en: "Passengers' suitcases is placed on safe conveyor belts in the airport terminal.", pron: "PEsıncırz SUUTkeysız iz pleyst on seyf kınVEYır belts in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Passengers' suitcases' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Passengers' suitcases were placed on safe conveyor belts in the airport terminal.", pron: "PEsıncırz SUUTkeysız vöör pleyst on seyf kınVEYır belts in dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (konur) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Airport workers place passengers' suitcases on conveyor belts in the terminal.", pron: "EİRport VÖRkırz pleys PEsıncırz SUUTkeysız on kınVEYır belts in dı TÖRmınıl", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'havaalanı çalışanları' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (passengers' suitcases) konulma eyleminden etkilendiği için 'are + V3 (placed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'passengers' suitcases' receives the action, requiring 'are + V3 (placed)'.",
+      expUA: "Підмет у множині «passengers' suitcases» зазнає дії, тому вживається «are + V3 (placed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Yolcular tren istasyonundan çıktıktan sonra şehir otobüsüne nereden biniyor?",
+      ua: "Де пасажи&#769;ри сіда&#769;ють на міськи&#769;й авто&#769;бус пі&#769;сля ви&#769;ходу із залізни&#769;чної ста&#769;нції?",
+      uaPron: "de pasaJIrı siDAyut na misKIY avTObus PİSlya VIhodu iz zalizNIÇnoyi STANtsiyi",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers board the city bus after leaving the train station?", pron: "veer duu PEsıncırz boord dı Sİti bas EFtır Lİİving dı treyn STEYşın", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers board the city bus after leaving the train station?", pron: "veer aar PEsıncırz boord dı Sİti bas EFtır Lİİving dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers board the city bus after leaving the train station?", pron: "veer daz PEsıncırz boord dı Sİti bas EFtır Lİİving dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers board the city bus after leaving the train station?", pron: "veer did PEsıncırz boord dı Sİti bas EFtır Lİİving dı treyn STEYşın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nereden biniyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where is the city bus boarded by passengers after leaving the station?", pron: "veer iz dı Sİti bas BORdıd bay PEsıncırz EFtır Lİİving dı STEYşın", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) binme eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Nesne Sorusu (Edilgen - What)",
+      tr: "Sabah feribotunda deniz havası alan yolculara güvertede ne ikram edilir?",
+      ua: "Чим пригоща&#769;ють пасажи&#769;рів на па&#769;лубі ра&#769;нкового поро&#769;ма на сві&#769;жому морсько&#769;му пові&#769;трі?",
+      uaPron: "çım prıhoşÇAyut pasaJİriv na PAlubi RANkovoho poROma na SVİjomu morsKOmu poVİTri",
+      correctIndex: 0,
+      options: [
+        { en: "What is served on the deck to passengers enjoying the sea air on the morning ferry?", pron: "vat iz söörvd on dı dek tuu PEsıncırz inCOYing dı sii eir on dı MORning FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What does served on the deck to passengers enjoying the sea air on the morning ferry?", pron: "vat daz söörvd on dı dek tuu PEsıncırz inCOYing dı sii eir on dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'does' değil 'is' yardımcı fiili kullanılır." },
+        { en: "What is serve on the deck to passengers enjoying the sea air on the morning ferry?", pron: "vat iz söörv on dı dek tuu PEsıncırz inCOYing dı sii eir on dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'is' sonrasında fiilin 3. hâli (served) gelmelidir." },
+        { en: "What was served on the deck to passengers enjoying the sea air on the morning ferry?", pron: "vat vaz söörvd on dı dek tuu PEsıncırz inCOYing dı sii eir on dı MORning FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne ikram edilir) sorulduğu için 'was' yerine 'is' gerekir." },
+        { en: "What do ferry staff serve on the deck to passengers in the morning?", pron: "vat duu FEri stef söörv on dı dek tuu PEsıncırz in dı MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'feribot personeli' eklenmiştir." }
+      ],
+      expTR: "Özneyi soran edilgen 'What' sorularında tekil yapıyla 'What + is + V3 (served)' kullanılır.",
+      expEN: "In passive 'What' questions, use the singular passive 'What + is + V3 (served)'.",
+      expUA: "У пасивних питаннях зі словом «What» використовується форма однини «What + is + V3 (served)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Sağlıklı Yaşam (Etken)",
+      tr: "Komşumuz ve ben her sabah yürüyüşten önce parktaki barfiks demirinde egzersiz yaparız.",
+      ua: "Наш сусі&#769;д і я щора&#769;нку ро&#769;бимо впра&#769;ви на ту&#769;рніку в па&#769;рку пе&#769;ред прогу&#769;лянкою.",
+      uaPron: "naş suSİD i ya şçoRANku RObımo VPRAvı na TURniku v PARku PEred proHUlyankoyu",
+      correctIndex: 0,
+      options: [
+        { en: "Our neighbor and I exercise on the pull-up bar in the park every morning before our walk.", pron: "aur NEYbır end ay EKşırsayz on dı PUL ap baar in dı park EVri MORning biFOR aur vook", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our neighbor and I are exercised on the pull-up bar in the park every morning before our walk.", pron: "aur NEYbır end ay aar EKşırsayzd on dı PUL ap baar in dı park EVri MORning biFOR aur vook", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Egzersiz yapan özne biziz; 'are exercised' edilgen kalıbı yanlıştır." },
+        { en: "Our neighbor and I exercises on the pull-up bar in the park every morning before our walk.", pron: "aur NEYbır end ay EKşırsayzız on dı PUL ap baar in dı park EVri MORning biFOR aur vook", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our neighbor and I' çoğul özne (biz) olduğu için fiile -s takısı eklenmez." },
+        { en: "Our neighbor and I exercised on the pull-up bar in the park every morning before our walk.", pron: "aur NEYbır end ay EKşırsayzd on dı PUL ap baar in dı park EVri MORning biFOR aur vook", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'exercised' yerine 'exercise' kullanılır." },
+        { en: "Pull-up exercises are done in the park by our neighbor and me every morning.", pron: "PUL ap EKşırsayzız aar dan in dı park bay aur NEYbır end mii EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (Our neighbor and I) egzersiz yapma eylemini doğrudan gerçekleştirdiği için geniş zamanda yalın Etken fiil 'exercise' kullanılır.",
+      expEN: "Since the plural subject 'Our neighbor and I' performs the action, use the base active verb 'exercise'.",
+      expUA: "Оскільки дію виконує підмет у множині «Our neighbor and I», вживається активне дієслово «exercise»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için tüm şehir otobüslerinin aynaları her sabah kontrol edilir.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів дзеркала&#769; всіх міськи&#769;х авто&#769;бусів перевіря&#769;ють щора&#769;нку.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv dzerkaLA vsih misKIH avTObusiv pereviRYAyut şçoRANku",
+      correctIndex: 0,
+      options: [
+        { en: "The mirrors of all city buses are checked every morning for passenger safety.", pron: "dı MİRırz av ool Sİti BAsız aar çekt EVri MORning for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The mirrors of all city buses check every morning for passenger safety.", pron: "dı MİRırz av ool Sİti BAsız çek EVri MORning for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Aynalar kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "The mirrors of all city buses is checked every morning for passenger safety.", pron: "dı MİRırz av ool Sİti BAsız iz çekt EVri MORning for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The mirrors' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The mirrors of all city buses were checked every morning for passenger safety.", pron: "dı MİRırz av ool Sİti BAsız vöör çekt EVri MORning for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Bus drivers check the mirrors of all city buses every morning for safety.", pron: "bas DRAYvırz çek dı MİRırz av ool Sİti BAsız EVri MORning for SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'otobüs şoförleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the mirrors) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the mirrors' receives the action, requiring 'are + V3 (checked)'.",
+      expUA: "Підмет у множині «the mirrors» зазнає дії, тому вживається «are + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Havaalanı terminalinde yaşlı yolculara anonsları tercüme etmede kim yardım ediyor?",
+      ua: "Хто допомага&#769;є лі&#769;тнім пасажи&#769;рам переклада&#769;ти оголо&#769;шення в терміна&#769;лі аеропо&#769;рту?",
+      uaPron: "hto dopomaHAye LİTnim pasaJIram pereklaDAtı ohoLOşennya v termiNAli aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "Who helps elderly passengers translate announcements in the airport terminal?", pron: "huu helps ELdırli PEsıncırz TRENZleyt ıNAUNSmınts in dı EİRport TÖRmınıl", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is help elderly passengers translate announcements in the airport terminal?", pron: "huu iz help ELdırli PEsıncırz TRENZleyt ıNAUNSmınts in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who help elderly passengers translate announcements in the airport terminal?", pron: "huu help ELdırli PEsıncırz TRENZleyt ıNAUNSmınts in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (helps) eklenir." },
+        { en: "Who helped elderly passengers translate announcements in the airport terminal?", pron: "huu helpt ELdırli PEsıncırz TRENZleyt ıNAUNSmınts in dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim yardım ediyor) sorulduğu için 'helped' yerine 'helps' kullanılır." },
+        { en: "Who are elderly passengers helped by to translate announcements at the airport?", pron: "huu aar ELdırli PEsıncırz helpt bay tuu TRENZleyt ıNAUNSmınts et dı EİRport", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'helps' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'helps'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «helps»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Mahalledeki tren geçidi bariyerleri tren yaklaşmadan ne zaman indirilir?",
+      ua: "Коли&#769; опуска&#769;ють шлагба&#769;уми на залізни&#769;чному переї&#769;зді в райо&#769;ні пе&#769;ред набли&#769;женням по&#769;тяга?",
+      uaPron: "koLI opusKAyut şlahBAumı na zalizNIÇnomu pereYİZdi v raYOni PEred nabLIjennyam POtyaha",
+      correctIndex: 0,
+      options: [
+        { en: "When are the railroad crossing gates in the neighborhood lowered before a train approaches?", pron: "ven aar dı REYLroud KROsing geyts in dı NEYbırhud LOUırd biFOR ı treyn ıPROUçız", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "When do the railroad crossing gates in the neighborhood lowered before a train approaches?", pron: "ven duu dı REYLroud KROsing geyts in dı NEYbırhud LOUırd biFOR ı treyn ıPROUçız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "When are the railroad crossing gates in the neighborhood lower before a train approaches?", pron: "ven aar dı REYLroud KROsing geyts in dı NEYbırhud LOUır biFOR ı treyn ıPROUçız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (lowered) gelmelidir." },
+        { en: "When were the railroad crossing gates in the neighborhood lowered before a train approaches?", pron: "ven vöör dı REYLroud KROsing geyts in dı NEYbırhud LOUırd biFOR ı treyn ıPROUçız", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (approaches) olduğu için 'were' yerine 'are' gerekir." },
+        { en: "When does the system lower the railroad crossing gates before a train approaches?", pron: "ven daz dı SİStım LOUır dı REYLroud KROsing geyts biFOR ı treyn ıPROUçız", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'sistem' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the railroad crossing gates) indirilme eyleminden etkilendiği için 'When + are + özne + V3 (lowered)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'railroad crossing gates' receives the action, requiring 'When + are + subject + V3 (lowered)'.",
+      expUA: "Підмет у множині «railroad crossing gates» зазнає дії, тому вживається «When + are + підмет + V3 (lowered)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Dostluk ve Paylaşım (Etken)",
+      tr: "İyi arkadaşım her hafta sonu bana ev yapımı sıcak kurabiyeler getirir.",
+      ua: "Мій до&#769;брий друг щовихідни&#769;х прино&#769;сить мені&#769; те&#769;пле дома&#769;шнє пе&#769;чиво.",
+      uaPron: "miy DObrıy druh şçovıhidNIH prıNOsıt meNİ TEple doMAŞnye PEçıvo",
+      correctIndex: 0,
+      options: [
+        { en: "My good friend brings me warm homemade cookies every weekend.", pron: "may gud frend bringz mii vorm HOUMmeyd KUkiiz EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My good friend is brought me warm homemade cookies every weekend.", pron: "may gud frend iz broot mii vorm HOUMmeyd KUkiiz EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Arkadaşım kurabiye getiren (etken) kişidir; 'is brought' anlamı bozar." },
+        { en: "My good friend bring me warm homemade cookies every weekend.", pron: "may gud frend bring mii vorm HOUMmeyd KUkiiz EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my good friend) için fiile -s takısı (brings) eklenir." },
+        { en: "My good friend brought me warm homemade cookies every weekend.", pron: "may gud frend broot mii vorm HOUMmeyd KUkiiz EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'brought' yerine 'brings' kullanılır." },
+        { en: "Warm homemade cookies are brought to me by my good friend every weekend.", pron: "vorm HOUMmeyd KUkiiz aar broot tuu mii bay may gud frend EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'ev yapımı sıcak kurabiyeler' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my good friend) getirme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'brings' kullanılır.",
+      expEN: "Since the singular subject 'my good friend' performs the action, use the active verb 'brings'.",
+      expUA: "Оскільки дію виконує підмет в однині «my good friend», вживається активне дієслово «brings»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahat seyahat etmesi için feribot koltukları her gün havalandırılır.",
+      ua: "Для комфортно&#769;ї по&#769;дорожі пасажи&#769;рів сиді&#769;ння на поро&#769;мі прові&#769;трюють щодня&#769;.",
+      uaPron: "dlya komFORTnoyi POdoroji pasaJİriv sıDİNnya na poROmi proVİTryuyut şçoDNYA",
+      correctIndex: 0,
+      options: [
+        { en: "Ferry seats are aired out every day so passengers can travel comfortably.", pron: "FEri siits aar eird aut EVri dey sou PEsıncırz ken TREvıl KAMfırtıbli", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Ferry seats air out every day so passengers can travel comfortably.", pron: "FEri siits eir aut EVri dey sou PEsıncırz ken TREvıl KAMfırtıbli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Koltuklar kendi kendini havalandırmaz; çoğul özneyle 'are aired out' edilgen yapısı gerekir." },
+        { en: "Ferry seats is aired out every day so passengers can travel comfortably.", pron: "FEri siits iz eird aut EVri dey sou PEsıncırz ken TREvıl KAMfırtıbli", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Ferry seats' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Ferry seats were aired out every day so passengers can travel comfortably.", pron: "FEri siits vöör eird aut EVri dey sou PEsıncırz ken TREvıl KAMfırtıbli", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every day' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Crew members air out the ferry seats every day for passenger comfort.", pron: "kruu MEMbırz eir aut dı FEri siits EVri dey for PEsıncır KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'mürettebat' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (ferry seats) havalandırılma eyleminden etkilendiği için 'are + V3 (aired out)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'ferry seats' receives the action, requiring 'are + V3 (aired out)'.",
+      expUA: "Підмет у множині «ferry seats» зазнає дії, тому вживається «are + V3 (aired out)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Seçim Sorusu (Etken - Which)",
+      tr: "Yolcular hafta sonu dağ köyüne gitmek için sabahları hangi otobüsü seçiyor?",
+      ua: "Яки&#769;й авто&#769;бус обира&#769;ють пасажи&#769;ри вра&#769;нці, щоб пої&#769;хати в гірське&#769; село&#769; на вихідни&#769;х?",
+      uaPron: "yaKIY avTObus obıRAyut pasaJIrı VRANtsi şçob poYİhatı v hirsKE seLO na vıhidNIH",
+      correctIndex: 0,
+      options: [
+        { en: "Which bus do passengers choose in the morning to go to the mountain village on weekends?", pron: "viç bas duu PEsıncırz çuuz in dı MORning tuu gou tuu dı MAUNtın Vİlıc on VİİKendz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Which bus are passengers choose in the morning to go to the mountain village on weekends?", pron: "viç bas aar PEsıncırz çuuz in dı MORning tuu gou tuu dı MAUNtın Vİlıc on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Which bus does passengers choose in the morning to go to the mountain village on weekends?", pron: "viç bas daz PEsıncırz çuuz in dı MORning tuu gou tuu dı MAUNtın Vİlıc on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Which bus did passengers choose in the morning to go to the mountain village on weekends?", pron: "viç bas did PEsıncırz çuuz in dı MORning tuu gou tuu dı MAUNtın Vİlıc on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'on weekends' geniş zaman alışkanlığı bildirir; 'did' yerine 'do' kullanılır." },
+        { en: "Which bus is chosen by passengers in the morning to visit the mountain village?", pron: "viç bas iz ÇOUzın bay PEsıncırz in dı MORning tuu Vİzıt dı MAUNtın Vİlıc", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) seçme eylemini yaptığı için geniş zaman Etken soruda 'Which + isim + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Which + noun + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Which + іменник + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Havaalanındaki hızlı tren biletleri yaşlı yolculara neden indirimli satılır?",
+      ua: "Чому&#769; квитки&#769; на швидкісни&#769;й по&#769;тяг в аеропорту&#769; продаю&#769;ть лі&#769;тнім пасажи&#769;рам зі зни&#769;жкою?",
+      uaPron: "çoMU kvıtKI na şvıdkisNIY POtyah v aeroporTU prodaYUT LİTnim pasaJIram zi ZNIJkoyu",
+      correctIndex: 0,
+      options: [
+        { en: "Why are express train tickets at the airport sold at a discount to elderly passengers?", pron: "vay aar ikSPRES treyn Tİkıts et dı EİRport sould et ı Dİskaunt tuu ELdırli PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do express train tickets at the airport sold at a discount to elderly passengers?", pron: "vay duu ikSPRES treyn Tİkıts et dı EİRport sould et ı Dİskaunt tuu ELdırli PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are express train tickets at the airport sell at a discount to elderly passengers?", pron: "vay aar ikSPRES treyn Tİkıts et dı EİRport sel et ı Dİskaunt tuu ELdırli PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (sold) gelmelidir." },
+        { en: "Why were express train tickets at the airport sold at a discount to elderly passengers?", pron: "vay vöör ikSPRES treyn Tİkıts et dı EİRport sould et ı Dİskaunt tuu ELdırli PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman uygulaması (satılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Why do ticket offices sell express train tickets at a discount to elderly passengers?", pron: "vay duu Tİkıt Ofısız sel ikSPRES treyn Tİkıts et ı Dİskaunt tuu ELdırli PEsıncırz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'bilet gişeleri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (express train tickets) satılma eyleminden etkilendiği için 'Why + are + özne + V3 (sold)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'express train tickets' receives the action, requiring 'Why + are + subject + V3 (sold)'.",
+      expUA: "Підмет у множині «express train tickets» зазнає дії, тому вживається «Why + are + підмет + V3 (sold)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Taksi ve Günlük Nezaket (Etken)",
+      tr: "Nazik taksi şoförü yolculara yağmurlu günlerde bagajdan büyük bir şemsiye verir.",
+      ua: "Ві&#769;чливий воді&#769;й таксі&#769; у дощові&#769; дні дає&#769; пасажи&#769;рам вели&#769;ку парасо&#769;льку з бага&#769;жника.",
+      uaPron: "VİÇlıvıy voDİY takSİ u doşçoVİ dni daYE pasaJIram veLIku paraSOLku z baHAJnıka",
+      correctIndex: 0,
+      options: [
+        { en: "The polite taxi driver gives passengers a large umbrella from the trunk on rainy days.", pron: "dı pıLAYT TEKsi DRAYvır givz PEsıncırz ı laarc amBRElı fram dı trank on REYni deyz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The polite taxi driver is given passengers a large umbrella from the trunk on rainy days.", pron: "dı pıLAYT TEKsi DRAYvır iz Gİvın PEsıncırz ı laarc amBRElı fram dı trank on REYni deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför şemsiyeyi veren (etken) kişidir; 'is given' anlamı bozar." },
+        { en: "The polite taxi driver give passengers a large umbrella from the trunk on rainy days.", pron: "dı pıLAYT TEKsi DRAYvır giv PEsıncırz ı laarc amBRElı fram dı trank on REYni deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (gives) eklenir." },
+        { en: "The polite taxi driver gave passengers a large umbrella from the trunk on rainy days.", pron: "dı pıLAYT TEKsi DRAYvır geyv PEsıncırz ı laarc amBRElı fram dı trank on REYni deyz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'on rainy days' geniş zaman alışkanlığı bildirir; 'gave' yerine 'gives' kullanılır." },
+        { en: "A large umbrella from the trunk is given to passengers by the polite taxi driver on rainy days.", pron: "ı laarc amBRElı fram dı trank iz Gİvın tuu PEsıncırz bay dı pıLAYT TEKsi DRAYvır on REYni deyz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'büyük bir şemsiye' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the polite taxi driver) verme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'gives' kullanılır.",
+      expEN: "Since the singular subject 'the polite taxi driver' performs the action, use the active verb 'gives'.",
+      expUA: "Оскільки дію виконує підмет в однині «the polite taxi driver», вживається активне дієслово «gives»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah tren garındaki çiçek saksıları istasyon görevlilerince sulanır.",
+      ua: "Щора&#769;нку квітко&#769;ві горщики&#769; на залізни&#769;чному вокза&#769;лі полива&#769;ються працівника&#769;ми ста&#769;нції.",
+      uaPron: "şçoRANku kvitKOvi horşçıKI na zalizNIÇnomu vokZAli polıVAyutsya pratsivnıKAmı STANtsiyi",
+      correctIndex: 0,
+      options: [
+        { en: "The flower pots at the train station are watered by station staff every morning.", pron: "dı FLAUır pats et dı treyn STEYşın aar VOdırd bay STEYşın stef EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The flower pots at the train station water by station staff every morning.", pron: "dı FLAUır pats et dı treyn STEYşın VOdır bay STEYşın stef EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Saksılar kendi kendini sulamaz; çoğul özneyle 'are watered' edilgen yapısı gerekir." },
+        { en: "The flower pots at the train station is watered by station staff every morning.", pron: "dı FLAUır pats et dı treyn STEYşın iz VOdırd bay STEYşın stef EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The flower pots' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The flower pots at the train station were watered by station staff every morning.", pron: "dı FLAUır pats et dı treyn STEYşın vöör VOdırd bay STEYşın stef EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Station staff water the flower pots at the train station every morning.", pron: "STEYşın stef VOdır dı FLAUır pats et dı treyn STEYşın EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'istasyon görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the flower pots) sulanma eyleminden etkilendiği için 'are + V3 (watered) + by' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the flower pots' receives the action, requiring 'are + V3 (watered) + by'.",
+      expUA: "Підмет у множині «the flower pots» зазнає дії, тому вживається «are + V3 (watered) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Yolcular sabah uçağından indikten sonra taksi durağını nerede buluyor?",
+      ua: "Де пасажи&#769;ри знахо&#769;дять стоя&#769;нку таксі&#769; пі&#769;сля прильо&#769;ту ра&#769;нкового ре&#769;йсу?",
+      uaPron: "de pasaJIrı znaHOdyat stoYANku takSİ PİSlya prıLYOtu RANkovoho REYsu",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers find the taxi stand after getting off the morning flight?", pron: "veer duu PEsıncırz faynd dı TEKsi stend EFtır GEting of dı MORning flayt", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers find the taxi stand after getting off the morning flight?", pron: "veer aar PEsıncırz faynd dı TEKsi stend EFtır GEting of dı MORning flayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers find the taxi stand after getting off the morning flight?", pron: "veer daz PEsıncırz faynd dı TEKsi stend EFtır GEting of dı MORning flayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers find the taxi stand after getting off the morning flight?", pron: "veer did PEsıncırz faynd dı TEKsi stend EFtır GEting of dı MORning flayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nerede buluyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where is the taxi stand found by passengers after the morning flight?", pron: "veer iz dı TEKsi stend faund bay PEsıncırz EFtır dı MORning flayt", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) bulma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yöntem Sorusu (Edilgen - How)",
+      tr: "Havaalanında küçük çocukların kaybolan sırt çantaları ailelerine nasıl ulaştırılır?",
+      ua: "Як поверта&#769;ють сі&#769;м’ям загу&#769;блені рюкзачки&#769; мале&#769;ньких діте&#769;й в аеропорту&#769;?",
+      uaPron: "yak poverTAyut SİMyam zaHUbleni ryukzaçKI maLENkıh diTEY v aeroporTU",
+      correctIndex: 0,
+      options: [
+        { en: "How are young children's lost backpacks returned to their families at the airport?", pron: "hau aar yang ÇİLdrınz lost BEKpeks riTÖÖRND tuu deir FEMliiz et dı EİRport", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "How do young children's lost backpacks returned to their families at the airport?", pron: "hau duu yang ÇİLdrınz lost BEKpeks riTÖÖRND tuu deir FEMliiz et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "How are young children's lost backpacks return to their families at the airport?", pron: "hau aar yang ÇİLdrınz lost BEKpeks riTÖÖRN tuu deir FEMliiz et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (returned) gelmelidir." },
+        { en: "How were young children's lost backpacks returned to their families at the airport?", pron: "hau vöör yang ÇİLdrınz lost BEKpeks riTÖÖRND tuu deir FEMliiz et dı EİRport", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl ulaştırılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "How do airport staff return lost backpacks to families at the airport?", pron: "hau duu EİRport stef riTÖÖRN lost BEKpeks tuu FEMliiz et dı EİRport", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'havaalanı personeli' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (lost backpacks) ulaştırılma eyleminden etkilendiği için 'How + are + özne + V3 (returned)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'lost backpacks' receives the action, requiring 'How + are + subject + V3 (returned)'.",
+      expUA: "Підмет у множині «lost backpacks» зазнає дії, тому вживається «How + are + підмет + V3 (returned)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Dayanışma (Etken)",
+      tr: "Spor salonundaki arkadaşlarımız her antrenmandan sonra birbirlerine su ikram eder.",
+      ua: "На&#769;ші дру&#769;зі зі спортза&#769;лу пі&#769;сля ко&#769;жного тренува&#769;ння пригоща&#769;ють оди&#769;н о&#769;дного водо&#769;ю.",
+      uaPron: "NAşi DRUzi zi sportZAlu PİSlya KOJnoho trenuVANnya prıhoşÇAyut oDIN ODnoho voDOyu",
+      correctIndex: 0,
+      options: [
+        { en: "Our friends at the gym offer water to each other after every workout.", pron: "aur frendz et dı cim Ofır VOdır tuu iiç ADır EFtır EVri VÖRKaut", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our friends at the gym are offered water to each other after every workout.", pron: "aur frendz et dı cim aar Ofırd VOdır tuu iiç ADır EFtır EVri VÖRKaut", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Arkadaşlarımız suyu ikram eden (etken) taraftır; 'are offered' anlamı bozar." },
+        { en: "Our friends at the gym offers water to each other after every workout.", pron: "aur frendz et dı cim Ofırz VOdır tuu iiç ADır EFtır EVri VÖRKaut", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Our friends' çoğul özne olduğu için fiile -s takısı eklenmez." },
+        { en: "Our friends at the gym offered water to each other after every workout.", pron: "aur frendz et dı cim Ofırd VOdır tuu iiç ADır EFtır EVri VÖRKaut", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'after every workout' geniş zaman alışkanlığı bildirir; 'offered' yerine 'offer' kullanılır." },
+        { en: "Water is offered to each other by our friends at the gym after every workout.", pron: "VOdır iz Ofırd tuu iiç ADır bay aur frendz et dı cim EFtır EVri VÖRKaut", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (our friends) ikram etme eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'offer' kullanılır.",
+      expEN: "Since the plural subject 'our friends' performs the action, use the base active verb 'offer'.",
+      expUA: "Оскільки дію виконує підмет у множині «our friends», вживається активне дієслово «offer»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için tüm feribot iskeleleri akşamları parlak ışıklarla aydınlatılır.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів усі&#769; поро&#769;мні прича&#769;ли вве&#769;чері освітлю&#769;ють яскра&#769;вими ліхтаря&#769;ми.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv uSİ poROMni prıÇAlı VVEçeri osVİTlyuyut yasKRAvımı lihtaryaMI",
+      correctIndex: 0,
+      options: [
+        { en: "All ferry docks are lit with bright lights in the evening for passenger safety.", pron: "ool FEri daks aar lit vid brayt layts in dı İİVning for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "All ferry docks light with bright lights in the evening for passenger safety.", pron: "ool FEri daks layt vid brayt layts in dı İİVning for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İskeleler kendi kendini aydınlatmaz; çoğul özneyle 'are lit' edilgen yapısı gerekir." },
+        { en: "All ferry docks is lit with bright lights in the evening for passenger safety.", pron: "ool FEri daks iz lit vid brayt layts in dı İİVning for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'All ferry docks' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "All ferry docks were lit with bright lights in the evening for passenger safety.", pron: "ool FEri daks vöör lit vid brayt layts in dı İİVning for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (aydınlatılır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Port workers light all ferry docks brightly in the evening for safety.", pron: "port VÖRkırz layt ool FEri daks BRAYTli in dı İİVning for SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'liman çalışanları' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (all ferry docks) aydınlatılma eyleminden etkilendiği için 'are + V3 (lit)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'all ferry docks' receives the action, requiring 'are + V3 (lit)'.",
+      expUA: "Підмет у множині «all ferry docks» зазнає дії, тому вживається «are + V3 (lit)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Komşumuz sabah yürüyüşünden sonra bahçedeki kuşlara ne veriyor?",
+      ua: "Що дає&#769; наш сусі&#769;д птаха&#769;м у саду&#769; пі&#769;сля ра&#769;нкової прогу&#769;лянки?",
+      uaPron: "şço daYE naş suSİD ptaHAM u saDU PİSlya RANkovoyi proHUlyankı",
+      correctIndex: 0,
+      options: [
+        { en: "What does our neighbor give to the birds in the garden after his morning walk?", pron: "vat daz aur NEYbır giv tuu dı bördz in dı GAARdın EFtır hiz MORning vook", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What is our neighbor give to the birds in the garden after his morning walk?", pron: "vat iz aur NEYbır giv tuu dı bördz in dı GAARdın EFtır hiz MORning vook", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "What do our neighbor give to the birds in the garden after his morning walk?", pron: "vat duu aur NEYbır giv tuu dı bördz in dı GAARdın EFtır hiz MORning vook", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'our neighbor' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "What did our neighbor give to the birds in the garden after his morning walk?", pron: "vat did aur NEYbır giv tuu dı bördz in dı GAARdın EFtır hiz MORning vook", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne veriyor) sorulduğu için 'did' yerine 'does' kullanılır." },
+        { en: "What is given to the birds by our neighbor after his morning walk?", pron: "vat iz Gİvın tuu dı bördz bay aur NEYbır EFtır hiz MORning vook", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (our neighbor) verme eylemini yaptığı için geniş zaman Etken soruda 'What + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'our neighbor' performs the action, use 'What + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «our neighbor», вживається «What + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Kişi Sorusu (Edilgen - Who ... by)",
+      tr: "Tren garındaki danışma masası sabahları kimin tarafından açılır?",
+      ua: "Ким вра&#769;нці відчиня&#769;ється сті&#769;йка інформа&#769;ції на залізни&#769;чному вокза&#769;лі?",
+      uaPron: "kım VRANtsi vidçıNYAyetsya STİYka inforMAtsiyi na zalizNIÇnomu vokZAli",
+      correctIndex: 0,
+      options: [
+        { en: "Who is the information desk at the train station opened by in the morning?", pron: "huu iz dı infırMEYşın desk et dı treyn STEYşın OUpınd bay in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Who does the information desk at the train station opened by in the morning?", pron: "huu daz dı infırMEYşın desk et dı treyn STEYşın OUpınd bay in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'does' değil 'is' yardımcı fiili kullanılır." },
+        { en: "Who is the information desk at the train station open by in the morning?", pron: "huu iz dı infırMEYşın desk et dı treyn STEYşın OUpın bay in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'is' sonrasında fiilin 3. hâli (opened) gelmelidir." },
+        { en: "Who was the information desk at the train station opened by in the morning?", pron: "huu vaz dı infırMEYşın desk et dı treyn STEYşın OUpınd bay in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (açılır) sorulduğu için 'was' yerine 'is' gerekir." },
+        { en: "Who opens the information desk at the train station in the morning?", pron: "huu OUpınz dı infırMEYşın desk et dı treyn STEYşın in dı MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) sorudur (kim açar); Türkçe soru ise Edilgendir." }
+      ],
+      expTR: "'Kimin tarafından' anlamındaki geniş zaman edilgen soru tekil özneyle 'Who + is + özne + V3 (opened) + by' şeklinde kurulur.",
+      expEN: "To ask 'by whom' in the present passive with a singular subject, use 'Who + is + subject + V3 (opened) + by'.",
+      expUA: "Щоб запитати «ким» у теперішньому пасивному стані з одниною, вживається «Who + is + підмет + V3 (opened) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Misafirperverlik (Etken)",
+      tr: "Dedem ve ninem her hafta sonu torunlarına bahçede taze çilek toplar.",
+      ua: "Мої&#769; діду&#769;сь і бабу&#769;ся щовихідни&#769;х збира&#769;ють сві&#769;жу полуни&#769;цю в саду&#769; для ону&#769;ків.",
+      uaPron: "moYİ diDUS i baBUsya şçovıhidNIH zbıRAyut SVİju poluNItsyu v saDU dlya oNUkiv",
+      correctIndex: 0,
+      options: [
+        { en: "My grandparents pick fresh strawberries in the garden for their grandchildren every weekend.", pron: "may GRENDpeirınts pik freş STROOberiiz in dı GAARdın for deir GRENDçildrın EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My grandparents are picked fresh strawberries in the garden for their grandchildren every weekend.", pron: "may GRENDpeirınts aar pikt freş STROOberiiz in dı GAARdın for deir GRENDçildrın EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Dedem ve ninem çilek toplayan (etken) taraftır; 'are picked' anlamı bozar." },
+        { en: "My grandparents picks fresh strawberries in the garden for their grandchildren every weekend.", pron: "may GRENDpeirınts piks freş STROOberiiz in dı GAARdın for deir GRENDçildrın EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My grandparents' çoğul özne olduğu için fiile -s takısı eklenmez." },
+        { en: "My grandparents picked fresh strawberries in the garden for their grandchildren every weekend.", pron: "may GRENDpeirınts pikt freş STROOberiiz in dı GAARdın for deir GRENDçildrın EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'picked' yerine 'pick' kullanılır." },
+        { en: "Fresh strawberries are picked in the garden by my grandparents every weekend.", pron: "freş STROOberiiz aar pikt in dı GAARdın bay may GRENDpeirınts EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'taze çilekler' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (my grandparents) toplama eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'pick' kullanılır.",
+      expEN: "Since the plural subject 'my grandparents' performs the action, use the base active verb 'pick'.",
+      expUA: "Оскільки дію виконує підмет у множині «my grandparents», вживається активне дієслово «pick»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı servis otobüslerinde tüm yolculara şehir merkezi haritaları dağıtılır.",
+      ua: "У трансфе&#769;рних авто&#769;бусах аеропо&#769;рту всім пасажи&#769;рам роздаю&#769;ть ма&#769;пи це&#769;нтру мі&#769;ста.",
+      uaPron: "u transFERnıh avTObusah aeroPORTu vsim pasaJIram rozdaYUT MApı TSENtru MİSta",
+      correctIndex: 0,
+      options: [
+        { en: "City center maps are handed out to all passengers on airport shuttle buses.", pron: "Sİti SENtır meps aar HENdıd aut tuu ool PEsıncırz on EİRport ŞAtıl BAsız", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "City center maps hand out to all passengers on airport shuttle buses.", pron: "Sİti SENtır meps hend aut tuu ool PEsıncırz on EİRport ŞAtıl BAsız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Haritalar kendi kendini dağıtmaz; çoğul özneyle 'are handed out' edilgen yapısı gerekir." },
+        { en: "City center maps is handed out to all passengers on airport shuttle buses.", pron: "Sİti SENtır meps iz HENdıd aut tuu ool PEsıncırz on EİRport ŞAtıl BAsız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'City center maps' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "City center maps were handed out to all passengers on airport shuttle buses.", pron: "Sİti SENtır meps vöör HENdıd aut tuu ool PEsıncırz on EİRport ŞAtıl BAsız", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel hizmet (dağıtılır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Shuttle drivers hand out city center maps to all passengers on the bus.", pron: "ŞAtıl DRAYvırz hend aut Sİti SENtır meps tuu ool PEsıncırz on dı bas", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'servis şoförleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (city center maps) dağıtılma eyleminden etkilendiği için 'are + V3 (handed out)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'city center maps' receives the action, requiring 'are + V3 (handed out)'.",
+      expUA: "Підмет у множині «city center maps» зазнає дії, тому вживається «are + V3 (handed out)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Zaman Sorusu (Etken - When)",
+      tr: "Yolcular sabah feribotuna binmek için iskeledeki bekleme salonundan ne zaman çıkıyor?",
+      ua: "Коли&#769; пасажи&#769;ри вихо&#769;дять із за&#769;ли очі&#769;кування на прича&#769;лі, щоб сі&#769;сти на ра&#769;нковий поро&#769;м?",
+      uaPron: "koLI pasaJIrı vıHOdyat iz ZAlı oÇİkuvannya na prıÇAli şçob SİStı na RANkovıy poROM",
+      correctIndex: 0,
+      options: [
+        { en: "When do passengers leave the dock waiting room to board the morning ferry?", pron: "ven duu PEsıncırz liiv dı dak VEYting ruum tuu boord dı MORning FEri", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "When are passengers leave the dock waiting room to board the morning ferry?", pron: "ven aar PEsıncırz liiv dı dak VEYting ruum tuu boord dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "When does passengers leave the dock waiting room to board the morning ferry?", pron: "ven daz PEsıncırz liiv dı dak VEYting ruum tuu boord dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "When did passengers leave the dock waiting room to board the morning ferry?", pron: "ven did PEsıncırz liiv dı dak VEYting ruum tuu boord dı MORning FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne zaman çıkıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "When is the dock waiting room left by passengers for the morning ferry?", pron: "ven iz dı dak VEYting ruum left bay PEsıncırz for dı MORning FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) çıkma eylemini yaptığı için geniş zaman Etken soruda 'When + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'When + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «When + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların rahatlığı için uzun otobüs yolculuklarında hangi filmler seçilir?",
+      ua: "Які&#769; фі&#769;льми обира&#769;ють для пока&#769;зу під час до&#769;вгих авто&#769;бусних по&#769;їздок для ко&#769;мфорту пасажи&#769;рів?",
+      uaPron: "yaKİ FİLmi obıRAyut dlya poKAzu pid ças DOVhıh avTObusnıh POyizdok dlya komFORtu pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which movies are chosen on long bus journeys for the comfort of passengers?", pron: "viç MUUviiz aar ÇOUzın on long bas CÖÖRniiz for dı KAMfırt av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which movies do chosen on long bus journeys for the comfort of passengers?", pron: "viç MUUviiz duu ÇOUzın on long bas CÖÖRniiz for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which movies are choose on long bus journeys for the comfort of passengers?", pron: "viç MUUviiz aar çuuz on long bas CÖÖRniiz for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (chosen) gelmelidir." },
+        { en: "Which movies were chosen on long bus journeys for the comfort of passengers?", pron: "viç MUUviiz vöör ÇOUzın on long bas CÖÖRniiz for dı KAMfırt av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (seçilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which movies do bus companies choose for passengers on long journeys?", pron: "viç MUUviiz duu bas KAMpıniiz çuuz for PEsıncırz on long CÖÖRniiz", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'otobüs şirketleri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which movies) seçilme eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (chosen)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which movies' receives the action, requiring 'Which + plural noun + are + V3 (chosen)'.",
+      expUA: "Підмет у множині «which movies» зазнає дії, тому вживається «Which + іменник + are + V3 (chosen)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Komşuluk ve Yardımlaşma (Etken)",
+      tr: "Genç komşumuz her sabah işe giderken yaşlı teyzenin bahçe kapısını dikkatle kapatır.",
+      ua: "Наш молоди&#769;й сусі&#769;д щора&#769;нку, йдучи&#769; на робо&#769;ту, обере&#769;жно зачиня&#769;є хві&#769;ртку лі&#769;тньої сусі&#769;дки.",
+      uaPron: "naş moloDIY suSİD şçoRANku yduÇI na roBOtu obeREJno zaçıNYAye HVİRTku LİTnyoyi suSİDkı",
+      correctIndex: 0,
+      options: [
+        { en: "Our young neighbor carefully closes the elderly woman's garden gate every morning on his way to work.", pron: "aur yang NEYbır KEİRfuli KLOUzız dı ELdırli VUmınz GAARdın geyt EVri MORning on hiz vey tuu vörk", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our young neighbor is carefully closed the elderly woman's garden gate every morning on his way to work.", pron: "aur yang NEYbır iz KEİRfuli klouzd dı ELdırli VUmınz GAARdın geyt EVri MORning on hiz vey tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Komşumuz bahçe kapısını kapatan (etken) kişidir; 'is closed' anlamı bozar." },
+        { en: "Our young neighbor carefully close the elderly woman's garden gate every morning on his way to work.", pron: "aur yang NEYbır KEİRfuli klouz dı ELdırli VUmınz GAARdın geyt EVri MORning on hiz vey tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (neighbor) için fiile -s takısı (closes) eklenir." },
+        { en: "Our young neighbor carefully closed the elderly woman's garden gate every morning on his way to work.", pron: "aur yang NEYbır KEİRfuli klouzd dı ELdırli VUmınz GAARdın geyt EVri MORning on hiz vey tuu vörk", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'closed' yerine 'closes' kullanılır." },
+        { en: "The elderly woman's garden gate is carefully closed by our young neighbor every morning.", pron: "dı ELdırli VUmınz GAARdın geyt iz KEİRfuli klouzd bay aur yang NEYbır EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'bahçe kapısı' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (our young neighbor) kapatma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'closes' kullanılır.",
+      expEN: "Since the singular subject 'our young neighbor' performs the action, use the active verb 'closes'.",
+      expUA: "Оскільки дію виконує підмет в однині «our young neighbor», вживається активне дієслово «closes»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı terminalinde yolcuların bagajları uçak kalkmadan önce dikkatle tartılır.",
+      ua: "В аеропорту&#769; валі&#769;зи пасажи&#769;рів ува&#769;жно зва&#769;жують пе&#769;ред ви&#769;льотом літака&#769;.",
+      uaPron: "v aeroporTU vaLİzı pasaJİriv uVAjno ZVAjuyut PEred VIlyotom litaKA",
+      correctIndex: 0,
+      options: [
+        { en: "Passengers' bags are weighed carefully at the airport before the plane takes off.", pron: "PEsıncırz begz aar veyd KEİRfuli et dı EİRport biFOR dı pleyn teyks of", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Passengers' bags weigh carefully at the airport before the plane takes off.", pron: "PEsıncırz begz vey KEİRfuli et dı EİRport biFOR dı pleyn teyks of", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çantalar kendi kendini tartmaz; çoğul özneyle 'are weighed' edilgen yapısı gerekir." },
+        { en: "Passengers' bags is weighed carefully at the airport before the plane takes off.", pron: "PEsıncırz begz iz veyd KEİRfuli et dı EİRport biFOR dı pleyn teyks of", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Passengers' bags' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Passengers' bags were weighed carefully at the airport before the plane takes off.", pron: "PEsıncırz begz vöör veyd KEİRfuli et dı EİRport biFOR dı pleyn teyks of", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (takes off) olduğu için 'were' yerine 'are' kullanılır." },
+        { en: "Check-in staff weigh passengers' bags carefully before the plane takes off.", pron: "ÇEK in stef vey PEsıncırz begz KEİRfuli biFOR dı pleyn teyks of", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'check-in personeli' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (passengers' bags) tartılma eyleminden etkilendiği için 'are + V3 (weighed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'passengers' bags' receives the action, requiring 'are + V3 (weighed)'.",
+      expUA: "Підмет у множині «passengers' bags» зазнає дії, тому вживається «are + V3 (weighed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Sebep Sorusu (Etken - Why)",
+      tr: "Yolcular sabah trenine binerken neden biletlerini kondüktöre gösteriyor?",
+      ua: "Чому&#769; пасажи&#769;ри пока&#769;зують квитки&#769; конду&#769;кторові, коли&#769; сіда&#769;ють на ра&#769;нковий по&#769;тяг?",
+      uaPron: "çoMU pasaJIrı poKAzuYut kvıtKI konDUKtorovi koLI siDAyut na RANkovıy POtyah",
+      correctIndex: 0,
+      options: [
+        { en: "Why do passengers show their tickets to the conductor when they board the morning train?", pron: "vay duu PEsıncırz şou deir Tİkıts tuu dı kınDAKtır ven dey boord dı MORning treyn", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Why are passengers show their tickets to the conductor when they board the morning train?", pron: "vay aar PEsıncırz şou deir Tİkıts tuu dı kınDAKtır ven dey boord dı MORning treyn", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Why does passengers show their tickets to the conductor when they board the morning train?", pron: "vay daz PEsıncırz şou deir Tİkıts tuu dı kınDAKtır ven dey boord dı MORning treyn", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Why did passengers show their tickets to the conductor when they board the morning train?", pron: "vay did PEsıncırz şou deir Tİkıts tuu dı kınDAKtır ven dey boord dı MORning treyn", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (board) olduğu için soruda 'did' yerine 'do' kullanılır." },
+        { en: "Why are tickets shown to the conductor by passengers boarding the morning train?", pron: "vay aar Tİkıts şoun tuu dı kınDAKtır bay PEsıncırz BORding dı MORning treyn", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) gösterme eylemini yaptığı için geniş zaman Etken soruda 'Why + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Why + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Why + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Yer Sorusu (Edilgen - Where)",
+      tr: "Mahalledeki çocuk oyun parkının salıncakları kışın nerede saklanır?",
+      ua: "Де взи&#769;мку зберіга&#769;ють го&#769;йдалки з райо&#769;нного дитя&#769;чого майда&#769;нчика?",
+      uaPron: "de VZIMku zberiHAyut HOYdalkı z raYONnoho dıTYAçoho mayDANçıka",
+      correctIndex: 0,
+      options: [
+        { en: "Where are the swings from the neighborhood playground stored in winter?", pron: "veer aar dı svingz fram dı NEYbırhud PLEYgraund stoord in VİNtır", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Where do the swings from the neighborhood playground stored in winter?", pron: "veer duu dı svingz fram dı NEYbırhud PLEYgraund stoord in VİNtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Where are the swings from the neighborhood playground store in winter?", pron: "veer aar dı svingz fram dı NEYbırhud PLEYgraund stoor in VİNtır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (stored) gelmelidir." },
+        { en: "Where were the swings from the neighborhood playground stored in winter?", pron: "veer vöör dı svingz fram dı NEYbırhud PLEYgraund stoord in VİNtır", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman düzeni (nerede saklanır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Where do park workers store the playground swings in winter?", pron: "veer duu park VÖRkırz stoor dı PLEYgraund svingz in VİNtır", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'park görevlileri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the swings) saklanma eyleminden etkilendiği için 'Where + are + özne + V3 (stored)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the swings' receives the action, requiring 'Where + are + subject + V3 (stored)'.",
+      expUA: "Підмет у множині «the swings» зазнає дії, тому вживається «Where + are + підмет + V3 (stored)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Sağlıklı Yaşam (Etken)",
+      tr: "Kız kardeşim ve ben her akşam yemekten sonra parkta yarım saat ip atlarız.",
+      ua: "Моя&#769; сестра&#769; і я щове&#769;чора пі&#769;сля вече&#769;рі стриба&#769;ємо на скака&#769;лці півгоди&#769;ни в па&#769;рку.",
+      uaPron: "moYA sesTRA i ya şçoVEçora PİSlya veÇEri strıBAyemo na skaKALtsi pivhoDInı v PARku",
+      correctIndex: 0,
+      options: [
+        { en: "My sister and I jump rope in the park for half an hour after dinner every evening.", pron: "may SİStır end ay camp roup in dı park for hef en AUR EFtır Dİnır EVri İİVning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My sister and I are jumped rope in the park for half an hour after dinner every evening.", pron: "may SİStır end ay aar campt roup in dı park for hef en AUR EFtır Dİnır EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İp atlayan özne biziz; 'are jumped' edilgen kalıbı yanlıştır." },
+        { en: "My sister and I jumps rope in the park for half an hour after dinner every evening.", pron: "may SİStır end ay camps roup in dı park for hef en AUR EFtır Dİnır EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My sister and I' çoğul özne (biz) olduğu için fiile -s takısı eklenmez." },
+        { en: "My sister and I jumped rope in the park for half an hour after dinner every evening.", pron: "may SİStır end ay campt roup in dı park for hef en AUR EFtır Dİnır EVri İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every evening' geniş zaman alışkanlığı bildirir; 'jumped' yerine 'jump' kullanılır." },
+        { en: "Jump rope is practiced in the park by my sister and me every evening after dinner.", pron: "camp roup iz PREKtıst in dı park bay may SİStır end mii EVri İİVning EFtır Dİnır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (My sister and I) ip atlama eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'jump' kullanılır.",
+      expEN: "Since the plural subject 'My sister and I' performs the action, use the base active verb 'jump'.",
+      expUA: "Оскільки дію виконує підмет у множині «My sister and I», вживається активне дієслово «jump»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahat seyahat etmesi için hızlı trenlerde koltuk kılıfları her gün değiştirilir.",
+      ua: "Для ко&#769;мфорту пасажи&#769;рів чохли&#769; на сиді&#769;ннях у швидкісни&#769;х по&#769;тягах міня&#769;ють щодня&#769;.",
+      uaPron: "dlya komFORtu pasaJİriv çohLI na sıDİNnyah u şvıdkisNIH POtyahah miNYAyut şçoDNYA",
+      correctIndex: 0,
+      options: [
+        { en: "Seat covers on high-speed trains are changed every day for the comfort of passengers.", pron: "siit KAvırz on hay spiid treynz aar çeyncd EVri dey for dı KAMfırt av PEsıncırz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Seat covers on high-speed trains change every day for the comfort of passengers.", pron: "siit KAvırz on hay spiid treynz çeync EVri dey for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Koltuk kılıfları kendi kendini değiştirmez; çoğul özneyle 'are changed' edilgen yapısı gerekir." },
+        { en: "Seat covers on high-speed trains is changed every day for the comfort of passengers.", pron: "siit KAvırz on hay spiid treynz iz çeyncd EVri dey for dı KAMfırt av PEsıncırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Seat covers' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Seat covers on high-speed trains were changed every day for the comfort of passengers.", pron: "siit KAvırz on hay spiid treynz vöör çeyncd EVri dey for dı KAMfırt av PEsıncırz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every day' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Train cleaners change seat covers every day for passenger comfort.", pron: "treyn KLİİnırz çeync siit KAvırz EVri dey for PEsıncır KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'tren temizlikçileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (seat covers) değiştirilme eyleminden etkilendiği için 'are + V3 (changed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'seat covers' receives the action, requiring 'are + V3 (changed)'.",
+      expUA: "Підмет у множині «seat covers» зазнає дії, тому вживається «are + V3 (changed)»."
+    },
+// ==================== A1 PAKET 8 (35 SORU) ====================
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Yolcular sabah feribotuna binmeden önce limandaki büfeden taze çaylarını nereden alıyor?",
+      ua: "Де пасажи&#769;ри купу&#769;ють сві&#769;жий чай у кіо&#769;ску в порту&#769; пе&#769;ред поса&#769;дкою на ра&#769;нковий поро&#769;м?",
+      uaPron: "de pasaJIrı kuPUyut SVİjıy çay u kiOSku v porTU PEred poSADkoyu na RANkovıy poROM",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers buy their fresh tea at the port stand before boarding the morning ferry?", pron: "veer duu PEsıncırz bay deir freş tii et dı port stend biFOR BORding dı MORning FEri", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers buy their fresh tea at the port stand before boarding the morning ferry?", pron: "veer aar PEsıncırz bay deir freş tii et dı port stend biFOR BORding dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers buy their fresh tea at the port stand before boarding the morning ferry?", pron: "veer daz PEsıncırz bay deir freş tii et dı port stend biFOR BORding dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers buy their fresh tea at the port stand before boarding the morning ferry?", pron: "veer did PEsıncırz bay deir freş tii et dı port stend biFOR BORding dı MORning FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nereden alıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where is fresh tea bought by passengers at the port stand before the ferry?", pron: "veer iz freş tii boot bay PEsıncırz et dı port stend biFOR dı FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) satın alma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah mahalle parkındaki yürüyüş bankları görevlilerce temizlenir.",
+      ua: "Щора&#769;нку ла&#769;вки вздовж дорі&#769;жок у райо&#769;нному па&#769;рку прибира&#769;ють працівники&#769;.",
+      uaPron: "şçoRANku LAVkı vzdovj doRİJok u raYONnomu PARku prıbıRAyut pratsivnıKI",
+      correctIndex: 0,
+      options: [
+        { en: "The benches along the walking paths in the neighborhood park are cleaned by workers every morning.", pron: "dı BENçız ıLONG dı VOOking pethz in dı NEYbırhud park aar kliind bay VÖRkırz EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The benches along the walking paths in the neighborhood park clean by workers every morning.", pron: "dı BENçız ıLONG dı VOOking pethz in dı NEYbırhud park kliin bay VÖRkırz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Banklar kendi kendini temizlemez; çoğul özneyle 'are cleaned' edilgen yapısı gerekir." },
+        { en: "The benches along the walking paths in the neighborhood park is cleaned by workers every morning.", pron: "dı BENçız ıLONG dı VOOking pethz in dı NEYbırhud park iz kliind bay VÖRkırz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The benches' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The benches along the walking paths in the neighborhood park were cleaned by workers every morning.", pron: "dı BENçız ıLONG dı VOOking pethz in dı NEYbırhud park vöör kliind bay VÖRkırz EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Park workers clean the benches along the walking paths every morning.", pron: "park VÖRkırz kliin dı BENçız ıLONG dı VOOking pethz EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'park görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the benches) temizlenme eyleminden etkilendiği için 'are + V3 (cleaned) + by' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the benches' receives the action, requiring 'are + V3 (cleaned) + by'.",
+      expUA: "Підмет у множині «the benches» зазнає дії, тому вживається «are + V3 (cleaned) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Kardeşin hafta sonu sabah koşusundan sonra mutfakta kahvaltı için ne pişiriyor?",
+      ua: "Що готу&#769;є твій брат на сніда&#769;нок на ку&#769;хні пі&#769;сля субо&#769;тньої пробі&#769;жки?",
+      uaPron: "şço hoTUye tviy brat na sniDAnok na KUHni PİSlya suBOTnyoyi proBİJkı",
+      correctIndex: 0,
+      options: [
+        { en: "What does your brother cook for breakfast in the kitchen after his weekend run?", pron: "vat daz yoor BRADır kuk for BREKfıst in dı Kİçın EFtır hiz VİİKend ran", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What is your brother cook for breakfast in the kitchen after his weekend run?", pron: "vat iz yoor BRADır kuk for BREKfıst in dı Kİçın EFtır hiz VİİKend ran", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "What do your brother cook for breakfast in the kitchen after his weekend run?", pron: "vat duu yoor BRADır kuk for BREKfıst in dı Kİçın EFtır hiz VİİKend ran", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your brother' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "What did your brother cook for breakfast in the kitchen after his weekend run?", pron: "vat did yoor BRADır kuk for BREKfıst in dı Kİçın EFtır hiz VİİKend ran", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne pişiriyor) sorulduğu için 'did' yerine 'does' kullanılır." },
+        { en: "What is cooked for breakfast by your brother after his weekend run?", pron: "vat iz kukt for BREKfıst bay yoor BRADır EFtır hiz VİİKend ran", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (your brother) pişirme eylemini yaptığı için geniş zaman Etken soruda 'What + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'your brother' performs the action, use 'What + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «your brother», вживається «What + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Tren garındaki emanet dolapları her gece saat kaçta kontrol edilir?",
+      ua: "О ко&#769;трій годи&#769;ні щоно&#769;чі перевіря&#769;ють ка&#769;мери схо&#769;ву на залізни&#769;чному вокза&#769;лі?",
+      uaPron: "o KOtriy hoDIni şçoNOçi pereviRYAyut KAmerı SHOvu na zalizNIÇnomu vokZAli",
+      correctIndex: 0,
+      options: [
+        { en: "What time are the luggage lockers at the train station checked every night?", pron: "vat taym aar dı LAgıc LAkırz et dı treyn STEYşın çekt EVri nayt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What time do the luggage lockers at the train station checked every night?", pron: "vat taym duu dı LAgıc LAkırz et dı treyn STEYşın çekt EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "What time are the luggage lockers at the train station check every night?", pron: "vat taym aar dı LAgıc LAkırz et dı treyn STEYşın çek EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (checked) gelmelidir." },
+        { en: "What time were the luggage lockers at the train station checked every night?", pron: "vat taym vöör dı LAgıc LAkırz et dı treyn STEYşın çekt EVri nayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman düzeni (kontrol edilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "What time do station guards check the luggage lockers every night?", pron: "vat taym duu STEYşın gaardz çek dı LAgıc LAkırz EVri nayt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'istasyon görevlileri' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the luggage lockers) kontrol edilme eyleminden etkilendiği için 'What time + are + özne + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the luggage lockers' receives the action, requiring 'What time + are + subject + V3 (checked)'.",
+      expUA: "Підмет у множині «the luggage lockers» зазнає дії, тому вживається «What time + are + підмет + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Taksi ve Günlük Nezaket (Etken)",
+      tr: "Güler yüzlü taksi şoförü yaşlı kadının alışveriş torbalarını evinin girişine taşır.",
+      ua: "Приві&#769;тний воді&#769;й таксі&#769; несе&#769; су&#769;мки з поку&#769;пками лі&#769;тньої жі&#769;нки до вхо&#769;ду в її&#769; буди&#769;нок.",
+      uaPron: "prıVİTniy voDİY takSİ neSE SUMkı z poKUPkamı LİTnyoyi JİNkı do VHOdu v yiYİ buDInok",
+      correctIndex: 0,
+      options: [
+        { en: "The friendly taxi driver carries the elderly woman's shopping bags to her front entrance.", pron: "dı FRENDli TEKsi DRAYvır KErİİZ dı ELdırli VUmınz ŞAping begz tuu hör frant ENtrıns", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The friendly taxi driver is carried the elderly woman's shopping bags to her front entrance.", pron: "dı FRENDli TEKsi DRAYvır iz KErİd dı ELdırli VUmınz ŞAping begz tuu hör frant ENtrıns", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför torbaları taşıyan (etken) kişidir; 'is carried' anlamı bozar." },
+        { en: "The friendly taxi driver carry the elderly woman's shopping bags to her front entrance.", pron: "dı FRENDli TEKsi DRAYvır KEri dı ELdırli VUmınz ŞAping begz tuu hör frant ENtrıns", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -ies takısı (carries) eklenir." },
+        { en: "The friendly taxi driver carried the elderly woman's shopping bags to her front entrance.", pron: "dı FRENDli TEKsi DRAYvır KErİd dı ELdırli VUmınz ŞAping begz tuu hör frant ENtrıns", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (taşır) anlatıldığı için 'carried' yerine 'carries' kullanılır." },
+        { en: "The elderly woman's shopping bags are carried to her entrance by the taxi driver.", pron: "dı ELdırli VUmınz ŞAping begz aar KErİd tuu hör ENtrıns bay dı TEKsi DRAYvır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'alışveriş torbaları' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the friendly taxi driver) taşıma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'carries' kullanılır.",
+      expEN: "Since the singular subject 'the friendly taxi driver' performs the action, use the active verb 'carries'.",
+      expUA: "Оскільки дію виконує підмет в однині «the friendly taxi driver», вживається активне дієслово «carries»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Havaalanındaki bekleme salonu koltukları her gün neden dezenfekte edilir?",
+      ua: "Чому&#769; щодня&#769; дезінфіку&#769;ють крі&#769;сла в за&#769;лі очі&#769;кування аеропо&#769;рту?",
+      uaPron: "çoMU şçoDNYA dezinfiKUyut KRİsla v ZAli oÇİkuvannya aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "Why are the waiting lounge chairs at the airport sanitized every day?", pron: "vay aar dı VEYting launc çeirz et dı EİRport SEnıtayzd EVri dey", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do the waiting lounge chairs at the airport sanitized every day?", pron: "vay duu dı VEYting launc çeirz et dı EİRport SEnıtayzd EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are the waiting lounge chairs at the airport sanitize every day?", pron: "vay aar dı VEYting launc çeirz et dı EİRport SEnıtayz EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (sanitized) gelmelidir." },
+        { en: "Why were the waiting lounge chairs at the airport sanitized every day?", pron: "vay vöör dı VEYting launc çeirz et dı EİRport SEnıtayzd EVri dey", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every day' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "Why do cleaning staff sanitize the waiting lounge chairs every day?", pron: "vay duu KLİİning stef SEnıtayz dı VEYting launc çeirz EVri dey", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'temizlik personeli' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the waiting lounge chairs) temizlenme eyleminden etkilendiği için 'Why + are + özne + V3 (sanitized)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'waiting lounge chairs' receives the action, requiring 'Why + are + subject + V3 (sanitized)'.",
+      expUA: "Підмет у множині «waiting lounge chairs» зазнає дії, тому вживається «Why + are + підмет + V3 (sanitized)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Mahallemizdeki spor salonunda sabahları yeni üyelere aletleri kim tanıtıyor?",
+      ua: "Хто знайо&#769;мить нови&#769;х уча&#769;сників із тренаже&#769;рами в спортза&#769;лі на&#769;шого райо&#769;ну вра&#769;нці?",
+      uaPron: "hto znaYOmıt noVIH uÇASnıkiv iz trenaJEramı v sportZAli NAşoho raYOnu VRANtsi",
+      correctIndex: 0,
+      options: [
+        { en: "Who introduces the equipment to new members at our neighborhood gym in the morning?", pron: "huu intrıDUUsız dı iKVİPmınt tuu nuu MEMbırz et aur NEYbırhud cim in dı MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is introduce the equipment to new members at our neighborhood gym in the morning?", pron: "huu iz intrıDUUS dı iKVİPmınt tuu nuu MEMbırz et aur NEYbırhud cim in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who introduce the equipment to new members at our neighborhood gym in the morning?", pron: "huu intrıDUUS dı iKVİPmınt tuu nuu MEMbırz et aur NEYbırhud cim in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (introduces) eklenir." },
+        { en: "Who introduced the equipment to new members at our neighborhood gym in the morning?", pron: "huu intrıDUUST dı iKVİPmınt tuu nuu MEMbırz et aur NEYbırhud cim in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim tanıtıyor) sorulduğu için 'introduced' yerine 'introduces' kullanılır." },
+        { en: "Who are new members introduced to the equipment by at our gym?", pron: "huu aar nuu MEMbırz intrıDUUST tuu dı iKVİPmınt bay et aur cim", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'introduces' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'introduces'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «introduces»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Uzun feribot seferlerinde yolculara deniz manzaralı üst güvertede çay servis edilir.",
+      ua: "Під час до&#769;вгих ре&#769;йсів поро&#769;мом пасажи&#769;рам подаю&#769;ть чай на ве&#769;рхній па&#769;лубі з ви&#769;дом на мо&#769;ре.",
+      uaPron: "pid ças DOVhıh REYsiv poROmom pasaJIram podaYUT çay na VERHniy PAlubi z VIdom na MOre",
+      correctIndex: 0,
+      options: [
+        { en: "Tea is served to passengers on the upper deck with a sea view on long ferry trips.", pron: "tii iz söörvd tuu PEsıncırz on dı Apır dek vid ı sii vyuu on long FEri trips", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Tea serves to passengers on the upper deck with a sea view on long ferry trips.", pron: "tii söörvz tuu PEsıncırz on dı Apır dek vid ı sii vyuu on long FEri trips", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çay kendi kendini servis etmez; tekil özneyle 'is served' edilgen yapısı gerekir." },
+        { en: "Tea are served to passengers on the upper deck with a sea view on long ferry trips.", pron: "tii aar söörvd tuu PEsıncırz on dı Apır dek vid ı sii vyuu on long FEri trips", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Tea' sayılamayan tekil isim olduğu için 'are' yerine 'is' kullanılır." },
+        { en: "Tea was served to passengers on the upper deck with a sea view on long ferry trips.", pron: "tii vaz söörvd tuu PEsıncırz on dı Apır dek vid ı sii vyuu on long FEri trips", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel hizmet (servis edilir) anlatıldığı için 'was' yerine 'is' kullanılır." },
+        { en: "Ferry waiters serve tea to passengers on the upper deck on long trips.", pron: "FEri VEYtırz söörv tii tuu PEsıncırz on dı Apır dek on long trips", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'feribot garsonları' yapılmıştır." }
+      ],
+      expTR: "Sayılamayan tekil isim olan 'tea' servis edilme eyleminden etkilendiği için 'is + V3 (served)' edilgen yapısı kullanılır.",
+      expEN: "'Tea' is a singular uncountable subject receiving the action, requiring 'is + V3 (served)'.",
+      expUA: "«Tea» — незлічуваний підмет в однині, над яким виконується дія, тому вживається «is + V3 (served)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Öğrenciler sabahları tren istasyonundan üniversiteye otobüsle nasıl gidiyor?",
+      ua: "Як студе&#769;нти ї&#769;дуть авто&#769;бусом від залізни&#769;чної ста&#769;нції до університе&#769;ту вра&#769;нці?",
+      uaPron: "yak stuDENtı Yİdut avTObusom vid zalizNIÇnoyi STANtsiyi do universıTEtu VRANtsi",
+      correctIndex: 0,
+      options: [
+        { en: "How do students travel by bus from the train station to the university in the morning?", pron: "hau duu STUUdınts TREvıl bay bas fram dı treyn STEYşın tuu dı yuunıVÖRsıti in dı MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are students travel by bus from the train station to the university in the morning?", pron: "hau aar STUUdınts TREvıl bay bas fram dı treyn STEYşın tuu dı yuunıVÖRsıti in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does students travel by bus from the train station to the university in the morning?", pron: "hau daz STUUdınts TREvıl bay bas fram dı treyn STEYşın tuu dı yuunıVÖRsıti in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'students' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did students travel by bus from the train station to the university in the morning?", pron: "hau did STUUdınts TREvıl bay bas fram dı treyn STEYşın tuu dı yuunıVÖRsıti in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl gidiyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How is the university reached by bus by students in the morning?", pron: "hau iz dı yuunıVÖRsıti riiçt bay bas bay STUUdınts in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (students) seyahat etme eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'students' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «students», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların güvenliği için uçuş öncesinde hangi el çantaları kabine alınır?",
+      ua: "Яку&#769; ручну&#769; покла&#769;жу дозволя&#769;ють бра&#769;ти в сало&#769;н літака&#769; пе&#769;ред польо&#769;том?",
+      uaPron: "yaKU ruçNU poKLAju dozvoLYAyut BRAtı v saLON litaKA PEred poLYOtom",
+      correctIndex: 0,
+      options: [
+        { en: "Which carry-on bags are allowed in the cabin before the flight for passenger safety?", pron: "viç KEri on begz aar ıLAUD in dı KEbın biFOR dı flayt for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which carry-on bags do allowed in the cabin before the flight for passenger safety?", pron: "viç KEri on begz duu ıLAUD in dı KEbın biFOR dı flayt for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which carry-on bags are allow in the cabin before the flight for passenger safety?", pron: "viç KEri on begz aar ıLAU in dı KEbın biFOR dı flayt for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (allowed) gelmelidir." },
+        { en: "Which carry-on bags were allowed in the cabin before the flight for passenger safety?", pron: "viç KEri on begz vöör ıLAUD in dı KEbın biFOR dı flayt for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman kuralı (alınır / izin verilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which carry-on bags do airlines allow in the cabin before the flight?", pron: "viç KEri on begz duu EİRlaynz ıLAU in dı KEbın biFOR dı flayt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'havayolları' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which carry-on bags) izin verilme eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (allowed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which carry-on bags' receives permission, requiring 'Which + plural noun + are + V3 (allowed)'.",
+      expUA: "Підмет у множині «which carry-on bags» отримує дозвіл, тому вживається «Which + іменник + are + V3 (allowed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Komşuluk ve Dostluk (Etken)",
+      tr: "Komşumuz her hafta sonu mahalledeki çocuklara uçurtma uçurmayı öğretir.",
+      ua: "Наш сусі&#769;д щовихідни&#769;х вчить діте&#769;й із райо&#769;ну запуска&#769;ти пові&#769;тряного змі&#769;я.",
+      uaPron: "naş suSİD şçovıhidNIH vçıt diTEY iz raYOnu zapusKAtı poVİTryanoho ZMİya",
+      correctIndex: 0,
+      options: [
+        { en: "Our neighbor teaches the neighborhood children to fly a kite every weekend.", pron: "aur NEYbır Tİİçız dı NEYbırhud ÇİLdrın tuu flay ı kayt EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our neighbor is taught the neighborhood children to fly a kite every weekend.", pron: "aur NEYbır iz toot dı NEYbırhud ÇİLdrın tuu flay ı kayt EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Komşumuz öğreten (etken) kişidir; 'is taught' anlamı bozar." },
+        { en: "Our neighbor teach the neighborhood children to fly a kite every weekend.", pron: "aur NEYbır tiiç dı NEYbırhud ÇİLdrın tuu flay ı kayt EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (neighbor) için fiile -es takısı (teaches) eklenir." },
+        { en: "Our neighbor taught the neighborhood children to fly a kite every weekend.", pron: "aur NEYbır toot dı NEYbırhud ÇİLdrın tuu flay ı kayt EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'taught' yerine 'teaches' kullanılır." },
+        { en: "The neighborhood children are taught to fly a kite by our neighbor every weekend.", pron: "dı NEYbırhud ÇİLdrın aar toot tuu flay ı kayt bay aur NEYbır EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'mahalledeki çocuklar' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (our neighbor) öğretme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'teaches' kullanılır.",
+      expEN: "Since the singular subject 'our neighbor' performs the action, use the active verb 'teaches'.",
+      expUA: "Оскільки дію виконує підмет в однині «our neighbor», вживається активне дієслово «teaches»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah tren garında yaşlı yolcuların valizleri ücretsiz olarak taşınır.",
+      ua: "Щора&#769;нку на залізни&#769;чному вокза&#769;лі валі&#769;зи лі&#769;тніх пасажи&#769;рів но&#769;сять безкошто&#769;вно.",
+      uaPron: "şçoRANku na zalizNIÇnomu vokZAli vaLİzı LİTnih pasaJİriv NOsyat bezkoşTOVno",
+      correctIndex: 0,
+      options: [
+        { en: "Elderly passengers' suitcases are carried for free at the train station every morning.", pron: "ELdırli PEsıncırz SUUTkeysız aar KErİd for frii et dı treyn STEYşın EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Elderly passengers' suitcases carry for free at the train station every morning.", pron: "ELdırli PEsıncırz SUUTkeysız KEri for frii et dı treyn STEYşın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Valizler kendi kendini taşımaz; çoğul özneyle 'are carried' edilgen yapısı gerekir." },
+        { en: "Elderly passengers' suitcases is carried for free at the train station every morning.", pron: "ELdırli PEsıncırz SUUTkeysız iz KErİd for frii et dı treyn STEYşın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'suitcases' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Elderly passengers' suitcases were carried for free at the train station every morning.", pron: "ELdırli PEsıncırz SUUTkeysız vöör KErİd for frii et dı treyn STEYşın EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Station volunteers carry elderly passengers' suitcases for free every morning.", pron: "STEYşın valınTİRZ KEri ELdırli PEsıncırz SUUTkeysız for frii EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'istasyon gönüllüleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (elderly passengers' suitcases) taşınma eyleminden etkilendiği için 'are + V3 (carried)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'elderly passengers' suitcases' receives the action, requiring 'are + V3 (carried)'.",
+      expUA: "Підмет у множині «elderly passengers' suitcases» зазнає дії, тому вживається «are + V3 (carried)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Yolcular sabah feribotunda kahvaltı yaparken yanlarında ne getiriyor?",
+      ua: "Що прино&#769;сять із собо&#769;ю пасажи&#769;ри, коли&#769; сні&#769;дають на ра&#769;нковому поро&#769;мі?",
+      uaPron: "şço prıNOsyat iz soBOyu pasaJIrı koLI SNİdayut na RANkovomu poROmi",
+      correctIndex: 0,
+      options: [
+        { en: "What do passengers bring with them when they have breakfast on the morning ferry?", pron: "vat duu PEsıncırz bring vid dem ven dey hev BREKfıst on dı MORning FEri", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are passengers bring with them when they have breakfast on the morning ferry?", pron: "vat aar PEsıncırz bring vid dem ven dey hev BREKfıst on dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does passengers bring with them when they have breakfast on the morning ferry?", pron: "vat daz PEsıncırz bring vid dem ven dey hev BREKfıst on dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did passengers bring with them when they have breakfast on the morning ferry?", pron: "vat did PEsıncırz bring vid dem ven dey hev BREKfıst on dı MORning FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (have) olduğu için soruda 'did' yerine 'do' kullanılır." },
+        { en: "What is brought by passengers having breakfast on the morning ferry?", pron: "vat iz broot bay PEsıncırz HEving BREKfıst on dı MORning FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) getirme eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Mahalledeki bisiklet park yerleri her akşam neden aydınlatılır?",
+      ua: "Чому&#769; щове&#769;чора освітлю&#769;ють парко&#769;вки для велосипе&#769;дів у на&#769;шому райо&#769;ні?",
+      uaPron: "çoMU şçoVEçora osVİTlyuyut parKOVkı dlya velosıPEdiv u NAşomu raYOni",
+      correctIndex: 0,
+      options: [
+        { en: "Why are the bicycle parking areas in the neighborhood lit up every evening?", pron: "vay aar dı BAYsıkıl PARking Eİriız in dı NEYbırhud lit ap EVri İİVning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do the bicycle parking areas in the neighborhood lit up every evening?", pron: "vay duu dı BAYsıkıl PARking Eİriız in dı NEYbırhud lit ap EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are the bicycle parking areas in the neighborhood light up every evening?", pron: "vay aar dı BAYsıkıl PARking Eİriız in dı NEYbırhud layt ap EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (lit up) gelmelidir." },
+        { en: "Why were the bicycle parking areas in the neighborhood lit up every evening?", pron: "vay vöör dı BAYsıkıl PARking Eİriız in dı NEYbırhud lit ap EVri İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every evening' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "Why do city lights illuminate the bicycle parking areas every evening?", pron: "vay duu Sİti layts iLUUmıneyt dı BAYsıkıl PARking Eİriız EVri İİVning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'şehir ışıkları' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the bicycle parking areas) aydınlatılma eyleminden etkilendiği için 'Why + are + özne + V3 (lit up)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'bicycle parking areas' receives the action, requiring 'Why + are + subject + V3 (lit up)'.",
+      expUA: "Підмет у множині «bicycle parking areas» зазнає дії, тому вживається «Why + are + підмет + V3 (lit up)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Sabah Rutini (Etken)",
+      tr: "Babam her sabah işe gitmeden önce bahçedeki çiçeklere su verir.",
+      ua: "Мій та&#769;то щора&#769;нку полива&#769;є кві&#769;ти в саду&#769; пе&#769;ред тим, як піти&#769; на робо&#769;ту.",
+      uaPron: "miy TAto şçoRANku polıVAye KVİtı v saDU PEred tım yak piTI na roBOtu",
+      correctIndex: 0,
+      options: [
+        { en: "My father waters the flowers in the garden every morning before going to work.", pron: "may FADır VOdırz dı FLAUırz in dı GAARdın EVri MORning biFOR GOUing tuu vörk", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My father is watered the flowers in the garden every morning before going to work.", pron: "may FADır iz VOdırd dı FLAUırz in dı GAARdın EVri MORning biFOR GOUing tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Babam çiçekleri sulayan (etken) kişidir; 'is watered' anlamı bozar." },
+        { en: "My father water the flowers in the garden every morning before going to work.", pron: "may FADır VOdır dı FLAUırz in dı GAARdın EVri MORning biFOR GOUing tuu vörk", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my father) için fiile -s takısı (waters) eklenir." },
+        { en: "My father watered the flowers in the garden every morning before going to work.", pron: "may FADır VOdırd dı FLAUırz in dı GAARdın EVri MORning biFOR GOUing tuu vörk", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'watered' yerine 'waters' kullanılır." },
+        { en: "The flowers in the garden are watered by my father every morning before work.", pron: "dı FLAUırz in dı GAARdın aar VOdırd bay may FADır EVri MORning biFOR vörk", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'çiçekler' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my father) sulama eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'waters' kullanılır.",
+      expEN: "Since the singular subject 'my father' performs the action, use the active verb 'waters'.",
+      expUA: "Оскільки дію виконує підмет в однині «my father», вживається активне дієслово «waters»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı servis araçlarında yolcuların emniyet kemerleri hareketten önce kontrol edilir.",
+      ua: "У трансфе&#769;рних авто&#769;бусах аеропо&#769;рту ре&#769;мені безпе&#769;ки пасажи&#769;рів перевіря&#769;ють пе&#769;ред відпра&#769;вленням.",
+      uaPron: "u transFERnıh avTObusah aeroPORTu REmeni bezPEkı pasaJİriv pereviRYAyut PEred vidPRAVlennyam",
+      correctIndex: 0,
+      options: [
+        { en: "Passengers' seat belts are checked before departure on airport shuttle vehicles.", pron: "PEsıncırz siit belts aar çekt biFOR diPARçır on EİRport ŞAtıl Vİİıkılz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Passengers' seat belts check before departure on airport shuttle vehicles.", pron: "PEsıncırz siit belts çek biFOR diPARçır on EİRport ŞAtıl Vİİıkılz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Emniyet kemerleri kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "Passengers' seat belts is checked before departure on airport shuttle vehicles.", pron: "PEsıncırz siit belts iz çekt biFOR diPARçır on EİRport ŞAtıl Vİİıkılz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Passengers' seat belts' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Passengers' seat belts were checked before departure on airport shuttle vehicles.", pron: "PEsıncırz siit belts vöör çekt biFOR diPARçır on EİRport ŞAtıl Vİİıkılz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel kural (kontrol edilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Shuttle drivers check passengers' seat belts before departure.", pron: "ŞAtıl DRAYvırz çek PEsıncırz siit belts biFOR diPARçır", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'servis şoförleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (passengers' seat belts) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'passengers' seat belts' receives the action, requiring 'are + V3 (checked)'.",
+      expUA: "Підмет у множині «passengers' seat belts» зазнає дії, тому вживається «are + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Spor salonundaki arkadaşların hafta sonu sabah koşusu için nerede buluşuyor?",
+      ua: "Де твої&#769; дру&#769;зі зі спортза&#769;лу зустріча&#769;ються для ра&#769;нкової пробі&#769;жки на вихідни&#769;х?",
+      uaPron: "de tvoYİ DRUzi zi sportZAlu zustriÇAyutsya dlya RANkovoyi proBİJkı na vıhidNIH",
+      correctIndex: 0,
+      options: [
+        { en: "Where do your friends from the gym meet for their morning run on weekends?", pron: "veer duu yoor frendz fram dı cim miit for deir MORning ran on VİİKendz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are your friends from the gym meet for their morning run on weekends?", pron: "veer aar yoor frendz fram dı cim miit for deir MORning ran on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does your friends from the gym meet for their morning run on weekends?", pron: "veer daz yoor frendz fram dı cim miit for deir MORning ran on VİİKendz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your friends' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did your friends from the gym meet for their morning run on weekends?", pron: "veer did yoor frendz fram dı cim miit for deir MORning ran on VİİKendz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'on weekends' geniş zaman alışkanlığı bildirir; 'did' yerine 'do' kullanılır." },
+        { en: "Where is the morning run started by your friends on weekends?", pron: "veer iz dı MORning ran STARtıd bay yoor frendz on VİİKendz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (your friends) buluşma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'your friends' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «your friends», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Limandaki feribot bekleme salonu sabahları saat kaçta açılır?",
+      ua: "О ко&#769;трій годи&#769;ні вра&#769;нці відчиня&#769;ється за&#769;ла очі&#769;кування поро&#769;ма в порту&#769;?",
+      uaPron: "o KOtriy hoDIni VRANtsi vidçıNYAyetsya ZAla oÇİkuvannya poROma v porTU",
+      correctIndex: 0,
+      options: [
+        { en: "What time is the ferry waiting room at the port opened in the morning?", pron: "vat taym iz dı FEri VEYting ruum et dı port OUpınd in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What time does the ferry waiting room at the port opened in the morning?", pron: "vat taym daz dı FEri VEYting ruum et dı port OUpınd in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'does' değil 'is' yardımcı fiili kullanılır." },
+        { en: "What time is the ferry waiting room at the port open in the morning?", pron: "vat taym iz dı FEri VEYting ruum et dı port OUpın in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem bildiren edilgen soruda 'is' sonrasında fiilin 3. hâli (opened) gelmelidir." },
+        { en: "What time was the ferry waiting room at the port opened in the morning?", pron: "vat taym vaz dı FEri VEYting ruum et dı port OUpınd in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman düzeni (açılır) sorulduğu için 'was' yerine 'is' gerekir." },
+        { en: "What time do port workers open the ferry waiting room in the morning?", pron: "vat taym duu port VÖRkırz OUpın dı FEri VEYting ruum in dı MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'liman çalışanları' eklenmiştir." }
+      ],
+      expTR: "Tekil özne (the ferry waiting room) açılma eyleminden etkilendiği için 'What time + is + özne + V3 (opened)' edilgen yapısı kullanılır.",
+      expEN: "The singular subject 'the ferry waiting room' receives the action, requiring 'What time + is + subject + V3 (opened)'.",
+      expUA: "Підмет в однині «the ferry waiting room» зазнає дії, тому вживається «What time + is + підмет + V3 (opened)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Günlük Nezaket ve Yardımlaşma (Etken)",
+      tr: "Minibüs şoförü yaşlı yolculara durakta inerken nazikçe elini uzatır.",
+      ua: "Воді&#769;й маршру&#769;тки ві&#769;чливо подає&#769; ру&#769;ку лі&#769;тнім пасажи&#769;рам, коли&#769; вони&#769; вихо&#769;дять на зупи&#769;нці.",
+      uaPron: "voDİY marŞRUTkı VİÇlıvo podaYE RUku LİTnim pasaJIram koLI voNI vıHOdyat na zuPINtsi",
+      correctIndex: 0,
+      options: [
+        { en: "The minibus driver politely offers his hand to elderly passengers when they get off at the stop.", pron: "dı Mİnibas DRAYvır pıLAYTli Ofırz hiz hend tuu ELdırli PEsıncırz ven dey get of et dı stap", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The minibus driver is politely offered his hand to elderly passengers when they get off at the stop.", pron: "dı Mİnibas DRAYvır iz pıLAYTli Ofırd hiz hend tuu ELdırli PEsıncırz ven dey get of et dı stap", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför elini uzatan (etken) kişidir; 'is offered' anlamı bozar." },
+        { en: "The minibus driver politely offer his hand to elderly passengers when they get off at the stop.", pron: "dı Mİnibas DRAYvır pıLAYTli Ofır hiz hend tuu ELdırli PEsıncırz ven dey get of et dı stap", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (offers) eklenir." },
+        { en: "The minibus driver politely offered his hand to elderly passengers when they get off at the stop.", pron: "dı Mİnibas DRAYvır pıLAYTli Ofırd hiz hend tuu ELdırli PEsıncırz ven dey get of et dı stap", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (get off) olduğu için 'offers' kullanılır." },
+        { en: "Elderly passengers are politely helped off the minibus by the driver at the stop.", pron: "ELdırli PEsıncırz aar pıLAYTli helpt of dı Mİnibas bay dı DRAYvır et dı stap", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'yaşlı yolcular' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the minibus driver) elini uzatma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'offers' kullanılır.",
+      expEN: "Since the singular subject 'the minibus driver' performs the action, use the active verb 'offers'.",
+      expUA: "Оскільки дію виконує підмет в однині «the minibus driver», вживається активне дієслово «offers»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahat seyahat etmesi için gece trenlerinde yastıklar temiz kılıflarla kaplanır.",
+      ua: "Для ко&#769;мфорту пасажи&#769;рів поду&#769;шки в нічни&#769;х по&#769;тягах одяга&#769;ють у чи&#769;сті на&#769;волочки.",
+      uaPron: "dlya komFORtu pasaJİriv poDUŞkı v niçNIH POtyahah odyaHAyut u ÇISti NAvoloçkı",
+      correctIndex: 0,
+      options: [
+        { en: "Pillows on night trains are covered with clean cases for passenger comfort.", pron: "Pİlouz on nayt treynz aar KAvırd vid kliin KEYsız for PEsıncır KAMfırt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Pillows on night trains cover with clean cases for passenger comfort.", pron: "Pİlouz on nayt treynz KAvır vid kliin KEYsız for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yastıklar kendi kendini kaplamaz; çoğul özneyle 'are covered' edilgen yapısı gerekir." },
+        { en: "Pillows on night trains is covered with clean cases for passenger comfort.", pron: "Pİlouz on nayt treynz iz KAvırd vid kliin KEYsız for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Pillows' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Pillows on night trains were covered with clean cases for passenger comfort.", pron: "Pİlouz on nayt treynz vöör KAvırd vid kliin KEYsız for PEsıncır KAMfırt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (kaplanır) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Train staff cover pillows with clean cases on night trains for comfort.", pron: "treyn stef KAvır Pİlouz vid kliin KEYsız on nayt treynz for KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'tren personeli' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (pillows) kaplanma eyleminden etkilendiği için 'are + V3 (covered)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'pillows' receives the action, requiring 'are + V3 (covered)'.",
+      expUA: "Підмет у множині «pillows» зазнає дії, тому вживається «are + V3 (covered)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Havaalanı terminalinde yaşlı yolculara bagaj arabası bulmada kim yardım ediyor?",
+      ua: "Хто допомага&#769;є лі&#769;тнім пасажи&#769;рам знайти&#769; бага&#769;жний візо&#769;к у терміна&#769;лі аеропо&#769;рту?",
+      uaPron: "hto dopomaHAye LİTnim pasaJIram znayTI baHAJnıy viZOK u termiNAli aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "Who helps elderly passengers find a luggage cart in the airport terminal?", pron: "huu helps ELdırli PEsıncırz faynd ı LAgıc kaart in dı EİRport TÖRmınıl", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is help elderly passengers find a luggage cart in the airport terminal?", pron: "huu iz help ELdırli PEsıncırz faynd ı LAgıc kaart in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who help elderly passengers find a luggage cart in the airport terminal?", pron: "huu help ELdırli PEsıncırz faynd ı LAgıc kaart in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (helps) eklenir." },
+        { en: "Who helped elderly passengers find a luggage cart in the airport terminal?", pron: "huu helpt ELdırli PEsıncırz faynd ı LAgıc kaart in dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim yardım ediyor) sorulduğu için 'helped' yerine 'helps' kullanılır." },
+        { en: "Who are elderly passengers helped by to find a luggage cart at the airport?", pron: "huu aar ELdırli PEsıncırz helpt bay tuu faynd ı LAgıc kaart et dı EİRport", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'helps' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'helps'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «helps»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların güvenliği için sabah feribotunda hangi araçlar alt güverteye alınır?",
+      ua: "Які&#769; автомобі&#769;лі ста&#769;влять на ни&#769;жню па&#769;лубу ра&#769;нкового поро&#769;ма зара&#769;ди безпе&#769;ки пасажи&#769;рів?",
+      uaPron: "yaKİ avtoMObiLi STAVlyat na NIJnyu PAlubu RANkovoho poROma zaRAdı bezPEkı pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which vehicles are placed on the lower deck on the morning ferry for passenger safety?", pron: "viç Vİİıkılz aar pleyst on dı LOUır dek on dı MORning FEri for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which vehicles do placed on the lower deck on the morning ferry for passenger safety?", pron: "viç Vİİıkılz duu pleyst on dı LOUır dek on dı MORning FEri for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which vehicles are place on the lower deck on the morning ferry for passenger safety?", pron: "viç Vİİıkılz aar pleys on dı LOUır dek on dı MORning FEri for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (placed) gelmelidir." },
+        { en: "Which vehicles were placed on the lower deck on the morning ferry for passenger safety?", pron: "viç Vİİıkılz vöör pleyst on dı LOUır dek on dı MORning FEri for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman kuralı (alınır / yerleştirilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which vehicles do crew members place on the lower deck of the ferry?", pron: "viç Vİİıkılz duu kruu MEMbırz pleys on dı LOUır dek av dı FEri", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'mürettebat' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which vehicles) yerleştirilme eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (placed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which vehicles' receives the action, requiring 'Which + plural noun + are + V3 (placed)'.",
+      expUA: "Підмет у множині «which vehicles» зазнає дії, тому вживається «Which + іменник + are + V3 (placed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Dostluk (Etken)",
+      tr: "Kız kardeşim ve ben her pazar akşamı dedeme telefon edip şarkı söyleriz.",
+      ua: "Моя&#769; сестра&#769; і я щонеді&#769;лі вве&#769;чері телефону&#769;ємо дідусе&#769;ві та співа&#769;ємо пісні&#769;.",
+      uaPron: "moYA sesTRA i ya şçoneDİli VVEçeri telefoNUyemo diduSEvi ta spiVAyemo pisNİ",
+      correctIndex: 0,
+      options: [
+        { en: "My sister and I call our grandfather and sing songs to him every Sunday evening.", pron: "may SİStır end ay kool aur GRENDfadır end sing songz tuu him EVri SANdey İİVning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My sister and I are called our grandfather and sung songs to him every Sunday evening.", pron: "may SİStır end ay aar koold aur GRENDfadır end sang songz tuu him EVri SANdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Arayan ve şarkı söyleyen özne biziz; 'are called' edilgen kalıbı yanlıştır." },
+        { en: "My sister and I calls our grandfather and sings songs to him every Sunday evening.", pron: "may SİStır end ay koolz aur GRENDfadır end singz songz tuu him EVri SANdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My sister and I' çoğul özne (biz) olduğu için fiillere -s takısı eklenmez." },
+        { en: "My sister and I called our grandfather and sang songs to him every Sunday evening.", pron: "may SİStır end ay koold aur GRENDfadır end seng songz tuu him EVri SANdey İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every Sunday' geniş zaman alışkanlığı bildirir; geçmiş zaman kullanılmaz." },
+        { en: "Our grandfather is called every Sunday evening by my sister and me.", pron: "aur GRENDfadır iz koold EVri SANdey İİVning bay may SİStır end mii", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (My sister and I) arama ve söyleme eylemlerini doğrudan yaptığı için geniş zamanda yalın Etken fiiller 'call' ve 'sing' kullanılır.",
+      expEN: "Since the plural subject 'My sister and I' performs the actions, use the base active verbs 'call' and 'sing'.",
+      expUA: "Оскільки дію виконує підмет у множині «My sister and I», вживаються активні дієслова «call» та «sing»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanında yolcuların biniş kapıları uçuş panolarında yeşil renkle gösterilir.",
+      ua: "В аеропорту&#769; ви&#769;ходи на поса&#769;дку пасажи&#769;рів пока&#769;зують зеле&#769;ним ко&#769;льором на табло&#769; ре&#769;йсів.",
+      uaPron: "v aeroporTU VIhodı na poSADku pasaJİriv poKAzuYut zeLEnım KOlyorom na tabLO REYsiv",
+      correctIndex: 0,
+      options: [
+        { en: "Passengers' boarding gates are shown in green on flight boards at the airport.", pron: "PEsıncırz BORding geyts aar şoun in griin on flayt boordz et dı EİRport", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Passengers' boarding gates show in green on flight boards at the airport.", pron: "PEsıncırz BORding geyts şou in griin on flayt boordz et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kapılar kendi kendini göstermez; çoğul özneyle 'are shown' edilgen yapısı gerekir." },
+        { en: "Passengers' boarding gates is shown in green on flight boards at the airport.", pron: "PEsıncırz BORding geyts iz şoun in griin on flayt boordz et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Passengers' boarding gates' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Passengers' boarding gates were shown in green on flight boards at the airport.", pron: "PEsıncırz BORding geyts vöör şoun in griin on flayt boordz et dı EİRport", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (gösterilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Flight boards show passengers' boarding gates in green at the airport.", pron: "flayt boordz şou PEsıncırz BORding geyts in griin et dı EİRport", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'uçuş panoları' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (passengers' boarding gates) gösterilme eyleminden etkilendiği için 'are + V3 (shown)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'passengers' boarding gates' receives the action, requiring 'are + V3 (shown)'.",
+      expUA: "Підмет у множині «passengers' boarding gates» зазнає дії, тому вживається «are + V3 (shown)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Turistler adadaki küçük sahil köyüne limandan yürüyerek nasıl gidiyor?",
+      ua: "Як тури&#769;сти йдуть пі&#769;шки з по&#769;рту до мале&#769;нького прибере&#769;жного села&#769; на о&#769;строві?",
+      uaPron: "yak tuRIStı ydut PİŞkı z PORtu do maLENkoho prıbeREJnoho seLA na OStrovi",
+      correctIndex: 0,
+      options: [
+        { en: "How do tourists walk from the port to the small coastal village on the island?", pron: "hau duu TURısts vook fram dı port tuu dı smool KOUstıl Vİlıc on dı AYlınd", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are tourists walk from the port to the small coastal village on the island?", pron: "hau aar TURısts vook fram dı port tuu dı smool KOUstıl Vİlıc on dı AYlınd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does tourists walk from the port to the small coastal village on the island?", pron: "hau daz TURısts vook fram dı port tuu dı smool KOUstıl Vİlıc on dı AYlınd", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'tourists' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did tourists walk from the port to the small coastal village on the island?", pron: "hau did TURısts vook fram dı port tuu dı smool KOUstıl Vİlıc on dı AYlınd", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl gidiyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How is the small coastal village reached on foot by tourists from the port?", pron: "hau iz dı smool KOUstıl Vİlıc riiçt on fut bay TURısts fram dı port", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (tourists) yürüme eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'tourists' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «tourists», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Tren garındaki peron zilleri tren kalkmadan önce neden çalınır?",
+      ua: "Чому&#769; дзвінки&#769; на платфо&#769;рмі вокза&#769;лу дзво&#769;нять пе&#769;ред відпра&#769;вленням по&#769;тяга?",
+      uaPron: "çoMU dzvinKI na platFORmi vokZAlu DZVOnyat PEred vidPRAVlennyam POtyaha",
+      correctIndex: 0,
+      options: [
+        { en: "Why are the platform bells at the train station rung before the train departs?", pron: "vay aar dı PLETform belz et dı treyn STEYşın rang biFOR dı treyn diPARTS", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do the platform bells at the train station rung before the train departs?", pron: "vay duu dı PLETform belz et dı treyn STEYşın rang biFOR dı treyn diPARTS", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are the platform bells at the train station ring before the train departs?", pron: "vay aar dı PLETform belz et dı treyn STEYşın ring biFOR dı treyn diPARTS", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (rung) gelmelidir." },
+        { en: "Why were the platform bells at the train station rung before the train departs?", pron: "vay vöör dı PLETform belz et dı treyn STEYşın rang biFOR dı treyn diPARTS", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (departs) olduğu için 'were' yerine 'are' gerekir." },
+        { en: "Why do station staff ring the platform bells before the train departs?", pron: "vay duu STEYşın stef ring dı PLETform belz biFOR dı treyn diPARTS", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'istasyon personeli' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the platform bells) çalınma eyleminden etkilendiği için 'Why + are + özne + V3 (rung)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the platform bells' receives the action, requiring 'Why + are + subject + V3 (rung)'.",
+      expUA: "Підмет у множині «the platform bells» зазнає дії, тому вживається «Why + are + підмет + V3 (rung)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Komşuluk ve Yardımlaşma (Etken)",
+      tr: "Komşumuz her sabah işe giderken yaşlı teyzenin posta kutusundan gazeteyi alır ve kapısına bırakır.",
+      ua: "Наш сусі&#769;д щора&#769;нку дістає&#769; газе&#769;ту з пошто&#769;вої скри&#769;ньки лі&#769;тньої сусі&#769;дки і кладе&#769; під її&#769; две&#769;рі.",
+      uaPron: "naş suSİD şçoRANku distaYE haZEtU z poşTOvoyi SKRINkı LİTnyoyi suSİDkı i klaDE pid yiYİ DVErı",
+      correctIndex: 0,
+      options: [
+        { en: "Our neighbor takes the newspaper from the elderly woman's mailbox and leaves it at her door every morning.", pron: "aur NEYbır teyks dı NUUZpeypır fram dı ELdırli VUmınz MEYLbaks end liivz it et hör door EVri MORning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Our neighbor is taken the newspaper from the elderly woman's mailbox and left it at her door every morning.", pron: "aur NEYbır iz TEYkın dı NUUZpeypır fram dı ELdırli VUmınz MEYLbaks end left it et hör door EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Komşumuz gazeteyi alan ve bırakan (etken) kişidir; 'is taken' anlamı bozar." },
+        { en: "Our neighbor take the newspaper from the elderly woman's mailbox and leave it at her door every morning.", pron: "aur NEYbır teyk dı NUUZpeypır fram dı ELdırli VUmınz MEYLbaks end liiv it et hör door EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (neighbor) için fiillere -s takısı (takes / leaves) eklenir." },
+        { en: "Our neighbor took the newspaper from the elderly woman's mailbox and left it at her door every morning.", pron: "aur NEYbır tuk dı NUUZpeypır fram dı ELdırli VUmınz MEYLbaks end left it et hör door EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; geçmiş zaman kullanılmaz." },
+        { en: "The elderly woman's newspaper is taken from the mailbox and left at her door by our neighbor every morning.", pron: "dı ELdırli VUmınz NUUZpeypır iz TEYkın fram dı MEYLbaks end left et hör door bay aur NEYbır EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'gazete' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (our neighbor) eylemleri doğrudan yaptığı için geniş zamanda Etken fiiller 'takes' ve 'leaves' kullanılır.",
+      expEN: "Since the singular subject 'our neighbor' performs the actions, use 'takes' and 'leaves'.",
+      expUA: "Оскільки дію виконує підмет в однині «our neighbor», вживаються дієслова «takes» та «leaves»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için sabah feribotunda tüm araç tekerlekleri takozlarla sabitlenir.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів на ра&#769;нковому поро&#769;мі всі коле&#769;са автомобі&#769;лів фіксу&#769;ють упо&#769;рами.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv na RANkovomu poROmi vsi koLEsa avtoMObiLiv fikSUyut uPOramı",
+      correctIndex: 0,
+      options: [
+        { en: "All vehicle wheels are secured with chocks on the morning ferry for passenger safety.", pron: "ool Vİİıkıl viilz aar siKYUURD vid çaks on dı MORning FEri for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "All vehicle wheels secure with chocks on the morning ferry for passenger safety.", pron: "ool Vİİıkıl viilz siKYUUR vid çaks on dı MORning FEri for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekerlekler kendi kendini sabitlemez; çoğul özneyle 'are secured' edilgen yapısı gerekir." },
+        { en: "All vehicle wheels is secured with chocks on the morning ferry for passenger safety.", pron: "ool Vİİıkıl viilz iz siKYUURD vid çaks on dı MORning FEri for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'All vehicle wheels' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "All vehicle wheels were secured with chocks on the morning ferry for passenger safety.", pron: "ool Vİİıkıl viilz vöör siKYUURD vid çaks on dı MORning FEri for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (sabitlenir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Deck crew members secure all vehicle wheels with chocks on the morning ferry.", pron: "dek kruu MEMbırz siKYUUR ool Vİİıkıl viilz vid çaks on dı MORning FEri", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'güverte ekibi' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (all vehicle wheels) sabitlenme eyleminden etkilendiği için 'are + V3 (secured)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'all vehicle wheels' receives the action, requiring 'are + V3 (secured)'.",
+      expUA: "Підмет у множині «all vehicle wheels» зазнає дії, тому вживається «are + V3 (secured)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Yolcular uzun uçak yolculuklarında kulaklıklarını takıp ne izliyor?",
+      ua: "Що ди&#769;вляться пасажи&#769;ри в наву&#769;шниках під час до&#769;вгих авіаперельо&#769;тів?",
+      uaPron: "şço DIVlyatsya pasaJIrı v naVUŞnıkah pid ças DOVhıh aviapereLYOtiv",
+      correctIndex: 0,
+      options: [
+        { en: "What do passengers watch with their headphones on during long plane trips?", pron: "vat duu PEsıncırz vaç vid deir HEDfounz on DURing long pleyn trips", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are passengers watch with their headphones on during long plane trips?", pron: "vat aar PEsıncırz vaç vid deir HEDfounz on DURing long pleyn trips", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does passengers watch with their headphones on during long plane trips?", pron: "vat daz PEsıncırz vaç vid deir HEDfounz on DURing long pleyn trips", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did passengers watch with their headphones on during long plane trips?", pron: "vat did PEsıncırz vaç vid deir HEDfounz on DURing long pleyn trips", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne izliyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "What is watched by passengers with headphones during long plane trips?", pron: "vat iz vaçt bay PEsıncırz vid HEDfounz DURing long pleyn trips", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) izleme eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Kişi Sorusu (Edilgen - Who ... by)",
+      tr: "Havaalanı terminalinde yaşlı yolcuların tekerlekli sandalyeleri kimin tarafından itilir?",
+      ua: "Ким штовха&#769;ють інвалі&#769;дні візки&#769; лі&#769;тніх пасажи&#769;рів у терміна&#769;лі аеропо&#769;рту?",
+      uaPron: "kım ştovHAyut invaLİDni vizKI LİTnih pasaJİriv u termiNAli aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "Who are the wheelchairs of elderly passengers pushed by in the airport terminal?", pron: "huu aar dı VİİLçeirz av ELdırli PEsıncırz puşt bay in dı EİRport TÖRmınıl", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Who do the wheelchairs of elderly passengers pushed by in the airport terminal?", pron: "huu duu dı VİİLçeirz av ELdırli PEsıncırz puşt bay in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Who are the wheelchairs of elderly passengers push by in the airport terminal?", pron: "huu aar dı VİİLçeirz av ELdırli PEsıncırz puş bay in dı EİRport TÖRmınıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (pushed) gelmelidir." },
+        { en: "Who were the wheelchairs of elderly passengers pushed by in the airport terminal?", pron: "huu vöör dı VİİLçeirz av ELdırli PEsıncırz puşt bay in dı EİRport TÖRmınıl", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (itilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Who pushes the wheelchairs of elderly passengers in the airport terminal?", pron: "huu PUşız dı VİİLçeirz av ELdırli PEsıncırz in dı EİRport TÖRmınıl", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) sorudur (kim iter); Türkçe soru ise Edilgendir." }
+      ],
+      expTR: "'Kimin tarafından' anlamındaki geniş zaman edilgen soru çoğul özneyle 'Who + are + özne + V3 (pushed) + by' şeklinde kurulur.",
+      expEN: "To ask 'by whom' in the present passive with a plural subject, use 'Who + are + subject + V3 (pushed) + by'.",
+      expUA: "Щоб запитати «ким» у теперішньому пасивному стані з множиною, вживається «Who + are + підмет + V3 (pushed) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Sağlıklı Yaşam (Etken)",
+      tr: "Babam ve ben her sabah yürüyüşten önce parkta on beş dakika esneme yaparız.",
+      ua: "Ми з та&#769;том щора&#769;нку ро&#769;бимо розтя&#769;жку п’ятна&#769;дцять хвили&#769;н у па&#769;рку пе&#769;ред прогу&#769;лянкою.",
+      uaPron: "mı z TAtom şçoRANku RObımo rozTYAJku pyatNADtsyat hvıLIN u PARku PEred proHUlyankoyu",
+      correctIndex: 0,
+      options: [
+        { en: "My father and I stretch in the park for fifteen minutes every morning before our walk.", pron: "may FADır end ay streç in dı park for fifTİİN Mİnıts EVri MORning biFOR aur vook", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My father and I are stretched in the park for fifteen minutes every morning before our walk.", pron: "may FADır end ay aar streçt in dı park for fifTİİN Mİnıts EVri MORning biFOR aur vook", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Esneme yapan özne biziz; 'are stretched' edilgen kalıbı yanlıştır." },
+        { en: "My father and I stretches in the park for fifteen minutes every morning before our walk.", pron: "may FADır end ay STREçız in dı park for fifTİİN Mİnıts EVri MORning biFOR aur vook", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My father and I' çoğul özne (biz) olduğu için fiile -es takısı eklenmez." },
+        { en: "My father and I stretched in the park for fifteen minutes every morning before our walk.", pron: "may FADır end ay streçt in dı park for fifTİİN Mİnıts EVri MORning biFOR aur vook", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'stretched' yerine 'stretch' kullanılır." },
+        { en: "Stretching exercises are done in the park by my father and me every morning.", pron: "STREçing EKşırsayzız aar dan in dı park bay may FADır end mii EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (My father and I) esneme eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'stretch' kullanılır.",
+      expEN: "Since the plural subject 'My father and I' performs the action, use the base active verb 'stretch'.",
+      expUA: "Оскільки дію виконує підмет у множині «My father and I», вживається активне дієслово «stretch»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için tüm şehirlerarası otobüslerin frenleri her gün kontrol edilir.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів га&#769;льма всіх міжміськи&#769;х авто&#769;бусів перевіря&#769;ють щодня&#769;.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv HALma vsih mijmisKIH avTObusiv pereviRYAyut şçoDNYA",
+      correctIndex: 0,
+      options: [
+        { en: "The brakes of all intercity buses are checked every day for passenger safety.", pron: "dı breyks av ool INtırsiti BAsız aar çekt EVri dey for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The brakes of all intercity buses check every day for passenger safety.", pron: "dı breyks av ool INtırsiti BAsız çek EVri dey for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Frenler kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "The brakes of all intercity buses is checked every day for passenger safety.", pron: "dı breyks av ool INtırsiti BAsız iz çekt EVri dey for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The brakes' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The brakes of all intercity buses were checked every day for passenger safety.", pron: "dı breyks av ool INtırsiti BAsız vöör çekt EVri dey for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every day' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Safety mechanics check the brakes of all intercity buses every day.", pron: "SEYFti mıKEniks çek dı breyks av ool INtırsiti BAsız EVri dey", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'güvenlik teknisyenleri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the brakes) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the brakes' receives the action, requiring 'are + V3 (checked)'.",
+      expUA: "Підмет у множині «the brakes» зазнає дії, тому вживається «are + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Yolcular feribot iskeleye yanaştıktan sonra taksi sırasına nerede giriyor?",
+      ua: "Де пасажи&#769;ри стаю&#769;ть у че&#769;ргу на таксі&#769; пі&#769;сля того, як поро&#769;м прича&#769;лює?",
+      uaPron: "de pasaJIrı staYUT u ÇERhu na takSİ PİSlya TOho yak poROM prıÇAlyuye",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers line up for a taxi after the ferry docks?", pron: "veer duu PEsıncırz layn ap for ı TEKsi EFtır dı FEri daks", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers line up for a taxi after the ferry docks?", pron: "veer aar PEsıncırz layn ap for ı TEKsi EFtır dı FEri daks", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers line up for a taxi after the ferry docks?", pron: "veer daz PEsıncırz layn ap for ı TEKsi EFtır dı FEri daks", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers line up for a taxi after the ferry docks?", pron: "veer did PEsıncırz layn ap for ı TEKsi EFtır dı FEri daks", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Yan cümle geniş zaman (docks) olduğu için soruda 'did' yerine 'do' kullanılır." },
+        { en: "Where is the taxi line formed by passengers after the ferry docks?", pron: "veer iz dı TEKsi layn formd bay PEsıncırz EFtır dı FEri daks", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) sıraya girme eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Mahalledeki spor parkının tenis kortları her sabah saat kaçta açılır?",
+      ua: "О ко&#769;трій годи&#769;ні вра&#769;нці відчиня&#769;ють те&#769;нісні ко&#769;рти в райо&#769;нному спорти&#769;вному па&#769;рку?",
+      uaPron: "o KOtriy hoDIni VRANtsi vidçıNYAyut TEnisni KORtı v raYONnomu sporTIVnomu PARku",
+      correctIndex: 0,
+      options: [
+        { en: "What time are the tennis courts at the neighborhood sports park opened every morning?", pron: "vat taym aar dı TEnıs korts et dı NEYbırhud sports park OUpınd EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What time do the tennis courts at the neighborhood sports park opened every morning?", pron: "vat taym duu dı TEnıs korts et dı NEYbırhud sports park OUpınd EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "What time are the tennis courts at the neighborhood sports park open every morning?", pron: "vat taym aar dı TEnıs korts et dı NEYbırhud sports park OUpın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem bildiren edilgen soruda 'are' sonrasında fiilin 3. hâli (opened) gelmelidir." },
+        { en: "What time were the tennis courts at the neighborhood sports park opened every morning?", pron: "vat taym vöör dı TEnıs korts et dı NEYbırhud sports park OUpınd EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "What time do park staff open the tennis courts at the sports park every morning?", pron: "vat taym duu park stef OUpın dı TEnıs korts et dı sports park EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'park personeli' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the tennis courts) açılma eyleminden etkilendiği için 'What time + are + özne + V3 (opened)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the tennis courts' receives the action, requiring 'What time + are + subject + V3 (opened)'.",
+      expUA: "Підмет у множині «the tennis courts» зазнає дії, тому вживається «What time + are + підмет + V3 (opened)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Dostluk ve Paylaşım (Etken)",
+      tr: "İyi arkadaşım her hafta sonu bana kütüphaneden yeni macera kitapları getirir.",
+      ua: "Мій до&#769;брий друг щовихідни&#769;х прино&#769;сить мені&#769; нові&#769; пригодницькі книжки&#769; з бібліоте&#769;ки.",
+      uaPron: "miy DObrıy druh şçovıhidNIH prıNOsıt meNİ noVİ prıHODnıtski knıJKI z biblioTEkı",
+      correctIndex: 0,
+      options: [
+        { en: "My good friend brings me new adventure books from the library every weekend.", pron: "may gud frend bringz mii nuu edVENçır buks fram dı LAYbreri EVri VİİKend", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My good friend is brought me new adventure books from the library every weekend.", pron: "may gud frend iz broot mii nuu edVENçır buks fram dı LAYbreri EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Arkadaşım kitap getiren (etken) kişidir; 'is brought' anlamı bozar." },
+        { en: "My good friend bring me new adventure books from the library every weekend.", pron: "may gud frend bring mii nuu edVENçır buks fram dı LAYbreri EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (my good friend) için fiile -s takısı (brings) eklenir." },
+        { en: "My good friend brought me new adventure books from the library every weekend.", pron: "may gud frend broot mii nuu edVENçır buks fram dı LAYbreri EVri VİİKend", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every weekend' geniş zaman alışkanlığı bildirir; 'brought' yerine 'brings' kullanılır." },
+        { en: "New adventure books from the library are brought to me by my good friend every weekend.", pron: "nuu edVENçır buks fram dı LAYbreri aar broot tuu mii bay may gud frend EVri VİİKend", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'yeni macera kitapları' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my good friend) getirme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'brings' kullanılır.",
+      expEN: "Since the singular subject 'my good friend' performs the action, use the active verb 'brings'.",
+      expUA: "Оскільки дію виконує підмет в однині «my good friend», вживається активне дієслово «brings»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı bekleme alanında yolcuların telefonları ücretsiz şarj istasyonlarında şarj edilir.",
+      ua: "У зо&#769;ні очі&#769;кування аеропо&#769;рту телефо&#769;ни пасажи&#769;рів заря&#769;джують на безкошто&#769;вних ста&#769;нціях.",
+      uaPron: "u ZOni oÇİkuvannya aeroPORTu teleFOnı pasaJİriv zaryadJAyut na bezkoşTOVnıh STANtsiyah",
+      correctIndex: 0,
+      options: [
+        { en: "Passengers' phones are charged at free charging stations in the airport waiting area.", pron: "PEsıncırz founz aar çaarcd et frii ÇAARcing STEYşınz in dı EİRport VEYting Eİriı", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Passengers' phones charge at free charging stations in the airport waiting area.", pron: "PEsıncırz founz çaarc et frii ÇAARcing STEYşınz in dı EİRport VEYting Eİriı", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Telefonlar kendi kendini şarj etmez; çoğul özneyle 'are charged' edilgen yapısı gerekir." },
+        { en: "Passengers' phones is charged at free charging stations in the airport waiting area.", pron: "PEsıncırz founz iz çaarcd et frii ÇAARcing STEYşınz in dı EİRport VEYting Eİriı", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Passengers' phones' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Passengers' phones were charged at free charging stations in the airport waiting area.", pron: "PEsıncırz founz vöör çaarcd et frii ÇAARcing STEYşınz in dı EİRport VEYting Eİriı", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel hizmet (şarj edilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Passengers charge their phones at free charging stations in the waiting area.", pron: "PEsıncırz çaarc deir founz et frii ÇAARcing STEYşınz in dı VEYting Eİriı", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'yolcular' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (passengers' phones) şarj edilme eyleminden etkilendiği için 'are + V3 (charged)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'passengers' phones' receives the action, requiring 'are + V3 (charged)'.",
+      expUA: "Підмет у множині «passengers' phones» зазнає дії, тому вживається «are + V3 (charged)»."
+    },
+// ==================== A1 PAKET 10 (30 SORU) ====================
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Yolcular sabah feribotuna binmeden önce limandaki gişeden biletlerini nereden alıyor?",
+      ua: "Де пасажи&#769;ри купу&#769;ють квитки&#769; в ка&#769;сі в порту&#769; пе&#769;ред поса&#769;дкою на ра&#769;нковий поро&#769;м?",
+      uaPron: "de pasaJIrı kuPUyut kvıtKI v KAsi v porTU PEred poSADkoyu na RANkovıy poROM",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers buy their tickets at the port booth before boarding the morning ferry?", pron: "veer duu PEsıncırz bay deir Tİkıts et dı port buuth biFOR BORding dı MORning FEri", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers buy their tickets at the port booth before boarding the morning ferry?", pron: "veer aar PEsıncırz bay deir Tİkıts et dı port buuth biFOR BORding dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers buy their tickets at the port booth before boarding the morning ferry?", pron: "veer daz PEsıncırz bay deir Tİkıts et dı port buuth biFOR BORding dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers buy their tickets at the port booth before boarding the morning ferry?", pron: "veer did PEsıncırz bay deir Tİkıts et dı port buuth biFOR BORding dı MORning FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nereden alıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where are tickets bought by passengers at the port booth before the ferry?", pron: "veer aar Tİkıts boot bay PEsıncırz et dı port buuth biFOR dı FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) satın alma eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Her sabah mahalle parkındaki çocuk kaydırakları görevlilerce temizlenir.",
+      ua: "Щора&#769;нку дитя&#769;чі гі&#769;рки в райо&#769;нному па&#769;рку прибира&#769;ють працівники&#769;.",
+      uaPron: "şçoRANku dıTYAçi HİRkı v raYONnomu PARku prıbıRAyut pratsivnıKI",
+      correctIndex: 0,
+      options: [
+        { en: "The slides in the neighborhood park are cleaned by workers every morning.", pron: "dı slaydz in dı NEYbırhud park aar kliind bay VÖRkırz EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "The slides in the neighborhood park clean by workers every morning.", pron: "dı slaydz in dı NEYbırhud park kliin bay VÖRkırz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kaydıraklar kendi kendini temizlemez; çoğul özneyle 'are cleaned' edilgen yapısı gerekir." },
+        { en: "The slides in the neighborhood park is cleaned by workers every morning.", pron: "dı slaydz in dı NEYbırhud park iz kliind bay VÖRkırz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'The slides' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "The slides in the neighborhood park were cleaned by workers every morning.", pron: "dı slaydz in dı NEYbırhud park vöör kliind bay VÖRkırz EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' kullanılır." },
+        { en: "Park workers clean the slides in the neighborhood park every morning.", pron: "park VÖRkırz kliin dı slaydz in dı NEYbırhud park EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'park görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (the slides) temizlenme eyleminden etkilendiği için 'are + V3 (cleaned) + by' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the slides' receives the action, requiring 'are + V3 (cleaned) + by'.",
+      expUA: "Підмет у множині «the slides» зазнає дії, тому вживається «are + V3 (cleaned) + by»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Kardeşin hafta sonu antrenmanından sonra spor salonunun kafesinde ne içiyor?",
+      ua: "Що п’є твій брат у кафе&#769; спортза&#769;лу пі&#769;сля вихідно&#769;го тренува&#769;ння?",
+      uaPron: "şço pye tviy brat u kaFE sportZAlu PİSlya vıhidNOho trenuVANnya",
+      correctIndex: 0,
+      options: [
+        { en: "What does your brother drink at the gym cafe after weekend training?", pron: "vat daz yoor BRADır drink et dı cim keFEY EFtır VİİKend TREYning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What is your brother drink at the gym cafe after weekend training?", pron: "vat iz yoor BRADır drink et dı cim keFEY EFtır VİİKend TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'is' değil 'does' yardımcı fiili kullanılır." },
+        { en: "What do your brother drink at the gym cafe after weekend training?", pron: "vat duu yoor BRADır drink et dı cim keFEY EFtır VİİKend TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'your brother' tekil özne olduğu için 'do' yerine 'does' gerekir." },
+        { en: "What did your brother drink at the gym cafe after weekend training?", pron: "vat did yoor BRADır drink et dı cim keFEY EFtır VİİKend TREYning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne içiyor) sorulduğu için 'did' yerine 'does' kullanılır." },
+        { en: "What is drunk by your brother at the gym cafe after weekend training?", pron: "vat iz drank bay yoor BRADır et dı cim keFEY EFtır VİİKend TREYning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Tekil özne (your brother) içme eylemini yaptığı için geniş zaman Etken soruda 'What + does + özne + V1' kullanılır.",
+      expEN: "Since the singular subject 'your brother' performs the action, use 'What + does + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет в однині «your brother», вживається «What + does + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Tren garındaki danışma tabelaları her sabah saat kaçta aydınlatılır?",
+      ua: "О ко&#769;трій годи&#769;ні вра&#769;нці вмика&#769;ють підсві&#769;тку вказівникі&#769;в на залізни&#769;чному вокза&#769;лі?",
+      uaPron: "o KOtriy hoDIni VRANtsi vmıKAyut pidSVİTku vkazivnıKİV na zalizNIÇnomu vokZAli",
+      correctIndex: 0,
+      options: [
+        { en: "What time are the direction signs at the train station lit up every morning?", pron: "vat taym aar dı dıREKşın saynz et dı treyn STEYşın lit ap EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What time do the direction signs at the train station lit up every morning?", pron: "vat taym duu dı dıREKşın saynz et dı treyn STEYşın lit ap EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "What time are the direction signs at the train station light up every morning?", pron: "vat taym aar dı dıREKşın saynz et dı treyn STEYşın layt ap EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (lit up) gelmelidir." },
+        { en: "What time were the direction signs at the train station lit up every morning?", pron: "vat taym vöör dı dıREKşın saynz et dı treyn STEYşın lit ap EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "What time do station workers light up the direction signs every morning?", pron: "vat taym duu STEYşın VÖRkırz layt ap dı dıREKşın saynz EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'istasyon çalışanları' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the direction signs) aydınlatılma eyleminden etkilendiği için 'What time + are + özne + V3 (lit up)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the direction signs' receives the action, requiring 'What time + are + subject + V3 (lit up)'.",
+      expUA: "Підмет у множині «the direction signs» зазнає дії, тому вживається «What time + are + підмет + V3 (lit up)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Taksi ve Günlük Nezaket (Etken)",
+      tr: "Nazik taksi şoförü yaşlı yolcuya durakta beklerken kendi gazetesini verir.",
+      ua: "Ві&#769;чливий воді&#769;й таксі&#769; дає&#769; свою&#769; газе&#769;ту лі&#769;тньому пасажи&#769;рові, поки&#769; вони&#769; чека&#769;ють на зупи&#769;нці.",
+      uaPron: "VİÇlıvıy voDİY takSİ daYE svoYU haZEtU LİTnyomu pasaJIrovi POkı voNI çeKAyut na zuPINtsi",
+      correctIndex: 0,
+      options: [
+        { en: "The polite taxi driver gives his own newspaper to the elderly passenger while waiting at the stop.", pron: "dı pıLAYT TEKsi DRAYvır givz hiz oun NUUZpeypır tuu dı ELdırli PEsıncır vayl VEYting et dı stap", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The polite taxi driver is given his own newspaper to the elderly passenger while waiting at the stop.", pron: "dı pıLAYT TEKsi DRAYvır iz Gİvın hiz oun NUUZpeypır tuu dı ELdırli PEsıncır vayl VEYting et dı stap", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför gazeteyi veren (etken) kişidir; 'is given' anlamı bozar." },
+        { en: "The polite taxi driver give his own newspaper to the elderly passenger while waiting at the stop.", pron: "dı pıLAYT TEKsi DRAYvır giv hiz oun NUUZpeypır tuu dı ELdırli PEsıncır vayl VEYting et dı stap", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (gives) eklenir." },
+        { en: "The polite taxi driver gave his own newspaper to the elderly passenger while waiting at the stop.", pron: "dı pıLAYT TEKsi DRAYvır geyv hiz oun NUUZpeypır tuu dı ELdırli PEsıncır vayl VEYting et dı stap", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (verir) anlatıldığı için 'gave' yerine 'gives' kullanılır." },
+        { en: "His own newspaper is given to the elderly passenger by the polite taxi driver at the stop.", pron: "hiz oun NUUZpeypır iz Gİvın tuu dı ELdırli PEsıncır bay dı pıLAYT TEKsi DRAYvır et dı stap", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'kendi gazetesi' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the polite taxi driver) verme eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'gives' kullanılır.",
+      expEN: "Since the singular subject 'the polite taxi driver' performs the action, use the active verb 'gives'.",
+      expUA: "Оскільки дію виконує підмет в однині «the polite taxi driver», вживається активне дієслово «gives»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Havaalanındaki bekleme salonu bitkileri her sabah neden sulanır?",
+      ua: "Чому&#769; щора&#769;нку полива&#769;ють росли&#769;ни в за&#769;лі очі&#769;кування аеропо&#769;рту?",
+      uaPron: "çoMU şçoRANku polıVAyut rosLInı v ZAli oÇİkuvannya aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "Why are the plants in the airport waiting lounge watered every morning?", pron: "vay aar dı plents in dı EİRport VEYting launc VOdırd EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why do the plants in the airport waiting lounge watered every morning?", pron: "vay duu dı plents in dı EİRport VEYting launc VOdırd EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Why are the plants in the airport waiting lounge water every morning?", pron: "vay aar dı plents in dı EİRport VEYting launc VOdır EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (watered) gelmelidir." },
+        { en: "Why were the plants in the airport waiting lounge watered every morning?", pron: "vay vöör dı plents in dı EİRport VEYting launc VOdırd EVri MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'were' yerine 'are' gerekir." },
+        { en: "Why do airport gardeners water the plants in the lounge every morning?", pron: "vay duu EİRport GAARdınırz VOdır dı plents in dı launc EVri MORning", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'havaalanı bahçıvanları' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the plants) sulanma eyleminden etkilendiği için 'Why + are + özne + V3 (watered)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the plants' receives the action, requiring 'Why + are + subject + V3 (watered)'.",
+      expUA: "Підмет у множині «the plants» зазнає дії, тому вживається «Why + are + підмет + V3 (watered)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Sabah feribotunda yaşlı yolculara kahve tepsisini kim taşıyor?",
+      ua: "Хто но&#769;сить та&#769;цю з ка&#769;вою для лі&#769;тніх пасажи&#769;рів на ра&#769;нковому поро&#769;мі?",
+      uaPron: "hto NOsıt TAtsyu z KAvoyu dlya LİTnih pasaJİriv na RANkovomu poROmi",
+      correctIndex: 0,
+      options: [
+        { en: "Who carries the coffee tray for elderly passengers on the morning ferry?", pron: "huu KErİİZ dı KOfi trey for ELdırli PEsıncırz on dı MORning FEri", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is carry the coffee tray for elderly passengers on the morning ferry?", pron: "huu iz KEri dı KOfi trey for ELdırli PEsıncırz on dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who carry the coffee tray for elderly passengers on the morning ferry?", pron: "huu KEri dı KOfi trey for ELdırli PEsıncırz on dı MORning FEri", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -ies takısı (carries) eklenir." },
+        { en: "Who carried the coffee tray for elderly passengers on the morning ferry?", pron: "huu KErİd dı KOfi trey for ELdırli PEsıncırz on dı MORning FEri", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim taşıyor) sorulduğu için 'carried' yerine 'carries' kullanılır." },
+        { en: "Who is the coffee tray carried by for elderly passengers on the ferry?", pron: "huu iz dı KOfi trey KErİd bay for ELdırli PEsıncırz on dı FEri", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'carries' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active verb 'carries'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «carries»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Uzun uçak yolculuklarında yolculara uyku maskesi ve kulak tıkacı verilir.",
+      ua: "Під час до&#769;вгих авіаперельо&#769;тів пасажи&#769;рам видаю&#769;ть ма&#769;ску для сну та беруші&#769;.",
+      uaPron: "pid ças DOVhıh aviapereLYOtiv pasaJIram vıdaYUT MASku dlya snu ta beruŞİ",
+      correctIndex: 0,
+      options: [
+        { en: "Sleep masks and earplugs are given to passengers on long airplane journeys.", pron: "sliip mesks end İİRplagz aar Gİvın tuu PEsıncırz on long EİRpleyn CÖÖRniiz", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Sleep masks and earplugs give to passengers on long airplane journeys.", pron: "sliip mesks end İİRplagz giv tuu PEsıncırz on long EİRpleyn CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Maske ve tıkaçlar kendi kendini vermez; çoğul özneyle 'are given' edilgen yapısı gerekir." },
+        { en: "Sleep masks and earplugs is given to passengers on long airplane journeys.", pron: "sliip mesks end İİRplagz iz Gİvın tuu PEsıncırz on long EİRpleyn CÖÖRniiz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Sleep masks and earplugs' çoğul özne olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Sleep masks and earplugs were given to passengers on long airplane journeys.", pron: "sliip mesks end İİRplagz vöör Gİvın tuu PEsıncırz on long EİRpleyn CÖÖRniiz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uçuş hizmeti (verilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Cabin crew members give sleep masks and earplugs to passengers on long flights.", pron: "KEbın kruu MEMbırz giv sliip mesks end İİRplagz tuu PEsıncırz on long flayts", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'kabin ekibi' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (sleep masks and earplugs) verilme eyleminden etkilendiği için 'are + V3 (given)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'sleep masks and earplugs' receives the action, requiring 'are + V3 (given)'.",
+      expUA: "Підмет у множині «sleep masks and earplugs» зазнає дії, тому вживається «are + V3 (given)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yöntem Sorusu (Etken - How)",
+      tr: "Öğrenciler sabahları yağmurlu günlerde tren istasyonuna minibüsle nasıl ulaşıyor?",
+      ua: "Як студе&#769;нти добира&#769;ються маршру&#769;ткою до залізни&#769;чної ста&#769;нції в дощові&#769; дні вра&#769;нці?",
+      uaPron: "yak stuDENtı dobıRAyutsya marŞRUTkoyu do zalizNIÇnoyi STANtsiyi v doşçoVİ dni VRANtsi",
+      correctIndex: 0,
+      options: [
+        { en: "How do students get to the train station by minibus on rainy mornings?", pron: "hau duu STUUdınts get tuu dı treyn STEYşın bay Mİnibas on REYni MORningz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "How are students get to the train station by minibus on rainy mornings?", pron: "hau aar STUUdınts get tuu dı treyn STEYşın bay Mİnibas on REYni MORningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "How does students get to the train station by minibus on rainy mornings?", pron: "hau daz STUUdınts get tuu dı treyn STEYşın bay Mİnibas on REYni MORningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'students' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "How did students get to the train station by minibus on rainy mornings?", pron: "hau did STUUdınts get tuu dı treyn STEYşın bay Mİnibas on REYni MORningz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nasıl ulaşıyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "How is the train station reached by minibus by students on rainy mornings?", pron: "hau iz dı treyn STEYşın riiçt bay Mİnibas bay STUUdınts on REYni MORningz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (students) ulaşma eylemini yaptığı için geniş zaman Etken soruda 'How + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'students' performs the action, use 'How + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «students», вживається «How + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların rahat etmesi için gece otobüslerinde hangi perdeler yolculuk boyunca çekilir?",
+      ua: "Які&#769; шторки&#769; в нічни&#769;х авто&#769;бусах засува&#769;ють про&#769;тягом по&#769;їздки для ко&#769;мфорту пасажи&#769;рів?",
+      uaPron: "yaKİ ŞTORkı v niçNIH avTObusah zasuVAyut PROtyahom POyizdkı dlya komFORtu pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which curtains on night buses are closed during the trip for passenger comfort?", pron: "viç KÖRtınz on nayt BAsız aar klouzd DURing dı trip for PEsıncır KAMfırt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which curtains on night buses do closed during the trip for passenger comfort?", pron: "viç KÖRtınz on nayt BAsız duu klouzd DURing dı trip for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which curtains on night buses are close during the trip for passenger comfort?", pron: "viç KÖRtınz on nayt BAsız aar klouz DURing dı trip for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (closed) gelmelidir." },
+        { en: "Which curtains on night buses were closed during the trip for passenger comfort?", pron: "viç KÖRtınz on nayt BAsız vöör klouzd DURing dı trip for PEsıncır KAMfırt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (çekilir / kapatılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which curtains do passengers close on night buses for comfort?", pron: "viç KÖRtınz duu PEsıncırz klouz on nayt BAsız for KAMfırt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'yolcular' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which curtains) kapatılma eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (closed)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which curtains' receives the action, requiring 'Which + plural noun + are + V3 (closed)'.",
+      expUA: "Підмет у множині «which curtains» зазнає дії, тому вживається «Which + іменник + are + V3 (closed)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Aile ve Dostluk (Etken)",
+      tr: "Dedem her sabah kahvaltıdan sonra torunlarına bahçeden taze kiraz toplar.",
+      ua: "Мій діду&#769;сь щора&#769;нку пі&#769;сля сніда&#769;нку збира&#769;є сві&#769;жі чере&#769;шні в саду&#769; для ону&#769;ків.",
+      uaPron: "miy diDUS şçoRANku PİSlya sniDANku zbıRAye SVİji çeREŞni v saDU dlya oNUkiv",
+      correctIndex: 0,
+      options: [
+        { en: "My grandfather picks fresh cherries from the garden for his grandchildren every morning after breakfast.", pron: "may GRENDfadır piks freş ÇEriiz fram dı GAARdın for hiz GRENDçildrın EVri MORning EFtır BREKfıst", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My grandfather is picked fresh cherries from the garden for his grandchildren every morning after breakfast.", pron: "may GRENDfadır iz pikt freş ÇEriiz fram dı GAARdın for hiz GRENDçildrın EVri MORning EFtır BREKfıst", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Dedem kiraz toplayan (etken) kişidir; 'is picked' anlamı bozar." },
+        { en: "My grandfather pick fresh cherries from the garden for his grandchildren every morning after breakfast.", pron: "may GRENDfadır pik freş ÇEriiz fram dı GAARdın for hiz GRENDçildrın EVri MORning EFtır BREKfıst", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (grandfather) için fiile -s takısı (picks) eklenir." },
+        { en: "My grandfather picked fresh cherries from the garden for his grandchildren every morning after breakfast.", pron: "may GRENDfadır pikt freş ÇEriiz fram dı GAARdın for hiz GRENDçildrın EVri MORning EFtır BREKfıst", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'picked' yerine 'picks' kullanılır." },
+        { en: "Fresh cherries are picked from the garden by my grandfather every morning after breakfast.", pron: "freş ÇEriiz aar pikt fram dı GAARdın bay may GRENDfadır EVri MORning EFtır BREKfıst", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'taze kirazlar' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (my grandfather) toplama eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'picks' kullanılır.",
+      expEN: "Since the singular subject 'my grandfather' performs the action, use the active verb 'picks'.",
+      expUA: "Оскільки дію виконує підмет в однині «my grandfather», вживається активне дієслово «picks»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı terminalinde yolcuların pasaportları biniş kapısında son kez kontrol edilir.",
+      ua: "В аеропорту&#769; паспорти&#769; пасажи&#769;рів воста&#769;ннє перевіря&#769;ють бі&#769;ля ви&#769;ходу на поса&#769;дку.",
+      uaPron: "v aeroporTU pasporTI pasaJİriv vosTANnye pereviRYAyut Bİlya VIhodu na poSADku",
+      correctIndex: 0,
+      options: [
+        { en: "Passengers' passports are checked one last time at the boarding gate at the airport.", pron: "PEsıncırz PESports aar çekt van lest taym et dı BORding geyt et dı EİRport", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Passengers' passports check one last time at the boarding gate at the airport.", pron: "PEsıncırz PESports çek van lest taym et dı BORding geyt et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Pasaportlar kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "Passengers' passports is checked one last time at the boarding gate at the airport.", pron: "PEsıncırz PESports iz çekt van lest taym et dı BORding geyt et dı EİRport", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Passengers' passports' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Passengers' passports were checked one last time at the boarding gate at the airport.", pron: "PEsıncırz PESports vöör çekt van lest taym et dı BORding geyt et dı EİRport", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (kontrol edilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Gate agents check passengers' passports one last time before boarding.", pron: "geyt EYcınts çek PEsıncırz PESports van lest taym biFOR BORding", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'kapı görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (passengers' passports) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'passengers' passports' receives the action, requiring 'are + V3 (checked)'.",
+      expUA: "Підмет у множині «passengers' passports» зазнає дії, тому вживається «are + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Nesne Sorusu (Etken - What)",
+      tr: "Yolcular feribotta güneşli sabahlarda kahvaltının yanında ne içiyor?",
+      ua: "Що п’ють пасажи&#769;ри за сніда&#769;нком на поро&#769;мі со&#769;нячними ра&#769;нками?",
+      uaPron: "şço pyut pasaJIrı za sniDANkom na poROmi SOnyaçnımı RANkamı",
+      correctIndex: 0,
+      options: [
+        { en: "What do passengers drink with breakfast on the ferry on sunny mornings?", pron: "vat duu PEsıncırz drink vid BREKfıst on dı FEri on SAni MORningz", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "What are passengers drink with breakfast on the ferry on sunny mornings?", pron: "vat aar PEsıncırz drink vid BREKfıst on dı FEri on SAni MORningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "What does passengers drink with breakfast on the ferry on sunny mornings?", pron: "vat daz PEsıncırz drink vid BREKfıst on dı FEri on SAni MORningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "What did passengers drink with breakfast on the ferry on sunny mornings?", pron: "vat did PEsıncırz drink vid BREKfıst on dı FEri on SAni MORningz", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (ne içiyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "What is drunk with breakfast by passengers on the ferry on sunny mornings?", pron: "vat iz drank vid BREKfıst bay PEsıncırz on dı FEri on SAni MORningz", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) içme eylemini yaptığı için geniş zaman Etken soruda 'What + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'What + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «What + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Sebep Sorusu (Edilgen - Why)",
+      tr: "Mahalledeki çocuk parkının çimleri her bahar yeniden neden ekilir?",
+      ua: "Чому&#769; газо&#769;н у райо&#769;нному дитя&#769;чому па&#769;рку щовесни&#769; засіва&#769;ють зно&#769;ву?",
+      uaPron: "çoMU haZON u raYONnomu dıTYAçomu PARku şçovesNI zasiVAyut ZNOvu",
+      correctIndex: 0,
+      options: [
+        { en: "Why is the grass in the neighborhood playground replanted every spring?", pron: "vay iz dı gres in dı NEYbırhud PLEYgraund riiPLENtıd EVri spring", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Why does the grass in the neighborhood playground replanted every spring?", pron: "vay daz dı gres in dı NEYbırhud PLEYgraund riiPLENtıd EVri spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'does' değil 'is' yardımcı fiili kullanılır." },
+        { en: "Why is the grass in the neighborhood playground replant every spring?", pron: "vay iz dı gres in dı NEYbırhud PLEYgraund riiPLENT EVri spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'is' sonrasında fiilin 3. hâli (replanted) gelmelidir." },
+        { en: "Why was the grass in the neighborhood playground replanted every spring?", pron: "vay vaz dı gres in dı NEYbırhud PLEYgraund riiPLENtıd EVri spring", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every spring' geniş zaman alışkanlığı bildirir; 'was' yerine 'is' gerekir." },
+        { en: "Why do park gardeners replant the playground grass every spring?", pron: "vay duu park GAARdınırz riiPLENT dı PLEYgraund gres EVri spring", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'park bahçıvanları' eklenmiştir." }
+      ],
+      expTR: "Tekil özne (the grass) yeniden ekilme eyleminden etkilendiği için 'Why + is + özne + V3 (replanted)' edilgen yapısı kullanılır.",
+      expEN: "The singular subject 'the grass' receives the action, requiring 'Why + is + subject + V3 (replanted)'.",
+      expUA: "Підмет в однині «the grass» зазнає дії, тому вживається «Why + is + підмет + V3 (replanted)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Spor ve Dayanışma (Etken)",
+      tr: "Komşumuz ve ben her sabah yürüyüşten sonra parktaki çeşmeden su içeriz.",
+      ua: "Наш сусі&#769;д і я щора&#769;нку п’ємо&#769; во&#769;ду з фонта&#769;нчика в па&#769;рку пі&#769;сля прогу&#769;лянки.",
+      uaPron: "naş suSİD i ya şçoRANku pyeMO VOdu z fonTANçıka v PARku PİSlya proHUlyankı",
+      correctIndex: 0,
+      options: [
+        { en: "My neighbor and I drink water from the park fountain every morning after our walk.", pron: "may NEYbır end ay drink VOdır fram dı park FAUNtın EVri MORning EFtır aur vook", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My neighbor and I are drunk water from the park fountain every morning after our walk.", pron: "may NEYbır end ay aar drank VOdır fram dı park FAUNtın EVri MORning EFtır aur vook", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Su içen özne biziz; 'are drunk' edilgen kalıbı yanlıştır." },
+        { en: "My neighbor and I drinks water from the park fountain every morning after our walk.", pron: "may NEYbır end ay drinks VOdır fram dı park FAUNtın EVri MORning EFtır aur vook", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My neighbor and I' çoğul özne (biz) olduğu için fiile -s takısı eklenmez." },
+        { en: "My neighbor and I drank water from the park fountain every morning after our walk.", pron: "may NEYbır end ay drenk VOdır fram dı park FAUNtın EVri MORning EFtır aur vook", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every morning' geniş zaman alışkanlığı bildirir; 'drank' yerine 'drink' kullanılır." },
+        { en: "Water from the park fountain is drunk by my neighbor and me every morning.", pron: "VOdır fram dı park FAUNtın iz drank bay may NEYbır end mii EVri MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (My neighbor and I) su içme eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'drink' kullanılır.",
+      expEN: "Since the plural subject 'My neighbor and I' performs the action, use the base active verb 'drink'.",
+      expUA: "Оскільки дію виконує підмет у множині «My neighbor and I», вживається активне дієслово «drink»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların rahat seyahat etmesi için hızlı trenlerde biletler telefon ekranından kontrol edilir.",
+      ua: "Для зру&#769;чності пасажи&#769;рів у швидкісни&#769;х по&#769;тягах квитки&#769; перевіря&#769;ють з екра&#769;на телефо&#769;ну.",
+      uaPron: "dlya ZRUÇnosti pasaJİriv u şvıdkisNIH POtyahah kvıtKI pereviRYAyut z ekRAna teleFOnu",
+      correctIndex: 0,
+      options: [
+        { en: "Tickets on high-speed trains are checked from phone screens for passenger convenience.", pron: "Tİkıts on hay spiid treynz aar çekt fram foun skriinz for PEsıncır kınVİİnyıns", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Tickets on high-speed trains check from phone screens for passenger convenience.", pron: "Tİkıts on hay spiid treynz çek fram foun skriinz for PEsıncır kınVİİnyıns", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Biletler kendi kendini kontrol etmez; çoğul özneyle 'are checked' edilgen yapısı gerekir." },
+        { en: "Tickets on high-speed trains is checked from phone screens for passenger convenience.", pron: "Tİkıts on hay spiid treynz iz çekt fram foun skriinz for PEsıncır kınVİİnyıns", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Tickets' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Tickets on high-speed trains were checked from phone screens for passenger convenience.", pron: "Tİkıts on hay spiid treynz vöör çekt fram foun skriinz for PEsıncır kınVİİnyıns", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (kontrol edilir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Conductors check tickets from phone screens for passenger convenience.", pron: "kınDAKtırz çek Tİkıts fram foun skriinz for PEsıncır kınVİİnyıns", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'kondüktörler' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (tickets) kontrol edilme eyleminden etkilendiği için 'are + V3 (checked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'tickets' receives the action, requiring 'are + V3 (checked)'.",
+      expUA: "Підмет у множині «tickets» зазнає дії, тому вживається «are + V3 (checked)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Yer Sorusu (Etken - Where)",
+      tr: "Yolcular tren garından çıktıktan sonra havaalanı servis otobüsüne nereden biniyor?",
+      ua: "Де пасажи&#769;ри сіда&#769;ють на авто&#769;бус-шатл до аеропо&#769;рту пі&#769;сля ви&#769;ходу з вокза&#769;лу?",
+      uaPron: "de pasaJIrı siDAyut na avTObus-şatl do aeroPORTu PİSlya VIhodu z vokZAlu",
+      correctIndex: 0,
+      options: [
+        { en: "Where do passengers board the airport shuttle bus after leaving the train station?", pron: "veer duu PEsıncırz boord dı EİRport ŞAtıl bas EFtır Lİİving dı treyn STEYşın", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Where are passengers board the airport shuttle bus after leaving the train station?", pron: "veer aar PEsıncırz boord dı EİRport ŞAtıl bas EFtır Lİİving dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Geniş zaman Etken soruda 'are' değil 'do' yardımcı fiili kullanılır." },
+        { en: "Where does passengers board the airport shuttle bus after leaving the train station?", pron: "veer daz PEsıncırz boord dı EİRport ŞAtıl bas EFtır Lİİving dı treyn STEYşın", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'passengers' çoğul özne olduğu için 'does' yerine 'do' gerekir." },
+        { en: "Where did passengers board the airport shuttle bus after leaving the train station?", pron: "veer did PEsıncırz boord dı EİRport ŞAtıl bas EFtır Lİİving dı treyn STEYşın", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (nereden biniyor) sorulduğu için 'did' yerine 'do' kullanılır." },
+        { en: "Where is the airport shuttle bus boarded by passengers after leaving the station?", pron: "veer iz dı EİRport ŞAtıl bas BORdıd bay PEsıncırz EFtır Lİİving dı STEYşın", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya çevrilmiş biçimidir; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (passengers) binme eylemini yaptığı için geniş zaman Etken soruda 'Where + do + özne + V1' kullanılır.",
+      expEN: "Since the plural subject 'passengers' performs the action, use 'Where + do + subject + V1'.",
+      expUA: "Оскільки дію виконує підмет у множині «passengers», вживається «Where + do + підмет + V1»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Zaman Sorusu (Edilgen - When)",
+      tr: "Havaalanı terminalindeki kafe ve restoranlar sabahları saat kaçta açılır?",
+      ua: "О ко&#769;трій годи&#769;ні вра&#769;нці відчиня&#769;ються кафе&#769; та рестора&#769;ни в терміна&#769;лі аеропо&#769;рту?",
+      uaPron: "o KOtriy hoDIni VRANtsi vidçıNYAyutsya kaFE ta restoRAnı v termiNAli aeroPORTu",
+      correctIndex: 0,
+      options: [
+        { en: "What time are the cafes and restaurants in the airport terminal opened in the morning?", pron: "vat taym aar dı keFEYZ end REstırants in dı EİRport TÖRmınıl OUpınd in dı MORning", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "What time do the cafes and restaurants in the airport terminal opened in the morning?", pron: "vat taym duu dı keFEYZ end REstırants in dı EİRport TÖRmınıl OUpınd in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "What time are the cafes and restaurants in the airport terminal open in the morning?", pron: "vat taym aar dı keFEYZ end REstırants in dı EİRport TÖRmınıl OUpın in dı MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Eylem bildiren edilgen soruda 'are' sonrasında fiilin 3. hâli (opened) gelmelidir." },
+        { en: "What time were the cafes and restaurants in the airport terminal opened in the morning?", pron: "vat taym vöör dı keFEYZ end REstırants in dı EİRport TÖRmınıl OUpınd in dı MORning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman düzeni (açılır) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "What time do staff members open the cafes and restaurants in the terminal?", pron: "vat taym duu stef MEMbırz OUpın dı keFEYZ end REstırants in dı TÖRmınıl", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'personel' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (the cafes and restaurants) açılma eyleminden etkilendiği için 'What time + are + özne + V3 (opened)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'the cafes and restaurants' receives the action, requiring 'What time + are + subject + V3 (opened)'.",
+      expUA: "Підмет у множині «the cafes and restaurants» зазнає дії, тому вживається «What time + are + підмет + V3 (opened)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Günlük Nezaket ve Yardımlaşma (Etken)",
+      tr: "Minibüs şoförü durakta bekleyen yaşlı yolcunun çantasını ön koltuğun yanına koyar.",
+      ua: "Воді&#769;й маршру&#769;тки кладе&#769; су&#769;мку лі&#769;тнього пасажи&#769;ра по&#769;руч із пере&#769;днім сиді&#769;нням.",
+      uaPron: "voDİY marŞRUTkı klaDE SUMku LİTnyoho pasaJIra POruç iz peREDnim sıDİNnyam",
+      correctIndex: 0,
+      options: [
+        { en: "The minibus driver places the elderly passenger's bag next to the front seat.", pron: "dı Mİnibas DRAYvır PLEYsız dı ELdırli PEsıncırz beg nekst tuu dı frant siit", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "The minibus driver is placed the elderly passenger's bag next to the front seat.", pron: "dı Mİnibas DRAYvır iz pleyst dı ELdırli PEsıncırz beg nekst tuu dı frant siit", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Şoför çantayı koyan (etken) kişidir; 'is placed' anlamı bozar." },
+        { en: "The minibus driver place the elderly passenger's bag next to the front seat.", pron: "dı Mİnibas DRAYvır pleys dı ELdırli PEsıncırz beg nekst tuu dı frant siit", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Tekil özne (driver) için fiile -s takısı (places) eklenir." },
+        { en: "The minibus driver placed the elderly passenger's bag next to the front seat.", pron: "dı Mİnibas DRAYvır pleyst dı ELdırli PEsıncırz beg nekst tuu dı frant siit", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (koyar) anlatıldığı için 'placed' yerine 'places' kullanılır." },
+        { en: "The elderly passenger's bag is placed next to the front seat by the minibus driver.", pron: "dı ELdırli PEsıncırz beg iz pleyst nekst tuu dı frant siit bay dı Mİnibas DRAYvır", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Doğru bir Edilgen (Passive) cümledir ancak özne 'yaşlı yolcunun çantası' yapılmıştır." }
+      ],
+      expTR: "Tekil özne (the minibus driver) koyma eylemini doğrudan yaptığı için geniş zamanda Etken fiil 'places' kullanılır.",
+      expEN: "Since the singular subject 'the minibus driver' performs the action, use the active verb 'places'.",
+      expUA: "Оскільки дію виконує підмет в однині «the minibus driver», вживається активне дієслово «places»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Yolcuların güvenliği için sabah feribotunda tüm araç kapıları yolculuk boyunca kapalı tutulur.",
+      ua: "Зара&#769;ди безпе&#769;ки пасажи&#769;рів на ра&#769;нковому поро&#769;мі всі дверця&#769;та автомобі&#769;лів трима&#769;ють зачи&#769;неними під час ре&#769;йсу.",
+      uaPron: "zaRAdı bezPEkı pasaJİriv na RANkovomu poROmi vsi dverTSYAta avtoMObiLiv trıMAyut zaÇInenımı pid ças REYsu",
+      correctIndex: 0,
+      options: [
+        { en: "All car doors are kept closed during the trip on the morning ferry for passenger safety.", pron: "ool kaar doorz aar kept klouzd DURing dı trip on dı MORning FEri for PEsıncır SEYFti", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "All car doors keep closed during the trip on the morning ferry for passenger safety.", pron: "ool kaar doorz kiip klouzd DURing dı trip on dı MORning FEri for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Kapılar kendi kendini kapalı tutmaz; çoğul özneyle 'are kept' edilgen yapısı gerekir." },
+        { en: "All car doors is kept closed during the trip on the morning ferry for passenger safety.", pron: "ool kaar doorz iz kept klouzd DURing dı trip on dı MORning FEri for PEsıncır SEYFti", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'All car doors' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "All car doors were kept closed during the trip on the morning ferry for passenger safety.", pron: "ool kaar doorz vöör kept klouzd DURing dı trip on dı MORning FEri for PEsıncır SEYFti", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel kural (kapalı tutulur) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Drivers keep all car doors closed during the ferry trip for passenger safety.", pron: "DRAYvırz kiip ool kaar doorz klouzd DURing dı FEri trip for PEsıncır SEYFti", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'sürücüler' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (all car doors) kapalı tutulma eyleminden etkilendiği için 'are + V3 (kept)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'all car doors' receives the action, requiring 'are + V3 (kept)'.",
+      expUA: "Підмет у множині «all car doors» зазнає дії, тому вживається «are + V3 (kept)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Wh- Kişi Sorusu (Etken - Who)",
+      tr: "Mahalledeki spor salonunda akşam derslerinden sonra ışıkları kim kapatıyor?",
+      ua: "Хто вимика&#769;є сві&#769;тло в спортза&#769;лі на&#769;шого райо&#769;ну пі&#769;сля вечі&#769;рніх заня&#769;ть?",
+      uaPron: "hto vımıKAye SVİTlo v sportZAli NAşoho raYOnu PİSlya veÇİRnih zaNYAT",
+      correctIndex: 0,
+      options: [
+        { en: "Who turns off the lights at the neighborhood gym after evening classes?", pron: "huu törnz of dı layts et dı NEYbırhud cim EFtır İİVning KLEsız", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "Who is turn off the lights at the neighborhood gym after evening classes?", pron: "huu iz törn of dı layts et dı NEYbırhud cim EFtır İİVning KLEsız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Etken geniş zaman sorusunda 'is' yardımcı fiili kullanılmaz." },
+        { en: "Who turn off the lights at the neighborhood gym after evening classes?", pron: "huu törn of dı layts et dı NEYbırhud cim EFtır İİVning KLEsız", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Who' tekil özne kabul edildiği için fiile -s takısı (turns off) eklenir." },
+        { en: "Who turned off the lights at the neighborhood gym after evening classes?", pron: "huu törnd of dı layts et dı NEYbırhud cim EFtır İİVning KLEsız", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (kim kapatıyor) sorulduğu için 'turned off' yerine 'turns off' kullanılır." },
+        { en: "Who are the lights turned off by at the gym after evening classes?", pron: "huu aar dı layts törnd of bay et dı cim EFtır İİVning KLEsız", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) sorudur; Türkçe soru ise Etken yapıdadır." }
+      ],
+      expTR: "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz; doğrudan tekil Etken fiil 'turns off' gelir.",
+      expEN: "Subject 'Who' questions omit 'do/does' and directly take the singular active phrasal verb 'turns off'.",
+      expUA: "У питаннях до підмета зі словом «Who» допоміжне «do/does» не вживається — ставиться дієслово «turns off»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Wh- Seçim Sorusu (Edilgen - Which)",
+      tr: "Yolcuların rahatlığı için uzun uçak yolculuklarında hangi filmler ücretsiz gösterilir?",
+      ua: "Які&#769; фі&#769;льми пока&#769;зують безкошто&#769;вно під час до&#769;вгих авіаперельо&#769;тів для ко&#769;мфорту пасажи&#769;рів?",
+      uaPron: "yaKİ FİLmi poKAzuYut bezkoşTOVno pid ças DOVhıh aviapereLYOtiv dlya komFORtu pasaJİriv",
+      correctIndex: 0,
+      options: [
+        { en: "Which movies are shown for free on long plane trips for passenger comfort?", pron: "viç MUUviiz aar şoun for frii on long pleyn trips for PEsıncır KAMfırt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Which movies do shown for free on long plane trips for passenger comfort?", pron: "viç MUUviiz duu şoun for frii on long pleyn trips for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Edilgen soruda 'do' değil 'are' yardımcı fiili kullanılır." },
+        { en: "Which movies are show for free on long plane trips for passenger comfort?", pron: "viç MUUviiz aar şou for frii on long pleyn trips for PEsıncır KAMfırt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' sonrasında fiilin 3. hâli (shown) gelmelidir." },
+        { en: "Which movies were shown for free on long plane trips for passenger comfort?", pron: "viç MUUviiz vöör şoun for frii on long pleyn trips for PEsıncır KAMfırt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Geniş zaman (gösterilir) sorulduğu için 'were' yerine 'are' gerekir." },
+        { en: "Which movies do airlines show for free on long plane trips?", pron: "viç MUUviiz duu EİRlaynz şou for frii on long pleyn trips", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Kurallı bir Etken (Active) sorudur ancak özne 'havayolları' eklenmiştir." }
+      ],
+      expTR: "Çoğul özne (which movies) gösterilme eyleminden etkilendiği için 'Which + çoğul isim + are + V3 (shown)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'which movies' receives the action, requiring 'Which + plural noun + are + V3 (shown)'.",
+      expUA: "Підмет у множині «which movies» зазнає дії, тому вживається «Which + іменник + are + V3 (shown)»."
+    },
+    {
+      level: "A1",
+      sentenceType: "ACTIVE",
+      category: "Dostluk ve Paylaşım (Etken)",
+      tr: "İyi arkadaşım ve ben her pazar akşamı mahalle parkında birlikte yürüyüş yaparız.",
+      ua: "Мій до&#769;брий друг і я щонеді&#769;лі вве&#769;чері ра&#769;зом гуля&#769;ємо в райо&#769;нному па&#769;рку.",
+      uaPron: "miy DObrıy druh i ya şçoneDİli VVEçeri RAzom huLYAyemo v raYONnomu PARku",
+      correctIndex: 0,
+      options: [
+        { en: "My good friend and I take a walk together in the neighborhood park every Sunday evening.", pron: "may gud frend end ay teyk ı vook tıGEdır in dı NEYbırhud park EVri SANdey İİVning", tag: "Etken (Active)", tagClass: "kt-active" },
+        { en: "My good friend and I are taken a walk together in the neighborhood park every Sunday evening.", pron: "may gud frend end ay aar TEYkın ı vook tıGEdır in dı NEYbırhud park EVri SANdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Yürüyüş yapan özne biziz; 'are taken' edilgen kalıbı yanlıştır." },
+        { en: "My good friend and I takes a walk together in the neighborhood park every Sunday evening.", pron: "may gud frend end ay teyks ı vook tıGEdır in dı NEYbırhud park EVri SANdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My good friend and I' çoğul özne (biz) olduğu için fiile -s takısı eklenmez." },
+        { en: "My good friend and I took a walk together in the neighborhood park every Sunday evening.", pron: "may gud frend end ay tuk ı vook tıGEdır in dı NEYbırhud park EVri SANdey İİVning", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "'every Sunday' geniş zaman alışkanlığı bildirir; 'took' yerine 'take' kullanılır." },
+        { en: "An evening walk in the park is enjoyed together by my good friend and me every Sunday.", pron: "en İİVning vook in dı park iz inCOYD tıGEdır bay may gud frend end mii EVri SANdey", tag: "Edilgen (Passive)", tagClass: "kt-passive", whyNotTR: "Edilgen (Passive) yapıya dönüştürülmüştür; Türkçe cümle Etkendir." }
+      ],
+      expTR: "Çoğul özne (My good friend and I) yürüyüş eylemini doğrudan yaptığı için geniş zamanda yalın Etken fiil 'take' kullanılır.",
+      expEN: "Since the plural subject 'My good friend and I' performs the action, use the base active verb 'take'.",
+      expUA: "Оскільки дію виконує підмет у множині «My good friend and I», вживається активне дієслово «take»."
+    },
+    {
+      level: "A1",
+      sentenceType: "PASSIVE",
+      category: "Edilgen Cümle (Geniş Zaman - Passive)",
+      tr: "Havaalanı terminalinde yolcuların valizleri uçuş öncesinde güvenli etiketlerle işaretlenir.",
+      ua: "В аеропорту&#769; валі&#769;зи пасажи&#769;рів пе&#769;ред ре&#769;йсом познача&#769;ють безпе&#769;чними би&#769;рками.",
+      uaPron: "v aeroporTU vaLİzı pasaJİriv PEred REYsom poznaÇAyut bezPEÇnımı BIRkamı",
+      correctIndex: 0,
+      options: [
+        { en: "Passengers' suitcases are marked with safe tags at the airport before the flight.", pron: "PEsıncırz SUUTkeysız aar maarkt vid seyf tegz et dı EİRport biFOR dı flayt", tag: "Edilgen (Passive)", tagClass: "kt-passive" },
+        { en: "Passengers' suitcases mark with safe tags at the airport before the flight.", pron: "PEsıncırz SUUTkeysız maark vid seyf tegz et dı EİRport biFOR dı flayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Valizler kendi kendini işaretlemez; çoğul özneyle 'are marked' edilgen yapısı gerekir." },
+        { en: "Passengers' suitcases is marked with safe tags at the airport before the flight.", pron: "PEsıncırz SUUTkeysız iz maarkt vid seyf tegz et dı EİRport biFOR dı flayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Passengers' suitcases' çoğul olduğu için 'is' yerine 'are' kullanılır." },
+        { en: "Passengers' suitcases were marked with safe tags at the airport before the flight.", pron: "PEsıncırz SUUTkeysız vöör maarkt vid seyf tegz et dı EİRport biFOR dı flayt", tag: "Zaman Hatası", tagClass: "kt-trap", whyNotTR: "Genel uygulama (işaretlenir) anlatıldığı için 'were' yerine 'are' kullanılır." },
+        { en: "Check-in agents mark passengers' suitcases with safe tags before the flight.", pron: "ÇEK in EYcınts maark PEsıncırz SUUTkeysız vid seyf tegz biFOR dı flayt", tag: "Etken (Active)", tagClass: "kt-active", whyNotTR: "Doğru bir Etken (Active) cümledir ancak özne 'check-in görevlileri' yapılmıştır." }
+      ],
+      expTR: "Çoğul özne (passengers' suitcases) işaretlenme eyleminden etkilendiği için 'are + V3 (marked)' edilgen yapısı kullanılır.",
+      expEN: "The plural subject 'passengers' suitcases' receives the action, requiring 'are + V3 (marked)'.",
+      expUA: "Підмет у множині «passengers' suitcases» зазнає дії, тому вживається «are + V3 (marked)»."
     }
-
   ];
