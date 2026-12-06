@@ -45715,6 +45715,4736 @@
     expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada koşullara aldırmadan kararlılık gösterirken ('Her neyse / Fark etmez!') kullanılan tek kelimelik ünlemdir.",
     expEN: "'Whatever' used alone as an exclamation functions as a conversational Interjection expressing unconcern.",
     expUA: "'Whatever' у самостійному окличному вживанні виступає розмовним вигуком байдужості до перешкод «Байдуже / Все одно!»."
+  },
+// ==================== EK PAKET 96: +50 SORU (DUYGU, DAVRANIŞ, İLETİŞİM & EKSİK OXFORD 5000 KELİMELERİ — 4.586 SORU) ====================
+  // --- A1 (10 SORU) ---
+  {
+    level: "A1", type: "Verb",
+    enBefore: "Children must ", target: "behave", enAfter: " well on the city bus.",
+    phonetic: "ÇİL-drın mast <strong>bi-HEYV</strong> vel on dı Sİ-ti bas",
+    tr: "Çocuklar belediye otobüsünde uslu durmalıdır (iyi davranmalıdır).",
+    ua: "Ді́ти повинні поводи́тися до́бре в місько́му авто́бусі.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'must' kip yardımcı fiilinden sonra gelen 'davranmak / hareket etmek' anlamındaki ana fiildir.",
+    expEN: "'behave' is the main intransitive Verb following 'must', meaning act in a polite or proper way.",
+    expUA: "'behave' — головне неперехідне дієслово після 'must' зі значенням «поводитися»."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "Please ", target: "forgive", enAfter: " me for arriving five minutes late.",
+    phonetic: "pliiz <strong>fır-GİV</strong> mii for ı-RAY-ving fayv Mİ-nıts leyt",
+    tr: "Beş dakika geç geldiğim için lütfen beni affet (kusura bakma).",
+    ua: "Будь ла́ска, ви́бач (проба́ч) мені́ за запі́знення на п'ять хвили́н.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Emir kipinde 'affetmek / bağışlamak' anlamına gelen temel geçişli fiildir.",
+    expEN: "'forgive' is the main transitive imperative Verb meaning stop feeling angry toward someone for a mistake.",
+    expUA: "'forgive' — головне перехідне дієслово наказового способу зі значенням «пробачати, вибачати»."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "She looked very ", target: "upset", enAfter: " after missing the last train.",
+    phonetic: "şii lukt VE-ri <strong>ap-SET</strong> EF-tır Mİ-sing dı lest treyn",
+    tr: "Son treni kaçırdıktan sonra çok üzgün (morali bozuk) görünüyordu.",
+    ua: "Вона́ вигляда́ла ду́же засму́ченою пі́сля того́, як спізни́лася на оста́нній по́їзд.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'looked' sonrasında kişinin ruh halini ('üzgün / keyifsiz') niteleyen sıfattır.",
+    expEN: "'upset' is a predicative Adjective following 'looked very', meaning unhappy or disappointed.",
+    expUA: "'upset' — предикативний прикметник після 'looked very' (засмучений)."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "Older neighbors sometimes feel ", target: "lonely", enAfter: " during snowy winters.",
+    phonetic: "OUL-dır NEY-bırz SAM-taymz fiil <strong>LOUN-li</strong> DYU-ring SNOU-i VİN-tırz",
+    tr: "Yaşlı komşular karlı kışlarda bazen yalnız hissederler.",
+    ua: "Лі́тні сусі́ди і́ноді почува́ються само́тніми під час сні́жних зим.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feel' sonrasında yalnızlık duygusunu ('yalnız / kimsesiz') niteleyen '-ly' son ekli sıfattır.",
+    expEN: "'lonely' is a predicative Adjective following 'feel', meaning sad because one has no company.",
+    expUA: "'lonely' — предикативний прикметник із суфіксом '-ly' після 'feel' (самотній)."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "Clean your ", target: "messy", enAfter: " desk before starting your evening study.",
+    phonetic: "kliin yor <strong>ME-si</strong> desk bi-FOR STAR-ting yor İİV-ning STA-di",
+    tr: "Akşam ders çalışmaya başlamadan önce dağınık masanı temizle.",
+    ua: "Прибери́ свій захара́щений (безла́дний) стіл, перш ніж почина́ти вечі́рнє навча́ння.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'desk' isminin önüne gelerek masanın düzensizliğini ('dağınık / karışık') niteleyen sıfattır.",
+    expEN: "'messy' precedes and modifies the noun 'desk', meaning untidy or dirty.",
+    expUA: "'messy' стоїть перед іменником 'desk' і описує його (безладний, неохайний), тому це прикметник."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "Interrupting someone while they are speaking is very ", target: "rude", enAfter: ".",
+    phonetic: "in-tı-RAP-ting SAM-van vayl dey ar SPİİ-king iz VE-ri <strong>ruud</strong>",
+    tr: "Birisi konuşurken sözünü kesmek çok kabadır (nezaketsizliktir).",
+    ua: "Перебива́ти кого́сь під час розмо́ви ду́же гру́бо (невві́чливо).",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is very' yapısından sonra davranışın niteliğini ('kaba / saygısız') bildiren sıfattır.",
+    expEN: "'rude' is a predicative Adjective following 'is very', meaning impolite or ill-mannered.",
+    expUA: "'rude' — предикативний прикметник після 'is very' (грубий, неввічливий)."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "A dry cough is a common ", target: "symptom", enAfter: " of a seasonal cold.",
+    phonetic: "e dray kof iz e KO-mın <strong>SİMP-tım</strong> ov e Sİİ-zın-l kould",
+    tr: "Kuru öksürük mevsimsel soğuk algınlığının yaygın bir belirtisidir.",
+    ua: "Сухи́й ка́шель є поши́реним симпто́мом сезо́нної засту́ди.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a common' sıfat tamlamasından sonra gelen sağlık ismidir.",
+    expEN: "'symptom' is a countable Noun modified by 'a common', meaning a physical sign of illness.",
+    expUA: "'symptom' — злічуваний іменник після 'a common' у значенні «симптом, ознака»."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "We love eating breakfast ", target: "outdoors", enAfter: " on the sunny balcony.",
+    phonetic: "vii lav İİ-ting BREK-fıst <strong>aut-DORZ</strong> on dı SA-ni BEL-kı-ni",
+    tr: "Güneşli balkonda açık havada (dışarıda) kahvaltı yapmayı çok seviyoruz.",
+    ua: "Ми ду́же лю́бимо сні́дати на сві́жому пові́трі (надво́рі) на со́нячному балко́ні.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasında isim almadan eylemin yapıldığı yeri ('açık havada / dışarıda') bildiren yer zarfıdır.",
+    expEN: "'outdoors' modifies 'eating' without a noun object to indicate outside a building, functioning as a place Adverb.",
+    expUA: "'outdoors' уточнює дієслово 'eating' без додатка (надворі), тому це прислівник місця."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "Let's take the morning tram ", target: "downtown", enAfter: " to visit the bookshop.",
+    phonetic: "lets teyk dı MOR-ning trem <strong>daun-TAUN</strong> tu Vİ-zıt dı BUK-şop",
+    tr: "Kitapçıyı ziyaret etmek için sabah tramvayıyla şehir merkezine inelim.",
+    ua: "Дава́й пої́демо ра́нковим трамва́єм у центр мі́ста, щоб відві́дати книга́рню.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasında isim almadan hareket yönünü ('şehir merkezine') bildiren yer-yön zarfıdır.",
+    expEN: "'downtown' modifies 'take' without a noun object to indicate the central business district, functioning as a direction Adverb.",
+    expUA: "'downtown' уточнює дієслово 'take' без додатка (у центр міста), тому це прислівник напрямку."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Oh no", enAfter: "! I forgot my house keys on the kitchen table.",
+    phonetic: "<strong>ou nou</strong>! ay fır-GOT may haus kiiz on dı Kİ-çın TEY-bıl",
+    tr: "Olamaz (Eyvah)! Ev anahtarlarımı mutfak masasının üzerinde unuttum.",
+    ua: "О ні (Ой ли́хо)! Я забу́в ключі́ від до́му на кухо́нному столі́.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada ani bir aksilik veya unutkanlık fark edildiğinde verilen en temel doğal ünlem öbeğidir.",
+    expEN: "'Oh no' functions as a standalone conversational Interjection expressing sudden dismay or alarm.",
+    expUA: "'Oh no' тут вжито як розмовний вигук раптового розчарування чи тривоги «О ні!»."
+  },
+
+  // --- A2 (10 SORU) ---
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Good friends rarely ", target: "argue", enAfter: " over small misunderstandings.",
+    phonetic: "gud frendz RER-li <strong>AR-gyuu</strong> OU-vır smol mis-an-dır-STEN-dingz",
+    tr: "İyi arkadaşlar küçük yanlış anlamalar yüzünden nadiren tartışırlar (kavga ederler).",
+    ua: "До́брі дру́зі рі́дко спереча́ються (сва́ряться) че́рез дрі́бні непорозумі́ння.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'tartışmak / ağız dalaşı yapmak' anlamına gelen geniş zaman ana fiilidir.",
+    expEN: "'argue' is the main intransitive Verb meaning exchange opposite views heatedly.",
+    expUA: "'argue' — головне неперехідне дієслово зі значенням «сперечатися»."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Does the street traffic noise ", target: "bother", enAfter: " you while studying?",
+    phonetic: "daz dı striit TRE-fik noyz <strong>BO-dır</strong> yuu vayl STA-di-ing",
+    tr: "Ders çalışırken sokaktaki trafik gürültüsü seni rahatsız ediyor mu?",
+    ua: "Чи заважа́є (турбу́є) тобі́ ву́личний тра́нспортний шум під час навча́ння?",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'rahatsız etmek / canını sıkmak' anlamına gelen geçişli ana fiildir.",
+    expEN: "'bother' is the main transitive Verb meaning annoy, disturb, or cause trouble to someone.",
+    expUA: "'bother' — головне перехідне дієслово зі значенням «турбувати, заважати»."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "We ", target: "expect", enAfter: " the courier parcel to arrive before noon.",
+    phonetic: "vii <strong>ik-SPEKT</strong> dı KU-ri-ır PAR-sıl tu ı-RAYV bi-FOR nuun",
+    tr: "Kurye paketinin öğleden önce varmasını bekliyoruz (umuyoruz).",
+    ua: "Ми очі́куємо, що кур'є́рська поси́лка прибу́де до полу́дня.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Bir şeyin olacağını öngörmeyi ('beklemek / ummak') bildiren geçişli ana fiildir.",
+    expEN: "'expect' is the main transitive Verb meaning regard something as likely to happen.",
+    expUA: "'expect' — головне перехідне дієслово зі значенням «очікувати»."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "How do you ", target: "manage", enAfter: " to stay so calm during emergencies?",
+    phonetic: "hau duu yuu <strong>ME-nıc</strong> tu stey sou kam DYU-ring i-MÖR-cın-siiz",
+    tr: "Acil durumlarda bu kadar sakin kalmayı nasıl başarıyorsun (beceriyorsun)?",
+    ua: "Як тобі́ вдає́ться залиша́тися таки́м спокі́йним під час надзвича́йних ситуа́цій?",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Zor bir işi başarmayı ('becermek / üstesinden gelmek') bildiren ana fiildir.",
+    expEN: "'manage' is the main Verb meaning succeed in doing something difficult.",
+    expUA: "'manage' — головне дієслово зі значенням «вдаватися, справлятися»."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "Many passengers feel ", target: "anxious", enAfter: " before their very first flight.",
+    phonetic: "ME-ni PE-sın-cırz fiil <strong>ENK-şıs</strong> bi-FOR der VE-ri först flayt",
+    tr: "Birçok yolcu ilk uçuşlarından önce endişeli (kaygılı) hisseder.",
+    ua: "Бага́то пасажи́рів почува́ються триво́жними (хвилю́ються) пе́ред свої́м пе́ршим польо́том.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feel' sonrasında kaygı duygusunu ('endişeli / tedirgin') niteleyen sıfattır.",
+    expEN: "'anxious' is a predicative Adjective following 'feel', meaning worried or nervous.",
+    expUA: "'anxious' — предикативний прикметник після 'feel' (тривожний, стурбований)."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "Children are naturally ", target: "curious", enAfter: " about how things work.",
+    phonetic: "ÇİL-drın ar NEÇ-rıl-li <strong>KYU-ri-ıs</strong> ı-BAUT hau thingz vörk",
+    tr: "Çocuklar şeylerin nasıl çalıştığı konusunda doğal olarak meraklıdırlar.",
+    ua: "Ді́ти від приро́ди допи́тливі (ціка́ві) до того́, як усе́ працю́є.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'are naturally' yapısından sonra öğrenme isteğini ('meraklı') niteleyen sıfattır.",
+    expEN: "'curious' is a predicative Adjective following 'are naturally', meaning eager to know or learn.",
+    expUA: "'curious' — предикативний прикметник після 'are naturally' (допитливий, цікавий)."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "Don't get ", target: "impatient", enAfter: " while waiting in the pharmacy line.",
+    phonetic: "dount get <strong>im-PEY-şınt</strong> vayl VEY-ting in dı FAR-mı-si layn",
+    tr: "Eczane kuyruğunda beklerken sabırsızlanma.",
+    ua: "Не втрача́й терпі́ння (не будь нетерпля́чим), чека́ючи в че́рзі в апте́ці.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Bağ fiil işlevindeki 'get' sonrasında kişinin durumunu ('sabırsız') niteleyen sıfattır.",
+    expEN: "'impatient' is a predicative Adjective following 'get', meaning easily annoyed by delay.",
+    expUA: "'impatient' — предикативний прикметник після 'get' (нетерплячий)."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "The customer felt ", target: "satisfied", enAfter: " with the quick repair service.",
+    phonetic: "dı KAS-tı-mır felt <strong>SE-tıs-fayd</strong> vit dı kvik ri-PER SÖR-vis",
+    tr: "Müşteri hızlı tamir hizmetinden memnun (tatmin olmuş) hissetti.",
+    ua: "Кліє́нт почува́вся задово́леним шви́дким ремо́нтним се́рвісом.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'felt' sonrasında hoşnutluk duygusunu ('memnun / tatmin olmuş') niteleyen sıfattır.",
+    expEN: "'satisfied' is a predicative Adjective following 'felt', meaning pleased because needs were met.",
+    expUA: "'satisfied' — предикативний прикметник після 'felt' (задоволений)."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "She plans to volunteer ", target: "abroad", enAfter: " for six months next winter.",
+    phonetic: "şii plenz tu vo-lın-TİİR <strong>ı-BROD</strong> for siks manths nekst VİN-tır",
+    tr: "Gelecek kış altı ay boyunca yurt dışında gönüllü olarak çalışmayı planlıyor.",
+    ua: "Насту́пної зими́ вона́ плану́є волонте́рити за кордо́ном про́тягом шести́ мі́сяців.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasında isim veya edat almadan yer bildiren ('yurt dışında / yurt dışına') yer zarfıdır.",
+    expEN: "'abroad' modifies 'volunteer' without a preposition to mean in or to a foreign country, functioning as a place Adverb.",
+    expUA: "'abroad' уточнює дієслово 'volunteer' без прийменника (за кордоном), тому це прислівник місця."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "Phew", enAfter: "! We caught the airport express bus with ten seconds to spare.",
+    phonetic: "<strong>fyuu</strong>! vii kot dı ER-port ik-SPRES bas vit ten SE-kındz tu sper",
+    tr: "Oh be (Şükür)! Havaalanı ekspres otobüsünü on saniye kala yakaladık.",
+    ua: "Хух (Фух)! Ми всти́гли на аеропо́ртовий експре́с-авто́бус за де́сять секу́нд до відпра́влення.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada büyük bir sıkıntı veya gecikmeden son anda kurtulunca verilen rahatlama ünlemidir.",
+    expEN: "'Phew' functions as a standalone conversational Interjection expressing sudden relief after a close call.",
+    expUA: "'Phew' тут вжито як розмовний вигук полегшення після напруженої миті «Хух!»."
+  },
+
+  // --- B1 (10 SORU) ---
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Never ", target: "assume", enAfter: " a quiet road is empty without looking both ways.",
+    phonetic: "NE-vır <strong>ı-SUUM</strong> e KVAY-ıt roud iz EMP-ti vit-AUT LU-king bouth veyz",
+    tr: "Her iki yöne de bakmadan sessiz bir yolun boş olduğunu asla varsaymayın.",
+    ua: "Ніко́ли не припуска́йте (не вважа́йте), що ти́ха доро́га поро́жня, не подиви́вшись в оби́два бо́ки.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Emir kipinde 'varsaymak / öyle kabul etmek' anlamına gelen geçişli ana fiildir.",
+    expEN: "'assume' is the main transitive Verb meaning suppose something is true without proof.",
+    expUA: "'assume' — головне перехідне дієслово зі значенням «припускати»."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Do not ", target: "blame", enAfter: " bad weather for poor travel preparation.",
+    phonetic: "duu not <strong>bleym</strong> bed VE-dır for pur TRE-vıl pre-pı-REY-şın",
+    tr: "Kötü seyahat hazırlığı için kötü hava koşullarını suçlamayın.",
+    ua: "Не звинува́чуйте пога́ну пого́ду в пога́ній підгото́вці до по́дорожі.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Bir hatanın sorumluluğunu yüklemeyi ('suçlamak / kabahat bulmak') bildiren geçişli ana fiildir.",
+    expEN: "'blame' is the main transitive Verb meaning hold someone or something responsible for a fault.",
+    expUA: "'blame' — головне перехідне дієслово зі значенням «звинувачувати»."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "I seriously ", target: "doubt", enAfter: " that the mountain pass will open before April.",
+    phonetic: "ay Sİİ-ri-ıs-li <strong>daut</strong> det dı MAUN-tın pes vil OU-pın bi-FOR EY-prıl",
+    tr: "Dağ geçidinin Nisan ayından önce açılacağından ciddi şekilde şüphe duyuyorum.",
+    ua: "Я серйо́зно сумніва́юся, що гірськи́й перева́л відкри́ється до кві́тня.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'şüphe etmek / ihtimal vermemek' anlamına gelen geçişli ana fiildir.",
+    expEN: "'doubt' is the main transitive Verb meaning feel uncertain about something.",
+    expUA: "'doubt' — головне перехідне дієслово зі значенням «сумніватися»."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Drivers often fail to ", target: "realize", enAfter: " how slippery wet leaves can be.",
+    phonetic: "DRAY-vırz O-fın feyl tu <strong>Rİİ-ı-layz</strong> hau SLİ-pı-ri vet liivz ken bi",
+    tr: "Sürücüler ıslak yaprakların ne kadar kaygan olabileceğini çoğu zaman fark edemezler.",
+    ua: "Водії́ ча́сто не усвідо́млюють, наскі́льки слизьки́м мо́же бу́ти мо́кре ли́стя.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'to' mastar ekinden sonra gelen 'farkına varmak / idrak etmek' anlamındaki geçişli fiildir.",
+    expEN: "'realize' is a transitive infinitive Verb meaning become fully aware of a fact.",
+    expUA: "'realize' — перехідне дієслово в інфінітиві зі значенням «усвідомлювати, розуміти»."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "There is nothing to feel ", target: "ashamed", enAfter: " of when asking for help.",
+    phonetic: "der iz NA-thing tu fiil <strong>ı-ŞEYMD</strong> ov ven ES-king for help",
+    tr: "Yardım isterken utanılacak hiçbir şey yoktur.",
+    ua: "Нема́є нічо́го гане́бного (того́, чого́ ва́рто соро́митися), коли́ про́сиш про допомо́гу.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feel' sonrasında mahcubiyet duygusunu ('utanmış / mahcup') niteleyen sıfattır.",
+    expEN: "'ashamed' is a predicative Adjective following 'feel', meaning embarrassed or guilty.",
+    expUA: "'ashamed' — предикативний прикметник після 'feel' (присоромлений)."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Thick winter gloves can make your fingers feel ", target: "clumsy", enAfter: ".",
+    phonetic: "thik VİN-tır glavz ken meyk yor FİN-gırz fiil <strong>KLAM-zi</strong>",
+    tr: "Kalın kışlık eldivenler parmaklarınızın beceriksiz (hantal) hissetmesine neden olabilir.",
+    ua: "Товсті́ зимо́ві рукави́ці мо́жуть зроби́ти ва́ші па́льці незгра́бними.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feel' sonrasında hareket becerisini ('beceriksiz / hantal') niteleyen sıfattır.",
+    expEN: "'clumsy' is a predicative Adjective following 'feel', meaning awkward in movement or handling.",
+    expUA: "'clumsy' — предикативний прикметник після 'feel' (незграбний)."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "He felt slightly ", target: "embarrassed", enAfter: " after mispronouncing the street name.",
+    phonetic: "hii felt SLAYT-li <strong>im-BE-rıst</strong> EF-tır mis-prı-NAUN-sing dı striit neym",
+    tr: "Sokak adını yanlış telaffuz ettikten sonra biraz mahcup oldu (utandı).",
+    ua: "Він почува́вся тро́хи зніякові́лим пі́сля того́, як непра́вильно вимо́вив на́зву ву́лиці.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'felt slightly' yapısından sonra utangaçlık duygusunu ('mahcup / utanmış') niteleyen sıfattır.",
+    expEN: "'embarrassed' is a predicative Adjective following 'felt slightly', meaning feeling self-conscious or awkward.",
+    expUA: "'embarrassed' — предикативний прикметник після 'felt slightly' (зніяковілий, збентежений)."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Experienced responders are always ", target: "willing", enAfter: " to share practical tips.",
+    phonetic: "ik-SPİİ-ri-ınst ri-SPON-dırz ar OL-veyz <strong>Vİ-ling</strong> tu şer PREK-tı-kıl tips",
+    tr: "Deneyimli kurtarma görevlileri pratik ipuçlarını paylaşmaya her zaman isteklidir (gönüllüdür).",
+    ua: "До́свідчені рятува́льники завжди́ охо́чі (гото́ві) поділи́тися практи́чними пора́дами.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'are always' yapısından sonra gönüllülük tutumunu ('istekli / gönüllü') niteleyen sıfattır.",
+    expEN: "'willing' is a predicative Adjective following 'are always', meaning ready and eager to help.",
+    expUA: "'willing' — предикативний прикметник після 'are always' (охочий, готовий допомогти)."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "Wash a minor kitchen burn ", target: "immediately", enAfter: " under cool running water.",
+    phonetic: "voş e MAY-nır Kİ-çın börn <strong>i-Mİİ-di-ıt-li</strong> AN-dır kuul RA-ning VO-tır",
+    tr: "Küçük bir mutfak yanığını derhal (hemen) soğuk akan suyun altında yıkayın.",
+    ua: "Нега́йно проми́йте неве́ликий кухо́нний опі́к під прохоло́дною проточною водо́ю.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'Wash' fiilinin gecikmeden yapılmasını ('derhal / anında') bildiren zaman zarfıdır.",
+    expEN: "'immediately' modifies 'Wash' to mean at once without delay, functioning as a time Adverb.",
+    expUA: "'immediately' уточнює дієслово 'Wash' у значенні «негайно», тому це прислівник часу."
+  },
+  {
+    level: "B1", type: "Preposition",
+    enBefore: "Walk ", target: "towards", enAfter: " the main exit and turn left at the ticket booth.",
+    phonetic: "vok <strong>tordz</strong> dı meyn EK-zıt end törn left et dı Tİ-kıt buuth",
+    tr: "Ana çıkışa doğru yürüyün ve bilet gişesinden sola dönün.",
+    ua: "Іді́ть у напрямку (до) головно́го ви́ходу й поверні́ть ліво́руч бі́ля квитко́вої ка́си.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the main exit' isim öbeğinin önüne gelerek hareket yönü ('-e doğru') kuran edattır.",
+    expEN: "'towards' precedes 'the main exit' to indicate direction, functioning as a Preposition.",
+    expUA: "'towards' керує групою 'the main exit' (у напрямку до), тому це прийменник."
+  },
+
+  // --- B2 (10 SORU) ---
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Clear facts easily ", target: "convince", enAfter: " people to follow safety rules.",
+    phonetic: "kliir fekts İİ-zı-li <strong>kın-VİNS</strong> Pİİ-pıl tu FO-lou SEYF-ti ruulz",
+    tr: "Net gerçekler insanları güvenlik kurallarına uymaya kolayca ikna eder.",
+    ua: "Чіткі́ фа́кти легко переко́нують люде́й дотри́муватися пра́вил безпе́ки.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Kanıtlarla inandırmayı ('ikna etmek / razı etmek') bildiren geçişli ana fiildir.",
+    expEN: "'convince' is the main transitive Verb meaning persuade someone to believe or do something.",
+    expUA: "'convince' — головне перехідне дієслово зі значенням «переконувати»."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Safety instructors ", target: "insist", enAfter: " on checking every knot twice.",
+    phonetic: "SEYF-ti in-STRAK-tırz <strong>in-SİST</strong> on ÇE-king EV-ri not tvays",
+    tr: "Güvenlik eğitmenleri her düğümün iki kez kontrol edilmesi konusunda ısrar eder.",
+    ua: "Інстру́ктори з безпе́ки наполяга́ють на тому́, щоб перевіря́ти ко́жен ву́зол дві́чі.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'insist on' (-de ısrar etmek) yapısında kullanılan temel ana fiildir.",
+    expEN: "'insist' is the main intransitive Verb meaning demand something forcefully without accepting refusal.",
+    expUA: "'insist' — головне неперехідне дієслово зі значенням «наполягати»."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Steep mountain trails ", target: "require", enAfter: " sturdy boots with good grip.",
+    phonetic: "stiip MAUN-tın treylz <strong>ri-KVAY-ır</strong> STÖR-di buuts vit gud grip",
+    tr: "Dik dağ patikaları iyi yer tutuşuna sahip sağlam botlar gerektirir.",
+    ua: "Круті́ гірські́ сте́жки вимага́ють (потребу́ють) міцни́х череви́ків із до́брим зче́пленням.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Zorunluluk veya ihtiyaç bildiren ('gerektirmek / ihtiyaç duymak') geçişli ana fiildir.",
+    expEN: "'require' is the main transitive Verb meaning need for a particular purpose.",
+    expUA: "'require' — головне перехідне дієслово зі значенням «вимагати, потребувати»."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Muscles ", target: "tend", enAfter: " to stiffen quickly in cold, damp weather.",
+    phonetic: "MA-sılz <strong>tend</strong> tu STİ-fın KVİK-li in kould, demp VE-dır",
+    tr: "Kaslar soğuk ve nemli havalarda hızla sertleşmeye eğilimlidir (genellikle sertleşir).",
+    ua: "М'я́зи схи́льні шви́дко тверді́ти (напру́жуватися) в холо́дну, во́гку пого́ду.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'tend to + V1' (-me eğiliminde olmak / genellikle ... yapmak) kalıbının çekimli ana fiilidir.",
+    expEN: "'tend' is the main Verb followed by 'to', meaning regularly or frequently behave in a certain way.",
+    expUA: "'tend' — головне дієслово перед інфінітивом зі значенням «мати схильність»."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Using a color-coded notebook was a ", target: "brilliant", enAfter: " study idea.",
+    phonetic: "YUU-zing e KA-lır-KOU-dıd NOUT-buk vaz e <strong>BRİL-yınt</strong> STA-di ay-Dİİ-a",
+    tr: "Renk kodlu bir defter kullanmak harika (parlak / dahiyane) bir çalışma fikriydi.",
+    ua: "Використа́ння зо́шита з колі́рним кодува́нням бу́ло блиску́чою (чудо́вою) іде́єю для навча́ння.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'study idea' isim öbeğinin önüne gelerek fikrin kalitesini ('parlak / harika') niteleyen sıfattır.",
+    expEN: "'brilliant' modifies 'study idea', meaning exceptionally clever or impressive.",
+    expUA: "'brilliant' описує групу 'study idea' (блискучий, чудовий), тому це прикметник."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "New volunteers were ", target: "eager", enAfter: " to practice basic first-aid drills.",
+    phonetic: "nyuu vo-lın-TİİRZ vör <strong>İİ-gır</strong> tu PREK-tis BEY-sik först-EYD drilz",
+    tr: "Yeni gönüllüler temel ilk yardım tatbikatlarını uygulamaya çok hevesliydi (istekliydi).",
+    ua: "Нові́ волонте́ри ду́же пра́гнули (бу́ли спо́внені бажа́ння) відпрацюва́ти ба́зові тренува́ння з пе́ршої допомо́ги.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'were' bağ fiilinden sonra gönüllülerin arzusunu ('hevesli / can atan') niteleyen sıfattır.",
+    expEN: "'eager' is a predicative Adjective following 'were', meaning strongly wanting to do something.",
+    expUA: "'eager' — предикативний прикметник після 'were' (сповнений бажання, завзятий)."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Some people have ", target: "sensitive", enAfter: " skin that burns easily in summer.",
+    phonetic: "sam Pİİ-pıl hev <strong>SEN-sı-tiv</strong> skin det börnz İİ-zı-li in SA-mır",
+    tr: "Bazı insanların yazın kolayca yanan hassas bir cildi vardır.",
+    ua: "Де́які лю́ди ма́ють чутли́ву шкі́ру, яка́ легко обгора́є влі́тку.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'skin' isminin önüne gelerek dış etkenlere açıklığını ('hassas / duyarlı') niteleyen sıfattır.",
+    expEN: "'sensitive' modifies the noun 'skin', meaning easily affected or damaged.",
+    expUA: "'sensitive' описує іменник 'skin' (чутливий), тому це прикметник."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Sitting in wet socks makes a long hike very ", target: "uncomfortable", enAfter: ".",
+    phonetic: "Sİ-ting in vet soks meyks e long hayk VE-ri <strong>an-KAMF-tır-bıl</strong>",
+    tr: "Islak çoraplarla oturmak uzun bir doğa yürüyüşünü çok rahatsız edici (konforsuz) hale getirir.",
+    ua: "Сиді́ння в мо́крих шкарпе́тках ро́бить трива́лий похі́д ду́же некомфо́ртним.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'makes + nesne + sıfat' yapısında yürüyüşün durumunu ('rahatsız edici / konforsuz') bildiren sıfattır.",
+    expEN: "'uncomfortable' is an object-complement Adjective describing 'a long hike', meaning causing physical discomfort.",
+    expUA: "'uncomfortable' — об'єктний предикативний прикметник після 'makes' (некомфортний)."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "", target: "Honestly", enAfter: ", handwritten flashcards helped me remember far more words.",
+    phonetic: "<strong>O-nıst-li</strong>, HEND-ri-tın FLEŞ-kardz helpt mii ri-MEM-bır far mor vördz",
+    tr: "Dürüst olmak gerekirse (Açıkçası), el yazısı kelime kartları çok daha fazla kelime hatırlamama yardımcı oldu.",
+    ua: "Че́сно ка́жучи, рукопи́сні ка́ртки допомогли́ мені́ запам'ята́ти набага́то бі́льше слів.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Cümlenin başına gelerek konuşmacının samimi düşüncesini ('dürüst olmak gerekirse') bildiren cümle zarfıdır.",
+    expEN: "'Honestly' modifies the entire clause to signal sincere opinion, functioning as a viewpoint Adverb.",
+    expUA: "'Honestly' модифікує все речення, виражаючи щиру думку (чесно кажучи), тому це прислівник."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "We traveled to Warsaw ", target: "via", enAfter: " a short morning flight from Ankara.",
+    phonetic: "vii TRE-vıld tu VOR-so <strong>VAY-a</strong> e şort MOR-ning flayt from AN-ka-ra",
+    tr: "Ankara'dan kısa bir sabah uçuşu aracılığıyla (üzerinden) Varşova'ya seyahat ettik.",
+    ua: "Ми подорожува́ли до Варша́ви коро́тким ра́нковим ре́йсом че́рез (за посере́дництвом) Анкару́.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'a short morning flight' isim öbeğinin önüne gelerek güzergâh veya vasıta ('aracılığıyla / üzerinden') kuran edattır.",
+    expEN: "'via' precedes 'a short morning flight' to mean by way of or through, functioning as a Preposition.",
+    expUA: "'via' керує групою 'a short morning flight' (через, за допомогою), тому це прийменник."
+  },
+
+  // --- C1 (10 SORU) ---
+  {
+    level: "C1", type: "Verb",
+    enBefore: "I ", target: "suppose", enAfter: " we should pack extra thermal layers just in case.",
+    phonetic: "ay <strong>sı-POUZ</strong> vii şud pek EKS-tra THÖR-mıl LEY-ırz cast in keys",
+    tr: "Sanırım (Herhalde) her ihtimale karşı fazladan termal katmanlar (giysiler) koymalıyız.",
+    ua: "Гада́ю (Припуска́ю), нам слід узя́ти додатко́ві термоша́ри о́дягу про всяк ви́падок.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'sanmak / tahmin etmek / düşünmek' anlamına gelen temel ana fiildir.",
+    expEN: "'suppose' is the main transitive Verb meaning think or assume something is probable.",
+    expUA: "'suppose' — головне перехідне дієслово зі значенням «гадати, припускати»."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "Never feel ", target: "guilty", enAfter: " about taking a rest day when your body aches.",
+    phonetic: "NE-vır fiil <strong>GİL-ti</strong> ı-BAUT TEY-king e rest dey ven yor BO-di eyks",
+    tr: "Vücudunuz ağrıdığında bir dinlenme günü ayırdığınız için asla suçlu (vicdan azabı) hissetmeyin.",
+    ua: "Ніко́ли не почува́йтеся ви́нними че́рез те, що берете́ день відпочи́нку, коли́ ті́ло бо́лить.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feel' sonrasında suçluluk duygusunu ('suçlu / kabahatli') niteleyen sıfattır.",
+    expEN: "'guilty' is a predicative Adjective following 'feel', meaning feeling responsible for a perceived wrong.",
+    expUA: "'guilty' — предикативний прикметник після 'feel' (винний)."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "Healthy teammates celebrate progress instead of feeling ", target: "jealous", enAfter: ".",
+    phonetic: "HEL-thi TİİM-meyts SE-lı-breyt PROG-res in-STED ov Fİİ-ling <strong>CE-lıs</strong>",
+    tr: "Sağlıklı takım arkadaşları kıskanç hissetmek yerine gelişimi birlikte kutlarlar.",
+    ua: "Здоро́ві товари́ші по кома́нді святку́ють прогре́с замі́сть того́, щоб почува́тися за́здрісними.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'feeling' bağ fiilinden sonra olumsuz kıyaslama duygusunu ('kıskanç / haset') niteleyen sıfattır.",
+    expEN: "'jealous' is a predicative Adjective following 'feeling', meaning envious of someone's achievements.",
+    expUA: "'jealous' — предикативний прикметник після 'feeling' (заздрісний)."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "Paying triple the normal price for bottled water is ", target: "ridiculous", enAfter: ".",
+    phonetic: "PEY-ing TRİ-pıl dı NOR-mıl prays for BO-tıld VO-tır iz <strong>ri-DİK-yu-lıs</strong>",
+    tr: "Şişe suya normal fiyatının üç katını ödemek gülünçtür (saçmadır).",
+    ua: "Плати́ти потрі́йну ці́ну за бутильо́вану во́ду — це безглу́здо (смішно́).",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is' bağ fiilinden sonra durumun mantıksızlığını ('gülünç / saçma') niteleyen sıfattır.",
+    expEN: "'ridiculous' is a predicative Adjective following 'is', meaning absurd or unreasonable.",
+    expUA: "'ridiculous' — предикативний прикметник після 'is' (безглуздий, смішний)."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "Bank systems immediately block ", target: "suspicious", enAfter: " overseas card charges.",
+    phonetic: "benk SİS-tımz i-Mİİ-di-ıt-li blok <strong>sı-SPİ-şıs</strong> ou-vır-SİİZ kard ÇAR-cız",
+    tr: "Banka sistemleri yurt dışından yapılan şüpheli kart harcamalarını derhal engeller.",
+    ua: "Ба́нківські систе́ми нега́йно блоку́ють підозрі́лі закордо́нні списа́ння з ка́ртки.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'overseas card charges' isim öbeğinin önüne gelerek güven vermeyen durumu ('şüpheli') niteleyen sıfattır.",
+    expEN: "'suspicious' modifies 'overseas card charges', meaning causing distrust or seeming dishonest.",
+    expUA: "'suspicious' описує групу 'overseas card charges' (підозрілий), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "Even ", target: "terrified", enAfter: " swimmers stay afloat when they float on their backs.",
+    phonetic: "İİ-vın <strong>TE-rı-fayd</strong> SVİ-mırz stey ı-FLOUT ven dey flout on der beks",
+    tr: "Çok korkmuş (dehşete kapılmış) yüzücüler bile sırtüstü uzandıklarında su yüzeyinde kalırlar.",
+    ua: "На́віть переля́кані плавці́ трима́ються на воді́, коли́ лежать на спи́ні.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'swimmers' isminin önüne gelerek aşırı korku halini ('dehşete kapılmış / çok korkmuş') niteleyen sıfattır.",
+    expEN: "'terrified' precedes and modifies the noun 'swimmers', meaning feeling extreme fear.",
+    expUA: "'terrified' стоїть перед іменником 'swimmers' і описує його (переляканий), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "That ", target: "weird", enAfter: " rattling sound came from a loose screw under the table.",
+    phonetic: "det <strong>viird</strong> RET-ling saund keym from e luus skruu AN-dır dı TEY-bıl",
+    tr: "O tuhaf (garip) tıkırtı sesi masanın altındaki gevşek bir vidadan geliyordu.",
+    ua: "Той ди́вний деренчли́вий звук долина́в від осла́бленого гвинта́ під столо́м.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'rattling sound' isim öbeğinin önüne gelerek sesin alışılmadık niteliğini ('tuhaf / acayip') niteleyen sıfattır.",
+    expEN: "'weird' modifies 'rattling sound', meaning strange or unusual.",
+    expUA: "'weird' описує групу 'rattling sound' (дивний, незвичний), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "", target: "Frankly", enAfter: ", skipping warm-ups is the fastest way to injure a muscle.",
+    phonetic: "<strong>FRENK-li</strong>, SKİ-ping VORM-aps iz dı FES-tıst vey tu İN-cır e MA-sıl",
+    tr: "Açık konuşmak gerekirse (Açıkçası), ısınma hareketlerini atlamak bir kası sakatlamanın en hızlı yoludur.",
+    ua: "Відве́рто ка́жучи, пропу́ск розми́нки — це найшви́дший спо́сіб травмува́ти м'яз.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Cümlenin başına gelerek doğrudan ve açık sözlü bir uyarıyı ('açıkçası / dürüstçe') bildiren cümle zarfıdır.",
+    expEN: "'Frankly' modifies the entire clause to signal direct, candid speech, functioning as a viewpoint Adverb.",
+    expUA: "'Frankly' модифікує все речення, позначаючи відвертість мовця (відверто кажучи), тому це прислівник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "Boil the pasta for ten minutes; ", target: "meanwhile", enAfter: ", chop the fresh herbs.",
+    phonetic: "boyl dı PES-ta for ten Mİ-nıts; <strong>MİİN-vayl</strong>, çop dı freş hörbz",
+    tr: "Makarnayı on dakika haşlayın; bu esnada (bu arada) taze yeşillikleri doğrayın.",
+    ua: "Варі́ть па́сту де́сять хвили́н; тим ча́сом нарі́жте сві́жу зе́лень.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Noktalı virgülden sonra eşzamanlı yürütülen ikinci eylemi ('bu esnada / bu sırada') bağlayan zaman zarfıdır.",
+    expEN: "'meanwhile' links two simultaneous actions across clauses ('at the same time'), functioning as a conjunctive time Adverb.",
+    expUA: "'meanwhile' поєднує дві одночасні дії (тим часом), тому це прислівник часу."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "Please send any questions ", target: "concerning", enAfter: " the weekend schedule by Thursday.",
+    phonetic: "pliiz send E-ni KVES-çınz <strong>kın-SÖR-ning</strong> dı VİİK-end SKED-yuul bay THÖRZ-dey",
+    tr: "Hafta sonu programıyla ilgili (hakkındaki) tüm sorularınızı lütfen Perşembe gününe kadar gönderin.",
+    ua: "Будь ла́ска, надсила́йте будь-які́ запита́ння що́до (стосо́вно) ро́зкладу вихідни́х до четверга́.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the weekend schedule' isim öbeğinin önüne gelerek konu ilişkisi ('-ile ilgili / hakkında') kuran edattır.",
+    expEN: "'concerning' precedes 'the weekend schedule' to mean 'about or regarding', functioning as a Preposition.",
+    expUA: "'concerning' керує групою 'the weekend schedule' (щодо, стосовно), тому це прийменник."
+  },
+// ==================== EK PAKET 97: +50 SORU (BÜTÇE, ÇÖZÜM ODAKLILIK, DÖNÜŞLÜLÜK & İKİLİ YAPILAR — 4.636 SORU) ====================
+  // --- A1 (10 SORU) ---
+  {
+    level: "A1", type: "Pronoun",
+    enBefore: "He burned ", target: "himself", enAfter: " slightly while taking the hot pan out of the oven.",
+    phonetic: "hii börnd <strong>him-SELF</strong> SLAYT-li vayl TEY-king dı hot pen aut ov dı A-vın",
+    tr: "Sıcak tavayı fırından çıkarırken elini (kendini) hafifçe yaktı.",
+    ua: "Він тро́хи обпі́кся (обпі́к се́бе), коли́ вийма́в гаря́чу сковорі́дку з духо́вки.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'He' öznesine geri dönen ve eylemden öznenin kendisinin etkilendiğini gösteren dönüşlülük zamiridir.",
+    expEN: "'himself' serves as the direct object of 'burned' referring back to 'He', functioning as a reflexive Pronoun.",
+    expUA: "'himself' виступає прямим додатком до 'burned' і повертається до 'He' (себе), тому це зворотний займенник."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "We set a strict weekly ", target: "budget", enAfter: " before going to the supermarket.",
+    phonetic: "vii set e strikt VİİK-li <strong>BA-cıt</strong> bi-FOR GOU-ing tu dı SUU-pır-mar-kıt",
+    tr: "Süpermarkete gitmeden önce sıkı bir haftalık bütçe belirleriz.",
+    ua: "Пе́ред похо́дом у суперма́ркет ми встановлюємо чітки́й тижне́вий бюдже́т.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a strict weekly' öbeğinden sonra 'set' fiilinin nesnesi olan finans/ev ekonomisi ismidir.",
+    expEN: "'budget' is a countable Noun modified by 'a strict weekly', acting as the direct object.",
+    expUA: "'budget' — злічуваний іменник після 'a strict weekly' у ролі прямого додатка (бюджет)."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "Every difficult puzzle has a simple ", target: "solution", enAfter: " if you stay patient.",
+    phonetic: "EV-ri Dİ-fı-kılt PA-zıl hez e SİM-pıl <strong>sı-LUU-şın</strong> if yuu stey PEY-şınt",
+    tr: "Sabırlı kalırsanız her zor bulmacanın basit bir çözümü vardır.",
+    ua: "Ко́жна складна́ головоло́мка ма́є просте́ рі́шення, якщо́ зберіга́ти терпі́ння.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a simple' sıfat tamlamasından sonra gelen temel isimdir.",
+    expEN: "'solution' is a countable Noun modified by 'a simple', meaning a means of solving a problem.",
+    expUA: "'solution' — злічуваний іменник після 'a simple' у значенні «рішення, розв'язання»."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "The new mobile banking app is ", target: "pretty", enAfter: " easy to use.",
+    phonetic: "dı nyuu MOU-bıl BEN-king ep iz <strong>PRİ-ti</strong> İİ-zi tu yuuz",
+    tr: "Yeni mobil bankacılık uygulamasını kullanmak oldukça kolay. (Tuzak Kontrol: pretty + Sıfat = Zarf)",
+    ua: "Нови́м мобі́льним ба́нківським дода́тком до́сить легко кори́стуватися.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Sıfat olan 'easy' kelimesinin önüne gelerek derece ('oldukça / epey') bildirdiği için zarftır (4-Adverb).",
+    expEN: "'pretty' modifies the adjective 'easy' to mean 'fairly or quite', functioning as a degree Adverb.",
+    expUA: "'pretty' підсилює прикметник 'easy' у значенні «досить», тому це прислівник ступеня."
+  },
+  {
+    level: "A1", type: "Preposition",
+    enBefore: "Our train ticket costs twenty dollars ", target: "plus", enAfter: " a two-dollar booking fee.",
+    phonetic: "aur treyn Tİ-kıt kosts TVEN-ti DO-lırz <strong>plas</strong> e tuu-DO-lır BU-king fii",
+    tr: "Tren biletimiz yirmi dolar artı iki dolar rezervasyon ücreti tutuyor.",
+    ua: "Наш квито́к на по́їзд ко́штує два́дцять до́ларів плюс два до́лари за бронюва́ння.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'a two-dollar booking fee' isim öbeğinin önüne gelerek ekleme ('artı / ek olarak') ilişkisi kuran edattır.",
+    expEN: "'plus' precedes 'a two-dollar booking fee' to mean 'in addition to', functioning as a Preposition.",
+    expUA: "'plus' керує групою 'a two-dollar booking fee' (плюс, на додаток до), тому це прийменник."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "Always ", target: "check", enAfter: " your change before walking away from the register.",
+    phonetic: "OL-veyz <strong>çek</strong> yor çeync bi-FOR VO-king ı-VEY from dı RE-cıs-tır",
+    tr: "Kasadan uzaklaşmadan önce para üstünüzü her zaman kontrol edin.",
+    ua: "Завжди́ перевіря́йте ре́шту, перш ніж відхо́дити від ка́си.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Emir kipinde doğrulama ve kontrol etme eylemini ('kontrol etmek') bildiren geçişli fiildir.",
+    expEN: "'check' is the main transitive imperative Verb meaning examine for accuracy.",
+    expUA: "'check' — головне перехідне дієслово наказового способу зі значенням «перевіряти»."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "Please speak ", target: "slowly", enAfter: " so everyone at the table can follow.",
+    phonetic: "pliiz spiik <strong>SLOU-li</strong> sou EV-ri-van et dı TEY-bıl ken FO-lou",
+    tr: "Masadaki herkesin takip edebilmesi için lütfen yavaşça konuşun.",
+    ua: "Будь ла́ска, говорі́ть пові́льно, щоб усі́ за столо́м могли́ сте́жити за ду́мкою.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'speak' fiilinin hızını ('yavaşça / yavaş bir şekilde') niteleyen durum zarfıdır.",
+    expEN: "'slowly' modifies 'speak' to describe manner, functioning as a manner Adverb.",
+    expUA: "'slowly' уточнює дієслово 'speak' (повільно), тому це прислівник способу дії."
+  },
+  {
+    level: "A1", type: "Determiner",
+    enBefore: "Take ", target: "both", enAfter: " bags with you so we don't make a second trip.",
+    phonetic: "teyk <strong>bouth</strong> begz vit yuu sou vii dount meyk e SE-kınd trip",
+    tr: "İkinci bir sefer yapmamamız için her iki çantayı da yanına al.",
+    ua: "Візьми́ з собо́ю оби́дві су́мки, щоб нам не довело́ся йти вдру́ге.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Çoğul 'bags' isminin önüne gelerek ikili kapsama ('her iki') yapan belirteçtir.",
+    expEN: "'both' precedes and modifies the plural noun 'bags', functioning as a Determiner.",
+    expUA: "'both' стоїть перед іменником у множині 'bags' (обидві), тому це детермінатив."
+  },
+  {
+    level: "A1", type: "Conjunction",
+    enBefore: "Bring a warm jacket ", target: "or", enAfter: " you will feel cold on the evening ferry.",
+    phonetic: "bring e vorm CE-kıt <strong>or</strong> yuu vil fiil kould on dı İİV-ning FE-ri",
+    tr: "Yanına sıcak tutan bir ceket al yoksa akşam feribotunda üşürsün.",
+    ua: "Візьми́ те́плу ку́ртку, або́ (іна́кше) зме́рзнеш на вечі́рньому поро́мі.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). İki bağımsız cümleyi alternatif/uyarı anlamıyla ('yoksa / veya') bağlayan eşgüdüm bağlacıdır.",
+    expEN: "'or' joins two independent clauses to introduce an alternative consequence, functioning as a coordinating Conjunction.",
+    expUA: "'or' поєднує два незалежні речення зі значенням альтернативи чи наслідку (або, інакше), тому це сполучник."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Bingo", enAfter: "! That missing key was inside my coat pocket the whole time.",
+    phonetic: "<strong>BİN-gou</strong>! det Mİ-sing kii vaz in-SAYD may kout PO-kıt dı houl taym",
+    tr: "Tam isabet (Buldum)! O kayıp anahtar başından beri paltomun cebindeymiş.",
+    ua: "Бі́нго (Знайшо́в)! Той загу́блений ключ уве́сь час був у кише́ні мого́ пальта́.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada aranan bir şeyi bulunca veya doğru sonuca ulaşınca söylenen coşkulu ünlemdir.",
+    expEN: "'Bingo' functions as a standalone conversational Interjection expressing sudden success or discovery.",
+    expUA: "'Bingo' тут вжито як розмовний вигук раптового успіху чи знахідки «Бінго / Є!»."
+  },
+
+  // --- A2 (10 SORU) ---
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "The walk from the metro station to our office takes ", target: "roughly", enAfter: " ten minutes.",
+    phonetic: "dı vok from dı MET-rou STEY-şın tu aur O-fis teyks <strong>RAF-li</strong> ten Mİ-nıts",
+    tr: "Metro istasyonundan ofisimize yürüyüş yaklaşık (aşağı yukarı) on dakika sürer.",
+    ua: "Пі́ша доро́га від ста́нції метро́ до на́шого о́фісу займа́є прибли́зно де́сять хвили́н.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Sayısal süre olan 'ten minutes' öbeğinin önüne gelerek yaklaşıklık ('yaklaşık / tahminen') bildiren zarftır.",
+    expEN: "'roughly' modifies 'ten minutes' to mean 'approximately', functioning as an Adverb of degree/approximation.",
+    expUA: "'roughly' уточнює кількісний зворот 'ten minutes' у значенні «приблизно», тому це прислівник."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "The regional bus holds ", target: "approximately", enAfter: " forty passengers.",
+    phonetic: "dı Rİİ-cın-l bas houldz <strong>ı-PROK-sı-mıt-li</strong> FOR-ti PE-sın-cırz",
+    tr: "Bölgesel otobüs yaklaşık (tahminen) kırk yolcu alır.",
+    ua: "Регіона́льний авто́бус вміща́є прибли́зно со́рок пасажи́рів.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Sayısal miktar olan 'forty' kelimesinin önüne gelerek kesin olmayan ölçüyü ('yaklaşık olarak') bildiren zarftır.",
+    expEN: "'approximately' modifies 'forty' to mean 'close to a particular number', functioning as an Adverb.",
+    expUA: "'approximately' модифікує числівник 'forty' у значенні «приблизно», тому це прислівник."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "She arrived ", target: "early", enAfter: " enough to grab a quiet window seat.",
+    phonetic: "şii ı-RAYVD <strong>ÖR-li</strong> i-NAF tu greb e KVAY-ıt VİN-dou siit",
+    tr: "Sessiz bir pencere kenarı koltuk kapabilecek kadar erken geldi. (Tuzak Kontrol: fiil + early = Zarf)",
+    ua: "Вона́ прибула́ доста́тньо ра́но, щоб зайня́ти ти́хе мі́сце бі́ля вікна́.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'arrived' eylem fiilinin zamanını ('erken') nitelediği için zarftır (4-Adverb).",
+    expEN: "'early' modifies the verb 'arrived' to describe arrival time, functioning as a time Adverb.",
+    expUA: "'early' уточнює дієслово 'arrived' у значенні «рано», тому це прислівник часу."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "Catching the ", target: "early", enAfter: " morning ferry saves an hour of highway traffic.",
+    phonetic: "KE-çing dı <strong>ÖR-li</strong> MOR-ning FE-ri seyvz en AUR ov HAY-vey TRE-fik",
+    tr: "Sabahın erken saatlerindeki feribota yetişmek bir saatlik otoyol trafiğinden tasarruf sağlar. (İkili Kontrol: early + İsim = Sıfat)",
+    ua: "Всти́гнути на ра́нній ра́нковий поро́м заоща́джує годи́ну часу́ в за́торах на шосе́.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'morning ferry' isim öbeğinin önüne gelerek seferin vaktini ('erken') nitelediği için sıfattır.",
+    expEN: "'early' precedes and modifies the noun phrase 'morning ferry', functioning as an attributive Adjective.",
+    expUA: "'early' стоїть перед групою 'morning ferry' і описує її (ранній), тому це прикметник."
+  },
+  {
+    level: "A2", type: "Pronoun",
+    enBefore: "Did you pack ", target: "everything", enAfter: " we need for the two-day camping trip?",
+    phonetic: "did yuu pek <strong>EV-ri-thing</strong> vii niid for dı tuu-DEY KEM-ping trip",
+    tr: "İki günlük kamp gezisi için ihtiyacımız olan her şeyi çantaya koydun mu?",
+    ua: "Ти спакува́в усе́, що нам потрі́бно для дводенного похо́ду з наме́тами?",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'pack' fiilinin nesnesi konumunda yer alan ('her şey') belgisiz zamirdir.",
+    expEN: "'everything' serves as the direct object of 'pack', functioning as an indefinite Pronoun.",
+    expUA: "'everything' виступає прямим додатком до 'pack' (усе), тому це неозначений займенник."
+  },
+  {
+    level: "A2", type: "Determiner",
+    enBefore: "We still have ", target: "plenty of", enAfter: " time before the museum gates open.",
+    phonetic: "vii stil hev <strong>PLEN-ti ov</strong> taym bi-FOR dı myu-Zİİ-ım geyts OU-pın",
+    tr: "Müze kapıları açılmadan önce hâlâ bolca vaktimiz var.",
+    ua: "У нас усе́ ще є вдосталь (бага́то) ча́су до того́, як відчи́няться воро́та музе́ю.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Sayılamayan 'time' isminin önüne gelerek bol miktar ('bolca / yeterince') bildiren çok kelimeli belirteçtir.",
+    expEN: "'plenty of' precedes the uncountable noun 'time' to mean 'more than enough', functioning as a phrasal Determiner.",
+    expUA: "'plenty of' стоїть перед незлічуваним іменником 'time' (вдосталь), тому це складений детермінатив."
+  },
+  {
+    level: "A2", type: "Preposition",
+    enBefore: "Every runner finished the race ", target: "except", enAfter: " one athlete with a sprained ankle.",
+    phonetic: "EV-ri RA-nır Fİ-nişt dı reys <strong>ik-SEPT</strong> van ETH-liit vit e spreynd EN-kıl",
+    tr: "Ayak bileği burkulan bir sporcu hariç her koşucu yarışı bitirdi.",
+    ua: "Усі́ бігуни́ фінішува́ли в забі́гу, окрі́м одного́ спортсмена з розтя́гненням щи́колотки.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'one athlete...' isim öbeğinin önüne gelerek hariç tutma ('hariç / dışında') ilişkisi kuran edattır.",
+    expEN: "'except' precedes 'one athlete...' to indicate exclusion, functioning as a Preposition.",
+    expUA: "'except' керує групою 'one athlete...' (окрім), тому це прийменник."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Please ", target: "confirm", enAfter: " your hotel reservation by email before Friday.",
+    phonetic: "pliiz <strong>kın-FÖRM</strong> yor hou-TEL re-zır-VEY-şın bay İİ-meyl bi-FOR FRAY-dey",
+    tr: "Lütfen cuma gününden önce otel rezervasyonunuzu e-posta ile onaylayın.",
+    ua: "Будь ла́ска, підтве́рдіть бронюва́ння готе́лю електро́нною по́штою до п'я́тниці.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Emir kipinde kesinleştirmeyi ('onaylamak / teyit etmek') bildiren geçişli fiildir.",
+    expEN: "'confirm' is the main transitive imperative Verb meaning establish the truth or validity of.",
+    expUA: "'confirm' — головне перехідне дієслово наказового способу зі значенням «підтвердити»."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "Buying a return train ticket is ", target: "reasonable", enAfter: " for a weekend trip.",
+    phonetic: "BAY-ing e ri-TÖRN treyn Tİ-kıt iz <strong>Rİİ-zı-nı-bıl</strong> for e VİİK-end trip",
+    tr: "Hafta sonu gezisi için gidiş-dönüş tren bileti almak makuldür (uygundur).",
+    ua: "Купі́вля квитка́ на по́їзд туди́ й наза́д є розу́мною (прийня́тною) для по́їздки на вихідні́.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is' bağ fiilinden sonra kararın mantıklılığını ('makul / akla yatkın') niteleyen sıfattır.",
+    expEN: "'reasonable' is a predicative Adjective following 'is', meaning fair and sensible.",
+    expUA: "'reasonable' — предикативний прикметник після 'is' (розумний, прийнятний)."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "Yikes", enAfter: "! Look how icy the front steps got overnight.",
+    phonetic: "<strong>yayks</strong>! luk hau AY-si dı frant steps got ou-vır-NAYT",
+    tr: "Vay canına (Eyvah)! Gece boyunca ön basamakların ne kadar buz tuttuğuna bak.",
+    ua: "Ой лишенько (Ого́)! Подиви́ся, яки́ми слизьки́ми ста́ли пере́дні схо́ди за ніч.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada ani bir ürperti, korku veya şaşkınlık karşısında verilen doğal ünlemdir.",
+    expEN: "'Yikes' functions as a standalone conversational Interjection expressing sudden alarm or surprise.",
+    expUA: "'Yikes' тут вжито як розмовний вигук раптового переляку чи подиву «Ой лишенько!»."
+  },
+
+  // --- B1 (10 SORU) ---
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "The city closed the historic bridge ", target: "permanently", enAfter: " to heavy trucks.",
+    phonetic: "dı Sİ-ti klouzd dı hi-STO-rik bric <strong>PÖR-mı-nınt-li</strong> tu HE-vi traks",
+    tr: "Şehir yönetimi tarihi köprüyü ağır kamyonlara kalıcı olarak (temelli) kapattı.",
+    ua: "Міська́ вла́да назавжди́ (пості́йно) закри́ла істори́чний міст для важки́х вантажі́вок.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'closed' fiilinin süreklilik niteliğini ('kalıcı olarak / süresiz biçimde') bildiren durum/zaman zarfıdır.",
+    expEN: "'permanently' modifies 'closed' to mean 'for all future time; forever', functioning as an Adverb.",
+    expUA: "'permanently' уточнює дієслово 'closed' у значенні «назавжди, постійно», тому це прислівник."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "I have ", target: "hardly", enAfter: " had any free time since the new project started.",
+    phonetic: "ay hev <strong>HARD-li</strong> hed E-ni frii taym sins dı nyuu PRO-cekt STAR-tıd",
+    tr: "Yeni proje başladığından beri neredeyse hiç boş vaktim olmadı. (Tuzak Kontrol: hardly = neredeyse hiç)",
+    ua: "Відто́ді як розпоча́вся нови́й проє́кт, у ме́не ма́йже не бу́ло ві́льного ча́су.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'hard' (sıkı) kelimesinden tamamen farklı olarak 'neredeyse hiç' olumsuz anlamı veren derece zarfıdır.",
+    expEN: "'hardly' modifies 'had' to mean 'almost not at all', functioning as a semi-negative Adverb.",
+    expUA: "'hardly' уточнює дієслово 'had' у значенні «майже не», тому це напівзаперечний прислівник."
+  },
+  {
+    level: "B1", type: "Conjunction",
+    enBefore: "We have lived in this quiet neighborhood ", target: "since", enAfter: " we moved to Ankara.",
+    phonetic: "vii hev livd in dis KVAY-ıt NEY-bır-hud <strong>sins</strong> vii muuvd tu AN-ka-ra",
+    tr: "Ankara'ya taşındığımızdan beri bu sessiz mahallede yaşıyoruz. (İkili Kontrol: since + tam cümle = Bağlaç)",
+    ua: "Ми живемо́ в цьо́му ти́хому райо́ні відто́ді, як переї́хали до Анкари́.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir zaman cümlesi ('we moved to Ankara' = özne + yüklem) aldığı için zaman bağlacıdır.",
+    expEN: "'since' introduces a finite time clause ('we moved to Ankara'), functioning as a Conjunction.",
+    expUA: "'since' приєднує підрядне речення часу (відтоді як), тому це сполучник."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "He left the office at noon and hasn't called ", target: "since", enAfter: ".",
+    phonetic: "hii left dı O-fis et nuun end HE-zınt kold <strong>sins</strong>",
+    tr: "Öğlen ofisten ayrıldı ve o zamandan beri aramadı. (İkili Kontrol: cümle sonu tekil since = Zarf)",
+    ua: "Він ви́йшов з о́фісу опі́вдні й відто́ді не телефонува́в.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasından isim veya cümle almadan cümlenin sonunda 'o zamandan beri' anlamı veren zaman zarfıdır.",
+    expEN: "'since' stands alone at the end of the clause without an object to mean 'since then', functioning as a time Adverb.",
+    expUA: "'since' у кінці речення без додатка означає «відтоді», тому це прислівник часу."
+  },
+  {
+    level: "B1", type: "Determiner",
+    enBefore: "Take ", target: "whichever", enAfter: " route has less morning traffic today.",
+    phonetic: "teyk <strong>viç-E-vır</strong> ruut hez les MOR-ning TRE-fik tı-DEY",
+    tr: "Bugün sabah trafiği hangisinde daha azsa o güzergâhı kullanın.",
+    ua: "Обери́ будь-яки́й маршру́т, на яко́му сього́дні ме́нше ра́нкового тра́фіку.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Tekil 'route' isminin önüne gelerek seçenekler arasından seçim yaptığı için belirteçtir.",
+    expEN: "'whichever' precedes and modifies the noun 'route', functioning as a relative Determiner.",
+    expUA: "'whichever' стоїть перед іменником 'route' (будь-який із), тому це детермінатив."
+  },
+  {
+    level: "B1", type: "Determiner",
+    enBefore: "Pack ", target: "whatever", enAfter: " warm clothes you need for the mountain cabin.",
+    phonetic: "pek <strong>vot-E-vır</strong> vorm kloudz yuu niid for dı MAUN-tın KE-bın",
+    tr: "Dağ kulübesi için hangi sıcak kıyafetlere ihtiyacın varsa onları çantana koy.",
+    ua: "Спаку́й будь-яки́й те́плий о́дяг, яки́й тобі́ потрі́бен для гірсько́ї хати́ни.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). 'warm clothes' isim öbeğinin önüne gelerek sınırsız seçim belirttiği için belirteçtir.",
+    expEN: "'whatever' precedes and modifies 'warm clothes' to mean 'any ... that', functioning as a relative Determiner.",
+    expUA: "'whatever' стоїть перед групою 'warm clothes' (будь-який), тому це детермінатив."
+  },
+  {
+    level: "B1", type: "Noun",
+    enBefore: "Getting a bank loan requires proof of a steady monthly ", target: "salary", enAfter: ".",
+    phonetic: "GE-ting e benk loun ri-KVAY-ırz pruuf ov e STE-di MANTH-li <strong>SE-lı-ri</strong>",
+    tr: "Banka kredisi almak düzenli bir aylık maaş kanıtı gerektirir.",
+    ua: "Отри́мання ба́нківського креди́ту вимага́є підтве́рдження стабі́льної щомі́сячної зарпла́ти.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a steady monthly' öbeğinden sonra 'of' edatının nesnesi olan çalışma/finans ismidir.",
+    expEN: "'salary' is a countable Noun modified by 'a steady monthly', meaning regular fixed payment for work.",
+    expUA: "'salary' — злічуваний іменник після 'a steady monthly' у значенні «зарплата»."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Never ", target: "doubt", enAfter: " your ability to improve with daily practice.",
+    phonetic: "NE-vır <strong>daut</strong> yor ı-Bİ-lı-ti tu im-PRUUV vit DEY-li PREK-tis",
+    tr: "Günlük pratikle gelişme yeteneğinizden asla şüphe etmeyin.",
+    ua: "Ніко́ли не сумніва́йтеся у свої́й зда́тності вдоскона́люватися завдяки́ щоде́нній пра́ктиці.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Emir kipinde 'şüphe duymak / kuşkulanmak' anlamına gelen geçişli fiildir.",
+    expEN: "'doubt' is the main transitive imperative Verb meaning question the truth or capability of.",
+    expUA: "'doubt' — головне перехідне дієслово наказового способу зі значенням «сумніватися»."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Make sure your travel insurance is ", target: "valid", enAfter: " for the entire trip.",
+    phonetic: "meyk şur yor TRE-vıl in-ŞU-rıns iz <strong>VE-lıd</strong> for dı in-TAY-ır trip",
+    tr: "Seyahat sigortanızın tüm gezi boyunca geçerli olduğundan emin olun.",
+    ua: "Перекона́йтеся, що ва́ше туристи́чне страхува́ння ді́йсне про́тягом усіє́ї по́дорожі.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is' bağ fiilinden sonra belgenin hukuki durumunu ('geçerli') niteleyen sıfattır.",
+    expEN: "'valid' is a predicative Adjective following 'is', meaning legally acceptable and in force.",
+    expUA: "'valid' — предикативний прикметник після 'is' (дійсний, чинний)."
+  },
+  {
+    level: "B1", type: "Interjection",
+    enBefore: "", target: "Oh my", enAfter: "! Look how bright the stars are outside the city tonight.",
+    phonetic: "<strong>ou may</strong>! luk hau brayt dı starz ar aut-SAYD dı Sİ-ti tı-NAYT",
+    tr: "Aman Allah'ım (Vay canına)! Bu gece şehrin dışında yıldızların ne kadar parlak olduğuna bak.",
+    ua: "Ой (Бо́же мій)! Подиви́ся, які́ яскра́ві зі́рки сього́дні вночі́ за мі́стом.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada hayranlık veya şaşkınlık ifade ederken söylenen kibar ünlem öbeğidir.",
+    expEN: "'Oh my' functions as a standalone conversational Interjection expressing mild wonder or surprise.",
+    expUA: "'Oh my' тут вжито як розмовний вигук легкого подиву й замилування «Ой / Боже мій!»."
+  },
+
+  // --- B2 (10 SORU) ---
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "Regular exercise lowers stress; ", target: "furthermore", enAfter: ", it improves deep sleep.",
+    phonetic: "REG-yu-lır EK-sır-sayz LOU-ırz stres; <strong>FÖR-dır-mor</strong>, it im-PRUUVZ diip sliip",
+    tr: "Düzenli egzersiz stresi azaltır; dahası (ayrıca), derin uykuyu iyileştirir.",
+    ua: "Регуля́рні фізи́чні впра́ви зни́жують стрес; крім того́ (ба бі́льше), вони́ покра́щують глибо́кий сон.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Noktalı virgülden sonra önceki düşünceye ek bir fayda bağlayan ('dahası / bunun yanı sıra') bağlantı zarfıdır.",
+    expEN: "'furthermore' links two independent clauses to add another supporting point ('in addition'), functioning as a conjunctive Adverb.",
+    expUA: "'furthermore' поєднує два самостійні речення, додаючи ще один аргумент (до того ж), тому це прислівник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "The mountain path was ", target: "particularly", enAfter: " steep near the final ridge.",
+    phonetic: "dı MAUN-tın peth vaz <strong>pır-TİK-yu-lır-li</strong> stiip niir dı FAY-nıl ric",
+    tr: "Dağ patikası son sırtın yakınında özellikle (bilhassa) dikti.",
+    ua: "Гірська́ сте́жка була́ особли́во круто́ю бі́ля оста́ннього хребта́.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'steep' sıfatının önüne gelerek vurgu ve derece ('özellikle / bilhassa') bildiren zarftır.",
+    expEN: "'particularly' modifies 'steep' to mean 'especially or to a higher degree', functioning as a focusing/degree Adverb.",
+    expUA: "'particularly' підсилює прикметник 'steep' у значенні «особливо», тому це прислівник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "This exercise guide was written ", target: "specifically", enAfter: " for beginners recovering from injury.",
+    phonetic: "dis EK-sır-sayz gayd vaz Rİ-tın <strong>spı-Sİ-fı-kı-li</strong> for bi-Gİ-nırz ri-KA-vı-ring from İN-cı-ri",
+    tr: "Bu egzersiz rehberi özellikle (tam olarak) sakatlıktan iyileşen yeni başlayanlar için yazıldı.",
+    ua: "Цей посі́бник із вправ був написа́ний спеціа́льно (конкре́тно) для початкі́вців, які́ відновлюються пі́сля тра́вм.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'was written' edilgen fiilinin hedefini ('özellikle / spesifik olarak') niteleyen zarftır.",
+    expEN: "'specifically' modifies 'was written' to mean 'for a particular purpose', functioning as an Adverb.",
+    expUA: "'specifically' уточнює дієслово 'was written' у значенні «спеціально, конкретно», тому це прислівник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "Morning fog cleared ", target: "gradually", enAfter: " as the sun rose above the valley.",
+    phonetic: "MOR-ning fog kliird <strong>GRE-cu-ı-li</strong> ez dı san rouz ı-BAV dı VE-li",
+    tr: "Güneş vadinin üzerine yükseldikçe sabah sisi kademeli olarak (yavaş yavaş) dağıldı.",
+    ua: "Ра́нковий тума́н розві́ювався поступо́во, у мі́ру того́ як со́нце підніма́лося над доли́ною.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'cleared' fiilinin yavaş ve aşamalı gerçekleştiğini ('kademeli olarak') niteleyen zarftır.",
+    expEN: "'gradually' modifies 'cleared' to mean 'slowly by degrees', functioning as a manner Adverb.",
+    expUA: "'gradually' уточнює дієслово 'cleared' у значенні «поступово», тому це прислівник."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "That ", target: "familiar", enAfter: " whistle sounded just like our neighborhood baker.",
+    phonetic: "det <strong>fı-MİL-yır</strong> Vİ-sıl SAUN-dıd cast layk aur NEY-bır-hud BEY-kır",
+    tr: "O tanıdık ıslık sesi tıpkı mahalle fırıncımıza benziyordu.",
+    ua: "Той знайо́мий свист звуча́в то́чнісінько як у на́шого місце́вого пе́каря.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'whistle' isminin önüne gelerek daha önce bilinen niteliği ('tanıdık / bildik') niteleyen sıfattır.",
+    expEN: "'familiar' modifies the noun 'whistle', meaning well known from long association.",
+    expUA: "'familiar' описує іменник 'whistle' (знайомий), тому це прикметник."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Emergency radio gear must be ", target: "reliable", enAfter: " in freezing temperatures.",
+    phonetic: "i-MÖR-cın-si REY-di-ou giir mast bi <strong>ri-LAY-ı-bıl</strong> in FRİİ-zing TEM-prı-çırz",
+    tr: "Acil durum telsiz ekipmanı dondurucu sıcaklıklarda güvenilir (sağlam) olmalıdır.",
+    ua: "Аварі́йне радіообла́днання пови́нно бу́ти наді́йним за мінусови́х температу́р.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'must be' yapısından sonra ekipmanın dayanıklılığını ('güvenilir / yarı yolda bırakmayan') niteleyen sıfattır.",
+    expEN: "'reliable' is a predicative Adjective following 'must be', meaning consistently good in quality or performance.",
+    expUA: "'reliable' — предикативний прикметник після 'must be' (надійний)."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Long uphill marches with a heavy pack leave hikers ", target: "exhausted", enAfter: ".",
+    phonetic: "long ap-HİL MAR-çız vit e HE-vi pek liiv HAY-kırz <strong>ig-ZOS-tıd</strong>",
+    tr: "Ağır bir çantayla yapılan uzun yokuş yukarı yürüyüşler yürüyüşçüleri bitkin (tükenmiş) bırakır.",
+    ua: "Трива́лі підйо́ми в го́ру з важки́м рюкзако́м залиша́ють тури́стів ви́снаженими.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'leave + nesne + sıfat' yapısında yürüyüşçülerin yorgunluk halini ('bitkin / tükenmiş') niteleyen sıfattır.",
+    expEN: "'exhausted' is an object-complement Adjective describing 'hikers', meaning completely drained of energy.",
+    expUA: "'exhausted' — об'єктний предикативний прикметник після 'leave' (виснажений)."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Climbing in icy rain without proper boots is ", target: "tough", enAfter: " on your feet.",
+    phonetic: "KLAY-ming in AY-si reyn vit-AUT PRO-pır buuts iz <strong>taf</strong> on yor fiit",
+    tr: "Uygun botlar olmadan buzlu yağmurda tırmanmak ayaklarınız için zorludur (yıpratıcıdır).",
+    ua: "Підйо́м у крижани́й дощ без нале́жних череви́ків є важки́м випро́буванням для ніг.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is' bağ fiilinden sonra koşulun zorluğunu ('çetin / zorlu') niteleyen sıfattır.",
+    expEN: "'tough' is a predicative Adjective following 'is', meaning difficult or demanding.",
+    expUA: "'tough' — предикативний прикметник після 'is' (важкий, суворий)."
+  },
+  {
+    level: "B2", type: "Noun",
+    enBefore: "Always carry a written ", target: "prescription", enAfter: " when traveling abroad with medication.",
+    phonetic: "OL-veyz KE-ri e Rİ-tın <strong>pri-SKRİP-şın</strong> ven TRE-vı-ling ı-BROD vit me-dı-KEY-şın",
+    tr: "İlaçla yurt dışına seyahat ederken yanınızda her zaman yazılı bir reçete taşıyın.",
+    ua: "Подорожу́ючи за кордо́н із лі́ками, завжди́ ма́йте при собі́ пи́сьмовий реце́пт.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a written' sıfat tamlamasından sonra nesne görevinde kullanılan sağlık/seyahat ismidir.",
+    expEN: "'prescription' is a countable Noun modified by 'a written', meaning a doctor's written authorization for medicine.",
+    expUA: "'prescription' — злічуваний іменник після 'a written' у значенні «рецепт лікаря»."
+  },
+  {
+    level: "B2", type: "Interjection",
+    enBefore: "", target: "No wonder", enAfter: "! You forgot to plug in the laptop charger last night.",
+    phonetic: "<strong>nou VAN-dır</strong>! yuu fır-GOT tu plag in dı LEP-top ÇAR-cır lest nayt",
+    tr: "Şaşmamalı (Belliydi)! Dün gece dizüstü bilgisayarın şarj cihazını fişe takmayı unutmuşsun.",
+    ua: "Не ди́вно (Тому́ й)! Ти забу́в увімкну́ти заря́дний при́стрій ноутбу́ка в розе́тку мину́лої но́чі.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada bir sonucun nedeni anlaşılınca söylenen ('Şaşmamalı / Normaldir!') doğal ünlem öbeğidir.",
+    expEN: "'No wonder' functions as a standalone conversational Interjection meaning 'it is not surprising'.",
+    expUA: "'No wonder' тут вжито як розмовний вигук розуміння причини «Не дивно!»."
+  },
+
+  // --- C1 (10 SORU) ---
+  {
+    level: "C1", type: "Conjunction",
+    enBefore: "You can cross the river safely ", target: "assuming that", enAfter: " the wooden planks are dry.",
+    phonetic: "yuu ken kros dı Rİ-vır SEYF-li <strong>ı-SUU-ming det</strong> dı VU-dın plenks ar dray",
+    tr: "Ahşap kalasların kuru olduğunu varsayarsak (kuru olması koşuluyla) nehri güvenle geçebilirsiniz.",
+    ua: "Ви мо́жете безпе́чно перетну́ти рі́чку за умо́ви (припу́стимо), що дерев'я́ні до́шки сухі́.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). 'assuming that' (-dığını varsayarsak) koşul bildiren ve yan cümleyi bağlayan iki kelimeli bağlaçtır.",
+    expEN: "'assuming that' introduces a finite conditional clause, functioning as a compound Conjunction.",
+    expUA: "'assuming that' приєднує умовне підрядне речення (припускаючи, що), тому це складений сполучник."
+  },
+  {
+    level: "C1", type: "Conjunction",
+    enBefore: "We finished the field drill ahead of time ", target: "given that", enAfter: " half the crew were newcomers.",
+    phonetic: "vii Fİ-nişt dı fiild dril ı-HED ov taym <strong>Gİ-vın det</strong> hef dı kruu vör NUU-ka-mırz",
+    tr: "Ekibin yarısının yeni gelenlerden oluştuğu göz önüne alındığında saha tatbikatını vaktinden önce bitirdik.",
+    ua: "Ми закінчили польове́ тренува́ння рані́ше гра́фіка, врахо́вуючи те, що полови́на брига́ди бу́ли новачка́ми.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). 'given that' (-dığı dikkate alındığında) bilinen bir durumu gerekçe gösteren iki kelimeli bağlaçtır.",
+    expEN: "'given that' introduces a finite clause stating a known circumstance, functioning as a compound Conjunction.",
+    expUA: "'given that' приєднує підрядне речення обґрунтування (зважаючи на те, що), тому це складений сполучник."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "The rescue team carried two heavy stretchers ", target: "up", enAfter: " the steep rocky slope.",
+    phonetic: "dı RES-kyuu tiim KE-riid tuu HE-vi STRE-çırz <strong>ap</strong> dı stiip RO-ki sloup",
+    tr: "Kurtarma ekibi iki ağır sedyeyi dik kayalık yamaçtan yukarı taşıdı. (Tuzak Kontrol: up + isim öbeği = Edat)",
+    ua: "Рятува́льна кома́нда несла́ двоє важки́х нош уго́ру крути́м кам'яни́стим схи́лом.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). Arkasından 'the steep rocky slope' isim öbeği gelerek yukarı yönlü hareket ('yamaçtan yukarı') kurduğu için edattır.",
+    expEN: "'up' precedes the noun phrase 'the steep rocky slope' to express upward direction along a surface, functioning as a Preposition.",
+    expUA: "'up' стоїть перед групою 'the steep rocky slope' (вгору по схилу), тому це прийменник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "Prices of basic groceries have climbed ", target: "up", enAfter: " steadily over the past year.",
+    phonetic: "PRAY-sız ov BEY-sik GROU-sı-riiz hev klaymd <strong>ap</strong> STE-dı-li OU-vır dı pest yiir",
+    tr: "Temel market ürünlerinin fiyatları geçen yıl boyunca istikrarlı biçimde yukarı tırmandı. (İkili Kontrol: isim yok = Zarf)",
+    ua: "Ці́ни на основні́ проду́кти харчува́ння стабі́льно повзли́ вго́ру про́тягом мину́лого ро́ку.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasından isim öbeği almadan 'climbed' fiilinin yönünü ('yukarıya doğru') nitelediği için yön zarfıdır.",
+    expEN: "'up' modifies 'climbed' without a following noun object to indicate upward movement, functioning as a direction Adverb.",
+    expUA: "'up' уточнює дієслово 'climbed' без іменникового додатка (вгору), тому це прислівник напрямку."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "Keep all loose straps tucked safely ", target: "inside", enAfter: " your backpack.",
+    phonetic: "kiip ol luus streps takt SEYF-li <strong>in-SAYD</strong> yor BEK-pek",
+    tr: "Tüm gevşek kayışları sırt çantanızın içinde güvenle toplu tutun. (İkili Kontrol: inside + isim öbeği = Edat)",
+    ua: "Трима́йте всі вільні ре́мені безпе́чно схованими всере́дині ва́шого рюкзака́.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). Arkasından 'your backpack' isim öbeği gelerek iç konum ('içinde') kurduğu için edattır.",
+    expEN: "'inside' precedes the noun phrase 'your backpack' to indicate interior location, functioning as a Preposition.",
+    expUA: "'inside' стоїть перед групою 'your backpack' (всередині), тому це прийменник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "Cold wind began blowing, so we stepped ", target: "inside", enAfter: " to warm our hands.",
+    phonetic: "kould vind bi-GEN BLOU-ing, sou vii stept <strong>in-SAYD</strong> tu vorm aur hendz",
+    tr: "Soğuk rüzgâr esmeye başladı, biz de ellerimizi ısıtmak için içeri girdik. (İkili Kontrol: isim yok = Zarf)",
+    ua: "Поду́в холо́дний ві́тер, тому́ ми зайшли́ всере́дину, щоб зігрі́ти ру́ки.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasından isim almadan 'stepped' fiilinin yönünü ('içeriye') bildirdiği için yer-yön zarfıdır.",
+    expEN: "'inside' modifies 'stepped' without a following noun object to mean 'indoors', functioning as a place Adverb.",
+    expUA: "'inside' уточнює дієслово 'stepped' без додатка (усередину), тому це прислівник місця."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Steady breathing helps ", target: "calm", enAfter: " anxious teammates during high-pressure drills.",
+    phonetic: "STE-di BRİİ-ding helps <strong>kam</strong> ENK-şıs TİİM-meyts DYU-ring hay-PRE-şır drilz",
+    tr: "Düzenli nefes almak yüksek baskılı tatbikatlar sırasında endişeli takım arkadaşlarını sakinleştirmeye yardımcı olur.",
+    ua: "Рівне ди́хання допомага́є заспоко́їти стриво́жених товари́шів по кома́нді під час напру́жених тренува́нь.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'helps' fiilinden sonra gelen 'sakinleştirmek / yatıştırmak' anlamındaki geçişli fiildir.",
+    expEN: "'calm' is a transitive Verb following 'helps', meaning make someone tranquil and composed.",
+    expUA: "'calm' — перехідне дієслово після 'helps' зі значенням «заспокоювати»."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Clear checklists ", target: "eliminate", enAfter: " guesswork when packing emergency gear.",
+    phonetic: "kliir ÇEK-lists <strong>i-Lİ-mı-neyt</strong> GES-vörk ven PE-king i-MÖR-cın-si giir",
+    tr: "Net kontrol listeleri acil durum ekipmanı hazırlarken tahmin yürütmeyi ortadan kaldırır.",
+    ua: "Чіткі́ контро́льні спи́ски усува́ють (виключа́ють) здо́гадки під час пакува́ння аварі́йного спорядже́ння.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'ortadan kaldırmak / elemek' anlamına gelen geçişli ana fiildir.",
+    expEN: "'eliminate' is the main transitive Verb meaning completely remove or get rid of.",
+    expUA: "'eliminate' — головне перехідне дієслово зі значенням «усувати, виключати»."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "A ", target: "systematic", enAfter: " review of weak grammar areas turns confusion into mastery.",
+    phonetic: "e <strong>sis-tı-ME-tik</strong> rii-VYUU ov viik GRE-mır E-ri-az tönz kın-FYUU-jın İN-tu MES-tı-ri",
+    tr: "Zayıf dilbilgisi alanlarının sistematik bir şekilde gözden geçirilmesi kafa karışıklığını ustalığa dönüştürür.",
+    ua: "Системати́чний о́гляд слабки́х місць у грама́тиці перетво́рює плутани́ну на майсте́рність.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'review' isminin önüne gelerek yöntemin düzenliliğini ('sistematik / planlı') niteleyen sıfattır.",
+    expEN: "'systematic' modifies the noun 'review', meaning done according to a fixed plan or method.",
+    expUA: "'systematic' описує іменник 'review' (систематичний), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Interjection",
+    enBefore: "", target: "Mission accomplished", enAfter: "! Every single missing Oxford 5000 core word is now in the bank.",
+    phonetic: "<strong>Mİ-şın ı-KOM-plişt</strong>! EV-ri SİN-gıl Mİ-sing OKS-fırd fayv-THAU-zınd kor vörd iz nau in dı benk",
+    tr: "Görev tamamlandı! Eksik olan her bir temel Oxford 5000 kelimesi artık soru havuzunda.",
+    ua: "Мі́сію ви́конано (Завда́ння завершено)! Ко́жне пропу́щене базове сло́во Oxford 5000 тепе́р у ба́нку завда́нь.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada büyük bir hedefin başarıyla tamamlandığını ilan eden doğal ünlem öbeğidir.",
+    expEN: "'Mission accomplished' functions as a standalone conversational Interjection celebrating the completion of a major goal.",
+    expUA: "'Mission accomplished' тут вжито як розмовний вигук успішного завершення великої справи «Місію виконано!»."
+  },
+// ==================== EK PAKET 98: +50 SORU (İLETİŞİM, TELEFON, GÜNLÜK TEKNOLOJİ & ÇİFT GÖREVLİ TUZAK YAPILAR — 4.686 SORU) ====================
+  // --- A1 (10 SORU) ---
+  {
+    level: "A1", type: "Pronoun",
+    enBefore: "My phone battery is dead; can I borrow ", target: "yours", enAfter: " to make a quick call?",
+    phonetic: "may foun BE-tı-ri iz ded; ken ay BO-rou <strong>yorz</strong> tu meyk e kvik kol",
+    tr: "Telefonumun şarjı bitti; kısa bir arama yapmak için seninkini ödünç alabilir miyim?",
+    ua: "Батаре́я мого́ телефо́ну сі́ла; чи мо́жу я пози́чити твій, щоб зроби́ти коро́ткий дзвіно́к?",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Arkasında isim almadan tek başına 'senin telefonun' yerine geçen iyelik zamiridir.",
+    expEN: "'yours' stands alone without a noun to replace 'your phone', functioning as a possessive Pronoun.",
+    expUA: "'yours' вжито самостійно без іменника замість 'your phone' (твій), тому це присвійний займенник."
+  },
+  {
+    level: "A1", type: "Determiner",
+    enBefore: "Do not share ", target: "your", enAfter: " home Wi-Fi password with strangers.",
+    phonetic: "duu not şer <strong>yor</strong> houm VAY-fay PES-vörd vit STREYN-cırz",
+    tr: "Ev Wi-Fi şifreni yabancılarla paylaşma.",
+    ua: "Не діли́ся свої́м дома́шнім паро́лем від Wi-Fi із незнайо́мцями.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). 'home Wi-Fi password' isim öbeğinin önüne gelerek sahiplik bildiren iyelik belirtecidir.",
+    expEN: "'your' precedes the noun phrase 'home Wi-Fi password', functioning as a possessive Determiner.",
+    expUA: "'your' стоїть перед групою 'home Wi-Fi password' (своїм, твоїм), тому це присвійний детермінатив."
+  },
+  {
+    level: "A1", type: "Preposition",
+    enBefore: "Plug the white charging cable ", target: "into", enAfter: " the wall outlet beside the desk.",
+    phonetic: "plag dı vayt ÇAR-cing KEY-bıl <strong>İN-tu</strong> dı vol AUT-let bi-SAYD dı desk",
+    tr: "Beyaz şarj kablosunu masanın yanındaki duvar prizine takın.",
+    ua: "Встав бі́лий заря́дний ка́бель у насті́нну розе́тку бі́ля сто́лу.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the wall outlet' isim öbeğinin önüne gelerek içine doğru bağlantı yönü ('prizin içine / prize') kuran edattır.",
+    expEN: "'into' precedes 'the wall outlet' to indicate insertion, functioning as a Preposition.",
+    expUA: "'into' стоїть перед групою 'the wall outlet' (у розетку), тому це прийменник."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "Please turn ", target: "down", enAfter: " the television volume after ten at night.",
+    phonetic: "pliiz törn <strong>daun</strong> dı TE-lı-vi-jın VOL-yuum EF-tır ten et nayt",
+    tr: "Gece saat ondan sonra lütfen televizyonun sesini kısın. (Phrasal Verb: turn down)",
+    ua: "Будь ла́ска, прити́ш (зменш) гу́чність телеві́зора пі́сля деся́тої ве́чора.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Günlük cihaz kullanımında 'turn down' (sesi veya ısıyı kısmak) ayrılabilir deyimsel fiilini tamamlayan zarf parçacığıdır.",
+    expEN: "'down' completes the separable phrasal verb 'turn down' (lower volume), functioning as an Adverb particle.",
+    expUA: "'down' доповнює фразове дієслово 'turn down' (зменшити гучність), тому це прислівник."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "I always ", target: "charge", enAfter: " my phone before going to sleep.",
+    phonetic: "ay OL-veyz <strong>çarc</strong> may foun bi-FOR GOU-ing tu sliip",
+    tr: "Uyumaya gitmeden önce telefonumu her zaman şarj ederim.",
+    ua: "Я завжди́ заряджа́ю свій телефо́н, перш ніж ляга́ти спа́ти.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Bataryayı elektrikle doldurmayı ('şarj etmek') bildiren geniş zaman geçişli fiilidir.",
+    expEN: "'charge' is the main transitive Verb meaning supply electrical energy to a battery.",
+    expUA: "'charge' — головне перехідне дієслово зі значенням «заряджати»."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "Send me a short text ", target: "message", enAfter: " when you reach the bus station.",
+    phonetic: "send mii e şort tekst <strong>ME-sıc</strong> ven yuu riiç dı bas STEY-şın",
+    tr: "Otobüs terminaline ulaştığında bana kısa bir yazılı mesaj gönder.",
+    ua: "Надішли́ мені́ коро́тке те́кстове повідо́млення, коли́ діста́нешся автовокза́лу.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a short text' öbeğinden sonra 'Send' fiilinin doğrudan nesnesi olan iletişim ismidir.",
+    expEN: "'message' is a countable Noun modified by 'a short text', acting as the direct object.",
+    expUA: "'message' — злічуваний іменник після 'a short text' у ролі прямого додатка (повідомлення)."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "A bright screen background is much ", target: "easier", enAfter: " on my eyes than dark mode.",
+    phonetic: "e brayt skriin BEK-graund iz maç <strong>İİ-zi-ır</strong> on may ayz den dark moud",
+    tr: "Parlak bir ekran arka planı gözlerim için karanlık moddan çok daha rahattır (kolaydır).",
+    ua: "Сві́тлий фон екра́на набага́то легший (комфо́ртніший) для мої́х оче́й, ніж те́мний режи́м.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is much' yapısından sonra karşılaştırma derece eki almış ('daha rahat / kolay') sıfattır.",
+    expEN: "'easier' is a comparative predicative Adjective following 'is much', describing visual comfort.",
+    expUA: "'easier' — предикативний прикметник вищого ступеня після 'is much' (легший, зручніший)."
+  },
+  {
+    level: "A1", type: "Conjunction",
+    enBefore: "Call me ", target: "or", enAfter: " leave a voice note if I miss your call.",
+    phonetic: "kol mii <strong>or</strong> liiv e voys nout if ay mis yor kol",
+    tr: "Aramanı kaçırırsam beni ara ya da sesli not bırak.",
+    ua: "Зателефону́й мені́ або́ зали́ш голосове́ повідо́млення, якщо́ я пропущу́ твій дзвіно́к.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). İki iletişim seçeneğini ('ya da / veya') birbirine bağlayan eşgüdüm bağlacıdır.",
+    expEN: "'or' connects two alternative imperative verb phrases, functioning as a coordinating Conjunction.",
+    expUA: "'or' поєднує два однорідні присудки (або), тому це сполучник."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Hold on", enAfter: "! Let me put my phone on speaker so everyone can hear you.",
+    phonetic: "<strong>hould on</strong>! let mii put may foun on SPİİ-kır sou EV-ri-van ken hiir yuu",
+    tr: "Bir dakika bekle (Hatta kal)! Herkesin seni duyabilmesi için telefonumu hoparlöre alayım.",
+    ua: "Зачека́й (Не клади́ слу́хавку)! Дай я ввімкну́ гучни́й зв'язо́к, щоб усі́ те́бе чу́ли.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Telefon görüşmelerinde ve günlük konuşmada kısa bir bekleme rica ederken söylenen en doğal ünlem öbeğidir.",
+    expEN: "'Hold on' functions as a standalone conversational Interjection asking someone to wait briefly.",
+    expUA: "'Hold on' тут вжито як розмовний вигук прохання трохи зачекати «Зачекай / Не клади слухавку!»."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Bye", enAfter: "! Talk to you tomorrow morning after class.",
+    phonetic: "<strong>bay</strong>! tok tu yuu tı-MO-rou MOR-ning EF-tır kles",
+    tr: "Hoşça kal (Görüşürüz)! Yarın sabah dersten sonra konuşuruz.",
+    ua: "Бува́й (Па-па́)! Поговори́мо за́втра вра́нці пі́сля уро́ку.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Telefon veya yüz yüze konuşmaları bitirirken kullanılan en temel vedalaşma ünlemidir.",
+    expEN: "'Bye' functions as a standalone conversational Interjection used when parting or ending a call.",
+    expUA: "'Bye' тут вжито як розмовний вигук прощання «Бувай!»."
+  },
+
+  // --- A2 (10 SORU) ---
+  {
+    level: "A2", type: "Determiner",
+    enBefore: "We have ", target: "enough", enAfter: " battery power left to navigate back to the station.",
+    phonetic: "vii hev <strong>i-NAF</strong> BE-tı-ri PAU-ır left tu NE-vı-geyt bek tu dı STEY-şın",
+    tr: "İstasyona geri yol bulmaya yetecek kadar pil gücümüz kaldı. (İkili Karşılaştırma 1/2: enough + İsim = Belirteç)",
+    ua: "У нас залиши́лося доста́тньо заря́ду батаре́ї, щоб знайти́ доро́гу наза́д до ста́нції.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Sayılamayan 'battery power' isim öbeğinin önüne gelerek yeterlilik miktarı ('yeterince / yetecek kadar') bildirdiği için belirteçtir.",
+    expEN: "'enough' precedes and modifies the noun phrase 'battery power', functioning as a quantifier Determiner.",
+    expUA: "'enough' стоїть перед групою 'battery power' (достатньо), тому це детермінатив."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "The speaker volume was loud ", target: "enough", enAfter: " to hear across the room.",
+    phonetic: "dı SPİİ-kır VOL-yuum vaz laud <strong>i-NAF</strong> tu hiir ı-KROS dı ruum",
+    tr: "Hoparlör sesi odanın öbür ucundan duyulabilecek kadar yüksekti. (İkili Karşılaştırma 2/2: Sıfat + enough = Zarf)",
+    ua: "Гу́чність дина́міка була́ доста́тньо висо́кою, щоб чу́ти з і́ншого кінця́ кімна́ти.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'loud' sıfatının hemen arkasına gelerek derece yeterliliği ('yeterince / -ecek kadar') bildirdiği için derece zarfıdır.",
+    expEN: "'enough' follows and modifies the adjective 'loud' to indicate sufficient degree, functioning as a degree Adverb.",
+    expUA: "'enough' стоїть після прикметника 'loud' і визначає ступінь ознаки (достатньо), тому це прислівник."
+  },
+  {
+    level: "A2", type: "Preposition",
+    enBefore: "Hold the umbrella ", target: "over", enAfter: " your backpack so the laptop inside stays dry.",
+    phonetic: "hould dı am-BRE-la <strong>OU-vır</strong> yor BEK-pek sou dı LEP-top in-SAYD steyz dray",
+    tr: "İçindeki dizüstü bilgisayarın kuru kalması için şemsiyeyi sırt çantanızın üzerinde tutun. (İkili Karşılaştırma 1/2: over + İsim = Edat)",
+    ua: "Трима́й парасо́льку над свої́м рюкзако́м, щоб ноутбу́к усере́дині залиша́вся сухи́м.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). Arkasından 'your backpack' isim öbeği gelerek üstten koruma konumu ('üzerinde') kurduğu için edattır.",
+    expEN: "'over' precedes 'your backpack' to indicate position directly above, functioning as a Preposition.",
+    expUA: "'over' стоїть перед групою 'your backpack' (над), тому це прийменник."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "The morning online lesson is ", target: "over", enAfter: ", so let's take a ten-minute walk.",
+    phonetic: "dı MOR-ning ON-layn LE-sın iz <strong>OU-vır</strong>, sou lets teyk e ten-Mİ-nıt vok",
+    tr: "Sabahki çevrimiçi ders bitti (sona erdi), o halde on dakikalık bir yürüyüş yapalım. (İkili Karşılaştırma 2/2: isim yok / bitmiş = Zarf)",
+    ua: "Ра́нковий онла́йн-уро́к закінчився, тож прогуля́ймося де́сять хвили́н.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasından isim almadan 'is over' (sona ermiş / bitmiş) yapısında durum bildiren zarftır.",
+    expEN: "'over' is used without a noun object to mean 'finished or ended', functioning as an Adverb.",
+    expUA: "'over' ужито без додатка у значенні «закінчений», тому це прислівник."
+  },
+  {
+    level: "A2", type: "Pronoun",
+    enBefore: "If ", target: "nobody", enAfter: " answers the office line, leave a brief callback number.",
+    phonetic: "if <strong>NOU-bo-di</strong> EN-sırz dı O-fis layn, liiv e briif KOL-bek NAM-bır",
+    tr: "Ofis hattına hiç kimse yanıt vermezse kısa bir geri arama numarası bırakın.",
+    ua: "Якщо́ ніхто́ не відповіда́є на о́фісній лі́нії, зали́ште коро́ткий но́мер для зворо́тного дзвінка́.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Tekil fiil ('answers') ile özne görevinde kullanılan olumsuz belgisiz zamirdir ('hiç kimse').",
+    expEN: "'nobody' serves as the singular subject of 'answers', functioning as a negative indefinite Pronoun.",
+    expUA: "'nobody' виступає підметом в однині до 'answers' (ніхто), тому це заперечний займенник."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Remember to ", target: "back", enAfter: " up your study files onto a USB drive every Friday.",
+    phonetic: "ri-MEM-bır tu <strong>bek</strong> ap yor STA-di faylz ON-tu e yuu-es-Bİİ drayv EV-ri FRAY-dey",
+    tr: "Her Cuma çalışma dosyalarınızı bir USB belleğe yedeklemeyi unutmayın. (Phrasal Verb: back up)",
+    ua: "Не забува́йте щоп'я́тниці роби́ти резервну ко́пію навча́льних фа́йлів на USB-накопи́чувач.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Teknoloji dilinde 'back up' (verileri yedeklemek) ayrılabilir deyimsel fiilinin çekimli ana fiilidir.",
+    expEN: "'back' is the main infinitive Verb forming the phrasal verb 'back up' (make a copy of data).",
+    expUA: "'back' — головне дієслово в інфінітиві у складі фразового дієслова 'back up' (робити резервну копію)."
+  },
+  {
+    level: "A2", type: "Noun",
+    enBefore: "Weak signal ", target: "coverage", enAfter: " inside the mountain tunnel dropped our phone call.",
+    phonetic: "viik SİG-nıl <strong>KA-vı-ric</strong> in-SAYD dı MAUN-tın TA-nıl dropt aur foun kol",
+    tr: "Dağ tünelinin içindeki zayıf sinyal kapsaması telefon görüşmemizi düşürdü.",
+    ua: "Слабке́ покриття́ сигна́лу всере́дині гірсько́го туне́лю обірва́ло наш телефо́нний дзвіно́к.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'Weak signal' öbeğinden sonra özne görevinde kullanılan iletişim/teknoloji ismidir.",
+    expEN: "'coverage' is an uncountable Noun modified by 'Weak signal', meaning the area reached by a signal.",
+    expUA: "'coverage' — незлічуваний іменник після 'Weak signal' у ролі підмета (покриття мережі)."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "A ", target: "portable", enAfter: " power bank keeps your phone charged during long train journeys.",
+    phonetic: "e <strong>POR-tı-bıl</strong> PAU-ır benk kiips yor foun çarcd DYU-ring long treyn CÖR-niiz",
+    tr: "Taşınabilir bir güç bankası (power bank) uzun tren yolculukları sırasında telefonunuzu şarjlı tutar.",
+    ua: "Портати́вний (переносни́й) паверба́нк підтри́мує заря́д телефо́ну під час до́вгих залізни́чних подороже́й.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'power bank' isim öbeğinin önüne gelerek kolay taşınabilme niteliğini ('taşınabilir') niteleyen sıfattır.",
+    expEN: "'portable' modifies 'power bank', meaning able to be easily carried or moved.",
+    expUA: "'portable' описує групу 'power bank' (портативний, переносний), тому це прикметник."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "Hang on", enAfter: " a second—the audio connection is breaking up inside the elevator.",
+    phonetic: "<strong>heng on</strong> e SE-kınd — dı O-di-ou kı-NEK-şın iz BREY-king ap in-SAYD dı E-lı-vey-tır",
+    tr: "Bir saniye bekle—asansörün içinde ses bağlantısı kesiliyor.",
+    ua: "Зачека́й секу́нду — у лі́фті перерива́ється голосови́й зв'язо́к.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada konuşmayı kısa bir an durdurmak için söylenen doğal ünlem öbeğidir.",
+    expEN: "'Hang on' functions as a standalone conversational Interjection asking someone to pause briefly.",
+    expUA: "'Hang on' тут вжито як розмовний вигук прохання зачекати мить «Зачекай!»."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "Loud and clear", enAfter: "! Your voice sounds crystal-clear on the new headset.",
+    phonetic: "<strong>laud end kliir</strong>! yor voys saundz KRİS-tıl-kliir on dı nyuu HED-set",
+    tr: "Yüksek ve net (Gayet net duyuyorum)! Yeni kulaklıkta sesin cam gibi berrak geliyor.",
+    ua: "Гу́чно й чі́тко (Чу́ю пречудо́во)! Твій го́лос звучи́ть криштале́во чи́сто в нові́й гарніту́рі.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Telefon ve telsiz iletişiminde sesin sorunsuz ve net ulaştığını onaylayan kalıplaşmış ünlem öbeğidir.",
+    expEN: "'Loud and clear' functions as a standalone conversational/radio Interjection confirming clear audio reception.",
+    expUA: "'Loud and clear' тут вжито як усталений розмовний та радіозв'язковий вигук «Гучно й чітко!»."
+  },
+
+  // --- B1 (10 SORU) ---
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "I have ", target: "only", enAfter: " two gigabytes of mobile data left this month.",
+    phonetic: "ay hev <strong>OUN-li</strong> tuu Gİ-gə-bayts ov MOU-bıl DEY-ta left dis manth",
+    tr: "Bu ay yalnızca (sadece) iki gigabayt mobil verim kaldı. (İkili Karşılaştırma 1/2: only = Odak Zarfı)",
+    ua: "Цьо́го мі́сяця в ме́не залиши́лося лише́ два гігаба́йти мобі́льного інтерне́ту.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Sayısal miktar olan 'two gigabytes' öbeğinin önüne gelerek sınırlama ('yalnızca / sadece') bildirdiği için odak zarfıdır.",
+    expEN: "'only' modifies 'two gigabytes' to mean 'no more than', functioning as a focusing Adverb.",
+    expUA: "'only' уточнює кількість 'two gigabytes' у значенні «лише, тільки», тому це прислівник."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Offline maps are the ", target: "only", enAfter: " reliable option when hiking without signal.",
+    phonetic: "OF-layn meps ar dı <strong>OUN-li</strong> ri-LAY-ı-bıl OP-şın ven HAY-king vit-AUT SİG-nıl",
+    tr: "Sinyal olmadan yürüyüş yaparken çevrimdışı haritalar tek (biricik) güvenilir seçenektir. (İkili Karşılaştırma 2/2: the only + İsim = Sıfat)",
+    ua: "Офла́йн-ка́рти — це єди́ний наді́йний варіа́нт під час похо́дів без зв'язку́.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'the' tanımlığı ile 'reliable option' isim öbeğinin arasında yer alarak tek olma niteliğini ('tek / biricik') bildirdiği için sıfattır.",
+    expEN: "'only' follows 'the' and precedes 'reliable option' to mean 'sole or single', functioning as an attributive Adjective.",
+    expUA: "'only' стоїть після артикля 'the' перед групою 'reliable option' у значенні «єдиний», тому це прикметник."
+  },
+  {
+    level: "B1", type: "Preposition",
+    enBefore: "We walked ", target: "around", enAfter: " the old harbor taking photos of fishing boats.",
+    phonetic: "vii vokt <strong>ı-RAUND</strong> dı ould HAR-bır TEY-king FOU-touz ov Fİ-şing bouts",
+    tr: "Balıkçı teknelerinin fotoğraflarını çekerek eski limanın etrafında yürüdük. (İkili Karşılaştırma 1/2: around + İsim = Edat)",
+    ua: "Ми гуля́ли навко́ло старо́ї га́вані, фотографу́ючи риба́льські чо́вни.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). Arkasından 'the old harbor' isim öbeği gelerek çevre/dolaşma konumu ('etrafında') kurduğu için edattır.",
+    expEN: "'around' precedes 'the old harbor' to indicate movement in a surrounding area, functioning as a Preposition.",
+    expUA: "'around' стоїть перед групою 'the old harbor' (навколо), тому це прийменник."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "Turn ", target: "around", enAfter: " slowly so the camera can capture the mountain view behind you.",
+    phonetic: "törn <strong>ı-RAUND</strong> SLOU-li sou dı KEM-ra ken KEP-çır dı MAUN-tın vyuu bi-HAYND yuu",
+    tr: "Kameranın arkanızdaki dağ manzarasını yakalayabilmesi için yavaşça arkanıza dönün. (İkili Karşılaştırma 2/2: isim yok = Zarf)",
+    ua: "Поверні́ться круго́м (наза́д) пові́льно, щоб ка́мера могла́ зня́ти гірськи́й краєви́д поза́ду вас.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasından isim öbeği almadan 'Turn around' (geri/etrafına dönmek) deyimsel fiilini tamamlayan yön zarfıdır.",
+    expEN: "'around' completes the intransitive phrasal verb 'Turn around' without a noun object, functioning as an Adverb.",
+    expUA: "'around' доповнює фразове дієслово 'Turn around' без додатка (кругом, назад), тому це прислівник."
+  },
+  {
+    level: "B1", type: "Conjunction",
+    enBefore: "Download the offline city map ", target: "in case", enAfter: " your phone loses mobile data.",
+    phonetic: "DAUN-loud dı OF-layn Sİ-ti mep <strong>in keys</strong> yor foun LUU-zız MOU-bıl DEY-ta",
+    tr: "Telefonunuz mobil veriyi kaybederse diye (her ihtimale karşı) çevrimdışı şehir haritasını indirin.",
+    ua: "Заванта́жте офла́йн-ка́рту мі́ста на ви́падок, якщо́ на телефо́ні зникне мобі́льний інтерне́т.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). 'in case' (-erse diye / ihtimaline karşı) tedbir bildiren ve tam bir yan cümleyi ('your phone loses...') bağlayan iki kelimeli bağlaçtır.",
+    expEN: "'in case' introduces a finite precaution clause, functioning as a compound Conjunction.",
+    expUA: "'in case' приєднує підрядне речення перестороги (на випадок якщо), тому це складений сполучник."
+  },
+  {
+    level: "B1", type: "Noun",
+    enBefore: "Strong password ", target: "security", enAfter: " protects your personal email and bank accounts.",
+    phonetic: "strong PES-vörd <strong>sı-KYU-rı-ti</strong> prı-TEKTS yor PÖR-sı-nıl İİ-meyl end benk ı-KAUNTS",
+    tr: "Güçlü şifre güvenliği kişisel e-postanızı ve banka hesaplarınızı korur.",
+    ua: "Наді́йна безпе́ка паро́лів захища́є ва́шу особи́сту електро́нну по́шту та ба́нківські раху́нки.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'Strong password' öbeğinden sonra özne görevinde kullanılan dijital/genel güvenlik ismidir.",
+    expEN: "'security' is an uncountable Noun modified by 'Strong password', acting as the subject.",
+    expUA: "'security' — незлічуваний іменник після 'Strong password' у ролі підмета (безпека)."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Always ", target: "update", enAfter: " your navigation app before driving to an unfamiliar city.",
+    phonetic: "OL-veyz <strong>ap-DEYT</strong> yor ne-vı-GEY-şın ep bi-FOR DRAY-ving tu en an-fı-MİL-yır Sİ-ti",
+    tr: "Tanımadığınız bir şehre araba sürmeden önce navigasyon uygulamanızı her zaman güncelleyin.",
+    ua: "Завжди́ оно́влюйте навігаці́йний дода́ток, перш ніж ї́хати в незнайо́ме мі́сто.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Emir kipinde yazılım veya bilgiyi yenilemeyi ('güncellemek') bildiren geçişli fiildir.",
+    expEN: "'update' is the main transitive imperative Verb meaning make something more modern or current.",
+    expUA: "'update' — головне перехідне дієслово наказового способу зі значенням «оновлювати»."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Using a two-step login code is ", target: "essential", enAfter: " for online banking.",
+    phonetic: "YUU-zing e tuu-STEP LOG-in koud iz <strong>i-SEN-şıl</strong> for ON-layn BEN-king",
+    tr: "İki adımlı giriş kodu kullanmak çevrimiçi bankacılık için şarttır (vazgeçilmezdir).",
+    ua: "Використа́ння двоета́пного ко́ду вхо́ду є вкрай необхі́дним для онла́йн-ба́нкінгу.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is' bağ fiilinden sonra güvenlik adımının zorunluluğunu ('şart / elzem') niteleyen sıfattır.",
+    expEN: "'essential' is a predicative Adjective following 'is', meaning absolutely necessary.",
+    expUA: "'essential' — предикативний прикметник після 'is' (вкрай необхідний)."
+  },
+  {
+    level: "B1", type: "Pronoun",
+    enBefore: "Our neighbors locked ", target: "themselves", enAfter: " out of the apartment and called a locksmith.",
+    phonetic: "aur NEY-bırz lokt <strong>dem-SELVZ</strong> aut ov dı ı-PART-mınt end kold e LOK-smith",
+    tr: "Komşularımız kendilerini dairenin dışında kilitli bıraktılar (anahtarı içeride unuttular) ve bir çilingir çağırdılar.",
+    ua: "На́ші сусі́ди випадко́во зачини́ли себе́ зо́вні кварти́ри (забу́ли ключі́ всере́дині) й ви́кликали слю́саря.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Çoğul 'Our neighbors' öznesine geri dönen dönüşlülük zamiridir ('kendilerini').",
+    expEN: "'themselves' serves as the direct object of 'locked' referring back to 'Our neighbors', functioning as a reflexive Pronoun.",
+    expUA: "'themselves' виступає прямим додатком до 'locked' і повертається до 'Our neighbors' (себе), тому це зворотний займенник."
+  },
+  {
+    level: "B1", type: "Interjection",
+    enBefore: "", target: "Wait a second", enAfter: "! I just received a text message saying the ferry is delayed.",
+    phonetic: "<strong>veyt e SE-kınd</strong>! ay cast ri-SİİVD e tekst ME-sıc SEY-ing dı FE-ri iz di-LEYD",
+    tr: "Bir saniye bekle! Feribotun geciktiğini söyleyen bir kısa mesaj aldım.",
+    ua: "Зачека́й секу́нду! Мені́ що́йно прийшло́ СМС-повідо́млення, що поро́м затри́мується.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada önemli yeni bir bilgi geldiğinde karşısındakini durdurmak için söylenen doğal ünlem öbeğidir.",
+    expEN: "'Wait a second' functions as a standalone conversational Interjection asking for a brief pause.",
+    expUA: "'Wait a second' тут вжито як розмовний вигук прохання зупинитися на мить «Зачекай секунду!»."
+  },
+
+  // --- B2 (10 SORU) ---
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "The rural radio tower is ", target: "roughly", enAfter: " twelve kilometers north of the village.",
+    phonetic: "dı RU-rıl REY-di-ou TAU-ır iz <strong>RAF-li</strong> tvelv kı-LO-mı-tırz north ov dı Vİ-lıc",
+    tr: "Kırsal radyo kulesi köyün yaklaşık (aşağı yukarı) on iki kilometre kuzeyindedir.",
+    ua: "Сільська́ радіове́жа розташо́вана прибли́зно за двана́дцять кіломе́трів на пі́вніч від села́.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Mesafe ölçüsü olan 'twelve kilometers' öbeğinin önüne gelerek yaklaşıklık ('yaklaşık / tahminen') bildiren zarftır.",
+    expEN: "'roughly' modifies 'twelve kilometers' to mean 'approximately', functioning as an Adverb of approximation.",
+    expUA: "'roughly' уточнює відстань 'twelve kilometers' у значенні «приблизно», тому це прислівник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "Public Wi-Fi networks are ", target: "rarely", enAfter: " encrypted, so avoid logging into bank apps.",
+    phonetic: "PAB-lik VAY-fay NET-vörks ar <strong>RER-li</strong> in-KRİP-tıd, sou ı-VOYD LO-ging İN-tu benk eps",
+    tr: "Halka açık Wi-Fi ağları nadiren şifrelenir, bu yüzden bankacılık uygulamalarına giriş yapmaktan kaçının.",
+    ua: "Публі́чні мере́жі Wi-Fi рі́дко шифру́ються, тому́ уника́йте вхо́ду в ба́нківські дода́тки.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'are ... encrypted' edilgen yükleminin sıklığını ('nadiren / çok seyrek') bildiren sıklık zarfıdır.",
+    expEN: "'rarely' modifies 'are encrypted' to mean 'seldom or infrequently', functioning as a frequency Adverb.",
+    expUA: "'rarely' уточнює присудок 'are encrypted' у значенні «рідко», тому це прислівник частотності."
+  },
+  {
+    level: "B2", type: "Conjunction",
+    enBefore: "Keep your phone on silent mode ", target: "while", enAfter: " you are inside the hospital clinic.",
+    phonetic: "kiip yor foun on SAY-lınt moud <strong>vayl</strong> yuu ar in-SAYD dı HOS-pı-tıl KLİ-nik",
+    tr: "Hastane kliniğinin içindeyken telefonunuzu sessiz modda tutun.",
+    ua: "Трима́йте телефо́н у беззву́чному режи́мі, по́ки ви перебува́єте всере́дині лікарняно́ї клі́ніки.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir zaman cümlesi ('you are inside...') alarak süre birlikteliği ('-iken / süresince') kuran bağlaçtır.",
+    expEN: "'while' introduces a simultaneous time clause, functioning as a subordinating Conjunction.",
+    expUA: "'while' приєднує підрядне речення одночасної дії (поки), тому це сполучник."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "Emergency alerts are broadcast ", target: "via", enAfter: " both local radio and mobile text messages.",
+    phonetic: "i-MÖR-cın-si ı-LÖRTS ar BROD-kest <strong>VAY-a</strong> bouth LOU-kıl REY-di-ou end MOU-bıl tekst ME-sı-cız",
+    tr: "Acil durum uyarıları hem yerel radyo hem de mobil kısa mesajlar aracılığıyla yayınlanır.",
+    ua: "Е́кстрені спові́щення транслю́ються че́рез (за посере́дництвом) місце́ве ра́діо та мобі́льні СМС.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'both local radio...' isim öbeğinin önüne gelerek iletişim kanalı/aracı ('aracılığıyla / üzerinden') kuran edattır.",
+    expEN: "'via' precedes 'both local radio...' to indicate the medium or channel used, functioning as a Preposition.",
+    expUA: "'via' керує групою 'both local radio...' (через, за допомогою), тому це прийменник."
+  },
+  {
+    level: "B2", type: "Noun",
+    enBefore: "Clear audio ", target: "clarity", enAfter: " matters more than volume during emergency radio calls.",
+    phonetic: "kliir O-di-ou <strong>KLE-rı-ti</strong> ME-tırz mor den VOL-yuum DYU-ring i-MÖR-cın-si REY-di-ou kolz",
+    tr: "Acil durum telsiz görüşmeleri sırasında ses netliği (berraklığı), ses yüksekliğinden daha önemlidir.",
+    ua: "Чі́ткість (я́сність) зву́ку під час аварі́йних радіови́кликів важли́віша за гу́чність.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'Clear audio' öbeğinden sonra özne görevinde kullanılan iletişim/teknoloji ismidir.",
+    expEN: "'clarity' is an uncountable Noun modified by 'Clear audio', meaning clearness of sound.",
+    expUA: "'clarity' — незлічуваний іменник після 'Clear audio' у ролі підмета (чіткість, ясність)."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Always ", target: "mute", enAfter: " your microphone when you are not speaking in an online meeting.",
+    phonetic: "OL-veyz <strong>myuut</strong> yor MAY-krı-foun ven yuu ar not SPİİ-king in en ON-layn Mİİ-ting",
+    tr: "Çevrimiçi bir toplantıda konuşmadığınız zamanlarda mikrofonunuzu her zaman sessize alın.",
+    ua: "Завжди́ вимика́йте звук (ставте на беззву́чний режи́м) мікрофо́на, коли́ не говори́те на онла́йн-нара́ді.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Emir kipinde sesi kapatmayı ('sessize almak / sesini kesmek') bildiren geçişli fiildir.",
+    expEN: "'mute' is the main transitive imperative Verb meaning turn off the sound of a microphone or device.",
+    expUA: "'mute' — головне перехідне дієслово наказового способу зі значенням «вимкнути звук»."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Keep a ", target: "compact", enAfter: " emergency radio in your backpack for power outages.",
+    phonetic: "kiip e <strong>KOM-pekt</strong> i-MÖR-cın-si REY-di-ou in yor BEK-pek for PAU-ır AU-tı-cız",
+    tr: "Elektrik kesintileri için sırt çantanızda az yer kaplayan (kompakt) bir acil durum radyosu bulundurun.",
+    ua: "Трима́йте компа́ктне аварі́йне ра́діо в рюкзаку́ на ви́падок ви́мкнення електроене́ргії.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'emergency radio' isim öbeğinin önüne gelerek boyutunun küçüklüğünü ('az yer kaplayan / kompakt') niteleyen sıfattır.",
+    expEN: "'compact' modifies 'emergency radio', meaning small and neatly packed.",
+    expUA: "'compact' описує групу 'emergency radio' (компактний), тому це прикметник."
+  },
+  {
+    level: "B2", type: "Determiner",
+    enBefore: "Check ", target: "every", enAfter: " cable connection before restarting the home internet router.",
+    phonetic: "çek <strong>EV-ri</strong> KEY-bıl kı-NEK-şın bi-FOR rii-STAR-ting dı houm İN-tır-net RUU-tır",
+    tr: "Ev internet modemini yeniden başlatmadan önce her kablo bağlantısını kontrol edin.",
+    ua: "Переві́рте ко́жне ка́бельне з'є́днання, перш ніж перезаванта́жувати дома́шній інтерне́т-ро́утер.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Tekil 'cable connection' öbeğinin önüne gelerek eksiksiz kontrol ('her') bildiren belirteçtir.",
+    expEN: "'every' precedes the singular noun phrase 'cable connection', functioning as a distributive Determiner.",
+    expUA: "'every' стоїть перед групою в однині 'cable connection' (кожне), тому це детермінатив."
+  },
+  {
+    level: "B2", type: "Pronoun",
+    enBefore: "We tested two backup batteries, and ", target: "neither", enAfter: " held a full charge overnight.",
+    phonetic: "vii TES-tıd tuu BEK-ap BE-tı-riiz, end <strong>Nİİ-dır</strong> held e ful çarc ou-vır-NAYT",
+    tr: "İki yedek bataryayı test ettik ama hiçbiri gece boyunca tam şarjı tutmadı.",
+    ua: "Ми протестува́ли дві запа́сні батаре́ї, але́ жо́дна з них не втрима́ла по́вний заря́д за ніч.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Arkasında isim almadan tek başına ikinci cümlenin öznesi olan ('ikisi de değil / hiçbiri') dağıtıcı zamirdir.",
+    expEN: "'neither' stands alone as the singular subject without a noun, functioning as a distributive Pronoun.",
+    expUA: "'neither' вжито самостійно без іменника в ролі підмета (жодна з двох), тому це займенник."
+  },
+  {
+    level: "B2", type: "Interjection",
+    enBefore: "", target: "Back in business", enAfter: "! Restarting the router restored our fiber connection right away.",
+    phonetic: "<strong>bek in BİZ-nıs</strong>! rii-STAR-ting dı RUU-tır ri-STORD aur FAY-bır kı-NEK-şın rayt ı-VEY",
+    tr: "Tekrar devredeyiz (Yeniden çalışıyoruz)! Modemi yeniden başlatmak fiber bağlantımızı hemen geri getirdi.",
+    ua: "Зно́ву в строю́ (Ми зно́ву працю́ємо)! Перезаванта́ження ро́утера одра́зу віднови́ло наше оптоволоко́нне з'є́днання.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada bir sistem veya kişi yeniden çalışır hale geldiğinde söylenen enerjik ünlem öbeğidir.",
+    expEN: "'Back in business' functions as a standalone conversational Interjection celebrating restored operation.",
+    expUA: "'Back in business' тут вжито як розмовний вигук відновлення роботи «Знову в строю / Працюємо!»."
+  },
+
+  // --- C1 (10 SORU) ---
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Experienced operators ", target: "log", enAfter: " every emergency radio check with exact timestamps.",
+    phonetic: "ik-SPİİ-ri-ınst O-pı-rey-tırz <strong>log</strong> EV-ri i-MÖR-cın-si REY-di-ou çek vit ig-ZEKT TAYM-stemps",
+    tr: "Deneyimli operatörler her acil durum telsiz kontrolünü tam zaman damgalarıyla kaydeder. (Oxford 3000: log = Fiil)",
+    ua: "До́свідчені опера́тори реєстру́ють (запи́сують у журна́л) ко́жну аварі́йну радіопереві́рку з то́чними часови́ми мі́тками.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Oxford 3000 kelimesi olan 'log', burada 'kütük' (isim) değil, 'resmi kayıt defterine işlemek / kaydetmek' anlamında geçişli fiildir.",
+    expEN: "'log' is the main transitive Verb meaning enter an official record of events or checks.",
+    expUA: "'log' — головне перехідне дієслово зі значенням «реєструвати, вносити до журналу»."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Good digital hygiene helps ", target: "shield", enAfter: " personal accounts from unauthorized access.",
+    phonetic: "gud Dİ-cı-tıl HAY-ciin helps <strong>şiild</strong> PÖR-sı-nıl ı-KAUNTS from an-O-thı-rayzd EK-ses",
+    tr: "İyi dijital hijyen, kişisel hesapları yetkisiz erişime karşı korumaya (kalkan olmaya) yardımcı olur. (Oxford 3000: shield = Fiil)",
+    ua: "До́бра цифрова́ гігіє́на допомага́є захисти́ти особи́сті ака́унти від несанкціоно́ваного до́ступу.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'helps' fiilinden sonra gelen 'korumak / siper olmak' anlamındaki geçişli fiildir.",
+    expEN: "'shield' is a transitive Verb following 'helps', meaning protect from danger or intrusion.",
+    expUA: "'shield' — перехідне дієслово після 'helps' зі значенням «захищати, прикривати»."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "The two emergency transceivers were ", target: "precisely", enAfter: " tuned to the same rescue channel.",
+    phonetic: "dı tuu i-MÖR-cın-si tren-Sİİ-vırz vör <strong>pri-SAYS-li</strong> tuund tu dı seym RES-kyuu ÇE-nıl",
+    tr: "İki acil durum telsizi tam olarak (hassas biçimde) aynı kurtarma kanalına ayarlanmıştı.",
+    ua: "Оби́дві аварі́йні ра́ції бу́ли то́чно налашто́вані на оди́н і той са́мий рятува́льний кана́л.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'were ... tuned' edilgen yükleminin doğruluğunu ('tam olarak / keskin biçimde') niteleyen zarftır.",
+    expEN: "'precisely' modifies 'were tuned' to mean 'exactly and accurately', functioning as a manner Adverb.",
+    expUA: "'precisely' уточнює присудок 'were tuned' у значенні «точно, прецизійно», тому це прислівник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "", target: "Not only", enAfter: " does a power bank charge phones, but it also powers small LED lanterns.",
+    phonetic: "<strong>not OUN-li</strong> daz e PAU-ır benk çarc founz, bat it OL-sou PAU-ırz smol el-ii-Dİİ LEN-tırnz",
+    tr: "Bir güç bankası yalnızca telefonları şarj etmekle kalmaz, aynı zamanda küçük LED fenerleri de çalıştırır. (Devrik Vurgu)",
+    ua: "Паверба́нк не лише́ заряджа́є телефо́ни, але́ й жи́вить мале́нькі світлодіо́дні ліхтарі́.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Cümlenin başında yer alarak yardımcı fiili ('does') öznenin önüne çeken devrik odak zarf öbeğidir.",
+    expEN: "'Not only' is fronted at the start of the clause to trigger inversion ('does a power bank charge'), functioning as a focusing Adverb.",
+    expUA: "'Not only' винесено на початок речення, що спричиняє інверсію 'does a power bank charge', тому це фокусуючий прислівник."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "Shortwave radio signals can travel ", target: "beyond", enAfter: " mountain ranges by bouncing off the atmosphere.",
+    phonetic: "ŞORT-veyv REY-di-ou SİG-nılz ken TRE-vıl <strong>bi-YOND</strong> MAUN-tın REYN-cız bay BAUN-sing of dı ET-mıs-fiir",
+    tr: "Kısa dalga radyo sinyalleri atmosferden sekerek dağ sıralarının ötesine ulaşabilir.",
+    ua: "Короткохвильові́ радіосигна́ли мо́жуть поши́рюватися за ме́жі (поза́) гірськи́х хребті́в, відбива́ючись від атмосфе́ри.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'mountain ranges' isim öbeğinin önüne gelerek engel ötesi mesafe ('ötesine / ötesinde') kuran edattır.",
+    expEN: "'beyond' precedes 'mountain ranges' to mean on the far side of, functioning as a Preposition.",
+    expUA: "'beyond' стоїть перед групою 'mountain ranges' (за межі, по той бік), тому це прийменник."
+  },
+  {
+    level: "C1", type: "Pronoun",
+    enBefore: "Share the updated emergency contact sheet with ", target: "whoever", enAfter: " leads the night shift.",
+    phonetic: "şer dı ap-DEY-tıd i-MÖR-cın-si KON-tekt şiit vit <strong>huu-E-vır</strong> liidz dı nayt şift",
+    tr: "Güncellenmiş acil durum iletişim listesini gece vardiyasını kim yönetiyorsa onunla paylaşın.",
+    ua: "Поділі́ться оно́вленим спи́ском е́кстрених конта́ктів із тим, хто очо́лює нічну́ змі́ну.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'leads' fiilinin öznesi konumunda yer alan ('her kim') bileşik ilgi zamiridir.",
+    expEN: "'whoever' acts as the subject of 'leads' in the nominal relative clause, functioning as a compound relative Pronoun.",
+    expUA: "'whoever' виступає підметом дієслова 'leads' у підрядній частині (хто б не), тому це складний відносний займенник."
+  },
+  {
+    level: "C1", type: "Determiner",
+    enBefore: "Under ", target: "no", enAfter: " circumstances should lithium batteries be exposed to extreme heat.",
+    phonetic: "AN-dır <strong>nou</strong> SÖR-kım-sten-sız şud Lİ-thi-ım BE-tı-riiz bi ik-SPOUZD tu ik-STRİİM hiit",
+    tr: "Hiçbir koşul altında lityum piller aşırı sıcağa maruz bırakılmamalıdır. (Devrik Yasak)",
+    ua: "За жо́дних обста́вин лі́тієві батаре́ї не повинні піддава́тися ді́ї екстрема́льного тепла́.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Çoğul 'circumstances' isminin önüne gelerek mutlak olumsuzluk ('hiçbir') bildiren belirteçtir.",
+    expEN: "'no' precedes the plural noun 'circumstances' to express strict prohibition, functioning as a Determiner.",
+    expUA: "'no' стоїть перед іменником у множині 'circumstances' (жодних), тому це детермінатив."
+  },
+  {
+    level: "C1", type: "Conjunction",
+    enBefore: "", target: "Once", enAfter: " two-factor authentication is enabled, unauthorized logins drop sharply.",
+    phonetic: "<strong>vans</strong> tuu-FEK-tır o-then-tı-KEY-şın iz i-NEY-bıld, an-O-thı-rayzd LOG-inz drop ŞARP-li",
+    tr: "İki aşamalı doğrulama bir kez etkinleştirildiğinde, yetkisiz girişler keskin biçimde düşer.",
+    ua: "Що́йно (Коли́) вві́мкнено двофакторну автентифіка́цію, несанкціоно́вані вхо́ди рі́зко скоро́чуються.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir zaman/koşul cümlesi ('two-factor authentication is enabled') alarak 'bir kez ... olduğunda' ilişkisi kuran bağlaçtır.",
+    expEN: "'Once' introduces a finite clause meaning 'as soon as', functioning as a subordinating Conjunction.",
+    expUA: "'Once' приєднує підрядне речення часу й умови (щойно, як тільки), тому це сполучник."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "A ", target: "redundant", enAfter: " communication setup ensures contact even if the main network fails.",
+    phonetic: "e <strong>ri-DAN-dınt</strong> kı-myuu-nı-KEY-şın SET-ap in-ŞURZ KON-tekt İİ-vın if dı meyn NET-vörk feylz",
+    tr: "Yedekli (çift hatlı) bir iletişim kurulumu, ana şebeke çökse bile bağlantıyı garanti eder.",
+    ua: "Резерво́вана (дубльо́вана) систе́ма зв'язку́ гаранту́є конта́кт, на́віть якщо́ основна́ мере́жа ви́йде з ла́ду.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Mühendislik ve telsiz dilinde 'yedekli / arıza durumunda devreye giren ikincil' anlamında kullanılan sıfattır.",
+    expEN: "'redundant' modifies 'communication setup', meaning engineered with backup components in case of failure.",
+    expUA: "'redundant' описує групу 'communication setup' у технічному значенні «резервований, дубльований», тому це прикметник."
+  },
+  {
+    level: "C1", type: "Interjection",
+    enBefore: "", target: "Over and out", enAfter: "! The evening radio check is complete and all stations read clear.",
+    phonetic: "<strong>OU-vır end aut</strong>! dı İİV-ning REY-di-ou çek iz kım-PLİİT end ol STEY-şınz riid kliir",
+    tr: "Tamam ve anlaşıldı (Görüşme bitti)! Akşam telsiz kontrolü tamamlandı ve tüm istasyonlar net duyuluyor.",
+    ua: "Кіне́ць зв'язку́! Вечі́рню радіопереві́рку завершено, усі́ ста́нції чу́ти чі́тко.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Telsiz haberleşmesinde görüşmenin tamamen bittiğini ve kanalın kapandığını bildiren yerleşik ünlem öbeğidir.",
+    expEN: "'Over and out' functions as a standalone radio communication Interjection signaling the end of a transmission.",
+    expUA: "'Over and out' тут вжито як усталений радіозв'язковий вигук завершення сеансу «Кінець зв'язку!»."
+  },
+// ==================== EK PAKET 99: +50 SORU (DOĞA, GÖKYÜZÜ, SEYAHAT, DOSTLUK & YAŞAM DENEYİMLERİ — 4.736 SORU) ====================
+  // --- A1 (10 SORU) ---
+  {
+    level: "A1", type: "Preposition",
+    enBefore: "Excuse me, where is the nearest restroom ", target: "in", enAfter: " this terminal?",
+    phonetic: "ik-SKYUUZ mii, ver iz dı Nİİ-rıst REST-ruum <strong>in</strong> dis TÖR-mı-nıl",
+    tr: "Affedersiniz, bu terminaldeki en yakın tuvalet (lavabo) nerede?",
+    ua: "Перепро́шую, де найбли́жчий туале́т у цьо́му терміна́лі?",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'this terminal' isim öbeğinin önüne gelerek bina içi konum ('bu terminalde / içinde') kuran yer edatıdır.",
+    expEN: "'in' precedes 'this terminal' to indicate location inside a building, functioning as a Preposition.",
+    expUA: "'in' стоїть перед групою 'this terminal' (у, всередині), тому це прийменник."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "Please show your ", target: "passport", enAfter: " at the border control desk.",
+    phonetic: "pliiz şou yor <strong>PES-port</strong> et dı BOR-dır kın-TROUL desk",
+    tr: "Lütfen sınır kontrol masasında pasaportunuzu gösterin.",
+    ua: "Будь ла́ска, покажі́ть свій па́спорт на сті́йці прикордо́нного контро́лю.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'your' iyelik belirtecinden sonra 'show' fiilinin doğrudan nesnesi olan temel seyahat ismidir.",
+    expEN: "'passport' is a countable Noun preceded by 'your', acting as the direct object of 'show'.",
+    expUA: "'passport' — злічуваний іменник після 'your' у ролі прямого додатка (паспорт)."
+  },
+  {
+    level: "A1", type: "Preposition",
+    enBefore: "Can you tell me how to get ", target: "to", enAfter: " the central bus stop?",
+    phonetic: "ken yuu tel mii hau tu get <strong>tu</strong> dı SEN-trıl bas stop",
+    tr: "Merkez otobüs durağına nasıl gidebileceğimi söyleyebilir misiniz?",
+    ua: "Чи не підка́жете, як діста́тися до центра́льної авто́бусної зупи́нки?",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the central bus stop' isim öbeğinin önüne gelerek varış yönü ('-e / -a doğru') kuran yön edatıdır.",
+    expEN: "'to' precedes 'the central bus stop' to indicate destination, functioning as a Preposition.",
+    expUA: "'to' стоїть перед групою 'the central bus stop' (до), тому це прийменник."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "Get ", target: "on", enAfter: " the blue tram and ride three stops to the coast.",
+    phonetic: "get <strong>on</strong> dı bluu trem end rayd thrii stops tu dı koust",
+    tr: "Mavi tramvaya binin ve sahile kadar üç durak gidin.",
+    ua: "Сіда́йте на си́ній трамва́й і прої́дьте три зупи́нки до узбере́жжя.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). Arkasından 'the blue tram' isim öbeği gelerek toplu taşıma aracına binme ('-e binmek') ilişkisi kuran edattır.",
+    expEN: "'on' precedes the noun phrase 'the blue tram' to show boarding public transit, functioning as a Preposition.",
+    expUA: "'on' стоїть перед групою 'the blue tram' (у, на транспорт), тому це прийменник."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "We love to ", target: "swim", enAfter: " in the warm blue sea every August.",
+    phonetic: "vii lav tu <strong>svim</strong> in dı vorm bluu sii EV-ri O-gıst",
+    tr: "Her Ağustos ayında ılık mavi denizde yüzmeyi çok severiz.",
+    ua: "Ми ду́же лю́бимо пла́вати в те́плому си́ньому мо́рі щосе́рпня.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'to' mastar ekinden sonra yüzme eylemini bildiren en temel geçişsiz fiildir.",
+    expEN: "'swim' is an intransitive infinitive Verb meaning move through water.",
+    expUA: "'swim' — неперехідне дієслово в інфінітиві зі значенням «плавати»."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "The night sky above the quiet beach is ", target: "clear", enAfter: " and full of bright stars.",
+    phonetic: "dı nayt skay ı-BAV dı KVAY-ıt biiç iz <strong>kliir</strong> end ful ov brayt starz",
+    tr: "Sessiz sahilin üzerindeki gece gökyüzü berrak ve parlak yıldızlarla dolu.",
+    ua: "Нічне́ не́бо над ти́хим пля́жем я́сне (чи́сте) й спо́внене яскра́вих зі́рок.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is' bağ fiilinden sonra gökyüzünün görünürlüğünü ('açık / berrak') niteleyen sıfattır.",
+    expEN: "'clear' is a predicative Adjective following 'is', meaning free of clouds or mist.",
+    expUA: "'clear' — предикативний прикметник після 'is' (ясний, безхмарний)."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "Parents sit on the park benches and watch their children ", target: "happily", enAfter: ".",
+    phonetic: "PE-rınts sit on dı park BEN-çız end voç der ÇİL-drın <strong>HE-pı-li</strong>",
+    tr: "Ebeveynler park banklarında oturup çocuklarını mutlulukla izlerler.",
+    ua: "Батьки́ сидя́ть на па́ркових ла́вках і щасли́во спостеріга́ють за свої́ми ді́тьми.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'watch' fiilinin nasıl bir duyguyla yapıldığını ('mutlu bir şekilde / neşeyle') niteleyen durum zarfıdır.",
+    expEN: "'happily' modifies 'watch' to describe joyful manner, functioning as a manner Adverb.",
+    expUA: "'happily' уточнює дієслово 'watch' (щасливо, радісно), тому це прислівник способу дії."
+  },
+  {
+    level: "A1", type: "Pronoun",
+    enBefore: "Old friends share warm memories whenever ", target: "they", enAfter: " meet for dinner.",
+    phonetic: "ould frendz şer vorm ME-mı-riiz ven-E-vır <strong>dey</strong> miit for Dİ-nır",
+    tr: "Eski dostlar ne zaman akşam yemeğinde buluşsalar sıcak anılarını paylaşırlar.",
+    ua: "Старі́ дру́зі ді́ляться те́плими спо́гадами щора́зу, коли́ зустріча́ються на вече́рю.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'Old friends' çoğul öznesine gönderme yapan kişi zamiridir.",
+    expEN: "'they' refers back to 'Old friends' as the subject of the clause, functioning as a personal Pronoun.",
+    expUA: "'they' співвідноситься з 'Old friends' у ролі підмета (вони), тому це особовий займенник."
+  },
+  {
+    level: "A1", type: "Determiner",
+    enBefore: "Students count ", target: "every", enAfter: " day until the summer holidays begin.",
+    phonetic: "STUU-dınts kaunt <strong>EV-ri</strong> dey an-TİL dı SA-mır HO-lı-deyz bi-GİN",
+    tr: "Öğrenciler yaz tatili başlayana kadar her günü sayarlar.",
+    ua: "У́чні раху́ють ко́жен день, до́ки не почну́ться лі́тні кані́кули.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Tekil 'day' isminin önüne gelerek tek tek tüm günleri kapsayan ('her') belirteçtir.",
+    expEN: "'every' precedes the singular noun 'day', functioning as a distributive Determiner.",
+    expUA: "'every' стоїть перед іменником в однині 'day' (кожен), тому це детермінатив."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Hello", enAfter: "! It is so good to see you walking in the park today.",
+    phonetic: "<strong>hı-LOU</strong>! it iz sou gud tu sii yuu VO-king in dı park tı-DEY",
+    tr: "Merhaba! Bugün seni parkta yürürken görmek ne güzel.",
+    ua: "Приві́т (Добри́день)! Так приє́мно ба́чити те́бе сього́дні на прогу́лянці в па́рку.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda içten ve sıcak bir selamlaşma başlatan en temel ünlemdir.",
+    expEN: "'Hello' functions as a standalone conversational Interjection offering a warm greeting.",
+    expUA: "'Hello' тут вжито як розмовний вигук теплого привітання «Привіт / Добридень!»."
+  },
+
+  // --- A2 (10 SORU) ---
+  {
+    level: "A2", type: "Verb",
+    enBefore: "We love to ", target: "camp", enAfter: " under the pine trees beside the quiet lake.",
+    phonetic: "vii lav tu <strong>kemp</strong> AN-dır dı payn triiz bi-SAYD dı KVAY-ıt leyk",
+    tr: "Sessiz gölün yanındaki çam ağaçlarının altında kamp yapmayı çok severiz.",
+    ua: "Ми ду́же лю́бимо ста́вити наме́ти (таборува́ти) під со́снами бі́ля ти́хого о́зера.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'to' mastar ekinden sonra açık havada çadır kurup konaklamayı ('kamp yapmak') bildiren geçişsiz fiildir.",
+    expEN: "'camp' is an intransitive infinitive Verb meaning live temporarily in a tent outdoors.",
+    expUA: "'camp' — неперехідне дієслово в інфінітиві зі значенням «жити в наметах, таборувати»."
+  },
+  {
+    level: "A2", type: "Noun",
+    enBefore: "Look up at the northern sky to spot the ", target: "North Star", enAfter: ".",
+    phonetic: "luk ap et dı NOR-dırn skay tu spot dı <strong>north STAR</strong>",
+    tr: "Kutup Yıldızı'nı görmek için kuzey gökyüzüne doğru bakın.",
+    ua: "Подиві́ться вго́ру на півні́чне не́бо, щоб поба́чити Поля́рну зі́рку.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'the' tanımlığından sonra 'spot' fiilinin nesnesi olan gökyüzü/yön bulma özel isim öbeğidir.",
+    expEN: "'North Star' is a proper Noun phrase preceded by 'the', acting as the object of 'spot'.",
+    expUA: "'North Star' — власна іменникова група після 'the' у ролі додатка (Полярна зірка)."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "Sitting alone on the warm sand feels ", target: "peaceful", enAfter: " at sunset.",
+    phonetic: "Sİ-ting ı-LOUN on dı vorm send fiilz <strong>PİİS-fıl</strong> et SAN-set",
+    tr: "Gün batımında sıcak kumların üzerinde tek başına oturmak huzurlu (sakin) hissettirir.",
+    ua: "Сиді́ти наоди́нці на те́плому піску́ на за́ході со́нця здає́ться спокі́йним і умиротво́реним.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feels' sonrasında iç huzurunu ('huzurlu / sakin') niteleyen sıfattır.",
+    expEN: "'peaceful' is a predicative Adjective following 'feels', meaning calm and tranquil.",
+    expUA: "'peaceful' — предикативний прикметник після 'feels' (спокійний, мирний)."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "We strolled ", target: "alone", enAfter: " along the empty beach listening to the gentle waves.",
+    phonetic: "vii strould <strong>ı-LOUN</strong> ı-LONG dı EMP-ti biiç Lİ-sı-ning tu dı CENT-l veyvz",
+    tr: "Hafif dalgaları dinleyerek boş sahil boyunca tek başımıza (yalnız) gezindik.",
+    ua: "Ми прогу́лювалися наоди́нці поро́жнім пля́жем, слу́хаючи ла́гідні хви́лі.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'strolled' fiilinin tek başına yapıldığını ('yalnız / tek başına') bildiren durum zarfıdır.",
+    expEN: "'alone' modifies 'strolled' to mean without other people, functioning as an Adverb.",
+    expUA: "'alone' уточнює дієслово 'strolled' у значенні «наодинці, без нікого», тому це прислівник."
+  },
+  {
+    level: "A2", type: "Preposition",
+    enBefore: "Take the metro ", target: "toward", enAfter: " the old harbor and get off at the third stop.",
+    phonetic: "teyk dı MET-rou <strong>tord</strong> dı ould HAR-bır end get of et dı thörd stop",
+    tr: "Eski limana doğru giden metroya binin ve üçüncü durakta inin.",
+    ua: "Сіда́йте на метро́ в бік старо́ї га́вані й вихо́дьте на тре́тій зупи́нці.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the old harbor' isim öbeğinin önüne gelerek gidiş yönü ('-e doğru') kuran edattır.",
+    expEN: "'toward' precedes 'the old harbor' to express direction, functioning as a Preposition.",
+    expUA: "'toward' керує групою 'the old harbor' (у бік, до), тому це прийменник."
+  },
+  {
+    level: "A2", type: "Conjunction",
+    enBefore: "Ask a local shopkeeper for directions ", target: "if", enAfter: " you ever get lost in the old town.",
+    phonetic: "esk e LOU-kıl ŞOP-kii-pır for dı-REK-şınz <strong>if</strong> yuu E-vır get lost in dı ould taun",
+    tr: "Eski şehirde yolunuzu kaybederseniz yerel bir dükkân sahibine yol tarifi sorun.",
+    ua: "Запита́йте доро́гу в місце́вого крамаря́, якщо́ ко́лись заблука́єте в старо́му мі́сті.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Koşul yan cümlesini ('you ever get lost...') ana cümleye bağlayan şart bağlacıdır.",
+    expEN: "'if' introduces a finite conditional clause, functioning as a subordinating Conjunction.",
+    expUA: "'if' приєднує умовне підрядне речення (якщо), тому це сполучник."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Tourists often ", target: "sunbathe", enAfter: " on the warm pebbles beside the turquoise bay.",
+    phonetic: "TU-rısts O-fın <strong>SAN-beyd</strong> on dı vorm PE-bılz bi-SAYD dı TÖR-koyz bey",
+    tr: "Turistler turkuaz koyun yanındaki sıcak çakıl taşlarının üzerinde sık sık güneşlenirler.",
+    ua: "Тури́сти ча́сто засмага́ють на те́плій га́льці бі́ля бірюзо́вої бу́хти.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Güneş altında uzanıp ısınmayı ('güneşlenmek') bildiren geniş zaman geçişsiz fiilidir.",
+    expEN: "'sunbathe' is the main intransitive Verb meaning sit or lie in the sun.",
+    expUA: "'sunbathe' — головне неперехідне дієслово зі значенням «засмагати на сонці»."
+  },
+  {
+    level: "A2", type: "Noun",
+    enBefore: "Watching a live figure skating ", target: "tournament", enAfter: " on ice is thrilling.",
+    phonetic: "VO-çing e layv FİG-yır SKEY-ting <strong>TUR-nı-mınt</strong> on ays iz THRİ-ling",
+    tr: "Buz üzerinde canlı bir artistik patinaj turnuvası izlemek heyecan vericidir.",
+    ua: "Диви́тися нажи́во турні́р із фігу́рного ката́ння на льоду́ захо́пливо.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a live figure skating' öbeğinden sonra 'Watching' fiilinin nesnesi olan spor organizasyonu ismidir.",
+    expEN: "'tournament' is a countable Noun modified by 'a live figure skating', acting as the object of 'Watching'.",
+    expUA: "'tournament' — злічуваний іменник після 'a live figure skating' у значенні «турнір»."
+  },
+  {
+    level: "A2", type: "Pronoun",
+    enBefore: "We hailed a yellow taxi, and ", target: "it", enAfter: " took us straight to the train station.",
+    phonetic: "vii heyld e YE-lou TEK-si, end <strong>it</strong> tuk as streyt tu dı treyn STEY-şın",
+    tr: "Sarı bir taksi çevirdik ve o bizi dosdoğru tren istasyonuna götürdü.",
+    ua: "Ми зупини́ли жо́вте таксі́, і воно́ відвезло́ нас пря́мо на залізни́чний вокза́л.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Daha önce geçen 'a yellow taxi' öbeğinin yerini tutan özne zamiridir.",
+    expEN: "'it' replaces 'a yellow taxi' as the subject of the second clause, functioning as a personal Pronoun.",
+    expUA: "'it' замінює групу 'a yellow taxi' у ролі підмета другого речення (воно), тому це особовий займенник."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "Cheers", enAfter: "! Here's to good friends, cold beer, and warm summer evenings.",
+    phonetic: "<strong>çiirz</strong>! hiirz tu gud frendz, kould biir, end vorm SA-mır İİV-ningz",
+    tr: "Şerefe! İyi dostlara, soğuk biraya ve sıcak yaz akşamlarına.",
+    ua: "Бу́дьмо (За здоро́в'я)! За до́брих дру́зів, холо́дне пи́во та те́плі лі́тні вечори́.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Dostlarla bir araya gelip kadeh kaldırırken söylenen en sıcak kutlama ünlemidir.",
+    expEN: "'Cheers' functions as a standalone conversational Interjection spoken as a friendly toast.",
+    expUA: "'Cheers' тут вжито як розмовний вигук дружнього тосту «Будьмо!»."
+  },
+
+  // --- B1 (10 SORU) ---
+  {
+    level: "B1", type: "Noun",
+    enBefore: "Young scouts learn teamwork and outdoor skills during weekend ", target: "camping", enAfter: " trips.",
+    phonetic: "yang skauts lörn TİİM-vörk end AUT-dor skilz DYU-ring VİİK-end <strong>KEM-ping</strong> trips",
+    tr: "Genç izciler hafta sonu kamp gezileri sırasında ekip çalışmasını ve doğa becerilerini öğrenirler.",
+    ua: "Юні ска́ути вча́ться кома́ндної робо́ти та на́вичок вижива́ння на приро́ді під час вихідни́х по́ходів із наме́тами.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'camping trips' bileşik isim öbeğinde 'trips' ismini tür bakımından tanımlayan isim niteleyicisidir.",
+    expEN: "'camping' acts as a Noun adjunct modifying 'trips' to specify the type of excursion.",
+    expUA: "'camping' виступає іменниковим означенням у сполученні 'camping trips' (походи з наметами)."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "We often ", target: "reminisce", enAfter: " about happy childhood summers spent with our family.",
+    phonetic: "vii O-fın <strong>re-mı-NİS</strong> ı-BAUT HE-pi ÇAYLD-hud SA-mırz spent vit aur FE-mı-li",
+    tr: "Ailemizle geçirdiğimiz mutlu çocukluk yazlarını sık sık sevgiyle yâd ederiz (hatırlarız).",
+    ua: "Ми ча́сто з тепло́м зга́дуємо щасли́ве дити́нство та лі́тні кані́кули, прове́дені з роди́ною.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'geçmiş güzel anıları sevgiyle anmak / hatırlamak' anlamına gelen geniş zaman fiilidir.",
+    expEN: "'reminisce' is the main intransitive Verb meaning indulge in enjoyable recollection of past events.",
+    expUA: "'reminisce' — головне неперехідне дієслово зі значенням «поринати у приємні спогади»."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Spring blossoms turn the city park into a ", target: "vibrant", enAfter: " sea of color.",
+    phonetic: "spring BLO-sımz törn dı Sİ-ti park İN-tu e <strong>VAY-brınt</strong> sii ov KA-lır",
+    tr: "Bahar çiçekleri şehir parkını canlı (capcanlı) bir renk denizine dönüştürür.",
+    ua: "Весня́ний цвіт перетво́рює міськи́й парк на яскра́ве (живе́) мо́ре барв.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'sea of color' isim öbeğinin önüne gelerek canlılığı ('capcanlı / enerji dolu') niteleyen sıfattır.",
+    expEN: "'vibrant' modifies 'sea of color', meaning full of energy, brightness, and life.",
+    expUA: "'vibrant' описує групу 'sea of color' (яскравий, сповнений життя), тому це прикметник."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "Autumn leaves drift ", target: "gently", enAfter: " onto the quiet forest path.",
+    phonetic: "O-tım liivz drift <strong>CENT-li</strong> ON-tu dı KVAY-ıt FO-rıst peth",
+    tr: "Sonbahar yaprakları sessiz orman patikasının üzerine nazikçe (usulca) süzülür.",
+    ua: "Осі́ннє ли́стя ла́гідно (ти́хо) опуска́ється на спокі́йну лісову́ сте́жку.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'drift' fiilinin yumuşak hareketini ('usulca / nazikçe') niteleyen durum zarfıdır.",
+    expEN: "'gently' modifies 'drift' to describe soft, slow movement, functioning as a manner Adverb.",
+    expUA: "'gently' уточнює дієслово 'drift' (лагідно, м'яко), тому це прислівник способу дії."
+  },
+  {
+    level: "B1", type: "Preposition",
+    enBefore: "We sat ", target: "around", enAfter: " the glowing campfire sharing stories and laughter.",
+    phonetic: "vii set <strong>ı-RAUND</strong> dı GLOU-ing KEMP-fay-ır ŞE-ring STO-riiz end LEF-tır",
+    tr: "Parlayan kamp ateşinin etrafında oturup hikâyeler ve kahkahalar paylaştık.",
+    ua: "Ми сиді́ли навко́ло яскра́вого бага́ття, ді́лячись істо́ріями та смі́хом.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the glowing campfire' isim öbeğinin önüne gelerek çember halinde oturma konumu ('etrafında') kuran edattır.",
+    expEN: "'around' precedes 'the glowing campfire' to indicate position on every side, functioning as a Preposition.",
+    expUA: "'around' стоїть перед групою 'the glowing campfire' (навколо), тому це прийменник."
+  },
+  {
+    level: "B1", type: "Conjunction",
+    enBefore: "Looking back on past mistakes helps us grow ", target: "provided", enAfter: " we learn from them.",
+    phonetic: "LU-king bek on pest mi-STEYKS helps as grou <strong>prı-VAY-dıd</strong> vii lörn from dem",
+    tr: "Geçmiş hatalara dönüp bakmak, onlardan ders çıkarmamız koşuluyla gelişmemize yardımcı olur.",
+    ua: "Озирання на мину́лі помилки́ допомага́є нам зроста́ти за умо́ви, що ми вчимо́ся на них.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). 'provided (that)' (-ması koşuluyla) şart bağlacının kısa biçimi olup koşul yan cümlesini bağlar.",
+    expEN: "'provided' introduces a finite conditional clause meaning 'on condition that', functioning as a Conjunction.",
+    expUA: "'provided' приєднує умовне підрядне речення (за умови що), тому це сполучник."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Paragliding lets you ", target: "glide", enAfter: " silently above green valleys and blue coastlines.",
+    phonetic: "PE-rı-glay-ding lets yuu <strong>glayd</strong> SAY-lınt-li ı-BAV griin VE-liiz end bluu KOUST-laynz",
+    tr: "Yamaç paraşütü, yeşil vadilerin ve mavi kıyı şeritlerinin üzerinde sessizce süzülmenizi sağlar.",
+    ua: "Парапланери́зм дає́ змо́гу ти́хо ширя́ти (планерува́ти) над зеле́ними доли́нами та блаки́тними узбере́жжями.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'lets you' yapısından sonra havada süzülme hareketini ('süzülmek / kaymak') bildiren yalın mastar fiildir.",
+    expEN: "'glide' is an intransitive bare infinitive Verb following 'lets you', meaning move smoothly through the air.",
+    expUA: "'glide' — неперехідне дієслово в інфінітиві без 'to' після 'lets you' (ширяти, плавно рухатися)."
+  },
+  {
+    level: "B1", type: "Noun",
+    enBefore: "Rock climbing builds both physical strength and deep mental ", target: "focus", enAfter: ".",
+    phonetic: "rok KLAY-ming bildz bouth Fİ-zı-kıl strength end diip MEN-tıl <strong>FOU-kıs</strong>",
+    tr: "Kaya tırmanışı hem fiziksel güç hem de derin bir zihinsel odaklanma geliştirir.",
+    ua: "Скелела́зіння розвива́є як фізи́чну си́лу, так і глибо́ку розумо́ву концентра́цію.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'deep mental' öbeğinden sonra 'builds' fiilinin nesnesi olan zihinsel beceri ismidir.",
+    expEN: "'focus' is an uncountable Noun modified by 'deep mental', meaning concentrated attention.",
+    expUA: "'focus' — незлічуваний іменник після 'deep mental' у значенні «зосередженість, концентрація»."
+  },
+  {
+    level: "B1", type: "Pronoun",
+    enBefore: "True friends support ", target: "one another", enAfter: " through every season of life.",
+    phonetic: "truu frendz sı-PORT <strong>van ı-NA-dır</strong> thruu EV-ri Sİİ-zın ov layf",
+    tr: "Gerçek dostlar hayatın her mevsiminde birbirlerine destek olurlar.",
+    ua: "Спра́вжні дру́зі підтри́мують оди́н о́дного в будь-яку́ пору́ життя́.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'support' fiilinin nesnesi konumunda yer alan ('birbirlerine') karşılıklılık zamiridir.",
+    expEN: "'one another' serves as the direct object of 'support' to express mutual care, functioning as a reciprocal Pronoun.",
+    expUA: "'one another' виступає прямим додатком до 'support' (один одного), тому це взаємний займенник."
+  },
+  {
+    level: "B1", type: "Interjection",
+    enBefore: "", target: "Wow", enAfter: "! Watching a bungee jumper leap off that high bridge takes real courage.",
+    phonetic: "<strong>vau</strong>! VO-çing e BAN-cii CAM-pır liip of det hay bric teyks riil KÖ-ric",
+    tr: "Vay canına! O yüksek köprüden atlayan bir bungee jumping sporcusunu izlemek bile gerçek cesaret ister.",
+    ua: "Ого́ (Ва́у)! На́віть диви́тися, як банджі-джа́мпер стриба́є з того́ висо́кого мо́сту, потребу́є спра́вжньої сміли́вості.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada hayranlık ve şaşkınlık ifade eden en doğal tek kelimelik ünlemdir.",
+    expEN: "'Wow' functions as a standalone conversational Interjection expressing astonishment and admiration.",
+    expUA: "'Wow' тут вжито як розмовний вигук щирого подиву та захоплення «Ого / Вау!»."
+  },
+
+  // --- B2 (10 SORU) ---
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Volunteering in search and rescue teaches you to ", target: "stay", enAfter: " calm under pressure.",
+    phonetic: "vo-lın-Tİİ-ring in sörç end RES-kyuu Tİİ-çız yuu tu <strong>stey</strong> kam AN-dır PRE-şır",
+    tr: "Arama kurtarma gönüllülüğü size baskı altında sakin kalmayı öğretir.",
+    ua: "Волонте́рство в пошуко́во-рятува́льних робо́тах вчить зберіга́ти спо́кій під ти́ском.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'to' mastar ekinden sonra gelen ve 'calm' sıfatını özneye bağlayan durum/bağ fiilidir.",
+    expEN: "'stay' is a linking infinitive Verb following 'to', meaning remain in a specified state.",
+    expUA: "'stay' — дієслово-зв'язка в інфінітиві після 'to' зі значенням «залишатися»."
+  },
+  {
+    level: "B2", type: "Noun",
+    enBefore: "Decades of ", target: "discipline", enAfter: " in martial arts and gym training build lifelong resilience.",
+    phonetic: "DE-keydz ov <strong>Dİ-sı-plın</strong> in MAR-şıl arts end cim TREY-ning bild LAYF-long ri-ZİL-yıns",
+    tr: "Dövüş sanatları ve spor salonu antrenmanlarındaki on yıllara dayanan disiplin, ömür boyu süren dayanıklılık inşa eder.",
+    ua: "Десятилі́ття дисциплі́ни в бойови́х мисте́цтвах і тренува́ннях у спортза́лі формую́ть витрива́лість на все життя́.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'Decades of' öbeğinden sonra gelen ve özgüven/özdenetim anlamına gelen isimdir.",
+    expEN: "'discipline' is an uncountable Noun following 'of', meaning self-control and consistent training.",
+    expUA: "'discipline' — незлічуваний іменник після 'of' у значенні «дисципліна, самоконтроль»."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Teaching ", target: "martial", enAfter: " arts requires patience, balance, and deep respect for every student.",
+    phonetic: "Tİİ-çing <strong>MAR-şıl</strong> arts ri-KVAY-ırz PEY-şıns, BE-lıns, end diip ri-SPEKT for EV-ri STUU-dınt",
+    tr: "Dövüş sanatları öğretmek sabır, denge ve her öğrenciye derin bir saygı gerektirir.",
+    ua: "Виклада́ння бойови́х мисте́цтв вимага́є терпі́ння, рівнова́ги та глибо́кої пова́ги до ко́жного у́чня.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'arts' isminin önüne gelerek savunma sanatlarını ('savaş / dövüş ile ilgili') niteleyen sıfattır.",
+    expEN: "'martial' modifies 'arts' in 'martial arts', functioning as an attributive Adjective.",
+    expUA: "'martial' описує іменник 'arts' у сполученні 'martial arts' (бойові мистецтва), тому це прикметник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "Fair referees judge every play ", target: "impartially", enAfter: " regardless of the crowd's cheers.",
+    phonetic: "fer re-fı-RİİZ cac EV-ri pley <strong>im-PAR-şıl-li</strong> ri-GARD-lıs ov dı kraudz çiirz",
+    tr: "Adil hakemler, seyircinin tezahüratlarına aldırmaksızın her pozisyonu tarafsızca değerlendirir.",
+    ua: "Справедли́ві су́дді оці́нюють ко́жен ігрови́й моме́нт неупере́джено, по́при ви́гуки на́товпу.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'judge' fiilinin adil ve yansız yapıldığını ('tarafsız bir şekilde') niteleyen durum zarfıdır.",
+    expEN: "'impartially' modifies 'judge' to mean fairly and without bias, functioning as a manner Adverb.",
+    expUA: "'impartially' уточнює дієслово 'judge' у значенні «неупереджено, об'єктивно», тому це прислівник."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "Spending quiet evenings ", target: "over", enAfter: " a glass of red wine helps old friends unwind.",
+    phonetic: "SPEN-ding KVAY-ıt İİV-ningz <strong>OU-vır</strong> e gles ov red vayn helps ould frendz an-VAYND",
+    tr: "Bir kadeh kırmızı şarap eşliğinde sessiz akşamlar geçirmek eski dostların gevşemesine yardımcı olur.",
+    ua: "Проведе́ння ти́хих вечорі́в за ке́лихом черво́ного вина́ допомага́є ста́рим дру́зям розсла́битися.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'a glass of red wine' isim öbeğinin önüne gelerek sohbet/yemek eşliğinde geçirilen zaman ('eşliğinde / başında') kuran edattır.",
+    expEN: "'over' precedes 'a glass of red wine' to mean while enjoying food or drink, functioning as a Preposition.",
+    expUA: "'over' керує групою 'a glass of red wine' у значенні «за (келихом/розмовою)», тому це прийменник."
+  },
+  {
+    level: "B2", type: "Conjunction",
+    enBefore: "Reflecting on past loves teaches us kindness, ", target: "whereas", enAfter: " dwelling on regret holds us back.",
+    phonetic: "ri-FLEK-ting on pest lavz Tİİ-çız as KAYND-nıs, <strong>ver-EZ</strong> DVE-ling on ri-GRET houldz as bek",
+    tr: "Eski aşklar üzerine düşünmek bize nezaketi öğretirken, pişmanlığa takılıp kalmak bizi geride tutar.",
+    ua: "Ро́здуми про мину́ле коха́ння вчать нас доброті́, тоді́ як заци́кленість на жа́лю стри́мує нас.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). İki farklı düşünce biçimini karşılaştıran ('-ırken / oysa') zıtlık bağlacıdır.",
+    expEN: "'whereas' introduces a contrasting clause, functioning as a subordinating Conjunction.",
+    expUA: "'whereas' приєднує протиставне речення (тоді як), тому це сполучник."
+  },
+  {
+    level: "B2", type: "Noun",
+    enBefore: "Basic first-aid ", target: "training", enAfter: " gives ordinary citizens the confidence to save lives.",
+    phonetic: "BEY-sik först-EYD <strong>TREY-ning</strong> givz OR-dı-ne-ri Sİ-tı-zınz dı KON-fı-dıns tu seyv layvz",
+    tr: "Temel ilk yardım eğitimi sıradan vatandaşlara hayat kurtarma özgüveni verir.",
+    ua: "Ба́зова підгото́вка з пе́ршої допомо́ги дає́ звича́йним громадя́нам упе́вненість для поряту́нку життів.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'Basic first-aid' öbeğinden sonra özne görevinde kullanılan eğitim/beceri ismidir.",
+    expEN: "'training' is an uncountable Noun modified by 'Basic first-aid', acting as the subject.",
+    expUA: "'training' — незлічуваний іменник після 'Basic first-aid' у ролі підмета (навчання, підготовка)."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Watching children grow up ", target: "reminds", enAfter: " us how quickly the seasons pass.",
+    phonetic: "VO-çing ÇİL-drın grou ap <strong>ri-MAYNDZ</strong> as hau KVİK-li dı Sİİ-zınz pes",
+    tr: "Çocukların büyümesini izlemek bize mevsimlerin ne kadar hızlı geçtiğini hatırlatır.",
+    ua: "Спостере́ження за тим, як росту́ть ді́ти, нага́дує нам, як шви́дко мина́ють по́ри ро́ку.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Tekil özne ('Watching children grow up') ile geniş zamanda '-s' eki almış geçişli ana fiildir.",
+    expEN: "'reminds' is the main transitive Verb agreeing with the singular gerund subject.",
+    expUA: "'reminds' — головне перехідне дієслово у 3-й особі однини (нагадує)."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Looking forward to new adventures keeps the mind ", target: "hopeful", enAfter: " at any age.",
+    phonetic: "LU-king FOR-vırd tu nyuu ed-VEN-çırz kiips dı maynd <strong>HOUP-fıl</strong> et E-ni eyc",
+    tr: "Yeni maceraları dört gözle beklemek zihni her yaşta umutlu tutar.",
+    ua: "Очі́кування нови́х приго́д зберіга́є ро́зум спо́вненим наді́ї в будь-яко́му ві́ці.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'keeps + nesne + sıfat' yapısında zihnin durumunu ('umutlu') niteleyen sıfattır.",
+    expEN: "'hopeful' is an object-complement Adjective describing 'the mind', meaning feeling optimism about the future.",
+    expUA: "'hopeful' — об'єктний предикативний прикметник після 'keeps' (сповнений надії)."
+  },
+  {
+    level: "B2", type: "Interjection",
+    enBefore: "", target: "Here's to", enAfter: " new friendships, peaceful mornings, and the courage to keep moving forward!",
+    phonetic: "<strong>hiirz tu</strong> nyuu FREND-şips, PİİS-fıl MOR-ningz, end dı KÖ-ric tu kiip MUU-ving FOR-vırd",
+    tr: "Şerefe (Kadehimiz kalksın) yeni dostluklara, huzurlu sabahlara ve ileriye doğru yürümeye devam etme cesaretine!",
+    ua: "За (Підні́мемо ке́лихи за) нову́ дру́жбу, спокі́йні ра́нки та сміли́вість ру́хатися впере́д!",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda güzel dilekler ve geleceğe umutla bakmak için kullanılan samimi kutlama ünlem öbeğidir.",
+    expEN: "'Here's to' functions as a standalone conversational Interjection introducing a warm toast or wish.",
+    expUA: "'Here's to' тут вжито як розмовний вигук тосту та доброго побажання «За... / Піднімемо келихи за...!»."
+  },
+
+  // --- C1 (10 SORU) ---
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Years of skating on ice ", target: "sharpen", enAfter: " both physical balance and split-second judgment.",
+    phonetic: "yiirz ov SKEY-ting on ays <strong>ŞAR-pın</strong> bouth Fİ-zı-kıl BE-lıns end split-SE-kınd CAC-mınt",
+    tr: "Buz üzerinde paten kayarak geçen yıllar hem fiziksel dengeyi hem de saniyelik karar verme yeteneğini keskinleştirir.",
+    ua: "Ро́ки ката́ння на ковзана́х на льоду́ відто́чують (заго́стрюють) як фізи́чну рівнова́гу, так і миттє́ву реакцію.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'Years' çoğul öznesiyle uyumlu 'keskinleştirmek / bilemek / geliştirmek' anlamındaki geçişli fiildir.",
+    expEN: "'sharpen' is the main transitive Verb meaning make skills or senses sharper and more acute.",
+    expUA: "'sharpen' — головне перехідне дієслово зі значенням «відточувати, загострювати»."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "A ", target: "seasoned", enAfter: " mentor shares hard-won wisdom calmly without boasting.",
+    phonetic: "e <strong>Sİİ-zınd</strong> MEN-tor şerz hard-VAN VİZ-dım KAM-li vit-AUT BOUS-ting",
+    tr: "Deneyimli (görmüş geçirmiş) bir akıl hocası, zor kazanılmış bilgeliğini böbürlenmeden sakince paylaşır.",
+    ua: "До́свідчений (загарто́ваний) наста́вник спокі́йно ді́литься здобу́тою му́дрістю без вихваля́ння.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'mentor' isminin önüne gelerek yılların birikimini ('deneyimli / pişmiş') niteleyen sıfattır.",
+    expEN: "'seasoned' modifies the noun 'mentor', meaning having a lot of experience in a particular activity.",
+    expUA: "'seasoned' описує іменник 'mentor' у значенні «досвідчений, загартований», тому це прикметник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "Gazing up at the winter constellations puts daily worries ", target: "instantly", enAfter: " into perspective.",
+    phonetic: "GEY-zing ap et dı VİN-tır kon-stı-LEY-şınz puts DEY-li VÖ-riiz <strong>İN-stınt-li</strong> İN-tu pır-SPEK-tiv",
+    tr: "Kış takımyıldızlarına bakmak günlük endişeleri anında gerçek boyutuna (doğru perspektife) oturtur.",
+    ua: "Спогляда́ння зимо́вих сузі́р'їв миттє́во ставить щоде́нні турбо́ти в пра́вильну перспекти́ву.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'puts' fiilinin etki hızını ('anında / derhal') bildiren zaman zarfıdır.",
+    expEN: "'instantly' modifies 'puts' to mean immediately without delay, functioning as a time Adverb.",
+    expUA: "'instantly' уточнює дієслово 'puts' у значенні «миттєво», тому це прислівник часу."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "True peace of mind often arrives ", target: "amid", enAfter: " the quiet stillness of an early forest walk.",
+    phonetic: "truu piis ov maynd O-fın ı-RAYVZ <strong>ı-MİD</strong> dı KVAY-ıt STİL-nıs ov en ÖR-li FO-rıst vok",
+    tr: "Gerçek iç huzuru genellikle erken bir orman yürüyüşünün sessiz dinginliğinin ortasında gelir.",
+    ua: "Спра́вжній душевний спо́кій ча́сто прихо́дить посере́д ти́хої нерухо́мості ра́нньої лісово́ї прогу́лянки.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the quiet stillness...' isim öbeğinin önüne gelerek atmosferle çevrili olma ('ortasında / içinde') kuran edattır.",
+    expEN: "'amid' precedes 'the quiet stillness...' to mean surrounded by an atmosphere, functioning as a Preposition.",
+    expUA: "'amid' керує групою 'the quiet stillness...' (посеред), тому це прийменник."
+  },
+  {
+    level: "C1", type: "Conjunction",
+    enBefore: "Forgiving past mistakes frees your energy ", target: "so that", enAfter: " you can build a calmer future.",
+    phonetic: "fır-Gİ-ving pest mi-STEYKS friiz yor E-nır-ci <strong>sou det</strong> yuu ken bild e KA-mır FYUU-çır",
+    tr: "Geçmiş hataları affetmek, daha sakin bir gelecek inşa edebilmeniz için enerjinizi özgür bırakır.",
+    ua: "Проба́чення мину́лих помило́к вивільня́є ва́шу ене́ргію, щоб ви могли́ побудува́ти спокі́йніше майбу́тнє.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). 'so that' (-sın diye) amaç bildiren ve yan cümleyi ana cümleye bağlayan iki kelimeli bağlaçtır.",
+    expEN: "'so that' introduces a finite purpose clause, functioning as a compound Conjunction.",
+    expUA: "'so that' приєднує підрядне речення мети (щоб), тому це складений сполучник."
+  },
+  {
+    level: "C1", type: "Pronoun",
+    enBefore: "Cherish ", target: "those", enAfter: " who stand beside you during both sunny days and sudden storms.",
+    phonetic: "ÇE-riş <strong>douz</strong> huu stend bi-SAYD yuu DYU-ring bouth SA-ni deyz end SA-dın stormz",
+    tr: "Hem güneşli günlerde hem de ani fırtınalarda yanınızda duranların kıymetini bilin.",
+    ua: "Ціну́йте тих, хто стої́ть по́руч із ва́ми як у со́нячні дні, так і під час рапто́вих бур.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Arkasında isim almadan 'who...' ilgi cümleciğinin başı olarak insanları işaret eden ('onlar / o kimseler') işaret zamiridir.",
+    expEN: "'those' stands alone as the object of 'Cherish' before 'who', functioning as a demonstrative Pronoun.",
+    expUA: "'those' вжито самостійно без іменника перед 'who' (тих), тому це вказівний займенник."
+  },
+  {
+    level: "C1", type: "Determiner",
+    enBefore: "Every life chapter leaves ", target: "its", enAfter: " own quiet strength behind.",
+    phonetic: "EV-ri layf ÇEP-tır liivz <strong>its</strong> oun KVAY-ıt strength bi-HAYND",
+    tr: "Her yaşam bölümü geride kendine özgü sessiz bir güç bırakır.",
+    ua: "Ко́жен життє́вий ро́зділ залиша́є по собі́ вла́сну ти́ху си́лу.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). 'own quiet strength' öbeğinin önüne gelerek cansız/soyut özneye ('Every life chapter') aitlik bildiren iyelik belirtecidir.",
+    expEN: "'its' precedes 'own quiet strength' to show possession, functioning as a possessive Determiner.",
+    expUA: "'its' стоїть перед групою 'own quiet strength' (свою), тому це присвійний детермінатив."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Shared laughter around a warm table can ", target: "heal", enAfter: " years of quiet loneliness.",
+    phonetic: "şerd LEF-tır ı-RAUND e vorm TEY-bıl ken <strong>hiil</strong> yiirz ov KVAY-ıt LOUN-li-nıs",
+    tr: "Sıcak bir masanın etrafında paylaşılan kahkahalar, yıllar süren sessiz yalnızlığı iyileştirebilir.",
+    ua: "Спі́льний сміх за те́плим столо́м мо́же зціли́ти ро́ки ти́хої само́тності.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'can' kip yardımcı fiilinden sonra gelen 'iyileştirmek / şifa vermek' anlamındaki geçişli fiildir.",
+    expEN: "'heal' is a transitive Verb following 'can', meaning restore emotional or physical well-being.",
+    expUA: "'heal' — перехідне дієслово після 'can' зі значенням «зцілювати, лікувати»."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "A ", target: "serene", enAfter: " autumn evening by the sea makes the whole year feel worthwhile.",
+    phonetic: "e <strong>sı-RİİN</strong> O-tım İİV-ning bay dı sii meyks dı houl yiir fiil VÖRTH-vayl",
+    tr: "Deniz kenarında dingin (huzur dolu) bir sonbahar akşamı, tüm yılın emeğine değdiğini hissettirir.",
+    ua: "Спокі́йний (безхма́рний) осі́нній ве́чір бі́ля мо́ря дає́ відчуття́, що весь рік мину́в недарма́.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'autumn evening' isim öbeğinin önüne gelerek derin dinginliği ('sakin / dingin') niteleyen sıfattır.",
+    expEN: "'serene' modifies 'autumn evening', meaning calm, peaceful, and untroubled.",
+    expUA: "'serene' описує групу 'autumn evening' (спокійний, безтурботний), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Interjection",
+    enBefore: "", target: "Life goes on", enAfter: "—cherish the good memories, learn from the past, and welcome tomorrow with a smile.",
+    phonetic: "<strong>layf gouz on</strong> — ÇE-riş dı gud ME-mı-riiz, lörn from dı pest, end VEL-kım tı-MO-rou vit e smayl",
+    tr: "Hayat devam ediyor—güzel anıların kıymetini bil, geçmişten ders çıkar ve yarını bir gülümsemeyle karşıla.",
+    ua: "Життя́ трива́є — ціну́й до́брі спо́гади, вчи́ся з мину́лого й зустріча́й за́втрашній день з у́смішкою.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda geçmişi kabullenip geleceğe umutla bakmayı ifade eden sıcak, bilgece ünlem/söylem öbeğidir.",
+    expEN: "'Life goes on' functions as a standalone conversational Interjection/proverb encouraging resilience and optimism.",
+    expUA: "'Life goes on' тут вжито як розмовний вигук життєвої мудрості й оптимізму «Життя триває!»."
+  },
+// ==================== EK PAKET 100: +50 SORU (MEVSİMLER, DOĞA, SPOR, DOSTLUK & YAŞAM ANILARI — 4.786 SORU) ====================
+  // --- A1 (10 SORU) ---
+  {
+    level: "A1", type: "Pronoun",
+    enBefore: "The friendly bus driver smiled and waved at ", target: "us", enAfter: ".",
+    phonetic: "dı FREND-li bas DRAY-vır smayld end veyvd et <strong>as</strong>",
+    tr: "Güler yüzlü otobüs şoförü gülümsedi ve bize el salladı.",
+    ua: "Приві́тний воді́й авто́буса усміхну́вся й помаха́в нам руко́ю.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'at' edatının nesnesi konumunda yer alan birinci çoğul kişi zamiridir.",
+    expEN: "'us' serves as the object of the preposition 'at', functioning as a personal Pronoun.",
+    expUA: "'us' виступає додатком прийменника 'at' (нам), тому це особовий займенник."
+  },
+  {
+    level: "A1", type: "Determiner",
+    enBefore: "We packed ", target: "our", enAfter: " family tent for the weekend trip by the lake.",
+    phonetic: "vii pekt <strong>aur</strong> FE-mı-li tent for dı VİİK-end trip bay dı leyk",
+    tr: "Göl kenarındaki hafta sonu gezisi için aile çadırımızı topladık.",
+    ua: "Ми спакува́ли наш сіме́йний наме́т для по́їздки на вихідні́ до о́зера.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). 'family tent' isim öbeğinin önüne gelerek sahiplik bildiren iyelik belirtecidir.",
+    expEN: "'our' precedes the noun phrase 'family tent', functioning as a possessive Determiner.",
+    expUA: "'our' стоїть перед групою 'family tent' (наш), тому це присвійний детермінатив."
+  },
+  {
+    level: "A1", type: "Conjunction",
+    enBefore: "The summer sea is warm ", target: "and", enAfter: " calm early in the morning.",
+    phonetic: "dı SA-mır sii iz vorm <strong>end</strong> kam ÖR-li in dı MOR-ning",
+    tr: "Yaz denizi sabahın erken saatlerinde ılık ve sakindir.",
+    ua: "Лі́тнє мо́ре те́пле і спокі́йне ра́но-вра́нці.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). İki sıfatı ('warm' ve 'calm') birbirine bağlayan eşgüdüm bağlacıdır.",
+    expEN: "'and' connects two predicative adjectives, functioning as a coordinating Conjunction.",
+    expUA: "'and' поєднує два прикметники (і / й), тому це сполучник."
+  },
+  {
+    level: "A1", type: "Preposition",
+    enBefore: "Our morning train leaves ", target: "at", enAfter: " eight o'clock from platform two.",
+    phonetic: "aur MOR-ning treyn liivz <strong>et</strong> eyt ı-KLOK from PLET-form tuu",
+    tr: "Sabah trenimiz saat sekizde ikinci perondan kalkar.",
+    ua: "Наш ра́нковий по́їзд вируша́є о восьмій годи́ні з дру́гої платфо́рми.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'eight o'clock' saat ifadesinin önüne gelerek kesin zaman ('saat ...-de') kuran edattır.",
+    expEN: "'at' precedes 'eight o'clock' to mark an exact point in time, functioning as a Preposition.",
+    expUA: "'at' стоїть перед позначенням часу 'eight o'clock' (о), тому це прийменник."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "Children love playing ", target: "outside", enAfter: " in the warm spring sunshine.",
+    phonetic: "ÇİL-drın lav PLEY-ing <strong>aut-SAYD</strong> in dı vorm spring SAN-şayn",
+    tr: "Çocuklar ılık bahar güneşinde dışarıda oynamayı çok severler.",
+    ua: "Ді́ти ду́же лю́блять гра́тися надво́рі під те́плим весня́ним со́нцем.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasında isim almadan oyun yerini ('dışarıda') bildiren yer zarfıdır.",
+    expEN: "'outside' modifies 'playing' without a noun object, functioning as a place Adverb.",
+    expUA: "'outside' уточнює дієслово 'playing' без додатка (надворі), тому це прислівник місця."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "We counted bright ", target: "stars", enAfter: " in the clear night sky above our camp.",
+    phonetic: "vii KAUN-tıd brayt <strong>starz</strong> in dı kliir nayt skay ı-BAV aur kemp",
+    tr: "Kampımızın üzerindeki berrak gece gökyüzünde parlak yıldızları saydık.",
+    ua: "Ми рахува́ли яскра́ві зі́рки на чистому нічно́му не́бі над на́шим та́бором.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'bright' sıfatından sonra 'counted' fiilinin çoğul nesnesi olan gökyüzü ismidir.",
+    expEN: "'stars' is a plural countable Noun modified by 'bright', acting as the direct object.",
+    expUA: "'stars' — злічуваний іменник множини після 'bright' у ролі прямого додатка (зірки)."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "I ", target: "run", enAfter: " along the quiet beach every morning before breakfast.",
+    phonetic: "ay <strong>ran</strong> ı-LONG dı KVAY-ıt biiç EV-ri MOR-ning bi-FOR BREK-fıst",
+    tr: "Her sabah kahvaltıdan önce sessiz sahil boyunca koşarım.",
+    ua: "Щора́нку пе́ред сніда́нком я бі́гаю вздовж ти́хого пля́жу.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Koşma sporunu bildiren en temel geniş zaman geçişsiz fiilidir.",
+    expEN: "'run' is the main intransitive Verb describing moving quickly on foot.",
+    expUA: "'run' — головне неперехідне дієслово зі значенням «бігати»."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "A ", target: "warm", enAfter: " hello makes a new neighbor feel welcome right away.",
+    phonetic: "e <strong>vorm</strong> hı-LOU meyks e nyuu NEY-bır fiil VEL-kım rayt ı-VEY",
+    tr: "Sıcak bir merhaba, yeni bir komşunun kendini hemen hoş karşılanmış hissetmesini sağlar.",
+    ua: "Те́пле привіта́ння одра́зу дає́ ново́му сусі́дові відчу́ти, що йо́му тут ра́ді.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'hello' isminin önüne gelerek selamlaşmanın samimiyetini ('sıcak / içten') niteleyen sıfattır.",
+    expEN: "'warm' precedes and modifies 'hello', meaning friendly and affectionate.",
+    expUA: "'warm' стоїть перед іменником 'hello' і описує його (теплий, щирий), тому це прикметник."
+  },
+  {
+    level: "A1", type: "Pronoun",
+    enBefore: "My sister loves winter sports, so ", target: "she", enAfter: " goes ice skating every week.",
+    phonetic: "may SİS-tır lavz VİN-tır sports, sou <strong>şii</strong> gouz ays SKEY-ting EV-ri viik",
+    tr: "Kız kardeşim kış sporlarını çok sever, bu yüzden her hafta buz patenine gider.",
+    ua: "Моя́ сестра́ лю́бить зимо́ві ви́ди спо́рту, тому́ вона́ щоти́жня хо́дить ката́тися на ковзана́х.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'My sister' öznesinin yerini tutan tekil kadın kişi zamiridir.",
+    expEN: "'she' refers back to 'My sister' as the subject of the result clause, functioning as a personal Pronoun.",
+    expUA: "'she' замінює 'My sister' у ролі підмета речення наслідку (вона), тому це особовий займенник."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Hi", enAfter: "! Are you waiting for the coastal bus to the harbor too?",
+    phonetic: "<strong>hay</strong>! ar yuu VEY-ting for dı KOUS-tıl bas tu dı HAR-bır tuu",
+    tr: "Selam (Merhaba)! Sen de mi limana giden sahil otobüsünü bekliyorsun?",
+    ua: "Приві́т! Ти теж чека́єш на прибере́жний авто́бус до га́вані?",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda içten ve samimi bir selamlaşma başlatan en doğal ünlemdir.",
+    expEN: "'Hi' functions as a standalone conversational Interjection offering a friendly greeting.",
+    expUA: "'Hi' тут вжито як розмовний вигук привітного вітання «Привіт!»."
+  },
+
+  // --- A2 (10 SORU) ---
+  {
+    level: "A2", type: "Pronoun",
+    enBefore: "Old family photos bring back happy memories whenever we look at ", target: "them", enAfter: ".",
+    phonetic: "ould FE-mı-li FOU-touz bring bek HE-pi ME-mı-riiz ven-E-vır vii luk et <strong>dem</strong>",
+    tr: "Eski aile fotoğraflarına ne zaman baksak mutlu anıları geri getirirler.",
+    ua: "Старі́ сіме́йні фотогра́фії поверта́ють щасли́ві спо́гади щора́зу, коли́ ми на них ди́вимося.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Çoğul 'Old family photos' öbeğinin yerini tutan nesne kişi zamiridir.",
+    expEN: "'them' replaces 'Old family photos' as the object of 'at', functioning as a personal Pronoun.",
+    expUA: "'them' замінює групу 'Old family photos' у ролі додатка прийменника 'at' (них), тому це особовий займенник."
+  },
+  {
+    level: "A2", type: "Determiner",
+    enBefore: "How ", target: "many", enAfter: " stops are left before the central train station?",
+    phonetic: "hau <strong>ME-ni</strong> stops ar left bi-FOR dı SEN-trıl treyn STEY-şın",
+    tr: "Merkez tren istasyonundan önce kaç durak kaldı?",
+    ua: "Скі́льки зупи́нок залиши́лося до центра́льного залізни́чного вокза́лу?",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Sayılabilen çoğul 'stops' isminin önüne gelerek sayı sorgulayan belirteçtir.",
+    expEN: "'many' precedes the plural countable noun 'stops', functioning as a Determiner.",
+    expUA: "'many' стоїть перед злічуваним іменником у множині 'stops' (скільки), тому це детермінатив."
+  },
+  {
+    level: "A2", type: "Conjunction",
+    enBefore: "Students chatted excitedly ", target: "while", enAfter: " waiting for the summer holidays to start.",
+    phonetic: "STUU-dınts ÇE-tıd ik-SAY-tıd-li <strong>vayl</strong> VEY-ting for dı SA-mır HO-lı-deyz tu start",
+    tr: "Öğrenciler yaz tatilinin başlamasını beklerken heyecanla sohbet ettiler.",
+    ua: "У́чні збу́джено бала́кали, чека́ючи на поча́ток лі́тніх кані́кул.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Eşzamanlı gerçekleşen eylemi ('beklerken') ana cümleye bağlayan zaman bağlacıdır.",
+    expEN: "'while' introduces a simultaneous time clause, functioning as a subordinating Conjunction.",
+    expUA: "'while' приєднує обставинний зворот одночасної дії (поки, під час), тому це сполучник."
+  },
+  {
+    level: "A2", type: "Preposition",
+    enBefore: "We walked ", target: "across", enAfter: " the wooden bridge over the clear forest stream.",
+    phonetic: "vii vokt <strong>ı-KROS</strong> dı VU-dın bric OU-vır dı kliir FO-rıst striim",
+    tr: "Berrak orman deresinin üzerindeki ahşap köprünün bir ucundan öbür ucuna yürüdük.",
+    ua: "Ми перейшли́ че́рез дерев'я́ний місто́к над прозо́рим лісови́м струмко́м.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the wooden bridge' isim öbeğinin önüne gelerek karşıya geçiş kuran yer edatıdır.",
+    expEN: "'across' precedes 'the wooden bridge' to indicate movement from one side to the other, functioning as a Preposition.",
+    expUA: "'across' стоїть перед групою 'the wooden bridge' (через), тому це прийменник."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "People walk ", target: "briskly", enAfter: " through the park on crisp autumn mornings.",
+    phonetic: "Pİİ-pıl vok <strong>BRİSK-li</strong> thruu dı park on krisp O-tım MOR-ningz",
+    tr: "İnsanlar serin sonbahar sabahlarında parkta tempolu (canlı) bir şekilde yürürler.",
+    ua: "Прохоло́дними осі́нніми ра́нками лю́ди йдуть па́рком жва́во (бадьо́рим кро́ком).",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'walk' fiilinin temposunu ('canlı ve hızlı biçimde') niteleyen durum zarfıdır.",
+    expEN: "'briskly' modifies 'walk' to describe quick, energetic movement, functioning as a manner Adverb.",
+    expUA: "'briskly' уточнює дієслово 'walk' (жваво, бадьоро), тому це прислівник способу дії."
+  },
+  {
+    level: "A2", type: "Noun",
+    enBefore: "Sharing warm ", target: "memories", enAfter: " around the family table brings everyone closer.",
+    phonetic: "ŞE-ring vorm <strong>ME-mı-riiz</strong> ı-RAUND dı FE-mı-li TEY-bıl bringz EV-ri-van KLOU-sır",
+    tr: "Aile sofrasının etrafında sıcak anıları paylaşmak herkesi birbirine daha da yakınlaştırır.",
+    ua: "Спі́льні те́плі спо́гади за сіме́йним столо́м збли́жують усіх.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'warm' sıfatından sonra 'Sharing' fiilinin çoğul nesnesi olan duygu/yaşam ismidir.",
+    expEN: "'memories' is a plural countable Noun modified by 'warm', acting as the object of 'Sharing'.",
+    expUA: "'memories' — злічуваний іменник множини після 'warm' у ролі додатка (спогади)."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "We love to ", target: "explore", enAfter: " quiet forest trails on sunny spring weekends.",
+    phonetic: "vii lav tu <strong>ik-SPLOR</strong> KVAY-ıt FO-rıst treylz on SA-ni spring VİİK-endz",
+    tr: "Güneşli bahar hafta sonlarında sessiz orman patikalarını keşfetmeyi çok severiz.",
+    ua: "Со́нячними весня́ними вихідни́ми ми ду́же лю́бимо досліджувати ти́хі лісові́ сте́жки.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'to' mastar ekinden sonra yeni yerleri gezip tanımayı ('keşfetmek') bildiren geçişli fiildir.",
+    expEN: "'explore' is a transitive infinitive Verb meaning travel through an area to learn about it.",
+    expUA: "'explore' — перехідне дієслово в інфінітиві зі значенням «досліджувати, відкривати»."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "Everyone feels ", target: "relaxed", enAfter: " after a long swim in the calm blue sea.",
+    phonetic: "EV-ri-van fiilz <strong>ri-LEKST</strong> EF-tır e long svim in dı kam bluu sii",
+    tr: "Sakin mavi denizde uzun bir yüzmenin ardından herkes rahatlamış (dinlenmiş) hisseder.",
+    ua: "Пі́сля трива́лого пла́вання в спокі́йному си́ньому мо́рі ко́жен почува́ється розсла́бленим.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feels' sonrasında kişinin huzur halini ('rahatlamış / gevşemiş') niteleyen sıfattır.",
+    expEN: "'relaxed' is a predicative Adjective following 'feels', meaning free from tension and anxiety.",
+    expUA: "'relaxed' — предикативний прикметник після 'feels' (розслаблений)."
+  },
+  {
+    level: "A2", type: "Determiner",
+    enBefore: "Let's order ", target: "some", enAfter: " cold beer and fresh bread at the harbor café.",
+    phonetic: "lets OR-dır <strong>sam</strong> kould biir end freş bred et dı HAR-bır ke-FEY",
+    tr: "Liman kafesinde biraz soğuk bira ve taze ekmek sipariş edelim.",
+    ua: "Дава́й замо́вимо тро́хи холо́дного пи́ва та сві́жого хлі́ба в портово́му кафе́.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Sayılamayan 'cold beer' öbeğinin önüne gelerek miktar ('biraz') belirten belirteçtir.",
+    expEN: "'some' precedes the uncountable noun phrase 'cold beer', functioning as a quantifier Determiner.",
+    expUA: "'some' стоїть перед незлічуваною групою 'cold beer' (трохи), тому це детермінатив."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "Welcome", enAfter: "! Come join our table and share a glass of red wine.",
+    phonetic: "<strong>VEL-kım</strong>! kam coyn aur TEY-bıl end şer e gles ov red vayn",
+    tr: "Hoş geldiniz! Gelin masamıza katılın ve bir kadeh kırmızı şarabı paylaşalım.",
+    ua: "Ласка́во про́симо! Приє́днуйтеся до на́шого сто́лу й розділі́ть ке́лих черво́ного вина́.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük misafirperverlikte konukları sıcaklıkla karşılayan en temel ünlemdir.",
+    expEN: "'Welcome' functions as a standalone conversational Interjection warmly greeting guests.",
+    expUA: "'Welcome' тут вжито як розмовний вигук гостинного вітання «Ласкаво просимо!»."
+  },
+
+  // --- B1 (10 SORU) ---
+  {
+    level: "B1", type: "Pronoun",
+    enBefore: "We pitched the family tent ", target: "ourselves", enAfter: " beside the mountain river.",
+    phonetic: "vii piçt dı FE-mı-li tent <strong>ar-SELVZ</strong> bi-SAYD dı MAUN-tın Rİ-vır",
+    tr: "Dağ nehrinin yanına aile çadırını kendimiz kurduk.",
+    ua: "Ми самі́ поста́вили сіме́йний наме́т бі́ля гірсько́ї рі́чки.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'We' öznesinin işi kendi başına yaptığını vurgulayan çoğul dönüşlülük/pekiştirme zamiridir.",
+    expEN: "'ourselves' emphasizes that 'We' performed the action independently, functioning as a reflexive/intensive Pronoun.",
+    expUA: "'ourselves' підкреслює, що 'We' виконали дію самостійно (самі), тому це зворотний займенник."
+  },
+  {
+    level: "B1", type: "Determiner",
+    enBefore: "", target: "Both", enAfter: " spring and autumn bring mild weather for outdoor rock climbing.",
+    phonetic: "<strong>bouth</strong> spring end O-tım bring mayld VE-dır for AUT-dor rok KLAY-ming",
+    tr: "Hem ilkbahar hem de sonbahar açık hava kaya tırmanışı için ılıman bir hava getirir.",
+    ua: "Як весна́, так і о́сінь прино́сять м'яку́ пого́ду для скелела́зіння на відкри́тому пові́трі.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). İki mevsimi birden kapsayan ('hem ... hem de / her iki') belirteçtir.",
+    expEN: "'Both' precedes the coordinated nouns 'spring and autumn', functioning as a Determiner.",
+    expUA: "'Both' стоїть перед сурядними іменниками 'spring and autumn' (як ... так і), тому це детермінатив."
+  },
+  {
+    level: "B1", type: "Conjunction",
+    enBefore: "We got lost in the old town ", target: "although", enAfter: " we had a paper map in our backpack.",
+    phonetic: "vii got lost in dı ould taun <strong>ol-DOU</strong> vii hed e PEY-pır mep in aur BEK-pek",
+    tr: "Sırt çantamızda kâğıt bir harita olmasına rağmen eski şehirde yolumuzu kaybettik.",
+    ua: "Ми заблука́ли в старо́му мі́сті, хоча́ в на́шому рюкзаку́ була́ паперо́ва ка́рта.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Beklenmedik zıtlık ('-e rağmen / -sa bile') bildiren ve yan cümleyi bağlayan bağlaçtır.",
+    expEN: "'although' introduces a concessive finite clause, functioning as a subordinating Conjunction.",
+    expUA: "'although' приєднує допустове підрядне речення (хоча), тому це сполучник."
+  },
+  {
+    level: "B1", type: "Preposition",
+    enBefore: "Couples strolled ", target: "along", enAfter: " the sandy shore watching the golden sunset.",
+    phonetic: "KA-pılz strould <strong>ı-LONG</strong> dı SEN-di şor VO-çing dı GOUL-dın SAN-set",
+    tr: "Çiftler altın rengi gün batımını izleyerek kumsalda (kıyı boyunca) gezindiler.",
+    ua: "Па́ри прогу́лювалися вздовж піща́ного бе́рега, милу́ючись золоти́стим за́ходом со́нця.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the sandy shore' isim öbeğinin önüne gelerek kıyı hattı boyunca hareket kuran edattır.",
+    expEN: "'along' precedes 'the sandy shore' to indicate movement following a coastline, functioning as a Preposition.",
+    expUA: "'along' стоїть перед групою 'the sandy shore' (уздовж), тому це прийменник."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "Children grow ", target: "steadily", enAfter: " when they spend active days playing outdoors.",
+    phonetic: "ÇİL-drın grou <strong>STE-dı-li</strong> ven dey spend EK-tiv deyz PLEY-ing aut-DORZ",
+    tr: "Çocuklar dışarıda oynayarak aktif günler geçirdiklerinde istikrarlı (sağlıklı) bir şekilde büyürler.",
+    ua: "Ді́ти росту́ть стабі́льно (рівномі́рно), коли́ прово́дять акти́вні дні в і́грах надво́рі.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'grow' fiilinin düzenli gelişimini ('istikrarlı biçimde') niteleyen durum zarfıdır.",
+    expEN: "'steadily' modifies 'grow' to describe consistent development, functioning as a manner Adverb.",
+    expUA: "'steadily' уточнює дієслово 'grow' (стабільно, рівномірно), тому це прислівник способу дії."
+  },
+  {
+    level: "B1", type: "Noun",
+    enBefore: "Lasting ", target: "friendship", enAfter: " grows naturally through shared adventures and mutual trust.",
+    phonetic: "LES-ting <strong>FREND-şip</strong> grouz NEÇ-rıl-li thruu şerd ed-VEN-çırz end MYUU-çu-ıl trast",
+    tr: "Kalıcı dostluk, paylaşılan maceralar ve karşılıklı güvenle doğal olarak büyür.",
+    ua: "Міцна́ (трива́ла) дру́жба приро́дно зроста́є завдяки́ спі́льним приго́дам і взає́мній дові́рі.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'Lasting' sıfatından sonra özne görevinde kullanılan insani ilişki ismidir.",
+    expEN: "'friendship' is an uncountable Noun modified by 'Lasting', acting as the subject.",
+    expUA: "'friendship' — незлічуваний іменник після 'Lasting' у ролі підмета (дружба)."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Experienced referees ", target: "officiate", enAfter: " fast-paced football games with calm authority.",
+    phonetic: "ik-SPİİ-ri-ınst re-fı-RİİZ <strong>ı-Fİ-şi-eyt</strong> fest-PEYST FUT-bol geymz vit kam o-THO-rı-ti",
+    tr: "Deneyimli hakemler hızlı tempolu futbol maçlarını sakin bir otoriteyle yönetirler.",
+    ua: "До́свідчені су́дді обслуго́вують (су́дять) динамі́чні футбо́льні ма́тчі зі спокі́йним авторите́том.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Spor müsabakalarında hakemlik yapmayı ('maç yönetmek') bildiren geçişli ana fiildir.",
+    expEN: "'officiate' is the main transitive Verb meaning act as a referee or official in a sport.",
+    expUA: "'officiate' — головне перехідне дієслово зі значенням «судити матч»."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Soaring above green hills while paragliding is a ", target: "thrilling", enAfter: " experience.",
+    phonetic: "SO-ring ı-BAV griin hilz vayl PE-rı-glay-ding iz e <strong>THRİ-ling</strong> ik-SPİİ-ri-ıns",
+    tr: "Yamaç paraşütü yaparken yeşil tepelerin üzerinde süzülmek heyecan verici bir deneyimdir.",
+    ua: "Ширя́ти над зеле́ними па́горбами під час польо́ту на парапла́ні — це захо́пливий (хвилю́ючий) до́свід.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'experience' isminin önüne gelerek deneyimin etkisini ('heyecan verici / coşkulu') niteleyen sıfattır.",
+    expEN: "'thrilling' modifies the noun 'experience', meaning causing intense excitement.",
+    expUA: "'thrilling' описує іменник 'experience' (захопливий), тому це прикметник."
+  },
+  {
+    level: "B1", type: "Pronoun",
+    enBefore: "Around the scout campfire, ", target: "everyone", enAfter: " takes turns telling a story.",
+    phonetic: "ı-RAUND dı skaut KEMP-fay-ır, <strong>EV-ri-van</strong> teyks tönz TE-ling e STO-ri",
+    tr: "İzci kamp ateşinin etrafında herkes sırayla bir hikâye anlatır.",
+    ua: "Навко́ло ска́утського бага́ття ко́жен по че́рзі розповіда́є істо́рію.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Tekil fiil ('takes') ile özne görevinde kullanılan belgisiz zamirdir ('herkes').",
+    expEN: "'everyone' acts as the singular subject of 'takes', functioning as an indefinite Pronoun.",
+    expUA: "'everyone' виступає підметом в однині до 'takes' (кожен), тому це неозначений займенник."
+  },
+  {
+    level: "B1", type: "Interjection",
+    enBefore: "", target: "Take care", enAfter: "! Enjoy your summer holiday by the sea and write when you arrive.",
+    phonetic: "<strong>teyk ker</strong>! in-COY yor SA-mır HO-lı-dey bay dı sii end rayt ven yuu ı-RAYV",
+    tr: "Kendine iyi bak! Deniz kenarındaki yaz tatilinin tadını çıkar ve varınca yaz.",
+    ua: "Бережи́ се́бе! Насоло́джуйся лі́тніми кані́кулами бі́ля мо́ря й напиши́, коли́ приї́деш.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda sevdiklerimizi yolculuğa uğurlarken veya vedalaşırken söylenen en sıcak ünlem öbeğidir.",
+    expEN: "'Take care' functions as a standalone conversational Interjection expressing warm good wishes on parting.",
+    expUA: "'Take care' тут вжито як розмовний вигук теплого прощання й турботи «Бережи себе!»."
+  },
+
+  // --- B2 (10 SORU) ---
+  {
+    level: "B2", type: "Pronoun",
+    enBefore: "Volunteers ", target: "who", enAfter: " serve in search and rescue train for years to help strangers.",
+    phonetic: "vo-lın-TİİRZ <strong>huu</strong> sörv in sörç end RES-kyuu treyn for yiirz tu help STREYN-cırz",
+    tr: "Arama kurtarmada görev yapan gönüllüler hiç tanımadıkları insanlara yardım etmek için yıllarca eğitim alırlar.",
+    ua: "Волонте́ри, які́ слу́жать у пошуко́во-рятува́льних заго́нах, трену́ються рока́ми, щоб допомага́ти незнайо́мим лю́дям.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'Volunteers' ismini niteleyen ilgi yan cümleciğinin öznesi konumundaki ilgi zamiridir.",
+    expEN: "'who' introduces a defining relative clause modifying 'Volunteers', functioning as a relative Pronoun.",
+    expUA: "'who' вводить означальне підрядне речення до 'Volunteers' (які), тому це відносний займенник."
+  },
+  {
+    level: "B2", type: "Determiner",
+    enBefore: "Very ", target: "few", enAfter: " experiences match watching the North Star from a silent mountain ridge.",
+    phonetic: "VE-ri <strong>fyuu</strong> ik-SPİİ-ri-ın-sız meç VO-çing dı north STAR from e SAY-lınt MAUN-tın ric",
+    tr: "Çok az deneyim, sessiz bir dağ sırtından Kutup Yıldızı'nı izlemenin yerini tutabilir.",
+    ua: "Ду́же ма́ло вра́жень мо́жуть зрівня́тися зі спогляда́нням Поля́рної зі́рки з ти́хого гірсько́го хребта́.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Sayılabilen çoğul 'experiences' isminin önüne gelerek azlık ('çok az') bildiren belirteçtir.",
+    expEN: "'few' precedes the plural countable noun 'experiences', functioning as a quantifier Determiner.",
+    expUA: "'few' стоїть перед злічуваним іменником у множині 'experiences' (мало), тому це детермінатив."
+  },
+  {
+    level: "B2", type: "Conjunction",
+    enBefore: "We sat on the stone harbor wall ", target: "until", enAfter: " the last ferry lights faded away.",
+    phonetic: "vii set on dı stoun HAR-bır vol <strong>an-TİL</strong> dı lest FE-ri layts FEY-dıd ı-VEY",
+    tr: "Son feribotun ışıkları gözden kaybolana kadar taş liman duvarında oturduk.",
+    ua: "Ми сиді́ли на кам'яні́й стіні́ га́вані, по́ки вогні́ оста́ннього поро́ма не зникли вдалині́.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir zaman cümlesi ('the last ferry lights faded away') alarak bitiş zamanı kuran bağlaçtır.",
+    expEN: "'until' introduces a finite time clause, functioning as a subordinating Conjunction.",
+    expUA: "'until' приєднує підрядне речення часу (поки не), тому це сполучник."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "Hikers rested ", target: "beneath", enAfter: " tall pine trees after climbing the rocky slope.",
+    phonetic: "HAY-kırz RES-tıd <strong>bi-NİİTH</strong> tol payn triiz EF-tır KLAY-ming dı RO-ki sloup",
+    tr: "Yürüyüşçüler kayalık yamaca tırmandıktan sonra uzun çam ağaçlarının altında dinlendiler.",
+    ua: "Тури́сти відпочива́ли під висо́кими со́снами пі́сля підйо́му кам'яни́стим схи́лом.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'tall pine trees' isim öbeğinin önüne gelerek alt/gölge konumu ('altında') kuran edattır.",
+    expEN: "'beneath' precedes 'tall pine trees' to indicate position directly under, functioning as a Preposition.",
+    expUA: "'beneath' стоїть перед групою 'tall pine trees' (під), тому це прийменник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "Trained responders act ", target: "calmly", enAfter: " when treating severe bleeding in the field.",
+    phonetic: "treynd ri-SPON-dırz ekt <strong>KAM-li</strong> ven TRİİ-ting sı-VİİR BLİİ-ding in dı fiild",
+    tr: "Eğitimli müdahale ekipleri sahada şiddetli kanamaya müdahale ederken soğukkanlılıkla (sakince) hareket eder.",
+    ua: "Підгото́влені рятува́льники ді́ють спокі́йно, надаю́чи допомо́гу при си́льній кровоте́чі в польови́х умо́вах.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'act' fiilinin soğukkanlılıkla yapıldığını ('sakince / telaşsızca') niteleyen durum zarfıdır.",
+    expEN: "'calmly' modifies 'act' to describe composed behavior under stress, functioning as a manner Adverb.",
+    expUA: "'calmly' уточнює дієслово 'act' (спокійно, врівноважено), тому це прислівник способу дії."
+  },
+  {
+    level: "B2", type: "Noun",
+    enBefore: "Years of martial arts practice teach ", target: "composure", enAfter: " under sudden pressure.",
+    phonetic: "yiirz ov MAR-şıl arts PREK-tis tiiç <strong>kım-POU-jır</strong> AN-dır SA-dın PRE-şır",
+    tr: "Yıllarca süren dövüş sanatları pratiği, ani baskı altında soğukkanlılığı (sükûneti) öğretir.",
+    ua: "Ро́ки пра́ктики бойови́х мисте́цтв вчать самовлада́нню (холоднокро́вності) під рапто́вим ти́ском.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'teach' fiilinin nesnesi görevinde kullanılan ve 'soğukkanlılık / sükûnet' anlamına gelen isimdir.",
+    expEN: "'composure' is an uncountable Noun serving as the object of 'teach', meaning calm self-control.",
+    expUA: "'composure' — незлічуваний іменник у ролі прямого додатка до 'teach' (самовладання, спокій)."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "As we grow older, we ", target: "cherish", enAfter: " quiet mornings with family even more.",
+    phonetic: "ez vii grou OUL-dır, vii <strong>ÇE-riş</strong> KVAY-ıt MOR-ningz vit FE-mı-li İİ-vın mor",
+    tr: "Yaş aldıkça ailemizle geçirdiğimiz sessiz sabahların kıymetini daha da çok biliriz.",
+    ua: "З ві́ком ми ще бі́льше ціну́ємо (плека́ємо) ти́хі ра́нки в родинному ко́лі.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Bir şeye derin sevgiyle değer vermeyi ('kıymetini bilmek / el üstünde tutmak') bildiren geçişli ana fiildir.",
+    expEN: "'cherish' is the main transitive Verb meaning hold dear and appreciate deeply.",
+    expUA: "'cherish' — головне перехідне дієслово зі значенням «дорожити, плекати»."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Listening to old songs often makes people feel ", target: "nostalgic", enAfter: " about past loves.",
+    phonetic: "Lİ-sı-ning tu ould songz O-fın meyks Pİİ-pıl fiil <strong>no-STEL-cik</strong> ı-BAUT pest lavz",
+    tr: "Eski şarkıları dinlemek insanlara çoğu zaman geçmiş aşklara dair nostaljik (özlem dolu) hissettirir.",
+    ua: "Прослухо́вування стари́х пісе́нь ча́сто виклика́є в люде́й ностальгі́чні почуття́ за мину́лим коха́нням.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feel' sonrasında geçmişe özlem duygusunu ('nostaljik') niteleyen sıfattır.",
+    expEN: "'nostalgic' is a predicative Adjective following 'feel', meaning feeling sentimental longing for the past.",
+    expUA: "'nostalgic' — предикативний прикметник після 'feel' (ностальгічний)."
+  },
+  {
+    level: "B2", type: "Conjunction",
+    enBefore: "New friendships form easily ", target: "whenever", enAfter: " travelers share a long train journey.",
+    phonetic: "nyuu FREND-şips form İİ-zı-li <strong>ven-E-vır</strong> TRE-vı-lırz şer e long treyn CÖR-ni",
+    tr: "Gezginler uzun bir tren yolculuğunu ne zaman paylaşsa yeni dostluklar kolayca kurulur.",
+    ua: "Нова́ дру́жба легко зав'я́зується щора́зу, коли́ мандрі́вники поділя́ють до́вгу по́дорож по́їздом.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir zaman cümlesi ('travelers share...') alarak 'her ne zaman ... -sa' anlamı kuran bağlaçtır.",
+    expEN: "'whenever' introduces a finite clause meaning 'every time that', functioning as a Conjunction.",
+    expUA: "'whenever' приєднує підрядне речення повторюваного часу (щоразу коли), тому це сполучник."
+  },
+  {
+    level: "B2", type: "Interjection",
+    enBefore: "", target: "Here's hoping", enAfter: " the clear autumn weather holds up for our weekend rock climb!",
+    phonetic: "<strong>hiirz HOU-ping</strong> dı kliir O-tım VE-dır houldz ap for aur VİİK-end rok klaym",
+    tr: "Umarız ki (Dileğimiz o ki) açık sonbahar havası hafta sonu kaya tırmanışımız için güzel devam eder!",
+    ua: "Сподіва́ймося (Бу́демо сподіва́тися), що я́сна осі́ння пого́да втрима́ється для на́шого скелела́зіння на вихідни́х!",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada geleceğe dair sıcak bir umut ve dilek paylaşırken kullanılan doğal ünlem öbeğidir.",
+    expEN: "'Here's hoping' functions as a standalone conversational Interjection expressing an optimistic wish.",
+    expUA: "'Here's hoping' тут вжито як розмовний вигук світлої надії «Сподіваймося!»."
+  },
+
+  // --- C1 (10 SORU) ---
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Shared hardships and outdoor adventures ", target: "forge", enAfter: " unbreakable lifelong friendships.",
+    phonetic: "şerd HARD-şips end AUT-dor ed-VEN-çırz <strong>forc</strong> an-BREY-kı-bıl LAYF-long FREND-şips",
+    tr: "Paylaşılan zorluklar ve açık hava maceraları, ömür boyu kopmayan sağlam dostluklar inşa eder (döverek şekillendirir).",
+    ua: "Спі́льні тру́днощі та приго́ди на приро́ді гарту́ють (ство́рюють) нерозри́вну дру́жбу на все життя́.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Güçlü ve kalıcı bir bağ oluşturmayı ('inşa etmek / şekillendirmek') bildiren geçişli ana fiildir.",
+    expEN: "'forge' is the main transitive Verb meaning create something strong, enduring, or successful.",
+    expUA: "'forge' — головне перехідне дієслово зі значенням «гартувати, кувати, створювати міцне»."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Mature reflection helps us ", target: "reconcile", enAfter: " past mistakes with present peace of mind.",
+    phonetic: "mı-ÇUR ri-FLEK-şın helps as <strong>RE-kın-sayl</strong> pest mi-STEYKS vit PRE-zınt piis ov maynd",
+    tr: "Olgun bir iç muhasebe, geçmiş hataları bugünkü iç huzurumuzla uzlaştırmamıza (barıştırmamıza) yardımcı olur.",
+    ua: "Зрі́лі ро́здуми допомага́ють нам примири́ти мину́лі помилки́ із тепе́рішнім душе́вним спо́коєм.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'helps us' yapısından sonra uyum ve barış sağlamayı ('uzlaştırmak / barıştırmak') bildiren geçişli fiildir.",
+    expEN: "'reconcile' is a transitive Verb following 'helps us', meaning restore friendly harmony or make compatible.",
+    expUA: "'reconcile' — перехідне дієслово після 'helps us' зі значенням «примирити, узгодити»."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "An ", target: "invigorating", enAfter: " morning swim in cool sea water washes away months of fatigue.",
+    phonetic: "en <strong>in-Vİ-gı-rey-ting</strong> MOR-ning svim in kuul sii VO-tır VO-şız ı-VEY manths ov fı-TİİG",
+    tr: "Serin deniz suyunda yapılan canlandırıcı (zindelik veren) bir sabah yüzüşü, ayların yorgunluğunu silip atar.",
+    ua: "Підбадьо́рливе ра́нкове пла́вання в прохоло́дній морські́й воді́ змива́є мі́сяці вто́ми.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'morning swim' isim öbeğinin önüne gelerek enerji ve canlılık veren etkiyi ('canlandırıcı / dinçleştirici') niteleyen sıfattır.",
+    expEN: "'invigorating' modifies 'morning swim', meaning making one feel strong, healthy, and full of energy.",
+    expUA: "'invigorating' описує групу 'morning swim' (підбадьорливий, життєдайний), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "", target: "Seldom", enAfter: " does a quiet night under open stars fail to calm a restless mind.",
+    phonetic: "<strong>SEL-dım</strong> daz e KVAY-ıt nayt AN-dır OU-pın starz feyl tu kam e REST-lıs maynd",
+    tr: "Açık yıldızların altında geçirilen sessiz bir gece, huzursuz bir zihni sakinleştirmekte nadiren başarısız olur. (Devrik Vurgu)",
+    ua: "Рі́дко ти́ха ніч під відкри́тим зо́ряним не́бом не заспоко́ює неспокі́йний ро́зум.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Cümlenin başına gelerek yardımcı fiili ('does') öznenin önüne çeken devrik sıklık zarfıdır.",
+    expEN: "'Seldom' is a fronted negative-meaning frequency Adverb triggering subject-auxiliary inversion.",
+    expUA: "'Seldom' — винесений на початок прислівник частотності (рідко), що спричиняє інверсію."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "A whole world of quiet discovery waits ", target: "beyond", enAfter: " your familiar daily routine.",
+    phonetic: "e houl vörld ov KVAY-ıt di-SKA-vı-ri veyts <strong>bi-YOND</strong> yor fı-MİL-yır DEY-li ruu-TİİN",
+    tr: "Tanıdık günlük rutininizin ötesinde sessiz keşiflerle dolu koca bir dünya bekliyor.",
+    ua: "Ці́лий світ ти́хих відкритті́в чека́є поза́ ме́жами ва́шої зви́чної щоде́нної рути́ни.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'your familiar daily routine' öbeğinin önüne gelerek sınır aşımı ('ötesinde') kuran edattır.",
+    expEN: "'beyond' precedes 'your familiar daily routine' to mean outside the limits of, functioning as a Preposition.",
+    expUA: "'beyond' стоїть перед групою 'your familiar daily routine' (поза межами), тому це прийменник."
+  },
+  {
+    level: "C1", type: "Pronoun",
+    enBefore: "", target: "Whoever", enAfter: " steps off a bungee platform discovers a sudden rush of pure freedom.",
+    phonetic: "<strong>huu-E-vır</strong> steps of e BAN-cii PLET-form di-SKA-vırz e SA-dın raş ov pyur FRİİ-dım",
+    tr: "Bungee jumping platformundan adımını atan herkes saf özgürlüğün ani coşkusunu keşfeder.",
+    ua: "Хто б не ступи́в із платфо́рми для банджі-джа́мпінгу, відкрива́є рапто́вий припли́в чи́стої свобо́ди.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Ana cümlenin özne yan cümleciğini başlatan ('her kim') bileşik ilgi zamiridir.",
+    expEN: "'Whoever' acts as the subject of the nominal relative clause, functioning as a compound relative Pronoun.",
+    expUA: "'Whoever' виступає підметом підрядної частини (хто б не), тому це складний відносний займенник."
+  },
+  {
+    level: "C1", type: "Determiner",
+    enBefore: "", target: "Neither", enAfter: " winter cold nor steep rocky trails can stop dedicated outdoor enthusiasts.",
+    phonetic: "<strong>Nİİ-dır</strong> VİN-tır kould nor stiip RO-ki treylz ken stop DE-dı-key-tıd AUT-dor in-THUU-zi-ests",
+    tr: "Ne kış soğuğu ne de dik kayalık patikalar kendini adamış doğa tutkunlarını durdurabilir.",
+    ua: "Ні зимо́вий хо́лод, ні круті́ кам'яни́сті сте́жки не мо́жуть зупини́ти відданих люби́телів приро́ди.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). 'Neither ... nor' (ne ... ne de) ikili olumsuz bağlacının ilk parçası olarak iki özne öbeğini bağlar (6-Conjunction).",
+    expEN: "'Neither' pairs with 'nor' to link two negated subjects, functioning as a correlative Conjunction.",
+    expUA: "'Neither' у парі з 'nor' поєднує два заперечувані підмети (ні ... ні), тому це парний сполучник."
+  },
+  {
+    level: "C1", type: "Conjunction",
+    enBefore: "", target: "Once", enAfter: " you learn how to control bleeding in an emergency, you never forget that skill.",
+    phonetic: "<strong>vans</strong> yuu lörn hau tu kın-TROUL BLİİ-ding in en i-MÖR-cın-si, yuu NE-vır fır-GET det skil",
+    tr: "Acil bir durumda kanamayı nasıl kontrol altına alacağınızı bir kez öğrendiğinizde, o beceriyi asla unutmazsınız.",
+    ua: "Що́йно (Коли́) ви навчите́ся зупиня́ти кровоте́чу в екстре́ній ситуа́ції, ви ніко́ли не забу́дете цю на́вичку.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir zaman/koşul cümlesi ('you learn...') alarak 'bir kez ... olduğunda' ilişkisi kuran bağlaçtır.",
+    expEN: "'Once' introduces a finite clause meaning 'as soon as', functioning as a subordinating Conjunction.",
+    expUA: "'Once' приєднує підрядне речення часу й умови (щойно, як тільки), тому це сполучник."
+  },
+  {
+    level: "C1", type: "Noun",
+    enBefore: "Twenty years in the gym and on the ice build deep ", target: "camaraderie", enAfter: ".",
+    phonetic: "TVEN-ti yiirz in dı cim end on dı ays bild diip <strong>ka-mı-RA-dı-ri</strong>",
+    tr: "Spor salonunda ve buz üzerinde geçen yirmi yıl derin bir yoldaşlık (takım ruhu ve dostluk) inşa eder.",
+    ua: "Два́дцять ро́ків у спортза́лі та на льоду́ формую́ть глибо́ке товари́ство (кома́ндне бра́тство).",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'deep' sıfatından sonra 'build' fiilinin nesnesi olan ve 'yoldaşlık / takım kardeşliği' anlamına gelen isimdir.",
+    expEN: "'camaraderie' is an uncountable Noun modified by 'deep', meaning mutual trust and friendship among teammates.",
+    expUA: "'camaraderie' — незлічуваний іменник після 'deep' у значенні «товариськість, братерство»."
+  },
+  {
+    level: "C1", type: "Interjection",
+    enBefore: "", target: "Live and learn", enAfter: "—every past mistake simply guides us toward wiser choices tomorrow.",
+    phonetic: "<strong>liv end lörn</strong> — EV-ri pest mi-STEYK SİM-pli gaydz as tord VAY-zır ÇOY-sız tı-MO-rou",
+    tr: "Yaşa ve öğren (İnsan yaşadıkça öğreniyor)—geçmişteki her hata yarın daha bilgece seçimler yapmamıza rehberlik eder.",
+    ua: "Вік живи́ — вік учи́сь: ко́жна мину́ла поми́лка про́сто веде́ нас до мудрі́шого ви́бору за́втра.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda geçmiş deneyimlerden ders çıkarmayı ifade eden bilgece ve sıcak deyimsel ünlem öbeğidir.",
+    expEN: "'Live and learn' functions as a standalone conversational Interjection/proverb acknowledging wisdom gained from experience.",
+    expUA: "'Live and learn' тут вжито як усталений розмовний вигук-прислів'я життєвої мудрості «Вік живи — вік учись!»."
+  },
+// ==================== EK PAKET 101: +50 SORU (AÇIK HAVA, SEYAHAT DİYALOGLARI, DOSTLUK & POZİTİF ANILAR — 4.836 SORU) ====================
+  // --- A1 (10 SORU) ---
+  {
+    level: "A1", type: "Preposition",
+    enBefore: "Excuse me, is there a public restroom ", target: "near", enAfter: " the train platform?",
+    phonetic: "ik-SKYUUZ mii, iz der e PAB-lik REST-ruum <strong>niir</strong> dı treyn PLET-form",
+    tr: "Affedersiniz, tren peronunun yakınında umumi bir tuvalet var mı?",
+    ua: "Перепро́шую, чи є побли́зу залізни́чної платфо́рми грома́дський туале́т?",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the train platform' isim öbeğinin önüne gelerek yakınlık konumu ('yakınında') kuran yer edatıdır.",
+    expEN: "'near' precedes 'the train platform' to indicate close proximity, functioning as a Preposition.",
+    expUA: "'near' стоїть перед групою 'the train platform' (поблизу, біля), тому це прийменник."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "The border officer stamped my ", target: "passport", enAfter: " and wished me a pleasant stay.",
+    phonetic: "dı BOR-dır O-fı-sır stempt may <strong>PES-port</strong> end vişt mii e PLE-zınt stey",
+    tr: "Sınır görevlisi pasaportumu damgaladı ve bana hoş bir konaklama diledi.",
+    ua: "Прикордо́нник поста́вив штамп у мій па́спорт і побажа́в приє́много перебува́ння.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'my' iyelik belirtecinden sonra 'stamped' fiilinin nesnesi olan temel seyahat ismidir.",
+    expEN: "'passport' is a countable Noun preceded by 'my', acting as the direct object of 'stamped'.",
+    expUA: "'passport' — злічуваний іменник після 'my' у ролі прямого додатка (паспорт)."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "Let's ", target: "take", enAfter: " a yellow taxi from the airport to our seaside hotel.",
+    phonetic: "lets <strong>teyk</strong> e YE-lou TEK-si from dı ER-port tu aur Sİİ-sayd hou-TEL",
+    tr: "Havaalanından sahil kenarındaki otelimize sarı bir taksiye binelim.",
+    ua: "Дава́й ві́зьмемо жо́вте таксі́ з аеропо́рту до на́шого готе́лю бі́ля мо́ря.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'Let's' öneri yapısından sonra ulaşım aracına binmeyi ('taksiye binmek / tutmak') bildiren yalın ana fiildir.",
+    expEN: "'take' is the main transitive Verb following 'Let's', meaning use a form of transport.",
+    expUA: "'take' — головне перехідне дієслово після 'Let's' у значенні «скористатися транспортом»."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "The evening breeze by the sea feels ", target: "cool", enAfter: " and refreshing.",
+    phonetic: "dı İİV-ning briiz bay dı sii fiilz <strong>kuul</strong> end ri-FRE-şing",
+    tr: "Deniz kenarındaki akşam esintisi serin ve ferahlatıcı hissettiriyor.",
+    ua: "Вечі́рній бриз бі́ля мо́ря відчува́ється прохоло́дним і освіжа́ючим.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feels' sonrasında havanın sıcaklığını ('serin') niteleyen sıfattır.",
+    expEN: "'cool' is a predicative Adjective following 'feels', meaning pleasantly cold.",
+    expUA: "'cool' — предикативний прикметник після 'feels' (прохолодний)."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "We walked ", target: "slowly", enAfter: " through the autumn forest enjoying the golden trees.",
+    phonetic: "vii vokt <strong>SLOU-li</strong> thruu dı O-tım FO-rıst in-COY-ing dı GOUL-dın triiz",
+    tr: "Altın sarısı ağaçların tadını çıkararak sonbahar ormanında yavaşça yürüdük.",
+    ua: "Ми пові́льно йшли осі́ннім лі́сом, насоло́джуючись золоти́стими дере́вами.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'walked' fiilinin yürüyüş hızını ('yavaşça') niteleyen durum zarfıdır.",
+    expEN: "'slowly' modifies 'walked' to describe pace, functioning as a manner Adverb.",
+    expUA: "'slowly' уточнює дієслово 'walked' (повільно), тому це прислівник способу дії."
+  },
+  {
+    level: "A1", type: "Pronoun",
+    enBefore: "My friends love winter sports, and ", target: "we", enAfter: " often watch ice hockey together.",
+    phonetic: "may frendz lav VİN-tır sports, end <strong>vii</strong> O-fın voç ays HO-ki tı-GE-dır",
+    tr: "Arkadaşlarım kış sporlarını çok sever ve biz sık sık birlikte buz hokeyi izleriz.",
+    ua: "Мої́ дру́зі лю́блять зимо́ві ви́ди спо́рту, і ми ча́сто ди́вимося хоке́й із ша́йбою ра́зом.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). İkinci cümlenin öznesi konumunda yer alan birinci çoğul kişi zamiridir.",
+    expEN: "'we' acts as the plural subject of the second clause, functioning as a personal Pronoun.",
+    expUA: "'we' виступає підметом другого речення (ми), тому це особовий займенник."
+  },
+  {
+    level: "A1", type: "Determiner",
+    enBefore: "Look at ", target: "that", enAfter: " bright star shining right above the northern hills.",
+    phonetic: "luk et <strong>det</strong> brayt star ŞAY-ning rayt ı-BAV dı NOR-dırn hilz",
+    tr: "Kuzey tepelerinin hemen üzerinde parlayan şu parlak yıldıza bak.",
+    ua: "Подиви́ся на ту яскра́ву зі́рку, що сві́тить пря́мо над півні́чними па́горбами.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Tekil 'bright star' isim öbeğinin önüne gelerek uzaklık işaret eden belirteçtir.",
+    expEN: "'that' precedes the singular noun phrase 'bright star', functioning as a demonstrative Determiner.",
+    expUA: "'that' стоїть перед групою в однині 'bright star' (ту), тому це вказівний детермінатив."
+  },
+  {
+    level: "A1", type: "Conjunction",
+    enBefore: "Bring a towel ", target: "and", enAfter: " swim with us in the clear morning sea.",
+    phonetic: "bring e TAU-ıl <strong>end</strong> svim vit as in dı kliir MOR-ning sii",
+    tr: "Bir havlu getir ve berrak sabah denizinde bizimle yüz.",
+    ua: "Візьми́ рушни́к і попла́вай із на́ми в прозо́рому ра́нковому мо́рі.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). İki emir cümlesini sırayla birbirine bağlayan eşgüdüm bağlacıdır.",
+    expEN: "'and' connects two imperative clauses in sequence, functioning as a coordinating Conjunction.",
+    expUA: "'and' поєднує два спонукальні речення (і / й), тому це сполучник."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "Our ", target: "bus", enAfter: " stops right in front of the central park entrance.",
+    phonetic: "aur <strong>bas</strong> stops rayt in frant ov dı SEN-trıl park EN-trıns",
+    tr: "Otobüsümüz merkez park girişinin tam önünde durur.",
+    ua: "Наш авто́бус зупиня́ється пря́мо пе́ред вхо́дом до центра́льного па́рку.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'Our' iyelik belirtecinden sonra özne görevinde kullanılan toplu taşıma ismidir.",
+    expEN: "'bus' is a countable Noun preceded by 'Our', acting as the subject of 'stops'.",
+    expUA: "'bus' — злічуваний іменник після 'Our' у ролі підмета (автобус)."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Good morning", enAfter: "! The spring sun is shining and the birds are singing in the park.",
+    phonetic: "<strong>gud MOR-ning</strong>! dı spring san iz ŞAY-ning end dı bördz ar SİN-ging in dı park",
+    tr: "Günaydın! Bahar güneşi parlıyor ve parkta kuşlar ötüyor.",
+    ua: "До́брого ра́нку! Весня́не со́нце сві́тить, а в па́рку співа́ють птахи́.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda sabahları içten ve pozitif bir selamlaşma başlatan en temel ünlem öbeğidir.",
+    expEN: "'Good morning' functions as a standalone conversational Interjection offering a warm morning greeting.",
+    expUA: "'Good morning' тут вжито як розмовний вигук привітного ранкового вітання «Доброго ранку!»."
+  },
+
+  // --- A2 (10 SORU) ---
+  {
+    level: "A2", type: "Preposition",
+    enBefore: "Walk straight ", target: "past", enAfter: " the fountain and turn left at the bus stop.",
+    phonetic: "vok streyt <strong>pest</strong> dı FAUN-tın end törn left et dı bas stop",
+    tr: "Çeşmenin önünden dosdoğru geçin ve otobüs durağından sola dönün.",
+    ua: "Іді́ть пря́мо повз фонта́н і поверні́ть ліво́руч бі́ля авто́бусної зупи́нки.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the fountain' isim öbeğinin önüne gelerek yanından geçip ilerleme ('önünden / yanından') ilişkisi kuran yön edatıdır.",
+    expEN: "'past' precedes 'the fountain' to indicate movement beyond a landmark, functioning as a Preposition.",
+    expUA: "'past' стоїть перед групою 'the fountain' (повз), тому це прийменник."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Let's ", target: "board", enAfter: " the coastal train early so we can sit by the window.",
+    phonetic: "lets <strong>bord</strong> dı KOUS-tıl treyn ÖR-li sou vii ken sit bay dı VİN-dou",
+    tr: "Pencere kenarına oturabilmemiz için sahil trenine erken binelim.",
+    ua: "Дава́й ся́демо в прибере́жний по́їзд ра́но, щоб сі́сти бі́ля вікна́.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'Let's' yapısından sonra trene, otobüse veya uçağa binmeyi ('binmek') bildiren geçişli ana fiildir.",
+    expEN: "'board' is the main transitive Verb following 'Let's', meaning get onto a train, bus, or plane.",
+    expUA: "'board' — головне перехідне дієслово після 'Let's' зі значенням «сісти на поїзд / піднятися на борт»."
+  },
+  {
+    level: "A2", type: "Noun",
+    enBefore: "Family ", target: "camping", enAfter: " trips create memories that children remember for life.",
+    phonetic: "FE-mı-li <strong>KEM-ping</strong> trips kri-EYT ME-mı-riiz det ÇİL-drın ri-MEM-bır for layf",
+    tr: "Aile kamp gezileri çocukların ömür boyu hatırlayacağı anılar yaratır.",
+    ua: "Сіме́йні пої́здки з наме́тами ство́рюють спо́гади, які́ ді́ти пам'ята́ють усе́ життя́.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'camping trips' tamlamasında gezinin türünü belirten isim niteleyicisidir.",
+    expEN: "'camping' acts as a Noun adjunct modifying 'trips' to specify an outdoor tent trip.",
+    expUA: "'camping' виступає іменниковим означенням у сполученні 'camping trips' (походи з наметами)."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "Students feel ", target: "excited", enAfter: " when the final school bell rings before summer break.",
+    phonetic: "STUU-dınts fiil <strong>ik-SAY-tıd</strong> ven dı FAY-nıl skuul bel ringz bi-FOR SA-mır breyk",
+    tr: "Yaz tatilinden önce son okul zili çaldığında öğrenciler heyecanlı hissederler.",
+    ua: "У́чні почува́ються схвильо́ваними (ра́дісними), коли́ пе́ред лі́тніми кані́кулами луна́є оста́нній шкільни́й дзво́ник.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feel' sonrasında öğrencilerin sevincini ('heyecanlı / coşkulu') niteleyen sıfattır.",
+    expEN: "'excited' is a predicative Adjective following 'feel', meaning very enthusiastic and eager.",
+    expUA: "'excited' — предикативний прикметник після 'feel' (схвильований, радісний)."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "We often sit ", target: "outdoors", enAfter: " under the stars talking until midnight.",
+    phonetic: "vii O-fın sit <strong>aut-DORZ</strong> AN-dır dı starz TO-king an-TİL MİD-nayt",
+    tr: "Yıldızların altında gece yarısına kadar sohbet ederek sık sık dışarıda (açık havada) otururuz.",
+    ua: "Ми ча́сто сидимо́ надво́рі під зі́рками, розмовля́ючи до опі́вночі.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasında isim almadan oturma yerini ('dışarıda / açık havada') bildiren yer zarfıdır.",
+    expEN: "'outdoors' modifies 'sit' without a noun object to indicate outside a building, functioning as a place Adverb.",
+    expUA: "'outdoors' уточнює дієслово 'sit' без додатка (надворі), тому це прислівник місця."
+  },
+  {
+    level: "A2", type: "Conjunction",
+    enBefore: "Take a photo of the station map ", target: "so", enAfter: " you won't get lost downtown.",
+    phonetic: "teyk e FOU-tou ov dı STEY-şın mep <strong>sou</strong> yuu vount get lost daun-TAUN",
+    tr: "Şehir merkezinde kaybolmayasın diye istasyon haritasının fotoğrafını çek.",
+    ua: "Сфотографу́й ка́рту ста́нції, щоб не заблука́ти в це́нтрі мі́ста.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). 'so (that)' (-sın diye) amaç bağlacının günlük konuşmadaki kısa biçimi olup amaç yan cümlesini bağlar.",
+    expEN: "'so' introduces a finite purpose clause ('so that'), functioning as a subordinating Conjunction.",
+    expUA: "'so' приєднує підрядне речення мети (щоб), тому це сполучник."
+  },
+  {
+    level: "A2", type: "Pronoun",
+    enBefore: "If you get lost on the metro, ask ", target: "someone", enAfter: " near the ticket gate.",
+    phonetic: "if yuu get lost on dı MET-rou, esk <strong>SAM-van</strong> niir dı Tİ-kıt geyt",
+    tr: "Metroda kaybolursanız bilet turnikesinin yakınındaki birine sorun.",
+    ua: "Якщо́ заблука́єте в метро́, запита́йте кого́сь бі́ля турніке́тів.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'ask' fiilinin nesnesi konumunda yer alan ('birine') belgisiz zamirdir.",
+    expEN: "'someone' serves as the direct object of 'ask', functioning as an indefinite Pronoun.",
+    expUA: "'someone' виступає прямим додатком до 'ask' (когось), тому це неозначений займенник."
+  },
+  {
+    level: "A2", type: "Determiner",
+    enBefore: "We spent ", target: "several", enAfter: " peaceful afternoons reading on the sunny beach.",
+    phonetic: "vii spent <strong>SEV-rıl</strong> PİİS-fıl ef-tır-NUUNZ Rİİ-ding on dı SA-ni biiç",
+    tr: "Güneşli sahilde kitap okuyarak birkaç huzurlu öğleden sonra geçirdik.",
+    ua: "Ми провели́ кі́лька спокі́йних пополу́днів, чита́ючи на со́нячному пля́жі.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Çoğul 'peaceful afternoons' öbeğinin önüne gelerek belirsiz sayı ('birkaç') bildiren belirteçtir.",
+    expEN: "'several' precedes the plural noun phrase 'peaceful afternoons', functioning as a quantifier Determiner.",
+    expUA: "'several' стоїть перед групою у множині 'peaceful afternoons' (кілька), тому це детермінатив."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Old friends ", target: "gather", enAfter: " at the seaside café every Friday evening.",
+    phonetic: "ould frendz <strong>GE-dır</strong> et dı Sİİ-sayd ke-FEY EV-ri FRAY-dey İİV-ning",
+    tr: "Eski dostlar her Cuma akşamı deniz kenarındaki kafede bir araya gelirler (toplanırlar).",
+    ua: "Старі́ дру́зі збира́ються в прибере́жному кафе́ щоп'я́тниці вве́чері.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). İnsanların bir araya gelmesini ('toplanmak / buluşmak') bildiren geniş zaman geçişsiz fiilidir.",
+    expEN: "'gather' is the main intransitive Verb meaning come together as a group.",
+    expUA: "'gather' — головне неперехідне дієслово зі значенням «збиратися разом»."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "All aboard", enAfter: "! The morning ferry to the sunny island is about to leave.",
+    phonetic: "<strong>ol ı-BORD</strong>! dı MOR-ning FE-ri tu dı SA-ni AY-lınd iz ı-BAUT tu liiv",
+    tr: "Herkes gemiye (Yolcu kalmasın)! Güneşli adaya giden sabah feribotu kalkmak üzere.",
+    ua: "Усі́ на борт (Поса́дку завершено)! Ра́нковий поро́м на со́нячний о́стрів ось-о́сь вируши́ть.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Gemi, feribot ve tren yolculuklarında hareket öncesi yolcuları davet eden geleneksel seslenme ünlem öbeğidir.",
+    expEN: "'All aboard' functions as a standalone travel Interjection calling passengers onto a boat or train.",
+    expUA: "'All aboard' тут вжито як усталений транспортний вигук запрошення на посадку «Усі на борт!»."
+  },
+
+  // --- B1 (10 SORU) ---
+  {
+    level: "B1", type: "Noun",
+    enBefore: "Guided ", target: "paragliding", enAfter: " flights offer a bird's-eye view of the turquoise coast.",
+    phonetic: "GAY-dıd <strong>PE-rı-glay-ding</strong> flayts O-fır e BÖRDZ-ay vyuu ov dı TÖR-koyz koust",
+    tr: "Eğitmen eşliğindeki yamaç paraşütü uçuşları turkuaz kıyının kuş bakışı manzarasını sunar.",
+    ua: "Польо́ти на парапла́ні з інструктором відкрива́ють краєви́д на бірюзо́ве узбере́жжя з висоти́ пташи́ного польо́ту.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'paragliding flights' bileşik isim öbeğinde uçuşun türünü tanımlayan doğa sporu ismidir.",
+    expEN: "'paragliding' acts as a Noun adjunct modifying 'flights' to specify the aerial sport.",
+    expUA: "'paragliding' виступає іменниковим означенням у сполученні 'paragliding flights' (польоти на параплані)."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Steady rock climbing ", target: "strengthens", enAfter: " your grip, balance, and quiet confidence.",
+    phonetic: "STE-di rok KLAY-ming <strong>STRENG-thınz</strong> yor grip, BE-lıns, end KVAY-ıt KON-fı-dıns",
+    tr: "Düzenli kaya tırmanışı tutuşunuzu, dengenizi ve sakin özgüveninizi güçlendirir.",
+    ua: "Регуля́рне скелела́зіння змі́цнює ваш хват, рівнова́гу та спокі́йну впе́вненість.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Tekil özne ('Steady rock climbing') ile uyumlu '-s' eki almış ('güçlendirmek') geçişli ana fiildir.",
+    expEN: "'strengthens' is the main transitive Verb agreeing with the singular gerund subject.",
+    expUA: "'strengthens' — головне перехідне дієслово у 3-й особі однини (зміцнює)."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Skating smoothly across fresh ice looks ", target: "effortless", enAfter: " when you watch skilled athletes.",
+    phonetic: "SKEY-ting SMUUZ-li ı-KROS freş ays luks <strong>E-fırt-lıs</strong> ven yuu voç skild ETH-liits",
+    tr: "Yetenekli sporcuları izlediğinizde taze buz üzerinde pürüzsüzce kaymak zahmetsiz (kolayca) görünür.",
+    ua: "Коли́ ди́вишся на впра́вних спортсме́нів, пла́вне ката́ння на сві́жому льоду́ здає́ться легким (без зуси́ль).",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'looks' sonrasında hareketin akıcılığını ('zahmetsiz / çabasız') niteleyen sıfattır.",
+    expEN: "'effortless' is a predicative Adjective following 'looks', meaning requiring no apparent exertion.",
+    expUA: "'effortless' — предикативний прикметник після 'looks' (легкий, без видимих зусиль)."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "A gentle autumn wind blew ", target: "softly", enAfter: " through the yellow birch trees.",
+    phonetic: "e CENT-l O-tım vind bluu <strong>SOFT-li</strong> thruu dı YE-lou börç triiz",
+    tr: "Hafif bir sonbahar rüzgârı sarı huş ağaçlarının arasından yumuşakça esti.",
+    ua: "Ла́гідний осі́нній ві́тер м'я́ко (ти́хо) ві́яв крізь жо́вті бере́зи.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'blew' fiilinin esiş biçimini ('yumuşakça / hafifçe') niteleyen durum zarfıdır.",
+    expEN: "'softly' modifies 'blew' to describe gentle movement, functioning as a manner Adverb.",
+    expUA: "'softly' уточнює дієслово 'blew' (м'яко, тихо), тому це прислівник способу дії."
+  },
+  {
+    level: "B1", type: "Preposition",
+    enBefore: "We pitched our scout tents ", target: "beside", enAfter: " a clear stream surrounded by tall pines.",
+    phonetic: "vii piçt aur skaut tents <strong>bi-SAYD</strong> e kliir striim sı-RAUN-dıd bay tol paynz",
+    tr: "İzci çadırlarımızı uzun çamlarla çevrili berrak bir derenin yanına kurduk.",
+    ua: "Ми поста́вили на́ші ска́утські наме́ти по́руч із прозо́рим струмко́м в ото́ченні висо́ких со́сен.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'a clear stream...' isim öbeğinin önüne gelerek yan yana konum ('yanına / kıyısına') kuran edattır.",
+    expEN: "'beside' precedes 'a clear stream...' to indicate location next to something, functioning as a Preposition.",
+    expUA: "'beside' стоїть перед групою 'a clear stream...' (поруч із), тому це прийменник."
+  },
+  {
+    level: "B1", type: "Conjunction",
+    enBefore: "Reflecting on past loves brings peace ", target: "once", enAfter: " you appreciate the lessons they taught.",
+    phonetic: "ri-FLEK-ting on pest lavz bringz piis <strong>vans</strong> yuu ı-PRİİ-şi-eyt dı LE-sınz dey tot",
+    tr: "Geçmiş aşklar üzerine düşünmek, öğrettikleri derslerin kıymetini bir kez anladığınızda huzur getirir.",
+    ua: "Ро́здуми про мину́ле коха́ння прино́сять спо́кій, що́йно ви оці́ните уро́ки, які́ воно́ дало́.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir zaman/koşul cümlesi ('you appreciate...') alarak 'bir kez ... olduğunda' ilişkisi kuran bağlaçtır.",
+    expEN: "'once' introduces a finite clause meaning 'as soon as or after', functioning as a subordinating Conjunction.",
+    expUA: "'once' приєднує підрядне речення часу й умови (щойно, як тільки), тому це сполучник."
+  },
+  {
+    level: "B1", type: "Pronoun",
+    enBefore: "Good teammates encourage ", target: "each other", enAfter: " through every tough training session.",
+    phonetic: "gud TİİM-meyts in-KÖ-ric <strong>iiç A-dır</strong> thruu EV-ri taf TREY-ning SE-şın",
+    tr: "İyi takım arkadaşları her zorlu antrenman boyunca birbirlerini cesaretlendirirler.",
+    ua: "До́брі товари́ші по кома́нді підбадьо́рюють оди́н о́дного про́тягом ко́жного важко́го тренува́ння.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'encourage' fiilinin nesnesi konumunda yer alan ('birbirlerini') karşılıklılık zamiridir.",
+    expEN: "'each other' serves as the direct object of 'encourage' to express mutual support, functioning as a reciprocal Pronoun.",
+    expUA: "'each other' виступає прямим додатком до 'encourage' (один одного), тому це взаємний займенник."
+  },
+  {
+    level: "B1", type: "Determiner",
+    enBefore: "Keep ", target: "both", enAfter: " feet firmly planted before leaning back on a climbing rope.",
+    phonetic: "kiip <strong>bouth</strong> fiit FÖRM-li PLEN-tıd bi-FOR Lİİ-ning bek on e KLAY-ming roup",
+    tr: "Tırmanış ipine yaslanmadan önce her iki ayağınızı da yere sağlam basın.",
+    ua: "Трима́йте оби́дві ноги́ мі́цно на опо́рі, перш ніж відхиля́тися на скелела́зній моту́зці.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Çoğul 'feet' isminin önüne gelerek ikili kapsama ('her iki') yapan belirteçtir.",
+    expEN: "'both' precedes the plural noun 'feet', functioning as a Determiner.",
+    expUA: "'both' стоїть перед іменником у множині 'feet' (обидві), тому це детермінатив."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Trained volunteers ", target: "assist", enAfter: " lost hikers safely down foggy mountain trails.",
+    phonetic: "treynd vo-lın-TİİRZ <strong>ı-SİST</strong> lost HAY-kırz SEYF-li daun FO-gi MAUN-tın treylz",
+    tr: "Eğitimli gönüllüler kaybolan yürüyüşçülerin sisli dağ patikalarından güvenle inmelerine yardım eder.",
+    ua: "Підгото́влені волонте́ри допомага́ють заблу́калим тури́стам безпе́чно спусти́тися тума́нними гірськи́ми сте́жками.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Yardım etmeyi ve destek sağlamayı ('yardım etmek / eşlik etmek') bildiren geniş zaman geçişli fiilidir.",
+    expEN: "'assist' is the main transitive Verb meaning help someone safely.",
+    expUA: "'assist' — головне перехідне дієслово зі значенням «допомагати, сприяти»."
+  },
+  {
+    level: "B1", type: "Interjection",
+    enBefore: "", target: "What a relief", enAfter: "! Everyone from the hiking group reached the valley hut before dark.",
+    phonetic: "<strong>vot e ri-LİİF</strong>! EV-ri-van from dı HAY-king gruup riiçt dı VE-li hat bi-FOR dark",
+    tr: "Ne büyük rahatlama (Oh be)! Yürüyüş grubundaki herkes karanlık çökmeden vadi kulübesine ulaştı.",
+    ua: "Яке́ поле́гшення! Усі́ з туристи́чної гру́пи діста́лися хати́ни в доли́ні до темряви́.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada endişeli bir bekleyiş mutlu sonla bittiğinde söylenen doğal rahatlama ünlem öbeğidir.",
+    expEN: "'What a relief' functions as a standalone conversational Interjection expressing deep comfort after worry.",
+    expUA: "'What a relief' тут вжито як розмовний вигук щирого полегшення «Яке полегшення!»."
+  },
+
+  // --- B2 (10 SORU) ---
+  {
+    level: "B2", type: "Noun",
+    enBefore: "Years of ", target: "mentorship", enAfter: " in martial arts teach humility alongside physical skill.",
+    phonetic: "yiirz ov <strong>MEN-tor-şip</strong> in MAR-şıl arts tiiç hyu-Mİ-lı-ti ı-LONG-sayd Fİ-zı-kıl skil",
+    tr: "Dövüş sanatlarında yıllar süren eğitmenlik (rehberlik), fiziksel becerinin yanı sıra alçakgönüllülüğü de öğretir.",
+    ua: "Ро́ки наста́вництва в бойови́х мисте́цтвах вчать скромності по́ряд із фізи́чною майсте́рністю.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'Years of' öbeğinden sonra özne görevinde kullanılan rehberlik/öğretmenlik ismidir.",
+    expEN: "'mentorship' is an uncountable Noun following 'Years of', meaning guidance provided by an experienced teacher.",
+    expUA: "'mentorship' — незлічуваний іменник після 'Years of' у ролі підмета (наставництво)."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Close protection work ", target: "demands", enAfter: " constant awareness and calm self-control.",
+    phonetic: "klous prı-TEK-şın vörk <strong>di-MENDZ</strong> KON-stınt ı-VER-nıs end kam self-kın-TROUL",
+    tr: "Yakın koruma görevi sürekli farkındalık ve sakin bir özdenetim gerektirir.",
+    ua: "Робо́та з особи́стої охоро́ни вимага́є пості́йної пи́льності та спокі́йного самоконтро́лю.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Tekil özne ('Close protection work') ile uyumlu '-s' eki almış ('gerektirmek') geçişli ana fiildir.",
+    expEN: "'demands' is the main transitive Verb meaning require a high level of skill or attention.",
+    expUA: "'demands' — головне перехідне дієслово у 3-й особі однини (вимагає)."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Decades of consistent gym training build ", target: "enduring", enAfter: " strength into later life.",
+    phonetic: "DE-keydz ov kın-SİS-tınt cim TREY-ning bild <strong>in-DU-ring</strong> strength İN-tu LEY-tır layf",
+    tr: "Spor salonunda on yıllar süren istikrarlı antrenman, ileri yaşlara kadar süren kalıcı bir güç inşa eder.",
+    ua: "Десятилі́ття послідо́вних тренува́нь у спортза́лі формую́ть трива́лу (стійку́) си́лу на до́вгі ро́ки.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'strength' isminin önüne gelerek kalıcılığını ('sürekli / kalıcı / dayanıklı') niteleyen sıfattır.",
+    expEN: "'enduring' modifies the noun 'strength', meaning lasting over a long period of time.",
+    expUA: "'enduring' описує іменник 'strength' (тривалий, стійкий), тому це прикметник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "Gazing at the North Star reminds us how ", target: "quietly", enAfter: " time moves across the seasons.",
+    phonetic: "GEY-zing et dı north STAR ri-MAYNDZ as hau <strong>KVAY-ıt-li</strong> taym muuvz ı-KROS dı Sİİ-zınz",
+    tr: "Kutup Yıldızı'na bakmak bize zamanın mevsimler boyunca ne kadar sessizce aktığını hatırlatır.",
+    ua: "Спогляда́ння Поля́рної зі́рки нага́дує нам, як ти́хо плине час крізь по́ри ро́ку.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'moves' fiilinin akış biçimini ('sessizce / dinginlikle') niteleyen durum zarfıdır.",
+    expEN: "'quietly' modifies 'moves' to describe silent, peaceful passage, functioning as a manner Adverb.",
+    expUA: "'quietly' уточнює дієслово 'moves' (тихо), тому це прислівник способу дії."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "Warm friendships often blossom ", target: "during", enAfter: " shared summer holidays by the coast.",
+    phonetic: "vorm FREND-şips O-fın BLO-sım <strong>DYU-ring</strong> şerd SA-mır HO-lı-deyz bay dı koust",
+    tr: "Sıcak dostluklar genellikle kıyıda paylaşılan yaz tatilleri sırasında filizlenir.",
+    ua: "Те́пла дру́жба ча́сто розквіта́є під час спі́льних лі́тніх кані́кул на узбере́жжі.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'shared summer holidays...' isim öbeğinin önüne gelerek zaman aralığı ('sırasında / boyunca') kuran zaman edatıdır.",
+    expEN: "'during' precedes 'shared summer holidays...' to indicate a period of time, functioning as a Preposition.",
+    expUA: "'during' стоїть перед групою 'shared summer holidays...' (під час), тому це прийменник."
+  },
+  {
+    level: "B2", type: "Conjunction",
+    enBefore: "Looking toward the future brings excitement ", target: "as long as", enAfter: " we stay grateful for today.",
+    phonetic: "LU-king tord dı FYUU-çır bringz ik-SAYT-mınt <strong>ez long ez</strong> vii stey GREYT-fıl for tı-DEY",
+    tr: "Bugün için minnettar kaldığımız sürece geleceğe bakmak heyecan verir.",
+    ua: "По́гляд у майбу́тнє прино́сить підне́сення, до́ки (за умо́ви, що) ми залиша́ємося вдя́чними за сього́днішній день.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). 'as long as' (-dığı sürece / koşuluyla) şart bildiren üç kelimeli bağlaçtır.",
+    expEN: "'as long as' introduces a finite conditional clause, functioning as a complex Conjunction.",
+    expUA: "'as long as' приєднує умовне підрядне речення (доки, за умови що), тому це складений сполучник."
+  },
+  {
+    level: "B2", type: "Pronoun",
+    enBefore: "Stories about past adventures inspire ", target: "those", enAfter: " who dream of exploring the world.",
+    phonetic: "STO-riiz ı-BAUT pest ed-VEN-çırz in-SPAY-ır <strong>douz</strong> huu driim ov ik-SPLO-ring dı vörld",
+    tr: "Geçmiş maceralarla ilgili hikâyeler, dünyayı keşfetme hayali kuranlara ilham verir.",
+    ua: "Істо́рії про мину́лі приго́ди надиха́ють тих, хто мрі́є досліджува́ти світ.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Arkasında isim almadan 'who...' ilgi cümleciğinin başı olarak insanları işaret eden ('onlar / o kimseler') işaret zamiridir.",
+    expEN: "'those' stands alone as the object of 'inspire' before 'who', functioning as a demonstrative Pronoun.",
+    expUA: "'those' вжито самостійно без іменника перед 'who' (тих), тому це вказівний займенник."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Honest conversations ", target: "deepen", enAfter: " trust between longtime friends.",
+    phonetic: "O-nıst kon-vır-SEY-şınz <strong>Dİİ-pın</strong> trast bi-TVİİN LONG-taym frendz",
+    tr: "Dürüst sohbetler uzun yıllara dayanan dostlar arasındaki güveni derinleştirir.",
+    ua: "Щи́рі розмо́ви погли́блюють дові́ру між да́вніми дру́зями.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'Honest conversations' çoğul öznesiyle uyumlu ('derinleştirmek / güçlendirmek') geçişli ana fiildir.",
+    expEN: "'deepen' is the main transitive Verb meaning make stronger and more intense.",
+    expUA: "'deepen' — головне перехідне дієслово зі значенням «поглиблювати, зміцнювати»."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Watching figure skaters spin gracefully on ice is truly ", target: "mesmerizing", enAfter: ".",
+    phonetic: "VO-çing FİG-yır SKEY-tırz spin GREYS-fı-li on ays iz TRUU-li <strong>MEZ-mı-ray-zing</strong>",
+    tr: "Artistik patinaj sporcularının buz üzerinde zarifçe dönüşünü izlemek gerçekten büyüleyicidir.",
+    ua: "Спостеріга́ти, як фігури́сти вито́нчено кру́тяться на льоду́, справді заворо́жує (є чарі́вним).",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is truly' yapısından sonra gösterinin etkisini ('büyüleyici / hayran bırakıcı') niteleyen sıfattır.",
+    expEN: "'mesmerizing' is a predicative Adjective following 'is truly', meaning capturing complete attention.",
+    expUA: "'mesmerizing' — предикативний прикметник після 'is truly' (заворожливий, чарівний)."
+  },
+  {
+    level: "B2", type: "Interjection",
+    enBefore: "", target: "Good for you", enAfter: "! Deciding to try paragliding this summer takes wonderful spirit.",
+    phonetic: "<strong>gud for yuu</strong>! di-SAY-ding tu tray PE-rı-glay-ding dis SA-mır teyks VAN-dır-fıl SPİ-rıt",
+    tr: "Ne güzel yapmışsın (Helal olsun sana)! Bu yaz yamaç paraşütünü denemeye karar vermek harika bir ruh gerektirir.",
+    ua: "Молоде́ць (Оце́ так здо́рово)! Нава́житися спро́бувати парапланери́зм цьо́го лі́та — це чудо́вий запа́л.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada birinin cesur veya güzel kararını içtenlikle kutlarken söylenen sıcak ünlem öbeğidir.",
+    expEN: "'Good for you' functions as a standalone conversational Interjection expressing warm praise and encouragement.",
+    expUA: "'Good for you' тут вжито як розмовний вигук щирого схвалення «Молодець / Здорово!»."
+  },
+
+  // --- C1 (10 SORU) ---
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Years of search-and-rescue service ", target: "cultivate", enAfter: " deep empathy and quiet courage.",
+    phonetic: "yiirz ov SÖRÇ-end-RES-kyuu SÖR-vis <strong>KAL-tı-veyt</strong> diip EM-pı-thi end KVAY-ıt KÖ-ric",
+    tr: "Arama kurtarmada geçen yıllar derin bir empati ve sessiz bir cesaret geliştirir (yeşertir).",
+    ua: "Ро́ки слу́жби в пошуко́во-рятува́льних заго́нах плека́ють (вихо́вують) глибо́ку емпа́тію та ти́ху му́жність.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'Years' çoğul öznesiyle uyumlu 'geliştirmek / yeşertmek / kazandırmak' anlamındaki geçişli fiildir.",
+    expEN: "'cultivate' is the main transitive Verb meaning develop or foster a quality or skill over time.",
+    expUA: "'cultivate' — головне перехідне дієслово зі значенням «плекати, розвивати»."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "A ", target: "tranquil", enAfter: " evening walk along the empty beach restores inner balance.",
+    phonetic: "e <strong>TREN-kvıl</strong> İİV-ning vok ı-LONG dı EMP-ti biiç ri-STORZ İ-nır BE-lıns",
+    tr: "Boş sahil boyunca yapılan dingin (huzur dolu) bir akşam yürüyüşü iç dengeyi yeniden sağlar.",
+    ua: "Спокі́йна (ти́ха) вечі́рня прогу́лянка поро́жнім пля́жем відновлює вну́трішню рівнова́гу.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'evening walk' isim öbeğinin önüne gelerek derin sükûneti ('dingin / huzurlu') niteleyen sıfattır.",
+    expEN: "'tranquil' modifies 'evening walk', meaning free from disturbance; calm and peaceful.",
+    expUA: "'tranquil' описує групу 'evening walk' (спокійний, умиротворений), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "Kind words spoken ", target: "sincerely", enAfter: " can brighten someone's entire week.",
+    phonetic: "kaynd vördz SPOU-kın <strong>sin-SİİR-li</strong> ken BRAY-tın SAM-vanz in-TAY-ır viik",
+    tr: "İçtenlikle (samimiyetle) söylenen nazik sözler birinin tüm haftasını aydınlatabilir.",
+    ua: "До́брі слова́, ска́зані щи́ро, мо́жуть ося́яти кому́сь ці́лий ти́ждень.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'spoken' ortacının samimiyetini ('içtenlikle / gönülden') niteleyen durum zarfıdır.",
+    expEN: "'sincerely' modifies 'spoken' to mean genuinely and honestly, functioning as a manner Adverb.",
+    expUA: "'sincerely' уточнює дієприкметник 'spoken' у значенні «щиро», тому це прислівник."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "True wisdom grows ", target: "through", enAfter: " decades of patience, discipline, and kindness toward others.",
+    phonetic: "truu VİZ-dım grouz <strong>thruu</strong> DE-keydz ov PEY-şıns, Dİ-sı-plın, end KAYND-nıs tord A-dırz",
+    tr: "Gerçek bilgelik, on yıllar süren sabır, disiplin ve başkalarına karşı nezaket yoluyla (sayesinde) büyür.",
+    ua: "Спра́вжня му́дрість зроста́є че́рез (завдяки́) десятилі́ття терпі́ння, дисциплі́ни та доброти́ до і́нших.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'decades of patience...' isim öbeğinin önüne gelerek süreç/araç ('sayesinde / yoluyla') kuran edattır.",
+    expEN: "'through' precedes 'decades of patience...' to indicate the means or process of growth, functioning as a Preposition.",
+    expUA: "'through' керує групою 'decades of patience...' для вказівки на шлях досягнення (через, завдяки), тому це прийменник."
+  },
+  {
+    level: "C1", type: "Conjunction",
+    enBefore: "Not ", target: "only", enAfter: " does regular exercise strengthen the body, but it also lifts the spirit.",
+    phonetic: "not <strong>OUN-li</strong> daz REG-yu-lır EK-sır-sayz STRENG-thın dı BO-di, bat it OL-sou lifts dı SPİ-rıt",
+    tr: "Düzenli egzersiz sadece bedeni güçlendirmekle kalmaz, aynı zamanda ruhu da yükseltir. (Devrik Vurgu)",
+    ua: "Регуля́рні впра́ви не лише́ змі́цнюють ті́ло, але́ й підно́сять дух.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'Not only ... but also' devrik vurgu kalıbında başa çekilerek yardımcı fiili ('does') öznenin önüne alan odak zarfıdır (4-Adverb).",
+    expEN: "'only' combines with fronted 'Not' to trigger subject-auxiliary inversion ('does regular exercise strengthen'), functioning as a focusing Adverb.",
+    expUA: "'only' у складі інвертованої конструкції 'Not only does regular exercise...' виступає фокусуючим прислівником (не лише)."
+  },
+  {
+    level: "C1", type: "Pronoun",
+    enBefore: "", target: "Whoever", enAfter: " takes time to watch the night sky discovers a quiet sense of wonder.",
+    phonetic: "<strong>huu-E-vır</strong> teyks taym tu voç dı nayt skay di-SKA-vırz e KVAY-ıt sens ov VAN-dır",
+    tr: "Gece gökyüzünü izlemeye zaman ayıran herkes sessiz bir hayranlık duygusu keşfeder.",
+    ua: "Хто б не знайшо́в час подиви́тися на нічне́ не́бо, відкрива́є ти́хе відчуття́ за́хвату.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Ana cümlenin özne yan cümleciğini başlatan ('her kim') bileşik ilgi zamiridir.",
+    expEN: "'Whoever' acts as the subject of the nominal relative clause, functioning as a compound relative Pronoun.",
+    expUA: "'Whoever' виступає підметом підрядної частини (хто б не), тому це складний відносний займенник."
+  },
+  {
+    level: "C1", type: "Determiner",
+    enBefore: "Not a ", target: "single", enAfter: " cloud dimmed the bright constellations above our mountain camp.",
+    phonetic: "not e <strong>SİN-gıl</strong> klaud dimd dı brayt kon-stı-LEY-şınz ı-BAV aur MAUN-tın kemp",
+    tr: "Dağ kampımızın üzerindeki parlak takımyıldızları tek bir bulut bile gölgelemedi.",
+    ua: "Жо́дна хмари́нка не затьма́рила яскра́вих сузі́р'їв над на́шим гірськи́м та́бором.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'Not a single cloud' öbeğinde 'cloud' ismini tekil vurguyla niteleyen sıfattır.",
+    expEN: "'single' modifies 'cloud' in the emphatic negative phrase 'Not a single', functioning as an Adjective.",
+    expUA: "'single' описує іменник 'cloud' у підсиленому запереченні 'Not a single' (жодна), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Noun",
+    enBefore: "Deep ", target: "gratitude", enAfter: " turns ordinary family dinners into treasured lifelong memories.",
+    phonetic: "diip <strong>GRE-tı-tuud</strong> tönz OR-dı-ne-ri FE-mı-li Dİ-nırz İN-tu TRE-jırd LAYF-long ME-mı-riiz",
+    tr: "Derin bir minnettarlık, sıradan aile yemeklerini ömür boyu saklanan kıymetli anılara dönüştürür.",
+    ua: "Глибо́ка вдя́чність перетво́рює звича́йні сіме́йні вече́рі на безці́нні спо́гади на все життя́.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'Deep' sıfatından sonra özne görevinde kullanılan olumlu duygu ismidir.",
+    expEN: "'gratitude' is an uncountable Noun modified by 'Deep', meaning the quality of being thankful.",
+    expUA: "'gratitude' — незлічуваний іменник після 'Deep' у ролі підмета (вдячність)."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Open-hearted conversations ", target: "nurture", enAfter: " warmth and trust in every close friendship.",
+    phonetic: "OU-pın-HAR-tıd kon-vır-SEY-şınz <strong>NÖR-çır</strong> vormth end trast in EV-ri klous FREND-şip",
+    tr: "Açık yürekli sohbetler her yakın dostlukta sıcaklığı ve güveni besleyip büyütür.",
+    ua: "Відкри́ті розмо́ви плека́ють (жи́влять) тепло́ та дові́ру в ко́жній близькі́й дру́жбі.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'conversations' çoğul öznesiyle uyumlu 'beslemek / özenle büyütmek' anlamındaki geçişli fiildir.",
+    expEN: "'nurture' is the main transitive Verb meaning care for and encourage the growth of.",
+    expUA: "'nurture' — головне перехідне дієслово зі значенням «плекати, живити»."
+  },
+  {
+    level: "C1", type: "Interjection",
+    enBefore: "", target: "Time flies", enAfter: " when you are laughing with old friends around a warm summer campfire!",
+    phonetic: "<strong>taym flayz</strong> ven yuu ar LEF-ing vit ould frendz ı-RAUND e vorm SA-mır KEMP-fay-ır",
+    tr: "Sıcak bir yaz kamp ateşinin etrafında eski dostlarla gülerken zaman su gibi akıp geçiyor!",
+    ua: "Час лети́ть непомі́тно, коли́ сміє́шся зі ста́рими дру́зями бі́ля те́плого лі́тнього бага́ття!",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada keyifli anların ne kadar çabuk geçtiğini ifade eden sıcak, doğal deyimsel ünlem öbeğidir.",
+    expEN: "'Time flies' functions as a standalone conversational Interjection/proverb remarking how quickly enjoyable moments pass.",
+    expUA: "'Time flies' тут вжито як усталений розмовний вигук про швидкоплинність щасливих митей «Час летить!»."
+  },
+// ==================== EK PAKET 102: +50 SORU (DOĞA, MEVSİMLER, SEYAHAT, DOSTLUK & YAŞAM BİRİKİMİ — 4.886 SORU) ====================
+  // --- A1 (10 SORU) ---
+  {
+    level: "A1", type: "Preposition",
+    enBefore: "Excuse me, where is the nearest bus stop ", target: "on", enAfter: " this street?",
+    phonetic: "ik-SKYUUZ mii, ver iz dı Nİİ-rıst bas stop <strong>on</strong> dis striit",
+    tr: "Affedersiniz, bu cadde üzerindeki en yakın otobüs durağı nerede?",
+    ua: "Перепро́шую, де найбли́жча авто́бусна зупи́нка на цій ву́лиці?",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'this street' isim öbeğinin önüne gelerek cadde/sokak konumu ('bu caddede / üzerinde') kuran yer edatıdır.",
+    expEN: "'on' precedes 'this street' to indicate location along a street, functioning as a Preposition.",
+    expUA: "'on' стоїть перед групою 'this street' (на вулиці), тому це прийменник."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "Please keep your ", target: "passport", enAfter: " and boarding pass in your hand at the gate.",
+    phonetic: "pliiz kiip yor <strong>PES-port</strong> end BOR-ding pes in yor hend et dı geyt",
+    tr: "Lütfen kapıda pasaportunuzu ve biniş kartınızı elinizde hazır tutun.",
+    ua: "Будь ла́ска, трима́йте па́спорт і посадко́вий тало́н у руці́ бі́ля ви́ходу на поса́дку.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'your' iyelik belirtecinden sonra 'keep' fiilinin nesnesi olan temel seyahat ismidir.",
+    expEN: "'passport' is a countable Noun preceded by 'your', acting as the direct object of 'keep'.",
+    expUA: "'passport' — злічуваний іменник після 'your' у ролі прямого додатка (паспорт)."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "We ", target: "ride", enAfter: " the morning metro to the seaside park every Saturday.",
+    phonetic: "vii <strong>rayd</strong> dı MOR-ning MET-rou tu dı Sİİ-sayd park EV-ri SE-tır-dey",
+    tr: "Her Cumartesi sabah metrosuyla sahil parkına gideriz.",
+    ua: "Щосубо́ти ми ї́демо ра́нковим метро́ до прибере́жного па́рку.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Toplu taşıma aracıyla yolculuk etmeyi ('binmek / gitmek') bildiren geniş zaman geçişli fiilidir.",
+    expEN: "'ride' is the main transitive Verb meaning travel in a train, metro, or bus.",
+    expUA: "'ride' — головне перехідне дієслово зі значенням «їхати транспортом»."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "The spring sky above the calm sea looks ", target: "bright", enAfter: " and blue.",
+    phonetic: "dı spring skay ı-BAV dı kam sii luks <strong>brayt</strong> end bluu",
+    tr: "Sakin denizin üzerindeki bahar gökyüzü parlak ve mavi görünüyor.",
+    ua: "Весня́не не́бо над спокі́йним мо́рем вигляда́є яскра́вим і блаки́тним.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'looks' sonrasında gökyüzünün aydınlığını ('parlak / ışıl ışıl') niteleyen sıfattır.",
+    expEN: "'bright' is a predicative Adjective following 'looks', meaning full of light.",
+    expUA: "'bright' — предикативний прикметник після 'looks' (яскравий, світлий)."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "Two old friends talked ", target: "warmly", enAfter: " over cold beer at the harbor café.",
+    phonetic: "tuu ould frendz tokt <strong>VORM-li</strong> OU-vır kould biir et dı HAR-bır ke-FEY",
+    tr: "İki eski dost liman kafesinde soğuk bira eşliğinde içtenlikle (sıcak bir şekilde) sohbet etti.",
+    ua: "Дво́є ста́рих дру́зів те́пло (щи́ро) розмовля́ли за холо́дним пи́вом у портово́му кафе́.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'talked' fiilinin samimiyetini ('sıcak bir şekilde / içtenlikle') niteleyen durum zarfıdır.",
+    expEN: "'warmly' modifies 'talked' to describe friendly affection, functioning as a manner Adverb.",
+    expUA: "'warmly' уточнює дієслово 'talked' (тепло, сердечно), тому це прислівник способу дії."
+  },
+  {
+    level: "A1", type: "Pronoun",
+    enBefore: "When young children laugh in the park, watching ", target: "them", enAfter: " brings pure joy.",
+    phonetic: "ven yang ÇİL-drın lef in dı park, VO-çing <strong>dem</strong> bringz pyur coy",
+    tr: "Küçük çocuklar parkta gülerken onları izlemek saf bir neşe verir.",
+    ua: "Коли́ мале́нькі ді́ти смію́ться в па́рку, спостере́ження за ни́ми прино́сить чи́сту ра́дість.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Çoğul 'young children' öbeğinin yerini tutan nesne kişi zamiridir.",
+    expEN: "'them' replaces 'young children' as the direct object of 'watching', functioning as a personal Pronoun.",
+    expUA: "'them' замінює групу 'young children' у ролі додатка до 'watching' (ними), тому це особовий займенник."
+  },
+  {
+    level: "A1", type: "Determiner",
+    enBefore: "Let's take ", target: "this", enAfter: " quiet forest path down to the sandy beach.",
+    phonetic: "lets teyk <strong>dis</strong> KVAY-ıt FO-rıst peth daun tu dı SEN-di biiç",
+    tr: "Kumsala inmek için bu sessiz orman patikasından gidelim.",
+    ua: "Дава́й пі́демо ціє́ю ти́хою лісово́ю сте́жкою вниз до піща́ного пля́жу.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Tekil 'quiet forest path' öbeğinin önüne gelerek yakınlık işaret eden belirteçtir.",
+    expEN: "'this' precedes the singular noun phrase 'quiet forest path', functioning as a demonstrative Determiner.",
+    expUA: "'this' стоїть перед групою в однині 'quiet forest path' (цією), тому це вказівний детермінатив."
+  },
+  {
+    level: "A1", type: "Conjunction",
+    enBefore: "I love walking alone in the park ", target: "or", enAfter: " sitting quietly by the sea.",
+    phonetic: "ay lav VO-king ı-LOUN in dı park <strong>or</strong> Sİ-ting KVAY-ıt-li bay dı sii",
+    tr: "Parkta tek başıma yürümeyi ya da deniz kenarında sessizce oturmayı çok severim.",
+    ua: "Я ду́же люблю́ гуля́ти наоди́нці в па́рку або́ ти́хо сиді́ти бі́ля мо́ря.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). İki dinlendirici etkinliği ('ya da / veya') birbirine bağlayan eşgüdüm bağlacıdır.",
+    expEN: "'or' connects two alternative gerund phrases, functioning as a coordinating Conjunction.",
+    expUA: "'or' поєднує два однорідні звороти (або), тому це сполучник."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "In winter, the ", target: "North Star", enAfter: " shines clearly above the quiet mountains.",
+    phonetic: "in VİN-tır, dı <strong>north STAR</strong> şaynz KLİİR-li ı-BAV dı KVAY-ıt MAUN-tınz",
+    tr: "Kışın Kutup Yıldızı sessiz dağların üzerinde berrak bir şekilde parlar.",
+    ua: "Узи́мку Поля́рна зі́рка я́сно сві́тить над ти́хими го́рами.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'the' tanımlığından sonra özne görevinde kullanılan gökyüzü özel isim öbeğidir.",
+    expEN: "'North Star' is a proper Noun phrase preceded by 'the', acting as the subject of 'shines'.",
+    expUA: "'North Star' — власна іменникова група після 'the' у ролі підмета (Полярна зірка)."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Good afternoon", enAfter: "! Could you point me toward the central train station?",
+    phonetic: "<strong>gud ef-tır-NUUN</strong>! kud yuu poynt mii tord dı SEN-trıl treyn STEY-şın",
+    tr: "İyi günler (Tünaydın)! Bana merkez tren istasyonunun yönünü gösterebilir misiniz?",
+    ua: "До́брий день! Чи не підка́жете мені́ напря́мок до центра́льного залізни́чного вокза́лу?",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük şehir yaşamında öğleden sonra kibar ve sıcak bir selamlaşma başlatan temel ünlem öbeğidir.",
+    expEN: "'Good afternoon' functions as a standalone conversational Interjection offering a polite daytime greeting.",
+    expUA: "'Good afternoon' тут вжито як розмовний вигук ввічливого денного привітання «Добрий день!»."
+  },
+
+  // --- A2 (10 SORU) ---
+  {
+    level: "A2", type: "Preposition",
+    enBefore: "Turn right ", target: "at", enAfter: " the corner bakery and walk straight toward the metro.",
+    phonetic: "törn rayt <strong>et</strong> dı KOR-nır BEY-kı-ri end vok streyt tord dı MET-rou",
+    tr: "Köşedeki fırından sağa dönün ve dosdoğru metroya doğru yürüyün.",
+    ua: "Поверні́ть право́руч бі́ля пека́рні на розі й іді́ть пря́мо в бік метро́.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the corner bakery' isim öbeğinin önüne gelerek dönüş noktasını ('-de / yanında') kuran yer edatıdır.",
+    expEN: "'at' precedes 'the corner bakery' to mark a specific turning point, functioning as a Preposition.",
+    expUA: "'at' стоїть перед групою 'the corner bakery' для вказівки на точку повороту (біля), тому це прийменник."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Students eagerly ", target: "await", enAfter: " the first day of summer vacation every June.",
+    phonetic: "STUU-dınts İİ-gır-li <strong>ı-VEYT</strong> dı först dey ov SA-mır vey-KEY-şın EV-ri cuun",
+    tr: "Öğrenciler her Haziran yaz tatilinin ilk gününü sabırsızlıkla beklerler.",
+    ua: "У́чні з нетерпі́нням чека́ють на пе́рший день лі́тніх кані́кул щоче́рвня.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'sabırsızlıkla beklemek / dört gözle beklemek' anlamına gelen geçişli ana fiildir.",
+    expEN: "'await' is the main transitive Verb meaning wait for an anticipated event.",
+    expUA: "'await' — головне перехідне дієслово зі значенням «очікувати, чекати»."
+  },
+  {
+    level: "A2", type: "Noun",
+    enBefore: "A quiet family ", target: "picnic", enAfter: " under tall park trees turns Sunday into a mini holiday.",
+    phonetic: "e KVAY-ıt FE-mı-li <strong>PİK-nik</strong> AN-dır tol park triiz tönz SAN-dey İN-tu e Mİ-ni HO-lı-dey",
+    tr: "Uzun park ağaçlarının altında yapılan sakin bir aile pikniği Pazar gününü mini bir tatile dönüştürür.",
+    ua: "Ти́хий сіме́йний пікні́к під висо́кими па́рковими дере́вами перетво́рює неді́лю на міні-відпу́стку.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'A quiet family' öbeğinden sonra özne görevinde kullanılan açık hava etkinliği ismidir.",
+    expEN: "'picnic' is a countable Noun modified by 'A quiet family', acting as the subject.",
+    expUA: "'picnic' — злічуваний іменник після 'A quiet family' у ролі підмета (пікнік)."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "The morning sea looked ", target: "calm", enAfter: " as glass before the summer breeze picked up.",
+    phonetic: "dı MOR-ning sii lukt <strong>kam</strong> ez gles bi-FOR dı SA-mır briiz pikt ap",
+    tr: "Yaz esintisi çıkmadan önce sabah denizi cam gibi sakin (durgun) görünüyordu.",
+    ua: "Ра́нкове мо́ре вигляда́ло спокі́йним, як скло, перш ніж підня́вся лі́тній бриз.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'looked' sonrasında denizin durgunluğunu ('sakin / dalgasız') niteleyen sıfattır.",
+    expEN: "'calm' is a predicative Adjective following 'looked', meaning peaceful and without waves.",
+    expUA: "'calm' — предикативний прикметник після 'looked' (спокійний, тихий)."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "We strolled ", target: "together", enAfter: " along the harbor watching fishing boats return at dusk.",
+    phonetic: "vii strould <strong>tı-GE-dır</strong> ı-LONG dı HAR-bır VO-çing Fİ-şing bouts ri-TÖRN et dask",
+    tr: "Alacakaranlıkta balıkçı teknelerinin dönüşünü izleyerek liman boyunca birlikte gezindik.",
+    ua: "Ми прогу́лювалися ра́зом уздо́вж га́вані, спостеріга́ючи, як у су́тінках поверта́ються риба́льські чо́вни.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'strolled' fiilinin birliktelik içinde yapıldığını ('birlikte / beraber') niteleyen durum zarfıdır.",
+    expEN: "'together' modifies 'strolled' to mean in company with each other, functioning as a manner Adverb.",
+    expUA: "'together' уточнює дієслово 'strolled' (разом), тому це прислівник способу дії."
+  },
+  {
+    level: "A2", type: "Conjunction",
+    enBefore: "We pitched our tent near the lake ", target: "because", enAfter: " the night sky there is completely dark.",
+    phonetic: "vii piçt aur tent niir dı leyk <strong>bi-KOZ</strong> dı nayt skay der iz kım-PLİİT-li dark",
+    tr: "Oradaki gece gökyüzü tamamen karanlık (yıldız izlemeye uygun) olduğu için çadırımızı gölün yakınına kurduk.",
+    ua: "Ми поста́вили наме́т бі́ля о́зера, тому́ що нічне́ не́бо там цілко́м те́мне.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Gerekçe yan cümlesini ('the night sky there is...') ana cümleye bağlayan sebep bağlacıdır.",
+    expEN: "'because' introduces a finite clause of reason, functioning as a subordinating Conjunction.",
+    expUA: "'because' приєднує підрядне речення причини (тому що), тому це сполучник."
+  },
+  {
+    level: "A2", type: "Pronoun",
+    enBefore: "When travelers get lost in a new city, locals gladly help ", target: "them", enAfter: " find the way.",
+    phonetic: "ven TRE-vı-lırz get lost in e nyuu Sİ-ti, LOU-kılz GLED-li help <strong>dem</strong> faynd dı vey",
+    tr: "Gezginler yeni bir şehirde yollarını kaybettiklerinde yerel halk yolu bulmalarına memnuniyetle yardım eder.",
+    ua: "Коли́ мандрі́вники гу́бляться в ново́му мі́сті, місце́ві жи́телі з ра́дістю допомага́ють їм знайти́ доро́гу.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Çoğul 'travelers' isminin yerini tutan nesne kişi zamiridir.",
+    expEN: "'them' replaces 'travelers' as the direct object of 'help', functioning as a personal Pronoun.",
+    expUA: "'them' замінює іменник 'travelers' у ролі додатка до 'help' (їм), тому це особовий займенник."
+  },
+  {
+    level: "A2", type: "Determiner",
+    enBefore: "Spend ", target: "some", enAfter: " quiet time outdoors every day to refresh your mind.",
+    phonetic: "spend <strong>sam</strong> KVAY-ıt taym aut-DORZ EV-ri dey tu ri-FREŞ yor maynd",
+    tr: "Zihninizi tazelemek için her gün açık havada biraz sakin vakit geçirin.",
+    ua: "Прово́дьте тро́хи спокі́йного ча́су надво́рі щодня́, щоб освіжи́ти ро́зум.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Sayılamayan 'quiet time' öbeğinin önüne gelerek miktar ('biraz') belirten belirteçtir.",
+    expEN: "'some' precedes the uncountable noun phrase 'quiet time', functioning as a quantifier Determiner.",
+    expUA: "'some' стоїть перед незлічуваною групою 'quiet time' (трохи), тому це детермінатив."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Friends ", target: "toast", enAfter: " good health and happy memories over glasses of local wine.",
+    phonetic: "frendz <strong>toust</strong> gud helth end HE-pi ME-mı-riiz OU-vır GLE-sız ov LOU-kıl vayn",
+    tr: "Dostlar yerel şarap kadehleri eşliğinde sağlığa ve mutlu anılara kadeh kaldırırlar.",
+    ua: "Дру́зі підніма́ють тост за міцне́ здоро́в'я та щасли́ві спо́гади за ке́лихами місце́вого вина́.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). İyi dileklerle kadeh kaldırmayı ('kadeh kaldırmak / şerefe içmek') bildiren geniş zaman geçişli fiilidir.",
+    expEN: "'toast' is the main transitive Verb meaning raise a glass in honor or good wishes.",
+    expUA: "'toast' — головне перехідне дієслово зі значенням «піднімати тост за»."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "See you soon", enAfter: "! Let's meet again by the beach next Sunday morning.",
+    phonetic: "<strong>sii yuu suun</strong>! lets miit ı-GEN bay dı biiç nekst SAN-dey MOR-ning",
+    tr: "Yakında görüşürüz! Gelecek Pazar sabahı sahilde tekrar buluşalım.",
+    ua: "До ско́рої зу́стрічі! Зустрі́немося зно́ву бі́ля пля́жу насту́пного неді́льного ра́нку.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda dostlardan ayrılırken tekrar buluşma umudunu ifade eden sıcak vedalaşma ünlem öbeğidir.",
+    expEN: "'See you soon' functions as a standalone conversational Interjection expressing a warm farewell.",
+    expUA: "'See you soon' тут вжито як розмовний вигук теплого прощання «До швидкої зустрічі!»."
+  },
+
+  // --- B1 (10 SORU) ---
+  {
+    level: "B1", type: "Noun",
+    enBefore: "Twenty years of regular gym workouts build lasting physical ", target: "stamina", enAfter: ".",
+    phonetic: "TVEN-ti yiirz ov REG-yu-lır cim VÖRK-auts bild LES-ting Fİ-zı-kıl <strong>STE-mı-na</strong>",
+    tr: "Yirmi yıllık düzenli spor salonu antrenmanları kalıcı bir fiziksel dayanıklılık inşa eder.",
+    ua: "Два́дцять ро́ків регуля́рних тренува́нь у спортза́лі формую́ть трива́лу фізи́чну витрива́лість.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'lasting physical' öbeğinden sonra 'build' fiilinin nesnesi olan spor/sağlık ismidir.",
+    expEN: "'stamina' is an uncountable Noun modified by 'lasting physical', meaning physical endurance.",
+    expUA: "'stamina' — незлічуваний іменник після 'lasting physical' у значенні «витривалість»."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Seasoned hockey players ", target: "glide", enAfter: " effortlessly across the rink during fast breaks.",
+    phonetic: "Sİİ-zınd HO-ki PLEY-ırz <strong>glayd</strong> E-fırt-lıs-li ı-KROS dı rink DYU-ring fest breyks",
+    tr: "Deneyimli hokey oyuncuları hızlı hücumlar sırasında buz pistinde zahmetsizce kayarlar.",
+    ua: "До́свідчені хокеї́сти легко ковза́ють по льодо́вому майда́нчику під час шви́дких а́так.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Buz üzerinde akıcı kayma hareketini ('kaymak / süzülmek') bildiren geniş zaman geçişsiz fiilidir.",
+    expEN: "'glide' is the main intransitive Verb meaning move smoothly and continuously over ice.",
+    expUA: "'glide' — головне неперехідне дієслово зі значенням «плавно ковзати»."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Taking a leap off a high bungee bridge requires ", target: "fearless", enAfter: " focus.",
+    phonetic: "TEY-king e liip of e hay BAN-cii bric ri-KVAY-ırz <strong>FİİR-lıs</strong> FOU-kıs",
+    tr: "Yüksek bir bungee jumping köprüsünden atlamak korkusuz bir odaklanma gerektirir.",
+    ua: "Стрибо́к із висо́кого мо́сту для банджі-джа́мпінгу вимага́є безстра́шної зосере́дженості.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'focus' isminin önüne gelerek cesaret niteliğini ('korkusuz / gözü pek') niteleyen sıfattır.",
+    expEN: "'fearless' modifies the noun 'focus', meaning showing no fear; brave.",
+    expUA: "'fearless' описує іменник 'focus' (безстрашний), тому це прикметник."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "The paraglider landed ", target: "gracefully", enAfter: " on the soft grass beside the sea.",
+    phonetic: "dı PE-rı-glay-dır LEN-dıd <strong>GREYS-fı-li</strong> on dı soft gres bi-SAYD dı sii",
+    tr: "Yamaç paraşütçüsü denizin yanındaki yumuşak çimenlerin üzerine zarifçe (yumuşacık) iniş yaptı.",
+    ua: "Парапланери́ст граціо́зно (пла́вно) приземли́вся на м'яку́ траву́ бі́ля мо́ря.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'landed' fiilinin iniş estetiğini ('zarifçe / yumuşak bir şekilde') niteleyen durum zarfıdır.",
+    expEN: "'gracefully' modifies 'landed' to describe smooth, controlled elegance, functioning as a manner Adverb.",
+    expUA: "'gracefully' уточнює дієслово 'landed' (граціозно, плавно), тому це прислівник способу дії."
+  },
+  {
+    level: "B1", type: "Preposition",
+    enBefore: "We hiked ", target: "up", enAfter: " the shaded forest trail to watch the sunrise over the bay.",
+    phonetic: "vii haykt <strong>ap</strong> dı ŞEY-dıd FO-rıst treyl tu voç dı SAN-rayz OU-vır dı bey",
+    tr: "Koyun üzerindeki gün doğumunu izlemek için gölgeli orman patikasından yukarı yürüdük.",
+    ua: "Ми піднялися вго́ру тіни́стою лісово́ю сте́жкою, щоб подиви́тися на схід со́нця над бу́хтою.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the shaded forest trail' isim öbeğinin önüne gelerek yukarı yönlü ilerleme ('patikadan yukarı') kuran edattır.",
+    expEN: "'up' precedes 'the shaded forest trail' to indicate upward movement along a path, functioning as a Preposition.",
+    expUA: "'up' стоїть перед групою 'the shaded forest trail' (вгору по стежці), тому це прийменник."
+  },
+  {
+    level: "B1", type: "Conjunction",
+    enBefore: "Thinking about the future feels exciting ", target: "when", enAfter: " you surround yourself with supportive friends.",
+    phonetic: "THİN-king ı-BAUT dı FYUU-çır fiilz ik-SAY-ting <strong>ven</strong> yuu sı-RAUND yor-SELF vit sı-POR-tiv frendz",
+    tr: "Etrafınızı destekleyici dostlarla sardığınızda geleceği düşünmek heyecan verici hissettirir.",
+    ua: "Ду́мки про майбу́тнє виклика́ють підне́сення, коли́ ви ото́чуєте себе́ дру́зями, які́ підтри́мують.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Zaman/koşul yan cümlesini ('you surround yourself...') ana cümleye bağlayan bağlaçtır.",
+    expEN: "'when' introduces a finite time/condition clause, functioning as a subordinating Conjunction.",
+    expUA: "'when' приєднує підрядне речення часу й умови (коли), тому це сполучник."
+  },
+  {
+    level: "B1", type: "Pronoun",
+    enBefore: "Scout leaders teach young campers how to pitch tents ", target: "themselves", enAfter: ".",
+    phonetic: "skaut Lİİ-dırz tiiç yang KEM-pırz hau tu piç tents <strong>dem-SELVZ</strong>",
+    tr: "İzci liderleri genç kampçılara çadırları kendi başlarına nasıl kuracaklarını öğretirler.",
+    ua: "Лі́дери ска́утів вчать ю́них тури́стів, як ста́вити наме́ти самості́йно (сами́м).",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'young campers' çoğul grubuna gönderme yaparak kendi başlarına yaptıklarını vurgulayan dönüşlülük zamiridir.",
+    expEN: "'themselves' refers back to 'young campers' to mean without adult help, functioning as a reflexive Pronoun.",
+    expUA: "'themselves' співвідноситься з 'young campers' у значенні «самостійно» (самі), тому це зворотний займенник."
+  },
+  {
+    level: "B1", type: "Determiner",
+    enBefore: "We spent ", target: "half", enAfter: " the afternoon swimming and sunbathing on the warm rocks.",
+    phonetic: "vii spent <strong>hef</strong> dı ef-tır-NUUN SVİ-ming end SAN-bey-ding on dı vorm roks",
+    tr: "Öğleden sonranın yarısını sıcak kayaların üzerinde yüzerek ve güneşlenerek geçirdik.",
+    ua: "Ми провели́ полови́ну пополу́дня, пла́ваючи та засмага́ючи на те́плому камі́нні.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). 'the afternoon' isim öbeğinin önüne gelerek kesirli oran ('yarısı') bildiren ön belirteçtir.",
+    expEN: "'half' precedes 'the afternoon' to express a fraction of time, functioning as a predeterminer/Determiner.",
+    expUA: "'half' стоїть перед групою 'the afternoon' (половина), тому це детермінатив."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Experienced referees ", target: "enforce", enAfter: " rules fairly so every athlete plays safely.",
+    phonetic: "ik-SPİİ-ri-ınst re-fı-RİİZ <strong>in-FORS</strong> ruulz FER-li sou EV-ri ETH-liit pleyz SEYF-li",
+    tr: "Deneyimli hakemler her sporcunun güvenle oynaması için kuralları adil bir şekilde uygular.",
+    ua: "До́свідчені су́дді справедли́во сте́жать за дотрима́нням пра́вил, щоб ко́жен спортсме́н грав безпе́чно.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Kuralların uygulanmasını sağlamayı ('uygulamak / yürütmek') bildiren geçişli ana fiildir.",
+    expEN: "'enforce' is the main transitive Verb meaning ensure observance of rules.",
+    expUA: "'enforce' — головне перехідне дієслово зі значенням «забезпечувати виконання правил»."
+  },
+  {
+    level: "B1", type: "Interjection",
+    enBefore: "", target: "Bravo", enAfter: "! That clean triple jump on the ice brought the whole stadium to its feet.",
+    phonetic: "<strong>BRA-vou</strong>! det kliin TRİ-pıl camp on dı ays brot dı houl STEY-di-ım tu its fiit",
+    tr: "Bravo (Harika)! Buz üzerindeki o tertemiz üçlü atlayış tüm stadyumu ayağa kaldırdı.",
+    ua: "Бра́во! Той чи́стий потрі́йний стрибо́к на льоду́ підня́в уве́сь стадіо́н на но́ги.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Spor ve sanat gösterilerinde kusursuz bir performansı alkışlarken söylenen coşkulu takdir ünlemidir.",
+    expEN: "'Bravo' functions as a standalone conversational Interjection applauding a skillful performance.",
+    expUA: "'Bravo' тут вжито як розмовний вигук захоплення майстерним виступом «Браво!»."
+  },
+
+  // --- B2 (10 SORU) ---
+  {
+    level: "B2", type: "Noun",
+    enBefore: "Teaching martial arts for many years requires deep ", target: "patience", enAfter: " and inner calm.",
+    phonetic: "Tİİ-çing MAR-şıl arts for ME-ni yiirz ri-KVAY-ırz diip <strong>PEY-şıns</strong> end İ-nır kam",
+    tr: "Uzun yıllar dövüş sanatları öğretmek derin bir sabır ve iç dinginlik gerektirir.",
+    ua: "Виклада́ння бойови́х мисте́цтв про́тягом багатьо́х ро́ків вимага́є глибо́кого терпі́ння та вну́трішнього спо́кою.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'deep' sıfatından sonra 'requires' fiilinin nesnesi olan karakter erdemi ismidir.",
+    expEN: "'patience' is an uncountable Noun modified by 'deep', meaning the capacity to accept delay or teach calmly.",
+    expUA: "'patience' — незлічуваний іменник після 'deep' у значенні «терпіння»."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Emergency first-aid skills ", target: "empower", enAfter: " ordinary people to save lives before ambulances arrive.",
+    phonetic: "i-MÖR-cın-si först-EYD skilz <strong>im-PAU-ır</strong> OR-dı-ne-ri Pİİ-pıl tu seyv layvz bi-FOR EM-byu-lın-sız ı-RAYV",
+    tr: "Acil ilk yardım becerileri, ambulanslar gelmeden önce sıradan insanlara hayat kurtarma gücü ve yetkinliği kazandırır.",
+    ua: "На́вички пе́ршої невідкла́дної допомо́ги даю́ть звича́йним лю́дям змо́гу рятува́ти життя́ до прибуття́ швидко́ї.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Birine güç, özgüven ve yetkinlik vermeyi ('güçlendirmek / donatmak') bildiren geçişli ana fiildir.",
+    expEN: "'empower' is the main transitive Verb meaning give someone the confidence and ability to act.",
+    expUA: "'empower' — головне перехідне дієслово зі значенням «надавати сили та впевненості»."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Sitting around a family dinner table creates an ", target: "intimate", enAfter: ", heartwarming atmosphere.",
+    phonetic: "Sİ-ting ı-RAUND e FE-mı-li Dİ-nır TEY-bıl kri-EYTS en <strong>İN-tı-mıt</strong>, HART-vor-ming ET-mıs-fiir",
+    tr: "Aile yemek masasının etrafında oturmak samimi ve iç ısıtan bir atmosfer yaratır.",
+    ua: "Сиді́ння за сіме́йним обі́днім столо́м ство́рює за́тишну, душевну атмосфе́ру.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'atmosphere' isminin önüne gelerek yakınlık ve sıcaklığı ('samimi / içten') niteleyen sıfattır.",
+    expEN: "'intimate' modifies 'atmosphere', meaning closely acquainted, warm, and familiar.",
+    expUA: "'intimate' описує іменник 'atmosphere' (затишний, душевний), тому це прикметник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "Looking back on past loves ", target: "kindly", enAfter: " allows you to keep the warmth without the pain.",
+    phonetic: "LU-king bek on pest lavz <strong>KAYND-li</strong> ı-LAUZ yuu tu kiip dı vormth vit-AUT dı peyn",
+    tr: "Geçmiş aşklara şefkatle (nezaketle) dönüp bakmak, acıyı değil sıcaklığı saklamanızı sağlar.",
+    ua: "По́гляд на мину́ле коха́ння з доброто́ю (тепло́м) дозволя́є зберегти́ світлі почуття́ без бо́лю.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'Looking back' fiil öbeğinin hangi duyguyla yapıldığını ('şefkatle / iyi niyetle') niteleyen zarftır.",
+    expEN: "'kindly' modifies 'Looking back' to describe an affectionate, forgiving perspective, functioning as a manner Adverb.",
+    expUA: "'kindly' уточнює дієслівну групу 'Looking back' (доброзичливо, тепло), тому це прислівник."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "True friends stand by you ", target: "through", enAfter: " both sunny summers and difficult winters.",
+    phonetic: "truu frendz stend bay yuu <strong>thruu</strong> bouth SA-ni SA-mırz end Dİ-fı-kılt VİN-tırz",
+    tr: "Gerçek dostlar hem güneşli yazlar hem de zorlu kışlar boyunca yanınızda dururlar.",
+    ua: "Спра́вжні дру́зі залиша́ються по́руч із ва́ми про́тягом як со́нячного лі́та, так і суво́рої зими́.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'both sunny summers...' isim öbeğinin önüne gelerek zaman sürecini ('boyunca / süresince') kuran zaman edatıdır.",
+    expEN: "'through' precedes 'both sunny summers...' to indicate duration across seasons, functioning as a Preposition.",
+    expUA: "'through' стоїть перед групою 'both sunny summers...' (протягом), тому це прийменник."
+  },
+  {
+    level: "B2", type: "Conjunction",
+    enBefore: "We enjoy long train journeys ", target: "because", enAfter: " you can watch changing landscapes in peace.",
+    phonetic: "vii in-COY long treyn CÖR-niiz <strong>bi-KOZ</strong> yuu ken voç ÇEYN-cing LEND-skeyps in piis",
+    tr: "Huzur içinde değişen manzaraları izleyebildiğiniz için uzun tren yolculuklarından keyif alırız.",
+    ua: "Нам подо́баються трива́лі подорожі по́їздом, тому́ що мо́жна спокі́йно спостеріга́ти за змі́ною краєви́дів.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Gerekçe yan cümlesini ('you can watch...') ana cümleye bağlayan sebep bağlacıdır.",
+    expEN: "'because' introduces a finite reason clause, functioning as a subordinating Conjunction.",
+    expUA: "'because' приєднує підрядне речення причини (тому що), тому це сполучник."
+  },
+  {
+    level: "B2", type: "Pronoun",
+    enBefore: "Old friends ", target: "who", enAfter: " have known each other for decades need few words to communicate.",
+    phonetic: "ould frendz <strong>huu</strong> hev noun iiç A-dır for DE-keydz niid fyuu vördz tu kı-MYUU-nı-keyt",
+    tr: "On yıllardır birbirini tanıyan eski dostların iletişim kurmak için çok az kelimeye ihtiyacı vardır.",
+    ua: "Ста́рим дру́зям, які́ зна́ють оди́н о́дного десятилі́ттями, потрі́бно ма́ло слів для спілкува́ння.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'Old friends' ismini niteleyen ilgi yan cümleciğinin öznesi konumundaki ilgi zamiridir.",
+    expEN: "'who' introduces a defining relative clause modifying 'Old friends', functioning as a relative Pronoun.",
+    expUA: "'who' вводить означальне підрядне речення до 'Old friends' (які), тому це відносний займенник."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Watching the night sky from a quiet beach feels deeply ", target: "humbling", enAfter: ".",
+    phonetic: "VO-çing dı nayt skay from e KVAY-ıt biiç fiilz DİİP-li <strong>HAM-bling</strong>",
+    tr: "Sessiz bir sahilden gece gökyüzünü izlemek insana derinden alçakgönüllülük (evrenin büyüklüğü karşısında hayranlık) hissettirir.",
+    ua: "Спогляда́ння нічно́го не́ба з ти́хого пля́жу виклика́є глибо́ке почуття́ смире́ння та за́хвату перед ве́личчю все́світу.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'feels deeply' yapısından sonra deneyimin manevi etkisini ('alçakgönüllülük uyandıran') niteleyen sıfattır.",
+    expEN: "'humbling' is a predicative Adjective following 'feels deeply', meaning inspiring awe and modesty.",
+    expUA: "'humbling' — предикативний прикметник після 'feels deeply' (який сповнює благоговінням)."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Good memories from childhood ", target: "anchor", enAfter: " us whenever life feels uncertain.",
+    phonetic: "gud ME-mı-riiz from ÇAYLD-hud <strong>EN-kır</strong> as ven-E-vır layf fiilz an-SÖR-tın",
+    tr: "Çocukluktan kalan güzel anılar, hayat ne zaman belirsiz hissettirse bizi sağlam bir şekilde dengede tutar (demirler).",
+    ua: "До́брі спо́гади з дити́нства трима́ють нас на плаву́ (даю́ть опо́ру) щора́зу, коли́ життя́ здає́ться непе́вним.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Mecazi anlamda güven ve denge sağlamayı ('sağlam tutmak / dayanak olmak') bildiren geçişli ana fiildir.",
+    expEN: "'anchor' is the main transitive Verb meaning provide emotional stability and grounding.",
+    expUA: "'anchor' — головне перехідне дієслово у переносному значенні «давати опору, врівноважувати»."
+  },
+  {
+    level: "B2", type: "Interjection",
+    enBefore: "", target: "What a view", enAfter: "! You can see the entire coastline and the distant islands from this ridge.",
+    phonetic: "<strong>vot e vyuu</strong>! yuu ken sii dı in-TAY-ır KOUST-layn end dı DİS-tınt AY-lındz from dis ric",
+    tr: "Ne manzara ama! Bu sırttan tüm kıyı şeridini ve uzaktaki adaları görebiliyorsunuz.",
+    ua: "Яки́й краєви́д! З цьо́го хребта́ ви́дно все́ узбере́жжя та дале́кі острови́.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada doğa manzarası karşısında duyulan hayranlığı ifade eden en doğal ünlem öbeğidir.",
+    expEN: "'What a view' functions as a standalone conversational Interjection admiring a breathtaking landscape.",
+    expUA: "'What a view' тут вжито як розмовний вигук захоплення краєвидом «Який краєвид!»."
+  },
+
+  // --- C1 (10 SORU) ---
+  {
+    level: "C1", type: "Noun",
+    enBefore: "A quiet ", target: "solitude", enAfter: " in nature allows the mind to hear its own wisest thoughts.",
+    phonetic: "e KVAY-ıt <strong>SO-lı-tuud</strong> in NEY-çır ı-LAUZ dı maynd tu hiir its oun VAY-zıst thots",
+    tr: "Doğadaki sessiz bir tek başınalık (dingin yalnızlık), zihnin kendi en bilge düşüncelerini duymasına olanak tanır.",
+    ua: "Ти́ха само́тність (уєди́нення) на приро́ді дозволя́є ро́зуму почу́ти вла́сні наймудрі́ші думки́.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'A quiet' sıfat tamlamasından sonra özne görevinde kullanılan ve 'huzurlu tek başınalık' anlamına gelen isimdir.",
+    expEN: "'solitude' is a Noun modified by 'A quiet', meaning peaceful and chosen state of being alone.",
+    expUA: "'solitude' — іменник після 'A quiet' у ролі підмета (уєдинення, тиха самотність)."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Stepping outside our comfort zone ", target: "awakens", enAfter: " a fresh appreciation for simply being alive.",
+    phonetic: "STE-ping aut-SAYD aur KAM-fırt zoun <strong>ı-VEY-kınz</strong> e freş ı-prii-şi-EY-şın for SİM-pli Bİİ-ing ı-LAYV",
+    tr: "Konfor alanımızın dışına adım atmak, sadece hayatta olmaya dair taze bir minnettarlık uyandırır.",
+    ua: "Ви́хід за ме́жі зо́ни комфо́рту пробу́джує сві́же відчуття́ вдя́чності за саму́ можли́вість жи́ти.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Tekil özne ('Stepping outside...') ile uyumlu '-s' eki almış ('uyandırmak / canlandırmak') geçişli ana fiildir.",
+    expEN: "'awakens' is the main transitive Verb meaning arouse a feeling or awareness.",
+    expUA: "'awakens' — головне перехідне дієслово у 3-й особі однини зі значенням «пробуджує»."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "Looking back with ", target: "unconditional", enAfter: " acceptance turns even painful chapters into wisdom.",
+    phonetic: "LU-king bek vit <strong>an-kın-Dİ-şın-l</strong> ık-SEP-tıns tönz İİ-vın PEYN-fıl ÇEP-tırz İN-tu VİZ-dım",
+    tr: "Geçmişe koşulsuz bir kabullenişle bakmak, acı verici bölümleri bile bilgeliğe dönüştürür.",
+    ua: "По́гляд у мину́ле з безумо́вним прийняття́м перетво́рює на́віть болі́сні ро́зділи життя́ на му́дрість.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'acceptance' isminin önüne gelerek kabullenişin tamlığını ('koşulsuz / şartsız') niteleyen sıfattır.",
+    expEN: "'unconditional' modifies the noun 'acceptance', meaning complete and without limits or conditions.",
+    expUA: "'unconditional' описує іменник 'acceptance' (безумовний), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "", target: "Rarely", enAfter: " do we feel as truly alive as when gliding silently above coastal cliffs.",
+    phonetic: "<strong>RER-li</strong> duu vii fiil ez TRUU-li ı-LAYV ez ven GLAY-ding SAY-lınt-li ı-BAV KOUS-tıl klifs",
+    tr: "Kıyı kayalıklarının üzerinde sessizce süzüldüğümüz andaki kadar kendimizi nadiren gerçekten canlı hissederiz. (Devrik Vurgu)",
+    ua: "Рі́дко ми почува́ємося насті́льки по-спра́вжньому живи́ми, як під час ти́хого ширя́ння над прибере́жними ске́лями.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Cümlenin başına gelerek yardımcı fiili ('do') öznenin önüne çeken devrik sıklık zarfıdır.",
+    expEN: "'Rarely' is a fronted negative-meaning frequency Adverb triggering subject-auxiliary inversion.",
+    expUA: "'Rarely' — винесений на початок прислівник частотності (рідко), що спричиняє інверсію."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "True peace often settles ", target: "within", enAfter: " us when we stop rushing and simply watch the waves.",
+    phonetic: "truu piis O-fın SE-tılz <strong>vit-İN</strong> as ven vii stop RA-şing end SİM-pli voç dı veyvz",
+    tr: "Acele etmeyi bırakıp yalnızca dalgaları izlediğimizde içimize (benliğimizin içine) gerçek bir huzur yerleşir.",
+    ua: "Спра́вжній спо́кій ча́сто оселя́ється всере́дині нас, коли́ ми перестає́мо поспіша́ти й про́сто диви́мося на хви́лі.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'us' zamirinin önüne gelerek içsel konum ('içimizde / içimize') kuran edattır.",
+    expEN: "'within' precedes the pronoun 'us' to indicate inner emotional space, functioning as a Preposition.",
+    expUA: "'within' стоїть перед займенником 'us' (всередині нас), тому це прийменник."
+  },
+  {
+    level: "C1", type: "Conjunction",
+    enBefore: "No matter ", target: "where", enAfter: " life takes you, the North Star always points steadily toward home.",
+    phonetic: "nou ME-tır <strong>ver</strong> layf teyks yuu, dı north STAR OL-veyz poynts STE-dı-li tord houm",
+    tr: "Hayat sizi nereye götürürse götürsün, Kutup Yıldızı her zaman kararlılıkla evi (kuzeyi) işaret eder.",
+    ua: "Хай куди́ занесе́ вас життя́, Поля́рна зі́рка завжди́ незмі́нно вка́зує в бік до́му.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). 'No matter where' (nereye olursa olsun) ödünleme yan cümlesini ('life takes you') bağlayan bağlaçtır.",
+    expEN: "'where' introduces a finite concessive clause after 'No matter', functioning as a subordinating Conjunction.",
+    expUA: "'where' у складі конструкції 'No matter where' приєднує допустове підрядне речення (куди б не), тому це сполучник."
+  },
+  {
+    level: "C1", type: "Pronoun",
+    enBefore: "Share your hard-won experience with ", target: "whomever", enAfter: " is eager to learn and grow.",
+    phonetic: "şer yor hard-VAN ik-SPİİ-ri-ıns vit <strong>huum-E-vır</strong> iz İİ-gır tu lörn end grou",
+    tr: "Zor kazanılmış deneyiminizi öğrenmeye ve gelişmeye kim hevesliyse onunla paylaşın.",
+    ua: "Поділі́ться свої́м здобу́тим до́свідом із ко́жним, хто пра́гне вчи́тися й зроста́ти.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'with' edatından sonra yan cümleciğin öznesi görevinde kullanılan ('her kim') bileşik ilgi zamiridir.",
+    expEN: "'whomever' introduces the nominal relative clause after 'with', functioning as a compound relative Pronoun.",
+    expUA: "'whomever' вводить підрядну частину після прийменника 'with' (з ким би не), тому це складний відносний займенник."
+  },
+  {
+    level: "C1", type: "Determiner",
+    enBefore: "", target: "Every", enAfter: " sunrise over the sea offers a quiet invitation to begin again.",
+    phonetic: "<strong>EV-ri</strong> SAN-rayz OU-vır dı sii O-fırz e KVAY-ıt in-vı-TEY-şın tu bi-GİN ı-GEN",
+    tr: "Deniz üzerindeki her gün doğumu, yeniden başlamak için sessiz bir davet sunar.",
+    ua: "Ко́жен світа́нок над мо́рем пропону́є ти́хе запро́шення поча́ти все споча́тку.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Tekil 'sunrise' isminin önüne gelerek eksiksiz genelleme ('her') bildiren belirteçtir.",
+    expEN: "'Every' precedes the singular noun 'sunrise', functioning as a distributive Determiner.",
+    expUA: "'Every' стоїть перед іменником в однині 'sunrise' (кожен), тому це детермінатив."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Long walks by the autumn sea ", target: "restore", enAfter: " clarity whenever the mind feels crowded.",
+    phonetic: "long voks bay dı O-tım sii <strong>ri-STOR</strong> KLE-rı-ti ven-E-vır dı maynd fiilz KRAU-dıd",
+    tr: "Sonbahar denizi kenarında yapılan uzun yürüyüşler, zihin ne zaman kalabalık hissetse berraklığı geri kazandırır.",
+    ua: "Трива́лі прогу́лянки бі́ля осі́ннього мо́ря відновлюють я́сність ду́мок щора́зу, коли́ в голові́ стає́ ті́сно від турбо́т.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'Long walks' çoğul öznesiyle uyumlu 'yeniden kazandırmak / onarmak' anlamındaki geçişli ana fiildir.",
+    expEN: "'restore' is the main transitive Verb meaning bring back a former state of mental clarity.",
+    expUA: "'restore' — головне перехідне дієслово зі значенням «відновлювати, повертати»."
+  },
+  {
+    level: "C1", type: "Interjection",
+    enBefore: "", target: "Here's to the future", enAfter: "—may every new season bring good health, true friends, and peaceful skies!",
+    phonetic: "<strong>hiirz tu dı FYUU-çır</strong> — mey EV-ri nyuu Sİİ-zın bring gud helth, truu frendz, end PİİS-fıl skayz",
+    tr: "Geleceğin şerefine—her yeni mevsim sağlık, gerçek dostlar ve huzurlu gökyüzleri getirsin!",
+    ua: "За майбу́тнє — неха́й ко́жна нова́ пора́ ро́ку прино́сить міцне́ здоро́в'я, спра́вжніх дру́зів і ми́рне не́бо!",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda geleceğe umut ve iyi dileklerle kadeh kaldırırken söylenen sıcak, ilham verici ünlem öbeğidir.",
+    expEN: "'Here's to the future' functions as a standalone conversational Interjection offering a hopeful toast.",
+    expUA: "'Here's to the future' тут вжито як розмовний вигук світлого тосту та побажання «За майбутнє!»."
+  },
+// ==================== EK PAKET 103: +50 SORU (KIŞ SPORLARI, DOĞA YÜRÜYÜŞÜ, SEYAHAT DİYALOGLARI & SICAK ANILAR — 4.936 SORU) ====================
+  // --- A1 (10 SORU) ---
+  {
+    level: "A1", type: "Preposition",
+    enBefore: "Excuse me, is the restroom ", target: "across", enAfter: " the hall from the ticket desk?",
+    phonetic: "ik-SKYUUZ mii, iz dı REST-ruum <strong>ı-KROS</strong> dı hol from dı Tİ-kıt desk",
+    tr: "Affedersiniz, tuvalet bilet gişesinin tam karşısındaki koridorun öbür tarafında mı?",
+    ua: "Перепро́шую, туале́т розташо́ваний че́рез коридо́р навпро́ти квитко́вої ка́си?",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the hall' isim öbeğinin önüne gelerek karşı taraf konumu ('koridorun karşı tarafında') kuran yer edatıdır.",
+    expEN: "'across' precedes 'the hall' to indicate location on the opposite side, functioning as a Preposition.",
+    expUA: "'across' стоїть перед групою 'the hall' (через, навпроти), тому це прийменник."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "Please open your ", target: "passport", enAfter: " to the photo page for the officer.",
+    phonetic: "pliiz OU-pın yor <strong>PES-port</strong> tu dı FOU-tou peyc for dı O-fı-sır",
+    tr: "Lütfen pasaportunuzun fotoğraflı sayfasını görevli için açın.",
+    ua: "Будь ла́ска, відкри́йте свій па́спорт на сто́рінці з фотогра́фією для офіце́ра.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'your' iyelik belirtecinden sonra 'open' fiilinin doğrudan nesnesi olan seyahat ismidir.",
+    expEN: "'passport' is a countable Noun preceded by 'your', acting as the direct object of 'open'.",
+    expUA: "'passport' — злічуваний іменник після 'your' у ролі прямого додатка (паспорт)."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "We ", target: "catch", enAfter: " the blue coastal bus right outside the train station.",
+    phonetic: "vii <strong>keç</strong> dı bluu KOUS-tıl bas rayt aut-SAYD dı treyn STEY-şın",
+    tr: "Tren istasyonunun hemen dışından mavi sahil otobüsüne bineriz (yakalarız).",
+    ua: "Ми сіда́ємо на си́ній прибере́жний авто́бус пря́мо бі́ля ви́ходу із залізни́чного вокза́лу.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Toplu taşıma aracına yetişip binmeyi ('otobüse binmek / yakalamak') bildiren geniş zaman geçişli fiilidir.",
+    expEN: "'catch' is the main transitive Verb meaning board a bus or train in time.",
+    expUA: "'catch' — головне перехідне дієслово зі значенням «встигнути сісти на транспорт»."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "The winter ice on the outdoor rink is ", target: "smooth", enAfter: " and fast.",
+    phonetic: "dı VİN-tır ays on dı AUT-dor rink iz <strong>smuuz</strong> end fest",
+    tr: "Açık hava pistindeki kış buzu pürüzsüz ve hızlı.",
+    ua: "Зимо́вий лід на відкри́тій ковза́нці гладе́нький і шви́дкий.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'is' bağ fiilinden sonra buz yüzeyinin niteliğini ('pürüzsüz / kaygan') niteleyen sıfattır.",
+    expEN: "'smooth' is a predicative Adjective following 'is', describing an even surface.",
+    expUA: "'smooth' — предикативний прикметник після 'is' (гладенький, рівний)."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "The young skaters spun ", target: "fast", enAfter: " across the center of the ice.",
+    phonetic: "dı yang SKEY-tırz span <strong>fest</strong> ı-KROS dı SEN-tır ov dı ays",
+    tr: "Genç patenciler buzun ortasında hızla döndüler.",
+    ua: "Юні фігури́сти шви́дко крути́лися в це́нтрі льодо́вого майда́нчика.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Biçim değiştirmeden ('-ly' almadan) 'spun' fiilinin dönüş hızını ('hızlıca') niteleyen durum zarfıdır.",
+    expEN: "'fast' modifies 'spun' without an '-ly' ending to describe speed, functioning as a manner Adverb.",
+    expUA: "'fast' уточнює дієслово 'spun' без суфікса '-ly' (швидко), тому це прислівник способу дії."
+  },
+  {
+    level: "A1", type: "Pronoun",
+    enBefore: "My grandfather loves telling ", target: "me", enAfter: " stories about his youth.",
+    phonetic: "may GREND-fa-dır lavz TE-ling <strong>mii</strong> STO-riiz ı-BAUT hiz yuuth",
+    tr: "Büyükbabam bana gençliğiyle ilgili hikâyeler anlatmayı çok sever.",
+    ua: "Мій діду́сь ду́же лю́бить розповіда́ти мені́ істо́рії про свою́ мо́лодість.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'telling' fiilinin dolaylı nesnesi konumunda yer alan birinci tekil kişi zamiridir.",
+    expEN: "'me' serves as the indirect object of 'telling', functioning as a personal Pronoun.",
+    expUA: "'me' виступає непрямим додатком до 'telling' (мені), тому це особовий займенник."
+  },
+  {
+    level: "A1", type: "Determiner",
+    enBefore: "Look at ", target: "these", enAfter: " bright autumn leaves along the park path.",
+    phonetic: "luk et <strong>diiz</strong> brayt O-tım liivz ı-LONG dı park peth",
+    tr: "Park patikası boyunca uzanan şu parlak sonbahar yapraklarına bak.",
+    ua: "Подиви́ся на це яскра́ве осі́ннє ли́стя вздовж па́ркової сте́жки.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Çoğul 'bright autumn leaves' öbeğinin önüne gelerek yakınlık işaret eden belirteçtir.",
+    expEN: "'these' precedes the plural noun phrase 'bright autumn leaves', functioning as a demonstrative Determiner.",
+    expUA: "'these' стоїть перед групою у множині 'bright autumn leaves' (ці), тому це вказівний детермінатив."
+  },
+  {
+    level: "A1", type: "Conjunction",
+    enBefore: "We drink cold beer ", target: "and", enAfter: " laugh together after our evening match.",
+    phonetic: "vii drink kould biir <strong>end</strong> lef tı-GE-dır EF-tır aur İİV-ning meç",
+    tr: "Akşam maçımızdan sonra birlikte soğuk bira içer ve güleriz.",
+    ua: "Пі́сля вечі́рнього ма́тчу ми ра́зом п'ємо́ холо́дне пи́во і сміємо́ся.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). İki fiil öbeğini ('drink cold beer' ve 'laugh together') birbirine bağlayan eşgüdüm bağlacıdır.",
+    expEN: "'and' connects two verb phrases in sequence, functioning as a coordinating Conjunction.",
+    expUA: "'and' поєднує два однорідні присудки (і / й), тому це сполучник."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "Our ", target: "train", enAfter: " passes beside green fields and blue lakes.",
+    phonetic: "aur <strong>treyn</strong> PE-sız bi-SAYD griin fiildz end bluu leyks",
+    tr: "Trenimiz yeşil tarlaların ve mavi göllerin yanından geçer.",
+    ua: "Наш по́їзд проїжджа́є по́руч із зеле́ними поля́ми та си́німи озе́рами.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'Our' iyelik belirtecinden sonra özne görevinde kullanılan ulaşım ismidir.",
+    expEN: "'train' is a countable Noun preceded by 'Our', acting as the subject of 'passes'.",
+    expUA: "'train' — злічуваний іменник після 'Our' у ролі підмета (поїзд)."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Good evening", enAfter: "! Two glasses of red wine by the window, please.",
+    phonetic: "<strong>gud İİV-ning</strong>! tuu GLE-sız ov red vayn bay dı VİN-dou, pliiz",
+    tr: "İyi akşamlar! Pencere kenarında iki kadeh kırmızı şarap, lütfen.",
+    ua: "До́брий ве́чір! Два ке́лихи черво́ного вина́ бі́ля вікна́, будь ла́ска.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Akşam saatlerinde kafede veya restoranda kibar ve sıcak bir selamlaşma başlatan temel ünlem öbeğidir.",
+    expEN: "'Good evening' functions as a standalone conversational Interjection offering a polite evening greeting.",
+    expUA: "'Good evening' тут вжито як розмовний вигук ввічливого вечірнього вітання «Добрий вечір!»."
+  },
+
+  // --- A2 (10 SORU) ---
+  {
+    level: "A2", type: "Preposition",
+    enBefore: "Can you point me ", target: "toward", enAfter: " the nearest metro station entrance?",
+    phonetic: "ken yuu poynt mii <strong>tord</strong> dı Nİİ-rıst MET-rou STEY-şın EN-trıns",
+    tr: "Bana en yakın metro istasyonu girişinin yönünü gösterebilir misiniz?",
+    ua: "Чи не підка́жете мені́ напря́мок до найбли́жчого вхо́ду на ста́нцію метро́?",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the nearest metro station entrance' öbeğinin önüne gelerek yönelim ('-e doğru') kuran yön edatıdır.",
+    expEN: "'toward' precedes 'the nearest metro station entrance' to indicate direction, functioning as a Preposition.",
+    expUA: "'toward' керує групою 'the nearest metro station entrance' (у бік, до), тому це прийменник."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Young scouts ", target: "pitch", enAfter: " their canvas tents before sunset in the pine forest.",
+    phonetic: "yang skauts <strong>piç</strong> der KEN-vıs tents bi-FOR SAN-set in dı payn FO-rıst",
+    tr: "Genç izciler çam ormanında gün batımından önce bez çadırlarını kurarlar.",
+    ua: "Юні ска́ути ста́влять свої́ брезе́нтові наме́ти до за́ходу со́нця в сосно́вому лі́сі.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Kampçılıkta 'çadır kurmak' anlamına gelen temel geniş zaman geçişli fiilidir.",
+    expEN: "'pitch' is the main transitive Verb meaning set up and fix a tent in position.",
+    expUA: "'pitch' — головне перехідне дієслово зі значенням «ставити намет»."
+  },
+  {
+    level: "A2", type: "Noun",
+    enBefore: "Finding the ", target: "North Star", enAfter: " helps night hikers walk north without a compass.",
+    phonetic: "FAYN-ding dı <strong>north STAR</strong> helps nayt HAY-kırz vok north vit-AUT e KAM-pıs",
+    tr: "Kutup Yıldızı'nı bulmak, gece yürüyüşçülerinin pusula olmadan kuzeye yürümesine yardımcı olur.",
+    ua: "По́шук Поля́рної зі́рки допомага́є нічни́м тури́стам іти́ на пі́вніч без ко́мпаса.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'the' tanımlığından sonra 'Finding' fiilinin nesnesi olan gökyüzü ve yön bulma özel isim öbeğidir.",
+    expEN: "'North Star' is a proper Noun phrase preceded by 'the', acting as the object of 'Finding'.",
+    expUA: "'North Star' — власна іменникова група після 'the' у ролі додатка (Полярна зірка)."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "A quiet morning walk by the sea leaves you ", target: "refreshed", enAfter: " all day.",
+    phonetic: "e KVAY-ıt MOR-ning vok bay dı sii liivz yuu <strong>ri-FREŞT</strong> ol dey",
+    tr: "Deniz kenarında yapılan sessiz bir sabah yürüyüşü sizi bütün gün dinç (tazelenmiş) tutar.",
+    ua: "Ти́ха ра́нкова прогу́лянка бі́ля мо́ря залиша́є вас бадьо́рим (освіже́ним) на весь день.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'leaves + nesne + sıfat' yapısında kişinin zindelik durumunu ('tazelenmiş / dinlenmiş') niteleyen sıfattır.",
+    expEN: "'refreshed' is an object-complement Adjective describing 'you', meaning revitalized and rested.",
+    expUA: "'refreshed' — об'єктний предикативний прикметник після 'leaves' (освіжений, бадьорий)."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "We strolled ", target: "aimlessly", enAfter: " through the sunny park enjoying the spring blossoms.",
+    phonetic: "vii strould <strong>EYM-lıs-li</strong> thruu dı SA-ni park in-COY-ing dı spring BLO-sımz",
+    tr: "Bahar çiçeklerinin tadını çıkararak güneşli parkta acelesizce (bir yere yetişme telaşı olmadan) gezindik.",
+    ua: "Ми безтурбо́тно (нікуди не поспішаючи) прогу́лювалися со́нячним па́рком, милу́ючись весня́ним цві́том.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'strolled' fiilinin telaşsız ve serbest yapıldığını ('gelişigüzel / rahatça') niteleyen durum zarfıdır.",
+    expEN: "'aimlessly' modifies 'strolled' to describe unhurried wandering without a fixed destination, functioning as a manner Adverb.",
+    expUA: "'aimlessly' уточнює дієслово 'strolled' у значенні «неспішно, без конкретної мети», тому це прислівник."
+  },
+  {
+    level: "A2", type: "Conjunction",
+    enBefore: "We checked the coastal ferry timetable ", target: "before", enAfter: " walking down to the pier.",
+    phonetic: "vii çekt dı KOUS-tıl FE-ri TAYM-tey-bıl <strong>bi-FOR</strong> VO-king daun tu dı piir",
+    tr: "İskeleye doğru inmeden önce sahil feribotu saat çizelgesini kontrol ettik.",
+    ua: "Ми переві́рили ро́зклад прибере́жного поро́ма, перш ніж спусти́тися до прича́лу.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Zaman sırası kuran ('-meden önce') ve eylem öbeğini ana cümleye bağlayan zaman bağlacıdır.",
+    expEN: "'before' introduces a time clause indicating sequence, functioning as a subordinating Conjunction.",
+    expUA: "'before' приєднує підрядний зворот часу (перш ніж), тому це сполучник."
+  },
+  {
+    level: "A2", type: "Pronoun",
+    enBefore: "Our family loves camping, and ", target: "we", enAfter: " always cook breakfast over an open fire.",
+    phonetic: "aur FE-mı-li lavz KEM-ping, end <strong>vii</strong> OL-veyz kuk BREK-fıst OU-vır en OU-pın fay-ır",
+    tr: "Ailemiz kamp yapmayı çok sever ve biz kahvaltıyı her zaman açık ateş üzerinde pişiririz.",
+    ua: "На́ша сім'я́ ду́же лю́бить відпочи́нок із наме́тами, і ми завжди́ готу́ємо сніда́нок на відкри́тому вогні́.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). İkinci cümlenin öznesi konumunda yer alan birinci çoğul kişi zamiridir.",
+    expEN: "'we' acts as the plural subject of the second clause, functioning as a personal Pronoun.",
+    expUA: "'we' виступає підметом другого речення (ми), тому це особовий займенник."
+  },
+  {
+    level: "A2", type: "Determiner",
+    enBefore: "Watching ", target: "every", enAfter: " season change in the city park brings a quiet sense of joy.",
+    phonetic: "VO-çing <strong>EV-ri</strong> Sİİ-zın çeync in dı Sİ-ti park bringz e KVAY-ıt sens ov coy",
+    tr: "Şehir parkında her mevsimin değişimini izlemek sessiz bir neşe duygusu getirir.",
+    ua: "Спостере́ження за змі́ною ко́жної по́ри ро́ку в місько́му па́рку прино́сить ти́ху ра́дість.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Tekil 'season' isminin önüne gelerek tek tek tüm mevsimleri kapsayan ('her') belirteçtir.",
+    expEN: "'every' precedes the singular noun 'season', functioning as a distributive Determiner.",
+    expUA: "'every' стоїть перед іменником в однині 'season' (кожної), тому це детермінатив."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Hikers ", target: "pause", enAfter: " on the ridge to admire the blue sea below.",
+    phonetic: "HAY-kırz <strong>poz</strong> on dı ric tu ıd-MAY-ır dı bluu sii bi-LOU",
+    tr: "Yürüyüşçüler aşağıdaki mavi denize hayranlıkla bakmak için sırtta kısa bir mola verirler (duraklarlar).",
+    ua: "Тури́сти зупиня́ються на хребті́, щоб помилува́тися си́нім мо́рем унизу́.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'kısa bir süre duraklamak / mola vermek' anlamına gelen geniş zaman geçişsiz fiilidir.",
+    expEN: "'pause' is the main intransitive Verb meaning stop briefly during an activity.",
+    expUA: "'pause' — головне неперехідне дієслово зі значенням «робити паузу, зупинятися на мить»."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "Safe travels", enAfter: "! Send us a postcard when your train reaches the coast.",
+    phonetic: "<strong>seyf TRE-vılz</strong>! send as e POUST-kard ven yor treyn Rİİ-çız dı koust",
+    tr: "İyi yolculuklar (Hayırlı yolculuklar)! Trenin sahile ulaştığında bize bir kartpostal gönder.",
+    ua: "Щасли́вої доро́ги! Надішли́ нам листі́вку, коли́ твій по́їзд прибу́де на узбере́жжя.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda yola çıkan bir dosta içtenlikle söylenen en sıcak iyi dilek ünlem öbeğidir.",
+    expEN: "'Safe travels' functions as a standalone conversational Interjection wishing someone a good journey.",
+    expUA: "'Safe travels' тут вжито як розмовний вигук доброго побажання в дорогу «Щасливої дороги!»."
+  },
+
+  // --- B1 (10 SORU) ---
+  {
+    level: "B1", type: "Noun",
+    enBefore: "Seventeen years on the ice rink taught me the true value of ", target: "teamwork", enAfter: ".",
+    phonetic: "SE-vın-tiİN yiirz on dı ays rink tot mii dı truu VEL-yuu ov <strong>TİİM-vörk</strong>",
+    tr: "Buz pistinde geçen on yedi yıl bana ekip çalışmasının gerçek değerini öğretti.",
+    ua: "Сімна́дцять ро́ків на льодо́вому майда́нчику навчи́ли мене́ спра́вжньої ці́нності кома́ндної робо́ти.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'of' edatının nesnesi görevinde kullanılan spor ve yaşam ismidir.",
+    expEN: "'teamwork' is an uncountable Noun following 'of', meaning combined collaborative effort.",
+    expUA: "'teamwork' — незлічуваний іменник після 'of' у значенні «командна робота»."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Calm, decisive referees ", target: "maintain", enAfter: " fairness throughout intense matches.",
+    phonetic: "kam, di-SAY-siv re-fı-RİİZ <strong>meyn-TEYN</strong> FER-nıs thruu-AUT in-TENS ME-çız",
+    tr: "Sakin ve kararlı hakemler yoğun maçlar boyunca adaleti korurlar (sürdürürler).",
+    ua: "Спокі́йні, рішу́чі су́дді підтри́мують справедли́вість про́тягом напру́жених ма́тчів.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'korumak / devam ettirmek' anlamına gelen geniş zaman geçişli ana fiildir.",
+    expEN: "'maintain' is the main transitive Verb meaning preserve or uphold a standard.",
+    expUA: "'maintain' — головне перехідне дієслово зі значенням «підтримувати, зберігати»."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Watching a brave diver leap off a cliff feels ", target: "exhilarating", enAfter: ".",
+    phonetic: "VO-çing e breyv DAY-vır liip of e klif fiilz <strong>ig-Zİ-lı-rey-ting</strong>",
+    tr: "Cesur bir dalgıcın kayalıktan atlayışını izlemek heyecan verici (coşturucu) hissettirir.",
+    ua: "Спостеріга́ти, як сміли́вий стрибу́н пірна́є зі ске́лі, виклика́є захо́плення (підне́сення).",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feels' sonrasında deneyimin coşkusunu ('heyecan verici / nefes kesici') niteleyen sıfattır.",
+    expEN: "'exhilarating' is a predicative Adjective following 'feels', meaning making one feel very happy and energized.",
+    expUA: "'exhilarating' — предикативний прикметник після 'feels' (захопливий, підбадьорливий)."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "Experienced rock climbers move ", target: "deliberately", enAfter: " from one handhold to the next.",
+    phonetic: "ik-SPİİ-ri-ınst rok KLAY-mırz muuv <strong>di-Lİ-bı-rıt-li</strong> from van HEND-hould tu dı nekst",
+    tr: "Deneyimli kaya tırmanışçıları bir tutamaktan diğerine bilinçli ve ölçülü bir şekilde hareket ederler.",
+    ua: "До́свідчені скелела́зи ру́хаються вива́жено (обду́мано) від одніє́ї зачі́пки до насту́пної.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'move' fiilinin dikkatli ve planlı yapıldığını ('bilinçli ve ölçülü biçimde') niteleyen durum zarfıdır.",
+    expEN: "'deliberately' modifies 'move' to describe careful, unhurried movement, functioning as a manner Adverb.",
+    expUA: "'deliberately' уточнює дієслово 'move' у значенні «зважено, неквапливо», тому це прислівник."
+  },
+  {
+    level: "B1", type: "Preposition",
+    enBefore: "We spent the warm evening chatting ", target: "under", enAfter: " a canopy of bright summer stars.",
+    phonetic: "vii spent dı vorm İİV-ning ÇE-ting <strong>AN-dır</strong> e KE-nı-pi ov brayt SA-mır starz",
+    tr: "Ilık akşamı parlak yaz yıldızlarından oluşan bir gökkubbenin altında sohbet ederek geçirdik.",
+    ua: "Ми провели́ те́плий ве́чір у розмо́вах під шатро́м яскра́вих лі́тніх зі́рок.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'a canopy...' isim öbeğinin önüne gelerek alt/gökyüzü konumu ('altında') kuran yer edatıdır.",
+    expEN: "'under' precedes 'a canopy...' to indicate position beneath the sky, functioning as a Preposition.",
+    expUA: "'under' стоїть перед групою 'a canopy...' (під), тому це прийменник."
+  },
+  {
+    level: "B1", type: "Conjunction",
+    enBefore: "Students count down the weeks ", target: "until", enAfter: " summer vacation finally arrives.",
+    phonetic: "STUU-dınts kaunt daun dı viiks <strong>an-TİL</strong> SA-mır vey-KEY-şın FAY-nı-li ı-RAYVZ",
+    tr: "Öğrenciler yaz tatili nihayet gelene kadar haftaları geri sayarlar.",
+    ua: "У́чні відрахо́вують ти́жні, по́ки наре́шті не наста́нуть лі́тні кані́кули.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir zaman cümlesi ('summer vacation finally arrives') alarak bitiş zamanı kuran bağlaçtır.",
+    expEN: "'until' introduces a finite time clause, functioning as a subordinating Conjunction.",
+    expUA: "'until' приєднує підрядне речення часу (поки не), тому це сполучник."
+  },
+  {
+    level: "B1", type: "Pronoun",
+    enBefore: "Memories of warm family holidays stay with ", target: "us", enAfter: " throughout our lives.",
+    phonetic: "ME-mı-riiz ov vorm FE-mı-li HO-lı-deyz stey vit <strong>as</strong> thruu-AUT aur layvz",
+    tr: "Sıcak aile tatillerinin anıları hayatımız boyunca bizimle kalır.",
+    ua: "Спо́гади про те́плі сіме́йні кані́кули залиша́ються з на́ми про́тягом усьо́го життя́.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'with' edatının nesnesi konumunda yer alan birinci çoğul kişi zamiridir.",
+    expEN: "'us' serves as the object of the preposition 'with', functioning as a personal Pronoun.",
+    expUA: "'us' виступає додатком прийменника 'with' (нами), тому це особовий займенник."
+  },
+  {
+    level: "B1", type: "Determiner",
+    enBefore: "Every close friendship needs ", target: "mutual", enAfter: " trust, honesty, and shared laughter.",
+    phonetic: "EV-ri klous FREND-şip niidz <strong>MYUU-çu-ıl</strong> trast, O-nıs-ti, end şerd LEF-tır",
+    tr: "Her yakın dostluk karşılıklı güvene, dürüstlüğe ve paylaşılan kahkahalara ihtiyaç duyar.",
+    ua: "Ко́жна близька́ дру́жба потребу́є взає́мної дові́ри, че́сності та спі́льного смі́ху.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'trust' isminin önüne gelerek iki taraflılığı ('karşılıklı / ortak') niteleyen sıfattır.",
+    expEN: "'mutual' modifies the noun 'trust', meaning experienced or done by each of two parties.",
+    expUA: "'mutual' описує іменник 'trust' (взаємний), тому це прикметник."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Practicing martial arts for over a decade ", target: "teaches", enAfter: " calm focus in daily life.",
+    phonetic: "PREK-tı-sing MAR-şıl arts for OU-vır e DE-keyd <strong>Tİİ-çız</strong> kam FOU-kıs in DEY-li layf",
+    tr: "On yıldan fazla dövüş sanatları çalışmak günlük yaşamda sakin bir odaklanma öğretir.",
+    ua: "Заня́ття бойови́ми мисте́цтвами по́над десятилі́ття вчать спокі́йної зосере́дженості в повсякде́нному житті́.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Tekil özne ('Practicing martial arts...') ile geniş zamanda '-es' eki almış ('öğretmek') geçişli ana fiildir.",
+    expEN: "'teaches' is the main transitive Verb agreeing with the singular gerund subject.",
+    expUA: "'teaches' — головне перехідне дієслово у 3-й особі однини (вчить)."
+  },
+  {
+    level: "B1", type: "Interjection",
+    enBefore: "", target: "How lovely", enAfter: "! The whole family is gathering by the sea for the weekend.",
+    phonetic: "<strong>hau LAV-li</strong>! dı houl FE-mı-li iz GE-dı-ring bay dı sii for dı VİİK-end",
+    tr: "Ne kadar güzel (Ne hoş)! Tüm aile hafta sonu için deniz kenarında bir araya geliyor.",
+    ua: "Як чу́дово (Як ми́ло)! Уся́ родина збира́ється бі́ля мо́ря на вихідні́.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada sıcak ve sevindirici bir aile planı karşısında söylenen doğal ünlem öbeğidir.",
+    expEN: "'How lovely' functions as a standalone conversational Interjection expressing warm delight.",
+    expUA: "'How lovely' тут вжито як розмовний вигук щирої радості та замилування «Як чудово!»."
+  },
+
+  // --- B2 (10 SORU) ---
+  {
+    level: "B2", type: "Noun",
+    enBefore: "Years of close-protection training build sharp ", target: "awareness", enAfter: " of your surroundings.",
+    phonetic: "yiirz ov klous-prı-TEK-şın TREY-ning bild şarp <strong>ı-VER-nıs</strong> ov yor sı-RAUN-dingz",
+    tr: "Yıllar süren yakın koruma eğitimi çevrenize karşı keskin bir farkındalık oluşturur.",
+    ua: "Ро́ки підгото́вки з особи́стої охоро́ни формую́ть го́стру пи́льність (усвідо́мленість) що́до ото́чення.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'sharp' sıfatından sonra 'build' fiilinin nesnesi olan zihinsel dikkat ismidir.",
+    expEN: "'awareness' is an uncountable Noun modified by 'sharp', meaning knowledge or perception of a situation.",
+    expUA: "'awareness' — незлічуваний іменник після 'sharp' у значенні «пильність, усвідомленість»."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Learning emergency bleeding control ", target: "equips", enAfter: " volunteers to act decisively when seconds count.",
+    phonetic: "LÖR-ning i-MÖR-cın-si BLİİ-ding kın-TROUL <strong>i-KVİPS</strong> vo-lın-TİİRZ tu ekt di-SAY-siv-li ven SE-kındz kaunt",
+    tr: "Acil kanama kontrolü öğrenmek, saniyelerin önemli olduğu anlarda gönüllüleri kararlılıkla hareket edecek şekilde donatır.",
+    ua: "Навча́ння екстреній зупи́нці кровоте́чі готу́є (озбро́ює на́вичками) волонте́рів рішу́че ді́яти, коли́ раху́нок іде́ на секу́нди.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'donatmak / yetkinlik kazandırmak' anlamına gelen tekil özneyle uyumlu geçişli fiildir.",
+    expEN: "'equips' is the main transitive Verb meaning prepare someone mentally or practically for a task.",
+    expUA: "'equips' — головне перехідне дієслово у 3-й особі однини зі значенням «готує, наділяє вміннями»."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "A ", target: "heartfelt", enAfter: " apology can mend even a longtime misunderstanding between old friends.",
+    phonetic: "e <strong>HART-felt</strong> ı-PO-lı-ci ken mend İİ-vın e LONG-taym mis-an-dır-STEN-ding bi-TVİİN ould frendz",
+    tr: "İçten (yürekten gelen) bir özür, eski dostlar arasındaki uzun süreli bir yanlış anlamayı bile onarabilir.",
+    ua: "Щи́ре (від усьо́го се́рця) ви́бачення мо́же зала́годити на́віть трива́ле непорозумі́ння між ста́рими дру́зями.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'apology' isminin önüne gelerek samimiyetini ('içten / gönülden') niteleyen sıfattır.",
+    expEN: "'heartfelt' modifies the noun 'apology', meaning deeply and strongly felt; sincere.",
+    expUA: "'heartfelt' описує іменник 'apology' (щирий, сердечний), тому це прикметник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "Looking back on past errors ", target: "honestly", enAfter: " helps us avoid repeating them in the future.",
+    phonetic: "LU-king bek on pest E-rırz <strong>O-nıst-li</strong> helps as ı-VOYD ri-Pİİ-ting dem in dı FYUU-çır",
+    tr: "Geçmiş hatalara dürüstçe dönüp bakmak, gelecekte onları tekrarlamaktan kaçınmamıza yardımcı olur.",
+    ua: "Че́сний по́гляд на мину́лі помилки́ допомага́є нам уникну́ти їх повто́рення в майбу́тньому.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'Looking back' fiil öbeğinin kendini kandırmadan yapıldığını ('dürüstçe / açık yüreklilikle') niteleyen zarftır.",
+    expEN: "'honestly' modifies 'Looking back' to mean truthfully and without self-deception, functioning as a manner Adverb.",
+    expUA: "'honestly' уточнює дієслівну групу 'Looking back' у значенні «чесно, відверто», тому це прислівник."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "True peace often arrives ", target: "after", enAfter: " you accept that every season of life has its purpose.",
+    phonetic: "truu piis O-fın ı-RAYVZ <strong>EF-tır</strong> yuu ık-SEPT det EV-ri Sİİ-zın ov layf hez its PÖR-pıs",
+    tr: "Gerçek huzur genellikle hayatın her mevsiminin kendi amacı olduğunu kabul ettikten sonra gelir.",
+    ua: "Спра́вжній спо́кій ча́сто прихо́дить пі́сля того́, як ви приймете, що ко́жна пора́ життя́ ма́є своє́ призна́чення.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir zaman cümlesi ('you accept...' = özne + yüklem) aldığı için zaman bağlacıdır (6-Conjunction).",
+    expEN: "'after' introduces a finite time clause ('you accept...'), functioning as a subordinating Conjunction.",
+    expUA: "'after' приєднує підрядне речення часу (після того як), тому це сполучник."
+  },
+  {
+    level: "B2", type: "Conjunction",
+    enBefore: "Summer holidays feel restorative ", target: "when", enAfter: " you disconnect from rush and spend days by the sea.",
+    phonetic: "SA-mır HO-lı-deyz fiil ri-STOR-ı-tiv <strong>ven</strong> yuu dis-kı-NEKT from raş end spend deyz bay dı sii",
+    tr: "Aceleden uzaklaşıp günleri deniz kenarında geçirdiğinizde yaz tatilleri dinlendirici (yenileyici) hissettirir.",
+    ua: "Лі́тні кані́кули відчува́ються відновлювальними, коли́ ви відпочива́єте від поспіху й прово́дите дні бі́ля мо́ря.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Zaman/koşul yan cümlesini ('you disconnect...') ana cümleye bağlayan bağlaçtır.",
+    expEN: "'when' introduces a finite clause of time/condition, functioning as a subordinating Conjunction.",
+    expUA: "'when' приєднує підрядне речення часу й умови (коли), тому це сполучник."
+  },
+  {
+    level: "B2", type: "Pronoun",
+    enBefore: "Friends ", target: "whom", enAfter: " we meet during shared adventures often become lifelong companions.",
+    phonetic: "frendz <strong>huum</strong> vii miit DYU-ring şerd ed-VEN-çırz O-fın bi-KAM LAYF-long kım-PEN-yınz",
+    tr: "Paylaşılan maceralar sırasında tanıştığımız dostlar çoğu zaman ömür boyu yol arkadaşı olurlar.",
+    ua: "Дру́зі, яки́х ми зустріча́ємо під час спі́льних приго́д, ча́сто стаю́ть супу́тниками на все життя́.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'meet' fiilinin nesnesi konumunda yer alan ('kimi / ki onları') nesne ilgi zamiridir.",
+    expEN: "'whom' serves as the object of 'meet' in the relative clause, functioning as a relative Pronoun.",
+    expUA: "'whom' виступає додатком до 'meet' у підрядному реченні (яких), тому це відносний займенник."
+  },
+  {
+    level: "B2", type: "Determiner",
+    enBefore: "", target: "Both", enAfter: " physical training and quiet reflection contribute to lasting well-being.",
+    phonetic: "<strong>bouth</strong> Fİ-zı-kıl TREY-ning end KVAY-ıt ri-FLEK-şın kın-TRİB-yuut tu LES-ting vel-Bİİ-ing",
+    tr: "Hem fiziksel antrenman hem de sessiz iç muhasebe kalıcı esenliğe katkıda bulunur.",
+    ua: "Як фізи́чні тренува́ння, так і спокі́йні ро́здуми сприя́ють трива́лому благополу́ччю.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). İki isim öbeğini birden kapsayan ('hem ... hem de / her iki') belirteçtir.",
+    expEN: "'Both' precedes the coordinated noun phrases to include two elements, functioning as a Determiner.",
+    expUA: "'Both' стоїть перед сурядними групами, охоплюючи обидва чинники (як ... так і), тому це детермінатив."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Watching the night sky ", target: "reminds", enAfter: " us that every storm eventually passes.",
+    phonetic: "VO-çing dı nayt skay <strong>ri-MAYNDZ</strong> as det EV-ri storm i-VEN-çu-ı-li PE-sız",
+    tr: "Gece gökyüzünü izlemek bize her fırtınanın eninde sonunda geçtiğini hatırlatır.",
+    ua: "Спогляда́ння нічно́го не́ба нага́дує нам, що ко́жна бу́ря зре́штою мина́є.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Tekil özne ('Watching the night sky') ile geniş zamanda '-s' eki almış geçişli ana fiildir.",
+    expEN: "'reminds' is the main transitive Verb agreeing with the singular gerund subject.",
+    expUA: "'reminds' — головне перехідне дієслово у 3-й особі однини (нагадує)."
+  },
+  {
+    level: "B2", type: "Interjection",
+    enBefore: "", target: "Bless their hearts", enAfter: "! Those young scouts cleaned the entire forest campsite before leaving.",
+    phonetic: "<strong>bles der harts</strong>! douz yang skauts kliind dı in-TAY-ır FO-rıst KEMP-sayt bi-FOR Lİİ-ving",
+    tr: "Gönüllerine sağlık (Ne tatlılar)! O genç izciler ayrılmadan önce tüm orman kamp alanını tertemiz yaptılar.",
+    ua: "Дай їм Бо́же здоро́в'я (Які́ молодці́)! Ті юні ска́ути прибра́ли всю лісову́ галя́вину пе́ред від'ї́здом.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada iyilik ve özen gösteren kişilere duyulan sevgi ve takdiri ifade eden sıcak ünlem öbeğidir.",
+    expEN: "'Bless their hearts' functions as a standalone conversational Interjection expressing warm affection and appreciation.",
+    expUA: "'Bless their hearts' тут вжито як розмовний вигук щирої симпатії та вдячності «Які ж вони молодці!»."
+  },
+
+  // --- C1 (10 SORU) ---
+  {
+    level: "C1", type: "Noun",
+    enBefore: "Decades of service in rescue and sport foster a quiet ", target: "humility", enAfter: ".",
+    phonetic: "DE-keydz ov SÖR-vis in RES-kyuu end sport FOS-tır e KVAY-ıt <strong>hyu-Mİ-lı-ti</strong>",
+    tr: "Kurtarma ve sporda geçen on yıllar sessiz bir alçakgönüllülük (tevazu) geliştirir.",
+    ua: "Десятилі́ття слу́жби в рятува́льній спра́ві та спо́рті вихо́вують ти́ху скромність (смире́ння).",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'a quiet' sıfat tamlamasından sonra 'foster' fiilinin nesnesi olan karakter erdemi ismidir.",
+    expEN: "'humility' is an uncountable Noun modified by 'a quiet', meaning a modest view of one's own importance.",
+    expUA: "'humility' — незлічуваний іменник після 'a quiet' у значенні «скромність, смирення»."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Honest self-reflection ", target: "transforms", enAfter: " past mistakes into quiet wisdom for the road ahead.",
+    phonetic: "O-nıst self-ri-FLEK-şın <strong>trenz-FORMZ</strong> pest mi-STEYKS İN-tu KVAY-ıt VİZ-dım for dı roud ı-HED",
+    tr: "Dürüst bir iç muhasebe, geçmiş hataları önümüzdeki yol için sessiz bir bilgeliğe dönüştürür.",
+    ua: "Че́сний самоана́ліз перетво́рює мину́лі помилки́ на ти́ху му́дрість для пода́льшого шля́ху.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'dönüştürmek / şekil değiştirmek' anlamına gelen tekil özneyle uyumlu geçişli ana fiildir.",
+    expEN: "'transforms' is the main transitive Verb meaning make a thorough or dramatic change in form or character.",
+    expUA: "'transforms' — головне перехідне дієслово у 3-й особі однини зі значенням «перетворює»."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "A ", target: "resilient", enAfter: " spirit welcomes every new season with curiosity rather than fear.",
+    phonetic: "e <strong>ri-ZİL-yınt</strong> SPİ-rıt VEL-kımz EV-ri nyuu Sİİ-zın vit kyu-ri-O-sı-ti RA-dır den fiir",
+    tr: "Dirençli (esnek ve dayanıklı) bir ruh, her yeni mevsimi korku yerine merakla karşılar.",
+    ua: "Стійкий (життєстійкий) дух зустріча́є ко́жну нову́ по́ру ро́ку з ціка́вістю, а не зі стра́хом.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'spirit' isminin önüne gelerek zorluklardan sonra toparlanma gücünü ('dirençli / sağlam') niteleyen sıfattır.",
+    expEN: "'resilient' modifies the noun 'spirit', meaning able to recover quickly from difficulties.",
+    expUA: "'resilient' описує іменник 'spirit' (стійкий, незламний), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "", target: "Never", enAfter: " have I felt more at peace than while watching the North Star from a silent camp.",
+    phonetic: "<strong>NE-vır</strong> hev ay felt mor et piis den vayl VO-çing dı north STAR from e SAY-lınt kemp",
+    tr: "Sessiz bir kamptan Kutup Yıldızı'nı izlediğim andakinden daha huzurlu hiç hissetmemiştim. (Devrik Vurgu)",
+    ua: "Ніко́ли я не почува́вся спокі́йніше, ніж спостеріга́ючи за Поля́рною зі́ркою з ти́хого та́бору.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Cümlenin başına gelerek yardımcı fiili ('have') öznenin önüne çeken devrik sıklık zarfıdır.",
+    expEN: "'Never' is a fronted negative Adverb triggering subject-auxiliary inversion ('have I felt').",
+    expUA: "'Never' — винесений на початок заперечний прислівник (ніколи), що спричиняє інверсію."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "Warm memories of family gatherings live ", target: "within", enAfter: " us no matter how far we travel.",
+    phonetic: "vorm ME-mı-riiz ov FE-mı-li GE-dı-ringz liv <strong>vit-İN</strong> as nou ME-tır hau far vii TRE-vıl",
+    tr: "Aile buluşmalarının sıcak anıları ne kadar uzağa seyahat edersek edelim içimizde yaşar.",
+    ua: "Те́плі спо́гади про родинні зібра́ння живу́ть усере́дині нас, хай як дале́ко ми подорожу́ємо.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'us' zamirinin önüne gelerek içsel konum ('içimizde') kuran edattır.",
+    expEN: "'within' precedes the pronoun 'us' to indicate inner emotional space, functioning as a Preposition.",
+    expUA: "'within' стоїть перед займенником 'us' (всередині нас), тому це прийменник."
+  },
+  {
+    level: "C1", type: "Conjunction",
+    enBefore: "", target: "Once", enAfter: " you step off the platform during a bungee jump, hesitation vanishes instantly.",
+    phonetic: "<strong>vans</strong> yuu step of dı PLET-form DYU-ring e BAN-cii camp, he-zı-TEY-şın VE-nı-şız İN-stınt-li",
+    tr: "Bungee jumping sırasında platformdan adımınızı attığınız anda tereddüt anında yok olur.",
+    ua: "Що́йно ви сту́пите з платфо́рми під час стрибка́ з банджі, вага́ння миттє́во зника́є.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Arkasından tam bir zaman cümlesi ('you step off...') alarak '-ır -maz / attığınız anda' ilişkisi kuran bağlaçtır.",
+    expEN: "'Once' introduces a finite time clause meaning 'as soon as', functioning as a subordinating Conjunction.",
+    expUA: "'Once' приєднує підрядне речення часу (щойно, як тільки), тому це сполучник."
+  },
+  {
+    level: "C1", type: "Pronoun",
+    enBefore: "", target: "Whoever", enAfter: " listens patiently to an old friend offers a rare and precious gift.",
+    phonetic: "<strong>huu-E-vır</strong> Lİ-sınz PEY-şınt-li tu en ould frend O-fırz e rer end PRE-şıs gift",
+    tr: "Eski bir dostunu sabırla dinleyen herkes nadir ve kıymetli bir armağan sunar.",
+    ua: "Хто б не ви́слухав терпля́че ста́рого дру́га, дару́є рі́дкісний і ці́нний подару́нок.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Ana cümlenin özne yan cümleciğini başlatan ('her kim') bileşik ilgi zamiridir.",
+    expEN: "'Whoever' acts as the subject of the nominal relative clause, functioning as a compound relative Pronoun.",
+    expUA: "'Whoever' виступає підметом підрядної частини (хто б не), тому це складний відносний займенник."
+  },
+  {
+    level: "C1", type: "Determiner",
+    enBefore: "Not a ", target: "single", enAfter: " regret remains when you know you gave your honest best.",
+    phonetic: "not e <strong>SİN-gıl</strong> ri-GRET ri-MEYNZ ven yuu nou yuu geyv yor O-nıst best",
+    tr: "Dürüstçe elinizden gelenin en iyisini verdiğinizi bildiğinizde geriye tek bir pişmanlık bile kalmaz.",
+    ua: "Не залиша́ється жо́дного жа́лю, коли́ зна́єш, що че́сно зроби́в усе́, що міг.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'Not a single regret' öbeğinde 'regret' ismini tekil vurguyla niteleyen sıfattır.",
+    expEN: "'single' modifies 'regret' in the emphatic negative phrase 'Not a single', functioning as an Adjective.",
+    expUA: "'single' описує іменник 'regret' у підсиленому запереченні 'Not a single' (жодного), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Shared laughter over a simple meal ", target: "bridges", enAfter: " years of distance between old friends.",
+    phonetic: "şerd LEF-tır OU-vır e SİM-pıl miil <strong>BRİ-cız</strong> yiirz ov DİS-tıns bi-TVİİN ould frendz",
+    tr: "Basit bir yemek eşliğinde paylaşılan kahkahalar, eski dostlar arasındaki yıllar süren mesafeyi kapatır (köprü kurar).",
+    ua: "Спі́льний сміх за про́стою тра́пезою дола́є (з'є́днує) ро́ки ві́дстані між ста́рими дру́зями.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Mecazi anlamda mesafeyi birleştirmeyi ('köprü kurmak / kapatmak') bildiren geçişli ana fiildir.",
+    expEN: "'bridges' is the main transitive Verb meaning span or close a gap of time or distance.",
+    expUA: "'bridges' — головне перехідне дієслово у переносному значенні «долає розрив, з'єднує»."
+  },
+  {
+    level: "C1", type: "Interjection",
+    enBefore: "", target: "Here's to good company", enAfter: "—may we always find time for warm talks by the sea!",
+    phonetic: "<strong>hiirz tu gud KAM-pı-ni</strong> — mey vii OL-veyz faynd taym for vorm toks bay dı sii",
+    tr: "İyi dostluğun şerefine—deniz kenarında sıcak sohbetler için her zaman vakit bulalım!",
+    ua: "За приє́мне товари́ство — неха́й у нас завжди́ знахо́диться час для те́плих розмо́в бі́ля мо́ря!",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda dostluk ve güzel birliktelik şerefine kadeh kaldırırken söylenen sıcak ünlem öbeğidir.",
+    expEN: "'Here's to good company' functions as a standalone conversational Interjection celebrating friendship.",
+    expUA: "'Here's to good company' тут вжито як розмовний вигук дружнього тосту «За приємне товариство!»."
+  },
+// ==================== EK PAKET 104: +64 SORU (BÜYÜK FİNAL PAKETİ — DOĞA, DOSTLUK, SEYAHAT & YAŞAM BİRİKİMİ — TAM 5.000 SORU) ====================
+  // --- A1 (12 SORU) ---
+  {
+    level: "A1", type: "Preposition",
+    enBefore: "Excuse me, where is the nearest restroom ", target: "on", enAfter: " this floor?",
+    phonetic: "ik-SKYUUZ mii, ver iz dı Nİİ-rıst REST-ruum <strong>on</strong> dis flor",
+    tr: "Affedersiniz, bu kattaki en yakın tuvalet nerede?",
+    ua: "Перепро́шую, де найбли́жчий туале́т на цьо́му по́версі?",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'this floor' isim öbeğinin önüne gelerek kat konumu ('bu katta / üzerinde') kuran yer edatıdır.",
+    expEN: "'on' precedes 'this floor' to indicate location on a building level, functioning as a Preposition.",
+    expUA: "'on' стоїть перед групою 'this floor' (на поверсі), тому це прийменник."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "Please hand your ", target: "passport", enAfter: " to the officer at the arrival gate.",
+    phonetic: "pliiz hend yor <strong>PES-port</strong> tu dı O-fı-sır et dı ı-RAY-vıl geyt",
+    tr: "Lütfen varış kapısındaki görevliye pasaportunuzu uzatın (verin).",
+    ua: "Будь ла́ска, пода́йте свій па́спорт офіце́рові бі́ля ви́ходу прибуття́.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'your' iyelik belirtecinden sonra 'hand' fiilinin nesnesi olan temel seyahat ismidir.",
+    expEN: "'passport' is a countable Noun preceded by 'your', acting as the direct object of 'hand'.",
+    expUA: "'passport' — злічуваний іменник після 'your' у ролі прямого додатка (паспорт)."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "We ", target: "walk", enAfter: " beside the calm blue sea every evening after dinner.",
+    phonetic: "vii <strong>vok</strong> bi-SAYD dı kam bluu sii EV-ri İİV-ning EF-tır Dİ-nır",
+    tr: "Her akşam yemekten sonra sakin mavi denizin yanında yürürüz.",
+    ua: "Щове́чора пі́сля вече́рі ми гуля́ємо по́руч зі спокі́йним си́нім мо́рем.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Yürüme eylemini bildiren en temel geniş zaman geçişsiz fiilidir.",
+    expEN: "'walk' is the main intransitive Verb describing moving on foot at a leisurely pace.",
+    expUA: "'walk' — головне неперехідне дієслово зі значенням «гуляти, ходити пішки»."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "The spring air in the pine forest smells ", target: "fresh", enAfter: " after morning rain.",
+    phonetic: "dı spring er in dı payn FO-rıst smelz <strong>freş</strong> EF-tır MOR-ning reyn",
+    tr: "Sabah yağmurundan sonra çam ormanındaki bahar havası taze (tertemiz) kokar.",
+    ua: "Весня́не пові́тря в сосно́вому лі́сі па́хне сві́жістю (сві́жим) пі́сля ра́нкового дощу́.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'smells' sonrasında havanın niteliğini ('taze / ferah') niteleyen sıfattır.",
+    expEN: "'fresh' is a predicative Adjective following the linking verb 'smells', meaning clean and cool.",
+    expUA: "'fresh' — предикативний прикметник після дієслова-зв'язки 'smells' (свіжий)."
+  },
+  {
+    level: "A1", type: "Adverb",
+    enBefore: "Students wait ", target: "eagerly", enAfter: " for the last school day before summer vacation.",
+    phonetic: "STUU-dınts veyt <strong>İİ-gır-li</strong> for dı lest skuul dey bi-FOR SA-mır vey-KEY-şın",
+    tr: "Öğrenciler yaz tatilinden önceki son okul gününü hevesle (sabırsızlıkla) beklerler.",
+    ua: "У́чні з нетерпі́нням (завзя́то) чека́ють на оста́нній шкільни́й день пе́ред лі́тніми кані́кулами.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'wait' fiilinin nasıl bir heyecanla yapıldığını ('hevesle / can atarak') niteleyen durum zarfıdır.",
+    expEN: "'eagerly' modifies 'wait' to describe enthusiastic anticipation, functioning as a manner Adverb.",
+    expUA: "'eagerly' уточнює дієслово 'wait' у значенні «нетерпляче, з бажанням», тому це прислівник."
+  },
+  {
+    level: "A1", type: "Pronoun",
+    enBefore: "My old friends visited ", target: "me", enAfter: " yesterday and we talked for hours.",
+    phonetic: "may ould frendz Vİ-zı-tıd <strong>mii</strong> YES-tır-dey end vii tokt for AURZ",
+    tr: "Eski dostlarım dün beni ziyaret etti ve saatlerce sohbet ettik.",
+    ua: "Мої́ старі́ дру́зі відві́дали ме́не вчо́ра, і ми розмовля́ли годи́нами.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'visited' fiilinin doğrudan nesnesi konumunda yer alan birinci tekil kişi zamiridir.",
+    expEN: "'me' serves as the direct object of 'visited', functioning as a personal Pronoun.",
+    expUA: "'me' виступає прямим додатком до 'visited' (мене), тому це особовий займенник."
+  },
+  {
+    level: "A1", type: "Determiner",
+    enBefore: "Can you show me ", target: "the", enAfter: " nearest bus stop on this map?",
+    phonetic: "ken yuu şou mii <strong>dı</strong> Nİİ-rıst bas stop on dis mep",
+    tr: "Bu haritada bana en yakın otobüs durağını gösterebilir misiniz?",
+    ua: "Чи мо́жете показа́ти мені́ найбли́жчу авто́бусну зупи́нку на цій ка́рті?",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Üstünlük dereceli 'nearest bus stop' isim öbeğinin önüne gelerek belirli hale getiren tanımlık belirtecidir.",
+    expEN: "'the' precedes the superlative noun phrase 'nearest bus stop', functioning as a definite article Determiner.",
+    expUA: "'the' стоїть перед групою найвищого ступеня 'nearest bus stop', тому це означений артикль-детермінатив."
+  },
+  {
+    level: "A1", type: "Conjunction",
+    enBefore: "The night sky is clear ", target: "and", enAfter: " the North Star shines brightly above the sea.",
+    phonetic: "dı nayt skay iz kliir <strong>end</strong> dı north STAR şaynz BRAYT-li ı-BAV dı sii",
+    tr: "Gece gökyüzü açık ve Kutup Yıldızı denizin üzerinde parlak bir şekilde parlıyor.",
+    ua: "Нічне́ не́бо чи́сте, і Поля́рна зі́рка яскра́во сві́тить над мо́рем.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). İki bağımsız cümleyi birbirine bağlayan eşgüdüm bağlacıdır.",
+    expEN: "'and' joins two independent clauses describing the night sky, functioning as a coordinating Conjunction.",
+    expUA: "'and' поєднує два самостійні речення (і / й), тому це сполучник."
+  },
+  {
+    level: "A1", type: "Verb",
+    enBefore: "We ", target: "board", enAfter: " the morning metro at eight and ride straight to the park.",
+    phonetic: "vii <strong>bord</strong> dı MOR-ning MET-rou et eyt end rayd streyt tu dı park",
+    tr: "Saat sekizde sabah metrosuna biner ve dosdoğru parka gideriz.",
+    ua: "О восьмій ми сіда́ємо на ра́нкове метро́ і ї́демо пря́мо до па́рку.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Toplu taşıma aracına binmeyi ('binmek') bildiren geniş zaman geçişli fiilidir.",
+    expEN: "'board' is the main transitive Verb meaning get onto a metro train or bus.",
+    expUA: "'board' — головне перехідне дієслово зі значенням «сідати на транспорт»."
+  },
+  {
+    level: "A1", type: "Noun",
+    enBefore: "A warm ", target: "smile", enAfter: " is the best way to start a new friendship.",
+    phonetic: "e vorm <strong>smayl</strong> iz dı best vey tu start e nyuu FREND-şip",
+    tr: "Sıcak bir gülümseme yeni bir dostluğa başlamanın en iyi yoludur.",
+    ua: "Те́пла у́смішка — найкра́щий спо́сіб розпоча́ти нову́ дру́жбу.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'A warm' sıfat tamlamasından sonra özne görevinde kullanılan insani iletişim ismidir.",
+    expEN: "'smile' is a countable Noun modified by 'A warm', acting as the subject of 'is'.",
+    expUA: "'smile' — злічуваний іменник після 'A warm' у ролі підмета (усмішка)."
+  },
+  {
+    level: "A1", type: "Adjective",
+    enBefore: "Sitting under tall park trees feels ", target: "calm", enAfter: " after a busy week.",
+    phonetic: "Sİ-ting AN-dır tol park triiz fiilz <strong>kam</strong> EF-tır e Bİ-zi viik",
+    tr: "Yoğun bir haftanın ardından uzun park ağaçlarının altında oturmak sakin (huzurlu) hissettirir.",
+    ua: "Сиді́ти під висо́кими па́рковими дере́вами спокі́йно пі́сля напру́женого ти́жня.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feels' sonrasında kişinin dinginlik halini ('sakin / dingin') niteleyen sıfattır.",
+    expEN: "'calm' is a predicative Adjective following 'feels', meaning peaceful and free from agitation.",
+    expUA: "'calm' — предикативний прикметник після 'feels' (спокійний)."
+  },
+  {
+    level: "A1", type: "Interjection",
+    enBefore: "", target: "Hey", enAfter: "! Look up at that bright shooting star crossing the summer sky!",
+    phonetic: "<strong>hey</strong>! luk ap et det brayt ŞUU-ting star KRO-sing dı SA-mır skay",
+    tr: "Hey (Bak)! Yaz gökyüzünden geçen şu parlak kayan yıldıza yukarı bak!",
+    ua: "Гей (Диви́ся)! Погля́нь уго́ру на ту яскра́ву па́даючу зі́рку в лі́тньому не́бі!",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada birinin dikkatini anında güzel bir ana çekmek için söylenen sıcak ünlemdir.",
+    expEN: "'Hey' functions as a standalone conversational Interjection used to draw attention excitedly.",
+    expUA: "'Hey' тут вжито як розмовний вигук привернення уваги «Гей / Дивися!»."
+  },
+
+  // --- A2 (12 SORU) ---
+  {
+    level: "A2", type: "Preposition",
+    enBefore: "Walk straight ", target: "toward", enAfter: " the harbor clock and you will see the ferry pier.",
+    phonetic: "vok streyt <strong>tord</strong> dı HAR-bır klok end yuu vil sii dı FE-ri piir",
+    tr: "Liman saatine doğru dosdoğru yürüyün; feribot iskelesini göreceksiniz.",
+    ua: "Іді́ть пря́мо в напрямку (до) портово́го годи́нника й поба́чите поро́мний прича́л.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the harbor clock' isim öbeğinin önüne gelerek gidiş yönü ('-e doğru') kuran yön edatıdır.",
+    expEN: "'toward' precedes 'the harbor clock' to indicate direction, functioning as a Preposition.",
+    expUA: "'toward' керує групою 'the harbor clock' (у напрямку до), тому це прийменник."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "We love to ", target: "sunbathe", enAfter: " on the warm sand after swimming in the sea.",
+    phonetic: "vii lav tu <strong>SAN-beyd</strong> on dı vorm send EF-tır SVİ-ming in dı sii",
+    tr: "Denizde yüzdükten sonra sıcak kumların üzerinde güneşlenmeyi çok severiz.",
+    ua: "Пі́сля пла́вання в мо́рі ми ду́же лю́бимо засмага́ти на те́плому піску́.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'to' mastar ekinden sonra güneş altında uzanmayı ('güneşlenmek') bildiren geçişsiz fiildir.",
+    expEN: "'sunbathe' is an intransitive infinitive Verb meaning lie or sit in the sun.",
+    expUA: "'sunbathe' — неперехідне дієслово в інфінітиві зі значенням «засмагати»."
+  },
+  {
+    level: "A2", type: "Noun",
+    enBefore: "Children love watching bright ", target: "fish", enAfter: " swim through clear coastal water.",
+    phonetic: "ÇİL-drın lav VO-çing brayt <strong>fiş</strong> svim thruu kliir KOUS-tıl VO-tır",
+    tr: "Çocuklar parlak balıkların berrak kıyı suyunda yüzmesini izlemeyi çok severler.",
+    ua: "Ді́ти ду́же лю́блять спостеріга́ти, як яскра́ві ри́бки пла́вають у прозо́рій прибере́жній воді́.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'bright' sıfatından sonra gelen ve tekil-çoğul biçimi aynı olan ('balıklar') doğa ismidir.",
+    expEN: "'fish' is a plural Noun modified by 'bright', acting as the object of 'watching'.",
+    expUA: "'fish' — іменник у множині після 'bright' у ролі додатка до 'watching' (риби)."
+  },
+  {
+    level: "A2", type: "Adjective",
+    enBefore: "The mountain pine forest feels ", target: "cool", enAfter: " and shaded even in July.",
+    phonetic: "dı MAUN-tın payn FO-rıst fiilz <strong>kuul</strong> end ŞEY-dıd İİ-vın in cu-LAY",
+    tr: "Dağdaki çam ormanı Temmuz ayında bile serin ve gölgelik hissettirir.",
+    ua: "Гі́рський сосно́вий ліс відчува́ється прохоло́дним і тіни́стим на́віть у ли́пні.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feels' sonrasında ortam sıcaklığını ('serin') niteleyen sıfattır.",
+    expEN: "'cool' is a predicative Adjective following 'feels', meaning pleasantly cold.",
+    expUA: "'cool' — предикативний прикметник після 'feels' (прохолодний)."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "Old friends laughed ", target: "heartily", enAfter: " around the dinner table sharing youth stories.",
+    phonetic: "ould frendz left <strong>HAR-tı-li</strong> ı-RAUND dı Dİ-nır TEY-bıl ŞE-ring yuuth STO-riiz",
+    tr: "Eski dostlar yemek masasının etrafında gençlik hikâyelerini paylaşarak içtenlikle (kahkahalarla) güldüler.",
+    ua: "Старі́ дру́зі щи́ро (від душі́) смія́лися за обі́днім столо́м, ді́лячись істо́ріями ю́ності.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'laughed' fiilinin coşkusunu ('gönülden / kahkahalarla') niteleyen durum zarfıdır.",
+    expEN: "'heartily' modifies 'laughed' to describe warm, enthusiastic laughter, functioning as a manner Adverb.",
+    expUA: "'heartily' уточнює дієслово 'laughed' у значенні «щиро, від душі», тому це прислівник."
+  },
+  {
+    level: "A2", type: "Conjunction",
+    enBefore: "Ask a local resident for help ", target: "if", enAfter: " you get lost near the old harbor.",
+    phonetic: "esk e LOU-kıl RE-zı-dınt for help <strong>if</strong> yuu get lost niir dı ould HAR-bır",
+    tr: "Eski limanın yakınında yolunuzu kaybederseniz yerel bir sakinden yardım isteyin.",
+    ua: "Попросі́ть допомо́ги в місце́вого жи́теля, якщо́ заблука́єте бі́ля старо́ї га́вані.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). Koşul yan cümlesini ('you get lost...') ana cümleye bağlayan şart bağlacıdır.",
+    expEN: "'if' introduces a finite conditional clause, functioning as a subordinating Conjunction.",
+    expUA: "'if' приєднує умовне підрядне речення (якщо), тому це сполучник."
+  },
+  {
+    level: "A2", type: "Pronoun",
+    enBefore: "When children play in the park, watching ", target: "them", enAfter: " grow reminds us of life's beauty.",
+    phonetic: "ven ÇİL-drın pley in dı park, VO-çing <strong>dem</strong> grou ri-MAYNDZ as ov layfs BYUU-ti",
+    tr: "Çocuklar parkta oynarken onların büyümesini izlemek bize hayatın güzelliğini hatırlatır.",
+    ua: "Коли́ ді́ти гра́ються в па́рку, спостере́ження за тим, як вони́ росту́ть, нага́дує нам про красу́ життя́.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Çoğul 'children' isminin yerini tutan nesne kişi zamiridir.",
+    expEN: "'them' replaces 'children' as the object of 'watching', functioning as a personal Pronoun.",
+    expUA: "'them' замінює іменник 'children' у ролі додатка до 'watching' (їх), тому це особовий займенник."
+  },
+  {
+    level: "A2", type: "Determiner",
+    enBefore: "We spent ", target: "three", enAfter: " peaceful days camping with our family beside the lake.",
+    phonetic: "vii spent <strong>thrii</strong> PİİS-fıl deyz KEM-ping vit aur FE-mı-li bi-SAYD dı leyk",
+    tr: "Göl kenarında ailemizle kamp yaparak üç huzurlu gün geçirdik.",
+    ua: "Ми провели́ три спокі́йні дні, відпочива́ючи з роди́ною в наме́тах бі́ля о́зера.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Çoğul 'peaceful days' öbeğinin önüne gelerek kesin sayı belirten sayma belirtecidir.",
+    expEN: "'three' precedes 'peaceful days' to specify exact number, functioning as a numeral Determiner.",
+    expUA: "'three' стоїть перед групою 'peaceful days' (три), тому це числівниковий детермінатив."
+  },
+  {
+    level: "A2", type: "Verb",
+    enBefore: "Figure skaters ", target: "spin", enAfter: " gracefully on smooth ice to classical music.",
+    phonetic: "FİG-yır SKEY-tırz <strong>spin</strong> GREYS-fı-li on smuuz ays tu KLE-sı-kıl MYUU-zik",
+    tr: "Artistik patinaj sporcuları klasik müzik eşliğinde pürüzsüz buz üzerinde zarifçe dönerler.",
+    ua: "Фігури́сти граціо́зно кру́тяться на гладе́нькому льоду́ під класи́чну му́зику.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Buz üzerinde kendi ekseni etrafında dönmeyi ('dönmek / fırıldamak') bildiren geniş zaman geçişsiz fiilidir.",
+    expEN: "'spin' is the main intransitive Verb meaning turn around rapidly on ice.",
+    expUA: "'spin' — головне неперехідне дієслово зі значенням «крутитися, обертатися»."
+  },
+  {
+    level: "A2", type: "Noun",
+    enBefore: "A quiet evening ", target: "stroll", enAfter: " along the beach clears away daily stress.",
+    phonetic: "e KVAY-ıt İİV-ning <strong>stroul</strong> ı-LONG dı biiç kliirz ı-VEY DEY-li stres",
+    tr: "Sahil boyunca yapılan sessiz bir akşam gezintisi günlük stresi silip atar.",
+    ua: "Ти́ха вечі́рня прогу́лянка вздовж пля́жу зніма́є щоде́нний стрес.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'A quiet evening' öbeğinden sonra özne görevinde kullanılan yürüyüş/gezinti ismidir.",
+    expEN: "'stroll' is a countable Noun modified by 'A quiet evening', acting as the subject of 'clears'.",
+    expUA: "'stroll' — злічуваний іменник після 'A quiet evening' у ролі підмета (прогулянка)."
+  },
+  {
+    level: "A2", type: "Adverb",
+    enBefore: "The night train glided ", target: "smoothly", enAfter: " through sleeping mountain villages.",
+    phonetic: "dı nayt treyn GLAY-dıd <strong>SMUUZ-li</strong> thruu SLİİ-ping MAUN-tın Vİ-lı-cız",
+    tr: "Gece treni uyuyan dağ köylerinin içinden sarsıntısızca (pürüzsüzce) süzüldü.",
+    ua: "Нічни́й по́їзд пла́вно (м'я́ко) промча́в крізь спля́чі гірські́ се́ла.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'glided' fiilinin akıcı hareketini ('pürüzsüzce / sarsıntısızca') niteleyen durum zarfıdır.",
+    expEN: "'smoothly' modifies 'glided' to describe effortless motion, functioning as a manner Adverb.",
+    expUA: "'smoothly' уточнює дієслово 'glided' (плавно), тому це прислівник способу дії."
+  },
+  {
+    level: "A2", type: "Interjection",
+    enBefore: "", target: "How nice", enAfter: "! Your old friends came all the way from the coast to visit you.",
+    phonetic: "<strong>hau nays</strong>! yor ould frendz keym ol dı vey from dı koust tu Vİ-zıt yuu",
+    tr: "Ne kadar hoş (Ne güzel)! Eski dostların seni ziyaret etmek için ta sahilden kalkıp gelmişler.",
+    ua: "Як приє́мно (Як ми́ло)! Твої́ старі́ дру́зі приї́хали аж з узбере́жжя, щоб прові́дати те́бе.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada samimi ve sevindirici bir sürpriz karşısında söylenen sıcak ünlem öbeğidir.",
+    expEN: "'How nice' functions as a standalone conversational Interjection expressing warm pleasure.",
+    expUA: "'How nice' тут вжито як розмовний вигук щирої приємності «Як приємно!»."
+  },
+
+  // --- B1 (13 SORU) ---
+  {
+    level: "B1", type: "Noun",
+    enBefore: "Playing ice hockey for seventeen years builds extraordinary ", target: "agility", enAfter: " on skates.",
+    phonetic: "PLEY-ing ays HO-ki for SE-vın-tiİN yiirz bildz ik-STROR-dı-ne-ri <strong>ı-Cİ-lı-ti</strong> on skeyts",
+    tr: "On yedi yıl buz hokeyi oynamak patenler üzerinde olağanüstü bir çeviklik kazandırır.",
+    ua: "Гра в хоке́й із ша́йбою про́тягом сімна́дцяти ро́ків розвива́є надзвича́йну спри́тність на ковзана́х.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'extraordinary' sıfatından sonra 'builds' fiilinin nesnesi olan spor/hareket ismidir.",
+    expEN: "'agility' is an uncountable Noun modified by 'extraordinary', meaning ability to move quickly and easily.",
+    expUA: "'agility' — незлічуваний іменник після 'extraordinary' у значенні «спритність, гнучкість»."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Regular gym workouts ", target: "energize", enAfter: " both body and mind throughout every season.",
+    phonetic: "REG-yu-lır cim VÖRK-auts <strong>E-nır-cayz</strong> bouth BO-di end maynd thruu-AUT EV-ri Sİİ-zın",
+    tr: "Düzenli spor salonu antrenmanları her mevsim boyunca hem bedene hem de zihne enerji verir.",
+    ua: "Регуля́рні тренува́ння у спортза́лі заряджа́ють ене́ргією як ті́ло, так і ро́зум про́тягом усьо́го ро́ку.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'Regular gym workouts' çoğul öznesiyle uyumlu ('enerji vermek / canlandırmak') geçişli ana fiildir.",
+    expEN: "'energize' is the main transitive Verb meaning give vitality and enthusiasm to.",
+    expUA: "'energize' — головне перехідне дієслово зі значенням «наповнювати енергією»."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Climbing a steep granite cliff requires ", target: "steady", enAfter: " hands and calm breathing.",
+    phonetic: "KLAY-ming e stiip GRE-nıt klif ri-KVAY-ırz <strong>STE-di</strong> hendz end kam BRİİ-ding",
+    tr: "Dik bir granit kayalığa tırmanmak titremeyen (sabit) eller ve sakin bir nefes gerektirir.",
+    ua: "Підйо́м на круту́ грані́тну ске́лю вимага́є тверди́х (наді́йних) рук і спокі́йного ди́хання.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Çoğul 'hands' isminin önüne gelerek kontrol ve kararlılığı ('sabit / titremeyen') niteleyen sıfattır.",
+    expEN: "'steady' modifies the plural noun 'hands', meaning firmly controlled and not shaking.",
+    expUA: "'steady' описує іменник 'hands' (твердий, впевнений), тому це прикметник."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "Paragliders circle ", target: "upward", enAfter: " on warm spring air currents above the valley.",
+    phonetic: "PE-rı-glay-dırz SÖR-kıl <strong>AP-vırd</strong> on vorm spring er KÖ-rınts ı-BAV dı VE-li",
+    tr: "Yamaç paraşütçüleri vadinin üzerindeki ılık bahar hava akımlarında yukarı doğru süzülerek dönerler.",
+    ua: "Парапланери́сти кружля́ють уго́ру на те́плих весня́них пото́ках пові́тря над доли́ною.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Arkasında isim almadan 'circle' fiilinin yükselme yönünü ('yukarı doğru') bildiren yön zarfıdır.",
+    expEN: "'upward' modifies 'circle' without a noun object to indicate rising direction, functioning as a direction Adverb.",
+    expUA: "'upward' уточнює дієслово 'circle' без додатка (угору), тому це прислівник напрямку."
+  },
+  {
+    level: "B1", type: "Preposition",
+    enBefore: "We hiked ", target: "through", enAfter: " golden autumn woods listening to crisp leaves underfoot.",
+    phonetic: "vii haykt <strong>thruu</strong> GOUL-dın O-tım vudz Lİ-sı-ning tu krisp liivz AN-dır-fut",
+    tr: "Ayaklarımızın altındaki kuru yaprakların sesini dinleyerek altın sarısı sonbahar ormanının içinden yürüdük.",
+    ua: "Ми йшли крізь золоти́стий осі́нній ліс, слу́хаючи ше́лест су́хого ли́стя під нога́ми.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'golden autumn woods' isim öbeğinin önüne gelerek içinden geçiş kuran yer edatıdır.",
+    expEN: "'through' precedes 'golden autumn woods' to indicate movement inside a forest, functioning as a Preposition.",
+    expUA: "'through' стоїть перед групою 'golden autumn woods' (крізь), тому це прийменник."
+  },
+  {
+    level: "B1", type: "Conjunction",
+    enBefore: "Thinking about past mistakes helps us grow ", target: "so long as", enAfter: " we forgive ourselves.",
+    phonetic: "THİN-king ı-BAUT pest mi-STEYKS helps as grou <strong>sou long ez</strong> vii fır-GİV ar-SELVZ",
+    tr: "Kendimizi affettiğimiz sürece (affetmemiz koşuluyla) geçmiş hatalar üzerine düşünmek gelişmemize yardımcı olur.",
+    ua: "Ро́здуми про мину́лі помилки́ допомага́ють нам зроста́ти, до́ки (за умо́ви, що) ми пробача́ємо собі́.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). 'so long as' (-dığı sürece / koşuluyla) şart bildiren üç kelimeli bağlaçtır.",
+    expEN: "'so long as' introduces a finite conditional clause, functioning as a complex Conjunction.",
+    expUA: "'so long as' приєднує умовне підрядне речення (доки, за умови що), тому це складений сполучник."
+  },
+  {
+    level: "B1", type: "Pronoun",
+    enBefore: "Around the family table, everyone shares stories with ", target: "one another", enAfter: ".",
+    phonetic: "ı-RAUND dı FE-mı-li TEY-bıl, EV-ri-van şerz STO-riiz vit <strong>van ı-NA-dır</strong>",
+    tr: "Aile sofrasının etrafında herkes birbirine hikâyeler anlatır (paylaşır).",
+    ua: "За родинним столо́м ко́жен ді́литься істо́ріями оди́н з о́дним.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'with' edatının nesnesi konumunda yer alan ('birbirine / birbirleriyle') karşılıklılık zamiridir.",
+    expEN: "'one another' serves as the object of 'with' to express mutual sharing, functioning as a reciprocal Pronoun.",
+    expUA: "'one another' виступає додатком прийменника 'with' (один з одним), тому це взаємний займенник."
+  },
+  {
+    level: "B1", type: "Determiner",
+    enBefore: "Keep ", target: "your", enAfter: " eyes on the North Star when walking through open hills at night.",
+    phonetic: "kiip <strong>yor</strong> ayz on dı north STAR ven VO-king thruu OU-pın hilz et nayt",
+    tr: "Gece açık tepelerde yürürken gözlerinizi Kutup Yıldızı'ndan ayırmayın.",
+    ua: "Трима́йте по́гляд (о́чі) на Поля́рній зі́рці, коли́ йдете́ відкри́тими па́горбами вночі́.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Çoğul 'eyes' isminin önüne gelerek sahiplik bildiren iyelik belirtecidir.",
+    expEN: "'your' precedes the plural noun 'eyes', functioning as a possessive Determiner.",
+    expUA: "'your' стоїть перед іменником у множині 'eyes' (свої, ваші), тому це присвійний детермінатив."
+  },
+  {
+    level: "B1", type: "Verb",
+    enBefore: "Trained search-and-rescue volunteers ", target: "locate", enAfter: " lost hikers in snowy mountains.",
+    phonetic: "treynd sörç-end-RES-kyuu vo-lın-TİİRZ <strong>LOU-keyt</strong> lost HAY-kırz in SNOU-i MAUN-tınz",
+    tr: "Eğitimli arama kurtarma gönüllüleri karlı dağlarda kaybolan yürüyüşçülerin yerini tespit eder.",
+    ua: "Підгото́влені волонте́ри пошуко́во-рятува́льної слу́жби знахо́дять (визнача́ють місцеперебува́ння) заблу́калих тури́стів у засні́жених го́рах.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'yerini bulmak / konumunu tespit etmek' anlamına gelen geniş zaman geçişli ana fiildir.",
+    expEN: "'locate' is the main transitive Verb meaning discover the exact place or position of someone.",
+    expUA: "'locate' — головне перехідне дієслово зі значенням «виявляти місцезнаходження»."
+  },
+  {
+    level: "B1", type: "Adjective",
+    enBefore: "Sharing a glass of wine with old friends feels ", target: "comforting", enAfter: " on a chilly evening.",
+    phonetic: "ŞE-ring e gles ov vayn vit ould frendz fiilz <strong>KAM-fır-ting</strong> on e Çİ-li İİV-ning",
+    tr: "Serin bir akşamda eski dostlarla bir kadeh şarap paylaşmak iç ısıtıcı (huzur verici) hissettirir.",
+    ua: "Розділи́ти ке́лих вина́ зі ста́рими дру́зями прохоло́дного ве́чора зати́шно й приє́мно.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). Duyu fiili 'feels' sonrasında sıcak ve güven veren duyguyu ('iç ısıtan / rahatlatıcı') niteleyen sıfattır.",
+    expEN: "'comforting' is a predicative Adjective following 'feels', meaning serving to alleviate worry and bring warmth.",
+    expUA: "'comforting' — предикативний прикметник після 'feels' (заспокійливий, затишний)."
+  },
+  {
+    level: "B1", type: "Noun",
+    enBefore: "Teaching Wing Chun for many years develops deep inner ", target: "balance", enAfter: ".",
+    phonetic: "Tİİ-çing ving çan for ME-ni yiirz di-VE-lıps diip İ-nır <strong>BE-lıns</strong>",
+    tr: "Uzun yıllar Wing Chun öğretmek derin bir iç denge geliştirir.",
+    ua: "Виклада́ння Вінг Чун про́тягом багатьо́х ро́ків розвива́є глибо́ку вну́трішню рівнова́гу.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'deep inner' öbeğinden sonra 'develops' fiilinin nesnesi olan fiziksel ve zihinsel uyum ismidir.",
+    expEN: "'balance' is an uncountable Noun modified by 'deep inner', meaning physical and mental equilibrium.",
+    expUA: "'balance' — незлічуваний іменник після 'deep inner' у значенні «рівновага, гармонія»."
+  },
+  {
+    level: "B1", type: "Adverb",
+    enBefore: "Summer holidays pass ", target: "swiftly", enAfter: " when every day is filled with sea and laughter.",
+    phonetic: "SA-mır HO-lı-deyz pes <strong>SVİFT-li</strong> ven EV-ri dey iz fild vit sii end LEF-tır",
+    tr: "Her gün deniz ve kahkahalarla dolduğunda yaz tatilleri hızla geçer.",
+    ua: "Лі́тні кані́кули мина́ють шви́дко (стрі́мко), коли́ ко́жен день спо́внений мо́рем і смі́хом.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'pass' fiilinin zaman akış hızını ('hızla / çabucak') niteleyen durum/zaman zarfıdır.",
+    expEN: "'swiftly' modifies 'pass' to describe rapid passage of time, functioning as a manner Adverb.",
+    expUA: "'swiftly' уточнює дієслово 'pass' у значенні «швидко, стрімко», тому це прислівник."
+  },
+  {
+    level: "B1", type: "Interjection",
+    enBefore: "", target: "How wonderful", enAfter: "! Watching the children swim in the clear sea brings back our own youth.",
+    phonetic: "<strong>hau VAN-dır-fıl</strong>! VO-çing dı ÇİL-drın svim in dı kliir sii bringz bek aur oun yuuth",
+    tr: "Ne kadar harika! Çocukların berrak denizde yüzmesini izlemek bize kendi gençliğimizi hatırlatıyor.",
+    ua: "Як чу́дово! Спостере́ження за тим, як ді́ти пла́вають у прозо́рому мо́рі, поверта́є нам на́шу вла́сну мо́лодість.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük konuşmada içten mutluluk ve hayranlık ifade eden sıcak ünlem öbeğidir.",
+    expEN: "'How wonderful' functions as a standalone conversational Interjection expressing warm joy and admiration.",
+    expUA: "'How wonderful' тут вжито як розмовний вигук щирої радості «Як чудово!»."
+  },
+
+  // --- B2 (13 SORU) ---
+  {
+    level: "B2", type: "Noun",
+    enBefore: "Twenty years of consistent gym training build remarkable physical ", target: "longevity", enAfter: ".",
+    phonetic: "TVEN-ti yiirz ov kın-SİS-tınt cim TREY-ning bild ri-MAR-kı-bıl Fİ-zı-kıl <strong>lon-CE-vı-ti</strong>",
+    tr: "Yirmi yıllık istikrarlı spor salonu antrenmanları dikkate değer bir fiziksel uzun ömürlülük (kalıcı zindelik) inşa eder.",
+    ua: "Два́дцять ро́ків послідо́вних тренува́нь у спортза́лі формую́ть вража́юче фізи́чне довголі́ття.",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'remarkable physical' öbeğinden sonra 'build' fiilinin nesnesi olan sağlık/yaşam ismidir.",
+    expEN: "'longevity' is an uncountable Noun modified by 'remarkable physical', meaning long life and sustained vitality.",
+    expUA: "'longevity' — незлічуваний іменник після 'remarkable physical' у значенні «довголіття»."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Close-protection experience ", target: "sharpens", enAfter: " your ability to read a crowded room calmly.",
+    phonetic: "klous-prı-TEK-şın ik-SPİİ-ri-ıns <strong>ŞAR-pınz</strong> yor ı-Bİ-lı-ti tu riid e KRAU-dıd ruum KAM-li",
+    tr: "Yakın koruma deneyimi, kalabalık bir ortamı sakince gözlemleme (okuma) yeteneğinizi keskinleştirir.",
+    ua: "До́свід особи́стої охоро́ни відто́чує (заго́стрює) ва́шу зда́тність спокі́йно оці́нювати перепо́внене примі́щення.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Tekil özne ('Close-protection experience') ile uyumlu '-s' eki almış ('keskinleştirmek') geçişli ana fiildir.",
+    expEN: "'sharpens' is the main transitive Verb meaning make perception or skill more acute.",
+    expUA: "'sharpens' — головне перехідне дієслово у 3-й особі однини зі значенням «загострює, вдосконалює»."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "Leaping off a bridge on a bungee cord takes ", target: "unshakable", enAfter: " trust in your gear.",
+    phonetic: "Lİİ-ping of e bric on e BAN-cii kord teyks <strong>an-ŞEY-kı-bıl</strong> trast in yor giir",
+    tr: "Bungee jumping halatıyla bir köprüden atlamak ekipmanınıza sarsılmaz bir güven duymayı gerektirir.",
+    ua: "Стрибо́к із мо́сту на ка́наті для банджі-джа́мпінгу потребу́є непохи́тної дові́ри до спорядже́ння.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'trust' isminin önüne gelerek sarsılmazlığı ('sarsılmaz / kaya gibi sağlam') niteleyen sıfattır.",
+    expEN: "'unshakable' modifies the noun 'trust', meaning firm and impossible to weaken.",
+    expUA: "'unshakable' описує іменник 'trust' (непохитний), тому це прикметник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "Experienced referees ", target: "calmly", enAfter: " de-escalate heated moments on the ice rink.",
+    phonetic: "ik-SPİİ-ri-ınst re-fı-RİİZ <strong>KAM-li</strong> dii-ES-kı-leyt Hİİ-tıd MOU-mınts on dı ays rink",
+    tr: "Deneyimli hakemler buz pistindeki gergin anları soğukkanlılıkla (sakince) yatıştırır.",
+    ua: "До́свідчені су́дді спокі́йно вгамо́вують напру́жені моме́нти на льодо́вому майда́нчику.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'de-escalate' fiilinin nasıl bir soğukkanlılıkla yapıldığını ('sakince / telaşsızca') niteleyen zarftır.",
+    expEN: "'calmly' modifies 'de-escalate' to describe composed conflict resolution, functioning as a manner Adverb.",
+    expUA: "'calmly' уточнює дієслово 'de-escalate' у значенні «спокійно, врівноважено», тому це прислівник."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "Genuine friendships endure ", target: "across", enAfter: " decades even when miles separate old companions.",
+    phonetic: "CEN-yu-ın FREND-şips in-DUR <strong>ı-KROS</strong> DE-keydz İİ-vın ven maylz SE-pı-reyt ould kım-PEN-yınz",
+    tr: "Gerçek dostluklar, eski yol arkadaşlarını kilometreler ayırsa bile on yıllar boyunca (aşarak) sürer.",
+    ua: "Спра́вжня дру́жба трива́є крізь десятилі́ття, на́віть коли́ ста́рих това́ришів розділя́ють кіломе́три.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'decades' zaman öbeğinin önüne gelerek uzun zaman dilimini aşan süreklilik ('boyunca / aşarak') kuran edattır.",
+    expEN: "'across' precedes 'decades' to express continuity spanning many years, functioning as a Preposition.",
+    expUA: "'across' стоїть перед групою 'decades' (крізь, протягом), тому це прийменник."
+  },
+  {
+    level: "B2", type: "Conjunction",
+    enBefore: "Watching figure skaters glide across ice feels effortless, ", target: "yet", enAfter: " it takes years of daily practice.",
+    phonetic: "VO-çing FİG-yır SKEY-tırz glayd ı-KROS ays fiilz E-fırt-lıs, <strong>yet</strong> it teyks yiirz ov DEY-li PREK-tis",
+    tr: "Artistik patinaj sporcularının buz üzerinde kayışını izlemek zahmetsiz görünür, oysa (yine de) yıllarca günlük pratik gerektirir.",
+    ua: "Спостеріга́ти, як фігури́сти ковза́ють по льоду́, здає́ться легким, проте́ це вимага́є ро́ків щоде́нної пра́ктики.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). İki bağımsız cümle arasında çarpıcı zıtlık ('oysa / ama / buna rağmen') kuran eşgüdüm bağlacıdır.",
+    expEN: "'yet' joins two independent clauses to introduce a contrast ('nevertheless'), functioning as a coordinating Conjunction.",
+    expUA: "'yet' поєднує два самостійні речення зі значенням протиставлення (проте, однак), тому це сполучник."
+  },
+  {
+    level: "B2", type: "Pronoun",
+    enBefore: "Parents ", target: "whose", enAfter: " children grow up camping in nature pass down a lifelong love of the outdoors.",
+    phonetic: "PE-rınts <strong>huuz</strong> ÇİL-drın grou ap KEM-ping in NEY-çır pes daun e LAYF-long lav ov dı aut-DORZ",
+    tr: "Çocukları doğada kamp yaparak büyüyen ebeveynler, ömür boyu süren bir açık hava sevgisini gelecek kuşağa aktarırlar.",
+    ua: "Батьки́, чиї́ ді́ти росту́ть у похо́дах на приро́ді, передаю́ть любо́в до приро́ди на все життя́.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). İlgi yan cümleciğinde 'children' isminin önüne gelerek aitlik ('ki onların / -ın') kuran ilgi belirtecidir (7-Determiner).",
+    expEN: "'whose' precedes 'children' in a relative clause to show possession, functioning as a relative Determiner.",
+    expUA: "'whose' стоїть перед іменником 'children' у підрядному реченні (чиї), тому це відносний детермінатив."
+  },
+  {
+    level: "B2", type: "Pronoun",
+    enBefore: "Everyone at the beach gathering brought ", target: "something", enAfter: " homemade to share.",
+    phonetic: "EV-ri-van et dı biiç GE-dı-ring brot <strong>SAM-thing</strong> houm-MEYD tu şer",
+    tr: "Sahil buluşmasındaki herkes paylaşmak için ev yapımı bir şeyler getirdi.",
+    ua: "Ко́жен на пля́жній зу́стрічі прині́с щось дома́шнє, щоб поділи́тися.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'brought' fiilinin nesnesi konumunda yer alan ('bir şey') belgisiz zamirdir.",
+    expEN: "'something' serves as the direct object of 'brought' before 'homemade', functioning as an indefinite Pronoun.",
+    expUA: "'something' виступає прямим додатком до 'brought' (щось), тому це неозначений займенник."
+  },
+  {
+    level: "B2", type: "Verb",
+    enBefore: "Learning emergency bleeding control ", target: "saves", enAfter: " precious lives before medical teams reach the scene.",
+    phonetic: "LÖR-ning i-MÖR-cın-si BLİİ-ding kın-TROUL <strong>seyvz</strong> PRE-şıs layvz bi-FOR ME-dı-kıl tiimz riiç dı siin",
+    tr: "Acil kanama kontrolü öğrenmek, sağlık ekipleri olay yerine ulaşmadan önce değerli hayatlar kurtarır.",
+    ua: "Навча́ння екстреній зупи́нці кровоте́чі ряту́є дорогоці́нні життя́ до прибуття́ меди́чних брига́д на мі́сце поді́ї.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Tekil özne ('Learning emergency bleeding control') ile uyumlu '-s' eki almış ('kurtarmak') geçişli ana fiildir.",
+    expEN: "'saves' is the main transitive Verb agreeing with the singular gerund subject.",
+    expUA: "'saves' — головне перехідне дієслово у 3-й особі однини (рятує)."
+  },
+  {
+    level: "B2", type: "Adjective",
+    enBefore: "A ", target: "crisp", enAfter: " autumn morning by the mountain lake feels like a fresh start.",
+    phonetic: "e <strong>krisp</strong> O-tım MOR-ning bay dı MAUN-tın leyk fiilz layk e freş start",
+    tr: "Dağ gölü kenarında serin ve berrak bir sonbahar sabahı yeni bir başlangıç gibi hissettirir.",
+    ua: "Сві́жий, прохоло́дний осі́нній ра́нок бі́ля гірсько́го о́зера відчува́ється як нови́й поча́ток.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'autumn morning' isim öbeğinin önüne gelerek ferah ve serin havayı ('serin / diri / taze') niteleyen sıfattır.",
+    expEN: "'crisp' modifies 'autumn morning', meaning cool, fresh, and invigorating.",
+    expUA: "'crisp' описує групу 'autumn morning' (свіжий, бадьорий), тому це прикметник."
+  },
+  {
+    level: "B2", type: "Adverb",
+    enBefore: "Gazing up at the stars reminds us how ", target: "vastly", enAfter: " larger the universe is than our worries.",
+    phonetic: "GEY-zing ap et dı starz ri-MAYNDZ as hau <strong>VEST-li</strong> LAR-cır dı YUU-nı-vörs iz den aur VÖ-riiz",
+    tr: "Yıldızlara bakmak bize evrenin endişelerimizden ne kadar muazzam ölçüde (katbekat) daha büyük olduğunu hatırlatır.",
+    ua: "Спогляда́ння зі́рок нага́дує нам, наскі́льки незмі́рно бі́льшим є все́світ за на́ші триво́ги.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Karşılaştırmalı 'larger' sıfatının önüne gelerek muazzam derece farkı ('katbekat / son derece') bildiren zarftır.",
+    expEN: "'vastly' modifies the comparative adjective 'larger' to mean 'to a very great extent', functioning as a degree Adverb.",
+    expUA: "'vastly' підсилює прикметник вищого ступеня 'larger' (незмірно, значно), тому це прислівник ступеня."
+  },
+  {
+    level: "B2", type: "Preposition",
+    enBefore: "Warm memories of family dinners remain ", target: "beside", enAfter: " us wherever life leads.",
+    phonetic: "vorm ME-mı-riiz ov FE-mı-li Dİ-nırz ri-MEYN <strong>bi-SAYD</strong> as ver-E-vır layf liidz",
+    tr: "Aile yemeklerinin sıcak anıları hayat bizi nereye götürürse götürsün yanımızda kalır.",
+    ua: "Те́плі спо́гади про родинні вече́рі залиша́ються по́руч із на́ми, хай куди́ веде́ життя́.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'us' zamirinin önüne gelerek yakınlık/eşlik ('yanımızda') kuran edattır.",
+    expEN: "'beside' precedes the pronoun 'us' to indicate close companionship, functioning as a Preposition.",
+    expUA: "'beside' стоїть перед займенником 'us' (поруч із нами), тому це прийменник."
+  },
+  {
+    level: "B2", type: "Interjection",
+    enBefore: "", target: "What a blessing", enAfter: "! Having lifelong friends who feel like family is priceless.",
+    phonetic: "<strong>vot e BLE-sing</strong>! HE-ving LAYF-long frendz huu fiil layk FE-mı-li iz PRAYS-lıs",
+    tr: "Ne büyük bir nimet (Şükürler olsun)! Aile gibi hissettiren ömürlük dostlara sahip olmak paha biçilemez.",
+    ua: "Яке́ благослове́ння (Яке́ ща́стя)! Ма́ти дру́зів на все життя́, які́ ста́ли як родина, — безці́нно.",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Günlük yaşamda sahip olunan güzel dostluklar ve nimetler için derin şükran ifade eden sıcak ünlem öbeğidir.",
+    expEN: "'What a blessing' functions as a standalone conversational Interjection expressing deep gratitude.",
+    expUA: "'What a blessing' тут вжито як розмовний вигук глибокої вдячності «Яке щастя / благословення!»."
+  },
+
+  // --- C1 (14 SORU — TAM 5.000 SORU FİNALİ) ---
+  {
+    level: "C1", type: "Noun",
+    enBefore: "Years of disciplined training and volunteer service build unshakable inner ", target: "fortitude", enAfter: ".",
+    phonetic: "yiirz ov Dİ-sı-plınd TREY-ning end vo-lın-TİİR SÖR-vis bild an-ŞEY-kı-bıl İ-nır <strong>FOR-tı-tuud</strong>",
+    tr: "Disiplinli antrenman ve gönüllü hizmetle geçen yıllar, sarsılmaz bir iç metanet (güç ve dirayet) inşa eder.",
+    ua: "Ро́ки дисципліно́ваних тренува́нь і волонте́рського служі́ння формую́ть непохи́тну вну́трішню сті́йкість (си́лу ду́ху).",
+    expTR: "DOĞRU TÜR: 1-Noun (İsim). 'unshakable inner' öbeğinden sonra 'build' fiilinin nesnesi olan karakter gücü ismidir.",
+    expEN: "'fortitude' is an uncountable Noun modified by 'unshakable inner', meaning courage in facing adversity.",
+    expUA: "'fortitude' — незлічуваний іменник після 'unshakable inner' у значенні «сила духу, стійкість»."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Honest reflection on past loves and mistakes ", target: "illuminates", enAfter: " the path toward a wiser future.",
+    phonetic: "O-nıst ri-FLEK-şın on pest lavz end mi-STEYKS <strong>i-LUU-mı-neyts</strong> dı peth tord e VAY-zır FYUU-çır",
+    tr: "Geçmiş aşklar ve hatalar üzerine dürüstçe düşünmek, daha bilge bir geleceğe giden yolu aydınlatır.",
+    ua: "Че́сні ро́здуми про мину́ле коха́ння та помилки́ ося́юють (висві́тлюють) шлях до мудрі́шого майбу́тнього.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). Mecazi anlamda yol göstermeyi ('aydınlatmak / ışık tutmak') bildiren tekil özneyle uyumlu geçişli fiildir.",
+    expEN: "'illuminates' is the main transitive Verb meaning clarify or light up the way forward.",
+    expUA: "'illuminates' — головне перехідне дієслово у 3-й особі однини зі значенням «осяює, прояснює»."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "A ", target: "harmonious", enAfter: " balance between active adventure and quiet stillness keeps the spirit young.",
+    phonetic: "e <strong>har-MOU-ni-ıs</strong> BE-lıns bi-TVİİN EK-tiv ed-VEN-çır end KVAY-ıt STİL-nıs kiips dı SPİ-rıt yang",
+    tr: "Aktif macera ile sessiz dinginlik arasındaki uyumlu (ahenkli) bir denge ruhu genç tutar.",
+    ua: "Гармоні́йний бала́нс між акти́вними приго́дами та ти́хим спо́коєм зберіга́є дух молоди́м.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'balance' isminin önüne gelerek iki zıt ucun uyumunu ('uyumlu / ahenkli') niteleyen sıfattır.",
+    expEN: "'harmonious' modifies the noun 'balance', meaning balanced and pleasantly combined.",
+    expUA: "'harmonious' описує іменник 'balance' (гармонійний), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "", target: "Seldom", enAfter: " does a shared sunset by the sea fail to bring old friends closer together.",
+    phonetic: "<strong>SEL-dım</strong> daz e şerd SAN-set bay dı sii feyl tu bring ould frendz KLOU-sır tı-GE-dır",
+    tr: "Deniz kenarında paylaşılan bir gün batımı, eski dostları birbirine daha da yakınlaştırmakta nadiren başarısız olur. (Devrik Vurgu)",
+    ua: "Рі́дко спі́льний за́хід со́нця бі́ля мо́ря не збли́жує ста́рих дру́зів ще сильні́ше.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). Cümlenin başına gelerek yardımcı fiili ('does') öznenin önüne çeken devrik sıklık zarfıdır.",
+    expEN: "'Seldom' is a fronted negative-meaning frequency Adverb triggering subject-auxiliary inversion.",
+    expUA: "'Seldom' — винесений на початок прислівник частотності (рідко), що спричиняє інверсію."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "Quiet joy often blooms ", target: "amid", enAfter: " the simple beauty of a spring morning walk.",
+    phonetic: "KVAY-ıt coy O-fın bluumz <strong>ı-MİD</strong> dı SİM-pıl BYUU-ti ov e spring MOR-ning vok",
+    tr: "Sessiz bir sevinç genellikle bahar sabahı yürüyüşünün sade güzelliğinin ortasında çiçek açar.",
+    ua: "Ти́ха ра́дість ча́сто розквіта́є посере́д просто́ї краси́ весня́ної ра́нкової прогу́лянки.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the simple beauty...' isim öbeğinin önüne gelerek atmosferle çevrili olma ('ortasında / içinde') kuran edattır.",
+    expEN: "'amid' precedes 'the simple beauty...' to mean surrounded by an atmosphere, functioning as a Preposition.",
+    expUA: "'amid' керує групою 'the simple beauty...' (посеред), тому це прийменник."
+  },
+  {
+    level: "C1", type: "Conjunction",
+    enBefore: "Embrace every new season wholeheartedly ", target: "so that", enAfter: " your future holds zero regrets.",
+    phonetic: "im-BREYS EV-ri nyuu Sİİ-zın HOUL-har-tıd-li <strong>sou det</strong> yor FYUU-çır houldz Zİİ-rou ri-GRETS",
+    tr: "Geleceğinizde hiç pişmanlık olmaması için her yeni mevsimi tüm kalbinizle kucaklayın.",
+    ua: "Прийма́йте ко́жну нову́ по́ру ро́ку всім се́рцем, щоб у ва́шому майбу́тньому не бу́ло жо́дного жа́лю.",
+    expTR: "DOĞRU TÜR: 6-Conjunction (Bağlaç). 'so that' (-sın diye) amaç bildiren ve yan cümleyi ana cümleye bağlayan iki kelimeli bağlaçtır.",
+    expEN: "'so that' introduces a finite purpose clause, functioning as a compound Conjunction.",
+    expUA: "'so that' приєднує підрядне речення мети (щоб), тому це складений сполучник."
+  },
+  {
+    level: "C1", type: "Pronoun",
+    enBefore: "", target: "Whoever", enAfter: " approaches life with curiosity and kindness never truly grows old.",
+    phonetic: "<strong>huu-E-vır</strong> ı-PROU-çız layf vit kyu-ri-O-sı-ti end KAYND-nıs NE-vır TRUU-li grouz ould",
+    tr: "Hayata merak ve nezaketle yaklaşan herkes asla gerçekten yaşlanmaz.",
+    ua: "Хто б не підхо́див до життя́ з допи́тливістю та доброто́ю, ніко́ли по-спра́вжньому не старі́є.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). Ana cümlenin özne yan cümleciğini başlatan ('her kim') bileşik ilgi zamiridir.",
+    expEN: "'Whoever' acts as the subject of the nominal relative clause, functioning as a compound relative Pronoun.",
+    expUA: "'Whoever' виступає підметом підрядної частини (хто б не), тому це складний відносний займенник."
+  },
+  {
+    level: "C1", type: "Determiner",
+    enBefore: "", target: "Every", enAfter: " step along a sunlit forest trail restores calm to a weary heart.",
+    phonetic: "<strong>EV-ri</strong> step ı-LONG e SAN-lit FO-rıst treyl ri-STORZ kam tu e Vİİ-ri hart",
+    tr: "Güneş ışığıyla aydınlanan orman patikasındaki her adım, yorgun bir kalbe sükûneti geri kazandırır.",
+    ua: "Ко́жен крок ося́яною со́нцем лісово́ю сте́жкою поверта́є спо́кій втомленому се́рцю.",
+    expTR: "DOĞRU TÜR: 7-Determiner (Belirteç). Tekil 'step' isminin önüne gelerek eksiksiz genelleme ('her') bildiren belirteçtir.",
+    expEN: "'Every' precedes the singular noun 'step', functioning as a distributive Determiner.",
+    expUA: "'Every' стоїть перед іменником в однині 'step' (кожен), тому це детермінатив."
+  },
+  {
+    level: "C1", type: "Verb",
+    enBefore: "Kindness and shared laughter ", target: "enrich", enAfter: " every chapter of a well-lived life.",
+    phonetic: "KAYND-nıs end şerd LEF-tır <strong>in-RİÇ</strong> EV-ri ÇEP-tır ov e vel-LİVD layf",
+    tr: "Nezaket ve paylaşılan kahkahalar, iyi yaşanmış bir hayatın her bölümünü zenginleştirir.",
+    ua: "Доброта́ та спі́льний сміх збага́чують ко́жен ро́зділ гідно прожи́того життя́.",
+    expTR: "DOĞRU TÜR: 2-Verb (Fiil). 'zenginleştirmek / değer katmak' anlamına gelen çoğul özneyle uyumlu geçişli ana fiildir.",
+    expEN: "'enrich' is the main transitive Verb meaning improve or enhance the quality and value of.",
+    expUA: "'enrich' — головне перехідне дієслово зі значенням «збагачувати»."
+  },
+  {
+    level: "C1", type: "Adjective",
+    enBefore: "A ", target: "fulfilled", enAfter: " life is measured not by possessions, but by friendships and shared memories.",
+    phonetic: "e <strong>ful-FİLD</strong> layf iz ME-jırd not bay pı-ZE-şınz, bat bay FREND-şips end şerd ME-mı-riiz",
+    tr: "Dolu dolu yaşanmış (tatmin olmuş) bir hayat, sahip olunan eşyalarla değil, dostluklar ve paylaşılan anılarla ölçülür.",
+    ua: "Напо́внене (щасли́ве) життя́ вимі́рюється не реча́ми, а дру́жбою та спі́льними спо́гадами.",
+    expTR: "DOĞRU TÜR: 3-Adjective (Sıfat). 'life' isminin önüne gelerek anlam ve doyumla yaşanmışlığı ('doyuma ulaşmış / anlamlı') niteleyen sıfattır.",
+    expEN: "'fulfilled' modifies the noun 'life', meaning satisfied and rich in meaning and happiness.",
+    expUA: "'fulfilled' описує іменник 'life' (сповнений змісту, щасливий), тому це прикметник."
+  },
+  {
+    level: "C1", type: "Adverb",
+    enBefore: "Looking up at the North Star reminds us how ", target: "steadfastly", enAfter: " hope guides us through dark nights.",
+    phonetic: "LU-king ap et dı north STAR ri-MAYNDZ as hau <strong>STED-fest-li</strong> houp gaydz as thruu dark nayts",
+    tr: "Kutup Yıldızı'na bakmak bize umudun karanlık geceler boyunca bize ne kadar kararlılıkla (sarsılmadan) rehberlik ettiğini hatırlatır.",
+    ua: "По́гляд на Поля́рну зі́рку нага́дує нам, як непохи́тно (стійко) наді́я веде́ нас крізь те́мні но́чі.",
+    expTR: "DOĞRU TÜR: 4-Adverb (Zarf). 'guides' fiilinin değişmez kararlılığını ('sebatla / sarsılmaz biçimde') niteleyen durum zarfıdır.",
+    expEN: "'steadfastly' modifies 'guides' to mean in a resolutely unwavering manner, functioning as a manner Adverb.",
+    expUA: "'steadfastly' уточнює дієслово 'guides' у значенні «непохитно, незмінно», тому це прислівник."
+  },
+  {
+    level: "C1", type: "Preposition",
+    enBefore: "The finest adventures always begin ", target: "beyond", enAfter: " the familiar edge of yesterday.",
+    phonetic: "dı FAY-nıst ed-VEN-çırz OL-veyz bi-GİN <strong>bi-YOND</strong> dı fı-MİL-yır ec ov YES-tır-dey",
+    tr: "En güzel maceralar her zaman dünün tanıdık sınırının ötesinde başlar.",
+    ua: "Найкра́щі приго́ди завжди́ почина́ються поза́ ме́жами зви́чного вчора́шнього дня.",
+    expTR: "DOĞRU TÜR: 5-Preposition (Edat). 'the familiar edge...' isim öbeğinin önüne gelerek sınır aşımı ('ötesinde') kuran edattır.",
+    expEN: "'beyond' precedes 'the familiar edge...' to mean past the limits of, functioning as a Preposition.",
+    expUA: "'beyond' стоїть перед групою 'the familiar edge...' (поза межами), тому це прийменник."
+  },
+  {
+    level: "C1", type: "Pronoun",
+    enBefore: "True peace belongs to ", target: "those", enAfter: " who welcome each new morning with gratitude and an open heart.",
+    phonetic: "truu piis bi-LONGS tu <strong>douz</strong> huu VEL-kım iiç nyuu MOR-ning vit GRE-tı-tuud end en OU-pın hart",
+    tr: "Gerçek huzur, her yeni sabahı minnettarlık ve açık bir kalple karşılayanlara aittir.",
+    ua: "Спра́вжній спо́кій нале́жить тим, хто зустріча́є ко́жен нови́й ра́нок із вдя́чністю та відкри́тим се́рцем.",
+    expTR: "DOĞRU TÜR: 8-Pronoun (Zamir). 'to' edatından sonra 'who...' ilgi cümleciğinin başı olarak insanları işaret eden ('onlara / o kimselere') işaret zamiridir.",
+    expEN: "'those' stands alone as the object of 'to' before 'who', functioning as a demonstrative Pronoun.",
+    expUA: "'those' вжито самостійно без іменника після 'to' перед 'who' (тим), тому це вказівний займенник."
+  },
+  {
+    level: "C1", type: "Interjection",
+    enBefore: "", target: "What a journey", enAfter: "! Five thousand steps of English mastery—here's to clear skies, warm friendships, and endless discovery ahead!",
+    phonetic: "<strong>vot e CÖR-ni</strong>! fayv THAU-zınd steps ov İNG-liş MES-tı-ri — hiirz tu kliir skayz, vorm FREND-şips, end END-lıs di-SKA-vı-ri ı-HED",
+    tr: "Ne muhteşem bir yolculuk ama! İngilizce ustalığında beş bin adım—açık gökyüzüne, sıcak dostluklara ve önümüzdeki sonsuz keşiflere!",
+    ua: "Яка́ дивови́жна по́дорож! П'ять ти́сяч кро́ків до майсте́рності в англі́йській — за я́сне не́бо, те́плу дру́жбу й безме́жні відкриття́ попере́ду!",
+    expTR: "DOĞRU TÜR: 9-Interjection (Ünlem). Büyük bir emeğin ve yolculuğun sonunda duyulan gururu ve sevinci ifade eden coşkulu final ünlem öbeğidir.",
+    expEN: "'What a journey' functions as a standalone celebratory Interjection marking the completion of a 5,000-question milestone.",
+    expUA: "'What a journey' тут вжито як святковий вигук гордості та радості з нагоди завершення 5000-го кроку «Яка чудова подорож!»."
   }
 
 ];
