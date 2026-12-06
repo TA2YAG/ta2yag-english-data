@@ -186,7 +186,7 @@ const NV_QUESTION_BANK = [
         { en: "I am a driver every day.", pron: "ay em ı DRAYvır EVri dey", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu cümle 'Her gün şoförüm' anlamına gelir; araba sürme eylemini vermez." },
         { en: "I drive a car every day.", pron: "ay DRAYV ı kaar EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "I am drives a car every day.", pron: "ay em DRAYVZ ı kaar EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'am' hem de '-s' takısı birlikte hatalı kullanılmıştır." },
-        { en: "Do I drive a car every day.", pron: "duu ay DRAYV ı kaar EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlenin başına 'Do' getirilmez." }
+        { en: "Do I drive a car every day?", pron: "duu ay DRAYV ı kaar EVri dey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Olumlu düz cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -414,7 +414,7 @@ const NV_QUESTION_BANK = [
         { en: "I am want a hot coffee.", pron: "ay em VANT ı hat KOfi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'am' yardımcı fiili ile 'want' fiili yan yana kullanılamaz." },
         { en: "I am a hot coffee.", pron: "ay em ı hat KOfi", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu cümle 'Ben sıcak bir kahveyim' anlamına gelir." },
         { en: "I am wants a hot coffee.", pron: "ay em VANTS ı hat KOfi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'am' hem de '-s' takısı birlikte hatalı kullanılmıştır." },
-        { en: "Do I want a hot coffee.", pron: "duu ay VANT ı hat KOfi", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do I want a hot coffee?", pron: "duu ay VANT ı hat KOfi", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -907,7 +907,7 @@ const NV_QUESTION_BANK = [
         { en: "They are go to work by bus.", pron: "dey aar GOU tuu vörk bay bas", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın 'go' fiili yan yana gelemez." },
         { en: "They are on the bus now.", pron: "dey aar on dı bas nau", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Onlar şu an otobüsteler' (yer/durum) anlamına gelir." },
         { en: "They are goes to work by bus.", pron: "dey aar GOUZ tuu vörk bay bas", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'are' hem de '-es' takısı birlikte hatalıdır." },
-        { en: "Do they go to work by bus.", pron: "duu dey GOU tuu vörk bay bas", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." },
+        { en: "Do they go to work by bus?", pron: "duu dey GOU tuu vörk bay bas", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." },
         { en: "They go to work by bus.", pron: "dey GOU tuu vörk bay bas", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" }
       ]
     },
@@ -1326,7 +1326,7 @@ const NV_QUESTION_BANK = [
         { en: "I am wake up at seven every morning.", pron: "ay em VEYK ap et SEvın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'am' yardımcı fiili ile yalın 'wake up' fiili yan yana gelemez." },
         { en: "I am awake at seven every morning.", pron: "ay em ıVEYK et SEvın EVri MORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah saat yedide uyanığımdır' (sıfat/durum) yapısıdır." },
         { en: "I am wakes up at seven every morning.", pron: "ay em VEYKS ap et SEvın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'am' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do I wake up at seven every morning.", pron: "duu ay VEYK ap et SEvın EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do I wake up at seven every morning?", pron: "duu ay VEYK ap et SEvın EVri MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -1364,7 +1364,7 @@ const NV_QUESTION_BANK = [
         { en: "They are Turkish speakers.", pron: "dey aar TÖRkiş SPİİkırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Onlar Türkçe konuşan kişilerdir' (isim/kimlik) yapısıdır." },
         { en: "They speak Turkish at home.", pron: "dey SPİİK TÖRkiş et houm", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "They are speaks Turkish at home.", pron: "dey aar SPİİKS TÖRkiş et houm", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'are' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do they speak Turkish at home.", pron: "duu dey SPİİK TÖRkiş et houm", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do they speak Turkish at home?", pron: "duu dey SPİİK TÖRkiş et houm", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -1554,7 +1554,7 @@ const NV_QUESTION_BANK = [
         { en: "They run in the park every weekend.", pron: "dey RAN in dı paark EVri VİİKend", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "They are fast runners.", pron: "dey aar fest RAnırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Onlar hızlı koşuculardır' (isim/kimlik) yapısıdır." },
         { en: "They are runs in the park every weekend.", pron: "dey aar RANZ in dı paark EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'are' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do they run in the park every weekend.", pron: "duu dey RAN in dı paark EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do they run in the park every weekend?", pron: "duu dey RAN in dı paark EVri VİİKend", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -2238,7 +2238,7 @@ const NV_QUESTION_BANK = [
         { en: "I am clean my room every weekend.", pron: "ay em KLİİN may ruum EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'am' yardımcı fiili ile yalın 'clean' fiili yan yana gelemez." },
         { en: "My room is clean every weekend.", pron: "may ruum iz kliin EVri VİİKend", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Odam her hafta sonu temizdir' (durum) yapısıdır." },
         { en: "I am cleans my room every weekend.", pron: "ay em KLİİNZ may ruum EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'am' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do I clean my room every weekend.", pron: "duu ay KLİİN may ruum EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do I clean my room every weekend?", pron: "duu ay KLİİN may ruum EVri VİİKend", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -2466,7 +2466,7 @@ const NV_QUESTION_BANK = [
         { en: "I am write new words in my notebook every evening.", pron: "ay em RAYT nyuu vördz in may NOUTbuk EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'am' yardımcı fiili ile yalın 'write' fiili yan yana gelemez." },
         { en: "My notebook is full of new words.", pron: "may NOUTbuk iz ful ov nyuu vördz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Defterim yeni kelimelerle doludur' (durum) yapısıdır." },
         { en: "I am writes new words in my notebook every evening.", pron: "ay em RAYTS nyuu vördz in may NOUTbuk EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'am' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do I write new words in my notebook every evening.", pron: "duu ay RAYT nyuu vördz in may NOUTbuk EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do I write new words in my notebook every evening?", pron: "duu ay RAYT nyuu vördz in may NOUTbuk EVri İİVning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -2580,7 +2580,7 @@ const NV_QUESTION_BANK = [
         { en: "My equipment is always ready before training.", pron: "may iKVİPmint iz OOLveyz REdi bıFOR TREYning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Antrenmandan önce ekipmanım her zaman hazırdır' (durum) yapısıdır." },
         { en: "I carefully check my equipment before every training.", pron: "ay KERfıli ÇEK may iKVİPmint bıFOR EVri TREYning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "I am checks my equipment before every training.", pron: "ay em ÇEKS may iKVİPmint bıFOR EVri TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'am' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do I carefully check my equipment before every training.", pron: "duu ay KERfıli ÇEK may iKVİPmint bıFOR EVri TREYning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do I carefully check my equipment before every training?", pron: "duu ay KERfıli ÇEK may iKVİPmint bıFOR EVri TREYning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -2694,7 +2694,7 @@ const NV_QUESTION_BANK = [
         { en: "I am walk two kilometers after work every evening.", pron: "ay em VOOK tuu kıLAmıtırz EFtır vörk EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'am' yardımcı fiili ile yalın 'walk' fiili yan yana gelemez." },
         { en: "I am on foot every evening.", pron: "ay em on fut EVri İİVning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her akşam yayayım' (durum) yapısıdır." },
         { en: "I am walks two kilometers after work every evening.", pron: "ay em VOOKS tuu kıLAmıtırz EFtır vörk EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'am' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do I walk two kilometers after work every evening.", pron: "duu ay VOOK tuu kıLAmıtırz EFtır vörk EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do I walk two kilometers after work every evening?", pron: "duu ay VOOK tuu kıLAmıtırz EFtır vörk EVri İİVning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -2732,7 +2732,7 @@ const NV_QUESTION_BANK = [
         { en: "We are eager learners.", pron: "vii aar İİgır LÖRnırz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Biz hevesli öğrencileriz' (isim/kimlik) yapısıdır." },
         { en: "We learn new words every day.", pron: "vii LÖRN nyuu vördz EVri dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "We are learns new words every day.", pron: "vii aar LÖRNZ nyuu vördz EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'are' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do we learn new words every day.", pron: "duu vii LÖRN nyuu vördz EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we learn new words every day?", pron: "duu vii LÖRN nyuu vördz EVri dey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -2922,7 +2922,7 @@ const NV_QUESTION_BANK = [
         { en: "I am pay the bills online every month.", pron: "ay em PEY dı bilz onLAYN EVri mant", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'am' yardımcı fiili ile yalın 'pay' fiili yan yana gelemez." },
         { en: "My bills are paid every month.", pron: "may bilz aar peyd EVri mant", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Faturalarım her ay ödenmiş durumdadır' (edilgen/durum) yapısıdır." },
         { en: "I am pays the bills online every month.", pron: "ay em PEYZ dı bilz onLAYN EVri mant", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'am' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do I pay the bills online every month.", pron: "duu ay PEY dı bilz onLAYN EVri mant", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do I pay the bills online every month?", pron: "duu ay PEY dı bilz onLAYN EVri mant", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -3188,7 +3188,7 @@ const NV_QUESTION_BANK = [
         { en: "The fruit at the market is always fresh.", pron: "dı fruut et dı MAARkıt iz OOLveyz freş", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Pazardaki meyve her zaman tazedir' (isim/durum) yapısıdır." },
         { en: "I buy fresh fruit at the market every weekend.", pron: "ay BAY freş fruut et dı MAARkıt EVri VİİKend", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "I am buys fresh fruit at the market every weekend.", pron: "ay em BAYZ freş fruut et dı MAARkıt EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'am' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do I buy fresh fruit at the market every weekend.", pron: "duu ay BAY freş fruut et dı MAARkıt EVri VİİKend", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do I buy fresh fruit at the market every weekend?", pron: "duu ay BAY freş fruut et dı MAARkıt EVri VİİKend", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -3416,7 +3416,7 @@ const NV_QUESTION_BANK = [
         { en: "Students are very curious in class.", pron: "STYUUdınts aar VEri KYUUriıs in kles", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Öğrenciler derste çok meraklıdır' (sıfat/durum) yapısıdır." },
         { en: "Students often ask questions in class.", pron: "STYUUdınts Ofın ESK KVESçınz in kles", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "Students often asks questions in class.", pron: "STYUUdınts Ofın ESKS KVESçınz in kles", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Students' çoğul olduğu için fiile '-s' takısı gelmez." },
-        { en: "Do students often ask questions in class.", pron: "duu STYUUdınts Ofın ESK KVESçınz in kles", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do students often ask questions in class?", pron: "duu STYUUdınts Ofın ESK KVESçınz in kles", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -3872,7 +3872,7 @@ const NV_QUESTION_BANK = [
         { en: "We usually eat dinner at seven o'clock.", pron: "vii YUUjuıli İİT Dİnır et SEvın əKLAK", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "Dinner is usually at seven o'clock.", pron: "Dİnır iz YUUjuıli et SEvın əKLAK", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Akşam yemeği genellikle saat yedidedir' (zaman/durum) yapısıdır." },
         { en: "We usually eats dinner at seven o'clock.", pron: "vii YUUjuıli İİTS Dİnır et SEvın əKLAK", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul olduğu için fiile '-s' takısı gelmez." },
-        { en: "Do we usually eat dinner at seven o'clock.", pron: "duu vii YUUjuıli İİT Dİnır et SEvın əKLAK", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we usually eat dinner at seven o'clock?", pron: "duu vii YUUjuıli İİT Dİnır et SEvın əKLAK", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -3910,7 +3910,7 @@ const NV_QUESTION_BANK = [
         { en: "I am lock the door before going to bed every night.", pron: "ay em LAK dı door bıFOR GOUing tuu bed EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'am' yardımcı fiili ile yalın 'lock' fiili yan yana gelemez." },
         { en: "The door is locked every night.", pron: "dı door iz lakt EVri nayt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Kapı her gece kilitlidir' (durum) yapısıdır." },
         { en: "I am locks the door before going to bed every night.", pron: "ay em LAKS dı door bıFOR GOUing tuu bed EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'am' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do I lock the door before going to bed every night.", pron: "duu ay LAK dı door bıFOR GOUing tuu bed EVri nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do I lock the door before going to bed every night?", pron: "duu ay LAK dı door bıFOR GOUing tuu bed EVri nayt", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -4062,7 +4062,7 @@ const NV_QUESTION_BANK = [
         { en: "We are walk in the park every morning.", pron: "vii aar VOOK in dı paark EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın 'walk' fiili yan yana gelemez." },
         { en: "We are in the park every morning.", pron: "vii aar in dı paark EVri MORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her sabah parktayız' (yer/durum) yapısıdır." },
         { en: "We walks in the park every morning.", pron: "vii VOOKS in dı paark EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we walk in the park every morning.", pron: "duu vii VOOK in dı paark EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we walk in the park every morning?", pron: "duu vii VOOK in dı paark EVri MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -4290,7 +4290,7 @@ const NV_QUESTION_BANK = [
         { en: "I am sleep at eleven every weekday night.", pron: "ay em SLİİP et iLEvın EVri VİİKdey nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'am' yardımcı fiili ile yalın 'sleep' fiili yan yana gelemez." },
         { en: "I am in bed at eleven every weekday night.", pron: "ay em in bed et iLEvın EVri VİİKdey nayt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Hafta içi her gece saat on birde yataktayımdır' (yer/durum) yapısıdır." },
         { en: "I am sleeps at eleven every weekday night.", pron: "ay em SLİİPS et iLEvın EVri VİİKdey nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Hem 'am' hem de '-s' takısı birlikte hatalıdır." },
-        { en: "Do I sleep at eleven every weekday night.", pron: "duu ay SLİİP et iLEvın EVri VİİKdey nayt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do I sleep at eleven every weekday night?", pron: "duu ay SLİİP et iLEvın EVri VİİKdey nayt", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -4442,7 +4442,7 @@ const NV_QUESTION_BANK = [
         { en: "We are respect nature and all living creatures.", pron: "vii aar riSPEKT NEYçır end ool Lİving KRİİçırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın 'respect' fiili yan yana gelemez." },
         { en: "Respect for nature is our core principle.", pron: "riSPEKT for NEYçır iz aur kor PRİNsıpıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Doğaya saygı temel ilkemizdir' (isim/durum) yapısıdır." },
         { en: "We respects nature and all living creatures.", pron: "vii riSPEKTS NEYçır end ool Lİving KRİİçırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we respect nature and all living creatures.", pron: "duu vii riSPEKT NEYçır end ool Lİving KRİİçırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we respect nature and all living creatures?", pron: "duu vii riSPEKT NEYçır end ool Lİving KRİİçırz", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -5810,7 +5810,7 @@ const NV_QUESTION_BANK = [
         { en: "Experienced climbers are always take necessary precautions before climbing.", pron: "ikSPİriınst KLAYmırz aar OOLveyz TEYK NEsıseri prıKOOşınz bıFOR KLAYming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın 'take' fiili yan yana gelemez." },
         { en: "Experienced climbers always takes necessary precautions before climbing.", pron: "ikSPİriınst KLAYmırz OOLveyz TEYKS NEsıseri prıKOOşınz bıFOR KLAYming", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Experienced climbers' çoğul olduğu için fiile '-s' takısı gelmez." },
         { en: "Safety precautions are vital for every climber.", pron: "SEYFti prıKOOşınz aar VAYtıl for EVri KLAYmır", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Güvenlik önlemleri her dağcı için hayatidir' (sıfat/durum) yapısıdır." },
-        { en: "Do experienced climbers always take necessary precautions.", pron: "duu ikSPİriınst KLAYmırz OOLveyz TEYK NEsıseri prıKOOşınz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do experienced climbers always take necessary precautions?", pron: "duu ikSPİriınst KLAYmırz OOLveyz TEYK NEsıseri prıKOOşınz", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -6152,7 +6152,7 @@ const NV_QUESTION_BANK = [
         { en: "Fresh vegetables are very healthy for dinner.", pron: "freş VECtıbılz aar VEri HELti for Dİnır", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Akşam yemeği için taze sebzeler çok sağlıklıdır' (sıfat/durum) yapısıdır." },
         { en: "We make a fresh salad every evening.", pron: "vii MEYK ı freş SElıd EVri İİVning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "We makes a fresh salad every evening.", pron: "vii MEYKS ı freş SElıd EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we make a fresh salad every evening.", pron: "duu vii MEYK ı freş SElıd EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we make a fresh salad every evening?", pron: "duu vii MEYK ı freş SElıd EVri İİVning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -6266,7 +6266,7 @@ const NV_QUESTION_BANK = [
         { en: "Experienced volunteers are share their knowledge with new members.", pron: "ikSPİriınst valınTİİRZ aar ŞER der NAlıc vit nyuu MEMbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın 'share' fiili yan yana gelemez." },
         { en: "Experienced volunteers shares their knowledge with new members.", pron: "ikSPİriınst valınTİİRZ ŞERZ der NAlıc vit nyuu MEMbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Experienced volunteers' çoğul olduğu için fiile '-s' takısı gelmez." },
         { en: "Knowledge sharing is very valuable in any team.", pron: "NAlıc ŞEring iz VEri VELyuıbıl in Eni tiim", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her ekipte bilgi paylaşımı çok değerlidir' (isim/durum) yapısıdır." },
-        { en: "Do experienced volunteers share their knowledge with new members.", pron: "duu ikSPİriınst valınTİİRZ ŞER der NAlıc vit nyuu MEMbırz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do experienced volunteers share their knowledge with new members?", pron: "duu ikSPİriınst valınTİİRZ ŞER der NAlıc vit nyuu MEMbırz", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -6456,7 +6456,7 @@ const NV_QUESTION_BANK = [
         { en: "All our important files are safe on an external drive.", pron: "ool aur imPORtınt faylz aar seyf on en ikSTÖRnıl drayv", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Tüm önemli dosyalarımız harici bir sürücüde güvendedir' (durum) yapısıdır." },
         { en: "We regularly backs up important files every month.", pron: "vii REgyulırli BEKS ap imPORtınt faylz EVri mant", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
         { en: "We regularly back up important files every month.", pron: "vii REgyulırli BEK ap imPORtınt faylz EVri mant", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
-        { en: "Do we regularly back up important files every month.", pron: "duu vii REgyulırli BEK ap imPORtınt faylz EVri mant", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we regularly back up important files every month?", pron: "duu vii REgyulırli BEK ap imPORtınt faylz EVri mant", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -6798,7 +6798,7 @@ const NV_QUESTION_BANK = [
         { en: "Birds are sing outside my window every morning.", pron: "bördz aar SİNG autSAYD may VİNdou EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın 'sing' fiili yan yana gelemez." },
         { en: "The morning air is fresh and sweet.", pron: "dı MORning er iz freş end sviit", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sabah havası taze ve tatlıdır' (sıfat/durum) yapısıdır." },
         { en: "Birds sings outside my window every morning.", pron: "bördz SİNGZ autSAYD may VİNdou EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Birds' çoğul olduğu için fiile '-s' takısı gelmez." },
-        { en: "Do birds sing outside my window every morning.", pron: "duu bördz SİNG autSAYD may VİNdou EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do birds sing outside my window every morning?", pron: "duu bördz SİNG autSAYD may VİNdou EVri MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -6836,7 +6836,7 @@ const NV_QUESTION_BANK = [
         { en: "We are by the sea every Sunday morning.", pron: "vii aar bay dı sii EVri SANdey MORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Her pazar sabahı deniz kenarındayız' (yer/durum) yapısıdır." },
         { en: "We drink coffee by the sea every Sunday.", pron: "vii DRİNK KOfi bay dı sii EVri SANdey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "We drinks coffee by the sea every Sunday.", pron: "vii DRİNKS KOfi bay dı sii EVri SANdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we drink coffee by the sea every Sunday.", pron: "duu vii DRİNK KOfi bay dı sii EVri SANdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we drink coffee by the sea every Sunday?", pron: "duu vii DRİNK KOfi bay dı sii EVri SANdey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -6988,7 +6988,7 @@ const NV_QUESTION_BANK = [
         { en: "We still smile at each other even after a friendly debate.", pron: "vii stil SMAYL et iiç Adır İİvın EFtır ı FRENDli dıBEYT", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "We still smiles at each other even after a friendly debate.", pron: "vii stil SMAYLZ et iiç Adır İİvın EFtır ı FRENDli dıBEYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
         { en: "Our friendship is stronger than any small disagreement.", pron: "aur FRENDşip iz STRONGgır den Eni smool disəGRİİmınt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Dostluğumuz her türlü küçük fikir ayrılığından daha güçlüdür' (sıfat/durum) yapısıdır." },
-        { en: "Do we still smile at each other even after a friendly debate.", pron: "duu vii stil SMAYL et iiç Adır İİvın EFtır ı FRENDli dıBEYT", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we still smile at each other even after a friendly debate?", pron: "duu vii stil SMAYL et iiç Adır İİvın EFtır ı FRENDli dıBEYT", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -7064,7 +7064,7 @@ const NV_QUESTION_BANK = [
         { en: "The evening breeze on the balcony is lovely.", pron: "dı İİVning briiz on dı BELkəni iz LAVli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Balkondaki akşam esintisi çok hoş' (sıfat/durum) yapısıdır." },
         { en: "We drink tea and chat on the balcony in the evenings.", pron: "vii DRİNK tii end ÇET on dı BELkəni in dı İİVningz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "We drinks tea and chats on the balcony in the evenings.", pron: "vii DRİNKS tii end ÇETS on dı BELkəni in dı İİVningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we drink tea and chat on the balcony in the evenings.", pron: "duu vii DRİNK tii end ÇET on dı BELkəni in dı İİVningz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we drink tea and chat on the balcony in the evenings?", pron: "duu vii DRİNK tii end ÇET on dı BELkəni in dı İİVningz", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -7216,7 +7216,7 @@ const NV_QUESTION_BANK = [
         { en: "Good friends always cheer each other up even on cloudy days.", pron: "gud frendz OOLveyz ÇİİR iiç Adır ap İİvın on KLAUdi deyz", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "Good friends always cheers each other up even on cloudy days.", pron: "gud frendz OOLveyz ÇİİRZ iiç Adır ap İİvın on KLAUdi deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Good friends' çoğul öznesi fiile '-s' takısı almaz." },
         { en: "True friendship is like sunshine on a cloudy day.", pron: "truu FRENDşip iz layk SANşayn on ı KLAUdi dey", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Gerçek dostluk bulutlu bir gündeki güneş ışığı gibidir' (isim/durum) yapısıdır." },
-        { en: "Do good friends always cheer each other up even on cloudy days.", pron: "duu gud frendz OOLveyz ÇİİR iiç Adır ap İİvın on KLAUdi deyz", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do good friends always cheer each other up even on cloudy days?", pron: "duu gud frendz OOLveyz ÇİİR iiç Adır ap İİvın on KLAUdi deyz", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -7254,7 +7254,7 @@ const NV_QUESTION_BANK = [
         { en: "I am open the curtains when I wake up every morning.", pron: "ay em OUpın dı KÖRtınz ven ay veyk ap EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'am' yardımcı fiili ile yalın 'open' fiili yan yana gelemez." },
         { en: "The curtains in my room are white and light.", pron: "dı KÖRtınz in may ruum aar vayt end layt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Odamdaki perdeler beyaz ve hafiftir' (sıfat/durum) yapısıdır." },
         { en: "I opens the curtains when I wake up every morning.", pron: "ay OUpınz dı KÖRtınz ven ay veyk ap EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'I' öznesi geniş zamanda fiile '-s' takısı almaz." },
-        { en: "Do I open the curtains when I wake up every morning.", pron: "duu ay OUpın dı KÖRtınz ven ay veyk ap EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do I open the curtains when I wake up every morning?", pron: "duu ay OUpın dı KÖRtınz ven ay veyk ap EVri MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -7292,7 +7292,7 @@ const NV_QUESTION_BANK = [
         { en: "The evening air by the beach is so calm.", pron: "dı İİVning er bay dı biiç iz sou kaam", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sahildeki akşam havası çok sakindir' (sıfat/durum) yapısıdır." },
         { en: "We walk along the shore and listen to the waves after dinner.", pron: "vii VOOK əLONG dı şor end Lİsın tuu dı veyvz EFtır Dİnır", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "We walks along the shore and listens to the waves after dinner.", pron: "vii VOOKS əLONG dı şor end Lİsınz tuu dı veyvz EFtır Dİnır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we walk along the shore and listen to the waves after dinner.", pron: "duu vii VOOK əLONG dı şor end Lİsın tuu dı veyvz EFtır Dİnır", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we walk along the shore and listen to the waves after dinner?", pron: "duu vii VOOK əLONG dı şor end Lİsın tuu dı veyvz EFtır Dİnır", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -7520,7 +7520,7 @@ const NV_QUESTION_BANK = [
         { en: "The summer sky is full of bright stars.", pron: "dı SAmır skay iz ful ov brayt staarz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yaz gökyüzü parlak yıldızlarla doludur' (sıfat/durum) yapısıdır." },
         { en: "We watch the stars from the balcony on clear summer nights.", pron: "vii VAÇ dı staarz from dı BELkəni on kliır SAmır nayts", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "We watches the stars from the balcony on clear summer nights.", pron: "vii VAÇIZ dı staarz from dı BELkəni on kliır SAmır nayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we watch the stars from the balcony on clear summer nights.", pron: "duu vii VAÇ dı staarz from dı BELkəni on kliır SAmır nayts", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we watch the stars from the balcony on clear summer nights?", pron: "duu vii VAÇ dı staarz from dı BELkəni on kliır SAmır nayts", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -7710,7 +7710,7 @@ const NV_QUESTION_BANK = [
         { en: "My friends and I are listen to music together every Friday.", pron: "may frendz end ay aar Lİsın tuu MYUUzik tuGEdır EVri FRAYdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın 'listen' fiili yan yana gelemez." },
         { en: "Friday evenings with friends are always cheerful.", pron: "FRAYdey İİVningz vit frendz aar OOLveyz ÇİİRfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Arkadaşlarla cuma akşamları her zaman neşelidir' (sıfat/durum) yapısıdır." },
         { en: "My friends and I listens to music together every Friday.", pron: "may frendz end ay Lİsınz tuu MYUUzik tuGEdır EVri FRAYdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'My friends and I' çoğul olduğu için fiile '-s' takısı gelmez." },
-        { en: "Do my friends and I listen to music together every Friday.", pron: "duu may frendz end ay Lİsın tuu MYUUzik tuGEdır EVri FRAYdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do my friends and I listen to music together every Friday?", pron: "duu may frendz end ay Lİsın tuu MYUUzik tuGEdır EVri FRAYdey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -7748,7 +7748,7 @@ const NV_QUESTION_BANK = [
         { en: "The green trees in the park are full of birds.", pron: "dı griin triiz in dı paark aar ful ov bördz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Parktaki yeşil ağaçlar kuşlarla doludur' (sıfat/durum) yapısıdır." },
         { en: "Birds build lovely nests in the trees in spring.", pron: "bördz BİLD LAVli nests in dı triiz in spring", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "Birds builds lovely nests in the trees in spring.", pron: "bördz BİLDZ LAVli nests in dı triiz in spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Birds' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do birds build lovely nests in the trees in spring.", pron: "duu bördz BİLD LAVli nests in dı triiz in spring", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do birds build lovely nests in the trees in spring?", pron: "duu bördz BİLD LAVli nests in dı triiz in spring", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -7938,7 +7938,7 @@ const NV_QUESTION_BANK = [
         { en: "We are have breakfast at the neighborhood cafe every Saturday morning.", pron: "vii aar HEV BREKfıst et dı NEYbırhud keFEY EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın 'have' fiili yan yana gelemez." },
         { en: "Saturday mornings at the cafe are always lively.", pron: "SAtırdey MORningz et dı keFEY aar OOLveyz LAYVli", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Kafede cumartesi sabahları her zaman canlıdır' (sıfat/durum) yapısıdır." },
         { en: "We has breakfast at the neighborhood cafe every Saturday morning.", pron: "vii hez BREKfıst et dı NEYbırhud keFEY EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi 'has' değil 'have' alır." },
-        { en: "Do we have breakfast at the neighborhood cafe every Saturday morning.", pron: "duu vii HEV BREKfıst et dı NEYbırhud keFEY EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we have breakfast at the neighborhood cafe every Saturday morning?", pron: "duu vii HEV BREKfıst et dı NEYbırhud keFEY EVri SAtırdey MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -8166,7 +8166,7 @@ const NV_QUESTION_BANK = [
         { en: "We are meet and walk in the park every Friday afternoon.", pron: "vii aar MİİT end VOOK in dı paark EVri FRAYdey eftırNUUN", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Friday afternoons in the park are always peaceful.", pron: "FRAYdey eftırNUUNZ in dı paark aar OOLveyz PİİSfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Parkta cuma öğleden sonraları her zaman huzurludur' (sıfat/durum) yapısıdır." },
         { en: "We meets and walks in the park every Friday afternoon.", pron: "vii MİİTS end VOOKS in dı paark EVri FRAYdey eftırNUUN", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we meet and walk in the park every Friday afternoon.", pron: "duu vii MİİT end VOOK in dı paark EVri FRAYdey eftırNUUN", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we meet and walk in the park every Friday afternoon?", pron: "duu vii MİİT end VOOK in dı paark EVri FRAYdey eftırNUUN", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -8356,7 +8356,7 @@ const NV_QUESTION_BANK = [
         { en: "Small gestures of kindness make even an ordinary day special.", pron: "smool CESçırz ov KAYNDnıs MEYK İİvın en ORdıneri dey SPEşıl", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "Small gestures of kindness makes even an ordinary day special.", pron: "smool CESçırz ov KAYNDnıs MEYKS İİvın en ORdıneri dey SPEşıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'Small gestures' çoğul öznesi fiile '-s' takısı almaz." },
         { en: "Kindness is a language that every heart understands.", pron: "KAYNDnıs iz ı LENGvic det EVri haart andırSTENDZ", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Nezaket her kalbin anladığı bir dildir' (isim/durum) yapısıdır." },
-        { en: "Do small gestures of kindness make even an ordinary day special.", pron: "duu smool CESçırz ov KAYNDnıs MEYK İİvın en ORdıneri dey SPEşıl", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do small gestures of kindness make even an ordinary day special?", pron: "duu smool CESçırz ov KAYNDnıs MEYK İİvın en ORdıneri dey SPEşıl", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -8394,7 +8394,7 @@ const NV_QUESTION_BANK = [
         { en: "We are roast chestnuts by the stove every evening.", pron: "vii aar ROUST ÇESnats bay dı stouv EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın 'roast' fiili yan yana gelemez." },
         { en: "Winter evenings at home are warm and joyful.", pron: "VİNtır İİVningz et houm aar vorm end COYfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Evde kış akşamları sıcak ve neşelidir' (sıfat/durum) yapısıdır." },
         { en: "We roasts chestnuts by the stove every evening.", pron: "vii ROUSTS ÇESnats bay dı stouv EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we roast chestnuts by the stove every evening.", pron: "duu vii ROUST ÇESnats bay dı stouv EVri İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we roast chestnuts by the stove every evening?", pron: "duu vii ROUST ÇESnats bay dı stouv EVri İİVning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -8622,7 +8622,7 @@ const NV_QUESTION_BANK = [
         { en: "We are send each other a good-morning message before work every day.", pron: "vii aar SEND iiç Adır ı gud MORning MEsıc bıFOR vörk EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın 'send' fiili yan yana gelemez." },
         { en: "A warm morning greeting is always a lovely start.", pron: "ı vorm MORning GRİİting iz OOLveyz ı LAVli staart", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sıcak bir sabah selamı her zaman hoş bir başlangıçtır' (isim/durum) yapısıdır." },
         { en: "We sends each other a good-morning message before work every day.", pron: "vii SENDZ iiç Adır ı gud MORning MEsıc bıFOR vörk EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we send each other a good-morning message before work every day.", pron: "duu vii SEND iiç Adır ı gud MORning MEsıc bıFOR vörk EVri dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we send each other a good-morning message before work every day?", pron: "duu vii SEND iiç Adır ı gud MORning MEsıc bıFOR vörk EVri dey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -8850,7 +8850,7 @@ const NV_QUESTION_BANK = [
         { en: "We are walk to work and chat together every morning.", pron: "vii aar VOOK tuu vörk end ÇET tuGEdır EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Morning walks with a good friend are always energizing.", pron: "MORning vooks vit ı gud frend aar OOLveyz ENırcayzing", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'İyi bir dostla sabah yürüyüşleri her zaman enerji vericidir' (sıfat/durum) yapısıdır." },
         { en: "We walks to work and chats together every morning.", pron: "vii VOOKS tuu vörk end ÇETS tuGEdır EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we walk to work and chat together every morning.", pron: "duu vii VOOK tuu vörk end ÇET tuGEdır EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we walk to work and chat together every morning?", pron: "duu vii VOOK tuu vörk end ÇET tuGEdır EVri MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -9078,7 +9078,7 @@ const NV_QUESTION_BANK = [
         { en: "We are walk our dogs in the park and chat every morning.", pron: "vii aar VOOK aur dogz in dı paark end ÇET EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Our dogs are very playful in the park every morning.", pron: "aur dogz aar VEri PLEYfıl in dı paark EVri MORning", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Köpeklerimiz her sabah parkta çok oyuncudur' (sıfat/durum) yapısıdır." },
         { en: "We walks our dogs in the park and chats every morning.", pron: "vii VOOKS aur dogz in dı paark end ÇETS EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we walk our dogs in the park and chat every morning.", pron: "duu vii VOOK aur dogz in dı paark end ÇET EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we walk our dogs in the park and chat every morning?", pron: "duu vii VOOK aur dogz in dı paark end ÇET EVri MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -9306,7 +9306,7 @@ const NV_QUESTION_BANK = [
         { en: "We are open the window and listen to the birds before breakfast every morning.", pron: "vii aar OUpın dı VİNdou end Lİsın tuu dı bördz bıFOR BREKfıst EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "The morning breeze through the open window is so fresh.", pron: "dı MORning briiz truu dı OUpın VİNdou iz sou freş", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Açık pencereden gelen sabah esintisi çok tazedir' (sıfat/durum) yapısıdır." },
         { en: "We opens the window and listens to the birds every morning.", pron: "vii OUpınz dı VİNdou end Lİsınz tuu dı bördz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we open the window and listen to the birds every morning.", pron: "duu vii OUpın dı VİNdou end Lİsın tuu dı bördz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we open the window and listen to the birds every morning?", pron: "duu vii OUpın dı VİNdou end Lİsın tuu dı bördz EVri MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -9344,7 +9344,7 @@ const NV_QUESTION_BANK = [
         { en: "Friday evenings with close friends are always joyful.", pron: "FRAYdey İİVningz vit klous frendz aar OOLveyz COYfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Yakın dostlarla cuma akşamları her zaman neşelidir' (sıfat/durum) yapısıdır." },
         { en: "We meet with friends and drink hot tea every Friday evening.", pron: "vii MİİT vit frendz end DRİNK hat tii EVri FRAYdey İİVning", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "We meets with friends and drinks hot tea every Friday evening.", pron: "vii MİİTS vit frendz end DRİNKS hat tii EVri FRAYdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we meet with friends and drink hot tea every Friday evening.", pron: "duu vii MİİT vit frendz end DRİNK hat tii EVri FRAYdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we meet with friends and drink hot tea every Friday evening?", pron: "duu vii MİİT vit frendz end DRİNK hat tii EVri FRAYdey İİVning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -9458,7 +9458,7 @@ const NV_QUESTION_BANK = [
         { en: "A warm smile and a kind greeting are brighten everyone's day.", pron: "ı vorm smayl end ı kaynd GRİİting aar BRAYtın EVrivanz dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın 'brighten' fiili yan yana gelemez." },
         { en: "A warm smile and a kind greeting brightens everyone's day.", pron: "ı vorm smayl end ı kaynd GRİİting BRAYtınz EVrivanz dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "İki unsurdan oluşan çoğul özne fiile '-s' takısı almaz." },
         { en: "Simple kindness is always free and unforgettable.", pron: "SİMpıl KAYNDnıs iz OOLveyz frii end anfırGEtıbıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Basit bir nezaket her zaman ücretsiz ve unutulmazdır' (sıfat/durum) yapısıdır." },
-        { en: "Do a warm smile and a kind greeting brighten everyone's day.", pron: "duu ı vorm smayl end ı kaynd GRİİting BRAYtın EVrivanz dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do a warm smile and a kind greeting brighten everyone's day?", pron: "duu ı vorm smayl end ı kaynd GRİİting BRAYtın EVrivanz dey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -9496,7 +9496,7 @@ const NV_QUESTION_BANK = [
         { en: "Positive thoughts and happy memories warm our heart and bring peace to our soul.", pron: "PAzıtiv toots end HEpi MEMıriz VORM aur haart end BRİNG piis tuu aur soul", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "Positive thoughts and happy memories warms our heart and brings peace to our soul.", pron: "PAzıtiv toots end HEpi MEMıriz VORMZ aur haart end BRİNGZ piis tuu aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s' takısı almaz." },
         { en: "Gratitude and optimism are the greatest sources of inner peace.", pron: "GREtıtuud end APtımızım aar dı GREYtıst SORsız ov İnır piis", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Şükran ve iyimserlik iç huzurun en büyük kaynaklarıdır' (isim/durum) yapısıdır." },
-        { en: "Do positive thoughts and happy memories warm our heart and bring peace.", pron: "duu PAzıtiv toots end HEpi MEMıriz VORM aur haart end BRİNG piis", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do positive thoughts and happy memories warm our heart and bring peace?", pron: "duu PAzıtiv toots end HEpi MEMıriz VORM aur haart end BRİNG piis", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -9534,7 +9534,7 @@ const NV_QUESTION_BANK = [
         { en: "We are walk in the park and drink fresh coffee every morning.", pron: "vii aar VOOK in dı paark end DRİNK freş KOfi EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Morning walks in the park are always refreshing.", pron: "MORning vooks in dı paark aar OOLveyz riFREşing", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Parkta sabah yürüyüşleri her zaman ferahlatıcıdır' (sıfat/durum) yapısıdır." },
         { en: "We walks in the park and drinks fresh coffee every morning.", pron: "vii VOOKS in dı paark end DRİNKS freş KOfi EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we walk in the park and drink fresh coffee every morning.", pron: "duu vii VOOK in dı paark end DRİNK freş KOfi EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we walk in the park and drink fresh coffee every morning?", pron: "duu vii VOOK in dı paark end DRİNK freş KOfi EVri MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -9762,7 +9762,7 @@ const NV_QUESTION_BANK = [
         { en: "We are cook dinner and laugh together every Friday evening.", pron: "vii aar KUK Dİnır end LEF tuGEdır EVri FRAYdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Homemade meals with friends are always delicious.", pron: "HOUMmeyd miilz vit frendz aar OOLveyz dıLİşıs", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Arkadaşlarla ev yapımı yemekler her zaman lezzetlidir' (sıfat/durum) yapısıdır." },
         { en: "We cooks dinner and laughs together every Friday evening.", pron: "vii KUKS Dİnır end LEFS tuGEdır EVri FRAYdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we cook dinner and laugh together every Friday evening.", pron: "duu vii KUK Dİnır end LEF tuGEdır EVri FRAYdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we cook dinner and laugh together every Friday evening?", pron: "duu vii KUK Dİnır end LEF tuGEdır EVri FRAYdey İİVning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -9914,7 +9914,7 @@ const NV_QUESTION_BANK = [
         { en: "Genuine laughter and warm conversations are nourish and uplift our soul.", pron: "CENyuın LEFtır end vorm kanvırSEYşınz aar NÖrış end apLİFT aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Genuine laughter and warm conversations nourishes and uplifts our soul.", pron: "CENyuın LEFtır end vorm kanvırSEYşınz NÖrışız end apLİFTS aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s/-es' takısı almaz." },
         { en: "True friends are a constant source of warmth and joy.", pron: "truu frendz aar ı KANstınt sors ov vormt end coy", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Gerçek dostlar sürekli bir sıcaklık ve neşe kaynağıdır' (isim/durum) yapısıdır." },
-        { en: "Do genuine laughter and warm conversations nourish and uplift our soul.", pron: "duu CENyuın LEFtır end vorm kanvırSEYşınz NÖrış end apLİFT aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do genuine laughter and warm conversations nourish and uplift our soul?", pron: "duu CENyuın LEFtır end vorm kanvırSEYşınz NÖrış end apLİFT aur soul", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -9990,7 +9990,7 @@ const NV_QUESTION_BANK = [
         { en: "We are watch the birds on the balcony and drink fresh tea every morning.", pron: "vii aar VAÇ dı bördz on dı BELkəni end DRİNK freş tii EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Sunny mornings on our balcony are always peaceful.", pron: "SAni MORningz on aur BELkəni aar OOLveyz PİİSfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Balkonumuzda güneşli sabahlar her zaman huzurludur' (sıfat/durum) yapısıdır." },
         { en: "We watches the birds on the balcony and drinks fresh tea every morning.", pron: "vii VAÇIZ dı bördz on dı BELkəni end DRİNKS freş tii EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s/-es' takısı almaz." },
-        { en: "Do we watch the birds on the balcony and drink fresh tea every morning.", pron: "duu vii VAÇ dı bördz on dı BELkəni end DRİNK freş tii EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we watch the birds on the balcony and drink fresh tea every morning?", pron: "duu vii VAÇ dı bördz on dı BELkəni end DRİNK freş tii EVri MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -10180,7 +10180,7 @@ const NV_QUESTION_BANK = [
         { en: "A sincere chat and a warm laugh warm our heart and brighten our day.", pron: "ı sinSİİR çet end ı vorm lef VORM aur haart end BRAYtın aur dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "A sincere chat and a warm laugh warms our heart and brightens our day.", pron: "ı sinSİİR çet end ı vorm lef VORMZ aur haart end BRAYtınz aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s' takısı almaz." },
         { en: "Warm friendships are the sweetest blessings in everyday life.", pron: "vorm FRENDşips aar dı SVİİtıst BLEsingz in EVridey layf", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Sıcak dostluklar günlük hayattaki en tatlı nimetlerdir' (isim/durum) yapısıdır." },
-        { en: "Do a sincere chat and a warm laugh warm our heart and brighten our day.", pron: "duu ı sinSİİR çet end ı vorm lef VORM aur haart end BRAYtın aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do a sincere chat and a warm laugh warm our heart and brighten our day?", pron: "duu ı sinSİİR çet end ı vorm lef VORM aur haart end BRAYtın aur dey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -10218,7 +10218,7 @@ const NV_QUESTION_BANK = [
         { en: "We are buy warm bread from the bakery and prepare breakfast at home every Sunday.", pron: "vii aar BAY vorm bred from dı BEYkıri end prıPER BREKfıst et houm EVri SANdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Warm bread and fresh cheese are wonderful on Sunday mornings.", pron: "vorm bred end freş çiiz aar VANdırfıl on SANdey MORningz", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Pazar sabahları sıcak ekmek ve taze peynir harikadır' (sıfat/durum) yapısıdır." },
         { en: "We buys warm bread from the bakery and prepares breakfast every Sunday.", pron: "vii BAYZ vorm bred from dı BEYkıri end prıPERZ BREKfıst EVri SANdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we buy warm bread from the bakery and prepare breakfast every Sunday.", pron: "duu vii BAY vorm bred from dı BEYkıri end prıPER BREKfıst EVri SANdey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we buy warm bread from the bakery and prepare breakfast every Sunday?", pron: "duu vii BAY vorm bred from dı BEYkıri end prıPER BREKfıst EVri SANdey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -10408,7 +10408,7 @@ const NV_QUESTION_BANK = [
         { en: "A sincere compliment and a kind gesture warm our heart and brighten our day.", pron: "ı sinSİİR KAMplımint end ı kaynd CESçır VORM aur haart end BRAYtın aur dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "A sincere compliment and a kind gesture warms our heart and brightens our day.", pron: "ı sinSİİR KAMplımint end ı kaynd CESçır VORMZ aur haart end BRAYtınz aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s' takısı almaz." },
         { en: "Thoughtful friends are the greatest gift in everyday life.", pron: "TOOTfıl frendz aar dı GREYtıst gift in EVridey layf", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Düşünceli dostlar günlük hayattaki en büyük armağandır' (isim/durum) yapısıdır." },
-        { en: "Do a sincere compliment and a kind gesture warm our heart and brighten our day.", pron: "duu ı sinSİİR KAMplımint end ı kaynd CESçır VORM aur haart end BRAYtın aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do a sincere compliment and a kind gesture warm our heart and brighten our day?", pron: "duu ı sinSİİR KAMplımint end ı kaynd CESçır VORM aur haart end BRAYtın aur dey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -10446,7 +10446,7 @@ const NV_QUESTION_BANK = [
         { en: "We are run in the park and drink fresh juice every Saturday morning.", pron: "vii aar RAN in dı paark end DRİNK freş cuus EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Saturday mornings in the park are always bright and energetic.", pron: "SAtırdey MORningz in dı paark aar OOLveyz brayt end enırCEtik", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Parkta cumartesi sabahları her zaman aydınlık ve enerjiktir' (sıfat/durum) yapısıdır." },
         { en: "We runs in the park and drinks fresh juice every Saturday morning.", pron: "vii RANZ in dı paark end DRİNKS freş cuus EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we run in the park and drink fresh juice every Saturday morning.", pron: "duu vii RAN in dı paark end DRİNK freş cuus EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we run in the park and drink fresh juice every Saturday morning?", pron: "duu vii RAN in dı paark end DRİNK freş cuus EVri SAtırdey MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -10598,7 +10598,7 @@ const NV_QUESTION_BANK = [
         { en: "Birdsong and fresh spring air are nourish our soul and bring joy to our day.", pron: "BÖRD-song end freş spring er aar NÖrış aur soul end BRİNG coy tuu aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Birdsong and fresh spring air nourishes our soul and brings joy to our day.", pron: "BÖRD-song end freş spring er NÖrışız aur soul end BRİNGZ coy tuu aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s/-es' takısı almaz." },
         { en: "Spring mornings in nature are a true celebration of life.", pron: "spring MORningz in NEYçır aar ı truu seləBREYşın ov layf", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Doğada bahar sabahları yaşamın gerçek bir kutlamasıdır' (isim/durum) yapısıdır." },
-        { en: "Do birdsong and fresh spring air nourish our soul and bring joy to our day.", pron: "duu BÖRD-song end freş spring er NÖrış aur soul end BRİNG coy tuu aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do birdsong and fresh spring air nourish our soul and bring joy to our day?", pron: "duu BÖRD-song end freş spring er NÖrış aur soul end BRİNG coy tuu aur dey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -10636,7 +10636,7 @@ const NV_QUESTION_BANK = [
         { en: "A warm smile and a heartfelt hug take away all our tiredness and give us strength.", pron: "ı vorm smayl end ı HAARTfelt hag TEYK əVEY ool aur TAYırdnıs end GİV as strengt", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "A warm smile and a heartfelt hug takes away all our tiredness and gives us strength.", pron: "ı vorm smayl end ı HAARTfelt hag TEYKS əVEY ool aur TAYırdnıs end GİVZ as strengt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s' takısı almaz." },
         { en: "Loving friends and family are the safest harbor in life.", pron: "LAving frendz end FEMıli aar dı SEYfıst HAARbır in layf", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Seven dostlar ve aile hayattaki en güvenli limandır' (isim/durum) yapısıdır." },
-        { en: "Do a warm smile and a heartfelt hug take away all our tiredness and give us strength.", pron: "duu ı vorm smayl end ı HAARTfelt hag TEYK əVEY ool aur TAYırdnıs end GİV as strengt", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do a warm smile and a heartfelt hug take away all our tiredness and give us strength?", pron: "duu ı vorm smayl end ı HAARTfelt hag TEYK əVEY ool aur TAYırdnıs end GİV as strengt", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -10674,7 +10674,7 @@ const NV_QUESTION_BANK = [
         { en: "We are walk in the park and drink coffee every Wednesday evening.", pron: "vii aar VOOK in dı paark end DRİNK KOfi EVri VENZdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Wednesday evenings with friends are always cheerful.", pron: "VENZdey İİVningz vit frendz aar OOLveyz ÇİİRfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Arkadaşlarla çarşamba akşamları her zaman neşelidir' (sıfat/durum) yapısıdır." },
         { en: "We walks in the park and drinks coffee every Wednesday evening.", pron: "vii VOOKS in dı paark end DRİNKS KOfi EVri VENZdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we walk in the park and drink coffee every Wednesday evening.", pron: "duu vii VOOK in dı paark end DRİNK KOfi EVri VENZdey İİVning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we walk in the park and drink coffee every Wednesday evening?", pron: "duu vii VOOK in dı paark end DRİNK KOfi EVri VENZdey İİVning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -10826,7 +10826,7 @@ const NV_QUESTION_BANK = [
         { en: "The sound of the sea and the warm summer wind are calm our mind and cheer our heart.", pron: "dı saund ov dı sii end dı vorm SAmır vind aar kaam aur maynd end çiir aur haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "The sound of the sea and the warm summer wind calms our mind and cheers our heart.", pron: "dı saund ov dı sii end dı vorm SAmır vind KAAMZ aur maynd end ÇİİRZ aur haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s' takısı almaz." },
         { en: "Quiet evenings by the water are always peaceful and restorative.", pron: "KVAYıt İİVningz bay dı VOtır aar OOLveyz PİİSfıl end riSTORıtiv", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Su kenarında sessiz akşamlar her zaman huzurlu ve dinlendiricidir' (sıfat/durum) yapısıdır." },
-        { en: "Do the sound of the sea and the warm summer wind calm our mind and cheer our heart.", pron: "duu dı saund ov dı sii end dı vorm SAmır vind kaam aur maynd end çiir aur haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do the sound of the sea and the warm summer wind calm our mind and cheer our heart?", pron: "duu dı saund ov dı sii end dı vorm SAmır vind kaam aur maynd end çiir aur haart", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -10864,7 +10864,7 @@ const NV_QUESTION_BANK = [
         { en: "A sincere compliment and a warm smile brighten our soul and energize our day.", pron: "ı sinSİİR KAMplımint end ı vorm smayl BRAYtın aur soul end ENırcayz aur dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "A sincere compliment and a warm smile brightens our soul and energizes our day.", pron: "ı sinSİİR KAMplımint end ı vorm smayl BRAYtınz aur soul end ENırcayzız aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s/-es' takısı almaz." },
         { en: "Kindness and warmth are the brightest gifts we can offer.", pron: "KAYNDnıs end vormt aar dı BRAYtıst gifts vii ken Ofır", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Nezaket ve sıcaklık sunabileceğimiz en parlak armağanlardır' (isim/durum) yapısıdır." },
-        { en: "Do a sincere compliment and a warm smile brighten our soul and energize our day.", pron: "duu ı sinSİİR KAMplımint end ı vorm smayl BRAYtın aur soul end ENırcayz aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do a sincere compliment and a warm smile brighten our soul and energize our day?", pron: "duu ı sinSİİR KAMplımint end ı vorm smayl BRAYtın aur soul end ENırcayz aur dey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -10902,7 +10902,7 @@ const NV_QUESTION_BANK = [
         { en: "We are have breakfast on the balcony and listen to the birds every morning.", pron: "vii aar HEV BREKfıst on dı BELkəni end Lİsın tuu dı bördz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Sunny mornings on our balcony are always peaceful and bright.", pron: "SAni MORningz on aur BELkəni aar OOLveyz PİİSfıl end brayt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Balkonumuzda güneşli sabahlar her zaman huzurlu ve aydınlıktır' (sıfat/durum) yapısıdır." },
         { en: "We has breakfast on the balcony and listens to the birds every morning.", pron: "vii hez BREKfıst on dı BELkəni end Lİsınz tuu dı bördz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi 'has' değil 'have' alır, fiile '-s' takısı gelmez." },
-        { en: "Do we have breakfast on the balcony and listen to the birds every morning.", pron: "duu vii HEV BREKfıst on dı BELkəni end Lİsın tuu dı bördz EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we have breakfast on the balcony and listen to the birds every morning?", pron: "duu vii HEV BREKfıst on dı BELkəni end Lİsın tuu dı bördz EVri MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -11092,7 +11092,7 @@ const NV_QUESTION_BANK = [
         { en: "A sincere conversation and a warm smile rest our soul and give us hope.", pron: "ı sinSİİR kanvırSEYşın end ı vorm smayl REST aur soul end GİV as houp", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "A sincere conversation and a warm smile rests our soul and gives us hope.", pron: "ı sinSİİR kanvırSEYşın end ı vorm smayl RESTS aur soul end GİVZ as houp", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s' takısı almaz." },
         { en: "True friends are a constant source of joy and encouragement.", pron: "truu frendz aar ı KANstınt sors ov coy end inKArıcmınt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Gerçek dostlar sürekli bir neşe ve cesaret kaynağıdır' (isim/durum) yapısıdır." },
-        { en: "Do a sincere conversation and a warm smile rest our soul and give us hope.", pron: "duu ı sinSİİR kanvırSEYşın end ı vorm smayl rest aur soul end GİV as houp", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do a sincere conversation and a warm smile rest our soul and give us hope?", pron: "duu ı sinSİİR kanvırSEYşın end ı vorm smayl rest aur soul end GİV as houp", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -11130,7 +11130,7 @@ const NV_QUESTION_BANK = [
         { en: "We are walk by the sea and eat warm bagels every Sunday morning.", pron: "vii aar VOOK bay dı sii end İİT vorm BEYgılz EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Sunday mornings by the sea are always peaceful and bright.", pron: "SANdey MORningz bay dı sii aar OOLveyz PİİSfıl end brayt", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Deniz kenarında pazar sabahları her zaman huzurlu ve aydınlıktır' (sıfat/durum) yapısıdır." },
         { en: "We walks by the sea and eats warm bagels every Sunday morning.", pron: "vii VOOKS bay dı sii end İİTS vorm BEYgılz EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we walk by the sea and eat warm bagels every Sunday morning.", pron: "duu vii VOOK bay dı sii end İİT vorm BEYgılz EVri SANdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we walk by the sea and eat warm bagels every Sunday morning?", pron: "duu vii VOOK bay dı sii end İİT vorm BEYgılz EVri SANdey MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -11320,7 +11320,7 @@ const NV_QUESTION_BANK = [
         { en: "A sincere compliment and a kind greeting warm our heart and brighten our day.", pron: "ı sinSİİR KAMplımint end ı kaynd GRİİting VORM aur haart end BRAYtın aur dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "A sincere compliment and a kind greeting warms our heart and brightens our day.", pron: "ı sinSİİR KAMplımint end ı kaynd GRİİting VORMZ aur haart end BRAYtınz aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s' takısı almaz." },
         { en: "Kind words and warm smiles are free gifts that brighten life.", pron: "kaynd vördz end vorm smaylz aar frii gifts det BRAYtın layf", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Güzel sözler ve sıcak gülümsemeler hayatı aydınlatan ücretsiz armağanlardır' (isim/durum) yapısıdır." },
-        { en: "Do a sincere compliment and a kind greeting warm our heart and brighten our day.", pron: "duu ı sinSİİR KAMplımint end ı kaynd GRİİting VORM aur haart end BRAYtın aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do a sincere compliment and a kind greeting warm our heart and brighten our day?", pron: "duu ı sinSİİR KAMplımint end ı kaynd GRİİting VORM aur haart end BRAYtın aur dey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -11358,7 +11358,7 @@ const NV_QUESTION_BANK = [
         { en: "We are walk in the park and drink fresh orange juice every morning.", pron: "vii aar VOOK in dı paark end DRİNK freş Orınc cuus EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Morning walks in the park are always refreshing and fun.", pron: "MORning vooks in dı paark aar OOLveyz riFREşing end fan", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Parkta sabah yürüyüşleri her zaman ferahlatıcı ve eğlencelidir' (sıfat/durum) yapısıdır." },
         { en: "We walks in the park and drinks fresh orange juice every morning.", pron: "vii VOOKS in dı paark end DRİNKS freş Orınc cuus EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we walk in the park and drink fresh orange juice every morning.", pron: "duu vii VOOK in dı paark end DRİNK freş Orınc cuus EVri MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we walk in the park and drink fresh orange juice every morning?", pron: "duu vii VOOK in dı paark end DRİNK freş Orınc cuus EVri MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -11510,7 +11510,7 @@ const NV_QUESTION_BANK = [
         { en: "Birdsong and warm morning sunlight are energize our mind and bring joy to our soul.", pron: "BÖRD-song end vorm MORning SANlayt aar ENırcayz aur maynd end brıng coy tuu aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Birdsong and warm morning sunlight energizes our mind and brings joy to our soul.", pron: "BÖRD-song end vorm MORning SANlayt ENırcayzız aur maynd end BRİNGZ coy tuu aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s/-es' takısı almaz." },
         { en: "Golden morning hours in nature are pure blessings for the heart.", pron: "GOULdın MORning AUırz in NEYçır aar pyuur BLEsingz for dı haart", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Doğada altın sabah saatleri kalp için saf nimetlerdir' (isim/durum) yapısıdır." },
-        { en: "Do birdsong and warm morning sunlight energize our mind and bring joy to our soul.", pron: "duu BÖRD-song end vorm MORning SANlayt ENırcayz aur maynd end BRİNG coy tuu aur soul", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do birdsong and warm morning sunlight energize our mind and bring joy to our soul?", pron: "duu BÖRD-song end vorm MORning SANlayt ENırcayz aur maynd end BRİNG coy tuu aur soul", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -11548,7 +11548,7 @@ const NV_QUESTION_BANK = [
         { en: "A sincere conversation and a warm smile lift our tiredness and brighten our day.", pron: "ı sinSİİR kanvırSEYşın end ı vorm smayl LİFT aur TAYırdnıs end BRAYtın aur dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "A sincere conversation and a warm smile lifts our tiredness and brightens our day.", pron: "ı sinSİİR kanvırSEYşın end ı vorm smayl LİFTS aur TAYırdnıs end BRAYtınz aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s' takısı almaz." },
         { en: "True friends are a gentle light on every busy day.", pron: "truu frendz aar ı CENtıl layt on EVri Bİzi dey", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Gerçek dostlar her yoğun günde nazik bir ışıktır' (isim/durum) yapısıdır." },
-        { en: "Do a sincere conversation and a warm smile lift our tiredness and brighten our day.", pron: "duu ı sinSİİR kanvırSEYşın end ı vorm smayl lift aur TAYırdnıs end BRAYtın aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do a sincere conversation and a warm smile lift our tiredness and brighten our day?", pron: "duu ı sinSİİR kanvırSEYşın end ı vorm smayl lift aur TAYırdnıs end BRAYtın aur dey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -11586,7 +11586,7 @@ const NV_QUESTION_BANK = [
         { en: "We are meet in the park and drink fresh tea every Saturday morning.", pron: "vii aar MİİT in dı paark end DRİNK freş tii EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "Saturday mornings in the park are always calm and cheerful.", pron: "SAtırdey MORningz in dı paark aar OOLveyz kaam end ÇİİRfıl", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Parkta cumartesi sabahları her zaman sakin ve neşelidir' (sıfat/durum) yapısıdır." },
         { en: "We meets in the park and drinks fresh tea every Saturday morning.", pron: "vii MİİTS in dı paark end DRİNKS freş tii EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'We' çoğul öznesi fiile '-s' takısı almaz." },
-        { en: "Do we meet in the park and drink fresh tea every Saturday morning.", pron: "duu vii MİİT in dı paark end DRİNK freş tii EVri SAtırdey MORning", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do we meet in the park and drink fresh tea every Saturday morning?", pron: "duu vii MİİT in dı paark end DRİNK freş tii EVri SAtırdey MORning", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -11738,7 +11738,7 @@ const NV_QUESTION_BANK = [
         { en: "A gentle spring breeze and birdsong are relax our mind and cheer our heart.", pron: "ı CENtıl spring briiz end BÖRD-song aar riLEKS aur maynd end çiir aur haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "'are' yardımcı fiili ile yalın fiiller yan yana gelemez." },
         { en: "A gentle spring breeze and birdsong relaxes our mind and cheers our heart.", pron: "ı CENtıl spring briiz end BÖRD-song riLEKsız aur maynd end ÇİİRZ aur haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s/-es' takısı almaz." },
         { en: "Sunny spring days in the countryside are pure magic for the soul.", pron: "SAni spring deyz in dı KANtrisayd aar pyuur MEcik for dı soul", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Kırsalda güneşli bahar günleri ruh için saf büyüdür' (isim/durum) yapısıdır." },
-        { en: "Do a gentle spring breeze and birdsong relax our mind and cheer our heart.", pron: "duu ı CENtıl spring briiz end BÖRD-song riLEKS aur maynd end ÇİİR aur haart", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do a gentle spring breeze and birdsong relax our mind and cheer our heart?", pron: "duu ı CENtıl spring briiz end BÖRD-song riLEKS aur maynd end ÇİİR aur haart", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -11776,7 +11776,7 @@ const NV_QUESTION_BANK = [
         { en: "A sincere smile and a heartfelt thank-you warm our soul and brighten our day.", pron: "ı sinSİİR smayl end ı HAARTfelt TENK-yuu VORM aur soul end BRAYtın aur dey", tag: "Fiil/Eylem", tagClass: "kt-verbal", whyNotTR: "" },
         { en: "A sincere smile and a heartfelt thank-you warms our soul and brightens our day.", pron: "ı sinSİİR smayl end ı HAARTfelt TENK-yuu VORMZ aur soul end BRAYtınz aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Çoğul özne fiillere '-s' takısı almaz." },
         { en: "Gratitude and kindness are the sweetest treasures of the heart.", pron: "GREtıtuud end KAYNDnıs aar dı SVİİtıst TREjırz ov dı haart", tag: "İsim/Durum", tagClass: "kt-nominal", whyNotTR: "Bu seçenek 'Şükran ve nezaket kalbin en tatlı hazineleridir' (isim/durum) yapısıdır." },
-        { en: "Do a sincere smile and a heartfelt thank-you warm our soul and brighten our day.", pron: "duu ı sinSİİR smayl end ı HAARTfelt TENK-yuu VORM aur soul end BRAYtın aur dey", tag: "Hatalı Kalıp", tagClass: "kt-trap", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
+        { en: "Do a sincere smile and a heartfelt thank-you warm our soul and brighten our day?", pron: "duu ı sinSİİR smayl end ı HAARTfelt TENK-yuu VORM aur soul end BRAYtın aur dey", tag: "Soru Hali / Question Form / Питальна форма", tagClass: "kt-verbal", whyNotTR: "Düz olumlu cümlenin başına 'Do' getirilmez." }
       ]
     },
   {
@@ -28581,5 +28581,196 @@ const NV_QUESTION_BANK = [
     expTR: "'Onaylamak' (approve) bir eylem fiilidir; geçmiş zamanda olumsuzluk 'did not approve' ile kurulur.",
     expEN: "'Approve' is an action verb; past simple negation requires 'did not approve'.",
     expUA: "'Approve' — дієслово дії; заперечення в минулому часі утворюється через 'did not approve'."
-  }
+  },
+// ==================== "OLMAK" ANLAMLI FİİLLER (DO / VERBAL ÖZEL PAKET 2 - 10 SORU) ====================
+{
+  level: "A2",
+  sentenceType: "VERBAL",
+  category: "Aitlik Fiili (DO/Verb)\nVerbal / Action Structure (DO/Verb)\nДієслівна структура / Дія (DO/Verb)",
+  tr: "Bu eski kitap dedeme aittir. (Fiil)",
+  ua: "Ця стара книга належить моєму дідусеві.",
+  uaPron: "tsya staRA KNİha naLEjıt moYEmu diduSEvi",
+  correctIndex: 2,
+  options: [
+    { en: "This old book is belong to my grandfather.", pron: "dis oold buk iz bıLONG tuu may GRENDfaadır", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'belong' ana fiildir; önüne 'is' gelmez." },
+    { en: "This old book is my grandfather's.", pron: "dis oold buk iz may GRENDfaadırz", tag: "İsim/Durum / Nominal/State / Іменне/Стан", tagClass: "kt-nominal", whyNotTR: "Cümle doğrudur ancak 'is' ile kurulan BE yapısıdır; burada fiil (DO) yapısı isteniyor." },
+    { en: "This old book belongs to my grandfather.", pron: "dis oold buk bıLONGZ tuu may GRENDfaadır", tag: "Fiil/Eylem / Verbal/Action / Дієслівне/Дія", tagClass: "kt-verbal", whyNotTR: "" },
+    { en: "This old book belong to my grandfather.", pron: "dis oold buk bıLONG tuu may GRENDfaadır", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Özne 'This old book' (it) tekil olduğu için fiil '-s' takısı almalıdır." },
+    { en: "This old book does belongs to my grandfather.", pron: "dis oold buk daz bıLONGZ tuu may GRENDfaadır", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' kullanılmaz." }
+  ],
+  expTR: "'Belong' (ait olmak) tek başına ana fiildir; tekil özne 'this old book' (it) ile '-s' alarak 'belongs' olur.",
+  expEN: "'Belong' is a main verb and takes '-s' with the singular subject 'this old book'.",
+  expUA: "«Belong» — основне дієслово, яке з підметом в однині приймає закінчення «-s»."
+},
+{
+  level: "B1",
+  sentenceType: "VERBAL",
+  category: "Varoluş Fiili (DO/Verb)\nVerbal / Action Structure (DO/Verb)\nДієслівна структура / Дія (DO/Verb)",
+  tr: "Bu küçük adada nadir bitkiler var olur. (Fiil)",
+  ua: "На цьому маленькому острові існують рідкісні рослини.",
+  uaPron: "na TSYOmu maLENkomu OStrovi isNUyut ridKİSni rosLİnı",
+  correctIndex: 0,
+  options: [
+    { en: "Rare plants exist on this small island.", pron: "reer plents igZİST on dis smool AYlınd", tag: "Fiil/Eylem / Verbal/Action / Дієслівне/Дія", tagClass: "kt-verbal", whyNotTR: "" },
+    { en: "Rare plants are exist on this small island.", pron: "reer plents aar igZİST on dis smool AYlınd", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'exist' ana fiildir; önüne 'are' getirilmez." },
+    { en: "Rare plants are present on this small island.", pron: "reer plents aar PREzınt on dis smool AYlınd", tag: "İsim/Durum / Nominal/State / Іменне/Стан", tagClass: "kt-nominal", whyNotTR: "'present' sıfattır ve BE yapısıdır; soruda fiil (DO) yapısı isteniyor." },
+    { en: "Rare plants exists on this small island.", pron: "reer plents igZİSTS on dis smool AYlınd", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Özne 'Rare plants' (they) çoğul olduğu için fiil '-s' almaz." },
+    { en: "Rare plants do existing on this small island.", pron: "reer plents duu igZİSting on dis smool AYlınd", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'do' yardımcı fiilinden sonra '-ing' takısı gelmez." }
+  ],
+  expTR: "'Exist' (var olmak) DO grubundan bir ana fiildir; çoğul özneyle 'are' almadan doğrudan yalın kullanılır.",
+  expEN: "'Exist' is a main verb used directly in its base form with plural subjects without 'are'.",
+  expUA: "«Exist» — основне дієслово, яке з підметом у множині вживається без «are»."
+},
+{
+  level: "A2",
+  sentenceType: "VERBAL",
+  category: "Oluş Fiili (DO/Verb)\nVerbal / Action Structure (DO/Verb)\nДієслівна структура / Дія (DO/Verb)",
+  tr: "Böyle kazalar dikkatsizlik yüzünden olur. (Fiil)",
+  ua: "Такі нещасні випадки трапляються через неуважність.",
+  uaPron: "taKİ neşÇASni Vİpadkı trapLYAyutsya ÇErez neuVAjnist",
+  correctIndex: 4,
+  options: [
+    { en: "Such accidents are happen because of carelessness.", pron: "saç EKsidınts aar HEpın bıKOZ ov KERlısnıs", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'happen' ana fiildir; önüne 'are' gelmez." },
+    { en: "Such accidents are common because of carelessness.", pron: "saç EKsidınts aar KAmın bıKOZ ov KERlısnıs", tag: "İsim/Durum / Nominal/State / Іменне/Стан", tagClass: "kt-nominal", whyNotTR: "'common' sıfattır ve BE yapısıdır; burada fiil (DO) yapısı isteniyor." },
+    { en: "Such accidents happens because of carelessness.", pron: "saç EKsidınts HEpınz bıKOZ ov KERlısnıs", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'Such accidents' çoğul özne olduğu için fiil '-s' almaz." },
+    { en: "Such accidents does happen because of carelessness.", pron: "saç EKsidınts daz HEpın bıKOZ ov KERlısnıs", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Çoğul özneyle 'does' kullanılmaz." },
+    { en: "Such accidents happen because of carelessness.", pron: "saç EKsidınts HEpın bıKOZ ov KERlısnıs", tag: "Fiil/Eylem / Verbal/Action / Дієслівне/Дія", tagClass: "kt-verbal", whyNotTR: "" }
+  ],
+  expTR: "'Happen' (olmak / meydana gelmek) doğrudan ana fiildir; çoğul özneyle 'are' olmadan yalın kullanılır.",
+  expEN: "'Happen' is an action verb used directly with plural subjects without 'are'.",
+  expUA: "«Happen» — дієслово дії, яке з підметом у множині вживається без «are»."
+},
+{
+  level: "B1",
+  sentenceType: "VERBAL",
+  category: "Yaşam Fiili (DO/Verb)\nVerbal / Action Structure (DO/Verb)\nДієслівна структура / Дія (DO/Verb)",
+  tr: "Tüm yolcular kazadan sonra sağ kaldı. (Geçmiş Eylem)",
+  ua: "Усі пасажири вижили після аварії.",
+  uaPron: "uSİ pasaJİrı Vİjılı PİSlya aVAriyi",
+  correctIndex: 1,
+  options: [
+    { en: "All passengers were survive after the accident.", pron: "ool PEsıncırz vör sırVAYV AFtır dı EKsidınt", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'survive' etken ana fiildir; geçmiş zamanda önüne 'were' gelmez." },
+    { en: "All passengers survived after the accident.", pron: "ool PEsıncırz sırVAYVD AFtır dı EKsidınt", tag: "Fiil/Geçmiş / Verbal/Past / Дієслівне/Минулий", tagClass: "kt-verbal", whyNotTR: "" },
+    { en: "All passengers were alive after the accident.", pron: "ool PEsıncırz vör ıLAYV AFtır dı EKsidınt", tag: "İsim/Geçmiş / Nominal/Past / Іменне/Минулий", tagClass: "kt-nominal", whyNotTR: "'alive' sıfattır ve BE yapısıdır; burada fiil (DO) yapısı isteniyor." },
+    { en: "All passengers did survived after the accident.", pron: "ool PEsıncırz did sırVAYVD AFtır dı EKsidınt", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Olumlu geçmiş zaman cümlesinde 'did' kullanılmaz." },
+    { en: "All passengers survive after the accident yesterday.", pron: "ool PEsıncırz sırVAYV AFtır dı EKsidınt YEStırdey", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Geçmiş eylemde fiil ikinci halini (-d/-ed) almalıdır." }
+  ],
+  expTR: "'Survive' (hayatta kalmak / sağ olmak) ana fiildir; geçmiş zamanda 'were' almadan '-d' takısıyla kullanılır.",
+  expEN: "'Survive' is a main verb used directly in the past tense without 'were'.",
+  expUA: "«Survive» — основне дієслово, яке в минулому часі вживається без «were»."
+},
+{
+  level: "A2",
+  sentenceType: "VERBAL",
+  category: "Emeklilik Fiili (DO/Verb)\nVerbal / Action Structure (DO/Verb)\nДієслівна структура / Дія (DO/Verb)",
+  tr: "Amcam gelecek yıl emekli olacak. (Gelecek Eylem)",
+  ua: "Мій дядько вийде на пенсію наступного року.",
+  uaPron: "miy DYADko VİYde na PENsiyu nasTUPnoho ROku",
+  correctIndex: 3,
+  options: [
+    { en: "My uncle will be retire next year.", pron: "may ANkıl vil bii riTAYır nekst yiır", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'retire' ana fiildir; 'will' sonrasında önüne 'be' gelmez." },
+    { en: "My uncle is retire next year.", pron: "may ANkıl iz riTAYır nekst yiır", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Ana fiil 'retire' önüne 'is' almaz." },
+    { en: "My uncle will be retired next year.", pron: "may ANkıl vil bii riTAYırd nekst yiır", tag: "İsim/Gelecek / Nominal/Future / Іменне/Майбутній", tagClass: "kt-nominal", whyNotTR: "'retired' burada sıfatlaşmış haldir ve BE yapısıdır; soruda fiil (DO) yapısı isteniyor." },
+    { en: "My uncle will retire next year.", pron: "may ANkıl vil riTAYır nekst yiır", tag: "Fiil/Gelecek / Verbal/Future / Дієслівне/Майбутній", tagClass: "kt-verbal", whyNotTR: "" },
+    { en: "My uncle will retires next year.", pron: "may ANkıl vil riTAYırz nekst yiır", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'will' kipinden sonra fiil '-s' almaz, yalın kalır." }
+  ],
+  expTR: "'Retire' (emekli olmak) doğrudan ana fiildir; 'will retire' şeklinde 'be' almadan kurulur.",
+  expEN: "'Retire' is a main verb, so it follows 'will' directly without 'be'.",
+  expUA: "«Retire» — основне дієслово, тому після «will» вживається без «be»."
+},
+{
+  level: "B1",
+  sentenceType: "VERBAL",
+  category: "Durum Değişimi Fiili (DO/Verb)\nVerbal / Action Structure (DO/Verb)\nДієслівна структура / Дія (DO/Verb)",
+  tr: "Sıcak havada uzun süre bekleyince bayıldı. (Geçmiş Eylem)",
+  ua: "Вона знепритомніла, коли довго чекала на спеці.",
+  uaPron: "voNA zneprıTOMnila, koLİ DOVho çeKAla na SPEtsi",
+  correctIndex: 2,
+  options: [
+    { en: "She was faint when she waited in the heat.", pron: "şii voz feynt ven şii VEYtıd in dı hiit", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'faint' burada ana fiildir; geçmiş zamanda başına 'was' gelmez." },
+    { en: "She was unconscious when she waited in the heat.", pron: "şii voz anKANşıs ven şii VEYtıd in dı hiit", tag: "İsim/Geçmiş / Nominal/Past / Іменне/Минулий", tagClass: "kt-nominal", whyNotTR: "'unconscious' sıfattır ve BE yapısıdır; burada fiil (DO) yapısı isteniyor." },
+    { en: "She fainted when she waited in the heat.", pron: "şii FEYNtıd ven şii VEYtıd in dı hiit", tag: "Fiil/Geçmiş / Verbal/Past / Дієслівне/Минулий", tagClass: "kt-verbal", whyNotTR: "" },
+    { en: "She did fainted when she waited in the heat.", pron: "şii did FEYNtıd ven şii VEYtıd in dı hiit", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Olumlu geçmiş zaman cümlesinde 'did' kullanılmaz." },
+    { en: "She faint when she waited in the heat.", pron: "şii feynt ven şii VEYtıd in dı hiit", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Geçmiş olay anlatılırken fiil ikinci halini (-ed) almalıdır." }
+  ],
+  expTR: "'Faint' (bayılmak) doğrudan ana fiildir; geçmiş zamanda 'was' almadan '-ed' takısıyla kullanılır.",
+  expEN: "'Faint' is an action verb used directly in the past tense without 'was'.",
+  expUA: "«Faint» — дієслово дії, яке в минулому часі вживається без «was»."
+},
+{
+  level: "A2",
+  sentenceType: "VERBAL",
+  category: "Başarısızlık Fiili (DO/Verb)\nVerbal / Action Structure (DO/Verb)\nДієслівна структура / Дія (DO/Verb)",
+  tr: "İlk denemede başarısız olursan pes etme. (Şart - Fiil)",
+  ua: "Не здавайся, якщо зазнаєш невдачі з першої спроби.",
+  uaPron: "ne zdaVAYsya, yakŞÇO zazNAyeş nevDAçi z PERşoyi SPRObı",
+  correctIndex: 0,
+  options: [
+    { en: "Don't give up if you fail on the first try.", pron: "dont giv ap if yuu feyl on dı först tray", tag: "Fiil/Eylem / Verbal/Action / Дієслівне/Дія", tagClass: "kt-verbal", whyNotTR: "" },
+    { en: "Don't give up if you are fail on the first try.", pron: "dont giv ap if yuu aar feyl on dı först tray", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'fail' ana fiildir; önüne 'are' gelmez." },
+    { en: "Don't give up if you are unsuccessful on the first try.", pron: "dont giv ap if yuu aar ansıkSESfıl on dı först tray", tag: "İsim/Durum / Nominal/State / Іменне/Стан", tagClass: "kt-nominal", whyNotTR: "'unsuccessful' sıfattır ve BE yapısıdır; burada fiil (DO) yapısı isteniyor." },
+    { en: "Don't give up if you fails on the first try.", pron: "dont giv ap if yuu feylz on dı först tray", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'you' öznesiyle fiil '-s' almaz, yalın kalır." },
+    { en: "Don't give up if you does fail on the first try.", pron: "dont giv ap if yuu daz feyl on dı först tray", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'you' öznesiyle 'does' kullanılmaz." }
+  ],
+  expTR: "'Fail' (başarısız olmak) tek başına ana fiildir; 'are' almadan doğrudan özneyle kullanılır.",
+  expEN: "'Fail' is a main verb used directly after the subject without 'are'.",
+  expUA: "«Fail» — основне дієслово, яке вживається після підмета без «are»."
+},
+{
+  level: "B1",
+  sentenceType: "VERBAL",
+  category: "Farklılık Fiili (DO/Verb)\nVerbal / Action Structure (DO/Verb)\nДієслівна структура / Дія (DO/Verb)",
+  tr: "Görüşlerimiz bu noktada farklılık gösterir. (Fiil)",
+  ua: "Наші погляди розходяться в цьому питанні.",
+  uaPron: "NAşi POHlyadı rozHOdyatsya v TSYOmu pıTANni",
+  correctIndex: 4,
+  options: [
+    { en: "Our opinions are differ on this point.", pron: "aar ıPİNyınz aar Dİfır on dis poynt", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'differ' ana fiildir; önüne 'are' getirilmez." },
+    { en: "Our opinions are different on this point.", pron: "aar ıPİNyınz aar Dİfrınt on dis poynt", tag: "İsim/Durum / Nominal/State / Іменне/Стан", tagClass: "kt-nominal", whyNotTR: "'different' sıfattır ve BE yapısıdır; burada fiil (DO) yapısı isteniyor." },
+    { en: "Our opinions differs on this point.", pron: "aar ıPİNyınz Dİfırz on dis poynt", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Çoğul özne 'Our opinions' ile fiil '-s' almaz." },
+    { en: "Our opinions does differ on this point.", pron: "aar ıPİNyınz daz Dİfır on dis poynt", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Çoğul özneyle 'does' kullanılmaz." },
+    { en: "Our opinions differ on this point.", pron: "aar ıPİNyınz Dİfır on dis poynt", tag: "Fiil/Eylem / Verbal/Action / Дієслівне/Дія", tagClass: "kt-verbal", whyNotTR: "" }
+  ],
+  expTR: "'Differ' (farklı olmak / farklılık göstermek) DO grubundan bir fiildir; çoğul özneyle yalın kullanılır.",
+  expEN: "'Differ' is a main verb used in its base form with plural subjects without 'are'.",
+  expUA: "«Differ» — основне дієслово, яке з підметом у множині вживається без «are»."
+},
+{
+  level: "A1",
+  sentenceType: "VERBAL",
+  category: "Varış Fiili (DO/Verb)\nVerbal / Action Structure (DO/Verb)\nДієслівна структура / Дія (DO/Verb)",
+  tr: "Tren istasyona zamanında varır. (Fiil)",
+  ua: "Поїзд прибуває на станцію вчасно.",
+  uaPron: "POyizd prıbuVAye na STANtsiyu VÇASno",
+  correctIndex: 1,
+  options: [
+    { en: "The train is arrive at the station on time.", pron: "dı treyn iz ıRAYV et dı STEYşın on taym", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'arrive' ana fiildir; önüne 'is' gelmez." },
+    { en: "The train arrives at the station on time.", pron: "dı treyn ıRAYVZ et dı STEYşın on taym", tag: "Fiil/Eylem / Verbal/Action / Дієслівне/Дія", tagClass: "kt-verbal", whyNotTR: "" },
+    { en: "The train is at the station on time.", pron: "dı treyn iz et dı STEYşın on taym", tag: "İsim/Durum / Nominal/State / Іменне/Стан", tagClass: "kt-nominal", whyNotTR: "'is at the station' konum bildiren BE yapısıdır; burada fiil (DO) yapısı isteniyor." },
+    { en: "The train arrive at the station on time.", pron: "dı treyn ıRAYV et dı STEYşın on taym", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Tekil özne 'The train' (it) ile fiil '-s' almalıdır." },
+    { en: "The train does arrives at the station on time.", pron: "dı treyn daz ıRAYVZ et dı STEYşın on taym", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Olumlu düz cümlede 'does' kullanılmaz." }
+  ],
+  expTR: "'Arrive' (varmak / ulaşmış olmak) ana fiildir; tekil özneyle 'is' almadan '-s' takısıyla çekimlenir.",
+  expEN: "'Arrive' is an action verb and takes '-s' with a singular subject without 'is'.",
+  expUA: "«Arrive» — дієслово дії, яке з підметом в однині вживається без «is»."
+},
+{
+  level: "A1",
+  sentenceType: "VERBAL",
+  category: "Katılım Fiili (DO/Verb)\nVerbal / Action Structure (DO/Verb)\nДієслівна структура / Дія (DO/Verb)",
+  tr: "Yarın çalışma grubumuza katılacak mısın? (Gelecek Eylem)",
+  ua: "Ти приєднаєшся до нашої навчальної групи завтра?",
+  uaPron: "tı prıyedNAyeşsya do NAşoyi navÇALnoyi HRUpı ZAVtra",
+  correctIndex: 3,
+  options: [
+    { en: "Will you be join our study group tomorrow?", pron: "vil yuu bii coyn aar STAdı gruup tıMOro", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'join' ana fiildir; 'will' sonrasında araya 'be' girmez." },
+    { en: "Are you join our study group tomorrow?", pron: "aar yuu coyn aar STAdı gruup tıMOro", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "Ana fiil 'join' ile 'are' sorusu kurulmaz." },
+    { en: "Will you be in our study group tomorrow?", pron: "vil yuu bii in aar STAdı gruup tıMOro", tag: "İsim/Gelecek / Nominal/Future / Іменне/Майбутній", tagClass: "kt-nominal", whyNotTR: "'be in' yer/durum bildiren BE yapısıdır; burada fiil (DO) yapısı isteniyor." },
+    { en: "Will you join our study group tomorrow?", pron: "vil yuu coyn aar STAdı gruup tıMOro", tag: "Fiil/Gelecek / Verbal/Future / Дієслівне/Майбутній", tagClass: "kt-verbal", whyNotTR: "" },
+    { en: "Will you joins our study group tomorrow?", pron: "vil yuu coynz aar STAdı gruup tıMOro", tag: "Hatalı Kalıp / Incorrect Form / Неправильна форма", tagClass: "kt-trap", whyNotTR: "'will' sorularında fiil '-s' almaz, yalın kalır." }
+  ],
+  expTR: "'Join' (katılmak / dahil olmak) doğrudan ana fiildir; gelecek zaman sorusu 'Will you join' şeklinde kurulur.",
+  expEN: "'Join' is a main verb, so future questions use 'Will you join' without 'be'.",
+  expUA: "«Join» — основне дієслово, тому питання в майбутньому часі ставиться без «be»."
+   }
 ];
