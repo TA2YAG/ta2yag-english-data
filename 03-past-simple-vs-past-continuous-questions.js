@@ -1,4 +1,4 @@
-﻿  const PSPC_QUESTION_BANK = [
+  const PSPC_QUESTION_BANK = [
     // ========================================================================
     // 1. BÖLÜM: A1 SEVİYESİ SORULARI (1 - 500)
     // ========================================================================
@@ -17504,8 +17504,8 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
-    category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (When + Past Simple)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Kesintiye Uğrayan Eylem (When & While)",
     tr: "Mert mutfakta akşam yemeği hazırlarken kapı zili aniden çaldı.",
     ua: "Коли́ Мерт готува́в вече́рю на ку́хні, ра́птом задзвони́в дверни́й дзвіно́к.",
     uaPron: "koLI Mert hotuVAV veÇEryu na KUHni, RAPtom zadzvoNIV dverNIY dzviNOK",
@@ -17521,8 +17521,8 @@
       {
         en: "While Mert was cooking dinner in the kitchen, the doorbell suddenly rang.",
         pron: "vayl mört vaz KUking Dİnır in dı Kİçın, dı DOORbel SAdınli reng",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -17553,8 +17553,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
-    category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Anlık Olay Sırasında Süren Eylem (When & While)",
     tr: "Yağmur yağmaya başladığında biz eski köprünün yakınında yürüyorduk.",
     ua: "Коли́ поча́вся дощ, ми гуля́ли бі́ля старо́го мо́сту.",
     uaPron: "koLI poÇAVsya doşç, mı huLYAlı Bİlya staROho MOStu",
@@ -17584,8 +17584,8 @@
       {
         en: "When it started to rain, we were walking near the old bridge.",
         pron: "ven it STAARtıd tu reyn, vii vöör VOking niır di ould bric",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -17602,8 +17602,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
-    category: "A2 Geçmiş Zaman - Yolculuk ve Düzensiz Fiil (When + Past Simple)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Yolculuk ve Düzensiz Fiil (When & While)",
     tr: "Selin otobüsten indiğinde soğuk rüzgârda siyah şemsiyesini kaybetti.",
     ua: "Коли́ Селі́н ви́йшла з авто́буса, вона́ загуби́ла свою́ чо́рну парасо́льку на холо́дному ві́трі.",
     uaPron: "koLI seLİN VIYşla z avTObusa, voNA zahuBIla svoYU ÇORnu paraSOLku na hoLODnomu Vİtri",
@@ -17612,8 +17612,8 @@
       {
         en: "When Selin got off the bus, she lost her black umbrella in the cold wind.",
         pron: "ven seLİN gat oof dı bas, şii lost hör blek amBRElı in dı kould vind",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -17651,8 +17651,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
-    category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Eşzamanlı Eylemler (When & While)",
     tr: "Emily oturma odasında kitap okurken erkek kardeşi satranç oynuyordu.",
     ua: "По́ки Е́мілі чита́ла кни́гу у віта́льні, її́ брат грав у ша́хи.",
     uaPron: "POkı Emili çıTAla KNIhu u viTALni, yiYİ brat hrav u ŞAhı",
@@ -17689,8 +17689,8 @@
       {
         en: "While Emily was reading a book in the living room, her brother was playing chess.",
         pron: "vayl Emıli vaz Rİİding ı buk in dı Lİving ruum, hör BRAdır vaz PLEYing çes",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -17700,8 +17700,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
-    category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (When + Past Simple)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Kesintiye Uğrayan Eylem (When & While)",
     tr: "Öğrenciler fen deneyini yaparken okul zili yüksek sesle çaldı.",
     ua: "Коли́ у́чні проводи́ли науко́вий до́слід, го́лосно продзвені́в шкільни́й дзвіно́к.",
     uaPron: "koLI UÇni provoDIlı nauKOvıy DOSlid, HOlosno prodzveNİV şkilNIY dzviNOK",
@@ -17724,8 +17724,8 @@
       {
         en: "While the students were doing the science experiment, the school bell rang loudly.",
         pron: "vayl dı STUUdınts vöör DUUing dı SAYıns iksPErımınt, dı skuul bel reng LAUDli",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -17749,8 +17749,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
-    category: "A2 Süren Geçmiş Zaman - Gezi Sırasında Süren Eylem (When + Past Continuous)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Gezi Sırasında Süren Eylem (When & While)",
     tr: "Büyükbabam müzeye vardığında rehber eski resimleri anlatıyordu.",
     ua: "Коли́ мій діду́сь прибу́в до музе́ю, екскурсово́д розповіда́в про старі́ карти́ни.",
     uaPron: "koLI miy diDUS prıBUV do muZEyu, ekskursoVOD rozpovıDAV pro staRİ karTInı",
@@ -17766,8 +17766,8 @@
       {
         en: "When my grandfather arrived at the museum, the guide was explaining the old paintings.",
         pron: "ven may GRENDfaadır ıRAYVD et dı myuuZİım, dı gayd vaz iksPLEYning di ould PEYNtingz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -17798,8 +17798,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
-    category: "A2 Geçmiş Zaman - Hızlı Olaylar ve Düzensiz Fiil (When + Past Simple)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Hızlı Olaylar ve Düzensiz Fiil (When & While)",
     tr: "Mavi vazo masadan düştüğünde cam parçaları halıya saçıldı.",
     ua: "Коли́ си́ня ва́за впа́ла зі сто́лу, ула́мки скла розлеті́лися по ки́лиму.",
     uaPron: "koLI Sİnya VAza VPAlа zi STOlu, uLAMkı skla rozleTİlısya po KIlImu",
@@ -17836,8 +17836,8 @@
       {
         en: "When the blue vase fell off the table, glass pieces scattered across the rug.",
         pron: "ven dı bluu veys fel oof dı TEYbıl, gles Pİİsız SKEtırd ıKROS dı rag",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -17847,8 +17847,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
-    category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were you doing when...?)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Soru Formu ve Kesinti (When & While)",
     tr: "Dün gece elektrikler kesildiğinde sen oturma odasında ne yapıyordun?",
     ua: "Що ти роби́в у віта́льні, коли́ мину́лої но́чі ви́мкнули сві́тло?",
     uaPron: "şço tı roBIV u viTALni, koLI mıNUloyi NOçi VİMknulı SVİTlo",
@@ -17857,8 +17857,8 @@
       {
         en: "What were you doing in the living room when the power went out last night?",
         pron: "vat vöör yuu DUUing in dı Lİving ruum ven dı PAUır vent aut last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -17896,8 +17896,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
-    category: "A2 Geçmiş Zaman - Park Yürüyüşü Sırasında Rastlantı (While + Past Simple)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Park Yürüyüşü Sırasında Rastlantı (When & While)",
     tr: "Kuzenin parkta koşarken eski lise öğretmeniyle karşılaştı.",
     ua: "Коли́ твій двою́рідний брат бі́гав у па́рку, він зустрі́в свого́ коли́шнього шкільно́го вчи́теля.",
     uaPron: "koLI tviy dvoYUrıdnıy brat Bİhav u PARku, vin zustRİV svoHO koLIŞnyoho şkilNOho VÇItelya",
@@ -17920,8 +17920,8 @@
       {
         en: "While your cousin was jogging in the park, he met his old high school teacher.",
         pron: "vayl yor KAzın vaz CAging in dı paark, hii met hiz ould hay skuul Tİİçır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -17945,8 +17945,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
-    category: "A2 Süren Geçmiş Zaman - Olumsuz Kesinti Durumu (When + Past Continuous Negative)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Olumsuz Kesinti Durumu (When & While)",
     tr: "Halam bu sabah aradığında ben henüz kahvaltı yapmıyordum.",
     ua: "Коли́ моя́ ті́тка зателефонува́ла цьо́го ра́нку, я ще не сні́дав.",
     uaPron: "koLI moYA TİTka zatelefonuVAla TSYOho RANku, ya şçe ne SNİdav",
@@ -17976,8 +17976,8 @@
       {
         en: "When my aunt called this morning, I wasn't eating breakfast yet.",
         pron: "ven may ent koold dis MOORning, ay VOzınt İİting BREKfıst yet",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -17997,8 +17997,8 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
-    category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Kesintiye Uğrayan Eylem (When & While)",
     tr: "Daniel bisikletini tamir ederken komşusu bahçe çitinin üzerinden ona seslendi.",
     ua: "По́ки Даніе́ль ла́годив сві́й велосипе́д, його́ сусі́д погука́в його́ че́рез садо́вий парка́н.",
     uaPron: "POkı daniEL LAhodıv sviy velosıPED, yoHO suSİD pohuKAV yoHO ÇErez saDOvıy parKAN",
@@ -18021,8 +18021,8 @@
       {
         en: "While Daniel was fixing his bicycle, his neighbor called him over the garden fence.",
         pron: "vayl DENyıl vaz FİKsing hiz BAYsıkıl, hiz NEYbır koold him OUvır dı GAARdın fens",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18046,8 +18046,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
-    category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Anlık Olay Sırasında Süren Eylem (When & While)",
     tr: "Postacı kapıyı çaldığında Clara mutfakta taze portakal suyu sıkıyordu.",
     ua: "Коли́ листоно́ша посту́кав у две́рі, Кла́ра вича́влювала сві́жий апельси́новий сік на ку́хні.",
     uaPron: "koLI lıstoNOşa poSTUkav u DVEri, KLAra vıÇAVlyuvala SVİjıy apelSInovıy sik na KUHni",
@@ -18056,8 +18056,8 @@
       {
         en: "When the mailman knocked on the door, Clara was squeezing fresh orange juice in the kitchen.",
         pron: "ven dı MEYLmen nakt on dı door, KLERı vaz SKVİİzing freş ORınc cuus in dı Kİçın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18095,8 +18095,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
-    category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Ardışık Olaylar ve Düzensiz Fiil (When & While)",
     tr: "Soğuk rüzgâr pencereden içeri estiğinde masadaki kâğıtlar yere uçtu.",
     ua: "Коли́ холо́дний ві́тер поду́в у вікно́, папе́ри зі сто́лу розлеті́лися по підло́зі.",
     uaPron: "koLI hoLODnıy Vİter poDUV u vikNO, paPErı zi STOlu rozleTİlısya po pidLOzi",
@@ -18133,8 +18133,8 @@
       {
         en: "When the cold wind blew through the window, the papers flew onto the floor.",
         pron: "ven dı kould vind bluu θruu dı VİNdou, dı PEYpırz fluu ANtu dı floor",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -18144,8 +18144,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
-    category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Eşzamanlı Eylemler (When & While)",
     tr: "Annem arka bahçede gülleri budarken babam ahşap çiti boyuyordu.",
     ua: "По́ки ма́ма обріза́ла троя́нди на за́дньому дворі́, та́то фарбува́в дерев'я́ний парка́н.",
     uaPron: "POkı MAma obriZAla troYANdı na ZADnyomu dvoRİ, TAto farbuVAV derevYAnıy parKAN",
@@ -18161,8 +18161,8 @@
       {
         en: "While my mom was trimming the roses in the backyard, my dad was painting the wooden fence.",
         pron: "vayl may mam vaz TRİming dı ROUzız in dı BEKyaard, may ded vaz PEYNting dı VUdın fens",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18193,8 +18193,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
-    category: "A2 Geçmiş Zaman - Kütüphane ve Kesinti (While + Past Simple)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Kütüphane ve Kesinti (When & While)",
     tr: "Öğrenciler kütüphanede sessizce ders çalışırken birinin telefonu çaldı.",
     ua: "По́ки студе́нти ти́хо вчи́лися в бібліоте́ці, задзвони́в чийсь телефо́н.",
     uaPron: "POkı stuDENtı TIho VÇIlısya v biblioTEtsi, zadzvoNIV çıys teleFON",
@@ -18224,8 +18224,8 @@
       {
         en: "While the students were studying quietly in the library, someone's phone rang.",
         pron: "vayl dı STUUdınts vöör STAdiing KVAYıtli in dı LAYbreri, SAMvanz foun reng",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18242,8 +18242,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
-    category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Varış Anında Süren Eylem (When & While)",
     tr: "Biz limana vardığımızda balıkçılar taze balıkları kasalara yüklüyordu.",
     ua: "Коли́ ми прибу́ли в га́вань, риба́лки ванта́жили сві́жу ри́бу в я́щики.",
     uaPron: "koLI mı prıBUlı v HAvan, rıBALkı vanTAjılı SVİju RIbu v YAşçıkı",
@@ -18252,8 +18252,8 @@
       {
         en: "When we arrived at the harbor, the fishermen were loading fresh fish into crates.",
         pron: "ven vii ıRAYVD et dı HAARbır, dı Fİşırmın vöör LOUding freş fiş İNtu kreyts",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18291,8 +18291,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
-    category: "A2 Geçmiş Zaman - Hızlı Olaylar ve Düzensiz Fiil (When + Past Simple)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Hızlı Olaylar ve Düzensiz Fiil (When & While)",
     tr: "Noah mutfak kapısını açtığında küçük kedi hızla bahçeye koştu.",
     ua: "Коли́ Но́а відчини́в ку́хонні две́рі, мале́нький кіт шви́дко ви́біг у сад.",
     uaPron: "koLI NOa vidçıNIV KUhonni DVEri, maLENkıy kit ŞVIDko VIbih u sad",
@@ -18329,8 +18329,8 @@
       {
         en: "When Noah opened the kitchen door, the small cat ran quickly into the yard.",
         pron: "ven NOuı OUpınd dı Kİçın door, dı smool ket ren KVİKli İNtu dı yaard",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -18340,8 +18340,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
-    category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (Where were you going when...?)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Soru Formu ve Kesinti (When & While)",
     tr: "Bu sabah okul otobüsü bozulduğunda sen nereye gidiyordun?",
     ua: "Куди́ ти ї́хав цьо́го ра́нку, коли́ злама́вся шкільни́й авто́бус?",
     uaPron: "kuDI tı Yİhav TSYOho RANku, koLI zlaMAVsya şkilNIY avTObus",
@@ -18357,8 +18357,8 @@
       {
         en: "Where were you going this morning when the school bus broke down?",
         pron: "veer vöör yuu GOUing dis MOORning ven dı skuul bas brouk daun",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18389,8 +18389,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
-    category: "A2 Geçmiş Zaman - Kumsal Gezisi Sırasında Rastlantı (While + Past Simple)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Kumsal Gezisi Sırasında Rastlantı (When & While)",
     tr: "Emily kumsalda yürürken eski bir cam şişenin içinde küçük bir not buldu.",
     ua: "Коли́ Е́мілі гуля́ла по пля́жу, вона́ знайшла́ мале́ньку запи́ску в старі́й скляні́й пля́шці.",
     uaPron: "koLI Emili huLYAla po PLYAju, voNA znayŞLA maLENku zaPISku v staRİY sklyaNİY PLYAŞtsi",
@@ -18420,8 +18420,8 @@
       {
         en: "While Emily was walking on the beach, she found a small note inside an old glass bottle.",
         pron: "vayl Emıli vaz VOking on dı biiç, şii faund ı smool nout inSAYD en ould gles BAtıl",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18438,8 +18438,8 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
-    category: "A2 Süren Geçmiş Zaman - Olumsuz Kesinti Durumu (When + Past Continuous Negative)",
+    sentenceType: "WHEN_WHILE",
+    category: "A2 Bağlaçlı Yapı - Olumsuz Kesinti Durumu (When & While)",
     tr: "Yağmur başladığında çocuklar arka bahçede futbol oynamıyorlardı.",
     ua: "Коли́ поча́вся дощ, ді́ти не гра́ли у футбо́л на за́дньому дворі́.",
     uaPron: "koLI poÇAVsya doşç, Dİtı ne HRAlı u futBOL na ZADnyomu dvoRİ",
@@ -18462,8 +18462,8 @@
       {
         en: "When the rain started, the children weren't playing soccer in the backyard.",
         pron: "ven dı reyn STAARtıd, dı ÇİLdrın VÖÖRınt PLEYing SAkır in dı BEKyaard",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18490,7 +18490,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
     tr: "Lucas ahşap bankı boyarken küçük bir sincap alet çantasının üzerine atladı.",
     ua: "По́ки Лу́кас фарбува́в дерев'я́ну ла́вку, мале́нька бі́лка стрибну́ла на його́ я́щик з інструме́нтами.",
@@ -18507,8 +18507,8 @@
       {
         en: "While Lucas was painting the wooden bench, a small squirrel jumped onto his toolbox.",
         pron: "vayl LUUkıs vaz PEYNting dı VUdın benç, ı smool SKVÖRıl campt ANtu hiz TUULbaks",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18539,7 +18539,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     tr: "Mutfak telefonu çaldığında Olivia fırında elmalı kekler pişiriyordu.",
     ua: "Коли́ задзвони́в ку́хонний телефо́н, Олі́вія пекла́ я́блучні ке́кси в духо́вці.",
@@ -18570,8 +18570,8 @@
       {
         en: "When the kitchen phone rang, Olivia was baking apple muffins in the oven.",
         pron: "ven dı Kİçın foun reng, ıLİviyı vaz BEYking Epıl MAfınz in di Avın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18588,7 +18588,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Tren istasyonda durduğunda yolcular ağır bavullarını alıp dışarı çıktılar.",
     ua: "Коли́ по́їзд зупини́вся на ста́нції, пасажи́ри взя́ли свої́ важкі́ валі́зи.",
@@ -18598,8 +18598,8 @@
       {
         en: "When the train stopped at the station, the passengers took their heavy suitcases.",
         pron: "ven dı treyn stapt et dı STEYşın, dı PEsıncırz tuk deır HEvi SUUTkeysız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18637,7 +18637,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     tr: "Müzisyenler enstrümanlarını akort ederken misafirler yerlerini buluyordu.",
     ua: "По́ки музика́нти настро́ювали свої́ інструме́нти, го́сті знахо́дили свої́ місця́.",
@@ -18675,8 +18675,8 @@
       {
         en: "While the musicians were tuning their instruments, the guests were finding their seats.",
         pron: "vayl dı myuuZİşıns vöör TUUning deır İNstrımınts, dı gests vöör FAYNding deır siits",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -18686,7 +18686,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Nehir Kıyısı ve Rastlantı (While + Past Simple)",
     tr: "Hannah nehir boyunca bisikletini sürerken suda beyaz bir kuğu gördü.",
     ua: "По́ки Ха́нна ката́лася на велосипе́ді вздовж рі́чки, вона́ поба́чила бі́лого ле́бедя на воді́.",
@@ -18710,8 +18710,8 @@
       {
         en: "While Hannah was riding her bike along the river, she saw a white swan on the water.",
         pron: "vayl HEnı vaz RAYding hör bayk ıLONG dı Rİvır, şii soo ı vayt svan on dı VOtır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18735,7 +18735,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Fırtına Anında Süren Eylem (When + Past Continuous)",
     tr: "Fırtına başladığında deneyimli denizciler beyaz yelkenleri indiriyordu.",
     ua: "Коли́ поча́вся шторм, до́свідчені моряки́ спуска́ли бі́лі вітри́ла.",
@@ -18752,8 +18752,8 @@
       {
         en: "When the storm began, the experienced sailors were lowering the white sails.",
         pron: "ven dı stoorm biGEN, di iksPİİriyınst SEYlırz vöör LOUıring dı vayt seylz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18784,7 +18784,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Sınıf İçi Nezaket ve Düzensiz Fiil (When + Past Simple)",
     tr: "Öğretmen sınıfa girdiğinde öğrenciler kibarca ayağa kalktılar.",
     ua: "Коли́ вчи́тель увійшо́в до кла́су, у́чні вві́чливо вста́ли.",
@@ -18815,8 +18815,8 @@
       {
         en: "When the teacher entered the classroom, the students stood up politely.",
         pron: "ven dı Tİİçır ENtırd dı KLESruum, dı STUUdınts stud ap pıLAYTli",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18833,7 +18833,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Trafik Anı (Who was driving when...?)",
     tr: "Trafik ışığı kırmızıya döndüğünde mavi minibüsü kim sürüyordu?",
     ua: "Хто керува́в си́нім мікроавто́бусом, коли́ світлофо́р загорі́вся черво́ним?",
@@ -18843,8 +18843,8 @@
       {
         en: "Who was driving the blue van when the traffic light turned red?",
         pron: "huu vaz DRAYving dı bluu ven ven dı TREfik layt törnd red",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18882,7 +18882,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Mutfak Kazası ve Kesinti (While + Past Simple)",
     tr: "Amcam cam sürahiyi yıkarken sürahi ıslak ellerinden kaydı.",
     ua: "По́ки мій дя́дько мив скляни́й гле́чик, той ви́слизнув із його́ мо́крих рук.",
@@ -18920,8 +18920,8 @@
       {
         en: "While my uncle was washing the glass pitcher, it slipped from his wet hands.",
         pron: "vayl may ANkıl vaz VOşing dı gles Pİçır, it slipt fram hiz vet hendz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -18931,7 +18931,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (When + Past Continuous Negative)",
     tr: "Klasik müzik konseri başladığında kalabalık seyirci artık konuşmuyordu.",
     ua: "Коли́ розпоча́вся конце́рт класи́чної му́зики, числе́нна пу́бліка вже не розмовля́ла.",
@@ -18955,8 +18955,8 @@
       {
         en: "When the classical concert started, the large audience wasn't talking anymore.",
         pron: "ven dı KLEsıkıl KAnsırt STAARtıd, dı laarc OOdiyıns VOzınt TOOking eniMOOR",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -18983,7 +18983,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
     tr: "Mert bahçede resim yaparken ince fırçası taş zemine düştü.",
     ua: "По́ки Мерт малюва́в у саду́, його́ то́нкий пе́нзлик упа́в на ка́м'яну підло́гу.",
@@ -19000,8 +19000,8 @@
       {
         en: "While Mert was painting in the garden, his thin brush fell onto the stone ground.",
         pron: "vayl mört vaz PEYNting in dı GAARdın, hiz θin braş fel ANtu dı stoun graund",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19032,7 +19032,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     tr: "Kapı zili çaldığında büyükannem oturma odasında yün bir kazak örüyordu.",
     ua: "Коли́ задзвони́в дверни́й дзвіно́к, моя́ бабу́ся в'яза́ла вовняни́й све́тр у віта́льні.",
@@ -19063,8 +19063,8 @@
       {
         en: "When the doorbell rang, my grandmother was knitting a wool sweater in the living room.",
         pron: "ven dı DOORbel reng, may GRENDmadır vaz Nİting ı vul SVEtır in dı Lİving ruum",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19081,7 +19081,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Bilet gişesi açıldığında gezginler hemen iki tren bileti satın aldı.",
     ua: "Коли́ відкри́лася квитко́ва ка́са, мандрі́вники одра́зу купи́ли два залізни́чні квитки́.",
@@ -19091,8 +19091,8 @@
       {
         en: "When the ticket office opened, the travelers immediately bought two train tickets.",
         pron: "ven dı Tİkıt Ofıs OUpınd, dı TREvılırz iMİİdiyıtli boot tuu treyn Tİkıts",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19130,7 +19130,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     tr: "Babam garajda bisikleti tamir ederken ben metal aletleri temizliyordum.",
     ua: "По́ки та́то ла́годив велосипе́д у гаражі́, я чи́стив метале́ві інструме́нти.",
@@ -19168,8 +19168,8 @@
       {
         en: "While my dad was repairing the bicycle in the garage, I was cleaning the metal tools.",
         pron: "vayl may ded vaz riPEİring dı BAYsıkıl in dı gıRAAJ, ay vaz KLİİning dı MEtıl tuulz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -19179,7 +19179,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Doğa Yürüyüşü ve Rastlantı (While + Past Simple)",
     tr: "Clara dağ patikasında yürürken kayaların yakınında küçük bir tilki gördü.",
     ua: "По́ки Кла́ра йшла гірсько́ю сте́жкою, вона́ поба́чила мале́ньку лиси́цю бі́ля скель.",
@@ -19203,8 +19203,8 @@
       {
         en: "While Clara was hiking on the mountain trail, she saw a small fox near the rocks.",
         pron: "vayl KLERı vaz HAYking on dı MAUNtın treyl, şii soo ı smool faks niır dı raks",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19228,7 +19228,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Otobüs durağa vardığında yolcular yağmurun altında sabırla bekliyordu.",
     ua: "Коли́ авто́бус прибу́в на зупи́нку, пасажи́ри терпля́че чека́ли під доще́м.",
@@ -19245,8 +19245,8 @@
       {
         en: "When the bus arrived at the stop, the passengers were waiting patiently in the rain.",
         pron: "ven dı bas ıRAYVD et dı stap, dı PEsıncırz vöör VEYting PEYşıntli in dı reyn",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19277,7 +19277,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Tenis maçı bittiğinde yorgun oyuncular hemen soğuk limonata içti.",
     ua: "Коли́ те́нісний матч закінчи́вся, вто́млені гравці́ одра́зу ви́пили холо́дного лимона́ду.",
@@ -19308,8 +19308,8 @@
       {
         en: "When the tennis match ended, the tired players immediately drank cold lemonade.",
         pron: "ven dı TEnis meç ENdıd, dı TAYırd PLEYırz iMİİdiyıtli drenk kould lemıNEYD",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19326,7 +19326,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece telefon çaldığında kuzenlerin mutfakta ne pişiriyordu?",
     ua: "Що готува́ли твої́ двою́рідні брати́ й се́стри на ку́хні, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -19336,8 +19336,8 @@
       {
         en: "What were your cousins cooking in the kitchen when the phone rang last night?",
         pron: "vat vöör yor KAzınz KUking in dı Kİçın ven dı foun reng last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19375,7 +19375,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Sınıf İçi Etkinlik ve Kesinti (While + Past Simple)",
     tr: "Öğrenciler sınıfta renkli haritalar çizerken okul müdürü içeri girdi.",
     ua: "По́ки у́чні малюва́ли кольоро́ві ка́рти в кла́сі, дире́ктор шко́ли увійшо́в усере́дину.",
@@ -19413,8 +19413,8 @@
       {
         en: "While the students were drawing colorful maps in class, the principal came inside.",
         pron: "vayl dı STUUdınts vöör DROOing KAlırfıl meps in kles, dı PRİNsıpıl keym inSAYD",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -19424,7 +19424,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (When + Past Continuous Negative)",
     tr: "Güneş tepelerin arkasından doğduğunda kampçılar artık çadırlarında uyumuyorlardı.",
     ua: "Коли́ со́нце зійшло́ з-за па́горбів, тури́сти вже не спа́ли у своїх наме́тах.",
@@ -19448,8 +19448,8 @@
       {
         en: "When the sun rose behind the hills, the campers weren't sleeping in their tents anymore.",
         pron: "ven dı san rouz biHAYND dı hilz, dı KEMpırz VÖÖRınt SLİİping in deır tents eniMOOR",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19476,7 +19476,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
     tr: "Ethan balkonda kitap okurken beyaz bir güvercin ahşap korkuluğun üzerine kondu.",
     ua: "По́ки І́тан чита́в кни́гу на балко́ні, бі́лий го́луб сів на дерев'я́ні пери́ла.",
@@ -19493,8 +19493,8 @@
       {
         en: "While Ethan was reading a book on the balcony, a white pigeon landed on the wooden railing.",
         pron: "vayl İİθın vaz Rİİding ı buk on dı BELkıni, ı vayt Pİcın LENdıd on dı VUdın REYling",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19525,7 +19525,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     tr: "Mutfak saati çaldığında Mia kahvaltı için taze mantarları doğruyordu.",
     ua: "Коли́ задзвони́в ку́хонний го́динник, Мі́я наріза́ла сві́жі гриби́ на сніда́нок.",
@@ -19556,8 +19556,8 @@
       {
         en: "When the kitchen timer rang, Mia was slicing fresh mushrooms for breakfast.",
         pron: "ven dı Kİçın TAYmır reng, Mİİyı vaz SLAYsing freş MAŞruumz for BREKfıst",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19574,7 +19574,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Yağmur aniden durduğunda çocuklar renkli şemsiyelerini kapatıp dışarı koştular.",
     ua: "Коли́ дощ ра́птом припини́вся, ді́ти скла́ли свої́ кольоро́ві парасо́льки й ви́бігли наву́лицю.",
@@ -19584,8 +19584,8 @@
       {
         en: "When the rain suddenly stopped, the children closed their colorful umbrellas and ran outside.",
         pron: "ven dı reyn SAdınli stapt, dı ÇİLdrın klouzd deır KAlırfıl amBRElız end ren autSAYD",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19623,7 +19623,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     tr: "Sophia masada eski kartpostalları düzenlerken Liam sıcak çay demliyordu.",
     ua: "По́ки Софі́я впорядко́вувала старі́ листі́вки на столі́, Лі́ам зава́рював гаря́чий чай.",
@@ -19661,8 +19661,8 @@
       {
         en: "While Sophia was organizing old postcards on the table, Liam was making hot tea.",
         pron: "vayl souFİİyı vaz OORgınayzing ould POUSTkaardz on dı TEYbıl, Lİİım vaz MEYking hat tii",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -19672,7 +19672,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Rastlantı (While + Past Simple)",
     tr: "Noah çam ormanında yürürken taş köprünün yakınında eski bir pusula buldu.",
     ua: "По́ки Но́а гуля́в у сосно́вому лі́сі, він знайшо́в ста́рий ко́мпас бі́ля ка́м'яного мо́сту.",
@@ -19696,8 +19696,8 @@
       {
         en: "While Noah was walking in the pine forest, he found an old compass near the stone bridge.",
         pron: "vayl NOuı vaz VOking in dı payn FOrıst, hii faund en ould KAMpıs niır dı stoun bric",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19721,7 +19721,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Emma fırına girdiğinde genç fırıncı sıcak tepsilere taze açmalar diziyordu.",
     ua: "Коли́ Е́мма увійшла́ до пека́рні, молоди́й пе́кар виклада́в сві́жі бу́лочки на гаря́чі де́ка.",
@@ -19738,8 +19738,8 @@
       {
         en: "When Emma entered the bakery, the young baker was placing fresh rolls onto warm trays.",
         pron: "ven Emı ENtırd dı BEYkıri, dı yang BEYkır vaz PLEYsing freş roulz ANtu voorm treyz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19770,7 +19770,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Müzik durduğunda tüm dansçılar gülümsedi ve seyircilere el salladı.",
     ua: "Коли́ му́зика зупини́лася, усі́ танцюри́сти усміхну́лися та помаха́ли глядача́м руко́ю.",
@@ -19801,8 +19801,8 @@
       {
         en: "When the music stopped, all the dancers smiled and waved to the audience.",
         pron: "ven dı MYUUzik stapt, ool dı DENsırz smayld end veyvd tu di OOdiyıns",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19819,7 +19819,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün akşam fırtına başladığında komşuların bahçede ne yapıyordu?",
     ua: "Що роби́ли твої́ сусі́ди в саду́, коли́ вчо́ра вве́чері поча́вся шторм?",
@@ -19829,8 +19829,8 @@
       {
         en: "What were your neighbors doing in the garden when the storm started last night?",
         pron: "vat vöör yor NEYbırz DUUing in dı GAARdın ven dı stoorm STAARtıd last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19868,7 +19868,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (While + Past Simple)",
     tr: "Leo ve köpeği parkta koşarken aniden sıcak yağmur yağmaya başladı.",
     ua: "По́ки Ле́о та його́ соба́ка бі́гали в па́рку, ра́птом поча́вся те́плий дощ.",
@@ -19906,8 +19906,8 @@
       {
         en: "While Leo and his dog were jogging in the park, warm rain suddenly began to fall.",
         pron: "vayl Lİİou end hiz dog vöör CAging in dı paark, voorm reyn SAdınli biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -19917,7 +19917,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (When + Past Continuous Negative)",
     tr: "Akşam yemeği hazır olduğunda çocuklar artık bahçede bisiklet sürmüyorlardı.",
     ua: "Коли́ вече́ря була́ гото́ва, ді́ти вже не ката́лися на велосипе́дах у саду́.",
@@ -19941,8 +19941,8 @@
       {
         en: "When dinner was ready, the children weren't riding their bikes in the garden anymore.",
         pron: "ven Dİnır vaz REdi, dı ÇİLdrın VÖÖRınt RAYding deır bayks in dı GAARdın eniMOOR",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -19969,7 +19969,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
     tr: "Liam mutfakta sıcak çorba karıştırırken tahta kaşık aniden ikiye ayrıldı.",
     ua: "По́ки Лі́ам помі́шував гаря́чий суп на ку́хні, дерев'я́на ло́жка ра́птом розлама́лася навпі́л.",
@@ -19986,8 +19986,8 @@
       {
         en: "While Liam was stirring the hot soup in the kitchen, the wooden spoon suddenly broke in half.",
         pron: "vayl Lİİım vaz STÖring dı hat suup in dı Kİçın, dı VUdın spuun SAdınli brouk in hef",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20018,7 +20018,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     tr: "Elektrikler kesildiğinde Sophia çalışma masasında el yazısı mektup yazıyordu.",
     ua: "Коли́ ви́мкнули сві́тло, Софі́я писа́ла листа́ від руки́ за робо́чим столо́м.",
@@ -20049,8 +20049,8 @@
       {
         en: "When the power went out, Sophia was writing a handwritten letter at her desk.",
         pron: "ven dı PAUır vent aut, souFİİyı vaz RAYting ı HENDritın LEtır et hör desk",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20067,7 +20067,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Fırtına bulutları dağıldığında güneş parladı ve kuşlar neşeyle öttü.",
     ua: "Коли́ грозові́ хма́ри розсія́лися, зася́яло со́нце й весе́ло заспіва́ли птахи́.",
@@ -20077,8 +20077,8 @@
       {
         en: "When the storm clouds cleared, the sun shone and the birds sang cheerfully.",
         pron: "ven dı stoorm klaudz kliırd, dı san şoun end dı bördz seng ÇİİRfıli",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20116,7 +20116,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     tr: "Ethan balkonda çiçekleri sularken Mia mutfak masasında meyve salatası hazırlıyordu.",
     ua: "По́ки І́тан полива́в кві́ти на балко́ні, Мі́я готува́ла фрукто́вий сала́т на ку́хонному столі́.",
@@ -20154,8 +20154,8 @@
       {
         en: "While Ethan was watering the flowers on the balcony, Mia was preparing fruit salad on the kitchen table.",
         pron: "vayl İİθın vaz VOtıring dı FLAUırz on dı BELkıni, Mİİyı vaz priPEİring fruut SElıd on dı Kİçın TEYbıl",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -20165,7 +20165,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Rastlantı (While + Past Simple)",
     tr: "Lucas ve Noah botanik bahçesinde yürürken eski tarih öğretmenleriyle karşılaştılar.",
     ua: "По́ки Лу́кас і Но́а гуля́ли в ботані́чному саду́, вони́ зустрі́ли свого́ коли́шнього вчи́теля істо́рії.",
@@ -20189,8 +20189,8 @@
       {
         en: "While Lucas and Noah were walking in the botanical garden, they met their old history teacher.",
         pron: "vayl LUUkıs end NOuı vöör VOking in dı bıTEnıkıl GAARdın, dey met deır ould HİStıri Tİİçır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20214,7 +20214,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Emma sanat galerisine girdiğinde genç ressam büyük bir tuval üzerinde çalışıyordu.",
     ua: "Коли́ Е́мма увійшла́ до худо́жньої галере́ї, молоди́й худо́жник працюва́в над вели́ким полотно́м.",
@@ -20231,8 +20231,8 @@
       {
         en: "When Emma entered the art gallery, the young painter was working on a large canvas.",
         pron: "ven Emı ENtırd di aart GElıri, dı yang PEYNtır vaz VÖRking on ı laarc KENvıs",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20263,7 +20263,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Mutfak fırını bip sesi çıkardığında Daniel fırın eldivenlerini takıp tepsiyi çıkardı.",
     ua: "Коли́ духо́вка подала́ звукови́й сигна́л, Даніе́ль одягну́в ку́хонні рукави́ці та ви́йняв де́ко.",
@@ -20294,8 +20294,8 @@
       {
         en: "When the kitchen oven beeped, Daniel put on oven mitts and took out the tray.",
         pron: "ven dı Kİçın Avın biipt, DENyıl put on Avın mits end tuk aut dı trey",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20312,7 +20312,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (Where were... going when...?)",
     tr: "Bu sabah kar yağmaya başladığında Olivia ve Chloe nereye yürüyorlardı?",
     ua: "Куди́ йшли Олі́вія та Хло́я цьо́го ра́нку, коли́ поча́в па́дати сніг?",
@@ -20322,8 +20322,8 @@
       {
         en: "Where were Olivia and Chloe walking this morning when it started to snow?",
         pron: "veer vöör ıLİviyı end KLOUi VOking dis MOORning ven it STAARtıd tu snou",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20361,7 +20361,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kütüphane ve Rastlantı (While + Past Simple)",
     tr: "Hannah eski tarih dergilerine bakarken sararmış bir el yazısı mektup buldu.",
     ua: "По́ки Ха́нна перегляда́ла старі́ істори́чні журна́ли, вона́ знайшла́ пожо́вклого листа́, напи́саного від руки́.",
@@ -20399,8 +20399,8 @@
       {
         en: "While Hannah was looking through old history magazines, she found a yellowed handwritten letter.",
         pron: "vayl HEnı vaz LUking θruu ould HİStıri megıZİİNZ, şii faund ı YEloud HENDritın LEtır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -20410,7 +20410,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (When + Past Continuous Negative)",
     tr: "Okul otobüsü köşeye ulaştığında öğrenciler artık durakta beklemiyorlardı.",
     ua: "Коли́ шкільни́й авто́бус діста́вся ро́гу ву́лиці, у́чні вже не чека́ли на зупи́нці.",
@@ -20434,8 +20434,8 @@
       {
         en: "When the school bus reached the corner, the students weren't waiting at the stop anymore.",
         pron: "ven dı skuul bas riiçt dı KOORnır, dı STUUdınts VÖÖRınt VEYting et dı stap eniMOOR",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20462,7 +20462,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
     tr: "Daniel garajda eski bisikletini temizlerken arka tekerlek aniden yerinden çıktı.",
     ua: "По́ки Даніе́ль чи́стив сві́й ста́рий велосипе́д у гаражі́, за́днє ко́лесо ра́птом відпа́ло.",
@@ -20479,8 +20479,8 @@
       {
         en: "While Daniel was cleaning his old bicycle in the garage, the back wheel suddenly fell off.",
         pron: "vayl DENyıl vaz KLİİning hiz ould BAYsıkıl in dı gıRAAJ, dı bek viil SAdınli fel oof",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20511,7 +20511,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     tr: "Kapı zili çaldığında Lucas oturma odasında büyük bir yapboz yapıyordu.",
     ua: "Коли́ задзвони́в дверни́й дзвіно́к, Лу́кас склада́в вели́кий пазл у віта́льні.",
@@ -20542,8 +20542,8 @@
       {
         en: "When the doorbell rang, Lucas was solving a large puzzle in the living room.",
         pron: "ven dı DOORbel reng, LUUkıs vaz SOLving ı laarc PAzıl in dı Lİving ruum",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20560,7 +20560,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Garson sıcak kahveleri getirdiğinde misafirler gülümsedi ve ona teşekkür etti.",
     ua: "Коли́ офіціа́нт прині́с гаря́чу ка́ву, го́сті усміхну́лися та подя́кували йому́.",
@@ -20570,8 +20570,8 @@
       {
         en: "When the waiter brought the hot coffees, the guests smiled and thanked him.",
         pron: "ven dı VEYtır broot dı hat KAfiz, dı gests smayld end ΘENGKT him",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20609,7 +20609,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     tr: "Chloe piyanoda yumuşak bir melodi çalarken Liam notaları dikkatle dinliyordu.",
     ua: "По́ки Хло́я гра́ла ні́жну мело́дію на піані́но, Лі́ам ува́жно слу́хав но́ти.",
@@ -20647,8 +20647,8 @@
       {
         en: "While Chloe was playing a soft melody on the piano, Liam was listening carefully to the notes.",
         pron: "vayl KLOUi vaz PLEYing ı soft MElıdi on dı piEnou, Lİİım vaz Lİsıning KERfıli tu dı nouts",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -20658,7 +20658,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Sahil Yürüyüşü ve Rastlantı (While + Past Simple)",
     tr: "Sophia ve Mia sahilde yürürken kumların arasında parlak mavi bir deniz kabuğu buldular.",
     ua: "По́ки Софі́я та Мі́я гуля́ли по пля́жу, вони́ знайшли́ яскра́во-си́ню морську́ му́шлю в піску́.",
@@ -20682,8 +20682,8 @@
       {
         en: "While Sophia and Mia were walking on the beach, they found a bright blue seashell in the sand.",
         pron: "vayl souFİİyı end Mİİyı vöör VOking on dı biiç, dey faund ı brayt bluu Sİİşel in dı send",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20707,7 +20707,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Ethan kütüphaneye girdiğinde yaşlı kütüphaneci yüksek raflara yeni kitaplar diziyordu.",
     ua: "Коли́ І́тан увійшо́в до бібліоте́ки, лі́тній бібліоте́кар розставля́в нові́ книжки́ на висо́ких поли́цях.",
@@ -20724,8 +20724,8 @@
       {
         en: "When Ethan entered the library, the elderly librarian was arranging new books on the high shelves.",
         pron: "ven İİθın ENtırd dı LAYbreri, di ELdırli layBRERiyın vaz ıREYNcing nyuu buks on dı hay şelvz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20756,7 +20756,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Mutfak kapısı açıldığında küçük köpek yavrusu heyecanla havladı ve sahibine koştu.",
     ua: "Коли́ ку́хонні две́рі відчини́лися, мале́ньке цуценя́ ра́дісно зага́вкало й побі́гло до госпо́даря.",
@@ -20787,8 +20787,8 @@
       {
         en: "When the kitchen door opened, the small puppy barked excitedly and ran to its owner.",
         pron: "ven dı Kİçın door OUpınd, dı smool PApi baarkt ikSAYtıdli end ren tu its OUnır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20805,7 +20805,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece alarm çaldığında Noah ve Emma oturma odasında ne yapıyorlardı?",
     ua: "Що роби́ли Но́а та Е́мма у віта́льні, коли́ мину́лої но́чі спрацюва́ла сигналіза́ція?",
@@ -20815,8 +20815,8 @@
       {
         en: "What were Noah and Emma doing in the living room when the alarm went off last night?",
         pron: "vat vöör NOuı end Emı DUUing in dı Lİving ruum ven di ıLAARM vent oof last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20854,7 +20854,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (While + Past Simple)",
     tr: "Hannah parkta bisiklet sürerken güneş gözlükleri çimlerin üzerine düştü.",
     ua: "По́ки Ха́нна ката́лася на велосипе́ді в па́рку, її́ сонцезахисні́ окуля́ри впа́ли на траву́.",
@@ -20892,8 +20892,8 @@
       {
         en: "While Hannah was riding her bike in the park, her sunglasses fell onto the grass.",
         pron: "vayl HEnı vaz RAYding hör bayk in dı paark, hör SANglesız fel ANtu dı gres",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -20903,7 +20903,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (When + Past Continuous Negative)",
     tr: "Mutfak ışığı söndüğünde Lucas artık çalışma masasında ders çalışmıyordu.",
     ua: "Коли́ зга́сло сві́тло на ку́хні, Лу́кас вже не вчи́вся за робо́чим столо́м.",
@@ -20927,8 +20927,8 @@
       {
         en: "When the kitchen light went out, Lucas wasn't studying at his desk anymore.",
         pron: "ven dı Kİçın layt vent aut, LUUkıs VOzınt STAdiing et hiz desk eniMOOR",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -20955,7 +20955,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Cümle Ortasında Bağlaç (Past Simple + while)",
     tr: "Liam garajda eski bisikletini onarırken ağır ingiliz anahtarı beton zemine düştü.",
     ua: "Важки́й га́йковий ключ упа́в на бето́нну підло́гу, по́ки Лі́ам ла́годив сві́й ста́рий велосипе́д у гаражі́.",
@@ -20972,8 +20972,8 @@
       {
         en: "The heavy wrench fell onto the concrete floor while Liam was fixing his old bicycle in the garage.",
         pron: "dı HEvi renç fel ANtu dı KANKriit floor vayl Lİİım vaz FİKsing hiz ould BAYsıkıl in dı gıRAAJ",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21004,7 +21004,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Cümle Ortasında Bağlaç (Past Continuous + when)",
     tr: "Mutfak telefonu çaldığında Sophia kahvaltı için taze portakal suyu sıkıyordu.",
     ua: "Софі́я вича́влювала сві́жий апельси́новий сік на сніда́нок, коли́ задзвони́в ку́хонний телефо́н.",
@@ -21035,8 +21035,8 @@
       {
         en: "Sophia was squeezing fresh orange juice for breakfast when the kitchen phone rang.",
         pron: "souFİİyı vaz SKVİİzing freş ORınc cuus for BREKfıst ven dı Kİçın foun reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21053,7 +21053,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Müzik durduğunda tüm seyirciler ayağa kalktı ve genç piyanisti coşkuyla alkışladı.",
     ua: "Усі́ глядачі́ вста́ли й гу́чно заплеска́ли молодо́му піані́стові, коли́ му́зика зупини́лася.",
@@ -21063,8 +21063,8 @@
       {
         en: "All the spectators stood up and applauded the young pianist warmly when the music stopped.",
         pron: "ool dı SPEKteytırz stud ap end ıPLOODıd dı yang piEnıst VOORMli ven dı MYUUzik stapt",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21102,7 +21102,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Cümle Ortasında Bağlaç (Past Continuous + while)",
     tr: "Emma oturma odasında eski fotoğrafları albüme yerleştirirken Noah sıcak çikolata yapıyordu.",
     ua: "Но́а готува́в гаря́чий шокола́д, по́ки Е́мма розклада́ла старі́ фотогра́фії в альбо́м у віта́льні.",
@@ -21140,8 +21140,8 @@
       {
         en: "Noah was making hot chocolate while Emma was placing old photos into the album in the living room.",
         pron: "NOuı vaz MEYking hat ÇOKlıt vayl Emı vaz PLEYsing ould FOUtouz İNtu di ELbım in dı Lİving ruum",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -21151,7 +21151,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Cümle Ortasında Bağlaç (Past Simple + while)",
     tr: "Oliver ve Lucas sahil boyunca koşarken kumların üzerinde gümüş bir anahtar buldular.",
     ua: "О́лівер і Лу́кас знайшли́ срі́бний ключ на піску́, по́ки бі́гли вздовж бе́рега.",
@@ -21175,8 +21175,8 @@
       {
         en: "Oliver and Lucas found a silver key on the sand while they were jogging along the shore.",
         pron: "Alıvır end LUUkıs faund ı SİLvır kii on dı send vayl dey vöör CAging ıLONG dı şoor",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21200,7 +21200,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Mia ve Ava müzeye vardığında rehber antik heykelleri anlatıyordu.",
     ua: "Коли́ Мі́я та А́ва прибу́ли до музе́ю, екскурсово́д розповіда́в про анти́чні статуї.",
@@ -21217,8 +21217,8 @@
       {
         en: "When Mia and Ava arrived at the museum, the guide was explaining the ancient statues.",
         pron: "ven Mİİyı end EYvı ıRAYVD et dı myuuZİım, dı gayd vaz iksPLEYning di EYNşınt STEçuuz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21249,7 +21249,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Yağmur yağmaya başladığında kampçılar eşyalarını topladı ve hızlıca çadıra girdi.",
     ua: "Тури́сти зібра́ли свої́ ре́чі й шви́дко зайшли́ в наме́т, коли́ поча́вся дощ.",
@@ -21280,8 +21280,8 @@
       {
         en: "The campers packed their gear and went quickly into the tent when it began to rain.",
         pron: "dı KEMpırz pekt deır giır end vent KVİKli İNtu dı tent ven it biGEN tu reyn",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21298,7 +21298,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What was... doing when...?)",
     tr: "Dün gece mutfak lambası titremeye başladığında Ethan masada ne okuyordu?",
     ua: "Що І́тан чита́в за столо́м, коли́ мину́лої но́чі почала́ бли́мати ку́хонна ла́мпа?",
@@ -21308,8 +21308,8 @@
       {
         en: "What was Ethan reading at the table when the kitchen lamp started to flicker last night?",
         pron: "vat vaz İİθın Rİİding et dı TEYbıl ven dı Kİçın lemp STAARtıd tu FLİkır last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21347,7 +21347,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     tr: "Chloe ve köpeği parkta yürürken gökyüzünde parlak bir gökkuşağı belirdi.",
     ua: "Яскра́ва весе́лка з'яви́лася в не́бі, по́ки Хло́я та її́ соба́ка гуля́ли в па́рку.",
@@ -21385,8 +21385,8 @@
       {
         en: "A bright rainbow appeared in the sky while Chloe and her dog were walking in the park.",
         pron: "ı brayt REYNbou ıPİİRD in dı skay vayl KLOUi end hör dog vöör VOking in dı paark",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -21396,7 +21396,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Mutfak fırını bip sesi çıkardığında Daniel artık hamur yoğurmuyordu.",
     ua: "Даніе́ль вже не міси́в ті́сто, коли́ духо́вка подала́ звукови́й сигна́л.",
@@ -21420,8 +21420,8 @@
       {
         en: "Daniel wasn't kneading the dough anymore when the kitchen oven beeped.",
         pron: "DENyıl VOzınt Nİİding dı dou eniMOOR ven dı Kİçın Avın biipt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21448,7 +21448,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Oliver atölyede ahşap bir sandalye zımparalarken elektrik kesintisi yaşandı.",
     ua: "Ста́лося ви́мкнення електроене́ргії, по́ки О́лівер шліфува́в дерев'я́ний стіле́ць у майсте́рні.",
@@ -21465,8 +21465,8 @@
       {
         en: "The power went out while Oliver was sanding a wooden chair in the workshop.",
         pron: "dı PAUır vent aut vayl Alıvır vaz SENding ı VUdın çeır in dı VÖRKşap",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21497,7 +21497,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Ava mutfakta taze sebze çorbasını karıştırıyordu.",
     ua: "А́ва помі́шувала сві́жий овоче́вий суп на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -21528,8 +21528,8 @@
       {
         en: "Ava was stirring the fresh vegetable soup in the kitchen when the doorbell rang.",
         pron: "EYvı vaz STÖring dı freş VECtıbıl suup in dı Kİçın ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21546,7 +21546,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Hızlı tren istasyona ulaştığında yolcular biletlerini gösterdi ve vagona bindi.",
     ua: "Коли́ швидкісни́й по́їзд прибу́в на ста́нцію, пасажи́ри показа́ли свої́ квитки́ й зайшли́ до ваго́на.",
@@ -21556,8 +21556,8 @@
       {
         en: "When the express train reached the station, the passengers showed their tickets and got on.",
         pron: "ven di iksPRES treyn riiçt dı STEYşın, dı PEsıncırz şoud deır Tİkıts end gat on",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21595,7 +21595,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Liam bahçe duvarını boyarken Chloe çiçek tarhındaki kuru yaprakları topluyordu.",
     ua: "Хло́я збира́ла сухе́ ли́стя на клу́мбі, по́ки Лі́ам фарбува́в садо́ву стіну́.",
@@ -21633,8 +21633,8 @@
       {
         en: "Chloe was gathering dry leaves in the flowerbed while Liam was painting the garden wall.",
         pron: "KLOUi vaz GEΘıring dray liivz in dı FLAUırbed vayl Lİİım vaz PEYNting dı GAARdın vool",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -21644,7 +21644,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Rastlantı (Past Simple + while)",
     tr: "Hannah ve Mia nehir kenarında yürürken eski bir taş köprünün altında ahşap bir sandal buldular.",
     ua: "Ха́нна та Мі́я знайшли́ дерев'я́ний чо́вен під ста́рим ка́м'яним мо́стом, по́ки гуля́ли бі́ля рі́чки.",
@@ -21668,8 +21668,8 @@
       {
         en: "Hannah and Mia found a wooden rowboat under an old stone bridge while they were walking by the river.",
         pron: "HEnı end Mİİyı faund ı VUdın ROUbout ANdır en ould stoun bric vayl dey vöör VOking bay dı Rİvır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21693,7 +21693,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Daniel stüdyoya girdiğinde genç müzisyenler yeni bir melodi kaydediyordu.",
     ua: "Коли́ Даніе́ль увійшо́в до сту́дії, молоді́ музика́нти запи́сували нову́ мело́дію.",
@@ -21710,8 +21710,8 @@
       {
         en: "When Daniel entered the studio, the young musicians were recording a new melody.",
         pron: "ven DENyıl ENtırd dı STUUdiou, dı yang myuuZİşıns vöör riKOORding ı nyuu MElıdi",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21742,7 +21742,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Soğuk rüzgâr esmeye başladığında Ethan kalın ceketini giydi ve kapıyı kapattı.",
     ua: "І́тан одягну́в товсту́ ку́ртку й зачини́в две́рі, коли́ поча́в ду́ти холо́дний ві́тер.",
@@ -21773,8 +21773,8 @@
       {
         en: "Ethan put on his thick jacket and closed the door when the cold wind began to blow.",
         pron: "İİθın put on hiz θik CEkıt end klouzd dı door ven dı kould vind biGEN tu blou",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21791,7 +21791,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (Where were... going when...?)",
     tr: "Bu sabah yağmur yağmaya başladığında Lucas ve Noah nereye bisiklet sürüyorlardı?",
     ua: "Куди́ ї́хали на велосипе́дах Лу́кас і Но́а цьо́го ра́нку, коли́ поча́вся дощ?",
@@ -21801,8 +21801,8 @@
       {
         en: "Where were Lucas and Noah riding their bikes this morning when it started to rain?",
         pron: "veer vöör LUUkıs end NOuı RAYding deır bayks dis MOORning ven it STAARtıd tu reyn",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21840,7 +21840,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kütüphane ve Rastlantı (Past Simple + while)",
     tr: "Sophia eski coğrafya atlaslarına bakarken sayfaların arasında sararmış bir bilet buldu.",
     ua: "Софі́я знайшла́ пожо́вклий квито́к між сторінка́ми, по́ки перегляда́ла старі́ географі́чні а́тласи.",
@@ -21878,8 +21878,8 @@
       {
         en: "Sophia found a yellowed ticket between the pages while she was looking through old geography atlases.",
         pron: "souFİİyı faund ı YEloud Tİkıt biTVİİN dı PEYcız vayl şii vaz LUking θruu ould ciAGrıfi ETlısız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -21889,7 +21889,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Hava karardığında çocuklar artık parktaki salıncaklarda sallanmıyorlardı.",
     ua: "Ді́ти вже не гойда́лися на го́йдалках у па́рку, коли́ стемні́ло.",
@@ -21913,8 +21913,8 @@
       {
         en: "The children weren't swinging on the swings in the park anymore when it got dark.",
         pron: "dı ÇİLdrın VÖÖRınt SVİNging on dı svingz in dı paark eniMOOR ven it gat daark",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21941,7 +21941,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Emma oturma odasında eski fotoğrafları albüme yerleştirirken telefon aniden çaldı.",
     ua: "Телефо́н ра́птом задзвони́в, по́ки Е́мма розклада́ла старі́ фотогра́фії в альбо́м у віта́льні.",
@@ -21958,8 +21958,8 @@
       {
         en: "The telephone suddenly rang while Emma was placing old photos into the album in the living room.",
         pron: "dı TElıfoun SAdınli reng vayl Emı vaz PLEYsing ould FOUtouz İNtu di ELbım in dı Lİving ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -21990,7 +21990,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Yağmur yağmaya başladığında Oliver ve Noah parktaki ahşap çardakta satranç oynuyorlardı.",
     ua: "О́лівер і Но́а гра́ли в ша́хи в дерев'я́ній альта́нці в па́рку, коли́ поча́вся дощ.",
@@ -22021,8 +22021,8 @@
       {
         en: "Oliver and Noah were playing chess in the wooden gazebo in the park when it started to rain.",
         pron: "Alıvır end NOuı vöör PLEYing çes in dı VUdın gıZİİbou in dı paark ven it STAARtıd tu reyn",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22039,7 +22039,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Mutfak fırını bip sesi çıkardığında Mia sıcak kurabiyeleri çıkardı ve soğumaya bıraktı.",
     ua: "Коли́ духо́вка подала́ звукови́й сигна́л, Мі́я ви́йняла гаря́че пе́чиво й залиши́ла його́ охоло́нути.",
@@ -22049,8 +22049,8 @@
       {
         en: "When the kitchen oven beeped, Mia took out the warm cookies and left them to cool.",
         pron: "ven dı Kİçın Avın biipt, Mİİyı tuk aut dı voorm KUkiz end left dem tu kuul",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22088,7 +22088,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Ethan balkonda çiçekleri sularken Sophia mutfakta meyve suyu sıkıyordu.",
     ua: "Софі́я вича́влювала фрукто́вий сік на ку́хні, по́ки І́тан полива́в кві́ти на балко́ні.",
@@ -22126,8 +22126,8 @@
       {
         en: "Sophia was squeezing fruit juice in the kitchen while Ethan was watering the flowers on the balcony.",
         pron: "souFİİyı vaz SKVİİzing fruut cuus in dı Kİçın vayl İİθın vaz VOtıring dı FLAUırz on dı BELkıni",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -22137,7 +22137,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Dağ Gezisi ve Rastlantı (Past Simple + while)",
     tr: "Lucas ve Daniel dağ patikasında yürürken kayaların üzerinde parlak yeşil bir kertenkele gördüler.",
     ua: "Лу́кас і Даніе́ль поба́чили яскра́во-зеле́ну я́щірку на ске́лях, по́ки йшли гірсько́ю сте́жкою.",
@@ -22161,8 +22161,8 @@
       {
         en: "Lucas and Daniel saw a bright green lizard on the rocks while they were hiking on the mountain trail.",
         pron: "LUUkıs end DENyıl soo ı brayt griin Lİzırd on dı raks vayl dey vöör HAYking on dı MAUNtın treyl",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22186,7 +22186,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Ava ve Chloe botanik serasına girdiğinde yaşlı bahçıvan nadir orkideleri suluyordu.",
     ua: "Коли́ А́ва та Хло́я увійшли́ до ботані́чної оранжере́ї, лі́тній садівни́к полива́в рі́дкісні орхіде́ї.",
@@ -22203,8 +22203,8 @@
       {
         en: "When Ava and Chloe entered the botanical greenhouse, the elderly gardener was watering the rare orchids.",
         pron: "ven EYvı end KLOUi ENtırd dı bıTEnıkıl GRİİNhaus, di ELdırli GAARdınır vaz VOtıring dı reır OORkıdz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22235,7 +22235,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Mutfak ışığı tekrar yandığında Liam ve Hannah rahat bir nefes aldı ve gülümsedi.",
     ua: "Лі́ам і Ха́нна зітхну́ли з поле́гшенням та усміхну́лися, коли́ зно́ву ввімкну́лося ку́хонне сві́тло.",
@@ -22266,8 +22266,8 @@
       {
         en: "Liam and Hannah sighed with relief and smiled when the kitchen light came back on.",
         pron: "Lİİım end HEnı sayd vid riLİİF end smayld ven dı Kİçın layt keym bek on",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22284,7 +22284,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece saat onda kapı çaldığında Olivia ve Mia salonda ne izliyorlardı?",
     ua: "Що диви́лися Олі́вія та Мі́я у віта́льні, коли́ мину́лої но́чі о деся́тій задзвони́ли у две́рі?",
@@ -22294,8 +22294,8 @@
       {
         en: "What were Olivia and Mia watching in the living room when someone rang the bell at ten last night?",
         pron: "vat vöör ıLİviyı end Mİİyı VAçing in dı Lİving ruum ven SAMvan reng dı bel et ten last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22333,7 +22333,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Liman Gezisi ve Kesinti (Past Simple + while)",
     tr: "Ethan ve Daniel liman boyunca yürürken uzakta büyük beyaz bir yolcu gemisi gördüler.",
     ua: "І́тан і Даніе́ль поба́чили вели́кий бі́лий пасажи́рський корабе́ль удалині́, по́ки гуля́ли вздовж га́вані.",
@@ -22371,8 +22371,8 @@
       {
         en: "Ethan and Daniel saw a large white passenger ship in the distance while they were walking along the harbor.",
         pron: "İİθın end DENyıl soo ı laarc vayt PEsıncır şip in dı DİStıns vayl dey vöör VOking ıLONG dı HAARbır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -22382,7 +22382,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Yağmur durduğunda çocuklar artık verandanın altında beklemiyorlardı.",
     ua: "Ді́ти вже не чека́ли під ґа́нком, коли́ дощ припини́вся.",
@@ -22406,8 +22406,8 @@
       {
         en: "The children weren't waiting under the porch anymore when the rain stopped.",
         pron: "dı ÇİLdrın VÖÖRınt VEYting ANdır dı poorç eniMOOR ven dı reyn stapt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22434,7 +22434,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Lucas atölyede ahşap bir sandalye boyarken fırçası yere düştü.",
     ua: "Йо́го пе́нзель упа́в на підло́гу, по́ки Лу́кас фарбува́в дерев'я́ний стіле́ць у майсте́рні.",
@@ -22451,8 +22451,8 @@
       {
         en: "His brush fell onto the floor while Lucas was painting a wooden chair in the workshop.",
         pron: "hiz braş fel ANtu dı floor vayl LUUkıs vaz PEYNting ı VUdın çeır in dı VÖRKşap",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22483,7 +22483,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Telefon çaldığında Mia mutfakta taze çilekleri yıkıyordu.",
     ua: "Мі́я ми́ла сві́жу полуни́цю на ку́хні, коли́ задзвони́в телефо́н.",
@@ -22514,8 +22514,8 @@
       {
         en: "Mia was washing fresh strawberries in the kitchen when the phone rang.",
         pron: "Mİİyı vaz VOşing freş STROOberiz in dı Kİçın ven dı foun reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22532,7 +22532,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Otobüs durağa vardığında yolcular kapıya doğru yürüdü ve içeri bindi.",
     ua: "Коли́ авто́бус прибу́в на зупи́нку, пасажи́ри підійшли́ до двере́й і зайшли́ всере́дину.",
@@ -22542,8 +22542,8 @@
       {
         en: "When the bus arrived at the stop, the passengers walked to the door and got on.",
         pron: "ven dı bas ıRAYVD et dı stap, dı PEsıncırz vookt tu dı door end gat on",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22581,7 +22581,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Ethan arka bahçede çimleri biçerken Chloe verandada kitap okuyordu.",
     ua: "Хло́я чита́ла кни́гу на ґа́нку, по́ки І́тан коси́в газо́н на за́дньому дворі́.",
@@ -22619,8 +22619,8 @@
       {
         en: "Chloe was reading a book on the porch while Ethan was mowing the lawn in the backyard.",
         pron: "KLOUi vaz Rİİding ı buk on dı poorç vayl İİθın vaz MOUing dı loon in dı BEKyaard",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -22630,7 +22630,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Rastlantı (Past Simple + while)",
     tr: "Sophia ve Liam orman patikasında yürürken yaşlı bir meşe ağacının altında küçük bir kaplumbağa gördüler.",
     ua: "Софі́я та Лі́ам поба́чили мале́ньку черепа́ху під стари́м ду́бом, по́ки йшли лісово́ю сте́жкою.",
@@ -22654,8 +22654,8 @@
       {
         en: "Sophia and Liam saw a small turtle under an old oak tree while they were walking on the forest trail.",
         pron: "souFİİyı end Lİİım soo ı smool TÖRdl ANdır en ould ouk trii vayl dey vöör VOking on dı FOrıst treyl",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22679,7 +22679,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Noah ve Emma kütüphaneye girdiğinde öğrenciler sessizce tarih notlarını inceliyordu.",
     ua: "Коли́ Но́а та Е́мма увійшли́ до бібліоте́ки, у́чні ти́хо перегляда́ли конспе́кти з істо́рії.",
@@ -22696,8 +22696,8 @@
       {
         en: "When Noah and Emma entered the library, the students were reviewing their history notes quietly.",
         pron: "ven NOuı end Emı ENtırd dı LAYbreri, dı STUUdınts vöör riVYUUing deır HİStıri nouts KVAYıtli",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22728,7 +22728,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Oliver ve Hannah şemsiyelerini açtı ve kafeye girdi.",
     ua: "О́лівер і Ха́нна розкри́ли свої́ парасо́льки й зайшли́ в кафе́, коли́ поча́вся холо́дний дощ.",
@@ -22759,8 +22759,8 @@
       {
         en: "Oliver and Hannah opened their umbrellas and went into the cafe when cold rain began to fall.",
         pron: "Alıvır end HEnı OUpınd deır amBRElız end vent İNtu dı kaFEY ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22777,7 +22777,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün akşam elektrik kesildiğinde Daniel ve Ava oturma odasında ne oynuyorlardı?",
     ua: "У що гра́ли Даніе́ль та А́ва у віта́льні, коли́ мину́лого ве́чора ви́мкнули сві́тло?",
@@ -22787,8 +22787,8 @@
       {
         en: "What were Daniel and Ava playing in the living room when the power went out last night?",
         pron: "vat vöör DENyıl end EYvı PLEYing in dı Lİving ruum ven dı PAUır vent aut last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22826,7 +22826,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Mutfak Kazası ve Kesinti (Past Simple + while)",
     tr: "Mia mutfakta kahve hazırlarken cam kavanoz masadan kaydı ve yere düştü.",
     ua: "Скляна́ ба́нка зіслизну́ла зі сто́лу й упа́ла на підло́гу, по́ки Мі́я готува́ла ка́ву на ку́хні.",
@@ -22864,8 +22864,8 @@
       {
         en: "The glass jar slipped off the table and fell onto the floor while Mia was making coffee in the kitchen.",
         pron: "dı gles caar slipt oof dı TEYbıl end fel ANtu dı floor vayl Mİİyı vaz MEYking KAfi in dı Kİçın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -22875,7 +22875,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Ders zili çaldığında öğrenciler artık koridorda yüksek sesle konuşmuyorlardı.",
     ua: "У́чні вже не розмовля́ли го́лосно в коридо́рі, коли́ продзвені́в дзвіно́к на уро́к.",
@@ -22899,8 +22899,8 @@
       {
         en: "The students weren't talking loudly in the hallway anymore when the school bell rang.",
         pron: "dı STUUdınts VÖÖRınt TOOking LAUDli in dı HOOLvey eniMOOR ven dı skuul bel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22927,7 +22927,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Ethan mutfakta taze sebze doğrarken keskin bıçak elinden kaydı.",
     ua: "Го́стрий ніж ви́слизнув із його́ руки́, по́ки І́тан наріза́в сві́жі о́вочі на ку́хні.",
@@ -22944,8 +22944,8 @@
       {
         en: "The sharp knife slipped from his hand while Ethan was chopping fresh vegetables in the kitchen.",
         pron: "dı şaarp nayf slipt fram hiz hend vayl İİθın vaz ÇAping freş VECtıbılz in dı Kİçın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -22976,7 +22976,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Elektrikler kesildiğinde Sophia çalışma odasında dizüstü bilgisayarında rapor yazıyordu.",
     ua: "Софі́я писа́ла звіт на ноутбу́ці в кабіне́ті, коли́ ви́мкнули сві́тло.",
@@ -23007,8 +23007,8 @@
       {
         en: "Sophia was typing a report on her laptop in the study when the power went out.",
         pron: "souFİİyı vaz TAYping ı riPOORT on hör LEPtap in dı STAdi ven dı PAUır vent aut",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23025,7 +23025,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Feribot iskeleye yanaştığında yolcular çantalarını aldı ve kıyıya çıktı.",
     ua: "Коли́ поро́м прича́лив до пі́рсу, пасажи́ри взя́ли свої́ су́мки й ви́йшли на бе́рег.",
@@ -23035,8 +23035,8 @@
       {
         en: "When the ferry docked at the pier, the passengers took their bags and stepped ashore.",
         pron: "ven dı FEri dakt et dı piır, dı PEsıncırz tuk deır begz end stept ıŞOOR",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23074,7 +23074,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Oliver bahçede gül fidanlarını sularken Ava verandada suluboya resim yapıyordu.",
     ua: "А́ва малюва́ла акваре́ллю на ґа́нку, по́ки О́лівер полива́в кущі́ троя́нд у саду́.",
@@ -23112,8 +23112,8 @@
       {
         en: "Ava was painting a watercolor picture on the porch while Oliver was watering the rose bushes.",
         pron: "EYvı vaz PEYNting ı VOtırkalır PİKçır on dı poorç vayl Alıvır vaz VOtıring dı rouz BUşız",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -23123,7 +23123,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Dağ Yürüyüşü ve Rastlantı (Past Simple + while)",
     tr: "Daniel ve Chloe tepeye tırmanırken kayalıkların arasında parlak beyaz bir şelale gördüler.",
     ua: "Даніе́ль і Хло́я поба́чили яскра́во-бі́лий водоспа́д се́ред скель, по́ки підніма́лися на па́горб.",
@@ -23147,8 +23147,8 @@
       {
         en: "Daniel and Chloe saw a bright white waterfall among the cliffs while they were climbing the hill.",
         pron: "DENyıl end KLOUi soo ı brayt vayt VOtırfool ıMANG dı klifs vayl dey vöör KLAYming dı hil",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23172,7 +23172,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Liam ve Hannah postaneye girdiğinde görevli memur büyük kolileri tartıyordu.",
     ua: "Коли́ Лі́ам і Ха́нна увійшли́ на по́шту, чергови́й працівни́к зва́жував вели́кі поси́лки.",
@@ -23189,8 +23189,8 @@
       {
         en: "When Liam and Hannah entered the post office, the clerk was weighing large parcels.",
         pron: "ven Lİİım end HEnı ENtırd dı poust Ofıs, dı klörk vaz VEYing laarc PAARsılz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23221,7 +23221,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Gösteri bittiğinde seyirciler ayağa kalktı ve sahneye kırmızı güller attı.",
     ua: "Глядачі́ вста́ли й ки́нули черво́ні троя́нди на сце́ну, коли́ виста́ва закінчи́лася.",
@@ -23252,8 +23252,8 @@
       {
         en: "The audience stood up and threw red roses onto the stage when the show ended.",
         pron: "di OOdiyıns stud ap end θruu red ROUzız ANtu dı steyc ven dı şou ENdıd",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23270,7 +23270,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece mutfak penceresi kırıldığında Noah ve Emma bahçede ne yapıyorlardı?",
     ua: "Що роби́ли Но́а та Е́мма в саду́, коли́ мину́лої но́чі розби́лося ку́хонне вікно́?",
@@ -23280,8 +23280,8 @@
       {
         en: "What were Noah and Emma doing in the garden when the kitchen window broke last night?",
         pron: "vat vöör NOuı end Emı DUUing in dı GAARdın ven dı Kİçın VİNdou brouk last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23319,7 +23319,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     tr: "Mia ve köpeği göl kenarında yürürken küçük mavi bir top suya yuvarlandı.",
     ua: "Мале́нький си́ній м'яч закоти́вся у во́ду, по́ки Мі́я та її́ соба́ка гуля́ли бі́ля о́зера.",
@@ -23357,8 +23357,8 @@
       {
         en: "A small blue ball rolled into the water while Mia and her dog were walking by the lake.",
         pron: "ı smool bluu bool rould İNtu dı VOtır vayl Mİİyı end hör dog vöör VOking bay dı leyk",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -23368,7 +23368,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş bulutların arkasından çıktığında turistler artık otobüs durağında beklemiyorlardı.",
     ua: "Тури́сти вже не чека́ли на авто́бусній зупи́нці, коли́ со́нце ви́йшло з-за хмар.",
@@ -23392,8 +23392,8 @@
       {
         en: "The tourists weren't waiting at the bus stop anymore when the sun came out from behind the clouds.",
         pron: "dı TUUrists VÖÖRınt VEYting et dı bas stap eniMOOR ven dı san keym aut fram biHAYND dı klaudz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23420,7 +23420,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Liam atölyede ahşap bir rafı onarırken ağır çekiç elinden kaydı.",
     ua: "Важки́й молото́к ви́слизнув із його́ руки́, по́ки Лі́ам ла́годив дерев'я́ну поли́цю у майсте́рні.",
@@ -23437,8 +23437,8 @@
       {
         en: "The heavy hammer slipped from his hand while Liam was fixing a wooden shelf in the workshop.",
         pron: "dı HEvi HEmır slipt fram hiz hend vayl Lİİım vaz FİKsing ı VUdın şelf in dı VÖRKşap",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23469,7 +23469,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Mutfak saati çaldığında Mia makarna için taze peynir rendeliyordu.",
     ua: "Мі́я натира́ла сві́жий сир для па́сти, коли́ задзвони́в ку́хонний го́динник.",
@@ -23500,8 +23500,8 @@
       {
         en: "Mia was grating fresh cheese for the pasta when the kitchen timer rang.",
         pron: "Mİİyı vaz GREYting freş çiiz for dı PAStı ven dı Kİçın TAYmır reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23518,7 +23518,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Gece treni peronda durduğunda yolcular bavullarını aldı ve trenden indi.",
     ua: "Коли́ нічни́й по́їзд зупини́вся на перо́ні, пасажи́ри взя́ли свої́ валі́зи й ви́йшли з ваго́на.",
@@ -23528,8 +23528,8 @@
       {
         en: "When the night train stopped at the platform, the passengers took their suitcases and got off.",
         pron: "ven dı nayt treyn stapt et dı PLETfoorm, dı PEsıncırz tuk deır SUUTkeysız end gat oof",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23567,7 +23567,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Ava bahçe çitinin yanındaki çalıları budarken Ethan garaj yolunda arabayı yıkıyordu.",
     ua: "І́тан мив маши́ну на під'їзні́й дорі́жці, по́ки А́ва підстрига́ла кущі́ бі́ля садо́вого парка́на.",
@@ -23605,8 +23605,8 @@
       {
         en: "Ethan was washing the car in the driveway while Ava was trimming the bushes near the garden fence.",
         pron: "İİθın vaz VOşing dı kaar in dı DRAYVvey vayl EYvı vaz TRİming dı BUşız niır dı GAARdın fens",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -23616,7 +23616,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Bahçe İşi ve Rastlantı (Past Simple + while)",
     tr: "Noah ve Chloe arka bahçede çiçek tarhını kazarken toprağın altında eski bir bakır para buldular.",
     ua: "Но́а та Хло́я знайшли́ стару́ мі́дну моне́ту під земле́ю, по́ки копа́ли клу́мбу на за́дньому дворі́.",
@@ -23640,8 +23640,8 @@
       {
         en: "Noah and Chloe found an old copper coin under the soil while they were digging the flowerbed.",
         pron: "NOuı end KLOUi faund en ould KApır koyn ANdır dı soyl vayl dey vöör Dİging dı FLAUırbed",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23665,7 +23665,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Oliver sabah fırına girdiğinde genç fırıncı sıcak tepsileri fırından çıkarıyordu.",
     ua: "Коли́ О́лівер увійшо́в до пека́рні вра́нці, молоди́й пе́кар вийма́в гаря́чі де́ка з пе́чі.",
@@ -23682,8 +23682,8 @@
       {
         en: "When Oliver entered the bakery in the morning, the young baker was pulling hot trays out of the oven.",
         pron: "ven Alıvır ENtırd dı BEYkıri in dı MOORning, dı yang BEYkır vaz PUling hat treyz aut ov di Avın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23714,7 +23714,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Kar yağmaya başladığında Hannah sıcak tutan botlarını giydi ve heyecanla dışarı koştu.",
     ua: "Ха́нна взу́ла те́плі чо́боти й ра́дісно ви́бігла наву́лицю, коли́ поча́в па́дати сніг.",
@@ -23745,8 +23745,8 @@
       {
         en: "Hannah put on her warm boots and ran excitedly outside when snow began to fall.",
         pron: "HEnı put on hör voorm buuts end ren ikSAYtıdli autSAYD ven snou biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23763,7 +23763,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Yağmur yağmaya başladığında Lucas ve Sophia arka bahçede ne inşa ediyorlardı?",
     ua: "Що будува́ли Лу́кас і Софі́я на за́дньому дворі́, коли́ поча́вся дощ?",
@@ -23773,8 +23773,8 @@
       {
         en: "What were Lucas and Sophia building in the backyard when the rain started?",
         pron: "vat vöör LUUkıs end souFİİyı BİLding in dı BEKyaard ven dı reyn STAARtıd",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23812,7 +23812,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kamp Gecesi ve Kesinti (Past Simple + while)",
     tr: "Emma ve Daniel tepede kamp yaparken gece gökyüzünden parlak bir kayan yıldız geçti.",
     ua: "Яскра́ва па́даюча зі́рка пролеті́ла по нічно́му не́бу, по́ки Е́мма та Даніе́ль таборува́ли на па́горбі.",
@@ -23850,8 +23850,8 @@
       {
         en: "A bright shooting star crossed the night sky while Emma and Daniel were camping on the hill.",
         pron: "ı brayt ŞUUting staar kroost dı nayt skay vayl Emı end DENyıl vöör KEMping on dı hil",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -23861,7 +23861,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Gece rüzgârı soğumaya başladığında kampçılar artık ateşin etrafında oturmuyorlardı.",
     ua: "Тури́сти вже не сиді́ли навко́ло во́гнища, коли́ нічни́й ві́тер став холо́дним.",
@@ -23885,8 +23885,8 @@
       {
         en: "The campers weren't sitting around the fire anymore when the night wind grew cold.",
         pron: "dı KEMpırz VÖÖRınt Sİting ıRAUND dı fayr eniMOOR ven dı nayt vind gruu kould",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23913,7 +23913,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Ethan mutfakta çay demlerken seramik kupa tezgahtan kaydı.",
     ua: "Керамі́чний ку́холь зіслизну́в зі стільни́ці, по́ки І́тан зава́рював чай на ку́хні.",
@@ -23930,8 +23930,8 @@
       {
         en: "The ceramic mug slipped off the counter while Ethan was making tea in the kitchen.",
         pron: "dı sıREmik mag slipt oof dı KAUNtır vayl İİθın vaz MEYking tii in dı Kİçın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -23962,7 +23962,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Telefon çaldığında Ava pencere kenarındaki ev bitkilerini suluyordu.",
     ua: "А́ва полива́ла кімна́тні росли́ни на підвіко́нні, коли́ задзвони́в телефо́н.",
@@ -23993,8 +23993,8 @@
       {
         en: "Ava was watering the indoor plants on the windowsill when the phone rang.",
         pron: "EYvı vaz VOtıring di İNdoor plents on dı VİNdou-sil ven dı foun reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24011,7 +24011,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Konser bittiğinde seyirciler ayağa kalktı ve yüksek sesle alkışladı.",
     ua: "Коли́ конце́рт закінчи́вся, глядачі́ вста́ли й гу́чно заплеска́ли.",
@@ -24021,8 +24021,8 @@
       {
         en: "When the concert ended, the audience stood up and clapped loudly.",
         pron: "ven dı KAnsırt ENdıd, di OOdiyıns stud ap end klept LAUDli",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24060,7 +24060,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Chloe defterine şarkı sözleri yazarken Lucas akustik gitarını akort ediyordu.",
     ua: "Лу́кас настро́ював свою́ акусти́чну гіта́ру, по́ки Хло́я писа́ла слова́ пі́сні в зо́шиті.",
@@ -24098,8 +24098,8 @@
       {
         en: "Lucas was tuning his acoustic guitar while Chloe was writing song lyrics in her notebook.",
         pron: "LUUkıs vaz TUUning hiz ıKUUStik giTAAR vayl KLOUi vaz RAYting song Lİriks in hör NOUTbuk",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -24109,7 +24109,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Sahil Yürüyüşü ve Rastlantı (Past Simple + while)",
     tr: "Daniel ve Mia kıyı boyunca yürürken iskelenin yakınında eski bir pirinç pusula buldular.",
     ua: "Даніе́ль і Мі́я знайшли́ ста́рий лату́нний ко́мпас бі́ля пі́рсу, по́ки гуля́ли вздовж узбере́жжя.",
@@ -24133,8 +24133,8 @@
       {
         en: "Daniel and Mia found an old brass compass near the pier while they were walking along the coast.",
         pron: "DENyıl end Mİİyı faund en ould bres KAMpıs niır dı piır vayl dey vöör VOking ıLONG dı koust",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24158,7 +24158,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Noah ve Sophia fırına girdiğinde fırıncı fırından taze ekmek çıkarıyordu.",
     ua: "Коли́ Но́а та Софі́я увійшли́ до пека́рні, пе́кар вийма́в сві́жий хліб із пе́чі.",
@@ -24175,8 +24175,8 @@
       {
         en: "When Noah and Sophia entered the bakery, the baker was pulling fresh bread out of the oven.",
         pron: "ven NOuı end souFİİyı ENtırd dı BEYkıri, dı BEYkır vaz PUling freş bred aut ov di Avın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24207,7 +24207,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Kar yağmaya başladığında Oliver sıcak paltosunu giydi ve aceleyle dışarı çıktı.",
     ua: "О́лівер одягну́в те́пле пальто́ й поква́пився наву́лицю, коли́ поча́в па́дати сніг.",
@@ -24238,8 +24238,8 @@
       {
         en: "Oliver put on his warm coat and hurried outside when it began to snow.",
         pron: "Alıvır put on hiz voorm kout end HArid autSAYD ven it biGEN tu snou",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24256,7 +24256,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece elektrik kesildiğinde Liam ve Emma bahçede ne yapıyorlardı?",
     ua: "Що роби́ли Лі́ам та Е́мма в саду́, коли́ мину́лої но́чі ви́мкнули сві́тло?",
@@ -24266,8 +24266,8 @@
       {
         en: "What were Liam and Emma doing in the garden when the power went out last night?",
         pron: "vat vöör Lİİım end Emı DUUing in dı GAARdın ven dı PAUır vent aut last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24305,7 +24305,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     tr: "Hannah parkta kitap okurken küçük bir sincap ahşap bankın üzerine atladı.",
     ua: "Мале́нька бі́лка стрибну́ла на дерев'я́ну ла́вку, по́ки Ха́нна чита́ла кни́гу в па́рку.",
@@ -24343,8 +24343,8 @@
       {
         en: "A small squirrel jumped onto the wooden bench while Hannah was reading a book in the park.",
         pron: "ı smool SKVÖRıl campt ANtu dı VUdın benç vayl HEnı vaz Rİİding ı buk in dı paark",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -24354,7 +24354,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Feribot nihayet geldiğinde turistler artık limanda beklemiyorlardı.",
     ua: "Тури́сти вже не чека́ли в га́вані, коли́ поро́м наре́шті прибу́в.",
@@ -24378,8 +24378,8 @@
       {
         en: "The tourists weren't waiting at the harbor anymore when the ferry finally arrived.",
         pron: "dı TUUrists VÖÖRınt VEYting et dı HAARbır eniMOOR ven dı FEri FAYnıli ıRAYVD",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24406,7 +24406,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Sophia balkondaki bitkileri sularken seramik saksı ahşap raftan düştü.",
     ua: "Керамі́чний горщик для кві́тів упа́в із дерев'я́ної поли́ці, по́ки Софі́я полива́ла росли́ни на балко́ні.",
@@ -24423,8 +24423,8 @@
       {
         en: "The ceramic flowerpot fell off the wooden shelf while Sophia was watering the balcony plants.",
         pron: "dı sıREmik FLAUırpat fel oof dı VUdın şelf vayl souFİİyı vaz VOtıring dı BELkıni plents",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24455,7 +24455,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Daniel mutfakta turta için taze elmaları dilimliyordu.",
     ua: "Даніе́ль наріза́в сві́жі я́блука для пирога́ на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -24486,8 +24486,8 @@
       {
         en: "Daniel was slicing fresh apples for a pie in the kitchen when the doorbell rang.",
         pron: "DENyıl vaz SLAYsing freş Epılz for ı pay in dı Kİçın ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24504,7 +24504,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Müze kapıları açıldığında ziyaretçiler içeri yürüdü ve biletlerini satın aldı.",
     ua: "Коли́ две́рі музе́ю відчини́лися, відві́дувачі зайшли́ всере́дину й купи́ли квитки́.",
@@ -24514,8 +24514,8 @@
       {
         en: "When the museum doors opened, the visitors walked inside and bought their tickets.",
         pron: "ven dı myuuZİım doorz OUpınd, dı Vİzıtırz vookt inSAYD end boot deır Tİkıts",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24553,7 +24553,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Noah meydanın fotoğraflarını çekerken Emma defterine eski binaları çiziyordu.",
     ua: "Е́мма замальо́вувала старі́ буді́влі у свій блокно́т, по́ки Но́а фотографува́в пло́щу.",
@@ -24591,8 +24591,8 @@
       {
         en: "Emma was sketching old buildings in her notebook while Noah was taking photos of the square.",
         pron: "Emı vaz SKEçing ould BİLdingz in hör NOUTbuk vayl NOuı vaz TEYking FOUtouz ov dı skveır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -24602,7 +24602,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Rastlantı (Past Simple + while)",
     tr: "Ava ve Chloe ormanda yürüyüş yaparken bir çam ağacının altında boyalı ahşap bir kutu buldular.",
     ua: "А́ва та Хло́я знайшли́ розмальо́вану дерев'я́ну скри́ньку під сосно́ю, по́ки гуля́ли в лі́сі.",
@@ -24626,8 +24626,8 @@
       {
         en: "Ava and Chloe found a painted wooden box under a pine tree while they were hiking in the woods.",
         pron: "EYvı end KLOUi faund ı PEYNtıd VUdın baks ANdır ı payn trii vayl dey vöör HAYking in dı vudz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24651,7 +24651,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Ethan müzik odasına girdiğinde genç kemancı klasik bir eser çalışıyordu.",
     ua: "Коли́ І́тан увійшо́в до музи́чної кімна́ти, молоди́й скрипа́ль репети́рував класи́чний твір.",
@@ -24668,8 +24668,8 @@
       {
         en: "When Ethan entered the music room, the young violinist was practicing a classical piece.",
         pron: "ven İİθın ENtırd dı MYUUzik ruum, dı yang vayəLİnıst vaz PREKtising ı KLEsıkıl piis",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24700,7 +24700,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Şiddetli yağmur yağmaya başladığında Oliver şemsiyesini aldı ve istasyona doğru koştu.",
     ua: "О́лівер узя́в свою́ парасо́льку й побі́г до ста́нції, коли́ поча́вся си́льний дощ.",
@@ -24731,8 +24731,8 @@
       {
         en: "Oliver took his umbrella and ran toward the station when heavy rain began to fall.",
         pron: "Alıvır tuk hiz amBRElı end ren TOORD dı STEYşın ven HEvi reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24749,7 +24749,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün öğleden sonra ışıklar söndüğünde Mia ve Hannah sanat stüdyosunda ne boyuyorlardı?",
     ua: "Що малюва́ли Мі́я та Ха́нна в худо́жній сту́дії, коли́ вчо́ра пі́сля обі́ду зга́сло сві́тло?",
@@ -24759,8 +24759,8 @@
       {
         en: "What were Mia and Hannah painting in the art studio when the lights went out yesterday afternoon?",
         pron: "vat vöör Mİİyı end HEnı PEYNting in di aart STUUdiou ven dı layts vent aut YEStırdey eftırNUUN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24798,7 +24798,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Bahçe Keyfi ve Kesinti (Past Simple + while)",
     tr: "Liam elma ağacının altında otururken renkli bir kelebek açık kitabının üzerine kondu.",
     ua: "Яскра́вий мете́лик сів на відкри́ту кни́гу Лі́ама, по́ки він сиді́в під я́блунею.",
@@ -24836,8 +24836,8 @@
       {
         en: "A colorful butterfly landed on Liam's open book while he was sitting under the apple tree.",
         pron: "ı KAlırfıl BAtırflay LENdıd on Lİİımz OUpın buk vayl hii vaz Sİting ANdır di Epıl trii",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -24847,7 +24847,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Yağmur yağmaya başladığında kampçılar artık kamp ateşinin etrafında hikâye anlatmıyorlardı.",
     ua: "Тури́сти вже не розповіда́ли істо́рії навко́ло ба́гаття, коли́ поча́вся дощ.",
@@ -24871,8 +24871,8 @@
       {
         en: "The campers weren't telling stories around the campfire anymore when the rain started.",
         pron: "dı KEMpırz VÖÖRınt TEling STOOriz ıRAUND dı KEMP-fayr eniMOOR ven dı reyn STAARtıd",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24899,7 +24899,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Oliver atölyede eski bir saat mekanizmasını tamir ederken küçük yay masadan zıpladı.",
     ua: "Мале́нька пружи́на зіско́чила зі сто́лу, по́ки О́лівер ла́годив ста́рий годиннико́вий механі́зм у майсте́рні.",
@@ -24916,8 +24916,8 @@
       {
         en: "The tiny spring bounced off the table while Oliver was repairing an old clock mechanism in the workshop.",
         pron: "dı TAYni spring baunst oof dı TEYbıl vayl Alıvır vaz riPEİring en ould klak MEkınizım in dı VÖRKşap",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24948,7 +24948,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Mutfak alarmı çaldığında Chloe kahvaltı için taze yaban mersinli krepler pişiriyordu.",
     ua: "Хло́я сма́жила сві́жі млинці́ з чорни́цею на сніда́нок, коли́ задзвони́в ку́хонний тайме́р.",
@@ -24979,8 +24979,8 @@
       {
         en: "Chloe was cooking fresh blueberry pancakes for breakfast when the kitchen timer rang.",
         pron: "KLOUi vaz KUking freş BLUUberi PENkeyks for BREKfıst ven dı Kİçın TAYmır reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -24997,7 +24997,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Bilet gişesi açıldığında turistler sıraya girdi ve feribot biletlerini aldı.",
     ua: "Коли́ відкри́лася квитко́ва ка́са, тури́сти ста́ли в че́ргу й купи́ли квитки́ на поро́м.",
@@ -25007,8 +25007,8 @@
       {
         en: "When the ticket booth opened, the tourists stood in line and bought their ferry tickets.",
         pron: "ven dı Tİkıt buuθ OUpınd, dı TUUrists stud in layn end boot deır FEri Tİkıts",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25046,7 +25046,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Daniel garajda eski bisikletini temizlerken Ava bahçede lavantaları suluyordu.",
     ua: "А́ва полива́ла лава́нду в саду́, по́ки Даніе́ль чи́стив сві́й ста́рий велосипе́д у гаражі́.",
@@ -25084,8 +25084,8 @@
       {
         en: "Ava was watering the lavender in the garden while Daniel was cleaning his old bicycle in the garage.",
         pron: "EYvı vaz VOtıring dı LEvındır in dı GAARdın vayl DENyıl vaz KLİİning hiz ould BAYsıkıl in dı gıRAAJ",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -25095,7 +25095,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Tepe Yürüyüşü ve Rastlantı (Past Simple + while)",
     tr: "Ethan ve Hannah taşlı tepede yürüyüş yaparken uçurumun kenarında nadir bir dağ çiçeği gördüler.",
     ua: "І́тан і Ха́нна поба́чили рі́дкісну гірську́ кві́тку бі́ля кра́ю ске́лі, по́ки гуля́ли кам'яни́стим па́горбом.",
@@ -25119,8 +25119,8 @@
       {
         en: "Ethan and Hannah saw a rare mountain flower near the cliff edge while they were hiking on the rocky hill.",
         pron: "İİθın end HEnı soo ı reır MAUNtın FLAUır niır dı klif ec vayl dey vöör HAYking on dı RAki hil",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25144,7 +25144,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Lucas ve Mia kitapçıya girdiğinde yaşlı dükkân sahibi ahşap masaya yeni romanlar diziyordu.",
     ua: "Коли́ Лу́кас і Мі́я увійшли́ до книга́рні, лі́тній вла́сник крамни́ці розклада́в нові́ рома́ни на дерев'я́ному столі́.",
@@ -25161,8 +25161,8 @@
       {
         en: "When Lucas and Mia entered the bookstore, the elderly shopkeeper was arranging new novels on the wooden table.",
         pron: "ven LUUkıs end Mİİyı ENtırd dı BUKstoor, di ELdırli ŞAPkiipır vaz ıREYNcing nyuu NAvılz on dı VUdın TEYbıl",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25193,7 +25193,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Soğuk rüzgâr esmeye başladığında Sophia kalın atkısını taktı ve eve doğru yürüdü.",
     ua: "Софі́я одягла́ те́плий шарф і пішла́ додо́му, коли́ поча́в ду́ти холо́дний ві́тер.",
@@ -25224,8 +25224,8 @@
       {
         en: "Sophia put on her thick scarf and walked home when the cold wind began to blow.",
         pron: "souFİİyı put on hör θik skaarf end vookt houm ven dı kould vind biGEN tu blou",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25242,7 +25242,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün akşam telefon çaldığında Noah ve Emma yemek odasında ne pişiriyorlardı?",
     ua: "Що готува́ли Но́а та Е́мма в їда́льні, коли́ вчо́ра вве́чері задзвони́в телефо́н?",
@@ -25252,8 +25252,8 @@
       {
         en: "What were Noah and Emma cooking in the dining room when the phone rang last night?",
         pron: "vat vöör NOuı end Emı KUking in dı DAYning ruum ven dı foun reng last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25291,7 +25291,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     tr: "Liam parktaki bankta otururken küçük bir serçe ekmek kırıntılarının yanına kondu.",
     ua: "Мале́нький горобе́ць сів бі́ля крихт хлі́ба, по́ки Лі́ам сиді́в на ла́вці в па́рку.",
@@ -25329,8 +25329,8 @@
       {
         en: "A small sparrow landed near the bread crumbs while Liam was sitting on the park bench.",
         pron: "ı smool SPErou LENdıd niır dı bred kramz vayl Lİİım vaz Sİting on dı paark benç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -25340,7 +25340,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Akşam yemeği servis edildiğinde misafirler artık verandada ayakta durmuyorlardı.",
     ua: "Го́сті вже не стоя́ли на ґа́нку, коли́ пода́ли вече́рю.",
@@ -25364,8 +25364,8 @@
       {
         en: "The guests weren't standing on the porch anymore when dinner was served.",
         pron: "dı gests VÖÖRınt STENding on dı poorç eniMOOR ven Dİnır vaz sörvd",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25392,7 +25392,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Noah garajda eski bir duvar saatini tamir ederken küçük metal bir vida yere düştü.",
     ua: "Мале́нький метале́вий гвинт упа́в на підло́гу, по́ки Но́а ла́годив ста́рий насті́нний го́динник у гаражі́.",
@@ -25409,8 +25409,8 @@
       {
         en: "A small metal screw fell onto the floor while Noah was repairing an old wall clock in the garage.",
         pron: "ı smool MEtıl skruu fel ANtu dı floor vayl NOuı vaz riPEİring en ould vool klak in dı gıRAAJ",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25441,7 +25441,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Emma mutfakta akşam yemeği için taze fesleğen sosu hazırlıyordu.",
     ua: "Е́мма готува́ла сві́жий бази́ліковий со́ус на вече́рю на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -25472,8 +25472,8 @@
       {
         en: "Emma was preparing fresh basil sauce for dinner in the kitchen when the doorbell rang.",
         pron: "Emı vaz priPEİring freş BEYzıl soos for Dİnır in dı Kİçın ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25490,7 +25490,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Gece treni istasyona vardığında yolcular çantalarını aldı ve hızla çıkışa yöneldi.",
     ua: "Коли́ нічни́й по́їзд прибу́в на ста́нцію, пасажи́ри взя́ли свої́ су́мки й шви́дко пішли́ до ви́ходу.",
@@ -25500,8 +25500,8 @@
       {
         en: "When the night train arrived at the station, the passengers took their bags and headed quickly to the exit.",
         pron: "ven dı nayt treyn ıRAYVD et dı STEYşın, dı PEsıncırz tuk deır begz end HEdıd KVİKli tu di EGzıt",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25539,7 +25539,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Liam garajda ahşap rafı zımparalarken Mia masada renkli boyaları karıştırıyordu.",
     ua: "Мі́я змі́шувала кольоро́ві фа́рби на столі́, по́ки Лі́ам шліфува́в дерев'я́ну поли́цю в гаражі́.",
@@ -25577,8 +25577,8 @@
       {
         en: "Mia was mixing colorful paints on the table while Liam was sanding the wooden shelf in the garage.",
         pron: "Mİİyı vaz MİKsing KAlırfıl peynts on dı TEYbıl vayl Lİİım vaz SENding dı VUdın şelf in dı gıRAAJ",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -25588,7 +25588,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Vadi Yürüyüşü ve Rastlantı (Past Simple + while)",
     tr: "Sophia ve Oliver yeşil vadide yürüyüş yaparken dere kenarında parlayan beyaz bir taş buldular.",
     ua: "Софі́я та О́лівер знайшли́ блиску́чий бі́лий ка́мінь бі́ля струмка́, по́ки гуля́ли зеле́ною доли́ною.",
@@ -25612,8 +25612,8 @@
       {
         en: "Sophia and Oliver found a shiny white stone by the stream while they were hiking in the green valley.",
         pron: "souFİİyı end Alıvır faund ı ŞAYni vayt stoun bay dı striim vayl dey vöör HAYking in dı griin VEli",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25637,7 +25637,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Daniel ve Ava çiçekçiye girdiğinde genç çiçekçi renkli buketler hazırlıyordu.",
     ua: "Коли́ Даніе́ль та А́ва увійшли́ до квітко́вої крамни́ці, молоди́й флори́ст склада́в яскра́ві буке́ти.",
@@ -25654,8 +25654,8 @@
       {
         en: "When Daniel and Ava entered the flower shop, the young florist was arranging colorful bouquets.",
         pron: "ven DENyıl end EYvı ENtırd dı FLAUır şap, dı yang FLOrıst vaz ıREYNcing KAlırfıl buKEYZ",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25686,7 +25686,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Yağmur yağmaya başladığında Chloe mavi şemsiyesini açtı ve metro istasyonuna koştu.",
     ua: "Хло́я розкри́ла свою́ си́ню парасо́льку й побі́гла до ста́нції метро́, коли́ поча́вся дощ.",
@@ -25717,8 +25717,8 @@
       {
         en: "Chloe opened her blue umbrella and ran to the subway station when it began to rain.",
         pron: "KLOUi OUpınd hör bluu amBRElı end ren tu dı SABvey STEYşın ven it biGEN tu reyn",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25735,7 +25735,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece saat dokuzda elektrikler kesildiğinde Ethan ve Lucas çalışma odasında ne yapıyorlardı?",
     ua: "Що роби́ли І́тан і Лу́кас у кабіне́ті, коли́ мину́лої но́чі о дев'я́тій ви́мкнули сві́тло?",
@@ -25745,8 +25745,8 @@
       {
         en: "What were Ethan and Lucas doing in the study when the power went out at nine last night?",
         pron: "vat vöör İİθın end LUUkıs DUUing in dı STAdi ven dı PAUır vent aut et nayn last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25784,7 +25784,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     tr: "Hannah bahçedeki hamakta uzanırken turuncu bir kedi duvarın üzerinden sessizce atladı.",
     ua: "Руди́й кіт ти́хо перестри́бнув че́рез стіну́, по́ки Ха́нна лежа́ла в гамаку́ в саду́.",
@@ -25822,8 +25822,8 @@
       {
         en: "An orange cat jumped quietly over the wall while Hannah was lying in the hammock in the garden.",
         pron: "en ORınc ket campt KVAYıtli OUvır dı vool vayl HEnı vaz LAYing in dı HEmık in dı GAARdın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -25833,7 +25833,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Kütüphane zili çaldığında öğrenciler artık okuma masalarında not almıyorlardı.",
     ua: "У́чні вже не роби́ли нота́тки за чита́льними стола́ми, коли́ продзвені́в дзвіно́к у бібліоте́ці.",
@@ -25857,8 +25857,8 @@
       {
         en: "The students weren't taking notes at the reading tables anymore when the library bell rang.",
         pron: "dı STUUdınts VÖÖRınt TEYking nouts et dı Rİİding TEYbılz eniMOOR ven dı LAYbreri bel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25885,7 +25885,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Liam ahşap bir kitaplık monte ederken küçük pirinç bir çivi halının üzerine düştü.",
     ua: "Мале́нький лату́нний цвях упа́в на ки́лим, по́ки Лі́ам збира́в дерев'я́ну книжко́ву поли́цю.",
@@ -25902,8 +25902,8 @@
       {
         en: "A small brass nail fell onto the carpet while Liam was assembling a wooden bookshelf.",
         pron: "ı smool bres neyl fel ANtu dı KAARpıt vayl Lİİım vaz ıSEMbling ı VUdın BUKşelf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25934,7 +25934,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Mutfak telefonu çaldığında Ava çorba için taze otları doğruyordu.",
     ua: "А́ва наріза́ла сві́жу зе́лень для су́пу, коли́ задзвони́в ку́хонний телефо́н.",
@@ -25965,8 +25965,8 @@
       {
         en: "Ava was chopping fresh herbs for the soup when the kitchen phone rang.",
         pron: "EYvı vaz ÇAping freş hörbz for dı suup ven dı Kİçın foun reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -25983,7 +25983,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Feribot limana vardığında gezginler sırt çantalarını aldı ve kıyıya yürüdü.",
     ua: "Коли́ поро́м прибу́в до га́вані, мандрі́вники взя́ли свої́ рюкзаки́ й пішли́ на бе́рег.",
@@ -25993,8 +25993,8 @@
       {
         en: "When the ferry arrived at the harbor, the travelers took their backpacks and walked ashore.",
         pron: "ven dı FEri ıRAYVD et dı HAARbır, dı TREvılırz tuk deır BEKpeks end vookt ıŞOOR",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26032,7 +26032,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Emma nehrin fotoğraflarını çekerken Noah eski taş köprüyü çiziyordu.",
     ua: "Но́а замальо́вував ста́рий ка́м'яний міст, по́ки Е́мма фотографува́ла рі́чку.",
@@ -26070,8 +26070,8 @@
       {
         en: "Noah was sketching the old stone bridge while Emma was taking photos of the river.",
         pron: "NOuı vaz SKEçing di ould stoun bric vayl Emı vaz TEYking FOUtouz ov dı Rİvır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -26081,7 +26081,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Rastlantı (Past Simple + while)",
     tr: "Lucas ve Chloe ormanda yürüyüş yaparken şelalenin yakınında eski gümüş bir madalyon buldular.",
     ua: "Лу́кас і Хло́я знайшли́ ста́рий срі́бний медальйо́н бі́ля водоспа́ду, по́ки гуля́ли в лі́сі.",
@@ -26105,8 +26105,8 @@
       {
         en: "Lucas and Chloe found an old silver locket near the waterfall while they were hiking in the forest.",
         pron: "LUUkıs end KLOUi faund en ould SİLvır LAkıt niır dı VOtırfool vayl dey vöör HAYking in dı FOrıst",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26130,7 +26130,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Mia ve Daniel seramik atölyesine girdiğinde genç sanatçı kilden bir vazo şekillendiriyordu.",
     ua: "Коли́ Мі́я та Даніе́ль увійшли́ до гонча́рної майсте́рні, молоди́й мите́ць ліпи́в гли́няну ва́зу.",
@@ -26147,8 +26147,8 @@
       {
         en: "When Mia and Daniel entered the pottery studio, the young artist was shaping a clay vase.",
         pron: "ven Mİİyı end DENyıl ENtırd dı PAtıri STUUdiou, dı yang AARtıst vaz ŞEYping ı kley veys",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26179,7 +26179,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Yağmur yağmaya başladığında Oliver su geçirmez ceketini giydi ve otobüs durağına koştu.",
     ua: "О́лівер одягну́в водонепрони́кну ку́ртку й побі́г до авто́бусної зупи́нки, коли́ поча́вся дощ.",
@@ -26210,8 +26210,8 @@
       {
         en: "Oliver put on his waterproof jacket and hurried to the bus stop when it began to rain.",
         pron: "Alıvır put on hiz VOtırpruuf CEkıt end HArid tu dı bas stap ven it biGEN tu reyn",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26228,7 +26228,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece elektrikler kesildiğinde Sophia ve Hannah mutfakta ne hazırlıyorlardı?",
     ua: "Що готува́ли Софі́я та Ха́нна на ку́хні, коли́ мину́лої но́чі ви́мкнули сві́тло?",
@@ -26238,8 +26238,8 @@
       {
         en: "What were Sophia and Hannah preparing in the kitchen when the power went out last night?",
         pron: "vat vöör souFİİyı end HEnı priPEİring in dı Kİçın ven dı PAUır vent aut last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26277,7 +26277,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Göl Kenarı ve Kesinti (Past Simple + while)",
     tr: "Ethan sakin göl kenarında balık tutarken parlak mavi bir yusufçuk hasır şapkasının üzerine kondu.",
     ua: "Яскра́во-си́ня ба́бка сі́ла на солом'яни́й капелю́х І́тана, по́ки він риба́лив бі́ля спокі́йного о́зера.",
@@ -26315,8 +26315,8 @@
       {
         en: "A bright blue dragonfly landed on Ethan's straw hat while he was fishing by the quiet lake.",
         pron: "ı brayt bluu DREgınflay LENdıd on İİθınz stroo het vayl hii vaz FİŞing bay dı KVAYıt leyk",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -26326,7 +26326,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Uçağa biniş anonsu başladığında yolcular artık biniş kapısında beklemiyorlardı.",
     ua: "Пасажи́ри вже не чека́ли бі́ля ви́ходу на поса́дку, коли́ розпоча́лося оголо́шення про поса́дку.",
@@ -26350,8 +26350,8 @@
       {
         en: "The passengers weren't waiting at the gate anymore when the boarding announcement started.",
         pron: "dı PEsıncırz VÖÖRınt VEYting et dı geyt eniMOOR ven dı BOORding ıNAUNsmınt STAARtıd",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26378,7 +26378,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Lucas garajda eski bir bisiklet zincirini yağlarken el feneri masadan yuvarlandı.",
     ua: "Ліхта́рик скоти́вся зі сто́лу, по́ки Лу́кас зма́щував ланцю́г ста́рого велосипе́да в гаражі́.",
@@ -26395,8 +26395,8 @@
       {
         en: "The flashlight rolled off the table while Lucas was oiling an old bicycle chain in the garage.",
         pron: "dı FLEŞlayt rould oof dı TEYbıl vayl LUUkıs vaz OYling en ould BAYsıkıl çeyn in dı gıRAAJ",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26427,7 +26427,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Mia mutfakta akşam yemeği için taze havuçları rendeliyordu.",
     ua: "Мі́я натира́ла сві́жу мо́ркву на вече́рю на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -26458,8 +26458,8 @@
       {
         en: "Mia was grating fresh carrots for dinner in the kitchen when the doorbell rang.",
         pron: "Mİİyı vaz GREYting freş KErıts for Dİnır in dı Kİçın ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26476,7 +26476,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Akşam treni peronda durduğunda yolcular bavullarını aldı ve hızla çıkışa yöneldi.",
     ua: "Коли́ вечі́рній по́їзд зупини́вся на перо́ні, пасажи́ри взя́ли свої́ валі́зи й шви́дко пішли́ до ви́ходу.",
@@ -26486,8 +26486,8 @@
       {
         en: "When the evening train stopped at the platform, the passengers took their suitcases and walked quickly toward the exit.",
         pron: "ven di İİVning treyn stapt et dı PLETfoorm, dı PEsıncırz tuk deır SUUTkeysız end vookt KVİKli TOORD di EGzıt",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26525,7 +26525,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Oliver bahçe kapısını boyarken Hannah verandadaki ahşap masayı siliyordu.",
     ua: "Ха́нна витира́ла дерев'я́ний стіл на ґа́нку, по́ки О́лівер фарбува́в садо́ву хві́ртку.",
@@ -26563,8 +26563,8 @@
       {
         en: "Hannah was wiping the wooden table on the porch while Oliver was painting the garden gate.",
         pron: "HEnı vaz VAYping dı VUdın TEYbıl on dı poorç vayl Alıvır vaz PEYNting dı GAARdın geyt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -26574,7 +26574,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kumsal Gezisi ve Rastlantı (Past Simple + while)",
     tr: "Liam ve Emma kumsalda yürürken kayaların arasında eski bir deniz feneri haritası buldular.",
     ua: "Лі́ам та Е́мма знайшли́ стару́ ка́рту маяка́ се́ред скель, по́ки гуля́ли по пля́жу.",
@@ -26598,8 +26598,8 @@
       {
         en: "Liam and Emma found an old lighthouse map among the rocks while they were walking on the beach.",
         pron: "Lİİım end Emı faund en ould LAYThaus mep ıMANG dı raks vayl dey vöör VOking on dı biiç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26623,7 +26623,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Noah ve Chloe gözlemevine girdiğinde genç astronom büyük teleskobu ayarlıyordu.",
     ua: "Коли́ Но́а та Хло́я увійшли́ до обсервато́рії, молоди́й астроно́м налашто́вував вели́кий телеско́п.",
@@ -26640,8 +26640,8 @@
       {
         en: "When Noah and Chloe entered the observatory, the young astronomer was adjusting the large telescope.",
         pron: "ven NOuı end KLOUi ENtırd di ıbZÖRvıtoori, dı yang ıSTRAnımır vaz ıCASting dı laarc TElıskoup",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26672,7 +26672,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Ava kapüşonunu taktı ve kütüphaneye doğru koştu.",
     ua: "А́ва наки́нула капюшо́н і побі́гла до бібліоте́ки, коли́ поча́вся холо́дний дощ.",
@@ -26703,8 +26703,8 @@
       {
         en: "Ava put up her hood and ran toward the library when cold rain began to fall.",
         pron: "EYvı put ap hör hud end ren TOORD dı LAYbreri ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26721,7 +26721,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece alarm çaldığında Daniel ve Sophia garajda ne tamir ediyorlardı?",
     ua: "Що ла́годили Даніе́ль і Софі́я в гаражі́, коли́ мину́лої но́чі спрацюва́ла сигналіза́ція?",
@@ -26731,8 +26731,8 @@
       {
         en: "What were Daniel and Sophia repairing in the garage when the alarm went off last night?",
         pron: "vat vöör DENyıl end souFİİyı riPEİring in dı gıRAAJ ven di ıLAARM vent oof last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26770,7 +26770,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     tr: "Ethan göl kenarındaki ahşap iskelede otururken beyaz bir martı yakındaki direğe kondu.",
     ua: "Бі́ла ча́йка сі́ла на сусі́дній стовп, по́ки І́тан сиді́в на дерев'я́ному пі́рсі бі́ля о́зера.",
@@ -26808,8 +26808,8 @@
       {
         en: "A white seagull landed on a nearby post while Ethan was sitting on the wooden pier by the lake.",
         pron: "ı vayt Sİİgal LENdıd on ı NİİRbay poust vayl İİθın vaz Sİting on dı VUdın piır bay dı leyk",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -26819,7 +26819,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Müzik başladığında dansçılar artık sahne arkasında prova yapmıyorlardı.",
     ua: "Танцюри́сти вже не репети́рували за лашту́нками, коли́ загра́ла му́зика.",
@@ -26843,8 +26843,8 @@
       {
         en: "The dancers weren't rehearsing backstage anymore when the music started.",
         pron: "dı DENsırz VÖÖRınt riHÖRsing BEKsteyc eniMOOR ven dı MYUUzik STAARtıd",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26871,7 +26871,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     tr: "Sophia mutfakta bulaşıkları yıkarken cam sürahi ıslak ellerinden kaydı.",
     ua: "Скляни́й гле́чик ви́слизнув із її́ мо́крих рук, по́ки Софі́я ми́ла по́суд на ку́хні.",
@@ -26888,8 +26888,8 @@
       {
         en: "The glass pitcher slipped from her wet hands while Sophia was washing dishes in the kitchen.",
         pron: "dı gles Pİçır slipt fram hör vet hendz vayl souFİİyı vaz VOşing Dİşız in dı Kİçın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26920,7 +26920,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Liam odasında yeni bir gitar akoru çalışıyordu.",
     ua: "Лі́ам відпрацьо́вував нови́й гіта́рний ако́рд у свої́й кімна́ті, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -26951,8 +26951,8 @@
       {
         en: "Liam was practicing a new guitar chord in his room when the doorbell rang.",
         pron: "Lİİım vaz PREKtising ı nyuu giTAAR koord in hiz ruum ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -26969,7 +26969,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     tr: "Ekspres otobüs terminale vardığında yolcular bagajlarını aldı ve dışarı adım attı.",
     ua: "Коли́ експре́с-авто́бус прибу́в на автовокза́л, пасажи́ри взя́ли сві́й бага́ж і ви́йшли назо́вні.",
@@ -26979,8 +26979,8 @@
       {
         en: "When the express bus arrived at the terminal, the passengers took their luggage and stepped outside.",
         pron: "ven di iksPRES bas ıRAYVD et dı TÖRmınıl, dı PEsıncırz tuk deır LAgıc end stept autSAYD",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27018,7 +27018,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Oliver yemek masasını silerken Hannah cam vazoya taze laleler yerleştiriyordu.",
     ua: "Ха́нна ста́вила сві́жі тюльпа́ни у скляну́ ва́зу, по́ки О́лівер витира́в обі́дній стіл.",
@@ -27056,8 +27056,8 @@
       {
         en: "Hannah was arranging fresh tulips in a glass vase while Oliver was wiping the dining table.",
         pron: "HEnı vaz ıREYNcing freş TUUlips in ı gles veys vayl Alıvır vaz VAYping dı DAYning TEYbıl",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -27067,7 +27067,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Rastlantı (Past Simple + while)",
     tr: "Mia ve Noah orman patikası boyunca yürürken yassı bir taşın altında eski pirinç bir anahtar buldular.",
     ua: "Мі́я та Но́а знайшли́ ста́рий лату́нний ключ під пласки́м ка́менем, по́ки йшли лісово́ю сте́жкою.",
@@ -27091,8 +27091,8 @@
       {
         en: "Mia and Noah found an old brass key under a flat stone while they were walking along the forest path.",
         pron: "Mİİyı end NOuı faund en ould bres kii ANdır ı flet stoun vayl dey vöör VOking ıLONG dı FOrıst peθ",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27116,7 +27116,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Emma ve Lucas fırına girdiğinde genç fırıncı metal tepsilere sıcak kruvasanlar diziyordu.",
     ua: "Коли́ Е́мма та Лу́кас увійшли́ до пека́рні, молоди́й пе́кар виклада́в те́плі круаса́ни на метале́ві де́ка.",
@@ -27133,8 +27133,8 @@
       {
         en: "When Emma and Lucas entered the bakery, the young baker was placing warm croissants onto metal trays.",
         pron: "ven Emı end LUUkıs ENtırd dı BEYkıri, dı yang BEYkır vaz PLEYsing voorm krıSANTS ANtu MEtıl treyz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27165,7 +27165,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Daniel kalın paltosunu giydi ve tren istasyonuna acele etti.",
     ua: "Даніе́ль одягну́в те́пле пальто́ й поква́пився на залізни́чний вокза́л, коли́ поча́вся холо́дний дощ.",
@@ -27196,8 +27196,8 @@
       {
         en: "Daniel put on his warm coat and hurried to the train station when cold rain began to fall.",
         pron: "DENyıl put on hiz voorm kout end HArid tu dı treyn STEYşın ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27214,7 +27214,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün öğleden sonra ışıklar söndüğünde Ava ve Chloe kütüphanede ne okuyorlardı?",
     ua: "Що чита́ли А́ва та Хло́я в бібліоте́ці, коли́ вчо́ра пі́сля обі́ду зга́сло сві́тло?",
@@ -27224,8 +27224,8 @@
       {
         en: "What were Ava and Chloe reading in the library when the lights went out yesterday afternoon?",
         pron: "vat vöör EYvı end KLOUi Rİİding in dı LAYbreri ven dı layts vent aut YEStırdey eftırNUUN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27263,7 +27263,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     tr: "Ethan ahşap bankta otururken parlak sarı bir kelebek açık defterinin üzerine kondu.",
     ua: "Яскра́во-жо́втий мете́лик сів на відкри́тий зо́шит І́тана, по́ки він сиді́в на дерев'я́ній ла́вці.",
@@ -27301,8 +27301,8 @@
       {
         en: "A bright yellow butterfly landed on Ethan's open notebook while he was sitting on the wooden bench.",
         pron: "ı brayt YElou BAtırflay LENdıd on İİθınz OUpın NOUTbuk vayl hii vaz Sİting on dı VUdın benç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -27312,7 +27312,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Gece treni nihayet geldiğinde yolcular artık peronda beklemiyorlardı.",
     ua: "Пасажи́ри вже не чека́ли на перо́ні, коли́ нічни́й по́їзд наре́шті прибу́в.",
@@ -27336,8 +27336,8 @@
       {
         en: "The travelers weren't waiting at the platform anymore when the night train finally arrived.",
         pron: "dı TREvılırz VÖÖRınt VEYting et dı PLETfoorm eniMOOR ven dı nayt treyn FAYnıli ıRAYVD",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27364,7 +27364,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Liam atölyede eski bir ahşap çerçeveyi onarırken ince cam levha aniden kırıldı.",
     ua: "Тонка́ скляна́ пласти́на ра́птом розби́лася, по́ки Лі́ам ла́годив стару́ дерев'я́ну ра́му в майсте́рні.",
@@ -27381,8 +27381,8 @@
       {
         en: "The thin glass sheet suddenly broke while Liam was repairing an old wooden frame in the workshop.",
         pron: "dı θin gles şiit SAdınli brouk vayl Lİİım vaz riPEİring en ould VUdın freym in dı VÖRKşap",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27413,7 +27413,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Bahçeden yüksek bir ses duyduğunda Olivia oturma odasında arkadaşlarına mektup yazıyordu.",
     ua: "Олі́вія писа́ла листи́ свої́м дру́зям у віта́льні, коли́ почу́ла гу́чний звук із са́ду.",
@@ -27444,8 +27444,8 @@
       {
         en: "Olivia was writing letters to her friends in the living room when she heard a loud noise from the garden.",
         pron: "ıLİviyı vaz RAYting LEtırz tu hör frendz in dı Lİving ruum ven şii hörd ı laud noyz fram dı GAARdın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27462,7 +27462,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Müzik mağazası açıldığında Ethan içeri girdi ve yeni bir klasik gitar satın aldı.",
     ua: "Коли́ музи́чна крамни́ця відкри́лася, І́тан зайшо́в усере́дину й купи́в нову́ класи́чну гіта́ру.",
@@ -27472,8 +27472,8 @@
       {
         en: "When the music store opened, Ethan went inside and bought a new classical guitar.",
         pron: "ven dı MYUUzik stoor OUpınd, İİθın vent inSAYD end boot ı nyuu KLEsıkıl giTAAR",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27511,7 +27511,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Daniel akşam yemeği için masayı kurarken Sophia fırında sıcak ekmek pişiriyordu.",
     ua: "Софі́я пекла́ те́плий хліб у духо́вці, по́ки Даніе́ль накрива́в на стіл до вече́рі.",
@@ -27549,8 +27549,8 @@
       {
         en: "Sophia was baking warm bread in the oven while Daniel was setting the table for dinner.",
         pron: "souFİİyı vaz BEYking voorm bred in di Avın vayl DENyıl vaz SEting dı TEYbıl for Dİnır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -27560,7 +27560,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kumsal Gezisi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ava ve Mia kumsalda yürürken renkli deniz kabuklarının yanında eski gümüş bir yüzük buldular.",
     ua: "А́ва та Мі́я знайшли́ стару́ срі́бну ка́блучку бі́ля кольоро́вих му́шель, по́ки гуля́ли по пля́жу.",
@@ -27584,8 +27584,8 @@
       {
         en: "Ava and Mia found an old silver ring near the colorful seashells while they were walking on the beach.",
         pron: "EYvı end Mİİyı faund en ould SİLvır ring niır dı KAlırfıl Sİİşelz vayl dey vöör VOking on dı biiç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27609,7 +27609,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Noah ve Chloe müzeye girdiğinde yaşlı rehber ziyaretçilere antik sikkeleri gösteriyordu.",
     ua: "Коли́ Но́а та Хло́я увійшли́ до музе́ю, лі́тній екскурсово́д пока́зував відві́дувачам анти́чні моне́ти.",
@@ -27626,8 +27626,8 @@
       {
         en: "When Noah and Chloe entered the museum, the elderly guide was showing ancient coins to the visitors.",
         pron: "ven NOuı end KLOUi ENtırd dı myuuZİım, di ELdırli gayd vaz ŞOUing EYNşınt koynz tu dı Vİzıtırz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27658,7 +27658,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk rüzgâr esmeye başladığında Emma kalın yün şalını taktı ve eve koştu.",
     ua: "Е́мма одягла́ те́плу вовняну́ шаль і побі́гла додо́му, коли́ поча́в ду́ти холо́дний ві́тер.",
@@ -27689,8 +27689,8 @@
       {
         en: "Emma put on her thick wool shawl and ran home when the cold wind began to blow.",
         pron: "Emı put on hör θik vul şool end ren houm ven dı kould vind biGEN tu blou",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27707,7 +27707,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece telefon çaldığında Oliver ve Hannah çalışma odasında ne çiziyorlardı?",
     ua: "Що малюва́ли О́лівер і Ха́нна в кабіне́ті, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -27717,8 +27717,8 @@
       {
         en: "What were Oliver and Hannah drawing in the study when the phone rang last night?",
         pron: "vat vöör Alıvır end HEnı DROOing in dı STAdi ven dı foun reng last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27756,7 +27756,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Nehir Kenarı ve Düzensiz Fiil (Past Simple + while)",
     tr: "Lucas nehir boyunca yürürken berrak suyun içinde gümüş renkli bir balık gördü.",
     ua: "Лу́кас поба́чив срібля́сту ри́бину в прозо́рій воді́, по́ки йшов вздовж рі́чки.",
@@ -27794,8 +27794,8 @@
       {
         en: "Lucas saw a silver fish in the clear water while he was walking along the river.",
         pron: "LUUkıs soo ı SİLvır fiş in dı kliır VOtır vayl hii vaz VOking ıLONG dı Rİvır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -27805,7 +27805,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş bulutların arkasından çıktığında çocuklar artık verandada oturmuyorlardı.",
     ua: "Ді́ти вже не сиді́ли на ґа́нку, коли́ со́нце ви́йшло з-за хмар.",
@@ -27829,8 +27829,8 @@
       {
         en: "The children weren't sitting on the porch anymore when the sun came out from behind the clouds.",
         pron: "dı ÇİLdrın VÖÖRınt Sİting on dı poorç eniMOOR ven dı san keym aut fram biHAYND dı klaudz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27857,7 +27857,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Daniel kalabalık tren istasyonunda biletini ararken deri cüzdanını kaybetti.",
     ua: "Даніе́ль загуби́в сві́й шкіряни́й гамане́ць, по́ки шука́в квито́к на перепо́вненому залізни́чному вокза́лі.",
@@ -27874,8 +27874,8 @@
       {
         en: "Daniel lost his leather wallet while he was looking for his ticket at the crowded train station.",
         pron: "DENyıl lost hiz LEdır VAlıt vayl hii vaz LUking for hiz Tİkıt et dı KRAUdıd treyn STEYşın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27906,7 +27906,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Postacı ön kapıyı çaldığında Sophia oturma odasında eski bir roman okuyordu.",
     ua: "Софі́я чита́ла ста́рий рома́н у віта́льні, коли́ листоно́ша посту́кав у пере́дні две́рі.",
@@ -27937,8 +27937,8 @@
       {
         en: "Sophia was reading an old novel in the living room when the mailman knocked on the front door.",
         pron: "souFİİyı vaz Rİİding en ould NAvıl in dı Lİving ruum ven dı MEYLmen nakt on dı frant door",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -27955,7 +27955,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Kitap fuarı kapılarını açtığında ziyaretçiler içeri girdi ve sevdikleri yazarlarla tanıştı.",
     ua: "Коли́ книжко́вий я́рмарок відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й познайо́милися з улю́бленими пи́сьменниками.",
@@ -27965,8 +27965,8 @@
       {
         en: "When the book fair opened its doors, the visitors went inside and met their favorite authors.",
         pron: "ven dı buk feır OUpınd its doorz, dı Vİzıtırz vent inSAYD end met deır FEYvrıt OOθırz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28004,7 +28004,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Ethan arka bahçede çalıları budarken Mia verandada limonata hazırlıyordu.",
     ua: "Мі́я готува́ла лимона́д на ґа́нку, по́ки І́тан підстрига́в кущі́ на за́дньому дворі́.",
@@ -28042,8 +28042,8 @@
       {
         en: "Mia was making lemonade on the porch while Ethan was trimming the bushes in the backyard.",
         pron: "Mİİyı vaz MEYking lemıNEYD on dı poorç vayl İİθın vaz TRİming dı BUşız in dı BEKyaard",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -28053,7 +28053,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Lucas ve Noah botanik parkında yürürken eski bir çeşmenin yanında gümüş bir kol saati buldular.",
     ua: "Лу́кас і Но́а знайшли́ срі́бний нару́чний го́динник бі́ля старо́го фонта́ну, по́ки гуля́ли в ботані́чному па́рку.",
@@ -28077,8 +28077,8 @@
       {
         en: "Lucas and Noah found a silver wristwatch near an old fountain while they were walking in the botanical park.",
         pron: "LUUkıs end NOuı faund ı SİLvır RİSTvaç niır en ould FAUNtın vayl dey vöör VOking in dı bıTEnıkıl paark",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28102,7 +28102,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Emma ve Chloe pastaneye girdiğinde genç pasta şefi çikolatalı bir pastayı süslüyordu.",
     ua: "Коли́ Е́мма та Хло́я увійшли́ до конди́терської, молоди́й конди́тер прикраша́в шокола́дний торт.",
@@ -28119,8 +28119,8 @@
       {
         en: "When Emma and Chloe entered the pastry shop, the young pastry chef was decorating a chocolate cake.",
         pron: "ven Emı end KLOUi ENtırd dı PEYStri şap, dı yang PEYStri şef vaz DEkıreyting ı ÇOKlıt keyk",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28151,7 +28151,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Yağmur yağmaya başladığında Oliver şemsiyesini aldı ve metro girişine doğru koştu.",
     ua: "О́лівер узя́в свою́ парасо́льку й побі́г до вхо́ду в метро́, коли́ поча́вся дощ.",
@@ -28182,8 +28182,8 @@
       {
         en: "Oliver took his umbrella and ran toward the subway entrance when it began to rain.",
         pron: "Alıvır tuk hiz amBRElı end ren TOORD dı SABvey ENtrıns ven it biGEN tu reyn",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28200,7 +28200,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece telefon çaldığında Ava ve Hannah mutfakta ne pişiriyorlardı?",
     ua: "Що готува́ли А́ва та Ха́нна на ку́хні, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -28210,8 +28210,8 @@
       {
         en: "What were Ava and Hannah baking in the kitchen when the phone rang last night?",
         pron: "vat vöör EYvı end HEnı BEYking in dı Kİçın ven dı foun reng last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28249,7 +28249,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Çayır Yürüyüşü ve Kesinti (Past Simple + while)",
     tr: "Liam çiçekli çayırda yürürken küçük bir tavşan çalılıkların arasına hızla atladı.",
     ua: "Мале́нький кро́лик шви́дко стрибну́в у кущі́, по́ки Лі́ам гуля́в квіту́чою лу́кою.",
@@ -28287,8 +28287,8 @@
       {
         en: "A small rabbit jumped quickly into the bushes while Liam was walking across the flowery meadow.",
         pron: "ı smool REbıt campt KVİKli İNtu dı BUşız vayl Lİİım vaz VOking ıKROS dı FLAUıri MEdou",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -28298,7 +28298,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş tepelerin arkasından doğduğunda kampçılar artık çadırların yanında ateş yakmıyorlardı.",
     ua: "Тури́сти вже не розпа́лювали бага́ття бі́ля наме́тів, коли́ со́нце зійшло́ з-за па́горбів.",
@@ -28322,8 +28322,8 @@
       {
         en: "The campers weren't lighting a fire near the tents anymore when the sun rose behind the hills.",
         pron: "dı KEMpırz VÖÖRınt LAYting ı fayr niır dı tents eniMOOR ven dı san rouz biHAYND dı hilz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28350,7 +28350,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Noah mutfakta sıcak çorbayı karıştırırken cam tuzluk tezgahtan kayıp yere kırıldı.",
     ua: "Скляна́ сільни́чка зіслизну́ла зі стільни́ці й розби́лася на підло́зі, по́ки Но́а помі́шував гаря́чий суп на ку́хні.",
@@ -28367,8 +28367,8 @@
       {
         en: "The glass salt shaker slipped off the counter and broke on the floor while Noah was stirring the hot soup.",
         pron: "dı gles soolt ŞEYkır slipt oof dı KAUNtır end brouk on dı floor vayl NOuı vaz STÖring dı hat suup",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28399,7 +28399,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Emma çalışma masasında doğum günü davetiyeleri yazıyordu.",
     ua: "Е́мма писа́ла запро́шення на день наро́дження за робо́чим столо́м, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -28430,8 +28430,8 @@
       {
         en: "Emma was writing birthday invitations at her desk when the doorbell rang.",
         pron: "Emı vaz RAYting BÖRΘdey inviTEYşınz et hör desk ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28448,7 +28448,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Sanat galerisi kapılarını açtığında ziyaretçiler içeri girdi ve ünlü tabloları gördü.",
     ua: "Коли́ худо́жня галере́я відчини́ла свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили відо́мі карти́ни.",
@@ -28458,8 +28458,8 @@
       {
         en: "When the art gallery opened its doors, the visitors went inside and saw the famous paintings.",
         pron: "ven di aart GElıri OUpınd its doorz, dı Vİzıtırz vent inSAYD end soo dı FEYmıs PEYNtingz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28497,7 +28497,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Liam garajda ahşap bir rafı boyarken Chloe bahçede çiçekleri suluyordu.",
     ua: "Хло́я полива́ла кві́ти в саду́, по́ки Лі́ам фарбува́в дерев'я́ну поли́цю в гаражі́.",
@@ -28535,8 +28535,8 @@
       {
         en: "Chloe was watering the flowers in the garden while Liam was painting a wooden shelf in the garage.",
         pron: "KLOUi vaz VOtıring dı FLAUırz in dı GAARdın vayl Lİİım vaz PEYNting ı VUdın şelf in dı gıRAAJ",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -28546,7 +28546,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Oliver ve Hannah çam ormanında yürürken eski bir kulübenin yakınında demir bir fener buldular.",
     ua: "О́лівер і Ха́нна знайшли́ залі́зний ліхта́р бі́ля старо́ї хати́нки, по́ки гуля́ли в сосно́вому лі́сі.",
@@ -28570,8 +28570,8 @@
       {
         en: "Oliver and Hannah found an iron lantern near an old cabin while they were walking in the pine forest.",
         pron: "Alıvır end HEnı faund en AYırn LENtırn niır en ould KEbın vayl dey vöör VOking in dı payn FOrıst",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28595,7 +28595,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Ethan ve Mia antika dükkânına girdiğinde yaşlı saatçi eski bir duvar saatini tamir ediyordu.",
     ua: "Коли́ І́тан і Мі́я увійшли́ до антиква́рної крамни́ці, лі́тній годинника́р ла́годив ста́рий насті́нний го́динник.",
@@ -28612,8 +28612,8 @@
       {
         en: "When Ethan and Mia entered the antique shop, the elderly watchmaker was repairing an old wall clock.",
         pron: "ven İİθın end Mİİyı ENtırd di enTİİK şap, di ELdırli VAÇmeykır vaz riPEİring en ould vool klak",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28644,7 +28644,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Ava kalın yağmurluğunu giydi ve otobüs durağına koştu.",
     ua: "А́ва одягла́ товсти́й дощови́к і побі́гла до авто́бусної зупи́нки, коли́ поча́вся холо́дний дощ.",
@@ -28675,8 +28675,8 @@
       {
         en: "Ava put on her thick raincoat and ran to the bus stop when cold rain began to fall.",
         pron: "EYvı put on hör θik REYNkout end ren tu dı bas stap ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28693,7 +28693,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece telefon çaldığında Lucas ve Daniel oturma odasında ne inşa ediyorlardı?",
     ua: "Що будува́ли Лу́кас і Даніе́ль у віта́льні, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -28703,8 +28703,8 @@
       {
         en: "What were Lucas and Daniel building in the living room when the phone rang last night?",
         pron: "vat vöör LUUkıs end DENyıl BİLding in dı Lİving ruum ven dı foun reng last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28742,7 +28742,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Bahçe İşi ve Kesinti (Past Simple + while)",
     tr: "Sophia bahçede kitap okurken küçük bir kirpi çalıların arasından sessizce çıktı.",
     ua: "Мале́нький їжа́к ти́хо ви́йшов із кущі́в, по́ки Софі́я чита́ла кни́гу в саду́.",
@@ -28780,8 +28780,8 @@
       {
         en: "A small hedgehog came quietly out of the bushes while Sophia was reading a book in the garden.",
         pron: "ı smool HEChog keym KVAYıtli aut ov dı BUşız vayl souFİİyı vaz Rİİding ı buk in dı GAARdın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -28791,7 +28791,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Yağmur durduğunda çocuklar artık verandanın altında saklanmıyorlardı.",
     ua: "Ді́ти вже не хова́лися під ґа́нком, коли́ дощ припини́вся.",
@@ -28815,8 +28815,8 @@
       {
         en: "The children weren't hiding under the porch anymore when the rain stopped.",
         pron: "dı ÇİLdrın VÖÖRınt HAYding ANdır dı poorç eniMOOR ven dı reyn stapt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28843,7 +28843,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Oliver garajda ahşap bir rafı zımparalarken el feneri masadan kayıp kırıldı.",
     ua: "Ліхта́рик зіслизну́в зі сто́лу й розби́вся, по́ки О́лівер шліфува́в дерев'я́ну поли́цю в гаражі́.",
@@ -28860,8 +28860,8 @@
       {
         en: "The flashlight slipped off the table and broke while Oliver was sanding a wooden shelf in the garage.",
         pron: "dı FLEŞlayt slipt oof dı TEYbıl end brouk vayl Alıvır vaz SENding ı VUdın şelf in dı gıRAAJ",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28892,7 +28892,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Telefon çaldığında Chloe mutfakta taze domates sosunu karıştırıyordu.",
     ua: "Хло́я помі́шувала сві́жий тома́тний со́ус на ку́хні, коли́ задзвони́в телефо́н.",
@@ -28923,8 +28923,8 @@
       {
         en: "Chloe was stirring the fresh tomato sauce in the kitchen when the phone rang.",
         pron: "KLOUi vaz STÖring dı freş tıMEYtou soos in dı Kİçın ven dı foun reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28941,7 +28941,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Kitapçı sabah kapılarını açtığında öğrenciler içeri girdi ve yeni sözlükler satın aldı.",
     ua: "Коли́ книга́рня відчини́ла свої́ две́рі вра́нці, студе́нти зайшли́ всере́дину й купи́ли нові́ словники́.",
@@ -28951,8 +28951,8 @@
       {
         en: "When the bookstore opened its doors in the morning, the students went inside and bought new dictionaries.",
         pron: "ven dı BUKstoor OUpınd its doorz in dı MOORning, dı STUUdınts vent inSAYD end boot nyuu DİKşıneriz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -28990,7 +28990,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Daniel garaj yolunda arabayı yıkarken Hannah bahçedeki kırmızı gülleri suluyordu.",
     ua: "Ха́нна полива́ла черво́ні троя́нди в саду́, по́ки Даніе́ль мив маши́ну на під'їзні́й дорі́жці.",
@@ -29028,8 +29028,8 @@
       {
         en: "Hannah was watering the red roses in the garden while Daniel was washing the car in the driveway.",
         pron: "HEnı vaz VOtıring dı red ROUzız in dı GAARdın vayl DENyıl vaz VOşing dı kaar in dı DRAYVvey",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -29039,7 +29039,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Tepe Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ethan ve Liam taşlı tepede yürürken büyük bir kayanın arkasında eski bir metal kutu buldular.",
     ua: "І́тан і Лі́ам знайшли́ стару́ метале́ву скри́ньку за вели́ким ка́менем, по́ки йшли кам'яни́стим па́горбом.",
@@ -29063,8 +29063,8 @@
       {
         en: "Ethan and Liam found an old metal box behind a large rock while they were hiking on the rocky hill.",
         pron: "İİθın end Lİİım faund en ould MEtıl baks biHAYND ı laarc rak vayl dey vöör HAYking on dı RAki hil",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29088,7 +29088,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Ava ve Noah müzik atölyesine girdiğinde yaşlı usta ahşap bir kemanı cilalıyordu.",
     ua: "Коли́ А́ва та Но́а увійшли́ до музи́чної майсте́рні, лі́тній ма́йстер полірува́в дерев'я́ну скри́пку.",
@@ -29105,8 +29105,8 @@
       {
         en: "When Ava and Noah entered the music workshop, the elderly craftsman was polishing a wooden violin.",
         pron: "ven EYvı end NOuı ENtırd dı MYUUzik VÖRKşap, di ELdırli KRAFTSmın vaz PAlişing ı VUdın vayəLİN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29137,7 +29137,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Kar yağmaya başladığında Mia kalın eldivenlerini taktı ve arkadaşlarıyla buluşmak için dışarı koştu.",
     ua: "Мі́я одягла́ те́плі рукави́чки й ви́бігла наву́лицю, щоб зустрі́тися з дру́зями, коли́ поча́в па́дати сніг.",
@@ -29168,8 +29168,8 @@
       {
         en: "Mia put on her thick gloves and ran outside to meet her friends when snow began to fall.",
         pron: "Mİİyı put on hör θik glavz end ren autSAYD tu miit hör frendz ven snou biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29186,7 +29186,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece telefon çaldığında Emma ve Sophia oturma odasında ne okuyorlardı?",
     ua: "Що чита́ли Е́мма та Софі́я у віта́льні, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -29196,8 +29196,8 @@
       {
         en: "What were Emma and Sophia reading in the living room when the phone rang last night?",
         pron: "vat vöör Emı end souFİİyı Rİİding in dı Lİving ruum ven dı foun reng last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29235,7 +29235,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Göl Kenarı ve Kesinti (Past Simple + while)",
     tr: "Lucas göl kenarında otururken beyaz bir kuğu sazlıkların arasından sessizce yüzdü.",
     ua: "Бі́лий ле́бідь ти́хо ви́плив із очере́ту, по́ки Лу́кас сиді́в бі́ля о́зера.",
@@ -29273,8 +29273,8 @@
       {
         en: "A white swan swam quietly out of the reeds while Lucas was sitting by the lake.",
         pron: "ı vayt svan svem KVAYıtli aut ov dı riidz vayl LUUkıs vaz Sİting bay dı leyk",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -29284,7 +29284,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Ders zili çaldığında öğrenciler artık okul bahçesinde koşmuyorlardı.",
     ua: "У́чні вже не бі́гали на шкільно́му подві́р'ї, коли́ продзвені́в дзвіно́к на уро́к.",
@@ -29308,8 +29308,8 @@
       {
         en: "The students weren't running in the schoolyard anymore when the bell rang.",
         pron: "dı STUUdınts VÖÖRınt RAning in dı SKUULyaard eniMOOR ven dı bel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29336,7 +29336,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Daniel atölyede eski bir duvar saatini tamir ederken cam kapak masadan kayıp kırıldı.",
     ua: "Скляна́ кри́шка зіслизну́ла зі сто́лу й розби́лася, по́ки Даніе́ль ла́годив ста́рий насті́нний го́динник у майсте́рні.",
@@ -29353,8 +29353,8 @@
       {
         en: "The glass cover slipped off the table and broke while Daniel was repairing an old wall clock in the workshop.",
         pron: "dı gles KAvır slipt oof dı TEYbıl end brouk vayl DENyıl vaz riPEİring en ould vool klak in dı VÖRKşap",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29385,7 +29385,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Telefon çaldığında Mia mutfakta taze sebze çorbası için havuç doğruyordu.",
     ua: "Мі́я наріза́ла мо́ркву для сві́жого овоче́вого су́пу на ку́хні, коли́ задзвони́в телефо́н.",
@@ -29416,8 +29416,8 @@
       {
         en: "Mia was chopping carrots for the fresh vegetable soup in the kitchen when the phone rang.",
         pron: "Mİİyı vaz ÇAping KErıts for dı freş VECtıbıl suup in dı Kİçın ven dı foun reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29434,7 +29434,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Fırın sabah kapılarını açtığında müşteriler içeri girdi ve taze ekmekler satın aldı.",
     ua: "Коли́ пека́рня відчини́ла свої́ две́рі вра́нці, покупці́ зайшли́ всере́дину й купи́ли сві́жий хліб.",
@@ -29444,8 +29444,8 @@
       {
         en: "When the bakery opened its doors in the morning, the customers went inside and bought fresh bread.",
         pron: "ven dı BEYkıri OUpınd its doorz in dı MOORning, dı KAStımırz vent inSAYD end boot freş bred",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29483,7 +29483,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Liam arka bahçede çimleri biçerken Sophia verandada taze limonata hazırlıyordu.",
     ua: "Софі́я готува́ла сві́жий лимона́д на ґа́нку, по́ки Лі́ам коси́в газо́н на за́дньому дворі́.",
@@ -29521,8 +29521,8 @@
       {
         en: "Sophia was making fresh lemonade on the porch while Liam was mowing the lawn in the backyard.",
         pron: "souFİİyı vaz MEYking freş lemıNEYD on dı poorç vayl Lİİım vaz MOUing dı loon in dı BEKyaard",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -29532,7 +29532,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Noah ve Chloe çam ormanında yürürken yosunlu bir taşın yanında eski gümüş bir pusula buldular.",
     ua: "Но́а та Хло́я знайшли́ ста́рий срі́бний ко́мпас бі́ля мохови́того ка́меня, по́ки гуля́ли в сосно́вому лі́сі.",
@@ -29556,8 +29556,8 @@
       {
         en: "Noah and Chloe found an old silver compass near a mossy stone while they were walking in the pine forest.",
         pron: "NOuı end KLOUi faund en ould SİLvır KAMpıs niır ı MAsi stoun vayl dey vöör VOking in dı payn FOrıst",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29581,7 +29581,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Ava ve Lucas seramik atölyesine girdiğinde yaşlı usta kilden bir kâse şekillendiriyordu.",
     ua: "Коли́ А́ва та Лу́кас увійшли́ до гонча́рної майсте́рні, лі́тній ма́йстер ліпи́в гли́няну ми́ску.",
@@ -29598,8 +29598,8 @@
       {
         en: "When Ava and Lucas entered the pottery workshop, the elderly craftsman was shaping a clay bowl.",
         pron: "ven EYvı end LUUkıs ENtırd dı PAtıri VÖRKşap, di ELdırli KRAFTSmın vaz ŞEYping ı kley boul",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29630,7 +29630,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Ethan kalın ceketini giydi ve tren istasyonuna koştu.",
     ua: "І́тан одягну́в товсту́ ку́ртку й побі́г до залізни́чного вокза́лу, коли́ поча́вся холо́дний дощ.",
@@ -29661,8 +29661,8 @@
       {
         en: "Ethan put on his thick jacket and ran to the train station when cold rain began to fall.",
         pron: "İİθın put on hiz θik CEkıt end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29679,7 +29679,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece telefon çaldığında Hannah ve Emma çalışma odasında ne yazıyorlardı?",
     ua: "Що писа́ли Ха́нна та Е́мма в кабіне́ті, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -29689,8 +29689,8 @@
       {
         en: "What were Hannah and Emma writing in the study when the phone rang last night?",
         pron: "vat vöör HEnı end Emı RAYting in dı STAdi ven dı foun reng last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29728,7 +29728,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Göl Kenarı ve Düzensiz Fiil (Past Simple + while)",
     tr: "Oliver göl kenarındaki bankta otururken beyaz bir martı suyun üzerinden alçaktan uçtu.",
     ua: "Бі́ла ча́йка ни́зько пролеті́ла над водо́ю, по́ки О́лівер сиді́в на ла́вці бі́ля о́зера.",
@@ -29766,8 +29766,8 @@
       {
         en: "A white seagull flew low over the water while Oliver was sitting on the bench by the lake.",
         pron: "ı vayt Sİİgal fluu lou OUvır dı VOtır vayl Alıvır vaz Sİting on dı benç bay dı leyk",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -29777,7 +29777,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş bulutların arkasından çıktığında turistler artık iskelede beklemiyorlardı.",
     ua: "Тури́сти вже не чека́ли на пі́рсі, коли́ со́нце ви́йшло з-за хмар.",
@@ -29801,8 +29801,8 @@
       {
         en: "The tourists weren't waiting at the pier anymore when the sun came out from behind the clouds.",
         pron: "dı TUUrists VÖÖRınt VEYting et dı piır eniMOOR ven dı san keym aut fram biHAYND dı klaudz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29829,7 +29829,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ethan bahçede eski bir ahşap merdiveni onarırken basamaklardan biri aniden kırıldı.",
     ua: "Одна́ зі сходи́нок ра́птом злама́лася, по́ки І́тан ла́годив стару́ дерев'я́ну драби́ну на подві́р'ї.",
@@ -29846,8 +29846,8 @@
       {
         en: "One of the steps suddenly broke while Ethan was fixing an old wooden ladder in the yard.",
         pron: "van ov dı steps SAdınli brouk vayl İİθın vaz FİKsing en ould VUdın LEdır in dı yaard",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29878,7 +29878,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Telefon çaldığında Mia mutfakta tart için taze şeftalileri soyuyordu.",
     ua: "Мі́я чи́стила сві́жі пе́рсики для пирога́ на ку́хні, коли́ задзвони́в телефо́н.",
@@ -29909,8 +29909,8 @@
       {
         en: "Mia was peeling fresh peaches for a tart in the kitchen when the phone rang.",
         pron: "Mİİyı vaz Pİİling freş Pİİçız for ı taart in dı Kİçın ven dı foun reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29927,7 +29927,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "El sanatları pazarı sabah açıldığında ziyaretçiler içeri girdi ve el yapımı seramikler satın aldı.",
     ua: "Коли́ я́рмарок реме́сел відкри́вся вра́нці, відві́дувачі зайшли́ всере́дину й купи́ли кера́міку ручно́ї робо́ти.",
@@ -29937,8 +29937,8 @@
       {
         en: "When the craft market opened in the morning, the visitors went inside and bought handmade ceramics.",
         pron: "ven dı kraft MAARkıt OUpınd in dı MOORning, dı Vİzıtırz vent inSAYD end boot HENDmeyd sıREmiks",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -29976,7 +29976,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Lucas bahçedeki ayçiçeklerini sularken Chloe verandada ahşap bir kuş evi boyuyordu.",
     ua: "Хло́я фарбува́ла дерев'я́ну шпакі́вню на ґа́нку, по́ки Лу́кас полива́в со́няшники в саду́.",
@@ -30014,8 +30014,8 @@
       {
         en: "Chloe was painting a wooden birdhouse on the porch while Lucas was watering the sunflowers in the garden.",
         pron: "KLOUi vaz PEYNting ı VUdın BÖRDhaus on dı poorç vayl LUUkıs vaz VOtıring dı SANflauırz in dı GAARdın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -30025,7 +30025,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Nehir Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Sophia ve Noah nehir patikası boyunca yürürken devrilmiş bir ağacın yanında oyma ahşap bir düdük buldular.",
     ua: "Софі́я та Но́а знайшли́ різьбле́ний дерев'я́ний свисто́к бі́ля пова́леного де́рева, по́ки йшли сте́жкою вздовж рі́чки.",
@@ -30049,8 +30049,8 @@
       {
         en: "Sophia and Noah found a carved wooden whistle near a fallen tree while they were walking along the river path.",
         pron: "souFİİyı end NOuı faund ı kaarvd VUdın Vİsıl niır ı FOOLın trii vayl dey vöör VOking ıLONG dı Rİvır peθ",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30074,7 +30074,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Daniel ve Ava cam üfleme atölyesine girdiğinde genç zanaatkâr mavi cam bir vazo şekillendiriyordu.",
     ua: "Коли́ Даніе́ль та А́ва увійшли́ до склоду́вної майсте́рні, молоди́й ремі́сник формува́в си́ню скляну́ ва́зу.",
@@ -30091,8 +30091,8 @@
       {
         en: "When Daniel and Ava entered the glassblowing studio, the young artisan was shaping a blue glass vase.",
         pron: "ven DENyıl end EYvı ENtırd dı GLESblouing STUUdiou, dı yang AARtızın vaz ŞEYping ı bluu gles veys",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30123,7 +30123,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Hannah su geçirmez botlarını giydi ve otobüs durağına doğru koştu.",
     ua: "Ха́нна взу́ла водонепрони́кні чо́боти й побі́гла до авто́бусної зупи́нки, коли́ поча́вся холо́дний дощ.",
@@ -30154,8 +30154,8 @@
       {
         en: "Hannah put on her waterproof boots and ran toward the bus stop when cold rain began to fall.",
         pron: "HEnı put on hör VOtırpruuf buuts end ren TOORD dı bas stap ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30172,7 +30172,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece telefon çaldığında Oliver ve Liam garajda ne inşa ediyorlardı?",
     ua: "Що будува́ли О́лівер і Лі́ам у гаражі́, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -30182,8 +30182,8 @@
       {
         en: "What were Oliver and Liam building in the garage when the phone rang last night?",
         pron: "vat vöör Alıvır end Lİİım BİLding in dı gıRAAJ ven dı foun reng last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30221,7 +30221,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Dere Kenarı ve Düzensiz Fiil (Past Simple + while)",
     tr: "Emma ahşap köprünün üzerinde otururken parlak mavi bir yalıçapkını derenin üzerinden alçaktan uçtu.",
     ua: "Яскра́во-си́ній риба́лочка ни́зько пролетів над струмко́м, по́ки Е́мма сиді́ла на дерев'я́ному мосту́.",
@@ -30259,8 +30259,8 @@
       {
         en: "A bright blue kingfisher flew low over the stream while Emma was sitting on the wooden bridge.",
         pron: "ı brayt bluu KİNGfişır fluu lou OUvır dı striim vayl Emı vaz Sİting on dı VUdın bric",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -30270,7 +30270,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş dağların üzerinden doğduğunda yürüyüşçüler artık şelalenin yanında dinlenmiyorlardı.",
     ua: "Мандрі́вники вже не відпочива́ли бі́ля водоспа́ду, коли́ со́нце зійшло́ над гора́ми.",
@@ -30294,8 +30294,8 @@
       {
         en: "The hikers weren't resting near the waterfall anymore when the sun rose above the mountains.",
         pron: "dı HAYkırz VÖÖRınt RESting niır dı VOtırfool eniMOOR ven dı san rouz ıBAV dı MAUNtınz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30322,7 +30322,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Liam garajda eski bir duvar rafını onarırken ince ahşap çıta aniden kırıldı.",
     ua: "Тонка́ дерев'я́на пла́нка ра́птом злама́лася, по́ки Лі́ам ла́годив стару́ насті́нну поли́цю в гаражі́.",
@@ -30339,8 +30339,8 @@
       {
         en: "The thin wooden strip suddenly broke while Liam was repairing an old wall shelf in the garage.",
         pron: "dı θin VUdın strip SAdınli brouk vayl Lİİım vaz riPEİring en ould vool şelf in dı gıRAAJ",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30371,7 +30371,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Chloe mutfakta pasta için taze çilekleri dilimliyordu.",
     ua: "Хло́я наріза́ла сві́жу полуни́цю для то́рта на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -30402,8 +30402,8 @@
       {
         en: "Chloe was slicing fresh strawberries for a cake in the kitchen when the doorbell rang.",
         pron: "KLOUi vaz SLAYsing freş STROOberiz for ı keyk in dı Kİçın ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30420,7 +30420,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Botanik bahçesi kapılarını açtığında ziyaretçiler içeri girdi ve nadir orkideleri gördü.",
     ua: "Коли́ ботані́чний сад відчини́в свої́ воро́та, відві́дувачі зайшли́ всере́дину й поба́чили рі́дкісні орхіде́ї.",
@@ -30430,8 +30430,8 @@
       {
         en: "When the botanical garden opened its gates, the visitors went inside and saw the rare orchids.",
         pron: "ven dı bıTEnıkıl GAARdın OUpınd its geyts, dı Vİzıtırz vent inSAYD end soo dı reır OORkıdz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30469,7 +30469,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Noah ahşap bahçe çitini boyarken Emma çiçek tarhına sarı laleler dikiyordu.",
     ua: "Е́мма саджа́ла жо́вті тюльпа́ни на клу́мбі, по́ки Но́а фарбува́в дерев'я́ний садо́вий парка́н.",
@@ -30507,8 +30507,8 @@
       {
         en: "Emma was planting yellow tulips in the flowerbed while Noah was painting the wooden garden fence.",
         pron: "Emı vaz PLENting YElou TUUlips in dı FLAUırbed vayl NOuı vaz PEYNting dı VUdın GAARdın fens",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -30518,7 +30518,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Lucas ve Mia orman patikası boyunca yürürken yassı bir taşın altında eski bronz bir anahtar buldular.",
     ua: "Лу́кас і Мі́я знайшли́ ста́рий бро́нзовий ключ під пласки́м ка́менем, по́ки йшли лісово́ю сте́жкою.",
@@ -30542,8 +30542,8 @@
       {
         en: "Lucas and Mia found an old bronze key under a flat stone while they were walking along the forest path.",
         pron: "LUUkıs end Mİİyı faund en ould branz kii ANdır ı flet stoun vayl dey vöör VOking ıLONG dı FOrıst peθ",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30567,7 +30567,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Oliver ve Hannah çömlek atölyesine girdiğinde genç sanatçı kilden bir sürahi şekillendiriyordu.",
     ua: "Коли́ О́лівер і Ха́нна увійшли́ до гонча́рної сту́дії, молоди́й мите́ць ліпи́в гли́няний гле́чик.",
@@ -30584,8 +30584,8 @@
       {
         en: "When Oliver and Hannah entered the pottery studio, the young artist was shaping a clay pitcher.",
         pron: "ven Alıvır end HEnı ENtırd dı PAtıri STUUdiou, dı yang AARtıst vaz ŞEYping ı kley Pİçır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30616,7 +30616,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Daniel sıcak paltosunu giydi ve otobüs durağına koştu.",
     ua: "Даніе́ль одягну́в те́пле пальто́ й побі́г до авто́бусної зупи́нки, коли́ поча́вся холо́дний дощ.",
@@ -30647,8 +30647,8 @@
       {
         en: "Daniel put on his warm coat and ran to the bus stop when cold rain began to fall.",
         pron: "DENyıl put on hiz voorm kout end ren tu dı bas stap ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30665,7 +30665,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece ışıklar söndüğünde Ethan ve Ava arka bahçede ne inşa ediyorlardı?",
     ua: "Що будува́ли І́тан та А́ва на за́дньому дворі́, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -30675,8 +30675,8 @@
       {
         en: "What were Ethan and Ava building in the backyard when the lights went out last night?",
         pron: "vat vöör İİθın end EYvı BİLding in dı BEKyaard ven dı layts vent aut last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30714,7 +30714,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Bahçe Keyfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Sophia bahçede kitap okurken parlak mavi bir kelebek çiçeklerin üzerinden sessizce uçtu.",
     ua: "Яскра́во-си́ній мете́лик ти́хо пролетів над кві́тами, по́ки Софі́я чита́ла кни́гу в саду́.",
@@ -30752,8 +30752,8 @@
       {
         en: "A bright blue butterfly flew quietly over the flowers while Sophia was reading a book in the garden.",
         pron: "ı brayt bluu BAtırflay fluu KVAYıtli OUvır dı FLAUırz vayl souFİİyı vaz Rİİding ı buk in dı GAARdın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -30763,7 +30763,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş tepelerin üzerinden doğduğunda yürüyüşçüler artık ahşap köprünün yanında dinlenmiyorlardı.",
     ua: "Мандрі́вники вже не відпочива́ли бі́ля дерев'я́ного мосту́, коли́ со́нце зійшло́ над па́горбами.",
@@ -30787,8 +30787,8 @@
       {
         en: "The hikers weren't resting near the wooden bridge anymore when the sun rose above the hills.",
         pron: "dı HAYkırz VÖÖRınt RESting niır dı VUdın bric eniMOOR ven dı san rouz ıBAV dı hilz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30815,7 +30815,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Noah arka bahçede ahşap bir kuş evini tamir ederken ince bir ağaç dalı aniden kırıldı.",
     ua: "Тонка́ гі́лка де́рева ра́птом злама́лася, по́ки Но́а ла́годив дерев'я́ну шпакі́вню на за́дньому дворі́.",
@@ -30832,8 +30832,8 @@
       {
         en: "A thin tree branch suddenly broke while Noah was repairing a wooden birdhouse in the backyard.",
         pron: "ı θin trii brenç SAdınli brouk vayl NOuı vaz riPEİring ı VUdın BÖRDhaus in dı BEKyaard",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30864,7 +30864,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Telefon çaldığında Ava mutfakta buzlu çay için taze limonları dilimliyordu.",
     ua: "А́ва наріза́ла сві́жі лимо́ни для холо́дного ча́ю на ку́хні, коли́ задзвони́в телефо́н.",
@@ -30895,8 +30895,8 @@
       {
         en: "Ava was slicing fresh lemons for iced tea in the kitchen when the phone rang.",
         pron: "EYvı vaz SLAYsing freş LEmınz for ayst tii in dı Kİçın ven dı foun reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30913,7 +30913,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Akvaryum kapılarını açtığında ziyaretçiler içeri girdi ve dev deniz kaplumbağalarını gördü.",
     ua: "Коли́ аква́ріум відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили веле́тенських морськи́х черепа́х.",
@@ -30923,8 +30923,8 @@
       {
         en: "When the aquarium opened its doors, the visitors went inside and saw the giant sea turtles.",
         pron: "ven di ıKVEriyım OUpınd its doorz, dı Vİzıtırz vent inSAYD end soo dı CAYınt sii TÖRdlz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -30962,7 +30962,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Liam taze otları sularken Mia balkonda küçük bir seramik saksı boyuyordu.",
     ua: "Мі́я фарбува́ла мале́нький керамі́чний го́рщик на балко́ні, по́ки Лі́ам полива́в сві́жу зе́лень.",
@@ -31000,8 +31000,8 @@
       {
         en: "Mia was painting a small ceramic pot on the balcony while Liam was watering the fresh herbs.",
         pron: "Mİİyı vaz PEYNting ı smool sıREmik pat on dı BELkıni vayl Lİİım vaz VOtıring dı freş hörbz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -31011,7 +31011,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Oliver ve Hannah ormanda yürüyüş yaparken yosunlu bir kayanın yanında eski pirinç bir pusula buldular.",
     ua: "О́лівер і Ха́нна знайшли́ ста́рий лату́нний ко́мпас бі́ля мохови́тої ске́лі, по́ки гуля́ли в лі́сі.",
@@ -31035,8 +31035,8 @@
       {
         en: "Oliver and Hannah found an old brass compass near a mossy rock while they were hiking in the forest.",
         pron: "Alıvır end HEnı faund en ould bres KAMpıs niır ı MAsi rak vayl dey vöör HAYking in dı FOrıst",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31060,7 +31060,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Ethan ve Chloe cam atölyesine girdiğinde genç sanatçı yeşil cam bir kâse şekillendiriyordu.",
     ua: "Коли́ І́тан і Хло́я увійшли́ до скляно́ї сту́дії, молоди́й мите́ць формува́в зеле́ну скляну́ ми́ску.",
@@ -31077,8 +31077,8 @@
       {
         en: "When Ethan and Chloe entered the glass studio, the young artist was shaping a green glass bowl.",
         pron: "ven İİθın end KLOUi ENtırd dı gles STUUdiou, dı yang AARtıst vaz ŞEYping ı griin gles boul",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31109,7 +31109,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Sophia kalın yün paltosunu giydi ve otobüs durağına doğru koştu.",
     ua: "Софі́я одягла́ те́пле вовняне́ пальто́ й побі́гла до авто́бусної зупи́нки, коли́ поча́вся холо́дний дощ.",
@@ -31140,8 +31140,8 @@
       {
         en: "Sophia put on her warm wool coat and ran toward the bus stop when cold rain began to fall.",
         pron: "souFİİyı put on hör voorm vul kout end ren TOORD dı bas stap ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31158,7 +31158,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece ışıklar söndüğünde Daniel ve Lucas atölyede ne inşa ediyorlardı?",
     ua: "Що будува́ли Даніе́ль і Лу́кас у майсте́рні, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -31168,8 +31168,8 @@
       {
         en: "What were Daniel and Lucas building in the workshop when the lights went out last night?",
         pron: "vat vöör DENyıl end LUUkıs BİLding in dı VÖRKşap ven dı layts vent aut last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31207,7 +31207,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Veranda Keyfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Emma verandada kitap okurken parlak kırmızı bir kardinal kuşu bahçe çitinin üzerinden sessizce uçtu.",
     ua: "Яскра́во-черво́ний кардина́л ти́хо перелетів че́рез садо́вий парка́н, по́ки Е́мма чита́ла кни́гу на ґа́нку.",
@@ -31245,8 +31245,8 @@
       {
         en: "A bright red cardinal flew quietly over the garden fence while Emma was reading a book on the porch.",
         pron: "ı brayt red KAARdınıl fluu KVAYıtli OUvır dı GAARdın fens vayl Emı vaz Rİİding ı buk on dı poorç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -31256,7 +31256,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş bulutların arkasından çıktığında turistler artık feribot iskelesinde beklemiyorlardı.",
     ua: "Тури́сти вже не чека́ли на поро́мному пі́рсі, коли́ со́нце ви́йшло з-за хмар.",
@@ -31280,8 +31280,8 @@
       {
         en: "The tourists weren't waiting at the ferry pier anymore when the sun came out from behind the clouds.",
         pron: "dı TUUrists VÖÖRınt VEYting et dı FEri piır eniMOOR ven dı san keym aut fram biHAYND dı klaudz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31308,7 +31308,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Lucas atölyede eski bir ahşap çerçeveyi tamir ederken ince bir çıta aniden kırıldı.",
     ua: "Тонка́ пла́нка ра́птом злама́лася, по́ки Лу́кас ла́годив стару́ дерев'я́ну ра́му в майсте́рні.",
@@ -31325,8 +31325,8 @@
       {
         en: "A thin wooden strip suddenly broke while Lucas was repairing an old wooden frame in the workshop.",
         pron: "ı θin VUdın strip SAdınli brouk vayl LUUkıs vaz riPEİring en ould VUdın freym in dı VÖRKşap",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31357,7 +31357,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Hannah mutfakta tart için taze elmaları soyuyordu.",
     ua: "Ха́нна чи́стила сві́жі я́блука для пирога́ на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -31388,8 +31388,8 @@
       {
         en: "Hannah was peeling fresh apples for a tart in the kitchen when the doorbell rang.",
         pron: "HEnı vaz Pİİling freş Epılz for ı taart in dı Kİçın ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31406,7 +31406,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Antika pazarı sabah açıldığında ziyaretçiler içeri girdi ve eski cep saatleri satın aldı.",
     ua: "Коли́ антиква́рний ри́нок відкри́вся вра́нці, відві́дувачі зайшли́ всере́дину й купи́ли старі́ кишенько́ві годи́нники.",
@@ -31416,8 +31416,8 @@
       {
         en: "When the antique market opened in the morning, the visitors went inside and bought old pocket watches.",
         pron: "ven di enTİİK MAARkıt OUpınd in dı MOORning, dı Vİzıtırz vent inSAYD end boot ould PAkıt VAçız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31455,7 +31455,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Daniel bahçedeki gül fidanlarını sularken Sophia verandada ahşap bir fener boyuyordu.",
     ua: "Софі́я фарбува́ла дерев'я́ний ліхта́р на ґа́нку, по́ки Даніе́ль полива́в кущі́ троя́нд у саду́.",
@@ -31493,8 +31493,8 @@
       {
         en: "Sophia was painting a wooden lantern on the porch while Daniel was watering the rose bushes in the garden.",
         pron: "souFİİyı vaz PEYNting ı VUdın LENtırn on dı poorç vayl DENyıl vaz VOtıring dı rouz BUşız in dı GAARdın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -31504,7 +31504,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Vadi Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Emma ve Noah nehir vadisi boyunca yürürken yosunlu bir kayanın yanında eski gümüş bir yüzük buldular.",
     ua: "Е́мма та Но́а знайшли́ стару́ срі́бну ка́блучку бі́ля мохови́тої ске́лі, по́ки йшли річково́ю доли́ною.",
@@ -31528,8 +31528,8 @@
       {
         en: "Emma and Noah found an old silver ring near a mossy rock while they were walking along the river valley.",
         pron: "Emı end NOuı faund en ould SİLvır ring niır ı MAsi rak vayl dey vöör VOking ıLONG dı Rİvır VEli",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31553,7 +31553,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Ethan ve Mia cam atölyesine girdiğinde genç zanaatkâr yeşil cam bir sürahi şekillendiriyordu.",
     ua: "Коли́ І́тан і Мі́я увійшли́ до скляно́ї майсте́рні, молоди́й ремі́сник формува́в зеле́ний скляни́й гле́чик.",
@@ -31570,8 +31570,8 @@
       {
         en: "When Ethan and Mia entered the glass studio, the young artisan was shaping a green glass pitcher.",
         pron: "ven İİθın end Mİİyı ENtırd dı gles STUUdiou, dı yang AARtızın vaz ŞEYping ı griin gles Pİçır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31602,7 +31602,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Oliver kalın yağmurluğunu giydi ve tren istasyonuna koştu.",
     ua: "О́лівер одягну́в товсти́й дощови́к і побі́г до залізни́чного вокза́лу, коли́ поча́вся холо́дний дощ.",
@@ -31633,8 +31633,8 @@
       {
         en: "Oliver put on his thick raincoat and ran to the train station when cold rain began to fall.",
         pron: "Alıvır put on hiz θik REYNkout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31651,7 +31651,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece ışıklar söndüğünde Chloe ve Ava çalışma odasında ne inşa ediyorlardı?",
     ua: "Що будува́ли Хло́я та А́ва в кабіне́ті, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -31661,8 +31661,8 @@
       {
         en: "What were Chloe and Ava building in the study when the lights went out last night?",
         pron: "vat vöör KLOUi end EYvı BİLding in dı STAdi ven dı layts vent aut last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31700,7 +31700,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Veranda Keyfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Liam verandada kitap okurken parlak sarı bir kanarya bahçe duvarının üzerinden sessizce uçtu.",
     ua: "Яскра́во-жо́вта кана́рка ти́хо перелеті́ла че́рез садо́ву стіну́, по́ки Лі́ам чита́в кни́гу на ґа́нку.",
@@ -31738,8 +31738,8 @@
       {
         en: "A bright yellow canary flew quietly over the garden wall while Liam was reading a book on the porch.",
         pron: "ı brayt YElou kıNEri fluu KVAYıtli OUvır dı GAARdın vool vayl Lİİım vaz Rİİding ı buk on dı poorç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -31749,7 +31749,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş tepelerin üzerinden doğduğunda gezginler artık eski taş köprünün yanında dinlenmiyorlardı.",
     ua: "Мандрі́вники вже не відпочива́ли бі́ля старо́го ка́м'яного мосту́, коли́ со́нце зійшло́ над па́горбами.",
@@ -31773,8 +31773,8 @@
       {
         en: "The travelers weren't resting near the old stone bridge anymore when the sun rose above the hills.",
         pron: "dı TREvılırz VÖÖRınt RESting niır di ould stoun bric eniMOOR ven dı san rouz ıBAV dı hilz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31801,7 +31801,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Daniel garajda eski bir ahşap dolabı tamir ederken ince bir çıta aniden kırıldı.",
     ua: "Тонка́ пла́нка ра́птом злама́лася, по́ки Даніе́ль ла́годив стару́ дерев'я́ну ша́фу в гаражі́.",
@@ -31818,8 +31818,8 @@
       {
         en: "A thin wooden slat suddenly broke while Daniel was repairing an old wooden cabinet in the garage.",
         pron: "ı θin VUdın slet SAdınli brouk vayl DENyıl vaz riPEİring en ould VUdın KEbınıt in dı gıRAAJ",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31850,7 +31850,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Sophia mutfakta turta için taze armutları soyuyordu.",
     ua: "Софі́я чи́стила сві́жі гру́ші для пирога́ на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -31881,8 +31881,8 @@
       {
         en: "Sophia was peeling fresh pears for a pie in the kitchen when the doorbell rang.",
         pron: "souFİİyı vaz Pİİling freş peırz for ı pay in dı Kİçın ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31899,7 +31899,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Doğa tarihi müzesi kapılarını açtığında ziyaretçiler içeri girdi ve dev dinozor iskeletlerini gördü.",
     ua: "Коли́ музе́й приро́дничої істо́рії відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили веле́тенські скеле́ти диноза́врів.",
@@ -31909,8 +31909,8 @@
       {
         en: "When the natural history museum opened its doors, the visitors went inside and saw the giant dinosaur skeletons.",
         pron: "ven dı NEçrıl HİStıri myuuZİım OUpınd its doorz, dı Vİzıtırz vent inSAYD end soo dı CAYınt DAYnısoor SKElıtınz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -31948,7 +31948,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Oliver bahçedeki kırmızı gülleri sularken Mia verandada ahşap bir sandık boyuyordu.",
     ua: "Мі́я фарбува́ла дерев'я́ну скри́ню на ґа́нку, по́ки О́лівер полива́в черво́ні троя́нди в саду́.",
@@ -31986,8 +31986,8 @@
       {
         en: "Mia was painting a wooden chest on the porch while Oliver was watering the red roses in the garden.",
         pron: "Mİİyı vaz PEYNting ı VUdın çest on dı poorç vayl Alıvır vaz VOtıring dı red ROUzız in dı GAARdın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -31997,7 +31997,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Liam ve Hannah çam ormanında yürüyüş yaparken yosunlu bir kayanın yanında eski pirinç bir anahtar buldular.",
     ua: "Лі́ам і Ха́нна знайшли́ ста́рий лату́нний ключ бі́ля мохови́тої ске́лі, по́ки гуля́ли в сосно́вому лі́сі.",
@@ -32021,8 +32021,8 @@
       {
         en: "Liam and Hannah found an old brass key near a mossy rock while they were hiking in the pine forest.",
         pron: "Lİİım end HEnı faund en ould bres kii niır ı MAsi rak vayl dey vöör HAYking in dı payn FOrıst",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32046,7 +32046,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Noah ve Emma seramik stüdyosuna girdiğinde genç sanatçı kilden bir lamba şekillendiriyordu.",
     ua: "Коли́ Но́а та Е́мма увійшли́ до керамі́чної сту́дії, молоди́й мите́ць ліпи́в гли́няну ла́мпу.",
@@ -32063,8 +32063,8 @@
       {
         en: "When Noah and Emma entered the ceramic studio, the young artist was shaping a clay lamp.",
         pron: "ven NOuı end Emı ENtırd dı sıREmik STUUdiou, dı yang AARtıst vaz ŞEYping ı kley lemp",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32095,7 +32095,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Ethan kalın paltosunu giydi ve metro istasyonuna doğru koştu.",
     ua: "І́тан одягну́в те́пле пальто́ й побі́г до ста́нції метро́, коли́ поча́вся холо́дний дощ.",
@@ -32126,8 +32126,8 @@
       {
         en: "Ethan put on his thick coat and ran toward the subway station when cold rain began to fall.",
         pron: "İİθın put on hiz θik kout end ren TOORD dı SABvey STEYşın ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32144,7 +32144,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece ışıklar söndüğünde Lucas ve Ava atölyede ne inşa ediyorlardı?",
     ua: "Що будува́ли Лу́кас та А́ва в майсте́рні, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -32154,8 +32154,8 @@
       {
         en: "What were Lucas and Ava building in the workshop when the lights went out last night?",
         pron: "vat vöör LUUkıs end EYvı BİLding in dı VÖRKşap ven dı layts vent aut last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32193,7 +32193,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Veranda Keyfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Chloe verandada kitap okurken parlak mavi bir alakarga bahçe çitinin üzerinden sessizce uçtu.",
     ua: "Яскра́во-си́ня со́йка ти́хо перелеті́ла че́рез садо́вий парка́н, по́ки Хло́я чита́ла кни́гу на ґа́нку.",
@@ -32231,8 +32231,8 @@
       {
         en: "A bright blue jay flew quietly over the garden fence while Chloe was reading a book on the porch.",
         pron: "ı brayt bluu cey fluu KVAYıtli OUvır dı GAARdın fens vayl KLOUi vaz Rİİding ı buk on dı poorç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -32242,7 +32242,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş tepelerin üzerinden doğduğunda gezginler artık eski ahşap kulübenin yanında dinlenmiyorlardı.",
     ua: "Мандрі́вники вже не відпочива́ли бі́ля старо́ї дерев'я́ної хати́нки, коли́ со́нце зійшло́ над па́горбами.",
@@ -32266,8 +32266,8 @@
       {
         en: "The travelers weren't resting near the old wooden cabin anymore when the sun rose above the hills.",
         pron: "dı TREvılırz VÖÖRınt RESting niır di ould VUdın KEbın eniMOOR ven dı san rouz ıBAV dı hilz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32294,7 +32294,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ethan atölyede eski bir ahşap tezgâhı onarırken ince bir çıta aniden kırıldı.",
     ua: "Тонка́ дерев'я́на пла́нка ра́птом злама́лася, по́ки І́тан ла́годив ста́рий дерев'я́ний верста́т у майсте́рні.",
@@ -32311,8 +32311,8 @@
       {
         en: "A thin wooden strip suddenly broke while Ethan was repairing an old wooden workbench in the workshop.",
         pron: "ı θin VUdın strip SAdınli brouk vayl İİθın vaz riPEİring en ould VUdın VÖRKbenç in dı VÖRKşap",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32343,7 +32343,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Mia mutfakta reçel için taze kayısıları doğruyordu.",
     ua: "Мі́я наріза́ла сві́жі абрико́си для варе́ння на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -32374,8 +32374,8 @@
       {
         en: "Mia was slicing fresh apricots for jam in the kitchen when the doorbell rang.",
         pron: "Mİİyı vaz SLAYsing freş EYprıkats for cem in dı Kİçın ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32392,7 +32392,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Denizcilik müzesi kapılarını açtığında ziyaretçiler içeri girdi ve tarihi yelkenli gemi maketlerini gördü.",
     ua: "Коли́ морськи́й музе́й відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили маке́ти істори́чних вітри́льників.",
@@ -32402,8 +32402,8 @@
       {
         en: "When the maritime museum opened its doors, the visitors went inside and saw the historic sailing ship models.",
         pron: "ven dı MErıtaym myuuZİım OUpınd its doorz, dı Vİzıtırz vent inSAYD end soo dı hiSTOrik SEYling şip MAdılz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32441,7 +32441,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Liam bahçedeki lavanta çalılarını sularken Ava verandada ahşap bir posta kutusu boyuyordu.",
     ua: "А́ва фарбува́ла дерев'я́ну пошто́ву скри́ньку на ґа́нку, по́ки Лі́ам полива́в кущі́ лава́нди в саду́.",
@@ -32479,8 +32479,8 @@
       {
         en: "Ava was painting a wooden mailbox on the porch while Liam was watering the lavender bushes in the garden.",
         pron: "EYvı vaz PEYNting ı VUdın MEYLbaks on dı poorç vayl Lİİım vaz VOtıring dı LEvındır BUşız in dı GAARdın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -32490,7 +32490,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Daniel ve Sophia meşe ormanında yürüyüş yaparken yosunlu bir taşın yanında eski bakır bir pusula buldular.",
     ua: "Даніе́ль і Софі́я знайшли́ ста́рий мі́дний ко́мпас бі́ля мохови́того ка́меня, по́ки гуля́ли в дубо́вому лі́сі.",
@@ -32514,8 +32514,8 @@
       {
         en: "Daniel and Sophia found an old copper compass near a mossy stone while they were hiking in the oak forest.",
         pron: "DENyıl end souFİİyı faund en ould KApır KAMpıs niır ı MAsi stoun vayl dey vöör HAYking in di ouk FOrıst",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32539,7 +32539,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Noah ve Chloe çömlek atölyesine girdiğinde genç sanatçı kilden bir çaydanlık şekillendiriyordu.",
     ua: "Коли́ Но́а та Хло́я увійшли́ до гонча́рної майсте́рні, молоди́й мите́ць ліпи́в гли́няний ча́йник.",
@@ -32556,8 +32556,8 @@
       {
         en: "When Noah and Chloe entered the pottery workshop, the young artist was shaping a clay teapot.",
         pron: "ven NOuı end KLOUi ENtırd dı PAtıri VÖRKşap, dı yang AARtıst vaz ŞEYping ı kley Tİİpat",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32588,7 +32588,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Oliver kalın yağmurluğunu giydi ve tren istasyonuna koştu.",
     ua: "О́лівер одягну́в товсти́й дощови́к і побі́г до залізни́чного вокза́лу, коли́ поча́вся холо́дний дощ.",
@@ -32619,8 +32619,8 @@
       {
         en: "Oliver put on his thick raincoat and ran to the train station when cold rain began to fall.",
         pron: "Alıvır put on hiz θik REYNkout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32637,7 +32637,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece ışıklar söndüğünde Emma ve Hannah atölyede ne boyuyorlardı?",
     ua: "Що малюва́ли Е́мма та Ха́нна в майсте́рні, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -32647,8 +32647,8 @@
       {
         en: "What were Emma and Hannah painting in the workshop when the lights went out last night?",
         pron: "vat vöör Emı end HEnı PEYNting in dı VÖRKşap ven dı layts vent aut last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32686,7 +32686,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Veranda Keyfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Lucas verandada kitap okurken parlak turuncu bir saka kuşu bahçe duvarının üzerinden sessizce uçtu.",
     ua: "Яскра́во-помара́нчевий щи́глик ти́хо перелеті́в че́рез садо́ву стіну́, по́ки Лу́кас чита́в кни́гу на ґа́нку.",
@@ -32724,8 +32724,8 @@
       {
         en: "A bright orange goldfinch flew quietly over the garden wall while Lucas was reading a book on the porch.",
         pron: "ı brayt ORınc GOULDfinç fluu KVAYıtli OUvır dı GAARdın vool vayl LUUkıs vaz Rİİding ı buk on dı poorç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -32735,7 +32735,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş tepelerin üzerinden doğduğunda kampçılar artık dere kenarındaki taşların üzerinde oturmuyorlardı.",
     ua: "Тури́сти вже не сиді́ли на ка́менях бі́ля струмка́, коли́ со́нце зійшло́ над па́горбами.",
@@ -32759,8 +32759,8 @@
       {
         en: "The campers weren't sitting on the stones by the stream anymore when the sun rose above the hills.",
         pron: "dı KEMpırz VÖÖRınt Sİting on dı stounz bay dı striim eniMOOR ven dı san rouz ıBAV dı hilz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32787,7 +32787,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Lucas nehir kıyısında balık tutarken oltasıyla büyük gümüş bir alabalık yakaladı.",
     ua: "Лу́кас упійма́в вели́ку срібля́сту форе́ль ву́дкою, по́ки риба́лив на бе́резі рі́чки.",
@@ -32804,8 +32804,8 @@
       {
         en: "Lucas caught a large silver trout with his fishing rod while he was fishing by the river.",
         pron: "LUUkıs koot ı laarc SİLvır traut vid hiz FİŞing rad vayl hii vaz FİŞing bay dı Rİvır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32836,7 +32836,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Ava mutfakta kek için taze yaban mersinlerini yıkıyordu.",
     ua: "А́ва ми́ла сві́жу чорни́цю для кексу на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -32867,8 +32867,8 @@
       {
         en: "Ava was washing fresh blueberries for a cake in the kitchen when the doorbell rang.",
         pron: "EYvı vaz VOşing freş BLUUberiz for ı keyk in dı Kİçın ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32885,7 +32885,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Sanat malzemeleri dükkânı sabah açıldığında öğrenciler içeri girdi ve yeni suluboya fırçaları satın aldı.",
     ua: "Коли́ крамни́ця худо́жніх това́рів відкри́лася вра́нці, студе́нти зайшли́ всере́дину й купи́ли нові́ пе́нзлі для акваре́лі.",
@@ -32895,8 +32895,8 @@
       {
         en: "When the art supply store opened in the morning, the students went inside and bought new watercolor brushes.",
         pron: "ven di aart sıPLAY stoor OUpınd in dı MOORning, dı STUUdınts vent inSAYD end boot nyuu VOtırkalır BRAşız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -32934,7 +32934,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Noah garaj yolunda bisikletini temizlerken Mia verandada suluboya resim yapıyordu.",
     ua: "Мі́я малюва́ла акваре́ллю на ґа́нку, по́ки Но́а чи́стив сві́й велосипе́д на під'їзні́й дорі́жці.",
@@ -32972,8 +32972,8 @@
       {
         en: "Mia was painting a watercolor picture on the porch while Noah was cleaning his bicycle in the driveway.",
         pron: "Mİİyı vaz PEYNting ı VOtırkalır PİKçır on dı poorç vayl NOuı vaz KLİİning hiz BAYsıkıl in dı DRAYVvey",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -32983,7 +32983,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Sahil Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ethan ve Chloe sahil boyunca yürürken kayaların arasında eski pirinç bir teleskop buldular.",
     ua: "І́тан і Хло́я знайшли́ ста́рий лату́нний телеско́п се́ред скель, по́ки гуля́ли вздовж узбере́жжя.",
@@ -33007,8 +33007,8 @@
       {
         en: "Ethan and Chloe found an old brass telescope among the rocks while they were walking along the coast.",
         pron: "İİθın end KLOUi faund en ould bres TElıskoup ıMANG dı raks vayl dey vöör VOking ıLONG dı koust",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33032,7 +33032,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Oliver ve Hannah fırına girdiğinde genç fırıncı sıcak tepsilere tarçınlı çörekler diziyordu.",
     ua: "Коли́ О́лівер і Ха́нна увійшли́ до пека́рні, молоди́й пе́кар виклада́в бу́лочки з кори́цею на те́плі де́ка.",
@@ -33049,8 +33049,8 @@
       {
         en: "When Oliver and Hannah entered the bakery, the young baker was placing cinnamon rolls onto warm trays.",
         pron: "ven Alıvır end HEnı ENtırd dı BEYkıri, dı yang BEYkır vaz PLEYsing Sİnımın roulz ANtu voorm treyz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33081,7 +33081,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk rüzgâr esmeye başladığında Sophia kalın yün paltosunu giydi ve tren istasyonuna koştu.",
     ua: "Софі́я одягла́ те́пле вовняне́ пальто́ й побі́гла до залізни́чного вокза́лу, коли́ поча́в ду́ти холо́дний ві́тер.",
@@ -33112,8 +33112,8 @@
       {
         en: "Sophia wore her thick wool coat and ran to the train station when the cold wind began to blow.",
         pron: "souFİİyı voor hör θik vul kout end ren tu dı treyn STEYşın ven dı kould vind biGEN tu blou",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33130,7 +33130,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece telefon çaldığında Daniel ve Liam çalışma odasında ne yazıyorlardı?",
     ua: "Що писа́ли Даніе́ль і Лі́ам у кабіне́ті, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -33140,8 +33140,8 @@
       {
         en: "What were Daniel and Liam writing in the study when the phone rang last night?",
         pron: "vat vöör DENyıl end Lİİım RAYting in dı STAdi ven dı foun reng last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33179,7 +33179,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Bahçe Keyfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Emma bahçedeki bankta otururken parlak mavi bir kırlangıç çatıların üzerinden hızla uçtu.",
     ua: "Яскра́во-си́ня ла́стівка шви́дко пролеті́ла над даха́ми, по́ки Е́мма сиді́ла на садо́вій ла́вці.",
@@ -33217,8 +33217,8 @@
       {
         en: "A bright blue swallow flew quickly over the roofs while Emma was sitting on the garden bench.",
         pron: "ı brayt bluu SVAlou fluu KVİKli OUvır dı ruufs vayl Emı vaz Sİting on dı GAARdın benç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -33228,7 +33228,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş dağların üzerinden doğduğunda gezginler artık kamp ateşinin yanında oturmuyorlardı.",
     ua: "Мандрі́вники вже не сиді́ли бі́ля ба́гаття, коли́ со́нце зійшло́ над гора́ми.",
@@ -33252,8 +33252,8 @@
       {
         en: "The travelers weren't sitting near the campfire anymore when the sun rose above the mountains.",
         pron: "dı TREvılırz VÖÖRınt Sİting niır dı KEMP-fayr eniMOOR ven dı san rouz ıBAV dı MAUNtınz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33280,7 +33280,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Oliver atölyede eski bir ahşap sandalyeyi zımparalarken ince bir çıta aniden kırıldı.",
     ua: "Тонка́ дерев'я́на пла́нка ра́птом злама́лася, по́ки О́лівер шліфува́в ста́рий дерев'я́ний стіле́ць у майсте́рні.",
@@ -33297,8 +33297,8 @@
       {
         en: "A thin wooden slat suddenly broke while Oliver was sanding an old wooden chair in the workshop.",
         pron: "ı θin VUdın slet SAdınli brouk vayl Alıvır vaz SENding en ould VUdın çeır in dı VÖRKşap",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33329,7 +33329,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Kapı zili çaldığında Mia mutfakta tart için taze erikleri dilimliyordu.",
     ua: "Мі́я наріза́ла сві́жі сли́ви для пирога́ на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -33360,8 +33360,8 @@
       {
         en: "Mia was slicing fresh plums for a tart in the kitchen when the doorbell rang.",
         pron: "Mİİyı vaz SLAYsing freş plamz for ı taart in dı Kİçın ven dı DOORbel reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33378,7 +33378,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Havacılık müzesi kapılarını açtığında ziyaretçiler içeri girdi ve eski çift kanatlı uçakları gördü.",
     ua: "Коли́ музе́й авіа́ції відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили старі́ біпла́ни.",
@@ -33388,8 +33388,8 @@
       {
         en: "When the aviation museum opened its doors, the visitors went inside and saw the old biplanes.",
         pron: "ven di eyviEYşın myuuZİım OUpınd its doorz, dı Vİzıtırz vent inSAYD end soo di ould BAYpleynz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33427,7 +33427,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Ethan bahçedeki ortancaları sularken Sophia verandada ahşap bir saksı kutusu boyuyordu.",
     ua: "Софі́я фарбува́ла дерев'я́ний я́щик для кві́тів на ґа́нку, по́ки І́тан полива́в горте́нзії в саду́.",
@@ -33465,8 +33465,8 @@
       {
         en: "Sophia was painting a wooden planter box on the porch while Ethan was watering the hydrangeas in the garden.",
         pron: "souFİİyı vaz PEYNting ı VUdın PLENtır baks on dı poorç vayl İİθın vaz VOtıring dı hayDREYNcız in dı GAARdın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -33476,7 +33476,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Noah ve Chloe çam ormanında yürüyüş yaparken yosunlu bir kayanın yanında eski pirinç bir pusula buldular.",
     ua: "Но́а та Хло́я знайшли́ ста́рий лату́нний ко́мпас бі́ля мохови́тої ске́лі, по́ки гуля́ли в сосно́вому лі́сі.",
@@ -33500,8 +33500,8 @@
       {
         en: "Noah and Chloe found an old brass compass near a mossy rock while they were hiking in the pine forest.",
         pron: "NOuı end KLOUi faund en ould bres KAMpıs niır ı MAsi rak vayl dey vöör HAYking in dı payn FOrıst",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33525,7 +33525,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Ava ve Lucas seramik atölyesine girdiğinde genç sanatçı kilden bir vazo şekillendiriyordu.",
     ua: "Коли́ А́ва та Лу́кас увійшли́ до керамі́чної майсте́рні, молоди́й мите́ць ліпи́в гли́няну ва́зу.",
@@ -33542,8 +33542,8 @@
       {
         en: "When Ava and Lucas entered the ceramic studio, the young artist was shaping a clay vase.",
         pron: "ven EYvı end LUUkıs ENtırd dı sıREmik STUUdiou, dı yang AARtıst vaz ŞEYping ı kley veys",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33574,7 +33574,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Liam kalın yağmurluğunu giydi ve tren istasyonuna koştu.",
     ua: "Лі́ам одягну́в товсти́й дощови́к і побі́г до залізни́чного вокза́лу, коли́ поча́вся холо́дний дощ.",
@@ -33605,8 +33605,8 @@
       {
         en: "Liam put on his thick raincoat and ran to the train station when cold rain began to fall.",
         pron: "Lİİım put on hiz θik REYNkout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33623,7 +33623,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece ışıklar söndüğünde Daniel ve Hannah atölyede ne inşa ediyorlardı?",
     ua: "Що будува́ли Даніе́ль і Ха́нна в майсте́рні, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -33633,8 +33633,8 @@
       {
         en: "What were Daniel and Hannah building in the workshop when the lights went out last night?",
         pron: "vat vöör DENyıl end HEnı BİLding in dı VÖRKşap ven dı layts vent aut last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33672,7 +33672,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Veranda Keyfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Emma verandada kitap okurken parlak kırmızı bir ispinoz bahçe çitinin üzerinden sessizce uçtu.",
     ua: "Яскра́во-черво́ний зя́блик ти́хо перелеті́в че́рез садо́вий парка́н, по́ки Е́мма чита́ла кни́гу на ґа́нку.",
@@ -33710,8 +33710,8 @@
       {
         en: "A bright red finch flew quietly over the garden fence while Emma was reading a book on the porch.",
         pron: "ı brayt red finç fluu KVAYıtli OUvır dı GAARdın fens vayl Emı vaz Rİİding ı buk on dı poorç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -33721,7 +33721,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş tepelerin üzerinden doğduğunda gezginler artık eski taş kemerin yanında dinlenmiyorlardı.",
     ua: "Мандрі́вники вже не відпочива́ли бі́ля старо́ї ка́м'яної а́рки, коли́ со́нце зійшло́ над па́горбами.",
@@ -33745,8 +33745,8 @@
       {
         en: "The travelers weren't resting near the old stone arch anymore when the sun rose above the hills.",
         pron: "dı TREvılırz VÖÖRınt RESting niır di ould stoun aarç eniMOOR ven dı san rouz ıBAV dı hilz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33773,7 +33773,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Lucas mutfakta kahve hazırlarken cam kavanoz masadan kayıp yere düştü.",
     ua: "Скляна́ ба́нка зіслизну́ла зі сто́лу й упа́ла на підло́гу, по́ки Лу́кас готува́в ка́ву на ку́хні.",
@@ -33790,8 +33790,8 @@
       {
         en: "The glass jar slipped off the table and fell onto the floor while Lucas was making coffee in the kitchen.",
         pron: "dı gles caar slipt oof dı TEYbıl end fel ANtu dı floor vayl LUUkıs vaz MEYking KAfi in dı Kİçın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33822,7 +33822,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Mutfak saati çaldığında Mia fırın tepsisine taze kurabiyeler diziyordu.",
     ua: "Мі́я виклада́ла сві́же пе́чиво на де́ко, коли́ задзвони́в ку́хонний тайме́р.",
@@ -33853,8 +33853,8 @@
       {
         en: "Mia was placing fresh cookies onto the baking tray when the kitchen timer rang.",
         pron: "Mİİyı vaz PLEYsing freş KUkiz ANtu dı BEYking trey ven dı Kİçın TAYmır reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33871,7 +33871,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Kitapçı sabah kapılarını açtığında müşteriler içeri girdi ve en sevdikleri kitapları seçti.",
     ua: "Коли́ книга́рня відчини́ла свої́ две́рі вра́нці, покупці́ зайшли́ всере́дину й обра́ли улю́блені кни́ги.",
@@ -33881,8 +33881,8 @@
       {
         en: "When the bookstore opened its doors in the morning, the customers went inside and chose their favorite books.",
         pron: "ven dı BUKstoor OUpınd its doorz in dı MOORning, dı KAStımırz vent inSAYD end çouz deır FEYvrıt buks",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -33920,7 +33920,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Daniel garajda eski bisikletini onarırken Ava mutfakta taze portakal suyu sıkıyordu.",
     ua: "А́ва вича́влювала сві́жий апельси́новий сік на ку́хні, по́ки Даніе́ль ла́годив сві́й ста́рий велосипе́д у гаражі́.",
@@ -33958,8 +33958,8 @@
       {
         en: "Ava was squeezing fresh orange juice in the kitchen while Daniel was repairing his old bicycle in the garage.",
         pron: "EYvı vaz SKVİİzing freş ORınc cuus in dı Kİçın vayl DENyıl vaz riPEİring hiz ould BAYsıkıl in dı gıRAAJ",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -33969,7 +33969,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kumsal Gezisi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ethan ve Sophia kumsalda yürürken kayaların arasında gümüş renkli bir deniz kabuğu buldular.",
     ua: "І́тан і Софі́я знайшли́ срібля́сту му́шлю се́ред скель, по́ки гуля́ли по пля́жу.",
@@ -33993,8 +33993,8 @@
       {
         en: "Ethan and Sophia found a silver seashell among the rocks while they were walking on the beach.",
         pron: "İİθın end souFİİyı faund ı SİLvır Sİİşel ıMANG dı raks vayl dey vöör VOking on dı biiç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34018,7 +34018,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Noah ve Chloe gözlemevine girdiğinde genç astronom büyük teleskobu ayarlıyordu.",
     ua: "Коли́ Но́а та Хло́я увійшли́ до обсервато́рії, молоди́й астроно́м налашто́вував вели́кий телеско́п.",
@@ -34035,8 +34035,8 @@
       {
         en: "When Noah and Chloe entered the observatory, the young astronomer was adjusting the large telescope.",
         pron: "ven NOuı end KLOUi ENtırd di ıbZÖRvıtoori, dı yang ıSTRAnımır vaz ıCASting dı laarc TElıskoup",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34067,7 +34067,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Yağmur yağmaya başladığında Oliver şemsiyesini aldı ve kütüphaneye doğru araba sürdü.",
     ua: "О́лівер узя́в свою́ парасо́льку й пої́хав маши́ною до бібліоте́ки, коли́ поча́вся дощ.",
@@ -34098,8 +34098,8 @@
       {
         en: "Oliver took his umbrella and drove to the library when it began to rain.",
         pron: "Alıvır tuk hiz amBRElı end drouv tu dı LAYbreri ven it biGEN tu reyn",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34116,7 +34116,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece telefon çaldığında Emma ve Hannah oturma odasında ne tartışıyorlardı?",
     ua: "Що обгово́рювали Е́мма та Ха́нна у віта́льні, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -34126,8 +34126,8 @@
       {
         en: "What were Emma and Hannah discussing in the living room when the phone rang last night?",
         pron: "vat vöör Emı end HEnı diSKAsing in dı Lİving ruum ven dı foun reng last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34165,7 +34165,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Park Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Liam parktaki bankta otururken küçük bir sincap cevizlerin yanına sessizce geldi.",
     ua: "Мале́нька бі́лка ти́хо підійшла́ до горі́хів, по́ки Лі́ам сиді́в на ла́вці в па́рку.",
@@ -34203,8 +34203,8 @@
       {
         en: "A small squirrel came quietly near the walnuts while Liam was sitting on the park bench.",
         pron: "ı smool SKVÖRıl keym KVAYıtli niır dı VOOLnats vayl Lİİım vaz Sİting on dı paark benç",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -34214,7 +34214,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Müzik başladığında şarkıcılar artık sahne arkasında su içmiyorlardı.",
     ua: "Співаки́ вже не пили́ во́ду за лашту́нками, коли́ загра́ла му́зика.",
@@ -34238,8 +34238,8 @@
       {
         en: "The singers weren't drinking water backstage anymore when the music started.",
         pron: "dı Sİngırz VÖÖRınt DRİNking VOtır BEKsteyc eniMOOR ven dı MYUUzik STAARtıd",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34266,7 +34266,7 @@
      ========================================================================== */
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     tr: "Noah atölyede eski bir duvar saatini tamir ederken ince cam kapak aniden kırıldı.",
     ua: "Тонка́ скляна́ кри́шка ра́птом розби́лася, по́ки Но́а ла́годив ста́рий насті́нний го́динник у майсте́рні.",
@@ -34283,8 +34283,8 @@
       {
         en: "The thin glass cover suddenly broke while Noah was repairing an old wall clock in the workshop.",
         pron: "dı θin gles KAvır SAdınli brouk vayl NOuı vaz riPEİring en ould vool klak in dı VÖRKşap",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34315,7 +34315,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     tr: "Telefon çaldığında Sophia mutfakta akşam yemeği için taze elmalı turta pişiriyordu.",
     ua: "Софі́я пекла́ сві́жий я́блучний пирі́г на вече́рю на ку́хні, коли́ задзвони́в телефо́н.",
@@ -34346,8 +34346,8 @@
       {
         en: "Sophia was baking a fresh apple pie for dinner in the kitchen when the phone rang.",
         pron: "souFİİyı vaz BEYking ı freş Epıl pay for Dİnır in dı Kİçın ven dı foun reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34364,7 +34364,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Bilim müzesi sabah kapılarını açtığında ziyaretçiler içeri girdi ve hatıra biletleri satın aldı.",
     ua: "Коли́ музе́й нау́ки відчини́в свої́ две́рі вра́нці, відві́дувачі зайшли́ всере́дину й купи́ли сувені́рні квитки́.",
@@ -34374,8 +34374,8 @@
       {
         en: "When the science museum opened its doors in the morning, the visitors went inside and bought souvenir tickets.",
         pron: "ven dı SAYıns myuuZİım OUpınd its doorz in dı MOORning, dı Vİzıtırz vent inSAYD end boot suuvıNİİR Tİkıts",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34413,7 +34413,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     tr: "Liam bahçedeki ayçiçeklerini sularken Ava verandada ahşap bir sandalyeyi boyuyordu.",
     ua: "А́ва фарбува́ла дерев'я́ний стіле́ць на ґа́нку, по́ки Лі́ам полива́в со́няшники в саду́.",
@@ -34451,8 +34451,8 @@
       {
         en: "Ava was painting a wooden chair on the porch while Liam was watering the sunflowers in the garden.",
         pron: "EYvı vaz PEYNting ı VUdın çeır on dı poorç vayl Lİİım vaz VOtıring dı SANflauırz in dı GAARdın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -34462,7 +34462,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Vadi Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ethan ve Chloe yeşil vadide yürüyüş yaparken küçük bir mağaranın yanında eski pirinç bir fener buldular.",
     ua: "І́тан і Хло́я знайшли́ ста́рий лату́нний ліхта́р бі́ля мале́нької пече́ри, по́ки гуля́ли зеле́ною доли́ною.",
@@ -34486,8 +34486,8 @@
       {
         en: "Ethan and Chloe found an old brass lantern near a small cave while they were hiking in the green valley.",
         pron: "İİθın end KLOUi faund en ould bres LENtırn niır ı smool keyv vayl dey vöör HAYking in dı griin VEli",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34511,7 +34511,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     tr: "Lucas ve Mia ahşap oymacılığı atölyesine girdiğinde yaşlı zanaatkâr ıhlamur ağacından bir baykuş oyuyordu.",
     ua: "Коли́ Лу́кас і Мі́я увійшли́ до майсте́рні різьбле́ння по де́реву, лі́тній ма́йстер виріза́в дерев'я́ну сову́.",
@@ -34528,8 +34528,8 @@
       {
         en: "When Lucas and Mia entered the woodcarving workshop, the elderly craftsman was carving a wooden owl.",
         pron: "ven LUUkıs end Mİİyı ENtırd dı VUDkaarving VÖRKşap, di ELdırli KRAFTSmın vaz KAARving ı VUdın aul",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34560,7 +34560,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     tr: "Soğuk yağmur yağmaya başladığında Daniel sıcak paltosunu giydi ve tren istasyonuna koştu.",
     ua: "Даніе́ль одягну́в те́пле пальто́ й побі́г до залізни́чного вокза́лу, коли́ поча́вся холо́дний дощ.",
@@ -34591,8 +34591,8 @@
       {
         en: "Daniel put on his warm coat and ran to the train station when cold rain began to fall.",
         pron: "DENyıl put on hiz voorm kout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34609,7 +34609,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     tr: "Dün gece ışıklar söndüğünde Hannah ve Oliver çalışma odasında ne okuyorlardı?",
     ua: "Що чита́ли Ха́нна та О́лівер у кабіне́ті, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -34619,8 +34619,8 @@
       {
         en: "What were Hannah and Oliver reading in the study when the lights went out last night?",
         pron: "vat vöör HEnı end Alıvır Rİİding in dı STAdi ven dı layts vent aut last nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34658,7 +34658,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Geçmiş Zaman - İskele Keyfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Emma ahşap iskelede otururken parlak mavi bir yalıçapkını nehrin üzerinden sessizce uçtu.",
     ua: "Яскра́во-си́ній риба́лочка ти́хо пролетів над рі́чкою, по́ки Е́мма сиді́ла на дерев'я́ному пі́рсі.",
@@ -34696,8 +34696,8 @@
       {
         en: "A bright blue kingfisher flew quietly over the river while Emma was sitting on the wooden pier.",
         pron: "ı brayt bluu KİNGfişır fluu KVAYıtli OUvır dı Rİvır vayl Emı vaz Sİting on dı VUdın piır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -34707,7 +34707,7 @@
   },
   {
     level: "A2",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     tr: "Güneş zirvelerin üzerinden doğduğunda yürüyüşçüler artık dağ deresinin yanında dinlenmiyorlardı.",
     ua: "Мандрі́вники вже не відпочива́ли бі́ля гірсько́го струмка́, коли́ со́нце зійшло́ над верши́нами.",
@@ -34731,8 +34731,8 @@
       {
         en: "The hikers weren't resting near the mountain stream anymore when the sun rose above the peaks.",
         pron: "dı HAYkırz VÖÖRınt RESting niır dı MAUNtın striim eniMOOR ven dı san rouz ıBAV dı piiks",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34759,7 +34759,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ani Hava Değişimi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Daniel açık pencerenin yanında üç aylık mali raporu incelerken sert bir rüzgâr tüm belgeleri masadan uçurdu.",
     ua: "Си́льний пори́в ві́тру здув усі́ докуме́нти зі сто́лу, по́ки Даніе́ль перегляда́в кварта́льний фіна́нсовий звіт бі́ля відчи́неного вікна́.",
@@ -34776,8 +34776,8 @@
       {
         en: "A strong gust of wind blew all the documents off the desk while Daniel was reviewing the quarterly financial report by the open window.",
         pron: "ı strong gast ov vind bluu ool dı DAKyımınts oof dı desk vayl DENyıl vaz riVYUUing dı KVOORtırli fayNENşıl riPOORT bay di OUpın VİNdou",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34808,7 +34808,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - İş Ortamında Kesinti (Past Continuous + when)",
     tr: "Projektör ekranı aniden karardığında Sophia yönetim kuruluna yeni pazarlama stratejisini sunuyordu.",
     ua: "Софі́я презентува́ла нову́ марке́тингову страте́гію ра́ді директорі́в, коли́ екра́н прое́ктора ра́птом згас.",
@@ -34839,8 +34839,8 @@
       {
         en: "Sophia was presenting the new marketing strategy to the board of directors when the projector screen suddenly went dark.",
         pron: "souFİİyı vaz priZENting dı nyuu MAARkıting STREtıci tu dı boord ov dıREKtırz ven dı prıCEKtır skriin SAdınli vent daark",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34857,7 +34857,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Araştırma gemisi gizli resife çarpar çarpmaz mürettebat sahil güvenliğe acil durum sinyali gönderdi.",
     ua: "Щойно дослі́дницьке су́дно натра́пило на прихо́ваний риф, екіпа́ж надісла́в сигна́л ли́ха берегові́й охоро́ні.",
@@ -34867,8 +34867,8 @@
       {
         en: "As soon as the research vessel struck the hidden reef, the crew sent an emergency signal to the coast guard.",
         pron: "ez suun ez dı riSÖRÇ VEsıl strak dı Hİdın riif, dı kruu sent en iMÖRcınsi SİGnıl tu dı koust gaard",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -34906,7 +34906,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Teknisyenler sunucu odasındaki kabloları kontrol ederken mühendisler güvenlik kayıtlarını analiz ediyordu.",
     ua: "По́ки те́хніки перевіря́ли ка́белі в се́рверній кімна́ті, інжене́ри аналізува́ли журна́ли безпе́ки.",
@@ -34944,8 +34944,8 @@
       {
         en: "While the technicians were checking the cables in the server room, the engineers were analyzing the security logs.",
         pron: "vayl dı tekNİşınz vöör ÇEking dı KEYbılz in dı SÖRvır ruum, di encıNİİRz vöör Enılayzing dı siKYUUrıti lagz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -34955,7 +34955,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Kesinti ve Düzensiz Fiil (Past Simple + while)",
     tr: "Gazeteci tanıkla röportaj yaparken kimliği belirsiz bir kişi gizlice dosyadan önemli bir sayfayı yırttı.",
     ua: "Невідо́ма осо́ба тає́мно ви́рвала важли́ву сторі́нку з па́пки, по́ки журналі́ст бра́в інтерв'ю́ у сві́дка.",
@@ -34979,8 +34979,8 @@
       {
         en: "An unidentified person secretly tore an important page out of the folder while the journalist was interviewing the witness.",
         pron: "en anayDENtıfayd PÖRsın Sİİkrıtli toor en imPOORtınt peyc aut ov dı FOULdır vayl dı CÖRnılıst vaz İNtırvyuuing dı VİTnıs",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35004,7 +35004,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam feribot limandan ayrılırken yoğun bir sis tabakası tüm körfezi kapladı.",
     ua: "Са́ме в той моме́нт, коли́ поро́м відходи́в від га́вані, густи́й тума́н накри́в усю́ зато́ку.",
@@ -35021,8 +35021,8 @@
       {
         en: "Just as the ferry was leaving the harbor, a thick layer of fog covered the entire bay.",
         pron: "cast ez dı FEri vaz Lİİving dı HAARbır, ı θik LEYır ov fag KAvırd di inTAYR bey",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35053,7 +35053,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Gece boyunca sıcaklık sıfırın altına düştüğünde eski su borusu patladı ve bodrum katını su bastı.",
     ua: "Коли́ температу́ра вночі́ впа́ла ни́жче нуля́, стара́ водопрові́дна труба́ ло́пнула й затопи́ла підва́л.",
@@ -35084,8 +35084,8 @@
       {
         en: "When the temperature dropped below zero overnight, the old water pipe burst and flooded the basement.",
         pron: "ven dı TEMprıçır drapt biLOU Zİİrou OUvırnayt, di ould VOtır payp börst end FLAdıd dı BEYSmınt",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35102,7 +35102,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Zaman İlişkisi (Why were... doing when...?)",
     tr: "Gece yarısı uçuş iptal edildiğinde yolcular neden hâlâ biniş kapısının dışında bekliyorlardı?",
     ua: "Чому́ пасажи́ри все ще чека́ли бі́ля ви́ходу на поса́дку, коли́ опі́вночі скасува́ли рейс?",
@@ -35112,8 +35112,8 @@
       {
         en: "Why were the passengers still waiting outside the boarding gate when the flight was canceled at midnight?",
         pron: "vay vöör dı PEsıncırz stil VEYting autSAYD dı BOORding geyt ven dı flayt vaz KENsıld et MİDnayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35151,7 +35151,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Denizcilik Bağlamı ve Düzensiz Fiil (Past Simple + while)",
     tr: "Denizciler halatları bağlarken ağır ahşap sandık ıslak güvertede kayıp korkuluğa çarptı.",
     ua: "Важки́й дерев'я́ний я́щик ковзну́в по мо́крій па́лубі й уда́рився об пору́ччя, по́ки моряки́ закрі́плювали кана́ти.",
@@ -35189,8 +35189,8 @@
       {
         en: "The heavy wooden crate slid across the wet deck and hit the railing while the sailors were securing the ropes.",
         pron: "dı HEvi VUdın kreyt slid ıKROS dı vet dek end hit dı REYling vayl dı SEYlırz vöör siKYUUring dı roups",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -35200,7 +35200,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp dağcılar sonunda ana kampa geri döndüğünde kurtarma ekibi artık kuzey vadisini aramıyordu.",
     ua: "Рятува́льна кома́нда вже не обшу́кувала півні́чну доли́ну, коли́ зни́клі альпіні́сти наре́шті поверну́лися до базо́вого та́бору.",
@@ -35224,8 +35224,8 @@
       {
         en: "The rescue team wasn't searching the northern valley anymore when the lost climbers finally came back to the base camp.",
         pron: "dı RESkyuu tiim VOzınt SÖRçing dı NOORdırn VEli eniMOOR ven dı lost KLAYmırz FAYnıli keym bek tu dı beys kemp",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35252,7 +35252,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Laboratuvar İncelemesi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Lucas laboratuvarda antik çömleği incelerken kil yüzey boyunca ince bir çatlak aniden yayıldı.",
     ua: "То́нка трі́щина ра́птом поши́рилася гли́няною пове́рхнею, по́ки Лу́кас досліджував анти́чну кера́міку в лаборато́рії.",
@@ -35269,8 +35269,8 @@
       {
         en: "A tiny crack suddenly spread across the clay surface while Lucas was examining the ancient pottery in the laboratory.",
         pron: "ı TAYni krek SAdınli spred ıKROS dı kley SÖRfıs vayl LUUkıs vaz igZEmining di EYNşınt PAtıri in dı LEbrıtoori",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35301,7 +35301,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Ofis Ortamında Kesinti (Past Continuous + when)",
     tr: "Yangın alarmı aniden çaldığında Chloe ofisinde yıllık bütçe taslağını hazırlıyordu.",
     ua: "Хло́я склада́ла проє́кт річно́го бюдже́ту у своє́му кабіне́ті, коли́ ра́птом спрацюва́ла поже́жна сигналіза́ція.",
@@ -35332,8 +35332,8 @@
       {
         en: "Chloe was drafting the annual budget proposal in her office when the fire alarm suddenly went off.",
         pron: "KLOUi vaz DREFting di ENyuıl BAcıt prıPOUzıl in hör Ofıs ven dı fayr ıLAARM SAdınli vent oof",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35350,7 +35350,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Kurtarma helikopteri buzlu sırta iner inmez sağlık görevlileri yaralı kayakçıyı içeri aldı ve hastaneye uçtu.",
     ua: "Щойно рятува́льний геліко́птер приземли́вся на крижани́й хребе́т, параме́дики забра́ли пора́неного ли́жника на борт і полеті́ли до ліка́рні.",
@@ -35360,8 +35360,8 @@
       {
         en: "As soon as the rescue helicopter landed on the icy ridge, the paramedics took the injured skier aboard and flew to the hospital.",
         pron: "ez suun ez dı RESkyuu HElıkaptır LENdıd on di AYsi ric, dı perıMEdiks tuk di İNcırd SKİİır ıBOORD end fluu tu dı HASpıtıl",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35399,7 +35399,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Araştırmacılar buzulun yakınında su örnekleri toplarken fotoğrafçılar eriyen buz oluşumlarını belgeliyordu.",
     ua: "По́ки дослі́дники збира́ли зразки́ води́ бі́ля льодовика́, фото́графи документува́ли крижані́ утво́рення, що та́нули.",
@@ -35437,8 +35437,8 @@
       {
         en: "While the researchers were collecting water samples near the glacier, the photographers were documenting the melting ice formations.",
         pron: "vayl dı riSÖRçırz vöör kıLEKting VOtır SEMPılz niır dı GLEYşır, dı fıTAGrıfırz vöör DAKyımınting dı MELting ays foorMEYşınz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -35448,7 +35448,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sualtı Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip deniz tabanının haritasını çıkarırken deneyimli bir dalgıç batık ahşap gövdenin altında aşınmış pirinç bir pusula buldu.",
     ua: "Досві́дчений дайве́р знайшо́в пошко́джений коро́зією лату́нний ко́мпас під зато́нулим дерев'я́ним ко́рпусом, по́ки кома́нда картографува́ла морське́ дно.",
@@ -35472,8 +35472,8 @@
       {
         en: "An experienced diver found a corroded brass compass beneath the sunken wooden hull while the team was mapping the seabed.",
         pron: "en iksPİİriınst DAYvır faund ı kıROUdıd bres KAMpıs biNİİθ dı SANkın VUdın hal vayl dı tiim vaz MEping dı Sİİbed",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35497,7 +35497,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam yük gemisi dar kanala yaklaşırken şiddetli bir fırtına kaptanı demir atmaya zorladı.",
     ua: "Са́ме в той моме́нт, коли́ ванта́жне су́дно наближа́лося до вузько́го кана́лу, си́льний шторм зму́сив капіта́на ки́нути я́кір.",
@@ -35514,8 +35514,8 @@
       {
         en: "Just as the cargo ship was approaching the narrow canal, a severe storm forced the captain to drop anchor.",
         pron: "cast ez dı KAARgou şip vaz ıPROUçing dı NErou kıNEL, ı sıVİİR stoorm foorst dı KEPtın tu drap ENkır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35546,7 +35546,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     tr: "Ağır çelik kiriş aşırı basınç altında büküldüğünde inşaat işçileri tüneli derhal tahliye etti.",
     ua: "Коли́ важка́ стале́ва ба́лка зігну́лася під надмі́рним ти́ском, будіве́льники нега́йно евакуюва́лися з туне́лю.",
@@ -35577,8 +35577,8 @@
       {
         en: "When the heavy steel beam bent under the extreme pressure, the construction workers immediately evacuated the tunnel.",
         pron: "ven dı HEvi stiil biim bent ANdır di iksTRİİM PREşır, dı kınSTRAKşın VÖRkırz iMİİdiıtli iVEkyueytıd dı TAnıl",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35595,7 +35595,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli muson yağmuru başladığında arkeologlar neden hâlâ doğu açmasını kazıyorlardı?",
     ua: "Чому́ архео́логи все ще розко́пували схі́дну транше́ю, коли́ поча́вся си́льний мусо́нний дощ?",
@@ -35605,8 +35605,8 @@
       {
         en: "Why were the archaeologists still excavating the eastern trench when the heavy monsoon rain began?",
         pron: "vay vöör di aarkiALıcists stil EKskıveyting di İİStırn trenç ven dı HEvi manSUUN reyn biGEN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35644,7 +35644,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Denizcilik Bağlamı ve Düzensiz Fiil (Past Simple + while)",
     tr: "Balıkçılar ağır ağlarını çekerken ani bir dalga ahşap kürekleri denize süpürdü.",
     ua: "Рапто́ва хви́ля змила́ дерев'я́ні ве́сла за борт, по́ки риба́лки витя́гували свої́ важкі́ сі́ті.",
@@ -35682,8 +35682,8 @@
       {
         en: "A sudden wave swept the wooden oars overboard while the fishermen were pulling in their heavy nets.",
         pron: "ı SAdın veyv svept dı VUdın oorz OUvırboord vayl dı Fİşırmın vöör PUling in deır HEvi nets",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -35693,7 +35693,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Güvenlik kameraları sonunda tekrar çevrimiçi olduğunda güvenlik görevlileri artık dış çevrede devriye gezmiyordu.",
     ua: "Охоро́нці вже не патрулюва́ли зо́внішній пери́метр, коли́ ка́мери спостере́ження наре́шті зно́ву запрацюва́ли.",
@@ -35717,8 +35717,8 @@
       {
         en: "The security guards weren't patrolling the outer perimeter anymore when the surveillance cameras finally came back online.",
         pron: "dı siKYUUrıti gaardz VÖÖRınt pıTROUling di AUtır pıRİmıtır eniMOOR ven dı sırVEYlıns KEMrız FAYnıli keym bek ANlayn",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35745,7 +35745,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ani İklim Değişimi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip kutup istasyonundaki verileri kaydederken yüzeydeki ince su tabakası şiddetli rüzgârda aniden dondu.",
     ua: "То́нкий шар води́ на пове́рхні ра́птом заме́рз на си́льному ві́трі, по́ки кома́нда запи́сувала да́ні на полярній ста́нції.",
@@ -35762,8 +35762,8 @@
       {
         en: "The thin layer of water on the surface suddenly froze in the strong wind while the team was recording data at the polar station.",
         pron: "dı θin LEYır ov VOtır on dı SÖRfıs SAdınli frouz in dı strong vind vayl dı tiim vaz riKOORding DEYtı et dı POUlır STEYşın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35794,7 +35794,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Laboratuvar Ortamında Kesinti (Past Continuous + when)",
     tr: "Şiddetli yıldırım yakındaki elektrik direğine çarptığında Oliver yeni kimyasal formülü test ediyordu.",
     ua: "О́лівер тестува́в нову́ хімі́чну фо́рмулу, коли́ си́льна бли́скавка вда́рила в сусі́дній електри́чний стовп.",
@@ -35825,8 +35825,8 @@
       {
         en: "Oliver was testing the new chemical formula when a powerful lightning bolt struck the nearby power pole.",
         pron: "Alıvır vaz TESting dı nyuu KEmıkıl FOORmyulı ven ı PAUırfıl LAYTning boult strak dı NİİRbay PAUır poul",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35843,7 +35843,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Sahil güvenlik ekibi sürüklenen tekneyi yakalar yakalamaz denizcileri güverteye aldı ve limana geri getirdi.",
     ua: "Щойно берегова́ охоро́на перехопи́ла дрейфу́ючий чо́вен, вона́ забра́ла морякі́в на борт і поверну́ла їх до га́вані.",
@@ -35853,8 +35853,8 @@
       {
         en: "As soon as the coast guard caught the drifting boat, they took the sailors aboard and brought them back to the harbor.",
         pron: "ez suun ez dı koust gaard koot dı DRİFting bout, dey tuk dı SEYlırz ıBOORD end broot dem bek tu dı HAARbır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35892,7 +35892,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar yeni köprünün maketini incelerken mühendisler rüzgâr tüneli verilerini hesaplıyordu.",
     ua: "По́ки архіте́ктори огляда́ли маке́т ново́го мо́сту, інжене́ри обчи́слювали да́ні аеродинамі́чної труби́.",
@@ -35930,8 +35930,8 @@
       {
         en: "While the architects were inspecting the model of the new bridge, the engineers were calculating the wind tunnel data.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı MAdıl ov dı nyuu bric, di encıNİİRz vöör KELkyuleyting dı vind TAnıl DEYtı",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -35941,7 +35941,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Müze Olayı ve Düzensiz Fiil (Past Simple + while)",
     tr: "Güvenlik görevlisi yan salondaki ziyaretçilere yol tarif ederken maskeli bir hırsız nadir el yazmasını çaldı.",
     ua: "Зло́дій у ма́сці вкрав рі́дкісний руко́пис, по́ки охоро́нець пояснював доро́гу відві́дувачам у сусі́дній за́лі.",
@@ -35965,8 +35965,8 @@
       {
         en: "A masked thief stole the rare manuscript while the security guard was giving directions to visitors in the next hall.",
         pron: "ı meskt θiif stoul dı reır MENyuskript vayl dı siKYUUrıti gaard vaz Gİving dıREKşınz tu Vİzıtırz in dı nekst hool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -35990,7 +35990,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif uçağı buz pistine inerken şiddetli bir yan rüzgâr pilotu tekrar yükselmeye zorladı.",
     ua: "Са́ме в той моме́нт, коли́ розві́дувальний літа́к сіда́в на крижану́ сму́гу, си́льний бічни́й ві́тер зму́сив піло́та зно́ву набра́ти висоту́.",
@@ -36007,8 +36007,8 @@
       {
         en: "Just as the reconnaissance plane was landing on the icy runway, a strong crosswind forced the pilot to climb again.",
         pron: "cast ez dı riKAnısıns pleyn vaz LENding on di AYsi RANvey, ı strong KROSvind foorst dı PAYlıt tu klaym ıGEN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36039,7 +36039,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     tr: "Ahşap iskele fırtınalı suların altına battığında kıyı kasabası sakinleri acil yardım çağrısında bulundu.",
     ua: "Коли́ дерев'я́ний пірс пішо́в під бу́рхливу во́ду, ме́шканці прибере́жного місте́чка ви́кликали екстрену допомо́гу.",
@@ -36070,8 +36070,8 @@
       {
         en: "When the wooden pier sank beneath the stormy waters, the coastal town residents called for emergency assistance.",
         pron: "ven dı VUdın piır senk biNİİθ dı STOORmi VOtırz, dı KOUstıl taun REzıdınts koold for iMÖRcınsi ıSİStıns",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36088,7 +36088,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Ana vinç kablosu aniden koptuğunda işçiler neden hâlâ ağır çelik kirişi kaldırıyorlardı?",
     ua: "Чому́ робі́тники все ще підійма́ли важку́ стале́ву ба́лку, коли́ ра́птом обірва́вся головни́й трос кра́на?",
@@ -36098,8 +36098,8 @@
       {
         en: "Why were the workers still lifting the heavy steel beam when the main crane cable suddenly broke?",
         pron: "vay vöör dı VÖRkırz stil LİFting dı HEvi stiil biim ven dı meyn kreyn KEYbıl SAdınli brouk",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36137,7 +36137,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Denizcilik Bağlamı ve Düzensiz Fiil (Past Simple + while)",
     tr: "Mürettebat can yeleklerini dağıtırken şiddetli bir dalga can simidini korkulukların üzerinden denize fırlattı.",
     ua: "Поту́жна хви́ля переки́нула рятува́льний круг че́рез пору́ччя в мо́ре, по́ки екіпа́ж роздава́в рятува́льні жиле́ти.",
@@ -36175,8 +36175,8 @@
       {
         en: "A powerful wave threw the lifebuoy over the railings into the sea while the crew was handing out life jackets.",
         pron: "ı PAUırfıl veyv θruu dı LAYFboy OUvır dı REYlingz İNtu dı sii vayl dı kruu vaz HENding aut layf CEkits",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -36186,7 +36186,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Son gece treni istasyondan ayrıldığında bakım görevlileri artık rayları kontrol etmiyordu.",
     ua: "Працівники́ техні́чної слу́жби вже не перевіря́ли ко́лії, коли́ оста́нній нічни́й по́їзд виру́шив зі ста́нції.",
@@ -36210,8 +36210,8 @@
       {
         en: "The maintenance workers weren't inspecting the tracks anymore when the last night train left the station.",
         pron: "dı MEYNtınıns VÖÖRınt inSPEKting dı treks eniMOOR ven dı last nayt treyn left dı STEYşın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36238,7 +36238,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Seramik Atölyesi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Zanaatkâr kiln fırınının sıcaklığını kontrol ederken üst raftaki süslü porselen vazo kayıp kırıldı.",
     ua: "Декорати́вна порцеля́нова ва́за на ве́рхній поли́ці зіслизну́ла й розби́лася, по́ки майсте́р перевіря́в температу́ру пе́чі.",
@@ -36255,8 +36255,8 @@
       {
         en: "The decorative porcelain vase on the top shelf slipped and broke while the artisan was checking the kiln temperature.",
         pron: "dı DEkırıtiv POORsılın veys on dı tap şelf slipt end brouk vayl di AARtızın vaz ÇEking dı kiln TEMprıçır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36287,7 +36287,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Basın Odası ve Kesinti (Past Continuous + when)",
     tr: "Editör ofisinin kapısını aniden çaldığında gazeteci son dakika haber makalesini düzenliyordu.",
     ua: "Журналі́ст редагува́в терміно́ву статтю́, коли́ реда́ктор ра́птом посту́кав у две́рі кабіне́ту.",
@@ -36318,8 +36318,8 @@
       {
         en: "The journalist was editing the breaking news article when the editor suddenly knocked on the office door.",
         pron: "dı CÖRnılıst vaz Edıting dı BREYking nyuuz AARtıkıl ven di Edıtır SAdınli nakt on di Ofıs door",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36336,7 +36336,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Kurye şifreli paketi teslim eder etmez yönetici zarfı yırttı ve gizli sözleşmeyi okudu.",
     ua: "Щойно кур'є́р доста́вив зашифро́ваний паку́нок, дире́ктор розірва́в конве́рт і прочита́в тає́мний контра́кт.",
@@ -36346,8 +36346,8 @@
       {
         en: "As soon as the courier delivered the encrypted package, the director tore open the envelope and read the confidential contract.",
         pron: "ez suun ez dı KUUriır diLİvırd di inKRİPtıd PEkıc, dı dıREKtır toor OUpın di ENvıloup end red dı kanfıDENşıl KANtrekt",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36385,7 +36385,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Gökbilimciler uzak galaksiden gelen radyo sinyallerini izlerken yazılımcılar veri işleme algoritmasını güncelliyordu.",
     ua: "По́ки астроно́ми відсте́жували радіосигна́ли з дале́кої гала́ктики, програмі́сти оновлюва́ли алгори́тм обро́бки да́них.",
@@ -36423,8 +36423,8 @@
       {
         en: "While the astronomers were tracking radio signals from the distant galaxy, the programmers were updating the data processing algorithm.",
         pron: "vayl di ıSTRAnımırz vöör TREking REYdiou SİGnılz fram dı DİStınt GElıksi, dı PROUgremırz vöör apDEYting dı DEYtı PRAsesing ELgırıdım",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -36434,7 +36434,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Arkeolojik Kazı ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip tapınak avlusunun haritasını çıkarırken genç bir arkeolog mermer bloğun altında eski gümüş bir mühür buldu.",
     ua: "Молоди́й архео́лог знайшо́в старода́вню срі́бну печа́тку під мармуро́вим бло́ком, по́ки кома́нда картографува́ла хра́мове подві́р'я.",
@@ -36458,8 +36458,8 @@
       {
         en: "A young archaeologist found an ancient silver seal beneath a marble block while the team was mapping the temple courtyard.",
         pron: "ı yang aarkiALıcist faund en EYNşınt SİLvır siil biNİİθ ı MAARbıl blak vayl dı tiim vaz MEping dı TEMpıl KOORTyaard",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36483,7 +36483,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam hızlı tren dağ tüneline girerken ani bir toprak kayması arka taraftaki demiryolunu kapattı.",
     ua: "Са́ме в той моме́нт, коли́ шви́дкісний по́їзд в'їжджа́в у гірськи́й туне́ль, рапто́вий зсув ґру́нту перекри́в ко́лію поза́ду.",
@@ -36500,8 +36500,8 @@
       {
         en: "Just as the express train was entering the mountain tunnel, a sudden landslide blocked the railway behind it.",
         pron: "cast ez di iksPRES treyn vaz ENtıring dı MAUNtın TAnıl, ı SAdın LENDSlayd blakt dı REYLvey biHAYND it",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36532,7 +36532,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     tr: "Eski ahşap köprü yoğun sel suları altında çöktüğünde yerel yetkililer tüm nehir geçişlerini kapattı.",
     ua: "Коли́ стари́й дерев'я́ний міст обвали́вся під си́льною по́вінню, місце́ва вла́да закри́ла всі перепра́ви че́рез рі́чку.",
@@ -36563,8 +36563,8 @@
       {
         en: "When the old wooden bridge collapsed under the heavy floodwaters, the local authorities shut down all river crossings.",
         pron: "ven di ould VUdın bric kıLEPST ANdır dı HEvi FLADvotırz, dı LOUkıl ıΘOrıtiz şat daun ool Rİvır KROsingz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36581,7 +36581,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli dolu fırtınası başladığında çiftçiler neden hâlâ yamaçtaki olgun üzümleri topluyorlardı?",
     ua: "Чому́ фе́рмери все ще збира́ли сти́глий виногра́д на схи́лі па́горба, коли́ поча́вся си́льний град?",
@@ -36591,8 +36591,8 @@
       {
         en: "Why were the farmers still picking the ripe grapes on the hillside when the severe hailstorm began?",
         pron: "vay vöör dı FAARmırz stil Pİking dı rayp greyps on dı HİLsayd ven dı sıVİİR HEYLstoorm biGEN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36630,7 +36630,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Dağcılık Bağlamı ve Düzensiz Fiil (Past Simple + while)",
     tr: "Dağcılar dik buz duvarına tırmanırken gevşek bir kaya aşağı yuvarlandı ve güvenlik halatını kesti.",
     ua: "Незакрі́плений ка́мінь скоти́вся вниз і перері́зав страхува́льну моту́зку, по́ки альпіні́сти підійма́лися стрімко́ю крижано́ю стіно́ю.",
@@ -36668,8 +36668,8 @@
       {
         en: "A loose boulder rolled down and cut the safety rope while the climbers were ascending the steep ice wall.",
         pron: "ı luus BOULdır rould daun end kat dı SEYFti roup vayl dı KLAYmırz vöör ıSENding dı stiip ays vool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -36679,7 +36679,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Gece feribotu sonunda limana vardığında gümrük memurları artık araçları kontrol etmiyordu.",
     ua: "Ми́тники вже не перевіря́ли автомобі́лі, коли́ нічни́й поро́м наре́шті прибу́в до га́вані.",
@@ -36703,8 +36703,8 @@
       {
         en: "The customs officers weren't inspecting the vehicles anymore when the night ferry finally arrived at the harbor.",
         pron: "dı KAStımz Ofısırz VÖÖRınt inSPEKting dı Vİİıkılz eniMOOR ven dı nayt FEri FAYnıli ıRAYVD et dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36731,7 +36731,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Restorasyon Çalışması ve Düzensiz Fiil (Past Simple + while)",
     tr: "Restoratör antik duvar resmini temizlerken dar bir çatlak alçı duvarı aniden ikiye böldü.",
     ua: "Вузька́ трі́щина ра́птом розколо́ла тинько́вану сті́ну, по́ки реставра́тор очи́щував анти́чну фре́ску.",
@@ -36748,8 +36748,8 @@
       {
         en: "A narrow crack suddenly split the plaster wall while the restorer was cleaning the ancient fresco.",
         pron: "ı NErou krek SAdınli split dı PLEStır vool vayl dı riSTOOrır vaz KLİİning di EYNşınt FRESkou",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36780,7 +36780,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Galeri Ortamı ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Ağır pirinç kanca aniden yerinden çıktığında küratör restore edilmiş yağlı boya tabloyu galeri duvarına asıyordu.",
     ua: "Кура́тор ві́шав відреставро́вану карти́ну олі́йними фа́рбами на сті́ну галере́ї, коли́ важки́й лату́нний гачо́к ра́птом підда́вся.",
@@ -36811,8 +36811,8 @@
       {
         en: "The curator was hanging the restored oil painting on the gallery wall when the heavy brass hook suddenly gave way.",
         pron: "dı kyuREYtır vaz HEnging dı riSTOORD oyl PEYNting on dı GElıri vool ven dı HEvi bres huk SAdınli geyv vey",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36829,7 +36829,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Büyükelçilik acil telgrafı alır almaz diplomat şifreli bir yanıt yazdı ve derhal gönderdi.",
     ua: "Щойно посо́льство отри́мало терміно́ву телегра́му, диплома́т написа́в зашифро́вану ві́дповідь і нега́йно надісла́в її́.",
@@ -36839,8 +36839,8 @@
       {
         en: "As soon as the embassy received the urgent telegram, the diplomat wrote a coded response and sent it immediately.",
         pron: "ez suun ez di EMbısi riSİİVD di ÖRcınt TElıgrem, dı DİPlımet rout ı KOUdıd riSPANS end sent it iMİİdiıtli",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36878,7 +36878,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Deniz biyologları mercan resifinin sıcaklığını ölçerken dalgıçlar nadir deniz canlılarını filme alıyordu.",
     ua: "По́ки морські́ біо́логи вимі́рювали температу́ру кора́лового ри́фу, да́йвери зніма́ли на ка́меру рі́дкісних морськи́х істо́т.",
@@ -36916,8 +36916,8 @@
       {
         en: "While the marine biologists were measuring the temperature of the coral reef, the divers were filming the rare sea creatures.",
         pron: "vayl dı mıRİİN bayALıcists vöör MEjıring dı TEMprıçır ov dı KOrıl riif, dı DAYvırz vöör FİLming dı reır sii KRİİçırz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -36927,7 +36927,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Tarih Araştırması ve Düzensiz Fiil (Past Simple + while)",
     tr: "İşçiler ot bürümüş tarlayı temizlerken yerel bir tarihçi eski yel değirmeninin altında paslanmış demir bir sandık kazıp çıkardı.",
     ua: "Місце́вий істо́рик ви́копав заіржа́вілу залі́зну скри́ню під стари́м вітряко́м, по́ки робі́тники розчища́ли заро́сле по́ле.",
@@ -36951,8 +36951,8 @@
       {
         en: "A local historian dug up a rusted iron chest beneath the old windmill while the workers were clearing the overgrown field.",
         pron: "ı LOUkıl hiSTOORiın dag ap ı RAStıd AYırn çest biNİİθ di ould VİNDmil vayl dı VÖRkırz vöör KLİİring di ouvırGROUN fiild",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -36976,7 +36976,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam sıcak hava balonu sisli vadinin üzerine yükselirken rüzgâr yönündeki ani bir değişim onu çam ormanına doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ пові́тряна ку́ля підійма́лася над тума́нною доли́ною, рапто́ва змі́на на́прямку ві́тру штовхну́ла її́ до сосно́вого лі́су.",
@@ -36993,8 +36993,8 @@
       {
         en: "Just as the hot-air balloon was rising above the misty valley, a sudden change in wind direction pushed it toward the pine forest.",
         pron: "cast ez dı hat-eır bıLUUN vaz RAYzing ıBAV dı MİSti VEli, ı SAdın çeync in vind dıREKşın puşt it TOORD dı payn FOrıst",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37025,7 +37025,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     tr: "Şiddetli fırtına dağ sırtını vurduğunda çobanlar sürülerini taş barınağın içine sakladı.",
     ua: "Коли́ си́льна гроза́ накри́ла гірськи́й хребе́т, пастухи́ схова́ли свою́ ота́ру всере́дині ка́м'яного укриття́.",
@@ -37056,8 +37056,8 @@
       {
         en: "When the severe thunderstorm struck the mountain ridge, the shepherds hid their flock inside the stone shelter.",
         pron: "ven dı sıVİİR ΘANdırstoorm strak dı MAUNtın ric, dı ŞEpırdz hid deır flak inSAYD dı stoun ŞELtır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37074,7 +37074,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Gece geç saatlerde şiddetli yağmur yağdığında gönüllüler neden hâlâ nehir kıyısını güçlendiriyorlardı?",
     ua: "Чому́ волонте́ри все ще змі́цнювали бе́рег рі́чки, коли́ пі́зно вночі́ пішо́в си́льний дощ?",
@@ -37084,8 +37084,8 @@
       {
         en: "Why were the volunteers still reinforcing the riverbank when the heavy rain fell late at night?",
         pron: "vay vöör dı valınTİİRz stil riinFOORsing dı Rİvırbenk ven dı HEvi reyn fel leyt et nayt",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37123,7 +37123,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Deniz Feneri ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Deniz feneri bekçisi radarı kontrol ederken ani bir rüzgâr hamlesi cam feneri korkuluktan uçurdu ve taşların üzerinde kırdı.",
     ua: "Рапто́вий пори́в ві́тру здув скляни́й ліхта́р із пору́ччя й розби́в його́ об камі́ння, по́ки догляда́ч маяка́ перевіря́в рада́р.",
@@ -37161,8 +37161,8 @@
       {
         en: "A sudden gust of wind blew the glass lantern off the railing and broke it on the stones while the lighthouse keeper was checking the radar.",
         pron: "ı SAdın gast ov vind bluu dı gles LENtırn oof dı REYling end brouk it on dı stounz vayl dı LAYThaus Kİİpır vaz ÇEking dı REYdaar",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -37172,7 +37172,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Denizaltı sonunda yüzeye geri döndüğünde kurtarma dalgıçları artık batık mağarayı aramıyordu.",
     ua: "Рятува́льні да́йвери вже не обшу́кували зато́плену пече́ру, коли́ підво́дний чо́вен наре́шті поверну́вся на пове́рхню.",
@@ -37196,8 +37196,8 @@
       {
         en: "The rescue divers weren't searching the sunken cave anymore when the submarine finally came back to the surface.",
         pron: "dı RESkyuu DAYvırz VÖÖRınt SÖRçing dı SANkın keyv eniMOOR ven dı sabmıRİİN FAYnıli keym bek tu dı SÖRfıs",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37224,7 +37224,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Şantiye Güvenliği ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyen yüksek gerilim hattını onarırken ağır çelik kanca rüzgârda aniden sallandı ve metal direğe çarptı.",
     ua: "Важки́й стале́вий гак ра́птом гойдну́вся на ві́трі й уда́рився об метале́вий стовп, по́ки те́хнік ла́годив високово́льтну лі́нію.",
@@ -37241,8 +37241,8 @@
       {
         en: "The heavy steel hook suddenly swung in the wind and hit the metal pole while the technician was repairing the high-voltage line.",
         pron: "dı HEvi stiil huk SAdınli svang in dı vind end hit dı MEtıl poul vayl dı tekNİşın vaz riPEİring dı hay-VOULtıc layn",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37273,7 +37273,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Bilgi İşlem ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Ana sunucu aniden bağlantısını kaybettiğinde sistem yöneticisi yedekleme protokolünü yapılandırıyordu.",
     ua: "Систе́мний адміністра́тор налашто́вував протоко́л резервува́ння, коли́ головни́й се́рвер ра́птом втра́тив з'єдна́ння.",
@@ -37304,8 +37304,8 @@
       {
         en: "The system administrator was configuring the backup protocol when the main server suddenly lost connection.",
         pron: "dı SİStım ıdMİNıstreytır vaz kınFİGyıring dı BEKap PROUtıkol ven dı meyn SÖRvır SAdınli lost kıNEKşın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37322,7 +37322,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Bakan yabancı heyetle konuşur konuşmaz hukuk ekibi yeni ticaret anlaşmasını hazırladı ve kopyalarını gönderdi.",
     ua: "Щойно міні́стр поговори́в з інозе́мною делега́цією, юриди́чна кома́нда скла́ла нову́ торгове́льну уго́ду й надісла́ла ко́пії.",
@@ -37332,8 +37332,8 @@
       {
         en: "As soon as the minister spoke with the foreign delegation, the legal team drew up the new trade agreement and sent out copies.",
         pron: "ez suun ez dı Mİnıstır spouk vid dı FOrın delıGEYşın, dı Lİİgıl tiim druu ap dı nyuu treyd ıGRİİmınt end sent aut KApiz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37371,7 +37371,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Müzisyenler akustik salonda yaylı çalgıların akordunu yaparken ses mühendisleri sahne mikrofonlarını test ediyordu.",
     ua: "По́ки музика́нти настро́ювали стру́нні інструме́нти в акусти́чному за́лі, звукоінжене́ри тестува́ли сце́нічні мікрофо́ни.",
@@ -37409,8 +37409,8 @@
       {
         en: "While the musicians were tuning the string instruments in the acoustic hall, the sound engineers were testing the stage microphones.",
         pron: "vayl dı myuuZİşınz vöör TUUning dı string İNstrımınts in di ıKUUStik hool, dı saund encıNİİRz vöör TESting dı steyc MAYkrıfounz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -37420,7 +37420,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Deniz Kurtarma ve Düzensiz Fiil (Past Simple + while)",
     tr: "Sahil güvenlik devriyesi kıyı şeridini izlerken deneyimli bir kaptan yoğun sisin içinde sürüklenen boş bir cankurtaran sandalını yakaladı.",
     ua: "Досві́дчений капіта́н перехопи́в поро́жню рятува́льну шлю́пку, що дрейфува́ла в густо́му тума́ні, по́ки патру́ль берегово́ї охоро́ни спостеріга́в за берегово́ю лі́нією.",
@@ -37444,8 +37444,8 @@
       {
         en: "An experienced captain caught an empty lifeboat drifting in the dense fog while the coast guard patrol was monitoring the shoreline.",
         pron: "en iksPİİriınst KEPtın koot en EMPti LAYFbout DRİFting in dı dens fag vayl dı koust gaard pıTROUL vaz MAnıtıring dı ŞOORlayn",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37469,7 +37469,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam araştırma denizaltısı derin sualtı kanyonuna inerken güçlü bir akıntı aracı doğuya doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ дослі́дницький батиска́ф спуска́вся в глибо́кий підво́дний каньйо́н, си́льна те́чія штовхну́ла апара́т на схід.",
@@ -37486,8 +37486,8 @@
       {
         en: "Just as the research submarine was descending into the deep underwater canyon, a strong current pushed the vessel eastward.",
         pron: "cast ez dı riSÖRÇ sabmıRİİN vaz diSENding İNtu dı diip andırVOtır KENyın, ı strong KArınt puşt dı VEsıl İİSTvırd",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37518,7 +37518,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     tr: "Ağır kargo kapısı dondurucu soğukta sıkıştığında depo görevlileri manuel serbest bırakma vanasını açtı.",
     ua: "Коли́ важкі́ ванта́жні две́рі закли́нило на лю́тому моро́зі, працівники́ скла́ду відкри́ли кла́пан ручно́го розблокува́ння.",
@@ -37549,8 +37549,8 @@
       {
         en: "When the heavy cargo door stuck in the freezing cold, the warehouse staff opened the manual release valve.",
         pron: "ven dı HEvi KAARgou door stak in dı FRİİzing kould, dı VEIRhaus stef OUpınd dı MENyuıl riLİİS velv",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37567,7 +37567,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Nehir seviyesi hızla yükseldiğinde işçiler neden hâlâ alçak köprünün altındaki iskeleyi söküyorlardı?",
     ua: "Чому́ робі́тники все ще демонтува́ли риштува́ння під низьки́м мо́стом, коли́ рі́вень води́ в рі́чці стрі́мко підня́вся?",
@@ -37577,8 +37577,8 @@
       {
         en: "Why were the workers still dismantling the scaffolding under the low bridge when the river level rose rapidly?",
         pron: "vay vöör dı VÖRkırz stil disMENTling dı SKEfılding ANdır dı lou bric ven dı Rİvır LEvıl rouz REpıdli",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37616,7 +37616,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sera Araştırması ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Botanikçiler nadir dağ bitkilerini incelerken büyük bir dolu tanesi cam sera çatısına çarptı ve iki paneli kırdı.",
     ua: "Вели́ка гра́дина вда́рила в скляни́й дах тепли́ці й розби́ла дві пане́лі, по́ки бота́ніки досліджували рі́дкісні гірські́ росли́ни.",
@@ -37654,8 +37654,8 @@
       {
         en: "A large hailstone struck the glass greenhouse roof and broke two panels while the botanists were examining the rare mountain plants.",
         pron: "ı laarc HEYLstoun strak dı gles GRİİNhaus ruuf end brouk tuu PEnılz vayl dı BAtınısts vöör igZEmining dı reır MAUNtın plents",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -37665,7 +37665,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Son kargo uçağı pistten ayrıldığında yer ekibi artık yakıt tanklarını doldurmuyordu.",
     ua: "Назе́мна кома́нда вже не заправля́ла па́ливні ба́ки, коли́ оста́нній ванта́жний літа́к злетів зі злі́тної сму́ги.",
@@ -37689,8 +37689,8 @@
       {
         en: "The ground crew wasn't refilling the fuel tanks anymore when the last cargo plane left the runway.",
         pron: "dı graund kruu VOzınt riiFİling dı FYUUıl tenks eniMOOR ven dı last KAARgou pleyn left dı RANvey",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37717,7 +37717,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Tersane Çalışması ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Mühendisler gemi gövdesini incelerken ağır çelik zincir gerginlik altında aniden koptu ve ahşap iskeleye çarptı.",
     ua: "Важки́й стале́вий ланцю́г ра́птом розірва́вся під напру́гою і вда́рився об дерев'я́ний прича́л, по́ки інжене́ри огляда́ли ко́рпус су́дна.",
@@ -37734,8 +37734,8 @@
       {
         en: "The heavy steel chain suddenly snapped under tension and hit the wooden dock while the engineers were inspecting the ship's hull.",
         pron: "dı HEvi stiil çeyn SAdınli snept ANdır TENşın end hit dı VUdın dak vayl di encıNİİRz vöör inSPEKting dı şips hal",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37766,7 +37766,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Kontrol Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek jeneratör aniden devreye girdiğinde baş operatör enerji şebekesi tüketimini izliyordu.",
     ua: "Головни́й опера́тор відсте́жував спожива́ння електромере́жі, коли́ резервний генера́тор ра́птом увімкну́вся.",
@@ -37797,8 +37797,8 @@
       {
         en: "The chief operator was monitoring the power grid consumption when the backup generator suddenly came on.",
         pron: "dı çiif Apıreytır vaz MAnıtıring dı PAUır grid kınSAMPşın ven dı BEKap CEnıreytır SAdınli keym on",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37815,7 +37815,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Savcı yeni delilleri görür görmez hâkim duruşmaya ara verdi ve duruşma salonundan ayrıldı.",
     ua: "Щойно прокуро́р поба́чив нові́ до́кази, суддя́ оголоси́в пере́рву й ви́йшов із за́ли су́ду.",
@@ -37825,8 +37825,8 @@
       {
         en: "As soon as the prosecutor saw the new evidence, the judge called a recess and left the courtroom.",
         pron: "ez suun ez dı PRAsıkyuutır soo dı nyuu Evıdıns, dı cac koold ı Rİİses end left dı KOORTruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37864,7 +37864,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Cerrahlar hassas ameliyatı gerçekleştirirken hemşireler hastanın yaşamsal belirtilerini yakından takip ediyordu.",
     ua: "По́ки хіру́рги проводи́ли скла́дну опера́цію, медсе́стри пи́льно сте́жили за життє́вими пока́зниками паціє́нта.",
@@ -37902,8 +37902,8 @@
       {
         en: "While the surgeons were performing the delicate operation, the nurses were closely monitoring the patient's vital signs.",
         pron: "vayl dı SÖRcınz vöör pırFOORming dı DElıkıt apıREYşın, dı NÖRsız vöör KLOUSli MAnıtıring dı PEYşınts VAYtıl saynz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -37913,7 +37913,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Vahşi Yaşam Gözlemi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Araştırmacılar kurak ovada sürüleri gözlemlerken çevik bir çita yüksek otların arasından fırladı ve genç bir ceylanı yakaladı.",
     ua: "Спри́тний гепа́рд ви́стрибнув із висо́кої трави́ й упійма́в молоду́ газе́ль, по́ки дослі́дники спостеріга́ли за ста́дами на посу́шливій рівни́ні.",
@@ -37937,8 +37937,8 @@
       {
         en: "An agile cheetah leaped out of the tall grass and caught a young gazelle while the researchers were observing the herds on the arid plain.",
         pron: "en Ecıl Çİİtı liipt aut ov dı tool gres end koot ı yang gıZEL vayl dı riSÖRçırz vöör ıbZÖRving dı hördz on di Erıd pleyn",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -37962,7 +37962,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif helikopteri karlı zirveye yaklaşırken yoğun bir tipi görüş mesafesini neredeyse sıfıra indirdi.",
     ua: "Са́ме в той моме́нт, коли́ розві́дувальний геліко́птер наближа́вся до засні́женої верши́ни, си́льна хуртови́на зни́зила ви́димість майже до нуля́.",
@@ -37979,8 +37979,8 @@
       {
         en: "Just as the reconnaissance helicopter was approaching the snowy summit, a heavy blizzard reduced visibility almost to zero.",
         pron: "cast ez dı riKAnısıns HElıkaptır vaz ıPROUçing dı SNOUi SAmıt, ı HEvi BLİzırd riDYUUST vizıBİLıti OOLmoust tu Zİİrou",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38011,7 +38011,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     tr: "Ana su vanası aşırı basınç altında sızdırdığında fabrika teknisyenleri üretim hattını derhal durdurdu.",
     ua: "Коли́ головни́й водяни́й кла́пан поті́к під надмі́рним ти́ском, заво́дські те́хніки нега́йно зупини́ли виробни́чу лі́нію.",
@@ -38042,8 +38042,8 @@
       {
         en: "When the main water valve leaked under excessive pressure, the factory technicians immediately shut down the production line.",
         pron: "ven dı meyn VOtır velv liikt ANdır ikSEsiv PREşır, dı FEKtıri tekNİşınz iMİİdiıtli şat daun dı prıDAKşın layn",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38060,7 +38060,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Alarm zili aniden çaldığında kütüphane görevlileri neden hâlâ nadir kitapları bodrum katına taşıyorlardı?",
     ua: "Чому́ бібліоте́карі все ще переноси́ли рі́дкісні кни́ги до підва́лу, коли́ ра́птом задзвони́в триво́жний дзвіно́к?",
@@ -38070,8 +38070,8 @@
       {
         en: "Why were the librarians still carrying the rare books to the basement when the alarm bell suddenly rang?",
         pron: "vay vöör dı layBREİriınz stil KEriing dı reır buks tu dı BEYSmınt ven di ıLAARM bel SAdınli reng",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38109,7 +38109,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Kütüphane Arşivi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Araştırmacı ortaçağ parşömenini incelerken açık pencereden esen ani bir rüzgâr notları masadan uçurdu ve yere saçtı.",
     ua: "Рапто́вий пори́в ві́тру з відчи́неного вікна́ здув нота́тки зі сто́лу й розки́дав їх по підло́зі, по́ки дослі́дник вивча́в середньові́чний перга́мент.",
@@ -38147,8 +38147,8 @@
       {
         en: "A sudden gust of wind from the open window blew the notes off the desk and spread them across the floor while the researcher was studying the medieval parchment.",
         pron: "ı SAdın gast ov vind fram di OUpın VİNdou bluu dı nouts oof dı desk end spred dem ıKROS dı floor vayl dı riSÖRçır vaz STAdiing dı mediİİvıl PAARÇmınt",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -38158,7 +38158,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Gece yarısı ekspres treni sonunda istasyona vardığında peron görevlileri artık buzlu rayları temizlemiyordu.",
     ua: "Працівники́ перо́ну вже не очи́щували обмерзлі́ ко́лії, коли́ опі́вночі експре́с-по́їзд наре́шті прибу́в на ста́нцію.",
@@ -38182,8 +38182,8 @@
       {
         en: "The platform workers weren't clearing the icy tracks anymore when the midnight express train finally arrived at the station.",
         pron: "dı PLETfoorm VÖRkırz VÖÖRınt KLİİring di AYsi treks eniMOOR ven dı MİDnayt iksPRES treyn FAYnıli ıRAYVD et dı STEYşın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38210,7 +38210,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Volkanik Gözlem ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Jeologlar krater kenarından gaz örnekleri toplarken yer sarsıldı ve vahşi keçiler dağ yamacından hızla kaçtı.",
     ua: "Земля́ затремті́ла, а ди́кі ко́зи стрі́мко втекли́ зі схи́лу гори́, по́ки гео́логи збира́ли зразки́ га́зу бі́ля кра́ю кра́тера.",
@@ -38227,8 +38227,8 @@
       {
         en: "The ground shook and the wild goats fled down the mountainside while the geologists were collecting gas samples near the crater rim.",
         pron: "dı graund şuk end dı vayld gouts fled daun dı MAUNtınsayd vayl dı ciALıcists vöör kıLEKting ges SEMPılz niır dı KREYtır rim",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38259,7 +38259,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tıbbi Araştırma ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Hastalar aniden uyandığında başhekim klinik deneyin son bulgularını gözden geçiriyordu.",
     ua: "Головни́й лі́кар перегляда́в оста́нні результа́ти кліні́чного випро́бування, коли́ паціє́нти ра́птом проки́нулися.",
@@ -38290,8 +38290,8 @@
       {
         en: "The chief physician was reviewing the latest findings of the clinical trial when the patients suddenly woke up.",
         pron: "dı çiif fıZİşın vaz riVYUUing dı LEYtıst FAYNdingz ov dı KLİnıkıl TRAYıl ven dı PEYşınts SAdınli vouk ap",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38308,7 +38308,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Mimar belediye başkanıyla buluşur buluşmaz yeni kültür merkezinin taslağını çizdi ve ekibe öncülük etti.",
     ua: "Щойно архіте́ктор зустрівся з ме́ром, він накре́слив план ново́го культу́рного це́нтру й очо́лив кома́нду.",
@@ -38318,8 +38318,8 @@
       {
         en: "As soon as the architect met with the mayor, he drew the blueprint for the new cultural center and led the team.",
         pron: "ez suun ez di AARkıtekt met vid dı MEYır, hii druu dı BLUUpınt for dı nyuu KALçırıl SENtır end led dı tiim",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38357,7 +38357,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Editörler belgeselin son sahnelerini kurgularken besteciler fon müziğini kaydediyordu.",
     ua: "По́ки монтаже́ри монтува́ли фіна́льні сце́ни документа́льного фі́льму, компози́тори запи́сували фо́нову му́зику.",
@@ -38395,8 +38395,8 @@
       {
         en: "While the editors were assembling the final scenes of the documentary, the composers were recording the background score.",
         pron: "vayl di Edıtırz vöör ıSEMbling dı FAYnıl siinz ov dı dakyuMENtıri, dı kımPOUzırz vöör riKOORding dı BEKgraund skoor",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -38406,7 +38406,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Tarih Arşivi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip eski kale mahzenini incelerken genç bir tarihçi taş duvarın arkasında gizli bir merdiven buldu.",
     ua: "Молоди́й істо́рик знайшо́в тає́мні схо́ди за ка́м'яною стіно́ю, по́ки кома́нда огляда́ла підземе́лля старо́го за́мку.",
@@ -38430,8 +38430,8 @@
       {
         en: "A young historian found a hidden staircase behind the stone wall while the team was inspecting the old castle cellar.",
         pron: "ı yang hiSTOORiın faund ı Hİdın STEIRkeys biHAYND dı stoun vool vayl dı tiim vaz inSPEKting di ould KEsıl SElır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38455,7 +38455,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif balonu buzul platosunun üzerinden geçerken dondurucu bir fırtına görüş mesafesini aniden kapattı.",
     ua: "Са́ме в той моме́нт, коли́ розві́дувальна ку́ля проліта́ла над льодовико́вим плато́, крижани́й шторм ра́птом закри́в ви́димість.",
@@ -38472,8 +38472,8 @@
       {
         en: "Just as the observation balloon was passing over the glacial plateau, a freezing storm suddenly blocked visibility.",
         pron: "cast ez di abzırVEYşın bıLUUN vaz PEsing OUvır dı GLEYşıl pleTOU, ı FRİİzing stoorm SAdınli blakt vizıBİLıti",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38504,7 +38504,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Yoğun duman kontrol odasına yayıldığında teknisyenler koruyucu maskelerini taktı ve acil durum uyarısı gönderdi.",
     ua: "Коли́ густи́й дим поши́рився в диспетче́рській, те́хніки одягли́ захисні́ ма́ски й надісла́ли аварі́йне спові́щення.",
@@ -38535,8 +38535,8 @@
       {
         en: "When thick smoke spread into the control room, the technicians wore their protective masks and sent an emergency alert.",
         pron: "ven θik smouk spred İNtu dı kınTROUL ruum, dı tekNİşınz voor deır prıTEKtiv mesks end sent en iMÖRcınsi ıLÖRT",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38553,7 +38553,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına başladığında mürettebat neden hâlâ ağır kargo konteynerlerini güverteye yüklüyordu?",
     ua: "Чому́ екіпа́ж все ще заванта́жував важкі́ ванта́жні конте́йнери на па́лубу, коли́ поча́вся си́льний шторм?",
@@ -38563,8 +38563,8 @@
       {
         en: "Why were the crew members still loading the heavy cargo containers onto the deck when the severe storm began?",
         pron: "vay vöör dı kruu MEMbırz stil LOUding dı HEvi KAARgou kınTEYnırz ANtu dı dek ven dı sıVİİR stoorm biGEN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38602,7 +38602,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Seramik Sergisi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Küratör yeni sergiyi tanıtırken dikkatsiz bir ziyaretçi el yapımı vazoyu seçti ama onu yanlışlıkla mermer zeminde kırdı.",
     ua: "Необа́чний відві́дувач обра́в ва́зу ручно́ї робо́ти, але́ випадко́во розби́в її́ на мармуро́вій підло́зі, по́ки кура́тор представля́в нову́ ви́ставку.",
@@ -38640,8 +38640,8 @@
       {
         en: "A careless visitor chose the handmade vase, but accidentally broke it on the marble floor while the curator was introducing the new exhibition.",
         pron: "ı KEIRlıs Vİzıtır çouz dı HENDmeyd veys, bat eksıDENtli brouk it on dı MAARbıl floor vayl dı kyuREYtır vaz intrıDYUUsing dı nyuu eksıBİşın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -38651,7 +38651,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp dağcı sonunda köye geri döndüğünde arama kurtarma gönüllüleri artık orman patikalarını taramıyordu.",
     ua: "Волонте́ри пошуко́во-рятува́льної слу́жби вже не прочі́сували лісові́ сте́жки, коли́ зни́клий альпіні́ст наре́шті поверну́вся до села́.",
@@ -38675,8 +38675,8 @@
       {
         en: "The search and rescue volunteers weren't combing the forest trails anymore when the missing hiker finally came back to the village.",
         pron: "dı sörç end RESkyuu valınTİİRz VÖÖRınt KOUming dı FOrıst treylz eniMOOR ven dı Mİsing HAYkır FAYnıli keym bek tu dı Vİlıc",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38703,7 +38703,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Köprü Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Mühendisler asma köprünün kablolarını incelerken şiddetli bir rüzgâr ahşap platformu aniden eğdi ve koruyucu bariyeri kırdı.",
     ua: "Си́льний ві́тер ра́птом нахили́в дерев'я́ну платфо́рму й злама́в захисни́й бар'є́р, по́ки інжене́ри огляда́ли тро́си підвісно́го мо́сту.",
@@ -38720,8 +38720,8 @@
       {
         en: "A strong wind suddenly bent the wooden platform and broke the protective barrier while the engineers were inspecting the suspension bridge cables.",
         pron: "ı strong vind SAdınli bent dı VUdın PLETfoorm end brouk dı prıTEKtiv BEriır vayl di encıNİİRz vöör inSPEKting dı sıSPENşın bric KEYbılz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38752,7 +38752,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Astronomi Gözlemi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Güçlü bir güneş patlaması uydu iletişimini aniden bozduğunda baş gökbilimci yeni kuyrukluyıldızın yörüngesini kaydediyordu.",
     ua: "Головни́й астроно́м запи́сував орбі́ту ново́ї коме́ти, коли́ поту́жний со́нячний спа́лах ра́птом пору́шив супу́тниковий зв'язо́к.",
@@ -38783,8 +38783,8 @@
       {
         en: "The chief astronomer was recording the orbit of the new comet when a powerful solar flare suddenly disrupted satellite communications.",
         pron: "dı çiif ıSTRAnımır vaz riKOORding di OORbit ov dı nyuu KAmıt ven ı PAUırfıl SOUlır fleır SAdınli disRAPTıd SEtılayt kımyuunıKEYşınz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38801,7 +38801,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Gümrük müfettişi gizli bölmeyi bulur bulmaz memurlar eski haritaları çıkardı ve merkeze geri götürdü.",
     ua: "Щойно ми́тний інспе́ктор знайшо́в тає́мне відді́лення, офіце́ри діста́ли старови́нні ма́пи й відвезли́ їх до шта́бу.",
@@ -38811,8 +38811,8 @@
       {
         en: "As soon as the customs inspector found the secret compartment, the officers took out the ancient maps and brought them back to headquarters.",
         pron: "ez suun ez dı KAStımz inSPEKtır faund dı Sİİkrıt kımPAARTmınt, di Ofısırz tuk aut di EYNşınt meps end broot dem bek tu HEDkvoortırz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38850,7 +38850,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Kimyagerler yüksek basınç odasında yeni alaşımı test ederken teknisyenler sıcaklık göstergelerini kaydediyordu.",
     ua: "По́ки хі́міки випробо́вували нови́й сплав у ка́мері висо́кого ти́ску, те́хніки запи́сували пока́зники температу́ри.",
@@ -38888,8 +38888,8 @@
       {
         en: "While the chemists were testing the new alloy in the high-pressure chamber, the technicians were recording the temperature readings.",
         pron: "vayl dı KEmısts vöör TESting dı nyuu Eloy in dı hay-PREşır ÇEYMbır, dı tekNİşınz vöör riKOORding dı TEMprıçır Rİİdingz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -38899,7 +38899,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Mağara Araştırması ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip yeraltı nehrinin haritasını çıkarırken deneyimli bir mağaracı sarkıtların arkasında dar bir geçit buldu.",
     ua: "Досві́дчений спелео́лог знайшо́в вузьки́й прохі́д за сталакти́тами, по́ки кома́нда картографува́ла підзе́мну рі́чку.",
@@ -38923,8 +38923,8 @@
       {
         en: "An experienced caver found a narrow passage behind the stalactites while the team was mapping the underground river.",
         pron: "en iksPİİriınst KEYvır faund ı NErou PEsıc biHAYND dı stıLEKtayts vayl dı tiim vaz MEping di ANdırgraund Rİvır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38948,7 +38948,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif botu kayalık koya girerken şiddetli bir gelgit dalgası tekneyi sığ resife doğru sürükledi.",
     ua: "Са́ме в той моме́нт, коли́ розві́дувальний ка́тер входи́в у скеля́сту бу́хту, си́льна припли́вна хви́ля потягну́ла чо́вен до мілково́дного ри́фу.",
@@ -38965,8 +38965,8 @@
       {
         en: "Just as the patrol boat was entering the rocky cove, a strong tidal wave pulled the vessel toward the shallow reef.",
         pron: "cast ez dı pıTROUL bout vaz ENtıring dı RAki kouv, ı strong TAYdıl veyv puld dı VEsıl TOORD dı ŞElou riif",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -38997,7 +38997,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğutma borusu aşırı basınç altında patladığında mühendisler ana türbini durdurdu ve teknik rapor yazdı.",
     ua: "Коли́ охоло́джувальна труба́ ло́пнула під надмі́рним ти́ском, інжене́ри зупини́ли головну́ турбі́ну й написа́ли техні́чний звіт.",
@@ -39028,8 +39028,8 @@
       {
         en: "When the cooling pipe burst under excessive pressure, the engineers shut down the main turbine and wrote a technical report.",
         pron: "ven dı KUUling payp börst ANdır ikSEsiv PREşır, di encıNİİRz şat daun dı meyn TÖRbın end rout ı TEKnıkıl riPOORT",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39046,7 +39046,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyıya vurduğunda denizciler neden hâlâ ağır yelkenleri direğe bağlıyorlardı?",
     ua: "Чому́ моряки́ все ще прив'я́зували важкі́ вітри́ла до що́гли, коли́ си́льний шторм накри́в узбере́жжя?",
@@ -39056,8 +39056,8 @@
       {
         en: "Why were the sailors still tying the heavy sails to the mast when the severe storm struck the coast?",
         pron: "vay vöör dı SEYlırz stil TAYing dı HEvi seylz tu dı mest ven dı sıVİİR stoorm strak dı koust",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39095,7 +39095,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Küratör yeni galeriyi açarken dikkatsiz bir gazeteci antik parayı tuttu ama onu yanlışlıkla mermer tezgâhta düşürdü.",
     ua: "Необа́чний журналі́ст узя́в старода́вню моне́ту, але́ випадко́во впусти́в її́ на мармуро́ву вітри́ну, по́ки кура́тор відкрива́в нову́ галере́ю.",
@@ -39133,8 +39133,8 @@
       {
         en: "A careless journalist held the ancient coin, but accidentally dropped it on the marble counter while the curator was opening the new gallery.",
         pron: "ı KEIRlıs CÖRnılıst held di EYNşınt koyn, bat eksıDENtli drapt it on dı MAARbıl KAUNtır vayl dı kyuREYtır vaz OUpıning dı nyuu GElıri",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -39144,7 +39144,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Gece feribotu sonunda iskeleye yanaştığında liman işçileri artık ağır konteynerleri boşaltmıyordu.",
     ua: "Порто́ві робі́тники вже не розванта́жували важкі́ конте́йнери, коли́ нічни́й поро́м наре́шті прича́лив до пі́рса.",
@@ -39168,8 +39168,8 @@
       {
         en: "The dock workers weren't unloading the heavy containers anymore when the night ferry finally pulled up to the pier.",
         pron: "dı dak VÖRkırz VÖÖRınt anLOUding dı HEvi kınTEYnırz eniMOOR ven dı nayt FEri FAYnıli puld ap tu dı piır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39196,7 +39196,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Tiyatro Sahnesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Işık teknisyenleri sahne spotlarını ayarlarken ahşap dekor paneli aniden devrildi ve vitray pencereyi kırdı.",
     ua: "Дерев'я́на декора́ція ра́птом упа́ла й розби́ла вітра́жне вікно́, по́ки освітлювачі налашто́вували сце́нічні проже́ктори.",
@@ -39213,8 +39213,8 @@
       {
         en: "The wooden stage prop suddenly fell over and broke the stained-glass window while the lighting technicians were adjusting the spotlights.",
         pron: "dı VUdın steyc prap SAdınli fel OUvır end brouk dı steynd-gles VİNdou vayl dı LAYting tekNİşınz vöör ıCASting dı SPATlayts",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39245,7 +39245,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Meteoroloji İstasyonu ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Şiddetli bir fırtına ana anteni devirdiğinde baş meteorolog uydu haritalarını analiz ediyordu.",
     ua: "Головни́й метеоро́лог аналізува́в супу́тникові ка́рти, коли́ си́льний буреві́й повали́в головну́ анте́ну.",
@@ -39276,8 +39276,8 @@
       {
         en: "The chief meteorologist was analyzing the satellite maps when a severe gale knocked down the main antenna.",
         pron: "dı çiif miitiıRAlıcist vaz Enılayzing dı SEtılayt meps ven ı sıVİİR geyl nakt daun dı meyn enTEnı",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39294,7 +39294,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzayede görevlisi son çekiç darbesini vurur vurmaz koleksiyoncu çeki imzaladı ve nadir tabloyu evine götürdü.",
     ua: "Щойно аукціоні́ст уда́рив молотко́м воста́ннє, колекціоне́р підписа́в чек і забра́в рі́дкісну карти́ну додо́му.",
@@ -39304,8 +39304,8 @@
       {
         en: "As soon as the auctioneer struck the gavel for the final time, the collector signed the check and took the rare painting home.",
         pron: "ez suun ez di ookşıNİİR strak dı GEvıl for dı FAYnıl taym, dı kıLEKtır saynd dı çek end tuk dı reır PEYNting houm",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39343,7 +39343,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mekanik mühendisleri rüzgâr türbini kanatlarını test ederken elektrik teknisyenleri kontrol panellerini kabloluyordu.",
     ua: "По́ки інжене́ри-меха́ніки тестува́ли ло́паті вітрово́ї турбі́ни, електромонта́жники підключа́ли пане́лі керува́ння.",
@@ -39381,8 +39381,8 @@
       {
         en: "While the mechanical engineers were testing the wind turbine blades, the electrical technicians were wiring the control panels.",
         pron: "vayl dı mıKEnıkıl encıNİİRz vöör TESting dı vind TÖRbın bleydz, di iLEKtrıkıl tekNİşınz vöör VAYring dı kınTROUL PEnılz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -39392,7 +39392,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Dağ Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Keşif ekibi sarp dağ geçidinin haritasını çıkarırken tecrübeli bir rehber şelalenin arkasında gizli bir sığınak buldu.",
     ua: "Досві́дчений провідни́к знайшо́в тає́мний приту́лок за водоспа́дом, по́ки експеди́ція картографува́ла стрімки́й гірськи́й перева́л.",
@@ -39416,8 +39416,8 @@
       {
         en: "An experienced guide found a hidden shelter behind the waterfall while the expedition was mapping the steep mountain pass.",
         pron: "en iksPİİriınst gayd faund ı Hİdın ŞELtır biHAYND dı VOtırfool vayl di ekspıDİşın vaz MEping dı stiip MAUNtın pes",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39441,7 +39441,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif aracı krater vadisinden geçerken şiddetli bir toz fırtınası güneş panellerini kapladı.",
     ua: "Са́ме в той моме́нт, коли́ марсохі́д перетина́в кра́терну доли́ну, си́льна пилова́ бу́ря вкри́ла со́нячні пане́лі.",
@@ -39458,8 +39458,8 @@
       {
         en: "Just as the exploration rover was crossing the crater valley, a severe dust storm covered the solar panels.",
         pron: "cast ez di eksplıREYşın ROUvır vaz KROsing dı KREYtır VEli, ı sıVİİR dast stoorm KAvırd dı SOUlır PEnılz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39490,7 +39490,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Ana su borusu dondurucu soğukta patladığında bakım ekibi vanayı kapattı ve bodrum katını süpürdü.",
     ua: "Коли́ головна́ водопрові́дна труба́ ло́пнула на лю́тому моро́зі, ремо́нтна брига́да перекри́ла кла́пан і підмела́ підва́л.",
@@ -39521,8 +39521,8 @@
       {
         en: "When the main water pipe burst in the freezing cold, the maintenance crew shut off the valve and swept the basement.",
         pron: "ven dı meyn VOtır payp börst in dı FRİİzing kould, dı MEYNtınıns kruu şat oof dı velv end svept dı BEYSmınt",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39539,7 +39539,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Yangın alarmı aniden çaldığında arşivciler neden hâlâ tarihi parşömenleri kasaya kilitliyorlardı?",
     ua: "Чому́ архіва́ріуси все ще замика́ли істори́чні перга́менти в сейфі, коли́ ра́птом спрацюва́ла поже́жна сигналіза́ція?",
@@ -39549,8 +39549,8 @@
       {
         en: "Why were the archivists still locking the historic parchments in the safe when the fire alarm suddenly went off?",
         pron: "vay vöör di AARkıvists stil LAking dı hiSTOrik PAARÇmınts in dı seyf ven dı fayr ıLAARM SAdınli vent oof",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39588,7 +39588,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Kütüphane Restorasyonu ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler deri ciltli kitapları onarırken dikkatsiz bir asistan mürekkep şişesini devirdi ve eski sayfaları lekeledi.",
     ua: "Необа́чний асисте́нт переки́нув пля́шечку з чорни́лом і забрудни́в да́вні сторі́нки, по́ки реставра́тори ла́годили кни́ги в шкіряні́й паліту́рці.",
@@ -39626,8 +39626,8 @@
       {
         en: "A careless assistant upset the ink bottle and stained the old pages while the restorers were repairing the leather-bound books.",
         pron: "ı KEIRlıs ıSİStınt apSET di ink BAtıl end steynd di ould PEYcız vayl dı riSTOOrırz vöör riPEİring dı LEdır-baund buks",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -39637,7 +39637,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Gece treni sonunda istasyondan ayrıldığında temizlik görevlileri artık bekleme salonunu süpürmüyordu.",
     ua: "Прибира́льники вже не підміта́ли за́лу очі́кування, коли́ нічни́й по́їзд наре́шті виру́шив зі ста́нції.",
@@ -39661,8 +39661,8 @@
       {
         en: "The cleaners weren't sweeping the waiting hall anymore when the night train finally left the station.",
         pron: "dı KLİİnırz VÖÖRınt SVİİping dı VEYting hool eniMOOR ven dı nayt treyn FAYnıli left dı STEYşın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39689,7 +39689,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Seramik Fırını ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler seramik fırınının basıncını ölçerken dar bir çatlak tuğla duvarda aniden büyüdü ve cam kapağı kırdı.",
     ua: "Вузька́ трі́щина ра́птом розши́рилася в цегля́ній стіні́ й розби́ла скляну́ кри́шку, по́ки те́хніки вимі́рювали тиск у пе́чі.",
@@ -39706,8 +39706,8 @@
       {
         en: "A narrow crack suddenly grew in the brick wall and broke the glass lid while the technicians were measuring the kiln pressure.",
         pron: "ı NErou krek SAdınli gruu in dı brik vool end brouk dı gles lid vayl dı tekNİşınz vöör MEjıring dı kiln PREşır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39738,7 +39738,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Havacılık Kontrolü ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Şiddetli bir yan rüzgâr radar kulesini aniden salladığında baş kontrolör yaklaşan kargo uçaklarını yönlendiriyordu.",
     ua: "Головни́й диспе́тчер скеро́вував ванта́жні літаки́, що наближа́лися, коли́ си́льний бічни́й ві́тер ра́птом похитну́в ра́діолокаційну ве́жу.",
@@ -39769,8 +39769,8 @@
       {
         en: "The chief controller was directing the approaching cargo planes when a strong crosswind suddenly shook the radar tower.",
         pron: "dı çiif kınTROUlır vaz dıREKting di ıPROUçing KAARgou pleynz ven ı strong KROSvind SAdınli şuk dı REYdaar TAUır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39787,7 +39787,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Yönetici gizli mektubu okur okumaz onu yaktı ve külleri bahçedeki taşın altına gömdü.",
     ua: "Щойно дире́ктор прочита́в тає́мний лист, він спали́в його́ й закопа́в по́піл під ка́менем у саду́.",
@@ -39797,8 +39797,8 @@
       {
         en: "As soon as the director read the secret letter, he burnt it and hid the ashes under a stone in the garden.",
         pron: "ez suun ez dı dıREKtır red dı Sİİkrıt LEtır, hii börnt it end hid di Eşız ANdır ı stoun in dı GAARdın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39836,7 +39836,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Jeofizikçiler sismik sensörleri yanardağ yamacına yerleştirirken teknisyenler uydu vericisini kalibre ediyordu.",
     ua: "По́ки геофі́зики встановлювали сейсмі́чні да́тчики на схи́лі вулка́на, те́хніки калібрува́ли супу́тниковий передава́ч.",
@@ -39874,8 +39874,8 @@
       {
         en: "While the geophysicists were installing seismic sensors on the volcano slope, the technicians were calibrating the satellite transmitter.",
         pron: "vayl dı ciouFİzısists vöör inSTOOling SAYZmik SENsırz on dı valKEYnou sloup, dı tekNİşınz vöör KElıbreyting dı SEtılayt trenzMİtır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -39885,7 +39885,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Orman Koruma ve Düzensiz Fiil (Past Simple + while)",
     tr: "Korucular kuzey vadisinde devriye gezerken tecrübeli bir izci yosunlu bir kayanın altında eski pirinç bir pusula buldu.",
     ua: "Досві́дчений слідопи́т знайшо́в ста́рий лату́нний ко́мпас під мохови́тим ка́менем, по́ки є́гері патрулюва́ли півні́чну доли́ну.",
@@ -39909,8 +39909,8 @@
       {
         en: "An experienced tracker found an old brass compass under a mossy rock while the rangers were patrolling the northern valley.",
         pron: "en iksPİİriınst TREkır faund en ould bres KAMpıs ANdır ı MAsi rak vayl dı REYNcırz vöör pıTROUling dı NOORdırn VEli",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39934,7 +39934,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif gemisi buzlu boğazdan geçerken sürüklenen büyük bir buzdağı rotayı aniden kapattı.",
     ua: "Са́ме в той моме́нт, коли́ дослі́дницьке су́дно проходи́ло крижано́ю прото́кою, вели́кий дре́йфуючий а́йсберг ра́птом перекри́в курс.",
@@ -39951,8 +39951,8 @@
       {
         en: "Just as the research ship was passing through the icy strait, a large drifting iceberg suddenly blocked the course.",
         pron: "cast ez dı riSÖRÇ şip vaz PEsing θruu di AYsi streyt, ı laarc DRİFting AYSbörg SAdınli blakt dı koors",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -39983,7 +39983,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Eski depo çatısı yoğun kar altında çöktüğünde görevliler elektrik şalterini kapattı ve itfaiyeyi aradı.",
     ua: "Коли́ дах старо́го скла́ду обвали́вся під си́льним сні́гом, працівники́ ви́мкнули руби́льник і ви́кликали поже́жників.",
@@ -40014,8 +40014,8 @@
       {
         en: "When the old warehouse roof collapsed under the heavy snow, the staff shut off the power switch and rang the fire department.",
         pron: "ven di ould VEIRhaus ruuf kıLEPST ANdır dı HEvi snou, dı stef şat oof dı PAUır sviç end reng dı fayr dıPAARTmınt",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40032,7 +40032,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına limanı vurduğunda işçiler neden hâlâ ağır ahşap kasaları gemiye yüklüyorlardı?",
     ua: "Чому́ робі́тники все ще ванта́жили важкі́ дерев'я́ні я́щики на су́дно, коли́ си́льний шторм накри́в га́вань?",
@@ -40042,8 +40042,8 @@
       {
         en: "Why were the workers still loading the heavy wooden crates onto the ship when the severe storm struck the harbor?",
         pron: "vay vöör dı VÖRkırz stil LOUding dı HEvi VUdın kreyts ANtu dı şip ven dı sıVİİR stoorm strak dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40081,7 +40081,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Botanik Bahçesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Bahçıvanlar nadir orkideleri sularken ani bir rüzgâr hamlesi cam saksıyı sehpadan uçurdu ve taş zeminde kırdı.",
     ua: "Рапто́вий пори́в ві́тру здув скляни́й го́рщик зі сто́лика й розби́в його́ об ка́м'яну підло́гу, по́ки садівники́ полива́ли рі́дкісні орхіде́ї.",
@@ -40119,8 +40119,8 @@
       {
         en: "A sudden gust of wind blew the glass pot off the stand and broke it on the stone floor while the gardeners were watering the rare orchids.",
         pron: "ı SAdın gast ov vind bluu dı gles pat oof dı stend end brouk it on dı stoun floor vayl dı GAARdınırz vöör VOtıring dı reır OORkıdz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -40130,7 +40130,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif ekibi sonunda ana kampa geri döndüğünde arama uçakları artık buzul bölgesini taramıyordu.",
     ua: "Пошуко́ві літаки́ вже не обсте́жували льодовико́вий райо́н, коли́ зни́кла експеди́ція наре́шті поверну́лася до базо́вого та́бору.",
@@ -40154,8 +40154,8 @@
       {
         en: "The search planes weren't scanning the glacier region anymore when the missing expedition finally came back to the base camp.",
         pron: "dı sörç pleynz VÖÖRınt SKEning dı GLEYşır Rİİcın eniMOOR ven dı Mİsing ekspıDİşın FAYnıli keym bek tu dı beys kemp",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40182,7 +40182,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Tersane Testi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Mühendisler geminin dümen sistemini test ederken kalın çelik kablo aniden koptu ve kontrol konsoluna çarptı.",
     ua: "То́встий стале́вий трос ра́птом розірва́вся і вда́рився об пуль́т керува́ння, по́ки інжене́ри тестува́ли рульову́ систе́му су́дна.",
@@ -40199,8 +40199,8 @@
       {
         en: "The thick steel cable suddenly snapped and hit the control console while the engineers were testing the ship's steering system.",
         pron: "dı θik stiil KEYbıl SAdınli snept end hit dı kınTROUL KANsoul vayl di encıNİİRz vöör TESting dı şips STİİring SİStım",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40231,7 +40231,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Enerji Santrali ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek soğutma pompası aniden arızalandığında baş mühendis reaktör basınç seviyelerini izliyordu.",
     ua: "Головни́й інжене́р відсте́жував рі́вні ти́ску в реа́кторі, коли́ резервний охоло́джувальний насо́с ра́птом ви́йшов із ла́ду.",
@@ -40262,8 +40262,8 @@
       {
         en: "The chief engineer was monitoring the reactor pressure levels when the backup cooling pump suddenly broke down.",
         pron: "dı çiif encıNİİR vaz MAnıtıring dı riEKtır PREşır LEvılz ven dı BEKap KUUling pamp SAdınli brouk daun",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40280,7 +40280,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müfettiş gizli kasayı açar açmaz dosya klasörlerini aldı ve arabasıyla merkeze doğru yola çıktı.",
     ua: "Щойно інспе́ктор відчини́в тає́мний сейф, він забра́в па́пки з докуме́нтами й пої́хав до шта́бу.",
@@ -40290,8 +40290,8 @@
       {
         en: "As soon as the inspector unlocked the secret safe, he took the file folders and drove toward headquarters.",
         pron: "ez suun ez di inSPEKtır anLAKT dı Sİİkrıt seyf, hii tuk dı fayl FOULdırz end drouv TOORD HEDkvoortırz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40329,7 +40329,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Biyokimyagerler yeni aşı bileşenlerini analiz ederken laboratuvar teknisyenleri steril tüpleri etiketliyordu.",
     ua: "По́ки біохі́міки аналізува́ли нові́ компоне́нти вакци́ни, лабора́нти маркува́ли стери́льні пробі́рки.",
@@ -40367,8 +40367,8 @@
       {
         en: "While the biochemists were analyzing the new vaccine components, the lab technicians were labeling the sterile tubes.",
         pron: "vayl dı bayouKEmısts vöör Enılayzing dı nyuu vekSİİN kımPOUnınts, dı leb tekNİşınz vöör LEYbıling dı STErıl tuubz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -40378,7 +40378,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sualtı Arkeolojisi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip batık ticaret gemisini filme alırken deneyimli bir dalgıç mercanların arasında eski altın bir madalyon buldu.",
     ua: "Досві́дчений дайве́р знайшо́в старода́вній золоти́й медальйо́н се́ред кора́лів, по́ки кома́нда зніма́ла зато́нуле торгове́льне су́дно.",
@@ -40402,8 +40402,8 @@
       {
         en: "An experienced diver found an ancient gold medallion among the corals while the team was filming the sunken merchant ship.",
         pron: "en iksPİİriınst DAYvır faund en EYNşınt gould mıDELyın ıMANG dı KOrılz vayl dı tiim vaz FİLming dı SANkın MÖRçınt şip",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40427,7 +40427,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam hızlı tren asma köprüden geçerken şiddetli bir yan rüzgâr vagonları hafifçe salladı.",
     ua: "Са́ме в той моме́нт, коли́ шви́дкісний по́їзд перетина́в підвісни́й міст, си́льний бічни́й ві́тер зле́гка похитну́в ваго́ни.",
@@ -40444,8 +40444,8 @@
       {
         en: "Just as the high-speed train was crossing the suspension bridge, a strong crosswind slightly shook the carriages.",
         pron: "cast ez dı hay-spiid treyn vaz KROsing dı sıSPENşın bric, ı strong KROSvind SLAYTli şuk dı KErıcız",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40476,7 +40476,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası liman sularını dondurduğunda gemi kaptanları demir attı ve mürettebata kalın ceketler dağıttı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила во́ди га́вані, капіта́ни су́ден ки́нули я́кір і розда́ли екіпа́жу те́плі ку́ртки.",
@@ -40507,8 +40507,8 @@
       {
         en: "When the cold wave froze the harbor waters, the ship captains dropped anchor and gave out warm jackets to the crew.",
         pron: "ven dı kould veyv frouz dı HAARbır VOtırz, dı şip KEPtınz drapt ENkır end geyv aut voorm CEkits tu dı kruu",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40525,7 +40525,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Yoğun sis vadiyi kapladığında dağcılar neden hâlâ buzlu kayalığa tırmanıyorlardı?",
     ua: "Чому́ альпіні́сти все ще підійма́лися крижано́ю ске́лею, коли́ густи́й тума́н огорну́в доли́ну?",
@@ -40535,8 +40535,8 @@
       {
         en: "Why were the climbers still ascending the icy cliff when the dense fog swept across the valley?",
         pron: "vay vöör dı KLAYmırz stil ıSENding di AYsi klif ven dı dens fag svept ıKROS dı VEli",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40574,7 +40574,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Müze Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler bronz heykeli parlatırken dikkatsiz bir çırak cam şişeyi tuttu ama onu taş tezgahta düşürüp kırdı.",
     ua: "Необа́чний у́чень узя́в скляну́ пля́шку, але́ впусти́в і розби́в її́ на ка́м'яному столі́, по́ки реставра́тори полірува́ли бро́нзову ста́тую.",
@@ -40612,8 +40612,8 @@
       {
         en: "A careless apprentice held the glass bottle, but dropped and broke it on the stone table while the restorers were polishing the bronze statue.",
         pron: "ı KEIRlıs ıPRENtıs held dı gles BAtıl, bat drapt end brouk it on dı stoun TEYbıl vayl dı riSTOOrırz vöör PAlişing dı branz STEçuu",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -40623,7 +40623,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Gece postası sonunda kasabaya ulaştığında memurlar artık mühürlü mektupları ayırmıyordu.",
     ua: "Пошто́ві працівники́ вже не сортува́ли запеча́тані листи́, коли́ нічна́ по́шта наре́шті прибула́ до місте́чка.",
@@ -40647,8 +40647,8 @@
       {
         en: "The postal clerks weren't sorting the sealed letters anymore when the night mail finally arrived in town.",
         pron: "dı POUstıl klörks VÖÖRınt SOORting dı siild LEtırz eniMOOR ven dı nayt meyl FAYnıli ıRAYVD in taun",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40675,7 +40675,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Havacılık Testi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Mühendisler rüzgâr tünelinde yeni kanat prototipini test ederken güçlü bir hava akımı alüminyum paneli aniden eğdi ve ölçüm kablolarını kopardı.",
     ua: "Поту́жний поті́к пові́тря ра́птом зігну́в алюмі́нієву пане́ль і розірва́в вимі́рювальні ка́белі, по́ки інжене́ри тестува́ли но́вий прототи́п крила́ в аеродинамі́чній трубі́.",
@@ -40692,8 +40692,8 @@
       {
         en: "A powerful airflow suddenly bent the aluminum panel and tore the measurement cables while the engineers were testing the new wing prototype in the wind tunnel.",
         pron: "ı PAUırfıl EİRflou SAdınli bent di ıLUUmınım PEnıl end toor dı MEjırmınt KEYbılz vayl di encıNİİRz vöör TESting dı nyuu ving PROUtıtayp in dı vind TAnıl",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40724,7 +40724,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Oşinografi Araştırması ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Derin deniz sondası aniden sinyalini kaybettiğinde baş oşinograf okyanus tabanı haritasını inceliyordu.",
     ua: "Головни́й океано́граф вивча́в ка́рту океані́чного дна, коли́ глибоково́дний зонд ра́птом втра́тив сигна́л.",
@@ -40755,8 +40755,8 @@
       {
         en: "The chief oceanographer was examining the ocean floor map when the deep-sea probe suddenly lost its signal.",
         pron: "dı çiif ouşıNAGrıfır vaz igZEmining di OUşın floor mep ven dı diip-sii proub SAdınli lost its SİGnıl",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40773,7 +40773,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Dedektif şifreli günlüğü bulur bulmaz önemli sayfaların fotoğrafını çekti ve kanıtları laboratuvara gönderdi.",
     ua: "Щойно детекти́в знайшо́в зашифро́ваний щоде́нник, він сфотографува́в ключові́ сторі́нки й надісла́в до́кази до лаборато́рії.",
@@ -40783,8 +40783,8 @@
       {
         en: "As soon as the detective found the coded diary, he took photos of the key pages and sent the evidence to the laboratory.",
         pron: "ez suun ez dı dıTEKtiv faund dı KOUdıd DAYıri, hii tuk FOUtouz ov dı kii PEYcız end sent di Evıdıns tu dı LEbrıtoori",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40822,7 +40822,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Arkeologlar antik mozaik zemini fırçalarken fotoğrafçılar duvar yazıtlarını belgeliyordu.",
     ua: "По́ки архео́логи очи́щували старода́вню моза́їчну підло́гу, фото́графи документува́ли насті́нні на́писи.",
@@ -40860,8 +40860,8 @@
       {
         en: "While the archaeologists were brushing the ancient mosaic floor, the photographers were documenting the wall inscriptions.",
         pron: "vayl di aarkiALıcists vöör BRAşing di EYNşınt mouZEYık floor, dı fıTAGrıfırz vöör DAKyımınting dı vool inSKRİPşınz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -40871,7 +40871,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Yağmur Ormanı Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip yoğun yağmur ormanında nadir orkide türlerini ararken deneyimli bir botanikçi dev bir ağacın kovuğunda eski bronz bir usturlap buldu.",
     ua: "Досві́дчений бота́нік знайшо́в старода́вню бро́нзову астроля́бію в дуплі́ веле́тенського де́рева, по́ки кома́нда шука́ла рі́дкісні ви́ди орхіде́й у густо́му тропі́чному лі́сі.",
@@ -40895,8 +40895,8 @@
       {
         en: "An experienced botanist found an old bronze astrolabe inside a giant tree hollow while the team was searching for rare orchid species in the dense rainforest.",
         pron: "en iksPİİriınst BAtınıst faund en ould branz EStrıleyb inSAYD ı CAYınt trii HAlou vayl dı tiim vaz SÖRçing for reır OORkıd SPİİşiiz in dı dens REYNforıst",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40920,7 +40920,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam kargo uçağı dağlık havaalanına yaklaşırken şiddetli bir dolu fırtınası görüş mesafesini aniden kapattı.",
     ua: "Са́ме в той моме́нт, коли́ ванта́жний літа́к наближа́вся до гірсько́го аеропо́рту, си́льний град ра́птом закри́в ви́димість.",
@@ -40937,8 +40937,8 @@
       {
         en: "Just as the cargo plane was approaching the mountainous airport, a severe hailstorm suddenly blocked visibility.",
         pron: "cast ez dı KAARgou pleyn vaz ıPROUçing dı MAUNtınıs EİRpoort, ı sıVİİR HEYLstoorm SAdınli blakt vizıBİLıti",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -40969,7 +40969,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası dağ geçidindeki su depolarını dondurduğunda teknisyenler ana vanayı kapattı ve merkeze acil bir mesaj yazdı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила резервуа́ри для води́ на гірсько́му перева́лі, те́хніки перекри́ли головни́й кла́пан і написа́ли терміно́ве повідо́млення до шта́бу.",
@@ -41000,8 +41000,8 @@
       {
         en: "When the cold wave froze the water tanks at the mountain pass, the technicians shut the main valve and wrote an urgent message to headquarters.",
         pron: "ven dı kould veyv frouz dı VOtır tenks et dı MAUNtın pes, dı tekNİşınz şat dı meyn velv end rout en ÖRcınt MEsıc tu HEDkvoortırz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41018,7 +41018,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli kum fırtınası başladığında araştırmacılar neden hâlâ çöl bölgesinde güneş panellerini kuruyorlardı?",
     ua: "Чому́ дослі́дники все ще встановлювали со́нячні пане́лі в пусте́льному райо́ні, коли́ почала́ся си́льна піща́на бу́ря?",
@@ -41028,8 +41028,8 @@
       {
         en: "Why were the researchers still installing the solar panels in the desert region when the severe sandstorm began?",
         pron: "vay vöör dı riSÖRçırz stil inSTOOling dı SOUlır PEnılz in dı DEzırt Rİİcın ven dı sıVİİR SENDstoorm biGEN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41067,7 +41067,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Tarih Arşivi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Arşivciler eski haritaları sınıflandırırken dikkatsiz bir stajyer nadir parşömeni tuttu ama onu yanlışlıkla yırtıp masaya düşürdü.",
     ua: "Необа́чний стаже́р узя́в рі́дкісний перга́мент, але́ випадко́во надірва́в його́ й упусти́в на стіл, по́ки архіва́ріуси класифікува́ли старі́ ма́пи.",
@@ -41105,8 +41105,8 @@
       {
         en: "A careless intern held the rare parchment, but accidentally tore it and dropped it onto the table while the archivists were classifying the old maps.",
         pron: "ı KEIRlıs İNtörn held dı reır PAARÇmınt, bat eksıDENtli toor it end drapt it ANtu dı TEYbıl vayl di AARkıvists vöör KLESıfaying di ould meps",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -41116,7 +41116,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif botu sonunda limana geri döndüğünde sahil güvenlik helikopterleri artık açık denizi taramıyordu.",
     ua: "Геліко́птери берегово́ї охоро́ни вже не обсте́жували відкри́те мо́ре, коли́ зни́клий патру́льний ка́тер наре́шті поверну́вся до га́вані.",
@@ -41140,8 +41140,8 @@
       {
         en: "The coast guard helicopters weren't scanning the open sea anymore when the missing patrol boat finally came back to the harbor.",
         pron: "dı koust gaard HElıkaptırz VÖÖRınt SKEning di OUpın sii eniMOOR ven dı Mİsing pıTROUL bout FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41168,7 +41168,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Köprü Mühendisliği ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Mühendisler kemer köprünün çelik halatlarını kontrol ederken şiddetli bir rüzgâr ahşap iskeleyi aniden eğdi ve güvenlik kablolarını kopardı.",
     ua: "Си́льний ві́тер ра́птом зігну́в дерев'я́не риштува́ння й розірва́в страхува́льні тро́си, по́ки інжене́ри перевіря́ли стале́ві ка́белі а́ркового мо́сту.",
@@ -41185,8 +41185,8 @@
       {
         en: "A strong wind suddenly bent the wooden scaffolding and tore the safety cables while the engineers were inspecting the steel ropes of the arch bridge.",
         pron: "ı strong vind SAdınli bent dı VUdın SKEfılding end toor dı SEYFti KEYbılz vayl di encıNİİRz vöör inSPEKting dı stiil roups ov di aarç bric",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41217,7 +41217,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Sismoloji Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Güçlü bir artçı sarsıntı araştırma istasyonunu aniden salladığında baş sismolog fay hattı verilerini analiz ediyordu.",
     ua: "Головни́й сейсмо́лог аналізува́в да́ні лі́нії розло́му, коли́ си́льний а́фтершок ра́птом похитну́в дослі́дницьку ста́нцію.",
@@ -41248,8 +41248,8 @@
       {
         en: "The chief seismologist was analyzing the fault line data when a strong aftershock suddenly shook the research station.",
         pron: "dı çiif sayzMAlıcist vaz Enılayzing dı foolt layn DEYtı ven ı strong EFtırşak SAdınli şuk dı riSÖRÇ STEYşın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41266,7 +41266,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müfettiş gizli kasayı bulur bulmaz kilitli kutuları aldı ve kanıtları merkeze geri götürdü.",
     ua: "Щойно інспе́ктор знайшо́в тає́мний сейф, він забра́в замкне́ні скри́ньки й відві́з до́кази до шта́бу.",
@@ -41276,8 +41276,8 @@
       {
         en: "As soon as the inspector found the hidden safe, he took the locked boxes and brought the evidence back to headquarters.",
         pron: "ez suun ez di inSPEKtır faund dı Hİdın seyf, hii tuk dı lakt BAKsız end broot di Evıdıns bek tu HEDkvoortırz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41315,7 +41315,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Restoratörler antik freskleri temizlerken fotoğrafçılar tapınak sütunlarındaki oymaları belgeliyordu.",
     ua: "По́ки реставра́тори очи́щували старода́вні фре́ски, фото́графи документува́ли різьбле́ння на хра́мових коло́нах.",
@@ -41353,8 +41353,8 @@
       {
         en: "While the restorers were cleaning the ancient frescoes, the photographers were documenting the carvings on the temple columns.",
         pron: "vayl dı riSTOOrırz vöör KLİİning di EYNşınt FRESkouz, dı fıTAGrıfırz vöör DAKyımınting dı KAARvingz on dı TEMpıl KAlımz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -41364,7 +41364,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Dağ Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip yüksek platoda nadir kuş türlerini gözlemlerken deneyimli bir rehber eski taş harabelerin yanında oymalı gümüş bir kâse buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ну срі́бну ча́шу бі́ля стари́х ка́м'яних руї́н, по́ки кома́нда спостеріга́ла за рі́дкісними вида́ми пта́хів на висо́кому плато́.",
@@ -41388,8 +41388,8 @@
       {
         en: "An experienced guide found a carved silver bowl near the old stone ruins while the team was observing rare bird species on the high plateau.",
         pron: "en iksPİİriınst gayd faund ı kaarvd SİLvır boul niır di ould stoun RUUınz vayl dı tiim vaz ıbZÖRving reır börd SPİİşiiz on dı hay pleTOU",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41413,7 +41413,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam kurtarma gemisi kayalık limana yaklaşırken güçlü bir dip akıntısı tekneyi iskeleden uzaklaştırdı.",
     ua: "Са́ме в той моме́нт, коли́ рятува́льне су́дно наближа́лося до скеля́стої га́вані, си́льна підво́дна те́чія віднесла́ корабе́ль від прича́лу.",
@@ -41430,8 +41430,8 @@
       {
         en: "Just as the rescue ship was approaching the rocky harbor, a strong undercurrent pushed the vessel away from the pier.",
         pron: "cast ez dı RESkyuu şip vaz ıPROUçing dı RAki HAARbır, ı strong ANdırkarınt puşt dı VEsıl ıVEY fram dı piır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41462,7 +41462,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası göl yüzeyini dondurduğunda balıkçılar teknelerini kıyıya çekti ve kulübelerinde ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила пове́рхню о́зера, риба́лки ви́тягли свої́ човни́ на бе́рег і розпали́ли вого́нь у хати́ні.",
@@ -41493,8 +41493,8 @@
       {
         en: "When the cold wave froze the lake surface, the fishermen pulled their boats ashore and lit a fire in their cabin.",
         pron: "ven dı kould veyv frouz dı leyk SÖRfıs, dı Fİşırmın puld deır bouts ıŞOOR end lit ı fayr in deır KEbın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41511,7 +41511,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına dağ geçidini vurduğunda teknisyenler neden hâlâ yüksek radyo direğini onarıyorlardı?",
     ua: "Чому́ те́хніки все ще ла́годили висо́ку радіощо́глу, коли́ си́льний шторм накри́в гірськи́й перева́л?",
@@ -41521,8 +41521,8 @@
       {
         en: "Why were the technicians still repairing the tall radio mast when the severe storm struck the mountain pass?",
         pron: "vay vöör dı tekNİşınz stil riPEİring dı tool REYdiou mest ven dı sıVİİR stoorm strak dı MAUNtın pes",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41560,7 +41560,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Kütüphane Arşivi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Araştırmacılar eski harita koleksiyonunu incelerken dikkatsiz bir asistan cam büyüteci tuttu ama onu mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт узя́в скляну́ лу́пу, але́ впусти́в і розби́в її́ на мармуро́вій підло́зі, по́ки дослі́дники вивча́ли стару́ коле́кцію карт.",
@@ -41598,8 +41598,8 @@
       {
         en: "A careless assistant held the glass magnifying lens, but dropped and broke it on the marble floor while the researchers were examining the old map collection.",
         pron: "ı KEIRlıs ıSİStınt held dı gles MEGnıfaying lenz, bat drapt end brouk it on dı MAARbıl floor vayl dı riSÖRçırz vöör igZEmining di ould mep kıLEKşın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -41609,7 +41609,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp denizaltı sonunda limana geri döndüğünde kurtarma gemileri artık derin körfezi taramıyordu.",
     ua: "Рятува́льні су́дна вже не обсте́жували глибо́ку зато́ку, коли́ зни́клий підво́дний чо́вен наре́шті поверну́вся до га́вані.",
@@ -41633,8 +41633,8 @@
       {
         en: "The rescue vessels weren't scanning the deep bay anymore when the missing submarine finally came back to the harbor.",
         pron: "dı RESkyuu VEsılz VÖÖRınt SKEning dı diip bey eniMOOR ven dı Mİsing sabmıRİİN FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41661,7 +41661,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Tersane Montajı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Mühendisler gemi güvertesindeki vinç kolunu kontrol ederken kalın çelik halat aniden koptu ve sinyal kulesine çarptı.",
     ua: "То́встий стале́вий трос ра́птом розірва́вся і вда́рився об сигна́льну ве́жу, по́ки інжене́ри перевіря́ли стрі́лу кра́на на па́лубі су́дна.",
@@ -41678,8 +41678,8 @@
       {
         en: "The thick steel rope suddenly snapped and hit the signal tower while the engineers were checking the crane boom on the ship's deck.",
         pron: "dı θik stiil roup SAdınli snept end hit dı SİGnıl TAUır vayl di encıNİİRz vöör ÇEking dı kreyn buum on dı şips dek",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41710,7 +41710,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Astronomi Gözlemevi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek güç kaynağı aniden devre dışı kaldığında baş astronom uzak galaksi kümesinin spektrumunu ölçüyordu.",
     ua: "Головни́й астроно́м вимі́рював спектр дале́кого скупчення гала́ктик, коли́ резервне джерело́ жи́влення ра́птом ви́мкнулося.",
@@ -41741,8 +41741,8 @@
       {
         en: "The chief astronomer was measuring the spectrum of the distant galaxy cluster when the backup power supply suddenly went offline.",
         pron: "dı çiif ıSTRAnımır vaz MEjıring dı SPEKtrım ov dı DİStınt GElıksi KLAStır ven dı BEKap PAUır sıPLAY SAdınli vent oofLAYN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41759,7 +41759,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Arkeolog gizli odaya girer girmez bronz sandığı açtı ve antik parşömenleri müzeye götürdü.",
     ua: "Щойно архео́лог увійшо́в до тає́мної кімна́ти, він відчини́в бро́нзову скри́ню й відві́з старода́вні перга́менти до музе́ю.",
@@ -41769,8 +41769,8 @@
       {
         en: "As soon as the archaeologist went into the secret chamber, he unlocked the bronze chest and brought the ancient parchments to the museum.",
         pron: "ez suun ez di aarkiALıcist vent İNtu dı Sİİkrıt ÇEYMbır, hii anLAKT dı branz çest end broot di EYNşınt PAARÇmınts tu dı myuuZİım",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41808,7 +41808,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar yeni müzenin cam kubbesini tasarlarken mühendisler rüzgâr direnci simülasyonlarını çalıştırıyordu.",
     ua: "По́ки архіте́ктори проєктува́ли скляни́й ку́пол ново́го музе́ю, інжене́ри запуска́ли симуля́ції вітрово́го о́пору.",
@@ -41846,8 +41846,8 @@
       {
         en: "While the architects were designing the glass dome of the new museum, the engineers were running wind resistance simulations.",
         pron: "vayl di AARkıtekts vöör dıZAYning dı gles doum ov dı nyuu myuuZİım, di encıNİİRz vöör RAning vind riZİStıns simyuLEYşınz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -41857,7 +41857,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Araştırması ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip kutup buzulundan buz çekirdeği örnekleri çıkarırken deneyimli bir buzulbilimci derin bir yarıkta donmuş ahşap bir kızak buldu.",
     ua: "Досві́дчений гляціо́лог знайшо́в вме́рзлі дерев'я́ні са́ни в глибо́кій трі́щині, по́ки кома́нда брала́ зразки́ льо́ду з полярного льодовика́.",
@@ -41881,8 +41881,8 @@
       {
         en: "An experienced glaciologist found a frozen wooden sled in a deep crevasse while the team was extracting ice core samples from the polar glacier.",
         pron: "en iksPİİriınst gleyşiALıcist faund ı FROUzın VUdın sled in ı diip krıVES vayl dı tiim vaz iksTREKting ays koor SEMPılz fram dı POUlır GLEYşır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41906,7 +41906,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif uçağı kutup pistine yaklaşırken ani bir tipi görüş mesafesini aniden sıfıra indirdi.",
     ua: "Са́ме в той моме́нт, коли́ розві́дувальний літа́к наближа́вся до полярної сму́ги, рапто́ва хуртови́на миттє́во зни́зила ви́димість до нуля́.",
@@ -41923,8 +41923,8 @@
       {
         en: "Just as the reconnaissance aircraft was approaching the polar runway, a sudden blizzard instantly reduced visibility to zero.",
         pron: "cast ez dı riKAnısıns EİRkraft vaz ıPROUçing dı POUlır RANvey, ı SAdın BLİzırd İNstıntli riDYUUST vizıBİLıti tu Zİİrou",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -41955,7 +41955,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Aşırı soğuk dağ geçidindeki yakıt borularını dondurduğunda teknisyenler ana jeneratörü kapattı ve kulübede soba yaktı.",
     ua: "Коли́ лю́тий моро́з заморо́зив па́ливні тру́би на гірсько́му перева́лі, те́хніки ви́мкнули головни́й генера́тор і розтопи́ли піч у хати́ні.",
@@ -41986,8 +41986,8 @@
       {
         en: "When the extreme frost froze the fuel pipes at the mountain pass, the technicians shut off the main generator and lit a stove in the cabin.",
         pron: "ven di iksTRIİM frost frouz dı FYUUıl payps et dı MAUNtın pes, dı tekNİşınz şat oof dı meyn CEnıreytır end lit ı stouv in dı KEbın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42004,7 +42004,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı şeridini vurduğunda işçiler neden hâlâ deniz fenerinin kırık camını değiştiriyorlardı?",
     ua: "Чому́ робі́тники все ще міня́ли розби́те скло на маяку́, коли́ си́льний шторм накри́в узбере́жжя?",
@@ -42014,8 +42014,8 @@
       {
         en: "Why were the workers still replacing the broken glass in the lighthouse when the severe storm struck the coastline?",
         pron: "vay vöör dı VÖRkırz stil riPLEYsing dı BROUkın gles in dı LAYThaus ven dı sıVİİR stoorm strak dı KOUSTlayn",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42053,7 +42053,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Seramik Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler antik mozaikleri parlatırken dikkatsiz bir ziyaretçi kristal sürahiyi tuttu ama onu mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний відві́дувач узя́в криштале́вий гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли старода́вні моза́їки.",
@@ -42091,8 +42091,8 @@
       {
         en: "A careless visitor held the crystal pitcher, but dropped and broke it on the marble floor while the restorers were polishing the ancient mosaics.",
         pron: "ı KEIRlıs Vİzıtır held dı KRİStıl Pİçır, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör PAlişing di EYNşınt mouZEYıks",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -42102,7 +42102,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif botu sonunda limana geri döndüğünde kurtarma ekipleri artık kayalık koyu taramıyordu.",
     ua: "Рятува́льні кома́нди вже не обсте́жували скеля́сту бу́хту, коли́ зни́клий патру́льний ка́тер наре́шті поверну́вся до га́вані.",
@@ -42126,8 +42126,8 @@
       {
         en: "The rescue teams weren't scanning the rocky cove anymore when the missing patrol boat finally came back to the harbor.",
         pron: "dı RESkyuu tiimz VÖÖRınt SKEning dı RAki kouv eniMOOR ven dı Mİsing pıTROUL bout FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42154,7 +42154,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Dökümhane Testi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Metalürji uzmanları dökümhanede titanyum alaşımını test ederken parlak bir kıvılcım aniden dışarı sıçradı ve koruyucu perdeyi yaktı.",
     ua: "Яскра́ва і́скра ра́птом ви́летіла назо́вні й пропали́ла захисну́ заві́су, по́ки металу́рги тестува́ли тита́новий сплав у лива́рному це́ху.",
@@ -42171,8 +42171,8 @@
       {
         en: "A bright spark suddenly flew out and burnt the protective curtain while the metallurgists were testing the titanium alloy in the foundry.",
         pron: "ı brayt spaark SAdınli fluu aut end börnt dı prıTEKtiv KÖRtın vayl dı MEtıLÖRcists vöör TESting dı tayTEYniım Eloy in dı FAUNdri",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42203,7 +42203,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Haritacılık Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Ani bir elektrik kesintisi tüm bilgisayarları kapattığında baş haritacı kıyı seyir haritalarını güncelliyordu.",
     ua: "Головни́й карто́граф оновлював берегові́ навігаці́йні ка́рти, коли́ рапто́ве ви́мкнення електроене́ргії ви́мкнуло всі комп'ю́тери.",
@@ -42234,8 +42234,8 @@
       {
         en: "The chief cartographer was updating the coastal navigation charts when a sudden power outage shut down all the computers.",
         pron: "dı çiif kaarTAGrıfır vaz apDEYting dı KOUstıl nevıGEYşın çaarts ven ı SAdın PAUır AUtıc şat daun ool dı kımPYUUtırz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42252,7 +42252,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Dalgıçlar batık bronz çanı bulur bulmaz ona bir kaldırma torbası bağladı ve onu araştırma teknesine çıkardı.",
     ua: "Щойно да́йвери знайшли́ зато́нулий бро́нзовий дзвін, вони́ прив'яза́ли до ньо́го підйо́мний мішо́к і підня́ли його́ на дослі́дницький чо́вен.",
@@ -42262,8 +42262,8 @@
       {
         en: "As soon as the divers found the sunken bronze bell, they tied a lift bag to it and brought it up to the research boat.",
         pron: "ez suun ez dı DAYvırz faund dı SANkın branz bel, dey tayd ı lift beg tu it end broot it ap tu dı riSÖRÇ bout",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42301,7 +42301,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Botanikçiler nadir alpin yosunlarını kataloglarken ekolojistler sırt boyunca toprak nem seviyelerini ölçüyordu.",
     ua: "По́ки бота́ніки каталогізува́ли рі́дкісні альпі́йські мохи́, еко́логи вимі́рювали рі́вні во́логості ґру́нту вздовж хребта́.",
@@ -42339,8 +42339,8 @@
       {
         en: "While the botanists were cataloging rare alpine mosses, the ecologists were measuring soil moisture levels along the ridge.",
         pron: "vayl dı BAtınısts vöör KEtıloging reır ELpayn MOsız, di iKAlıcists vöör MEjıring soyl MOYSçır LEvılz ıLONG dı ric",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -42350,7 +42350,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Orman Araştırması ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip sık ormanlık arazide ölçüm yaparken tecrübeli bir izci oyuk bir sedir gövdesinin içinde oymalı fildişi bir pusula buldu.",
     ua: "Досві́дчений слідопи́т знайшо́в різьбле́ний ко́мпас зі слоно́вої кі́стки всере́дині порожни́стого сто́вбура ке́дра, по́ки кома́нда обсте́жувала густи́й лісови́й маси́в.",
@@ -42374,8 +42374,8 @@
       {
         en: "An experienced tracker found a carved ivory compass inside a hollow cedar trunk while the team was surveying the dense timberland.",
         pron: "en iksPİİriınst TREkır faund ı kaarvd AYvıri KAMpıs inSAYD ı HAlou Sİİdır trank vayl dı tiim vaz sırVEYing dı dens TİMbırlend",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42399,7 +42399,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal gemisi dar fiyorda girerken ani bir çığ dev kayaları büyük bir gürültüyle suya düşürdü.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння входи́ло у вузьки́й фіо́рд, рапто́ва лави́на ски́нула величе́зні валуни́ з гуркотом у во́ду.",
@@ -42416,8 +42416,8 @@
       {
         en: "Just as the supply vessel was entering the narrow fjord, a sudden avalanche sent huge boulders crashing into the water.",
         pron: "cast ez dı sıPLAY VEsıl vaz ENtıring dı NErou fyoord, ı SAdın Evılenç sent hyuuc BOULdırz KREşing İNtu dı VOtır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42448,7 +42448,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Ağır demir kapı fırtına dalgası altında büküldüğünde liman ekibi sel bariyerlerini kapattı ve uyarı çanını çaldı.",
     ua: "Коли́ важкі́ залі́зні воро́та зігну́лися під натиском штормово́ї хви́лі, порто́ва брига́да закри́ла протипаводко́ві бар'є́ри й вда́рила у триво́жний дзвін.",
@@ -42479,8 +42479,8 @@
       {
         en: "When the heavy iron gate bent under the storm surge, the harbor crew shut the flood barriers and rang the warning bell.",
         pron: "ven dı HEvi AYırn geyt bent ANdır dı stoorm sörc, dı HAARbır kruu şat dı flad BEriırz end reng dı VOORning bel",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42497,7 +42497,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli dolu fırtınası vadiyi vurduğunda mühendisler neden hâlâ kuledeki çelik bağlantıları kaynaklıyorlardı?",
     ua: "Чому́ інжене́ри все ще зва́рювали стале́ві з'є́днання на ве́жі, коли́ си́льний град накри́в доли́ну?",
@@ -42507,8 +42507,8 @@
       {
         en: "Why were the engineers still welding the steel joints on the tower when the severe hailstorm struck the valley?",
         pron: "vay vöör di encıNİİRz stil VELding dı stiil coynts on dı TAUır ven dı sıVİİR HEYLstoorm strak dı VEli",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42546,7 +42546,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Meteoroloji Laboratuvarı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Meteorologlar cihazları kalibre ederken dikkatsiz bir stajyer hassas cam barometreyi tuttu ama ayağı kayıp onu fayans zeminde kırdı.",
     ua: "Необа́чний стаже́р трима́в крихки́й скляни́й баро́метр, але́ послизну́вся й розби́в його́ на ка́хельній підло́зі, по́ки метеоро́логи калібрува́ли при́лади.",
@@ -42584,8 +42584,8 @@
       {
         en: "A careless intern held the delicate glass barometer, but slipped and broke it on the tiled floor while the meteorologists were calibrating the instruments.",
         pron: "ı KEIRlıs İNtörn held dı DElıkıt gles bıRAmıtır, bat slipt end brouk it on dı tayld floor vayl dı miitiıRAlıcists vöör KElıbreyting di İNstrımınts",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -42595,7 +42595,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp dağcılar sonunda dağ evine geri döndüğünde dağ korucuları artık donmuş sırtı devriye gezmiyordu.",
     ua: "Гірські́ є́гері вже не патрулюва́ли обмерзли́й хребе́т, коли́ зни́клі альпіні́сти наре́шті поверну́лися до приту́лку.",
@@ -42619,8 +42619,8 @@
       {
         en: "The mountain rangers weren't patrolling the frozen ridge anymore when the missing climbers finally came back to the lodge.",
         pron: "dı MAUNtın REYNcırz VÖÖRınt pıTROUling dı FROUzın ric eniMOOR ven dı Mİsing KLAYmırz FAYnıli keym bek tu dı lac",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42647,7 +42647,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Tersane Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler kuru havuzdaki pervane kanatlarını incelerken ağır çelik vinç kancası rüzgârda aniden sallandı ve iskele korkuluğuna çarptı.",
     ua: "Важки́й стале́вий гак кра́на ра́птом гойдну́вся на ві́трі й уда́рив по пору́ччю пі́рса, по́ки те́хніки огляда́ли ло́паті гвинта́ в сухо́му до́ці.",
@@ -42664,8 +42664,8 @@
       {
         en: "The heavy steel crane hook suddenly swung in the wind and struck the pier railing while the technicians were inspecting the propeller blades in the dry dock.",
         pron: "dı HEvi stiil kreyn huk SAdınli svang in dı vind end strak dı piır REYling vayl dı tekNİşınz vöör inSPEKting dı prıPElır bleydz in dı dray dak",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42696,7 +42696,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Jeotermal Santral ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Ana basınç valfi aniden yerinden çıktığında baş mühendis yeraltı buhar akışını izliyordu.",
     ua: "Головни́й інжене́р відсте́жував підзе́мний поті́к па́ри, коли́ головни́й кла́пан ти́ску ра́птом підда́вся.",
@@ -42727,8 +42727,8 @@
       {
         en: "The chief engineer was monitoring the underground steam flow when the main pressure valve suddenly gave way.",
         pron: "dı çiif encıNİİR vaz MAnıtıring di ANdırgraund stiim flou ven dı meyn PREşır velv SAdınli geyv vey",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42745,7 +42745,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Kurtarma ekibi sinyali alır almaz tıbbi malzemeleri aldı ve helikopterle dağ geçidine uçtu.",
     ua: "Щойно рятува́льна кома́нда отри́мала сигна́л, вона́ взяла́ меди́чне споря́дження й полеті́ла геліко́птером до гірсько́го перева́лу.",
@@ -42755,8 +42755,8 @@
       {
         en: "As soon as the rescue team received the signal, they took the medical supplies and flew by helicopter to the mountain pass.",
         pron: "ez suun ez dı RESkyuu tiim riSİİVD dı SİGnıl, dey tuk dı MEdıkıl sıPLAYZ end fluu bay HElıkaptır tu dı MAUNtın pes",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42794,7 +42794,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Gökbilimciler güneş tutulmasını filtreli merceklerle gözlemlerken teknisyenler radyo teleskop verilerini kaydediyordu.",
     ua: "По́ки астроно́ми спостеріга́ли за со́нячним зате́мненням че́рез фільтро́вані лі́нзи, те́хніки запи́сували да́ні радіотелеско́па.",
@@ -42832,8 +42832,8 @@
       {
         en: "While the astronomers were observing the solar eclipse through filtered lenses, the technicians were recording the radio telescope data.",
         pron: "vayl di ıSTRAnımırz vöör ıbZÖRving dı SOUlır iKLİPS θruu FİLtırd LENzız, dı tekNİşınz vöör riKOORding dı REYdiou TElıskoup DEYtı",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -42843,7 +42843,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Kıyı Arkeolojisi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip gelgit bölgesindeki kaya oluşumlarını incelerken genç bir arkeolog yosunların arasında eski bakır bir gemi çivisi buldu.",
     ua: "Молоди́й архео́лог знайшо́в старода́вній мі́дний корабе́льний цвях се́ред водоро́стей, по́ки кома́нда досліджувала скеля́сті утво́рення в припли́вній зо́ні.",
@@ -42867,8 +42867,8 @@
       {
         en: "A young archaeologist found an ancient copper ship nail among the seaweed while the team was studying the rock formations in the tidal zone.",
         pron: "ı yang aarkiALıcist faund en EYNşınt KApır şip neyl ıMANG dı Sİİviid vayl dı tiim vaz STAdiing dı rak foorMEYşınz in dı TAYdıl zoun",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42892,7 +42892,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif konvoyu kanyon geçidine girerken şiddetli bir kaya düşmesi arka taraftaki dar yolu kapattı.",
     ua: "Са́ме в той моме́нт, коли́ розві́дувальна коло́на в'їжджа́ла в каньйо́нний прохі́д, си́льний каменепа́д перекри́в вузьку́ доро́гу поза́ду.",
@@ -42909,8 +42909,8 @@
       {
         en: "Just as the expedition convoy was entering the canyon pass, a heavy rockfall blocked the narrow road behind it.",
         pron: "cast ez di ekspıDİşın KANvoy vaz ENtıring dı KENyın pes, ı HEvi RAKfool blakt dı NErou roud biHAYND it",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42941,7 +42941,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Yüksek basınçlı buhar borusu patladığında teknisyenler ana vanayı kapattı ve kontrol merkezine acil rapor gönderdi.",
     ua: "Коли́ паропрові́д висо́кого ти́ску ло́пнув, те́хніки перекри́ли головни́й кла́пан і надісла́ли терміно́вий звіт до диспетче́рської.",
@@ -42972,8 +42972,8 @@
       {
         en: "When the high-pressure steam pipe burst, the technicians shut the main valve and sent an urgent report to the control center.",
         pron: "ven dı hay-PREşır stiim payp börst, dı tekNİşınz şat dı meyn velv end sent en ÖRcınt riPOORT tu dı kınTROUL SENtır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -42990,7 +42990,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı şeridini vurduğunda işçiler neden hâlâ ahşap iskele direklerini güçlendiriyorlardı?",
     ua: "Чому́ робі́тники все ще змі́цнювали дерев'я́ні па́лі пі́рса, коли́ си́льний шторм накри́в узбере́жжя?",
@@ -43000,8 +43000,8 @@
       {
         en: "Why were the workers still reinforcing the wooden pier pilings when the severe storm struck the coastline?",
         pron: "vay vöör dı VÖRkırz stil riinFOORsing dı VUdın piır PAYlingz ven dı sıVİİR stoorm strak dı KOUSTlayn",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43039,7 +43039,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Cam Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Ustalar vitray panelleri yerleştirirken dikkatsiz bir çırak süslü cam feneri tuttu ama taş basamaklarda düşürüp kırdı.",
     ua: "Необа́чний у́чень трима́в декорати́вний скляни́й ліхта́р, але́ впусти́в і розби́в його́ на ка́м'яних схо́дах, по́ки майстри́ встановлювали вітра́жні пане́лі.",
@@ -43077,8 +43077,8 @@
       {
         en: "A careless apprentice held the ornate glass lantern, but dropped and broke it on the stone steps while the craftsmen were installing the stained-glass panels.",
         pron: "ı KEIRlıs ıPRENtıs held di oorNEYT gles LENtırn, bat drapt end brouk it on dı stoun steps vayl dı KRAFTSmın vöör inSTOOling dı steynd-gles PEnılz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -43088,7 +43088,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif uçağı sonunda üsse geri döndüğünde kurtarma ekipleri artık karlı vadiyi taramıyordu.",
     ua: "Рятува́льні кома́нди вже не обсте́жували засні́жену доли́ну, коли́ зни́клий розві́дувальний літа́к наре́шті поверну́вся на ба́зу.",
@@ -43112,8 +43112,8 @@
       {
         en: "The rescue teams weren't scanning the snowy valley anymore when the missing reconnaissance plane finally came back to the base.",
         pron: "dı RESkyuu tiimz VÖÖRınt SKEning dı SNOUi VEli eniMOOR ven dı Mİsing riKAnısıns pleyn FAYnıli keym bek tu dı beys",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43140,7 +43140,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Köprü İnşaatı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Mühendisler asma köprünün ana halatlarını gererken kalın çelik çubuk aniden eğildi ve ölçüm cihazına çarptı.",
     ua: "То́встий стале́вий стри́жень ра́птом зігну́вся і вда́рився об вимі́рювальний при́лад, по́ки інжене́ри натя́гували головні́ тро́си підвісно́го мо́сту.",
@@ -43157,8 +43157,8 @@
       {
         en: "The thick steel rod suddenly bent and hit the measuring device while the engineers were tightening the main cables of the suspension bridge.",
         pron: "dı θik stiil rad SAdınli bent end hit dı MEjıring dıVAYS vayl di encıNİİRz vöör TAYTning dı meyn KEYbılz ov dı sıSPENşın bric",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43189,7 +43189,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Kutup Araştırması ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek ısıtma sistemi aniden devre dışı kaldığında baş araştırmacı buzul altı gölünün derinlik haritasını inceliyordu.",
     ua: "Головни́й дослі́дник вивча́в ка́рту глиби́н підльодовико́вого о́зера, коли́ резервна систе́ма опа́лення ра́птом ви́мкнулася.",
@@ -43220,8 +43220,8 @@
       {
         en: "The chief researcher was examining the depth map of the subglacial lake when the backup heating system suddenly went off.",
         pron: "dı çiif riSÖRçır vaz igZEmining dı depθ mep ov dı sabGLEYşıl leyk ven dı BEKap Hİİting SİStım SAdınli vent oof",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43238,7 +43238,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Arşivci gizli mahzeni açar açmaz deri ciltli günlükleri aldı ve inceleme odasına geri götürdü.",
     ua: "Щойно архіва́ріус відчини́в тає́мний склеп, він узя́в щоде́нники в шкіряні́й паліту́рці й відні́с їх до кімна́ти о́гляду.",
@@ -43248,8 +43248,8 @@
       {
         en: "As soon as the archivist unlocked the secret vault, he took the leather-bound diaries and brought them back to the inspection room.",
         pron: "ez suun ez di AARkıvist anLAKT dı Sİİkrıt voolt, hii tuk dı LEdır-baund DAYıriz end broot dem bek tu di inSPEKşın ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43287,7 +43287,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi tiyatronun akustik panellerini incelerken ses mühendisleri salonun yankı süresini ölçüyordu.",
     ua: "По́ки архіте́ктори огляда́ли акусти́чні пане́лі істори́чного теа́тру, звукоінжене́ри вимі́рювали час ревербера́ції за́лу.",
@@ -43325,8 +43325,8 @@
       {
         en: "While the architects were inspecting the acoustic panels of the historic theater, the sound engineers were measuring the echo time of the hall.",
         pron: "vayl di AARkıtekts vöör inSPEKting di ıKUUStik PEnılz ov dı hiSTOrik Θİİıtır, dı saund encıNİİRz vöör MEjıring di Ekou taym ov dı hool",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -43336,7 +43336,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sualtı Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip mercan resifinin haritasını çıkarırken deneyimli bir dalgıç batık ahşap teknenin yanında oymalı taş bir çapa buldu.",
     ua: "Досві́дчений дайве́р знайшо́в різьбле́ний ка́м'яний я́кір бі́ля зато́нулого дерев'я́ного чо́вна, по́ки кома́нда картографува́ла кора́ловий риф.",
@@ -43360,8 +43360,8 @@
       {
         en: "An experienced diver found a carved stone anchor near the sunken wooden boat while the team was mapping the coral reef.",
         pron: "en iksPİİriınst DAYvır faund ı kaarvd stoun ENkır niır dı SANkın VUdın bout vayl dı tiim vaz MEping dı KOrıl riif",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43385,7 +43385,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif treni buzlu viyadükten geçerken şiddetli bir tipi görüş mesafesini aniden kapattı.",
     ua: "Са́ме в той моме́нт, коли́ розві́дувальний по́їзд проходи́в крижани́м віаду́ком, си́льна хуртови́на ра́птом закри́ла ви́димість.",
@@ -43402,8 +43402,8 @@
       {
         en: "Just as the survey train was crossing the icy viaduct, a severe blizzard suddenly blocked visibility.",
         pron: "cast ez dı SÖRvey treyn vaz KROsing di AYsi VAYıdakt, ı sıVİİR BLİzırd SAdınli blakt vizıBİLıti",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43434,7 +43434,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası göl kıyısındaki su borularını dondurduğunda görevliler ana vanayı kapattı ve kulübede şömine yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила водопрові́дні тру́би бі́ля о́зера, працівники́ перекри́ли головни́й кла́пан і розпали́ли камі́н у хати́ні.",
@@ -43465,8 +43465,8 @@
       {
         en: "When the cold wave froze the water pipes by the lake, the staff shut the main valve and lit the fireplace in the cabin.",
         pron: "ven dı kould veyv frouz dı VOtır payps bay dı leyk, dı stef şat dı meyn velv end lit dı FAYRpleys in dı KEbın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43483,7 +43483,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına limanı vurduğunda işçiler neden hâlâ rıhtımdaki çelik vinç kolunu sabitliyorlardı?",
     ua: "Чому́ робі́тники все ще закрі́плювали стале́ву стрі́лу кра́на на прича́лі, коли́ си́льний шторм накри́в га́вань?",
@@ -43493,8 +43493,8 @@
       {
         en: "Why were the workers still securing the steel crane boom on the pier when the severe storm struck the harbor?",
         pron: "vay vöör dı VÖRkırz stil siKYUUring dı stiil kreyn buum on dı piır ven dı sıVİİR stoorm strak dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43532,7 +43532,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Porselen Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Ustalar el boyaması vazoları sırlarken dikkatsiz bir çırak ince porselen kâseyi tuttu ama mermer tezgahta düşürüp kırdı.",
     ua: "Необа́чний у́чень трима́в то́нку порцеля́нову ча́шу, але́ впусти́в і розби́в її́ на мармуро́вому столі́, по́ки майстри́ глазурува́ли розпи́сні ва́зи.",
@@ -43570,8 +43570,8 @@
       {
         en: "A careless apprentice held the thin porcelain bowl, but dropped and broke it on the marble table while the craftsmen were glazing the hand-painted vases.",
         pron: "ı KEIRlıs ıPRENtıs held dı θin POORsılın boul, bat drapt end brouk it on dı MAARbıl TEYbıl vayl dı KRAFTSmın vöör GLEYzing dı hend-PEYNtıd VEYzız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -43581,7 +43581,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda körfeze geri döndüğünde sahil güvenlik botları artık kayalık adaları taramıyordu.",
     ua: "Катери́ берегово́ї охоро́ни вже не обсте́жували скеля́сті острови́, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до зато́ки.",
@@ -43605,8 +43605,8 @@
       {
         en: "The coast guard boats weren't scanning the rocky islands anymore when the missing research vessel finally came back to the bay.",
         pron: "dı koust gaard bouts VÖÖRınt SKEning dı RAki AYlındz eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı bey",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43633,7 +43633,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Rüzgâr Türbini Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler rüzgâr türbininin rotor kanatlarını incelerken şiddetli bir fırtına çelik destek kolunu aniden eğdi ve sensör kablolarını kopardı.",
     ua: "Си́льний шторм ра́птом зігну́в стале́вий опорний кронште́йн і розірва́в ка́белі да́тчиків, по́ки те́хніки огляда́ли ло́паті ро́тора вітрово́ї турбі́ни.",
@@ -43650,8 +43650,8 @@
       {
         en: "A severe storm suddenly bent the steel support bracket and tore the sensor cables while the technicians were inspecting the rotor blades of the wind turbine.",
         pron: "ı sıVİİR stoorm SAdınli bent dı stiil sıPOORT BREkıt end toor dı SENsır KEYbılz vayl dı tekNİşınz vöör inSPEKting dı ROUtır bleydz ov dı vind TÖRbın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43682,7 +43682,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Volkanoloji İstasyonu ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Ana sensör kulesi aniden çöktüğünde baş volkanolog kraterdeki gaz emisyonlarını izliyordu.",
     ua: "Головни́й вулкано́лог відсте́жував ви́киди га́зів у кра́тері, коли́ головна́ ве́жа з да́тчиками ра́птом піддала́ся.",
@@ -43713,8 +43713,8 @@
       {
         en: "The chief volcanologist was monitoring the gas emissions in the crater when the main sensor tower suddenly gave way.",
         pron: "dı çiif valkıNAlıcist vaz MAnıtıring dı ges iMİşınz in dı KREYtır ven dı meyn SENsır TAUır SAdınli geyv vey",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43731,7 +43731,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Arkeolog gizli odayı açar açmaz taş tabletleri aldı ve araştırma kampına geri götürdü.",
     ua: "Щойно архео́лог відчини́в тає́мну кімна́ту, він узя́в ка́м'яні табли́чки й відні́с їх наза́д до дослі́дницького та́бору.",
@@ -43741,8 +43741,8 @@
       {
         en: "As soon as the archaeologist unlocked the secret room, he took the stone tablets and brought them back to the research camp.",
         pron: "ez suun ez di aarkiALıcist anLAKT dı Sİİkrıt ruum, hii tuk dı stoun TEBlıts end broot dem bek tu dı riSÖRÇ kemp",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43780,7 +43780,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Jeologlar volkanik kaya örneklerini incelerken kimyagerler krater gölünün asitlik seviyelerini ölçüyordu.",
     ua: "По́ки гео́логи досліджували зразки́ вулкані́чних порід, хі́міки вимі́рювали рі́вні кисло́тності кра́терного о́зера.",
@@ -43818,8 +43818,8 @@
       {
         en: "While the geologists were examining the volcanic rock samples, the chemists were measuring the acidity levels of the crater lake.",
         pron: "vayl dı ciALıcists vöör igZEmining dı valKEnik rak SEMPılz, dı KEmısts vöör MEjıring di ıSİdıti LEvılz ov dı KREYtır leyk",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -43829,7 +43829,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sualtı Mağarası ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip sualtı mağarasının haritasını çıkarırken deneyimli bir dalgıç batık taş sunağın altında oymalı bronz bir pusula buldu.",
     ua: "Досві́дчений дайве́р знайшо́в різьбле́ний бро́нзовий ко́мпас під зато́пленим ка́м'яним вівтаре́м, по́ки кома́нда картографува́ла підво́дну пече́ру.",
@@ -43853,8 +43853,8 @@
       {
         en: "An experienced diver found a carved bronze compass beneath the sunken stone altar while the team was mapping the underwater cave.",
         pron: "en iksPİİriınst DAYvır faund ı kaarvd branz KAMpıs biNİİθ dı SANkın stoun OOLtır vayl dı tiim vaz MEping di andırVOtır keyv",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43878,7 +43878,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif gemisi dar buz kanalından geçerken şiddetli bir akıntı tekneyi sığ kayalıklara doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ дослі́дницьке су́дно проходи́ло вузьки́м крижани́м кана́лом, си́льна те́чія штовхну́ла корабе́ль до мілково́дних скель.",
@@ -43895,8 +43895,8 @@
       {
         en: "Just as the research ship was passing through the narrow ice channel, a strong current pushed the vessel toward the shallow rocks.",
         pron: "cast ez dı riSÖRÇ şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong KArınt puşt dı VEsıl TOORD dı ŞElou raks",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43927,7 +43927,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası yüksek dağ gölünü dondurduğunda araştırmacılar dış istasyonu kapattı ve kulübede ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила високогі́рне о́зеро, дослі́дники закри́ли зо́внішню ста́нцію й розпали́ли вого́нь у хати́ні.",
@@ -43958,8 +43958,8 @@
       {
         en: "When the cold wave froze the high mountain lake, the researchers shut down the outer station and lit a fire in the cabin.",
         pron: "ven dı kould veyv frouz dı hay MAUNtın leyk, dı riSÖRçırz şat daun di AUtır STEYşın end lit ı fayr in dı KEbın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -43976,7 +43976,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli tipi dağ geçidini vurduğunda teknisyenler neden hâlâ meteoroloji istasyonunun antenini sabitliyorlardı?",
     ua: "Чому́ те́хніки все ще закрі́плювали анте́ну метеорологі́чної ста́нції, коли́ си́льна хуртови́на накри́ла гірськи́й перева́л?",
@@ -43986,8 +43986,8 @@
       {
         en: "Why were the technicians still securing the weather station antenna when the severe blizzard struck the mountain pass?",
         pron: "vay vöör dı tekNİşınz stil siKYUUring dı VEdır STEYşın enTEnı ven dı sıVİİR BLİzırd strak dı MAUNtın pes",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44025,7 +44025,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Restorasyon Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler antik freskleri temizlerken dikkatsiz bir asistan cam iksir şişesini tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й флако́н для елікси́ру, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори очи́щували анти́чні фре́ски.",
@@ -44063,8 +44063,8 @@
       {
         en: "A careless assistant held the glass elixir bottle, but dropped and broke it on the marble floor while the restorers were cleaning the ancient frescoes.",
         pron: "ı KEIRlıs ıSİStınt held dı gles iLİKsır BAtıl, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör KLİİning di EYNşınt FRESkouz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -44074,7 +44074,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif ekibi sonunda ana kampa geri döndüğünde kurtarma helikopterleri artık doğu buzulunu taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували схі́дний льодови́к, коли́ зни́кла експеди́ція наре́шті поверну́лася до базо́вого та́бору.",
@@ -44098,8 +44098,8 @@
       {
         en: "The rescue helicopters weren't scanning the eastern glacier anymore when the missing expedition finally came back to the base camp.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning di İİStırn GLEYşır eniMOOR ven dı Mİsing ekspıDİşın FAYnıli keym bek tu dı beys kemp",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44126,7 +44126,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Saat Kulesi Onarımı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Saat ustaları tarihi kule mekanizmasını yağlarken ağır bronz sarkaç aniden yerinden kurtuldu ve vitray kadranı kırdı.",
     ua: "Важки́й бро́нзовий ма́ятник ра́птом зірва́вся і розби́в вітра́жний цифербла́т, по́ки годинникарі́ зма́щували істори́чний механі́зм ве́жі.",
@@ -44143,8 +44143,8 @@
       {
         en: "The heavy bronze pendulum suddenly broke loose and shattered the stained-glass dial while the clockmakers were oiling the historic tower mechanism.",
         pron: "dı HEvi branz PENcılım SAdınli brouk luus end ŞEtırd dı steynd-gles DAYıl vayl dı KLAKmeykırz vöör OYling dı hiSTOrik TAUır MEkınızım",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44175,7 +44175,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Güneş Gözlemevi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Ana soğutma ünitesi aniden arızalandığında baş astrofizikçi güneş lekelerinin manyetik alanını inceliyordu.",
     ua: "Головни́й астрофі́зик вивча́в магні́тне по́ле со́нячних плям, коли́ головни́й бло́к охоло́дження ра́птом ви́йшов із ла́ду.",
@@ -44206,8 +44206,8 @@
       {
         en: "The chief astrophysicist was studying the magnetic field of the sunspots when the main cooling unit suddenly broke down.",
         pron: "dı çiif estrouFİzısist vaz STAdiing dı megNEtik fiild ov dı SANspats ven dı meyn KUUling YUUıt SAdınli brouk daun",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44224,7 +44224,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz gümüş sikkeleri aldı ve onları kilitli kasaya geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бні моне́ти й відні́с їх наза́д до замкне́ного се́йфа.",
@@ -44234,8 +44234,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the silver coins and brought them back to the locked safe.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır koynz end broot dem bek tu dı lakt seyf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44273,7 +44273,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Deniz biyologları derin deniz mercanlarını filme alırken oşinograflar su altı akıntılarının hızını ölçüyordu.",
     ua: "По́ки морські́ біо́логи зніма́ли на ка́меру глибоково́дні кора́ли, океано́графи вимі́рювали шви́дкість підво́дних те́чій.",
@@ -44311,8 +44311,8 @@
       {
         en: "While the marine biologists were filming the deep-sea corals, the oceanographers were measuring the speed of the underwater currents.",
         pron: "vayl dı mıRİİN bayALıcists vöör FİLming dı diip-sii KOrılz, di ouşıNAGrıfırz vöör MEjıring dı spiid ov di andırVOtır KArınts",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -44322,7 +44322,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Mağarası Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip buzul mağarasının duvarlarını haritalarken deneyimli bir kaşif kristal buz tabakasının altında eski demir bir balta buldu.",
     ua: "Досві́дчений дослідник знайшо́в старода́вню залі́зну соки́ру під ша́ром криштале́вого льо́ду, по́ки кома́нда картографува́ла сті́ни льодовико́вої пече́ри.",
@@ -44346,8 +44346,8 @@
       {
         en: "An experienced explorer found an ancient iron axe beneath the layer of crystal ice while the team was mapping the walls of the glacier cave.",
         pron: "en iksPİİriınst iksPLOOrır faund en EYNşınt AYırn eks biNİİθ dı LEYır ov KRİStıl ays vayl dı tiim vaz MEping dı voolz ov dı GLEYşır keyv",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44371,7 +44371,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif gemisi dar buz koyundan çıkarken şiddetli bir fırtına dalgası tekneyi kayalık kıyıya doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ дослі́дницьке су́дно вихо́дило з вузько́ї крижано́ї бу́хти, си́льна штормова́ хви́ля штовхну́ла корабе́ль до скеля́стого бе́рега.",
@@ -44388,8 +44388,8 @@
       {
         en: "Just as the research vessel was leaving the narrow ice cove, a strong storm wave pushed the ship toward the rocky shore.",
         pron: "cast ez dı riSÖRÇ VEsıl vaz Lİİving dı NErou ays kouv, ı strong stoorm veyv puşt dı şip TOORD dı RAki şoor",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44420,7 +44420,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası vadi nehrini dondurduğunda köylüler su değirmenini kapattı ve meydanda büyük bir ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила доли́нну рі́чку, селя́ни зупини́ли водяни́й млин і розпали́ли вели́ке во́гнище на пло́щі.",
@@ -44451,8 +44451,8 @@
       {
         en: "When the cold wave froze the valley river, the villagers shut down the watermill and lit a large bonfire in the square.",
         pron: "ven dı kould veyv frouz dı VEli Rİvır, dı Vİlıcırz şat daun dı VOtırmil end lit ı laarc BANfayr in dı skveır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44469,7 +44469,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı kasabasını vurduğunda işçiler neden hâlâ deniz duvarındaki çelik kapakları kaynaklıyorlardı?",
     ua: "Чому́ робі́тники все ще зва́рювали стале́ві засу́вки на морські́й стіні́, коли́ си́льний шторм накри́в прибере́жне місте́чко?",
@@ -44479,8 +44479,8 @@
       {
         en: "Why were the workers still welding the steel floodgates on the seawall when the severe storm struck the coastal town?",
         pron: "vay vöör dı VÖRkırz stil VELding dı stiil FLADgeyts on dı Sİİvool ven dı sıVİİR stoorm strak dı KOUstıl taun",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44518,7 +44518,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Seramik Sergisi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler antik mozaik panelleri parlatırken dikkatsiz bir asistan cam amforayı tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляну́ а́мфору, але́ впусти́в і розби́в її́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли старода́вні моза́їчні пане́лі.",
@@ -44556,8 +44556,8 @@
       {
         en: "A careless assistant held the glass amphora, but dropped and broke it on the marble floor while the restorers were polishing the ancient mosaic panels.",
         pron: "ı KEIRlıs ıSİStınt held dı gles emFOOrı, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör PAlişing di EYNşınt mouZEYık PEnılz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -44567,7 +44567,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık kuzey körfezini taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували півні́чну зато́ку, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -44591,8 +44591,8 @@
       {
         en: "The rescue helicopters weren't scanning the northern bay anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı NOORdırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44619,7 +44619,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Cam Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Cam ustaları sıcak fırında kristal vazoları şekillendirirken şiddetli bir rüzgâr havalandırma kapağını aniden savurdu ve cam rafı kırdı.",
     ua: "Си́льний ві́тер ра́птом розчахну́в вентиляці́йну заслі́нку й розби́в скляну́ поли́цю, по́ки склоду́ви формува́ли криштале́ві ва́зи бі́ля гаря́чої пе́чі.",
@@ -44636,8 +44636,8 @@
       {
         en: "A strong wind suddenly flung open the ventilation flap and broke the glass shelf while the glassblowers were shaping crystal vases by the hot furnace.",
         pron: "ı strong vind SAdınli flang OUpın dı ventıLEYşın flep end brouk dı gles şelf vayl dı GLESblouırz vöör ŞEYping KRİStıl VEYzız bay dı hat FÖRnıs",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44668,7 +44668,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Demiryolu Sinyal Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Ana elektrik trafosu aniden yandığında baş hareket memuru gece yük trenlerinin rotasını izliyordu.",
     ua: "Головни́й диспе́тчер ру́ху відсте́жував маршру́ти нічни́х ванта́жних по́їздів, коли́ головни́й силовий трансформа́тор ра́птом згорі́в.",
@@ -44699,8 +44699,8 @@
       {
         en: "The chief traffic dispatcher was monitoring the routes of the night freight trains when the main power transformer suddenly burnt out.",
         pron: "dı çiif TREfik disPEçır vaz MAnıtıring dı ruuts ov dı nayt freyt treynz ven dı meyn PAUır trensFOORmır SAdınli börnt aut",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44717,7 +44717,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz gümüş pusulayı aldı ve onu koruma kasasına geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний ко́мпас і відні́с його́ наза́д до захисно́го се́йфа.",
@@ -44727,8 +44727,8 @@
       {
         en: "As soon as the curator opened the secret compartment, he took the silver compass and brought it back to the security safe.",
         pron: "ez suun ez dı kyuREYtır OUpınd dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır KAMpıs end broot it bek tu dı siKYUUrıti seyf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44766,7 +44766,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Paleontologlar kireçtaşı kayasındaki fosil izlerini temizlerken teknisyenler buluntuların üç boyutlu taramasını yapıyordu.",
     ua: "По́ки палеонто́логи очи́щували відби́тки скам'яні́лостей у вапняко́вій поро́ді, те́хніки проводи́ли триви́мірне сканува́ння знахі́док.",
@@ -44804,8 +44804,8 @@
       {
         en: "While the paleontologists were cleaning the fossil imprints in the limestone rock, the technicians were performing three-dimensional scans of the finds.",
         pron: "vayl dı peyliınTAlıcists vöör KLİİning dı FAsıl İMprints in dı LAYMstoun rak, dı tekNİşınz vöör pırFOORming θrii-dıMENşınıl skenz ov dı fayndz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -44815,7 +44815,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Kıyı Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip gelgit mağarasının duvarlarını haritalarken deneyimli bir kaşif kum taşının altında oymalı bakır bir mühür buldu.",
     ua: "Досві́дчений дослідник знайшо́в різьбле́ну мі́дну печа́тку під пісковико́м, по́ки кома́нда картографува́ла сті́ни припли́вної пече́ри.",
@@ -44839,8 +44839,8 @@
       {
         en: "An experienced explorer found a carved copper seal beneath the sandstone while the team was mapping the walls of the tidal cave.",
         pron: "en iksPİİriınst iksPLOOrır faund ı kaarvd KApır siil biNİİθ dı SENDstoun vayl dı tiim vaz MEping dı voolz ov dı TAYdıl keyv",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44864,7 +44864,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam kanal teknesi taş havuz kapısından geçerken ani bir su yükselmesi tekneyi ahşap iskeleye doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ кана́льне су́дно проходи́ло че́рез ка́м'яний шлюз, рапто́вий підйо́м води́ штовхну́в корабе́ль до дерев'я́ного прича́лу.",
@@ -44881,8 +44881,8 @@
       {
         en: "Just as the canal barge was passing through the stone lock, a sudden surge of water pushed the boat toward the wooden pier.",
         pron: "cast ez dı kıNEL baarc vaz PEsing θruu dı stoun lak, ı SAdın sörc ov VOtır puşt dı bout TOORD dı VUdın piır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44913,7 +44913,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası liman kanalını dondurduğunda görevliler deniz fenerinin jeneratörünü kapattı ve kulübede gaz lambası yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила порто́вий кана́л, працівники́ ви́мкнули генера́тор маяка́ й запали́ли га́сову ла́мпу в хати́ні.",
@@ -44944,8 +44944,8 @@
       {
         en: "When the cold wave froze the harbor canal, the staff shut off the lighthouse generator and lit an oil lamp in the cabin.",
         pron: "ven dı kould veyv frouz dı HAARbır kıNEL, dı stef şat oof dı LAYThaus CEnıreytır end lit en oyl lemp in dı KEbın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -44962,7 +44962,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına vadideki köye vurduğunda işçiler neden hâlâ tarihi taş köprünün kemerini onarıyorlardı?",
     ua: "Чому́ робі́тники все ще ла́годили а́рку істори́чного ка́м'яного мо́сту, коли́ си́льний шторм накри́в село́ в доли́ні?",
@@ -44972,8 +44972,8 @@
       {
         en: "Why were the workers still repairing the arch of the historic stone bridge when the severe storm struck the village in the valley?",
         pron: "vay vöör dı VÖRkırz stil riPEİring di aarç ov dı hiSTOrik stoun bric ven dı sıVİİR stoorm strak dı Vİlıc in dı VEli",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45011,7 +45011,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Denizcilik Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi ahşap gemi maketini cilalarken dikkatsiz bir asistan cam kum saatini tuttu ama taş zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й піскови́й годи́нник, але́ впусти́в і розби́в його́ на ка́м'яній підло́зі, по́ки реставра́тори лакува́ли істори́чну дерев'я́ну моде́ль корабля́.",
@@ -45049,8 +45049,8 @@
       {
         en: "A careless assistant held the glass hourglass, but dropped and broke it on the stone floor while the restorers were varnishing the historic wooden ship model.",
         pron: "ı KEIRlıs ıSİStınt held dı gles AUrglas, bat drapt end brouk it on dı stoun floor vayl dı riSTOOrırz vöör VAARnişing dı hiSTOrik VUdın şip MAdıl",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -45060,7 +45060,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif teknesi sonunda limana geri döndüğünde sahil güvenlik uçakları artık açık okyanusu taramıyordu.",
     ua: "Літаки́ берегово́ї охоро́ни вже не обсте́жували відкри́тий океа́н, коли́ зни́клий дослі́дницький ка́тер наре́шті поверну́вся до га́вані.",
@@ -45084,8 +45084,8 @@
       {
         en: "The coast guard planes weren't scanning the open ocean anymore when the missing research boat finally came back to the harbor.",
         pron: "dı koust gaard pleynz VÖÖRınt SKEning di OUpın OUşın eniMOOR ven dı Mİsing riSÖRÇ bout FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45112,7 +45112,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Teleskop Kubbesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler gözlemevi kubbesinin motorlarını yağlarken şiddetli bir rüzgâr çelik sürgüyü aniden savurdu ve mercek kapağını kırdı.",
     ua: "Си́льний ві́тер ра́птом розчахну́в стале́ву засу́вку й розби́в кри́шку лі́нзи, по́ки те́хніки зма́щували двигуни́ ку́пола обсервато́рії.",
@@ -45129,8 +45129,8 @@
       {
         en: "A strong wind suddenly flung open the steel latch and broke the lens cover while the technicians were oiling the observatory dome motors.",
         pron: "ı strong vind SAdınli flang OUpın dı stiil leç end brouk dı lenz KAvır vayl dı tekNİşınz vöör OYling di ıbZÖRvıtoori doum MOUtırz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45161,7 +45161,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Deniz Trafik Kontrolü ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek radar ekranı aniden kapandığında baş liman kontrolörü boğazdan geçen petrol tankerlerini izliyordu.",
     ua: "Головни́й порто́вий диспе́тчер відсте́жував на́фтові та́нкери, що проходи́ли че́рез прото́ку, коли́ резервний екра́н рада́ра ра́птом ви́мкнувся.",
@@ -45192,8 +45192,8 @@
       {
         en: "The chief harbor controller was tracking the oil tankers passing through the strait when the backup radar screen suddenly went out.",
         pron: "dı çiif HAARbır kınTROUlır vaz TREking di oyl TENkırz PEsing θruu dı streyt ven dı BEKap REYdaar skriin SAdınli vent aut",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45210,7 +45210,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz oymalı fildişi kutuyu aldı ve onu iklim kontrollü odaya geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в різьбле́ну скри́ньку зі слоно́вої кі́стки й відні́с її́ наза́д до кімна́ти з клі́мат-контро́лем.",
@@ -45220,8 +45220,8 @@
       {
         en: "As soon as the curator opened the secret compartment, he took the carved ivory box and brought it back to the climate-controlled room.",
         pron: "ez suun ez dı kyuREYtır OUpınd dı Sİİkrıt kımPAARTmınt, hii tuk dı kaarvd AYvıri baks end broot it bek tu dı KLAYmıt-kınTROULD ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45259,7 +45259,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi katedralin taş kemerlerini incelerken teknisyenler kubbenin yapısal gerilimini ölçüyordu.",
     ua: "По́ки архіте́ктори огляда́ли ка́м'яні а́рки істори́чного собо́ру, те́хніки вимі́рювали констру́кційне напру́ження ку́пола.",
@@ -45297,8 +45297,8 @@
       {
         en: "While the architects were inspecting the stone arches of the historic cathedral, the technicians were measuring the structural tension of the dome.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı stoun AARçız ov dı hiSTOrik kıΘİİdrıl, dı tekNİşınz vöör MEjıring dı STRAKçırıl TENşın ov dı doum",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -45308,7 +45308,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Kanyon Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip kızıl kaya kanyonunun duvarlarını haritalarken deneyimli bir jeolog aşınmış bir çıkıntının altında oymalı taş bir tablet buldu.",
     ua: "Досві́дчений гео́лог знайшо́в різьбле́ну ка́м'яну табли́чку під ви́вітреним ви́ступом, по́ки кома́нда картографува́ла сті́ни каньйо́ну з черво́ного ка́меню.",
@@ -45332,8 +45332,8 @@
       {
         en: "An experienced geologist found a carved stone tablet beneath a weathered ledge while the team was mapping the walls of the red-rock canyon.",
         pron: "en iksPİİriınst ciALıcist faund ı kaarvd stoun TEBlıt biNİİθ ı VEdırd lec vayl dı tiim vaz MEping dı voolz ov dı red-rak KENyın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45357,7 +45357,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal teknesi dar kıyı kanalından geçerken şiddetli bir fırtına dalgası gemiyi kum sığlığına doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м берегови́м кана́лом, си́льна штормова́ хви́ля штовхну́ла корабе́ль до піща́ної мілини́.",
@@ -45374,8 +45374,8 @@
       {
         en: "Just as the supply boat was passing through the narrow coastal channel, a strong storm wave pushed the vessel toward the sandbar.",
         pron: "cast ez dı sıPLAY bout vaz PEsing θruu dı NErou KOUstıl ÇEnıl, ı strong stoorm veyv puşt dı VEsıl TOORD dı SENDbaar",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45406,7 +45406,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası kasaba çeşmesini dondurduğunda görevliler ana su vanasını kapattı ve nöbet kulübesinde soba yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила містечко́вий фонта́н, працівники́ перекри́ли головни́й водяни́й кла́пан і розтопи́ли піч у сторожові́й бу́дці.",
@@ -45437,8 +45437,8 @@
       {
         en: "When the cold wave froze the town fountain, the staff shut the main water valve and lit a stove in the guardhouse.",
         pron: "ven dı kould veyv frouz dı taun FAUNtın, dı stef şat dı meyn VOtır velv end lit ı stouv in dı GAARDhaus",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45455,7 +45455,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ rıhtımdaki ahşap iskele kalaslarını değiştiriyorlardı?",
     ua: "Чому́ робі́тники все ще міня́ли дерев'я́ні до́шки пі́рса на прича́лі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -45465,8 +45465,8 @@
       {
         en: "Why were the workers still replacing the wooden pier planks on the dock when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil riPLEYsing dı VUdın piır plenks on dı dak ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45504,7 +45504,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Seramik Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Ustalar el yapımı porselen tabakları boyarken dikkatsiz bir çırak cam sürahiyi tuttu ama taş zeminde düşürüp kırdı.",
     ua: "Необа́чний у́чень трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на ка́м'яній підло́зі, по́ки майстри́ розпи́сували порцеля́нові тарі́лки ручно́ї робо́ти.",
@@ -45542,8 +45542,8 @@
       {
         en: "A careless apprentice held the glass carafe, but dropped and broke it on the stone floor while the craftsmen were painting the handmade porcelain plates.",
         pron: "ı KEIRlıs ıPRENtıs held dı gles kıREF, bat drapt end brouk it on dı stoun floor vayl dı KRAFTSmın vöör PEYNting dı HENDmeyd POORsılın pleyts",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -45553,7 +45553,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif uçağı sonunda havaalanına geri döndüğünde kurtarma helikopterleri artık batı dağlarını taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували за́хідні го́ри, коли́ зни́клий розві́дувальний літа́к наре́шті поверну́вся в аеропо́рт.",
@@ -45577,8 +45577,8 @@
       {
         en: "The rescue helicopters weren't scanning the western mountains anymore when the missing reconnaissance plane finally came back to the airport.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı VEStırn MAUNtınz eniMOOR ven dı Mİsing riKAnısıns pleyn FAYnıli keym bek tu di EİRpoort",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45605,7 +45605,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Seramik Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Zanaatkârlar kil fırınının bacasını temizlerken şiddetli bir rüzgâr demir kapağı aniden savurdu ve vitray pencereyi kırdı.",
     ua: "Си́льний ві́тер ра́птом розчахну́в залі́зну заслі́нку й розби́в вітра́жне вікно́, по́ки майстри́ чи́стили дима́р гонча́рної пе́чі.",
@@ -45622,8 +45622,8 @@
       {
         en: "A strong wind suddenly flung open the iron shutter and broke the stained-glass window while the artisans were cleaning the pottery kiln chimney.",
         pron: "ı strong vind SAdınli flang OUpın di AYırn ŞAtır end brouk dı steynd-gles VİNdou vayl di AARtızınz vöör KLİİning dı PAtıri kiln ÇİMni",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45654,7 +45654,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Hava Trafik Kontrolü ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek iletişim ekranı aniden karardığında baş kontrolör kuzey koridorundaki kargo uçuşlarını yönlendiriyordu.",
     ua: "Головни́й диспе́тчер скеро́вував ванта́жні ре́йси в півні́чному коридо́рі, коли́ резервний екра́н зв'язку́ ра́птом згас.",
@@ -45685,8 +45685,8 @@
       {
         en: "The chief controller was directing the cargo flights in the northern corridor when the backup communication screen suddenly went black.",
         pron: "dı çiif kınTROUlır vaz dıREKting dı KAARgou flayts in dı NOORdırn KOrıdoor ven dı BEKap kımyuunıKEYşın skriin SAdınli vent blek",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45703,7 +45703,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz bronz usturlabı aldı ve onu restorasyon atölyesine geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в бро́нзову астроля́бію й відні́с її́ наза́д до реставраці́йної майсте́рні.",
@@ -45713,8 +45713,8 @@
       {
         en: "As soon as the curator opened the secret compartment, he took the bronze astrolabe and brought it back to the restoration workshop.",
         pron: "ez suun ez dı kyuREYtır OUpınd dı Sİİkrıt kımPAARTmınt, hii tuk dı branz EStrıleyb end broot it bek tu dı restıREYşın VÖRKşap",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45752,7 +45752,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Botanikçiler yüksek dağ çayırındaki nadir bitkileri kataloglarken meteorologlar rüzgâr hızını ve nem oranını kaydediyordu.",
     ua: "По́ки бота́ніки каталогізува́ли рі́дкісні росли́ни на високогі́рному лу́зі, метеоро́логи запи́сували шви́дкість ві́тру та рі́вень во́логості.",
@@ -45790,8 +45790,8 @@
       {
         en: "While the botanists were cataloging the rare plants in the alpine meadow, the meteorologists were recording wind speed and humidity levels.",
         pron: "vayl dı BAtınısts vöör KEtıloging dı reır plents in di ELpayn MEdou, dı miitiıRAlıcists vöör riKOORding vind spiid end hyuuMİdıti LEvılz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -45801,7 +45801,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Volkanik Vadi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip bazalt kanyonunun duvarlarını haritalarken deneyimli bir jeolog lav taşının altında oymalı obsidiyen bir ayna buldu.",
     ua: "Досві́дчений гео́лог знайшо́в різьбле́не обсидіа́нове дзе́ркало під ла́вовим ка́менем, по́ки кома́нда картографува́ла сті́ни база́льтового каньйо́ну.",
@@ -45825,8 +45825,8 @@
       {
         en: "An experienced geologist found a carved obsidian mirror beneath the lava rock while the team was mapping the walls of the basalt canyon.",
         pron: "en iksPİİriınst ciALıcist faund ı kaarvd ıbSİdiın Mİrır biNİİθ dı LAvı rak vayl dı tiim vaz MEping dı voolz ov dı bıSOOLT KENyın",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45850,7 +45850,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif botu dar mercan geçidinden geçerken şiddetli bir dip dalgası tekneyi sığ lagüne doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ розві́дувальний ка́тер проходи́в вузьки́м кора́ловим прохо́дом, си́льна до́нна хви́ля штовхну́ла чо́вен до мілково́дної лагу́ни.",
@@ -45867,8 +45867,8 @@
       {
         en: "Just as the survey boat was passing through the narrow coral passage, a strong groundswell pushed the vessel toward the shallow lagoon.",
         pron: "cast ez dı SÖRvey bout vaz PEsing θruu dı NErou KOrıl PEsıc, ı strong GRAUNDsvel puşt dı VEsıl TOORD dı ŞElou lıGUUN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45899,7 +45899,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası köy kuyusunu dondurduğunda sakinler ana su pompasını kapattı ve toplantı salonunda ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила сільськи́й коло́дязь, ме́шканці ви́мкнули головни́й водяни́й насо́с і розпали́ли вого́нь у за́лі збо́рів.",
@@ -45930,8 +45930,8 @@
       {
         en: "When the cold wave froze the village well, the residents shut off the main water pump and lit a fire in the meeting hall.",
         pron: "ven dı kould veyv frouz dı Vİlıc vel, dı REzıdınts şat oof dı meyn VOtır pamp end lit ı fayr in dı Mİİting hool",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45948,7 +45948,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı şeridini vurduğunda işçiler neden hâlâ tarihi taş deniz fenerinin kulesini sıvalıyorlardı?",
     ua: "Чому́ робі́тники все ще тинькува́ли ве́жу істори́чного ка́м'яного маяка́, коли́ си́льний шторм накри́в узбере́жжя?",
@@ -45958,8 +45958,8 @@
       {
         en: "Why were the workers still plastering the tower of the historic stone lighthouse when the severe storm struck the coastline?",
         pron: "vay vöör dı VÖRkırz stil PLEStıring dı TAUır ov dı hiSTOrik stoun LAYThaus ven dı sıVİİR stoorm strak dı KOUSTlayn",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -45997,7 +45997,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Arkeoloji Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi seramik karoları temizlerken dikkatsiz bir asistan cam yağ kandilini tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляну́ олі́йну ла́мпу, але́ впусти́в і розби́в її́ на мармуро́вій підло́зі, по́ки реставра́тори очи́щували істори́чні керамі́чні ка́хлі.",
@@ -46035,8 +46035,8 @@
       {
         en: "A careless assistant held the glass oil lamp, but dropped and broke it on the marble floor while the restorers were cleaning the historic ceramic tiles.",
         pron: "ı KEIRlıs ıSİStınt held dı gles oyl lemp, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör KLİİning dı hiSTOrik sıREmik taylz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -46046,7 +46046,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık güney boğazını taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували півде́нну прото́ку, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -46070,8 +46070,8 @@
       {
         en: "The rescue helicopters weren't scanning the southern strait anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı SAdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46098,7 +46098,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Köprü Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Mühendisler kemer köprünün çelik bağlantılarını kontrol ederken şiddetli bir rüzgâr ahşap korkuluğu aniden eğdi ve ölçüm kablolarını kopardı.",
     ua: "Си́льний ві́тер ра́птом зігну́в дерев'я́не пору́ччя й розірва́в вимі́рювальні ка́белі, по́ки інжене́ри перевіря́ли стале́ві з'є́днання а́ркового мо́сту.",
@@ -46115,8 +46115,8 @@
       {
         en: "A strong wind suddenly bent the wooden railing and tore the measurement cables while the engineers were inspecting the steel joints of the arch bridge.",
         pron: "ı strong vind SAdınli bent dı VUdın REYling end toor dı MEjırmınt KEYbılz vayl di encıNİİRz vöör inSPEKting dı stiil coynts ov di aarç bric",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46147,7 +46147,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Sismoloji Gözlemevi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Güçlü bir yer sarsıntısı laboratuvar binasını aniden salladığında baş sismolog derin fay hattı kayıtlarını analiz ediyordu.",
     ua: "Головни́й сейсмо́лог аналізува́в за́писи глибо́кої лі́нії розло́му, коли́ си́льний підзе́мний по́штовх ра́птом похитну́в буді́влю лаборато́рії.",
@@ -46178,8 +46178,8 @@
       {
         en: "The chief seismologist was analyzing the deep fault line records when a strong tremor suddenly shook the laboratory building.",
         pron: "dı çiif sayzMAlıcist vaz Enılayzing dı diip foolt layn REkırdz ven ı strong TREmır SAdınli şuk dı LEbrıtoori BİLding",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46196,7 +46196,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz gümüş pusulayı aldı ve onu koruma kasasına geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний ко́мпас і відні́с його́ наза́д до захисно́го се́йфа.",
@@ -46206,8 +46206,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the silver compass and brought it back to the security vault.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır KAMpıs end broot it bek tu dı siKYUUrıti voolt",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46245,7 +46245,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Restoratörler tarihi sarayın tavan süslemelerini onarırken fotoğrafçılar mermer sütunlardaki kabartmaları belgeliyordu.",
     ua: "По́ки реставра́тори відновлювали стельові́ оздо́блення істори́чного пала́цу, фото́графи документува́ли барельє́фи на мармуро́вих коло́нах.",
@@ -46283,8 +46283,8 @@
       {
         en: "While the restorers were restoring the ceiling decorations of the historic palace, the photographers were documenting the reliefs on the marble columns.",
         pron: "vayl dı riSTOOrırz vöör riSTOOring dı Sİİling dekıREYşınz ov dı hiSTOrik PElıs, dı fıTAGrıfırz vöör DAKyımınting dı riLİİFS on dı MAARbıl KAlımz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -46294,7 +46294,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Vadisi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip buzul vadisinin yamacını haritalarken deneyimli bir rehber eski taş yığınının altında oymalı fildişi bir düdük buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ний свисто́к зі слоно́вої кі́стки під стари́м ка́м'яним на́сипом, по́ки кома́нда картографува́ла схил льодовико́вої доли́ни.",
@@ -46318,8 +46318,8 @@
       {
         en: "An experienced guide found a carved ivory whistle beneath the old stone cairn while the team was mapping the slope of the glacial valley.",
         pron: "en iksPİİriınst gayd faund ı kaarvd AYvıri Vİsıl biNİİθ di ould stoun keırn vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl VEli",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46343,7 +46343,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam keşif gemisi dar buz boğazından geçerken şiddetli bir gelgit akıntısı tekneyi kayalık burna doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ дослі́дницьке су́дно проходи́ло вузько́ю крижано́ю прото́кою, си́льна припли́вна те́чія штовхну́ла корабе́ль до скеля́стого ми́су.",
@@ -46360,8 +46360,8 @@
       {
         en: "Just as the research vessel was passing through the narrow ice strait, a strong tidal current pushed the ship toward the rocky cape.",
         pron: "cast ez dı riSÖRÇ VEsıl vaz PEsing θruu dı NErou ays streyt, ı strong TAYdıl KArınt puşt dı şip TOORD dı RAki keyp",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46392,7 +46392,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası liman havuzunu dondurduğunda görevliler tersane vinçlerini kapattı ve nöbet odasında şömine yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила порто́вий басе́йн, працівники́ ви́мкнули верфові́ кра́ни й розпали́ли камі́н у ва́ртовій кімна́ті.",
@@ -46423,8 +46423,8 @@
       {
         en: "When the cold wave froze the harbor basin, the staff shut down the shipyard cranes and lit a fireplace in the watch room.",
         pron: "ven dı kould veyv frouz dı HAARbır BEYsın, dı stef şat daun dı ŞİPyaard kreynz end lit ı FAYRpleys in dı vaç ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46441,7 +46441,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki çelik korkulukları kaynaklıyorlardı?",
     ua: "Чому́ робі́тники все ще зва́рювали стале́ві пору́ччя на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -46451,8 +46451,8 @@
       {
         en: "Why were the workers still welding the steel railings on the breakwater when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil VELding dı stiil REYlingz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46490,7 +46490,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Seramik Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi çini panelleri parlatırken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні ка́хельні пане́лі.",
@@ -46528,8 +46528,8 @@
       {
         en: "A careless assistant held the glass pitcher, but dropped and broke it on the marble floor while the restorers were polishing the historic tile panels.",
         pron: "ı KEIRlıs ıSİStınt held dı gles Pİçır, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör PAlişing dı hiSTOrik tayl PEnılz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -46539,7 +46539,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık batı koyunu taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували за́хідну бу́хту, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -46563,8 +46563,8 @@
       {
         en: "The rescue helicopters weren't scanning the western cove anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı VEStırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46591,7 +46591,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Teleskop Kulesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler gözlemevi kubbesinin dişlilerini yağlarken şiddetli bir rüzgâr demir kapağı aniden savurdu ve cam paneli kırdı.",
     ua: "Си́льний ві́тер ра́птом розчахну́в залі́зний люк і розби́в скляну́ пане́ль, по́ки те́хніки зма́щували шесте́рні ку́пола обсервато́рії.",
@@ -46608,8 +46608,8 @@
       {
         en: "A strong wind suddenly flung open the iron hatch and broke the glass panel while the technicians were oiling the observatory dome gears.",
         pron: "ı strong vind SAdınli flang OUpın di AYırn heç end brouk dı gles PEnıl vayl dı tekNİşınz vöör OYling di ıbZÖRvıtoori doum giırz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46640,7 +46640,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Liman Kontrol Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek telsiz sistemi aniden devre dışı kaldığında baş liman görevlisi yoğun siste yanaşan yük gemilerini yönlendiriyordu.",
     ua: "Головни́й порто́вий диспе́тчер скеро́вував ванта́жні су́дна, що прича́лювали в густо́му тума́ні, коли́ резервна радіосисте́ма ра́птом ви́мкнулася.",
@@ -46671,8 +46671,8 @@
       {
         en: "The chief harbor master was guiding the cargo ships docking in the dense fog when the backup radio system suddenly went down.",
         pron: "dı çiif HAARbır MEStır vaz GAYding dı KAARgou şips DAking in dı dens fag ven dı BEKap REYdiou SİStım SAdınli vent daun",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46689,7 +46689,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz gümüş madalyonu aldı ve onu koruma kasasına geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний медальйо́н і відні́с його́ наза́д до захисно́го се́йфа.",
@@ -46699,8 +46699,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the silver medallion and brought it back to the security safe.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır mıDELyın end broot it bek tu dı siKYUUrıti seyf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46738,7 +46738,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi kütüphanenin ahşap kubbesini incelerken mühendisler tavan kirişlerinin yük kapasitesini hesaplıyordu.",
     ua: "По́ки архіте́ктори огляда́ли дерев'я́ний ку́пол істори́чної бібліоте́ки, інжене́ри обчи́слювали несу́чу зда́тність стельови́х ба́лок.",
@@ -46776,8 +46776,8 @@
       {
         en: "While the architects were inspecting the wooden dome of the historic library, the engineers were calculating the load capacity of the ceiling beams.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı VUdın doum ov dı hiSTOrik LAYbreri, di encıNİİRz vöör KELkyuleyting dı loud kıPEsıti ov dı Sİİling biimz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -46787,7 +46787,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip buzlu dağ geçidinin haritasını çıkarırken deneyimli bir rehber granit kayanın altında oymalı pirinç bir pusula buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ний лату́нний ко́мпас під грані́тною ске́лею, по́ки кома́нда картографува́ла крижани́й гірськи́й перева́л.",
@@ -46811,8 +46811,8 @@
       {
         en: "An experienced guide found a carved brass compass beneath the granite boulder while the team was mapping the icy mountain pass.",
         pron: "en iksPİİriınst gayd faund ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping di AYsi MAUNtın pes",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46836,7 +46836,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık resife doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ри́фу.",
@@ -46853,8 +46853,8 @@
       {
         en: "Just as the supply ship was passing through the narrow ice canal, a strong undercurrent pushed the vessel toward the rocky reef.",
         pron: "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays kıNEL, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki riif",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46885,7 +46885,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası kasaba göletini dondurduğunda görevliler değirmen çarkını kapattı ve nöbet kulübesinde ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила містечко́вий ставо́к, працівники́ зупини́ли млинове́ ко́лесо й розпали́ли вого́нь у сторожові́й бу́дці.",
@@ -46916,8 +46916,8 @@
       {
         en: "When the cold wave froze the town pond, the staff shut down the mill wheel and lit a fire in the guardhouse.",
         pron: "ven dı kould veyv frouz dı taun pand, dı stef şat daun dı mil viil end lit ı fayr in dı GAARDhaus",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46934,7 +46934,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki ahşap iskele direklerini onarıyorlardı?",
     ua: "Чому́ робі́тники все ще ла́годили дерев'я́ні па́лі пі́рса на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -46944,8 +46944,8 @@
       {
         en: "Why were the workers still repairing the wooden pier pilings on the breakwater when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil riPEİring dı VUdın piır PAYlingz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -46983,7 +46983,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi mermer kabartmaları temizlerken dikkatsiz bir asistan cam iksir şişesini tuttu ama taş zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й флако́н для елікси́ру, але́ впусти́в і розби́в його́ на ка́м'яній підло́зі, по́ки реставра́тори очи́щували істори́чні мармуро́ві барельє́фи.",
@@ -47021,8 +47021,8 @@
       {
         en: "A careless assistant held the glass elixir bottle, but dropped and broke it on the stone floor while the restorers were cleaning the historic marble reliefs.",
         pron: "ı KEIRlıs ıSİStınt held dı gles iLİKsır BAtıl, bat drapt end brouk it on dı stoun floor vayl dı riSTOOrırz vöör KLİİning dı hiSTOrik MAARbıl riLİİFS",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -47032,7 +47032,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık doğu körfezini taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували схі́дну зато́ку, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -47056,8 +47056,8 @@
       {
         en: "The rescue helicopters weren't scanning the eastern bay anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning di İİStırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47084,7 +47084,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Liman Vinci ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler rıhtımdaki kargo vincinin dişlilerini yağlarken şiddetli bir rüzgâr demir kapağı aniden savurdu ve cam kontrol kabinini kırdı.",
     ua: "Си́льний ві́тер ра́птом розчахну́в залі́зний люк і розби́в скляну́ кабі́ну керува́ння, по́ки те́хніки зма́щували шесте́рні ванта́жного кра́на на прича́лі.",
@@ -47101,8 +47101,8 @@
       {
         en: "A strong wind suddenly flung open the iron hatch and broke the glass control cabin while the technicians were oiling the cargo crane gears on the pier.",
         pron: "ı strong vind SAdınli flang OUpın di AYırn heç end brouk dı gles kınTROUL KEbın vayl dı tekNİşınz vöör OYling dı KAARgou kreyn giırz on dı piır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47133,7 +47133,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Sinyal İstasyonu ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek güç ünitesi aniden devre dışı kaldığında baş sinyal görevlisi dağ geçidinden geçen gece trenlerini izliyordu.",
     ua: "Головни́й диспе́тчер сигналіза́ції відсте́жував нічні́ по́їзди, що проходи́ли че́рез гірськи́й перева́л, коли́ резервний бло́к жи́влення ра́птом ви́мкнувся.",
@@ -47164,8 +47164,8 @@
       {
         en: "The chief signal officer was tracking the night trains passing through the mountain pass when the backup power unit suddenly went offline.",
         pron: "dı çiif SİGnıl Ofısır vaz TREking dı nayt treynz PEsing θruu dı MAUNtın pes ven dı BEKap PAUır YUUıt SAdınli vent oofLAYN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47182,7 +47182,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz gümüş kadehi aldı ve onu koruma kasasına geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний ку́бок і відні́с його́ наза́д до захисно́го се́йфа.",
@@ -47192,8 +47192,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the silver goblet and brought it back to the security safe.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır GABlıt end broot it bek tu dı siKYUUrıti seyf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47231,7 +47231,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi kalenin taş burçlarını incelerken mühendisler sur duvarlarının nem oranını ölçüyordu.",
     ua: "По́ки архіте́ктори огляда́ли ка́м'яні бастіо́ни істори́чної форте́ці, інжене́ри вимі́рювали рі́вень во́логості кріпосни́х стін.",
@@ -47269,8 +47269,8 @@
       {
         en: "While the architects were inspecting the stone bastions of the historic fortress, the engineers were measuring the moisture level of the rampart walls.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı stoun BEStiınz ov dı hiSTOrik FOORtrıs, di encıNİİRz vöör MEjıring dı MOYSçır LEvıl ov dı REMpaart voolz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -47280,7 +47280,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Vadisi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber bazalt kayanın altında oymalı bakır bir usturlap buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ну мі́дну астроля́бію під база́льтовою ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
@@ -47304,8 +47304,8 @@
       {
         en: "An experienced guide found a carved copper astrolabe beneath the basalt boulder while the team was mapping the slope of the glacial pass.",
         pron: "en iksPİİriınst gayd faund ı kaarvd KApır EStrıleyb biNİİθ dı bıSOOLT BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47329,7 +47329,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık burna doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ми́су.",
@@ -47346,8 +47346,8 @@
       {
         en: "Just as the supply ship was passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky cape.",
         pron: "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki keyp",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47378,7 +47378,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası kasaba sarnıcını dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила містечко́ву цисте́рну, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
@@ -47409,8 +47409,8 @@
       {
         en: "When the cold wave froze the town cistern, the staff shut the main water valve and lit a fire in the watch room.",
         pron: "ven dı kould veyv frouz dı taun SİStırn, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47427,7 +47427,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki demir zincirleri sabitliyorlardı?",
     ua: "Чому́ робі́тники все ще закрі́плювали залі́зні ланцюги́ на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -47437,8 +47437,8 @@
       {
         en: "Why were the workers still securing the iron chains on the breakwater when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil siKYUUring di AYırn çeynz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47476,7 +47476,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Seramik Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi mozaik sütunları parlatırken dikkatsiz bir asistan cam kâseyi tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляну́ ча́шу, але́ впусти́в і розби́в її́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні моза́їчні коло́ни.",
@@ -47514,8 +47514,8 @@
       {
         en: "A careless assistant held the glass bowl, but dropped and broke it on the marble floor while the restorers were polishing the historic mosaic columns.",
         pron: "ı KEIRlıs ıSİStınt held dı gles boul, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör PAlişing dı hiSTOrik mouZEYık KAlımz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -47525,7 +47525,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık kuzey boğazını taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували півні́чну прото́ку, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -47549,8 +47549,8 @@
       {
         en: "The rescue helicopters weren't scanning the northern strait anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı NOORdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47577,7 +47577,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Köprü Mühendisliği ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler asma köprünün çelik makaralarını yağlarken şiddetli bir rüzgâr demir kapağı aniden savurdu ve cam kontrol panelini kırdı.",
     ua: "Си́льний ві́тер ра́птом розчахну́в залі́зний люк і розби́в скляну́ пане́ль керува́ння, по́ки те́хніки зма́щували стале́ві шкі́ви підвісно́го мо́сту.",
@@ -47594,8 +47594,8 @@
       {
         en: "A strong wind suddenly flung open the iron hatch and broke the glass control panel while the technicians were oiling the steel pulleys of the suspension bridge.",
         pron: "ı strong vind SAdınli flang OUpın di AYırn heç end brouk dı gles kınTROUL PEnıl vayl dı tekNİşınz vöör OYling dı stiil PUliz ov dı sıSPENşın bric",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47626,7 +47626,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Demiryolu Kontrol Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek elektrik sistemi aniden devre dışı kaldığında baş hareket memuru dağ tünelinden geçen gece yük trenlerini izliyordu.",
     ua: "Головни́й диспе́тчер ру́ху відсте́жував нічні́ ванта́жні по́їзди, що проходи́ли че́рез гірськи́й туне́ль, коли́ резервна систе́ма жи́влення ра́птом ви́мкнулася.",
@@ -47657,8 +47657,8 @@
       {
         en: "The chief traffic controller was tracking the night freight trains passing through the mountain tunnel when the backup power system suddenly went offline.",
         pron: "dı çiif TREfik kınTROUlır vaz TREking dı nayt freyt treynz PEsing θruu dı MAUNtın TAnıl ven dı BEKap PAUır SİStım SAdınli vent oofLAYN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47675,7 +47675,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz gümüş mührü aldı ve onu koruma kasasına geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бну печа́тку і відні́с її́ наза́д до захисно́го се́йфа.",
@@ -47685,8 +47685,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the silver seal and brought it back to the security safe.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır siil end broot it bek tu dı siKYUUrıti seyf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47724,7 +47724,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi manastırın taş kemerlerini incelerken mühendisler avlu duvarlarının nem oranını ölçüyordu.",
     ua: "По́ки архіте́ктори огляда́ли ка́м'яні а́рки істори́чного монастиря́, інжене́ри вимі́рювали рі́вень во́логості стін подві́р'я.",
@@ -47762,8 +47762,8 @@
       {
         en: "While the architects were inspecting the stone arches of the historic monastery, the engineers were measuring the moisture level of the courtyard walls.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı stoun AARçız ov dı hiSTOrik MAnısteri, di encıNİİRz vöör MEjıring dı MOYSçır LEvıl ov dı KOORTyaard voolz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -47773,7 +47773,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber kireçtaşı kayasının altında oymalı pirinç bir usturlap buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ну лату́нну астроля́бію під вапняко́вою ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
@@ -47797,8 +47797,8 @@
       {
         en: "An experienced guide found a carved brass astrolabe beneath the limestone boulder while the team was mapping the slope of the glacial pass.",
         pron: "en iksPİİriınst gayd faund ı kaarvd bres EStrıleyb biNİİθ dı LAYMstoun BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47822,7 +47822,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık resife doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ри́фу.",
@@ -47839,8 +47839,8 @@
       {
         en: "Just as the supply ship was passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky reef.",
         pron: "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki riif",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47871,7 +47871,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası kasaba sarnıcını dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила містечко́ву цисте́рну, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
@@ -47902,8 +47902,8 @@
       {
         en: "When the cold wave froze the town cistern, the staff shut the main water valve and lit a fire in the watch room.",
         pron: "ven dı kould veyv frouz dı taun SİStırn, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47920,7 +47920,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki demir zincirleri sabitliyorlardı?",
     ua: "Чому́ робі́тники все ще закрі́плювали залі́зні ланцюги́ на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -47930,8 +47930,8 @@
       {
         en: "Why were the workers still securing the iron chains on the breakwater when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil siKYUUring di AYırn çeynz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -47969,7 +47969,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi mermer kabartmaları temizlerken dikkatsiz bir asistan cam iksir şişesini tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й флако́н для елікси́ру, але́ впусти́в і розби́в його́ на ка́м'яній підло́зі, по́ки реставра́тори очи́щували істори́чні мармуро́ві барельє́фи.",
@@ -48007,8 +48007,8 @@
       {
         en: "A careless assistant held the glass elixir bottle, but dropped and broke it on the stone floor while the restorers were cleaning the historic marble reliefs.",
         pron: "ı KEIRlıs ıSİStınt held dı gles iLİKsır BAtıl, bat drapt end brouk it on dı stoun floor vayl dı riSTOOrırz vöör KLİİning dı hiSTOrik MAARbıl riLİİFS",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -48018,7 +48018,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık doğu körfezini taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували схі́дну зато́ку, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -48042,8 +48042,8 @@
       {
         en: "The rescue helicopters weren't scanning the eastern bay anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning di İİStırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48070,7 +48070,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Hangar Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler test hangarında uçağın iniş takımlarını kontrol ederken şiddetli bir fırtına yan kapıyı aniden savurdu ve cam göstergeleri kırdı.",
     ua: "Си́льний шторм ра́птом розчахну́в бічні́ две́рі й розби́в скляні́ індика́тори, по́ки те́хніки перевіря́ли шасі́ літака́ у випро́бувальному анга́рі.",
@@ -48087,8 +48087,8 @@
       {
         en: "A severe storm suddenly flung open the side door and broke the glass gauges while the technicians were checking the aircraft's landing gear in the test hangar.",
         pron: "ı sıVİİR stoorm SAdınli flang OUpın dı sayd door end brouk dı gles GEYcız vayl dı tekNİşınz vöör ÇEking di EİRkrafts LENding giır in dı test HEngır",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48119,7 +48119,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Jeotermal Santral ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek soğutma pompası aniden devre dışı kaldığında baş mühendis derin kuyulardaki buhar basıncını izliyordu.",
     ua: "Головни́й інжене́р відсте́жував тиск па́ри в глибо́ких свердлови́нах, коли́ резервний охоло́джувальний насо́с ра́птом ви́мкнувся.",
@@ -48150,8 +48150,8 @@
       {
         en: "The chief engineer was monitoring the steam pressure in the deep wells when the backup cooling pump suddenly went offline.",
         pron: "dı çiif encıNİİR vaz MAnıtıring dı stiim PREşır in dı diip velz ven dı BEKap KUUling pamp SAdınli vent oofLAYN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48168,7 +48168,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz oymalı kehribar kolyeyi aldı ve onu koruma kasasına geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в різьбле́не буршти́нове нами́сто й відні́с його́ наза́д до захисно́го се́йфа.",
@@ -48178,8 +48178,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the carved amber necklace and brought it back to the security safe.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı kaarvd EMbır NEKlıs end broot it bek tu dı siKYUUrıti seyf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48217,7 +48217,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi su kemerinin taş ayaklarını incelerken mühendisler nehir yatağındaki akıntı hızını ölçüyordu.",
     ua: "По́ки архіте́ктори огляда́ли ка́м'яні опо́ри істори́чного акведу́ка, інжене́ри вимі́рювали шви́дкість те́чії в ру́слі рі́чки.",
@@ -48255,8 +48255,8 @@
       {
         en: "While the architects were inspecting the stone piers of the historic aqueduct, the engineers were measuring the current speed in the riverbed.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı stoun piırz ov dı hiSTOrik Ekvıdakt, di encıNİİRz vöör MEjıring dı KArınt spiid in dı Rİvırbed",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -48266,7 +48266,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Dağ Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip karlı dağ sırtının haritasını çıkarırken deneyimli bir rehber granit kayanın altında oymalı bronz bir pusula buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ний бро́нзовий ко́мпас під грані́тною ске́лею, по́ки кома́нда картографува́ла засні́жений гірськи́й хребе́т.",
@@ -48290,8 +48290,8 @@
       {
         en: "An experienced guide found a carved bronze compass beneath the granite boulder while the team was mapping the snowy mountain ridge.",
         pron: "en iksPİİriınst gayd faund ı kaarvd branz KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı SNOUi MAUNtın ric",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48315,7 +48315,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık resife doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ри́фу.",
@@ -48332,8 +48332,8 @@
       {
         en: "Just as the supply ship was passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky reef.",
         pron: "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki riif",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48364,7 +48364,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası kasaba kuyusunu dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила містечко́вий коло́дязь, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
@@ -48395,8 +48395,8 @@
       {
         en: "When the cold wave froze the town well, the staff shut the main water valve and lit a fire in the watch room.",
         pron: "ven dı kould veyv frouz dı taun vel, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48413,7 +48413,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki çelik halatları sabitliyorlardı?",
     ua: "Чому́ робі́тники все ще закрі́плювали стале́ві тро́си на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -48423,8 +48423,8 @@
       {
         en: "Why were the workers still securing the steel cables on the breakwater when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil siKYUUring dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48462,7 +48462,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Müze Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi seramik vazoları parlatırken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні керамі́чні ва́зи.",
@@ -48500,8 +48500,8 @@
       {
         en: "A careless assistant held the glass pitcher, but dropped and broke it on the marble floor while the restorers were polishing the historic ceramic vases.",
         pron: "ı KEIRlıs ıSİStınt held dı gles Pİçır, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör PAlişing dı hiSTOrik sıREmik VEYzız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -48511,7 +48511,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık güney koyunu taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували півде́нну бу́хту, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -48535,8 +48535,8 @@
       {
         en: "The rescue helicopters weren't scanning the southern cove anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı SAdırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48563,7 +48563,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Tersane Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler kuru havuzdaki dümen dişlilerini yağlarken şiddetli bir rüzgâr demir ambar kapağını aniden savurdu ve cam kontrol kabinini kırdı.",
     ua: "Си́льний ві́тер ра́птом розчахну́в залі́зну кри́шку трю́му й розби́в скляну́ кабі́ну керува́ння, по́ки те́хніки зма́щували шесте́рні стерна́ в сухо́му до́ці.",
@@ -48580,8 +48580,8 @@
       {
         en: "A strong wind suddenly flung open the iron hatch cover and broke the glass control cabin while the technicians were oiling the rudder gears in the dry dock.",
         pron: "ı strong vind SAdınli flang OUpın di AYırn heç KAvır end brouk dı gles kınTROUL KEbın vayl dı tekNİşınz vöör OYling dı RAdır giırz in dı dray dak",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48612,7 +48612,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Havacılık Kontrol Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek radar sistemi aniden devre dışı kaldığında baş uçuş kontrolörü kuzey koridorundaki kargo uçaklarını yönlendiriyordu.",
     ua: "Головни́й авіадиспе́тчер скеро́вував ванта́жні літаки́ в півні́чному коридо́рі, коли́ резервна рада́рна систе́ма ра́птом ви́мкнулася.",
@@ -48643,8 +48643,8 @@
       {
         en: "The chief flight controller was guiding the cargo planes in the northern corridor when the backup radar system suddenly went offline.",
         pron: "dı çiif flayt kınTROUlır vaz GAYding dı KAARgou pleynz in dı NOORdırn KOrıdoor ven dı BEKap REYdaar SİStım SAdınli vent oofLAYN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48661,7 +48661,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz gümüş pusulayı aldı ve onu koruma kasasına geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний ко́мпас і відні́с його́ наза́д до захисно́го се́йфа.",
@@ -48671,8 +48671,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the silver compass and brought it back to the security safe.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır KAMpıs end broot it bek tu dı siKYUUrıti seyf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48710,7 +48710,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi katedralin vitray pencerelerini incelerken mühendisler taş sütunların nem oranını ölçüyordu.",
     ua: "По́ки архіте́ктори огляда́ли вітра́жні ві́кна істори́чного собо́ру, інжене́ри вимі́рювали рі́вень во́логості ка́м'яних коло́н.",
@@ -48748,8 +48748,8 @@
       {
         en: "While the architects were inspecting the stained-glass windows of the historic cathedral, the engineers were measuring the moisture level of the stone columns.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı steynd-gles VİNdouz ov dı hiSTOrik kıΘİİdrıl, di encıNİİRz vöör MEjıring dı MOYSçır LEvıl ov dı stoun KAlımz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -48759,7 +48759,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Vadisi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber bazalt kayanın altında oymalı fildişi bir düdük buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ний свисто́к зі слоно́вої кі́стки під база́льтовою ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
@@ -48783,8 +48783,8 @@
       {
         en: "An experienced guide found a carved ivory whistle beneath the basalt boulder while the team was mapping the slope of the glacial pass.",
         pron: "en iksPİİriınst gayd faund ı kaarvd AYvıri Vİsıl biNİİθ dı bıSOOLT BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48808,7 +48808,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık burna doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ми́су.",
@@ -48825,8 +48825,8 @@
       {
         en: "Just as the supply ship was passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky cape.",
         pron: "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki keyp",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48857,7 +48857,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası kasaba çeşmesini dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила містечко́вий фонта́н, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
@@ -48888,8 +48888,8 @@
       {
         en: "When the cold wave froze the town fountain, the staff shut the main water valve and lit a fire in the watch room.",
         pron: "ven dı kould veyv frouz dı taun FAUNtın, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48906,7 +48906,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki çelik halatları sabitliyorlardı?",
     ua: "Чому́ робі́тники все ще закрі́плювали стале́ві тро́си на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -48916,8 +48916,8 @@
       {
         en: "Why were the workers still securing the steel cables on the breakwater when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil siKYUUring dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -48955,7 +48955,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi seramik vazoları parlatırken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні керамі́чні ва́зи.",
@@ -48993,8 +48993,8 @@
       {
         en: "A careless assistant held the glass pitcher, but dropped and broke it on the marble floor while the restorers were polishing the historic ceramic vases.",
         pron: "ı KEIRlıs ıSİStınt held dı gles Pİçır, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör PAlişing dı hiSTOrik sıREmik VEYzız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -49004,7 +49004,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık güney koyunu taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували півде́нну бу́хту, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -49028,8 +49028,8 @@
       {
         en: "The rescue helicopters weren't scanning the southern cove anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı SAdırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49056,7 +49056,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Botanik Serası ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Bahçıvanlar tropikal seradaki sulama borularını kontrol ederken şiddetli bir fırtına tavan kapağını aniden savurdu ve cam panelleri kırdı.",
     ua: "Си́льний шторм ра́птом розчахну́в дахови́й люк і розби́в скляні́ пане́лі, по́ки садівники́ перевіря́ли полива́льні тру́би в тропі́чній оранжере́ї.",
@@ -49073,8 +49073,8 @@
       {
         en: "A severe storm suddenly flung open the roof hatch and broke the glass panels while the gardeners were checking the irrigation pipes in the tropical greenhouse.",
         pron: "ı sıVİİR stoorm SAdınli flang OUpın dı ruuf heç end brouk dı gles PEnılz vayl dı GAARdınırz vöör ÇEking di irıGEYşın payps in dı TRApıkıl GRİİNhaus",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49105,7 +49105,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Hidroelektrik Santrali ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek türbin ünitesi aniden devre dışı kaldığında baş mühendis baraj kapaklarındaki su akışını izliyordu.",
     ua: "Головни́й інжене́р відсте́жував поті́к води́ бі́ля шлю́зів гре́блі, коли́ резервний турбі́нний бло́к ра́птом ви́мкнувся.",
@@ -49136,8 +49136,8 @@
       {
         en: "The chief engineer was monitoring the water flow at the dam gates when the backup turbine unit suddenly went offline.",
         pron: "dı çiif encıNİİR vaz MAnıtıring dı VOtır flou et dı dem geyts ven dı BEKap TÖRbın YUUıt SAdınli vent oofLAYN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49154,7 +49154,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz oymalı yeşim heykelciği aldı ve onu koruma kasasına geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в різьбле́ну нефри́тову фігу́рку й відні́с її́ наза́д до захисно́го се́йфа.",
@@ -49164,8 +49164,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the carved jade figurine and brought it back to the security safe.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı kaarvd ceyd figyuRİİN end broot it bek tu dı siKYUUrıti seyf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49203,7 +49203,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi rasathanenin taş kubbesini incelerken mühendisler gözlem kulesinin titreşim seviyesini ölçüyordu.",
     ua: "По́ки архіте́ктори огляда́ли ка́м'яний ку́пол істори́чної обсервато́рії, інжене́ри вимі́рювали рі́вень вібра́ції оглядово́ї ве́жі.",
@@ -49241,8 +49241,8 @@
       {
         en: "While the architects were inspecting the stone dome of the historic observatory, the engineers were measuring the vibration level of the observation tower.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı stoun doum ov dı hiSTOrik ıbZÖRvıtoori, di encıNİİRz vöör MEjıring dı vayBREYşın LEvıl ov di abzırVEYşın TAUır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -49252,7 +49252,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber arduvaz kayasının altında oymalı bakır bir sekstant buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ний мі́дний секста́нт під сла́нцевою ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
@@ -49276,8 +49276,8 @@
       {
         en: "An experienced guide found a carved copper sextant beneath the slate boulder while the team was mapping the slope of the glacial pass.",
         pron: "en iksPİİriınst gayd faund ı kaarvd KApır SEKstınt biNİİθ dı sleyt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49301,7 +49301,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık burna doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ми́су.",
@@ -49318,8 +49318,8 @@
       {
         en: "Just as the supply ship was passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky cape.",
         pron: "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki keyp",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49350,7 +49350,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası kasaba çeşmesini dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила містечко́вий фонта́н, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
@@ -49381,8 +49381,8 @@
       {
         en: "When the cold wave froze the town fountain, the staff shut the main water valve and lit a fire in the watch room.",
         pron: "ven dı kould veyv frouz dı taun FAUNtın, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49399,7 +49399,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki çelik halatları sabitliyorlardı?",
     ua: "Чому́ робі́тники все ще закрі́плювали стале́ві тро́си на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -49409,8 +49409,8 @@
       {
         en: "Why were the workers still securing the steel cables on the breakwater when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil siKYUUring dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49448,7 +49448,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi seramik vazoları parlatırken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні керамі́чні ва́зи.",
@@ -49486,8 +49486,8 @@
       {
         en: "A careless assistant held the glass pitcher, but dropped and broke it on the marble floor while the restorers were polishing the historic ceramic vases.",
         pron: "ı KEIRlıs ıSİStınt held dı gles Pİçır, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör PAlişing dı hiSTOrik sıREmik VEYzız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -49497,7 +49497,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık güney koyunu taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували півде́нну бу́хту, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -49521,8 +49521,8 @@
       {
         en: "The rescue helicopters weren't scanning the southern cove anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı SAdırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49549,7 +49549,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Fener Kulesi Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler deniz fenerinin döner mercek düzeneğini yağlarken şiddetli bir fırtına fırtına kepengini aniden savurdu ve cam muhafazayı kırdı.",
     ua: "Си́льний шторм ра́птом розчахну́в штормову́ віко́нницю й розби́в скляни́й кожу́х, по́ки те́хніки зма́щували оберто́вий механі́зм лі́нзи маяка́.",
@@ -49566,8 +49566,8 @@
       {
         en: "A severe storm suddenly flung open the storm shutter and broke the glass housing while the technicians were oiling the lighthouse's rotating lens mechanism.",
         pron: "ı sıVİİR stoorm SAdınli flang OUpın dı stoorm ŞAtır end brouk dı gles HAUzing vayl dı tekNİşınz vöör OYling dı LAYThausız rouTEYting lenz MEkınızım",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49598,7 +49598,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Buzkıran Filosu ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek uydu alıcısı aniden devre dışı kaldığında baş seyrüsefer subayı kutup kanalından geçen buzkıran konvoyunu yönlendiriyordu.",
     ua: "Головни́й штурма́н скеро́вував карава́н кригола́мів, що проходи́в полярним кана́лом, коли́ резервний супу́тниковий прийма́ч ра́птом ви́мкнувся.",
@@ -49629,8 +49629,8 @@
       {
         en: "The chief navigation officer was guiding the icebreaker convoy passing through the polar channel when the backup satellite receiver suddenly went offline.",
         pron: "dı çiif nevıGEYşın Ofısır vaz GAYding di AYSbreykır KANvoy PEsing θruu dı POUlır ÇEnıl ven dı BEKap SEtılayt riSİİvır SAdınli vent oofLAYN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49647,7 +49647,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz gümüş pusulayı aldı ve onu koruma kasasına geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний ко́мпас і відні́с його́ наза́д до захисно́го се́йфа.",
@@ -49657,8 +49657,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the silver compass and brought it back to the security safe.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır KAMpıs end broot it bek tu dı siKYUUrıti seyf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49696,7 +49696,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi kalenin taş kemerlerini incelerken mühendisler kule duvarlarının nem oranını ölçüyordu.",
     ua: "По́ки архіте́ктори огляда́ли ка́м'яні а́рки істори́чного за́мку, інжене́ри вимі́рювали рі́вень во́логості стін ве́жі.",
@@ -49734,8 +49734,8 @@
       {
         en: "While the architects were inspecting the stone arches of the historic castle, the engineers were measuring the moisture level of the tower walls.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı stoun AARçız ov dı hiSTOrik KEsıl, di encıNİİRz vöör MEjıring dı MOYSçır LEvıl ov dı TAUır voolz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -49745,7 +49745,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber granit kayanın altında oymalı pirinç bir pusula buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ний лату́нний ко́мпас під грані́тною ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
@@ -49769,8 +49769,8 @@
       {
         en: "An experienced guide found a carved brass compass beneath the granite boulder while the team was mapping the slope of the glacial pass.",
         pron: "en iksPİİriınst gayd faund ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49794,7 +49794,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık resife doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ри́фу.",
@@ -49811,8 +49811,8 @@
       {
         en: "Just as the supply ship was passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky reef.",
         pron: "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki riif",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49843,7 +49843,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası kasaba çeşmesini dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила містечко́вий фонта́н, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
@@ -49874,8 +49874,8 @@
       {
         en: "When the cold wave froze the town fountain, the staff shut the main water valve and lit a fire in the watch room.",
         pron: "ven dı kould veyv frouz dı taun FAUNtın, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49892,7 +49892,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki çelik halatları sabitliyorlardı?",
     ua: "Чому́ робі́тники все ще закрі́плювали стале́ві тро́си на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -49902,8 +49902,8 @@
       {
         en: "Why were the workers still securing the steel cables on the breakwater when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil siKYUUring dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -49941,7 +49941,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi seramik vazoları parlatırken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні керамі́чні ва́зи.",
@@ -49979,8 +49979,8 @@
       {
         en: "A careless assistant held the glass pitcher, but dropped and broke it on the marble floor while the restorers were polishing the historic ceramic vases.",
         pron: "ı KEIRlıs ıSİStınt held dı gles Pİçır, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör PAlişing dı hiSTOrik sıREmik VEYzız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -49990,7 +49990,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık güney koyunu taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували півде́нну бу́хту, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -50014,8 +50014,8 @@
       {
         en: "The rescue helicopters weren't scanning the southern cove anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı SAdırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50042,7 +50042,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Teleskop Gözlemevi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Mühendisler radyo teleskobunun hidrolik dişlilerini yağlarken şiddetli bir rüzgâr çelik kapıyı aniden savurdu ve cam kontrol panelini kırdı.",
     ua: "Си́льний ві́тер ра́птом розчахну́в стале́ві две́рі й розби́в скляну́ пане́ль керува́ння, по́ки інжене́ри зма́щували гідравлі́чні шесте́рні радіотелеско́па.",
@@ -50059,8 +50059,8 @@
       {
         en: "A strong wind suddenly flung open the steel door and broke the glass control panel while the engineers were oiling the radio telescope's hydraulic gears.",
         pron: "ı strong vind SAdınli flang OUpın dı stiil door end brouk dı gles kınTROUL PEnıl vayl di encıNİİRz vöör OYling dı REYdiou TElıskoups hayDROOlik giırz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50091,7 +50091,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Sualtı Araştırma Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Yedek sonar ekranı aniden devre dışı kaldığında baş oşinograf derin çukurdan geçen araştırma denizaltısını yönlendiriyordu.",
     ua: "Головни́й океано́граф скеро́вував дослі́дницький батиска́ф, що проходи́в глибоководним жолобом, коли́ резервний екра́н сона́ра ра́птом ви́мкнувся.",
@@ -50122,8 +50122,8 @@
       {
         en: "The chief oceanographer was guiding the research submersible passing through the deep trench when the backup sonar screen suddenly went offline.",
         pron: "dı çiif ouşıNAGrıfır vaz GAYding dı riSÖRÇ sıbMÖRsıbıl PEsing θruu dı diip trenç ven dı BEKap SOUnaar skriin SAdınli vent oofLAYN",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50140,7 +50140,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz oymalı gümüş mührü aldı ve onu koruma kasasına geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в різьбле́ну срі́бну печа́тку й відні́с її́ наза́д до захисно́го се́йфа.",
@@ -50150,8 +50150,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the carved silver seal and brought it back to the security safe.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı kaarvd SİLvır siil end broot it bek tu dı siKYUUrıti seyf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50189,7 +50189,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi tapınağın mermer sütunlarını incelerken mühendisler taş temelin nem oranını ölçüyordu.",
     ua: "По́ки архіте́ктори огляда́ли мармуро́ві коло́ни істори́чного хра́му, інжене́ри вимі́рювали рі́вень во́логості ка́м'яного фунда́менту.",
@@ -50227,8 +50227,8 @@
       {
         en: "While the architects were inspecting the marble columns of the historic temple, the engineers were measuring the moisture level of the stone foundation.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı MAARbıl KAlımz ov dı hiSTOrik TEMpıl, di encıNİİRz vöör MEjıring dı MOYSçır LEvıl ov dı stoun faunDEYşın",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -50238,7 +50238,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber granit kayanın altında oymalı bakır bir usturlap buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ну мі́дну астроля́бію під грані́тною ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
@@ -50262,8 +50262,8 @@
       {
         en: "An experienced guide found a carved copper astrolabe beneath the granite boulder while the team was mapping the slope of the glacial pass.",
         pron: "en iksPİİriınst gayd faund ı kaarvd KApır EStrıleyb biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50287,7 +50287,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık resife doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ри́фу.",
@@ -50304,8 +50304,8 @@
       {
         en: "Just as the supply ship was passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky reef.",
         pron: "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki riif",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50336,7 +50336,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası kasaba çeşmesini dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила містечко́вий фонта́н, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
@@ -50367,8 +50367,8 @@
       {
         en: "When the cold wave froze the town fountain, the staff shut the main water valve and lit a fire in the watch room.",
         pron: "ven dı kould veyv frouz dı taun FAUNtın, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50385,7 +50385,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki çelik halatları sabitliyorlardı?",
     ua: "Чому́ робі́тники все ще закрі́плювали стале́ві тро́си на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -50395,8 +50395,8 @@
       {
         en: "Why were the workers still securing the steel cables on the breakwater when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil siKYUUring dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50434,7 +50434,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi seramik vazoları parlatırken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні керамі́чні ва́зи.",
@@ -50472,8 +50472,8 @@
       {
         en: "A careless assistant held the glass pitcher, but dropped and broke it on the marble floor while the restorers were polishing the historic ceramic vases.",
         pron: "ı KEIRlıs ıSİStınt held dı gles Pİçır, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör PAlişing dı hiSTOrik sıREmik VEYzız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -50483,7 +50483,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık güney koyunu taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували півде́нну бу́хту, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -50507,8 +50507,8 @@
       {
         en: "The rescue helicopters weren't scanning the southern cove anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı SAdırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50535,7 +50535,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Rüzgâr Tüneli Testi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Mühendisler rüzgâr tünelinde yeni türbin kanadını test ederken şiddetli bir hava akımı çelik destek çubuğunu aniden eğdi ve sensör kablolarını kopardı.",
     ua: "Поту́жний поті́к пові́тря ра́птом зігну́в стале́вий опо́рний стри́жень і розірва́в ка́белі да́тчиків, по́ки інжене́ри тестува́ли но́ву ло́пать турбі́ни в аеродинамі́чній трубі́.",
@@ -50552,8 +50552,8 @@
       {
         en: "A powerful airflow suddenly bent the steel support rod and tore the sensor cables while the engineers were testing the new turbine blade in the wind tunnel.",
         pron: "ı PAUırfıl EİRflou SAdınli bent dı stiil sıPOORT rad end toor dı SENsır KEYbılz vayl di encıNİİRz vöör TESting dı nyuu TÖRbın bleyd in dı vind TAnıl",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50584,7 +50584,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Jeoloji İstasyonu ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Ana basınç sensörü aniden sinyalini kaybettiğinde baş jeolog yeraltı mağara sisteminin haritasını inceliyordu.",
     ua: "Головни́й гео́лог вивча́в ка́рту підзе́мної систе́ми пече́р, коли́ головни́й да́тчик ти́ску ра́птом втра́тив сигна́л.",
@@ -50615,8 +50615,8 @@
       {
         en: "The chief geologist was examining the map of the underground cave system when the main pressure sensor suddenly lost its signal.",
         pron: "dı çiif ciALıcist vaz igZEmining dı mep ov di ANdırgraund keyv SİStım ven dı meyn PREşır SENsır SAdınli lost its SİGnıl",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50633,7 +50633,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müfettiş gizli kasayı bulur bulmaz şifreli defteri aldı ve onu adli tıp laboratuvarına gönderdi.",
     ua: "Щойно інспе́ктор знайшо́в тає́мний сейф, він узя́в зашифро́ваний записни́к і надісла́в його́ до криміналісти́чної лаборато́рії.",
@@ -50643,8 +50643,8 @@
       {
         en: "As soon as the inspector found the hidden safe, he took the coded notebook and sent it to the forensic laboratory.",
         pron: "ez suun ez di inSPEKtır faund dı Hİdın seyf, hii tuk dı KOUdıd NOUTbuk end sent it tu dı fıRENzik LEbrıtoori",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50682,7 +50682,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Arkeologlar antik mozaik zemini fırçalarken fotoğrafçılar tapınak duvarlarındaki yazıtları belgeliyordu.",
     ua: "По́ки архео́логи очи́щували старода́вню моза́їчну підло́гу, фото́графи документува́ли на́писи на хра́мових сті́нах.",
@@ -50720,8 +50720,8 @@
       {
         en: "While the archaeologists were brushing the ancient mosaic floor, the photographers were documenting the inscriptions on the temple walls.",
         pron: "vayl di aarkiALıcists vöör BRAşing di EYNşınt mouZEYık floor, dı fıTAGrıfırz vöör DAKyımınting di inSKRİPşınz on dı TEMpıl voolz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -50731,7 +50731,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Yağmur Ormanı Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip yoğun yağmur ormanında nadir eğrelti otlarını incelerken deneyimli bir botanikçi dev bir ağacın köklerinin altında oymalı taş bir tılsım buldu.",
     ua: "Досві́дчений бота́нік знайшо́в різьбле́ний ка́м'яний амуле́т під корі́нням веле́тенського де́рева, по́ки кома́нда вивча́ла рі́дкісні па́пороті в густо́му тропі́чному лі́сі.",
@@ -50755,8 +50755,8 @@
       {
         en: "An experienced botanist found a carved stone amulet beneath the roots of a giant tree while the team was studying rare ferns in the dense rainforest.",
         pron: "en iksPİİriınst BAtınıst faund ı kaarvd stoun EMyulıt biNİİθ dı ruuts ov ı CAYınt trii vayl dı tiim vaz STAdiing reır förnz in dı dens REYNforıst",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50780,7 +50780,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam kargo uçağı dağlık havaalanına yaklaşırken şiddetli bir dolu fırtınası görüş mesafesini aniden kapattı.",
     ua: "Са́ме в той моме́нт, коли́ ванта́жний літа́к наближа́вся до гірсько́го аеропо́рту, си́льний град ра́птом закри́в ви́димість.",
@@ -50797,8 +50797,8 @@
       {
         en: "Just as the cargo aircraft was approaching the mountainous airport, a severe hailstorm suddenly blocked visibility.",
         pron: "cast ez dı KAARgou EİRkraft vaz ıPROUçing dı MAUNtınıs EİRpoort, ı sıVİİR HEYLstoorm SAdınli blakt vizıBİLıti",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50829,7 +50829,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası dağ geçidindeki su depolarını dondurduğunda teknisyenler ana vanayı kapattı ve merkeze acil bir mesaj yazdı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила резервуа́ри для води́ на гірсько́му перева́лі, те́хніки перекри́ли головни́й кла́пан і написа́ли терміно́ве повідо́млення до шта́бу.",
@@ -50860,8 +50860,8 @@
       {
         en: "When the cold wave froze the water tanks at the mountain pass, the technicians shut the main valve and wrote an urgent message to headquarters.",
         pron: "ven dı kould veyv frouz dı VOtır tenks et dı MAUNtın pes, dı tekNİşınz şat dı meyn velv end rout en ÖRcınt MEsıc tu HEDkvoortırz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50878,7 +50878,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı şeridini vurduğunda işçiler neden hâlâ deniz duvarındaki çelik kapakları kaynaklıyorlardı?",
     ua: "Чому́ робі́тники все ще зва́рювали стале́ві засу́вки на морські́й стіні́, коли́ си́льний шторм накри́в узбере́жжя?",
@@ -50888,8 +50888,8 @@
       {
         en: "Why were the workers still welding the steel floodgates on the seawall when the severe storm struck the coastline?",
         pron: "vay vöör dı VÖRkırz stil VELding dı stiil FLADgeyts on dı Sİİvool ven dı sıVİİR stoorm strak dı KOUSTlayn",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -50927,7 +50927,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Tarih Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi mozaik panelleri temizlerken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори очи́щували істори́чні моза́їчні пане́лі.",
@@ -50965,8 +50965,8 @@
       {
         en: "A careless assistant held the glass carafe, but dropped and broke it on the marble floor while the restorers were cleaning the historic mosaic panels.",
         pron: "ı KEIRlıs ıSİStınt held dı gles kıREF, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör KLİİning dı hiSTOrik mouZEYık PEnılz",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -50976,7 +50976,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık kuzey boğazını taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували півні́чну прото́ку, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -51000,8 +51000,8 @@
       {
         en: "The rescue helicopters weren't scanning the northern strait anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı NOORdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51028,7 +51028,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Teleskop Kulesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler rasathanenin ayna düzeneğini kalibre ederken şiddetli bir rüzgâr demir kepengi aniden savurdu ve cam kontrol panelini kırdı.",
     ua: "Си́льний ві́тер ра́птом розчахну́в залі́зну віко́нницю й розби́в скляну́ пане́ль керува́ння, по́ки те́хніки калібрува́ли дзерка́льний механі́зм обсервато́рії.",
@@ -51045,8 +51045,8 @@
       {
         en: "A strong wind suddenly flung open the iron shutter and broke the glass control panel while the technicians were calibrating the observatory's mirror assembly.",
         pron: "ı strong vind SAdınli flang OUpın di AYırn ŞAtır end brouk dı gles kınTROUL PEnıl vayl dı tekNİşınz vöör KElıbreyting di ıbZÖRvıtooriz Mİrır ıSEMbli",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51077,7 +51077,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Kutup Araştırma Üssü ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Ana radyo vericisi aniden sinyalini kaybettiğinde baş meteorolog kutup fırtınasının hareket rotasını haritalıyordu.",
     ua: "Головни́й метеоро́лог наноси́в на ка́рту маршру́т полярного шторму, коли́ головни́й радіопередава́ч ра́птом втра́тив сигна́л.",
@@ -51108,8 +51108,8 @@
       {
         en: "The chief meteorologist was charting the path of the polar storm when the main radio transmitter suddenly lost its signal.",
         pron: "dı çiif miitiıRAlıcist vaz ÇAARting dı peθ ov dı POUlır stoorm ven dı meyn REYdiou trensMİtır SAdınli lost its SİGnıl",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51126,7 +51126,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz gümüş pusulayı aldı ve onu restorasyon laboratuvarına gönderdi.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний ко́мпас і надісла́в його́ до реставраці́йної лаборато́рії.",
@@ -51136,8 +51136,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the silver compass and sent it to the restoration laboratory.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır KAMpıs end sent it tu dı restıREYşın LEbrıtoori",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51175,7 +51175,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi kütüphanenin taş kemerlerini incelerken mühendisler okuma salonunun nem oranını ölçüyordu.",
     ua: "По́ки архіте́ктори огляда́ли ка́м'яні а́рки істори́чної бібліоте́ки, інжене́ри вимі́рювали рі́вень во́логості чита́льної за́ли.",
@@ -51213,8 +51213,8 @@
       {
         en: "While the architects were inspecting the stone arches of the historic library, the engineers were measuring the moisture level of the reading hall.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı stoun AARçız ov dı hiSTOrik LAYbreri, di encıNİİRz vöör MEjıring dı MOYSçır LEvıl ov dı Rİİding hool",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -51224,7 +51224,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber granit kayanın altında oymalı bakır bir usturlap buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ну мі́дну астроля́бію під грані́тною ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
@@ -51248,8 +51248,8 @@
       {
         en: "An experienced guide found a carved copper astrolabe beneath the granite boulder while the team was mapping the slope of the glacial pass.",
         pron: "en iksPİİriınst gayd faund ı kaarvd KApır EStrıleyb biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51273,7 +51273,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık resife doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ри́фу.",
@@ -51290,8 +51290,8 @@
       {
         en: "Just as the supply ship was passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky reef.",
         pron: "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki riif",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51322,7 +51322,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası kasaba çeşmesini dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила містечко́вий фонта́н, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
@@ -51353,8 +51353,8 @@
       {
         en: "When the cold wave froze the town fountain, the staff shut the main water valve and lit a fire in the watch room.",
         pron: "ven dı kould veyv frouz dı taun FAUNtın, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51371,7 +51371,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki çelik halatları sabitliyorlardı?",
     ua: "Чому́ робі́тники все ще зва́рювали стале́ві тро́си на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -51381,8 +51381,8 @@
       {
         en: "Why were the workers still welding the steel cables on the breakwater when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil VELding dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51420,7 +51420,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi seramik vazoları parlatırken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні керамі́чні ва́зи.",
@@ -51458,8 +51458,8 @@
       {
         en: "A careless assistant held the glass pitcher, but dropped and broke it on the marble floor while the restorers were polishing the historic ceramic vases.",
         pron: "ı KEIRlıs ıSİStınt held dı gles Pİçır, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör PAlişing dı hiSTOrik sıREmik VEYzız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -51469,7 +51469,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık güney koyunu taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували півде́нну бу́хту, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -51493,8 +51493,8 @@
       {
         en: "The rescue helicopters weren't scanning the southern cove anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı SAdırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51521,7 +51521,7 @@
      ========================================================================== */
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Fener Kulesi Onarımı ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Teknisyenler kıyı fenerinin döner lens motorunu yağlarken şiddetli bir fırtına demir kepengi aniden savurdu ve cam koruma kapağını kırdı.",
     ua: "Си́льний шторм ра́птом розчахну́в залі́зну віко́нницю й розби́в скляни́й захисни́й кожу́х, по́ки те́хніки зма́щували двигу́н оберто́вої лі́нзи берегово́го маяка́.",
@@ -51538,8 +51538,8 @@
       {
         en: "A severe storm suddenly flung open the iron shutter and broke the glass protective cover while the technicians were oiling the rotating lens motor of the coastal lighthouse.",
         pron: "ı sıVİİR stoorm SAdınli flang OUpın di AYırn ŞAtır end brouk dı gles prıTEKtiv KAvır vayl dı tekNİşınz vöör OYling dı rouTEYting lenz MOUtır ov dı KOUstıl LAYThaus",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51570,7 +51570,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Kutup Gözlemevi ve Düzensiz Fiil (Past Continuous + when)",
     tr: "Ana uydu vericisi aniden sinyalini kaybettiğinde baş astronom kutup ufkundaki kuyruklu yıldızın yörüngesini izliyordu.",
     ua: "Головни́й астроно́м відсте́жував орбі́ту коме́ти над полярним горизо́нтом, коли́ головни́й супу́тниковий передава́ч ра́птом втра́тив сигна́л.",
@@ -51601,8 +51601,8 @@
       {
         en: "The chief astronomer was tracking the orbit of the comet above the polar horizon when the main satellite transmitter suddenly lost its signal.",
         pron: "dı çiif ıSTRAnımır vaz TREking di OORbıt ov dı KAmıt ıBAV dı POUlır hıRAYzın ven dı meyn SEtılayt trensMİtır SAdınli lost its SİGnıl",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51619,7 +51619,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     tr: "Müzeci gizli bölmeyi açar açmaz oymalı gümüş pusulayı aldı ve onu koruma kasasına geri götürdü.",
     ua: "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в різьбле́ний срі́бний ко́мпас і відні́с його́ наза́д до захисно́го се́йфа.",
@@ -51629,8 +51629,8 @@
       {
         en: "As soon as the curator unlocked the secret compartment, he took the carved silver compass and brought it back to the security safe.",
         pron: "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı kaarvd SİLvır KAMpıs end broot it bek tu dı siKYUUrıti seyf",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51668,7 +51668,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     tr: "Mimarlar tarihi kalenin taş kemerlerini incelerken mühendisler kule duvarlarının nem oranını ölçüyordu.",
     ua: "По́ки архіте́ктори огляда́ли ка́м'яні а́рки істори́чного за́мку, інжене́ри вимі́рювали рі́вень во́логості стін ве́жі.",
@@ -51706,8 +51706,8 @@
       {
         en: "While the architects were inspecting the stone arches of the historic castle, the engineers were measuring the moisture level of the tower walls.",
         pron: "vayl di AARkıtekts vöör inSPEKting dı stoun AARçız ov dı hiSTOrik KEsıl, di encıNİİRz vöör MEjıring dı MOYSçır LEvıl ov dı TAUır voolz",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -51717,7 +51717,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     tr: "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber granit kayanın altında oymalı pirinç bir pusula buldu.",
     ua: "Досві́дчений провідни́к знайшо́в різьбле́ний лату́нний ко́мпас під грані́тною ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
@@ -51741,8 +51741,8 @@
       {
         en: "An experienced guide found a carved brass compass beneath the granite boulder while the team was mapping the slope of the glacial pass.",
         pron: "en iksPİİriınst gayd faund ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51766,7 +51766,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     tr: "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık resife doğru itti.",
     ua: "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ри́фу.",
@@ -51783,8 +51783,8 @@
       {
         en: "Just as the supply ship was passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky reef.",
         pron: "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki riif",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51815,7 +51815,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     tr: "Soğuk hava dalgası kasaba çeşmesini dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
     ua: "Коли́ хви́ля хо́лоду заморо́зила містечко́вий фонта́н, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
@@ -51846,8 +51846,8 @@
       {
         en: "When the cold wave froze the town fountain, the staff shut the main water valve and lit a fire in the watch room.",
         pron: "ven dı kould veyv frouz dı taun FAUNtın, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51864,7 +51864,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     tr: "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki çelik halatları sabitliyorlardı?",
     ua: "Чому́ робі́тники все ще закрі́плювали стале́ві тро́си на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -51874,8 +51874,8 @@
       {
         en: "Why were the workers still securing the steel cables on the breakwater when the severe storm struck the coastal harbor?",
         pron: "vay vöör dı VÖRkırz stil siKYUUring dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
@@ -51913,7 +51913,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_SIMPLE",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     tr: "Restoratörler tarihi seramik vazoları parlatırken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     ua: "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні керамі́чні ва́зи.",
@@ -51951,8 +51951,8 @@
       {
         en: "A careless assistant held the glass pitcher, but dropped and broke it on the marble floor while the restorers were polishing the historic ceramic vases.",
         pron: "ı KEIRlıs ıSİStınt held dı gles Pİçır, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör PAlişing dı hiSTOrik sıREmik VEYzız",
-        tag: "Past Simple",
-        tagClass: "kt-past-simple",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       }
     ],
@@ -51962,7 +51962,7 @@
   },
   {
     level: "B1",
-    sentenceType: "PAST_CONT",
+    sentenceType: "WHEN_WHILE",
     category: "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     tr: "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık güney koyunu taramıyordu.",
     ua: "Рятува́льні геліко́птери вже не обсте́жували півде́нну бу́хту, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -51986,8 +51986,8 @@
       {
         en: "The rescue helicopters weren't scanning the southern cove anymore when the missing research vessel finally came back to the harbor.",
         pron: "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı SAdırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
-        tag: "Past Continuous",
-        tagClass: "kt-past-cont",
+        tag: "When & While",
+        tagClass: "kt-when-while",
         whyNotTR: ""
       },
       {
