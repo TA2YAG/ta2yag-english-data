@@ -51057,6 +51057,1288 @@
     expTR: "Geçmişte aynı zaman diliminde eşzamanlı devam eden iki istasyon çalışması ('were studying ... were checking') 'While' bağlacı ile birlikte Past Continuous olarak kurulur.",
     expEN: "Two station tasks happening simultaneously in the past ('were studying ... were checking') take the Past Continuous in both clauses with 'While'.",
     expUA: "Два процеси на станції, що тривали одночасно в минулому ('were studying ... were checking'), оформлюються через Past Continuous в обох частинах зі сполучником 'While'."
+  },
+/* ==========================================================================
+     03-past-simple-vs-past-continuous-questions.js
+     B1 PAKET 28 (SORULAR: 1025 - 1036 / HEDEF: 350 B1 SORUSU)
+     ========================================================================== */
+  {
+    level: "B1",
+    sentenceType: "PAST_SIMPLE",
+    category: "B1 Geçmiş Zaman - Tarih Araştırması ve Düzensiz Fiil (Past Simple)",
+    tr: "Araştırmacılar dün sabah antik tapınağı inceleyip gizli yeraltı mahzeninde bronz tabletler buldular.",
+    ua: "Дослі́дники огля́нули старода́вній храм та знайшли́ бро́нзові табли́чки в підзе́мному скле́пі вчо́ра.",
+    uaPron: "dosLİDnıkı ohLYAnulı staroDAVniy hram ta znayşLI BRONzovi tabLIÇkı v pidZEMnomu SKLEpi vÇOra",
+    correctIndex: 1,
+    options: [
+      {
+        en: "The researchers examined the ancient temple and finded bronze tablets in the cellar yesterday.",
+        pron: "dı riSÖRçırz igZEmınd di EYNşınt TEMpıl end fayndıd branz TEBlıts in dı SElır YEStırdey",
+        tag: "Düzensiz Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Düzensiz fiil çekim hatası: 'find' düzensiz bir fiildir; düzenli fiiller gibi '-ed' alarak 'finded' biçiminde yazılmaz, 2. hâli 'found' olmalıdır."
+      },
+      {
+        en: "The researchers examined the ancient temple and found bronze tablets in the cellar yesterday.",
+        pron: "dı riSÖRçırz igZEmınd di EYNşınt TEMpıl end faund branz TEBlıts in dı SElır YEStırdey",
+        tag: "Past Simple",
+        tagClass: "kt-past-simple",
+        whyNotTR: ""
+      },
+      {
+        en: "The researchers were find bronze tablets in the cellar after examining the ancient temple.",
+        pron: "dı riSÖRçırz vöör faynd branz TEBlıts in dı SElır AFtır igZEmıning di EYNşınt TEMpıl",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Olumlu Past Simple cümlelerinde yalın fiilin önüne 'were' yardımcı fiili getirilmez."
+      },
+      {
+        en: "The researchers examine the ancient temple and find bronze tablets in the cellar yesterday.",
+        pron: "dı riSÖRçırz igZEmın di EYNşınt TEMpıl end faynd branz TEBlıts in dı SElır YEStırdey",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'yesterday' tamamlanmış bir geçmiş zaman bildirdiği için Geniş Zaman ('examine / find') yerine Past Simple ('examined / found') kullanılmalıdır."
+      },
+      {
+        en: "The researchers did examined the ancient temple and found bronze tablets in the cellar yesterday.",
+        pron: "dı riSÖRçırz did igZEmınd di EYNşınt TEMpıl end faund branz TEBlıts in dı SElır YEStırdey",
+        tag: "Yardımcı Fiil + V2 Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı fiil sonrası V2 hatası: Olumlu geçmiş zaman cümlelerinde 'did' yardımcı fiili kullanılmaz."
+      }
+    ],
+    expTR: "'Find' (bulmak) düzensiz bir fiildir ve geçmişte tamamlanmış ardışık eylemlerde tüm öznelerle 'found' biçiminde kullanılır.",
+    expEN: "'Find' is an irregular verb and takes the past form 'found' for all subjects in completed consecutive past actions.",
+    expUA: "'Find' (знаходити) — неправильне дієслово, яке у завершених послідовних діях у минулому для всіх підметів має форму 'found'."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_CONT",
+    category: "B1 Süren Geçmiş Zaman - Enerji Mühendisliği ve Arka Plan (Past Continuous)",
+    tr: "Teknisyenler dün öğleden sonra kıyı istasyonundaki açık deniz rüzgar türbininin kontrol panellerini onarıyorlardı.",
+    ua: "Те́хніки ла́годили пане́лі керува́ння морсько́ї вітрово́ї турбі́ни на берегові́й ста́нції вчо́ра пі́сля обі́ду.",
+    uaPron: "TEHnikı LAhodılı paNEli keruVANnya morsKOyi vitroVOyi turBİnı na berehoVİY STANtsiyi vÇOra PİSlya oBİdu",
+    correctIndex: 3,
+    options: [
+      {
+        en: "The technicians was repairing the control panels of the offshore wind turbine yesterday afternoon.",
+        pron: "dı tekNİşınz vaz riPEİring dı kınTROUL PEnılz ov di OFşoor vind TÖRbın YEStırdey eftırNUUN",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'The technicians' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "The technicians were repair the control panels of the offshore wind turbine yesterday afternoon.",
+        pron: "dı tekNİşınz vöör riPEİR dı kınTROUL PEnılz ov di OFşoor vind TÖRbın YEStırdey eftırNUUN",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Süren geçmiş zamanda 'were' yardımcı fiilinden sonra ana fiile '-ing' takısı ('repairing') getirilmelidir."
+      },
+      {
+        en: "The technicians repairing the control panels of the offshore wind turbine yesterday afternoon.",
+        pron: "dı tekNİşınz riPEİring dı kınTROUL PEnılz ov di OFşoor vind TÖRbın YEStırdey eftırNUUN",
+        tag: "Eksik Yardımcı Fiil",
+        tagClass: "kt-trap",
+        whyNotTR: "Past Continuous yapısında özne ile '-ing' alan fiil arasında 'were' yardımcı fiili bulunmak zorundadır."
+      },
+      {
+        en: "The technicians were repairing the control panels of the offshore wind turbine yesterday afternoon.",
+        pron: "dı tekNİşınz vöör riPEİring dı kınTROUL PEnılz ov di OFşoor vind TÖRbın YEStırdey eftırNUUN",
+        tag: "Past Continuous",
+        tagClass: "kt-past-cont",
+        whyNotTR: ""
+      },
+      {
+        en: "The technicians did repairing the control panels of the offshore wind turbine yesterday afternoon.",
+        pron: "dı tekNİşınz did riPEİring dı kınTROUL PEnılz ov di OFşoor vind TÖRbın YEStırdey eftırNUUN",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Süren geçmiş zamanda 'did' yardımcı fiili kullanılmaz; çoğul öznelerde 'were' kullanılır."
+      }
+    ],
+    expTR: "Geçmişte belirli bir öğleden sonra boyunca arka planda devam eden onarım çalışması çoğul öznelerde 'were + V-ing' ('were repairing') yapısıyla anlatılır.",
+    expEN: "An ongoing background repair task during a past afternoon takes 'were + V-ing' ('were repairing') with plural subjects.",
+    expUA: "Тривалий ремонт панелей керування в минулому для підмета в множині передається через 'were + V-ing' ('were repairing')."
+  },
+  {
+    level: "B1",
+    sentenceType: "WHEN_WHILE",
+    category: "B1 When & While - Paralel Uzun Eylemler (While + Past Continuous / Past Continuous)",
+    tr: "Mimarlar atölyede yeni konser salonunun akustik duvarlarını tasarlarken mühendisler sahne ışıklarının elektrik yükünü hesaplıyordu.",
+    ua: "По́ки архіте́ктори проєктува́ли акусти́чні сті́ни ново́го конце́ртного за́лу, інжене́ри розрахо́вували наванта́ження освітле́ння.",
+    uaPron: "POkı arhiTEKtorı proyektuVAlı akusTIÇni STİnı noVOho konTSERTnoho ZAlu, injeNErı rozraHOvuvalı navanTAjennya osVİTlennya",
+    correctIndex: 0,
+    options: [
+      {
+        en: "While the architects were designing acoustic walls, the engineers were calculating stage lighting loads.",
+        pron: "vayl di AARkıtekts vöör diZAYning ıKUUstik voolz, di encıNİİRZ vöör KELkyuleyting steyc LAYting loudz",
+        tag: "When & While",
+        tagClass: "kt-when-while",
+        whyNotTR: ""
+      },
+      {
+        en: "While the architects designed acoustic walls, the engineers calculate stage lighting loads very carefully.",
+        pron: "vayl di AARkıtekts diZAYND ıKUUstik voolz, di encıNİİRZ KELkyuleyt steyc LAYting loudz VEri KEİRFıli",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişte aynı anda paralel süren iki eylemi anlatırken Geniş Zaman ('calculate') yerine her iki tarafta Past Continuous kullanılmalıdır."
+      },
+      {
+        en: "While the architects was designing acoustic walls, the engineers were calculating stage lighting loads.",
+        pron: "vayl di AARkıtekts vaz diZAYning ıKUUstik voolz, di encıNİİRZ vöör KELkyuleyting steyc LAYting loudz",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the architects' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "While the architects were designing acoustic walls the engineers were calculating stage lighting loads.",
+        pron: "vayl di AARkıtekts vöör diZAYning ıKUUstik voolz di encıNİİRZ vöör KELkyuleyting steyc LAYting loudz",
+        tag: "Noktalama / Yapı Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yan cümlecik ('While ...') cümle başında yer aldığında ana cümleciğe geçerken iki cümle arasına virgül (,) konmalıdır."
+      },
+      {
+        en: "When the architects designed acoustic walls, the engineers was calculating stage lighting loads carefully.",
+        pron: "ven di AARkıtekts diZAYND ıKUUstik voolz, di encıNİİRZ vaz KELkyuleyting steyc LAYting loudz KEİRFıli",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the engineers' çoğul özne olduğu için 'was' değil 'were' kullanılmalıdır; ayrıca paralel süreçte her iki eylem de Past Continuous olmalıdır."
+      }
+    ],
+    expTR: "Geçmişte aynı anda eşzamanlı devam eden iki tasarım süreci ('were designing ... were calculating') 'While' bağlacı ile birlikte Past Continuous olarak kurulur.",
+    expEN: "Two design processes happening simultaneously in the past ('were designing ... were calculating') take the Past Continuous in both clauses with 'While'.",
+    expUA: "Два процеси проєктування, що тривали одночасно в минулому ('were designing ... were calculating'), оформлюються через Past Continuous в обох частинах зі сполучником 'While'."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_SIMPLE",
+    category: "B1 Geçmiş Zaman - Liman Yönetimi ve Wh- Neden Sorusu (Past Simple Wh-)",
+    tr: "Liman idaresi dün sabahki feribot seferini şiddetli kıyı rüzgarları nedeniyle neden iptal etti?",
+    ua: "Чому́ адміністра́ція по́рту скасува́ла вчора́шній рейс поро́ма че́рез си́льні прибере́жні ві́три?",
+    uaPron: "çoMU administRAtsiya PORtu skasuVAla vçoRAŞniy reys poROma ÇErez SILni prıbeREJni Vİtrı",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Why did the port administration canceled yesterday's ferry crossing due to coastal winds?",
+        pron: "vay did dı poort ıdminısTREYşın KENsıld YEStırdeyz FEri KROsing duu tu KOUstıl vindz",
+        tag: "Yardımcı Fiil + V2 Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı fiil sonrası V2 hatası: Soru cümlesinde 'did' yardımcı fiili varken ana fiil '-ed' takısı almaz, yalın hâlde ('cancel') kalır."
+      },
+      {
+        en: "Why the port administration canceled yesterday's ferry crossing due to coastal winds?",
+        pron: "vay dı poort ıdminısTREYşın KENsıld YEStırdeyz FEri KROsing duu tu KOUstıl vindz",
+        tag: "Soru Dizilimi Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmiş zaman soru cümlesinde özneden ('the port administration') önce 'did' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "Why was the port administration cancel yesterday's ferry crossing due to coastal winds?",
+        pron: "vay vaz dı poort ıdminısTREYşın KENsıl YEStırdeyz FEri KROsing duu tu KOUstıl vindz",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Past Simple fiil sorularında 'was' değil 'did' yardımcı fiili kullanılır."
+      },
+      {
+        en: "Why does the port administration cancel yesterday's ferry crossing due to coastal winds?",
+        pron: "vay daz dı poort ıdminısTREYşın KENsıl YEStırdeyz FEri KROsing duu tu KOUstıl vindz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'yesterday's ferry crossing' geçmiş zaman bildirdiği için Geniş Zaman ('does') yerine Past Simple ('did') kullanılmalıdır."
+      },
+      {
+        en: "Why did the port administration cancel yesterday's ferry crossing due to coastal winds?",
+        pron: "vay did dı poort ıdminısTREYşın KENsıl YEStırdeyz FEri KROsing duu tu KOUstıl vindz",
+        tag: "Past Simple",
+        tagClass: "kt-past-simple",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Geçmişte alınan bir iptal kararının nedenini sorarken 'Why + did + Özne + yalın fiil (V1)?' ('Why did the port administration cancel?') kalıbı kullanılır.",
+    expEN: "Ask for the reason behind a past crossing cancellation using 'Why + did + Subject + base verb?' ('Why did the port administration cancel?').",
+    expUA: "Щоб запитати про причину скасування рейсу в минулому, вживається схема 'Why + did + Підмет + початкове дієслово?' ('Why did the port administration cancel?')."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_CONT",
+    category: "B1 Süren Geçmiş Zaman - Telekomünikasyon ve Olumsuz Çoğul Özne (Past Continuous Negative)",
+    tr: "Saha teknisyenleri dün geceki şiddetli fırtına sırasında dağ zirvesindeki röle istasyonlarını test etmiyorlardı.",
+    ua: "Польові́ те́хніки не тестува́ли ретрансляці́йні ста́нції на верши́ні гори́ під час шторму вчо́ра.",
+    uaPron: "polyoVİ TEHnikı ne testuVAlı retranslyatSİYni STANtsiyi na verŞIni hoRI pid ças ŞTORmu vÇOra",
+    correctIndex: 2,
+    options: [
+      {
+        en: "The field technicians wasn't testing relay stations on the mountain peak during storms.",
+        pron: "dı fiild tekNİşınz VOzınt TESting Rİİley STEYşınz on dı MAUNtın piik DYUring stoormz",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'The field technicians' çoğul özne olduğu için Past Continuous olumsuz yapıda 'wasn't' yerine 'weren't' kullanılmalıdır."
+      },
+      {
+        en: "The field technicians didn't testing relay stations on the mountain peak during storms.",
+        pron: "dı fiild tekNİşınz Dİdınt TESting Rİİley STEYşınz on dı MAUNtın piik DYUring stoormz",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
+      },
+      {
+        en: "The field technicians weren't testing relay stations on the mountain peak during storms.",
+        pron: "dı fiild tekNİşınz vöörnt TESting Rİİley STEYşınz on dı MAUNtın piik DYUring stoormz",
+        tag: "Past Continuous",
+        tagClass: "kt-past-cont",
+        whyNotTR: ""
+      },
+      {
+        en: "The field technicians weren't test relay stations on the mountain peak during storms.",
+        pron: "dı fiild tekNİşınz vöörnt test Rİİley STEYşınz on dı MAUNtın piik DYUring stoormz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'weren't' yardımcı fiilinden sonra ana fiile '-ing' takısı ('testing') eklenmelidir."
+      },
+      {
+        en: "The field technicians not testing relay stations on the mountain peak during storms.",
+        pron: "dı fiild tekNİşınz nat TESting Rİİley STEYşınz on dı MAUNtın piik DYUring stoormz",
+        tag: "Eksik Yardımcı Fiil",
+        tagClass: "kt-trap",
+        whyNotTR: "Olumsuz Past Continuous cümlesinde 'were' yardımcı fiili eksik bırakılamaz."
+      }
+    ],
+    expTR: "Çoğul öznelerde ('The field technicians') geçmişte fırtına sırasında devam etmeyen test işi 'weren't + V-ing' ('weren't testing') yapısıyla anlatılır.",
+    expEN: "For plural subjects ('The field technicians'), express an action not in progress during storms using 'weren't + V-ing' ('weren't testing').",
+    expUA: "Для підмета в множині дія, що не тривала під час нічного шторму в минулому, передається через 'weren't + V-ing' ('weren't testing')."
+  },
+  {
+    level: "B1",
+    sentenceType: "WHEN_WHILE",
+    category: "B1 When & While - Tam Anında Kesilme (Just as + Past Continuous)",
+    tr: "Tam keşif sondası halkalı gezegenin atmosferine girerken yer kontrol istasyonu ilk radyasyon verilerini kaydetti.",
+    ua: "Са́ме тоді́, коли́ дослі́дницький зонд вхо́див в атмосфе́ру кільцево́ї плане́ти, ста́нція зафіксува́ла радіа́цію.",
+    uaPron: "SAme toDİ, koLI dosLİDnıtskıy zond VHOdıv v atmosFEru kiltseVOyi plaNEtı, STANtsiya zafiksuVAla radiAtsiyu",
+    correctIndex: 1,
+    options: [
+      {
+        en: "The ground station was recording radiation data just as the probe entered atmosphere.",
+        pron: "dı graund STEYşın vaz riKOORding reydiEYşın DEYtı cast ez dı proub ENtırd ETmısfiiır",
+        tag: "Kesilen Eylem Kayması",
+        tagClass: "kt-trap",
+        whyNotTR: "Kesilen eylem zaman kayması: Sürmekte olan sondanın giriş hareketi ('was entering') 'just as' bağlacıyla, anlık veri kaydı ise Past Simple ('recorded') ile kurulmalıdır."
+      },
+      {
+        en: "The ground station recorded radiation data just as the probe was entering atmosphere.",
+        pron: "dı graund STEYşın riKOORdıd reydiEYşın DEYtı cast ez dı proub vaz ENtıring ETmısfiiır",
+        tag: "When & While",
+        tagClass: "kt-when-while",
+        whyNotTR: ""
+      },
+      {
+        en: "The ground station recorded radiation data just as the probe enter atmosphere.",
+        pron: "dı graund STEYşın riKOORdıd reydiEYşın DEYtı cast ez dı proub ENtır ETmısfiiır",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişte tam o anda sürmekte olan sonda hareketini anlatmak için 'was entering' kullanılmalıdır."
+      },
+      {
+        en: "The ground station record radiation data just as the probe was entering atmosphere.",
+        pron: "dı graund STEYşın riKOORD reydiEYşın DEYtı cast ez dı proub vaz ENtıring ETmısfiiır",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişteki veri kaydını belirtmek için yalın fiil ('record') yerine Past Simple ('recorded') kullanılmalıdır."
+      },
+      {
+        en: "The ground station recorded radiation data just as the probe were entering atmosphere.",
+        pron: "dı graund STEYşın riKOORdıd reydiEYşın DEYtı cast ez dı proub vöör ENtıring ETmısfiiır",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the probe' tekil özne olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    expTR: "B1 düzeyinde 'just as' (tam ... iken) bağlacı, arka planda sürmekte olan giriş hareketinin ('was entering') tam ortasında gerçekleşen anlık eylemi ('recorded') vurgular.",
+    expEN: "At the B1 level, 'just as' highlights a punctual action ('recorded') happening at the exact moment an ongoing entry ('was entering') was unfolding.",
+    expUA: "На рівні B1 сполучник 'just as' (саме тоді, коли) підкреслює миттєву дію ('recorded'), що відбулася в момент тривалого входження зонда ('was entering')."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_SIMPLE",
+    category: "B1 Geçmiş Zaman - Durum Fiili ve Sahiplik/İçerik (Past Simple Stative)",
+    tr: "Geçen ay yayımlanan bölgesel ulaşım raporu demiryolu ağları için ayrıntılı güvenlik önlemleri içeriyordu.",
+    ua: "Регіона́льний тра́нспортний звіт, опубліко́ваний мину́лого мі́сяця, місти́в дета́льні за́ходи безпе́ки для залізни́ці.",
+    uaPron: "rehioNALnıy TRANsportnıy zvit, opubliKOvanıy mıNUloho Mİsyatsya, misTIV deTALni ZAhodı bezPEkı dlya zalizNItsi",
+    correctIndex: 0,
+    options: [
+      {
+        en: "The regional transport report published last month contained detailed safety measures for railways.",
+        pron: "dı Rİİcınıl TRENSpoort riPOORT PABlişt last manθ kınTEYND dıTEYLD SEYFti MEjırz for REYLveyz",
+        tag: "Past Simple",
+        tagClass: "kt-past-simple",
+        whyNotTR: ""
+      },
+      {
+        en: "The regional transport report published last month was containing detailed safety measures for railways.",
+        pron: "dı Rİİcınıl TRENSpoort riPOORT PABlişt last manθ vaz kınTEYning dıTEYLD SEYFti MEjırz for REYLveyz",
+        tag: "Durum Fiili (Stative) Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Durum fiillerine (Stative Verbs) -ing eklenmesi: 'contain' (içermek) durum bildiren bir fiildir; Past Continuous yerine Past Simple ('contained') kullanılmalıdır."
+      },
+      {
+        en: "The regional transport report published last month contain detailed safety measures for railways.",
+        pron: "dı Rİİcınıl TRENSpoort riPOORT PABlişt last manθ kınTEYN dıTEYLD SEYFti MEjırz for REYLveyz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'last month' geçmiş zaman bildirdiği için Geniş Zaman ('contain') yerine Past Simple ('contained') kullanılmalıdır."
+      },
+      {
+        en: "The regional transport report published last month did contained detailed safety measures for railways.",
+        pron: "dı Rİİcınıl TRENSpoort riPOORT PABlişt last manθ did kınTEYND dıTEYLD SEYFti MEjırz for REYLveyz",
+        tag: "Yardımcı Fiil + V2 Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı fiil sonrası V2 hatası: Olumlu geçmiş zaman cümlelerinde 'did' yardımcı fiili kullanılmaz."
+      },
+      {
+        en: "The regional transport report published last month were containing detailed safety measures for railways.",
+        pron: "dı Rİİcınıl TRENSpoort riPOORT PABlişt last manθ vöör kınTEYning dıTEYLD SEYFti MEjırz for REYLveyz",
+        tag: "Durum Fiili (Stative) Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'contain' durum fiili olduğu için '-ing' almaz; ayrıca tekil öznede 'were' kullanılmaz."
+      }
+    ],
+    expTR: "'Contain' (içermek) B1 düzeyinde sık kullanılan durum bildiren (stative) bir fiildir; geçmişte sürekli zaman (-ing) almaz ve '-ed' takısıyla ('contained') çekimlenir.",
+    expEN: "'Contain' is a common B1 stative verb; it does not take '-ing' in the past and uses the regular past form 'contained'.",
+    expUA: "'Contain' (містити) — поширене дієслово стану рівня B1, яке не вживається із закінченням '-ing' у минулому та має форму 'contained'."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_CONT",
+    category: "B1 Süren Geçmiş Zaman - Tarih Müzesi ve Evet/Hayır Sorusu (Past Continuous Yes/No)",
+    tr: "Restoratörler dün sabah saat yedide tarihi sarayın salonundaki antik vazoların yüzeyini dikkatle temizliyorlar mıydı?",
+    ua: "Чи чи́стили реставра́тори пове́рхню старода́вніх ваз у за́лі пала́цу вчо́ра о сьо́мій ра́нку?",
+    uaPron: "çı ÇIStılı restavRAtorı poVERHnyu staroDAVnih vaz u ZAli paLAtsu vÇOra o SYOmiy RANku",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Was the restorers cleaning the surface of ancient vases in the hall at seven?",
+        pron: "vaz dı riSTOOrırz KLİİning dı SÖRfıs ov EYNşınt VEYsız in dı hool et SEvın",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the restorers' çoğul özne olduğu için soru başında 'Was' yerine 'Were' kullanılmalıdır."
+      },
+      {
+        en: "Did the restorers cleaning the surface of ancient vases in the hall at seven?",
+        pron: "did dı riSTOOrırz KLİİning dı SÖRfıs ov EYNşınt VEYsız in dı hool et SEvın",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Süren geçmiş zaman sorularında 'Did' yardımcı fiili kullanılmaz."
+      },
+      {
+        en: "Were the restorers clean the surface of ancient vases in the hall at seven?",
+        pron: "vöör dı riSTOOrırz kliin dı SÖRfıs ov EYNşınt VEYsız in dı hool et SEvın",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'Were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('cleaning')."
+      },
+      {
+        en: "The restorers were cleaning the surface of ancient vases in the hall at seven?",
+        pron: "dı riSTOOrırz vöör KLİİning dı SÖRfıs ov EYNşınt VEYsız in dı hool et SEvın",
+        tag: "Soru Dizilimi Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Soru cümlesi kurmak için 'Were' yardımcı fiili özneden ('the restorers') önce gelmelidir."
+      },
+      {
+        en: "Were the restorers cleaning the surface of ancient vases in the hall at seven?",
+        pron: "vöör dı riSTOOrırz KLİİning dı SÖRfıs ov EYNşınt VEYsız in dı hool et SEvın",
+        tag: "Past Continuous",
+        tagClass: "kt-past-cont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Geçmişte belirli bir sabah saatinde sürmekte olan temizlik işini çoğul öznede sorarken 'Were + Özne + V-ing?' ('Were the restorers cleaning?') kullanılır.",
+    expEN: "Ask about an ongoing past restoration task with a plural subject using 'Were + Subject + V-ing?' ('Were the restorers cleaning?').",
+    expUA: "Загальне питання про тривале очищення поверхонь ваз у минулому для множини будується за схемою 'Were + Підмет + V-ing?' ('Were the restorers cleaning?')."
+  },
+  {
+    level: "B1",
+    sentenceType: "WHEN_WHILE",
+    category: "B1 When & While - Canlı Yayın ve Kesilen Eylem (Past Continuous + when)",
+    tr: "Stüdyo ışıkları aniden arızalandığında haber spikeri enerji zirvesinin kararlarını canlı yayında aktarıyordu.",
+    ua: "Веду́чий нови́н повідомля́в рі́шення енергети́чного са́міту в прямо́му ефі́рі, коли́ студі́йне сві́тло ра́птом зга́сло.",
+    uaPron: "veDUçıy noVIN povidoMLYAV Rİşennya enerheTIÇnoho SAmitu v pryaMOmu eFİri, koLI stuDİYne SVİTlo RAPtom ZHASlo",
+    correctIndex: 1,
+    options: [
+      {
+        en: "The news anchor reported the energy summit decisions when the studio lights were failing.",
+        pron: "dı nyuuz ENGkır riPOORtıd di ENırci SAmıt diSİjınz ven dı STUUdiou layts vöör FEYling",
+        tag: "Kesilen Eylem Kayması",
+        tagClass: "kt-trap",
+        whyNotTR: "Kesilen eylem zaman kayması: Sürmekte olan haber sunumu ('was reporting') ile stüdyo ışıklarının sönmesi ('failed') yer değiştirmiştir."
+      },
+      {
+        en: "The news anchor was reporting the energy summit decisions when the studio lights failed.",
+        pron: "dı nyuuz ENGkır vaz riPOORting di ENırci SAmıt diSİjınz ven dı STUUdiou layts feyld",
+        tag: "When & While",
+        tagClass: "kt-when-while",
+        whyNotTR: ""
+      },
+      {
+        en: "The news anchor was reporting the energy summit decisions while the studio lights failed.",
+        pron: "dı nyuuz ENGkır vaz riPOORting di ENırci SAmıt diSİjınz vayl dı STUUdiou layts feyld",
+        tag: "Bağlaç Yerleşimi",
+        tagClass: "kt-trap",
+        whyNotTR: "When / While bağlaç yerleşimi: Anlık gerçekleşen kısa arıza eyleminin ('failed') başına 'while' değil 'when' getirilmelidir."
+      },
+      {
+        en: "The news anchor were reporting the energy summit decisions when the studio lights failed.",
+        pron: "dı nyuuz ENGkır vöör riPOORting di ENırci SAmıt diSİjınz ven dı STUUdiou layts feyld",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'The news anchor' tekil özne olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "The news anchor was reporting the energy summit decisions when the studio lights fail.",
+        pron: "dı nyuuz ENGkır vaz riPOORting di ENırci SAmıt diSİjınz ven dı STUUdiou layts feyl",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişteki ışık kesintisini belirtmek için yalın fiil ('fail') yerine Past Simple ('failed') kullanılmalıdır."
+      }
+    ],
+    expTR: "Devam eden sunum eylemi ('was reporting') Past Continuous ile, stüdyo ışıklarının aniden arızalanması ise 'when + Past Simple' ('when the studio lights failed') ile kurulur.",
+    expEN: "The ongoing report ('was reporting') uses the Past Continuous, while the studio lights failing takes 'when + Past Simple' ('when the studio lights failed').",
+    expUA: "Тривале повідомлення ведучого ('was reporting') передається через Past Continuous, а раптова поломка світла — через 'when + Past Simple' ('when the studio lights failed')."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_SIMPLE",
+    category: "B1 Geçmiş Zaman - Ticari Kurul ve Olumsuz Cümle (Past Simple Negative)",
+    tr: "Yönetim kurulu üyeleri dün akşamki toplantıda yeni açık deniz dalga santrali projesini onaylamadılar.",
+    ua: "Чле́ни ра́ди директо́рів не схвали́ли нови́й проє́кт морсько́ї хвильово́ї електроста́нції вчо́ра вве́чері.",
+    uaPron: "ÇLEnı RAdı dırekTOriv ne shvaLIlı noVIY proYEKT morsKOyi hvılyoVOyi elektroSTANtsiyi vÇOra VVEçeri",
+    correctIndex: 3,
+    options: [
+      {
+        en: "The board members didn't approved the new offshore wave plant project yesterday evening.",
+        pron: "dı boord MEMbırz Dİdınt ıPRUUVD dı nyuu OFşoor veyv plent PRAcekt YEStırdey İİVning",
+        tag: "Yardımcı Fiil + V2 Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı fiil sonrası V2 hatası: 'didn't' kullanıldığında ana fiil '-ed' takısı almaz, yalın hâlde ('approve') kalır."
+      },
+      {
+        en: "The board members weren't approve the new offshore wave plant project yesterday evening.",
+        pron: "dı boord MEMbırz vöörnt ıPRUUV dı nyuu OFşoor veyv plent PRAcekt YEStırdey İİVning",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Fiil cümlelerinde geçmiş zaman olumsuzluğu 'weren't' ile değil 'didn't' ile kurulur."
+      },
+      {
+        en: "The board members don't approve the new offshore wave plant project yesterday evening.",
+        pron: "dı boord MEMbırz dount ıPRUUV dı nyuu OFşoor veyv plent PRAcekt YEStırdey İİVning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'yesterday evening' geçmiş zaman bildirdiği için Geniş Zaman ('don't') yerine Past Simple ('didn't') kullanılmalıdır."
+      },
+      {
+        en: "The board members didn't approve the new offshore wave plant project yesterday evening.",
+        pron: "dı boord MEMbırz Dİdınt ıPRUUV dı nyuu OFşoor veyv plent PRAcekt YEStırdey İİVning",
+        tag: "Past Simple",
+        tagClass: "kt-past-simple",
+        whyNotTR: ""
+      },
+      {
+        en: "The board members didn't approving the new offshore wave plant project yesterday evening.",
+        pron: "dı boord MEMbırz Dİdınt ıPRUUving dı nyuu OFşoor veyv plent PRAcekt YEStırdey İİVning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'didn't' yardımcı fiilinden sonra fiile '-ing' takısı eklenmez."
+      }
+    ],
+    expTR: "Olumsuz Past Simple cümlelerinde 'didn't' yardımcı fiili geçmiş zaman anlamını taşır; bu yüzden ana fiil yalın ('approve') kullanılır.",
+    expEN: "In negative Past Simple sentences, 'didn't' carries the past tense, so the main verb stays in its base form ('approve').",
+    expUA: "У заперечних реченнях Past Simple допоміжне 'didn't' вже передає минулий час, тому основне дієслово вживається у початковій формі ('approve')."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_CONT",
+    category: "B1 Süren Geçmiş Zaman - Tarih Araştırması ve Wh- Ne Sorusu (Past Continuous Wh-)",
+    tr: "Uzmanlar dün sabah koruma laboratuvarında hangi antik altın bilezikleri dijital mikroskoplarla inceliyorlardı?",
+    ua: "Які́ анти́чні золоті́ брасле́ти вивча́ли експе́рти цифрови́ми мікроско́пами в лаборато́рії реставра́ції вчо́ра?",
+    uaPron: "yaKİ anTIÇni zoloTİ brasLEtı vıvÇAlı ekSPERtı tsıfroVImı mikroSKOpamı v laboraTOriyi restavRAtsiyi vÇOra",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Which ancient gold bracelets were the specialists examining under digital microscopes yesterday morning?",
+        pron: "viç EYNşınt gould BREYslıts vöör dı SPEşılısts igZEmıning ANdır Dİcıtıl MAYkrıskoups YEStırdey MOORning",
+        tag: "Past Continuous",
+        tagClass: "kt-past-cont",
+        whyNotTR: ""
+      },
+      {
+        en: "Which ancient gold bracelets was the specialists examining under digital microscopes yesterday morning?",
+        pron: "viç EYNşınt gould BREYslıts vaz dı SPEşılısts igZEmıning ANdır Dİcıtıl MAYkrıskoups YEStırdey MOORning",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the specialists' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "Which ancient gold bracelets the specialists were examining under digital microscopes yesterday morning?",
+        pron: "viç EYNşınt gould BREYslıts dı SPEşılısts vöör igZEmıning ANdır Dİcıtıl MAYkrıskoups YEStırdey MOORning",
+        tag: "Soru Dizilimi Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Soru cümlesinde 'were' yardımcı fiili özneden ('the specialists') önce gelmelidir."
+      },
+      {
+        en: "Which ancient gold bracelets did the specialists examining under digital microscopes yesterday morning?",
+        pron: "viç EYNşınt gould BREYslıts did dı SPEşılısts igZEmıning ANdır Dİcıtıl MAYkrıskoups YEStırdey MOORning",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Süren geçmiş zamanda 'did' yardımcı fiili kullanılmaz."
+      },
+      {
+        en: "Which ancient gold bracelets were the specialists examine under digital microscopes yesterday morning?",
+        pron: "viç EYNşınt gould BREYslıts vöör dı SPEşılısts igZEmın ANdır Dİcıtıl MAYkrıskoups YEStırdey MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('examining')."
+      }
+    ],
+    expTR: "Çoğul özne ('the specialists') ile geçmişte hangi bileziklerin incelendiğini sorarken 'Which ... bracelets + were + Özne + V-ing?' dizilimi kullanılır.",
+    expEN: "With a plural subject ('the specialists'), ask which bracelets they were examining in the past using 'Which ... bracelets + were + Subject + V-ing?'.",
+    expUA: "Для підмета в множині ('the specialists') питання про браслети, які вивчали в минулому, ставиться за схемою 'Which ... bracelets + were + Підмет + V-ing?'."
+  },
+  {
+    level: "B1",
+    sentenceType: "WHEN_WHILE",
+    category: "B1 When & While - Paralel Uzun Eylemler (While + Past Continuous / Past Continuous)",
+    tr: "Bilim insanları kaya örneklerini incelerken mühendisler kutup istasyonunun güneş panellerini dikkatle kontrol ediyordu.",
+    ua: "По́ки вче́ні вивча́ли зразки́ порі́д, інжене́ри рете́льно перевіря́ли со́нячні пане́лі поля́рної ста́нції.",
+    uaPron: "POkı VÇEni vıvÇAlı zrazKI poRİD, injeNErı reTELno pereviRYAlı SONyaçni paNEli polYARnoyi STANtsiyi",
+    correctIndex: 2,
+    options: [
+      {
+        en: "While the scientists studied rock samples, the engineers check station solar panels carefully.",
+        pron: "vayl dı SAYıntists STAdid rak SEMpılz, di encıNİİRZ çek STEYşın SOULır PEnılz KEİRFıli",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişte aynı anda paralel olarak süren iki eylemi anlatırken Geniş Zaman ('check') yerine her iki tarafta Past Continuous kullanılmalıdır."
+      },
+      {
+        en: "When the scientists were studying rock samples, the engineers was checking solar panels.",
+        pron: "ven dı SAYıntists vöör STAdiing rak SEMpılz, di encıNİİRZ vaz ÇEking SOULır PEnılz",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the engineers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "While the scientists were studying rock samples, the engineers were checking solar panels.",
+        pron: "vayl dı SAYıntists vöör STAdiing rak SEMpılz, di encıNİİRZ vöör ÇEking SOULır PEnılz",
+        tag: "When & While",
+        tagClass: "kt-when-while",
+        whyNotTR: ""
+      },
+      {
+        en: "While the scientists was studying rock samples, the engineers were checking solar panels.",
+        pron: "vayl dı SAYıntists vaz STAdiing rak SEMpılz, di encıNİİRZ vöör ÇEking SOULır PEnılz",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the scientists' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "While the scientists were studying rock samples the engineers were checking solar panels.",
+        pron: "vayl dı SAYıntists vöör STAdiing rak SEMpılz di encıNİİRZ vöör ÇEking SOULır PEnılz",
+        tag: "Noktalama / Yapı Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yan cümlecik ('While ...') cümle başında yer aldığında ana cümleciğe geçerken iki cümle arasına virgül (,) konmalıdır."
+      }
+    ],
+    expTR: "Geçmişte aynı zaman diliminde eşzamanlı devam eden iki istasyon çalışması ('were studying ... were checking') 'While' bağlacı ile birlikte Past Continuous olarak kurulur.",
+    expEN: "Two station tasks happening simultaneously in the past ('were studying ... were checking') take the Past Continuous in both clauses with 'While'.",
+    expUA: "Два процеси на станції, що тривали одночасно в минулому ('were studying ... were checking'), оформлюються через Past Continuous в обох частинах зі сполучником 'While'."
+  },
+/* ==========================================================================
+     03-past-simple-vs-past-continuous-questions.js
+     B1 PAKET 29 (SORULAR: 1037 - 1050 / HEDEF: 350 B1 SORUSU - TAMAMLANDI)
+     ========================================================================== */
+  {
+    level: "B1",
+    sentenceType: "PAST_SIMPLE",
+    category: "B1 Geçmiş Zaman - Tarih Araştırması ve Düzensiz Fiil (Past Simple)",
+    tr: "Araştırmacılar dün sabah antik kaleyi inceleyip gizli taş mahzende gümüş sikkeler buldular.",
+    ua: "Дослі́дники огля́нули старода́вній за́мок та знайшли́ срі́бні моне́ти в підзе́мному скле́пі вчо́ра.",
+    uaPron: "dosLİDnıkı ohLYAnulı staroDAVniy ZAmok ta znayşLI SRİBni moNEtı v pidZEMnomu SKLEpi vÇOra",
+    correctIndex: 1,
+    options: [
+      {
+        en: "The researchers examined the ancient fortress and finded silver coins in the cellar yesterday.",
+        pron: "dı riSÖRçırz igZEmınd di EYNşınt FOORtrıs end fayndıd SİLvır koynz in dı SElır YEStırdey",
+        tag: "Düzensiz Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Düzensiz fiil çekim hatası: 'find' düzensiz bir fiildir; düzenli fiiller gibi '-ed' alarak 'finded' biçiminde yazılmaz, 2. hâli 'found' olmalıdır."
+      },
+      {
+        en: "The researchers examined the ancient fortress and found silver coins in the cellar yesterday.",
+        pron: "dı riSÖRçırz igZEmınd di EYNşınt FOORtrıs end faund SİLvır koynz in dı SElır YEStırdey",
+        tag: "Past Simple",
+        tagClass: "kt-past-simple",
+        whyNotTR: ""
+      },
+      {
+        en: "The researchers were find silver coins in the cellar after examining the ancient fortress.",
+        pron: "dı riSÖRçırz vöör faynd SİLvır koynz in dı SElır AFtır igZEmıning di EYNşınt FOORtrıs",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Olumlu Past Simple cümlelerinde yalın fiilin önüne 'were' yardımcı fiili getirilmez."
+      },
+      {
+        en: "The researchers examine the ancient fortress and find silver coins in the cellar yesterday.",
+        pron: "dı riSÖRçırz igZEmın di EYNşınt FOORtrıs end faynd SİLvır koynz in dı SElır YEStırdey",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'yesterday' tamamlanmış bir geçmiş zaman bildirdiği için Geniş Zaman ('examine / find') yerine Past Simple ('examined / found') kullanılmalıdır."
+      },
+      {
+        en: "The researchers did examined the ancient fortress and found silver coins in the cellar yesterday.",
+        pron: "dı riSÖRçırz did igZEmınd di EYNşınt FOORtrıs end faund SİLvır koynz in dı SElır YEStırdey",
+        tag: "Yardımcı Fiil + V2 Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı fiil sonrası V2 hatası: Olumlu geçmiş zaman cümlelerinde 'did' yardımcı fiili kullanılmaz."
+      }
+    ],
+    expTR: "'Find' (bulmak) düzensiz bir fiildir ve geçmişte tamamlanmış ardışık eylemlerde tüm öznelerle 'found' biçiminde kullanılır.",
+    expEN: "'Find' is an irregular verb and takes the past form 'found' for all subjects in completed consecutive past actions.",
+    expUA: "'Find' (знаходити) — неправильне дієслово, яке у завершених послідовних діях у минулому для всіх підметів має форму 'found'."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_CONT",
+    category: "B1 Süren Geçmiş Zaman - Enerji Mühendisliği ve Arka Plan (Past Continuous)",
+    tr: "Teknisyenler dün öğleden sonra kıyı istasyonundaki açık deniz rüzgar türbinlerinin güvenlik sensörlerini onarıyorlardı.",
+    ua: "Те́хніки ла́годили да́тчики безпе́ки морськи́х вітрови́х турбі́н на берегові́й ста́нції вчо́ра пі́сля обі́ду.",
+    uaPron: "TEHnikı LAhodılı DATçıkı bezPEkı morsKIH vitroVIH turBİN na berehoVİY STANtsiyi vÇOra PİSlya oBİdu",
+    correctIndex: 3,
+    options: [
+      {
+        en: "The technicians was repairing the safety sensors of the offshore wind turbines yesterday afternoon.",
+        pron: "dı tekNİşınz vaz riPEİring dı SEYFti SENsırz ov di OFşoor vind TÖRbınz YEStırdey eftırNUUN",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'The technicians' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "The technicians were repair the safety sensors of the offshore wind turbines yesterday afternoon.",
+        pron: "dı tekNİşınz vöör riPEİR dı SEYFti SENsırz ov di OFşoor vind TÖRbınz YEStırdey eftırNUUN",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Süren geçmiş zamanda 'were' yardımcı fiilinden sonra ana fiile '-ing' takısı ('repairing') getirilmelidir."
+      },
+      {
+        en: "The technicians repairing the safety sensors of the offshore wind turbines yesterday afternoon.",
+        pron: "dı tekNİşınz riPEİring dı SEYFti SENsırz ov di OFşoor vind TÖRbınz YEStırdey eftırNUUN",
+        tag: "Eksik Yardımcı Fiil",
+        tagClass: "kt-trap",
+        whyNotTR: "Past Continuous yapısında özne ile '-ing' alan fiil arasında 'were' yardımcı fiili bulunmak zorundadır."
+      },
+      {
+        en: "The technicians were repairing the safety sensors of the offshore wind turbines yesterday afternoon.",
+        pron: "dı tekNİşınz vöör riPEİring dı SEYFti SENsırz ov di OFşoor vind TÖRbınz YEStırdey eftırNUUN",
+        tag: "Past Continuous",
+        tagClass: "kt-past-cont",
+        whyNotTR: ""
+      },
+      {
+        en: "The technicians did repairing the safety sensors of the offshore wind turbines yesterday afternoon.",
+        pron: "dı tekNİşınz did riPEİring dı SEYFti SENsırz ov di OFşoor vind TÖRbınz YEStırdey eftırNUUN",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Süren geçmiş zamanda 'did' yardımcı fiili kullanılmaz; çoğul öznelerde 'were' kullanılır."
+      }
+    ],
+    expTR: "Geçmişte belirli bir öğleden sonra boyunca arka planda devam eden onarım çalışması çoğul öznelerde 'were + V-ing' ('were repairing') yapısıyla anlatılır.",
+    expEN: "An ongoing background repair task during a past afternoon takes 'were + V-ing' ('were repairing') with plural subjects.",
+    expUA: "Тривалий ремонт датчиків безпеки в минулому для підмета в множині передається через 'were + V-ing' ('were repairing')."
+  },
+  {
+    level: "B1",
+    sentenceType: "WHEN_WHILE",
+    category: "B1 When & While - Paralel Uzun Eylemler (While + Past Continuous / Past Continuous)",
+    tr: "Mimarlar atölyede yeni kültür merkezinin cephesini tasarlarken mühendisler çatı kirişlerinin dayanıklılığını dikkatle hesaplıyordu.",
+    ua: "По́ки архіте́ктори проєктува́ли фаса́д ново́го культу́рного це́нтру, інжене́ри рете́льно розрахо́вували мі́цність ба́лок.",
+    uaPron: "POkı arhiTEKtorı proyektuVAlı faSAD noVOho kulTURnoho TSENtru, injeNErı reTELno rozraHOvuvalı MİTSnist BAlok",
+    correctIndex: 0,
+    options: [
+      {
+        en: "While the architects were designing the center facade, the engineers were calculating beam strength.",
+        pron: "vayl di AARkıtekts vöör diZAYning dı SENtır fıSAAD, di encıNİİRZ vöör KELkyuleyting biim strengθ",
+        tag: "When & While",
+        tagClass: "kt-when-while",
+        whyNotTR: ""
+      },
+      {
+        en: "While the architects designed the center facade, the engineers calculate beam strength very carefully.",
+        pron: "vayl di AARkıtekts diZAYND dı SENtır fıSAAD, di encıNİİRZ KELkyuleyt biim strengθ VEri KEİRFıli",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişte aynı anda paralel süren iki eylemi anlatırken Geniş Zaman ('calculate') yerine her iki tarafta Past Continuous kullanılmalıdır."
+      },
+      {
+        en: "While the architects was designing the center facade, the engineers were calculating beam strength.",
+        pron: "vayl di AARkıtekts vaz diZAYning dı SENtır fıSAAD, di encıNİİRZ vöör KELkyuleyting biim strengθ",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the architects' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "While the architects were designing the center facade the engineers were calculating beam strength.",
+        pron: "vayl di AARkıtekts vöör diZAYning dı SENtır fıSAAD di encıNİİRZ vöör KELkyuleyting biim strengθ",
+        tag: "Noktalama / Yapı Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yan cümlecik ('While ...') cümle başında yer aldığında ana cümleciğe geçerken iki cümle arasına virgül (,) konmalıdır."
+      },
+      {
+        en: "When the architects designed the center facade, the engineers was calculating beam strength carefully.",
+        pron: "ven di AARkıtekts diZAYND dı SENtır fıSAAD, di encıNİİRZ vaz KELkyuleyting biim strengθ KEİRFıli",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the engineers' çoğul özne olduğu için 'was' değil 'were' kullanılmalıdır; ayrıca paralel süreçte her iki eylem de Past Continuous olmalıdır."
+      }
+    ],
+    expTR: "Geçmişte aynı anda eşzamanlı devam eden iki tasarım süreci ('were designing ... were calculating') 'While' bağlacı ile birlikte Past Continuous olarak kurulur.",
+    expEN: "Two design processes happening simultaneously in the past ('were designing ... were calculating') take the Past Continuous in both clauses with 'While'.",
+    expUA: "Два процеси проєктування, що тривали одночасно в минулому ('were designing ... were calculating'), оформлюються через Past Continuous в обох частинах зі сполучником 'While'."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_SIMPLE",
+    category: "B1 Geçmiş Zaman - Liman Yönetimi ve Wh- Neden Sorusu (Past Simple Wh-)",
+    tr: "Liman idaresi dün sabahki kargo gemisi hareketini şiddetli kıyı akıntıları nedeniyle neden iptal etti?",
+    ua: "Чому́ адміністра́ція по́рту скасува́ла вчора́шнє відпра́влення ванта́жного судна́ че́рез си́льні прибере́жні те́чії?",
+    uaPron: "çoMU administRAtsiya PORtu skasuVAla vçoRAŞnye vidPRAVlennya vanTAJnoho sudNA ÇErez SILni prıbeREJni TEçiyi",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Why did the port administration canceled yesterday's cargo ship departure due to currents?",
+        pron: "vay did dı poort ıdminısTREYşın KENsıld YEStırdeyz KAARgou şip diPAARçır duu tu KArınts",
+        tag: "Yardımcı Fiil + V2 Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı fiil sonrası V2 hatası: Soru cümlesinde 'did' yardımcı fiili varken ana fiil '-ed' takısı almaz, yalın hâlde ('cancel') kalır."
+      },
+      {
+        en: "Why the port administration canceled yesterday's cargo ship departure due to currents?",
+        pron: "vay dı poort ıdminısTREYşın KENsıld YEStırdeyz KAARgou şip diPAARçır duu tu KArınts",
+        tag: "Soru Dizilimi Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmiş zaman soru cümlesinde özneden ('the port administration') önce 'did' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "Why was the port administration cancel yesterday's cargo ship departure due to currents?",
+        pron: "vay vaz dı poort ıdminısTREYşın KENsıl YEStırdeyz KAARgou şip diPAARçır duu tu KArınts",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Past Simple fiil sorularında 'was' değil 'did' yardımcı fiili kullanılır."
+      },
+      {
+        en: "Why does the port administration cancel yesterday's cargo ship departure due to currents?",
+        pron: "vay daz dı poort ıdminısTREYşın KENsıl YEStırdeyz KAARgou şip diPAARçır duu tu KArınts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'yesterday's departure' geçmiş zaman bildirdiği için Geniş Zaman ('does') yerine Past Simple ('did') kullanılmalıdır."
+      },
+      {
+        en: "Why did the port administration cancel yesterday's cargo ship departure due to currents?",
+        pron: "vay did dı poort ıdminısTREYşın KENsıl YEStırdeyz KAARgou şip diPAARçır duu tu KArınts",
+        tag: "Past Simple",
+        tagClass: "kt-past-simple",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Geçmişte alınan bir iptal kararının nedenini sorarken 'Why + did + Özne + yalın fiil (V1)?' ('Why did the port administration cancel?') kalıbı kullanılır.",
+    expEN: "Ask for the reason behind a past departure cancellation using 'Why + did + Subject + base verb?' ('Why did the port administration cancel?').",
+    expUA: "Щоб запитати про причину скасування відправлення в минулому, вживається схема 'Why + did + Підмет + початкове дієслово?' ('Why did the port administration cancel?')."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_CONT",
+    category: "B1 Süren Geçmiş Zaman - Telekomünikasyon ve Olumsuz Çoğul Özne (Past Continuous Negative)",
+    tr: "Saha teknisyenleri dün geceki şiddetli fırtına sırasında güney kıyısındaki uydu aktarma istasyonlarını test etmiyorlardı.",
+    ua: "Польові́ те́хніки не тестува́ли супу́тникові ретрансляці́йні ста́нції на півде́нному узбере́жжі під час шторму вчо́ра.",
+    uaPron: "polyoVİ TEHnikı ne testuVAlı suPUTnıkovi retranslyatSİYni STANtsiyi na pivDENnomu uzbeREJji pid ças ŞTORmu vÇOra",
+    correctIndex: 2,
+    options: [
+      {
+        en: "The field technicians wasn't testing satellite relay stations on the south coast during storms.",
+        pron: "dı fiild tekNİşınz VOzınt TESting SEtılayt Rİİley STEYşınz on dı sauθ koust DYUring stoormz",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'The field technicians' çoğul özne olduğu için Past Continuous olumsuz yapıda 'wasn't' yerine 'weren't' kullanılmalıdır."
+      },
+      {
+        en: "The field technicians didn't testing satellite relay stations on the south coast during storms.",
+        pron: "dı fiild tekNİşınz Dİdınt TESting SEtılayt Rİİley STEYşınz on dı sauθ koust DYUring stoormz",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
+      },
+      {
+        en: "The field technicians weren't testing satellite relay stations on the south coast during storms.",
+        pron: "dı fiild tekNİşınz vöörnt TESting SEtılayt Rİİley STEYşınz on dı sauθ koust DYUring stoormz",
+        tag: "Past Continuous",
+        tagClass: "kt-past-cont",
+        whyNotTR: ""
+      },
+      {
+        en: "The field technicians weren't test satellite relay stations on the south coast during storms.",
+        pron: "dı fiild tekNİşınz vöörnt test SEtılayt Rİİley STEYşınz on dı sauθ koust DYUring stoormz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'weren't' yardımcı fiilinden sonra ana fiile '-ing' takısı ('testing') eklenmelidir."
+      },
+      {
+        en: "The field technicians not testing satellite relay stations on the south coast during storms.",
+        pron: "dı fiild tekNİşınz nat TESting SEtılayt Rİİley STEYşınz on dı sauθ koust DYUring stoormz",
+        tag: "Eksik Yardımcı Fiil",
+        tagClass: "kt-trap",
+        whyNotTR: "Olumsuz Past Continuous cümlesinde 'were' yardımcı fiili eksik bırakılamaz."
+      }
+    ],
+    expTR: "Çoğul öznelerde ('The field technicians') geçmişte fırtına sırasında devam etmeyen test işi 'weren't + V-ing' ('weren't testing') yapısıyla anlatılır.",
+    expEN: "For plural subjects ('The field technicians'), express an action not in progress during storms using 'weren't + V-ing' ('weren't testing').",
+    expUA: "Для підмета в множині дія, що не тривала під час нічного шторму в минулому, передається через 'weren't + V-ing' ('weren't testing')."
+  },
+  {
+    level: "B1",
+    sentenceType: "WHEN_WHILE",
+    category: "B1 When & While - Tam Anında Kesilme (Just as + Past Continuous)",
+    tr: "Tam keşif sondası uzak gezegenin atmosferine girerken yer kontrol istasyonu ilk yüzey görüntülerini kaydetti.",
+    ua: "Са́ме тоді́, коли́ дослі́дницький зонд вхо́див в атмосфе́ру дале́кої плане́ти, ста́нція зафіксува́ла зні́мки пове́рхні.",
+    uaPron: "SAme toDİ, koLI dosLİDnıtskıy zond VHOdıv v atmosFEru daLEkoyi plaNEtı, STANtsiya zafiksuVAla ZNİMki poVERHni",
+    correctIndex: 1,
+    options: [
+      {
+        en: "The ground station was recording surface images just as the probe entered atmosphere.",
+        pron: "dı graund STEYşın vaz riKOORding SÖRfıs İmicız cast ez dı proub ENtırd ETmısfiiır",
+        tag: "Kesilen Eylem Kayması",
+        tagClass: "kt-trap",
+        whyNotTR: "Kesilen eylem zaman kayması: Sürmekte olan sondanın giriş hareketi ('was entering') 'just as' bağlacıyla, anlık görüntü kaydı ise Past Simple ('recorded') ile kurulmalıdır."
+      },
+      {
+        en: "The ground station recorded surface images just as the probe was entering atmosphere.",
+        pron: "dı graund STEYşın riKOORdıd SÖRfıs İmicız cast ez dı proub vaz ENtıring ETmısfiiır",
+        tag: "When & While",
+        tagClass: "kt-when-while",
+        whyNotTR: ""
+      },
+      {
+        en: "The ground station recorded surface images just as the probe enter atmosphere.",
+        pron: "dı graund STEYşın riKOORdıd SÖRfıs İmicız cast ez dı proub ENtır ETmısfiiır",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişte tam o anda sürmekte olan sonda hareketini anlatmak için 'was entering' kullanılmalıdır."
+      },
+      {
+        en: "The ground station record surface images just as the probe was entering atmosphere.",
+        pron: "dı graund STEYşın riKOORD SÖRfıs İmicız cast ez dı proub vaz ENtıring ETmısfiiır",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişteki görüntü kaydını belirtmek için yalın fiil ('record') yerine Past Simple ('recorded') kullanılmalıdır."
+      },
+      {
+        en: "The ground station recorded surface images just as the probe were entering atmosphere.",
+        pron: "dı graund STEYşın riKOORdıd SÖRfıs İmicız cast ez dı proub vöör ENtıring ETmısfiiır",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the probe' tekil özne olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    expTR: "B1 düzeyinde 'just as' (tam ... iken) bağlacı, arka planda sürmekte olan giriş hareketinin ('was entering') tam ortasında gerçekleşen anlık eylemi ('recorded') vurgular.",
+    expEN: "At the B1 level, 'just as' highlights a punctual action ('recorded') happening at the exact moment an ongoing entry ('was entering') was unfolding.",
+    expUA: "На рівні B1 сполучник 'just as' (саме тоді, коли) підкреслює миттєву дію ('recorded'), що відбулася в момент тривалого входження зонда ('was entering')."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_SIMPLE",
+    category: "B1 Geçmiş Zaman - Durum Fiili ve Sahiplik/İçerik (Past Simple Stative)",
+    tr: "Geçen ay yayımlanan bölgesel sağlık raporu kırsal hastaneler için ayrıntılı yatırım önerileri içeriyordu.",
+    ua: "Регіона́льний меди́чний звіт, опубліко́ваний мину́лого мі́сяця, місти́в дета́льні рекоменда́ції що́до фінансува́ння ліка́рень.",
+    uaPron: "rehioNALnıy meDIÇnıy zvit, opubliKOvanıy mıNUloho Mİsyatsya, misTIV deTALni rekomenDAtsiyi ŞÇOdo finansuVANnya liKAren",
+    correctIndex: 0,
+    options: [
+      {
+        en: "The regional health report published last month contained detailed investment recommendations for hospitals.",
+        pron: "dı Rİİcınıl helθ riPOORT PABlişt last manθ kınTEYND dıTEYLD inVESTmınt rekımenDEYşınz for HAspıtılz",
+        tag: "Past Simple",
+        tagClass: "kt-past-simple",
+        whyNotTR: ""
+      },
+      {
+        en: "The regional health report published last month was containing detailed investment recommendations for hospitals.",
+        pron: "dı Rİİcınıl helθ riPOORT PABlişt last manθ vaz kınTEYning dıTEYLD inVESTmınt rekımenDEYşınz for HAspıtılz",
+        tag: "Durum Fiili (Stative) Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Durum fiillerine (Stative Verbs) -ing eklenmesi: 'contain' (içermek) durum bildiren bir fiildir; Past Continuous yerine Past Simple ('contained') kullanılmalıdır."
+      },
+      {
+        en: "The regional health report published last month contain detailed investment recommendations for hospitals.",
+        pron: "dı Rİİcınıl helθ riPOORT PABlişt last manθ kınTEYN dıTEYLD inVESTmınt rekımenDEYşınz for HAspıtılz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'last month' geçmiş zaman bildirdiği için Geniş Zaman ('contain') yerine Past Simple ('contained') kullanılmalıdır."
+      },
+      {
+        en: "The regional health report published last month did contained detailed investment recommendations for hospitals.",
+        pron: "dı Rİİcınıl helθ riPOORT PABlişt last manθ did kınTEYND dıTEYLD inVESTmınt rekımenDEYşınz for HAspıtılz",
+        tag: "Yardımcı Fiil + V2 Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı fiil sonrası V2 hatası: Olumlu geçmiş zaman cümlelerinde 'did' yardımcı fiili kullanılmaz."
+      },
+      {
+        en: "The regional health report published last month were containing detailed investment recommendations for hospitals.",
+        pron: "dı Rİİcınıl helθ riPOORT PABlişt last manθ vöör kınTEYning dıTEYLD inVESTmınt rekımenDEYşınz for HAspıtılz",
+        tag: "Durum Fiili (Stative) Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'contain' durum fiili olduğu için '-ing' almaz; ayrıca tekil öznede 'were' kullanılmaz."
+      }
+    ],
+    expTR: "'Contain' (içermek) B1 düzeyinde sık kullanılan durum bildiren (stative) bir fiildir; geçmişte sürekli zaman (-ing) almaz ve '-ed' takısıyla ('contained') çekimlenir.",
+    expEN: "'Contain' is a common B1 stative verb; it does not take '-ing' in the past and uses the regular past form 'contained'.",
+    expUA: "'Contain' (містити) — поширене дієслово стану рівня B1, яке не вживається із закінченням '-ing' у минулому та має форму 'contained'."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_CONT",
+    category: "B1 Süren Geçmiş Zaman - Tarih Müzesi ve Evet/Hayır Sorusu (Past Continuous Yes/No)",
+    tr: "Restoratörler dün sabah saat yedide tarihi sarayın salonundaki antik tabloların çerçevelerini dikkatle temizliyorlar mıydı?",
+    ua: "Чи чи́стили реставра́тори ра́ми старода́вніх карти́н у за́лі пала́цу вчо́ра о сьо́мій ра́нку?",
+    uaPron: "çı ÇIStılı restavRAtorı RAmı staroDAVnih karTIN u ZAli paLAtsu vÇOra o SYOmiy RANku",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Was the restorers cleaning the frames of ancient paintings in the hall at seven?",
+        pron: "vaz dı riSTOOrırz KLİİning dı freymz ov EYNşınt PEYNtingz in dı hool et SEvın",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the restorers' çoğul özne olduğu için soru başında 'Was' yerine 'Were' kullanılmalıdır."
+      },
+      {
+        en: "Did the restorers cleaning the frames of ancient paintings in the hall at seven?",
+        pron: "did dı riSTOOrırz KLİİning dı freymz ov EYNşınt PEYNtingz in dı hool et SEvın",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Süren geçmiş zaman sorularında 'Did' yardımcı fiili kullanılmaz."
+      },
+      {
+        en: "Were the restorers clean the frames of ancient paintings in the hall at seven?",
+        pron: "vöör dı riSTOOrırz kliin dı freymz ov EYNşınt PEYNtingz in dı hool et SEvın",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'Were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('cleaning')."
+      },
+      {
+        en: "The restorers were cleaning the frames of ancient paintings in the hall at seven?",
+        pron: "dı riSTOOrırz vöör KLİİning dı freymz ov EYNşınt PEYNtingz in dı hool et SEvın",
+        tag: "Soru Dizilimi Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Soru cümlesi kurmak için 'Were' yardımcı fiili özneden ('the restorers') önce gelmelidir."
+      },
+      {
+        en: "Were the restorers cleaning the frames of ancient paintings in the hall at seven?",
+        pron: "vöör dı riSTOOrırz KLİİning dı freymz ov EYNşınt PEYNtingz in dı hool et SEvın",
+        tag: "Past Continuous",
+        tagClass: "kt-past-cont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Geçmişte belirli bir sabah saatinde sürmekte olan temizlik işini çoğul öznede sorarken 'Were + Özne + V-ing?' ('Were the restorers cleaning?') kullanılır.",
+    expEN: "Ask about an ongoing past restoration task with a plural subject using 'Were + Subject + V-ing?' ('Were the restorers cleaning?').",
+    expUA: "Загальне питання про тривале очищення рам картин у минулому для множини будується за схемою 'Were + Підмет + V-ing?' ('Were the restorers cleaning?')."
+  },
+  {
+    level: "B1",
+    sentenceType: "WHEN_WHILE",
+    category: "B1 When & While - Canlı Yayın ve Kesilen Eylem (Past Continuous + when)",
+    tr: "Stüdyo ışıkları aniden arızalandığında haber spikeri ulaşım zirvesinin kararlarını canlı yayında aktarıyordu.",
+    ua: "Веду́чий нови́н повідомля́в рі́шення тра́нспортного са́міту в прямо́му ефі́рі, коли́ студі́йне сві́тло ра́птом зга́сло.",
+    uaPron: "veDUçıy noVIN povidoMLYAV Rİşennya TRANsportnoho SAmitu v pryaMOmu eFİri, koLI stuDİYne SVİTlo RAPtom ZHASlo",
+    correctIndex: 1,
+    options: [
+      {
+        en: "The news anchor reported the transport summit decisions when the studio lights were failing.",
+        pron: "dı nyuuz ENGkır riPOORtıd dı TRENSpoort SAmıt diSİjınz ven dı STUUdiou layts vöör FEYling",
+        tag: "Kesilen Eylem Kayması",
+        tagClass: "kt-trap",
+        whyNotTR: "Kesilen eylem zaman kayması: Sürmekte olan haber sunumu ('was reporting') ile stüdyo ışıklarının sönmesi ('failed') yer değiştirmiştir."
+      },
+      {
+        en: "The news anchor was reporting the transport summit decisions when the studio lights failed.",
+        pron: "dı nyuuz ENGkır vaz riPOORting dı TRENSpoort SAmıt diSİjınz ven dı STUUdiou layts feyld",
+        tag: "When & While",
+        tagClass: "kt-when-while",
+        whyNotTR: ""
+      },
+      {
+        en: "The news anchor was reporting the transport summit decisions while the studio lights failed.",
+        pron: "dı nyuuz ENGkır vaz riPOORting dı TRENSpoort SAmıt diSİjınz vayl dı STUUdiou layts feyld",
+        tag: "Bağlaç Yerleşimi",
+        tagClass: "kt-trap",
+        whyNotTR: "When / While bağlaç yerleşimi: Anlık gerçekleşen kısa arıza eyleminin ('failed') başına 'while' değil 'when' getirilmelidir."
+      },
+      {
+        en: "The news anchor were reporting the transport summit decisions when the studio lights failed.",
+        pron: "dı nyuuz ENGkır vöör riPOORting dı TRENSpoort SAmıt diSİjınz ven dı STUUdiou layts feyld",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'The news anchor' tekil özne olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "The news anchor was reporting the transport summit decisions when the studio lights fail.",
+        pron: "dı nyuuz ENGkır vaz riPOORting dı TRENSpoort SAmıt diSİjınz ven dı STUUdiou layts feyl",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişteki ışık kesintisini belirtmek için yalın fiil ('fail') yerine Past Simple ('failed') kullanılmalıdır."
+      }
+    ],
+    expTR: "Devam eden sunum eylemi ('was reporting') Past Continuous ile, stüdyo ışıklarının aniden arızalanması ise 'when + Past Simple' ('when the studio lights failed') ile kurulur.",
+    expEN: "The ongoing report ('was reporting') uses the Past Continuous, while the studio lights failing takes 'when + Past Simple' ('when the studio lights failed').",
+    expUA: "Тривале повідомлення ведучого ('was reporting') передається через Past Continuous, а раптова поломка світла — через 'when + Past Simple' ('when the studio lights failed')."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_SIMPLE",
+    category: "B1 Geçmiş Zaman - Ticari Kurul ve Olumsuz Cümle (Past Simple Negative)",
+    tr: "Yönetim kurulu üyeleri dün akşamki toplantıda yeni açık deniz hidroelektrik santrali projesini onaylamadılar.",
+    ua: "Чле́ни ра́ди директо́рів не схвали́ли нови́й проє́кт морсько́ї гідроелектроста́нції вчо́ра вве́чері.",
+    uaPron: "ÇLEnı RAdı dırekTOriv ne shvaLIlı noVIY proYEKT morsKOyi hidroelektroSTANtsiyi vÇOra VVEçeri",
+    correctIndex: 3,
+    options: [
+      {
+        en: "The board members didn't approved the new offshore hydro plant project yesterday evening.",
+        pron: "dı boord MEMbırz Dİdınt ıPRUUVD dı nyuu OFşoor HAYdrou plent PRAcekt YEStırdey İİVning",
+        tag: "Yardımcı Fiil + V2 Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı fiil sonrası V2 hatası: 'didn't' kullanıldığında ana fiil '-ed' takısı almaz, yalın hâlde ('approve') kalır."
+      },
+      {
+        en: "The board members weren't approve the new offshore hydro plant project yesterday evening.",
+        pron: "dı boord MEMbırz vöörnt ıPRUUV dı nyuu OFşoor HAYdrou plent PRAcekt YEStırdey İİVning",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Fiil cümlelerinde geçmiş zaman olumsuzluğu 'weren't' ile değil 'didn't' ile kurulur."
+      },
+      {
+        en: "The board members don't approve the new offshore hydro plant project yesterday evening.",
+        pron: "dı boord MEMbırz dount ıPRUUV dı nyuu OFşoor HAYdrou plent PRAcekt YEStırdey İİVning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'yesterday evening' geçmiş zaman bildirdiği için Geniş Zaman ('don't') yerine Past Simple ('didn't') kullanılmalıdır."
+      },
+      {
+        en: "The board members didn't approve the new offshore hydro plant project yesterday evening.",
+        pron: "dı boord MEMbırz Dİdınt ıPRUUV dı nyuu OFşoor HAYdrou plent PRAcekt YEStırdey İİVning",
+        tag: "Past Simple",
+        tagClass: "kt-past-simple",
+        whyNotTR: ""
+      },
+      {
+        en: "The board members didn't approving the new offshore hydro plant project yesterday evening.",
+        pron: "dı boord MEMbırz Dİdınt ıPRUUving dı nyuu OFşoor HAYdrou plent PRAcekt YEStırdey İİVning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'didn't' yardımcı fiilinden sonra fiile '-ing' takısı eklenmez."
+      }
+    ],
+    expTR: "Olumsuz Past Simple cümlelerinde 'didn't' yardımcı fiili geçmiş zaman anlamını taşır; bu yüzden ana fiil yalın ('approve') kullanılır.",
+    expEN: "In negative Past Simple sentences, 'didn't' carries the past tense, so the main verb stays in its base form ('approve').",
+    expUA: "У заперечних реченнях Past Simple допоміжне 'didn't' вже передає минулий час, тому основне дієслово вживається у початковій формі ('approve')."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_CONT",
+    category: "B1 Süren Geçmiş Zaman - Tarih Araştırması ve Wh- Ne Sorusu (Past Continuous Wh-)",
+    tr: "Uzmanlar dün sabah koruma laboratuvarında hangi antik altın kolyeleri dijital mikroskoplarla inceliyorlardı?",
+    ua: "Які́ анти́чні золоті́ нами́ста вивча́ли експе́рти цифрови́ми мікроско́пами в лаборато́рії реставра́ції вчо́ра?",
+    uaPron: "yaKİ anTIÇni zoloTİ naMISta vıvÇAlı ekSPERtı tsıfroVImı mikroSKOpamı v laboraTOriyi restavRAtsiyi vÇOra",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Which ancient gold necklaces were the specialists examining under digital microscopes yesterday morning?",
+        pron: "viç EYNşınt gould NEKlısız vöör dı SPEşılısts igZEmıning ANdır Dİcıtıl MAYkrıskoups YEStırdey MOORning",
+        tag: "Past Continuous",
+        tagClass: "kt-past-cont",
+        whyNotTR: ""
+      },
+      {
+        en: "Which ancient gold necklaces was the specialists examining under digital microscopes yesterday morning?",
+        pron: "viç EYNşınt gould NEKlısız vaz dı SPEşılısts igZEmıning ANdır Dİcıtıl MAYkrıskoups YEStırdey MOORning",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the specialists' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "Which ancient gold necklaces the specialists were examining under digital microscopes yesterday morning?",
+        pron: "viç EYNşınt gould NEKlısız dı SPEşılısts vöör igZEmıning ANdır Dİcıtıl MAYkrıskoups YEStırdey MOORning",
+        tag: "Soru Dizilimi Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Soru cümlesinde 'were' yardımcı fiili özneden ('the specialists') önce gelmelidir."
+      },
+      {
+        en: "Which ancient gold necklaces did the specialists examining under digital microscopes yesterday morning?",
+        pron: "viç EYNşınt gould NEKlısız did dı SPEşılısts igZEmıning ANdır Dİcıtıl MAYkrıskoups YEStırdey MOORning",
+        tag: "Yardımcı Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Süren geçmiş zamanda 'did' yardımcı fiili kullanılmaz."
+      },
+      {
+        en: "Which ancient gold necklaces were the specialists examine under digital microscopes yesterday morning?",
+        pron: "viç EYNşınt gould NEKlısız vöör dı SPEşılısts igZEmın ANdır Dİcıtıl MAYkrıskoups YEStırdey MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('examining')."
+      }
+    ],
+    expTR: "Çoğul özne ('the specialists') ile geçmişte hangi kolyelerin incelendiğini sorarken 'Which ... necklaces + were + Özne + V-ing?' dizilimi kullanılır.",
+    expEN: "With a plural subject ('the specialists'), ask which necklaces they were examining in the past using 'Which ... necklaces + were + Subject + V-ing?'.",
+    expUA: "Для підмета в множині ('the specialists') питання про намиста, які вивчали в минулому, ставиться за схемою 'Which ... necklaces + were + Підмет + V-ing?'."
+  },
+  {
+    level: "B1",
+    sentenceType: "WHEN_WHILE",
+    category: "B1 When & While - Paralel Uzun Eylemler (While + Past Continuous / Past Continuous)",
+    tr: "Bilim insanları kum örneklerini incelerken mühendisler kutup istasyonunun güneş panellerini dikkatle kontrol ediyordu.",
+    ua: "По́ки вче́ні вивча́ли зразки́ піску́, інжене́ри рете́льно перевіря́ли со́нячні пане́лі поля́рної ста́нції.",
+    uaPron: "POkı VÇEni vıvÇAlı zrazKI pisKU, injeNErı reTELno pereviRYAlı SONyaçni paNEli polYARnoyi STANtsiyi",
+    correctIndex: 2,
+    options: [
+      {
+        en: "While the scientists studied sand samples, the engineers check station solar panels carefully.",
+        pron: "vayl dı SAYıntists STAdid send SEMpılz, di encıNİİRZ çek STEYşın SOULır PEnılz KEİRFıli",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişte aynı anda paralel olarak süren iki eylemi anlatırken Geniş Zaman ('check') yerine her iki tarafta Past Continuous kullanılmalıdır."
+      },
+      {
+        en: "When the scientists were studying sand samples, the engineers was checking solar panels.",
+        pron: "ven dı SAYıntists vöör STAdiing send SEMpılz, di encıNİİRZ vaz ÇEking SOULır PEnılz",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the engineers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "While the scientists were studying sand samples, the engineers were checking solar panels.",
+        pron: "vayl dı SAYıntists vöör STAdiing send SEMpılz, di encıNİİRZ vöör ÇEking SOULır PEnılz",
+        tag: "When & While",
+        tagClass: "kt-when-while",
+        whyNotTR: ""
+      },
+      {
+        en: "While the scientists was studying sand samples, the engineers were checking solar panels.",
+        pron: "vayl dı SAYıntists vaz STAdiing send SEMpılz, di encıNİİRZ vöör ÇEking SOULır PEnılz",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the scientists' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "While the scientists were studying sand samples the engineers were checking solar panels.",
+        pron: "vayl dı SAYıntists vöör STAdiing send SEMpılz di encıNİİRZ vöör ÇEking SOULır PEnılz",
+        tag: "Noktalama / Yapı Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yan cümlecik ('While ...') cümle başında yer aldığında ana cümleciğe geçerken iki cümle arasına virgül (,) konmalıdır."
+      }
+    ],
+    expTR: "Geçmişte aynı zaman diliminde eşzamanlı devam eden iki istasyon çalışması ('were studying ... were checking') 'While' bağlacı ile birlikte Past Continuous olarak kurulur.",
+    expEN: "Two station tasks happening simultaneously in the past ('were studying ... were checking') take the Past Continuous in both clauses with 'While'.",
+    expUA: "Два процеси на станції, що тривали одночасно в минулому ('were studying ... were checking'), оформлюються через Past Continuous в обох частинах зі сполучником 'While'."
+  },
+  {
+    level: "B1",
+    sentenceType: "PAST_SIMPLE",
+    category: "B1 Geçmiş Zaman - Kutup Keşfi ve Düzensiz Fiil (Past Simple)",
+    tr: "Kaşifler dün sabah buzul mağarasını inceleyip derin yarığın içinde antik metal pusulalar buldular.",
+    ua: "Дослі́дники огля́нули льодовико́ву пече́ру та знайшли́ старода́вні метале́ві ко́мпаси в глибо́кій трі́щині вчо́ра.",
+    uaPron: "dosLİDnıkı ohLYAnulı lyodovıKOvu peÇEru ta znayşLI staroDAVni metaLEvi KOMpası v hlıBOkiy TRİŞçıni vÇOra",
+    correctIndex: 1,
+    options: [
+      {
+        en: "The explorers examined the glacier cave and finded ancient metal compasses inside yesterday.",
+        pron: "di iksPLOOrırz igZEmınd dı GLEYşır keyv end fayndıd EYNşınt MEtıl KAMpısız inSAYD YEStırdey",
+        tag: "Düzensiz Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Düzensiz fiil çekim hatası: 'find' düzensiz bir fiildir; düzenli fiiller gibi '-ed' alarak 'finded' biçiminde yazılmaz, 2. hâli 'found' olmalıdır."
+      },
+      {
+        en: "The explorers examined the glacier cave and found ancient metal compasses inside yesterday.",
+        pron: "di iksPLOOrırz igZEmınd dı GLEYşır keyv end faund EYNşınt MEtıl KAMpısız inSAYD YEStırdey",
+        tag: "Past Simple",
+        tagClass: "kt-past-simple",
+        whyNotTR: ""
+      },
+      {
+        en: "The explorers were find ancient metal compasses inside after examining the glacier cave.",
+        pron: "di iksPLOOrırz vöör faynd EYNşınt MEtıl KAMpısız inSAYD AFtır igZEmıning dı GLEYşır keyv",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Olumlu Past Simple cümlelerinde yalın fiilin önüne 'were' yardımcı fiili getirilmez."
+      },
+      {
+        en: "The explorers examine the glacier cave and find ancient metal compasses inside yesterday.",
+        pron: "di iksPLOOrırz igZEmın dı GLEYşır keyv end faynd EYNşınt MEtıl KAMpısız inSAYD YEStırdey",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'yesterday' tamamlanmış bir geçmiş zaman bildirdiği için Geniş Zaman ('examine / find') yerine Past Simple ('examined / found') kullanılmalıdır."
+      },
+      {
+        en: "The explorers did examined the glacier cave and found ancient metal compasses inside yesterday.",
+        pron: "di iksPLOOrırz did igZEmınd dı GLEYşır keyv end faund EYNşınt MEtıl KAMpısız inSAYD YEStırdey",
+        tag: "Yardımcı Fiil + V2 Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı fiil sonrası V2 hatası: Olumlu geçmiş zaman cümlelerinde 'did' yardımcı fiili kullanılmaz."
+      }
+    ],
+    expTR: "'Find' (bulmak) düzensiz bir fiildir ve geçmişte tamamlanmış ardışık eylemlerde tüm öznelerle 'found' biçiminde kullanılır.",
+    expEN: "'Find' is an irregular verb and takes the past form 'found' for all subjects in completed consecutive past actions.",
+    expUA: "'Find' (знаходити) — неправильне дієслово, яке у завершених послідовних діях у минулому для всіх підметів має форму 'found'."
+  },
+  {
+    level: "B1",
+    sentenceType: "WHEN_WHILE",
+    category: "B1 When & While - Karma Zaman Uyumu ve B1 Kapanış Sorusu (When + Past Simple / Past Continuous)",
+    tr: "Araştırma ekibi limana geri döndüğünde güneş ufukta batıyor ve teknisyenler ölçüm cihazlarını dikkatle topluyordu.",
+    ua: "Коли́ дослі́дницька гру́па поверну́лася в порт, со́нце сіда́ло за обрі́й, а те́хніки збира́ли при́лади.",
+    uaPron: "koLI dosLİDnıtska HRUpa poverNUlasya v port, SONtse siDAlo za OBriy, a TEHnikı zbıRAlı PRIladı",
+    correctIndex: 0,
+    options: [
+      {
+        en: "When the research team returned to port, the sun was setting and technicians were packing instruments.",
+        pron: "ven dı riSÖRÇ tiim riTÖRND tu poort, dı san vaz SEting end tekNİşınz vöör PEking İNstrımınts",
+        tag: "When & While",
+        tagClass: "kt-when-while",
+        whyNotTR: ""
+      },
+      {
+        en: "When the research team was returning to port, the sun set and technicians pack instruments carefully.",
+        pron: "ven dı riSÖRÇ tiim vaz riTÖRning tu poort, dı san set end tekNİşınz pek İNstrımınts KEİRFıli",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişte ekibin dönüşü anında arka planda devam eden eylemleri anlatırken Geniş Zaman ('pack') yerine Past Continuous ('were packing') kullanılmalıdır."
+      },
+      {
+        en: "While the research team returned to port, the sun were setting and technicians was packing instruments.",
+        pron: "vayl dı riSÖRÇ tiim riTÖRND tu poort, dı san vöör SEting end tekNİşınz vaz PEking İNstrımınts",
+        tag: "Özne-Fiil Uyumu",
+        tagClass: "kt-trap",
+        whyNotTR: "'the sun' tekil olduğu için 'was setting', 'technicians' çoğul olduğu için 'were packing' kullanılmalıdır; ayrıca kısa dönüş eylemi 'When' ile kurulur."
+      },
+      {
+        en: "When the research team returned to port the sun was setting and technicians were packing instruments.",
+        pron: "ven dı riSÖRÇ tiim riTÖRND tu poort dı san vaz SEting end tekNİşınz vöör PEking İNstrımınts",
+        tag: "Noktalama / Yapı Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'When ...' yan cümleciği cümle başında yer aldığında ana cümleye geçerken iki cümle arasına virgül (,) konmalıdır."
+      },
+      {
+        en: "When the research team return to port, the sun was setting and technicians were packing instruments.",
+        pron: "ven dı riSÖRÇ tiim riTÖRN tu poort, dı san vaz SEting end tekNİşınz vöör PEking İNstrımınts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Geçmişte tamamlanmış dönüş eylemini belirtmek için yalın fiil ('return') yerine Past Simple ('returned') kullanılmalıdır."
+      }
+    ],
+    expTR: "B1 düzeyinde anlık varış eylemi 'When + Past Simple' ('When the research team returned'), o anda arka planda eşzamanlı süren atmosfer ve hazırlık eylemleri ise Past Continuous ('was setting / were packing') ile ifade edilir.",
+    expEN: "At the B1 level, a punctual arrival uses 'When + Past Simple' ('When the research team returned'), while simultaneous background actions take the Past Continuous ('was setting / were packing').",
+    expUA: "На рівні B1 миттєве прибуття групи передається через 'When + Past Simple' ('When the research team returned'), а фонові тривалі дії в цей момент — через Past Continuous ('was setting / were packing')."
   }
 
  ];
