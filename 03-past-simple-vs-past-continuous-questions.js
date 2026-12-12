@@ -1,3 +1,5 @@
+  const PSPC_QUESTION_BANK = [
+
 /* ==========================================================================
      03-past-simple-vs-past-continuous-questions.js
      Ana Sayfa Başlığı: A1-B1 Past Simple vs. Past Continuous
