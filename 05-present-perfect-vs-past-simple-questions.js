@@ -43745,6 +43745,9462 @@
       expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (uphold - upheld - upheld)' kullanılır.",
       expEN: "At B1 level, use 'has + just + V3 (uphold - upheld - upheld)' with singular subjects in the Present Perfect.",
       expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (uphold - upheld - upheld)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 15 (SORULAR: 889 - 900)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Deniz Akustiği ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Lindstrom ve deniz akustiği ekibi hiç kutup deniz buzunun altındaki derin sularda balina şarkılarını kaydettiler mi?",
+      ua: "До́ктор Лі́ндстрем та її́ гру́па морсько́ї аку́стики коли́-не́будь запи́сували пісні́ киті́в у глибо́ких во́дах під поля́рним льо́дом?",
+      uaPron: "DOKtor LİNDstrem ta yiYİ HRUpa morSKOyi aKUStıkı koLI NEbud zaPIsuvalı pisNİ kıTİV u hlıBOkıh VOdah pid poLYARnım LYOdom",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Dr. Lindstrom and her team ever recorded whale songs beneath Arctic sea ice?",
+          pron: "did DOKtır LİNDstrım end hör tiim Evır riKOORdıd veyl songz biNİİθ AARKtik sii ays",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Have Dr. Lindstrom and her team ever recorded whale songs beneath Arctic sea ice?",
+          pron: "hev DOKtır LİNDstrım end hör tiim Evır riKOORdıd veyl songz biNİİθ AARKtik sii ays",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Dr. Lindstrom and her team recorded whale songs off Svalbard last February.",
+          pron: "DOKtır LİNDstrım end hör tiim riKOORdıd veyl songz oof SVAALbaard lest FEbyueri",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen şubatta Svalbard açıklarında gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Has Dr. Lindstrom and her team ever recorded whale songs beneath Arctic sea ice?",
+          pron: "hez DOKtır LİNDstrım end hör tiim Evır riKOORdıd veyl songz biNİİθ AARKtik sii ays",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Lindstrom and her team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Lindstrom and her team never recorded whale songs beneath Arctic sea ice?",
+          pron: "hev DOKtır LİNDstrım end hör tiim NEvır riKOORdıd veyl songz biNİİθ AARKtik sii ays",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (recorded)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (recorded)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (recorded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Oşinografi ve Teknoloji (Present Perfect - just)",
+      tr: "Telemetri merkezi az önce kuzey takımadaları açıklarındaki derin deniz tsunami şamandıralarını kalibre etti.",
+      ua: "Телеметри́чний центр що́йно відкалібрува́в глибоково́дні буї́ попередження про цуна́мі бі́ля півні́чного архіпела́гу.",
+      uaPron: "telemetRIÇnıy tsentr ŞÇOYno vidkalibruVAV hlıbokoVODni buYİ popeREDjennya pro tsuNAmi Bİlya pivNİÇnoho arhipeLAhu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The telemetry center has just calibrate the deep-ocean tsunami buoys off the northern islands.",
+          pron: "dı tıLEMıtri SENtır hez cast KElıbreyt dı diip-OUşın tsuuNAAmi BUUiz oof dı NOORdırn AYlındz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('calibrate') değil 3. hali ('calibrated') kullanılmalıdır."
+        },
+        {
+          en: "The telemetry center calibrated the deep-ocean tsunami buoys ten minutes ago.",
+          pron: "dı tıLEMıtri SENtır KElıbreytıd dı diip-OUşın tsuuNAAmi BUUiz ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek şamandıraların on dakika önce kalibre edildiğini bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "The telemetry center has just calibrated the tsunami buoys yesterday morning.",
+          pron: "dı tıLEMıtri SENtır hez cast KElıbreytıd dı tsuuNAAmi BUUiz YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "The telemetry center has just calibrated the deep-ocean tsunami buoys off the northern islands.",
+          pron: "dı tıLEMıtri SENtır hez cast KElıbreytıd dı diip-OUşın tsuuNAAmi BUUiz oof dı NOORdırn AYlındz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The telemetry center have just calibrated the deep-ocean tsunami buoys off the northern islands.",
+          pron: "dı tıLEMıtri SENtır hev cast KElıbreytıd dı diip-OUşın tsuuNAAmi BUUiz oof dı NOORdırn AYlındz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The telemetry center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve erken uyarı sisteminin şu an aktif olduğunu göstermek için tekil öznelerle 'has + just + V3 (calibrated)' kullanılır.",
+      expEN: "Use 'has + just + V3 (calibrated)' with singular subjects to emphasize a recent adjustment whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (calibrated)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Hidroelektrik ve Altyapı (Present Perfect - already)",
+      tr: "Hidroelektrik mühendisleri bahar kar erimesi başlamadan önce dağ barajının tahliye kanallarını çoktan güçlendirdi.",
+      ua: "Гідроенерге́тики вже зміцни́ли водоскидні́ кана́ли гірсько́ї гре́блі пе́ред весня́ним та́ненням сні́гу.",
+      uaPron: "hidroenerHEtıkı vje zmitsNIlı vodoskıdNİ kaNAlı hirsKOyi HREbli PEred vesNYAnım TAnennyam SNİhu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Hydroelectric engineers have already reinforced the mountain dam spillways before the snowmelt.",
+          pron: "haydrouıLEKtrik encıNİİRZ hev oolREdi riiinFOORST dı MAUNtın dem SPİLveyz biFOOR dı SNOUmelt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Hydroelectric engineers already reinforce the mountain dam spillways before the snowmelt.",
+          pron: "haydrouıLEKtrik encıNİİRZ oolREdi riiinFOORS dı MAUNtın dem SPİLveyz biFOOR dı SNOUmelt",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('reinforce') değil Present Perfect ('have already reinforced') kullanılmalıdır."
+        },
+        {
+          en: "Hydroelectric engineers reinforced the mountain dam spillways last October.",
+          pron: "haydrouıLEKtrik encıNİİRZ riiinFOORST dı MAUNtın dem SPİLveyz lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kanalların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Hydroelectric engineers have reinforced the mountain dam spillways before the snowmelt yet.",
+          pron: "haydrouıLEKtrik encıNİİRZ hev riiinFOORST dı MAUNtın dem SPİLveyz biFOOR dı SNOUmelt yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Hydroelectric engineers has already reinforced the mountain dam spillways before the snowmelt.",
+          pron: "haydrouıLEKtrik encıNİİRZ hez oolREdi riiinFOORST dı MAUNtın dem SPİLveyz biFOOR dı SNOUmelt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Hydroelectric engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir çalışmanın beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (reinforced)' to show preparatory work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (reinforced)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Denizcilik Tarihi ve Koruma (Present Perfect - yet)",
+      tr: "Denizcilik mirası arşivi henüz amiral gemisi batığından çıkarılan on sekizinci yüzyıl bronz sekstantını restore etmedi.",
+      ua: "Архі́в морсько́ї спа́дщини ще не відреставрува́в бро́нзовий секста́нт вісімна́дцятого столі́ття із зато́нулого фла́гмана.",
+      uaPron: "arHİV morSKOyi SPADşçını şçe ne vidrestavruVAV BRONzovıy sekSTANT visimNADtsyatoho stoLİTtya iz zaTOnuloho FLAHmana",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The maritime heritage archive didn't restored the eighteenth-century bronze sextant yet.",
+          pron: "dı MErıtaym HErıtıc AARkayv Dİdınt riSTOORD di eyTİİNΘ-SENçəri branz SEKStınt yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The maritime heritage archive restored the bronze sextant last Friday.",
+          pron: "dı MErıtaym HErıtıc AARkayv riSTOORD dı branz SEKStınt lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sekstantın geçen cuma restore edildiğini bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The maritime heritage archive hasn't already restored the bronze sextant yet.",
+          pron: "dı MErıtaym HErıtıc AARkayv HEzınt oolREdi riSTOORD dı branz SEKStınt yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The maritime heritage archive haven't restored the eighteenth-century bronze sextant yet.",
+          pron: "dı MErıtaym HErıtıc AARkayv HEvınt riSTOORD di eyTİİNΘ-SENçəri branz SEKStınt yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The maritime heritage archive' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        },
+        {
+          en: "The maritime heritage archive hasn't restored the eighteenth-century bronze sextant yet.",
+          pron: "dı MErıtaym HErıtıc AARkayv HEzınt riSTOORD di eyTİİNΘ-SENçəri branz SEKStınt yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Beklenen bir koruma işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (restored) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (restored) + yet' with singular subjects to state that an expected restoration task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану реставрацію ще не завершено, в однині вживається 'hasn't + V3 (restored) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Yaban Hayatı ve Koruma (Present Perfect - for)",
+      tr: "Dağ yaban hayatı vakfı neredeyse yirmi beş yıldır granit zirveler boyunca kaya kartalı yuvalama alanlarını izliyor.",
+      ua: "Фонд гірсько́ї ди́кої приро́ди відсте́жує мі́сця гніздува́ння бе́ркутів уздо́вж грані́тних верши́н ма́йже два́дцять п'ять ро́ків.",
+      uaPron: "fond hirsKOyi DIkoyi prıROdı vidSTEjuye MİS-tsya hnizduVANnya BERkutiv uzDOVJ hraNİTnıh verŞIN MAYje DVADtsyat pyat ROkiv",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The alpine wildlife trust monitors golden eagle nesting sites across the granite peaks for nearly twenty-five years.",
+          pron: "di ELpayn VAYLDlayf trast MAnıtırz GOULdın İİgıl NESting sayts ıKROOS dı GREnıt piiks for NİİRli TVENti-fayv yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly twenty-five years' (neredeyse yirmi beş yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The alpine wildlife trust has monitored golden eagle nesting sites here since nearly twenty-five years.",
+          pron: "di ELpayn VAYLDlayf trast hez MAnıtırd GOULdın İİgıl NESting sayts hiır sins NİİRli TVENti-fayv yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly twenty-five years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The alpine wildlife trust has monitored golden eagle nesting sites across the granite peaks for nearly twenty-five years.",
+          pron: "di ELpayn VAYLDlayf trast hez MAnıtırd GOULdın İİgıl NESting sayts ıKROOS dı GREnıt piiks for NİİRli TVENti-fayv yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The alpine wildlife trust launched its granite peak raptor survey nearly twenty-five years ago.",
+          pron: "di ELpayn VAYLDlayf trast loonçt its GREnıt piik REPtır SÖRvey NİİRli TVENti-fayv yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse yirmi beş yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The alpine wildlife trust have monitored golden eagle nesting sites across the granite peaks for nearly twenty-five years.",
+          pron: "di ELpayn VAYLDlayf trast hev MAnıtırd GOULdın İİgıl NESting sayts ıKROOS dı GREnıt piiks for NİİRli TVENti-fayv yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The alpine wildlife trust' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly twenty-five years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly twenty-five years' to describe long-term wildlife monitoring continuing into the present.",
+      expUA: "Для опису тривалого моніторингу дикої природи, що триває дотепер ('for nearly twenty-five years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Deniz Ekoloji ve Koruma (Present Perfect - since + Past Simple)",
+      tr: "Liman idaresi 2021 yılında dip trolü avcılığını yasakladığından beri kıyı deniz çayırı yatakları istikrarlı biçimde genişledi.",
+      ua: "Прибере́жні лу́ки морсько́ї трави́ стабі́льно розши́рилися відто́ді, як адміністра́ція по́рту заборони́ла до́нне тра́лення у 2021 ро́ці.",
+      uaPron: "prıbeREJni LUkı morSKOyi traVI staBİLno rozŞIrılısya vidTOdi yak adminisTRAtsiya PORtu zaboroNIla DONne TRAlennya u 2021 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Coastal seagrass meadows expand steadily since the port banned bottom trawling in 2021.",
+          pron: "KOUS-tıl Sİİgres MEdouz ikSPEND STEdıli sins dı poort bend BAtım TROOling in TVENti TVENti-van",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir yasak anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('expand') kullanılmaz."
+        },
+        {
+          en: "Coastal seagrass meadows have expanded steadily since the port banned bottom trawling in 2021.",
+          pron: "KOUS-tıl Sİİgres MEdouz hev ikSPENdıd STEdıli sins dı poort bend BAtım TROOling in TVENti TVENti-van",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Coastal seagrass meadows have expanded steadily for the port banned bottom trawling in 2021.",
+          pron: "KOUS-tıl Sİİgres MEdouz hev ikSPENdıd STEdıli for dı poort bend BAtım TROOling in TVENti TVENti-van",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The port authority banned bottom trawling across the shallow coastal bay in 2021.",
+          pron: "dı poort ıΘOrıti bend BAtım TROOling ıKROOS dı ŞElou KOUS-tıl bey in TVENti TVENti-van",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca yasağın 2021'de konulduğunu bildiren bitmiş bir Past Simple cümlesidir; süregelen ekosistem genişlemesini anlatmaz."
+        },
+        {
+          en: "Coastal seagrass meadows have expanded since the port has banned bottom trawling in 2021.",
+          pron: "KOUS-tıl Sİİgres MEdouz hev ikSPENdıd sins dı poort hez bend BAtım TROOling in TVENti TVENti-van",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has banned') değil Past Simple ('banned') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren genişlemeyi göstermek için Present Perfect ('have expanded'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('banned') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('have expanded') and Past Simple in the 'since' clause ('banned').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('have expanded'), а після 'since' — Past Simple ('banned')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Atmosfer ve Kutup Bilimi (Present Perfect - How long)",
+      tr: "Kutup hava gözlemevi buz tabakasının üzerindeki stratosferik rüzgar hızlarını ne zamandır ölçüyor?",
+      ua: "Як до́вго поля́рна метеорологі́чна обсервато́рія вимі́рює шви́дкість стратосфе́рних вітрі́в над крижани́м щито́м?",
+      uaPron: "yak DOVho poLYARna meteoroloHİÇna observaTOriya vıMİryuye ŞVIDkist stratosFERnıh vitRİV nad krıjaNIM şçıTOM",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the polar weather observatory measure stratospheric wind speeds above the ice sheet?",
+          pron: "hau long daz dı POUlır VEdır ıbZÖRvıtoori MEjır stretısFErik vind spiidz ıBAV di ays şiit",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ölçüm çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... measure') kullanılmaz."
+        },
+        {
+          en: "How long did the polar weather observatory measured stratospheric wind speeds above the ice sheet?",
+          pron: "hau long did dı POUlır VEdır ıbZÖRvıtoori MEjırd stretısFErik vind spiidz ıBAV di ays şiit",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did technicians upgrade the wind radar at the polar weather observatory?",
+          pron: "ven did tekNİşınz apGREYD dı vind REYdaar et dı POUlır VEdır ıbZÖRvıtoori",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek radarın ne zaman yenilendiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the polar weather observatory measured stratospheric wind speeds above the ice sheet?",
+          pron: "hau long hev dı POUlır VEdır ıbZÖRvıtoori MEjırd stretısFErik vind spiidz ıBAV di ays şiit",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The polar weather observatory' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the polar weather observatory measured stratospheric wind speeds above the ice sheet?",
+          pron: "hau long hez dı POUlır VEdır ıbZÖRvıtoori MEjırd stretısFErik vind spiidz ıBAV di ays şiit",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir atmosferik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (measured)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (measured)' to ask about the duration of ongoing atmospheric measurements.",
+      expUA: "Щоб запитати про тривалість атмосферних вимірювань з підметом в однині, використовується 'How long + has + підмет + V3 (measured)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Yenilenebilir Enerji (so far this year vs last year)",
+      tr: "Yenilenebilir enerji kooperatifimiz bu yıl şimdiye kadar dağ akarsularına on dokuz mikro hidroelektrik türbini devreye aldı.",
+      ua: "Наш кооперати́в відновлюваної енерге́тики цьо́го ро́ку наразі ввів в експлуата́цію дев'ятна́дцять мі́кро-ГЕС на гірськи́х стру́мках.",
+      uaPron: "naş kooperaTIV vidNOVlyuvanoyi enerHEtıkı TSYOho ROku naRAzi vviv v ekspluaTAtsiyu devyatNADtsyat MİKro-hes na hirsKIH STRUMkah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our renewable grid cooperative has commissioned nineteen micro-hydro turbines on mountain streams so far this year.",
+          pron: "aur riNYUUıbıl grid kouAPrıtiv hez kıMİşınd naynTİİN MAYkrou-HAYdrou TÖRbaynz on MAUNtın striimz sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our renewable grid cooperative commissioned nineteen micro-hydro turbines on mountain streams so far this year.",
+          pron: "aur riNYUUıbıl grid kouAPrıtiv kıMİşınd naynTİİN MAYkrou-HAYdrou TÖRbaynz on MAUNtın striimz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('commissioned') değil Present Perfect ('has commissioned') gerektirir."
+        },
+        {
+          en: "Our renewable grid cooperative commissioned nineteen micro-hydro turbines on mountain streams last year.",
+          pron: "aur riNYUUıbıl grid kouAPrıtiv kıMİşınd naynTİİN MAYkrou-HAYdrou TÖRbaynz on MAUNtın striimz lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek türbinlerin geçen yıl (tamamlanmış bir dönemde) devreye alındığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our renewable grid cooperative commissions nineteen micro-hydro turbines on mountain streams so far this year.",
+          pron: "aur riNYUUıbıl grid kouAPrıtiv kıMİşınz naynTİİN MAYkrou-HAYdrou TÖRbaynz on MAUNtın striimz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('commissions') kullanılmaz."
+        },
+        {
+          en: "Our renewable grid cooperative have commissioned nineteen micro-hydro turbines on mountain streams so far this year.",
+          pron: "aur riNYUUıbıl grid kouAPrıtiv hev kıMİşınd naynTİİN MAYkrou-HAYdrou TÖRbaynz on MAUNtın striimz sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our renewable grid cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has commissioned') kullanılır.",
+      expEN: "Use Present Perfect ('has commissioned') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has commissioned')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 2005)",
+      tr: "Deniz arkeologları eski liman çamurunun içinden mühürlü bir Roma bakır pusula kutusunu 2005 yılında çıkardı.",
+      ua: "Морські́ архео́логи діста́ли запеча́тану ри́мську мі́дну скри́ньку для ко́мпаса з по́ртового му́лу у 2005 ро́ці.",
+      uaPron: "morSKİ arheOlohı disTAlı zapeÇAtanu RIMsku MİDnu SKRINku dlya KOMpasa z PORtovoho MUlu u 2005 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Marine archaeologists have retrieved a sealed Roman copper compass box from the harbor silt in 2005.",
+          pron: "mıRİİN aarkiALıcists hev riTRİİVD ı siild ROUmın KApır KAMpıs baks fram dı HAARbır silt in TVENti fayv",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2005' (2005 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have retrieved') ile kullanılamaz."
+        },
+        {
+          en: "Marine archaeologists have retrieved several Roman navigation instruments from ancient harbors.",
+          pron: "mıRİİN aarkiALıcists hev riTRİİVD SEvrıl ROUmın nevıGEYşın İNstrımınts fram EYNşınt HAARbırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden antik limanlardan çıkarılan aletleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2005 yılında' bilgisini vermez."
+        },
+        {
+          en: "Marine archaeologists did retrieved a sealed Roman compass box from the silt in 2005.",
+          pron: "mıRİİN aarkiALıcists did riTRİİVD ı siild ROUmın KAMpıs baks fram dı silt in TVENti fayv",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('retrieved') kullanılır."
+        },
+        {
+          en: "Marine archaeologists retrieved a sealed Roman copper compass box from the harbor silt in 2005.",
+          pron: "mıRİİN aarkiALıcists riTRİİVD ı siild ROUmın KApır KAMpıs baks fram dı HAARbır silt in TVENti fayv",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Marine archaeologists retrieve a sealed Roman copper compass box from the harbor silt in 2005.",
+          pron: "mıRİİN aarkiALıcists riTRİİV ı siild ROUmın KApır KAMpıs baks fram dı HAARbır silt in TVENti fayv",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 2005' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('retrieve') değil Past Simple ('retrieved') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 2005') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: retrieved) ile ifade edilir.",
+      expEN: "Completed archaeological recoveries tied to a specific past year ('in 2005') always require the Past Simple (V2: retrieved).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2005'), завжди потребують Past Simple (V2: retrieved)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - İklim ve Dağ Bilimi (Present Perfect - risen)",
+      tr: "Sıradağlardaki ortalama kış kar sınırı yüksekliği bu on yılda neredeyse iki yüz metre yükseldi.",
+      ua: "Сере́дня висота́ зимо́вої снігово́ї лі́нії в гірсько́му хребті́ підняла́ся ма́йже на дві́сті ме́трів за це десятилі́ття.",
+      uaPron: "seREDnya vısoTA zıMOvoyi snihoVOyi Lİniyi v hirsKOmu hrebTİ pidnyaLAsya MAYje na DVİSti MEtriv za tse desyatıLİTtya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Average winter snowline elevation in the range has rose by nearly two hundred meters this decade.",
+          pron: "EVrıc VİNtır SNOUlayn elıVEYşın in dı reync hez rouz bay NİİRli tuu HANdrıd Mİİtırz dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('rose') değil 3. hali ('risen') kullanılmalıdır."
+        },
+        {
+          en: "Average winter snowline elevation in the range rose by two hundred meters last decade.",
+          pron: "EVrıc VİNtır SNOUlayn elıVEYşın in dı reync rouz bay tuu HANdrıd Mİİtırz lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yükselişin geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "Average winter snowline elevation in the range has risen by nearly two hundred meters this decade.",
+          pron: "EVrıc VİNtır SNOUlayn elıVEYşın in dı reync hez Rİzın bay NİİRli tuu HANdrıd Mİİtırz dis DEkeyd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Average winter snowline elevation in the range has risen by two hundred meters in 2014.",
+          pron: "EVrıc VİNtır SNOUlayn elıVEYşın in dı reync hez Rİzın bay tuu HANdrıd Mİİtırz in TVENti foorTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2014' kesin geçmiş zaman zarfı olduğu için 'has risen' ile kullanılamaz."
+        },
+        {
+          en: "Average winter snowline elevation in the range have risen by nearly two hundred meters this decade.",
+          pron: "EVrıc VİNtır SNOUlayn elıVEYşın in dı reync hev Rİzın bay NİİRli tuu HANdrıd Mİİtırz dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Average winter snowline elevation' tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen çevresel değişimleri anlatırken düzensiz fiilin 3. haliyle 'has + V3 (rise - rose - risen)' kullanılır.",
+      expEN: "Use 'has + V3 (rise - rose - risen)' with singular subjects to report environmental shifts within an unfinished period ('this decade').",
+      expUA: "Для опису екологічних змін, що відбулися в межах незавершеного періоду ('this decade'), в однині вживається 'has + V3 (rise - rose - risen)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Kutup Denizciliği ve Keşif (Present Perfect - ever / sought)",
+      tr: "Kaptan Holm hiç ani bir kutup tipisi sırasında haritalanmamış buzlu bir koyda sığınak aradı mı?",
+      ua: "Капіта́н Гольм коли́-не́будь шука́ла прихи́сток у ненанесе́ній на ка́рту крижані́й бу́хті під час рапто́вої хурто́вини?",
+      uaPron: "kapiTAN holm koLI NEbud şuKAla prıHIStok u nenaneSEniy na KARtu krıjaNİY BUHti pid ças rapTOvoyi hurTOvını",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Captain Holm ever sought shelter in an uncharted ice-locked cove during a blizzard?",
+          pron: "did KEPtın holm Evır soot ŞELtır in en anÇAARtıd ays-lakt kouv DUring ı BLİzırd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 2./3. hali ('sought') değil yalın hali ('seek') gerekir; ayrıca genel deneyimler 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has Captain Holm ever sought shelter in an uncharted ice-locked cove during a blizzard?",
+          pron: "hez KEPtın holm Evır soot ŞELtır in en anÇAARtıd ays-lakt kouv DUring ı BLİzırd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Captain Holm sought shelter in an ice-locked cove off Baffin Island last January.",
+          pron: "KEPtın holm soot ŞELtır in en ays-lakt kouv oof BEfın AYlınd lest CENyueri",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen ocakta Baffin Adası açıklarında gerçekleşmiş bitmiş bir sığınma olayını bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Has Captain Holm ever seeked shelter in an uncharted ice-locked cove during a blizzard?",
+          pron: "hez KEPtın holm Evır siikt ŞELtır in en anÇAARtıd ays-lakt kouv DUring ı BLİzırd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'seek' düzensiz bir fiildir; 3. hali '-ed' alarak 'seeked' değil 'sought' olur."
+        },
+        {
+          en: "Has Captain Holm never sought shelter in an uncharted ice-locked cove during a blizzard?",
+          pron: "hez KEPtın holm NEvır soot ŞELtır in en anÇAARtıd ays-lakt kouv DUring ı BLİzırd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (seek - sought - sought)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (seek - sought - sought)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (seek - sought - sought)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Altyapı ve Mühendislik (Present Perfect - overcome)",
+      tr: "Kuzey demiryolu konsorsiyumu az önce kutup hattı boyunca ciddi donmuş toprak dengesizliği sorunlarının üstesinden geldi.",
+      ua: "Півні́чний залізни́чний консо́рціум що́йно подола́в серйо́зну нестабі́льність ві́чної мерзлоти́ вздовж аркти́чної лі́нії.",
+      uaPron: "pivNİÇnıy zalizNIÇnıy konSORtsium ŞÇOYno podoLAV serYOZnu nestaBİLlist VİÇnoyi merzloTI vzdovj arkTIÇnoyi Lİniyi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The northern rail consortium has just overcame severe permafrost instability along the Arctic line.",
+          pron: "dı NOORdırn reyl kınSOORşiım hez cast ouvırKEYM sıVİİR PÖRmıfrost instıBİLİti ıLONG di AARKtik layn",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('overcame') değil 3. hali ('overcome') kullanılmalıdır ('overcome - overcame - overcome')."
+        },
+        {
+          en: "The northern rail consortium overcame severe permafrost instability last Tuesday.",
+          pron: "dı NOORdırn reyl kınSOORşiım ouvırKEYM sıVİİR PÖRmıfrost instıBİLİti lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sorunun geçen salı aşıldığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The northern rail consortium has just overcome permafrost instability yesterday morning.",
+          pron: "dı NOORdırn reyl kınSOORşiım hez cast ouvırKAM PÖRmıfrost instıBİLİti YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has overcome' ile kullanılamaz."
+        },
+        {
+          en: "The northern rail consortium has just overcome severe permafrost instability along the Arctic line.",
+          pron: "dı NOORdırn reyl kınSOORşiım hez cast ouvırKAM sıVİİR PÖRmıfrost instıBİLİti ıLONG di AARKtik layn",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The northern rail consortium have just overcome severe permafrost instability along the Arctic line.",
+          pron: "dı NOORdırn reyl kınSOORşiım hev cast ouvırKAM sıVİİR PÖRmıfrost instıBİLİti ıLONG di AARKtik layn",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The northern rail consortium' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (overcome - overcame - overcome)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (overcome - overcame - overcome)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (overcome - overcame - overcome)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 16 (SORULAR: 901 - 912)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Keşif ve Jeoloji (Present Perfect - ever)",
+      tr: "Dr. Lindqvist ve buzul bilimi ekibi hiç aktif bir yanardağ buzulunun altındaki eriyik nehir tünellerini haritaladılar mı?",
+      ua: "До́ктор Лі́ндквіст та її́ гляціологі́чна гру́па коли́-не́будь картографува́ли підльодовико́ві туне́лі та́лих вод під акти́вним вулка́ном?",
+      uaPron: "DOKtor LİNDkvist ta yiYİ hlyatsioloHİÇna HRUpa koLI NEbud kartohrafuVAlı pidlyodovıKOvi tuNEli TAlıh vod pid akTIVnım vulKAnom",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Dr. Lindqvist and her team ever mapped meltwater tunnels beneath an active volcano?",
+          pron: "did DOKtır LİNDkvist end hör tiim Evır mept MELTvotır TAnılz biNİİθ en EKtiv valKEYnou",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Have Dr. Lindqvist and her team ever mapped meltwater tunnels beneath an active volcano?",
+          pron: "hev DOKtır LİNDkvist end hör tiim Evır mept MELTvotır TAnılz biNİİθ en EKtiv valKEYnou",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Dr. Lindqvist and her team mapped meltwater tunnels in Iceland last September.",
+          pron: "DOKtır LİNDkvist end hör tiim mept MELTvotır TAnılz in AYSlınd lest sepTEMbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde İzlanda'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Has Dr. Lindqvist and her team ever mapped meltwater tunnels beneath an active volcano?",
+          pron: "hez DOKtır LİNDkvist end hör tiim Evır mept MELTvotır TAnılz biNİİθ en EKtiv valKEYnou",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Lindqvist and her team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Lindqvist and her team never mapped meltwater tunnels beneath an active volcano?",
+          pron: "hev DOKtır LİNDkvist end hör tiim NEvır mept MELTvotır TAnılz biNİİθ en EKtiv valKEYnou",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (mapped)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (mapped)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (mapped)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve Teknoloji (Present Perfect - just)",
+      tr: "Yörünge kontrol merkezi az önce kutup gözlem uydusunun yüksek hızlı lazer veri vericisini etkinleştirdi.",
+      ua: "Центр орбіта́льного керува́ння що́йно активува́в високошвидкісни́й ла́зерний передава́ч поля́рного супу́тника.",
+      uaPron: "tsentr orbiTALnoho keruVANnya ŞÇOYno aktıvuVAV vısokoşvıdkısNIY LAzernıy peredaVAÇ poLYARnoho suPUTnıka",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Orbital control has just enable the high-speed laser transmitter on the polar satellite.",
+          pron: "OORbıtıl kınTROUL hez cast iNEYbıl dı hay-spiid LEYzır trenzMİtır on dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('enable') değil 3. hali ('enabled') kullanılmalıdır."
+        },
+        {
+          en: "Orbital control enabled the high-speed laser transmitter ten minutes ago.",
+          pron: "OORbıtıl kınTROUL iNEYbıld dı hay-spiid LEYzır trenzMİtır ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek vericinin on dakika önce etkinleştirildiğini bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "Orbital control has just enabled the laser transmitter yesterday morning.",
+          pron: "OORbıtıl kınTROUL hez cast iNEYbıld dı LEYzır trenzMİtır YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "Orbital control has just enabled the high-speed laser transmitter on the polar satellite.",
+          pron: "OORbıtıl kınTROUL hez cast iNEYbıld dı hay-spiid LEYzır trenzMİtır on dı POUlır SEtılıyt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Orbital control have just enabled the high-speed laser transmitter on the polar satellite.",
+          pron: "OORbıtıl kınTROUL hev cast iNEYbıld dı hay-spiid LEYzır trenzMİtır on dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Orbital control' tekil bir birim adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve veri aktarım sisteminin şu an aktif olduğunu göstermek için tekil öznelerle 'has + just + V3 (enabled)' kullanılır.",
+      expEN: "Use 'has + just + V3 (enabled)' with singular subjects to emphasize a recent activation whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (enabled)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Ulaşım ve Altyapı (Present Perfect - already)",
+      tr: "Kıyı mühendisleri sonbahar fırtınaları başlamadan önce feribot iskelesinin hidrolik rampa sistemlerini çoktan yeniledi.",
+      ua: "Берегові́ інжене́ри вже онови́ли гідравлі́чні ра́мпи поро́много прича́лу пе́ред осі́нніми што́рмами.",
+      uaPron: "berehoVİ injeNErı vje onoVIlı hidravLİÇni RAMpı poROMnoho prıÇAlu PEred oSİNnimı ŞTORmamı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Coastal engineers have already upgraded the hydraulic ramp systems at the ferry terminal.",
+          pron: "KOUS-tıl encıNİİRZ hev oolREdi apGREYdId dı hayDROOlik remp SİStımz et dı FEri TÖRmınıl",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Coastal engineers already upgrade the hydraulic ramp systems at the ferry terminal.",
+          pron: "KOUS-tıl encıNİİRZ oolREdi apGREYD dı hayDROOlik remp SİStımz et dı FEri TÖRmınıl",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir yenileme sonucunu anlatmak için Geniş Zaman ('upgrade') değil Present Perfect ('have already upgraded') kullanılmalıdır."
+        },
+        {
+          en: "Coastal engineers upgraded the hydraulic ramp systems at the terminal last October.",
+          pron: "KOUS-tıl encıNİİRZ apGREYdId dı hayDROOlik remp SİStımz et dı TÖRmınıl lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sistemlerin geçen ekimde yenilendiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Coastal engineers have upgraded the hydraulic ramp systems at the ferry terminal yet.",
+          pron: "KOUS-tıl encıNİİRZ hev apGREYdId dı hayDROOlik remp SİStımz et dı FEri TÖRmınıl yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Coastal engineers has already upgraded the hydraulic ramp systems at the ferry terminal.",
+          pron: "KOUS-tıl encıNİİRZ hez oolREdi apGREYdId dı hayDROOlik remp SİStımz et dı FEri TÖRmınıl",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Coastal engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir çalışmanın beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (upgraded)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (upgraded)' to show preparatory work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (upgraded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Arkeoloji ve Bilim (Present Perfect - yet)",
+      tr: "Antropoloji enstitüsü henüz kireçtaşı mağarasında bulunan tarih öncesi duvar oymalarının üç boyutlu taramasını bitirmedi.",
+      ua: "Інститу́т антрополо́гії ще не заверши́в триви́мірне сканува́ння доістори́чних наске́льних різьбле́нь у вапняко́вій пече́рі.",
+      uaPron: "instıTUT antropoLOhiyi şçe ne zaverŞIV trıVImirne skanuVANnya doistoRIÇnıh naSKELnıh rizBLEN u vapnyaKOviy peÇEri",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The anthropology institute didn't completed the 3D scan of the prehistoric cave carvings yet.",
+          pron: "di enθrıPAlıci İNstıtuut Dİdınt kımPLİİtıd dı θrii-dii sken ov dı priihiSTOrik keyv KAARvingz yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The anthropology institute completed the 3D scan of the cave carvings last Friday.",
+          pron: "di enθrıPAlıci İNstıtuut kımPLİİtıd dı θrii-dii sken ov dı keyv KAARvingz lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek taramanın geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The anthropology institute hasn't already completed the 3D scan of the carvings yet.",
+          pron: "di enθrıPAlıci İNstıtuut HEzınt oolREdi kımPLİİtıd dı θrii-dii sken ov dı KAARvingz yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The anthropology institute haven't completed the 3D scan of the prehistoric cave carvings yet.",
+          pron: "di enθrıPAlıci İNstıtuut HEvınt kımPLİİtıd dı θrii-dii sken ov dı priihiSTOrik keyv KAARvingz yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The anthropology institute' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        },
+        {
+          en: "The anthropology institute hasn't completed the 3D scan of the prehistoric cave carvings yet.",
+          pron: "di enθrıPAlıci İNstıtuut HEzınt kımPLİİtıd dı θrii-dii sken ov dı priihiSTOrik keyv KAARvingz yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Beklenen bir bilimsel tarama işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (completed) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (completed) + yet' with singular subjects to state that an expected scientific scan is not finished yet.",
+      expUA: "Щоб повідомити, що очікуване наукове сканування ще не завершено, в однині вживається 'hasn't + V3 (completed) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Ekoloji ve Koruma (Present Perfect - for)",
+      tr: "Kuzey yaban hayatı merkezi neredeyse yirmi altı yıldır yüksek tundra göllerindeki göçmen kuğu sürülerini izliyor.",
+      ua: "Півні́чний центр ди́кої приро́ди відсте́жує згра́ї перелі́тних лебеді́в на висо́ких ту́ндрових озе́рах ма́йже два́дцять шість ро́ків.",
+      uaPron: "pivNİÇnıy tsentr DIkoyi prıROdı vidSTEjuye ZHRAyi pereLİTnıh lebeDİV na vıSOkıh TUNdrovıh oZErah MAYje DVADtsyat şist ROkiv",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The northern wildlife center monitors migratory swan flocks on tundra lakes for nearly twenty-six years.",
+          pron: "dı NOORdırn VAYLDlayf SENtır MAnıtırz MAYgrıtoori svan flaks on TANDrı leyks for NİİRli TVENti-siks yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly twenty-six years' (neredeyse yirmi altı yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The northern wildlife center has monitored swan flocks here since nearly twenty-six years.",
+          pron: "dı NOORdırn VAYLDlayf SENtır hez MAnıtırd svan flaks hiır sins NİİRli TVENti-siks yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly twenty-six years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The northern wildlife center has monitored migratory swan flocks on tundra lakes for nearly twenty-six years.",
+          pron: "dı NOORdırn VAYLDlayf SENtır hez MAnıtırd MAYgrıtoori svan flaks on TANDrı leyks for NİİRli TVENti-siks yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The northern wildlife center launched its Arctic waterfowl survey nearly twenty-six years ago.",
+          pron: "dı NOORdırn VAYLDlayf SENtır loonçt its AARKtik VOtırfaul SÖRvey NİİRli TVENti-siks yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse yirmi altı yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The northern wildlife center have monitored migratory swan flocks on tundra lakes for nearly twenty-six years.",
+          pron: "dı NOORdırn VAYLDlayf SENtır hev MAnıtırd MAYgrıtoori svan flaks on TANDrı leyks for NİİRli TVENti-siks yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The northern wildlife center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly twenty-six years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly twenty-six years' to describe long-term wildlife tracking continuing into the present.",
+      expUA: "Для опису тривалого моніторингу дикої природи, що триває дотепер ('for nearly twenty-six years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Çevre ve İklim (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında kıyı kordonu boyunca binlerce yerli mangrov ağacı diktiğinden beri fırtına dalgası erozyonu önemli ölçüde yavaşladı.",
+      ua: "Штормова́ еро́зія бе́рега зна́чно спові́льнилася відто́ді, як мі́сто ви́садило ти́сячі місце́вих ма́нгрових дере́в у 2022 ро́ці.",
+      uaPron: "ştormoVA eROziya BEreha ZNAÇno spoVİLnilasya vidTOdi yak MİSto VIsadılo TIsyaçi misTSEvıh MANhrovıh deREV u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Storm-surge shoreline erosion slows significantly since the city planted native mangroves in 2022.",
+          pron: "stoorm-sörc ŞOORlayn iROUjın slouz sigNİfıkıntli sins dı Sİti PLENtıd NEYtiv MENGgrouvz in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir dikim anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('slows') kullanılmaz."
+        },
+        {
+          en: "Storm-surge shoreline erosion has slowed significantly since the city planted native mangroves in 2022.",
+          pron: "stoorm-sörc ŞOORlayn iROUjın hez sloud sigNİfıkıntli sins dı Sİti PLENtıd NEYtiv MENGgrouvz in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Storm-surge shoreline erosion has slowed significantly for the city planted native mangroves in 2022.",
+          pron: "stoorm-sörc ŞOORlayn iROUjın hez sloud sigNİfıkıntli for dı Sİti PLENtıd NEYtiv MENGgrouvz in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The city council planted thousands of native mangrove trees along the coast in 2022.",
+          pron: "dı Sİti KAUNsıl PLENtıd ΘAUzındz ov NEYtiv MENGgrouv triiz ıLONG dı koust in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca ağaçların 2022'de dikildiğini bildiren bitmiş bir Past Simple cümlesidir; süregelen erozyon yavaşlamasını anlatmaz."
+        },
+        {
+          en: "Storm-surge shoreline erosion has slowed since the city has planted native mangroves in 2022.",
+          pron: "stoorm-sörc ŞOORlayn iROUjın hez sloud sins dı Sİti hez PLENtıd NEYtiv MENGgrouvz in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has planted') değil Past Simple ('planted') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren yavaşlamayı göstermek için Present Perfect ('has slowed'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('planted') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('has slowed') and Past Simple in the 'since' clause ('planted').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has slowed'), а після 'since' — Past Simple ('planted')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Deniz Bilimi ve Ekoloji (Present Perfect - How long)",
+      tr: "Derin deniz hidrofon dizisi kutup kıta sahanlığı boyunca deniz memelilerinin ses sinyallerini ne zamandır kaydediyor?",
+      ua: "Як до́вго глибоково́дний маси́в гідрофо́нів фіксу́є звукові́ сигна́ли морськи́х ссавці́в уздо́вж ше́льфу?",
+      uaPron: "yak DOVho hlıbokoVODnıy maSIV hidroFOniv fikSUye zvukoVİ sıhNAlı morSKIH ssavTSİV uzDOVJ ŞELfu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the deep-sea hydrophone array record marine mammal calls along the shelf?",
+          pron: "hau long daz dı diip-sii HAYdrıfoun ıREY riKOORD mıRİİN MEmıl koolz ıLONG dı şelf",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kayıt çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... record') kullanılmaz."
+        },
+        {
+          en: "How long did the deep-sea hydrophone array recorded marine mammal calls along the shelf?",
+          pron: "hau long did dı diip-sii HAYdrıfoun ıREY riKOORdıd mıRİİN MEmıl koolz ıLONG dı şelf",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did engineers anchor the deep-sea hydrophone array on the polar shelf?",
+          pron: "ven did encıNİİRZ ENGkır dı diip-sii HAYdrıfoun ıREY on dı POUlır şelf",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek dizinin ne zaman demirlendiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the deep-sea hydrophone array recorded marine mammal calls along the shelf?",
+          pron: "hau long hev dı diip-sii HAYdrıfoun ıREY riKOORdıd mıRİİN MEmıl koolz ıLONG dı şelf",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The deep-sea hydrophone array' tekil bir sistem adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the deep-sea hydrophone array recorded marine mammal calls along the shelf?",
+          pron: "hau long hez dı diip-sii HAYdrıfoun ıREY riKOORdıd mıRİİN MEmıl koolz ıLONG dı şelf",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir oşinografik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (recorded)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (recorded)' to ask about the duration of ongoing acoustic monitoring.",
+      expUA: "Щоб запитати про тривалість підводного акустичного запису з підметом в однині, використовується 'How long + has + підмет + V3 (recorded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Yenilenebilir Enerji (so far this year vs last year)",
+      tr: "Temiz enerji konsorsiyumumuz bu yıl şimdiye kadar uzak ada topluluklarına yirmi güneş mikro şebekesi kurdu.",
+      ua: "Наш консо́рціум чи́стої енерге́тики цьо́го ро́ку наразі збудува́в два́дцять со́нячних мікромере́ж для відда́лених острові́в.",
+      uaPron: "naş konSORtsium ÇIStoyi enerHEtıkı TSYOho ROku naRAzi zbuduVAV DVADtsyat SOnyaçnıh mikromeREJ dlya vidDAlenıh ostroVİV",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our clean-energy consortium has built twenty solar microgrids for remote island communities so far this year.",
+          pron: "aur kliin-ENırcı kınSOORşiım hez bilt TVENti SOUlır MAYkrougridz for riMOUT AYlınd kıMYUUnıtiz sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our clean-energy consortium built twenty solar microgrids for remote island communities so far this year.",
+          pron: "aur kliin-ENırcı kınSOORşiım bilt TVENti SOUlır MAYkrougridz for riMOUT AYlınd kıMYUUnıtiz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('built') değil Present Perfect ('has built') gerektirir."
+        },
+        {
+          en: "Our clean-energy consortium built twenty solar microgrids for remote islands last year.",
+          pron: "aur kliin-ENırcı kınSOORşiım bilt TVENti SOUlır MAYkrougridz for riMOUT AYlındz lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our clean-energy consortium builds twenty solar microgrids for remote island communities so far this year.",
+          pron: "aur kliin-ENırcı kınSOORşiım bildz TVENti SOUlır MAYkrougridz for riMOUT AYlınd kıMYUUnıtiz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('builds') kullanılmaz."
+        },
+        {
+          en: "Our clean-energy consortium have built twenty solar microgrids for remote island communities so far this year.",
+          pron: "aur kliin-ENırcı kınSOORşiım hev bilt TVENti SOUlır MAYkrougridz for riMOUT AYlınd kıMYUUnıtiz sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our clean-energy consortium' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için düzensiz fiilin 3. haliyle Present Perfect ('has built') kullanılır.",
+      expEN: "Use Present Perfect ('has built') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has built')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2004)",
+      tr: "Arkeologlar eski taş gözlemevinin avlusunda oymalı bir güneş tutulması hesaplama diski 2004 yılında ortaya çıkardı.",
+      ua: "Архео́логи ви́явили різьбле́ний диск для обчи́слення со́нячних зате́мнень на подві́р'ї старо́ї обсервато́рії у 2004 ро́ці.",
+      uaPron: "arheOlohı VIyavılı rizBLEnıy dısk dlya obÇISlennya SOnyaçnıh zaTEMnen na podVİRYi staROyi observaTOriyi u 2004 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Archaeologists have uncovered a carved eclipse-calculating disc in the observatory courtyard in 2004.",
+          pron: "aarkiALıcists hev anKAvırd ı kaarvd iKLİPS-KELkyuleyting disk in di ıbZÖRvıtoori KOORTyaard in TVENti foor",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2004' (2004 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Archaeologists have uncovered several astronomical calculating discs in ancient observatories.",
+          pron: "aarkiALıcists hev anKAvırd SEvrıl estrıNAmıkıl KELkyuleyting disks in EYNşınt ıbZÖRvıtooriz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden antik gözlemevlerinde bulunan diskleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2004 yılında' bilgisini vermez."
+        },
+        {
+          en: "Archaeologists did uncovered a carved eclipse-calculating disc in the courtyard in 2004.",
+          pron: "aarkiALıcists did anKAvırd ı kaarvd iKLİPS-KELkyuleyting disk in dı KOORTyaard in TVENti foor",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Archaeologists uncovered a carved eclipse-calculating disc in the observatory courtyard in 2004.",
+          pron: "aarkiALıcists anKAvırd ı kaarvd iKLİPS-KELkyuleyting disk in di ıbZÖRvıtoori KOORTyaard in TVENti foor",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Archaeologists uncover a carved eclipse-calculating disc in the observatory courtyard in 2004.",
+          pron: "aarkiALıcists anKAvır ı kaarvd iKLİPS-KELkyuleyting disk in di ıbZÖRvıtoori KOORTyaard in TVENti foor",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 2004' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 2004') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 2004') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2004'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - İklim ve Oşinografi (Present Perfect - shrunk)",
+      tr: "Kuzey kutup havzasındaki çok yıllık deniz buzu alanı bu on yılda neredeyse üçte bir oranında küçüldü.",
+      ua: "Пло́ща багаторі́чного морсько́го льо́ду в аркти́чному басе́йні скороти́лася ма́йже на трети́ну за це десятилі́ття.",
+      uaPron: "PLOşça bahatoRİÇnoho morSKOho LYOdu v arkTIÇnomu baSEYni skoroTIlasya MAYje na treTInu za tse desyatıLİTtya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Multi-year sea ice area in the Arctic basin has shrank by nearly a third this decade.",
+          pron: "MALti-yiır sii ays Eİriı in di AARKtik BEYsın hez şrengk bay NİİRli ı θörd dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('shrank') değil 3. hali ('shrunk') kullanılmalıdır."
+        },
+        {
+          en: "Multi-year sea ice area in the Arctic basin shrank by a third last decade.",
+          pron: "MALti-yiır sii ays Eİriı in di AARKtik BEYsın şrengk bay ı θörd lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek küçülmenin geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "Multi-year sea ice area in the Arctic basin has shrunk by nearly a third this decade.",
+          pron: "MALti-yiır sii ays Eİriı in di AARKtik BEYsın hez şrangk bay NİİRli ı θörd dis DEkeyd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Multi-year sea ice area in the Arctic basin has shrunk by a third in 2012.",
+          pron: "MALti-yiır sii ays Eİriı in di AARKtik BEYsın hez şrangk bay ı θörd in TVENti tvelv",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2012' kesin geçmiş zaman zarfı olduğu için 'has shrunk' ile kullanılamaz."
+        },
+        {
+          en: "Multi-year sea ice area in the Arctic basin have shrunk by nearly a third this decade.",
+          pron: "MALti-yiır sii ays Eİriı in di AARKtik BEYsın hev şrangk bay NİİRli ı θörd dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Multi-year sea ice area' tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen çevresel değişimleri anlatırken düzensiz fiilin 3. haliyle 'has + V3 (shrink - shrank - shrunk)' kullanılır.",
+      expEN: "Use 'has + V3 (shrink - shrank - shrunk)' with singular subjects to report environmental declines occurring within an unfinished period ('this decade').",
+      expUA: "Для опису екологічного скорочення, що відбулося в межах незавершеного періоду ('this decade'), в однині вживається 'has + V3 (shrink - shrank - shrunk)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Havacılık ve Kutup Keşfi (Present Perfect - ever / flown)",
+      tr: "Kaptan Lindqvist hiç şiddetli bir kutup tipisi sırasında kızaklı bir nakliye uçağını donmuş bir buzul gölüne indirdi mi?",
+      ua: "Капіта́н Лі́ндквіст коли́-не́будь саджа́ла ли́жний тра́нспортний літа́к на замерзле льодовико́ве о́зеро під час хурто́вини?",
+      uaPron: "kapiTAN LİNDkvist koLI NEbud sadJAla LIJnıy TRANsportnıy liTAK na zaMERzle lyodovıKOve Ozero pid ças hurTOvını",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Captain Lindqvist ever flown a ski-equipped transport plane onto a frozen glacial lake?",
+          pron: "did KEPtın LİNDkvist Evır floun ı skii-iKVİPT TRENSpoort pleyn ONtu ı FROUzın GLEYşıl leyk",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('flown') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has Captain Lindqvist ever flown a ski-equipped transport plane onto a frozen glacial lake?",
+          pron: "hez KEPtın LİNDkvist Evır floun ı skii-iKVİPT TRENSpoort pleyn ONtu ı FROUzın GLEYşıl leyk",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Captain Lindqvist flew a ski-equipped transport plane in Alaska during her mission last March.",
+          pron: "KEPtın LİNDkvist fluu ı skii-iKVİPT TRENSpoort pleyn in ıLESkı DUring hör Mİşın lest maarç",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen martta Alaska'daki görevde gerçekleşmiş bitmiş bir uçuşu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Captain Lindqvist ever flown a ski-equipped transport plane onto a frozen glacial lake?",
+          pron: "hev KEPtın LİNDkvist Evır floun ı skii-iKVİPT TRENSpoort pleyn ONtu ı FROUzın GLEYşıl leyk",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Captain Lindqvist' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has Captain Lindqvist never flown a ski-equipped transport plane onto a frozen glacial lake?",
+          pron: "hez KEPtın LİNDkvist NEvır floun ı skii-iKVİPT TRENSpoort pleyn ONtu ı FROUzın GLEYşıl leyk",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (fly - flew - flown)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (fly - flew - flown)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (fly - flew - flown)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Çevre ve Yönetim (Present Perfect - upheld)",
+      tr: "Ulusal su mahkemesi az önce kurak vadi akiferlerini aşırı endüstriyel pompalamadan koruyan yasağı onayladı.",
+      ua: "Націона́льний во́дний суд що́йно підтри́мав заборо́ну, яка́ захища́є водоно́сні горизо́нти посу́шливої доли́ни від надмі́рного відка́чування.",
+      uaPron: "natsioNALnıy VODnıy sud ŞÇOYno pidTRImav zaboROnu yaKA zahışÇAye vodoNOSni horıZONtı poSUŞlıvoyi doLInı vid nadMİRnoho vidKAçuvannya",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The national water court has just upholded the ban protecting valley aquifers from over-pumping.",
+          pron: "dı NEşınıl VOtır koort hez cast apHOULdıd dı ben prıTEKting VEli Ekvıfırz fram ouvır-PAMPing",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'uphold' düzensiz bir fiildir; 3. hali '-ed' alarak 'upholded' değil 'upheld' olur."
+        },
+        {
+          en: "The national water court upheld the ban protecting valley aquifers last Tuesday.",
+          pron: "dı NEşınıl VOtır koort apHELD dı ben prıTEKting VEli Ekvıfırz lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yasağın geçen salı onaylandığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The national water court has just upheld the ban yesterday morning.",
+          pron: "dı NEşınıl VOtır koort hez cast apHELD dı ben YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has upheld' ile kullanılamaz."
+        },
+        {
+          en: "The national water court has just upheld the ban protecting valley aquifers from over-pumping.",
+          pron: "dı NEşınıl VOtır koort hez cast apHELD dı ben prıTEKting VEli Ekvıfırz fram ouvır-PAMPing",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The national water court have just upheld the ban protecting valley aquifers from over-pumping.",
+          pron: "dı NEşınıl VOtır koort hev cast apHELD dı ben prıTEKting VEli Ekvıfırz fram ouvır-PAMPing",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The national water court' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (uphold - upheld - upheld)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (uphold - upheld - upheld)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (uphold - upheld - upheld)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 17 (SORULAR: 913 - 924)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Jeoloji ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Lindholm ve saha ekibi hiç aktif bir volkanik kraterin yamacındaki buhar menfezlerinden gaz örnekleri topladılar mı?",
+      ua: "До́ктор Лі́ндгольм та її́ польова́ гру́па коли́-не́будь збира́ли про́би га́зу з парови́х фумаро́л на схи́лі вулкані́чного кра́тера?",
+      uaPron: "DOKtor LİNDholm ta yiYİ polyoVA HRUpa koLI NEbud zbıRAlı PRObı HAzu z paroVIH fumaROL na SHIli vulkaNİÇnoho KRAtera",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Did Dr. Lindholm and her field team ever collected gas samples from volcanic steam vents?",
+          pron: "did DOKtır LİNDholm end hör fiild tiim Evır kıLEKtıd ges SEMpılz fram valKEnik stiim vents",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Dr. Lindholm and her field team collected gas samples in Kamchatka last August.",
+          pron: "DOKtır LİNDholm end hör fiild tiim kıLEKtıd ges SEMpılz in kemÇETkı lest OOgıst",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen ağustosta Kamçatka'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Dr. Lindholm and her field team ever collected gas samples from volcanic steam vents?",
+          pron: "hev DOKtır LİNDholm end hör fiild tiim Evır kıLEKtıd ges SEMpılz fram valKEnik stiim vents",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Has Dr. Lindholm and her field team ever collected gas samples from volcanic steam vents?",
+          pron: "hez DOKtır LİNDholm end hör fiild tiim Evır kıLEKtıd ges SEMpılz fram valKEnik stiim vents",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Lindholm and her field team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Lindholm and her field team never collected gas samples from volcanic steam vents?",
+          pron: "hev DOKtır LİNDholm end hör fiild tiim NEvır kıLEKtıd ges SEMpılz fram valKEnik stiim vents",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (collected)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (collected)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (collected)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve İletişim (Present Perfect - just)",
+      tr: "Yörünge istasyonu az önce kutup haritalama uydusunun yüksek hassasiyetli altimetre sensörünü kalibre etti.",
+      ua: "Орбіта́льна ста́нція що́йно відкалібрува́ла високото́чний висотомі́р поля́рного картографі́чного супу́тника.",
+      uaPron: "orbiTALna STANtsiya ŞÇOYno vidkalibruVAla vısokoTOÇnıy vısotoMİR poLYARnoho kartohraFİÇnoho suPUTnıka",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The orbital station has just calibrated the precision altimeter sensor on the mapping satellite.",
+          pron: "di OORbıtıl STEYşın hez cast KElıbreytıd dı priSİjın elTİmıtır SENsır on dı MEping SEtılıyt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The orbital station has just calibrate the precision altimeter sensor on the mapping satellite.",
+          pron: "di OORbıtıl STEYşın hez cast KElıbreyt dı priSİjın elTİmıtır SENsır on dı MEping SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('calibrate') değil 3. hali ('calibrated') kullanılmalıdır."
+        },
+        {
+          en: "The orbital station calibrated the precision altimeter sensor ten minutes ago.",
+          pron: "di OORbıtıl STEYşın KElıbreytıd dı priSİjın elTİmıtır SENsır ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sensörün on dakika önce kalibre edildiğini bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "The orbital station has just calibrated the altimeter sensor yesterday morning.",
+          pron: "di OORbıtıl STEYşın hez cast KElıbreytıd di elTİmıtır SENsır YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "The orbital station have just calibrated the precision altimeter sensor on the mapping satellite.",
+          pron: "di OORbıtıl STEYşın hev cast KElıbreytıd dı priSİjın elTİmıtır SENsır on dı MEping SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The orbital station' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve ölçüm cihazının şu an aktif olduğunu göstermek için tekil öznelerle 'has + just + V3 (calibrated)' kullanılır.",
+      expEN: "Use 'has + just + V3 (calibrated)' with singular subjects to emphasize a recent adjustment whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (calibrated)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Çevre ve Altyapı (Present Perfect - already)",
+      tr: "Su mühendisleri kış yağışları başlamadan önce vadi barajının taşkın tahliye kapaklarını çoktan güçlendirdi.",
+      ua: "Гідроінжене́ри вже зміцни́ли протипаводко́ві затво́ри долинної гре́блі пе́ред зимо́вими зли́вами.",
+      uaPron: "hidroinjeNErı vje zmitsNIlı protıpavodKOvi zatVOrı doLINnoyi HREbli PEred zıMOvımı ZLIvamı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Water engineers already reinforce the floodgate valves at the valley dam before the winter rains.",
+          pron: "VOtır encıNİİRZ oolREdi riiinFOORS dı FLADgeyt velvz et dı VEli dem biFOOR dı VİNtır reynz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('reinforce') değil Present Perfect ('have already reinforced') kullanılmalıdır."
+        },
+        {
+          en: "Water engineers reinforced the floodgate valves at the valley dam last October.",
+          pron: "VOtır encıNİİRZ riiinFOORST dı FLADgeyt velvz et dı VEli dem lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kapakların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Water engineers have reinforced the floodgate valves at the valley dam before the rains yet.",
+          pron: "VOtır encıNİİRZ hev riiinFOORST dı FLADgeyt velvz et dı VEli dem biFOOR dı reynz yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Water engineers has already reinforced the floodgate valves at the valley dam before the rains.",
+          pron: "VOtır encıNİİRZ hez oolREdi riiinFOORST dı FLADgeyt velvz et dı VEli dem biFOOR dı reynz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Water engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Water engineers have already reinforced the floodgate valves at the valley dam before the winter rains.",
+          pron: "VOtır encıNİİRZ hev oolREdi riiinFOORST dı FLADgeyt velvz et dı VEli dem biFOOR dı VİNtır reynz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir çalışmanın beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (reinforced)' to show preparatory work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (reinforced)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Bilim ve Kütüphane (Present Perfect - yet)",
+      tr: "Kraliyet coğrafya arşivi henüz on yedinci yüzyıldan kalma el çizimi deniz rotası haritalarını dijitalleştirmedi.",
+      ua: "Королі́вський географі́чний архі́в ще не оцифрува́в рукопи́сні ка́рти морськи́х маршру́тів сімна́дцятого столі́ття.",
+      uaPron: "koroLİVskıy heohraFİÇnıy arHİV şçe ne otsıfruVAV rukoPİSni KARtı morSKIH marşRUtiv simNADtsyatoho stoLİTtya",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The royal geographical archive didn't digitized the seventeenth-century sea route charts yet.",
+          pron: "dı ROYıl ciiıGREfıkıl AARkayv Dİdınt Dİcıtayzd dı sevınTİİNΘ-SENçəri sii ruut çaarts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The royal geographical archive hasn't digitized the seventeenth-century sea route charts yet.",
+          pron: "dı ROYıl ciiıGREfıkıl AARkayv HEzınt Dİcıtayzd dı sevınTİİNΘ-SENçəri sii ruut çaarts yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The royal geographical archive digitized the sea route charts last Friday.",
+          pron: "dı ROYıl ciiıGREfıkıl AARkayv Dİcıtayzd dı sii ruut çaarts lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek haritaların geçen cuma dijitalleştirildiğini bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The royal geographical archive hasn't already digitized the sea route charts yet.",
+          pron: "dı ROYıl ciiıGREfıkıl AARkayv HEzınt oolREdi Dİcıtayzd dı sii ruut çaarts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The royal geographical archive haven't digitized the seventeenth-century sea route charts yet.",
+          pron: "dı ROYıl ciiıGREfıkıl AARkayv HEvınt Dİcıtayzd dı sevınTİİNΘ-SENçəri sii ruut çaarts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The royal geographical archive' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        }
+      ],
+      expTR: "Beklenen bir arşiv koruma işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (digitized) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (digitized) + yet' with singular subjects to state that an expected archiving task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану архівну роботу ще не завершено, в однині вживається 'hasn't + V3 (digitized) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Ekoloji ve Koruma (Present Perfect - for)",
+      tr: "Kıyı ekolojisi vakfı neredeyse yirmi yedi yıldır kuzey takımadalarındaki deniz kırlangıcı kolonilerini izliyor.",
+      ua: "Фонд прибере́жної еколо́гії відсте́жує коло́нії крячкі́в на півні́чних острова́х ма́йже два́дцять сім ро́ків.",
+      uaPron: "fond prıbeREJnoyi ekoLOhiyi vidSTEjuye koLOniyi kryaçKİV na pivNİÇnıh ostroVAH MAYje DVADtsyat sim ROkiv",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The coastal ecology trust monitors tern colonies on the northern islands for nearly twenty-seven years.",
+          pron: "dı KOUS-tıl iKAlıci trast MAnıtırz törn KAlıniz on dı NOORdırn AYlındz for NİİRli TVENti-sevın yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly twenty-seven years' (neredeyse yirmi yedi yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The coastal ecology trust has monitored tern colonies here since nearly twenty-seven years.",
+          pron: "dı KOUS-tıl iKAlıci trast hez MAnıtırd törn KAlıniz hiır sins NİİRli TVENti-sevın yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly twenty-seven years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The coastal ecology trust established its northern seabird survey nearly twenty-seven years ago.",
+          pron: "dı KOUS-tıl iKAlıci trast iSTEblişt its NOORdırn Sİİbörd SÖRvey NİİRli TVENti-sevın yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse yirmi yedi yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The coastal ecology trust has monitored tern colonies on the northern islands for nearly twenty-seven years.",
+          pron: "dı KOUS-tıl iKAlıci trast hez MAnıtırd törn KAlıniz on dı NOORdırn AYlındz for NİİRli TVENti-sevın yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The coastal ecology trust have monitored tern colonies on the northern islands for nearly twenty-seven years.",
+          pron: "dı KOUS-tıl iKAlıci trast hev MAnıtırd törn KAlıniz on dı NOORdırn AYlındz for NİİRli TVENti-sevın yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The coastal ecology trust' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly twenty-seven years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly twenty-seven years' to describe long-term ecological tracking continuing into the present.",
+      expUA: "Для опису тривалого екологічного моніторингу, що триває дотепер ('for nearly twenty-seven years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Çevre ve İklim (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında eski sanayi limanını kıyı doğa parkına dönüştürdüğünden beri bölgedeki göçmen kuş türleri iki katına çıktı.",
+      ua: "Кі́лькість перелі́тних видів птахі́в у регіо́ні подво́їлася відто́ді, як мі́сто перетвори́ло ста́рий порт на приро́дний парк у 2022 ро́ці.",
+      uaPron: "KİLkist pereLİTnıh VIdıv ptaHİV u rehiOni podVOyilasya vidTOdi yak MİSto peretvoRIlo STAriy port na prıRODnıy park u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Migratory bird species in the area double since the city converted the old port into a park in 2022.",
+          pron: "MAYgrıtoori börd SPİİşiiz in di Eİriı DAbıl sins dı Sİti kınVÖRtıd di ould poort İNtu ı paark in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir dönüşüm anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('double') kullanılmaz."
+        },
+        {
+          en: "Migratory bird species in the area have doubled since the city converted the old port into a park in 2022.",
+          pron: "MAYgrıtoori börd SPİİşiiz in di Eİriı hev DAbıld sins dı Sİti kınVÖRtıd di ould poort İNtu ı paark in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Migratory bird species in the area have doubled for the city converted the old port in 2022.",
+          pron: "MAYgrıtoori börd SPİİşiiz in di Eİriı hev DAbıld for dı Sİti kınVÖRtıd di ould poort in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The city council converted the abandoned industrial harbor into a coastal park in 2022.",
+          pron: "dı Sİti KAUNsıl kınVÖRtıd di ıBENdınd inDAStriıl HAARbır İNtu ı KOUS-tıl paark in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca limanın 2022'de parka dönüştürüldüğünü bildiren bitmiş bir Past Simple cümlesidir; süregelen tür artışını anlatmaz."
+        },
+        {
+          en: "Migratory bird species have doubled since the city has converted the old port in 2022.",
+          pron: "MAYgrıtoori börd SPİİşiiz hev DAbıld sins dı Sİti hez kınVÖRtıd di ould poort in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has converted') değil Past Simple ('converted') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren artışı göstermek için Present Perfect ('have doubled'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('converted') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('have doubled') and Past Simple in the 'since' clause ('converted').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('have doubled'), а після 'since' — Past Simple ('converted')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Jeoloji ve Bilim (Present Perfect - How long)",
+      tr: "Yüksek dağ gözlemevi aktif fay hattı boyunca yer kabuğu hareketlerini ne zamandır kaydediyor?",
+      ua: "Як до́вго високогі́рна обсервато́рія фіксу́є ру́хи земно́ї кори́ вздовж акти́вного розло́му?",
+      uaPron: "yak DOVho vısokoHİRna observaTOriya fikSUye RUhı zemNOyi koRI vzdovj akTIVnoho rozLOmu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the highland observatory record crustal movements along the active fault?",
+          pron: "hau long daz dı HAYlınd ıbZÖRvıtoori riKOORD KRAStıl MUUVmınts ıLONG di EKtiv foolt",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kayıt çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... record') kullanılmaz."
+        },
+        {
+          en: "How long did the highland observatory recorded crustal movements along the active fault?",
+          pron: "hau long did dı HAYlınd ıbZÖRvıtoori riKOORdıd KRAStıl MUUVmınts ıLONG di EKtiv foolt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did engineers install the GPS sensors along the active mountain fault?",
+          pron: "ven did encıNİİRZ inSTOOL dı cii-pii-es SENsırz ıLONG di EKtiv MAUNtın foolt",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sensörlerin ne zaman kurulduğunu soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the highland observatory recorded crustal movements along the active fault?",
+          pron: "hau long hev dı HAYlınd ıbZÖRvıtoori riKOORdıd KRAStıl MUUVmınts ıLONG di EKtiv foolt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The highland observatory' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the highland observatory recorded crustal movements along the active fault?",
+          pron: "hau long hez dı HAYlınd ıbZÖRvıtoori riKOORdıd KRAStıl MUUVmınts ıLONG di EKtiv foolt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir jeolojik izleme sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (recorded)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (recorded)' to ask about the duration of ongoing geological monitoring.",
+      expUA: "Щоб запитати про тривалість геологічного моніторингу з підметом в однині, використовується 'How long + has + підмет + V3 (recorded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Ulaşım ve Enerji (so far this year vs last year)",
+      tr: "Bölgesel denizcilik kooperatifimiz bu yıl şimdiye kadar takımadalar arasına on üç güneş enerjili yolcu teknesi kattı.",
+      ua: "Наш регіона́льний морськи́й кооперати́в цьо́го ро́ку наразі додав трина́дцять со́нячних пасажи́рських су́ден між острова́ми.",
+      uaPron: "naş rehioNALnıy morSKIY kooperaTIV TSYOho ROku naRAzi doDAV trıNADtsyat SOnyaçnıh pasaJIRskıh SUden mij ostroVAmı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our regional maritime cooperative has added thirteen solar passenger boats between the islands so far this year.",
+          pron: "aur Rİİcınıl MErıtaym kouAPrıtiv hez Edıd θörTİİN SOUlır PEsıncır bouts biTVİİN di AYlındz sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our regional maritime cooperative added thirteen solar passenger boats between the islands so far this year.",
+          pron: "aur Rİİcınıl MErıtaym kouAPrıtiv Edıd θörTİİN SOUlır PEsıncır bouts biTVİİN di AYlındz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('added') değil Present Perfect ('has added') gerektirir."
+        },
+        {
+          en: "Our regional maritime cooperative added thirteen solar passenger boats between the islands last year.",
+          pron: "aur Rİİcınıl MErıtaym kouAPrıtiv Edıd θörTİİN SOUlır PEsıncır bouts biTVİİN di AYlındz lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek teknelerin geçen yıl (tamamlanmış bir dönemde) eklendiğini bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our regional maritime cooperative adds thirteen solar passenger boats between the islands so far this year.",
+          pron: "aur Rİİcınıl MErıtaym kouAPrıtiv edz θörTİİN SOUlır PEsıncır bouts biTVİİN di AYlındz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('adds') kullanılmaz."
+        },
+        {
+          en: "Our regional maritime cooperative have added thirteen solar passenger boats between the islands so far this year.",
+          pron: "aur Rİİcınıl MErıtaym kouAPrıtiv hev Edıd θörTİİN SOUlır PEsıncır bouts biTVİİN di AYlındz sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our regional maritime cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has added') kullanılır.",
+      expEN: "Use Present Perfect ('has added') with unfinished time periods like 'so far this year' to express cumulative additions.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has added')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2003)",
+      tr: "Arkeologlar eski liman kulesinin bodrumunda iyi korunmuş bir Bizans cam ağırlık setini 2003 yılında ortaya çıkardı.",
+      ua: "Архео́логи ви́явили до́бре збере́жений набі́р візанті́йських скляни́х гир у підва́лі по́ртової ве́жі у 2003 ро́ці.",
+      uaPron: "arheOlohı VIyavılı DOBre zbeREjenıy naBİR vizanTİYskıh sklyaNIH hır u pidVAli PORtovoyi VEji u 2003 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Archaeologists have uncovered a well-preserved set of Byzantine glass weights in the tower in 2003.",
+          pron: "aarkiALıcists hev anKAvırd ı vel-priZÖRVD set ov bıZENtayn gles veyts in dı TAUır in TVENti θrii",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2003' (2003 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Archaeologists have uncovered several sets of ancient trade weights in coastal towers.",
+          pron: "aarkiALıcists hev anKAvırd SEvrıl sets ov EYNşınt treyd veyts in KOUS-tıl TAUırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı kulelerinde bulunan ağırlıkları genel bir başarı olarak sunan Present Perfect cümlesidir; '2003 yılında' bilgisini vermez."
+        },
+        {
+          en: "Archaeologists did uncovered a well-preserved set of glass weights in the tower in 2003.",
+          pron: "aarkiALıcists did anKAvırd ı vel-priZÖRVD set ov gles veyts in dı TAUır in TVENti θrii",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Archaeologists uncovered a well-preserved set of Byzantine glass weights in the tower in 2003.",
+          pron: "aarkiALıcists anKAvırd ı vel-priZÖRVD set ov bıZENtayn gles veyts in dı TAUır in TVENti θrii",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Archaeologists uncover a well-preserved set of Byzantine glass weights in the tower in 2003.",
+          pron: "aarkiALıcists anKAvır ı vel-priZÖRVD set ov bıZENtayn gles veyts in dı TAUır in TVENti θrii",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 2003' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 2003') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 2003') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2003'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve Enerji (Present Perfect - fallen)",
+      tr: "Açık deniz rüzgar enerjisi üretim maliyetleri bu on yılda teknolojik gelişmeler sayesinde neredeyse yarıya düştü.",
+      ua: "Витра́ти на виро́бництво морсько́ї вітрово́ї енерге́тики впа́ли ма́йже вдві́чі за це десятилі́ття.",
+      uaPron: "vıTRAtı na vırobNITStvo morSKOyi vitroVOyi enerHEtıkı VPAlı MAYje VDVİçi za tse desyatıLİTtya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Offshore wind generation costs have fell by nearly half this decade due to technical advances.",
+          pron: "oofŞOOR vind cenıREYşın kosts hev fel bay NİİRli hef dis DEkeyd dyuu tu TEKnıkıl edVENSız",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'have' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('fell') değil 3. hali ('fallen') kullanılmalıdır."
+        },
+        {
+          en: "Offshore wind generation costs fell by nearly half last decade.",
+          pron: "oofŞOOR vind cenıREYşın kosts fel bay NİİRli hef lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek düşüşün geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "Offshore wind generation costs have fallen by nearly half this decade due to technical advances.",
+          pron: "oofŞOOR vind cenıREYşın kosts hev FOOLın bay NİİRli hef dis DEkeyd dyuu tu TEKnıkıl edVENSız",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Offshore wind generation costs have fallen by nearly half in 2016.",
+          pron: "oofŞOOR vind cenıREYşın kosts hev FOOLın bay NİİRli hef in TVENti siksTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2016' kesin geçmiş zaman zarfı olduğu için 'have fallen' ile kullanılamaz."
+        },
+        {
+          en: "Offshore wind generation costs has fallen by nearly half this decade due to technical advances.",
+          pron: "oofŞOOR vind cenıREYşın kosts hez FOOLın bay NİİRli hef dis DEkeyd dyuu tu TEKnıkıl edVENSız",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Offshore wind generation costs' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen maliyet düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
+      expEN: "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report cost declines occurring within an unfinished period ('this decade').",
+      expUA: "Для опису зниження витрат, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Keşif ve Kutup Bilimi (Present Perfect - ever / undertaken)",
+      tr: "Buzul bilimci Dr. Solberg hiç kutup kışında yüksek platoda tek başına meteoroloji istasyonu onarım görevi üstlendi mi?",
+      ua: "Гляціо́лог до́ктор Со́льберг коли́-не́будь бра́ла на се́бе одино́чну зимо́ву мі́сію з ремо́нту метеоста́нції на плато́?",
+      uaPron: "hlyatsiOloh DOKtor SOLberh koLI NEbud BRAla na SEbe odıNOÇnu zıMOvu Mİsiyu z reMONtu meteoSTANtsiyi na plaTO",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did glaciologist Dr. Solberg ever undertaken a solo winter repair mission on the high plateau?",
+          pron: "did gleyşiALıcist DOKtır SOULbörg Evır andırTEYkın ı SOUlou VİNtır riPEIR Mİşın on dı hay pleTOU",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('undertaken') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has glaciologist Dr. Solberg ever undertaken a solo winter repair mission on the high plateau?",
+          pron: "hez gleyşiALıcist DOKtır SOULbörg Evır andırTEYkın ı SOUlou VİNtır riPEIR Mİşın on dı hay pleTOU",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Glaciologist Dr. Solberg undertook a solo winter repair mission in Svalbard last January.",
+          pron: "gleyşiALıcist DOKtır SOULbörg andırTUK ı SOUlou VİNtır riPEIR Mİşın in SVAALbaard lest CENyueri",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen ocakta Svalbard'daki görevde gerçekleşmiş bitmiş bir onarımı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have glaciologist Dr. Solberg ever undertaken a solo winter repair mission on the high plateau?",
+          pron: "hev gleyşiALıcist DOKtır SOULbörg Evır andırTEYkın ı SOUlou VİNtır riPEIR Mİşın on dı hay pleTOU",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Glaciologist Dr. Solberg' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has glaciologist Dr. Solberg never undertaken a solo winter repair mission on the high plateau?",
+          pron: "hez gleyşiALıcist DOKtır SOULbörg NEvır andırTEYkın ı SOUlou VİNtır riPEIR Mİşın on dı hay pleTOU",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (undertake - undertook - undertaken)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (undertake - undertook - undertaken)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (undertake - undertook - undertaken)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Denizcilik ve Kriz Yönetimi (Present Perfect - dealt)",
+      tr: "Liman koordinasyon merkezi az önce dar kanalda sürüklenen buz kütlesi nedeniyle oluşan seyir engelini çözdü.",
+      ua: "По́ртовий координаці́йний центр що́йно усу́нув навігаці́йну перешко́ду, спричи́нену дрейфу́ючою крижи́ною у вузько́му кана́лі.",
+      uaPron: "PORtovıy koordınaTSİYnıy tsentr ŞÇOYno uSUnuv navihaTSİYnu pereşKOdu sprıÇInenu dreyFUyuçoyu krıJInoyu u vuzKOmu kaNAli",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The port coordination center has just dealed with a navigation hazard caused by drifting ice.",
+          pron: "dı poort kouoordıNEYşın SENtır hez cast diild vid ı nevıGEYşın HEzırd koozd bay DRİFting ays",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'deal' düzensiz bir fiildir; 3. hali '-ed' alarak 'dealed' değil 'dealt' olur."
+        },
+        {
+          en: "The port coordination center dealt with a navigation hazard in the channel last Tuesday.",
+          pron: "dı poort kouoordıNEYşın SENtır delt vid ı nevıGEYşın HEzırd in dı ÇEnıl lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek engele geçen salı müdahale edildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The port coordination center has just dealt with a navigation hazard yesterday morning.",
+          pron: "dı poort kouoordıNEYşın SENtır hez cast delt vid ı nevıGEYşın HEzırd YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has dealt' ile kullanılamaz."
+        },
+        {
+          en: "The port coordination center has just dealt with a navigation hazard caused by drifting ice.",
+          pron: "dı poort kouoordıNEYşın SENtır hez cast delt vid ı nevıGEYşın HEzırd koozd bay DRİFting ays",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The port coordination center have just dealt with a navigation hazard caused by drifting ice.",
+          pron: "dı poort kouoordıNEYşın SENtır hev cast delt vid ı nevıGEYşın HEzırd koozd bay DRİFting ays",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The port coordination center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (deal - dealt - dealt)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (deal - dealt - dealt)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (deal - dealt - dealt)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 18 (SORULAR: 925 - 936)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Mağara Bilimi ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Lindqvist ve speleoloji ekibi hiç derin bir buzul mağarasının içindeki yer altı şelalesini haritaladılar mı?",
+      ua: "До́ктор Лі́ндквіст та її́ спелеологі́чна гру́па коли́-не́будь картографува́ли підзе́мний водоспа́д усере́дині глибо́кої льодовико́вої пече́ри?",
+      uaPron: "DOKtor LİNDkvist ta yiYİ speleoloHİÇna HRUpa koLI NEbud kartohrafuVAlı pidZEMnıy vodoSPAD useREdıni hlıBOkoyi lyodovıKOvoyi peÇErı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Dr. Lindqvist and her caving team ever mapped an underground waterfall inside a glacier cave?",
+          pron: "did DOKtır LİNDkvist end hör KEYving tiim Evır mept en andırGRAUND VOtırfool inSAYD ı GLEYşır keyv",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Have Dr. Lindqvist and her caving team ever mapped an underground waterfall inside a glacier cave?",
+          pron: "hev DOKtır LİNDkvist end hör KEYving tiim Evır mept en andırGRAUND VOtırfool inSAYD ı GLEYşır keyv",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Dr. Lindqvist and her caving team mapped an underground waterfall in Iceland last July.",
+          pron: "DOKtır LİNDkvist end hör KEYving tiim mept en andırGRAUND VOtırfool in AYSlınd lest cuLAY",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen temmuzda İzlanda'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Has Dr. Lindqvist and her caving team ever mapped an underground waterfall inside a glacier cave?",
+          pron: "hez DOKtır LİNDkvist end hör KEYving tiim Evır mept en andırGRAUND VOtırfool inSAYD ı GLEYşır keyv",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Lindqvist and her caving team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Lindqvist and her caving team never mapped an underground waterfall inside a glacier cave?",
+          pron: "hev DOKtır LİNDkvist end hör KEYving tiim NEvır mept en andırGRAUND VOtırfool inSAYD ı GLEYşır keyv",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (mapped)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (mapped)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (mapped)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve Teknoloji (Present Perfect - just)",
+      tr: "Yer kontrol merkezi az önce derin uzay gözlemevinin optik spektrometresini uzak bulutsuya yönlendirdi.",
+      ua: "Назе́мний центр керува́ння що́йно наці́лив о́птичний спектроме́тр дальньої космі́чної обсервато́рії на тума́нність.",
+      uaPron: "naZEMnıy tsentr keruVANnya ŞÇOYno naTSİlıv OPtıçnıy spektroMETR DALnyoyi kosMİÇnoyi observaTOriyi na tuMANnist",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Ground control has just aim the optical spectrometer of the space observatory at a distant nebula.",
+          pron: "graund kınTROUL hez cast eym di APtıkıl spekTRAmıtır ov dı speys ıbZÖRvıtoori et ı DİStınt NEbyulı",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('aim') değil 3. hali ('aimed') kullanılmalıdır."
+        },
+        {
+          en: "Ground control aimed the optical spectrometer at a distant nebula ten minutes ago.",
+          pron: "graund kınTROUL eymd di APtıkıl spekTRAmıtır et ı DİStınt NEbyulı ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek spektrometrenin on dakika önce yönlendirildiğini bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "Ground control has just aimed the optical spectrometer yesterday morning.",
+          pron: "graund kınTROUL hez cast eymd di APtıkıl spekTRAmıtır YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "Ground control has just aimed the optical spectrometer of the space observatory at a distant nebula.",
+          pron: "graund kınTROUL hez cast eymd di APtıkıl spekTRAmıtır ov dı speys ıbZÖRvıtoori et ı DİStınt NEbyulı",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Ground control have just aimed the optical spectrometer of the space observatory at a distant nebula.",
+          pron: "graund kınTROUL hev cast eymd di APtıkıl spekTRAmıtır ov dı speys ıbZÖRvıtoori et ı DİStınt NEbyulı",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Ground control' tekil bir birim adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve gözlem cihazının şu an hedefe kilitli olduğunu göstermek için tekil öznelerle 'has + just + V3 (aimed)' kullanılır.",
+      expEN: "Use 'has + just + V3 (aimed)' with singular subjects to emphasize a recent adjustment whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (aimed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Ulaşım ve Altyapı (Present Perfect - already)",
+      tr: "Tünel mühendisleri kış donları başlamadan önce dağ geçidi altındaki havalandırma fanlarını çoktan yeniledi.",
+      ua: "Туне́льні інжене́ри вже онови́ли вентиляці́йні турбі́ни під гірськи́м перева́лом пе́ред зимо́вими моро́зами.",
+      uaPron: "tuNELni injeNErı vje onoVIlı ventılyaTSİYni turBInı pid hirsKIM pereVAlom PEred zıMOvımı moROzamı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Tunnel engineers have already upgraded the ventilation fans beneath the mountain pass.",
+          pron: "TAnıl encıNİİRZ hev oolREdi apGREYdId dı ventıLEYşın fenz biNİİθ dı MAUNtın pes",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Tunnel engineers already upgrade the ventilation fans beneath the mountain pass.",
+          pron: "TAnıl encıNİİRZ oolREdi apGREYD dı ventıLEYşın fenz biNİİθ dı MAUNtın pes",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir yenileme sonucunu anlatmak için Geniş Zaman ('upgrade') değil Present Perfect ('have already upgraded') kullanılmalıdır."
+        },
+        {
+          en: "Tunnel engineers upgraded the ventilation fans beneath the pass last November.",
+          pron: "TAnıl encıNİİRZ apGREYdId dı ventıLEYşın fenz biNİİθ dı pes lest nouVEMbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek fanların geçen kasımda yenilendiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Tunnel engineers have upgraded the ventilation fans beneath the mountain pass yet.",
+          pron: "TAnıl encıNİİRZ hev apGREYdId dı ventıLEYşın fenz biNİİθ dı MAUNtın pes yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Tunnel engineers has already upgraded the ventilation fans beneath the mountain pass.",
+          pron: "TAnıl encıNİİRZ hez oolREdi apGREYdId dı ventıLEYşın fenz biNİİθ dı MAUNtın pes",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Tunnel engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir çalışmanın beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (upgraded)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (upgraded)' to show preparatory work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (upgraded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Arkeoloji ve Koruma (Present Perfect - yet)",
+      tr: "Restorasyon enstitüsü henüz batık ticaret gemisinden çıkarılan fildişi satranç taşlarının konservasyonunu bitirmedi.",
+      ua: "Інститу́т реставра́ції ще не заверши́в консерва́цію ша́хових фігу́р зі слоно́вої кі́стки із зато́нулого су́дна.",
+      uaPron: "instıTUT restavRAtsiyi şçe ne zaverŞIV konserVAtsiyu ŞAhovıh fiHUR zi sloNOvoyi KİSTkı iz zaTOnuloho SUDna",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The restoration institute didn't finished conserving the ivory chess pieces from the shipwreck yet.",
+          pron: "dı restıREYşın İNstıtuut Dİdınt Fİnişt kınSÖRving di AYvəri çes Pİİsız fram dı ŞİPrek yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The restoration institute finished conserving the ivory chess pieces last Friday.",
+          pron: "dı restıREYşın İNstıtuut Fİnişt kınSÖRving di AYvəri çes Pİİsız lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek konservasyonun geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The restoration institute hasn't already finished conserving the chess pieces yet.",
+          pron: "dı restıREYşın İNstıtuut HEzınt oolREdi Fİnişt kınSÖRving dı çes Pİİsız yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The restoration institute haven't finished conserving the ivory chess pieces from the shipwreck yet.",
+          pron: "dı restıREYşın İNstıtuut HEvınt Fİnişt kınSÖRving di AYvəri çes Pİİsız fram dı ŞİPrek yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The restoration institute' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        },
+        {
+          en: "The restoration institute hasn't finished conserving the ivory chess pieces from the shipwreck yet.",
+          pron: "dı restıREYşın İNstıtuut HEzınt Fİnişt kınSÖRving di AYvəri çes Pİİsız fram dı ŞİPrek yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Beklenen bir koruma işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (finished) + yet' with singular subjects to state that an expected conservation task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану реставраційну роботу ще не завершено, в однині вживається 'hasn't + V3 (finished) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Ekoloji ve Koruma (Present Perfect - for)",
+      tr: "Yaban hayatı koruma derneği neredeyse yirmi sekiz yıldır kuzey bataklıklarındaki göçmen turna sürülerini izliyor.",
+      ua: "Товари́ство охоро́ни ди́кої приро́ди відсте́жує згра́ї перелі́тних журавлі́в на півні́чних боло́тах ма́йже два́дцять ві́сім ро́ків.",
+      uaPron: "tovaRIStvo ohoROnı DIkoyi prıROdı vidSTEjuye ZHRAyi pereLİTnıh juravLİV na pivNİÇnıh boLOtah MAYje DVADtsyat Vİsim ROkiv",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The wildlife society tracks migratory crane flocks in the northern marshes for nearly twenty-eight years.",
+          pron: "dı VAYLDlayf sıSAYıti treks MAYgrıtoori kreyn flaks in dı NOORdırn MAARşız for NİİRli TVENti-eyt yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly twenty-eight years' (neredeyse yirmi sekiz yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('tracks') kullanılmaz."
+        },
+        {
+          en: "The wildlife society has tracked crane flocks here since nearly twenty-eight years.",
+          pron: "dı VAYLDlayf sıSAYıti hez trekt kreyn flaks hiır sins NİİRli TVENti-eyt yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly twenty-eight years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The wildlife society has tracked migratory crane flocks in the northern marshes for nearly twenty-eight years.",
+          pron: "dı VAYLDlayf sıSAYıti hez trekt MAYgrıtoori kreyn flaks in dı NOORdırn MAARşız for NİİRli TVENti-eyt yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The wildlife society launched its northern marsh crane survey nearly twenty-eight years ago.",
+          pron: "dı VAYLDlayf sıSAYıti loonçt its NOORdırn maarş kreyn SÖRvey NİİRli TVENti-eyt yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse yirmi sekiz yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The wildlife society have tracked migratory crane flocks in the northern marshes for nearly twenty-eight years.",
+          pron: "dı VAYLDlayf sıSAYıti hev trekt MAYgrıtoori kreyn flaks in dı NOORdırn MAARşız for NİİRli TVENti-eyt yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The wildlife society' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly twenty-eight years') belirtirken 'has + V3 (tracked)' kullanılır.",
+      expEN: "Use 'has + V3 (tracked)' with 'for nearly twenty-eight years' to describe long-term ecological tracking continuing into the present.",
+      expUA: "Для опису тривалого екологічного моніторингу, що триває дотепер ('for nearly twenty-eight years'), вживається 'has + V3 (tracked)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Tarım ve İklim (Present Perfect - since + Past Simple)",
+      tr: "Kooperatif 2022 yılında teraslı yamaçlara yağmur suyu toplama sarnıçları inşa ettiğinden beri meyve bahçelerinin kuraklık direnci önemli ölçüde arttı.",
+      ua: "Посухості́йкість фрукто́вих саді́в зна́чно зросла́ відто́ді, як кооперати́в збудува́в дощові́ цисте́рни на тера́сах у 2022 ро́ці.",
+      uaPron: "posuhoSTİYkist frukTOvıh saDİV ZNAÇno zrosLA vidTOdi yak kooperaTIV zbuduVAV doşçoVİ tsısTERnı na teRAsah u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Orchard drought resilience rises significantly since the cooperative built rainwater cisterns in 2022.",
+          pron: "OORçırd draut riZİlyıns RAYzız sigNİfıkıntli sins dı kouAPrıtiv bilt REYNvotır SİStırnz in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir inşa anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('rises') kullanılmaz."
+        },
+        {
+          en: "Orchard drought resilience has risen significantly since the cooperative built rainwater cisterns in 2022.",
+          pron: "OORçırd draut riZİlyıns hez Rİzın sigNİfıkıntli sins dı kouAPrıtiv bilt REYNvotır SİStırnz in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Orchard drought resilience has risen significantly for the cooperative built rainwater cisterns in 2022.",
+          pron: "OORçırd draut riZİlyıns hez Rİzın sigNİfıkıntli for dı kouAPrıtiv bilt REYNvotır SİStırnz in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The farming cooperative built stone rainwater cisterns along the terraced slopes in 2022.",
+          pron: "dı FAARming kouAPrıtiv bilt stoun REYNvotır SİStırnz ıLONG dı TErıst sloups in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca sarnıçların 2022'de inşa edildiğini bildiren bitmiş bir Past Simple cümlesidir; süregelen direnç artışını anlatmaz."
+        },
+        {
+          en: "Orchard drought resilience has risen since the cooperative has built rainwater cisterns in 2022.",
+          pron: "OORçırd draut riZİlyıns hez Rİzın sins dı kouAPrıtiv hez bilt REYNvotır SİStırnz in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has built') değil Past Simple ('built') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren artışı göstermek için düzensiz fiilin 3. haliyle Present Perfect ('has risen'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('built') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect ('has risen') in the main clause and Past Simple ('built') in the 'since' clause.",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has risen'), а після 'since' — Past Simple ('built')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Deniz Bilimi (Present Perfect - How long)",
+      tr: "Oşinografi şamandırası kıta sahanlığı kenarındaki derin deniz akıntılarının sıcaklığını ne zamandır kaydediyor?",
+      ua: "Як до́вго океанографі́чний буй фіксу́є температу́ру глибоково́дних те́чій на кра́ю континента́льного ше́льфу?",
+      uaPron: "yak DOVho okeanohraFİÇnıy buy fikSUye temperaTUru hlıbokoVODnıh TEçiy na KRAyu kontınenTALnoho ŞELfu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the oceanographic buoy record deep-water current temperatures on the shelf edge?",
+          pron: "hau long daz di ouşıNAgrefık BUUi riKOORD diip-VOtır KArınt TEMprıçırz on dı şelf ec",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kayıt çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... record') kullanılmaz."
+        },
+        {
+          en: "How long did the oceanographic buoy recorded deep-water current temperatures on the shelf edge?",
+          pron: "hau long did di ouşıNAgrefık BUUi riKOORdıd diip-VOtır KArınt TEMprıçırz on dı şelf ec",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did engineers anchor the oceanographic buoy along the continental shelf edge?",
+          pron: "ven did encıNİİRZ ENGkır di ouşıNAgrefık BUUi ıLONG dı kantıNENtıl şelf ec",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek şamandıranın ne zaman demirlendiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the oceanographic buoy recorded deep-water current temperatures on the shelf edge?",
+          pron: "hau long hev di ouşıNAgrefık BUUi riKOORdıd diip-VOtır KArınt TEMprıçırz on dı şelf ec",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The oceanographic buoy' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the oceanographic buoy recorded deep-water current temperatures on the shelf edge?",
+          pron: "hau long hez di ouşıNAgrefık BUUi riKOORdıd diip-VOtır KArınt TEMprıçırz on dı şelf ec",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir oşinografik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (recorded)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (recorded)' to ask about the duration of ongoing oceanographic measurements.",
+      expUA: "Щоб запитати про тривалість океанографічних вимірювань з підметом в однині, використовується 'How long + has + підмет + V3 (recorded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Yenilenebilir Enerji (so far this year vs last year)",
+      tr: "Temiz enerji kooperatifimiz bu yıl şimdiye kadar dağ köylerine yirmi iki güneş enerjili ısı pompası kurdu.",
+      ua: "Наш кооперати́в чи́стої енерге́тики цьо́го ро́ку наразі встанови́в два́дцять два со́нячні теплові́ насо́си в гірськи́х се́лах.",
+      uaPron: "naş kooperaTIV ÇIStoyi enerHEtıkı TSYOho ROku naRAzi vstanoVIV DVADtsyat dva SOnyaçni teploVİ naSOsı v hirsKIH SElah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our clean-energy cooperative has installed twenty-two solar heat pumps in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hez inSTOOLD TVENti-tuu SOUlır hiit pamps in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our clean-energy cooperative installed twenty-two solar heat pumps in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLD TVENti-tuu SOUlır hiit pamps in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('installed') değil Present Perfect ('has installed') gerektirir."
+        },
+        {
+          en: "Our clean-energy cooperative installed twenty-two solar heat pumps in mountain villages last year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLD TVENti-tuu SOUlır hiit pamps in MAUNtın Vİlıcız lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our clean-energy cooperative installs twenty-two solar heat pumps in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLZ TVENti-tuu SOUlır hiit pamps in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('installs') kullanılmaz."
+        },
+        {
+          en: "Our clean-energy cooperative have installed twenty-two solar heat pumps in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hev inSTOOLD TVENti-tuu SOUlır hiit pamps in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our clean-energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has installed') kullanılır.",
+      expEN: "Use Present Perfect ('has installed') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has installed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2002)",
+      tr: "Arkeologlar eski sahil tapınağının hazine odasında oymalı bir yeşim deniz pusulası tılsımı 2002 yılında ortaya çıkardı.",
+      ua: "Архео́логи ви́явили різьбле́ний нефри́товий морськи́й амуле́т-ко́мпас у скарбни́ці старода́внього хра́му у 2002 ро́ці.",
+      uaPron: "arheOlohı VIyavılı rizBLEnıy nefRItovıy morSKIY amuLET-KOMpas u skarbNItsi staroDAVnyoho HRAmu u 2002 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Archaeologists have uncovered a carved jade mariner amulet in the temple treasury in 2002.",
+          pron: "aarkiALıcists hev anKAvırd ı kaarvd ceyd MErınır EMyulıt in dı TEMpıl TREjəri in TVENti tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2002' (2002 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Archaeologists have uncovered several carved jade artifacts in coastal temple ruins.",
+          pron: "aarkiALıcists hev anKAvırd SEvrıl kaarvd ceyd AARtıfekts in KOUS-tıl TEMpıl RUUınz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı tapınağı kalıntılarında bulunan eserleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2002 yılında' bilgisini vermez."
+        },
+        {
+          en: "Archaeologists did uncovered a carved jade mariner amulet in the treasury in 2002.",
+          pron: "aarkiALıcists did anKAvırd ı kaarvd ceyd MErınır EMyulıt in dı TREjəri in TVENti tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Archaeologists uncovered a carved jade mariner amulet in the temple treasury in 2002.",
+          pron: "aarkiALıcists anKAvırd ı kaarvd ceyd MErınır EMyulıt in dı TEMpıl TREjəri in TVENti tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Archaeologists uncover a carved jade mariner amulet in the temple treasury in 2002.",
+          pron: "aarkiALıcists anKAvır ı kaarvd ceyd MErınır EMyulıt in dı TEMpıl TREjəri in TVENti tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 2002' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 2002') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 2002') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2002'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve Enerji (Present Perfect - overtaken)",
+      tr: "Güneş ve rüzgar enerjisi yatırımları bu yıl ilk kez bölgedeki geleneksel fosil yakıt projelerini geride bıraktı.",
+      ua: "Інвести́ції в со́нячну та вітрову́ енерге́тику цьо́го ро́ку вперше переве́ршили традиці́йні проє́кти викопно́го па́лива в регіо́ні.",
+      uaPron: "invesTItsiyi v SOnyaçnu ta vitroVU enerHEtıku TSYOho ROku VPERşe pereVERşılı tradıTSİYni proYEKtı vıkopNOho PAlıva v rehiOni",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Solar and wind power investments have overtook fossil fuel projects in the region this year.",
+          pron: "SOUlır end vind PAUır inVESTmınts hev ouvırTUK FAsıl FYUUıl PRAcekts in dı Rİİcın dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'have' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('overtook') değil 3. hali ('overtaken') kullanılmalıdır."
+        },
+        {
+          en: "Solar and wind power investments overtook fossil fuel projects in the region last year.",
+          pron: "SOUlır end vind PAUır inVESTmınts ouvırTUK FAsıl FYUUıl PRAcekts in dı Rİİcın lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçişin geçen yıl (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu yıl' anlamını vermez."
+        },
+        {
+          en: "Solar and wind power investments have overtaken fossil fuel projects in the region this year.",
+          pron: "SOUlır end vind PAUır inVESTmınts hev ouvırTEYkın FAsıl FYUUıl PRAcekts in dı Rİİcın dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Solar and wind power investments have overtaken fossil fuel projects in the region in 2019.",
+          pron: "SOUlır end vind PAUır inVESTmınts hev ouvırTEYkın FAsıl FYUUıl PRAcekts in dı Rİİcın in TVENti NAYNtİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2019' kesin geçmiş zaman zarfı olduğu için 'have overtaken' ile kullanılamaz."
+        },
+        {
+          en: "Solar and wind power investments has overtaken fossil fuel projects in the region this year.",
+          pron: "SOUlır end vind PAUır inVESTmınts hez ouvırTEYkın FAsıl FYUUıl PRAcekts in dı Rİİcın dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Solar and wind power investments' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this year') içinde ulaşılan yeni bir dönüm noktasını anlatırken düzensiz fiilin 3. haliyle 'have + V3 (overtake - overtook - overtaken)' kullanılır.",
+      expEN: "Use 'have + V3 (overtake - overtook - overtaken)' with plural subjects to report a milestone reached within an unfinished period ('this year').",
+      expUA: "Для повідомлення про досягнення нового рубежу в межах незавершеного періоду ('this year') у множині вживається 'have + V3 (overtake - overtook - overtaken)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Havacılık ve Kutup Bilimi (Present Perfect - ever / flown)",
+      tr: "Kaptan Takahashi hiç şiddetli bir kutup fırtınası sırasında buzul ölçüm insansız hava aracını dar bir fiyort boğazından geçirdi mi?",
+      ua: "Капіта́н Такаха́ші коли́-не́будь проводи́в льодовико́вий безпіло́тник крізь вузьку́ прото́ку фіо́рду під час поля́рного шторму?",
+      uaPron: "kapiTAN takaHAşi koLI NEbud provoDIV lyodovıKOvıy bezpiLOTnık kriz vuzKU proTOku fiORdu pid ças poLYARnoho ŞTORmu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Captain Takahashi ever flown a glacier-mapping drone through a narrow fjord during a storm?",
+          pron: "did KEPtın taakıHAAşi Evır floun ı GLEYşır-MEping droun θruu ı NErou fyoord DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('flown') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has Captain Takahashi ever flown a glacier-mapping drone through a narrow fjord during a storm?",
+          pron: "hez KEPtın taakıHAAşi Evır floun ı GLEYşır-MEping droun θruu ı NErou fyoord DUring ı stoorm",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Captain Takahashi flew a glacier-mapping drone in Greenland during his mission last March.",
+          pron: "KEPtın taakıHAAşi fluu ı GLEYşır-MEping droun in GRİİNlınd DUring hiz Mİşın lest maarç",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen martta Grönland'daki görevde gerçekleşmiş bitmiş bir uçuşu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Captain Takahashi ever flown a glacier-mapping drone through a narrow fjord during a storm?",
+          pron: "hev KEPtın taakıHAAşi Evır floun ı GLEYşır-MEping droun θruu ı NErou fyoord DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Captain Takahashi' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has Captain Takahashi never flown a glacier-mapping drone through a narrow fjord during a storm?",
+          pron: "hez KEPtın taakıHAAşi NEvır floun ı GLEYşır-MEping droun θruu ı NErou fyoord DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (fly - flew - flown)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (fly - flew - flown)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (fly - flew - flown)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Doğa Koruma ve Yönetim (Present Perfect - withdrawn)",
+      tr: "Kıyı koruma kurulu az önce yüksek gelgit fırtınaları nedeniyle deniz mağaralarına yapılan tekne turlarının izinlerini geri çekti.",
+      ua: "Ра́да охоро́ни узбере́жжя що́йно відкли́кала до́зволи на човно́ві екску́рсії до морськи́х пече́р че́рез штормові́ припли́ви.",
+      uaPron: "RAda ohoROnı uzbeREJjya ŞÇOYno vidKLIkala DOZvolı na çovNOvi ekSKURsiyi do morSKIH peÇER ÇErez ştormoVİ prıpLIvı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The coastal conservation board has just withdrew boat-tour permits for the sea caves due to storms.",
+          pron: "dı KOUS-tıl kansırVEYşın boord hez cast vidDRUU bout-tuur PÖRmıts for dı sii keyvz dyuu tu stoormz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('withdrew') değil 3. hali ('withdrawn') kullanılmalıdır."
+        },
+        {
+          en: "The coastal conservation board withdrew boat-tour permits for the sea caves last Tuesday.",
+          pron: "dı KOUS-tıl kansırVEYşın boord vidDRUU bout-tuur PÖRmıts for dı sii keyvz lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek izinlerin geçen salı geri çekildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The coastal conservation board has just withdrawn boat-tour permits yesterday morning.",
+          pron: "dı KOUS-tıl kansırVEYşın boord hez cast vidDROON bout-tuur PÖRmıts YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has withdrawn' ile kullanılamaz."
+        },
+        {
+          en: "The coastal conservation board has just withdrawn boat-tour permits for the sea caves due to storms.",
+          pron: "dı KOUS-tıl kansırVEYşın boord hez cast vidDROON bout-tuur PÖRmıts for dı sii keyvz dyuu tu stoormz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The coastal conservation board have just withdrawn boat-tour permits for the sea caves due to storms.",
+          pron: "dı KOUS-tıl kansırVEYşın boord hev cast vidDROON bout-tuur PÖRmıts for dı sii keyvz dyuu tu stoormz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The coastal conservation board' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (withdraw - withdrew - withdrawn)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (withdraw - withdrew - withdrawn)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (withdraw - withdrew - withdrawn)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 19 (SORULAR: 937 - 948)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Buzul Bilimi ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Ekström ve kutup araştırma ekibi hiç kalın bir buzul kütlesinin altındaki derin subglasial göllerden su numunesi aldılar mı?",
+      ua: "До́ктор Е́кстрем та її́ поля́рна гру́па коли́-не́будь бра́ли про́би води́ з глибо́ких підльодовико́вих озе́р під то́вщею кри́ги?",
+      uaPron: "DOKtor EKstrem ta yiYİ poLYARna HRUpa koLI NEbud BRAlı PRObı voDI z hlıBOkıh pidlyodovıKOvıh oZER pid TOVşçeyu KRIhı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Did Dr. Ekström and her polar team ever sampled water from deep subglacial lakes?",
+          pron: "did DOKtır EKström end hör POUlır tiim Evır SEMpıld VOtır fram diip sabGLEYşıl leyks",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Dr. Ekström and her polar team sampled water from a subglacial lake in Antarctica last January.",
+          pron: "DOKtır EKström end hör POUlır tiim SEMpıld VOtır fram ı sabGLEYşıl leyk in entAARKtıkı lest CENyueri",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen ocakta Antarktika'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Dr. Ekström and her polar team ever sampled water from deep subglacial lakes?",
+          pron: "hev DOKtır EKström end hör POUlır tiim Evır SEMpıld VOtır fram diip sabGLEYşıl leyks",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Has Dr. Ekström and her polar team ever sampled water from deep subglacial lakes?",
+          pron: "hez DOKtır EKström end hör POUlır tiim Evır SEMpıld VOtır fram diip sabGLEYşıl leyks",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Ekström and her polar team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Ekström and her polar team never sampled water from deep subglacial lakes?",
+          pron: "hev DOKtır EKström end hör POUlır tiim NEvır SEMpıld VOtır fram diip sabGLEYşıl leyks",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (sampled)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (sampled)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (sampled)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uydu ve Meteoroloji (Present Perfect - just)",
+      tr: "Yer istasyonu az önce kutup yörüngesindeki meteoroloji uydusundan gelen atmosferik basınç haritalarını işledi.",
+      ua: "Назе́мна ста́нція що́йно оброби́ла ка́рти атмосфе́рного ти́ску з поля́рного метеорологі́чного супу́тника.",
+      uaPron: "naZEMna STANtsiya ŞÇOYno obroBIla KARtı atmosFERnoho TIsku z poLYARnoho meteoroloHİÇnoho suPUTnıka",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The ground station has just processed the atmospheric pressure maps from the polar satellite.",
+          pron: "dı graund STEYşın hez cast PRAsest di etmısFErik PREşır meps fram dı POUlır SEtılıyt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The ground station has just process the atmospheric pressure maps from the polar satellite.",
+          pron: "dı graund STEYşın hez cast PRAses di etmısFErik PREşır meps fram dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('process') değil 3. hali ('processed') kullanılmalıdır."
+        },
+        {
+          en: "The ground station processed the atmospheric pressure maps ten minutes ago.",
+          pron: "dı graund STEYşın PRAsest di etmısFErik PREşır meps ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek haritaların on dakika önce işlendiğini bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "The ground station has just processed the pressure maps yesterday morning.",
+          pron: "dı graund STEYşın hez cast PRAsest dı PREşır meps YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "The ground station have just processed the atmospheric pressure maps from the polar satellite.",
+          pron: "dı graund STEYşın hev cast PRAsest di etmısFErik PREşır meps fram dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The ground station' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve haritaların şu an tahmine hazır olduğunu göstermek için tekil öznelerle 'has + just + V3 (processed)' kullanılır.",
+      expEN: "Use 'has + just + V3 (processed)' with singular subjects to emphasize a recent action whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (processed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Enerji ve Altyapı (Present Perfect - already)",
+      tr: "Kıyı mühendisleri kış fırtınaları başlamadan önce açık deniz rüzgar türbini kulelerini korozyon önleyici kaplamayla çoktan kapladı.",
+      ua: "Берегові́ інжене́ри вже вкри́ли ве́жі морськи́х вітрови́х турбі́н антикорозі́йним покриття́м пе́ред зимо́вими што́рмами.",
+      uaPron: "berehoVİ injeNErı vje VKRIlı VEji morSKIH vitroVIH turBİN antıkoroZİYnım pokrıtTYAM PEred zıMOvımı ŞTORmamı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Coastal engineers already coat the offshore wind turbine towers with anti-corrosion paint.",
+          pron: "KOUS-tıl encıNİİRZ oolREdi kout di oofŞOOR vind TÖRbayn TAUırz vid ENti-kıROUjın peynt",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir kaplama sonucunu anlatmak için Geniş Zaman ('coat') değil Present Perfect ('have already coated') kullanılmalıdır."
+        },
+        {
+          en: "Coastal engineers coated the offshore wind turbine towers last October.",
+          pron: "KOUS-tıl encıNİİRZ KOUtıd di oofŞOOR vind TÖRbayn TAUırz lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kulelerin geçen ekimde kaplandığını bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Coastal engineers have coated the offshore wind turbine towers with protective paint yet.",
+          pron: "KOUS-tıl encıNİİRZ hev KOUtıd di oofŞOOR vind TÖRbayn TAUırz vid prıTEKtiv peynt yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Coastal engineers has already coated the offshore wind turbine towers with protective paint.",
+          pron: "KOUS-tıl encıNİİRZ hez oolREdi KOUtıd di oofŞOOR vind TÖRbayn TAUırz vid prıTEKtiv peynt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Coastal engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Coastal engineers have already coated the offshore wind turbine towers with protective paint.",
+          pron: "KOUS-tıl encıNİİRZ hev oolREdi KOUtıd di oofŞOOR vind TÖRbayn TAUırz vid prıTEKtiv peynt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir koruma işleminin beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (coated)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (coated)' to show preparatory protection work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (coated)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Arkeoloji ve Müze (Present Perfect - yet)",
+      tr: "Denizcilik müzesi henüz batık ticaret gemisinden kurtarılan antik bakır sikkelerin kataloğunu yayımlamadı.",
+      ua: "Морськи́й музе́й ще не опублікува́в катало́г анти́чних мі́дних моне́т, підня́тих із зато́нулого торго́вого су́дна.",
+      uaPron: "morSKIY muZEY şçe ne opublikuVAV kataLOH anTIÇnıh MİDnıh moNET pidNYAtıh iz zaTOnuloho torHOvoho SUDna",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The maritime museum didn't published the catalog of ancient copper coins from the shipwreck yet.",
+          pron: "dı MErıtaym myuuZİİım Dİdınt PABlişt dı KEtılog ov EYNşınt KApır koynz fram dı ŞİPrek yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The maritime museum hasn't published the catalog of ancient copper coins from the shipwreck yet.",
+          pron: "dı MErıtaym myuuZİİım HEzınt PABlişt dı KEtılog ov EYNşınt KApır koynz fram dı ŞİPrek yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The maritime museum published the catalog of ancient copper coins last Friday.",
+          pron: "dı MErıtaym myuuZİİım PABlişt dı KEtılog ov EYNşınt KApır koynz lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kataloğun geçen cuma yayımlandığını bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The maritime museum hasn't already published the catalog of ancient copper coins yet.",
+          pron: "dı MErıtaym myuuZİİım HEzınt oolREdi PABlişt dı KEtılog ov EYNşınt KApır koynz yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The maritime museum haven't published the catalog of ancient copper coins from the shipwreck yet.",
+          pron: "dı MErıtaym myuuZİİım HEvınt PABlişt dı KEtılog ov EYNşınt KApır koynz fram dı ŞİPrek yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The maritime museum' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        }
+      ],
+      expTR: "Beklenen bir yayının henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (published) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (published) + yet' with singular subjects to state that an expected publication is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану публікацію ще не завершено, в однині вживається 'hasn't + V3 (published) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Yaban Hayatı ve Koruma (Present Perfect - for)",
+      tr: "Kutup ekolojisi enstitüsü neredeyse yirmi dokuz yıldır kuzey fiyortlarındaki kutup tilkisi popülasyonlarını izliyor.",
+      ua: "Інститу́т поля́рної еколо́гії відсте́жує популя́ції песці́в у півні́чних фіо́рдах ма́йже два́дцять де́в'ять ро́ків.",
+      uaPron: "instıTUT poLYARnoyi ekoLOhiyi vidSTEjuye popuLYAtsiyi pesTSİV u pivNİÇnıh fiORdah MAYje DVADtsyat DEVyat ROkiv",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The polar ecology institute monitors Arctic fox populations in the northern fjords for nearly twenty-nine years.",
+          pron: "dı POUlır iKAlıci İNstıtuut MAnıtırz AARKtik faks papyıLEYşınz in dı NOORdırn fyoordz for NİİRli TVENti-nayn yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly twenty-nine years' (neredeyse yirmi dokuz yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The polar ecology institute has monitored Arctic fox populations here since nearly twenty-nine years.",
+          pron: "dı POUlır iKAlıci İNstıtuut hez MAnıtırd AARKtik faks papyıLEYşınz hiır sins NİİRli TVENti-nayn yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly twenty-nine years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The polar ecology institute launched its northern fjord wildlife survey nearly twenty-nine years ago.",
+          pron: "dı POUlır iKAlıci İNstıtuut loonçt its NOORdırn fyoord VAYLDlayf SÖRvey NİİRli TVENti-nayn yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse yirmi dokuz yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The polar ecology institute has monitored Arctic fox populations in the northern fjords for nearly twenty-nine years.",
+          pron: "dı POUlır iKAlıci İNstıtuut hez MAnıtırd AARKtik faks papyıLEYşınz in dı NOORdırn fyoordz for NİİRli TVENti-nayn yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The polar ecology institute have monitored Arctic fox populations in the northern fjords for nearly twenty-nine years.",
+          pron: "dı POUlır iKAlıci İNstıtuut hev MAnıtırd AARKtik faks papyıLEYşınz in dı NOORdırn fyoordz for NİİRli TVENti-nayn yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The polar ecology institute' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly twenty-nine years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly twenty-nine years' to describe long-term ecological tracking continuing into the present.",
+      expUA: "Для опису тривалого екологічного моніторингу, що триває дотепер ('for nearly twenty-nine years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Tarım ve İklim (Present Perfect - since + Past Simple)",
+      tr: "Vadi kooperatifi 2022 yılında rüzgar kıran ağaç kuşakları diktiğinden beri tarım arazilerindeki toprak nemi önemli ölçüde arttı.",
+      ua: "Воло́гість ґру́нту на сільськогоспода́рських угіддях зна́чно зросла́ відто́ді, як кооперати́в ви́садив вітрозахисні́ лісосму́ги у 2022 ро́ці.",
+      uaPron: "voLOhist HRUNtu na silskohospoDARskıh uHİDdyah ZNAÇno zrosLA vidTOdi yak kooperaTIV VIsadıv vitrozahısNİ lisoSMUhı u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Soil moisture on the valley farmlands increases significantly since the cooperative planted windbreak trees in 2022.",
+          pron: "soyl MOYSçır on dı VEli FAARMlındz inKRİİsız sigNİfıkıntli sins dı kouAPrıtiv PLENtıd VİNDbreyk triiz in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir dikim anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('increases') kullanılmaz."
+        },
+        {
+          en: "Soil moisture on the valley farmlands has increased significantly since the cooperative planted windbreak trees in 2022.",
+          pron: "soyl MOYSçır on dı VEli FAARMlındz hez inKRİİST sigNİfıkıntli sins dı kouAPrıtiv PLENtıd VİNDbreyk triiz in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Soil moisture on the valley farmlands has increased significantly for the cooperative planted windbreak trees in 2022.",
+          pron: "soyl MOYSçır on dı VEli FAARMlındz hez inKRİİST sigNİfıkıntli for dı kouAPrıtiv PLENtıd VİNDbreyk triiz in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The farming cooperative planted rows of windbreak trees across the valley in 2022.",
+          pron: "dı FAARming kouAPrıtiv PLENtıd rouz ov VİNDbreyk triiz ıKROOS dı VEli in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca ağaçların 2022'de dikildiğini bildiren bitmiş bir Past Simple cümlesidir; süregelen nem artışını anlatmaz."
+        },
+        {
+          en: "Soil moisture on the farmlands has increased since the cooperative has planted windbreak trees in 2022.",
+          pron: "soyl MOYSçır on dı FAARMlındz hez inKRİİST sins dı kouAPrıtiv hez PLENtıd VİNDbreyk triiz in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has planted') değil Past Simple ('planted') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren artışı göstermek için Present Perfect ('has increased'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('planted') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('has increased') and Past Simple in the 'since' clause ('planted').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has increased'), а після 'since' — Past Simple ('planted')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Jeofizik ve Bilim (Present Perfect - How long)",
+      tr: "Yüksek yayladaki jeomanyetik gözlemevi Dünya'nın manyetik alanındaki dalgalanmaları ne zamandır kaydediyor?",
+      ua: "Як до́вго геомагні́тна обсервато́рія на високогі́рному плато́ фіксу́є колива́ння магні́тного по́ля Землі́?",
+      uaPron: "yak DOVho heomahNİTna observaTOriya na vısokoHİRnomu plaTO fikSUye kolıVANnya mahNİTnoho POlya zemLİ",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the geomagnetic observatory record fluctuations in Earth's magnetic field?",
+          pron: "hau long daz dı ciioumegNEtık ıbZÖRvıtoori riKOORD flakçuEYşınz in ÖRθs megNEtık fiild",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kayıt çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... record') kullanılmaz."
+        },
+        {
+          en: "How long did the geomagnetic observatory recorded fluctuations in Earth's magnetic field?",
+          pron: "hau long did dı ciioumegNEtık ıbZÖRvıtoori riKOORdıd flakçuEYşınz in ÖRθs megNEtık fiild",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did scientists calibrate the magnetometers at the highland geomagnetic observatory?",
+          pron: "ven did SAYıntists KElıbreyt dı megnıTAmıtırz et dı HAYlınd ciioumegNEtık ıbZÖRvıtoori",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek cihazların ne zaman kalibre edildiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the geomagnetic observatory recorded fluctuations in Earth's magnetic field?",
+          pron: "hau long hev dı ciioumegNEtık ıbZÖRvıtoori riKOORdıd flakçuEYşınz in ÖRθs megNEtık fiild",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The geomagnetic observatory' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the geomagnetic observatory recorded fluctuations in Earth's magnetic field?",
+          pron: "hau long hez dı ciioumegNEtık ıbZÖRvıtoori riKOORdıd flakçuEYşınz in ÖRθs megNEtık fiild",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir jeofizik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (recorded)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (recorded)' to ask about the duration of ongoing geomagnetic measurements.",
+      expUA: "Щоб запитати про тривалість геомагнітних вимірювань з підметом в однині, використовується 'How long + has + підмет + V3 (recorded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Temiz Enerji (so far this year vs last year)",
+      tr: "Bölgesel enerji kooperatifimiz bu yıl şimdiye kadar kıyı kasabalarına yirmi dört güneş enerjili sokak aydınlatma ağı kurdu.",
+      ua: "Наш регіона́льний енергети́чний кооперати́в цьо́го ро́ку наразі встанови́в два́дцять чоти́ри мере́жі со́нячного ву́личного освітлення.",
+      uaPron: "naş rehioNALnıy enerheTIÇnıy kooperaTIV TSYOho ROku naRAzi vstanoVIV DVADtsyat çoTIrı meREji SOnyaçnoho VUlıçnoho oSVİTlennya",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our regional energy cooperative has installed twenty-four solar street-lighting networks so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv hez inSTOOLD TVENti-foor SOUlır striit-LAYting NETvörks sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our regional energy cooperative installed twenty-four solar street-lighting networks so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv inSTOOLD TVENti-foor SOUlır striit-LAYting NETvörks sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('installed') değil Present Perfect ('has installed') gerektirir."
+        },
+        {
+          en: "Our regional energy cooperative installed twenty-four solar street-lighting networks last year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv inSTOOLD TVENti-foor SOUlır striit-LAYting NETvörks lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our regional energy cooperative installs twenty-four solar street-lighting networks so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv inSTOOLZ TVENti-foor SOUlır striit-LAYting NETvörks sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('installs') kullanılmaz."
+        },
+        {
+          en: "Our regional energy cooperative have installed twenty-four solar street-lighting networks so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv hev inSTOOLD TVENti-foor SOUlır striit-LAYting NETvörks sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our regional energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has installed') kullanılır.",
+      expEN: "Use Present Perfect ('has installed') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has installed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2001)",
+      tr: "Arkeologlar eski liman kalesinin sarnıcında iyi korunmuş bir Roma su değirmeni çarkı 2001 yılında ortaya çıkardı.",
+      ua: "Архео́логи ви́явили до́бре збере́жене ри́мське водяне́ млино́ве ко́лесо в цисте́рні по́ртової форте́ці у 2001 ро́ці.",
+      uaPron: "arheOlohı VIyavılı DOBre zbeREjene RIMske vodyaNE mlıNOve KOleso v tsısTERni PORtovoyi forTEtsi u 2001 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Archaeologists have uncovered a well-preserved Roman watermill wheel inside the fortress cistern in 2001.",
+          pron: "aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın VOtırmil viil inSAYD dı FOORtrıs SİStırn in TVENti van",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2001' (2001 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Archaeologists have uncovered several Roman wooden engineering artifacts in coastal fortresses.",
+          pron: "aarkiALıcists hev anKAvırd SEvrıl ROUmın VUdın encıNİİring AARtıfekts in KOUS-tıl FOORtrısız",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı kalelerinde bulunan eserleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2001 yılında' bilgisini vermez."
+        },
+        {
+          en: "Archaeologists did uncovered a well-preserved Roman watermill wheel in the cistern in 2001.",
+          pron: "aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın VOtırmil viil in dı SİStırn in TVENti van",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Archaeologists uncovered a well-preserved Roman watermill wheel inside the fortress cistern in 2001.",
+          pron: "aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın VOtırmil viil inSAYD dı FOORtrıs SİStırn in TVENti van",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Archaeologists uncover a well-preserved Roman watermill wheel inside the fortress cistern in 2001.",
+          pron: "aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın VOtırmil viil inSAYD dı FOORtrıs SİStırn in TVENti van",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 2001' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 2001') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 2001') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2001'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve İklim (Present Perfect - fallen)",
+      tr: "Güneş enerjili su tuzdan arındırma tesislerinin işletme maliyetleri bu on yılda neredeyse üçte bir oranında düştü.",
+      ua: "Експлуатаці́йні витра́ти со́нячних опрі́снювальних ста́нцій впа́ли ма́йже на трети́ну за це десятилі́ття.",
+      uaPron: "ekspluataTSİYni vıTRAtı SOnyaçnıh opRİSnyuvalnıh STANtsiy VPAlı MAYje na treTInu za tse desyatıLİTtya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Operating costs for solar desalination plants have fell by nearly a third this decade.",
+          pron: "Apıreyting kosts for SOUlır diiselıNEYşın plents hev fel bay NİİRli ı θörd dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'have' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('fell') değil 3. hali ('fallen') kullanılmalıdır."
+        },
+        {
+          en: "Operating costs for solar desalination plants fell by nearly a third last decade.",
+          pron: "Apıreyting kosts for SOUlır diiselıNEYşın plents fel bay NİİRli ı θörd lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek düşüşün geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "Operating costs for solar desalination plants have fallen by nearly a third this decade.",
+          pron: "Apıreyting kosts for SOUlır diiselıNEYşın plents hev FOOLın bay NİİRli ı θörd dis DEkeyd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Operating costs for solar desalination plants have fallen by nearly a third in 2015.",
+          pron: "Apıreyting kosts for SOUlır diiselıNEYşın plents hev FOOLın bay NİİRli ı θörd in TVENti fifTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2015' kesin geçmiş zaman zarfı olduğu için 'have fallen' ile kullanılamaz."
+        },
+        {
+          en: "Operating costs for solar desalination plants has fallen by nearly a third this decade.",
+          pron: "Apıreyting kosts for SOUlır diiselıNEYşın plents hez FOOLın bay NİİRli ı θörd dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Operating costs' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen maliyet düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
+      expEN: "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report cost declines occurring within an unfinished period ('this decade').",
+      expUA: "Для опису зниження витрат, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Keşif ve Denizcilik (Present Perfect - ever / ridden)",
+      tr: "Oşinograf Dr. Lindholm hiç kutup fırtınası sırasında buz kıran araştırma gemisinin açık pruva güvertesinde seyretti mi?",
+      ua: "Океано́граф до́ктор Лі́ндгольм коли́-не́будь стоя́ла на відкри́тій носові́й па́лубі кригола́ма під час поля́рного шторму?",
+      uaPron: "okeaNOhraf DOKtor LİNDholm koLI NEbud stoYAla na vidKRİtiy nosoVİY PAlubi krıhoLAma pid ças poLYARnoho ŞTORmu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did oceanographer Dr. Lindholm ever ridden on the open bow deck of an icebreaker during a storm?",
+          pron: "did ouşıNAgrıfır DOKtır LİNDholm Evır Rİdın on di OUpın bau dek ov en AYSbreykır DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('ridden') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has oceanographer Dr. Lindholm ever ridden on the open bow deck of an icebreaker during a storm?",
+          pron: "hez ouşıNAgrıfır DOKtır LİNDholm Evır Rİdın on di OUpın bau dek ov en AYSbreykır DUring ı stoorm",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Oceanographer Dr. Lindholm rode on an icebreaker bow deck in the Barents Sea last February.",
+          pron: "ouşıNAgrıfır DOKtır LİNDholm roud on en AYSbreykır bau dek in dı BErınts sii lest FEbyueri",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen şubatta Barents Denizi'ndeki görevde gerçekleşmiş bitmiş bir seferi bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have oceanographer Dr. Lindholm ever ridden on the open bow deck of an icebreaker during a storm?",
+          pron: "hev ouşıNAgrıfır DOKtır LİNDholm Evır Rİdın on di OUpın bau dek ov en AYSbreykır DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Oceanographer Dr. Lindholm' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has oceanographer Dr. Lindholm never ridden on the open bow deck of an icebreaker during a storm?",
+          pron: "hez ouşıNAgrıfır DOKtır LİNDholm NEvır Rİdın on di OUpın bau dek ov en AYSbreykır DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (ride - rode - ridden)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (ride - rode - ridden)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (ride - rode - ridden)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Denizcilik ve Kriz Yönetimi (Present Perfect - dealt)",
+      tr: "Sahil güvenlik koordinasyon merkezi az önce yoğun siste sürüklenen insansız bir meteoroloji şamandırasını güvenli bölgeye çekti.",
+      ua: "Координаці́йний центр берегово́ї охоро́ни що́йно розібра́вся з дрейфу́ючим метеорологі́чним бу́єм у густо́му тума́ні.",
+      uaPron: "koordınaTSİYnıy tsentr berehoVOyi ohoROnı ŞÇOYno rozibRAvsya z dreyFUyuçım meteoroloHİÇnım BUyem u husTOmu tuMAni",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The coast guard coordination center has just dealed with a drifting weather buoy in dense fog.",
+          pron: "dı koust gaard kouoordıNEYşın SENtır hez cast diild vid ı DRİFting VEdır BUUi in dens fog",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'deal' düzensiz bir fiildir; 3. hali '-ed' alarak 'dealed' değil 'dealt' olur."
+        },
+        {
+          en: "The coast guard coordination center dealt with a drifting weather buoy in the strait last Tuesday.",
+          pron: "dı koust gaard kouoordıNEYşın SENtır delt vid ı DRİFting VEdır BUUi in dı streyt lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek şamandıraya geçen salı müdahale edildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The coast guard coordination center has just dealt with a drifting buoy yesterday morning.",
+          pron: "dı koust gaard kouoordıNEYşın SENtır hez cast delt vid ı DRİFting BUUi YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has dealt' ile kullanılamaz."
+        },
+        {
+          en: "The coast guard coordination center has just dealt with a drifting weather buoy in dense fog.",
+          pron: "dı koust gaard kouoordıNEYşın SENtır hez cast delt vid ı DRİFting VEdır BUUi in dens fog",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The coast guard coordination center have just dealt with a drifting weather buoy in dense fog.",
+          pron: "dı koust gaard kouoordıNEYşın SENtır hev cast delt vid ı DRİFting VEdır BUUi in dens fog",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The coast guard coordination center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (deal - dealt - dealt)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (deal - dealt - dealt)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (deal - dealt - dealt)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 20 (SORULAR: 949 - 960)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Atmosfer Bilimi ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Navarro ve yüksek irtifa araştırma ekibi hiç sarp bir buzul geçidinden meteoroloji balonları fırlattılar mı?",
+      ua: "До́ктор Нава́рро та його́ високогі́рна гру́па коли́-не́будь запуска́ли метеорологі́чні зо́нди з висо́кого льодовико́вого перева́лу?",
+      uaPron: "DOKtor naVARro ta yoHO vısokoHİRna HRUpa koLI NEbud zapusKAlı meteoroloHİÇni ZONdı z vıSOkoho lyodovıKOvoho pereVAlu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Did Dr. Navarro and his alpine team ever launched weather balloons from a glacier saddle?",
+          pron: "did DOKtır nıVAARou end hiz ELpayn tiim Evır loonçt VEdır bıLUUNZ fram ı GLEYşır SEdıl",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Dr. Navarro and his alpine team launched weather balloons in Patagonia last August.",
+          pron: "DOKtır nıVAARou end hiz ELpayn tiim loonçt VEdır bıLUUNZ in petıGOUnyı lest OOgıst",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen ağustosta Patagonya'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Dr. Navarro and his alpine team ever launched weather balloons from a glacier saddle?",
+          pron: "hev DOKtır nıVAARou end hiz ELpayn tiim Evır loonçt VEdır bıLUUNZ fram ı GLEYşır SEdıl",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Has Dr. Navarro and his alpine team ever launched weather balloons from a glacier saddle?",
+          pron: "hez DOKtır nıVAARou end hiz ELpayn tiim Evır loonçt VEdır bıLUUNZ fram ı GLEYşır SEdıl",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Navarro and his alpine team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Navarro and his alpine team never launched weather balloons from a glacier saddle?",
+          pron: "hev DOKtır nıVAARou end hiz ELpayn tiim NEvır loonçt VEdır bıLUUNZ fram ı GLEYşır SEdıl",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (launched)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (launched)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (launched)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve Telemetri (Present Perfect - just)",
+      tr: "Uçuş telemetri birimi az önce kutup buzullarını izleyen uydunun yörünge rotasını doğruladı.",
+      ua: "Підро́зділ польо́тної телеме́трії що́йно підтверди́в орбіта́льну траєкто́рію поля́рного супу́тника.",
+      uaPron: "pidROZdil poLYOTnoyi teleMETriyi ŞÇOYno pidtverDIV orbiTALnu trayekTOriyu poLYARnoho suPUTnıka",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The flight telemetry unit has just verified the orbital path of the polar satellite.",
+          pron: "dı flayt tıLEMıtri YUU-nıt hez cast VErıfayd di OORbıtıl peθ ov dı POUlır SEtılıyt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The flight telemetry unit has just verify the orbital path of the polar satellite.",
+          pron: "dı flayt tıLEMıtri YUU-nıt hez cast VErıfay di OORbıtıl peθ ov dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('verify') değil 3. hali ('verified') kullanılmalıdır."
+        },
+        {
+          en: "The flight telemetry unit verified the orbital path of the satellite ten minutes ago.",
+          pron: "dı flayt tıLEMıtri YUU-nıt VErıfayd di OORbıtıl peθ ov dı SEtılıyt ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek rotanın on dakika önce doğrulandığını bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "The flight telemetry unit has just verified the orbital path yesterday morning.",
+          pron: "dı flayt tıLEMıtri YUU-nıt hez cast VErıfayd di OORbıtıl peθ YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "The flight telemetry unit have just verified the orbital path of the polar satellite.",
+          pron: "dı flayt tıLEMıtri YUU-nıt hev cast VErıfayd di OORbıtıl peθ ov dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The flight telemetry unit' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve sonucunun şu an operasyonel olarak geçerli olduğunu göstermek için tekil öznelerle 'has + just + V3 (verified)' kullanılır.",
+      expEN: "Use 'has + just + V3 (verified)' with singular subjects to emphasize a recent verification whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (verified)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Deniz Enerjisi ve Altyapı (Present Perfect - already)",
+      tr: "Deniz mühendisleri kış fırtınaları başlamadan önce kayalık burun boyunca dalga enerjisi dönüştürücülerini çoktan sabitledi.",
+      ua: "Морські́ інжене́ри вже закріпи́ли перетво́рювачі хвильово́ї ене́ргії вздовж скеля́стого ми́су пе́ред зимо́вими што́рмами.",
+      uaPron: "morSKİ injeNErı vje zakriPIlı peretVOryuvaçi hvılyoVOyi eNERhiyi vzdovj skeLYAStoho MIsu PEred zıMOvımı ŞTORmamı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Marine engineers already anchor the wave-energy converters along the rocky headland.",
+          pron: "mıRİİN encıNİİRZ oolREdi ENGkır dı veyv-ENırcı kınVÖRtırz ıLONG dı RAki HEDlınd",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir sabitleme sonucunu anlatmak için Geniş Zaman ('anchor') değil Present Perfect ('have already anchored') kullanılmalıdır."
+        },
+        {
+          en: "Marine engineers anchored the wave-energy converters along the headland last October.",
+          pron: "mıRİİN encıNİİRZ ENGkırd dı veyv-ENırcı kınVÖRtırz ıLONG dı HEDlınd lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek dönüştürücülerin geçen ekimde sabitlendiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Marine engineers have anchored the wave-energy converters along the rocky headland yet.",
+          pron: "mıRİİN encıNİİRZ hev ENGkırd dı veyv-ENırcı kınVÖRtırz ıLONG dı RAki HEDlınd yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Marine engineers has already anchored the wave-energy converters along the rocky headland.",
+          pron: "mıRİİN encıNİİRZ hez oolREdi ENGkırd dı veyv-ENırcı kınVÖRtırz ıLONG dı RAki HEDlınd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Marine engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Marine engineers have already anchored the wave-energy converters along the rocky headland.",
+          pron: "mıRİİN encıNİİRZ hev oolREdi ENGkırd dı veyv-ENırcı kınVÖRtırz ıLONG dı RAki HEDlınd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir mühendislik işleminin beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (anchored)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (anchored)' to show preparatory engineering work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (anchored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Arkeoloji ve Koruma (Present Perfect - yet)",
+      tr: "Arkeolojik konservasyon laboratuvarı henüz antik bronz miğferin lazerle temizliğini tamamlamadı.",
+      ua: "Лаборато́рія археологі́чної консерва́ції ще не заверши́ла ла́зерне очи́щення старода́внього бро́нзового шоло́ма.",
+      uaPron: "laboraTOriya arheoloHİÇnoyi konserVAtsiyi şçe ne zaverŞIla LAzerne oÇIşçennya staroDAVnyoho BRONzovoho şoLOma",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The archaeological conservation lab didn't completed the laser cleaning of the ancient helmet yet.",
+          pron: "di aarkiıLAcıkıl kansırVEYşın leb Dİdınt kımPLİİtıd dı LEYzır KLİİning ov di EYNşınt HELmıt yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The archaeological conservation lab hasn't completed the laser cleaning of the ancient helmet yet.",
+          pron: "di aarkiıLAcıkıl kansırVEYşın leb HEzınt kımPLİİtıd dı LEYzır KLİİning ov di EYNşınt HELmıt yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The archaeological conservation lab completed the laser cleaning of the helmet last Friday.",
+          pron: "di aarkiıLAcıkıl kansırVEYşın leb kımPLİİtıd dı LEYzır KLİİning ov dı HELmıt lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek temizliğin geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The archaeological conservation lab hasn't already completed the laser cleaning yet.",
+          pron: "di aarkiıLAcıkıl kansırVEYşın leb HEzınt oolREdi kımPLİİtıd dı LEYzır KLİİning yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The archaeological conservation lab haven't completed the laser cleaning of the ancient helmet yet.",
+          pron: "di aarkiıLAcıkıl kansırVEYşın leb HEvınt kımPLİİtıd dı LEYzır KLİİning ov di EYNşınt HELmıt yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The archaeological conservation lab' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        }
+      ],
+      expTR: "Beklenen bir konservasyon aşamasının henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (completed) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (completed) + yet' with singular subjects to state that an expected conservation step is not finished yet.",
+      expUA: "Щоб повідомити, що очікуваний етап консервації ще не завершено, в однині вживається 'hasn't + V3 (completed) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Yaban Hayatı ve Koruma (Present Perfect - for)",
+      tr: "Yayla koruma vakfı neredeyse yirmi yedi yıldır kuzey platosundaki yaban ren geyiği sürülerini koruyor.",
+      ua: "Високогі́рний фонд охоро́ни приро́ди захища́є стада́ ди́ких півні́чних о́ленів на плато́ ма́йже два́дцять сім ро́ків.",
+      uaPron: "vısokoHİRnıy fond ohoROnı prıROdı zahışÇAye staDA DIkıh pivNİÇnıh Oleniv na plaTO MAYje DVADtsyat sim ROkiv",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The highland conservation trust protects wild reindeer herds across the plateau for nearly twenty-seven years.",
+          pron: "dı HAYlınd kansırVEYşın trast prıTEKTS vayld REYNdiır hördz ıKROOS dı pleTOU for NİİRli TVENti-sevın yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly twenty-seven years' (neredeyse yirmi yedi yıldır) geçmişten bugüne süren bir koruma faaliyetini anlatır; Geniş Zaman ('protects') kullanılmaz."
+        },
+        {
+          en: "The highland conservation trust has protected wild reindeer herds here since nearly twenty-seven years.",
+          pron: "dı HAYlınd kansırVEYşın trast hez prıTEKtıd vayld REYNdiır hördz hiır sins NİİRli TVENti-sevın yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly twenty-seven years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The highland conservation trust established its northern plateau wildlife reserve nearly twenty-seven years ago.",
+          pron: "dı HAYlınd kansırVEYşın trast iSTEblişt its NOORdırn pleTOU VAYLDlayf riZÖRV NİİRli TVENti-sevın yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek koruma alanının neredeyse yirmi yedi yıl önce kurulduğunu bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The highland conservation trust has protected wild reindeer herds across the plateau for nearly twenty-seven years.",
+          pron: "dı HAYlınd kansırVEYşın trast hez prıTEKtıd vayld REYNdiır hördz ıKROOS dı pleTOU for NİİRli TVENti-sevın yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The highland conservation trust have protected wild reindeer herds across the plateau for nearly twenty-seven years.",
+          pron: "dı HAYlınd kansırVEYşın trast hev prıTEKtıd vayld REYNdiır hördz ıKROOS dı pleTOU for NİİRli TVENti-sevın yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The highland conservation trust' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma faaliyetlerinin toplam süresini ('for nearly twenty-seven years') belirtirken 'has + V3 (protected)' kullanılır.",
+      expEN: "Use 'has + V3 (protected)' with 'for nearly twenty-seven years' to describe long-term conservation work continuing into the present.",
+      expUA: "Для опису тривалої природоохоронної діяльності, що триває дотепер ('for nearly twenty-seven years'), вживається 'has + V3 (protected)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Enerji ve Şehir (Present Perfect - since + Past Simple)",
+      tr: "Liman idaresi 2022 yılında yük vinçlerini elektrikli sisteme geçirdiğinden beri kıyıdaki hava kirliliği seviyeleri istikrarlı biçimde düştü.",
+      ua: "Рі́вні забру́днення пові́тря в по́рті стабі́льно зни́зилися відто́ді, як адміністра́ція електрифікува́ла кра́ни у 2022 ро́ці.",
+      uaPron: "RİVni zabRUDnennya poVİTrya v PORti staBİLno ZNIzılısya vidTOdi yak adminisTRAtsiya elektrıfıkuVAla KRAnı u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Local air pollution levels drop steadily since the port electrified its cargo cranes in 2022.",
+          pron: "LOUkıl eır pıLUUşın LEvılz drap STEdıli sins dı poort iLEKtrıfayd its KAARgou kreynz in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir dönüşüm anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('drop') kullanılmaz."
+        },
+        {
+          en: "Local air pollution levels have dropped steadily since the port electrified its cargo cranes in 2022.",
+          pron: "LOUkıl eır pıLUUşın LEvılz hev drapt STEdıli sins dı poort iLEKtrıfayd its KAARgou kreynz in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Local air pollution levels have dropped steadily for the port electrified its cargo cranes in 2022.",
+          pron: "LOUkıl eır pıLUUşın LEvılz hev drapt STEdıli for dı poort iLEKtrıfayd its KAARgou kreynz in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The port authority electrified all heavy cargo cranes along the container terminal in 2022.",
+          pron: "dı poort ıΘOrıti iLEKtrıfayd ool HEvi KAARgou kreynz ıLONG dı kınTEYnır TÖRmınıl in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca vinçlerin 2022'de elektrikli sisteme geçirildiğini bildiren bitmiş bir Past Simple cümlesidir; süregelen kirlilik düşüşünü anlatmaz."
+        },
+        {
+          en: "Local air pollution levels have dropped since the port has electrified its cargo cranes in 2022.",
+          pron: "LOUkıl eır pıLUUşın LEvılz hev drapt sins dı poort hez iLEKtrıfayd its KAARgou kreynz in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has electrified') değil Past Simple ('electrified') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren azalmayı göstermek için Present Perfect ('have dropped'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('electrified') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('have dropped') and Past Simple in the 'since' clause ('electrified').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('have dropped'), а після 'since' — Past Simple ('electrified')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Jeofizik ve Deniz Bilimi (Present Perfect - How long)",
+      tr: "Derin deniz sismik şamandırası okyanus çukuru boyunca tektonik yer sarsıntılarını ne zamandır kaydediyor?",
+      ua: "Як до́вго глибоково́дний сейсмі́чний буй фіксу́є тектоні́чні по́штовхи вздовж океані́чного жолоба?",
+      uaPron: "yak DOVho hlıbokoVODnıy seysMİÇnıy buy fikSUye tektoNİÇni POŞtovhı vzdovj okeanİÇnoho JOloBa",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the deep-sea seismic buoy record tectonic tremors along the ocean trench?",
+          pron: "hau long daz dı diip-sii SAYZmik BUUi riKOORD tekTAnik TREMırz ıLONG di OUşın trenç",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kayıt çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... record') kullanılmaz."
+        },
+        {
+          en: "How long did the deep-sea seismic buoy recorded tectonic tremors along the ocean trench?",
+          pron: "hau long did dı diip-sii SAYZmik BUUi riKOORdıd tekTAnik TREMırz ıLONG di OUşın trenç",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did engineers anchor the deep-sea seismic buoy above the ocean trench?",
+          pron: "ven did encıNİİRZ ENGkır dı diip-sii SAYZmik BUUi ıBAV di OUşın trenç",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek şamandıranın ne zaman demirlendiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the deep-sea seismic buoy recorded tectonic tremors along the ocean trench?",
+          pron: "hau long hev dı diip-sii SAYZmik BUUi riKOORdıd tekTAnik TREMırz ıLONG di OUşın trenç",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The deep-sea seismic buoy' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the deep-sea seismic buoy recorded tectonic tremors along the ocean trench?",
+          pron: "hau long hez dı diip-sii SAYZmik BUUi riKOORdıd tekTAnik TREMırz ıLONG di OUşın trenç",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir jeofizik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (recorded)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (recorded)' to ask about the duration of ongoing seismic monitoring.",
+      expUA: "Щоб запитати про тривалість сейсмічного моніторингу з підметом в однині, використовується 'How long + has + підмет + V3 (recorded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Temiz Teknoloji (so far this year vs last year)",
+      tr: "Temiz teknoloji kooperatifimiz bu yıl şimdiye kadar uzak köylere yirmi altı güneş enerjili su arıtma ünitesi kurdu.",
+      ua: "Наш кооперати́в чи́стих техноло́гій цьо́го ро́ку наразі встанови́в два́дцять шість со́нячних устано́вок очи́щення води́ у відда́лених се́лах.",
+      uaPron: "naş kooperaTIV ÇIStıh tehnoloHİY TSYOho ROku naRAzi vstanoVIV DVADtsyat şist SOnyaçnıh ustaNOvok oÇIşçennya voDI u vidDAlenıh SElah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our clean-tech cooperative has installed twenty-six solar water-purification units so far this year.",
+          pron: "aur kliin-tek kouAPrıtiv hez inSTOOLD TVENti-siks SOUlır VOtır-pyuurıfıKEYşın YUU-nıts sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our clean-tech cooperative installed twenty-six solar water-purification units so far this year.",
+          pron: "aur kliin-tek kouAPrıtiv inSTOOLD TVENti-siks SOUlır VOtır-pyuurıfıKEYşın YUU-nıts sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('installed') değil Present Perfect ('has installed') gerektirir."
+        },
+        {
+          en: "Our clean-tech cooperative installed twenty-six solar water-purification units last year.",
+          pron: "aur kliin-tek kouAPrıtiv inSTOOLD TVENti-siks SOUlır VOtır-pyuurıfıKEYşın YUU-nıts lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our clean-tech cooperative installs twenty-six solar water-purification units so far this year.",
+          pron: "aur kliin-tek kouAPrıtiv inSTOOLZ TVENti-siks SOUlır VOtır-pyuurıfıKEYşın YUU-nıts sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('installs') kullanılmaz."
+        },
+        {
+          en: "Our clean-tech cooperative have installed twenty-six solar water-purification units so far this year.",
+          pron: "aur kliin-tek kouAPrıtiv hev inSTOOLD TVENti-siks SOUlır VOtır-pyuurıfıKEYşın YUU-nıts sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our clean-tech cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has installed') kullanılır.",
+      expEN: "Use Present Perfect ('has installed') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has installed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 2000)",
+      tr: "Deniz arkeologları antik liman tabanındaki çamurun altında iyi korunmuş bir Fenike taş çıpası 2000 yılında ortaya çıkardı.",
+      ua: "Морські́ архео́логи ви́явили до́бре збере́жений фінікі́йський ка́м'яний я́кір у му́лі анти́чного по́рту у 2000 ро́ці.",
+      uaPron: "morSKİ arheOlohı VIyavılı DOBre zbeREjenıy finiKİYs-kıy KAMyanıy YAkir u MUli anTIÇnoho PORtu u 2000 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Marine archaeologists have uncovered a well-preserved Phoenician stone anchor in the harbor in 2000.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD fıNİİşın stoun ENGkır in dı HAARbır in TVENti HANdrıd",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2000' (2000 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Marine archaeologists have uncovered several ancient stone anchors in Mediterranean harbors.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd SEvrıl EYNşınt stoun ENGkırz in medıtıREYniın HAARbırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan çıpaları genel bir başarı olarak sunan Present Perfect cümlesidir; '2000 yılında' bilgisini vermez."
+        },
+        {
+          en: "Marine archaeologists did uncovered a well-preserved Phoenician stone anchor in the harbor in 2000.",
+          pron: "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD fıNİİşın stoun ENGkır in dı HAARbır in TVENti HANdrıd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Marine archaeologists uncovered a well-preserved Phoenician stone anchor in the harbor in 2000.",
+          pron: "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD fıNİİşın stoun ENGkır in dı HAARbır in TVENti HANdrıd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Marine archaeologists uncover a well-preserved Phoenician stone anchor in the harbor in 2000.",
+          pron: "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD fıNİİşın stoun ENGkır in dı HAARbır in TVENti HANdrıd",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 2000' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 2000') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 2000') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2000'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve Enerji (Present Perfect - grown)",
+      tr: "Küresel güneş pili depolama kapasitesi bu yıl şebeke ölçekli yeni projeler sayesinde neredeyse yüzde kırk büyüdü.",
+      ua: "Глоба́льні поту́жності зберіга́ння со́нячної ене́ргії зросли́ цьо́го ро́ку ма́йже на со́рок відсо́тків.",
+      uaPron: "hloBALni poTUJnosti zberiHANnya SOnyaçnoyi eNERhiyi zrosLI TSYOho ROku MAYje na SOrok vidSOTkiv",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Global solar battery storage capacity has grew by nearly forty percent this year.",
+          pron: "GLOUbıl SOUlır BEtəri STOOric kıPEsıti hez gruu bay NİİRli FOORti pırSENT dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('grew') değil 3. hali ('grown') kullanılmalıdır."
+        },
+        {
+          en: "Global solar battery storage capacity grew by nearly forty percent last year.",
+          pron: "GLOUbıl SOUlır BEtəri STOOric kıPEsıti gruu bay NİİRli FOORti pırSENT lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek büyümenin geçen yıl (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu yıl' anlamını vermez."
+        },
+        {
+          en: "Global solar battery storage capacity has grown by nearly forty percent this year.",
+          pron: "GLOUbıl SOUlır BEtəri STOOric kıPEsıti hez groun bay NİİRli FOORti pırSENT dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Global solar battery storage capacity has grown by nearly forty percent in 2018.",
+          pron: "GLOUbıl SOUlır BEtəri STOOric kıPEsıti hez groun bay NİİRli FOORti pırSENT in TVENti eyTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2018' kesin geçmiş zaman zarfı olduğu için 'has grown' ile kullanılamaz."
+        },
+        {
+          en: "Global solar battery storage capacity have grown by nearly forty percent this year.",
+          pron: "GLOUbıl SOUlır BEtəri STOOric kıPEsıti hev groun bay NİİRli FOORti pırSENT dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Global solar battery storage capacity' sayılamayan tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this year') içinde gerçekleşen büyümeyi anlatırken düzensiz fiilin 3. haliyle 'has + V3 (grow - grew - grown)' kullanılır.",
+      expEN: "Use 'has + V3 (grow - grew - grown)' with singular subjects to report expansion occurring within an unfinished period ('this year').",
+      expUA: "Для опису зростання, що відбулося в межах незавершеного періоду ('this year'), в однині вживається 'has + V3 (grow - grew - grown)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Havacılık ve Kutup Bilimi (Present Perfect - ever / flown)",
+      tr: "Kaptan Lindstrom hiç şiddetli bir kutup fırtınası sırasında çift motorlu bir araştırma uçağını buzulların üzerinden uçurdu mu?",
+      ua: "Капіта́н Лі́ндстрем коли́-не́будь пілотува́в двомото́рний дослі́дницький літа́к над льодовика́ми під час поля́рного шторму?",
+      uaPron: "kapiTAN LİNDstrem koLI NEbud pilotuVAV dvomoTORnıy dosLİDnıtskıy liTAK nad lyodovıKAmı pid ças poLYARnoho ŞTORmu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Captain Lindstrom ever flown a twin-engine research aircraft over glaciers during an Arctic gale?",
+          pron: "did KEPtın LİNDstrım Evır floun ı tvin-ENcın riSÖRÇ EİRkreft OUvır GLEYşırz DUring en AARKtik geyl",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('flown') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has Captain Lindstrom ever flown a twin-engine research aircraft over glaciers during an Arctic gale?",
+          pron: "hez KEPtın LİNDstrım Evır floun ı tvin-ENcın riSÖRÇ EİRkreft OUvır GLEYşırz DUring en AARKtik geyl",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Captain Lindstrom flew a twin-engine research aircraft over Greenland during his mission last March.",
+          pron: "KEPtın LİNDstrım fluu ı tvin-ENcın riSÖRÇ EİRkreft OUvır GRİİNlınd DUring hiz Mİşın lest maarç",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen martta Grönland üzerindeki görevde gerçekleşmiş bitmiş bir uçuşu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Captain Lindstrom ever flown a twin-engine research aircraft over glaciers during an Arctic gale?",
+          pron: "hev KEPtın LİNDstrım Evır floun ı tvin-ENcın riSÖRÇ EİRkreft OUvır GLEYşırz DUring en AARKtik geyl",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Captain Lindstrom' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has Captain Lindstrom never flown a twin-engine research aircraft over glaciers during an Arctic gale?",
+          pron: "hez KEPtın LİNDstrım NEvır floun ı tvin-ENcın riSÖRÇ EİRkreft OUvır GLEYşırz DUring en AARKtik geyl",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (fly - flew - flown)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (fly - flew - flown)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (fly - flew - flown)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Denizcilik ve Güvenlik (Present Perfect - withdrawn)",
+      tr: "Deniz güvenliği kurumu az önce sürüklenen buzdağları nedeniyle dar boğaz için seyir izinlerini geçici olarak geri çekti.",
+      ua: "Управлі́ння морсько́ї безпе́ки що́йно відкли́кало навігаці́йні до́зволи для вузько́ї прото́ки че́рез дрейфу́ючі а́йсберги.",
+      uaPron: "upravLİNnya morSKOyi bezPEkı ŞÇOYno vidKLIkalo navihaTSİYni DOZvolı dlya vuzKOyi proTOkı ÇErez dreyFUyuçi AYSberhı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The maritime safety authority has just withdrew navigation permits for the narrow strait due to icebergs.",
+          pron: "dı MErıtaym SEYFti ıΘOrıti hez cast vidDRUU nevıGEYşın PÖRmıts for dı NErou streyt dyuu tu AYSbörgz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('withdrew') değil 3. hali ('withdrawn') kullanılmalıdır."
+        },
+        {
+          en: "The maritime safety authority withdrew navigation permits for the strait last Tuesday.",
+          pron: "dı MErıtaym SEYFti ıΘOrıti vidDRUU nevıGEYşın PÖRmıts for dı streyt lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek izinlerin geçen salı geri çekildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The maritime safety authority has just withdrawn navigation permits yesterday morning.",
+          pron: "dı MErıtaym SEYFti ıΘOrıti hez cast vidDROON nevıGEYşın PÖRmıts YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has withdrawn' ile kullanılamaz."
+        },
+        {
+          en: "The maritime safety authority has just withdrawn navigation permits for the narrow strait due to icebergs.",
+          pron: "dı MErıtaym SEYFti ıΘOrıti hez cast vidDROON nevıGEYşın PÖRmıts for dı NErou streyt dyuu tu AYSbörgz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The maritime safety authority have just withdrawn navigation permits for the narrow strait due to icebergs.",
+          pron: "dı MErıtaym SEYFti ıΘOrıti hev cast vidDROON nevıGEYşın PÖRmıts for dı NErou streyt dyuu tu AYSbörgz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The maritime safety authority' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (withdraw - withdrew - withdrawn)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (withdraw - withdrew - withdrawn)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (withdraw - withdrew - withdrawn)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 21 (SORULAR: 961 - 972)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Deniz Arkeolojisi ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Marchetti ve su altı araştırma ekibi hiç derin bir deniz altı kanyonunda antik bir ticaret gemisinin kalıntılarını belgelediler mi?",
+      ua: "До́ктор Марке́тті та її́ підво́дна дослі́дницька гру́па коли́-не́будь документува́ли зали́шки анти́чного торго́вого су́дна в глибо́кому підво́дному каньйо́ні?",
+      uaPron: "DOKtor marKETti ta yiYİ pidVODna dosLİDnıtska HRUpa koLI NEbud dokumentuVAlı zaLIŞkı anTIÇnoho torHOvoho SUDna v hlıBOkomu pidVODnomu kanYOni",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Dr. Marchetti and her underwater team ever documented an ancient merchant wreck in a submarine canyon?",
+          pron: "did DOKtır maarKEti end hör andırVOtır tiim Evır DAkyumıntıd en EYNşınt MÖRçınt rek in ı sabmıRİİN KENyın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Have Dr. Marchetti and her underwater team ever documented an ancient merchant wreck in a submarine canyon?",
+          pron: "hev DOKtır maarKEti end hör andırVOtır tiim Evır DAkyumıntıd en EYNşınt MÖRçınt rek in ı sabmıRİİN KENyın",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Dr. Marchetti and her underwater team documented an ancient wreck off Sicily last September.",
+          pron: "DOKtır maarKEti end hör andırVOtır tiim DAkyumıntıd en EYNşınt rek oof Sİsıli lest sepTEMbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde Sicilya açıklarında gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Has Dr. Marchetti and her underwater team ever documented an ancient merchant wreck in a submarine canyon?",
+          pron: "hez DOKtır maarKEti end hör andırVOtır tiim Evır DAkyumıntıd en EYNşınt MÖRçınt rek in ı sabmıRİİN KENyın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Marchetti and her underwater team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Marchetti and her underwater team never documented an ancient merchant wreck in a submarine canyon?",
+          pron: "hev DOKtır maarKEti end hör andırVOtır tiim NEvır DAkyumıntıd en EYNşınt MÖRçınt rek in ı sabmıRİİN KENyın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (documented)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (documented)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (documented)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Teknoloji ve Bilim (Present Perfect - just)",
+      tr: "Gözlemevi mühendisleri az önce yüksek irtifa radyo teleskobunun ana alıcı antenini derin uzay sinyallerine odakladı.",
+      ua: "Інжене́ри обсервато́рії що́йно сфокусува́ли головну́ прийма́льну анте́ну висо́тного радіотелеско́па на сигна́лах дале́кого ко́смосу.",
+      uaPron: "injeNErı observaTOriyi ŞÇOYno sfokusuVAlı holovNU prıyMALnu anTEnu vıSOTnoho radioteleSKOpa na sıhNAlah daLEkoho KOSmosu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Observatory engineers have just focus the main receiver dish on deep-space signals.",
+          pron: "ıbZÖRvıtoori encıNİİRZ hev cast FOUkıs dı meyn riSİİvır diş on diip-speys SİGnılz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'have' yardımcı fiilinden sonra fiilin yalın hali ('focus') değil 3. hali ('focused') kullanılmalıdır."
+        },
+        {
+          en: "Observatory engineers focused the main receiver dish on deep-space signals ten minutes ago.",
+          pron: "ıbZÖRvıtoori encıNİİRZ FOUkıst dı meyn riSİİvır diş on diip-speys SİGnılz ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek antenin on dakika önce odaklandığını bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "Observatory engineers have just focused the receiver dish yesterday morning.",
+          pron: "ıbZÖRvıtoori encıNİİRZ hev cast FOUkıst dı riSİİvır diş YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'have + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "Observatory engineers have just focused the main receiver dish on deep-space signals.",
+          pron: "ıbZÖRvıtoori encıNİİRZ hev cast FOUkıst dı meyn riSİİvır diş on diip-speys SİGnılz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Observatory engineers has just focused the main receiver dish on deep-space signals.",
+          pron: "ıbZÖRvıtoori encıNİİRZ hez cast FOUkıst dı meyn riSİİvır diş on diip-speys SİGnılz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Observatory engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve teleskobun şu an veri almaya hazır olduğunu göstermek için çoğul öznelerle 'have + just + V3 (focused)' kullanılır.",
+      expEN: "Use 'have + just + V3 (focused)' with plural subjects to emphasize a recent adjustment whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, у множині вживається 'have + just + V3 (focused)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Ulaşım ve Altyapı (Present Perfect - already)",
+      tr: "Dağ kurtarma teknisyenleri kış fırtınaları başlamadan önce yüksek geçitlerdeki acil durum radyo vericilerini çoktan yeniledi.",
+      ua: "Гірські́ рятува́льні те́хніки вже онови́ли аварі́йні радіопередавачі́ на висо́ких перева́лах пе́ред зимо́вими што́рмами.",
+      uaPron: "hirsKİ ryatuVALni TEHnikı vje onoVIlı avaRİYni radioperedavaÇİ na vıSOkıh pereVAlah PEred zıMOvımı ŞTORmamı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Mountain rescue technicians have already upgraded the emergency radio beacons on the high passes.",
+          pron: "MAUNtın RESkyuu tekNİşınz hev oolREdi apGREYdId di iMÖRcınsi REYdiou Bİİkınz on dı hay PEsız",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Mountain rescue technicians already upgrade the emergency radio beacons on the high passes.",
+          pron: "MAUNtın RESkyuu tekNİşınz oolREdi apGREYD di iMÖRcınsi REYdiou Bİİkınz on dı hay PEsız",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir yenileme sonucunu anlatmak için Geniş Zaman ('upgrade') değil Present Perfect ('have already upgraded') kullanılmalıdır."
+        },
+        {
+          en: "Mountain rescue technicians upgraded the emergency radio beacons last October.",
+          pron: "MAUNtın RESkyuu tekNİşınz apGREYdId di iMÖRcınsi REYdiou Bİİkınz lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek vericilerin geçen ekimde yenilendiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Mountain rescue technicians have upgraded the emergency radio beacons on the high passes yet.",
+          pron: "MAUNtın RESkyuu tekNİşınz hev apGREYdId di iMÖRcınsi REYdiou Bİİkınz on dı hay PEsız yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Mountain rescue technicians has already upgraded the emergency radio beacons on the high passes.",
+          pron: "MAUNtın RESkyuu tekNİşınz hez oolREdi apGREYdId di iMÖRcınsi REYdiou Bİİkınz on dı hay PEsız",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Mountain rescue technicians' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir güvenlik işleminin beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (upgraded)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (upgraded)' to show preparatory safety work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (upgraded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Bilim ve Kütüphane (Present Perfect - yet)",
+      tr: "Ulusal botanik arşivi henüz on dokuzuncu yüzyıl keşif gezilerinden kalan kurutulmuş bitki örneklerinin dijital indeksini yayımlamadı.",
+      ua: "Націона́льний ботані́чний архі́в ще не опублікува́в цифрову́ картоте́ку засу́шених зразкі́в росли́н дев'ятна́дцятого столі́ття.",
+      uaPron: "natsioNALnıy botaNİÇnıy arHİV şçe ne opublikuVAV tsıfroVU kartoTEku zaSUşenıh zrazKİV rosLIN devyatNADtsyatoho stoLİTtya",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The national botanical archive didn't published the digital index of pressed plant specimens yet.",
+          pron: "dı NEşınıl bıTEnıkıl AARkayv Dİdınt PABlişt dı Dİcıtıl İNdeks ov prest plent SPEsımInz yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The national botanical archive published the digital index of plant specimens last Friday.",
+          pron: "dı NEşınıl bıTEnıkıl AARkayv PABlişt dı Dİcıtıl İNdeks ov plent SPEsımInz lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek indeksin geçen cuma yayımlandığını bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The national botanical archive hasn't already published the digital index yet.",
+          pron: "dı NEşınıl bıTEnıkıl AARkayv HEzınt oolREdi PABlişt dı Dİcıtıl İNdeks yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The national botanical archive haven't published the digital index of pressed plant specimens yet.",
+          pron: "dı NEşınıl bıTEnıkıl AARkayv HEvınt PABlişt dı Dİcıtıl İNdeks ov prest plent SPEsımInz yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The national botanical archive' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        },
+        {
+          en: "The national botanical archive hasn't published the digital index of pressed plant specimens yet.",
+          pron: "dı NEşınıl bıTEnıkıl AARkayv HEzınt PABlişt dı Dİcıtıl İNdeks ov prest plent SPEsımInz yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Beklenen bir bilimsel yayının henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (published) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (published) + yet' with singular subjects to state that an expected scientific publication is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану наукову публікацію ще не завершено, в однині вживається 'hasn't + V3 (published) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Ekoloji ve Koruma (Present Perfect - for)",
+      tr: "Kıyı koruma enstitüsü neredeyse yirmi sekiz yıldır kuzey kayalıklarındaki deniz kartalı yuvalarını izliyor.",
+      ua: "Інститу́т охоро́ни узбере́жжя відсте́жує гні́зда орла́нів на півні́чних ске́лях ма́йже два́дцять ві́сім ро́ків.",
+      uaPron: "instıTUT ohoROnı uzbeREJjya vidSTEjuye HNİZda orLAniv na pivNİÇnıh SKElyah MAYje DVADtsyat Vİsim ROkiv",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The coastal conservation institute monitors sea eagle nests on the northern cliffs for nearly twenty-eight years.",
+          pron: "dı KOUS-tıl kansırVEYşın İNstıtuut MAnıtırz sii İİgıl nests on dı NOORdırn klifs for NİİRli TVENti-eyt yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly twenty-eight years' (neredeyse yirmi sekiz yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The coastal conservation institute has monitored sea eagle nests here since nearly twenty-eight years.",
+          pron: "dı KOUS-tıl kansırVEYşın İNstıtuut hez MAnıtırd sii İİgıl nests hiır sins NİİRli TVENti-eyt yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly twenty-eight years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The coastal conservation institute has monitored sea eagle nests on the northern cliffs for nearly twenty-eight years.",
+          pron: "dı KOUS-tıl kansırVEYşın İNstıtuut hez MAnıtırd sii İİgıl nests on dı NOORdırn klifs for NİİRli TVENti-eyt yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The coastal conservation institute launched its northern cliff raptor survey nearly twenty-eight years ago.",
+          pron: "dı KOUS-tıl kansırVEYşın İNstıtuut loonçt its NOORdırn klif REPtır SÖRvey NİİRli TVENti-eyt yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse yirmi sekiz yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The coastal conservation institute have monitored sea eagle nests on the northern cliffs for nearly twenty-eight years.",
+          pron: "dı KOUS-tıl kansırVEYşın İNstıtuut hev MAnıtırd sii İİgıl nests on dı NOORdırn klifs for NİİRli TVENti-eyt yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The coastal conservation institute' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly twenty-eight years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly twenty-eight years' to describe long-term ecological tracking continuing into the present.",
+      expUA: "Для опису тривалого екологічного моніторингу, що триває дотепер ('for nearly twenty-eight years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Enerji ve Şehir (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında kıyı otobüs filosunu hidrojenli araçlara dönüştürdüğünden beri şehir merkezindeki karbon emisyonları istikrarlı biçimde azaldı.",
+      ua: "Ви́киди вуглецю́ в це́нтрі мі́ста стабі́льно скороти́лися відто́ді, як муніципаліте́т переві́в авто́бусний парк на во́день у 2022 ро́ці.",
+      uaPron: "VIkıdı vuhleTSYU v TSENtri MİSta staBİLno skoroTIlısya vidTOdi yak munıtsıpaliTET pereVİV avTObusnıy park na VOden u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Downtown carbon emissions drop steadily since the city converted its bus fleet to hydrogen in 2022.",
+          pron: "DAUNtaun KAARbın iMİşınz drap STEdıli sins dı Sİti kınVÖRtıd its bas fliit tu HAYdrıcın in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir dönüşüm anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('drop') kullanılmaz."
+        },
+        {
+          en: "Downtown carbon emissions have dropped steadily since the city converted its bus fleet to hydrogen in 2022.",
+          pron: "DAUNtaun KAARbın iMİşınz hev drapt STEdıli sins dı Sİti kınVÖRtıd its bas fliit tu HAYdrıcın in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Downtown carbon emissions have dropped steadily for the city converted its bus fleet in 2022.",
+          pron: "DAUNtaun KAARbın iMİşınz hev drapt STEdıli for dı Sİti kınVÖRtıd its bas fliit in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The city council converted the coastal public bus fleet to hydrogen fuel cells in 2022.",
+          pron: "dı Sİti KAUNsıl kınVÖRtıd dı KOUS-tıl PABlık bas fliit tu HAYdrıcın FYUUıl selz in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca otobüs filosunun 2022'de dönüştürüldüğünü bildiren bitmiş bir Past Simple cümlesidir; süregelen emisyon düşüşünü anlatmaz."
+        },
+        {
+          en: "Downtown carbon emissions have dropped since the city has converted its bus fleet in 2022.",
+          pron: "DAUNtaun KAARbın iMİşınz hev drapt sins dı Sİti hez kınVÖRtıd its bas fliit in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has converted') değil Past Simple ('converted') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren azalmayı göstermek için Present Perfect ('have dropped'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('converted') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('have dropped') and Past Simple in the 'since' clause ('converted').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('have dropped'), а після 'since' — Past Simple ('converted')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Volkanoloji ve Bilim (Present Perfect - How long)",
+      tr: "Volkanik ada gözlemevi krater tabanındaki termal basınç değişimlerini ne zamandır izliyor?",
+      ua: "Як до́вго обсервато́рія вулкані́чного о́строва відсте́жує змі́ни терма́льного ти́ску на дні кра́тера?",
+      uaPron: "yak DOVho observaTOriya vulkaNİÇnoho OStrova vidSTEjuye ZMİnı terMALnoho TIsku na dni KRAtera",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the volcanic island observatory monitor thermal pressure changes on the crater floor?",
+          pron: "hau long daz dı valKEnik AYlınd ıbZÖRvıtoori MAnıtır ΘÖRmıl PREşır ÇEYNcız on dı KREYtır floor",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İzleme çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... monitor') kullanılmaz."
+        },
+        {
+          en: "How long did the volcanic island observatory monitored thermal pressure changes on the crater floor?",
+          pron: "hau long did dı valKEnik AYlınd ıbZÖRvıtoori MAnıtırd ΘÖRmıl PREşır ÇEYNcız on dı KREYtır floor",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did scientists install the thermal sensors on the volcanic crater floor?",
+          pron: "ven did SAYıntists inSTOOL dı ΘÖRmıl SENsırz on dı valKEnik KREYtır floor",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sensörlerin ne zaman kurulduğunu soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the volcanic island observatory monitored thermal pressure changes on the crater floor?",
+          pron: "hau long hev dı valKEnik AYlınd ıbZÖRvıtoori MAnıtırd ΘÖRmıl PREşır ÇEYNcız on dı KREYtır floor",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The volcanic island observatory' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the volcanic island observatory monitored thermal pressure changes on the crater floor?",
+          pron: "hau long hez dı valKEnik AYlınd ıbZÖRvıtoori MAnıtırd ΘÖRmıl PREşır ÇEYNcız on dı KREYtır floor",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir jeofizik izleme sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (monitored)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (monitored)' to ask about the duration of ongoing volcanic monitoring.",
+      expUA: "Щоб запитати про тривалість вулканічного моніторингу з підметом в однині, використовується 'How long + has + підмет + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Yenilenebilir Enerji (so far this year vs last year)",
+      tr: "Bölgesel enerji kooperatifimiz bu yıl şimdiye kadar kırsal çiftliklere yirmi sekiz güneş enerjili sulama istasyonu kurdu.",
+      ua: "Наш регіона́льний енергети́чний кооперати́в цьо́го ро́ку наразі встанови́в два́дцять ві́сім со́нячних зро́шувальних ста́нцій на фе́рмах.",
+      uaPron: "naş rehioNALnıy enerheTIÇnıy kooperaTIV TSYOho ROku naRAzi vstanoVIV DVADtsyat Vİsim SOnyaçnıh ZROşuvalnıh STANtsiy na FERmah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our regional energy cooperative has built twenty-eight solar irrigation stations on rural farms so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv hez bilt TVENti-eyt SOUlır irıGEYşın STEYşınz on RUrıl faarmz sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our regional energy cooperative built twenty-eight solar irrigation stations on rural farms so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv bilt TVENti-eyt SOUlır irıGEYşın STEYşınz on RUrıl faarmz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('built') değil Present Perfect ('has built') gerektirir."
+        },
+        {
+          en: "Our regional energy cooperative built twenty-eight solar irrigation stations on rural farms last year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv bilt TVENti-eyt SOUlır irıGEYşın STEYşınz on RUrıl faarmz lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our regional energy cooperative builds twenty-eight solar irrigation stations on rural farms so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv bildz TVENti-eyt SOUlır irıGEYşın STEYşınz on RUrıl faarmz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('builds') kullanılmaz."
+        },
+        {
+          en: "Our regional energy cooperative have built twenty-eight solar irrigation stations on rural farms so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv hev bilt TVENti-eyt SOUlır irıGEYşın STEYşınz on RUrıl faarmz sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our regional energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için düzensiz fiilin 3. haliyle Present Perfect ('has built') kullanılır.",
+      expEN: "Use Present Perfect ('has built') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has built')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 1999)",
+      tr: "Arkeologlar eski sahil manastırının kütüphane mahzeninde iyi korunmuş bir bronz astronomik usturlap 1999 yılında ortaya çıkardı.",
+      ua: "Архео́логи ви́явили до́бре збере́жену бро́нзову астрономі́чну астроля́бію в підва́лі монасти́рської бібліоте́ки у 1999 ро́ці.",
+      uaPron: "arheOlohı VIyavılı DOBre zbeREjenu BRONzovu astronoMİÇnu astroLYAbiyu v pidVAli monasTIRskoyi biblioTEkı u 1999 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Archaeologists have uncovered a well-preserved bronze astronomical astrolabe in the abbey cellar in 1999.",
+          pron: "aarkiALıcists hev anKAvırd ı vel-priZÖRVD branz estrıNAmıkıl EStrıleyb in di Ebi SElır in NAYNtİİN nayn-ti-NAYN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 1999' (1999 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Archaeologists have uncovered several medieval astronomical instruments in coastal abbeys.",
+          pron: "aarkiALıcists hev anKAvırd SEvrıl medıİİvıl estrıNAmıkıl İNstrımınts in KOUS-tıl Ebiz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı manastırlarında bulunan aletleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1999 yılında' bilgisini vermez."
+        },
+        {
+          en: "Archaeologists did uncovered a well-preserved bronze astrolabe in the cellar in 1999.",
+          pron: "aarkiALıcists did anKAvırd ı vel-priZÖRVD branz EStrıleyb in dı SElır in NAYNtİİN nayn-ti-NAYN",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Archaeologists uncovered a well-preserved bronze astronomical astrolabe in the abbey cellar in 1999.",
+          pron: "aarkiALıcists anKAvırd ı vel-priZÖRVD branz estrıNAmıkıl EStrıleyb in di Ebi SElır in NAYNtİİN nayn-ti-NAYN",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Archaeologists uncover a well-preserved bronze astronomical astrolabe in the abbey cellar in 1999.",
+          pron: "aarkiALıcists anKAvır ı vel-priZÖRVD branz estrıNAmıkıl EStrıleyb in di Ebi SElır in NAYNtİİN nayn-ti-NAYN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 1999' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 1999') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 1999') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1999'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve Ekoloji (Present Perfect - shrunk)",
+      tr: "Kıyı tuzlu bataklıklarının toplam yüzölçümü bu on yılda yükselen deniz seviyeleri nedeniyle neredeyse beşte bir oranında küçüldü.",
+      ua: "Зага́льна пло́ща прибере́жних солончакі́в скороти́лася ма́йже на п'я́ту части́ну за це десятилі́ття че́рез підняття́ рі́вня мо́ря.",
+      uaPron: "zaHALna PLOşça prıbeREJnıh solonçaKİV skoroTIlasya MAYje na PYAtu çasTInu za tse desyatıLİTtya ÇErez pidnyatTYA RİVnya MOrya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The total area of coastal salt marshes has shrank by nearly a fifth this decade due to rising seas.",
+          pron: "dı TOUtıl Eİriı ov KOUS-tıl soolt MAARşız hez şrengk bay NİİRli ı fifθ dis DEkeyd dyuu tu RAYzing siiz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('shrank') değil 3. hali ('shrunk') kullanılmalıdır."
+        },
+        {
+          en: "The total area of coastal salt marshes shrank by nearly a fifth last decade.",
+          pron: "dı TOUtıl Eİriı ov KOUS-tıl soolt MAARşız şrengk bay NİİRli ı fifθ lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek küçülmenin geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "The total area of coastal salt marshes has shrunk by nearly a fifth this decade due to rising seas.",
+          pron: "dı TOUtıl Eİriı ov KOUS-tıl soolt MAARşız hez şrangk bay NİİRli ı fifθ dis DEkeyd dyuu tu RAYzing siiz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The total area of coastal salt marshes has shrunk by nearly a fifth in 2014.",
+          pron: "dı TOUtıl Eİriı ov KOUS-tıl soolt MAARşız hez şrangk bay NİİRli ı fifθ in TVENti foorTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2014' kesin geçmiş zaman zarfı olduğu için 'has shrunk' ile kullanılamaz."
+        },
+        {
+          en: "The total area of coastal salt marshes have shrunk by nearly a fifth this decade due to rising seas.",
+          pron: "dı TOUtıl Eİriı ov KOUS-tıl soolt MAARşız hev şrangk bay NİİRli ı fifθ dis DEkeyd dyuu tu RAYzing siiz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The total area' tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen çevresel değişimleri anlatırken düzensiz fiilin 3. haliyle 'has + V3 (shrink - shrank - shrunk)' kullanılır.",
+      expEN: "Use 'has + V3 (shrink - shrank - shrunk)' with singular subjects to report environmental reductions occurring within an unfinished period ('this decade').",
+      expUA: "Для опису екологічного скорочення, що відбулося в межах незавершеного періоду ('this decade'), в однині вживається 'has + V3 (shrink - shrank - shrunk)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Keşif ve Dağ Bilimi (Present Perfect - ever / worn)",
+      tr: "Volkanolog Dr. Falk hiç aktif bir lav gölünün kenarında termal numune alırken alüminyum kaplı ısı koruyucu giysi giydi mi?",
+      ua: "Вулкано́лог до́ктор Фальк коли́-не́будь одяга́ла алюмінізований теплозахисни́й костю́м під час відбо́ру проб бі́ля ла́вового о́зера?",
+      uaPron: "vulkaNOloh DOKtor falk koLI NEbud odyaHAla alyuminiZOvanıy teplozahısNIY kosTYUM pid ças vidBOru prob Bİlya LAvovoho Ozera",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did volcanologist Dr. Falk ever worn an aluminized heat-protective suit beside an active lava lake?",
+          pron: "did valkıNAlıcist DOKtır foolk Evır voorn en ıLUUmınayzd hiit-prıTEKtiv suut biSAYD en EKtiv LAAvı leyk",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('worn') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has volcanologist Dr. Falk ever worn an aluminized heat-protective suit beside an active lava lake?",
+          pron: "hez valkıNAlıcist DOKtır foolk Evır voorn en ıLUUmınayzd hiit-prıTEKtiv suut biSAYD en EKtiv LAAvı leyk",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Volcanologist Dr. Falk wore an aluminized heat-protective suit in Vanuatu during her mission last July.",
+          pron: "valkıNAlıcist DOKtır foolk voor en ıLUUmınayzd hiit-prıTEKtiv suut in vaanuAAtu DUring hör Mİşın lest cuLAY",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen temmuzda Vanuatu'daki görevde gerçekleşmiş bitmiş bir olayı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have volcanologist Dr. Falk ever worn an aluminized heat-protective suit beside an active lava lake?",
+          pron: "hev valkıNAlıcist DOKtır foolk Evır voorn en ıLUUmınayzd hiit-prıTEKtiv suut biSAYD en EKtiv LAAvı leyk",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Volcanologist Dr. Falk' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has volcanologist Dr. Falk never worn an aluminized heat-protective suit beside an active lava lake?",
+          pron: "hez valkıNAlıcist DOKtır foolk NEvır voorn en ıLUUmınayzd hiit-prıTEKtiv suut biSAYD en EKtiv LAAvı leyk",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (wear - wore - worn)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (wear - wore - worn)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (wear - wore - worn)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Denizcilik ve Yönetim (Present Perfect - upheld)",
+      tr: "Yüksek denizcilik mahkemesi az önce mercan resifi rezervlerinde endüstriyel dip taramasını yasaklayan kararı onayladı.",
+      ua: "Ви́щий морськи́й суд що́йно підтри́мав рі́шення про заборо́ну промисло́вого днопогли́блення в кора́лових запові́дниках.",
+      uaPron: "VIşçıy morSKIY sud ŞÇOYno pidTRImav Rİşennya pro zaboROnu promısLOvoho dnopohLIBlennya v koRAlovıh zapoVİDnıkah",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The high maritime court has just upholded the ruling banning industrial dredging in coral reserves.",
+          pron: "dı hay MErıtaym koort hez cast apHOULdıd dı RUUling BEning inDAStriıl DREcing in KOrıl riZÖRVZ",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'uphold' düzensiz bir fiildir; 3. hali '-ed' alarak 'upholded' değil 'upheld' olur."
+        },
+        {
+          en: "The high maritime court upheld the ruling banning industrial dredging last Tuesday.",
+          pron: "dı hay MErıtaym koort apHELD dı RUUling BEning inDAStriıl DREcing lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kararın geçen salı onaylandığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The high maritime court has just upheld the ruling yesterday morning.",
+          pron: "dı hay MErıtaym koort hez cast apHELD dı RUUling YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has upheld' ile kullanılamaz."
+        },
+        {
+          en: "The high maritime court has just upheld the ruling banning industrial dredging in coral reserves.",
+          pron: "dı hay MErıtaym koort hez cast apHELD dı RUUling BEning inDAStriıl DREcing in KOrıl riZÖRVZ",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The high maritime court have just upheld the ruling banning industrial dredging in coral reserves.",
+          pron: "dı hay MErıtaym koort hev cast apHELD dı RUUling BEning inDAStriıl DREcing in KOrıl riZÖRVZ",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The high maritime court' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (uphold - upheld - upheld)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (uphold - upheld - upheld)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (uphold - upheld - upheld)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 22 (SORULAR: 973 - 984)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Keşif ve Yer Bilimleri (Present Perfect - ever)",
+      tr: "Dr. Vestergaard ve saha ekibi hiç aktif bir volkanik kraterin yamacındaki jeotermal kaynaklardan mineral numunesi topladılar mı?",
+      ua: "До́ктор Вестерго́рд та її́ польова́ гру́па коли́-не́будь збира́ли мінера́льні про́би з геотерма́льних джере́л на схи́лі кра́тера?",
+      uaPron: "DOKtor vesterHORD ta yiYİ polyoVA HRUpa koLI NEbud zbıRAlı mineRALni PRObı z heoterMALnıh djeREL na SHIli KRAtera",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Dr. Vestergaard and her field team ever collected mineral samples from geothermal springs?",
+          pron: "did DOKtır VEStırgaard end hör fiild tiim Evır kıLEKtıd Mİnrıl SEMpılz fram ciiouΘÖRmıl springz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Have Dr. Vestergaard and her field team ever collected mineral samples from geothermal springs?",
+          pron: "hev DOKtır VEStırgaard end hör fiild tiim Evır kıLEKtıd Mİnrıl SEMpılz fram ciiouΘÖRmıl springz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Dr. Vestergaard and her field team collected mineral samples in Iceland last August.",
+          pron: "DOKtır VEStırgaard end hör fiild tiim kıLEKtıd Mİnrıl SEMpılz in AYSlınd lest OOgıst",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen ağustosta İzlanda'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Has Dr. Vestergaard and her field team ever collected mineral samples from geothermal springs?",
+          pron: "hez DOKtır VEStırgaard end hör fiild tiim Evır kıLEKtıd Mİnrıl SEMpılz fram ciiouΘÖRmıl springz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Vestergaard and her field team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Vestergaard and her field team never collected mineral samples from geothermal springs?",
+          pron: "hev DOKtır VEStırgaard end hör fiild tiim NEvır kıLEKtıd Mİnrıl SEMpılz fram ciiouΘÖRmıl springz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (collected)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (collected)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (collected)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve İletişim (Present Perfect - just)",
+      tr: "Yörünge istasyonu az önce derin uzay gözlemevinin optik telemetri verilerini yer kontrol merkezine aktardı.",
+      ua: "Орбіта́льна ста́нція що́йно передала́ да́ні о́птичної телеме́трії дальньої обсервато́рії до назе́много це́нтру.",
+      uaPron: "orbiTALna STANtsiya ŞÇOYno peredaLA DAni OPtıçnoyi teleMETriyi DALnyoyi observaTOriyi do naZEMnoho TSENtru",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The orbital station has just relay the optical telemetry data to the ground control center.",
+          pron: "di OORbıtıl STEYşın hez cast Rİİley di APtıkıl tıLEMıtri DEYtı tu dı graund kınTROUL SENtır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('relay') değil 3. hali ('relayed') kullanılmalıdır."
+        },
+        {
+          en: "The orbital station relayed the optical telemetry data to ground control ten minutes ago.",
+          pron: "di OORbıtıl STEYşın Rİİleyd di APtıkıl tıLEMıtri DEYtı tu graund kınTROUL ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek verilerin on dakika önce aktarıldığını bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "The orbital station has just relayed the optical telemetry data yesterday morning.",
+          pron: "di OORbıtıl STEYşın hez cast Rİİleyd di APtıkıl tıLEMıtri DEYtı YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "The orbital station has just relayed the optical telemetry data to the ground control center.",
+          pron: "di OORbıtıl STEYşın hez cast Rİİleyd di APtıkıl tıLEMıtri DEYtı tu dı graund kınTROUL SENtır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The orbital station have just relayed the optical telemetry data to the ground control center.",
+          pron: "di OORbıtıl STEYşın hev cast Rİİleyd di APtıkıl tıLEMıtri DEYtı tu dı graund kınTROUL SENtır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The orbital station' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve verilerin şu an analiz ekranında olduğunu göstermek için tekil öznelerle 'has + just + V3 (relayed)' kullanılır.",
+      expEN: "Use 'has + just + V3 (relayed)' with singular subjects to emphasize a recent transmission whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (relayed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Enerji ve Altyapı (Present Perfect - already)",
+      tr: "Şebeke mühendisleri kış fırtınaları başlamadan önce ada topluluğunun yer altı enerji kablolarını çoktan güçlendirdi.",
+      ua: "Мереже́ві інжене́ри вже зміцни́ли підзе́мні силові́ ка́белі о́стрівної грома́ди пе́ред зимо́вими што́рмами.",
+      uaPron: "mereJEvi injeNErı vje zmitsNIlı pidZEMni sıloVİ KAbeli OStrivnoyi hroMAdı PEred zıMOvımı ŞTORmamı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Grid engineers have already reinforced the underground power cables on the island.",
+          pron: "grid encıNİİRZ hev oolREdi riiinFOORST di andırGRAUND PAUır KEYbılz on di AYlınd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Grid engineers already reinforce the underground power cables on the island.",
+          pron: "grid encıNİİRZ oolREdi riiinFOORS di andırGRAUND PAUır KEYbılz on di AYlınd",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('reinforce') değil Present Perfect ('have already reinforced') kullanılmalıdır."
+        },
+        {
+          en: "Grid engineers reinforced the underground power cables on the island last October.",
+          pron: "grid encıNİİRZ riiinFOORST di andırGRAUND PAUır KEYbılz on di AYlınd lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kabloların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Grid engineers have reinforced the underground power cables on the island yet.",
+          pron: "grid encıNİİRZ hev riiinFOORST di andırGRAUND PAUır KEYbılz on di AYlınd yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Grid engineers has already reinforced the underground power cables on the island.",
+          pron: "grid encıNİİRZ hez oolREdi riiinFOORST di andırGRAUND PAUır KEYbılz on di AYlınd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Grid engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir altyapı çalışmasının beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (reinforced)' to show preparatory work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (reinforced)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Bilim ve Arşivcilik (Present Perfect - yet)",
+      tr: "Denizcilik enstitüsü henüz on dokuzuncu yüzyıl kutup seferlerinden kalan cam negatif fotoğraf plakalarını dijitalleştirmedi.",
+      ua: "Морськи́й інститу́т ще не оцифрува́в скляні́ фотопласти́нки поля́рних експеди́цій дев'ятна́дцятого столі́ття.",
+      uaPron: "morSKIY instıTUT şçe ne otsıfruVAV sklyaNİ fotoplasTINkı poLYARnıh ekspeDItsiy devyatNADtsyatoho stoLİTtya",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The maritime institute didn't digitized the nineteenth-century glass photographic plates yet.",
+          pron: "dı MErıtaym İNstıtuut Dİdınt Dİcıtayzd dı naynTİİNΘ-SENçəri gles foutıGREfık pleyts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The maritime institute digitized the glass photographic plates last Friday.",
+          pron: "dı MErıtaym İNstıtuut Dİcıtayzd dı gles foutıGREfık pleyts lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek plakaların geçen cuma dijitalleştirildiğini bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The maritime institute hasn't already digitized the glass photographic plates yet.",
+          pron: "dı MErıtaym İNstıtuut HEzınt oolREdi Dİcıtayzd dı gles foutıGREfık pleyts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The maritime institute haven't digitized the nineteenth-century glass photographic plates yet.",
+          pron: "dı MErıtaym İNstıtuut HEvınt Dİcıtayzd dı naynTİİNΘ-SENçəri gles foutıGREfık pleyts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The maritime institute' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        },
+        {
+          en: "The maritime institute hasn't digitized the nineteenth-century glass photographic plates yet.",
+          pron: "dı MErıtaym İNstıtuut HEzınt Dİcıtayzd dı naynTİİNΘ-SENçəri gles foutıGREfık pleyts yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Beklenen bir arşiv koruma işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (digitized) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (digitized) + yet' with singular subjects to state that an expected archiving task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану архівну роботу ще не завершено, в однині вживається 'hasn't + V3 (digitized) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Ekoloji ve Koruma (Present Perfect - for)",
+      tr: "Yaban hayatı koruma vakfı neredeyse otuz yıldır kuzey nehir deltalarındaki göçmen kaz sürülerini izliyor.",
+      ua: "Фонд охоро́ни ди́кої приро́ди відсте́жує згра́ї перелі́тних гусе́й у півні́чних річкови́х де́льтах ма́йже три́дцять ро́ків.",
+      uaPron: "fond ohoROnı DIkoyi prıROdı vidSTEjuye ZHRAyi pereLİTnıh huSEY u pivNİÇnıh riçkoVIH DELtah MAYje TRIDtsyat ROkiv",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The wildlife conservation trust monitors migratory goose flocks in northern river deltas for nearly thirty years.",
+          pron: "dı VAYLDlayf kansırVEYşın trast MAnıtırz MAYgrıtoori guus flaks in NOORdırn Rİvır DELtız for NİİRli ΘÖRti yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly thirty years' (neredeyse otuz yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The wildlife conservation trust has monitored goose flocks here since nearly thirty years.",
+          pron: "dı VAYLDlayf kansırVEYşın trast hez MAnıtırd guus flaks hiır sins NİİRli ΘÖRti yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly thirty years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The wildlife conservation trust has monitored migratory goose flocks in northern river deltas for nearly thirty years.",
+          pron: "dı VAYLDlayf kansırVEYşın trast hez MAnıtırd MAYgrıtoori guus flaks in NOORdırn Rİvır DELtız for NİİRli ΘÖRti yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The wildlife conservation trust launched its northern delta waterfowl survey nearly thirty years ago.",
+          pron: "dı VAYLDlayf kansırVEYşın trast loonçt its NOORdırn DELtı VOtırfaul SÖRvey NİİRli ΘÖRti yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse otuz yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The wildlife conservation trust have monitored migratory goose flocks in northern river deltas for nearly thirty years.",
+          pron: "dı VAYLDlayf kansırVEYşın trast hev MAnıtırd MAYgrıtoori guus flaks in NOORdırn Rİvır DELtız for NİİRli ΘÖRti yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The wildlife conservation trust' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly thirty years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly thirty years' to describe long-term ecological tracking continuing into the present.",
+      expUA: "Для опису тривалого екологічного моніторингу, що триває дотепер ('for nearly thirty years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Tarım ve İklim (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında kıyı kordonu boyunca güneş enerjili tuzdan arındırma üniteleri kurduğundan beri yerel sera çiftliklerinin su arzı önemli ölçüde istikrara kavuştu.",
+      ua: "Водопостача́ння місце́вих тепли́чних господа́рств зна́чно стабілізува́лося відто́ді, як мі́сто встанови́ло опрі́снювачі у 2022 ро́ці.",
+      uaPron: "vodopostaÇANnya misTSEvıh tepLIÇnıh hospoDARSTV ZNAÇno stabilizuVAlosya vidTOdi yak MİSto vstanoVIlo opRİSnyuvaçi u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Water supply for local greenhouse farms stabilizes significantly since the city installed desalination units in 2022.",
+          pron: "VOtır sıPLAY for LOUkıl GRİİNhaus faarmz STEYbılayzız sigNİfıkıntli sins dı Sİti inSTOOLD diiselıNEYşın YUU-nıts in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir kurulum anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('stabilizes') kullanılmaz."
+        },
+        {
+          en: "Water supply for local greenhouse farms has stabilized significantly since the city installed desalination units in 2022.",
+          pron: "VOtır sıPLAY for LOUkıl GRİİNhaus faarmz hez STEYbılayzd sigNİfıkıntli sins dı Sİti inSTOOLD diiselıNEYşın YUU-nıts in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Water supply for local greenhouse farms has stabilized significantly for the city installed units in 2022.",
+          pron: "VOtır sıPLAY for LOUkıl GRİİNhaus faarmz hez STEYbılayzd sigNİfıkıntli for dı Sİti inSTOOLD YUU-nıts in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The city council installed solar-powered desalination units along the coastline in 2022.",
+          pron: "dı Sİti KAUNsıl inSTOOLD SOUlır-PAUırd diiselıNEYşın YUU-nıts ıLONG dı KOUSTlayn in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca ünitelerin 2022'de kurulduğunu bildiren bitmiş bir Past Simple cümlesidir; süregelen su arzı istikrarını anlatmaz."
+        },
+        {
+          en: "Water supply for greenhouse farms has stabilized since the city has installed desalination units in 2022.",
+          pron: "VOtır sıPLAY for GRİİNhaus faarmz hez STEYbılayzd sins dı Sİti hez inSTOOLD diiselıNEYşın YUU-nıts in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has installed') değil Past Simple ('installed') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren istikrarı göstermek için Present Perfect ('has stabilized'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('installed') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('has stabilized') and Past Simple in the 'since' clause ('installed').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has stabilized'), а після 'since' — Past Simple ('installed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Atmosfer ve Kutup Bilimi (Present Perfect - How long)",
+      tr: "Yüksek kutup platosundaki lazer lidar istasyonu stratosferik buz kristallerini ne zamandır ölçüyor?",
+      ua: "Як до́вго ла́зерна ліда́рна ста́нція на висо́кому поля́рному плато́ вимі́рює стратосфе́рні крижані́ криста́ли?",
+      uaPron: "yak DOVho LAzerna liDARna STANtsiya na vıSOkomu poLYARnomu plaTO vıMİryuye stratosFERni krıjaNİ krısTAlı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the laser lidar station measure stratospheric ice crystals on the polar plateau?",
+          pron: "hau long daz dı LEYzır LAYdaar STEYşın MEjır stretısFErik ays KRİStılz on dı POUlır pleTOU",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ölçüm çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... measure') kullanılmaz."
+        },
+        {
+          en: "How long did the laser lidar station measured stratospheric ice crystals on the polar plateau?",
+          pron: "hau long did dı LEYzır LAYdaar STEYşın MEjırd stretısFErik ays KRİStılz on dı POUlır pleTOU",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did engineers calibrate the laser lidar station on the polar plateau?",
+          pron: "ven did encıNİİRZ KElıbreyt dı LEYzır LAYdaar STEYşın on dı POUlır pleTOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kalibrasyonun ne zaman yapıldığını soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the laser lidar station measured stratospheric ice crystals on the polar plateau?",
+          pron: "hau long hev dı LEYzır LAYdaar STEYşın MEjırd stretısFErik ays KRİStılz on dı POUlır pleTOU",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The laser lidar station' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the laser lidar station measured stratospheric ice crystals on the polar plateau?",
+          pron: "hau long hez dı LEYzır LAYdaar STEYşın MEjırd stretısFErik ays KRİStılz on dı POUlır pleTOU",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir atmosferik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (measured)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (measured)' to ask about the duration of ongoing atmospheric measurements.",
+      expUA: "Щоб запитати про тривалість атмосферних вимірювань з підметом в однині, використовується 'How long + has + підмет + V3 (measured)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Temiz Enerji (so far this year vs last year)",
+      tr: "Bölgesel temiz enerji kooperatifimiz bu yıl şimdiye kadar dağ köylerine otuz güneş enerjili mikro şebeke kurdu.",
+      ua: "Наш регіона́льний кооперати́в чи́стої енерге́тики цьо́го ро́ку наразі збудува́в три́дцять со́нячних мікромере́ж у гірськи́х се́лах.",
+      uaPron: "naş rehioNALnıy kooperaTIV ÇIStoyi enerHEtıkı TSYOho ROku naRAzi zbuduVAV TRIDtsyat SOnyaçnıh mikromeREJ u hirsKIH SElah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our regional clean-energy cooperative has built thirty solar microgrids in mountain villages so far this year.",
+          pron: "aur Rİİcınıl kliin-ENırcı kouAPrıtiv hez bilt ΘÖRti SOUlır MAYkrougridz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our regional clean-energy cooperative built thirty solar microgrids in mountain villages so far this year.",
+          pron: "aur Rİİcınıl kliin-ENırcı kouAPrıtiv bilt ΘÖRti SOUlır MAYkrougridz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('built') değil Present Perfect ('has built') gerektirir."
+        },
+        {
+          en: "Our regional clean-energy cooperative built thirty solar microgrids in mountain villages last year.",
+          pron: "aur Rİİcınıl kliin-ENırcı kouAPrıtiv bilt ΘÖRti SOUlır MAYkrougridz in MAUNtın Vİlıcız lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our regional clean-energy cooperative builds thirty solar microgrids in mountain villages so far this year.",
+          pron: "aur Rİİcınıl kliin-ENırcı kouAPrıtiv bildz ΘÖRti SOUlır MAYkrougridz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('builds') kullanılmaz."
+        },
+        {
+          en: "Our regional clean-energy cooperative have built thirty solar microgrids in mountain villages so far this year.",
+          pron: "aur Rİİcınıl kliin-ENırcı kouAPrıtiv hev bilt ΘÖRti SOUlır MAYkrougridz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our regional clean-energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için düzensiz fiilin 3. haliyle Present Perfect ('has built') kullanılır.",
+      expEN: "Use Present Perfect ('has built') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has built')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1998)",
+      tr: "Deniz arkeologları antik liman dalgakıranının altında iyi korunmuş bir Roma bronz gemi mahmuzu 1998 yılında ortaya çıkardı.",
+      ua: "Морські́ архео́логи ви́явили до́бре збере́жений ри́мський бро́нзовий корабе́льний тара́н під хвилері́зом у 1998 ро́ці.",
+      uaPron: "morSKİ arheOlohı VIyavılı DOBre zbeREjenıy RIMskıy BRONzovıy koraBELnıy taRAN pid hvıleRİzom u 1998 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Marine archaeologists have uncovered a well-preserved Roman bronze warship ram beneath the seawall in 1998.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın branz VOORşip rem biNİİθ dı Sİİvool in NAYNtİİN nayn-ti-EYT",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 1998' (1998 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Marine archaeologists have uncovered several Roman naval artifacts in ancient Mediterranean harbors.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd SEvrıl ROUmın NEYvıl AARtıfekts in EYNşınt medıtıREYniın HAARbırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan eserleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1998 yılında' bilgisini vermez."
+        },
+        {
+          en: "Marine archaeologists did uncovered a well-preserved Roman warship ram beneath the seawall in 1998.",
+          pron: "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın VOORşip rem biNİİθ dı Sİİvool in NAYNtİİN nayn-ti-EYT",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Marine archaeologists uncovered a well-preserved Roman bronze warship ram beneath the seawall in 1998.",
+          pron: "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın branz VOORşip rem biNİİθ dı Sİİvool in NAYNtİİN nayn-ti-EYT",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Marine archaeologists uncover a well-preserved Roman bronze warship ram beneath the seawall in 1998.",
+          pron: "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın branz VOORşip rem biNİİθ dı Sİİvool in NAYNtİİN nayn-ti-EYT",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 1998' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 1998') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 1998') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1998'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve Enerji (Present Perfect - risen)",
+      tr: "Açık deniz rüzgar enerjisinin bölgesel elektrik üretimindeki payı bu on yılda neredeyse iki katına çıktı.",
+      ua: "Ча́стка морсько́ї вітрово́ї енерге́тики в регіона́льному виробни́цтві електроене́ргії зросла́ ма́йже вдві́чі за це десятилі́ття.",
+      uaPron: "ÇASTka morSKOyi vitroVOyi enerHEtıkı v rehioNALnomu vırobNITStvi elektroenerHİyi zrosLA MAYje VDVİçi za tse desyatıLİTtya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The share of offshore wind power in regional electricity generation has rose nearly twofold this decade.",
+          pron: "dı şeır ov oofŞOOR vind PAUır in Rİİcınıl ilekTRİsıti cenıREYşın hez rouz NİİRli TUUfould dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('rose') değil 3. hali ('risen') kullanılmalıdır."
+        },
+        {
+          en: "The share of offshore wind power in regional electricity generation rose nearly twofold last decade.",
+          pron: "dı şeır ov oofŞOOR vind PAUır in Rİİcınıl ilekTRİsıti cenıREYşın rouz NİİRli TUUfould lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yükselişin geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "The share of offshore wind power in regional electricity generation has risen nearly twofold this decade.",
+          pron: "dı şeır ov oofŞOOR vind PAUır in Rİİcınıl ilekTRİsıti cenıREYşın hez Rİzın NİİRli TUUfould dis DEkeyd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The share of offshore wind power in regional electricity generation has risen nearly twofold in 2016.",
+          pron: "dı şeır ov oofŞOOR vind PAUır in Rİİcınıl ilekTRİsıti cenıREYşın hez Rİzın NİİRli TUUfould in TVENti siksTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2016' kesin geçmiş zaman zarfı olduğu için 'has risen' ile kullanılamaz."
+        },
+        {
+          en: "The share of offshore wind power in regional electricity generation have risen nearly twofold this decade.",
+          pron: "dı şeır ov oofŞOOR vind PAUır in Rİİcınıl ilekTRİsıti cenıREYşın hev Rİzın NİİRli TUUfould dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The share' tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen artışı anlatırken düzensiz fiilin 3. haliyle 'has + V3 (rise - rose - risen)' kullanılır.",
+      expEN: "Use 'has + V3 (rise - rose - risen)' with singular subjects to report increases occurring within an unfinished period ('this decade').",
+      expUA: "Для опису зростання, що відбулося в межах незавершеного періоду ('this decade'), в однині вживається 'has + V3 (rise - rose - risen)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Kutup Keşfi ve Bilim (Present Perfect - ever / swum)",
+      tr: "Deniz biyoloğu Dr. Lindholm hiç kutup fiyordundaki buzulların altında soğuk akıntılarda gece dalışı yaptı mı?",
+      ua: "Морськи́й біо́лог до́ктор Лі́ндгольм коли́-не́будь пла́вала під льодовика́ми в холо́дних те́чіях поля́рного фіо́рду вночі́?",
+      uaPron: "morSKIY biOloh DOKtor LİNDholm koLI NEbud PLAvala pid lyodovıKAmı v hoLODnıh TEçiyah poLYARnoho fiORdu vnoÇİ",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did marine biologist Dr. Lindholm ever swum beneath glaciers in cold polar fjord currents at night?",
+          pron: "did mıRİİN bayALıcist DOKtır LİNDholm Evır svam biNİİθ GLEYşırz in kould POUlır fyoord KArınts et nayt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('swum') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has marine biologist Dr. Lindholm ever swum beneath glaciers in cold polar fjord currents at night?",
+          pron: "hez mıRİİN bayALıcist DOKtır LİNDholm Evır svam biNİİθ GLEYşırz in kould POUlır fyoord KArınts et nayt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Marine biologist Dr. Lindholm swam beneath glaciers in Greenland during her mission last August.",
+          pron: "mıRİİN bayALıcist DOKtır LİNDholm svem biNİİθ GLEYşırz in GRİİNlınd DUring hör Mİşın lest OOgıst",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen ağustostaki görevde gerçekleşmiş bitmiş bir dalışı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have marine biologist Dr. Lindholm ever swum beneath glaciers in cold polar fjord currents at night?",
+          pron: "hev mıRİİN bayALıcist DOKtır LİNDholm Evır svam biNİİθ GLEYşırz in kould POUlır fyoord KArınts et nayt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Marine biologist Dr. Lindholm' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has marine biologist Dr. Lindholm never swum beneath glaciers in cold polar fjord currents at night?",
+          pron: "hez mıRİİN bayALıcist DOKtır LİNDholm NEvır svam biNİİθ GLEYşırz in kould POUlır fyoord KArınts et nayt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (swim - swam - swum)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (swim - swam - swum)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (swim - swam - swum)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Denizcilik ve Kriz Yönetimi (Present Perfect - overcome)",
+      tr: "Kıyı kurtarma konsorsiyumu az önce şiddetli dip akıntılarının neden olduğu derin deniz kurtarma engellerinin üstesinden geldi.",
+      ua: "Берегови́й рятува́льний консо́рціум що́йно подола́в перешко́ди глибоково́дної опера́ції, спричи́нені си́льними придо́нними те́чіями.",
+      uaPron: "berehoVIY ryatuVALnıy konSORtsium ŞÇOYno podoLAV pereşKOdı hlıbokoVODnoyi opeRAtsiyi sprıÇIneni SILnımı prıDONnımı TEçiyamı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The coastal rescue consortium has just overcame deep-sea recovery obstacles caused by strong currents.",
+          pron: "dı KOUS-tıl RESkyuu kınSOORşiım hez cast ouvırKEYM diip-sii riKAvəri ABstıkılz koozd bay strong KArınts",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('overcame') değil 3. hali ('overcome') kullanılmalıdır ('overcome - overcame - overcome')."
+        },
+        {
+          en: "The coastal rescue consortium overcame deep-sea recovery obstacles last Tuesday.",
+          pron: "dı KOUS-tıl RESkyuu kınSOORşiım ouvırKEYM diip-sii riKAvəri ABstıkılz lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek engellerin geçen salı aşıldığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The coastal rescue consortium has just overcome deep-sea recovery obstacles yesterday morning.",
+          pron: "dı KOUS-tıl RESkyuu kınSOORşiım hez cast ouvırKAM diip-sii riKAvəri ABstıkılz YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has overcome' ile kullanılamaz."
+        },
+        {
+          en: "The coastal rescue consortium has just overcome deep-sea recovery obstacles caused by strong currents.",
+          pron: "dı KOUS-tıl RESkyuu kınSOORşiım hez cast ouvırKAM diip-sii riKAvəri ABstıkılz koozd bay strong KArınts",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The coastal rescue consortium have just overcome deep-sea recovery obstacles caused by strong currents.",
+          pron: "dı KOUS-tıl RESkyuu kınSOORşiım hev cast ouvırKAM diip-sii riKAvəri ABstıkılz koozd bay strong KArınts",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The coastal rescue consortium' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (overcome - overcame - overcome)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (overcome - overcame - overcome)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (overcome - overcame - overcome)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 23 (SORULAR: 985 - 996)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Mağara Bilimi ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Lindholm ve mağara bilimi ekibi hiç derin bir buzul mağarasının altındaki yer altı göllerini keşfettiler mi?",
+      ua: "До́ктор Лі́ндгольм та її́ спелеологі́чна гру́па коли́-не́будь досліджували підзе́мні озе́ра під глибо́кою льодовико́вою пече́рою?",
+      uaPron: "DOKtor LİNDholm ta yiYİ speleoloHİÇna HRUpa koLI NEbud dosLİDjuvalı pidZEMni oZEra pid hlıBOkoyu lyodovıKOvoyu peÇEroyu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Did Dr. Lindholm and her caving team ever explored subterranean lakes beneath a glacier cave?",
+          pron: "did DOKtır LİNDholm end hör KEYving tiim Evır ikSPLOORD sabtıREYniın leyks biNİİθ ı GLEYşır keyv",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Dr. Lindholm and her caving team explored subterranean lakes in Iceland last July.",
+          pron: "DOKtır LİNDholm end hör KEYving tiim ikSPLOORD sabtıREYniın leyks in AYSlınd lest cuLAY",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen temmuzda İzlanda'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Dr. Lindholm and her caving team ever explored subterranean lakes beneath a glacier cave?",
+          pron: "hev DOKtır LİNDholm end hör KEYving tiim Evır ikSPLOORD sabtıREYniın leyks biNİİθ ı GLEYşır keyv",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Has Dr. Lindholm and her caving team ever explored subterranean lakes beneath a glacier cave?",
+          pron: "hez DOKtır LİNDholm end hör KEYving tiim Evır ikSPLOORD sabtıREYniın leyks biNİİθ ı GLEYşır keyv",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Lindholm and her caving team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Lindholm and her caving team never explored subterranean lakes beneath a glacier cave?",
+          pron: "hev DOKtır LİNDholm end hör KEYving tiim NEvır ikSPLOORD sabtıREYniın leyks biNİİθ ı GLEYşır keyv",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (explored)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (explored)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (explored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve Bilim (Present Perfect - just)",
+      tr: "Yörünge kontrol merkezi az önce kutup gözlem uydusunun yüksek çözünürlüklü kızılötesi görüntülerini yayımladı.",
+      ua: "Центр орбіта́льного керува́ння що́йно опублікува́в інфрачерво́ні зні́мки висо́кої розді́льної зда́тності з поля́рного супу́тника.",
+      uaPron: "tsentr orbiTALnoho keruVANnya ŞÇOYno opublikuVAV infraçerVOni ZNİMky vıSOkoyi rozDİLnoї ZDATnosti z poLYARnoho suPUTnıka",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Orbital control has just published the high-resolution infrared images from the polar satellite.",
+          pron: "OORbıtıl kınTROUL hez cast PABlişt dı hay-rezıLUUşın infrıRED İmıcız fram dı POUlır SEtılıyt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Orbital control has just publish the high-resolution infrared images from the polar satellite.",
+          pron: "OORbıtıl kınTROUL hez cast PABliş dı hay-rezıLUUşın infrıRED İmıcız fram dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('publish') değil 3. hali ('published') kullanılmalıdır."
+        },
+        {
+          en: "Orbital control published the high-resolution infrared images ten minutes ago.",
+          pron: "OORbıtıl kınTROUL PABlişt dı hay-rezıLUUşın infrıRED İmıcız ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek görüntülerin on dakika önce yayımlandığını bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "Orbital control has just published the infrared images yesterday morning.",
+          pron: "OORbıtıl kınTROUL hez cast PABlişt di infrıRED İmıcız YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "Orbital control have just published the high-resolution infrared images from the polar satellite.",
+          pron: "OORbıtıl kınTROUL hev cast PABlişt dı hay-rezıLUUşın infrıRED İmıcız fram dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Orbital control' tekil bir birim adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve görüntülerin şu an araştırmacılara açık olduğunu göstermek için tekil öznelerle 'has + just + V3 (published)' kullanılır.",
+      expEN: "Use 'has + just + V3 (published)' with singular subjects to emphasize a recent release whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (published)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Ulaşım ve Altyapı (Present Perfect - already)",
+      tr: "Dağ demiryolu teknisyenleri kış kar fırtınaları başlamadan önce yüksek geçitteki makas ısıtıcılarını çoktan yeniledi.",
+      ua: "Залізни́чні те́хніки вже онови́ли обігрівачі́ стрі́лок на висо́кому гірсько́му перева́лі пе́ред зимо́вими хурто́винами.",
+      uaPron: "zalizNIÇni TEHnikı vje onoVIlı obihrivaÇİ STRİlok na vıSOkomu hirsKOmu pereVAli PEred zıMOvımı hurTOvınamı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Mountain rail technicians already upgrade the switch heaters on the high pass before winter.",
+          pron: "MAUNtın reyl tekNİşınz oolREdi apGREYD dı sviç Hİİtırz on dı hay pes biFOOR VİNtır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir yenileme sonucunu anlatmak için Geniş Zaman ('upgrade') değil Present Perfect ('have already upgraded') kullanılmalıdır."
+        },
+        {
+          en: "Mountain rail technicians upgraded the switch heaters on the high pass last October.",
+          pron: "MAUNtın reyl tekNİşınz apGREYdId dı sviç Hİİtırz on dı hay pes lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek ısıtıcıların geçen ekimde yenilendiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Mountain rail technicians have upgraded the switch heaters on the high pass yet.",
+          pron: "MAUNtın reyl tekNİşınz hev apGREYdId dı sviç Hİİtırz on dı hay pes yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Mountain rail technicians has already upgraded the switch heaters on the high pass.",
+          pron: "MAUNtın reyl tekNİşınz hez oolREdi apGREYdId dı sviç Hİİtırz on dı hay pes",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Mountain rail technicians' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Mountain rail technicians have already upgraded the switch heaters on the high pass.",
+          pron: "MAUNtın reyl tekNİşınz hev oolREdi apGREYdId dı sviç Hİİtırz on dı hay pes",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir kış hazırlığının beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (upgraded)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (upgraded)' to show preparatory winter maintenance is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (upgraded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Botanik ve Bilim (Present Perfect - yet)",
+      tr: "Kraliyet herbaryumu henüz on sekizinci yüzyılda toplanan kurutulmuş ada bitkisi örneklerini kataloglamadı.",
+      ua: "Королі́вський герба́рій ще не каталогізува́в засу́шені зразки́ острівни́х росли́н, зі́брані у вісімна́дцятому столі́тті.",
+      uaPron: "koroLİVskıy herBAriy şçe ne katalohizuVAV zaSUşeni zrazKI ostrivNIH rosLIN Zİbrani u visimNADtsyatomu stoLİTtya",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The royal herbarium didn't cataloged the dried island plant specimens from the eighteenth century yet.",
+          pron: "dı ROYıl hörBEİriım Dİdınt KEtılogd dı drayd AYlınd plent SPEsımInz fram di eyTİİNΘ SENçəri yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The royal herbarium hasn't cataloged the dried island plant specimens from the eighteenth century yet.",
+          pron: "dı ROYıl hörBEİriım HEzınt KEtılogd dı drayd AYlınd plent SPEsımInz fram di eyTİİNΘ SENçəri yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The royal herbarium cataloged the dried island plant specimens last Friday.",
+          pron: "dı ROYıl hörBEİriım KEtılogd dı drayd AYlınd plent SPEsımInz lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek örneklerin geçen cuma kataloglandığını bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The royal herbarium hasn't already cataloged the dried island plant specimens yet.",
+          pron: "dı ROYıl hörBEİriım HEzınt oolREdi KEtılogd dı drayd AYlınd plent SPEsımInz yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The royal herbarium haven't cataloged the dried island plant specimens from the eighteenth century yet.",
+          pron: "dı ROYıl hörBEİriım HEvınt KEtılogd dı drayd AYlınd plent SPEsımInz fram di eyTİİNΘ SENçəri yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The royal herbarium' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        }
+      ],
+      expTR: "Beklenen bir bilimsel kayıt işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (cataloged) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (cataloged) + yet' with singular subjects to state that an expected cataloging task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану каталогізацію ще не завершено, в однині вживається 'hasn't + V3 (cataloged) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Ekoloji ve Koruma (Present Perfect - for)",
+      tr: "Kıyı ekolojisi enstitüsü neredeyse otuz bir yıldır kuzey fiyortlarındaki deniz samuru kolonilerini gözlemliyor.",
+      ua: "Інститу́т прибере́жної еколо́гії спостеріга́є за коло́ніями морськи́х ви́др у півні́чних фіо́рдах ма́йже три́дцять оди́н рік.",
+      uaPron: "instıTUT prıbeREJnoyi ekoLOhiyi sposteriHAye za koLOniyamı morSKIH vidr u pivNİÇnıh fiORdah MAYje TRIDtsyat oDIN rik",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The coastal ecology institute observes sea otter colonies in the northern fjords for nearly thirty-one years.",
+          pron: "dı KOUS-tıl iKAlıci İNstıtuut ıbZÖRVZ sii Atır KAlıniz in dı NOORdırn fyoordz for NİİRli ΘÖRti-van yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly thirty-one years' (neredeyse otuz bir yıldır) geçmişten bugüne süren bir bilimsel gözlemi anlatır; Geniş Zaman ('observes') kullanılmaz."
+        },
+        {
+          en: "The coastal ecology institute has observed sea otter colonies here since nearly thirty-one years.",
+          pron: "dı KOUS-tıl iKAlıci İNstıtuut hez ıbZÖRVD sii Atır KAlıniz hiır sins NİİRli ΘÖRti-van yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly thirty-one years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The coastal ecology institute launched its northern fjord sea otter survey nearly thirty-one years ago.",
+          pron: "dı KOUS-tıl iKAlıci İNstıtuut loonçt its NOORdırn fyoord sii Atır SÖRvey NİİRli ΘÖRti-van yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse otuz bir yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The coastal ecology institute has observed sea otter colonies in the northern fjords for nearly thirty-one years.",
+          pron: "dı KOUS-tıl iKAlıci İNstıtuut hez ıbZÖRVD sii Atır KAlıniz in dı NOORdırn fyoordz for NİİRli ΘÖRti-van yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The coastal ecology institute have observed sea otter colonies in the northern fjords for nearly thirty-one years.",
+          pron: "dı KOUS-tıl iKAlıci İNstıtuut hev ıbZÖRVD sii Atır KAlıniz in dı NOORdırn fyoordz for NİİRli ΘÖRti-van yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The coastal ecology institute' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly thirty-one years') belirtirken 'has + V3 (observed)' kullanılır.",
+      expEN: "Use 'has + V3 (observed)' with 'for nearly thirty-one years' to describe long-term ecological monitoring continuing into the present.",
+      expUA: "Для опису тривалого екологічного спостереження, що триває дотепер ('for nearly thirty-one years'), вживається 'has + V3 (observed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Enerji ve Şehir (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında kıyı kordonu boyunca yer altı bölgesel soğutma ağını devreye aldığından beri ticari binaların yaz elektrik tüketimi keskin biçimde azaldı.",
+      ua: "Лі́тнє спожива́ння електроене́ргії комерці́йними буді́влями рі́зко скороти́лося відто́ді, як мі́сто запусти́ло підзе́мне охоло́дження у 2022 ро́ці.",
+      uaPron: "LİTnye spojıVANnya elektroenerHİyi komerTSİYnımı buDİVlyamı RİZko skoroTIlısya vidTOdi yak MİSto zapusTIlo pidZEMne ohoLODjennya u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Summer electricity consumption in commercial buildings decreases sharply since the city launched district cooling in 2022.",
+          pron: "SAmır ilekTRİsıti kınSAMPşın in kıMÖRşıl BİLdingz diKRİİsız ŞAARPli sins dı Sİti loonçt DİStrikt KUUling in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir kurulum anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('decreases') kullanılmaz."
+        },
+        {
+          en: "Summer electricity consumption in commercial buildings has decreased sharply since the city launched district cooling in 2022.",
+          pron: "SAmır ilekTRİsıti kınSAMPşın in kıMÖRşıl BİLdingz hez diKRİİST ŞAARPli sins dı Sİti loonçt DİStrikt KUUling in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Summer electricity consumption in commercial buildings has decreased sharply for the city launched cooling in 2022.",
+          pron: "SAmır ilekTRİsıti kınSAMPşın in kıMÖRşıl BİLdingz hez diKRİİST ŞAARPli for dı Sİti loonçt KUUling in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The city council launched the underground seawater district cooling network in 2022.",
+          pron: "dı Sİti KAUNsıl loonçt di andırGRAUND Sİİvotır DİStrikt KUUling NETvörk in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca ağın 2022'de devreye alındığını bildiren bitmiş bir Past Simple cümlesidir; süregelen tüketim düşüşünü anlatmaz."
+        },
+        {
+          en: "Summer electricity consumption has decreased since the city has launched district cooling in 2022.",
+          pron: "SAmır ilekTRİsıti kınSAMPşın hez diKRİİST sins dı Sİti hez loonçt DİStrikt KUUling in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has launched') değil Past Simple ('launched') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren azalmayı göstermek için Present Perfect ('has decreased'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('launched') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('has decreased') and Past Simple in the 'since' clause ('launched').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has decreased'), а після 'since' — Past Simple ('launched')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Jeoloji ve Gözlem (Present Perfect - How long)",
+      tr: "Yüksek dağ gözlemevi buzul vadisindeki yer altı suyu akış hızını ne zamandır izliyor?",
+      ua: "Як до́вго високогі́рна обсервато́рія відсте́жує шви́дкість ру́ху ґрунто́вих вод у льодовико́вій доли́ні?",
+      uaPron: "yak DOVho vısokoHİRna observaTOriya vidSTEjuye ŞVIDkist RUhu hrunTOvıh vod u lyodovıKOviy doLİni",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the alpine observatory track groundwater flow speed in the glacial valley?",
+          pron: "hau long daz di ELpayn ıbZÖRvıtoori trek GRAUNDvotır flou spiid in dı GLEYşıl VEli",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İzleme çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... track') kullanılmaz."
+        },
+        {
+          en: "How long did the alpine observatory tracked groundwater flow speed in the glacial valley?",
+          pron: "hau long did di ELpayn ıbZÖRvıtoori trekt GRAUNDvotır flou spiid in dı GLEYşıl VEli",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did engineers install the flow sensors in the glacial valley wells?",
+          pron: "ven did encıNİİRZ inSTOOL dı flou SENsırz in dı GLEYşıl VEli velz",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sensörlerin ne zaman kurulduğunu soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the alpine observatory tracked groundwater flow speed in the glacial valley?",
+          pron: "hau long hev di ELpayn ıbZÖRvıtoori trekt GRAUNDvotır flou spiid in dı GLEYşıl VEli",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The alpine observatory' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the alpine observatory tracked groundwater flow speed in the glacial valley?",
+          pron: "hau long hez di ELpayn ıbZÖRvıtoori trekt GRAUNDvotır flou spiid in dı GLEYşıl VEli",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir hidrolojik izleme sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (tracked)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (tracked)' to ask about the duration of ongoing hydrological monitoring.",
+      expUA: "Щоб запитати про тривалість гідрологічного моніторингу з підметом в однині, використовується 'How long + has + підмет + V3 (tracked)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Tarım Teknolojisi (so far this year vs last year)",
+      tr: "Tarım teknolojisi kooperatifimiz bu yıl şimdiye kadar kurak yaylalara otuz iki güneş enerjili meteoroloji istasyonu kurdu.",
+      ua: "Наш агротехнологі́чний кооперати́в цьо́го ро́ку наразі встанови́в три́дцять дві со́нячні метеоста́нції на посу́шливих плато́.",
+      uaPron: "naş ahrotehnoloHİÇnıy kooperaTIV TSYOho ROku naRAzi vstanoVIV TRIDtsyat dvi SOnyaçni meteoSTANtsiyi na poSUŞlıvıh plaTO",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our agri-tech cooperative has installed thirty-two solar weather stations on arid plateaus so far this year.",
+          pron: "aur Egrı-tek kouAPrıtiv hez inSTOOLD ΘÖRti-tuu SOUlır VEdır STEYşınz on Erıd pleTOUZ sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our agri-tech cooperative installed thirty-two solar weather stations on arid plateaus so far this year.",
+          pron: "aur Egrı-tek kouAPrıtiv inSTOOLD ΘÖRti-tuu SOUlır VEdır STEYşınz on Erıd pleTOUZ sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('installed') değil Present Perfect ('has installed') gerektirir."
+        },
+        {
+          en: "Our agri-tech cooperative installed thirty-two solar weather stations on arid plateaus last year.",
+          pron: "aur Egrı-tek kouAPrıtiv inSTOOLD ΘÖRti-tuu SOUlır VEdır STEYşınz on Erıd pleTOUZ lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our agri-tech cooperative installs thirty-two solar weather stations on arid plateaus so far this year.",
+          pron: "aur Egrı-tek kouAPrıtiv inSTOOLZ ΘÖRti-tuu SOUlır VEdır STEYşınz on Erıd pleTOUZ sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('installs') kullanılmaz."
+        },
+        {
+          en: "Our agri-tech cooperative have installed thirty-two solar weather stations on arid plateaus so far this year.",
+          pron: "aur Egrı-tek kouAPrıtiv hev inSTOOLD ΘÖRti-tuu SOUlır VEdır STEYşınz on Erıd pleTOUZ sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our agri-tech cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has installed') kullanılır.",
+      expEN: "Use Present Perfect ('has installed') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has installed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 1997)",
+      tr: "Arkeologlar eski liman kütüphanesinin mahzeninde iyi korunmuş bir antik Yunan su saati kadranı 1997 yılında keşfetti.",
+      ua: "Архео́логи знайшли́ до́бре збере́жений давньогре́цький цифербла́т водяно́го годи́нника в підва́лі по́ртової бібліоте́ки у 1997 ро́ці.",
+      uaPron: "arheOlohı znayŞLI DOBre zbeREjenıy davnyoHREtskıy tsıferBLAT vodyaNOho hoDINnıka v pidVAli PORtovoyi biblioTEkı u 1997 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Archaeologists have discovered a well-preserved ancient Greek water-clock dial in the cellar in 1997.",
+          pron: "aarkiALıcists hev diSKAvırd ı vel-priZÖRVD EYNşınt griik VOtır-klak DAYıl in dı SElır in NAYNtİİN nayn-ti-SEvın",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 1997' (1997 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have discovered') ile kullanılamaz."
+        },
+        {
+          en: "Archaeologists have discovered several ancient Greek mechanical dials in Mediterranean ports.",
+          pron: "aarkiALıcists hev diSKAvırd SEvrıl EYNşınt griik mıKEnıkıl DAYılz in medıtıREYniın poorts",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan kadranları genel bir başarı olarak sunan Present Perfect cümlesidir; '1997 yılında' bilgisini vermez."
+        },
+        {
+          en: "Archaeologists did discovered a well-preserved ancient Greek water-clock dial in the cellar in 1997.",
+          pron: "aarkiALıcists did diSKAvırd ı vel-priZÖRVD EYNşınt griik VOtır-klak DAYıl in dı SElır in NAYNtİİN nayn-ti-SEvın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('discovered') kullanılır."
+        },
+        {
+          en: "Archaeologists discovered a well-preserved ancient Greek water-clock dial in the cellar in 1997.",
+          pron: "aarkiALıcists diSKAvırd ı vel-priZÖRVD EYNşınt griik VOtır-klak DAYıl in dı SElır in NAYNtİİN nayn-ti-SEvın",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Archaeologists discover a well-preserved ancient Greek water-clock dial in the cellar in 1997.",
+          pron: "aarkiALıcists diSKAvır ı vel-priZÖRVD EYNşınt griik VOtır-klak DAYıl in dı SElır in NAYNtİİN nayn-ti-SEvın",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 1997' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('discover') değil Past Simple ('discovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 1997') gerçekleşip tamamlanmış arkeolojik keşifler daima Past Simple (V2: discovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 1997') always require the Past Simple (V2: discovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1997'), завжди потребують Past Simple (V2: discovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve Teknoloji (Present Perfect - grown)",
+      tr: "Şebeke ölçekli batarya depolama sistemlerinin kurulu gücü bu yıl bölgesel temiz enerji teşvikleriyle neredeyse yüzde kırk beş büyüdü.",
+      ua: "Встано́влена поту́жність мереже́вих акумуля́торних систе́м зросла́ цьо́го ро́ку ма́йже на со́рок п'ять відсо́тків.",
+      uaPron: "vstaNOVlena poTUJnist mereJEvıh akumuLYAtornıh sısTEM zrosLA TSYOho ROku MAYje na SOrok pyat vidSOTkiv",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Installed capacity for grid-scale battery storage systems has grew by nearly forty-five percent this year.",
+          pron: "inSTOOLD kıPEsıti for grid-skeyl BEtəri STOOric SİStımz hez gruu bay NİİRli FOORti-fayv pırSENT dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('grew') değil 3. hali ('grown') kullanılmalıdır."
+        },
+        {
+          en: "Installed capacity for grid-scale battery storage systems grew by forty-five percent last year.",
+          pron: "inSTOOLD kıPEsıti for grid-skeyl BEtəri STOOric SİStımz gruu bay FOORti-fayv pırSENT lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek büyümenin geçen yıl (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu yıl' anlamını vermez."
+        },
+        {
+          en: "Installed capacity for grid-scale battery storage systems has grown by nearly forty-five percent this year.",
+          pron: "inSTOOLD kıPEsıti for grid-skeyl BEtəri STOOric SİStımz hez groun bay NİİRli FOORti-fayv pırSENT dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Installed capacity for grid-scale battery storage systems has grown by forty-five percent in 2019.",
+          pron: "inSTOOLD kıPEsıti for grid-skeyl BEtəri STOOric SİStımz hez groun bay FOORti-fayv pırSENT in TVENti NAYNtİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2019' kesin geçmiş zaman zarfı olduğu için 'has grown' ile kullanılamaz."
+        },
+        {
+          en: "Installed capacity for grid-scale battery storage systems have grown by nearly forty-five percent this year.",
+          pron: "inSTOOLD kıPEsıti for grid-skeyl BEtəri STOOric SİStımz hev groun bay NİİRli FOORti-fayv pırSENT dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Installed capacity' sayılamayan tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this year') içinde gerçekleşen büyümeyi anlatırken düzensiz fiilin 3. haliyle 'has + V3 (grow - grew - grown)' kullanılır.",
+      expEN: "Use 'has + V3 (grow - grew - grown)' with singular subjects to report expansion occurring within an unfinished period ('this year').",
+      expUA: "Для опису зростання, що відбулося в межах незавершеного періоду ('this year'), в однині вживається 'has + V3 (grow - grew - grown)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Kutup Keşfi ve Teknoloji (Present Perfect - ever / driven)",
+      tr: "Buzul bilimci Dr. Solberg hiç kutup gecesinde donmuş bir fiyort boyunca paletli bir sismik tarama aracı sürdü mü?",
+      ua: "Гляціо́лог до́ктор Со́льберг коли́-не́будь вела́ гу́сеничний сейсмі́чний всюдихі́д замерзлим фіо́рдом поля́рної но́чі?",
+      uaPron: "hlyatsiOloh DOKtor SOLberh koLI NEbud veLA HUsenıçnıy seysMİÇnıy vsyudıHİD zaMERzlım fiORdom poLYARnoyi NOçi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did glaciologist Dr. Solberg ever driven a tracked seismic survey vehicle across a frozen fjord at night?",
+          pron: "did gleyşiALıcist DOKtır SOULbörg Evır DRİvın ı trekt SAYZmik SÖRvey Vİİıkıl ıKROOS ı FROUzın fyoord et nayt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('driven') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has glaciologist Dr. Solberg ever driven a tracked seismic survey vehicle across a frozen fjord at night?",
+          pron: "hez gleyşiALıcist DOKtır SOULbörg Evır DRİvın ı trekt SAYZmik SÖRvey Vİİıkıl ıKROOS ı FROUzın fyoord et nayt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Glaciologist Dr. Solberg drove a tracked seismic vehicle in Svalbard during her mission last February.",
+          pron: "gleyşiALıcist DOKtır SOULbörg drouv ı trekt SAYZmik Vİİıkıl in SVAALbaard DUring hör Mİşın lest FEbyueri",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen şubatta Svalbard'daki görevde gerçekleşmiş bitmiş bir sürüşü bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have glaciologist Dr. Solberg ever driven a tracked seismic survey vehicle across a frozen fjord at night?",
+          pron: "hev gleyşiALıcist DOKtır SOULbörg Evır DRİvın ı trekt SAYZmik SÖRvey Vİİıkıl ıKROOS ı FROUzın fyoord et nayt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Glaciologist Dr. Solberg' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has glaciologist Dr. Solberg never driven a tracked seismic survey vehicle across a frozen fjord at night?",
+          pron: "hez gleyşiALıcist DOKtır SOULbörg NEvır DRİvın ı trekt SAYZmik SÖRvey Vİİıkıl ıKROOS ı FROUzın fyoord et nayt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (drive - drove - driven)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (drive - drove - driven)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (drive - drove - driven)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Doğa Koruma ve Politika (Present Perfect - withheld)",
+      tr: "Bölgesel çevre kurulu az önce yer altı suyu seviyelerinin düşmesi nedeniyle vadi taş ocağı genişletme izinlerini geçici olarak askıya aldı.",
+      ua: "Регіона́льна екологі́чна ра́да що́йно призупини́ла ви́дачу до́зволів на розши́рення кар'є́ру че́рез паді́ння рі́вня ґрунто́вих вод.",
+      uaPron: "rehioNALna ekoloHİÇna RAda ŞÇOYno prızupıNIla VIdaçu DOZvoliv na rozŞIrennya karYEru ÇErez paDİNnya RİVnya hrunTOvıh vod",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The regional environmental board has just withholded quarry expansion permits due to falling groundwater.",
+          pron: "dı Rİİcınıl invayrınMENtıl boord hez cast vidHOULdıd KVOOri ikSPENşın PÖRmıts dyuu tu FOOLing GRAUNDvotır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'withhold' düzensiz bir fiildir; 3. hali '-ed' alarak 'withholded' değil 'withheld' olur."
+        },
+        {
+          en: "The regional environmental board withheld quarry expansion permits in the valley last Tuesday.",
+          pron: "dı Rİİcınıl invayrınMENtıl boord vidHELD KVOOri ikSPENşın PÖRmıts in dı VEli lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek izinlerin geçen salı askıya alındığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The regional environmental board has just withheld quarry expansion permits yesterday morning.",
+          pron: "dı Rİİcınıl invayrınMENtıl boord hez cast vidHELD KVOOri ikSPENşın PÖRmıts YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has withheld' ile kullanılamaz."
+        },
+        {
+          en: "The regional environmental board has just withheld quarry expansion permits due to falling groundwater.",
+          pron: "dı Rİİcınıl invayrınMENtıl boord hez cast vidHELD KVOOri ikSPENşın PÖRmıts dyuu tu FOOLing GRAUNDvotır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The regional environmental board have just withheld quarry expansion permits due to falling groundwater.",
+          pron: "dı Rİİcınıl invayrınMENtıl boord hev cast vidHELD KVOOri ikSPENşın PÖRmıts dyuu tu FOOLing GRAUNDvotır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The regional environmental board' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (withhold - withheld - withheld)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (withhold - withheld - withheld)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (withhold - withheld - withheld)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 24 (SORULAR: 997 - 1008)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Jeofizik ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Halstead ve jeofizik ekibi hiç batık bir volkanik kalderanın üzerinde manyetik anomalileri ölçtüler mi?",
+      ua: "До́ктор Га́лстед та її́ геофізи́чна гру́па коли́-не́будь вимі́рювали магні́тні анома́лії над зато́пленою вулкані́чною кальде́рою?",
+      uaPron: "DOKtor HALsted ta yiYİ heofıZIÇna HRUpa koLI NEbud vıMİryuvalı mahNİTni anoMAliyi nad zaTOplenoyu vulkaNİÇnoyu kalDEroyu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Dr. Halstead and her geophysics team ever measured magnetic anomalies above a sunken caldera?",
+          pron: "did DOKtır HELsted end hör ciiouFİziks tiim Evır MEjırd megNEtık ıNAmıliz ıBAV ı SANGkın kaalDErı",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Have Dr. Halstead and her geophysics team ever measured magnetic anomalies above a sunken caldera?",
+          pron: "hev DOKtır HELsted end hör ciiouFİziks tiim Evır MEjırd megNEtık ıNAmıliz ıBAV ı SANGkın kaalDErı",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Dr. Halstead and her geophysics team measured magnetic anomalies off Santorini last September.",
+          pron: "DOKtır HELsted end hör ciiouFİziks tiim MEjırd megNEtık ıNAmıliz oof sentıRİİni lest sepTEMbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde Santorini açıklarında gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Has Dr. Halstead and her geophysics team ever measured magnetic anomalies above a sunken caldera?",
+          pron: "hez DOKtır HELsted end hör ciiouFİziks tiim Evır MEjırd megNEtık ıNAmıliz ıBAV ı SANGkın kaalDErı",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Halstead and her geophysics team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Halstead and her geophysics team never measured magnetic anomalies above a sunken caldera?",
+          pron: "hev DOKtır HELsted end hör ciiouFİziks tiim NEvır MEjırd megNEtık ıNAmıliz ıBAV ı SANGkın kaalDErı",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (measured)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (measured)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (measured)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve Atmosfer (Present Perfect - just)",
+      tr: "Uydu telemetri merkezi az önce kutup yörüngesindeki uydunun atmosferik ozon sensörlerini kalibre etti.",
+      ua: "Центр супу́тникової телеме́трії що́йно відкалібрува́в да́тчики атмосфе́рного озо́ну на поля́рному апара́ті.",
+      uaPron: "tsentr suPUTnıkovoyi teleMETriyi ŞÇOYno vidkalibruVAV DATçıkı atmosFERnoho oZOnu na poLYARnomu apaRAti",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The satellite telemetry center has just calibrate the atmospheric ozone sensors on the polar orbiter.",
+          pron: "dı SEtılıyt tıLEMıtri SENtır hez cast KElıbreyt di etmısFErik OUzoun SENsırz on dı POUlır OORbıtır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('calibrate') değil 3. hali ('calibrated') kullanılmalıdır."
+        },
+        {
+          en: "The satellite telemetry center calibrated the ozone sensors on the orbiter ten minutes ago.",
+          pron: "dı SEtılıyt tıLEMıtri SENtır KElıbreytıd di OUzoun SENsırz on di OORbıtır ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sensörlerin on dakika önce kalibre edildiğini bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "The satellite telemetry center has just calibrated the ozone sensors yesterday morning.",
+          pron: "dı SEtılıyt tıLEMıtri SENtır hez cast KElıbreytıd di OUzoun SENsırz YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "The satellite telemetry center has just calibrated the atmospheric ozone sensors on the polar orbiter.",
+          pron: "dı SEtılıyt tıLEMıtri SENtır hez cast KElıbreytıd di etmısFErik OUzoun SENsırz on dı POUlır OORbıtır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The satellite telemetry center have just calibrated the atmospheric ozone sensors on the polar orbiter.",
+          pron: "dı SEtılıyt tıLEMıtri SENtır hev cast KElıbreytıd di etmısFErik OUzoun SENsırz on dı POUlır OORbıtır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The satellite telemetry center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve ölçüm cihazlarının şu an aktif olduğunu göstermek için tekil öznelerle 'has + just + V3 (calibrated)' kullanılır.",
+      expEN: "Use 'has + just + V3 (calibrated)' with singular subjects to emphasize a recent adjustment whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (calibrated)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Ulaşım ve Altyapı (Present Perfect - already)",
+      tr: "Dağ mühendisleri kış kar yağışları başlamadan önce yüksek demiryolu hattının üzerindeki taş çığ bariyerlerini çoktan güçlendirdi.",
+      ua: "Гірські́ інжене́ри вже зміцни́ли ка́м'яні протилави́нні бар'є́ри над високогі́рною залізни́цею пе́ред зимо́вими снігопа́дами.",
+      uaPron: "hirsKİ injeNErı vje zmitsNIlı KAMyani protılaVINni barYErı nad vısokoHİRnoyu zalizNItseyu PEred zıMOvımı snihoPAdamı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Alpine engineers have already reinforced the stone avalanche barriers above the mountain railway.",
+          pron: "ELpayn encıNİİRZ hev oolREdi riiinFOORST dı stoun Evılənç BEriırz ıBAV dı MAUNtın REYLvey",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Alpine engineers already reinforce the stone avalanche barriers above the mountain railway.",
+          pron: "ELpayn encıNİİRZ oolREdi riiinFOORS dı stoun Evılənç BEriırz ıBAV dı MAUNtın REYLvey",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('reinforce') değil Present Perfect ('have already reinforced') kullanılmalıdır."
+        },
+        {
+          en: "Alpine engineers reinforced the stone avalanche barriers above the railway last October.",
+          pron: "ELpayn encıNİİRZ riiinFOORST dı stoun Evılənç BEriırz ıBAV dı REYLvey lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek bariyerlerin geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Alpine engineers have reinforced the stone avalanche barriers above the mountain railway yet.",
+          pron: "ELpayn encıNİİRZ hev riiinFOORST dı stoun Evılənç BEriırz ıBAV dı MAUNtın REYLvey yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Alpine engineers has already reinforced the stone avalanche barriers above the mountain railway.",
+          pron: "ELpayn encıNİİRZ hez oolREdi riiinFOORST dı stoun Evılənç BEriırz ıBAV dı MAUNtın REYLvey",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Alpine engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir kış hazırlığının beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (reinforced)' to show preparatory winter work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (reinforced)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Denizcilik Tarihi ve Arşivcilik (Present Perfect - yet)",
+      tr: "Denizcilik arşivi henüz on sekizinci yüzyıldan kalma kutup balina avı seyir defterlerinin yazıya dökümünü tamamlamadı.",
+      ua: "Морськи́й архі́в ще не заверши́в транскрибува́ння поля́рних суднови́х журналі́в вісімна́дцятого столі́ття.",
+      uaPron: "morSKIY arHİV şçe ne zaverŞIV transkrıbuVANnya poLYARnıh sudnoVIH jurNAliv visimNADtsyatoho stoLİTtya",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The maritime archive didn't transcribed the eighteenth-century Arctic whaling logbooks yet.",
+          pron: "dı MErıtaym AARkayv Dİdınt trenSKRAYBD di eyTİİNΘ-SENçəri AARKtik VEYling LOGbuks yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The maritime archive transcribed the Arctic whaling logbooks last Friday.",
+          pron: "dı MErıtaym AARkayv trenSKRAYBD di AARKtik VEYling LOGbuks lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek seyir defterlerinin geçen cuma yazıya döküldüğünü bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The maritime archive hasn't already transcribed the Arctic whaling logbooks yet.",
+          pron: "dı MErıtaym AARkayv HEzınt oolREdi trenSKRAYBD di AARKtik VEYling LOGbuks yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The maritime archive haven't transcribed the eighteenth-century Arctic whaling logbooks yet.",
+          pron: "dı MErıtaym AARkayv HEvınt trenSKRAYBD di eyTİİNΘ-SENçəri AARKtik VEYling LOGbuks yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The maritime archive' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        },
+        {
+          en: "The maritime archive hasn't transcribed the eighteenth-century Arctic whaling logbooks yet.",
+          pron: "dı MErıtaym AARkayv HEzınt trenSKRAYBD di eyTİİNΘ-SENçəri AARKtik VEYling LOGbuks yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Beklenen bir arşivleme işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (transcribed) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (transcribed) + yet' with singular subjects to state that an expected archiving task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану архівну роботу ще не завершено, в однині вживається 'hasn't + V3 (transcribed) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Deniz Biyolojisi ve Koruma (Present Perfect - for)",
+      tr: "Kıyı biyolojisi vakfı neredeyse otuz iki yıldır kuzey boğazındaki liman yunusu sürülerini izliyor.",
+      ua: "Фонд прибере́жної біоло́гії відсте́жує згра́ї морськи́х свине́й у півні́чній прото́ці ма́йже три́дцять два ро́ки.",
+      uaPron: "fond prıbeREJnoyi bioLOhiyi vidSTEjuye ZHRAyi morSKIH svıNEY u pivNİÇniy proTOtsi MAYje TRIDtsyat dva ROkı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The coastal biology trust tracks harbor porpoise pods in the northern strait for nearly thirty-two years.",
+          pron: "dı KOUS-tıl bayALıci trast treks HAARbır POORpıs padz in dı NOORdırn streyt for NİİRli ΘÖRti-tuu yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly thirty-two years' (neredeyse otuz iki yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('tracks') kullanılmaz."
+        },
+        {
+          en: "The coastal biology trust has tracked harbor porpoise pods here since nearly thirty-two years.",
+          pron: "dı KOUS-tıl bayALıci trast hez trekt HAARbır POORpıs padz hiır sins NİİRli ΘÖRti-tuu yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly thirty-two years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The coastal biology trust has tracked harbor porpoise pods in the northern strait for nearly thirty-two years.",
+          pron: "dı KOUS-tıl bayALıci trast hez trekt HAARbır POORpıs padz in dı NOORdırn streyt for NİİRli ΘÖRti-tuu yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The coastal biology trust launched its northern strait porpoise survey nearly thirty-two years ago.",
+          pron: "dı KOUS-tıl bayALıci trast loonçt its NOORdırn streyt POORpıs SÖRvey NİİRli ΘÖRti-tuu yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse otuz iki yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The coastal biology trust have tracked harbor porpoise pods in the northern strait for nearly thirty-two years.",
+          pron: "dı KOUS-tıl bayALıci trast hev trekt HAARbır POORpıs padz in dı NOORdırn streyt for NİİRli ΘÖRti-tuu yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The coastal biology trust' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly thirty-two years') belirtirken 'has + V3 (tracked)' kullanılır.",
+      expEN: "Use 'has + V3 (tracked)' with 'for nearly thirty-two years' to describe long-term marine monitoring continuing into the present.",
+      expUA: "Для опису тривалого морського моніторингу, що триває дотепер ('for nearly thirty-two years'), вживається 'has + V3 (tracked)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Ekoloji ve Su Yönetimi (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında kullanım dışı kalan sanayi bendini kaldırdığından beri bölgesel nehir biyoçeşitliliği istikrarlı biçimde iyileşti.",
+      ua: "Біорізномані́ття регіона́льної рі́чки стабі́льно відно́влюється відто́ді, як мі́сто демонтува́ло стару́ гре́блю у 2022 ро́ці.",
+      uaPron: "bioriznomaNİTtya rehioNALnoyi RİÇkı staBİLno vidNOVlyuyetsya vidTOdi yak MİSto demontuVAlo staRU HREblyu u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Regional river biodiversity recovers steadily since the municipality removed the obsolete industrial weir in 2022.",
+          pron: "Rİİcınıl Rİvır bayoudayVÖRsıti riKAvırz STEdıli sins dı myuunısIPelıti riMUUVD di absıLİİT inDAStriıl viır in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir kaldırma anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('recovers') kullanılmaz."
+        },
+        {
+          en: "Regional river biodiversity has recovered steadily since the municipality removed the obsolete industrial weir in 2022.",
+          pron: "Rİİcınıl Rİvır bayoudayVÖRsıti hez riKAvırd STEdıli sins dı myuunısIPelıti riMUUVD di absıLİİT inDAStriıl viır in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Regional river biodiversity has recovered steadily for the municipality removed the weir in 2022.",
+          pron: "Rİİcınıl Rİvır bayoudayVÖRsıti hez riKAvırd STEdıli for dı myuunısIPelıti riMUUVD dı viır in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The municipality removed the obsolete concrete industrial weir from the river in 2022.",
+          pron: "dı myuunısIPelıti riMUUVD di absıLİİT KANkriit inDAStriıl viır fram dı Rİvır in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca bendin 2022'de kaldırıldığını bildiren bitmiş bir Past Simple cümlesidir; süregelen biyoçeşitlilik iyileşmesini anlatmaz."
+        },
+        {
+          en: "Regional river biodiversity has recovered since the municipality has removed the weir in 2022.",
+          pron: "Rİİcınıl Rİvır bayoudayVÖRsıti hez riKAvırd sins dı myuunısIPelıti hez riMUUVD dı viır in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has removed') değil Past Simple ('removed') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren iyileşmeyi göstermek için Present Perfect ('has recovered'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('removed') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('has recovered') and Past Simple in the 'since' clause ('removed').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has recovered'), а після 'since' — Past Simple ('removed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Sismoloji ve Bilim (Present Perfect - How long)",
+      tr: "Yüksek dağ sismik istasyonu buzul fayı boyunca meydana gelen mikro sarsıntıları ne zamandır izliyor?",
+      ua: "Як до́вго високогі́рна сейсмі́чна ста́нція відсте́жує мікропо́штовхи вздовж льодовико́вого розло́му?",
+      uaPron: "yak DOVho vısokoHİRna seysMİÇna STANtsiya vidSTEjuye mikropoŞTOVhı vzdovj lyodovıKOvoho rozLOmu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the highland seismic station monitor micro-tremors along the glacier fault?",
+          pron: "hau long daz dı HAYlınd SAYZmik STEYşın MAnıtır MAYkrou-TREMırz ıLONG dı GLEYşır foolt",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İzleme çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... monitor') kullanılmaz."
+        },
+        {
+          en: "How long did the highland seismic station monitored micro-tremors along the glacier fault?",
+          pron: "hau long did dı HAYlınd SAYZmik STEYşın MAnıtırd MAYkrou-TREMırz ıLONG dı GLEYşır foolt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did engineers install the seismographs at the highland seismic station?",
+          pron: "ven did encıNİİRZ inSTOOL dı SAYZmıgrefs et dı HAYlınd SAYZmik STEYşın",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sismografların ne zaman kurulduğunu soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the highland seismic station monitored micro-tremors along the glacier fault?",
+          pron: "hau long hev dı HAYlınd SAYZmik STEYşın MAnıtırd MAYkrou-TREMırz ıLONG dı GLEYşır foolt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The highland seismic station' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the highland seismic station monitored micro-tremors along the glacier fault?",
+          pron: "hau long hez dı HAYlınd SAYZmik STEYşın MAnıtırd MAYkrou-TREMırz ıLONG dı GLEYşır foolt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir jeofizik izleme sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (monitored)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (monitored)' to ask about the duration of ongoing seismic monitoring.",
+      expUA: "Щоб запитати про тривалість сейсмічного моніторингу з підметом в однині, використовується 'How long + has + підмет + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Temiz Enerji (so far this year vs last year)",
+      tr: "Temiz enerji kooperatifimiz bu yıl şimdiye kadar dağ köylerine otuz dört topluluk güneş mikro istasyonu kurdu.",
+      ua: "Наш кооперати́в чи́стої енерге́тики цьо́го ро́ку наразі встанови́в три́дцять чоти́ри грома́дські со́нячні мікроста́нції в гірськи́х се́лах.",
+      uaPron: "naş kooperaTIV ÇIStoyi enerHEtıkı TSYOho ROku naRAzi vstanoVIV TRIDtsyat çoTIrı hroMADski SOnyaçni mikroSTANtsiyi v hirsKIH SElah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our clean-energy cooperative has installed thirty-four community solar micro-stations in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hez inSTOOLD ΘÖRti-foor kıMYUUnıti SOUlır MAYkrou-STEYşınz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our clean-energy cooperative installed thirty-four community solar micro-stations in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLD ΘÖRti-foor kıMYUUnıti SOUlır MAYkrou-STEYşınz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('installed') değil Present Perfect ('has installed') gerektirir."
+        },
+        {
+          en: "Our clean-energy cooperative installed thirty-four community solar micro-stations in mountain villages last year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLD ΘÖRti-foor kıMYUUnıti SOUlır MAYkrou-STEYşınz in MAUNtın Vİlıcız lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our clean-energy cooperative installs thirty-four community solar micro-stations in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLZ ΘÖRti-foor kıMYUUnıti SOUlır MAYkrou-STEYşınz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('installs') kullanılmaz."
+        },
+        {
+          en: "Our clean-energy cooperative have installed thirty-four community solar micro-stations in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hev inSTOOLD ΘÖRti-foor kıMYUUnıti SOUlır MAYkrou-STEYşınz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our clean-energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has installed') kullanılır.",
+      expEN: "Use Present Perfect ('has installed') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has installed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1996)",
+      tr: "Deniz arkeologları eski liman çamurunun altında iyi korunmuş bir Roma bronz dümen küreğini 1996 yılında ortaya çıkardı.",
+      ua: "Морські́ архео́логи ви́явили до́бре збере́жене ри́мське бро́нзове стернове́ весло́ під по́ртовим му́лом у 1996 ро́ці.",
+      uaPron: "morSKİ arheOlohı VIyavılı DOBre zbeREjene RIMske BRONzove sternoVE vesLO pid PORtovım MUlom u 1996 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Marine archaeologists have uncovered a well-preserved Roman bronze steering oar beneath the harbor silt in 1996.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın branz STİİring oor biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-SİKS",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 1996' (1996 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Marine archaeologists have uncovered several Roman naval steering oars in ancient Mediterranean harbors.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd SEvrıl ROUmın NEYvıl STİİring oorz in EYNşınt medıtıREYniın HAARbırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan kürekleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1996 yılında' bilgisini vermez."
+        },
+        {
+          en: "Marine archaeologists did uncovered a well-preserved Roman bronze steering oar beneath the silt in 1996.",
+          pron: "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın branz STİİring oor biNİİθ dı silt in NAYNtİİN nayn-ti-SİKS",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Marine archaeologists uncovered a well-preserved Roman bronze steering oar beneath the harbor silt in 1996.",
+          pron: "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın branz STİİring oor biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-SİKS",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Marine archaeologists uncover a well-preserved Roman bronze steering oar beneath the harbor silt in 1996.",
+          pron: "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın branz STİİring oor biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-SİKS",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 1996' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 1996') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 1996') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1996'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - İklim ve Oşinografi (Present Perfect - shrunk)",
+      tr: "Doğu boğazındaki yaz deniz buzu genişliği bu on yılda ısınan okyanus akıntıları nedeniyle neredeyse dörtte bir oranında küçüldü.",
+      ua: "Пло́ща лі́тнього морсько́го льо́ду у схі́дній прото́ці скороти́лася ма́йже на чверть за це десятилі́ття че́рез те́плі те́чії.",
+      uaPron: "PLOşça LİTnyoho morSKOho LYOdu u SHİDniy proTOtsi skoroTIlasya MAYje na çvert za tse desyatıLİTtya ÇErez TEPli TEçiyi",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Summer sea-ice extent in the eastern strait has shrank by nearly a quarter this decade due to warming currents.",
+          pron: "SAmır sii-ays ikSTENT in di İİStırn streyt hez şrengk bay NİİRli ı KVOORtır dis DEkeyd dyuu tu VOORming KArınts",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('shrank') değil 3. hali ('shrunk') kullanılmalıdır."
+        },
+        {
+          en: "Summer sea-ice extent in the eastern strait shrank by nearly a quarter last decade.",
+          pron: "SAmır sii-ays ikSTENT in di İİStırn streyt şrengk bay NİİRli ı KVOORtır lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek küçülmenin geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "Summer sea-ice extent in the eastern strait has shrunk by nearly a quarter this decade due to warming currents.",
+          pron: "SAmır sii-ays ikSTENT in di İİStırn streyt hez şrangk bay NİİRli ı KVOORtır dis DEkeyd dyuu tu VOORming KArınts",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Summer sea-ice extent in the eastern strait has shrunk by nearly a quarter in 2015.",
+          pron: "SAmır sii-ays ikSTENT in di İİStırn streyt hez şrangk bay NİİRli ı KVOORtır in TVENti fifTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2015' kesin geçmiş zaman zarfı olduğu için 'has shrunk' ile kullanılamaz."
+        },
+        {
+          en: "Summer sea-ice extent in the eastern strait have shrunk by nearly a quarter this decade due to warming currents.",
+          pron: "SAmır sii-ays ikSTENT in di İİStırn streyt hev şrangk bay NİİRli ı KVOORtır dis DEkeyd dyuu tu VOORming KArınts",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Summer sea-ice extent' sayılamayan tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen çevresel değişimleri anlatırken düzensiz fiilin 3. haliyle 'has + V3 (shrink - shrank - shrunk)' kullanılır.",
+      expEN: "Use 'has + V3 (shrink - shrank - shrunk)' with singular subjects to report environmental reductions occurring within an unfinished period ('this decade').",
+      expUA: "Для опису екологічного скорочення, що відбулося в межах незавершеного періоду ('this decade'), в однині вживається 'has + V3 (shrink - shrank - shrunk)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Havacılık ve Kutup Bilimi (Present Perfect - ever / flown)",
+      tr: "Kaptan Vestergaard hiç şiddetli bir kutup beyazlığı fırtınası sırasında radar donanımlı bir araştırma uçağını uçurdu mu?",
+      ua: "Капіта́н Вестерго́рд коли́-не́будь пілотува́в обладнаний рада́ром дослі́дницький літа́к під час поля́рної бі́лої імли́?",
+      uaPron: "kapiTAN vesterHORD koLI NEbud pilotuVAV obLADnanıy raDArom dosLİDnıtskıy liTAK pid ças poLYARnoyi BİLoyi imLI",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Captain Vestergaard ever flown a radar-equipped survey plane through an Arctic whiteout?",
+          pron: "did KEPtın VEStırgaard Evır floun ı REYdaar-iKVİPT SÖRvey pleyn θruu en AARKtik VAYTaut",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('flown') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has Captain Vestergaard ever flown a radar-equipped survey plane through an Arctic whiteout?",
+          pron: "hez KEPtın VEStırgaard Evır floun ı REYdaar-iKVİPT SÖRvey pleyn θruu en AARKtik VAYTaut",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Captain Vestergaard flew a radar-equipped survey plane over Greenland during his mission last March.",
+          pron: "KEPtın VEStırgaard fluu ı REYdaar-iKVİPT SÖRvey pleyn OUvır GRİİNlınd DUring hiz Mİşın lest maarç",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen martta Grönland üzerindeki görevde gerçekleşmiş bitmiş bir uçuşu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Captain Vestergaard ever flown a radar-equipped survey plane through an Arctic whiteout?",
+          pron: "hev KEPtın VEStırgaard Evır floun ı REYdaar-iKVİPT SÖRvey pleyn θruu en AARKtik VAYTaut",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Captain Vestergaard' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has Captain Vestergaard never flown a radar-equipped survey plane through an Arctic whiteout?",
+          pron: "hez KEPtın VEStırgaard NEvır floun ı REYdaar-iKVİPT SÖRvey pleyn θruu en AARKtik VAYTaut",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (fly - flew - flown)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (fly - flew - flown)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (fly - flew - flown)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Doğa Koruma ve Yönetim (Present Perfect - withdrawn)",
+      tr: "Ulusal ormancılık kurulu az önce toprak kayması riski nedeniyle yaşlı orman su havzasındaki ağaç kesim izinlerini geri çekti.",
+      ua: "Націона́льна лісова́ ра́да що́йно відкли́кала до́зволи на ви́рубку лі́су в старовіково́му водозбі́рному басе́йні че́рез ри́зик зсу́вів.",
+      uaPron: "natsioNALna lisoVA RAda ŞÇOYno vidKLIkala DOZvolı na VIrubku Lİsu v starovikoVOmu vodozBİRnomu baSEYni ÇErez RIzık ZSUviv",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The national forestry board has just withdrew logging permits in the old-growth watershed due to landslide risks.",
+          pron: "dı NEşınıl FOrıstri boord hez cast vidDRUU LOging PÖRmıts in di ould-grouθ VOtırşed dyuu tu LENDSlayd risks",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('withdrew') değil 3. hali ('withdrawn') kullanılmalıdır."
+        },
+        {
+          en: "The national forestry board withdrew logging permits in the watershed last Tuesday.",
+          pron: "dı NEşınıl FOrıstri boord vidDRUU LOging PÖRmıts in dı VOtırşed lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek izinlerin geçen salı geri çekildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The national forestry board has just withdrawn logging permits yesterday morning.",
+          pron: "dı NEşınıl FOrıstri boord hez cast vidDROON LOging PÖRmıts YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has withdrawn' ile kullanılamaz."
+        },
+        {
+          en: "The national forestry board has just withdrawn logging permits in the old-growth watershed due to landslide risks.",
+          pron: "dı NEşınıl FOrıstri boord hez cast vidDROON LOging PÖRmıts in di ould-grouθ VOtırşed dyuu tu LENDSlayd risks",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The national forestry board have just withdrawn logging permits in the old-growth watershed due to landslide risks.",
+          pron: "dı NEşınıl FOrıstri boord hev cast vidDROON LOging PÖRmıts in di ould-grouθ VOtırşed dyuu tu LENDSlayd risks",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The national forestry board' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (withdraw - withdrew - withdrawn)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (withdraw - withdrew - withdrawn)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (withdraw - withdrew - withdrawn)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 25 (SORULAR: 1009 - 1020)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Buzul Bilimi ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Falk ve buzul bilimi ekibi hiç yüksek bir kutup buzulunun altındaki basınçlı eriyik su mağaralarına indiler mi?",
+      ua: "До́ктор Фальк та її́ гляціологі́чна гру́па коли́-не́будь спуска́лися в підльодовико́ві пече́ри та́лих вод під поля́рним льодовико́м?",
+      uaPron: "DOKtor falk ta yiYİ hlyatsioloHİÇna HRUpa koLI NEbud spusKAlısya v pidlyodovıKOvi peÇErı TAlıh vod pid poLYARnım lyodovıKOM",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Dr. Falk and her glaciology team ever descended into meltwater caves beneath a polar glacier?",
+          pron: "did DOKtır foolk end hör gleyşiALıci tiim Evır diSENdıd İNtu MELTvotır keyvz biNİİθ ı POUlır GLEYşır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Have Dr. Falk and her glaciology team ever descended into meltwater caves beneath a polar glacier?",
+          pron: "hev DOKtır foolk end hör gleyşiALıci tiim Evır diSENdıd İNtu MELTvotır keyvz biNİİθ ı POUlır GLEYşır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Dr. Falk and her glaciology team descended into meltwater caves in Svalbard last September.",
+          pron: "DOKtır foolk end hör gleyşiALıci tiim diSENdıd İNtu MELTvotır keyvz in SVAALbaard lest sepTEMbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde Svalbard'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Has Dr. Falk and her glaciology team ever descended into meltwater caves beneath a polar glacier?",
+          pron: "hez DOKtır foolk end hör gleyşiALıci tiim Evır diSENdıd İNtu MELTvotır keyvz biNİİθ ı POUlır GLEYşır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Falk and her glaciology team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Falk and her glaciology team never descended into meltwater caves beneath a polar glacier?",
+          pron: "hev DOKtır foolk end hör gleyşiALıci tiim NEvır diSENdıd İNtu MELTvotır keyvz biNİİθ ı POUlır GLEYşır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (descended)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (descended)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (descended)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve Oşinografi (Present Perfect - just)",
+      tr: "Uydu kontrol merkezi az önce kutup deniz buzu kalınlığını ölçen radar uydusunun yörünge yüksekliğini ayarladı.",
+      ua: "Центр керува́ння супу́тниками що́йно скоригува́в висоту́ орбі́ти рада́рного супу́тника, що вимі́рює товщину́ льо́ду.",
+      uaPron: "tsentr keruVANnya suPUTnıkamı ŞÇOYno skorıhuVAV vısoTU orBItı raDARnoho suPUTnıka şço vıMİryuye tovşçıNU LYOdu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Satellite control has just adjust the orbital altitude of the sea-ice radar satellite.",
+          pron: "SEtılıyt kınTROUL hez cast ıCAST di OORbıtıl ELtituud ov dı sii-ays REYdaar SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('adjust') değil 3. hali ('adjusted') kullanılmalıdır."
+        },
+        {
+          en: "Satellite control adjusted the orbital altitude of the radar satellite ten minutes ago.",
+          pron: "SEtılıyt kınTROUL ıCAStıd di OORbıtıl ELtituud ov dı REYdaar SEtılıyt ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yörünge yüksekliğinin on dakika önce ayarlandığını bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "Satellite control has just adjusted the orbital altitude yesterday morning.",
+          pron: "SEtılıyt kınTROUL hez cast ıCAStıd di OORbıtıl ELtituud YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "Satellite control has just adjusted the orbital altitude of the sea-ice radar satellite.",
+          pron: "SEtılıyt kınTROUL hez cast ıCAStıd di OORbıtıl ELtituud ov dı sii-ays REYdaar SEtılıyt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Satellite control have just adjusted the orbital altitude of the sea-ice radar satellite.",
+          pron: "SEtılıyt kınTROUL hev cast ıCAStıd di OORbıtıl ELtituud ov dı sii-ays REYdaar SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Satellite control' tekil bir birim adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve uydunun şu an yeni yörüngesinde görev yaptığını göstermek için tekil öznelerle 'has + just + V3 (adjusted)' kullanılır.",
+      expEN: "Use 'has + just + V3 (adjusted)' with singular subjects to emphasize a recent adjustment whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (adjusted)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Enerji ve Altyapı (Present Perfect - already)",
+      tr: "Kıyı mühendisleri kış fırtınaları başlamadan önce açık deniz trafo merkezinin dalga kalkanlarını çoktan güçlendirdi.",
+      ua: "Берегові́ інжене́ри вже зміцни́ли хвилезахисні́ екра́ни морсько́ї підста́нції пе́ред зимо́вими што́рмами.",
+      uaPron: "berehoVİ injeNErı vje zmitsNIlı hvılezahısNİ ekRAnı morSKOyi pidSTANtsiyi PEred zıMOvımı ŞTORmamı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Coastal engineers have already strengthened the wave shields of the offshore substation.",
+          pron: "KOUS-tıl encıNİİRZ hev oolREdi STRENGθınd dı veyv şiildz ov di oofŞOOR SABsteyşın",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Coastal engineers already strengthen the wave shields of the offshore substation.",
+          pron: "KOUS-tıl encıNİİRZ oolREdi STRENGθın dı veyv şiildz ov di oofŞOOR SABsteyşın",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('strengthen') değil Present Perfect ('have already strengthened') kullanılmalıdır."
+        },
+        {
+          en: "Coastal engineers strengthened the wave shields of the substation last October.",
+          pron: "KOUS-tıl encıNİİRZ STRENGθınd dı veyv şiildz ov dı SABsteyşın lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kalkanların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Coastal engineers have strengthened the wave shields of the offshore substation yet.",
+          pron: "KOUS-tıl encıNİİRZ hev STRENGθınd dı veyv şiildz ov di oofŞOOR SABsteyşın yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Coastal engineers has already strengthened the wave shields of the offshore substation.",
+          pron: "KOUS-tıl encıNİİRZ hez oolREdi STRENGθınd dı veyv şiildz ov di oofŞOOR SABsteyşın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Coastal engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir koruma işleminin beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (strengthened)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (strengthened)' to show preparatory protection work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (strengthened)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Arkeoloji ve Bilim (Present Perfect - yet)",
+      tr: "Denizcilik müzesi henüz antik ticaret gemisinden çıkarılan bronz gemi çanının restorasyonunu tamamlamadı.",
+      ua: "Морськи́й музе́й ще не заверши́в реставра́цію бро́нзового корабе́льного дзво́на із зато́нулого торго́вого су́дна.",
+      uaPron: "morSKIY muZEY şçe ne zaverŞIV restavRAtsiyu BRONzovoho koraBELnoho DZVOna iz zaTOnuloho torHOvoho SUDna",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The maritime museum didn't finished restoring the bronze ship bell from the merchant wreck yet.",
+          pron: "dı MErıtaym myuuZİİım Dİdınt Fİnişt riSTOOring dı branz şip bel fram dı MÖRçınt rek yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The maritime museum finished restoring the bronze ship bell last Friday.",
+          pron: "dı MErıtaym myuuZİİım Fİnişt riSTOOring dı branz şip bel lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek restorasyonun geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The maritime museum hasn't already finished restoring the bronze ship bell yet.",
+          pron: "dı MErıtaym myuuZİİım HEzınt oolREdi Fİnişt riSTOOring dı branz şip bel yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The maritime museum haven't finished restoring the bronze ship bell from the merchant wreck yet.",
+          pron: "dı MErıtaym myuuZİİım HEvınt Fİnişt riSTOOring dı branz şip bel fram dı MÖRçınt rek yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The maritime museum' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        },
+        {
+          en: "The maritime museum hasn't finished restoring the bronze ship bell from the merchant wreck yet.",
+          pron: "dı MErıtaym myuuZİİım HEzınt Fİnişt riSTOOring dı branz şip bel fram dı MÖRçınt rek yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Beklenen bir restorasyon işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (finished) + yet' with singular subjects to state that an expected restoration task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану реставраційну роботу ще не завершено, в однині вживається 'hasn't + V3 (finished) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Ekoloji ve Koruma (Present Perfect - for)",
+      tr: "Kutup ekolojisi merkezi neredeyse otuz üç yıldır kuzey takımadalarındaki mors kolonilerini izliyor.",
+      ua: "Центр поля́рної еколо́гії відсте́жує коло́нії мо́ржів на півні́чних острова́х ма́йже три́дцять три ро́ки.",
+      uaPron: "tsentr poLYARnoyi ekoLOhiyi vidSTEjuye koLOniyi MORjiv na pivNİÇnıh ostroVAH MAYje TRIDtsyat trı ROkı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The polar ecology center monitors walrus colonies on the northern islands for nearly thirty-three years.",
+          pron: "dı POUlır iKAlıci SENtır MAnıtırz VOOLrıs KAlıniz on dı NOORdırn AYlındz for NİİRli ΘÖRti-θrii yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly thirty-three years' (neredeyse otuz üç yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The polar ecology center has monitored walrus colonies here since nearly thirty-three years.",
+          pron: "dı POUlır iKAlıci SENtır hez MAnıtırd VOOLrıs KAlıniz hiır sins NİİRli ΘÖRti-θrii yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly thirty-three years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The polar ecology center has monitored walrus colonies on the northern islands for nearly thirty-three years.",
+          pron: "dı POUlır iKAlıci SENtır hez MAnıtırd VOOLrıs KAlıniz on dı NOORdırn AYlındz for NİİRli ΘÖRti-θrii yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The polar ecology center launched its northern island walrus survey nearly thirty-three years ago.",
+          pron: "dı POUlır iKAlıci SENtır loonçt its NOORdırn AYlınd VOOLrıs SÖRvey NİİRli ΘÖRti-θrii yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse otuz üç yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The polar ecology center have monitored walrus colonies on the northern islands for nearly thirty-three years.",
+          pron: "dı POUlır iKAlıci SENtır hev MAnıtırd VOOLrıs KAlıniz on dı NOORdırn AYlındz for NİİRli ΘÖRti-θrii yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The polar ecology center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly thirty-three years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly thirty-three years' to describe long-term ecological tracking continuing into the present.",
+      expUA: "Для опису тривалого екологічного моніторингу, що триває дотепер ('for nearly thirty-three years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Enerji ve Şehir (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında kıyı feribot filosunu elektrikli gemilere dönüştürdüğünden beri liman sularındaki su altı gürültü kirliliği önemli ölçüde azaldı.",
+      ua: "Підво́дне шумове́ забру́днення в по́ртових во́дах зна́чно скороти́лося відто́ді, як мі́сто перевело́ поро́ми на електротя́гу у 2022 ро́ці.",
+      uaPron: "pidVODne şumoVE zabRUDnennya v PORtovıh VOdah ZNAÇno skoroTIlısya vidTOdi yak MİSto pereveLO poROmı na elektroTYAhu u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Underwater noise pollution in harbor waters decreases significantly since the city converted its ferry fleet in 2022.",
+          pron: "andırVOtır noyz pıLUUşın in HAARbır VOtırz diKRİİsız sigNİfıkıntli sins dı Sİti kınVÖRtıd its FEri fliit in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir dönüşüm anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('decreases') kullanılmaz."
+        },
+        {
+          en: "Underwater noise pollution in harbor waters has decreased significantly since the city converted its ferry fleet in 2022.",
+          pron: "andırVOtır noyz pıLUUşın in HAARbır VOtırz hez diKRİİST sigNİfıkıntli sins dı Sİti kınVÖRtıd its FEri fliit in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Underwater noise pollution in harbor waters has decreased significantly for the city converted its fleet in 2022.",
+          pron: "andırVOtır noyz pıLUUşın in HAARbır VOtırz hez diKRİİST sigNİfıkıntli for dı Sİti kınVÖRtıd its fliit in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The city council converted the regional coastal ferry fleet to electric propulsion in 2022.",
+          pron: "dı Sİti KAUNsıl kınVÖRtıd dı Rİİcınıl KOUS-tıl FEri fliit tu iLEKtrik prıPALşın in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca feribot filosunun 2022'de dönüştürüldüğünü bildiren bitmiş bir Past Simple cümlesidir; süregelen gürültü azalmasını anlatmaz."
+        },
+        {
+          en: "Underwater noise pollution has decreased since the city has converted its ferry fleet in 2022.",
+          pron: "andırVOtır noyz pıLUUşın hez diKRİİST sins dı Sİti hez kınVÖRtıd its FEri fliit in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has converted') değil Past Simple ('converted') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren azalmayı göstermek için Present Perfect ('has decreased'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('converted') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('has decreased') and Past Simple in the 'since' clause ('converted').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has decreased'), а після 'since' — Past Simple ('converted')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Jeofizik ve Bilim (Present Perfect - How long)",
+      tr: "Yüksek dağ gözlemevi buzul tabakasındaki yer çekimi değişimlerini ne zamandır ölçüyor?",
+      ua: "Як до́вго високогі́рна обсервато́рія вимі́рює змі́ни гравіта́ції над льодовико́вим щито́м?",
+      uaPron: "yak DOVho vısokoHİRna observaTOriya vıMİryuye ZMİnı hravıTAtsiyi nad lyodovıKOvım şçıTOM",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the alpine observatory measure gravitational changes above the ice sheet?",
+          pron: "hau long daz di ELpayn ıbZÖRvıtoori MEjır grevıTEYşınıl ÇEYNcız ıBAV di ays şiit",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ölçüm çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... measure') kullanılmaz."
+        },
+        {
+          en: "How long did the alpine observatory measured gravitational changes above the ice sheet?",
+          pron: "hau long did di ELpayn ıbZÖRvıtoori MEjırd grevıTEYşınıl ÇEYNcız ıBAV di ays şiit",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did scientists calibrate the gravimeters at the alpine observatory?",
+          pron: "ven did SAYıntists KElıbreyt dı grıVİmıtırz et di ELpayn ıbZÖRvıtoori",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek cihazların ne zaman kalibre edildiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the alpine observatory measured gravitational changes above the ice sheet?",
+          pron: "hau long hev di ELpayn ıbZÖRvıtoori MEjırd grevıTEYşınıl ÇEYNcız ıBAV di ays şiit",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The alpine observatory' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the alpine observatory measured gravitational changes above the ice sheet?",
+          pron: "hau long hez di ELpayn ıbZÖRvıtoori MEjırd grevıTEYşınıl ÇEYNcız ıBAV di ays şiit",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir jeofizik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (measured)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (measured)' to ask about the duration of ongoing gravitational measurements.",
+      expUA: "Щоб запитати про тривалість гравіметричних вимірювань з підметом в однині, використовується 'How long + has + підмет + V3 (measured)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Temiz Enerji (so far this year vs last year)",
+      tr: "Temiz enerji kooperatifimiz bu yıl şimdiye kadar kıyı köylerine otuz altı güneş enerjili soğuk depo ünitesi kurdu.",
+      ua: "Наш кооперати́в чи́стої енерге́тики цьо́го ро́ку наразі встанови́в три́дцять шість со́нячних холоди́льних ка́мер у прибере́жних се́лах.",
+      uaPron: "naş kooperaTIV ÇIStoyi enerHEtıkı TSYOho ROku naRAzi vstanoVIV TRIDtsyat şist SOnyaçnıh holoDİLnih KAmer u prıbeREJnıh SElah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our clean-energy cooperative has installed thirty-six solar cold-storage units in coastal villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hez inSTOOLD ΘÖRti-siks SOUlır kould-STOOric YUU-nıts in KOUS-tıl Vİlıcız sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our clean-energy cooperative installed thirty-six solar cold-storage units in coastal villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLD ΘÖRti-siks SOUlır kould-STOOric YUU-nıts in KOUS-tıl Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('installed') değil Present Perfect ('has installed') gerektirir."
+        },
+        {
+          en: "Our clean-energy cooperative installed thirty-six solar cold-storage units in coastal villages last year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLD ΘÖRti-siks SOUlır kould-STOOric YUU-nıts in KOUS-tıl Vİlıcız lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our clean-energy cooperative installs thirty-six solar cold-storage units in coastal villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLZ ΘÖRti-siks SOUlır kould-STOOric YUU-nıts in KOUS-tıl Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('installs') kullanılmaz."
+        },
+        {
+          en: "Our clean-energy cooperative have installed thirty-six solar cold-storage units in coastal villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hev inSTOOLD ΘÖRti-siks SOUlır kould-STOOric YUU-nıts in KOUS-tıl Vİlıcız sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our clean-energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has installed') kullanılır.",
+      expEN: "Use Present Perfect ('has installed') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has installed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1995)",
+      tr: "Deniz arkeologları eski liman rıhtımının altında iyi korunmuş bir Roma bronz su pompası silindirini 1995 yılında ortaya çıkardı.",
+      ua: "Морські́ архео́логи ви́явили до́бре збере́жений ри́мський бро́нзовий цилі́ндр водяно́го насо́са під по́ртовим прича́лом у 1995 ро́ці.",
+      uaPron: "morSKİ arheOlohı VIyavılı DOBre zbeREjenıy RIMskıy BRONzovıy tsıLİNdr vodyaNOho naSOsa pid PORtovım prıÇAlom u 1995 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Marine archaeologists have uncovered a well-preserved Roman bronze pump cylinder beneath the quay in 1995.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın branz pamp Sİlındır biNİİθ dı kii in NAYNtİİN nayn-ti-FAYV",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 1995' (1995 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Marine archaeologists have uncovered several Roman hydraulic pump parts in ancient harbors.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd SEvrıl ROUmın hayDROOlik pamp paarts in EYNşınt HAARbırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden antik limanlarda bulunan pompa parçalarını genel bir başarı olarak sunan Present Perfect cümlesidir; '1995 yılında' bilgisini vermez."
+        },
+        {
+          en: "Marine archaeologists did uncovered a well-preserved Roman bronze pump cylinder beneath the quay in 1995.",
+          pron: "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın branz pamp Sİlındır biNİİθ dı kii in NAYNtİİN nayn-ti-FAYV",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Marine archaeologists uncovered a well-preserved Roman bronze pump cylinder beneath the quay in 1995.",
+          pron: "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın branz pamp Sİlındır biNİİθ dı kii in NAYNtİİN nayn-ti-FAYV",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Marine archaeologists uncover a well-preserved Roman bronze pump cylinder beneath the quay in 1995.",
+          pron: "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın branz pamp Sİlındır biNİİθ dı kii in NAYNtİİN nayn-ti-FAYV",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 1995' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 1995') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 1995') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1995'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve Enerji (Present Perfect - fallen)",
+      tr: "Yüksek kapasiteli denizaltı güç kablolarının üretim maliyetleri bu on yılda yeni alaşım teknikleri sayesinde neredeyse üçte bir oranında düştü.",
+      ua: "Витра́ти на виробни́цтво підво́дних силови́х ка́белів впа́ли ма́йже на трети́ну за це десятилі́ття.",
+      uaPron: "vıTRAtı na vırobNITStvo pidVODnıh sıloVIH KAbeliv VPAlı MAYje na treTInu za tse desyatıLİTtya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Manufacturing costs for subsea power cables have fell by nearly a third this decade due to alloy advances.",
+          pron: "menyuFEKçring kosts for SABsii PAUır KEYbılz hev fel bay NİİRli ı θörd dis DEkeyd dyuu tu Eloy edVENSız",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'have' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('fell') değil 3. hali ('fallen') kullanılmalıdır."
+        },
+        {
+          en: "Manufacturing costs for subsea power cables fell by nearly a third last decade.",
+          pron: "menyuFEKçring kosts for SABsii PAUır KEYbılz fel bay NİİRli ı θörd lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek düşüşün geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "Manufacturing costs for subsea power cables have fallen by nearly a third this decade due to alloy advances.",
+          pron: "menyuFEKçring kosts for SABsii PAUır KEYbılz hev FOOLın bay NİİRli ı θörd dis DEkeyd dyuu tu Eloy edVENSız",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Manufacturing costs for subsea power cables have fallen by nearly a third in 2016.",
+          pron: "menyuFEKçring kosts for SABsii PAUır KEYbılz hev FOOLın bay NİİRli ı θörd in TVENti siksTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2016' kesin geçmiş zaman zarfı olduğu için 'have fallen' ile kullanılamaz."
+        },
+        {
+          en: "Manufacturing costs for subsea power cables has fallen by nearly a third this decade due to alloy advances.",
+          pron: "menyuFEKçring kosts for SABsii PAUır KEYbılz hez FOOLın bay NİİRli ı θörd dis DEkeyd dyuu tu Eloy edVENSız",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Manufacturing costs' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen maliyet düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
+      expEN: "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report cost declines occurring within an unfinished period ('this decade').",
+      expUA: "Для опису зниження витрат, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Kutup Keşfi ve Denizcilik (Present Perfect - ever / ridden)",
+      tr: "Oşinograf Dr. Halstead hiç şiddetli bir kutup fırtınası sırasında buzkıran araştırma gemisinin açık gözetleme direğine çıktı mı?",
+      ua: "Океано́граф до́ктор Га́лстед коли́-не́будь підніма́лася на відкри́ту спостережну́ що́глу кригола́ма під час поля́рного шторму?",
+      uaPron: "okeaNOhraf DOKtor HALsted koLI NEbud pidniMAlasya na vidKRİtu sposterejNU ŞÇOHlu krıhoLAma pid ças poLYARnoho ŞTORmu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did oceanographer Dr. Halstead ever ridden in the open observation mast of an icebreaker during a storm?",
+          pron: "did ouşıNAgrıfır DOKtır HELsted Evır Rİdın in di OUpın abzırVEYşın mest ov en AYSbreykır DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('ridden') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has oceanographer Dr. Halstead ever ridden in the open observation mast of an icebreaker during a storm?",
+          pron: "hez ouşıNAgrıfır DOKtır HELsted Evır Rİdın in di OUpın abzırVEYşın mest ov en AYSbreykır DUring ı stoorm",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Oceanographer Dr. Halstead rode in an icebreaker observation mast in the Arctic Ocean last February.",
+          pron: "ouşıNAgrıfır DOKtır HELsted roud in en AYSbreykır abzırVEYşın mest in di AARKtik OUşın lest FEbyueri",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen şubatta Arktik Okyanusu'ndaki görevde gerçekleşmiş bitmiş bir olayı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have oceanographer Dr. Halstead ever ridden in the open observation mast of an icebreaker during a storm?",
+          pron: "hev ouşıNAgrıfır DOKtır HELsted Evır Rİdın in di OUpın abzırVEYşın mest ov en AYSbreykır DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Oceanographer Dr. Halstead' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has oceanographer Dr. Halstead never ridden in the open observation mast of an icebreaker during a storm?",
+          pron: "hez ouşıNAgrıfır DOKtır HELsted NEvır Rİdın in di OUpın abzırVEYşın mest ov en AYSbreykır DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (ride - rode - ridden)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (ride - rode - ridden)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (ride - rode - ridden)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Denizcilik ve Yönetim (Present Perfect - upheld)",
+      tr: "Yüksek denizcilik mahkemesi az önce kutup göç koridorlarında ağır akaryakıt kullanımını yasaklayan kararı onayladı.",
+      ua: "Ви́щий морськи́й суд що́йно підтри́мав рі́шення про заборо́ну використа́ння важко́го мазу́ту в аркти́чних міграці́йних коридо́рах.",
+      uaPron: "VIşçıy morSKIY sud ŞÇOYno pidTRImav Rİşennya pro zaboROnu vıkorısTANnya vajKOho maZUtu v arkTIÇnıh mihraTSİYnıh korıDOrah",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The high maritime court has just upholded the ruling banning heavy fuel oil in Arctic migration corridors.",
+          pron: "dı hay MErıtaym koort hez cast apHOULdıd dı RUUling BEning HEvi FYUUıl oyl in AARKtik mayGREYşın KOrıdoorz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'uphold' düzensiz bir fiildir; 3. hali '-ed' alarak 'upholded' değil 'upheld' olur."
+        },
+        {
+          en: "The high maritime court upheld the ruling banning heavy fuel oil last Tuesday.",
+          pron: "dı hay MErıtaym koort apHELD dı RUUling BEning HEvi FYUUıl oyl lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kararın geçen salı onaylandığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The high maritime court has just upheld the ruling yesterday morning.",
+          pron: "dı hay MErıtaym koort hez cast apHELD dı RUUling YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has upheld' ile kullanılamaz."
+        },
+        {
+          en: "The high maritime court has just upheld the ruling banning heavy fuel oil in Arctic migration corridors.",
+          pron: "dı hay MErıtaym koort hez cast apHELD dı RUUling BEning HEvi FYUUıl oyl in AARKtik mayGREYşın KOrıdoorz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The high maritime court have just upheld the ruling banning heavy fuel oil in Arctic migration corridors.",
+          pron: "dı hay MErıtaym koort hev cast apHELD dı RUUling BEning HEvi FYUUıl oyl in AARKtik mayGREYşın KOrıdoorz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The high maritime court' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (uphold - upheld - upheld)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (uphold - upheld - upheld)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (uphold - upheld - upheld)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 26 (SORULAR: 1021 - 1032)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Keşif ve Oşinografi (Present Perfect - ever)",
+      tr: "Dr. Lindqvist ve derin deniz ekibi hiç aktif bir su altı yanardağının kenarındaki hidrotermal bacalardan mineral kabukları topladılar mı?",
+      ua: "До́ктор Лі́ндквіст та її́ глибоково́дна гру́па коли́-не́будь збира́ли мінера́льні кі́рки бі́ля гідротерма́льних джере́л підво́дного вулка́на?",
+      uaPron: "DOKtor LİNDkvist ta yiYİ hlıbokoVODna HRUpa koLI NEbud zbıRAlı mineRALni KİRkı Bİlya hidroterMALnıh djeREL pidVODnoho vulKAna",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Dr. Lindqvist and her deep-sea team ever collected mineral crusts near hydrothermal vents?",
+          pron: "did DOKtır LİNDkvist end hör diip-sii tiim Evır kıLEKtıd Mİnrıl krasts niır haydrouΘÖRmıl vents",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Have Dr. Lindqvist and her deep-sea team ever collected mineral crusts near hydrothermal vents?",
+          pron: "hev DOKtır LİNDkvist end hör diip-sii tiim Evır kıLEKtıd Mİnrıl krasts niır haydrouΘÖRmıl vents",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Dr. Lindqvist and her deep-sea team collected mineral crusts off the Azores last September.",
+          pron: "DOKtır LİNDkvist end hör diip-sii tiim kıLEKtıd Mİnrıl krasts oof di EYvoorz lest sepTEMbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde Azor Adaları açıklarında gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Has Dr. Lindqvist and her deep-sea team ever collected mineral crusts near hydrothermal vents?",
+          pron: "hez DOKtır LİNDkvist end hör diip-sii tiim Evır kıLEKtıd Mİnrıl krasts niır haydrouΘÖRmıl vents",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Lindqvist and her deep-sea team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Lindqvist and her deep-sea team never collected mineral crusts near hydrothermal vents?",
+          pron: "hev DOKtır LİNDkvist end hör diip-sii tiim NEvır kıLEKtıd Mİnrıl krasts niır haydrouΘÖRmıl vents",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (collected)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (collected)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (collected)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve Bilim (Present Perfect - just)",
+      tr: "Yörünge telemetri birimi az önce kutup gözlem uydusunun yüksek hassasiyetli buzul kalınlığı radarını etkinleştirdi.",
+      ua: "Підро́зділ орбіта́льної телеме́трії що́йно активува́в високото́чний рада́р товщини́ льо́ду на поля́рному супу́тнику.",
+      uaPron: "pidROZdil orbiTALnoyi teleMETriyi ŞÇOYno aktıvuVAV vısokoTOÇnıy raDAR tovşçıNI LYOdu na poLYARnomu suPUTnıku",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The orbital telemetry unit has just activate the precision ice-thickness radar on the polar satellite.",
+          pron: "di OORbıtıl tıLEMıtri YUU-nıt hez cast EKtıveyt dı priSİjın ays-ΘİKnıs REYdaar on dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('activate') değil 3. hali ('activated') kullanılmalıdır."
+        },
+        {
+          en: "The orbital telemetry unit activated the ice-thickness radar on the satellite ten minutes ago.",
+          pron: "di OORbıtıl tıLEMıtri YUU-nıt EKtıveytıd di ays-ΘİKnıs REYdaar on dı SEtılıyt ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek radarın on dakika önce etkinleştirildiğini bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "The orbital telemetry unit has just activated the ice-thickness radar yesterday morning.",
+          pron: "di OORbıtıl tıLEMıtri YUU-nıt hez cast EKtıveytıd di ays-ΘİKnıs REYdaar YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "The orbital telemetry unit has just activated the precision ice-thickness radar on the polar satellite.",
+          pron: "di OORbıtıl tıLEMıtri YUU-nıt hez cast EKtıveytıd dı priSİjın ays-ΘİKnıs REYdaar on dı POUlır SEtılıyt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The orbital telemetry unit have just activated the precision ice-thickness radar on the polar satellite.",
+          pron: "di OORbıtıl tıLEMıtri YUU-nıt hev cast EKtıveytıd dı priSİjın ays-ΘİKnıs REYdaar on dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The orbital telemetry unit' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve radarın şu an veri topladığını göstermek için tekil öznelerle 'has + just + V3 (activated)' kullanılır.",
+      expEN: "Use 'has + just + V3 (activated)' with singular subjects to emphasize a recent activation whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (activated)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Ulaşım ve Altyapı (Present Perfect - already)",
+      tr: "Kıyı mühendisleri kış fırtınaları başlamadan önce açık deniz feribot terminalinin dalgakıran duvarlarını çoktan güçlendirdi.",
+      ua: "Берегові́ інжене́ри вже зміцни́ли хвилері́зні сті́ни морсько́го поро́много терміна́лу пе́ред зимо́вими што́рмами.",
+      uaPron: "berehoVİ injeNErı vje zmitsNIlı hvıleRİZni STİnı morSKOho poROMnoho termiNAlu PEred zıMOvımı ŞTORmamı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Coastal engineers have already reinforced the breakwater walls at the offshore ferry terminal.",
+          pron: "KOUS-tıl encıNİİRZ hev oolREdi riiinFOORST dı BREYKvotır voolz et di oofŞOOR FEri TÖRmınıl",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Coastal engineers already reinforce the breakwater walls at the offshore ferry terminal.",
+          pron: "KOUS-tıl encıNİİRZ oolREdi riiinFOORS dı BREYKvotır voolz et di oofŞOOR FEri TÖRmınıl",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('reinforce') değil Present Perfect ('have already reinforced') kullanılmalıdır."
+        },
+        {
+          en: "Coastal engineers reinforced the breakwater walls at the terminal last October.",
+          pron: "KOUS-tıl encıNİİRZ riiinFOORST dı BREYKvotır voolz et dı TÖRmınıl lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek duvarların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Coastal engineers have reinforced the breakwater walls at the offshore ferry terminal yet.",
+          pron: "KOUS-tıl encıNİİRZ hev riiinFOORST dı BREYKvotır voolz et di oofŞOOR FEri TÖRmınıl yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Coastal engineers has already reinforced the breakwater walls at the offshore ferry terminal.",
+          pron: "KOUS-tıl encıNİİRZ hez oolREdi riiinFOORST dı BREYKvotır voolz et di oofŞOOR FEri TÖRmınıl",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Coastal engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir altyapı çalışmasının beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (reinforced)' to show preparatory work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (reinforced)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Arkeoloji ve Bilim (Present Perfect - yet)",
+      tr: "Denizcilik enstitüsü henüz antik batık gemiden çıkarılan bronz güneş kadranının konservasyonunu bitirmedi.",
+      ua: "Морськи́й інститу́т ще не заверши́в консерва́цію бро́нзового со́нячного цифербла́та із зато́нулого су́дна.",
+      uaPron: "morSKIY instıTUT şçe ne zaverŞIV konserVAtsiyu BRONzovoho SOnyaçnoho tsıferBLAta iz zaTOnuloho SUDna",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The maritime institute didn't finished conserving the bronze sun dial from the ancient wreck yet.",
+          pron: "dı MErıtaym İNstıtuut Dİdınt Fİnişt kınSÖRving dı branz san DAYıl fram di EYNşınt rek yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The maritime institute finished conserving the bronze sun dial last Friday.",
+          pron: "dı MErıtaym İNstıtuut Fİnişt kınSÖRving dı branz san DAYıl lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek konservasyonun geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The maritime institute hasn't already finished conserving the bronze sun dial yet.",
+          pron: "dı MErıtaym İNstıtuut HEzınt oolREdi Fİnişt kınSÖRving dı branz san DAYıl yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The maritime institute haven't finished conserving the bronze sun dial from the ancient wreck yet.",
+          pron: "dı MErıtaym İNstıtuut HEvınt Fİnişt kınSÖRving dı branz san DAYıl fram di EYNşınt rek yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The maritime institute' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        },
+        {
+          en: "The maritime institute hasn't finished conserving the bronze sun dial from the ancient wreck yet.",
+          pron: "dı MErıtaym İNstıtuut HEzınt Fİnişt kınSÖRving dı branz san DAYıl fram di EYNşınt rek yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Beklenen bir konservasyon işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (finished) + yet' with singular subjects to state that an expected conservation task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану реставраційну роботу ще не завершено, в однині вживається 'hasn't + V3 (finished) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Ekoloji ve Koruma (Present Perfect - for)",
+      tr: "Kıyı ekolojisi vakfı neredeyse otuz dört yıldır kuzey fiyortlarındaki deniz kartalı popülasyonlarını izliyor.",
+      ua: "Фонд прибере́жної еколо́гії відсте́жує популя́ції орла́нів у півні́чних фіо́рдах ма́йже три́дцять чоти́ри ро́ки.",
+      uaPron: "fond prıbeREJnoyi ekoLOhiyi vidSTEjuye popuLYAtsiyi orLAniv u pivNİÇnıh fiORdah MAYje TRIDtsyat çoTIrı ROkı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The coastal ecology trust monitors sea eagle populations in the northern fjords for nearly thirty-four years.",
+          pron: "dı KOUS-tıl iKAlıci trast MAnıtırz sii İİgıl papyıLEYşınz in dı NOORdırn fyoordz for NİİRli ΘÖRti-foor yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly thirty-four years' (neredeyse otuz dört yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The coastal ecology trust has monitored sea eagle populations here since nearly thirty-four years.",
+          pron: "dı KOUS-tıl iKAlıci trast hez MAnıtırd sii İİgıl papyıLEYşınz hiır sins NİİRli ΘÖRti-foor yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly thirty-four years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The coastal ecology trust has monitored sea eagle populations in the northern fjords for nearly thirty-four years.",
+          pron: "dı KOUS-tıl iKAlıci trast hez MAnıtırd sii İİgıl papyıLEYşınz in dı NOORdırn fyoordz for NİİRli ΘÖRti-foor yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The coastal ecology trust launched its northern fjord raptor survey nearly thirty-four years ago.",
+          pron: "dı KOUS-tıl iKAlıci trast loonçt its NOORdırn fyoord REPtır SÖRvey NİİRli ΘÖRti-foor yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse otuz dört yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The coastal ecology trust have monitored sea eagle populations in the northern fjords for nearly thirty-four years.",
+          pron: "dı KOUS-tıl iKAlıci trast hev MAnıtırd sii İİgıl papyıLEYşınz in dı NOORdırn fyoordz for NİİRli ΘÖRti-foor yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The coastal ecology trust' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly thirty-four years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly thirty-four years' to describe long-term ecological tracking continuing into the present.",
+      expUA: "Для опису тривалого екологічного моніторингу, що триває дотепер ('for nearly thirty-four years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Enerji ve Şehir (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında kıyı sanayi bölgesine güneş enerjili hidrojen üretim tesisi kurduğundan beri ağır nakliye kamyonlarının emisyonları istikrarlı biçimde azaldı.",
+      ua: "Ви́киди ванта́жного тра́нспорту стабі́льно скороти́лися відто́ді, як мі́сто збудува́ло со́нячну водне́ву ста́нцію у 2022 ро́ці.",
+      uaPron: "VIkıdı vanTAJnoho TRANsportu staBİLno skoroTIlısya vidTOdi yak MİSto zbuduVAlo SOnyaçnu vodNEvu STANtsiyu u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Heavy freight truck emissions decrease steadily since the city built the solar hydrogen plant in 2022.",
+          pron: "HEvi freyt trak iMİşınz diKRİİs STEdıli sins dı Sİti bilt dı SOUlır HAYdrıcın plent in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir kurulum anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('decrease') kullanılmaz."
+        },
+        {
+          en: "Heavy freight truck emissions have decreased steadily since the city built the solar hydrogen plant in 2022.",
+          pron: "HEvi freyt trak iMİşınz hev diKRİİST STEdıli sins dı Sİti bilt dı SOUlır HAYdrıcın plent in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Heavy freight truck emissions have decreased steadily for the city built the hydrogen plant in 2022.",
+          pron: "HEvi freyt trak iMİşınz hev diKRİİST STEdıli for dı Sİti bilt dı HAYdrıcın plent in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The city council built the solar-powered green hydrogen facility near the harbor in 2022.",
+          pron: "dı Sİti KAUNsıl bilt dı SOUlır-PAUırd griin HAYdrıcın fıSİlıti niır dı HAARbır in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca tesisin 2022'de inşa edildiğini bildiren bitmiş bir Past Simple cümlesidir; süregelen emisyon düşüşünü anlatmaz."
+        },
+        {
+          en: "Heavy freight truck emissions have decreased since the city has built the hydrogen plant in 2022.",
+          pron: "HEvi freyt trak iMİşınz hev diKRİİST sins dı Sİti hez bilt dı HAYdrıcın plent in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has built') değil Past Simple ('built') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren azalmayı göstermek için Present Perfect ('have decreased'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('built') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('have decreased') and Past Simple in the 'since' clause ('built').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('have decreased'), а після 'since' — Past Simple ('built')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Deniz Bilimi (Present Perfect - How long)",
+      tr: "Derin deniz gözlemevi kutup kıta sahanlığındaki dip suyu sıcaklık değişimlerini ne zamandır kaydediyor?",
+      ua: "Як до́вго глибоково́дна обсервато́рія фіксу́є змі́ни температу́ри придо́нних вод на поля́рному ше́льфі?",
+      uaPron: "yak DOVho hlıbokoVODna observaTOriya fikSUye ZMİnı temperaTUru prıDONnıh vod na poLYARnomu ŞELfi",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the deep-sea observatory record bottom-water temperature changes on the polar shelf?",
+          pron: "hau long daz dı diip-sii ıbZÖRvıtoori riKOORD BAtım-VOtır TEMprıçır ÇEYNcız on dı POUlır şelf",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kayıt çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... record') kullanılmaz."
+        },
+        {
+          en: "How long did the deep-sea observatory recorded bottom-water temperature changes on the polar shelf?",
+          pron: "hau long did dı diip-sii ıbZÖRvıtoori riKOORdıd BAtım-VOtır TEMprıçır ÇEYNcız on dı POUlır şelf",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did engineers anchor the deep-sea observatory on the polar continental shelf?",
+          pron: "ven did encıNİİRZ ENGkır dı diip-sii ıbZÖRvıtoori on dı POUlır kantıNENtıl şelf",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek gözlemevinin ne zaman demirlendiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the deep-sea observatory recorded bottom-water temperature changes on the polar shelf?",
+          pron: "hau long hev dı diip-sii ıbZÖRvıtoori riKOORdıd BAtım-VOtır TEMprıçır ÇEYNcız on dı POUlır şelf",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The deep-sea observatory' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the deep-sea observatory recorded bottom-water temperature changes on the polar shelf?",
+          pron: "hau long hez dı diip-sii ıbZÖRvıtoori riKOORdıd BAtım-VOtır TEMprıçır ÇEYNcız on dı POUlır şelf",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir oşinografik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (recorded)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (recorded)' to ask about the duration of ongoing oceanographic measurements.",
+      expUA: "Щоб запитати про тривалість океанографічних вимірювань з підметом в однині, використовується 'How long + has + підмет + V3 (recorded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Temiz Enerji (so far this year vs last year)",
+      tr: "Bölgesel enerji kooperatifimiz bu yıl şimdiye kadar kırsal sağlık kliniklerine otuz sekiz güneş enerjili yedek güç sistemi kurdu.",
+      ua: "Наш регіона́льний енергети́чний кооперати́в цьо́го ро́ку наразі встанови́в три́дцять ві́сім со́нячних систе́м резе́рвного жи́влення в клі́ніках.",
+      uaPron: "naş rehioNALnıy enerheTIÇnıy kooperaTIV TSYOho ROku naRAzi vstanoVIV TRIDtsyat Vİsim SOnyaçnıh sısTEM reZERVnoho JIVlennya v KLİnikah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our regional energy cooperative has installed thirty-eight solar backup power systems at rural clinics so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv hez inSTOOLD ΘÖRti-eyt SOUlır BEkap PAUır SİStımz et RUrıl KLİniks sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our regional energy cooperative installed thirty-eight solar backup power systems at rural clinics so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv inSTOOLD ΘÖRti-eyt SOUlır BEkap PAUır SİStımz et RUrıl KLİniks sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('installed') değil Present Perfect ('has installed') gerektirir."
+        },
+        {
+          en: "Our regional energy cooperative installed thirty-eight solar backup power systems at rural clinics last year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv inSTOOLD ΘÖRti-eyt SOUlır BEkap PAUır SİStımz et RUrıl KLİniks lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our regional energy cooperative installs thirty-eight solar backup power systems at rural clinics so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv inSTOOLZ ΘÖRti-eyt SOUlır BEkap PAUır SİStımz et RUrıl KLİniks sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('installs') kullanılmaz."
+        },
+        {
+          en: "Our regional energy cooperative have installed thirty-eight solar backup power systems at rural clinics so far this year.",
+          pron: "aur Rİİcınıl ENırcı kouAPrıtiv hev inSTOOLD ΘÖRti-eyt SOUlır BEkap PAUır SİStımz et RUrıl KLİniks sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our regional energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has installed') kullanılır.",
+      expEN: "Use Present Perfect ('has installed') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has installed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1994)",
+      tr: "Deniz arkeologları eski liman surunun dibindeki kumun altında iyi korunmuş bir bronz Bizans güneş saati 1994 yılında ortaya çıkardı.",
+      ua: "Морські́ архео́логи ви́явили до́бре збере́жений візанті́йський бро́нзовий со́нячний годи́нник під піско́м бі́ля по́ртового му́ру у 1994 ро́ці.",
+      uaPron: "morSKİ arheOlohı VIyavılı DOBre zbeREjenıy vizanTİYskıy BRONzovıy SOnyaçnıy hoDINnık pid pisKOM Bİlya PORtovoho MUru u 1994 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Marine archaeologists have uncovered a well-preserved Byzantine bronze sundial beneath the harbor sand in 1994.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD bıZENtayn branz SANdayıl biNİİθ dı HAARbır send in NAYNtİİN nayn-ti-FOOR",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 1994' (1994 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Marine archaeologists have uncovered several Byzantine bronze timepieces in ancient Mediterranean ports.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd SEvrıl bıZENtayn branz TAYMpiisız in EYNşınt medıtıREYniın poorts",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan saatleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1994 yılında' bilgisini vermez."
+        },
+        {
+          en: "Marine archaeologists did uncovered a well-preserved Byzantine bronze sundial beneath the sand in 1994.",
+          pron: "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD bıZENtayn branz SANdayıl biNİİθ dı send in NAYNtİİN nayn-ti-FOOR",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Marine archaeologists uncovered a well-preserved Byzantine bronze sundial beneath the harbor sand in 1994.",
+          pron: "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD bıZENtayn branz SANdayıl biNİİθ dı HAARbır send in NAYNtİİN nayn-ti-FOOR",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Marine archaeologists uncover a well-preserved Byzantine bronze sundial beneath the harbor sand in 1994.",
+          pron: "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD bıZENtayn branz SANdayıl biNİİθ dı HAARbır send in NAYNtİİN nayn-ti-FOOR",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 1994' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 1994') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 1994') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1994'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve Teknoloji (Present Perfect - risen)",
+      tr: "Yüzer açık deniz rüzgar türbinlerinin küresel kurulu gücü bu on yılda yeni derin su mühendisliği sayesinde neredeyse üç katına çıktı.",
+      ua: "Глоба́льна встано́влена поту́жність плаву́чих морськи́х вітрови́х турбі́н зросла́ ма́йже втри́чі за це десятилі́ття.",
+      uaPron: "hloBALna vstaNOVlena poTUJnist plaVUçıh morSKIH vitroVIH turBİN zrosLA MAYje VTRIçi za tse desyatıLİTtya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Global installed capacity for floating offshore wind turbines has rose nearly threefold this decade.",
+          pron: "GLOUbıl inSTOOLD kıPEsıti for FLOUting oofŞOOR vind TÖRbaynz hez rouz NİİRli ΘRİİfould dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('rose') değil 3. hali ('risen') kullanılmalıdır."
+        },
+        {
+          en: "Global installed capacity for floating offshore wind turbines rose nearly threefold last decade.",
+          pron: "GLOUbıl inSTOOLD kıPEsıti for FLOUting oofŞOOR vind TÖRbaynz rouz NİİRli ΘRİİfould lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yükselişin geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "Global installed capacity for floating offshore wind turbines has risen nearly threefold this decade.",
+          pron: "GLOUbıl inSTOOLD kıPEsıti for FLOUting oofŞOOR vind TÖRbaynz hez Rİzın NİİRli ΘRİİfould dis DEkeyd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Global installed capacity for floating offshore wind turbines has risen nearly threefold in 2017.",
+          pron: "GLOUbıl inSTOOLD kıPEsıti for FLOUting oofŞOOR vind TÖRbaynz hez Rİzın NİİRli ΘRİİfould in TVENti sevınTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2017' kesin geçmiş zaman zarfı olduğu için 'has risen' ile kullanılamaz."
+        },
+        {
+          en: "Global installed capacity for floating offshore wind turbines have risen nearly threefold this decade.",
+          pron: "GLOUbıl inSTOOLD kıPEsıti for FLOUting oofŞOOR vind TÖRbaynz hev Rİzın NİİRli ΘRİİfould dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Global installed capacity' sayılamayan tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen artışı anlatırken düzensiz fiilin 3. haliyle 'has + V3 (rise - rose - risen)' kullanılır.",
+      expEN: "Use 'has + V3 (rise - rose - risen)' with singular subjects to report increases occurring within an unfinished period ('this decade').",
+      expUA: "Для опису зростання, що відбулося в межах незавершеного періоду ('this decade'), в однині вживається 'has + V3 (rise - rose - risen)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Havacılık ve Kutup Bilimi (Present Perfect - ever / flown)",
+      tr: "Kaptan Holm hiç şiddetli bir kutup fırtınası sırasında kızaklı bir araştırma uçağını donmuş bir fiyort buzunun üzerine indirdi mi?",
+      ua: "Капіта́н Гольм коли́-не́будь саджа́ла ли́жний дослі́дницький літа́к на кри́гу замерзлого фіо́рду під час поля́рного шторму?",
+      uaPron: "kapiTAN holm koLI NEbud sadJAla LIJnıy dosLİDnıtskıy liTAK na KRIhu zaMERzloho fiORdu pid ças poLYARnoho ŞTORmu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Captain Holm ever flown a ski-equipped research plane onto a frozen fjord during an Arctic gale?",
+          pron: "did KEPtın holm Evır floun ı skii-iKVİPT riSÖRÇ pleyn ONtu ı FROUzın fyoord DUring en AARKtik geyl",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('flown') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has Captain Holm ever flown a ski-equipped research plane onto a frozen fjord during an Arctic gale?",
+          pron: "hez KEPtın holm Evır floun ı skii-iKVİPT riSÖRÇ pleyn ONtu ı FROUzın fyoord DUring en AARKtik geyl",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Captain Holm flew a ski-equipped research plane in Svalbard during her mission last March.",
+          pron: "KEPtın holm fluu ı skii-iKVİPT riSÖRÇ pleyn in SVAALbaard DUring hör Mİşın lest maarç",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen martta Svalbard'daki görevde gerçekleşmiş bitmiş bir uçuşu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Captain Holm ever flown a ski-equipped research plane onto a frozen fjord during an Arctic gale?",
+          pron: "hev KEPtın holm Evır floun ı skii-iKVİPT riSÖRÇ pleyn ONtu ı FROUzın fyoord DUring en AARKtik geyl",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Captain Holm' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has Captain Holm never flown a ski-equipped research plane onto a frozen fjord during an Arctic gale?",
+          pron: "hez KEPtın holm NEvır floun ı skii-iKVİPT riSÖRÇ pleyn ONtu ı FROUzın fyoord DUring en AARKtik geyl",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (fly - flew - flown)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (fly - flew - flown)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (fly - flew - flown)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Denizcilik ve Kriz Yönetimi (Present Perfect - dealt)",
+      tr: "Liman koordinasyon merkezi az önce yoğun siste sürüklenen insansız bir oşinografi şamandırasını güvenli bölgeye çekti.",
+      ua: "По́ртовий координаці́йний центр що́йно розібра́вся з дрейфу́ючим океанографі́чним бу́єм у густо́му тума́ні.",
+      uaPron: "PORtovıy koordınaTSİYnıy tsentr ŞÇOYno rozibRAvsya z dreyFUyuçım okeanohraFİÇnım BUyem u husTOmu tuMAni",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The port coordination center has just dealed with a drifting oceanographic buoy in dense fog.",
+          pron: "dı poort kouoordıNEYşın SENtır hez cast diild vid ı DRİFting ouşıNAgrefık BUUi in dens fog",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'deal' düzensiz bir fiildir; 3. hali '-ed' alarak 'dealed' değil 'dealt' olur."
+        },
+        {
+          en: "The port coordination center dealt with a drifting oceanographic buoy in the strait last Tuesday.",
+          pron: "dı poort kouoordıNEYşın SENtır delt vid ı DRİFting ouşıNAgrefık BUUi in dı streyt lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek şamandıraya geçen salı müdahale edildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The port coordination center has just dealt with a drifting buoy yesterday morning.",
+          pron: "dı poort kouoordıNEYşın SENtır hez cast delt vid ı DRİFting BUUi YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has dealt' ile kullanılamaz."
+        },
+        {
+          en: "The port coordination center has just dealt with a drifting oceanographic buoy in dense fog.",
+          pron: "dı poort kouoordıNEYşın SENtır hez cast delt vid ı DRİFting ouşıNAgrefık BUUi in dens fog",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The port coordination center have just dealt with a drifting oceanographic buoy in dense fog.",
+          pron: "dı poort kouoordıNEYşın SENtır hev cast delt vid ı DRİFting ouşıNAgrefık BUUi in dens fog",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The port coordination center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (deal - dealt - dealt)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (deal - dealt - dealt)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (deal - dealt - dealt)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 27 (SORULAR: 1033 - 1044)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Keşif ve Jeoloji (Present Perfect - ever)",
+      tr: "Dr. Marchetti ve volkanoloji ekibi hiç sarp bir krater gölünün tabanındaki termal yarıkları incelemek için uzaktan kumandalı bir denizaltı kullandılar mı?",
+      ua: "До́ктор Марке́тті та її́ вулканологі́чна гру́па коли́-не́будь використовували диста́нційно керо́ваний апара́т для дослі́дження трі́щин на дні кра́терного о́зера?",
+      uaPron: "DOKtor marKETti ta yiYİ vulkanoloHİÇna HRUpa koLI NEbud vıkorısTOvuvalı dısTANtsiyno keROvanıy apaRAT dlya dosLİDjennya TRİşçın na dni KRAternoho Ozera",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Did Dr. Marchetti and her volcanology team ever operated a remote submersible inside a crater lake?",
+          pron: "did DOKtır maarKEti end hör valkıNAlıci tiim Evır Apıreytıd ı riMOUT sıbMÖRsıbıl inSAYD ı KREYtır leyk",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Dr. Marchetti and her volcanology team operated a remote submersible in Italy last September.",
+          pron: "DOKtır maarKEti end hör valkıNAlıci tiim Apıreytıd ı riMOUT sıbMÖRsıbıl in İtıli lest sepTEMbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde İtalya'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Dr. Marchetti and her volcanology team ever operated a remote submersible inside a crater lake?",
+          pron: "hev DOKtır maarKEti end hör valkıNAlıci tiim Evır Apıreytıd ı riMOUT sıbMÖRsıbıl inSAYD ı KREYtır leyk",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Has Dr. Marchetti and her volcanology team ever operated a remote submersible inside a crater lake?",
+          pron: "hez DOKtır maarKEti end hör valkıNAlıci tiim Evır Apıreytıd ı riMOUT sıbMÖRsıbıl inSAYD ı KREYtır leyk",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Marchetti and her volcanology team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Marchetti and her volcanology team never operated a remote submersible inside a crater lake?",
+          pron: "hev DOKtır maarKEti end hör valkıNAlıci tiim NEvır Apıreytıd ı riMOUT sıbMÖRsıbıl inSAYD ı KREYtır leyk",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (operated)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (operated)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (operated)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve Bilim (Present Perfect - just)",
+      tr: "Yörünge istasyonu az önce kutup okyanusu üzerindeki bulut yoğunluğunu ölçen kızılötesi tarayıcıyı kalibre etti.",
+      ua: "Орбіта́льна ста́нція що́йно відкалібрува́ла інфрачерво́ний ска́нер для вимі́рювання щі́льності хмар над поля́рним океа́ном.",
+      uaPron: "orbiTALna STANtsiya ŞÇOYno vidkalibruVAla infraçerVOnıy SKAner dlya vıMİryuvannya ŞÇİLnosti hmar nad poLYARnım okeAnom",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The orbital station has just calibrated the infrared scanner measuring cloud density over the polar ocean.",
+          pron: "di OORbıtıl STEYşın hez cast KElıbreytıd di infrıRED SKEner MEjıring klaud DENsıti OUvır dı POUlır OUşın",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The orbital station has just calibrate the infrared scanner measuring cloud density over the polar ocean.",
+          pron: "di OORbıtıl STEYşın hez cast KElıbreyt di infrıRED SKEner MEjıring klaud DENsıti OUvır dı POUlır OUşın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('calibrate') değil 3. hali ('calibrated') kullanılmalıdır."
+        },
+        {
+          en: "The orbital station calibrated the infrared scanner over the polar ocean ten minutes ago.",
+          pron: "di OORbıtıl STEYşın KElıbreytıd di infrıRED SKEner OUvır dı POUlır OUşın ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek tarayıcının on dakika önce kalibre edildiğini bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "The orbital station has just calibrated the infrared scanner yesterday morning.",
+          pron: "di OORbıtıl STEYşın hez cast KElıbreytıd di infrıRED SKEner YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "The orbital station have just calibrated the infrared scanner measuring cloud density over the polar ocean.",
+          pron: "di OORbıtıl STEYşın hev cast KElıbreytıd di infrıRED SKEner MEjıring klaud DENsıti OUvır dı POUlır OUşın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The orbital station' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve ölçüm cihazının şu an aktif olduğunu göstermek için tekil öznelerle 'has + just + V3 (calibrated)' kullanılır.",
+      expEN: "Use 'has + just + V3 (calibrated)' with singular subjects to emphasize a recent adjustment whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (calibrated)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Ulaşım ve Altyapı (Present Perfect - already)",
+      tr: "Kıyı mühendisleri kış fırtınaları başlamadan önce ada limanındaki yüzer iskele bağlantılarını çoktan güçlendirdi.",
+      ua: "Берегові́ інжене́ри вже зміцни́ли крі́плення плаву́чих прича́лів в о́стрівному по́рті пе́ред зимо́вими што́рмами.",
+      uaPron: "berehoVİ injeNErı vje zmitsNIlı KRİPlennya plaVUçıh prıÇAliv v OStrivnomu PORti PEred zıMOvımı ŞTORmamı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Coastal engineers already reinforce the floating pier moorings at the island harbor.",
+          pron: "KOUS-tıl encıNİİRZ oolREdi riiinFOORS dı FLOUting piır MOOringz et di AYlınd HAARbır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('reinforce') değil Present Perfect ('have already reinforced') kullanılmalıdır."
+        },
+        {
+          en: "Coastal engineers reinforced the floating pier moorings at the harbor last October.",
+          pron: "KOUS-tıl encıNİİRZ riiinFOORST dı FLOUting piır MOOringz et dı HAARbır lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek bağlantıların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Coastal engineers have reinforced the floating pier moorings at the island harbor yet.",
+          pron: "KOUS-tıl encıNİİRZ hev riiinFOORST dı FLOUting piır MOOringz et di AYlınd HAARbır yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Coastal engineers has already reinforced the floating pier moorings at the island harbor.",
+          pron: "KOUS-tıl encıNİİRZ hez oolREdi riiinFOORST dı FLOUting piır MOOringz et di AYlınd HAARbır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Coastal engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Coastal engineers have already reinforced the floating pier moorings at the island harbor.",
+          pron: "KOUS-tıl encıNİİRZ hev oolREdi riiinFOORST dı FLOUting piır MOOringz et di AYlınd HAARbır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir altyapı çalışmasının beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (reinforced)' to show preparatory work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (reinforced)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Arkeoloji ve Bilim (Present Perfect - yet)",
+      tr: "Antik denizcilik enstitüsü henüz batık kadırgadan çıkarılan oymalı sedir dümen yekesinin konservasyonunu bitirmedi.",
+      ua: "Інститу́т анти́чного морепла́вства ще не заверши́в консерва́цію різьбле́ного кедро́вого румпеля із зато́нулої гале́ри.",
+      uaPron: "instıTUT anTIÇnoho morePLAVstva şçe ne zaverŞIV konserVAtsiyu rizBLEnoho kedROvoho RUMpelya iz zaTOnuloyi haLErı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The ancient navigation institute didn't finished conserving the carved cedar tiller from the sunken galley yet.",
+          pron: "di EYNşınt nevıGEYşın İNstıtuut Dİdınt Fİnişt kınSÖRving dı kaarvd Sİİdır Tİlır fram dı SANGkın GEli yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The ancient navigation institute hasn't finished conserving the carved cedar tiller from the sunken galley yet.",
+          pron: "di EYNşınt nevıGEYşın İNstıtuut HEzınt Fİnişt kınSÖRving dı kaarvd Sİİdır Tİlır fram dı SANGkın GEli yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The ancient navigation institute finished conserving the carved cedar tiller last Friday.",
+          pron: "di EYNşınt nevıGEYşın İNstıtuut Fİnişt kınSÖRving dı kaarvd Sİİdır Tİlır lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek konservasyonun geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The ancient navigation institute hasn't already finished conserving the cedar tiller yet.",
+          pron: "di EYNşınt nevıGEYşın İNstıtuut HEzınt oolREdi Fİnişt kınSÖRving dı Sİİdır Tİlır yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The ancient navigation institute haven't finished conserving the carved cedar tiller from the sunken galley yet.",
+          pron: "di EYNşınt nevıGEYşın İNstıtuut HEvınt Fİnişt kınSÖRving dı kaarvd Sİİdır Tİlır fram dı SANGkın GEli yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The ancient navigation institute' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        }
+      ],
+      expTR: "Beklenen bir konservasyon işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (finished) + yet' with singular subjects to state that an expected conservation task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану реставраційну роботу ще не завершено, в однині вживається 'hasn't + V3 (finished) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Yaban Hayatı ve Koruma (Present Perfect - for)",
+      tr: "Kuzey koruma vakfı neredeyse otuz beş yıldır kayalık takımadalardaki deniz kırlangıcı kolonilerini izliyor.",
+      ua: "Півні́чний природоохоро́нний фонд відсте́жує коло́нії крячкі́в на скеля́стому архіпела́зі ма́йже три́дцять п'ять ро́ків.",
+      uaPron: "pivNİÇnıy prırodoohoRONnıy fond vidSTEjuye koLOniyi kryaçKİV na skeLYAStomu arhipeLAzi MAYje TRIDtsyat pyat ROkiv",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The northern conservation trust monitors tern colonies on the rocky archipelago for nearly thirty-five years.",
+          pron: "dı NOORdırn kansırVEYşın trast MAnıtırz törn KAlıniz on dı RAki aarkıPElıgou for NİİRli ΘÖRti-fayv yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly thirty-five years' (neredeyse otuz beş yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The northern conservation trust has monitored tern colonies here since nearly thirty-five years.",
+          pron: "dı NOORdırn kansırVEYşın trast hez MAnıtırd törn KAlıniz hiır sins NİİRli ΘÖRti-fayv yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly thirty-five years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The northern conservation trust launched its rocky archipelago seabird survey nearly thirty-five years ago.",
+          pron: "dı NOORdırn kansırVEYşın trast loonçt its RAki aarkıPElıgou Sİİbörd SÖRvey NİİRli ΘÖRti-fayv yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse otuz beş yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The northern conservation trust has monitored tern colonies on the rocky archipelago for nearly thirty-five years.",
+          pron: "dı NOORdırn kansırVEYşın trast hez MAnıtırd törn KAlıniz on dı RAki aarkıPElıgou for NİİRli ΘÖRti-fayv yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The northern conservation trust have monitored tern colonies on the rocky archipelago for nearly thirty-five years.",
+          pron: "dı NOORdırn kansırVEYşın trast hev MAnıtırd törn KAlıniz on dı RAki aarkıPElıgou for NİİRli ΘÖRti-fayv yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The northern conservation trust' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly thirty-five years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly thirty-five years' to describe long-term ecological tracking continuing into the present.",
+      expUA: "Для опису тривалого екологічного моніторингу, що триває дотепер ('for nearly thirty-five years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Enerji ve Şehir (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında kıyı kordonu boyunca kapalı döngü jeotermal ısıtma sistemini devreye aldığından beri yerel binaların kış yakıt tüketimi keskin biçimde azaldı.",
+      ua: "Зимо́ве спожива́ння па́лива місце́вими буді́влями рі́зко скороти́лося відто́ді, як мі́сто запусти́ло геотерма́льне опа́лення у 2022 ро́ці.",
+      uaPron: "zıMOve spojıVANnya PAlıva misTSEvımı buDİVlyamı RİZko skoroTIlısya vidTOdi yak MİSto zapusTIlo heoterMALne oPAlennya u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Winter fuel consumption in local buildings decreases sharply since the city launched geothermal heating in 2022.",
+          pron: "VİNtır FYUUıl kınSAMPşın in LOUkıl BİLdingz diKRİİsız ŞAARPli sins dı Sİti loonçt ciiouΘÖRmıl Hİİting in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir kurulum anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('decreases') kullanılmaz."
+        },
+        {
+          en: "Winter fuel consumption in local buildings has decreased sharply since the city launched geothermal heating in 2022.",
+          pron: "VİNtır FYUUıl kınSAMPşın in LOUkıl BİLdingz hez diKRİİST ŞAARPli sins dı Sİti loonçt ciiouΘÖRmıl Hİİting in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Winter fuel consumption in local buildings has decreased sharply for the city launched heating in 2022.",
+          pron: "VİNtır FYUUıl kınSAMPşın in LOUkıl BİLdingz hez diKRİİST ŞAARPli for dı Sİti loonçt Hİİting in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The city council launched the closed-loop geothermal district heating system in 2022.",
+          pron: "dı Sİti KAUNsıl loonçt dı klouzd-luup ciiouΘÖRmıl DİStrikt Hİİting SİStım in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca sistemin 2022'de devreye alındığını bildiren bitmiş bir Past Simple cümlesidir; süregelen yakıt tüketimi düşüşünü anlatmaz."
+        },
+        {
+          en: "Winter fuel consumption has decreased since the city has launched geothermal heating in 2022.",
+          pron: "VİNtır FYUUıl kınSAMPşın hez diKRİİST sins dı Sİti hez loonçt ciiouΘÖRmıl Hİİting in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has launched') değil Past Simple ('launched') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren azalmayı göstermek için Present Perfect ('has decreased'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('launched') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('has decreased') and Past Simple in the 'since' clause ('launched').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has decreased'), а після 'since' — Past Simple ('launched')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Deniz Bilimi (Present Perfect - How long)",
+      tr: "Derin deniz hidrofon istasyonu kuzey boğazındaki su altı akustik gürültü seviyelerini ne zamandır izliyor?",
+      ua: "Як до́вго глибоково́дна гідрофо́нна ста́нція відсте́жує рі́вні підво́дного акусти́чного шу́му в півні́чній прото́ці?",
+      uaPron: "yak DOVho hlıbokoVODna hidroFONna STANtsiya vidSTEjuye RİVni pidVODnoho akusTIÇnoho ŞUmu v pivNİÇniy proTOtsi",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the deep-sea hydrophone station monitor underwater acoustic noise levels in the northern strait?",
+          pron: "hau long daz dı diip-sii HAYdrıfoun STEYşın MAnıtır andırVOtır ıKUUStik noyz LEvılz in dı NOORdırn streyt",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İzleme çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... monitor') kullanılmaz."
+        },
+        {
+          en: "How long did the deep-sea hydrophone station monitored underwater acoustic noise levels in the northern strait?",
+          pron: "hau long did dı diip-sii HAYdrıfoun STEYşın MAnıtırd andırVOtır ıKUUStik noyz LEvılz in dı NOORdırn streyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did engineers anchor the deep-sea hydrophone station in the northern strait?",
+          pron: "ven did encıNİİRZ ENGkır dı diip-sii HAYdrıfoun STEYşın in dı NOORdırn streyt",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek istasyonun ne zaman demirlendiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the deep-sea hydrophone station monitored underwater acoustic noise levels in the northern strait?",
+          pron: "hau long hev dı diip-sii HAYdrıfoun STEYşın MAnıtırd andırVOtır ıKUUStik noyz LEvılz in dı NOORdırn streyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The deep-sea hydrophone station' tekil bir kurum/tesis adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the deep-sea hydrophone station monitored underwater acoustic noise levels in the northern strait?",
+          pron: "hau long hez dı diip-sii HAYdrıfoun STEYşın MAnıtırd andırVOtır ıKUUStik noyz LEvılz in dı NOORdırn streyt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir oşinografik izleme sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (monitored)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (monitored)' to ask about the duration of ongoing acoustic monitoring.",
+      expUA: "Щоб запитати про тривалість підводного акустичного моніторингу з підметом в однині, використовується 'How long + has + підмет + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Temiz Enerji (so far this year vs last year)",
+      tr: "Temiz enerji kooperatifimiz bu yıl şimdiye kadar dağ okullarına kırk güneş enerjili ısı depolama ünitesi kurdu.",
+      ua: "Наш кооперати́в чи́стої енерге́тики цьо́го ро́ку наразі встанови́в со́рок со́нячних теплоакумуля́торів у гірськи́х шко́лах.",
+      uaPron: "naş kooperaTIV ÇIStoyi enerHEtıkı TSYOho ROku naRAzi vstanoVIV SOrok SOnyaçnıh teploakuMULYAtoriv u hirsKIH ŞKOlah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our clean-energy cooperative has installed forty solar thermal-storage units at mountain schools so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hez inSTOOLD FOORti SOUlır ΘÖRmıl-STOOric YUU-nıts et MAUNtın skuulz sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our clean-energy cooperative installed forty solar thermal-storage units at mountain schools so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLD FOORti SOUlır ΘÖRmıl-STOOric YUU-nıts et MAUNtın skuulz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('installed') değil Present Perfect ('has installed') gerektirir."
+        },
+        {
+          en: "Our clean-energy cooperative installed forty solar thermal-storage units at mountain schools last year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLD FOORti SOUlır ΘÖRmıl-STOOric YUU-nıts et MAUNtın skuulz lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our clean-energy cooperative installs forty solar thermal-storage units at mountain schools so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLZ FOORti SOUlır ΘÖRmıl-STOOric YUU-nıts et MAUNtın skuulz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('installs') kullanılmaz."
+        },
+        {
+          en: "Our clean-energy cooperative have installed forty solar thermal-storage units at mountain schools so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hev inSTOOLD FOORti SOUlır ΘÖRmıl-STOOric YUU-nıts et MAUNtın skuulz sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our clean-energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has installed') kullanılır.",
+      expEN: "Use Present Perfect ('has installed') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has installed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 1993)",
+      tr: "Arkeologlar eski liman kalesinin sarnıcında iyi korunmuş bir bronz Roma su terazisi 1993 yılında ortaya çıkardı.",
+      ua: "Архео́логи ви́явили до́бре збере́жений бро́нзовий ри́мський ватерпа́с у цисте́рні по́ртової форте́ці у 1993 ро́ці.",
+      uaPron: "arheOlohı VIyavılı DOBre zbeREjenıy BRONzovıy RIMskıy vaterPAS u tsısTERni PORtovoyi forTEtsi u 1993 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Archaeologists have uncovered a well-preserved bronze Roman water level inside the fortress cistern in 1993.",
+          pron: "aarkiALıcists hev anKAvırd ı vel-priZÖRVD branz ROUmın VOtır LEvıl inSAYD dı FOORtrıs SİStırn in NAYNtİİN nayn-ti-ΘRİİ",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 1993' (1993 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Archaeologists have uncovered several Roman surveying instruments in coastal fortresses.",
+          pron: "aarkiALıcists hev anKAvırd SEvrıl ROUmın sırVEYing İNstrımınts in KOUS-tıl FOORtrısız",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı kalelerinde bulunan ölçüm aletlerini genel bir başarı olarak sunan Present Perfect cümlesidir; '1993 yılında' bilgisini vermez."
+        },
+        {
+          en: "Archaeologists did uncovered a well-preserved bronze Roman water level in the cistern in 1993.",
+          pron: "aarkiALıcists did anKAvırd ı vel-priZÖRVD branz ROUmın VOtır LEvıl in dı SİStırn in NAYNtİİN nayn-ti-ΘRİİ",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Archaeologists uncovered a well-preserved bronze Roman water level inside the fortress cistern in 1993.",
+          pron: "aarkiALıcists anKAvırd ı vel-priZÖRVD branz ROUmın VOtır LEvıl inSAYD dı FOORtrıs SİStırn in NAYNtİİN nayn-ti-ΘRİİ",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Archaeologists uncover a well-preserved bronze Roman water level inside the fortress cistern in 1993.",
+          pron: "aarkiALıcists anKAvır ı vel-priZÖRVD branz ROUmın VOtır LEvıl inSAYD dı FOORtrıs SİStırn in NAYNtİİN nayn-ti-ΘRİİ",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 1993' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 1993') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 1993') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1993'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve Teknoloji (Present Perfect - grown)",
+      tr: "Yüksek gerilimli doğru akım denizaltı kablolarının küresel kapasitesi bu on yılda yeni kıyı şebekesi bağlantılarıyla neredeyse üç kat büyüdü.",
+      ua: "Глоба́льна поту́жність високово́льтних підво́дних ка́белів постійного стру́му зросла́ ма́йже втри́чі за це десятилі́ття.",
+      uaPron: "hloBALna poTUJnist vısokoVOLTnıh pidVODnıh KAbeliv poSTİYnoho STRUmu zrosLA MAYje VTRIçi za tse desyatıLİTtya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Global capacity for high-voltage subsea DC cables has grew nearly threefold this decade.",
+          pron: "GLOUbıl kıPEsıti for hay-VOULtıc SABsii dii-sii KEYbılz hez gruu NİİRli ΘRİİfould dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('grew') değil 3. hali ('grown') kullanılmalıdır."
+        },
+        {
+          en: "Global capacity for high-voltage subsea DC cables grew nearly threefold last decade.",
+          pron: "GLOUbıl kıPEsıti for hay-VOULtıc SABsii dii-sii KEYbılz gruu NİİRli ΘRİİfould lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek büyümenin geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "Global capacity for high-voltage subsea DC cables has grown nearly threefold this decade.",
+          pron: "GLOUbıl kıPEsıti for hay-VOULtıc SABsii dii-sii KEYbılz hez groun NİİRli ΘRİİfould dis DEkeyd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Global capacity for high-voltage subsea DC cables has grown nearly threefold in 2016.",
+          pron: "GLOUbıl kıPEsıti for hay-VOULtıc SABsii dii-sii KEYbılz hez groun NİİRli ΘRİİfould in TVENti siksTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2016' kesin geçmiş zaman zarfı olduğu için 'has grown' ile kullanılamaz."
+        },
+        {
+          en: "Global capacity for high-voltage subsea DC cables have grown nearly threefold this decade.",
+          pron: "GLOUbıl kıPEsıti for hay-VOULtıc SABsii dii-sii KEYbılz hev groun NİİRli ΘRİİfould dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Global capacity' sayılamayan tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen büyümeyi anlatırken düzensiz fiilin 3. haliyle 'has + V3 (grow - grew - grown)' kullanılır.",
+      expEN: "Use 'has + V3 (grow - grew - grown)' with singular subjects to report expansion occurring within an unfinished period ('this decade').",
+      expUA: "Для опису зростання, що відбулося в межах незавершеного періоду ('this decade'), в однині вживається 'has + V3 (grow - grew - grown)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Kutup Keşfi ve Bilim (Present Perfect - ever / undertaken)",
+      tr: "Jeofizikçi Dr. Ekström hiç kutup kışında buz tabakasının üzerindeki uzak bir gözlem istasyonuna tek başına ikmal yolculuğu gerçekleştirdi mi?",
+      ua: "Геофі́зик до́ктор Е́кстрем коли́-не́будь зді́йснювала одино́чний зимо́вий рейс постача́ння до відда́леної ста́нції на льодовику́?",
+      uaPron: "heoFİzık DOKtor EKstrem koLI NEbud ZDİYSnyuvala odıNOÇnıy zıMOvıy reys postaÇANnya do vidDAlenoyi STANtsiyi na lyodovıKU",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did geophysicist Dr. Ekström ever undertaken a solo winter resupply trek to a remote ice-sheet station?",
+          pron: "did ciiouFİzısist DOKtır EKström Evır andırTEYkın ı SOUlou VİNtır riisıPLAY trek tu ı riMOUT ays-şiit STEYşın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('undertaken') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has geophysicist Dr. Ekström ever undertaken a solo winter resupply trek to a remote ice-sheet station?",
+          pron: "hez ciiouFİzısist DOKtır EKström Evır andırTEYkın ı SOUlou VİNtır riisıPLAY trek tu ı riMOUT ays-şiit STEYşın",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Geophysicist Dr. Ekström undertook a solo winter resupply trek in Greenland during her mission last January.",
+          pron: "ciiouFİzısist DOKtır EKström andırTUK ı SOUlou VİNtır riisıPLAY trek in GRİİNlınd DUring hör Mİşın lest CENyueri",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen ocakta Grönland'daki görevde gerçekleşmiş bitmiş bir yolculuğu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have geophysicist Dr. Ekström ever undertaken a solo winter resupply trek to a remote ice-sheet station?",
+          pron: "hev ciiouFİzısist DOKtır EKström Evır andırTEYkın ı SOUlou VİNtır riisıPLAY trek tu ı riMOUT ays-şiit STEYşın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Geophysicist Dr. Ekström' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has geophysicist Dr. Ekström never undertaken a solo winter resupply trek to a remote ice-sheet station?",
+          pron: "hez ciiouFİzısist DOKtır EKström NEvır andırTEYkın ı SOUlou VİNtır riisıPLAY trek tu ı riMOUT ays-şiit STEYşın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (undertake - undertook - undertaken)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (undertake - undertook - undertaken)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (undertake - undertook - undertaken)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Doğa Koruma ve Yönetim (Present Perfect - forbidden)",
+      tr: "Ulusal deniz koruma idaresi az önce yumurtlama mevsimi boyunca mercan resifleri üzerinde gece dalışını yasakladı.",
+      ua: "Націона́льне управлі́ння охоро́ни мо́ря що́йно заборони́ло нічни́й да́йвінг над кора́ловими ри́фами під час нересту.",
+      uaPron: "natsioNALne upravLİNnya ohoROnı MOrya ŞÇOYno zaboROnılo niçNIY DAYvinh nad koRAlovımı RIfamı pid ças NErestu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The national marine authority has just forbade night diving over coral reefs during the spawning season.",
+          pron: "dı NEşınıl mıRİİN ıΘOrıti hez cast fırBEYD nayt DAYving OUvır KOrıl riifs DUring dı SPOOning Sİİzın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('forbade') değil 3. hali ('forbidden') kullanılmalıdır."
+        },
+        {
+          en: "The national marine authority forbade night diving over coral reefs last Tuesday.",
+          pron: "dı NEşınıl mıRİİN ıΘOrıti fırBEYD nayt DAYving OUvır KOrıl riifs lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yasağın geçen salı konulduğunu bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The national marine authority has just forbidden night diving yesterday morning.",
+          pron: "dı NEşınıl mıRİİN ıΘOrıti hez cast fırBİdın nayt DAYving YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has forbidden' ile kullanılamaz."
+        },
+        {
+          en: "The national marine authority has just forbidden night diving over coral reefs during the spawning season.",
+          pron: "dı NEşınıl mıRİİN ıΘOrıti hez cast fırBİdın nayt DAYving OUvır KOrıl riifs DUring dı SPOOning Sİİzın",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The national marine authority have just forbidden night diving over coral reefs during the spawning season.",
+          pron: "dı NEşınıl mıRİİN ıΘOrıti hev cast fırBİdın nayt DAYving OUvır KOrıl riifs DUring dı SPOOning Sİİzın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The national marine authority' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (forbid - forbade - forbidden)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (forbid - forbade - forbidden)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (forbid - forbade - forbidden)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 28 (SORULAR: 1045 - 1056)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Deniz Akustiği ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Lindholm ve deniz akustiği ekibi hiç kalın kutup buz tabakasının altındaki derin sularda denizgergedanı seslerini izlediler mi?",
+      ua: "До́ктор Лі́ндгольм та її́ гру́па морсько́ї аку́стики коли́-не́будь відсте́жували зву́ки нарва́лів у глибо́ких во́дах під поля́рним льо́дом?",
+      uaPron: "DOKtor LİNDholm ta yiYİ HRUpa morSKOyi aKUStıkı koLI NEbud vidSTEjuvalı ZVUkı narVAliv u hlıBOkıh VOdah pid poLYARnım LYOdom",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Dr. Lindholm and her acoustics team ever tracked narwhal calls beneath thick Arctic pack ice?",
+          pron: "did DOKtır LİNDholm end hör ıKUUStiks tiim Evır trekt NAARvaal koolz biNİİθ θik AARKtik pek ays",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Have Dr. Lindholm and her acoustics team ever tracked narwhal calls beneath thick Arctic pack ice?",
+          pron: "hev DOKtır LİNDholm end hör ıKUUStiks tiim Evır trekt NAARvaal koolz biNİİθ θik AARKtik pek ays",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Dr. Lindholm and her acoustics team tracked narwhal calls off Baffin Island last September.",
+          pron: "DOKtır LİNDholm end hör ıKUUStiks tiim trekt NAARvaal koolz oof BEfın AYlınd lest sepTEMbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde Baffin Adası açıklarında gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Has Dr. Lindholm and her acoustics team ever tracked narwhal calls beneath thick Arctic pack ice?",
+          pron: "hez DOKtır LİNDholm end hör ıKUUStiks tiim Evır trekt NAARvaal koolz biNİİθ θik AARKtik pek ays",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Lindholm and her acoustics team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Lindholm and her acoustics team never tracked narwhal calls beneath thick Arctic pack ice?",
+          pron: "hev DOKtır LİNDholm end hör ıKUUStiks tiim NEvır trekt NAARvaal koolz biNİİθ θik AARKtik pek ays",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (tracked)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (tracked)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (tracked)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve Navigasyon (Present Perfect - just)",
+      tr: "Yörünge kontrol merkezi az önce kutup navigasyon uydusundaki yerleşik atom saatlerini yer istasyonuyla eşzamanladı.",
+      ua: "Центр орбіта́льного керува́ння що́йно синхронізува́в бортові́ а́томні годи́нники поля́рного навігаці́йного супу́тника.",
+      uaPron: "tsentr orbiTALnoho keruVANnya ŞÇOYno sınhronizuVAV bortoVİ Atomni hoDINnıkı poLYARnoho navihaTSİYnoho suPUTnıka",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Orbital control has just synchronize the onboard atomic clocks on the polar navigation satellite.",
+          pron: "OORbıtıl kınTROUL hez cast SİNGkrınayz di ONboord ıTAmik klaks on dı POUlır nevıGEYşın SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('synchronize') değil 3. hali ('synchronized') kullanılmalıdır."
+        },
+        {
+          en: "Orbital control synchronized the onboard atomic clocks on the satellite ten minutes ago.",
+          pron: "OORbıtıl kınTROUL SİNGkrınayzd di ONboord ıTAmik klaks on dı SEtılıyt ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek saatlerin on dakika önce eşzamanlandığını bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "Orbital control has just synchronized the onboard atomic clocks yesterday morning.",
+          pron: "OORbıtıl kınTROUL hez cast SİNGkrınayzd di ONboord ıTAmik klaks YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "Orbital control has just synchronized the onboard atomic clocks on the polar navigation satellite.",
+          pron: "OORbıtıl kınTROUL hez cast SİNGkrınayzd di ONboord ıTAmik klaks on dı POUlır nevıGEYşın SEtılıyt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Orbital control have just synchronized the onboard atomic clocks on the polar navigation satellite.",
+          pron: "OORbıtıl kınTROUL hev cast SİNGkrınayzd di ONboord ıTAmik klaks on dı POUlır nevıGEYşın SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Orbital control' tekil bir birim adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve konumlama sinyallerinin şu an tam hassasiyetle çalıştığını göstermek için tekil öznelerle 'has + just + V3 (synchronized)' kullanılır.",
+      expEN: "Use 'has + just + V3 (synchronized)' with singular subjects to emphasize a recent adjustment whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (synchronized)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Mühendislik ve Altyapı (Present Perfect - already)",
+      tr: "Yapı mühendisleri kış fırtınaları başlamadan önce kıyı asma köprüsünün rüzgar sönümleyici kablolarını çoktan yeniledi.",
+      ua: "Інжене́ри-будіве́льники вже модернізува́ли вітрозахисні́ тро́си прибере́жного підвісно́го мо́сту пе́ред зимо́вими што́рмами.",
+      uaPron: "injeNErı-budiVELnıkı vje modernizuVAlı vitrozahısNİ TROsı prıbeREJnoho pidvisNOho MOStu PEred zıMOvımı ŞTORmamı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Structural engineers have already retrofitted the wind-damping cables on the coastal suspension bridge.",
+          pron: "STRAKçrıl encıNİİRZ hev oolREdi REtroufıtıd dı vind-DEMping KEYbılz on dı KOUS-tıl sıSPENşın bric",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Structural engineers already retrofit the wind-damping cables on the coastal suspension bridge.",
+          pron: "STRAKçrıl encıNİİRZ oolREdi REtroufıt dı vind-DEMping KEYbılz on dı KOUS-tıl sıSPENşın bric",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir yenileme sonucunu anlatmak için Geniş Zaman ('retrofit') değil Present Perfect ('have already retrofitted') kullanılmalıdır."
+        },
+        {
+          en: "Structural engineers retrofitted the wind-damping cables on the bridge last October.",
+          pron: "STRAKçrıl encıNİİRZ REtroufıtıd dı vind-DEMping KEYbılz on dı bric lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kabloların geçen ekimde yenilendiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Structural engineers have retrofitted the wind-damping cables on the coastal suspension bridge yet.",
+          pron: "STRAKçrıl encıNİİRZ hev REtroufıtıd dı vind-DEMping KEYbılz on dı KOUS-tıl sıSPENşın bric yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Structural engineers has already retrofitted the wind-damping cables on the coastal suspension bridge.",
+          pron: "STRAKçrıl encıNİİRZ hez oolREdi REtroufıtıd dı vind-DEMping KEYbılz on dı KOUS-tıl sıSPENşın bric",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Structural engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir mühendislik çalışmasının beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (retrofitted)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (retrofitted)' to show preparatory engineering work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (retrofitted)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Arkeoloji ve Bilim (Present Perfect - yet)",
+      tr: "Denizcilik mirası enstitüsü henüz batık ticaret gemisinden çıkarılan pirinç seyir aletlerini kataloglamadı.",
+      ua: "Інститу́т морсько́ї спа́дщини ще не каталогізува́в лату́нні навігаці́йні при́лади, підня́ті із зато́нулого торго́вого су́дна.",
+      uaPron: "instıTUT morSKOyi SPADşçını şçe ne katalohizuVAV laTUNni navihaTSİYni PRIladı pidNYAti iz zaTOnuloho torHOvoho SUDna",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The maritime heritage institute didn't cataloged the salvaged brass navigation instruments yet.",
+          pron: "dı MErıtaym HErıtıc İNstıtuut Dİdınt KEtılogd dı SELvıcd bres nevıGEYşın İNstrımınts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The maritime heritage institute cataloged the salvaged brass navigation instruments last Friday.",
+          pron: "dı MErıtaym HErıtıc İNstıtuut KEtılogd dı SELvıcd bres nevıGEYşın İNstrımınts lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek aletlerin geçen cuma kataloglandığını bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The maritime heritage institute hasn't already cataloged the navigation instruments yet.",
+          pron: "dı MErıtaym HErıtıc İNstıtuut HEzınt oolREdi KEtılogd dı nevıGEYşın İNstrımınts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The maritime heritage institute haven't cataloged the salvaged brass navigation instruments yet.",
+          pron: "dı MErıtaym HErıtıc İNstıtuut HEvınt KEtılogd dı SELvıcd bres nevıGEYşın İNstrımınts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The maritime heritage institute' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        },
+        {
+          en: "The maritime heritage institute hasn't cataloged the salvaged brass navigation instruments yet.",
+          pron: "dı MErıtaym HErıtıc İNstıtuut HEzınt KEtılogd dı SELvıcd bres nevıGEYşın İNstrımınts yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Beklenen bir bilimsel kayıt işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (cataloged) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (cataloged) + yet' with singular subjects to state that an expected cataloging task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану каталогізацію ще не завершено, в однині вживається 'hasn't + V3 (cataloged) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Yaban Hayatı ve Koruma (Present Perfect - for)",
+      tr: "Yüksek dağ koruma vakfı neredeyse otuz altı yıldır kar leoparı yaşam alanlarını uzak sarp sırtlardaki kamera tuzaklarıyla izliyor.",
+      ua: "Високогі́рний фонд охоро́ни приро́ди відсте́жує середовище існува́ння сні́гового ба́рса ма́йже три́дцять шість ро́ків.",
+      uaPron: "vısokoHİRnıy fond ohoROnı prıROdı vidSTEjuye sereDOvışçe isnuVANnya SNİhovoho BARsa MAYje TRIDtsyat şist ROkiv",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The highland conservation trust monitors snow leopard habitats along remote ridges for nearly thirty-six years.",
+          pron: "dı HAYlınd kansırVEYşın trast MAnıtırz snou LEpırd HEbıtets ıLONG riMOUT Rİcız for NİİRli ΘÖRti-siks yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly thirty-six years' (neredeyse otuz altı yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The highland conservation trust has monitored snow leopard habitats here since nearly thirty-six years.",
+          pron: "dı HAYlınd kansırVEYşın trast hez MAnıtırd snou LEpırd HEbıtets hiır sins NİİRli ΘÖRti-siks yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly thirty-six years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The highland conservation trust has monitored snow leopard habitats along remote ridges for nearly thirty-six years.",
+          pron: "dı HAYlınd kansırVEYşın trast hez MAnıtırd snou LEpırd HEbıtets ıLONG riMOUT Rİcız for NİİRli ΘÖRti-siks yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The highland conservation trust launched its alpine snow leopard survey nearly thirty-six years ago.",
+          pron: "dı HAYlınd kansırVEYşın trast loonçt its ELpayn snou LEpırd SÖRvey NİİRli ΘÖRti-siks yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse otuz altı yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The highland conservation trust have monitored snow leopard habitats along remote ridges for nearly thirty-six years.",
+          pron: "dı HAYlınd kansırVEYşın trast hev MAnıtırd snou LEpırd HEbıtets ıLONG riMOUT Rİcız for NİİRli ΘÖRti-siks yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The highland conservation trust' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly thirty-six years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly thirty-six years' to describe long-term wildlife monitoring continuing into the present.",
+      expUA: "Для опису тривалого моніторингу дикої природи, що триває дотепер ('for nearly thirty-six years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Ekoloji ve Su Yönetimi (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında kıyı sulak alanı gelgit kapaklarını yeniden açtığından beri tatlı su bataklıklarındaki tuzluluk seviyeleri istikrarlı biçimde düştü.",
+      ua: "Рі́вні соло́ності в прісново́дних боло́тах стабі́льно зни́зилися відто́ді, як муніципаліте́т відкри́в припли́вні шлю́зи у 2022 ро́ці.",
+      uaPron: "RİVni soLOnosti v prisnoVODnıh boLOtah staBİLno ZNIzılısya vidTOdi yak munıtsıpaliTET vidKRIV prıpLIVni ŞLYUzı u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Salinity levels in the freshwater marshes decline steadily since the municipality reopened the tidal gates in 2022.",
+          pron: "sıLİnıti LEvılz in dı FREŞvotır MAARşız diKLAYN STEdıli sins dı myuunısIPelıti riiOUpınd dı TAYdıl geyts in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir açılış anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('decline') kullanılmaz."
+        },
+        {
+          en: "Salinity levels in the freshwater marshes have declined steadily since the municipality reopened the tidal gates in 2022.",
+          pron: "sıLİnıti LEvılz in dı FREŞvotır MAARşız hev diKLAYND STEdıli sins dı myuunısIPelıti riiOUpınd dı TAYdıl geyts in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Salinity levels in the freshwater marshes have declined steadily for the municipality reopened the gates in 2022.",
+          pron: "sıLİnıti LEvılz in dı FREŞvotır MAARşız hev diKLAYND STEdıli for dı myuunısIPelıti riiOUpınd dı geyts in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The municipality reopened the coastal wetland tidal gates along the estuary in 2022.",
+          pron: "dı myuunısIPelıti riiOUpınd dı KOUS-tıl VETlınd TAYdıl geyts ıLONG di ESçueri in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca kapakların 2022'de yeniden açıldığını bildiren bitmiş bir Past Simple cümlesidir; süregelen tuzluluk düşüşünü anlatmaz."
+        },
+        {
+          en: "Salinity levels in the marshes have declined since the municipality has reopened the tidal gates in 2022.",
+          pron: "sıLİnıti LEvılz in dı MAARşız hev diKLAYND sins dı myuunısIPelıti hez riiOUpınd dı TAYdıl geyts in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has reopened') değil Past Simple ('reopened') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren düşüşü göstermek için Present Perfect ('have declined'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('reopened') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('have declined') and Past Simple in the 'since' clause ('reopened').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('have declined'), а після 'since' — Past Simple ('reopened')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Oşinografi ve Bilim (Present Perfect - How long)",
+      tr: "Derin okyanus lidar istasyonu kıta sahanlığının ötesindeki abisal akıntı hızlarını ne zamandır ölçüyor?",
+      ua: "Як до́вго глибоково́дна ліда́рна ста́нція вимі́рює шви́дкість абіса́льних те́чій за ме́жами континента́льного ше́льфу?",
+      uaPron: "yak DOVho hlıbokoVODna liDARna STANtsiya vıMİryuye ŞVIDkist abiSALnıh TEçiy za MEjamı kontınenTALnoho ŞELfu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the deep-ocean lidar station measure abyssal current speeds beyond the continental shelf?",
+          pron: "hau long daz dı diip-OUşın LAYdaar STEYşın MEjır ıBİsıl KArınt spiidz biYAND dı kantıNENtıl şelf",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ölçüm çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... measure') kullanılmaz."
+        },
+        {
+          en: "How long did the deep-ocean lidar station measured abyssal current speeds beyond the continental shelf?",
+          pron: "hau long did dı diip-OUşın LAYdaar STEYşın MEjırd ıBİsıl KArınt spiidz biYAND dı kantıNENtıl şelf",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did engineers deploy the deep-ocean lidar station beyond the continental shelf?",
+          pron: "ven did encıNİİRZ diPLOY dı diip-OUşın LAYdaar STEYşın biYAND dı kantıNENtıl şelf",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek istasyonun ne zaman yerleştirildiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the deep-ocean lidar station measured abyssal current speeds beyond the continental shelf?",
+          pron: "hau long hev dı diip-OUşın LAYdaar STEYşın MEjırd ıBİsıl KArınt spiidz biYAND dı kantıNENtıl şelf",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The deep-ocean lidar station' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the deep-ocean lidar station measured abyssal current speeds beyond the continental shelf?",
+          pron: "hau long hez dı diip-OUşın LAYdaar STEYşın MEjırd ıBİsıl KArınt spiidz biYAND dı kantıNENtıl şelf",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir oşinografik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (measured)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (measured)' to ask about the duration of ongoing oceanographic measurements.",
+      expUA: "Щоб запитати про тривалість океанографічних вимірювань з підметом в однині, використовується 'How long + has + підмет + V3 (measured)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Temiz Teknoloji (so far this year vs last year)",
+      tr: "Temiz enerji kooperatifimiz bu yıl şimdiye kadar kurak kıyı adalarına kırk iki güneş enerjili tuzdan arındırma şamandırası yerleştirdi.",
+      ua: "Наш кооперати́в чи́стої енерге́тики цьо́го ро́ку наразі розмісти́в со́рок два со́нячні опрі́снювальні буї́ бі́ля посу́шливих острові́в.",
+      uaPron: "naş kooperaTIV ÇIStoyi enerHEtıkı TSYOho ROku naRAzi rozmisTIV SOrok dva SOnyaçni opRİSnyuvalni buYİ Bİlya poSUŞlıvıh ostroVİV",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our clean-energy cooperative has deployed forty-two solar desalination buoys off arid islands so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hez diPLOYD FOORti-tuu SOUlır diiselıNEYşın BUUiz oof Erıd AYlındz sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our clean-energy cooperative deployed forty-two solar desalination buoys off arid islands so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv diPLOYD FOORti-tuu SOUlır diiselıNEYşın BUUiz oof Erıd AYlındz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('deployed') değil Present Perfect ('has deployed') gerektirir."
+        },
+        {
+          en: "Our clean-energy cooperative deployed forty-two solar desalination buoys off arid islands last year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv diPLOYD FOORti-tuu SOUlır diiselıNEYşın BUUiz oof Erıd AYlındz lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our clean-energy cooperative deploys forty-two solar desalination buoys off arid islands so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv diPLOYZ FOORti-tuu SOUlır diiselıNEYşın BUUiz oof Erıd AYlındz sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('deploys') kullanılmaz."
+        },
+        {
+          en: "Our clean-energy cooperative have deployed forty-two solar desalination buoys off arid islands so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hev diPLOYD FOORti-tuu SOUlır diiselıNEYşın BUUiz oof Erıd AYlındz sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our clean-energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has deployed') kullanılır.",
+      expEN: "Use Present Perfect ('has deployed') with unfinished time periods like 'so far this year' to express cumulative deployments.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has deployed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1992)",
+      tr: "Deniz arkeologları eski liman rıhtımının çamur tabakası altında iyi korunmuş bir Roma bronz usturlap çerçevesini 1992 yılında kazıp çıkardı.",
+      ua: "Морські́ архео́логи розкопа́ли до́бре збере́жену ри́мську бро́нзову ра́му астроля́бії під по́ртовим му́лом у 1992 ро́ці.",
+      uaPron: "morSKİ arheOlohı rozkoPAlı DOBre zbeREjenu RIMsku BRONzovu RAmu astroLYAbiyi pid PORtovım MUlom u 1992 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Marine archaeologists have excavated a well-preserved Roman bronze astrolabe frame beneath the harbor silt in 1992.",
+          pron: "mıRİİN aarkiALıcists hev EKskıveytıd ı vel-priZÖRVD ROUmın branz EStrıleyb freym biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-TUU",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 1992' (1992 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have excavated') ile kullanılamaz."
+        },
+        {
+          en: "Marine archaeologists have excavated several Roman bronze navigation frames in ancient harbors.",
+          pron: "mıRİİN aarkiALıcists hev EKskıveytıd SEvrıl ROUmın branz nevıGEYşın freymz in EYNşınt HAARbırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden antik limanlarda bulunan çerçeveleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1992 yılında' bilgisini vermez."
+        },
+        {
+          en: "Marine archaeologists did excavated a well-preserved Roman bronze astrolabe frame beneath the silt in 1992.",
+          pron: "mıRİİN aarkiALıcists did EKskıveytıd ı vel-priZÖRVD ROUmın branz EStrıleyb freym biNİİθ dı silt in NAYNtİİN nayn-ti-TUU",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('excavated') kullanılır."
+        },
+        {
+          en: "Marine archaeologists excavated a well-preserved Roman bronze astrolabe frame beneath the harbor silt in 1992.",
+          pron: "mıRİİN aarkiALıcists EKskıveytıd ı vel-priZÖRVD ROUmın branz EStrıleyb freym biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-TUU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Marine archaeologists excavate a well-preserved Roman bronze astrolabe frame beneath the harbor silt in 1992.",
+          pron: "mıRİİN aarkiALıcists EKskıveyt ı vel-priZÖRVD ROUmın branz EStrıleyb freym biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-TUU",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 1992' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('excavate') değil Past Simple ('excavated') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 1992') gerçekleşip tamamlanmış arkeolojik kazılar daima Past Simple (V2: excavated) ile ifade edilir.",
+      expEN: "Completed archaeological excavations tied to a specific past year ('in 1992') always require the Past Simple (V2: excavated).",
+      expUA: "Завершені археологічні розкопки в минулому, прив'язані до конкретного року ('in 1992'), завжди потребують Past Simple (V2: excavated)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve Temiz Enerji (Present Perfect - fallen)",
+      tr: "Yeşil hidrojen elektrolizörlerinin küresel üretim maliyetleri bu on yılda seri üretim teknikleri sayesinde neredeyse yüzde kırk düştü.",
+      ua: "Глоба́льні витра́ти на виробни́цтво електролізе́рів зеле́ного во́дню впа́ли ма́йже на со́рок відсо́тків за це десятилі́ття.",
+      uaPron: "hloBALni vıTRAtı na vırobNITStvo elektroliZEriv zeLEnoho VODnyu VPAlı MAYje na SOrok vidSOTkiv za tse desyatıLİTtya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Global manufacturing costs for green hydrogen electrolyzers have fell by nearly forty percent this decade.",
+          pron: "GLOUbıl menyuFEKçring kosts for griin HAYdrıcın iLEKtrılayzırz hev fel bay NİİRli FOORti pırSENT dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'have' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('fell') değil 3. hali ('fallen') kullanılmalıdır."
+        },
+        {
+          en: "Global manufacturing costs for green hydrogen electrolyzers fell by nearly forty percent last decade.",
+          pron: "GLOUbıl menyuFEKçring kosts for griin HAYdrıcın iLEKtrılayzırz fel bay NİİRli FOORti pırSENT lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek düşüşün geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "Global manufacturing costs for green hydrogen electrolyzers have fallen by nearly forty percent this decade.",
+          pron: "GLOUbıl menyuFEKçring kosts for griin HAYdrıcın iLEKtrılayzırz hev FOOLın bay NİİRli FOORti pırSENT dis DEkeyd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Global manufacturing costs for green hydrogen electrolyzers have fallen by nearly forty percent in 2017.",
+          pron: "GLOUbıl menyuFEKçring kosts for griin HAYdrıcın iLEKtrılayzırz hev FOOLın bay NİİRli FOORti pırSENT in TVENti sevınTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2017' kesin geçmiş zaman zarfı olduğu için 'have fallen' ile kullanılamaz."
+        },
+        {
+          en: "Global manufacturing costs for green hydrogen electrolyzers has fallen by nearly forty percent this decade.",
+          pron: "GLOUbıl menyuFEKçring kosts for griin HAYdrıcın iLEKtrılayzırz hez FOOLın bay NİİRli FOORti pırSENT dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Global manufacturing costs' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen maliyet düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
+      expEN: "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report cost declines occurring within an unfinished period ('this decade').",
+      expUA: "Для опису зниження витрат, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Kutup Keşfi ve Teknoloji (Present Perfect - ever / driven)",
+      tr: "Jeofizikçi Dr. Halstead hiç derin yarıklarla kaplı bir kutup buzulunun üzerinde paletli bir radar kızağı sürdü mü?",
+      ua: "Геофі́зик до́ктор Га́лстед коли́-не́будь вела́ гу́сеничні рада́рні са́ни по порі́заному трі́щинами поля́рному льодовику́?",
+      uaPron: "heoFİzık DOKtor HALsted koLI NEbud veLA HUsenıçni raDARni SAnı po poRİzanomu TRİşçınamı poLYARnomu lyodovıKU",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did geophysicist Dr. Halstead ever driven a tracked radar sled across a crevassed polar glacier?",
+          pron: "did ciiouFİzısist DOKtır HELsted Evır DRİvın ı trekt REYdaar sled ıKROOS ı krıVEST POUlır GLEYşır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('driven') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has geophysicist Dr. Halstead ever driven a tracked radar sled across a crevassed polar glacier?",
+          pron: "hez ciiouFİzısist DOKtır HELsted Evır DRİvın ı trekt REYdaar sled ıKROOS ı krıVEST POUlır GLEYşır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Geophysicist Dr. Halstead drove a tracked radar sled in Greenland during her mission last February.",
+          pron: "ciiouFİzısist DOKtır HELsted drouv ı trekt REYdaar sled in GRİİNlınd DUring hör Mİşın lest FEbyueri",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen şubatta Grönland'daki görevde gerçekleşmiş bitmiş bir sürüşü bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have geophysicist Dr. Halstead ever driven a tracked radar sled across a crevassed polar glacier?",
+          pron: "hev ciiouFİzısist DOKtır HELsted Evır DRİvın ı trekt REYdaar sled ıKROOS ı krıVEST POUlır GLEYşır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Geophysicist Dr. Halstead' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has geophysicist Dr. Halstead never driven a tracked radar sled across a crevassed polar glacier?",
+          pron: "hez ciiouFİzısist DOKtır HELsted NEvır DRİvın ı trekt REYdaar sled ıKROOS ı krıVEST POUlır GLEYşır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (drive - drove - driven)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (drive - drove - driven)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (drive - drove - driven)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Denizcilik ve Yönetim (Present Perfect - upheld)",
+      tr: "Ulusal kıyı kurulu az önce hidrotermal bacaların yakınında derin deniz madenciliğini yasaklayan koruma kararını onayladı.",
+      ua: "Націона́льна берегова́ ра́да що́йно підтри́мала заборо́ну на глибоково́дний видо́буток бі́ля гідротерма́льних джере́л.",
+      uaPron: "natsioNALna berehoVA RAda ŞÇOYno pidTRImala zaboROnu na hlıbokoVODnıy vıDObutok Bİlya hidroterMALnıh djeREL",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The national coastal board has just upholded the ban on deep-sea mining near hydrothermal vents.",
+          pron: "dı NEşınıl KOUS-tıl boord hez cast apHOULdıd dı ben on diip-sii MAYning niır haydrouΘÖRmıl vents",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'uphold' düzensiz bir fiildir; 3. hali '-ed' alarak 'upholded' değil 'upheld' olur."
+        },
+        {
+          en: "The national coastal board upheld the ban on deep-sea mining near hydrothermal vents last Tuesday.",
+          pron: "dı NEşınıl KOUS-tıl boord apHELD dı ben on diip-sii MAYning niır haydrouΘÖRmıl vents lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yasağın geçen salı onaylandığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The national coastal board has just upheld the ban on deep-sea mining yesterday morning.",
+          pron: "dı NEşınıl KOUS-tıl boord hez cast apHELD dı ben on diip-sii MAYning YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has upheld' ile kullanılamaz."
+        },
+        {
+          en: "The national coastal board has just upheld the ban on deep-sea mining near hydrothermal vents.",
+          pron: "dı NEşınıl KOUS-tıl boord hez cast apHELD dı ben on diip-sii MAYning niır haydrouΘÖRmıl vents",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The national coastal board have just upheld the ban on deep-sea mining near hydrothermal vents.",
+          pron: "dı NEşınıl KOUS-tıl boord hev cast apHELD dı ben on diip-sii MAYning niır haydrouΘÖRmıl vents",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The national coastal board' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (uphold - upheld - upheld)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (uphold - upheld - upheld)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (uphold - upheld - upheld)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 29 (SORULAR: 1057 - 1068)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Buzul Bilimi ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Solberg ve buzul bilimi ekibi hiç geri çekilen bir kutup buz sahanlığının içine derin termal sondaj çubukları yerleştirdiler mi?",
+      ua: "До́ктор Со́льберг та її́ гляціологі́чна гру́па коли́-не́будь встановлюва́ли глиби́нні терма́льні зо́нди в поля́рний ше́льфовий льодови́к?",
+      uaPron: "DOKtor SOLberh ta yiYİ hlyatsioloHİÇna HRUpa koLI NEbud vstaNOVlyuvalı hlıBINni terMALni ZONdı v poLYARnıy ŞELfovıy lyodoVIK",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Did Dr. Solberg and her glaciology team ever installed deep thermal probes into a polar ice shelf?",
+          pron: "did DOKtır SOULbörg end hör gleyşiALıci tiim Evır inSTOOLD diip ΘÖRmıl proubz İNtu ı POUlır ays şelf",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Dr. Solberg and her glaciology team installed deep thermal probes in Antarctica last January.",
+          pron: "DOKtır SOULbörg end hör gleyşiALıci tiim inSTOOLD diip ΘÖRmıl proubz in entAARKtıkı lest CENyueri",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen ocakta Antarktika'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Dr. Solberg and her glaciology team ever installed deep thermal probes into a polar ice shelf?",
+          pron: "hev DOKtır SOULbörg end hör gleyşiALıci tiim Evır inSTOOLD diip ΘÖRmıl proubz İNtu ı POUlır ays şelf",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Has Dr. Solberg and her glaciology team ever installed deep thermal probes into a polar ice shelf?",
+          pron: "hez DOKtır SOULbörg end hör gleyşiALıci tiim Evır inSTOOLD diip ΘÖRmıl proubz İNtu ı POUlır ays şelf",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Solberg and her glaciology team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Solberg and her glaciology team never installed deep thermal probes into a polar ice shelf?",
+          pron: "hev DOKtır SOULbörg end hör gleyşiALıci tiim NEvır inSTOOLD diip ΘÖRmıl proubz İNtu ı POUlır ays şelf",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (installed)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (installed)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (installed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve Telemetri (Present Perfect - just)",
+      tr: "Derin uzay telemetri istasyonu az önce yüksek kazançlı çanak antenini kutup aktarma uydusuyla hizaladı.",
+      ua: "Ста́нція дальньої телеме́трії що́йно зорієнтува́ла високочутли́ву анте́ну на поля́рний супу́тник-ретрансля́тор.",
+      uaPron: "STANtsiya DALnyoyi teleMETriyi ŞÇOYno zoriyentuVAla vısokoçutLIvu anTEnu na poLYARnıy suPUTnık-retransLYAtor",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The deep-space telemetry station has just aligned its high-gain dish antenna with the polar relay satellite.",
+          pron: "dı diip-speys tıLEMıtri STEYşın hez cast ıLAYND its hay-geyn diş enTEnı vid dı POUlır Rİİley SEtılıyt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The deep-space telemetry station has just align its high-gain dish antenna with the polar relay satellite.",
+          pron: "dı diip-speys tıLEMıtri STEYşın hez cast ıLAYN its hay-geyn diş enTEnı vid dı POUlır Rİİley SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('align') değil 3. hali ('aligned') kullanılmalıdır."
+        },
+        {
+          en: "The deep-space telemetry station aligned its high-gain dish antenna ten minutes ago.",
+          pron: "dı diip-speys tıLEMıtri STEYşın ıLAYND its hay-geyn diş enTEnı ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek antenin on dakika önce hizalandığını bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "The deep-space telemetry station has just aligned its dish antenna yesterday morning.",
+          pron: "dı diip-speys tıLEMıtri STEYşın hez cast ıLAYND its diş enTEnı YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "The deep-space telemetry station have just aligned its high-gain dish antenna with the polar relay satellite.",
+          pron: "dı diip-speys tıLEMıtri STEYşın hev cast ıLAYND its hay-geyn diş enTEnı vid dı POUlır Rİİley SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The deep-space telemetry station' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve veri bağlantısının şu an aktif olduğunu göstermek için tekil öznelerle 'has + just + V3 (aligned)' kullanılır.",
+      expEN: "Use 'has + just + V3 (aligned)' with singular subjects to emphasize a recent adjustment whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (aligned)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Deniz Enerjisi ve Altyapı (Present Perfect - already)",
+      tr: "Açık deniz mühendisleri kış fırtınaları başlamadan önce yüzer rüzgar platformunun denizaltı demirleme zincirlerini çoktan güçlendirdi.",
+      ua: "Морські́ інжене́ри вже зміцни́ли підво́дні якірні́ ланцюги́ плаву́чої вітрово́ї платфо́рми пе́ред зимо́вими што́рмами.",
+      uaPron: "morSKİ injeNErı vje zmitsNIlı pidVODni yakirNİ lantsyuHI plaVUçoyi vitroVOyi platFORmı PEred zıMOvımı ŞTORmamı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Offshore engineers already reinforce the subsea anchor chains of the floating wind platform.",
+          pron: "oofŞOOR encıNİİRZ oolREdi riiinFOORS dı SABsii ENGkır çeynz ov dı FLOUting vind PLETfoorm",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('reinforce') değil Present Perfect ('have already reinforced') kullanılmalıdır."
+        },
+        {
+          en: "Offshore engineers reinforced the subsea anchor chains of the platform last October.",
+          pron: "oofŞOOR encıNİİRZ riiinFOORST dı SABsii ENGkır çeynz ov dı PLETfoorm lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zincirlerin geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Offshore engineers have reinforced the subsea anchor chains of the floating wind platform yet.",
+          pron: "oofŞOOR encıNİİRZ hev riiinFOORST dı SABsii ENGkır çeynz ov dı FLOUting vind PLETfoorm yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Offshore engineers has already reinforced the subsea anchor chains of the floating wind platform.",
+          pron: "oofŞOOR encıNİİRZ hez oolREdi riiinFOORST dı SABsii ENGkır çeynz ov dı FLOUting vind PLETfoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Offshore engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Offshore engineers have already reinforced the subsea anchor chains of the floating wind platform.",
+          pron: "oofŞOOR encıNİİRZ hev oolREdi riiinFOORST dı SABsii ENGkır çeynz ov dı FLOUting vind PLETfoorm",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir altyapı çalışmasının beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (reinforced)' to show preparatory work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (reinforced)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Denizcilik Tarihi ve Arşivcilik (Present Perfect - yet)",
+      tr: "Denizcilik mirası arşivi henüz on dokuzuncu yüzyıldan kalma el çizimi kutup keşif haritalarını dijitalleştirmedi.",
+      ua: "Архі́в морсько́ї спа́дщини ще не оцифрува́в рукопи́сні ка́рти поля́рних експеди́цій дев'ятна́дцятого столі́ття.",
+      uaPron: "arHİV morSKOyi SPADşçını şçe ne otsıfruVAV rukoPİSni KARtı poLYARnıh ekspeDItsiy devyatNADtsyatoho stoLİTtya",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The maritime heritage archive didn't digitized the nineteenth-century hand-drawn polar charts yet.",
+          pron: "dı MErıtaym HErıtıc AARkayv Dİdınt Dİcıtayzd dı naynTİİNΘ-SENçəri hend-droon POUlır çaarts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The maritime heritage archive hasn't digitized the nineteenth-century hand-drawn polar charts yet.",
+          pron: "dı MErıtaym HErıtıc AARkayv HEzınt Dİcıtayzd dı naynTİİNΘ-SENçəri hend-droon POUlır çaarts yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The maritime heritage archive digitized the hand-drawn polar charts last Friday.",
+          pron: "dı MErıtaym HErıtıc AARkayv Dİcıtayzd dı hend-droon POUlır çaarts lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek haritaların geçen cuma dijitalleştirildiğini bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The maritime heritage archive hasn't already digitized the hand-drawn polar charts yet.",
+          pron: "dı MErıtaym HErıtıc AARkayv HEzınt oolREdi Dİcıtayzd dı hend-droon POUlır çaarts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The maritime heritage archive haven't digitized the nineteenth-century hand-drawn polar charts yet.",
+          pron: "dı MErıtaym HErıtıc AARkayv HEvınt Dİcıtayzd dı naynTİİNΘ-SENçəri hend-droon POUlır çaarts yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The maritime heritage archive' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        }
+      ],
+      expTR: "Beklenen bir arşiv koruma işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (digitized) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (digitized) + yet' with singular subjects to state that an expected archiving task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану архівну роботу ще не завершено, в однині вживається 'hasn't + V3 (digitized) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Ekoloji ve Koruma (Present Perfect - for)",
+      tr: "Kuzey koruma vakfı neredeyse otuz yedi yıldır tundra boyunca kar baykuşu yuvalama alanlarını izliyor.",
+      ua: "Півні́чний природоохоро́нний фонд відсте́жує мі́сця гніздува́ння бі́лих сов у ту́ндрі ма́йже три́дцять сім ро́ків.",
+      uaPron: "pivNİÇnıy prırodoohoRONnıy fond vidSTEjuye MİS-tsya hnizduVANnya Bİlıh sov u TUNdri MAYje TRIDtsyat sim ROkiv",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The northern conservation trust monitors snowy owl nesting territories across the tundra for nearly thirty-seven years.",
+          pron: "dı NOORdırn kansırVEYşın trast MAnıtırz SNOUi aul NESting TErıtooriz ıKROOS dı TANDrı for NİİRli ΘÖRti-sevın yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly thirty-seven years' (neredeyse otuz yedi yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The northern conservation trust has monitored snowy owl territories here since nearly thirty-seven years.",
+          pron: "dı NOORdırn kansırVEYşın trast hez MAnıtırd SNOUi aul TErıtooriz hiır sins NİİRli ΘÖRti-sevın yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly thirty-seven years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The northern conservation trust launched its Arctic snowy owl survey nearly thirty-seven years ago.",
+          pron: "dı NOORdırn kansırVEYşın trast loonçt its AARKtik SNOUi aul SÖRvey NİİRli ΘÖRti-sevın yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse otuz yedi yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The northern conservation trust has monitored snowy owl nesting territories across the tundra for nearly thirty-seven years.",
+          pron: "dı NOORdırn kansırVEYşın trast hez MAnıtırd SNOUi aul NESting TErıtooriz ıKROOS dı TANDrı for NİİRli ΘÖRti-sevın yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The northern conservation trust have monitored snowy owl nesting territories across the tundra for nearly thirty-seven years.",
+          pron: "dı NOORdırn kansırVEYşın trast hev MAnıtırd SNOUi aul NESting TErıtooriz ıKROOS dı TANDrı for NİİRli ΘÖRti-sevın yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The northern conservation trust' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly thirty-seven years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly thirty-seven years' to describe long-term ecological tracking continuing into the present.",
+      expUA: "Для опису тривалого екологічного моніторингу, що триває дотепер ('for nearly thirty-seven years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Deniz Ekoloji ve Koruma (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında kıyı koyunda deniz tabanı taramasını yasakladığından beri su altı yosun ormanları istikrarlı biçimde iyileşti.",
+      ua: "Підво́дні лі́си ламіна́рії стабі́льно віднови́лися відто́ді, як муніципаліте́т заборони́в днопогли́блення в зато́ці у 2022 ро́ці.",
+      uaPron: "pidVODni Lİsı lamiNAriyi staBİLno vidnoVIlısya vidTOdi yak munıtsıpaliTET zaboroNIV dnopohLIBlennya v zaTOtsi u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Coastal kelp forests recover steadily since the municipality banned seabed dredging in 2022.",
+          pron: "KOUS-tıl kelp FOrısts riKAvır STEdıli sins dı myuunısIPelıti bend Sİİbed DREcing in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir yasak anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('recover') kullanılmaz."
+        },
+        {
+          en: "Coastal kelp forests have recovered steadily since the municipality banned seabed dredging in 2022.",
+          pron: "KOUS-tıl kelp FOrısts hev riKAvırd STEdıli sins dı myuunısIPelıti bend Sİİbed DREcing in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Coastal kelp forests have recovered steadily for the municipality banned seabed dredging in 2022.",
+          pron: "KOUS-tıl kelp FOrısts hev riKAvırd STEdıli for dı myuunısIPelıti bend Sİİbed DREcing in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The municipality banned industrial seabed dredging across the coastal bay in 2022.",
+          pron: "dı myuunısIPelıti bend inDAStriıl Sİİbed DREcing ıKROOS dı KOUS-tıl bey in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca yasağın 2022'de konulduğunu bildiren bitmiş bir Past Simple cümlesidir; süregelen ekosistem iyileşmesini anlatmaz."
+        },
+        {
+          en: "Coastal kelp forests have recovered since the municipality has banned seabed dredging in 2022.",
+          pron: "KOUS-tıl kelp FOrısts hev riKAvırd sins dı myuunısIPelıti hez bend Sİİbed DREcing in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has banned') değil Past Simple ('banned') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren iyileşmeyi göstermek için Present Perfect ('have recovered'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('banned') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('have recovered') and Past Simple in the 'since' clause ('banned').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('have recovered'), а після 'since' — Past Simple ('banned')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Atmosfer Bilimi (Present Perfect - How long)",
+      tr: "Yüksek dağ atmosfer gözlemevi platonun üzerindeki stratosferik aerosol yoğunluklarını ne zamandır ölçüyor?",
+      ua: "Як до́вго високогі́рна атмосфе́рна обсервато́рія вимі́рює концентра́цію стратосфе́рних аерозо́лів над плато́?",
+      uaPron: "yak DOVho vısokoHİRna atmosFERna observaTOriya vıMİryuye kontsentRAtsiyu stratosFERnıh aeroZOliv nad plaTO",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the highland atmospheric observatory measure stratospheric aerosol concentrations above the plateau?",
+          pron: "hau long daz dı HAYlınd etmısFErik ıbZÖRvıtoori MEjır stretısFErik Eİrısool kansınTREYşınz ıBAV dı pleTOU",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ölçüm çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... measure') kullanılmaz."
+        },
+        {
+          en: "How long did the highland atmospheric observatory measured stratospheric aerosol concentrations above the plateau?",
+          pron: "hau long did dı HAYlınd etmısFErik ıbZÖRvıtoori MEjırd stretısFErik Eİrısool kansınTREYşınz ıBAV dı pleTOU",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did scientists calibrate the aerosol sensors at the highland atmospheric observatory?",
+          pron: "ven did SAYıntists KElıbreyt di Eİrısool SENsırz et dı HAYlınd etmısFErik ıbZÖRvıtoori",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sensörlerin ne zaman kalibre edildiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the highland atmospheric observatory measured stratospheric aerosol concentrations above the plateau?",
+          pron: "hau long hev dı HAYlınd etmısFErik ıbZÖRvıtoori MEjırd stretısFErik Eİrısool kansınTREYşınz ıBAV dı pleTOU",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The highland atmospheric observatory' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the highland atmospheric observatory measured stratospheric aerosol concentrations above the plateau?",
+          pron: "hau long hez dı HAYlınd etmısFErik ıbZÖRvıtoori MEjırd stretısFErik Eİrısool kansınTREYşınz ıBAV dı pleTOU",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir atmosferik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (measured)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (measured)' to ask about the duration of ongoing atmospheric measurements.",
+      expUA: "Щоб запитати про тривалість атмосферних вимірювань з підметом в однині, використовується 'How long + has + підмет + V3 (measured)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Temiz Enerji (so far this year vs last year)",
+      tr: "Temiz enerji kooperatifimiz bu yıl şimdiye kadar kurak köylere kırk dört güneş enerjili su pompalama istasyonu kurdu.",
+      ua: "Наш кооперати́в чи́стої енерге́тики цьо́го ро́ку наразі встанови́в со́рок чоти́ри со́нячні водонасо́сні ста́нції в посу́шливих се́лах.",
+      uaPron: "naş kooperaTIV ÇIStoyi enerHEtıkı TSYOho ROku naRAzi vstanoVIV SOrok çoTIrı SOnyaçni vodonaSOSni STANtsiyi v poSUŞlıvıh SElah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our clean-energy cooperative has installed forty-four solar water-pumping stations in arid villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hez inSTOOLD FOORti-foor SOUlır VOtır-PAMPing STEYşınz in Erıd Vİlıcız sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our clean-energy cooperative installed forty-four solar water-pumping stations in arid villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLD FOORti-foor SOUlır VOtır-PAMPing STEYşınz in Erıd Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('installed') değil Present Perfect ('has installed') gerektirir."
+        },
+        {
+          en: "Our clean-energy cooperative installed forty-four solar water-pumping stations in arid villages last year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLD FOORti-foor SOUlır VOtır-PAMPing STEYşınz in Erıd Vİlıcız lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our clean-energy cooperative installs forty-four solar water-pumping stations in arid villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv inSTOOLZ FOORti-foor SOUlır VOtır-PAMPing STEYşınz in Erıd Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('installs') kullanılmaz."
+        },
+        {
+          en: "Our clean-energy cooperative have installed forty-four solar water-pumping stations in arid villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hev inSTOOLD FOORti-foor SOUlır VOtır-PAMPing STEYşınz in Erıd Vİlıcız sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our clean-energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has installed') kullanılır.",
+      expEN: "Use Present Perfect ('has installed') with unfinished time periods like 'so far this year' to express cumulative installations.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has installed')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1991)",
+      tr: "Deniz arkeologları eski liman çamurunun altında iyi korunmuş bir Roma bronz usturlap göstergesini 1991 yılında ortaya çıkardı.",
+      ua: "Морські́ архео́логи ви́явили до́бре збере́жений ри́мський бро́нзовий пока́жчик астроля́бії під по́ртовим му́лом у 1991 ро́ці.",
+      uaPron: "morSKİ arheOlohı VIyavılı DOBre zbeREjenıy RIMskıy BRONzovıy poKAJçık astroLYAbiyi pid PORtovım MUlom u 1991 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Marine archaeologists have uncovered a well-preserved Roman bronze astrolabe pointer beneath the harbor silt in 1991.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın branz EStrıleyb POYNtır biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-VAN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 1991' (1991 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Marine archaeologists have uncovered several Roman bronze navigation pointers in ancient harbors.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd SEvrıl ROUmın branz nevıGEYşın POYNtırz in EYNşınt HAARbırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden antik limanlarda bulunan göstergeleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1991 yılında' bilgisini vermez."
+        },
+        {
+          en: "Marine archaeologists did uncovered a well-preserved Roman bronze astrolabe pointer beneath the silt in 1991.",
+          pron: "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın branz EStrıleyb POYNtır biNİİθ dı silt in NAYNtİİN nayn-ti-VAN",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Marine archaeologists uncovered a well-preserved Roman bronze astrolabe pointer beneath the harbor silt in 1991.",
+          pron: "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın branz EStrıleyb POYNtır biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-VAN",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Marine archaeologists uncover a well-preserved Roman bronze astrolabe pointer beneath the harbor silt in 1991.",
+          pron: "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın branz EStrıleyb POYNtır biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-VAN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 1991' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 1991') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 1991') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1991'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - İklim ve Oşinografi (Present Perfect - shrunk)",
+      tr: "Kuzey boğazındaki ortalama yaz deniz buzu kalınlığı bu on yılda ısınan yüzey akıntıları nedeniyle neredeyse üçte bir oranında azaldı.",
+      ua: "Сере́дня товщина́ лі́тнього морсько́го льо́ду в півні́чній прото́ці зме́ншилася ма́йже на трети́ну за це десятилі́ття.",
+      uaPron: "seREDnya tovşçıNA LİTnyoho morSKOho LYOdu v pivNİÇniy proTOtsi ZMENşılasya MAYje na treTInu za tse desyatıLİTtya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Average summer sea-ice thickness in the northern strait has shrank by nearly a third this decade.",
+          pron: "EVrıc SAmır sii-ays ΘİKnıs in dı NOORdırn streyt hez şrengk bay NİİRli ı θörd dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('shrank') değil 3. hali ('shrunk') kullanılmalıdır."
+        },
+        {
+          en: "Average summer sea-ice thickness in the northern strait shrank by nearly a third last decade.",
+          pron: "EVrıc SAmır sii-ays ΘİKnıs in dı NOORdırn streyt şrengk bay NİİRli ı θörd lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek azalmanın geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "Average summer sea-ice thickness in the northern strait has shrunk by nearly a third this decade.",
+          pron: "EVrıc SAmır sii-ays ΘİKnıs in dı NOORdırn streyt hez şrangk bay NİİRli ı θörd dis DEkeyd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Average summer sea-ice thickness in the northern strait has shrunk by nearly a third in 2016.",
+          pron: "EVrıc SAmır sii-ays ΘİKnıs in dı NOORdırn streyt hez şrangk bay NİİRli ı θörd in TVENti siksTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2016' kesin geçmiş zaman zarfı olduğu için 'has shrunk' ile kullanılamaz."
+        },
+        {
+          en: "Average summer sea-ice thickness in the northern strait have shrunk by nearly a third this decade.",
+          pron: "EVrıc SAmır sii-ays ΘİKnıs in dı NOORdırn streyt hev şrangk bay NİİRli ı θörd dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Average summer sea-ice thickness' sayılamayan tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen çevresel değişimleri anlatırken düzensiz fiilin 3. haliyle 'has + V3 (shrink - shrank - shrunk)' kullanılır.",
+      expEN: "Use 'has + V3 (shrink - shrank - shrunk)' with singular subjects to report environmental reductions occurring within an unfinished period ('this decade').",
+      expUA: "Для опису екологічного скорочення, що відбулося в межах незавершеного періоду ('this decade'), в однині вживається 'has + V3 (shrink - shrank - shrunk)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Havacılık ve Kutup Bilimi (Present Perfect - ever / flown)",
+      tr: "Kaptan Lindholm hiç şiddetli bir kutup tipisi sırasında çift motorlu bir araştırma uçağını uçurdu mu?",
+      ua: "Капіта́н Лі́ндгольм коли́-не́будь пілотува́в двомото́рний дослі́дницький літа́к під час си́льної поля́рної хурто́вини?",
+      uaPron: "kapiTAN LİNDholm koLI NEbud pilotuVAV dvomoTORnıy dosLİDnıtskıy liTAK pid ças SILnoyi poLYARnoyi hurTOvını",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Captain Lindholm ever flown a twin-engine research aircraft through a severe polar blizzard?",
+          pron: "did KEPtın LİNDholm Evır floun ı tvin-ENcın riSÖRÇ EİRkreft θruu ı sıVİİR POUlır BLİzırd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('flown') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has Captain Lindholm ever flown a twin-engine research aircraft through a severe polar blizzard?",
+          pron: "hez KEPtın LİNDholm Evır floun ı tvin-ENcın riSÖRÇ EİRkreft θruu ı sıVİİR POUlır BLİzırd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Captain Lindholm flew a twin-engine research aircraft in Svalbard during his mission last March.",
+          pron: "KEPtın LİNDholm fluu ı tvin-ENcın riSÖRÇ EİRkreft in SVAALbaard DUring hiz Mİşın lest maarç",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen martta Svalbard'daki görevde gerçekleşmiş bitmiş bir uçuşu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have Captain Lindholm ever flown a twin-engine research aircraft through a severe polar blizzard?",
+          pron: "hev KEPtın LİNDholm Evır floun ı tvin-ENcın riSÖRÇ EİRkreft θruu ı sıVİİR POUlır BLİzırd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Captain Lindholm' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has Captain Lindholm never flown a twin-engine research aircraft through a severe polar blizzard?",
+          pron: "hez KEPtın LİNDholm NEvır floun ı tvin-ENcın riSÖRÇ EİRkreft θruu ı sıVİİR POUlır BLİzırd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (fly - flew - flown)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (fly - flew - flown)' to ask about career experiences without a specific past time.",
+      expUA: "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (fly - flew - flown)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Altyapı ve Mühendislik (Present Perfect - overcome)",
+      tr: "Bölgesel şebeke konsorsiyumu az önce kuzey iletim hattı boyunca ciddi donmuş toprak dengesizliği sorunlarının üstesinden geldi.",
+      ua: "Регіона́льний мереже́вий консо́рціум що́йно подола́в серйо́зну нестабі́льність ві́чної мерзлоти́ вздовж півні́чної лі́нії переда́ч.",
+      uaPron: "rehioNALnıy mereJEvıy konSORtsium ŞÇOYno podoLAV serYOZnu nestaBİLlist VİÇnoyi merzloTI vzdovj pivNİÇnoyi Lİniyi pereDAÇ",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The regional grid consortium has just overcame severe permafrost instability along the northern transmission line.",
+          pron: "dı Rİİcınıl grid kınSOORşiım hez cast ouvırKEYM sıVİİR PÖRmıfrost instıBİLİti ıLONG dı NOORdırn trenzMİşın layn",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('overcame') değil 3. hali ('overcome') kullanılmalıdır ('overcome - overcame - overcome')."
+        },
+        {
+          en: "The regional grid consortium overcame severe permafrost instability last Tuesday.",
+          pron: "dı Rİİcınıl grid kınSOORşiım ouvırKEYM sıVİİR PÖRmıfrost instıBİLİti lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sorunun geçen salı aşıldığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The regional grid consortium has just overcome permafrost instability yesterday morning.",
+          pron: "dı Rİİcınıl grid kınSOORşiım hez cast ouvırKAM PÖRmıfrost instıBİLİti YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has overcome' ile kullanılamaz."
+        },
+        {
+          en: "The regional grid consortium has just overcome severe permafrost instability along the northern transmission line.",
+          pron: "dı Rİİcınıl grid kınSOORşiım hez cast ouvırKAM sıVİİR PÖRmıfrost instıBİLİti ıLONG dı NOORdırn trenzMİşın layn",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The regional grid consortium have just overcome severe permafrost instability along the northern transmission line.",
+          pron: "dı Rİİcınıl grid kınSOORşiım hev cast ouvırKAM sıVİİR PÖRmıfrost instıBİLİti ıLONG dı NOORdırn trenzMİşın layn",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The regional grid consortium' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (overcome - overcame - overcome)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (overcome - overcame - overcome)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (overcome - overcame - overcome)'."
+    },
+// ========================================================================
+    // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PART 30 (SORULAR: 1069 - 1080)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Deniz Bilimi ve Keşif (Present Perfect - ever)",
+      tr: "Dr. Lindholm ve derin deniz araştırma ekibi hiç okyanus tabanındaki metan sızıntısı bacalarının çevresinde biyolojik numune topladılar mı?",
+      ua: "До́ктор Лі́ндгольм та її́ глибоково́дна гру́па коли́-не́будь збира́ли біологі́чні про́би бі́ля мета́нових джере́л на дні океа́ну?",
+      uaPron: "DOKtor LİNDholm ta yiYİ hlıbokoVODna HRUpa koLI NEbud zbıRAlı bioloHİÇni PRObı Bİlya meTAnovıh djeREL na dni okeAnu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did Dr. Lindholm and her deep-sea team ever collected biological samples near seafloor methane seeps?",
+          pron: "did DOKtır LİNDholm end hör diip-sii tiim Evır kıLEKtıd bayıLAcıkıl SEMpılz niır Sİİfloor MEθeyn siips",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Have Dr. Lindholm and her deep-sea team ever collected biological samples near seafloor methane seeps?",
+          pron: "hev DOKtır LİNDholm end hör diip-sii tiim Evır kıLEKtıd bayıLAcıkıl SEMpılz niır Sİİfloor MEθeyn siips",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Dr. Lindholm and her deep-sea team collected biological samples off Norway last September.",
+          pron: "DOKtır LİNDholm end hör diip-sii tiim kıLEKtıd bayıLAcıkıl SEMpılz oof NOORvey lest sepTEMbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde Norveç açıklarında gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Has Dr. Lindholm and her deep-sea team ever collected biological samples near seafloor methane seeps?",
+          pron: "hez DOKtır LİNDholm end hör diip-sii tiim Evır kıLEKtıd bayıLAcıkıl SEMpılz niır Sİİfloor MEθeyn siips",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Dr. Lindholm and her deep-sea team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Have Dr. Lindholm and her deep-sea team never collected biological samples near seafloor methane seeps?",
+          pron: "hev DOKtır LİNDholm end hör diip-sii tiim NEvır kıLEKtıd bayıLAcıkıl SEMpılz niır Sİİfloor MEθeyn siips",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (collected)' kalıbı kullanılır.",
+      expEN: "At B1 level, use 'Have + plural subject + ever + V3 (collected)' to ask about field experiences without a specific past time.",
+      expUA: "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (collected)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Az Önce Tamamlanan Sonuç - Uzay ve Bilim (Present Perfect - just)",
+      tr: "Yörünge telemetri merkezi az önce kutup gözlem uydusunun yüksek hassasiyetli okyanus tuzluluğu sensörünü kalibre etti.",
+      ua: "Центр орбіта́льної телеме́трії що́йно відкалібрува́в високото́чний да́тчик соло́ності океа́ну на поля́рному супу́тнику.",
+      uaPron: "tsentr orbiTALnoho keruVANnya ŞÇOYno vidkalibruVAV vısokoTOÇnıy DATçık soLOnosti okeAnu na poLYARnomu suPUTnıku",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The orbital telemetry center has just calibrate the precision ocean-salinity sensor on the polar satellite.",
+          pron: "di OORbıtıl tıLEMıtri SENtır hez cast KElıbreyt dı priSİjın OUşın-sıLİnıti SENsır on dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('calibrate') değil 3. hali ('calibrated') kullanılmalıdır."
+        },
+        {
+          en: "The orbital telemetry center calibrated the ocean-salinity sensor on the satellite ten minutes ago.",
+          pron: "di OORbıtıl tıLEMıtri SENtır KElıbreytıd di OUşın-sıLİnıti SENsır on dı SEtılıyt ten Mİnıts ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek sensörün on dakika önce kalibre edildiğini bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
+        },
+        {
+          en: "The orbital telemetry center has just calibrated the ocean-salinity sensor yesterday morning.",
+          pron: "di OORbıtıl tıLEMıtri SENtır hez cast KElıbreytıd di OUşın-sıLİnıti SENsır YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
+        },
+        {
+          en: "The orbital telemetry center has just calibrated the precision ocean-salinity sensor on the polar satellite.",
+          pron: "di OORbıtıl tıLEMıtri SENtır hez cast KElıbreytıd dı priSİjın OUşın-sıLİnıti SENsır on dı POUlır SEtılıyt",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The orbital telemetry center have just calibrated the precision ocean-salinity sensor on the polar satellite.",
+          pron: "di OORbıtıl tıLEMıtri SENtır hev cast KElıbreytıd dı priSİjın OUşın-sıLİnıti SENsır on dı POUlır SEtılıyt",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The orbital telemetry center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Eylemin az önce tamamlandığını ve ölçüm cihazının şu an veri topladığını göstermek için tekil öznelerle 'has + just + V3 (calibrated)' kullanılır.",
+      expEN: "Use 'has + just + V3 (calibrated)' with singular subjects to emphasize a recent adjustment whose result is active now.",
+      expUA: "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (calibrated)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Çoktan Tamamlanan Eylem - Enerji ve Altyapı (Present Perfect - already)",
+      tr: "Kıyı mühendisleri kış fırtınaları başlamadan önce açık deniz gelgit türbini istasyonunun su altı kablo bağlantılarını çoktan güçlendirdi.",
+      ua: "Берегові́ інжене́ри вже зміцни́ли підво́дні ка́бельні з'є́днання припли́вної електроста́нції пе́ред зимо́вими што́рмами.",
+      uaPron: "berehoVİ injeNErı vje zmitsNIlı pidVODni KAbelni ZYEDnannya prıpLIVnoyi elektroSTANtsiyi PEred zıMOvımı ŞTORmamı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Coastal engineers have already reinforced the subsea cable joints of the tidal turbine station.",
+          pron: "KOUS-tıl encıNİİRZ hev oolREdi riiinFOORST dı SABsii KEYbıl coynts ov dı TAYdıl TÖRbayn STEYşın",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Coastal engineers already reinforce the subsea cable joints of the tidal turbine station.",
+          pron: "KOUS-tıl encıNİİRZ oolREdi riiinFOORS dı SABsii KEYbıl coynts ov dı TAYdıl TÖRbayn STEYşın",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('reinforce') değil Present Perfect ('have already reinforced') kullanılmalıdır."
+        },
+        {
+          en: "Coastal engineers reinforced the subsea cable joints at the station last October.",
+          pron: "KOUS-tıl encıNİİRZ riiinFOORST dı SABsii KEYbıl coynts et dı STEYşın lest akTOUbır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek bağlantıların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        },
+        {
+          en: "Coastal engineers have reinforced the subsea cable joints of the tidal turbine station yet.",
+          pron: "KOUS-tıl encıNİİRZ hev riiinFOORST dı SABsii KEYbıl coynts ov dı TAYdıl TÖRbayn STEYşın yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+        },
+        {
+          en: "Coastal engineers has already reinforced the subsea cable joints of the tidal turbine station.",
+          pron: "KOUS-tıl encıNİİRZ hez oolREdi riiinFOORST dı SABsii KEYbıl coynts ov dı TAYdıl TÖRbayn STEYşın",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Coastal engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Olumlu cümlelerde önleyici bir altyapı çalışmasının beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
+      expEN: "In positive sentences with plural subjects, use 'have already + V3 (reinforced)' to show preparatory work is already finished.",
+      expUA: "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (reinforced)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Henüz Tamamlanmamış Eylem - Arkeoloji ve Bilim (Present Perfect - yet)",
+      tr: "Denizcilik mirası enstitüsü henüz antik batık gemiden kurtarılan oymalı fildişi usturlap kutusunun konservasyonunu bitirmedi.",
+      ua: "Інститу́т морсько́ї спа́дщини ще не заверши́в консерва́цію різьбле́ної скри́ньки зі слоно́вої кі́стки із зато́нулого су́дна.",
+      uaPron: "instıTUT morSKOyi SPADşçını şçe ne zaverŞIV konserVAtsiyu rizBLEnoyi SKRINkı zi sloNOvoyi KİSTkı iz zaTOnuloho SUDna",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The maritime heritage institute didn't finished conserving the carved ivory astrolabe case yet.",
+          pron: "dı MErıtaym HErıtıc İNstıtuut Dİdınt Fİnişt kınSÖRving dı kaarvd AYvəri EStrıleyb keys yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
+        },
+        {
+          en: "The maritime heritage institute finished conserving the carved ivory astrolabe case last Friday.",
+          pron: "dı MErıtaym HErıtıc İNstıtuut Fİnişt kınSÖRving dı kaarvd AYvəri EStrıleyb keys lest FRAYdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek konservasyonun geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
+        },
+        {
+          en: "The maritime heritage institute hasn't already finished conserving the ivory astrolabe case yet.",
+          pron: "dı MErıtaym HErıtıc İNstıtuut HEzınt oolREdi Fİnişt kınSÖRving di AYvəri EStrıleyb keys yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
+        },
+        {
+          en: "The maritime heritage institute haven't finished conserving the carved ivory astrolabe case yet.",
+          pron: "dı MErıtaym HErıtıc İNstıtuut HEvınt Fİnişt kınSÖRving dı kaarvd AYvəri EStrıleyb keys yet",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The maritime heritage institute' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        },
+        {
+          en: "The maritime heritage institute hasn't finished conserving the carved ivory astrolabe case yet.",
+          pron: "dı MErıtaym HErıtıc İNstıtuut HEzınt Fİnişt kınSÖRving dı kaarvd AYvəri EStrıleyb keys yet",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Beklenen bir konservasyon işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
+      expEN: "Use 'hasn't + V3 (finished) + yet' with singular subjects to state that an expected conservation task is not finished yet.",
+      expUA: "Щоб повідомити, що очікувану реставраційну роботу ще не завершено, в однині вживається 'hasn't + V3 (finished) + yet'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Bildirme - Yaban Hayatı ve Koruma (Present Perfect - for)",
+      tr: "Kuzey koruma vakfı neredeyse otuz sekiz yıldır sarp kıyı fiyortlarındaki yaban ren geyiği göç yollarını izliyor.",
+      ua: "Півні́чний природоохоро́нний фонд відсте́жує міграці́йні шляхи́ ди́ких півні́чних о́ленів у фіо́рдах ма́йже три́дцять ві́сім ро́ків.",
+      uaPron: "pivNİÇnıy prırodoohoRONnıy fond vidSTEjuye mihraTSİYni şlyaHI DIkıh pivNİÇnıh Oleniv u fiORdah MAYje TRIDtsyat Vİsim ROkiv",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The northern conservation trust monitors wild reindeer migration routes in the fjords for nearly thirty-eight years.",
+          pron: "dı NOORdırn kansırVEYşın trast MAnıtırz vayld REYNdiır mayGREYşın ruuts in dı fyoordz for NİİRli ΘÖRti-eyt yiırz",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Süreçte Geniş Zaman hatası: 'for nearly thirty-eight years' (neredeyse otuz sekiz yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        },
+        {
+          en: "The northern conservation trust has monitored reindeer migration routes here since nearly thirty-eight years.",
+          pron: "dı NOORdırn kansırVEYşın trast hez MAnıtırd REYNdiır mayGREYşın ruuts hiır sins NİİRli ΘÖRti-eyt yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'nearly thirty-eight years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
+        },
+        {
+          en: "The northern conservation trust has monitored wild reindeer migration routes in the fjords for nearly thirty-eight years.",
+          pron: "dı NOORdırn kansırVEYşın trast hez MAnıtırd vayld REYNdiır mayGREYşın ruuts in dı fyoordz for NİİRli ΘÖRti-eyt yiırz",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The northern conservation trust launched its fjord reindeer tracking program nearly thirty-eight years ago.",
+          pron: "dı NOORdırn kansırVEYşın trast loonçt its fyoord REYNdiır TREking PROUgrem NİİRli ΘÖRti-eyt yiırz ıGOU",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse otuz sekiz yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        },
+        {
+          en: "The northern conservation trust have monitored wild reindeer migration routes in the fjords for nearly thirty-eight years.",
+          pron: "dı NOORdırn kansırVEYşın trast hev MAnıtırd vayld REYNdiır mayGREYşın ruuts in dı fyoordz for NİİRli ΘÖRti-eyt yiırz",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The northern conservation trust' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly thirty-eight years') belirtirken 'has + V3 (monitored)' kullanılır.",
+      expEN: "Use 'has + V3 (monitored)' with 'for nearly thirty-eight years' to describe long-term wildlife tracking continuing into the present.",
+      expUA: "Для опису тривалого моніторингу дикої природи, що триває дотепер ('for nearly thirty-eight years'), вживається 'has + V3 (monitored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Başlangıç Noktası Bildirme - Enerji ve Şehir (Present Perfect - since + Past Simple)",
+      tr: "Belediye 2022 yılında kıyı lojistik merkezinde güneş enerjili şarj mikro şebekesini devreye aldığından beri liman bölgesindeki dizel yakıt tüketimi istikrarlı biçimde azaldı.",
+      ua: "Спожива́ння ди́зельного па́лива в по́ртовій зо́ні стабі́льно скороти́лося відто́ді, як мі́сто запусти́ло со́нячну мікромере́жу у 2022 ро́ці.",
+      uaPron: "spojıVANnya DIzelnoho PAlıva v PORtoviy ZOni staBİLno skoroTIlısya vidTOdi yak MİSto zapusTIlo SOnyaçnu mikromeREju u 2022 ROtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Diesel fuel consumption in the harbor district decreases steadily since the city launched the solar microgrid in 2022.",
+          pron: "Dİİzıl FYUUıl kınSAMPşın in dı HAARbır DİStrikt diKRİİsız STEdıli sins dı Sİti loonçt dı SOUlır MAYkrougrid in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since + Past Simple' yan cümlesi geçmişteki bir kurulum anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('decreases') kullanılmaz."
+        },
+        {
+          en: "Diesel fuel consumption in the harbor district has decreased steadily since the city launched the solar microgrid in 2022.",
+          pron: "Dİİzıl FYUUıl kınSAMPşın in dı HAARbır DİStrikt hez diKRİİST STEdıli sins dı Sİti loonçt dı SOUlır MAYkrougrid in TVENti TVENti-tuu",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Diesel fuel consumption in the harbor district has decreased steadily for the city launched the microgrid in 2022.",
+          pron: "Dİİzıl FYUUıl kınSAMPşın in dı HAARbır DİStrikt hez diKRİİST STEdıli for dı Sİti loonçt dı MAYkrougrid in TVENti TVENti-tuu",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
+        },
+        {
+          en: "The city council launched the solar-powered charging microgrid at the port hub in 2022.",
+          pron: "dı Sİti KAUNsıl loonçt dı SOUlır-PAUırd ÇAARcing MAYkrougrid et dı poort hab in TVENti TVENti-tuu",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek yalnızca mikro şebekenin 2022'de devreye alındığını bildiren bitmiş bir Past Simple cümlesidir; süregelen yakıt tüketimi düşüşünü anlatmaz."
+        },
+        {
+          en: "Diesel fuel consumption has decreased since the city has launched the solar microgrid in 2022.",
+          pron: "Dİİzıl FYUUıl kınSAMPşın hez diKRİİST sins dı Sİti hez loonçt dı SOUlır MAYkrougrid in TVENti TVENti-tuu",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has launched') değil Past Simple ('launched') kullanılır."
+        }
+      ],
+      expTR: "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren azalmayı göstermek için Present Perfect ('has decreased'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('launched') kullanılır.",
+      expEN: "When 'since' introduces a clause, use Present Perfect in the main clause ('has decreased') and Past Simple in the 'since' clause ('launched').",
+      expUA: "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has decreased'), а після 'since' — Past Simple ('launched')."
+    },
+    {
+      level: "B1",
+      sentenceType: "DURATION",
+      category: "Süreç Wh- Sorusu - Deniz Bilimi (Present Perfect - How long)",
+      tr: "Derin okyanus gözlemevi kutup kıta sahanlığındaki termohalin akıntı yoğunluğunu ne zamandır kaydediyor?",
+      ua: "Як до́вго глибоково́дна обсервато́рія фіксу́є щі́льність термохалі́нних те́чій на поля́рному ше́льфі?",
+      uaPron: "yak DOVho hlıbokoVODna observaTOriya fikSUye ŞÇİLlist termohaLİNnıh TEçiy na poLYARnomu ŞELfi",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long does the deep-ocean observatory record thermohaline current density on the polar shelf?",
+          pron: "hau long daz dı diip-OUşın ıbZÖRvıtoori riKOORD θörmouHEYlayn KArınt DENsıti on dı POUlır şelf",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kayıt çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... record') kullanılmaz."
+        },
+        {
+          en: "How long did the deep-ocean observatory recorded thermohaline current density on the polar shelf?",
+          pron: "hau long did dı diip-OUşın ıbZÖRvıtoori riKOORdıd θörmouHEYlayn KArınt DENsıti on dı POUlır şelf",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        },
+        {
+          en: "When did engineers deploy the deep-ocean observatory on the polar continental shelf?",
+          pron: "ven did encıNİİRZ diPLOY dı diip-OUşın ıbZÖRvıtoori on dı POUlır kantıNENtıl şelf",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek gözlemevinin ne zaman yerleştirildiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        },
+        {
+          en: "How long have the deep-ocean observatory recorded thermohaline current density on the polar shelf?",
+          pron: "hau long hev dı diip-OUşın ıbZÖRvıtoori riKOORdıd θörmouHEYlayn KArınt DENsıti on dı POUlır şelf",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The deep-ocean observatory' tekil bir kurum/tesis adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "How long has the deep-ocean observatory recorded thermohaline current density on the polar shelf?",
+          pron: "hau long hez dı diip-OUşın ıbZÖRvıtoori riKOORdıd θörmouHEYlayn KArınt DENsıti on dı POUlır şelf",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Halen devam eden bir oşinografik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (recorded)' kalıbı kullanılır.",
+      expEN: "Use 'How long + has + singular subject + V3 (recorded)' to ask about the duration of ongoing oceanographic measurements.",
+      expUA: "Щоб запитати про тривалість океанографічних вимірювань з підметом в однині, використовується 'How long + has + підмет + V3 (recorded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Temiz Enerji (so far this year vs last year)",
+      tr: "Temiz enerji kooperatifimiz bu yıl şimdiye kadar kırsal dağ köylerine kırk altı güneş enerjili mikro şebeke bağladı.",
+      ua: "Наш кооперати́в чи́стої енерге́тики цьо́го ро́ку наразі підключи́в со́рок шість со́нячних мікромере́ж у гірськи́х се́лах.",
+      uaPron: "naş kooperaTIV ÇIStoyi enerHEtıkı TSYOho ROku naRAzi pidklyuÇIV SOrok şist SOnyaçnıh mikromeREJ u hirsKIH SElah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our clean-energy cooperative has connected forty-six solar microgrids in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hez kıNEKtıd FOORti-siks SOUlır MAYkrougridz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Our clean-energy cooperative connected forty-six solar microgrids in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv kıNEKtıd FOORti-siks SOUlır MAYkrougridz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('connected') değil Present Perfect ('has connected') gerektirir."
+        },
+        {
+          en: "Our clean-energy cooperative connected forty-six solar microgrids in mountain villages last year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv kıNEKtıd FOORti-siks SOUlır MAYkrougridz in MAUNtın Vİlıcız lest yiır",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek bağlantıların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        },
+        {
+          en: "Our clean-energy cooperative connects forty-six solar microgrids in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv kıNEKTS FOORti-siks SOUlır MAYkrougridz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('connects') kullanılmaz."
+        },
+        {
+          en: "Our clean-energy cooperative have connected forty-six solar microgrids in mountain villages so far this year.",
+          pron: "aur kliin-ENırcı kouAPrıtiv hev kıNEKtıd FOORti-siks SOUlır MAYkrougridz in MAUNtın Vİlıcız sou faar dis yiır",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our clean-energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has connected') kullanılır.",
+      expEN: "Use Present Perfect ('has connected') with unfinished time periods like 'so far this year' to express cumulative connections.",
+      expUA: "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has connected')."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1990)",
+      tr: "Deniz arkeologları eski liman surunun dibindeki kumun altında iyi korunmuş bir Roma bronz pusula halkasını 1990 yılında ortaya çıkardı.",
+      ua: "Морські́ архео́логи ви́явили до́бре збере́жене ри́мське бро́нзове кільце́ ко́мпаса під піско́м бі́ля по́ртового му́ру у 1990 ро́ці.",
+      uaPron: "morSKİ arheOlohı VIyavılı DOBre zbeREjene RIMske BRONzove kilTSE KOMpasa pid pisKOM Bİlya PORtovoho MUru u 1990 ROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Marine archaeologists have uncovered a well-preserved Roman bronze compass ring beneath the harbor sand in 1990.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın branz KAMpıs ring biNİİθ dı HAARbır send in NAYNtİİN nayn-ti",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 1990' (1990 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        },
+        {
+          en: "Marine archaeologists have uncovered several Roman bronze navigation rings in ancient Mediterranean ports.",
+          pron: "mıRİİN aarkiALıcists hev anKAvırd SEvrıl ROUmın branz nevıGEYşın ringz in EYNşınt medıtıREYniın poorts",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan halkaları genel bir başarı olarak sunan Present Perfect cümlesidir; '1990 yılında' bilgisini vermez."
+        },
+        {
+          en: "Marine archaeologists did uncovered a well-preserved Roman bronze compass ring beneath the sand in 1990.",
+          pron: "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın branz KAMpıs ring biNİİθ dı send in NAYNtİİN nayn-ti",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
+        },
+        {
+          en: "Marine archaeologists uncovered a well-preserved Roman bronze compass ring beneath the harbor sand in 1990.",
+          pron: "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın branz KAMpıs ring biNİİθ dı HAARbır send in NAYNtİİN nayn-ti",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: ""
+        },
+        {
+          en: "Marine archaeologists uncover a well-preserved Roman bronze compass ring beneath the harbor sand in 1990.",
+          pron: "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın branz KAMpıs ring biNİİθ dı HAARbır send in NAYNtİİN nayn-ti",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'in 1990' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yılda ('in 1990') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
+      expEN: "Completed archaeological discoveries tied to a specific past year ('in 1990') always require the Past Simple (V2: uncovered).",
+      expUA: "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1990'), завжди потребують Past Simple (V2: uncovered)."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Ekonomi ve Enerji (Present Perfect - fallen)",
+      tr: "Yüksek verimli açık deniz rüzgar türbini kanatlarının üretim maliyetleri bu on yılda kompozit malzeme yenilikleri sayesinde neredeyse yüzde kırk düştü.",
+      ua: "Витра́ти на виробни́цтво ло́патей морськи́х вітрови́х турбі́н впа́ли ма́йже на со́рок відсо́тків за це десятилі́ття.",
+      uaPron: "vıTRAtı na vırobNITStvo LOpatey morSKIH vitroVIH turBİN VPAlı MAYje na SOrok vidSOTkiv za tse desyatıLİTtya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Manufacturing costs for offshore wind turbine blades have fell by nearly forty percent this decade.",
+          pron: "menyuFEKçring kosts for oofŞOOR vind TÖRbayn bleydz hev fel bay NİİRli FOORti pırSENT dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'have' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('fell') değil 3. hali ('fallen') kullanılmalıdır."
+        },
+        {
+          en: "Manufacturing costs for offshore wind turbine blades fell by nearly forty percent last decade.",
+          pron: "menyuFEKçring kosts for oofŞOOR vind TÖRbayn bleydz fel bay NİİRli FOORti pırSENT lest DEkeyd",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek düşüşün geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
+        },
+        {
+          en: "Manufacturing costs for offshore wind turbine blades have fallen by nearly forty percent this decade.",
+          pron: "menyuFEKçring kosts for oofŞOOR vind TÖRbayn bleydz hev FOOLın bay NİİRli FOORti pırSENT dis DEkeyd",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "Manufacturing costs for offshore wind turbine blades have fallen by nearly forty percent in 2016.",
+          pron: "menyuFEKçring kosts for oofŞOOR vind TÖRbayn bleydz hev FOOLın bay NİİRli FOORti pırSENT in TVENti siksTİİN",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'in 2016' kesin geçmiş zaman zarfı olduğu için 'have fallen' ile kullanılamaz."
+        },
+        {
+          en: "Manufacturing costs for offshore wind turbine blades has fallen by nearly forty percent this decade.",
+          pron: "menyuFEKçring kosts for oofŞOOR vind TÖRbayn bleydz hez FOOLın bay NİİRli FOORti pırSENT dis DEkeyd",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Manufacturing costs' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen maliyet düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
+      expEN: "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report cost declines occurring within an unfinished period ('this decade').",
+      expUA: "Для опису зниження витрат, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "EXPERIENCE",
+      category: "Deneyim Sorusu - Kutup Keşfi ve Bilim (Present Perfect - ever / borne)",
+      tr: "Keşif ekibi hiç şiddetli bir kutup fırtınası sırasında kendi güneş enerjili sondaj ekipmanını dik bir buzul sırtından yukarı taşıdı mı?",
+      ua: "Експедиці́йна гру́па коли́-не́будь несла́ вла́сне со́нячне бурове́ обла́днання вго́ру стрімки́м льодовико́вим хребто́м під час бу́рі?",
+      uaPron: "ekspedıTSİYna HRUpa koLI NEbud nesLA VLASne SOnyaçne buroVE obLADnannya VHOru strimKIM lyodovıKOvım hrebTOM pid ças BUri",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did the expedition team ever borne its own solar drilling gear up a steep glacial ridge during a storm?",
+          pron: "did di ekspıDİşın tiim Evır boorn its oun SOUlır DRİling giır ap ı stiip GLEYşıl ric DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('borne') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        },
+        {
+          en: "Has the expedition team ever borne its own solar drilling gear up a steep glacial ridge during a storm?",
+          pron: "hez di ekspıDİşın tiim Evır boorn its oun SOUlır DRİling giır ap ı stiip GLEYşıl ric DUring ı stoorm",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The expedition team bore its own solar drilling gear up a glacial ridge in Greenland last February.",
+          pron: "di ekspıDİşın tiim boor its oun SOUlır DRİling giır ap ı GLEYşıl ric in GRİİNlınd lest FEbyueri",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek geçen şubatta Grönland'daki görevde gerçekleşmiş bitmiş bir tırmanışı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        },
+        {
+          en: "Have the expedition team ever borne its own solar drilling gear up a steep glacial ridge during a storm?",
+          pron: "hev di ekspıDİşın tiim Evır boorn its oun SOUlır DRİling giır ap ı stiip GLEYşıl ric DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The expedition team' tekil bir ekip adı olduğu için Amerikan İngilizcesinde 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Has the expedition team never borne its own solar drilling gear up a steep glacial ridge during a storm?",
+          pron: "hez di ekspıDİşın tiim NEvır boorn its oun SOUlır DRİling giır ap ı stiip GLEYşıl ric DUring ı stoorm",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+        }
+      ],
+      expTR: "Tekil topluluk özneleriyle zorlu saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (bear - bore - borne)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (bear - bore - borne)' to ask about demanding field experiences without a specific past time.",
+      expUA: "Щоб запитати про складний польовий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (bear - bore - borne)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "CONTRAST",
+      category: "Düzensiz Fiil V3 - Denizcilik ve Kriz Yönetimi (Present Perfect - withdrawn)",
+      tr: "Liman koordinasyon merkezi az önce sürüklenen deniz buzu nedeniyle kuzey fiyort geçidi için tüm ticari geçiş izinlerini geri çekti.",
+      ua: "По́ртовий координаці́йний центр що́йно відкли́кав усі́ коме́рційні до́зволи на прохі́д півні́чним фіо́рдом че́рез дрейфу́ючий лід.",
+      uaPron: "PORtovıy koordınaTSİYnıy tsentr ŞÇOYno vidKLIkav uSİ komerTSİYni DOZvolı na proHİD pivNİÇnım fiORdom ÇErez dreyFUyuçıy lid",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The port coordination center has just withdrew all commercial transit permits for the northern fjord due to ice.",
+          pron: "dı poort kouoordıNEYşın SENtır hez cast vidDRUU ool kıMÖRşıl TRENzıt PÖRmıts for dı NOORdırn fyoord dyuu tu ays",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('withdrew') değil 3. hali ('withdrawn') kullanılmalıdır."
+        },
+        {
+          en: "The port coordination center withdrew commercial transit permits for the fjord last Tuesday.",
+          pron: "dı poort kouoordıNEYşın SENtır vidDRUU kıMÖRşıl TRENzıt PÖRmıts for dı fyoord lest TUUZdey",
+          tag: "Past Simple",
+          tagClass: "kt-past",
+          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek izinlerin geçen salı geri çekildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        },
+        {
+          en: "The port coordination center has just withdrawn commercial transit permits yesterday morning.",
+          pron: "dı poort kouoordıNEYşın SENtır hez cast vidDROON kıMÖRşıl TRENzıt PÖRmıts YEStırdey MOORning",
+          tag: "Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has withdrawn' ile kullanılamaz."
+        },
+        {
+          en: "The port coordination center has just withdrawn all commercial transit permits for the northern fjord due to ice.",
+          pron: "dı poort kouoordıNEYşın SENtır hez cast vidDROON ool kıMÖRşıl TRENzıt PÖRmıts for dı NOORdırn fyoord dyuu tu ays",
+          tag: "Present Perfect",
+          tagClass: "kt-perfect",
+          whyNotTR: ""
+        },
+        {
+          en: "The port coordination center have just withdrawn all commercial transit permits for the northern fjord due to ice.",
+          pron: "dı poort kouoordıNEYşın SENtır hev cast vidDROON ool kıMÖRşıl TRENzıt PÖRmıts for dı NOORdırn fyoord dyuu tu ays",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'The port coordination center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        }
+      ],
+      expTR: "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (withdraw - withdrew - withdrawn)' kullanılır.",
+      expEN: "At B1 level, use 'has + just + V3 (withdraw - withdrew - withdrawn)' with singular subjects in the Present Perfect.",
+      expUA: "На рівні B1 при утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (withdraw - withdrew - withdrawn)'."
     }
 
   ];
