@@ -153,7 +153,7 @@
       level: "A1",
       sentenceType: "USUALLY",
       category: "Şimdiki Alışkanlık Olumsuz - Ulaşım (doesn't usually)",
-      tr: "O tren istasyonuna genellikle taksiye binmez.",
+      tr: "O, tren istasyonuna genellikle taksiye binmez.",
       ua: "Вона́ зазвича́й не ї́здить на таксі́ до залізни́чного вокза́лу.",
       uaPron: "voNA zazvıÇAY ne YİZdıt na takSİ do zalizNIÇnoho vokZAlu",
       correctIndex: 2,
