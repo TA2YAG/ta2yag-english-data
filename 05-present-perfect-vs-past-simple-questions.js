@@ -548,36 +548,36 @@
       correctIndex: 1,
       options: [
         {
-          en: "What time have you arrived at the hotel from the airport last night?",
-          pron: "vat taym hev yuu ıRAYVD et dı houTEL from dı ERport last nayt",
+          en: "What time have you arrived at the hotel from the airport by taxi last night?",
+          pron: "vat taym hev yuu ıRAYVD et dı houTEL from dı ERport bay TEKsi last nayt",
           tag: "Zaman Hatası",
           tagClass: "kt-trap",
           whyNotTR: "'What time' ve 'last night' kesin geçmiş zamanı sorar; 'have + V3' yerine 'did + yalın fiil' kullanılmalıdır."
         },
         {
-          en: "What time did you arrive at the hotel from the airport last night?",
-          pron: "vat taym did yuu ıRAYV et dı houTEL from dı ERport last nayt",
+          en: "What time did you arrive at the hotel from the airport by taxi last night?",
+          pron: "vat taym did yuu ıRAYV et dı houTEL from dı ERport bay TEKsi last nayt",
           tag: "Past Simple",
           tagClass: "kt-past",
           whyNotTR: ""
         },
         {
-          en: "Have you already arrived at the hotel from the airport?",
-          pron: "hev yuu oolREdi ıRAYVD et dı houTEL from dı ERport",
+          en: "Have you already arrived at the hotel from the airport by taxi?",
+          pron: "hev yuu oolREdi ıRAYVD et dı houTEL from dı ERport bay TEKsi",
           tag: "Present Perfect",
           tagClass: "kt-perfect",
-          whyNotTR: "Bu seçenek otele varıp varmadığınızı soran Present Perfect sorusudur; dün akşamki saati sormaz."
+          whyNotTR: "Bu seçenek otele taksiyle varıp varmadığınızı soran Present Perfect sorusudur; dün akşamki saati sormaz."
         },
         {
-          en: "What time did you arrived at the hotel from the airport last night?",
-          pron: "vat taym did yuu ıRAYVD et dı houTEL from dı ERport last nayt",
+          en: "What time did you arrived at the hotel from the airport by taxi last night?",
+          pron: "vat taym did yuu ıRAYVD et dı houTEL from dı ERport bay TEKsi last nayt",
           tag: "Hatalı Kalıp",
           tagClass: "kt-trap",
           whyNotTR: "Soru cümlesinde 'did' yardımcı fiili kullanıldığında ana fiil '-ed' almaz, yalın halde ('arrive') kalır."
         },
         {
-          en: "What time you arrived at the hotel from the airport last night?",
-          pron: "vat taym yuu ıRAYVD et dı houTEL from dı ERport last nayt",
+          en: "What time you arrived at the hotel from the airport by taxi last night?",
+          pron: "vat taym yuu ıRAYVD et dı houTEL from dı ERport bay TEKsi last nayt",
           tag: "Soru Hali",
           tagClass: "kt-trap",
           whyNotTR: "Gramer kurallarına uygun geçmiş zaman sorusu için özneden önce 'did' yardımcı fiili gelmelidir."
@@ -3744,46 +3744,46 @@
 // ========================================================================
     // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PART 8 (SORULAR: 77 - 86 / HEDEF: 350)
     // ========================================================================
-    {
+   {
       level: "A1",
       sentenceType: "EXPERIENCE",
       category: "Deneyim Sorusu - Doğa ve Şelale (Present Perfect - ever)",
       tr: "Shasha ve kız kardeşi hiç büyük bir şelale gördüler mi?",
-      ua: "Чи ба́чили коли́-не́будь Ме́йсон та його́ сестра́ вели́кий водоспа́д?",
-      uaPron: "çı BAçılı koLI NEbud MEYson ta yoHO sestRA veLIkıy vodoSPAD",
+      ua: "Чи ба́чили коли́-не́будь Са́ша та його́ сестра́ вели́кий водоспа́д?",
+      uaPron: "çı BAçılı koLI NEbud SAşa ta yoHO sestRA veLIkıy vodoSPAD",
       correctIndex: 2,
       options: [
         {
           en: "Did Shasha and his sister ever seen a big waterfall?",
-          pron: "did MEYsın end hiz SİStır Evır siin ı big VOtırfool",
+          pron: "did SAşı end hiz SİStır Evır siin ı big VOtırfool",
           tag: "Hatalı Kalıp",
           tagClass: "kt-trap",
           whyNotTR: "'Did' yardımcı fiilinden sonra ana fiilin 3. hali ('seen') kullanılmaz; ayrıca hayat deneyimleri 'Have + özne + ever + V3' ile sorulur."
         },
         {
           en: "Shasha and his sister saw a big waterfall last July.",
-          pron: "MEYsın end hiz SİStır soo ı big VOtırfool lest cuLAY",
+          pron: "SAşı end hiz SİStır soo ı big VOtırfool lest cuLAY",
           tag: "Past Simple",
           tagClass: "kt-past",
           whyNotTR: "Bu seçenek geçen temmuzda gerçekleşmiş bitmiş bir olayı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
         },
         {
           en: "Have Shasha and his sister ever seen a big waterfall?",
-          pron: "hev MEYsın end hiz SİStır Evır siin ı big VOtırfool",
+          pron: "hev SAşı end hiz SİStır Evır siin ı big VOtırfool",
           tag: "Present Perfect",
           tagClass: "kt-perfect",
           whyNotTR: ""
         },
         {
           en: "Has Shasha and his sister ever seen a big waterfall?",
-          pron: "hez MEYsın end hiz SİStır Evır siin ı big VOtırfool",
+          pron: "hez SAşı end hiz SİStır Evır siin ı big VOtırfool",
           tag: "Hatalı Kalıp",
           tagClass: "kt-trap",
           whyNotTR: "'Shasha and his sister' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
         },
         {
           en: "Have Shasha and his sister never seen a big waterfall?",
-          pron: "hev MEYsın end hiz SİStır NEvır siin ı big VOtırfool",
+          pron: "hev SAşı end hiz SİStır NEvır siin ı big VOtırfool",
           tag: "Hatalı Kalıp",
           tagClass: "kt-trap",
           whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
@@ -7099,49 +7099,49 @@
       sentenceType: "CONTRAST",
       category: "Zaman Sorusu - Doğa Fotoğrafçılığı (Past Simple - Where did...?)",
       tr: "Shasha dün sabah o renkli kelebeği nerede fotoğrafladı?",
-      ua: "Де Ме́йсон учо́ра вра́нці сфотографува́в того́ яскра́вого мете́лика?",
-      uaPron: "de MEYson uÇOra VRANtsi sfotohrafuVAV toHO yasKRAvoho meTElıka",
+      ua: "Де Са́ша вчо́ра вра́нці сфотографува́в того́ яскра́вого мете́лика?",
+      uaPron: "de SAşa VÇOra VRANtsi sfotohrafuVAV toHO yasKRAvoho meTElıka",
       correctIndex: 1,
       options: [
         {
           en: "Where has Shasha photographed that colorful butterfly yesterday morning?",
-          pron: "veır hez MEYsın FOUtıgreft det KAlırfıl BAtırflay YEStırdey MOORning",
+          pron: "veır hez SAşı FOUtıgreft det KAlırfıl BAtırflay YEStırdey MOORning",
           tag: "Zaman Hatası",
           tagClass: "kt-trap",
           whyNotTR: "'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için Present Perfect ('has ... photographed') kullanılmaz."
         },
         {
           en: "Where did Shasha photograph that colorful butterfly yesterday morning?",
-          pron: "veır did MEYsın FOUtıgref det KAlırfıl BAtırflay YEStırdey MOORning",
+          pron: "veır did SAşı FOUtıgref det KAlırfıl BAtırflay YEStırdey MOORning",
           tag: "Past Simple",
           tagClass: "kt-past",
           whyNotTR: ""
         },
         {
           en: "Where did Shasha photographed that colorful butterfly yesterday morning?",
-          pron: "veır did MEYsın FOUtıgreft det KAlırfıl BAtırflay YEStırdey MOORning",
+          pron: "veır did SAşı FOUtıgreft det KAlırfıl BAtırflay YEStırdey MOORning",
           tag: "Hatalı Kalıp",
           tagClass: "kt-trap",
           whyNotTR: "Soru cümlesinde 'did' yardımcı fiili varken ana fiil '-ed' almaz, yalın halde ('photograph') kalır."
         },
         {
-          en: "Shasha has just photographed a colorful butterfly in the park.",
-          pron: "MEYsın hez cast FOUtıgreft ı KAlırfıl BAtırflay in dı paark",
+          en: "Shasha has just photographed a colorful butterfly in the garden.",
+          pron: "SAşı hez cast FOUtıgreft ı KAlırfıl BAtırflay in dı GAARdın",
           tag: "Present Perfect",
           tagClass: "kt-perfect",
-          whyNotTR: "Bu seçenek kelebeğin az önce fotoğraflandığını bildiren düz bir Present Perfect cümlesidir; dünle ilgili yer sorusu değildir."
+          whyNotTR: "Bu seçenek kelebeğin az önce fotoğraflandığını bildiren düz bir Present Perfect cümlesidir; yer ve zaman sorusu değildir."
         },
         {
           en: "Where Shasha photographed that colorful butterfly yesterday morning?",
-          pron: "veır MEYsın FOUtıgreft det KAlırfıl BAtırflay YEStırdey MOORning",
+          pron: "veır SAşı FOUtıgreft det KAlırfıl BAtırflay YEStırdey MOORning",
           tag: "Soru Hali",
           tagClass: "kt-trap",
           whyNotTR: "Kurallı geçmiş zaman sorusu için özneden önce 'did' yardımcı fiili gelmelidir."
         }
       ],
-      expTR: "Geçmişteki bitmiş bir olayın yerini sorarken ('Where ... yesterday morning?') 'Where + did + özne + yalın fiil (photograph)' yapısı kullanılır.",
-      expEN: "Use 'Where + did + subject + base verb (photograph)' when asking about a finished past action ('yesterday morning').",
-      expUA: "Для запитань із 'Where' про завершену дію в минулому ('yesterday morning') вживається 'Where + did + підмет + початкове дієслово (photograph)'."
+      expTR: "'Where' ile geçmişteki bitmiş bir olayın yeri sorulurken 'Where + did + özne + yalın fiil (photograph)' yapısı kullanılır.",
+      expEN: "Use 'Where + did + subject + base verb (photograph)' when asking about the place of a finished past action.",
+      expUA: "Для запитань із 'Where' про місце завершеної дії в минулому вживається 'Where + did + підмет + початкове дієслово (photograph)'."
     },
     {
       level: "A1",
@@ -9066,46 +9066,46 @@
       expEN: "With 'yesterday morning', use the Past Simple (V2: bought) of the irregular verb 'buy' for completed past purchases.",
       expUA: "З виразом 'yesterday morning' для завершених покупок у минулому вживається друга форма неправильного дієслова 'buy' ('bought')."
     },
-    {
+   {
       level: "A1",
       sentenceType: "CONTRAST",
-      category: "Zaman Sorusu - Hobi ve Maket (Past Simple - When did...?)",
+      category: "Zaman Sorusu - Maket Yapımı (Past Simple - When did...?)",
       tr: "Shasha mavi maket uçağını ne zaman bitirdi?",
-      ua: "Коли́ Ме́йсон закінчи́в свій си́ній моде́льний літа́к?",
-      uaPron: "koLI MEYson zakinÇIV sviy Sİniy moDELnıy liTAK",
+      ua: "Коли́ Са́ша закінчи́в свій си́ній моде́льний літачо́к?",
+      uaPron: "koLI SAşa zakinÇIV sviy SIniy moDELnıy litaÇOK",
       correctIndex: 1,
       options: [
         {
           en: "When has Shasha finished his blue model airplane?",
-          pron: "ven hez MEYsın Fİnişt hiz bluu MAdıl EERpleyn",
+          pron: "ven hez SAşı Fİnişt hiz bluu MAdıl EİRpleyn",
           tag: "Zaman Hatası",
           tagClass: "kt-trap",
           whyNotTR: "Eylemin gerçekleştiği kesin zamanı soran 'When' sorularında Present Perfect ('has ... finished') kullanılmaz."
         },
         {
           en: "When did Shasha finish his blue model airplane?",
-          pron: "ven did MEYsın Fİniş hiz bluu MAdıl EERpleyn",
+          pron: "ven did SAşı Fİniş hiz bluu MAdıl EİRpleyn",
           tag: "Past Simple",
           tagClass: "kt-past",
           whyNotTR: ""
         },
         {
           en: "When did Shasha finished his blue model airplane?",
-          pron: "ven did MEYsın Fİnişt hiz bluu MAdıl EERpleyn",
+          pron: "ven did SAşı Fİnişt hiz bluu MAdıl EİRpleyn",
           tag: "Hatalı Kalıp",
           tagClass: "kt-trap",
           whyNotTR: "Soru cümlesinde 'did' yardımcı fiili varken ana fiil '-ed' almaz, yalın halde ('finish') kalır."
         },
         {
           en: "Shasha has just finished his blue model airplane.",
-          pron: "MEYsın hez cast Fİnişt hiz bluu MAdıl EERpleyn",
+          pron: "SAşı hez cast Fİnişt hiz bluu MAdıl EİRpleyn",
           tag: "Present Perfect",
           tagClass: "kt-perfect",
-          whyNotTR: "Bu seçenek maketin az önce bittiğini bildiren düz bir Present Perfect cümlesidir; zaman sorusu değildir."
+          whyNotTR: "Bu seçenek uçağın az önce bittiğini bildiren düz bir Present Perfect cümlesidir; zaman sorusu değildir."
         },
         {
           en: "When Shasha finished his blue model airplane?",
-          pron: "ven MEYsın Fİnişt hiz bluu MAdıl EERpleyn",
+          pron: "ven SAşı Fİnişt hiz bluu MAdıl EİRpleyn",
           tag: "Soru Hali",
           tagClass: "kt-trap",
           whyNotTR: "Kurallı geçmiş zaman sorusu için özneden önce 'did' yardımcı fiili gelmelidir."
@@ -10153,54 +10153,54 @@
 // ========================================================================
     // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PART 21 (SORULAR: 207 - 216 / HEDEF: 350)
     // ========================================================================
-    {
+   {
       level: "A1",
       sentenceType: "EXPERIENCE",
       category: "Deneyim Sorusu - Açık Hava Kampı (Present Perfect - ever)",
       tr: "Shasha hiç açık havada yıldızların altında uyudu mu?",
-      ua: "Ме́йсон коли́-не́будь спав під відкри́тим не́бом під зірка́ми?",
-      uaPron: "MEYson koLI NEbud spav pid vidKRItım NEbom pid zirKAmı",
+      ua: "Чи спав коли́-не́будь Са́ша просто не́ба під зірка́ми?",
+      uaPron: "çı spav koLI NEbud SAşa PROSto NEba pid zirKAmı",
       correctIndex: 1,
       options: [
         {
           en: "Did Shasha ever slept under the stars outdoors?",
-          pron: "did MEYsın Evır slept ANdır dı staarz autDOORZ",
+          pron: "did SAşı Evır slept ANdır dı staarz autDOORZ",
           tag: "Hatalı Kalıp",
           tagClass: "kt-trap",
           whyNotTR: "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('slept') kullanılmaz; ayrıca hayat deneyimleri 'Has + özne + ever + V3' ile sorulur."
         },
         {
           en: "Has Shasha ever slept under the stars outdoors?",
-          pron: "hez MEYsın Evır slept ANdır dı staarz autDOORZ",
+          pron: "hez SAşı Evır slept ANdır dı staarz autDOORZ",
           tag: "Present Perfect",
           tagClass: "kt-perfect",
           whyNotTR: ""
         },
         {
-          en: "Shasha slept under the stars at camp last August.",
-          pron: "MEYsın slept ANdır dı staarz et kemp lest OOgıst",
+          en: "Shasha slept under the stars outdoors last August.",
+          pron: "SAşı slept ANdır dı staarz autDOORZ lest OOgıst",
           tag: "Past Simple",
           tagClass: "kt-past",
           whyNotTR: "Bu seçenek geçen ağustosta gerçekleşmiş bitmiş bir olayı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
         },
         {
           en: "Have Shasha ever slept under the stars outdoors?",
-          pron: "hev MEYsın Evır slept ANdır dı staarz autDOORZ",
+          pron: "hev SAşı Evır slept ANdır dı staarz autDOORZ",
           tag: "Hatalı Kalıp",
           tagClass: "kt-trap",
           whyNotTR: "'Shasha' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
         },
         {
           en: "Has Shasha never slept under the stars outdoors?",
-          pron: "hez MEYsın NEvır slept ANdır dı staarz autDOORZ",
+          pron: "hez SAşı NEvır slept ANdır dı staarz autDOORZ",
           tag: "Hatalı Kalıp",
           tagClass: "kt-trap",
           whyNotTR: "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
         }
       ],
-      expTR: "Tekil öznelerle hayat boyu edinilen deneyimleri sorarken zaman belirtilmez ve 'Has + özne + ever + V3 (sleep - slept - slept)' kalıbı kullanılır.",
-      expEN: "Use 'Has + singular subject + ever + V3 (sleep - slept - slept)' to ask about life experiences without a specific past time.",
-      expUA: "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (sleep - slept - slept)'."
+      expTR: "Tekil öznelerle hayat boyu edinilen deneyimleri sorarken zaman belirtilmez ve 'Has + özne + ever + V3 (slept)' kalıbı kullanılır.",
+      expEN: "Use 'Has + singular subject + ever + V3 (slept)' to ask about life experiences without a specific past time.",
+      expUA: "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (slept)'."
     },
     {
       level: "A1",
@@ -22571,46 +22571,46 @@
       expEN: "Use 'has + just + V3 (filled)' with singular subjects to emphasize an action completed moments ago with a present result.",
       expUA: "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (filled)'."
     },
-    {
+   {
       level: "A2",
       sentenceType: "EXPERIENCE",
-      category: "Çoktan Tamamlanan Eylem - Ulaşım ve Liman (Present Perfect - already)",
+      category: "Çoktan Tamamlanan Eylem - Ulaşım ve Feribot (Present Perfect - already)",
       tr: "Yolcular sabah feribotuna binmeden önce araç biletlerini gişede çoktan onaylattılar.",
-      ua: "Пасажи́ри вже зареєструва́ли квитки́ на авто́ в ка́сі пе́ред поса́дкою на поро́м.",
-      uaPron: "pasaJIrı vje zareyestruVAlı kvıtKI na avTO v KAsi PEred poSADkoyu na poROM",
+      ua: "Пасажи́ри вже підтверди́ли свої́ квитки́ на авто́ в ка́сі пе́ред поса́дкою на ра́нковий поро́м.",
+      uaPron: "pasaJIrı vje pidtverDIlı svoYİ kvıtKI na avTO v KAsi PEred poSADkoyu na RANkovıy poROM",
       correctIndex: 4,
       options: [
         {
-          en: "The passengers already validate their vehicle tickets at the booth today.",
-          pron: "dı PEsıncırz oolREdi VElıdeyt deır Vİİıkıl Tİkıts et dı buuθ tıDEY",
+          en: "The passengers already validate their vehicle tickets before boarding the morning ferry.",
+          pron: "dı PEsıncırz oolREdi VElıdeyt deır Vİİıkıl Tİkıts biFOOR BOORding dı MOORning FEri",
           tag: "Zaman Hatası",
           tagClass: "kt-trap",
-          whyNotTR: "Tamamlanmış bir onay sonucunu anlatmak için Geniş Zaman ('validate') değil Present Perfect ('have already validated') kullanılmalıdır."
+          whyNotTR: "Tamamlanmış bir onaylama sonucunu anlatmak için Geniş Zaman ('validate') değil Present Perfect ('have already validated') kullanılmalıdır."
         },
         {
-          en: "The passengers validated their vehicle tickets at the booth an hour ago.",
-          pron: "dı PEsıncırz VElıdeytıd deır Vİİıkıl Tİkıts et dı buuθ en AUr ıGOU",
+          en: "The passengers validated their vehicle tickets before boarding the ferry yesterday morning.",
+          pron: "dı PEsıncırz VElıdeytıd deır Vİİıkıl Tİkıts biFOOR BOORding dı FEri YEStırdey MOORning",
           tag: "Past Simple",
           tagClass: "kt-past",
-          whyNotTR: "Zıt yapı çeldiricisi: Bu seçenek biletlerin bir saat önce onaylandığını bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+          whyNotTR: "Bu seçenek dün sabah gerçekleşmiş bitmiş bir olayı bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
         },
         {
-          en: "The passengers have validated their vehicle tickets at the booth yet.",
-          pron: "dı PEsıncırz hev VElıdeytıd deır Vİİıkıl Tİkıts et dı buuθ yet",
+          en: "The passengers have validated their vehicle tickets before boarding the morning ferry yet.",
+          pron: "dı PEsıncırz hev VElıdeytıd deır Vİİıkıl Tİkıts biFOOR BOORding dı MOORning FEri yet",
           tag: "Hatalı Kalıp",
           tagClass: "kt-trap",
-          whyNotTR: "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
+          whyNotTR: "'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
         },
         {
-          en: "The passengers has already validated their vehicle tickets at the booth.",
-          pron: "dı PEsıncırz hez oolREdi VElıdeytıd deır Vİİıkıl Tİkıts et dı buuθ",
+          en: "The passengers has already validated their vehicle tickets before boarding the morning ferry.",
+          pron: "dı PEsıncırz hez oolREdi VElıdeytıd deır Vİİıkıl Tİkıts biFOOR BOORding dı MOORning FEri",
           tag: "Hatalı Kalıp",
           tagClass: "kt-trap",
           whyNotTR: "'The passengers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
         },
         {
-          en: "The passengers have already validated their vehicle tickets at the booth.",
-          pron: "dı PEsıncırz hev oolREdi VElıdeytıd deır Vİİıkıl Tİkıts et dı buuθ",
+          en: "The passengers have already validated their vehicle tickets at the booth before boarding the morning ferry.",
+          pron: "dı PEsıncırz hev oolREdi VElıdeytıd deır Vİİıkıl Tİkıts et dı buuθ biFOOR BOORding dı MOORning FEri",
           tag: "Present Perfect",
           tagClass: "kt-perfect",
           whyNotTR: ""
