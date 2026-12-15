@@ -2224,41 +2224,41 @@ const PSCS_QUESTION_BANK = [
     sentenceType: "SIMPLE",
     category: "Geniş Zaman - Wh- Sorusu ve Ulaşım (Present Simple Wh-)",
     tr: "Hızlı feribot değil, şehirler arası otobüs terminale ne zaman varıyor?",
-    ua: "Коли́ міжміськи́й авто́бус прибува́є на терміна́л?",
-    uaPron: "koLI mijmisKIY avTObus prıbuVAye na termiNAL",
+    ua: "Не швидкісни́й поро́м, коли́ міжміськи́й авто́бус прибува́є на терміна́л?",
+    uaPron: "ne şvıdkisNIY poROM, koLI mijmisKIY avTObus prıbuVAye na termiNAL",
     correctIndex: 0,
     options: [
       {
-        en: "When does the intercity bus arrive at the terminal?",
-        pron: "ven daz dı İNtırsiti bas ıRAYV et dı TÖÖRminıl",
+        en: "Not the high-speed ferry, when does the intercity bus arrive at the terminal?",
+        pron: "nat dı hay-spiid FEri, ven daz dı İNtırsiti bas ıRAYV et dı TÖÖRminıl",
         tag: "Present Simple",
         tagClass: "kt-simple",
         whyNotTR: ""
       },
       {
-        en: "When is the intercity bus arriving at the terminal?",
-        pron: "ven iz dı İNtırsiti bas ıRAYving et dı TÖÖRminıl",
+        en: "Not the high-speed ferry, when is the intercity bus arriving at the terminal?",
+        pron: "nat dı hay-spiid FEri, ven iz dı İNtırsiti bas ıRAYving et dı TÖÖRminıl",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Resmi ulaşım tarifeleri ve sabit varış saatleri sorulurken Şimdiki Zaman yerine Geniş Zaman (Present Simple) kullanılır."
       },
       {
-        en: "When do the intercity bus arrive at the terminal?",
-        pron: "ven duu dı İNtırsiti bas ıRAYV et dı TÖÖRminıl",
+        en: "Not the high-speed ferry, when do the intercity bus arrive at the terminal?",
+        pron: "nat dı hay-spiid FEri, ven duu dı İNtırsiti bas ıRAYV et dı TÖÖRminıl",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'the intercity bus' tekil bir özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "When does the intercity bus arrives at the terminal?",
-        pron: "ven daz dı İNtırsiti bas ıRAYVZ et dı TÖÖRminıl",
+        en: "Not the high-speed ferry, when does the intercity bus arrives at the terminal?",
+        pron: "nat dı hay-spiid FEri, ven daz dı İNtırsiti bas ıRAYVZ et dı TÖÖRminıl",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (arrive)."
       },
       {
-        en: "When the intercity bus arrives at the terminal?",
-        pron: "ven dı İNtırsiti bas ıRAYVZ et dı TÖÖRminıl",
+        en: "Not the high-speed ferry, when the intercity bus arrives at the terminal?",
+        pron: "nat dı hay-spiid FEri, ven dı İNtırsiti bas ıRAYVZ et dı TÖÖRminıl",
         tag: "Soru Hali",
         tagClass: "kt-trap",
         whyNotTR: "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
@@ -2712,7 +2712,7 @@ const PSCS_QUESTION_BANK = [
 /* ==========================================================================
      A1 PART 4 (SORULAR: 31 - 40) — 01-present-simple-continuous-stative-questions.js
      ========================================================================== */
-  {
+ {
     level: "A1",
     sentenceType: "SIMPLE",
     category: "Geniş Zaman - Tekil Özne ve Sıklık İfadesi (Present Simple)",
@@ -2736,7 +2736,7 @@ const PSCS_QUESTION_BANK = [
         whyNotTR: "'twice a week' (haftada iki kez) düzenli tekrarlanan bir programı bildirir; Şimdiki Zaman yerine Geniş Zaman kullanılmalıdır."
       },
       {
-        en: "The cargo plane carries medical supplies to the northern island twice a week.",
+        en: "The cargo plane carrys medical supplies to the northern island twice a week.",
         pron: "dı KAARgou pleyn KErİİz MEdıkıl sıPLAYZ tu dı NOORdırn AYlınd tvays ı viik",
         tag: "Yazım / Kalıp Hatası",
         tagClass: "kt-trap",
@@ -34260,499 +34260,6 @@ const PSCS_QUESTION_BANK = [
     expTR: "'Every evening' düzenli akşam rutinlerini sorar; tekil öznelerle 'Does + tekil özne + yalın fiil?' ('Does Charlotte put...?') kullanılır.",
     expEN: "'Every evening' asks about regular evening routines; use 'Does + singular subject + base verb?' ('Does Charlotte put...?') in the Present Simple.",
     expUA: "Вираз 'every evening' (щовечора) запитує про регулярні вечірні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Charlotte put...?')."
-  },
-/* ==========================================================================
-     A2 PART 35 (SORULAR: 341 - 350) — 01-present-simple-continuous-stative-questions.js
-     ========================================================================== */
-  {
-    level: "A2",
-    sentenceType: "SIMPLE",
-    category: "Geniş Zaman - Sabah Rutini ve Sıklık (Present Simple)",
-    tr: "Daniel işe gitmek için evden çıkmadan önce her sabah banyodaki aynayı siler.",
-    ua: "Да́ніель щора́нку протира́є дзе́ркало у ва́нній кімна́ті пе́ред тим, як ви́йти з до́му на робо́ту.",
-    uaPron: "DAniel şçoRANku protıRAye DZERkalo u VANniy kimNAti PEred tım, yak VIYtı z DOmu na roBOtu",
-    correctIndex: 0,
-    options: [
-      {
-        en: "Daniel wipes the bathroom mirror every morning before leaving home for work.",
-        pron: "DENyıl vayps dı BEΘruum Mİrır EVri MOORning biFOOR Lİİving houm for vörk",
-        tag: "Present Simple",
-        tagClass: "kt-simple",
-        whyNotTR: ""
-      },
-      {
-        en: "Daniel is wiping the bathroom mirror every morning before leaving home for work.",
-        pron: "DENyıl iz VAYping dı BEΘruum Mİrır EVri MOORning biFOOR Lİİving houm for vörk",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "'every morning' (her sabah) düzenli bir sabah rutinini gösterdiği için Şimdiki Zaman kullanılmaz."
-      },
-      {
-        en: "Daniel wipe the bathroom mirror every morning before leaving home for work.",
-        pron: "DENyıl vayp dı BEΘruum Mİrır EVri MOORning biFOOR Lİİving houm for vörk",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Daniel' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (wipes)."
-      },
-      {
-        en: "Daniel is wipes the bathroom mirror every morning before leaving home for work.",
-        pron: "DENyıl iz vayps dı BEΘruum Mİrır EVri MOORning biFOOR Lİİving houm for vörk",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' getirilmez."
-      },
-      {
-        en: "Does Daniel wipe the bathroom mirror every morning before leaving home for work?",
-        pron: "daz DENyıl vayp dı BEΘruum Mİrır EVri MOORning biFOOR Lİİving houm for vörk",
-        tag: "Soru Hali",
-        tagClass: "kt-trap",
-        whyNotTR: "Verilen cümle bir soru değil, günlük alışkanlığı bildiren olumlu bir cümledir."
-      }
-    ],
-    expTR: "'Every morning' düzenli tekrarlanan bir sabah rutinini gösterir; tekil öznelerle Present Simple ('wipes') kullanılır.",
-    expEN: "'Every morning' indicates a daily morning routine; use the Present Simple ('wipes') with singular subjects.",
-    expUA: "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('wipes')."
-  },
-  {
-    level: "A2",
-    sentenceType: "CONTINUOUS",
-    category: "Şimdiki Zaman - Geçici İyileşme ve Günlük Hayat (Present Continuous 'this week')",
-    tr: "Sağ bileğini incittiği için Hannah bu hafta mutfakta ağır tencereleri kaldırmıyor.",
-    ua: "Ха́нна не підніма́є важкі́ кастру́лі на ку́хні цьо́го ти́жня, тому́ що пошко́дила пра́ве зап'я́стя.",
-    uaPron: "HANna ne pidniMAye vajKİ kasTRUli na KUHni TSYOho TIJnya, toMU şço poşKOdıla PRAve zapYAstya",
-    correctIndex: 1,
-    options: [
-      {
-        en: "Hannah does not lift heavy pots in the kitchen this week because she hurt her right wrist.",
-        pron: "HEna daz nat lift HEvi pats in dı Kİçın dis viik biKOZ şii hört hör rayt rist",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "'this week' (bu hafta) kalıcı bir durumu değil geçici bir önlemi anlattığı için Şimdiki Zaman kullanılmalıdır."
-      },
-      {
-        en: "Hannah is not lifting heavy pots in the kitchen this week because she hurt her right wrist.",
-        pron: "HEna iz nat LİFting HEvi pats in dı Kİçın dis viik biKOZ şii hört hör rayt rist",
-        tag: "Present Continuous",
-        tagClass: "kt-continuous",
-        whyNotTR: ""
-      },
-      {
-        en: "Hannah not lifting heavy pots in the kitchen this week because she hurt her right wrist.",
-        pron: "HEna nat LİFting HEvi pats in dı Kİçın dis viik biKOZ şii hört hör rayt rist",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
-      },
-      {
-        en: "Hannah are not lifting heavy pots in the kitchen this week because she hurt her right wrist.",
-        pron: "HEna aar nat LİFting HEvi pats in dı Kİçın dis viik biKOZ şii hört hör rayt rist",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Hannah' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılır."
-      },
-      {
-        en: "Hannah is not lift heavy pots in the kitchen this week because she hurt her right wrist.",
-        pron: "HEna iz nat lift HEvi pats in dı Kİçın dis viik biKOZ şii hört hör rayt rist",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'is' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (lifting)."
-      }
-    ],
-    expTR: "'This week' gibi geçici dönemlerde yapılmayan eylemler için Present Continuous olumsuz yapı ('is not lifting') kullanılır.",
-    expEN: "Use the negative Present Continuous ('is not lifting') for temporary exceptions happening 'this week'.",
-    expUA: "Для тимчасових винятків, що тривають 'this week' (цього тижня), вживається заперечна форма Present Continuous ('is not lifting')."
-  },
-  {
-    level: "A2",
-    sentenceType: "STATIVE",
-    category: "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'look' + Sıfat)",
-    tr: "Oliver yeni açık mavi kazağıyla oldukça dinlenmiş ve mutlu görünüyor.",
-    ua: "О́лівер вигляда́є ду́же відпочи́лим і щасли́вим у своє́му ново́му світло-си́ньому светрі.",
-    uaPron: "Oliver vıhlyaDAye DUje vidpoÇIlım i şçasLIvım u svoYEmu noVOmu svitlo-Sİnyomu SVETri",
-    correctIndex: 2,
-    options: [
-      {
-        en: "Oliver is looking very rested and happy in his new light blue sweater.",
-        pron: "Alıvır iz LUKing VEri REStıd end HEpi in hiz nyuu layt bluu SVEtır",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'look' (... görünmek) dış görünüş bildiren bir durum fiilidir (Stative Verb) ve '-ing' almaz."
-      },
-      {
-        en: "Oliver look very rested and happy in his new light blue sweater.",
-        pron: "Alıvır luk VEri REStıd end HEpi in hiz nyuu layt bluu SVEtır",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Oliver' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (looks)."
-      },
-      {
-        en: "Oliver looks very rested and happy in his new light blue sweater.",
-        pron: "Alıvır luks VEri REStıd end HEpi in hiz nyuu layt bluu SVEtır",
-        tag: "Stative Verb",
-        tagClass: "kt-stative",
-        whyNotTR: ""
-      },
-      {
-        en: "Oliver is looks very rested and happy in his new light blue sweater.",
-        pron: "Alıvır iz luks VEri REStıd end HEpi in hiz nyuu layt bluu SVEtır",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "Geniş Zaman olumlu cümlelerde özne ile ana fiil arasına 'is' getirilmez."
-      },
-      {
-        en: "Oliver looking very rested and happy in his new light blue sweater.",
-        pron: "Alıvır LUKing VEri REStıd end HEpi in hiz nyuu layt bluu SVEtır",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'look' durum fiili olduğu için '-ing' almaz."
-      }
-    ],
-    expTR: "'Look' (görünmek) bir kişinin görünüşünü anlatırken Stative Verb'dür ve '-ing' almaz ('looks').",
-    expEN: "'Look' (to appear) is a stative verb when describing appearance and never takes '-ing' ('looks').",
-    expUA: "'Look' (виглядати) є дієсловом стану при описі зовнішності і не вживається з '-ing' ('looks')."
-  },
-  {
-    level: "A2",
-    sentenceType: "SIMPLE",
-    category: "Geniş Zaman - Soru Sorma ve Alışkanlık (Present Simple Wh-)",
-    tr: "Emma ve eşi hafta sonları kahvaltılarını genellikle hangi kafede yapar?",
-    ua: "У яко́му кафе́ Е́мма та її́ чолові́к зазвича́й сні́дають у вихідні́?",
-    uaPron: "u yaKOmu kaFE EMma ta yiYİ çoloVİK zazvıÇAY SNİdayut u vıhidNİ",
-    correctIndex: 3,
-    options: [
-      {
-        en: "Which cafe are Emma and her husband usually having breakfast at on weekends?",
-        pron: "viç kaFEY aar EMa end hör HAZbınd YUUjuıli HEving BREKfıst et on VİİKendz",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "'usually' ve 'on weekends' düzenli hafta sonu rutinini sorduğu için Geniş Zaman kullanılmalıdır."
-      },
-      {
-        en: "Which cafe does Emma and her husband usually have breakfast at on weekends?",
-        pron: "viç kaFEY daz EMa end hör HAZbınd YUUjuıli hev BREKfıst et on VİİKendz",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Emma and her husband' çoğul özne ('they') olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
-      },
-      {
-        en: "Which cafe Emma and her husband usually have breakfast at on weekends?",
-        pron: "viç kaFEY EMa end hör HAZbınd YUUjuıli hev BREKfıst et on VİİKendz",
-        tag: "Soru Hali",
-        tagClass: "kt-trap",
-        whyNotTR: "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
-      },
-      {
-        en: "Which cafe do Emma and her husband usually have breakfast at on weekends?",
-        pron: "viç kaFEY duu EMa end hör HAZbınd YUUjuıli hev BREKfıst et on VİİKendz",
-        tag: "Present Simple",
-        tagClass: "kt-simple",
-        whyNotTR: ""
-      },
-      {
-        en: "Which cafe do Emma and her husband usually has breakfast at on weekends?",
-        pron: "viç kaFEY duu EMa end hör HAZbınd YUUjuıli hez BREKfıst et on VİİKendz",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "Soru cümlesinde 'do' yardımcı fiili varken ana fiil yalın kalır, 'has' değil 'have' olur."
-      }
-    ],
-    expTR: "'On weekends' düzenli alışkanlıkları sorar; çoğul öznelerle Present Simple'da 'Which + isim + do + çoğul özne + usually + yalın fiil?' kullanılır.",
-    expEN: "'On weekends' asks about regular habits; use 'Which + noun + do + plural subject + usually + base verb?' in the Present Simple.",
-    expUA: "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; у множині вживається схема 'Which + іменник + do + підмет + usually + дієслово?'."
-  },
-  {
-    level: "A2",
-    sentenceType: "CONTINUOUS",
-    category: "Şimdiki Zaman - Konuşma Anı ve Hazırlık (Present Continuous 'right now')",
-    tr: "Sessiz ol lütfen! Liam şu anda salonda büyükbabasına yeni bir mektup okuyor.",
-    ua: "Будь ти́хіше, будь ла́ска! Лі́ам пря́мо за́раз чита́є нового́ листа́ своє́му дідусе́ві у віта́льні.",
-    uaPron: "bud TIhişe, bud LASka! Lİam PRYAmo ZAraz çıTAye noVOho lısTA svoYEmu diduSEvi u viTALni",
-    correctIndex: 4,
-    options: [
-      {
-        en: "Be quiet, please! Liam reads a new letter to his grandfather in the living room right now.",
-        pron: "bii KVAYıt, pliiz! Lİİım riidz ı nyuu LEtır tu hiz GRENDfaadır in dı Lİving ruum rayt nau",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "'Be quiet!' ve 'right now' eylemin tam konuşma anında yapıldığını gösterir; Şimdiki Zaman kullanılmalıdır."
-      },
-      {
-        en: "Be quiet, please! Liam reading a new letter to his grandfather in the living room right now.",
-        pron: "bii KVAYıt, pliiz! Lİİım Rİİding ı nyuu LEtır tu hiz GRENDfaadır in dı Lİving ruum rayt nau",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
-      },
-      {
-        en: "Be quiet, please! Liam are reading a new letter to his grandfather in the living room right now.",
-        pron: "bii KVAYıt, pliiz! Lİİım aar Rİİding ı nyuu LEtır tu hiz GRENDfaadır in dı Lİving ruum rayt nau",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Liam' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılır."
-      },
-      {
-        en: "Be quiet, please! Liam is read a new letter to his grandfather in the living room right now.",
-        pron: "bii KVAYıt, pliiz! Lİİım iz riid ı nyuu LEtır tu hiz GRENDfaadır in dı Lİving ruum rayt nau",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'is' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (reading)."
-      },
-      {
-        en: "Be quiet, please! Liam is reading a new letter to his grandfather in the living room right now.",
-        pron: "bii KVAYıt, pliiz! Lİİım iz Rİİding ı nyuu LEtır tu hiz GRENDfaadır in dı Lİving ruum rayt nau",
-        tag: "Present Continuous",
-        tagClass: "kt-continuous",
-        whyNotTR: ""
-      }
-    ],
-    expTR: "'Be quiet!' ünlemi ve 'right now' zarfıyla konuşma anında süren eylemler tekil öznelerde Present Continuous ('is reading') ile ifade edilir.",
-    expEN: "Use the Present Continuous ('is reading') with singular subjects for actions happening 'right now' after 'Be quiet!'.",
-    expUA: "Після вигуку 'Be quiet!' зі словами 'right now' дія в однині передається через Present Continuous ('is reading')."
-  },
-  {
-    level: "A2",
-    sentenceType: "STATIVE",
-    category: "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
-    tr: "Mutfak masasının üzerindeki şu yeşil cam su şişesi iş arkadaşımız Clara'ya ait.",
-    ua: "Та зеле́на скляна́ пля́шка для води́ на ку́хонному столі́ нале́жить на́шій коле́зі Кла́рі.",
-    uaPron: "ta zeLEna sklyaNA PLYAşka dlya voDI na KUhonnomu stoLİ naLEjıt NAşiy koLEzi KLAri",
-    correctIndex: 0,
-    options: [
-      {
-        en: "That green glass water bottle on the kitchen table belongs to our coworker Clara.",
-        pron: "det griin gles VOtır BAtıl on dı Kİçın TEYbıl biLONGZ tu aur KOUvörkır KLAra",
-        tag: "Stative Verb",
-        tagClass: "kt-stative",
-        whyNotTR: ""
-      },
-      {
-        en: "That green glass water bottle on the kitchen table is belonging to our coworker Clara.",
-        pron: "det griin gles VOtır BAtıl on dı Kİçın TEYbıl iz biLONGing tu aur KOUvörkır KLAra",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'belong to' (-e ait olmak) bir durum fiilidir (Stative Verb) ve '-ing' almaz."
-      },
-      {
-        en: "That green glass water bottle on the kitchen table belong to our coworker Clara.",
-        pron: "det griin gles VOtır BAtıl on dı Kİçın TEYbıl biLONG tu aur KOUvörkır KLAra",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'That green glass water bottle' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (belongs)."
-      },
-      {
-        en: "That green glass water bottle on the kitchen table is belongs to our coworker Clara.",
-        pron: "det griin gles VOtır BAtıl on dı Kİçın TEYbıl iz biLONGZ tu aur KOUvörkır KLAra",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "Geniş Zaman olumlu cümlelerde özne ile ana fiil arasına 'is' getirilmez."
-      },
-      {
-        en: "That green glass water bottle on the kitchen table belonging to our coworker Clara.",
-        pron: "det griin gles VOtır BAtıl on dı Kİçın TEYbıl biLONGing tu aur KOUvörkır KLAra",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'belong to' durum fiili olduğu için '-ing' almaz."
-      }
-    ],
-    expTR: "'Belong to' (ait olmak) Stative Verb'dür ve '-ing' almaz; tekil öznelerle Present Simple'da '-s' alır ('belongs to').",
-    expEN: "'Belong to' is a stative verb and never takes '-ing'; use 'belongs to' with singular subjects in the Present Simple.",
-    expUA: "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
-  },
-  {
-    level: "A2",
-    sentenceType: "SIMPLE",
-    category: "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
-    tr: "Noah soğuk kış akşamlarında balkonda oturmaz çünkü içeride kitap okumayı tercih eder.",
-    ua: "Но́а не сиди́ть на балко́ні холо́дними зимо́вими вечора́ми, тому́ що віддає́ перева́гу чита́нню в примі́щенні.",
-    uaPron: "NOa ne sıDİT na balKOni hoLODnımı zıMOvımı veçoRAmı, toMU şço viddaYE pereVAhu çıTANnyu v prıMİşçenni",
-    correctIndex: 1,
-    options: [
-      {
-        en: "Noah is not sitting on the balcony on cold winter evenings because he prefers reading indoors.",
-        pron: "NOUı iz nat Sİting on dı BELkıni on kould VİNtır İİVningz biKOZ hii priFÖÖRZ Rİİding inDOORZ",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "'on cold winter evenings' (soğuk kış akşamlarında) kalıcı bir alışkanlığı anlattığı için Geniş Zaman kullanılmalıdır."
-      },
-      {
-        en: "Noah does not sit on the balcony on cold winter evenings because he prefers reading indoors.",
-        pron: "NOUı daz nat sit on dı BELkıni on kould VİNtır İİVningz biKOZ hii priFÖÖRZ Rİİding inDOORZ",
-        tag: "Present Simple",
-        tagClass: "kt-simple",
-        whyNotTR: ""
-      },
-      {
-        en: "Noah do not sit on the balcony on cold winter evenings because he prefers reading indoors.",
-        pron: "NOUı duu nat sit on dı BELkıni on kould VİNtır İİVningz biKOZ hii priFÖÖRZ Rİİding inDOORZ",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Noah' tekil özne ('he') olduğu için 'do not' yerine 'does not' kullanılmalıdır."
-      },
-      {
-        en: "Noah does not sits on the balcony on cold winter evenings because he prefers reading indoors.",
-        pron: "NOUı daz nat sits on dı BELkıni on kould VİNtır İİVningz biKOZ hii priFÖÖRZ Rİİding inDOORZ",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (sit)."
-      },
-      {
-        en: "Noah not sits on the balcony on cold winter evenings because he prefers reading indoors.",
-        pron: "NOUı nat sits on dı BELkıni on kould VİNtır İİVningz biKOZ hii priFÖÖRZ Rİİding inDOORZ",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
-      }
-    ],
-    expTR: "'On cold winter evenings' gibi düzenli alışkanlıkları olumsuz ifade ederken tekil öznelerle 'does not + yalın fiil' ('does not sit') kullanılır.",
-    expEN: "Use 'does not + base verb' ('does not sit') with singular subjects to state regular negative routines.",
-    expUA: "Для заперечення регулярних вечірніх звичок в однині вживається 'does not + дієслово' ('does not sit')."
-  },
-  {
-    level: "A2",
-    sentenceType: "CONTINUOUS",
-    category: "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
-    tr: "Sophie ve kuzeni bu cumartesi öğleden sonra şehir parkında açık hava konserine gidiyor.",
-    ua: "Со́фі та її́ двою́рідна сестра́ йду́ть на конце́рт про́сто не́ба в місько́му па́рку ціє́ї субо́ти пі́сля обі́ду.",
-    uaPron: "SOfi ta yiYİ dvoYURidna sestRA ydut na konTSERT PROSto NEba v misKOmu PARku tsiYEyi suBOtı PİSlya oBİdu",
-    correctIndex: 2,
-    options: [
-      {
-        en: "Sophie and her cousin go to an outdoor concert in the city park this Saturday afternoon.",
-        pron: "SOUfi end hör KAzın gou tu en AUTdoor KANsırt in dı Sİti paark dis SEtırdey eftırNUUN",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "'this Saturday afternoon' (bu cumartesi öğleden sonra) planlanmış kişisel bir etkinliği anlattığı için Şimdiki Zaman kullanılır."
-      },
-      {
-        en: "Sophie and her cousin going to an outdoor concert in the city park this Saturday afternoon.",
-        pron: "SOUfi end hör KAzın GOUing tu en AUTdoor KANsırt in dı Sİti paark dis SEtırdey eftırNUUN",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
-      },
-      {
-        en: "Sophie and her cousin are going to an outdoor concert in the city park this Saturday afternoon.",
-        pron: "SOUfi end hör KAzın aar GOUing tu en AUTdoor KANsırt in dı Sİti paark dis SEtırdey eftırNUUN",
-        tag: "Present Continuous",
-        tagClass: "kt-continuous",
-        whyNotTR: ""
-      },
-      {
-        en: "Sophie and her cousin is going to an outdoor concert in the city park this Saturday afternoon.",
-        pron: "SOUfi end hör KAzın iz GOUing tu en AUTdoor KANsırt in dı Sİti paark dis SEtırdey eftırNUUN",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Sophie and her cousin' çoğul özne ('they') olduğu için 'is' değil 'are' yardımcı fiili kullanılır."
-      },
-      {
-        en: "Sophie and her cousin are go to an outdoor concert in the city park this Saturday afternoon.",
-        pron: "SOUfi end hör KAzın aar gou tu en AUTdoor KANsırt in dı Sİti paark dis SEtırdey eftırNUUN",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'are' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (going)."
-      }
-    ],
-    expTR: "'This Saturday afternoon' gibi zamanı kararlaştırılmış yakın gelecek etkinlikleri için Present Continuous ('are going') kullanılır.",
-    expEN: "Use the Present Continuous ('are going') for planned personal events like 'this Saturday afternoon'.",
-    expUA: "Для запланованих заходів на кшталт 'this Saturday afternoon' вживається Present Continuous ('are going')."
-  },
-  {
-    level: "A2",
-    sentenceType: "STATIVE",
-    category: "Durum Fiili - İhtiyaç ve Günlük Hayat (Stative Verb 'need')",
-    tr: "Jack'in haftalık alışveriş listesini buzdolabının üzerine asmak için küçük mıknatıslara ihtiyacı var.",
-    ua: "Дже́ку потрі́бні мале́нькі магні́ти, щоб пові́сити щотижне́вий спи́сок поку́пок на холоди́льник.",
-    uaPron: "DJEku potRİBni maLENki mahNİtı, şçob poVİsıtı şçotıjNEvıy SPIsok poKUpok na holoDİLnik",
-    correctIndex: 3,
-    options: [
-      {
-        en: "Jack is needing small magnets to hang his weekly shopping list on the refrigerator.",
-        pron: "cek iz Nİİding smool MEGnıts tu heng hiz VİİKli ŞAping list on dı riFRİcıreytır",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb) ve '-ing' almaz."
-      },
-      {
-        en: "Jack need small magnets to hang his weekly shopping list on the refrigerator.",
-        pron: "cek niid smool MEGnıts tu heng hiz VİİKli ŞAping list on dı riFRİcıreytır",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Jack' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (needs)."
-      },
-      {
-        en: "Jack is needs small magnets to hang his weekly shopping list on the refrigerator.",
-        pron: "cek iz niidz smool MEGnıts tu heng hiz VİİKli ŞAping list on dı riFRİcıreytır",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "Geniş Zaman olumlu cümlelerde özne ile ana fiil arasına 'is' getirilmez."
-      },
-      {
-        en: "Jack needs small magnets to hang his weekly shopping list on the refrigerator.",
-        pron: "cek niidz smool MEGnıts tu heng hiz VİİKli ŞAping list on dı riFRİcıreytır",
-        tag: "Stative Verb",
-        tagClass: "kt-stative",
-        whyNotTR: ""
-      },
-      {
-        en: "Jack needing small magnets to hang his weekly shopping list on the refrigerator.",
-        pron: "cek Nİİding smool MEGnıts tu heng hiz VİİKli ŞAping list on dı riFRİcıreytır",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'need' durum fiili olduğu için '-ing' almaz."
-      }
-    ],
-    expTR: "'Need' (ihtiyaç duymak) Stative Verb'dür ve '-ing' almaz; tekil öznelerle Present Simple'da '-s' alır ('needs').",
-    expEN: "'Need' is a stative verb and never takes '-ing'; use 'needs' with singular subjects in the Present Simple.",
-    expUA: "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
-  },
-  {
-    level: "A2",
-    sentenceType: "SIMPLE",
-    category: "Geniş Zaman - Evet/Hayır Sorusu ve Sabah Rutini (Present Simple Yes/No)",
-    tr: "Chloe her sabah kahvaltıdan sonra oturma odasındaki pencereleri havalandırmak için açar mı?",
-    ua: "Чи Хло́я відчиня́є ві́кна у віта́льні, щоб прові́трити кімна́ту щора́нку пі́сля сніда́нку?",
-    uaPron: "çı HLOya vidçıNYAye VİKna u viTALni, şçob proVİtrıtı kimNAtu şçoRANku PİSlya sniDANku",
-    correctIndex: 4,
-    options: [
-      {
-        en: "Is Chloe opening the windows in the living room to air out the room every morning after breakfast?",
-        pron: "iz KLOUi OUpıning dı VİNdouz in dı Lİving ruum tu eır aut dı ruum EVri MOORning AFtır BREKfıst",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "'every morning' (her sabah) düzenli bir günlük rutini sorduğu için Geniş Zaman kullanılmalıdır."
-      },
-      {
-        en: "Do Chloe open the windows in the living room to air out the room every morning after breakfast?",
-        pron: "duu KLOUi OUpın dı VİNdouz in dı Lİving ruum tu eır aut dı ruum EVri MOORning AFtır BREKfıst",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Chloe' tekil özne ('she') olduğu için soru başında 'Do' yerine 'Does' kullanılmalıdır."
-      },
-      {
-        en: "Does Chloe opens the windows in the living room to air out the room every morning after breakfast?",
-        pron: "daz KLOUi OUpınz dı VİNdouz in dı Lİving ruum tu eır aut dı ruum EVri MOORning AFtır BREKfıst",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "Soru cümlesinde 'Does' varken ana fiil yalın kalır, '-s' takısı almaz (open)."
-      },
-      {
-        en: "Chloe opens the windows in the living room to air out the room every morning after breakfast?",
-        pron: "KLOUi OUpınz dı VİNdouz in dı Lİving ruum tu eır aut dı ruum EVri MOORning AFtır BREKfıst",
-        tag: "Soru Hali",
-        tagClass: "kt-trap",
-        whyNotTR: "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
-      },
-      {
-        en: "Does Chloe open the windows in the living room to air out the room every morning after breakfast?",
-        pron: "daz KLOUi OUpın dı VİNdouz in dı Lİving ruum tu eır aut dı ruum EVri MOORning AFtır BREKfıst",
-        tag: "Present Simple",
-        tagClass: "kt-simple",
-        whyNotTR: ""
-      }
-    ],
-    expTR: "'Every morning' düzenli sabah rutinlerini sorar; tekil öznelerle 'Does + tekil özne + yalın fiil?' ('Does Chloe open...?') kullanılır.",
-    expEN: "'Every morning' asks about daily morning routines; use 'Does + singular subject + base verb?' ('Does Chloe open...?') in the Present Simple.",
-    expUA: "Вираз 'every morning' (щоранку) запитує про регулярні ранкові звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Chloe open...?')."
   },
 /* ==========================================================================
      A2 PART 35 (SORULAR: 341 - 350) — 01-present-simple-continuous-stative-questions.js
