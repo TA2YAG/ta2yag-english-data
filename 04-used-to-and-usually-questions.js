@@ -153,7 +153,7 @@
       level: "A1",
       sentenceType: "USUALLY",
       category: "Şimdiki Alışkanlık Olumsuz - Ulaşım (doesn't usually)",
-      tr: "O, tren istasyonuna genellikle taksiye binmez.",
+      tr: "O tren istasyonuna genellikle taksiye binmez.",
       ua: "Вона́ зазвича́й не ї́здить на таксі́ до залізни́чного вокза́лу.",
       uaPron: "voNA zazvıÇAY ne YİZdıt na takSİ do zalizNIÇnoho vokZAlu",
       correctIndex: 2,
@@ -16960,7 +16960,7 @@
       category: "Geçmiş Alışkanlık Evet/Hayır Sorusu - Doğa ve Koleksiyon (Did ... use to?)",
       tr: "Emma ormanda eskiden renkli sonbahar yaprakları toplar mıydı?",
       ua: "Чи Е́мма рані́ше збира́ла барви́сте осі́ннє ли́стя в лі́сі?",
-      uaPron: "çı EMma raNİşe zbıRAla barVIStе oSİNnye LIStya v Lİsi",
+      "uaPron": "çı EMma raNİşe zbıRAla barVISte oSİNnye LIStya v Lİsi",
       correctIndex: 4,
       options: [
         {
@@ -28348,7 +28348,7 @@
       category: "Şimdiki Alışkanlık - Havacılık ve Uçuş Güvenliği (Usually + Present Simple)",
       tr: "Helikopter pilotları kalkıştan önce genellikle rotor kanatlarını inceler ve yakıt göstergelerini kontrol ederler.",
       ua: "Піло́ти гелікопте́рів зазвича́й огляда́ють ло́паті ро́тора та перевіря́ють па́ливні при́лади пе́ред зльо́том.",
-      uaPron: "piLOtı helikopTEriv zazvıÇAY ohlyaDAyut LOpаti ROtora ta pereviRYAyut PAlıvni PRIladı PEred ZLYOtom",
+      "uaPron": "piLOtı helikopTEriv zazvıÇAY ohlyaDAyut LOpati ROtora ta pereviRYAyut PAlıvni PRIladı PEred ZLYOtom",
       correctIndex: 2,
       options: [
         {
@@ -38851,7 +38851,7 @@
       category: "Geçmiş Alışkanlık Olumsuz - Kültür ve Dijital Yayıncılık (didn't use to)",
       tr: "Meslektaşım bağımsız bir ses stüdyosu kurmadan önce belgesel seslendirmelerini eskiden ev stüdyosunda kaydetmezdi.",
       ua: "Мій коле́га рані́ше не запи́сував озву́чення документа́льних фі́льмів у дома́шній сту́дії, пе́рш ніж заснува́в незале́жну аудіосту́дію.",
-      uaPron: "miy koLEha raNİşe ne zaPIsuvav ozVUçennya dokumenTALnıh FİLмiv u doMAŞniy STUdiyi, perş nij zasnuVAV nezaLEJnu audioSTUdiyu",
+      "uaPron": "miy koLEha raNİşe ne zaPIsuvav ozVUçennya dokumenTALnıh FİLmiv u doMAŞniy STUdiyi, perş nij zasnuVAV nezaLEJnu audioSTUdiyu",
       correctIndex: 0,
       options: [
         {
@@ -41267,7 +41267,7 @@
       category: "Şimdiki Alışkanlık - Otomotiv Mühendisliği ve Güvenlik Testi (Usually + Present Simple)",
       tr: "Otomotiv güvenlik mühendisleri yeni elektrikli araç modellerini onaylamadan önce genellikle çarpışma sensörlerini kalibre eder ve batarya soğutma sistemlerini test ederler.",
       ua: "Інжене́ри з автомобі́льної безпе́ки зазвича́й калібру́ють да́тчики зі́ткнення та тесту́ють систе́ми охоло́дження акумуля́торів пе́ред схва́ленням нови́х моде́лей електромобі́лів.",
-      uaPron: "injeNErı z avtomoBİLnoї bezPEkı zazvıÇAY kalibRUyut DATçıkı ZİTknennya ta tesTUyut sısTEmı ohoLODjennya akumulYAtoriv PEred SHVAlennyam noVIH moDEley elektromoBİliv",
+      "uaPron": "injeNErı z avtomoBİLNOyi bezPEkı zazvıÇAY kalibRUyut DATçıkı ZİTknennya ta tesTUyut sısTEmı ohoLODjennya akumulYAtoriv PEred SHVAlennyam noVIH moDEley elektromoBİliv",
       correctIndex: 3,
       options: [
         {
