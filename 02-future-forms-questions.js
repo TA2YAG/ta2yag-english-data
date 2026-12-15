@@ -1178,7 +1178,7 @@
     expEN: "For official bus schedules introduced with 'unless', use 'doesn't + V1' ('doesn't depart') for singular subjects.",
     expUA: "Для офіційних розкладів автобусів зі сполучником 'unless' в однині вживається 'doesn't + V1' ('doesn't depart')."
   },
-  {
+ {
     level: "A1",
     sentenceType: "WILL",
     category: "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
@@ -1188,36 +1188,36 @@
     correctIndex: 3,
     options: [
       {
-        en: "When the airplane stops on the runway, which gate do you think the passengers collect their luggage from?",
-        pron: "ven di ERpleyn staps on dı RANvey, viç geyt duu yuu tink dı PEsıncırz kıLEKT deır LAgıc fram",
+        en: "When the plane stops on the runway, which gate do you think the passengers collect their luggage from?",
+        pron: "ven dı pleyn staps on dı RANvey, viç geyt duu yuu tink dı PEsıncırz kıLEKT deır LAgıc fram",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'do you think' (sence) ile geleceğe yönelik bir tahmin sorulurken Geniş Zaman yerine 'will' ('will collect') kullanılır."
       },
       {
-        en: "When the airplane stops on the runway, which gate do you think will the passengers collect their luggage from?",
-        pron: "ven di ERpleyn staps on dı RANvey, viç geyt duu yuu tink vil dı PEsıncırz kıLEKT deır LAgıc fram",
+        en: "When the plane stops on the runway, which gate do you think will the passengers collect their luggage from?",
+        pron: "ven dı pleyn staps on dı RANvey, viç geyt duu yuu tink vil dı PEsıncırz kıLEKT deır LAgıc fram",
         tag: "Soru Hali",
         tagClass: "kt-trap",
         whyNotTR: "'do you think' kalıbından sonra gelen yan cümle düz cümle sırasıyla ('the passengers will collect') kurulur."
       },
       {
-        en: "When the airplane stops on the runway, which gate do you think the passengers will to collect their luggage from?",
-        pron: "ven di ERpleyn staps on dı RANvey, viç geyt duu yuu tink dı PEsıncırz vil tu kıLEKT deır LAgıc fram",
+        en: "When the plane stops on the runway, which gate do you think the passengers will to collect their luggage from?",
+        pron: "ven dı pleyn staps on dı RANvey, viç geyt duu yuu tink dı PEsıncırz vil tu kıLEKT deır LAgıc fram",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
       },
       {
-        en: "When the airplane stops on the runway, which gate do you think the passengers will collect their luggage from?",
-        pron: "ven di ERpleyn staps on dı RANvey, viç geyt duu yuu tink dı PEsıncırz vil kıLEKT deır LAgıc fram",
+        en: "When the plane stops on the runway, which gate do you think the passengers will collect their luggage from?",
+        pron: "ven dı pleyn staps on dı RANvey, viç geyt duu yuu tink dı PEsıncırz vil kıLEKT deır LAgıc fram",
         tag: "will (Anlık Karar)",
         tagClass: "kt-will",
         whyNotTR: ""
       },
       {
-        en: "When the airplane stops on the runway, which gate do you think the passengers will collecting their luggage from?",
-        pron: "ven di ERpleyn staps on dı RANvey, viç geyt duu yuu tink dı PEsıncırz vil kıLEKting deır LAgıc fram",
+        en: "When the plane stops on the runway, which gate do you think the passengers will collecting their luggage from?",
+        pron: "ven dı pleyn staps on dı RANvey, viç geyt duu yuu tink dı PEsıncırz vil kıLEKting deır LAgıc fram",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz."
@@ -1485,36 +1485,36 @@
     correctIndex: 2,
     options: [
       {
-        en: "After they pass passport control, the passengers will line up at the boarding gate.",
-        pron: "AFtır dey pes PASpoort kınTROUL, dı PEsıncırz vil layn ap et dı BOORding geyt",
+        en: "After they pass passport control, the passengers will line up at the plane boarding gate.",
+        pron: "AFtır dey pes PASpoort kınTROUL, dı PEsıncırz vil layn ap et dı pleyn BOORding geyt",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Uçuş akışı içinde kesinleşmiş ve zamanı belli olan biniş adımı için Present Continuous ('are lining up') kullanılır."
       },
       {
-        en: "After they pass passport control, the passengers lining up at the boarding gate.",
-        pron: "AFtır dey pes PASpoort kınTROUL, dı PEsıncırz LAYning ap et dı BOORding geyt",
+        en: "After they pass passport control, the passengers lining up at the plane boarding gate.",
+        pron: "AFtır dey pes PASpoort kınTROUL, dı PEsıncırz LAYning ap et dı pleyn BOORding geyt",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Present Continuous yapısında çoğul özne için 'are' yardımcı fiili eksik bırakılamaz."
       },
       {
-        en: "After they pass passport control, the passengers are lining up at the boarding gate.",
-        pron: "AFtır dey pes PASpoort kınTROUL, dı PEsıncırz aar LAYning ap et dı BOORding geyt",
+        en: "After they pass passport control, the passengers are lining up at the plane boarding gate.",
+        pron: "AFtır dey pes PASpoort kınTROUL, dı PEsıncırz aar LAYning ap et dı pleyn BOORding geyt",
         tag: "Present Continuous (Kesin Plan)",
         tagClass: "kt-prescont",
         whyNotTR: ""
       },
       {
-        en: "After they pass passport control, the passengers is lining up at the boarding gate.",
-        pron: "AFtır dey pes PASpoort kınTROUL, dı PEsıncırz iz LAYning ap et dı BOORding geyt",
+        en: "After they pass passport control, the passengers is lining up at the plane boarding gate.",
+        pron: "AFtır dey pes PASpoort kınTROUL, dı PEsıncırz iz LAYning ap et dı pleyn BOORding geyt",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'the passengers' çoğul özne olduğu için 'is' değil 'are' yardımcı fiili kullanılır."
       },
       {
-        en: "After they pass passport control, the passengers line up at the boarding gate.",
-        pron: "AFtır dey pes PASpoort kınTROUL, dı PEsıncırz layn ap et dı BOORding geyt",
+        en: "After they pass passport control, the passengers line up at the plane boarding gate.",
+        pron: "AFtır dey pes PASpoort kınTROUL, dı PEsıncırz layn ap et dı pleyn BOORding geyt",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Belirli bir uçuş öncesi gerçekleşen somut hareket planı için Present Continuous ('are lining up') tercih edilir."
@@ -11434,36 +11434,36 @@
     correctIndex: 0,
     options: [
       {
-        en: "If the passenger cannot find small change at the ticket machine in the station, I will give him some coins.",
-        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı STEYşın, ay vil giv him sam koynz",
+        en: "If the passenger cannot find small change at the ticket machine in the train station, I will give him some coins.",
+        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı treyn STEYşın, ay vil giv him sam koynz",
         tag: "will (Anlık Karar)",
         tagClass: "kt-will",
         whyNotTR: ""
       },
       {
-        en: "If the passenger cannot find small change at the ticket machine in the station, I am going to give him some coins.",
-        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı STEYşın, ay em GOUing tu giv him sam koynz",
+        en: "If the passenger cannot find small change at the ticket machine in the train station, I am going to give him some coins.",
+        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı treyn STEYşın, ay em GOUing tu giv him sam koynz",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Bozuk para eksikliği konuşma anında ortaya çıkan beklenmedik bir durumdur; anlık yardım teklifi için 'be going to' yerine 'will' kullanılır."
       },
       {
-        en: "If the passenger cannot find small change at the ticket machine in the station, I will to give him some coins.",
-        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı STEYşın, ay vil tu giv him sam koynz",
+        en: "If the passenger cannot find small change at the ticket machine in the train station, I will to give him some coins.",
+        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı treyn STEYşın, ay vil tu giv him sam koynz",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
       },
       {
-        en: "If the passenger cannot find small change at the ticket machine in the station, I will giving him some coins.",
-        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı STEYşın, ay vil Gİving him sam koynz",
+        en: "If the passenger cannot find small change at the ticket machine in the train station, I will giving him some coins.",
+        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı treyn STEYşın, ay vil Gİving him sam koynz",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('give') kullanılır."
       },
       {
-        en: "If the passenger will not find small change at the ticket machine in the station, I give him some coins.",
-        pron: "if dı PEsıncır vil nat faynd smool çeync et dı Tİkıt mıŞİİN in dı STEYşın, ay giv him sam koynz",
+        en: "If the passenger will not find small change at the ticket machine in the train station, I give him some coins.",
+        pron: "if dı PEsıncır vil nat faynd smool çeync et dı Tİkıt mıŞİİN in dı treyn STEYşın, ay giv him sam koynz",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'If' koşul bağlacından hemen sonra 'will' kullanılmaz; 'will' temel cümlede ('I will give') yer almalıdır."
@@ -14970,7 +14970,7 @@
 /* ==========================================================================
      A1 PART 25 (241-250 / SORULAR: 289 - 300) — future-forms-questions.js
      ========================================================================== */
-  {
+ {
     level: "A1",
     sentenceType: "WILL",
     category: "will - Anlık Yardım Teklifi ve 'If' Bağlacı (Instant Offer)",
@@ -14980,36 +14980,36 @@
     correctIndex: 0,
     options: [
       {
-        en: "If the passenger cannot find small change at the ticket machine in the station, the clerk will give him some coins.",
-        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı STEYşın, dı klörk vil giv him sam koynz",
+        en: "If the passenger cannot find small change at the ticket machine in the train station, the clerk will give him some coins.",
+        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı treyn STEYşın, dı klörk vil giv him sam koynz",
         tag: "will (Anlık Karar)",
         tagClass: "kt-will",
         whyNotTR: ""
       },
       {
-        en: "If the passenger cannot find small change at the ticket machine in the station, the clerk is going to give him some coins.",
-        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı STEYşın, dı klörk iz GOUing tu giv him sam koynz",
+        en: "If the passenger cannot find small change at the ticket machine in the train station, the clerk is going to give him some coins.",
+        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı treyn STEYşın, dı klörk iz GOUing tu giv him sam koynz",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Bozuk para eksikliği konuşma anında ortaya çıkan beklenmedik bir durumdur; anlık yardım teklifi için 'be going to' yerine 'will' kullanılır."
       },
       {
-        en: "If the passenger cannot find small change at the ticket machine in the station, the clerk will to give him some coins.",
-        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı STEYşın, dı klörk vil tu giv him sam koynz",
+        en: "If the passenger cannot find small change at the ticket machine in the train station, the clerk will to give him some coins.",
+        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı treyn STEYşın, dı klörk vil tu giv him sam koynz",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
       },
       {
-        en: "If the passenger cannot find small change at the ticket machine in the station, the clerk will giving him some coins.",
-        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı STEYşın, dı klörk vil Gİving him sam koynz",
+        en: "If the passenger cannot find small change at the ticket machine in the train station, the clerk will giving him some coins.",
+        pron: "if dı PEsıncır KEnot faynd smool çeync et dı Tİkıt mıŞİİN in dı treyn STEYşın, dı klörk vil Gİving him sam koynz",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('give') kullanılır."
       },
       {
-        en: "If the passenger will not find small change at the ticket machine in the station, the clerk gives him some coins.",
-        pron: "if dı PEsıncır vil nat faynd smool çeync et dı Tİkıt mıŞİİN in dı STEYşın, dı klörk givz him sam koynz",
+        en: "If the passenger will not find small change at the ticket machine in the train station, the clerk gives him some coins.",
+        pron: "if dı PEsıncır vil nat faynd smool çeync et dı Tİkıt mıŞİİN in dı treyn STEYşın, dı klörk givz him sam koynz",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'If' koşul bağlacından hemen sonra 'will' kullanılmaz; 'will' temel cümlede ('will give') yer almalıdır."
@@ -15561,7 +15561,7 @@
 /* ==========================================================================
      A1 PART 26 (251-260 / SORULAR: 301 - 312) — future-forms-questions.js
      ========================================================================== */
-  {
+ {
     level: "A1",
     sentenceType: "WILL",
     category: "will - Anlık Yardım Teklifi ve 'As Soon As' Bağlacı (Instant Offer)",
@@ -15571,36 +15571,36 @@
     correctIndex: 0,
     options: [
       {
-        en: "As soon as the passenger tears his luggage tag at the station information desk, the clerk will attach a new one right away.",
-        pron: "ez suun ez dı PEsıncır teırz hiz LAgıc teg et dı STEYşın infırMEYşın desk, dı klörk vil ıTEÇ ı nyuu van rayt ıVEY",
+        en: "As soon as the passenger tears his luggage tag at the train station information desk, the clerk will attach a new one right away.",
+        pron: "ez suun ez dı PEsıncır teırz hiz LAgıc teg et dı treyn STEYşın infırMEYşın desk, dı klörk vil ıTEÇ ı nyuu van rayt ıVEY",
         tag: "will (Anlık Karar)",
         tagClass: "kt-will",
         whyNotTR: ""
       },
       {
-        en: "As soon as the passenger tears his luggage tag at the station information desk, the clerk is going to attach a new one right away.",
-        pron: "ez suun ez dı PEsıncır teırz hiz LAgıc teg et dı STEYşın infırMEYşın desk, dı klörk iz GOUing tu ıTEÇ ı nyuu van rayt ıVEY",
+        en: "As soon as the passenger tears his luggage tag at the train station information desk, the clerk is going to attach a new one right away.",
+        pron: "ez suun ez dı PEsıncır teırz hiz LAgıc teg et dı treyn STEYşın infırMEYşın desk, dı klörk iz GOUing tu ıTEÇ ı nyuu van rayt ıVEY",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Etiketin yırtılması konuşma anında ortaya çıkan beklenmedik bir durumdur; anlık çözüm için 'be going to' yerine 'will' kullanılır."
       },
       {
-        en: "As soon as the passenger tears his luggage tag at the station information desk, the clerk will to attach a new one right away.",
-        pron: "ez suun ez dı PEsıncır teırz hiz LAgıc teg et dı STEYşın infırMEYşın desk, dı klörk vil tu ıTEÇ ı nyuu van rayt ıVEY",
+        en: "As soon as the passenger tears his luggage tag at the train station information desk, the clerk will to attach a new one right away.",
+        pron: "ez suun ez dı PEsıncır teırz hiz LAgıc teg et dı treyn STEYşın infırMEYşın desk, dı klörk vil tu ıTEÇ ı nyuu van rayt ıVEY",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
       },
       {
-        en: "As soon as the passenger tears his luggage tag at the station information desk, the clerk will attaching a new one right away.",
-        pron: "ez suun ez dı PEsıncır teırz hiz LAgıc teg et dı STEYşın infırMEYşın desk, dı klörk vil ıTEçing ı nyuu van rayt ıVEY",
+        en: "As soon as the passenger tears his luggage tag at the train station information desk, the clerk will attaching a new one right away.",
+        pron: "ez suun ez dı PEsıncır teırz hiz LAgıc teg et dı treyn STEYşın infırMEYşın desk, dı klörk vil ıTEçing ı nyuu van rayt ıVEY",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('attach') kullanılır."
       },
       {
-        en: "As soon as the passenger will tear his luggage tag at the station information desk, the clerk attaches a new one right away.",
-        pron: "ez suun ez dı PEsıncır vil teır hiz LAgıc teg et dı STEYşın infırMEYşın desk, dı klörk ıTEçız ı nyuu van rayt ıVEY",
+        en: "As soon as the passenger will tear his luggage tag at the train station information desk, the clerk attaches a new one right away.",
+        pron: "ez suun ez dı PEsıncır vil teır hiz LAgıc teg et dı treyn STEYşın infırMEYşın desk, dı klörk ıTEçız ı nyuu van rayt ıVEY",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'As soon as' zaman bağlacından hemen sonra 'will' kullanılmaz; 'will' temel cümlede ('will attach') yer almalıdır."
@@ -23597,43 +23597,43 @@
     correctIndex: 2,
     options: [
       {
-        en: "Unless the traffic police reopen the mountain tunnel, night intercity coaches won't pass through this route after midnight.",
-        pron: "anLES dı TREfik pıLİİS riOUpın dı MAUNtın TAnıl, nayt intırSİti KOUçız vount pes θruu dis ruut AFtır MİDnayt",
+        en: "Unless the traffic police reopen the mountain tunnel, night intercity buses won't pass through this route after midnight.",
+        pron: "anLES dı TREfik pıLİİS riOUpın dı MAUNtın TAnıl, nayt intırSİti BAsız vount pes θruu dis ruut AFtır MİDnayt",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Gece şehirlerarası otobüslerinin güzergah kuralları resmi ulaşım çizelgesine bağlı olduğu için 'won't' yerine Present Simple ('don't pass') kullanılır."
       },
       {
-        en: "Unless the traffic police reopen the mountain tunnel, night intercity coaches doesn't pass through this route after midnight.",
-        pron: "anLES dı TREfik pıLİİS riOUpın dı MAUNtın TAnıl, nayt intırSİti KOUçız DAzınt pes θruu dis ruut AFtır MİDnayt",
+        en: "Unless the traffic police reopen the mountain tunnel, night intercity buses doesn't pass through this route after midnight.",
+        pron: "anLES dı TREfik pıLİİS riOUpın dı MAUNtın TAnıl, nayt intırSİti BAsız DAzınt pes θruu dis ruut AFtır MİDnayt",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'night intercity coaches' çoğul özne ('they') olduğu için olumsuz yapıda 'doesn't' yerine 'don't' kullanılmalıdır."
+        whyNotTR: "'night intercity buses' çoğul özne ('they') olduğu için olumsuz yapıda 'doesn't' yerine 'don't' kullanılmalıdır."
       },
       {
-        en: "Unless the traffic police reopen the mountain tunnel, night intercity coaches don't pass through this route after midnight.",
-        pron: "anLES dı TREfik pıLİİS riOUpın dı MAUNtın TAnıl, nayt intırSİti KOUçız dount pes θruu dis ruut AFtır MİDnayt",
+        en: "Unless the traffic police reopen the mountain tunnel, night intercity buses don't pass through this route after midnight.",
+        pron: "anLES dı TREfik pıLİİS riOUpın dı MAUNtın TAnıl, nayt intırSİti BAsız dount pes θruu dis ruut AFtır MİDnayt",
         tag: "Present Simple (Tarife)",
         tagClass: "kt-pressimple",
         whyNotTR: ""
       },
       {
-        en: "Unless the traffic police reopen the mountain tunnel, night intercity coaches don't passes through this route after midnight.",
-        pron: "anLES dı TREfik pıLİİS riOUpın dı MAUNtın TAnıl, nayt intırSİti KOUçız dount PEsız θruu dis ruut AFtır MİDnayt",
+        en: "Unless the traffic police reopen the mountain tunnel, night intercity buses don't passes through this route after midnight.",
+        pron: "anLES dı TREfik pıLİİS riOUpın dı MAUNtın TAnıl, nayt intırSİti BAsız dount PEsız θruu dis ruut AFtır MİDnayt",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'don't' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (pass)."
       },
       {
-        en: "Unless the traffic police reopen the mountain tunnel, night intercity coaches aren't passing through this route after midnight.",
-        pron: "anLES dı TREfik pıLİİS riOUpın dı MAUNtın TAnıl, nayt intırSİti KOUçız aarnt PEsing θruu dis ruut AFtır MİDnayt",
+        en: "Unless the traffic police reopen the mountain tunnel, night intercity buses aren't passing through this route after midnight.",
+        pron: "anLES dı TREfik pıLİİS riOUpın dı MAUNtın TAnıl, nayt intırSİti BAsız aarnt PEsing θruu dis ruut AFtır MİDnayt",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Resmi otobüs sefer çizelgesi kuralları sabit tarife bilgisidir; Present Simple ('don't pass') tercih edilir."
       }
     ],
     expTR: "'Unless' (-madıkça) bağlacıyla resmi otobüs sefer kurallarını olumsuz bildirirken çoğul öznelerle 'don't + V1' ('don't pass') kullanılır.",
-    expEN: "Use 'don't + V1' ('don't pass') with plural subjects to state negative official coach schedules introduced with 'unless'.",
+    expEN: "Use 'don't + V1' ('don't pass') with plural subjects to state negative official bus schedules introduced with 'unless'.",
     expUA: "Для заперечення офіційного розкладу міжміських автобусів у множині зі сполучником 'unless' вживається 'don't + V1' ('don't pass')."
   },
   {
@@ -28867,36 +28867,36 @@
     correctIndex: 3,
     options: [
       {
-        en: "My dad won't work at the office tomorrow morning when his client flies in from Berlin.",
-        pron: "may ded vount vörk et di Ofıs tıMOrou MOORning ven hiz KLAYınt flayz in fram börLİN",
+        en: "My dad won't work at the office tomorrow morning when his client arrives by plane from Berlin.",
+        pron: "may ded vount vörk et di Ofıs tıMOrou MOORning ven hiz KLAYınt ıRAYVZ bay pleyn fram börLİN",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Yarın sabahki program değişikliği önceden ayarlanmış ve kesinleşmiş olduğu için Present Continuous ('isn't working') kullanılır."
       },
       {
-        en: "My dad aren't working at the office tomorrow morning when his client flies in from Berlin.",
-        pron: "may ded aarnt VÖRking et di Ofıs tıMOrou MOORning ven hiz KLAYınt flayz in fram börLİN",
+        en: "My dad aren't working at the office tomorrow morning when his client arrives by plane from Berlin.",
+        pron: "may ded aarnt VÖRking et di Ofıs tıMOrou MOORning ven hiz KLAYınt ıRAYVZ bay pleyn fram börLİN",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'My dad' tekil özne ('he') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "My dad isn't work at the office tomorrow morning when his client flies in from Berlin.",
-        pron: "may ded İzınt vörk et di Ofıs tıMOrou MOORning ven hiz KLAYınt flayz in fram börLİN",
+        en: "My dad isn't work at the office tomorrow morning when his client arrives by plane from Berlin.",
+        pron: "may ded İzınt vörk et di Ofıs tıMOrou MOORning ven hiz KLAYınt ıRAYVZ bay pleyn fram börLİN",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (working)."
       },
       {
-        en: "My dad isn't working at the office tomorrow morning when his client flies in from Berlin.",
-        pron: "may ded İzınt VÖRking et di Ofıs tıMOrou MOORning ven hiz KLAYınt flayz in fram börLİN",
+        en: "My dad isn't working at the office tomorrow morning when his client arrives by plane from Berlin.",
+        pron: "may ded İzınt VÖRking et di Ofıs tıMOrou MOORning ven hiz KLAYınt ıRAYVZ bay pleyn fram börLİN",
         tag: "Present Continuous (Kesin Plan)",
         tagClass: "kt-prescont",
         whyNotTR: ""
       },
       {
-        en: "My dad doesn't work at the office tomorrow morning when his client flies in from Berlin.",
-        pron: "may ded DAzınt vörk et di Ofıs tıMOrou MOORning ven hiz KLAYınt flayz in fram börLİN",
+        en: "My dad doesn't work at the office tomorrow morning when his client arrives by plane from Berlin.",
+        pron: "may ded DAzınt vörk et di Ofıs tıMOrou MOORning ven hiz KLAYınt ıRAYVZ bay pleyn fram börLİN",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'tomorrow morning' (yarın sabah) tek seferlik kesin bir program değişikliğidir; Geniş Zaman kullanılmaz."
@@ -34030,54 +34030,54 @@
     expEN: "For pre-arranged market plans linked with 'after', use the Present Continuous ('are buying').",
     expUA: "Для заздалегідь домовлених планів покупок на ринку зі сполучником 'after' вживається Present Continuous ('are buying')."
   },
-  {
+ {
     level: "A2",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
-    tr: "Sabah feribotu limandan ayrılmadan önce küçük atıştırmalık büfesi saat altıda açılıyor.",
-    ua: "Пе́ред тим, як ра́нковий поро́м виру́шить із по́рту, мале́нький буфе́т відчиня́ється о шо́стій годи́ні.",
-    uaPron: "PEred tım, yak RANkovıy poROM vıRUşıt iz PORtu, maLENkıy buFET vidçıNYAyetsya o ŞOStiy hoDİni",
+    tr: "Gece otobüsü şehirden ayrılmadan önce ana bilet gişesi saat on birde kapanıyor.",
+    ua: "Пе́ред тим, як нічни́й авто́бус виру́шить із мі́ста, головна́ квитко́ва ка́са зачиня́ється об одина́дцятій годи́ні.",
+    uaPron: "PEred tım, yak niçNIY avTObus VIruşıt iz MİSta, holovNA kvıtKOva KAsa zaçıNYAyetsya ob odıNADtsyatiy hoDİni",
     correctIndex: 4,
     options: [
       {
-        en: "Before the morning ferry leaves the harbor, the small snack bar will open at six o'clock.",
-        pron: "biFOOR dı MOORning FEri liivz dı HAARbır, dı smool snek baar vil OUpın et siks ıKLAK",
-        tag: "Bağlam Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "Atıştırmalık büfesinin açılış saati resmi liman çizelgesine bağlı olduğu için 'will' yerine Present Simple ('opens') kullanılır."
-      },
-      {
-        en: "Before the morning ferry leaves the harbor, the small snack bar open at six o'clock.",
-        pron: "biFOOR dı MOORning FEri liivz dı HAARbır, dı smool snek baar OUpın et siks ıKLAK",
+        en: "Before the night bus leaves the city, the main ticket office will closes at eleven o'clock.",
+        pron: "biFOOR dı nayt bas liivz dı Sİti, dı meyn Tİkıt Ofıs vil KLOUzız et iLEvın ıKLAK",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'the small snack bar' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (opens)."
+        whyNotTR: "'will' yardımcı fiilinden sonra ana fiil '-s' takısı almaz; ayrıca resmi gişe kapanış saatlerinde Present Simple ('closes') kullanılır."
       },
       {
-        en: "Before the morning ferry leaves the harbor, the small snack bar is opens at six o'clock.",
-        pron: "biFOOR dı MOORning FEri liivz dı HAARbır, dı smool snek baar iz OUpınz et siks ıKLAK",
+        en: "Before the night bus leaves the city, the main ticket office close at eleven o'clock.",
+        pron: "biFOOR dı nayt bas liivz dı Sİti, dı meyn Tİkıt Ofıs klouz et iLEvın ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'the main ticket office' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (closes)."
+      },
+      {
+        en: "Before the night bus leaves the city, the main ticket office is closes at eleven o'clock.",
+        pron: "biFOOR dı nayt bas liivz dı Sİti, dı meyn Tİkıt Ofıs iz KLOUzız et iLEvın ıKLAK",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Present Simple olumlu cümlelerinde fiilin önüne 'is' yardımcı fiili getirilmez."
       },
       {
-        en: "Before the morning ferry will leave the harbor, the small snack bar opens at six o'clock.",
-        pron: "biFOOR dı MOORning FEri vil liiv dı HAARbır, dı smool snek baar OUpınz et siks ıKLAK",
+        en: "Before the night bus will leave the city, the main ticket office closes at eleven o'clock.",
+        pron: "biFOOR dı nayt bas vil liiv dı Sİti, dı meyn Tİkıt Ofıs KLOUzız et iLEvın ıKLAK",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "'Before' zaman bağlacından hemen sonra 'will' kullanılmaz; her iki kısımda da Present Simple ('leaves ... opens') kullanılır."
+        whyNotTR: "'Before' zaman bağlacından hemen sonra 'will' kullanılmaz; Present Simple ('leaves') kullanılmalıdır."
       },
       {
-        en: "Before the morning ferry leaves the harbor, the small snack bar opens at six o'clock.",
-        pron: "biFOOR dı MOORning FEri liivz dı HAARbır, dı smool snek baar OUpınz et siks ıKLAK",
+        en: "Before the night bus leaves the city, the main ticket office closes at eleven o'clock.",
+        pron: "biFOOR dı nayt bas liivz dı Sİti, dı meyn Tİkıt Ofıs KLOUzız et iLEvın ıKLAK",
         tag: "Present Simple (Tarife)",
         tagClass: "kt-pressimple",
         whyNotTR: ""
       }
     ],
-    expTR: "Resmi feribot seferleri ve işletme açılış saatleri için 'before' bağlacıyla birlikte her iki kısımda da Present Simple ('leaves ... opens') kullanılır.",
-    expEN: "Official ferry departures and snack bar opening hours use the Present Simple ('leaves ... opens') in both clauses with 'before'.",
-    expUA: "Офіційні відправлення поромів і графік відкриття буфету передаються через Present Simple ('leaves ... opens') зі сполучником 'before'."
+    expTR: "'Before' zaman bağlacıyla birlikte resmi bilet gişesi çalışma saatlerini bildirirken her iki cümlecikte de Present Simple ('leaves ... closes') kullanılır.",
+    expEN: "Use the Present Simple ('leaves ... closes') in both clauses when stating official ticket office closing times paired with 'before'.",
+    expUA: "Зі сполучником часу 'before' для позначення офіційного графіка роботи квиткової каси в обох частинах речення вживається Present Simple ('leaves ... closes')."
   },
   {
     level: "A2",
@@ -34177,7 +34177,7 @@
     expEN: "Use 'isn't going to + V1' ('isn't going to buy') with singular subjects for pre-decided negative shopping intentions explained with 'because'.",
     expUA: "Для заздалегідь прийнятих заперечних намірів щодо покупки, пояснених через 'because', в однині вживається 'isn't going to + V1' ('isn't going to buy')."
   },
-  {
+ {
     level: "A2",
     sentenceType: "PRES_CONT",
     category: "Present Continuous - Olumsuz Plan ve 'When' Bağlacı (Negative Arrangement)",
@@ -34187,36 +34187,36 @@
     correctIndex: 3,
     options: [
       {
-        en: "My brother won't work at the supermarket tomorrow when his uncle flies in from Rome.",
-        pron: "may BRAdir vount vörk et dı SUUpırmarkıt tıMOrou ven hiz ANkıl flayz in fram roum",
+        en: "My brother won't work at the supermarket tomorrow when his uncle arrives by plane from Rome.",
+        pron: "may BRAdir vount vörk et dı SUUpırmarkıt tıMOrou ven hiz ANkıl ıRAYVZ bay pleyn fram roum",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Yarınki izin günü önceden ayarlanmış ve kesinleşmiş olduğu için Present Continuous ('isn't working') kullanılır."
       },
       {
-        en: "My brother aren't working at the supermarket tomorrow when his uncle flies in from Rome.",
-        pron: "may BRAdir aarnt VÖRking et dı SUUpırmarkıt tıMOrou ven hiz ANkıl flayz in fram roum",
+        en: "My brother aren't working at the supermarket tomorrow when his uncle arrives by plane from Rome.",
+        pron: "may BRAdir aarnt VÖRking et dı SUUpırmarkıt tıMOrou ven hiz ANkıl ıRAYVZ bay pleyn fram roum",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'My brother' tekil özne ('he') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "My brother isn't work at the supermarket tomorrow when his uncle flies in from Rome.",
-        pron: "may BRAdir İzınt vörk et dı SUUpırmarkıt tıMOrou ven hiz ANkıl flayz in fram roum",
+        en: "My brother isn't work at the supermarket tomorrow when his uncle arrives by plane from Rome.",
+        pron: "may BRAdir İzınt vörk et dı SUUpırmarkıt tıMOrou ven hiz ANkıl ıRAYVZ bay pleyn fram roum",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (working)."
       },
       {
-        en: "My brother isn't working at the supermarket tomorrow when his uncle flies in from Rome.",
-        pron: "may BRAdir İzınt VÖRking et dı SUUpırmarkıt tıMOrou ven hiz ANkıl flayz in fram roum",
+        en: "My brother isn't working at the supermarket tomorrow when his uncle arrives by plane from Rome.",
+        pron: "may BRAdir İzınt VÖRking et dı SUUpırmarkıt tıMOrou ven hiz ANkıl ıRAYVZ bay pleyn fram roum",
         tag: "Present Continuous (Kesin Plan)",
         tagClass: "kt-prescont",
         whyNotTR: ""
       },
       {
-        en: "My brother doesn't work at the supermarket tomorrow when his uncle flies in from Rome.",
-        pron: "may BRAdir DAzınt vörk et dı SUUpırmarkıt tıMOrou ven hiz ANkıl flayz in fram roum",
+        en: "My brother doesn't work at the supermarket tomorrow when his uncle arrives by plane from Rome.",
+        pron: "may BRAdir DAzınt vörk et dı SUUpırmarkıt tıMOrou ven hiz ANkıl ıRAYVZ bay pleyn fram roum",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'tomorrow' (yarın) tek seferlik kesin bir program değişikliğidir; Geniş Zaman kullanılmaz."
@@ -34621,54 +34621,54 @@
     expEN: "For pre-arranged Sunday lunch plans linked with 'after', use the Present Continuous ('are having').",
     expUA: "Для заздалегідь домовлених планів обіду в неділю зі сполучником 'after' вживається Present Continuous ('are having')."
   },
-  {
+ {
     level: "A2",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
-    tr: "Sabah feribotu limandan ayrılmadan önce küçük kafe saat altı otuzda açılıyor.",
-    ua: "Пе́ред тим, як ра́нковий поро́м виру́шить із по́рту, мале́ньке кафе́ відчиня́ється о шо́стій три́дцять.",
-    uaPron: "PEred tım, yak RANkovıy poROM vıRUşıt iz PORtu, maLENke kaFE vidçıNYAyetsya o ŞOStiy TRIDtsyat",
+    tr: "Sabah treni istasyondan ayrılmadan önce küçük kitapçı saat yedide açılıyor.",
+    ua: "Пе́ред тим, як ра́нковий по́їзд виру́шить зі ста́нції, мале́нька книга́рня відчиня́ється о сьо́мій годи́ні.",
+    uaPron: "PEred tım, yak RANkovıy POyizd VIruşıt zi STANtsiyi, maLENka knıHARnya vidçıNYAyetsya o SYOmiy hoDİni",
     correctIndex: 4,
     options: [
       {
-        en: "Before the morning ferry leaves the harbor, the small cafe will open at six thirty.",
-        pron: "biFOOR dı MOORning FEri liivz dı HAARbır, dı smool keFEY vil OUpın et siks ΘÖRti",
-        tag: "Bağlam Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "Kafenin açılış saati resmi liman çalışma çizelgesine bağlı olduğu için 'will' yerine Present Simple ('opens') kullanılır."
-      },
-      {
-        en: "Before the morning ferry leaves the harbor, the small cafe open at six thirty.",
-        pron: "biFOOR dı MOORning FEri liivz dı HAARbır, dı smool keFEY OUpın et siks ΘÖRti",
+        en: "Before the morning train leaves the station, the small bookstore will opens at seven o'clock.",
+        pron: "biFOOR dı MOORning treyn liivz dı STEYşın, dı smool BUKstoor vil OUpınz et SEvın ıKLAK",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'the small cafe' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (opens)."
+        whyNotTR: "'will' yardımcı fiilinden sonra ana fiil '-s' takısı almaz; ayrıca resmi açılış saatlerinde Present Simple ('opens') kullanılır."
       },
       {
-        en: "Before the morning ferry leaves the harbor, the small cafe is opens at six thirty.",
-        pron: "biFOOR dı MOORning FEri liivz dı HAARbır, dı smool keFEY iz OUpınz et siks ΘÖRti",
+        en: "Before the morning train leaves the station, the small bookstore open at seven o'clock.",
+        pron: "biFOOR dı MOORning treyn liivz dı STEYşın, dı smool BUKstoor OUpın et SEvın ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'the small bookstore' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (opens)."
+      },
+      {
+        en: "Before the morning train leaves the station, the small bookstore is opens at seven o'clock.",
+        pron: "biFOOR dı MOORning treyn liivz dı STEYşın, dı smool BUKstoor iz OUpınz et SEvın ıKLAK",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Present Simple olumlu cümlelerinde fiilin önüne 'is' yardımcı fiili getirilmez."
       },
       {
-        en: "Before the morning ferry will leave the harbor, the small cafe opens at six thirty.",
-        pron: "biFOOR dı MOORning FEri vil liiv dı HAARbır, dı smool keFEY OUpınz et siks ΘÖRti",
+        en: "Before the morning train will leave the station, the small bookstore opens at seven o'clock.",
+        pron: "biFOOR dı MOORning treyn vil liiv dı STEYşın, dı smool BUKstoor OUpınz et SEvın ıKLAK",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "'Before' zaman bağlacından hemen sonra 'will' kullanılmaz; her iki kısımda da Present Simple ('leaves ... opens') kullanılır."
+        whyNotTR: "'Before' zaman bağlacından hemen sonra 'will' kullanılmaz; Present Simple ('leaves') kullanılmalıdır."
       },
       {
-        en: "Before the morning ferry leaves the harbor, the small cafe opens at six thirty.",
-        pron: "biFOOR dı MOORning FEri liivz dı HAARbır, dı smool keFEY OUpınz et siks ΘÖRti",
+        en: "Before the morning train leaves the station, the small bookstore opens at seven o'clock.",
+        pron: "biFOOR dı MOORning treyn liivz dı STEYşın, dı smool BUKstoor OUpınz et SEvın ıKLAK",
         tag: "Present Simple (Tarife)",
         tagClass: "kt-pressimple",
         whyNotTR: ""
       }
     ],
-    expTR: "Resmi feribot seferleri ve işletme açılış saatleri için 'before' bağlacıyla birlikte her iki kısımda da Present Simple ('leaves ... opens') kullanılır.",
-    expEN: "Official ferry departures and cafe opening hours use the Present Simple ('leaves ... opens') in both clauses with 'before'.",
-    expUA: "Офіційні відправлення поромів і графік відкриття кафе передаються через Present Simple ('leaves ... opens') зі сполучником 'before'."
+    expTR: "'Before' zaman bağlacıyla birlikte resmi açılış saatlerini bildirirken her iki cümlecikte de Present Simple ('leaves ... opens') kullanılır.",
+    expEN: "Use the Present Simple ('leaves ... opens') in both clauses when stating official opening hours paired with 'before'.",
+    expUA: "Зі сполучником часу 'before' для позначення офіційного графіка відкриття в обох частинах речення вживається Present Simple ('leaves ... opens')."
   },
   {
     level: "A2",
@@ -37230,7 +37230,7 @@
     expEN: "Use 'isn't going to + V1' ('isn't going to buy') with singular subjects for pre-decided negative intentions paired with 'even though'.",
     expUA: "Для заздалегідь прийнятих заперечних намірів в однині зі сполучником 'even though' вживається 'isn't going to + V1' ('isn't going to buy')."
   },
-  {
+{
     level: "B1",
     sentenceType: "PRES_CONT",
     category: "Present Continuous - Olumsuz Plan ve 'While' Bağlacı (Negative Arrangement)",
@@ -37240,36 +37240,36 @@
     correctIndex: 2,
     options: [
       {
-        en: "My older sister won't work at the hospital tomorrow morning while her college roommates who flew in from London stay with us.",
-        pron: "may OULdır SİStır vount vörk et dı HAspıtıl tıMOrou MOORning vayl hör KAlıc RUUMmeyts huu fluu in fram LANdın stey vid as",
+        en: "My older sister won't work at the hospital tomorrow morning while her college roommates who arrived by plane from London stay with us.",
+        pron: "may OULdır SİStır vount vörk et dı HAspıtıl tıMOrou MOORning vayl hör KAlıc RUUMmeyts huu ıRAYVD bay pleyn fram LANdın stey vid as",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Yarın sabahki izin düzenlemesi önceden kesinleşmiş olduğu için Present Continuous ('isn't working') kullanılır."
       },
       {
-        en: "My older sister aren't working at the hospital tomorrow morning while her college roommates who flew in from London stay with us.",
-        pron: "may OULdır SİStır aarnt VÖRking et dı HAspıtıl tıMOrou MOORning vayl hör KAlıc RUUMmeyts huu fluu in fram LANdın stey vid as",
+        en: "My older sister aren't working at the hospital tomorrow morning while her college roommates who arrived by plane from London stay with us.",
+        pron: "may OULdır SİStır aarnt VÖRking et dı HAspıtıl tıMOrou MOORning vayl hör KAlıc RUUMmeyts huu ıRAYVD bay pleyn fram LANdın stey vid as",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'My older sister' tekil özne ('she') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "My older sister isn't working at the hospital tomorrow morning while her college roommates who flew in from London stay with us.",
-        pron: "may OULdır SİStır İzınt VÖRking et dı HAspıtıl tıMOrou MOORning vayl hör KAlıc RUUMmeyts huu fluu in fram LANdın stey vid as",
+        en: "My older sister isn't working at the hospital tomorrow morning while her college roommates who arrived by plane from London stay with us.",
+        pron: "may OULdır SİStır İzınt VÖRking et dı HAspıtıl tıMOrou MOORning vayl hör KAlıc RUUMmeyts huu ıRAYVD bay pleyn fram LANdın stey vid as",
         tag: "Present Continuous (Kesin Plan)",
         tagClass: "kt-prescont",
         whyNotTR: ""
       },
       {
-        en: "My older sister isn't work at the hospital tomorrow morning while her college roommates who flew in from London stay with us.",
-        pron: "may OULdır SİStır İzınt vörk et dı HAspıtıl tıMOrou MOORning vayl hör KAlıc RUUMmeyts huu fluu in fram LANdın stey vid as",
+        en: "My older sister isn't work at the hospital tomorrow morning while her college roommates who arrived by plane from London stay with us.",
+        pron: "may OULdır SİStır İzınt vörk et dı HAspıtıl tıMOrou MOORning vayl hör KAlıc RUUMmeyts huu ıRAYVD bay pleyn fram LANdın stey vid as",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (working)."
       },
       {
-        en: "My older sister doesn't work at the hospital tomorrow morning while her college roommates who flew in from London stay with us.",
-        pron: "may OULdır SİStır DAzınt vörk et dı HAspıtıl tıMOrou MOORning vayl hör KAlıc RUUMmeyts huu fluu in fram LANdın stey vid as",
+        en: "My older sister doesn't work at the hospital tomorrow morning while her college roommates who arrived by plane from London stay with us.",
+        pron: "may OULdır SİStır DAzınt vörk et dı HAspıtıl tıMOrou MOORning vayl hör KAlıc RUUMmeyts huu ıRAYVD bay pleyn fram LANdın stey vid as",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'tomorrow morning' (yarın sabah) tek seferlik kesin bir program değişikliğidir; Geniş Zaman kullanılmaz."
@@ -41367,7 +41367,7 @@
     expEN: "Use 'isn't going to + V1' ('isn't going to buy') with singular subjects for pre-decided negative intentions paired with 'even though'.",
     expUA: "Для заздалегідь прийнятих заперечних намірів в однині зі сполучником 'even though' вживається 'isn't going to + V1' ('isn't going to buy')."
   },
-  {
+{
     level: "B1",
     sentenceType: "PRES_CONT",
     category: "Present Continuous - Olumsuz Plan ve 'While' Bağlacı (Negative Arrangement)",
@@ -41377,36 +41377,36 @@
     correctIndex: 2,
     options: [
       {
-        en: "My older brother won't volunteer at the community kitchen tomorrow morning while his relatives who flew in from abroad stay at our family home.",
-        pron: "may OULdır BRAdir vount valınTİİR et dı kımYUUUnıti Kİçın tıMOrou MOORning vayl hiz RELıtıvz huu fluu in fram ıBROOD stey et aur FEmıli houm",
+        en: "My older brother won't volunteer at the community kitchen tomorrow morning while his relatives who arrived by plane from abroad stay at our family home.",
+        pron: "may OULdır BRAdir vount valınTİİR et dı kımYUUUnıti Kİçın tıMOrou MOORning vayl hiz RELıtıvz huu ıRAYVD bay pleyn fram ıBROOD stey et aur FEmıli houm",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Yarın sabahki izin düzenlemesi önceden kesinleşmiş olduğu için Present Continuous ('isn't volunteering') kullanılır."
       },
       {
-        en: "My older brother aren't volunteering at the community kitchen tomorrow morning while his relatives who flew in from abroad stay at our family home.",
-        pron: "may OULdır BRAdir aarnt valınTİİring et dı kımYUUUnıti Kİçın tıMOrou MOORning vayl hiz RELıtıvz huu fluu in fram ıBROOD stey et aur FEmıli houm",
+        en: "My older brother aren't volunteering at the community kitchen tomorrow morning while his relatives who arrived by plane from abroad stay at our family home.",
+        pron: "may OULdır BRAdir aarnt valınTİİring et dı kımYUUUnıti Kİçın tıMOrou MOORning vayl hiz RELıtıvz huu ıRAYVD bay pleyn fram ıBROOD stey et aur FEmıli houm",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'My older brother' tekil özne ('he') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "My older brother isn't volunteering at the community kitchen tomorrow morning while his relatives who flew in from abroad stay at our family home.",
-        pron: "may OULdır BRAdir İzınt valınTİİring et dı kımYUUUnıti Kİçın tıMOrou MOORning vayl hiz RELıtıvz huu fluu in fram ıBROOD stey et aur FEmıli houm",
+        en: "My older brother isn't volunteering at the community kitchen tomorrow morning while his relatives who arrived by plane from abroad stay at our family home.",
+        pron: "may OULdır BRAdir İzınt valınTİİring et dı kımYUUUnıti Kİçın tıMOrou MOORning vayl hiz RELıtıvz huu ıRAYVD bay pleyn fram ıBROOD stey et aur FEmıli houm",
         tag: "Present Continuous (Kesin Plan)",
         tagClass: "kt-prescont",
         whyNotTR: ""
       },
       {
-        en: "My older brother isn't volunteer at the community kitchen tomorrow morning while his relatives who flew in from abroad stay at our family home.",
-        pron: "may OULdır BRAdir İzınt valınTİİR et dı kımYUUUnıti Kİçın tıMOrou MOORning vayl hiz RELıtıvz huu fluu in fram ıBROOD stey et aur FEmıli houm",
+        en: "My older brother isn't volunteer at the community kitchen tomorrow morning while his relatives who arrived by plane from abroad stay at our family home.",
+        pron: "may OULdır BRAdir İzınt valınTİİR et dı kımYUUUnıti Kİçın tıMOrou MOORning vayl hiz RELıtıvz huu ıRAYVD bay pleyn fram ıBROOD stey et aur FEmıli houm",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (volunteering)."
       },
       {
-        en: "My older brother doesn't volunteer at the community kitchen tomorrow morning while his relatives who flew in from abroad stay at our family home.",
-        pron: "may OULdır BRAdir DAzınt valınTİİR et dı kımYUUUnıti Kİçın tıMOrou MOORning vayl hiz RELıtıvz huu fluu in fram ıBROOD stey et aur FEmıli houm",
+        en: "My older brother doesn't volunteer at the community kitchen tomorrow morning while his relatives who arrived by plane from abroad stay at our family home.",
+        pron: "may OULdır BRAdir DAzınt valınTİİR et dı kımYUUUnıti Kİçın tıMOrou MOORning vayl hiz RELıtıvz huu ıRAYVD bay pleyn fram ıBROOD stey et aur FEmıli houm",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'tomorrow morning' (yarın sabah) tek seferlik kesin bir program değişikliğidir; Geniş Zaman kullanılmaz."
@@ -46882,54 +46882,54 @@
     expEN: "When asking about harbor exploration intentions paired with 'after' and 'which', use 'Which ancient harbor + are + you + going to + V1?'.",
     expUA: "Коли запитуємо про наміри дослідити стародавню гавань наступного місяця зі сполучником 'after' і займенником 'which', вживається схема 'Which ancient harbor + are + you + going to + V1?'."
   },
-  {
+ {
     level: "B1",
     sentenceType: "PRES_CONT",
     category: "Present Continuous - Kesin Plan Wh- Sorusu ve 'That' İlgi Zamiri (Fixed Plan Wh-)",
-    tr: "Saat onda açılan saatçilik müzesine girmeden önce yarın sabah liman fırınında kiminle buluşuyorsun?",
-    ua: "З ким ти зустріча́єшся в порто́вій пека́рні за́втра вра́нці пе́ред тим, як увійти́ в музе́й годинника́рства, яки́й відчиня́ється о деся́тій годи́ні?",
-    uaPron: "z kım tı zustriÇAyeşsya v porTOviy peKARni ZAVtra VRANtsi PEred tım, yak uviyTI v muZEY hodınnıKARstva, yaKIY vidçıNYAyetsya o deSYAtiy hoDİni",
+    tr: "Saat on birde açılan denizcilik müzesine girmeden önce yarın sabah meydan kitapçısında kiminle buluşuyorsun?",
+    ua: "З ким ти зустріча́єшся в книга́рні на пло́щі за́втра вра́нці пе́ред тим, як увійти́ в морськи́й музе́й, яки́й відчиня́ється об одина́дцятій годи́ні?",
+    uaPron: "z kım tı zustriÇAyeşsya v knıHARni na PLOşçi ZAVtra VRANtsi PEred tım, yak uviyTI v morsKIY muZEY, yaKIY vidçıNYAyetsya ob odıNADtsyatiy hoDİni",
     correctIndex: 0,
     options: [
       {
-        en: "Who are you meeting at the harbor bakery tomorrow morning before you enter the clockwork museum that opens at ten o'clock?",
-        pron: "huu aar yuu Mİİting et dı HAARbır BEYkıri tıMOrou MOORning biFOOR yuu ENtır dı KLAKvörk myuuZİİım det OUpınz et ten ıKLAK",
+        en: "Who are you meeting at the square bookstore tomorrow morning before you enter the maritime museum that opens at eleven o'clock?",
+        pron: "huu aar yuu Mİİting et dı skveır BUKstoor tıMOrou MOORning biFOOR yuu ENtır dı MErıtaym myuuZİİım det OUpınz et iLEvın ıKLAK",
         tag: "Present Continuous (Kesin Plan)",
         tagClass: "kt-prescont",
         whyNotTR: ""
       },
       {
-        en: "Who will you meet at the harbor bakery tomorrow morning before you enter the clockwork museum that opens at ten o'clock?",
-        pron: "huu vil yuu miit et dı HAARbır BEYkıri tıMOrou MOORning biFOOR yuu ENtır dı KLAKvörk myuuZİİım det OUpınz et ten ıKLAK",
+        en: "Who will you meet at the square bookstore tomorrow morning before you enter the maritime museum that opens at eleven o'clock?",
+        pron: "huu vil yuu miit et dı skveır BUKstoor tıMOrou MOORning biFOOR yuu ENtır dı MErıtaym myuuZİİım det OUpınz et iLEvın ıKLAK",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
         whyNotTR: "Yarın sabahki müze ziyareti öncesinde ayarlanmış kesin bir buluşma planı sorulurken Present Continuous ('are you meeting') kullanılır."
       },
       {
-        en: "Who you are meeting at the harbor bakery tomorrow morning before you enter the clockwork museum that opens at ten o'clock?",
-        pron: "huu yuu aar Mİİting et dı HAARbır BEYkıri tıMOrou MOORning biFOOR yuu ENtır dı KLAKvörk myuuZİİım det OUpınz et ten ıKLAK",
+        en: "Who you are meeting at the square bookstore tomorrow morning before you enter the maritime museum that opens at eleven o'clock?",
+        pron: "huu yuu aar Mİİting et dı skveır BUKstoor tıMOrou MOORning biFOOR yuu ENtır dı MErıtaym myuuZİİım det OUpınz et iLEvın ıKLAK",
         tag: "Soru Hali",
         tagClass: "kt-trap",
         whyNotTR: "Soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce gelmelidir."
       },
       {
-        en: "Who are you meet at the harbor bakery tomorrow morning before you enter the clockwork museum that opens at ten o'clock?",
-        pron: "huu aar yuu miit et dı HAARbır BEYkıri tıMOrou MOORning biFOOR yuu ENtır dı KLAKvörk myuuZİİım det OUpınz et ten ıKLAK",
+        en: "Who are you meet at the square bookstore tomorrow morning before you enter the maritime museum that opens at eleven o'clock?",
+        pron: "huu aar yuu miit et dı skveır BUKstoor tıMOrou MOORning biFOOR yuu ENtır dı MErıtaym myuuZİİım det OUpınz et iLEvın ıKLAK",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (meeting)."
       },
       {
-        en: "Who do you meeting at the harbor bakery tomorrow morning before you enter the clockwork museum that opens at ten o'clock?",
-        pron: "huu duu yuu Mİİting et dı HAARbır BEYkıri tıMOrou MOORning biFOOR yuu ENtır dı KLAKvörk myuuZİİım det OUpınz et ten ıKLAK",
+        en: "Who do you meeting at the square bookstore tomorrow morning before you enter the maritime museum that opens at eleven o'clock?",
+        pron: "huu duu yuu Mİİting et dı skveır BUKstoor tıMOrou MOORning biFOOR yuu ENtır dı MErıtaym myuuZİİım det OUpınz et iLEvın ıKLAK",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Present Continuous sorularında 'do' değil 'are' yardımcı fiili kullanılır."
       }
     ],
-    expTR: "'Before' ve 'that' ilgi zamiriyle bağlanan kesinleşmiş liman fırını buluşmalarını sorarken Present Continuous ('Who are you meeting...?') kullanılır.",
-    expEN: "Use the Present Continuous ('Who are you meeting...?') to ask about fixed harbor bakery meetups paired with 'before' and 'that'.",
-    expUA: "Для запитань про домовлену зустріч у портовій пекарні перед входом до музею годинникарства зі сполучником 'before' і займенником 'that' вживається Present Continuous ('Who are you meeting...?')."
+    expTR: "'Before' ve 'that' ilgi zamiriyle bağlanan kesinleşmiş kitapçı buluşmalarını sorarken Present Continuous ('Who are you meeting...?') kullanılır.",
+    expEN: "Use the Present Continuous ('Who are you meeting...?') to ask about fixed bookstore meetups paired with 'before' and 'that'.",
+    expUA: "Для запитань про домовлену зустріч у книгарні на площі перед входом до морського музею зі сполучником 'before' і займенником 'that' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
     level: "B1",
@@ -47917,54 +47917,54 @@
     expEN: "Use 'isn't + V-ing' ('isn't volunteering') with singular subjects for confirmed day-off arrangements tomorrow morning paired with 'while' and 'who'.",
     expUA: "Для підтвердженого вихідного ранку на завтра зі сполучником 'while' і займенником 'who' в однині вживається 'isn't + V-ing' ('isn't volunteering')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Olumsuz Resmi Tarife ve 'Unless' Bağlacı (Negative Timetable)",
-    tr: "Küratörler önce antika tezgâhları denetlemeyi bitirmedikçe şehir tekstil müzesi perşembe sabahları duvar halısı mahzenini açmıyor.",
-    ua: "Міськи́й музе́й тексти́лю не відчиня́є своє́ схо́вище гобеле́нів у четве́р вра́нці, якщо́ кура́тори споча́тку не закі́нчать перевіря́ти антиква́рні верста́ти.",
-    uaPron: "misKIY muZEY teksTIlyu ne vidçıNYAye svoYE SHOvışçe hobeLEniv u çetVER VRANtsi, yakŞÇO kuRAtorı spoÇATku ne zaKİNçat pereviRYAtı antıkVARni verSTAtı",
-    correctIndex: 1,
+    tr: "Görevliler önce mermer heykelleri cilalamayı bitirmedikçe ulusal sanat galerisi pazartesi sabahları heykel salonunu açmıyor.",
+    ua: "Націона́льна худо́жня галере́я не відчиня́є свій скульпту́рний зал у понеді́лок вра́нці, якщо́ працівники́ споча́тку не закі́нчать полірува́ти ма́рмурові ста́туї.",
+    uaPron: "natsioNALna huDOJnya haleREya ne vidçıNYAye sviy skulpTURnıy zal u poneDİlok VRANtsi, yakŞÇO pratsivnıKI spoÇATku ne zaKİNçat poliruVAtı MARmurovi STAtuyi",
+    correctIndex: 4,
     options: [
       {
-        en: "The city textile museum won't open its tapestry vault on Thursday mornings unless the curators finish inspecting the antique looms first.",
-        pron: "dı Sİti TEKstayl myuuZİİım vount OUpın its TEPıstri voolt on ΘÖRZdey MOORningz anLES dı KYUUreytırz Fİniş inSPEKting di enTİİK luumz först",
+        en: "The national art gallery won't open its sculpture hall on Monday mornings unless the staff finish polishing the marble statues first.",
+        pron: "dı NEşınıl aart GELıri vount OUpın its SKALPçır hool on MANdey MOORningz anLES dı stef Fİniş PAlişing dı MAARbıl STEçuuz först",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Tekstil müzesinin haftalık açılış kuralları resmi kurum çizelgesine bağlı olduğu için 'won't' yerine Present Simple ('doesn't open') kullanılır."
+        whyNotTR: "Sanat galerisinin haftalık açılış kuralları resmi kurum çizelgesine bağlı olduğu için 'won't' yerine Present Simple ('doesn't open') kullanılır."
       },
       {
-        en: "The city textile museum doesn't open its tapestry vault on Thursday mornings unless the curators finish inspecting the antique looms first.",
-        pron: "dı Sİti TEKstayl myuuZİİım DAzınt OUpın its TEPıstri voolt on ΘÖRZdey MOORningz anLES dı KYUUreytırz Fİniş inSPEKting di enTİİK luumz först",
-        tag: "Present Simple (Tarife)",
-        tagClass: "kt-pressimple",
-        whyNotTR: ""
-      },
-      {
-        en: "The city textile museum don't open its tapestry vault on Thursday mornings unless the curators finish inspecting the antique looms first.",
-        pron: "dı Sİti TEKstayl myuuZİİım dount OUpın its TEPıstri voolt on ΘÖRZdey MOORningz anLES dı KYUUreytırz Fİniş inSPEKting di enTİİK luumz först",
+        en: "The national art gallery don't open its sculpture hall on Monday mornings unless the staff finish polishing the marble statues first.",
+        pron: "dı NEşınıl aart GELıri dount OUpın its SKALPçır hool on MANdey MOORningz anLES dı stef Fİniş PAlişing dı MAARbıl STEçuuz först",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'The city textile museum' tekil özne ('it') olduğu için olumsuz yapıda 'don't' yerine 'doesn't' kullanılmalıdır."
+        whyNotTR: "'The national art gallery' tekil özne ('it') olduğu için olumsuz yapıda 'don't' yerine 'doesn't' kullanılmalıdır."
       },
       {
-        en: "The city textile museum doesn't opens its tapestry vault on Thursday mornings unless the curators finish inspecting the antique looms first.",
-        pron: "dı Sİti TEKstayl myuuZİİım DAzınt OUpınz its TEPıstri voolt on ΘÖRZdey MOORningz anLES dı KYUUreytırz Fİniş inSPEKting di enTİİK luumz först",
+        en: "The national art gallery doesn't opens its sculpture hall on Monday mornings unless the staff finish polishing the marble statues first.",
+        pron: "dı NEşınıl aart GELıri DAzınt OUpınz its SKALPçır hool on MANdey MOORningz anLES dı stef Fİniş PAlişing dı MAARbıl STEçuuz först",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'doesn't' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (open)."
       },
       {
-        en: "The city textile museum isn't opening its tapestry vault on Thursday mornings unless the curators finish inspecting the antique looms first.",
-        pron: "dı Sİti TEKstayl myuuZİİım İzınt OUpıning its TEPıstri voolt on ΘÖRZdey MOORningz anLES dı KYUUreytırz Fİniş inSPEKting di enTİİK luumz först",
+        en: "The national art gallery isn't opening its sculpture hall on Monday mornings unless the staff finish polishing the marble statues first.",
+        pron: "dı NEşınıl aart GELıri İzınt OUpıning its SKALPçır hool on MANdey MOORningz anLES dı stef Fİniş PAlişing dı MAARbıl STEçuuz först",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "'on Thursday mornings' (perşembe sabahları) resmi çalışma çizelgesi kuralıdır; Present Simple ('doesn't open') tercih edilir."
+        whyNotTR: "'on Monday mornings' (pazartesi sabahları) düzenli program kuralıdır; Present Simple ('doesn't open') tercih edilir."
+      },
+      {
+        en: "The national art gallery doesn't open its sculpture hall on Monday mornings unless the staff finish polishing the marble statues first.",
+        pron: "dı NEşınıl aart GELıri DAzınt OUpın its SKALPçır hool on MANdey MOORningz anLES dı stef Fİniş PAlişing dı MAARbıl STEçuuz först",
+        tag: "Present Simple (Tarife)",
+        tagClass: "kt-pressimple",
+        whyNotTR: ""
       }
     ],
-    expTR: "'Unless' (-medikçe / -madıkça) koşul bağlacıyla resmi müze çalışma kurallarını olumsuz bildirirken tekil öznelerle 'doesn't + V1' ('doesn't open') kullanılır.",
-    expEN: "Use 'doesn't + V1' ('doesn't open') with singular subjects to state negative official textile museum hours paired with 'unless'.",
-    expUA: "Для заперечення офіційного графіка роботи музею текстилю в однині зі сполучником 'unless' вживається 'doesn't + V1' ('doesn't open')."
+    expTR: "'Unless' (-medikçe) koşul bağlacıyla resmi kurum çalışma kurallarını olumsuz bildirirken tekil öznelerle 'doesn't + V1' ('doesn't open') kullanılır.",
+    expEN: "Use 'doesn't + V1' ('doesn't open') with singular subjects to state negative official gallery hours paired with 'unless'.",
+    expUA: "Для заперечення офіційного графіка роботи художньої галереї в однині зі сполучником 'unless' вживається 'doesn't + V1' ('doesn't open')."
   },
   {
     level: "B1",
@@ -48361,54 +48361,54 @@
     expEN: "Regular shuttle ferry timetable rules expressed with 'although' and 'whenever' use the Present Simple ('follows ... departs ... covers') across clauses.",
     expUA: "Регулярні правила розкладу берегових поромів-шатлів зі сполучниками 'although' та 'whenever' передаються через Present Simple ('follows ... departs ... covers')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "WILL",
     category: "will - Olumsuz Anlık Karar ve 'So' Bağlacı (Negative Instant Decision)",
-    tr: "Şiddetli sağanak yağmur durduktan sonra yat limanının yanındaki taş gezinti yolu aşırı kaygan görünüyor, bu yüzden bu öğleden sonra orada hızlı yürümeyeceğiz.",
-    ua: "Ка́м'яний промена́д бі́ля яхт-клу́бу ви́глядає надзвича́йно слизьки́м пі́сля того́, як припини́лася си́льна зли́ва, тому́ ми не йти́мемо там шви́дко сього́дні пі́сля обі́ду.",
-    uaPron: "KAMyanıy promeNAD Bİlya yaht-KLUbu VIhlyadaye nadzvıÇAYno slızKIM PİSlya TOho, yak prıpıNIlasya SILna ZLIva, toMU mı ne yTImemo tam ŞVIDko syoHODni PİSlya oBİdu",
+    tr: "Kanal üzerindeki demir yaya köprüsü sabahki sulu kar durduktan sonra tehlikeli derecede kaygan görünüyor, bu yüzden bugün bisikletlerimizle üzerinden geçmeyeceğiz.",
+    ua: "Залі́зний пішохі́дний міст че́рез кана́л ви́глядає небезпе́чно слизьки́м пі́сля того́, як припини́вся ра́нковий мо́крий сніг, тому́ ми не переїжджа́тимемо його́ на велосипе́дах сього́дні.",
+    uaPron: "zaLİZniy pişoHİDnıy mist ÇErez kaNAL VIhlyadaye nebezPEÇno slızKIM PİSlya TOho, yak prıpıNIVsya RANkovıy MOKrıy snih, toMU mı ne pereyijdJAtıme-mo yoHO na velosıPEdah syoHODni",
     correctIndex: 3,
     options: [
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we aren't walking briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii aarnt VOOking BRİSKli deır dis eftırNUUN",
+        en: "The iron footbridge over the canal looks dangerously slick after the morning sleet stopped, so we aren't riding our bicycles across it today.",
+        pron: "di AYırn FUTbric OUvır dı kıNEL luks DEYNcırısli slik AFtır dı MOORning sliit stapt, sou vii aarnt RAYding aur BAYsıkılz ıKROS it tıDEY",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Gezinti yolunun kaygan olduğunu görünce konuşma anında verilen vazgeçme kararı olduğu için Present Continuous yerine 'won't + V1' ('won't walk') kullanılır."
+        whyNotTR: "Köprünün kaygan olduğunu görünce konuşma anında verilen vazgeçme kararı olduğu için Present Continuous yerine 'won't + V1' ('won't ride') kullanılır."
       },
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we won't to walk briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii vount tu vook BRİSKli deır dis eftırNUUN",
+        en: "The iron footbridge over the canal looks dangerously slick after the morning sleet stopped, so we won't to ride our bicycles across it today.",
+        pron: "di AYırn FUTbric OUvır dı kıNEL luks DEYNcırısli slik AFtır dı MOORning sliit stapt, sou vii vount tu rayd aur BAYsıkılz ıKROS it tıDEY",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'won't' (will not) yardımcı fiilinden sonra 'to' edatı kullanılmaz."
       },
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we won't walking briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii vount VOOking BRİSKli deır dis eftırNUUN",
+        en: "The iron footbridge over the canal looks dangerously slick after the morning sleet stopped, so we won't riding our bicycles across it today.",
+        pron: "di AYırn FUTbric OUvır dı kıNEL luks DEYNcırısli slik AFtır dı MOORning sliit stapt, sou vii vount RAYding aur BAYsıkılz ıKROS it tıDEY",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'won't' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('walk') kalır."
+        whyNotTR: "'won't' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('ride') kalır."
       },
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we won't walk briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii vount vook BRİSKli deır dis eftırNUUN",
+        en: "The iron footbridge over the canal looks dangerously slick after the morning sleet stopped, so we won't ride our bicycles across it today.",
+        pron: "di AYırn FUTbric OUvır dı kıNEL luks DEYNcırısli slik AFtır dı MOORning sliit stapt, sou vii vount rayd aur BAYsıkılz ıKROS it tıDEY",
         tag: "will (Anlık Karar)",
         tagClass: "kt-will",
         whyNotTR: ""
       },
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we don't walk briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii dount vook BRİSKli deır dis eftırNUUN",
+        en: "The iron footbridge over the canal looks dangerously slick after the morning sleet stopped, so we don't ride our bicycles across it today.",
+        pron: "di AYırn FUTbric OUvır dı kıNEL luks DEYNcırısli slik AFtır dı MOORning sliit stapt, sou vii dount rayd aur BAYsıkılz ıKROS it tıDEY",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Sağanak sonrası oluşan mevcut duruma bakarak yeni verilen gelecek kararında genel alışkanlık bildiren Geniş Zaman ('don't walk') kullanılmaz."
+        whyNotTR: "Sulu kar sonrası oluşan mevcut duruma bakarak yeni verilen gelecek kararında genel alışkanlık bildiren Geniş Zaman ('don't ride') kullanılmaz."
       }
     ],
-    expTR: "'After' ve 'so' bağlaçlarıyla kurulan neden-sonuç ilişkisinde, mevcut duruma bakarak konuşma anında verilen olumsuz kararlar için 'won't + V1' ('won't walk') kullanılır.",
-    expEN: "Use 'won't + V1' ('won't walk') for negative spontaneous decisions made on the spot after a condition joined with 'so'.",
-    expUA: "Для заперечних спонтанних рішень, прийнятих на місці після причини зі сполучником 'so', вживається 'won't + V1' ('won't walk')."
+    expTR: "'After' ve 'so' bağlaçlarıyla kurulan neden-sonuç ilişkisinde, mevcut duruma bakarak konuşma anında verilen olumsuz kararlar için 'won't + V1' ('won't ride') kullanılır.",
+    expEN: "Use 'won't + V1' ('won't ride') for negative spontaneous decisions made on the spot after a condition joined with 'so'.",
+    expUA: "Для заперечних спонтанних рішень, прийнятих на місці після причини зі сполучником 'so', вживається 'won't + V1' ('won't ride')."
   },
   {
     level: "B1",
@@ -48459,54 +48459,54 @@
     expEN: "Use 'isn't going to + V1' ('isn't going to buy') with singular subjects for pre-decided negative intentions paired with 'even though'.",
     expUA: "Для заздалегідь прийнятих заперечних намірів в однині зі сполучником 'even though' вживається 'isn't going to + V1' ('isn't going to buy')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "PRES_CONT",
     category: "Present Continuous - Olumsuz Plan ve 'While' Bağlacı (Negative Arrangement)",
-    tr: "Yurt dışından seyahat eden eski sınıf arkadaşları aile evimizde kalırken ablam yarın sabah yaban hayatı koruma alanında gönüllü çalışmıyor.",
-    ua: "Моя́ ста́рша сестра́ не волонте́рить у запові́днику ди́кої приро́ди за́втра вра́нці, по́ки її́ коли́шні однокла́сники, які́ приї́хали з-за кордо́ну, зупиня́ються в на́шому сіме́йному до́мі.",
-    uaPron: "moYA STARşa sestRA ne volonTErıt u zapoVİDnıku DIkoyi prıROdı ZAVtra VRANtsi, POkı yiYİ koLIŞni odnoKLASnıkı, yaKİ prıYİhalı z-za korDOnu, zupıNYAyutsya v NAşomu siMEYnomu DOmi",
-    correctIndex: 2,
+    tr: "Prag'dan trenle gelen eski oda arkadaşı dairesinde kalırken kuzenim yarın sabah toplum radyo istasyonunda sunuculuk yapmıyor.",
+    ua: "Мій двою́рідний брат не веде́ ефі́р на гро́мадській радіоста́нції за́втра вра́нці, по́ки його́ коли́шній сусі́д по кімна́ті, яки́й приї́хав по́їздом із Пра́ги, гостю́є в його́ кварти́рі.",
+    uaPron: "miy dvoYUrıdnıy brat ne veDE eFİR na hroMADskiy radioSTANtsiyi ZAVtra VRANtsi, POkı yoHO koLIŞniy suSİD po kimNAti, yaKIY prıYİhav POyizdom iz PRAhı, hosTYUye v yoHO kvarTIri",
+    correctIndex: 3,
     options: [
       {
-        en: "My older sister won't volunteer at the wildlife sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır vount valınTİİR et dı VAYLDlayf SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My cousin won't host at the community radio station tomorrow morning while his former roommate who arrived by train from Prague stays at his flat.",
+        pron: "may KAzın vount houst et dı kımYUUUnıti REYdiou STEYşın tıMOrou MOORning vayl hiz FOORmır RUUMmeyt huu ıRAYVD bay treyn fram praag steyz et hiz flet",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Yarın sabahki izin düzenlemesi önceden kesinleşmiş olduğu için Present Continuous ('isn't volunteering') kullanılır."
+        whyNotTR: "Yarın sabahki izin düzenlemesi önceden kesinleşmiş olduğu için Present Continuous ('isn't hosting') kullanılır."
       },
       {
-        en: "My older sister aren't volunteering at the wildlife sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır aarnt valınTİİring et dı VAYLDlayf SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My cousin aren't hosting at the community radio station tomorrow morning while his former roommate who arrived by train from Prague stays at his flat.",
+        pron: "may KAzın aarnt HOUSting et dı kımYUUUnıti REYdiou STEYşın tıMOrou MOORning vayl hiz FOORmır RUUMmeyt huu ıRAYVD bay treyn fram praag steyz et hiz flet",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'My older sister' tekil özne ('she') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
+        whyNotTR: "'My cousin' tekil özne ('he') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "My older sister isn't volunteering at the wildlife sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır İzınt valınTİİring et dı VAYLDlayf SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My cousin isn't host at the community radio station tomorrow morning while his former roommate who arrived by train from Prague stays at his flat.",
+        pron: "may KAzın İzınt houst et dı kımYUUUnıti REYdiou STEYşın tıMOrou MOORning vayl hiz FOORmır RUUMmeyt huu ıRAYVD bay treyn fram praag steyz et hiz flet",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (hosting)."
+      },
+      {
+        en: "My cousin isn't hosting at the community radio station tomorrow morning while his former roommate who arrived by train from Prague stays at his flat.",
+        pron: "may KAzın İzınt HOUSting et dı kımYUUUnıti REYdiou STEYşın tıMOrou MOORning vayl hiz FOORmır RUUMmeyt huu ıRAYVD bay treyn fram praag steyz et hiz flet",
         tag: "Present Continuous (Kesin Plan)",
         tagClass: "kt-prescont",
         whyNotTR: ""
       },
       {
-        en: "My older sister isn't volunteer at the wildlife sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır İzınt valınTİİR et dı VAYLDlayf SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (volunteering)."
-      },
-      {
-        en: "My older sister doesn't volunteer at the wildlife sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır DAzınt valınTİİR et dı VAYLDlayf SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My cousin doesn't host at the community radio station tomorrow morning while his former roommate who arrived by train from Prague stays at his flat.",
+        pron: "may KAzın DAzınt houst et dı kımYUUUnıti REYdiou STEYşın tıMOrou MOORning vayl hiz FOORmır RUUMmeyt huu ıRAYVD bay treyn fram praag steyz et hiz flet",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'tomorrow morning' (yarın sabah) tek seferlik kesin bir program değişikliğidir; Geniş Zaman kullanılmaz."
       }
     ],
-    expTR: "'While' (-iken) zaman bağlacı ve 'who' ilgi zamiriyle bağlanan, yarın sabah için kesinleşmiş izin planlarında tekil öznelerle 'isn't + V-ing' ('isn't volunteering') kullanılır.",
-    expEN: "Use 'isn't + V-ing' ('isn't volunteering') with singular subjects for confirmed day-off arrangements tomorrow morning paired with 'while' and 'who'.",
-    expUA: "Для підтвердженого вихідного ранку на завтра зі сполучником 'while' і займенником 'who' в однині вживається 'isn't + V-ing' ('isn't volunteering')."
+    expTR: "'While' (-iken) zaman bağlacı ve 'who' ilgi zamiriyle bağlanan, yarın sabah için kesinleşmiş izin planlarında tekil öznelerle 'isn't + V-ing' ('isn't hosting') kullanılır.",
+    expEN: "Use 'isn't + V-ing' ('isn't hosting') with singular subjects for confirmed day-off arrangements tomorrow morning paired with 'while' and 'who'.",
+    expUA: "Для підтвердженого вихідного ранку на завтра зі сполучником 'while' і займенником 'who' в однині вживається 'isn't + V-ing' ('isn't hosting')."
   },
   {
     level: "B1",
@@ -48903,54 +48903,54 @@
     expEN: "For pre-arranged studio visits linked with 'as soon as' and 'where', use the Present Continuous ('are visiting').",
     expUA: "Для заздалегідь домовлених відвідувань студії зі сполучником 'as soon as' і займенником 'where' вживається Present Continuous ('are visiting')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Resmi Tarife ve 'Although' Bağlacı (Timetable)",
-    tr: "Sahil servis feribotu genellikle katı bir zaman çizelgesini takip etse de dış liman dalgakıranını yoğun sis kapladığında akşam teknesi yirmi dakika daha geç kalkıyor.",
-    ua: "Хоча́ берегови́й поро́м-шатл зазвича́й дотри́мується суво́рого ро́зкладу, вечі́рнє су́дно вируша́є на два́дцять хвили́н пізні́ше щора́зу, коли́ густи́й тума́н вкрива́є зо́внішній портови́й хвилері́з.",
-    uaPron: "hoÇA berehoVIY poROM-şatl zazvıÇAY dotRİmuyetsya suVOroho ROZkladu, veÇİRnye SUDno vıruŞAye na DVADtsyat hvıLIN pizNİşe şçoRAzu, koLI husTIY tuMAN vkrıVAye ZOVnişniy porTOvıy hvıleRİZ",
-    correctIndex: 4,
+    tr: "Dağ füniküleri genellikle katı bir zaman çizelgesini takip etse de üst zirveyi yoğun sis kapladığında akşam vagonu on beş dakika daha geç kalkıyor.",
+    ua: "Хоча́ гірськи́й фунікуле́р зазвича́й дотри́мується суво́рого ро́зкладу, вечі́рній ваго́н вируша́є на п'ятна́дцять хвили́н пізні́ше щора́зу, коли́ густи́й тума́н вкрива́є ве́рхню верши́ну.",
+    uaPron: "hoÇA hirsKIY funikuLER zazvıÇAY dotRİmuyetsya suVOroho ROZkladu, veÇİRniy vaHON vıruŞAye na pyatNADtsyat hvıLIN pizNİşe şçoRAzu, koLI husTIY tuMAN vkrıVAye VERHnyu verŞInu",
+    correctIndex: 1,
     options: [
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel will departs twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl vil diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
+        en: "Although the mountain funicular usually follows a strict timetable, the evening car will departs fifteen minutes later whenever dense mist covers the upper peak.",
+        pron: "oolDOU dı MAUNtın fyuNİkyulır YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning kaar vil diPAARTS fifTİİN Mİnıts LEYtır venEvır dens mist KAvırz di Apır piik",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra ana fiil '-s' takısı almaz; ayrıca düzenli tarife kurallarında Present Simple ('departs') tercih edilir."
       },
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel depart twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAART TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'the evening vessel' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (departs)."
+        en: "Although the mountain funicular usually follows a strict timetable, the evening car departs fifteen minutes later whenever dense mist covers the upper peak.",
+        pron: "oolDOU dı MAUNtın fyuNİkyulır YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning kaar diPAARTS fifTİİN Mİnıts LEYtır venEvır dens mist KAvırz di Apır piik",
+        tag: "Present Simple (Tarife)",
+        tagClass: "kt-pressimple",
+        whyNotTR: ""
       },
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel is departs twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl iz diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
+        en: "Although the mountain funicular usually follows a strict timetable, the evening car depart fifteen minutes later whenever dense mist covers the upper peak.",
+        pron: "oolDOU dı MAUNtın fyuNİkyulır YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning kaar diPAART fifTİİN Mİnıts LEYtır venEvır dens mist KAvırz di Apır piik",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'the evening car' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (departs)."
+      },
+      {
+        en: "Although the mountain funicular usually follows a strict timetable, the evening car is departs fifteen minutes later whenever dense mist covers the upper peak.",
+        pron: "oolDOU dı MAUNtın fyuNİkyulır YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning kaar iz diPAARTS fifTİİN Mİnıts LEYtır venEvır dens mist KAvırz di Apır piik",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Present Simple olumlu cümlelerinde fiilin önüne 'is' yardımcı fiili getirilmez."
       },
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel departs twenty minutes later whenever dense fog will cover the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAARTS TVENti Mİnıts LEYtır venEvır dens faag vil KAvır di AUtır HAARbır BREYKvootır",
+        en: "Although the mountain funicular usually follows a strict timetable, the evening car departs fifteen minutes later whenever dense mist will cover the upper peak.",
+        pron: "oolDOU dı MAUNtın fyuNİkyulır YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning kaar diPAARTS fifTİİN Mİnıts LEYtır venEvır dens mist vil KAvır di Apır piik",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'whenever' (her ne zaman) zaman bağlacından sonra 'will' kullanılmaz; Present Simple ('covers') kullanılmalıdır."
-      },
-      {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel departs twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
-        tag: "Present Simple (Tarife)",
-        tagClass: "kt-pressimple",
-        whyNotTR: ""
       }
     ],
-    expTR: "'Although' ve 'whenever' bağlaçlarıyla ifade edilen düzenli deniz ulaşımı çizelgesi kuralları için tüm cümleciklerde Present Simple ('follows ... departs ... covers') kullanılır.",
-    expEN: "Regular shuttle ferry timetable rules expressed with 'although' and 'whenever' use the Present Simple ('follows ... departs ... covers') across clauses.",
-    expUA: "Регулярні правила розкладу берегових поромів-шатлів зі сполучниками 'although' та 'whenever' передаються через Present Simple ('follows ... departs ... covers')."
+    expTR: "'Although' ve 'whenever' bağlaçlarıyla ifade edilen düzenli ulaşım çizelgesi kuralları için tüm cümleciklerde Present Simple ('follows ... departs ... covers') kullanılır.",
+    expEN: "Regular funicular timetable rules expressed with 'although' and 'whenever' use the Present Simple ('follows ... departs ... covers') across clauses.",
+    expUA: "Регулярні правила розкладу гірського фунікулера зі сполучниками 'although' та 'whenever' передаються через Present Simple ('follows ... departs ... covers')."
   },
   {
     level: "B1",
@@ -49001,46 +49001,46 @@
     expEN: "Use 'won't + V1' ('won't walk') for negative spontaneous decisions made on the spot after a condition joined with 'so'.",
     expUA: "Для заперечних спонтанних рішень, прийнятих на місці після причини зі сполучником 'so', вживається 'won't + V1' ('won't walk')."
   },
-  {
+{
     level: "B1",
     sentenceType: "GOING_TO",
     category: "be going to - Olumsuz Niyet ve 'Even Though' Bağlacı (Negative Intention)",
-    tr: "Elena, kutup ekipmanları mağazası sıfırın altındaki kış keşif gezileri için kalın termal eldivenler satsa bile yarın o pahalı kışlık ceketini satın almayacak.",
-    ua: "Еле́на не збира́ється купува́ти ту дорогу́ зимо́ву ку́ртку за́втра, на́віть якщо́ магази́н поля́рного споря́дження продає́ товсті́ терморукави́чки для зимо́вих експеди́цій за мінусови́х температу́р.",
-    uaPron: "eLEna ne zbıRAyetsya kupuVAtı tu doroHU zıMOvu KURtku ZAVtra, NAvit yakŞÇO mahaZIN poLYARnoho spoRYADjennya prodaYE tovsTİ termorukaVIÇkı dlya zıMOvıh ekspeDİtsiy za minusoVIH temperaTUR",
+    tr: "Owen, satıcı hafta sonu sürüşleri için ücretsiz kask sağlasa bile yarın o eski dağ bisikletini satın almayacak.",
+    ua: "О́уен не збира́ється купува́ти той ста́рий гірськи́й велосипе́д за́втра, на́віть якщо́ продаве́ць надає́ безкошто́вний шоло́м для пої́здок на вихідни́х.",
+    uaPron: "Ouen ne zbıRAyetsya kupuVAtı toy STAriy hirsKIY velosıPED ZAVtra, NAvit yakŞÇO prodaVETS nadaYE bezkoŞTOVnıy şoLOM dlya poYİZdok na vıhidNIH",
     correctIndex: 0,
     options: [
       {
-        en: "Elena isn't going to buy that expensive winter jacket tomorrow even though the polar gear store sells thick thermal gloves for subzero winter expeditions.",
-        pron: "eLEYnı İzınt GOUing tu bay det iksPENsıv VİNtır CEkıt tıMOrou İİvın dou dı POUlır giır stoor selz θik ΘÖRmıl glavz for sabZİİrou VİNtır ekspıDİşınz",
+        en: "Owen isn't going to buy that old mountain bike tomorrow even though the seller provides a free helmet for weekend rides.",
+        pron: "OUın İzınt GOUing tu bay det ould MAUNtın bayk tıMOrou İİvın dou dı SElır prıVAYDZ ı frii HELmıt for VİİKend raydz",
         tag: "be going to (Niyet)",
         tagClass: "kt-goingto",
         whyNotTR: ""
       },
       {
-        en: "Elena won't buy that expensive winter jacket tomorrow even though the polar gear store will sell thick thermal gloves for subzero winter expeditions.",
-        pron: "eLEYnı vount bay det iksPENsıv VİNtır CEkıt tıMOrou İİvın dou dı POUlır giır stoor vil sel θik ΘÖRmıl glavz for sabZİİrou VİNtır ekspıDİşınz",
+        en: "Owen won't buy that old mountain bike tomorrow even though the seller will provide a free helmet for weekend rides.",
+        pron: "OUın vount bay det ould MAUNtın bayk tıMOrou İİvın dou dı SElır vil prıVAYD ı frii HELmıt for VİİKend raydz",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Mağazanın termal eldiven satması genel ve mevcut bir durumdur ('sells'); ayrıca önceden verilmiş satın almama niyetinde 'isn't going to buy' kullanılır."
+        whyNotTR: "Satıcının kask sağlaması genel ve mevcut bir tekliftir ('provides'); ayrıca önceden verilmiş satın almama niyetinde 'isn't going to buy' kullanılır."
       },
       {
-        en: "Elena not going to buy that expensive winter jacket tomorrow even though the polar gear store sells thick thermal gloves for subzero winter expeditions.",
-        pron: "eLEYnı nat GOUing tu bay det iksPENsıv VİNtır CEkıt tıMOrou İİvın dou dı POUlır giır stoor selz θik ΘÖRmıl glavz for sabZİİrou VİNtır ekspıDİşınz",
+        en: "Owen not going to buy that old mountain bike tomorrow even though the seller provides a free helmet for weekend rides.",
+        pron: "OUın nat GOUing tu bay det ould MAUNtın bayk tıMOrou İİvın dou dı SElır prıVAYDZ ı frii HELmıt for VİİKend raydz",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "Olumsuz cümlede 'Elena' tekil öznesinden sonra 'isn't' yardımcı fiili eksik bırakılamaz."
+        whyNotTR: "Olumsuz cümlede 'Owen' tekil öznesinden sonra 'isn't' yardımcı fiili eksik bırakılamaz."
       },
       {
-        en: "Elena isn't going to buying that expensive winter jacket tomorrow even though the polar gear store sells thick thermal gloves for subzero winter expeditions.",
-        pron: "eLEYnı İzınt GOUing tu BAYing det iksPENsıv VİNtır CEkıt tıMOrou İİvın dou dı POUlır giır stoor selz θik ΘÖRmıl glavz for sabZİİrou VİNtır ekspıDİşınz",
+        en: "Owen isn't going to buying that old mountain bike tomorrow even though the seller provides a free helmet for weekend rides.",
+        pron: "OUın İzınt GOUing tu BAYing det ould MAUNtın bayk tıMOrou İİvın dou dı SElır prıVAYDZ ı frii HELmıt for VİİKend raydz",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'isn't going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('buy') kalır."
       },
       {
-        en: "Elena doesn't buy that expensive winter jacket tomorrow even though the polar gear store sells thick thermal gloves for subzero winter expeditions.",
-        pron: "eLEYnı DAzınt bay det iksPENsıv VİNtır CEkıt tıMOrou İİvın dou dı POUlır giır stoor selz θik ΘÖRmıl glavz for sabZİİrou VİNtır ekspıDİşınz",
+        en: "Owen doesn't buy that old mountain bike tomorrow even though the seller provides a free helmet for weekend rides.",
+        pron: "OUın DAzınt bay det ould MAUNtın bayk tıMOrou İİvın dou dı SElır prıVAYDZ ı frii HELmıt for VİİKend raydz",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'tomorrow' (yarın) için verilmiş bireysel karar ve niyetlerde genel alışkanlık bildiren Geniş Zaman ('doesn't buy') kullanılmaz."
@@ -49050,54 +49050,54 @@
     expEN: "Use 'isn't going to + V1' ('isn't going to buy') with singular subjects for pre-decided negative intentions paired with 'even though'.",
     expUA: "Для заздалегідь прийнятих заперечних намірів в однині зі сполучником 'even though' вживається 'isn't going to + V1' ('isn't going to buy')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "PRES_CONT",
     category: "Present Continuous - Olumsuz Plan ve 'While' Bağlacı (Negative Arrangement)",
-    tr: "Yurt dışından seyahat eden eski sınıf arkadaşları aile evimizde kalırken ablam yarın sabah botanik bahçesinde gönüllü çalışmıyor.",
-    ua: "Моя́ ста́рша сестра́ не волонте́рить у ботані́чному саду́ за́втра вра́нці, по́ки її́ коли́шні однокла́сники, які́ приї́хали з-за кордо́ну, зупиня́ються в на́шому сіме́йному до́мі.",
-    uaPron: "moYA STARşa sestRA ne volonTErıt u botaNİÇnomu saDU ZAVtra VRANtsi, POkı yiYİ koLIŞni odnoKLASnıkı, yaKİ prıYİhalı z-za korDOnu, zupıNYAyutsya v NAşomu siMEYnomu DOmi",
+    tr: "Kanada'dan seyahat eden kuzenleri bizimle kalırken ağabeyim yarın sabah gençlik kürek kulübünde antrenörlük yapmıyor.",
+    ua: "Мій ста́рший брат не трену́є в молоді́жному веслува́льному клу́бі за́втра вра́нці, по́ки його́ кузе́ни, які́ приї́хали з Кана́ди, зупиня́ються в нас.",
+    uaPron: "miy STARşıy brat ne treNUye v moloDİJnomu vesluVALnomu KLUbi ZAVtra VRANtsi, POkı yoHO kuZEnı, yaKİ prıYİhalı z kaNAdı, zupıNYAyutsya v nas",
     correctIndex: 3,
     options: [
       {
-        en: "My older sister won't volunteer at the botanical garden tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır vount valınTİİR et dı bıTEnıkıl GAARdın tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My older brother won't coach at the youth rowing club tomorrow morning while his cousins who traveled from Canada stay with us.",
+        pron: "may OULdır BRAdir vount kouç et dı yuuθ ROUing klab tıMOrou MOORning vayl hiz KAzınz huu TREvıld fram KEnıdı stey vid as",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Yarın sabahki izin düzenlemesi önceden kesinleşmiş olduğu için Present Continuous ('isn't volunteering') kullanılır."
+        whyNotTR: "Yarın sabahki izin düzenlemesi önceden kesinleşmiş olduğu için Present Continuous ('isn't coaching') kullanılır."
       },
       {
-        en: "My older sister aren't volunteering at the botanical garden tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır aarnt valınTİİring et dı bıTEnıkıl GAARdın tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My older brother aren't coaching at the youth rowing club tomorrow morning while his cousins who traveled from Canada stay with us.",
+        pron: "may OULdır BRAdir aarnt KOUçing et dı yuuθ ROUing klab tıMOrou MOORning vayl hiz KAzınz huu TREvıld fram KEnıdı stey vid as",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'My older sister' tekil özne ('she') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
+        whyNotTR: "'My older brother' tekil özne ('he') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "My older sister isn't volunteer at the botanical garden tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır İzınt valınTİİR et dı bıTEnıkıl GAARdın tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My older brother isn't coach at the youth rowing club tomorrow morning while his cousins who traveled from Canada stay with us.",
+        pron: "may OULdır BRAdir İzınt kouç et dı yuuθ ROUing klab tıMOrou MOORning vayl hiz KAzınz huu TREvıld fram KEnıdı stey vid as",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (volunteering)."
+        whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (coaching)."
       },
       {
-        en: "My older sister isn't volunteering at the botanical garden tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır İzınt valınTİİring et dı bıTEnıkıl GAARdın tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My older brother isn't coaching at the youth rowing club tomorrow morning while his cousins who traveled from Canada stay with us.",
+        pron: "may OULdır BRAdir İzınt KOUçing et dı yuuθ ROUing klab tıMOrou MOORning vayl hiz KAzınz huu TREvıld fram KEnıdı stey vid as",
         tag: "Present Continuous (Kesin Plan)",
         tagClass: "kt-prescont",
         whyNotTR: ""
       },
       {
-        en: "My older sister doesn't volunteer at the botanical garden tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır DAzınt valınTİİR et dı bıTEnıkıl GAARdın tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My older brother doesn't coach at the youth rowing club tomorrow morning while his cousins who traveled from Canada stay with us.",
+        pron: "may OULdır BRAdir DAzınt kouç et dı yuuθ ROUing klab tıMOrou MOORning vayl hiz KAzınz huu TREvıld fram KEnıdı stey vid as",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'tomorrow morning' (yarın sabah) tek seferlik kesin bir program değişikliğidir; Geniş Zaman kullanılmaz."
       }
     ],
-    expTR: "'While' (-iken) zaman bağlacı ve 'who' ilgi zamiriyle bağlanan, yarın sabah için kesinleşmiş izin planlarında tekil öznelerle 'isn't + V-ing' ('isn't volunteering') kullanılır.",
-    expEN: "Use 'isn't + V-ing' ('isn't volunteering') with singular subjects for confirmed day-off arrangements tomorrow morning paired with 'while' and 'who'.",
-    expUA: "Для підтвердженого вихідного ранку на завтра зі сполучником 'while' і займенником 'who' в однині вживається 'isn't + V-ing' ('isn't volunteering')."
+    expTR: "'While' (-iken) zaman bağlacı ve 'who' ilgi zamiriyle bağlanan, yarın sabah için kesinleşmiş izin planlarında tekil öznelerle 'isn't + V-ing' ('isn't coaching') kullanılır.",
+    expEN: "Use 'isn't + V-ing' ('isn't coaching') with singular subjects for confirmed day-off arrangements tomorrow morning paired with 'while' and 'who'.",
+    expUA: "Для підтвердженого вихідного ранку на завтра зі сполучником 'while' і займенником 'who' в однині вживається 'isn't + V-ing' ('isn't coaching')."
   },
   {
     level: "B1",
@@ -49197,54 +49197,54 @@
     expEN: "When asking for a future prediction with 'how do you think' after an 'as soon as' clause, use 'will + V1' ('the listeners will react').",
     expUA: "Коли запитуємо про припущення на майбутнє за допомогою 'how do you think' після підрядного речення з 'as soon as', вживається 'will + V1'."
   },
-  {
+ {
     level: "B1",
     sentenceType: "GOING_TO",
     category: "be going to - Niyet Wh- Sorusu ve 'Which' İlgi Zamiri (Intention Wh-)",
-    tr: "Tarihçinin geçen baharda yayımladığı keşif günlüğünü okuduktan sonra gelecek ay hangi antik hisarı keşfedeceksin?",
-    ua: "Яку́ старода́вню цитаде́ль ти збира́єшся досліди́ти насту́пного мі́сяця пі́сля того́, як прочита́єш експедиці́йний щоде́нник, яки́й істо́рик опублікува́в мину́лої весни́?",
-    uaPron: "yaKU staroDAVnyu tsıtaDEL tı zbıRAyeşsya dosliDItı naSTUPnoho Mİsyatsya PİSlya TOho, yak proçıTAyeş ekspedıTSİYnıy şçoDENnık, yaKIY isTOrık opublikuVAV mıNUloyi vesNI",
+    tr: "Botanikçinin geçen sonbaharda yayımladığı arazi rehberini okuduktan sonra gelecek ay hangi orman patikasında yürüyeceksin?",
+    ua: "Яко́ю лісово́ю сте́жкою ти збира́єшся йти насту́пного мі́сяця пі́сля того́, як прочита́єш польови́й путівни́к, яки́й бота́нік опублікува́в мину́лої о́сені?",
+    uaPron: "yaKOyu lisoVOyu STEJkoyu tı zbıRAyeşsya ytı naSTUPnoho Mİsyatsya PİSlya TOho, yak proçıTAyeş polyoVIY putivNIK, yaKIY boTAnik opublikuVAV mıNUloyi Oseni",
     correctIndex: 2,
     options: [
       {
-        en: "Which ancient citadel will you explore next month after you read the expedition journal which the historian published last spring?",
-        pron: "viç EYNşınt Sİtıdel vil yuu iksPLOOR nekst manθ AFtır yuu riid di ekspıDİşın CÖRnıl viç dı hiSTOOriyın PABlişt lest spring",
+        en: "Which forest trail will you hike next month after you read the field guidebook which the botanist published last autumn?",
+        pron: "viç FOrıst treyl vil yuu hayk nekst manθ AFtır yuu riid dı fiild GAYDbuk viç dı BAtınıst PABlişt lest OOtım",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Gelecek ay için önceden düşünülmüş keşif niyetini sorarken 'will' yerine 'are you going to' kalıbı kullanılır."
+        whyNotTR: "Gelecek ay için önceden düşünülmüş yürüyüş niyetini sorarken 'will' yerine 'are you going to' kalıbı kullanılır."
       },
       {
-        en: "Which ancient citadel you are going to explore next month after you read the expedition journal which the historian published last spring?",
-        pron: "viç EYNşınt Sİtıdel yuu aar GOUing tu iksPLOOR nekst manθ AFtır yuu riid di ekspıDİşın CÖRnıl viç dı hiSTOOriyın PABlişt lest spring",
+        en: "Which forest trail you are going to hike next month after you read the field guidebook which the botanist published last autumn?",
+        pron: "viç FOrıst treyl yuu aar GOUing tu hayk nekst manθ AFtır yuu riid dı fiild GAYDbuk viç dı BAtınıst PABlişt lest OOtım",
         tag: "Soru Hali",
         tagClass: "kt-trap",
         whyNotTR: "Soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce gelmelidir."
       },
       {
-        en: "Which ancient citadel are you going to explore next month after you read the expedition journal which the historian published last spring?",
-        pron: "viç EYNşınt Sİtıdel aar yuu GOUing tu iksPLOOR nekst manθ AFtır yuu riid di ekspıDİşın CÖRnıl viç dı hiSTOOriyın PABlişt lest spring",
+        en: "Which forest trail are you going to hike next month after you read the field guidebook which the botanist published last autumn?",
+        pron: "viç FOrıst treyl aar yuu GOUing tu hayk nekst manθ AFtır yuu riid dı fiild GAYDbuk viç dı BAtınıst PABlişt lest OOtım",
         tag: "be going to (Niyet)",
         tagClass: "kt-goingto",
         whyNotTR: ""
       },
       {
-        en: "Which ancient citadel do you going to explore next month after you read the expedition journal which the historian published last spring?",
-        pron: "viç EYNşınt Sİtıdel duu yuu GOUing tu iksPLOOR nekst manθ AFtır yuu riid di ekspıDİşın CÖRnıl viç dı hiSTOOriyın PABlişt lest spring",
+        en: "Which forest trail do you going to hike next month after you read the field guidebook which the botanist published last autumn?",
+        pron: "viç FOrıst treyl duu yuu GOUing tu hayk nekst manθ AFtır yuu riid dı fiild GAYDbuk viç dı BAtınıst PABlişt lest OOtım",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'going to' sorularında 'do' değil 'are' yardımcı fiili kullanılır."
       },
       {
-        en: "Which ancient citadel are you going to exploring next month after you read the expedition journal which the historian published last spring?",
-        pron: "viç EYNşınt Sİtıdel aar yuu GOUing tu iksPLOOring nekst manθ AFtır yuu riid di ekspıDİşın CÖRnıl viç dı hiSTOOriyın PABlişt lest spring",
+        en: "Which forest trail are you going to hiking next month after you read the field guidebook which the botanist published last autumn?",
+        pron: "viç FOrıst treyl aar yuu GOUing tu HAYking nekst manθ AFtır yuu riid dı fiild GAYDbuk viç dı BAtınıst PABlişt lest OOtım",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('explore') gelir."
+        whyNotTR: "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('hike') gelir."
       }
     ],
-    expTR: "'After' ve 'which' ilgi zamiriyle genişletilen cümlede, gelecek ayki keşif niyetlerini sorarken 'Which ancient citadel + are + you + going to + V1?' kalıbı kullanılır.",
-    expEN: "When asking about citadel exploration intentions paired with 'after' and 'which', use 'Which ancient citadel + are + you + going to + V1?'.",
-    expUA: "Коли запитуємо про наміри дослідити стародавню цитадель наступного місяця зі сполучником 'after' і займенником 'which', вживається схема 'Which ancient citadel + are + you + going to + V1?'."
+    expTR: "'After' ve 'which' ilgi zamiriyle genişletilen cümlede, gelecek ayki yürüyüş niyetlerini sorarken 'Which forest trail + are + you + going to + V1?' kalıbı kullanılır.",
+    expEN: "When asking about hiking intentions paired with 'after' and 'which', use 'Which forest trail + are + you + going to + V1?'.",
+    expUA: "Коли запитуємо про наміри пройти лісовою стежкою наступного місяця зі сполучником 'after' і займенником 'which', вживається схема 'Which forest trail + are + you + going to + V1?'."
   },
   {
     level: "B1",
@@ -49498,99 +49498,99 @@
     level: "B1",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Resmi Tarife ve 'Although' Bağlacı (Timetable)",
-    tr: "Sahil servis feribotu genellikle katı bir zaman çizelgesini takip etse de dış liman dalgakıranını yoğun sis kapladığında akşam teknesi yirmi dakika daha geç kalkıyor.",
-    ua: "Хоча́ берегови́й поро́м-шатл зазвича́й дотри́мується суво́рого ро́зкладу, вечі́рнє су́дно вируша́є на два́дцять хвили́н пізні́ше щора́зу, коли́ густи́й тума́н вкрива́є зо́внішній портови́й хвилері́з.",
-    uaPron: "hoÇA berehoVIY poROM-şatl zazvıÇAY dotRİmuyetsya suVOroho ROZkladu, veÇİRnye SUDno vıruŞAye na DVADtsyat hvıLIN pizNİşe şçoRAzu, koLI husTIY tuMAN vkrıVAye ZOVnişniy porTOvıy hvıleRİZ",
+    tr: "Sahil tramvayı genellikle katı bir zaman çizelgesini takip etse de ana bulvarı şiddetli yağmur bastığında akşam seferi on beş dakika daha geç kalkıyor.",
+    ua: "Хоча́ берегови́й трамва́й зазвича́й дотри́мується суво́рого ро́зкладу, вечі́рній рейс вируша́є на п'ятна́дцять хвили́н пізні́ше щора́зу, коли́ си́льна зли́ва накрива́є головни́й бульва́р.",
+    uaPron: "hoÇA berehoVIY tramVAY zazvıÇAY dotRİmuyetsya suVOroho ROZkladu, veÇİRniy reys vıruŞAye na pyatNADtsyat hvıLIN pizNİşe şçoRAzu, koLI SILna ZLIva nakrıVAye holovNIY bulVAR",
     correctIndex: 1,
     options: [
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel will departs twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl vil diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
+        en: "Although the coastal tram usually follows a strict timetable, the evening service will departs fifteen minutes later whenever heavy rain hits the main boulevard.",
+        pron: "oolDOU dı KOUStıl trem YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning SÖRvıs vil diPAARTS fifTİİN Mİnıts LEYtır venEvır HEvi reyn hits dı meyn BUUlıvaard",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra ana fiil '-s' takısı almaz; ayrıca düzenli tarife kurallarında Present Simple ('departs') tercih edilir."
       },
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel departs twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
+        en: "Although the coastal tram usually follows a strict timetable, the evening service departs fifteen minutes later whenever heavy rain hits the main boulevard.",
+        pron: "oolDOU dı KOUStıl trem YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning SÖRvıs diPAARTS fifTİİN Mİnıts LEYtır venEvır HEvi reyn hits dı meyn BUUlıvaard",
         tag: "Present Simple (Tarife)",
         tagClass: "kt-pressimple",
         whyNotTR: ""
       },
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel depart twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAART TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
+        en: "Although the coastal tram usually follows a strict timetable, the evening service depart fifteen minutes later whenever heavy rain hits the main boulevard.",
+        pron: "oolDOU dı KOUStıl trem YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning SÖRvıs diPAART fifTİİN Mİnıts LEYtır venEvır HEvi reyn hits dı meyn BUUlıvaard",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'the evening vessel' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (departs)."
+        whyNotTR: "'the evening service' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (departs)."
       },
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel is departs twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl iz diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
+        en: "Although the coastal tram usually follows a strict timetable, the evening service is departs fifteen minutes later whenever heavy rain hits the main boulevard.",
+        pron: "oolDOU dı KOUStıl trem YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning SÖRvıs iz diPAARTS fifTİİN Mİnıts LEYtır venEvır HEvi reyn hits dı meyn BUUlıvaard",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Present Simple olumlu cümlelerinde fiilin önüne 'is' yardımcı fiili getirilmez."
       },
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel departs twenty minutes later whenever dense fog will cover the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAARTS TVENti Mİnıts LEYtır venEvır dens faag vil KAvır di AUtır HAARbır BREYKvootır",
+        en: "Although the coastal tram usually follows a strict timetable, the evening service departs fifteen minutes later whenever heavy rain will hit the main boulevard.",
+        pron: "oolDOU dı KOUStıl trem YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning SÖRvıs diPAARTS fifTİİN Mİnıts LEYtır venEvır HEvi reyn vil hit dı meyn BUUlıvaard",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "'whenever' (her ne zaman) zaman bağlacından sonra 'will' kullanılmaz; Present Simple ('covers') kullanılmalıdır."
+        whyNotTR: "'whenever' (her ne zaman) zaman bağlacından sonra 'will' kullanılmaz; Present Simple ('hits') kullanılmalıdır."
       }
     ],
-    expTR: "'Although' ve 'whenever' bağlaçlarıyla ifade edilen düzenli deniz ulaşımı çizelgesi kuralları için tüm cümleciklerde Present Simple ('follows ... departs ... covers') kullanılır.",
-    expEN: "Regular shuttle ferry timetable rules expressed with 'although' and 'whenever' use the Present Simple ('follows ... departs ... covers') across clauses.",
-    expUA: "Регулярні правила розкладу берегових поромів-шатлів зі сполучниками 'although' та 'whenever' передаються через Present Simple ('follows ... departs ... covers')."
+    expTR: "'Although' ve 'whenever' bağlaçlarıyla ifade edilen düzenli ulaşım çizelgesi kuralları için tüm cümleciklerde Present Simple ('follows ... departs ... hits') kullanılır.",
+    expEN: "Regular coastal tram timetable rules expressed with 'although' and 'whenever' use the Present Simple ('follows ... departs ... hits') across clauses.",
+    expUA: "Регулярні правила розкладу берегового трамвая зі сполучниками 'although' та 'whenever' передаються через Present Simple ('follows ... departs ... hits')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "WILL",
     category: "will - Olumsuz Anlık Karar ve 'So' Bağlacı (Negative Instant Decision)",
-    tr: "Şiddetli sağanak yağmur durduktan sonra yat limanının yanındaki taş gezinti yolu aşırı kaygan görünüyor, bu yüzden bu öğleden sonra orada hızlı yürümeyeceğiz.",
-    ua: "Ка́м'яний промена́д бі́ля яхт-клу́бу ви́глядає надзвича́йно слизьки́м пі́сля того́, як припини́лася си́льна зли́ва, тому́ ми не йти́мемо там шви́дко сього́дні пі́сля обі́ду.",
-    uaPron: "KAMyanıy promeNAD Bİlya yaht-KLUbu VIhlyadaye nadzvıÇAYno slızKIM PİSlya TOho, yak prıpıNIlasya SILna ZLIva, toMU mı ne yTImemo tam ŞVIDko syoHODni PİSlya oBİdu",
-    correctIndex: 3,
+    tr: "Açık hava tiyatrosunun dışındaki ahşap teras ani kırağı bastırdıktan sonra buzlu görünüyor, bu yüzden bu gece dışarıda oturmayacağız.",
+    ua: "Дерев'я́на тера́са бі́ля теа́тру під відкри́тим не́бом ви́глядає обледені́лою пі́сля рапто́вого замо́розку, тому́ ми не сиді́тимемо надво́рі сього́дні вве́чері.",
+    uaPron: "derevYAna teRAsa Bİlya teATru pid vidKRItım NEbom VIhlyadaye obledeNİloyu PİSlya rapTOvoho zaMOrozku, toMU mı ne sıDİtımemo nadVOri syoHODni VVEçeri",
+    correctIndex: 2,
     options: [
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we aren't walking briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii aarnt VOOking BRİSKli deır dis eftırNUUN",
+        en: "The wooden deck outside the open-air theater looks icy after the sudden frost arrived, so we aren't sitting outside tonight.",
+        pron: "dı VUdın dek autSAYD di OUpın-eır Θİİıtır luks AYsi AFtır dı SAdın frost ıRAYVD, sou vii aarnt Sİting autSAYD tıNAYT",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Gezinti yolunun kaygan olduğunu görünce konuşma anında verilen vazgeçme kararı olduğu için Present Continuous yerine 'won't + V1' ('won't walk') kullanılır."
+        whyNotTR: "Terasın buzlandığını görünce konuşma anında verilen vazgeçme kararı olduğu için Present Continuous yerine 'won't + V1' ('won't sit') kullanılır."
       },
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we won't to walk briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii vount tu vook BRİSKli deır dis eftırNUUN",
+        en: "The wooden deck outside the open-air theater looks icy after the sudden frost arrived, so we won't to sit outside tonight.",
+        pron: "dı VUdın dek autSAYD di OUpın-eır Θİİıtır luks AYsi AFtır dı SAdın frost ıRAYVD, sou vii vount tu sit autSAYD tıNAYT",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'won't' (will not) yardımcı fiilinden sonra 'to' edatı kullanılmaz."
       },
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we won't walking briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii vount VOOking BRİSKli deır dis eftırNUUN",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'won't' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('walk') kalır."
-      },
-      {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we won't walk briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii vount vook BRİSKli deır dis eftırNUUN",
+        en: "The wooden deck outside the open-air theater looks icy after the sudden frost arrived, so we won't sit outside tonight.",
+        pron: "dı VUdın dek autSAYD di OUpın-eır Θİİıtır luks AYsi AFtır dı SAdın frost ıRAYVD, sou vii vount sit autSAYD tıNAYT",
         tag: "will (Anlık Karar)",
         tagClass: "kt-will",
         whyNotTR: ""
       },
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we don't walk briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii dount vook BRİSKli deır dis eftırNUUN",
+        en: "The wooden deck outside the open-air theater looks icy after the sudden frost arrived, so we won't sitting outside tonight.",
+        pron: "dı VUdın dek autSAYD di OUpın-eır Θİİıtır luks AYsi AFtır dı SAdın frost ıRAYVD, sou vii vount Sİting autSAYD tıNAYT",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'won't' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('sit') kalır."
+      },
+      {
+        en: "The wooden deck outside the open-air theater looks icy after the sudden frost arrived, so we don't sit outside tonight.",
+        pron: "dı VUdın dek autSAYD di OUpın-eır Θİİıtır luks AYsi AFtır dı SAdın frost ıRAYVD, sou vii dount sit autSAYD tıNAYT",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Sağanak sonrası oluşan mevcut duruma bakarak yeni verilen gelecek kararında genel alışkanlık bildiren Geniş Zaman ('don't walk') kullanılmaz."
+        whyNotTR: "Kırağı sonrası oluşan mevcut duruma bakarak yeni verilen gelecek kararında genel alışkanlık bildiren Geniş Zaman ('don't sit') kullanılmaz."
       }
     ],
-    expTR: "'After' ve 'so' bağlaçlarıyla kurulan neden-sonuç ilişkisinde, mevcut duruma bakarak konuşma anında verilen olumsuz kararlar için 'won't + V1' ('won't walk') kullanılır.",
-    expEN: "Use 'won't + V1' ('won't walk') for negative spontaneous decisions made on the spot after a condition joined with 'so'.",
-    expUA: "Для заперечних спонтанних рішень, прийнятих на місці після причини зі сполучником 'so', вживається 'won't + V1' ('won't walk')."
+    expTR: "'After' ve 'so' bağlaçlarıyla kurulan neden-sonuç ilişkisinde, mevcut duruma bakarak konuşma anında verilen olumsuz kararlar için 'won't + V1' ('won't sit') kullanılır.",
+    expEN: "Use 'won't + V1' ('won't sit') for negative spontaneous decisions made on the spot after a condition joined with 'so'.",
+    expUA: "Для заперечних спонтанних рішень, прийнятих на місці після причини зі сполучником 'so', вживається 'won't + V1' ('won't sit')."
   },
   {
     level: "B1",
@@ -49641,54 +49641,54 @@
     expEN: "Use 'isn't going to + V1' ('isn't going to buy') with singular subjects for pre-decided negative intentions paired with 'even though'.",
     expUA: "Для заздалегідь прийнятих заперечних намірів в однині зі сполучником 'even though' вживається 'isn't going to + V1' ('isn't going to buy')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "PRES_CONT",
     category: "Present Continuous - Olumsuz Plan ve 'While' Bağlacı (Negative Arrangement)",
-    tr: "Yurt dışından seyahat eden eski sınıf arkadaşları aile evimizde kalırken ablam yarın sabah yaban hayatı koruma alanında gönüllü çalışmıyor.",
-    ua: "Моя́ ста́рша сестра́ не волонте́рить у запові́днику ди́кої приро́ди за́втра вра́нці, по́ки її́ коли́шні однокла́сники, які́ приї́хали з-за кордо́ну, зупиня́ються в на́шому сіме́йному до́мі.",
-    uaPron: "moYA STARşa sestRA ne volonTErıt u zapoVİDnıku DIkoyi prıROdı ZAVtra VRANtsi, POkı yiYİ koLIŞni odnoKLASnıkı, yaKİ prıYİhalı z-za korDOnu, zupıNYAyutsya v NAşomu siMEYnomu DOmi",
+    tr: "Viyana'da yaşayan eski akıl hocası şehri ziyaret ederken kız kardeşim yarın sabah mahalle pastanesinde hamur işi pişirmiyor.",
+    ua: "Моя́ моло́дша сестра́ не пече́ в сусі́дній конди́терській за́втра вра́нці, по́ки її́ коли́шній наста́вник, яки́й живе́ у Ві́дні, відві́дує мі́сто.",
+    uaPron: "moYA moLODşa sestRA ne peÇE v suSİDniy konDIterskiy ZAVtra VRANtsi, POkı yiYİ koLIŞniy naSTAVnık, yaKIY jıVE u VİDni, vidVİduye MİSto",
     correctIndex: 2,
     options: [
       {
-        en: "My older sister won't volunteer at the wildlife sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır vount valınTİİR et dı VAYLDlayf SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My younger sister won't bake at the neighborhood pastry shop tomorrow morning while her former mentor who lives in Vienna visits town.",
+        pron: "may YANGgır SİStır vount beyk et dı NEYbırhud PEYStri şap tıMOrou MOORning vayl hör FOORmır MENtoor huu livz in viYEna Vİzıts taun",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Yarın sabahki izin düzenlemesi önceden kesinleşmiş olduğu için Present Continuous ('isn't volunteering') kullanılır."
+        whyNotTR: "Yarın sabahki izin düzenlemesi önceden kesinleşmiş olduğu için Present Continuous ('isn't baking') kullanılır."
       },
       {
-        en: "My older sister aren't volunteering at the wildlife sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır aarnt valınTİİring et dı VAYLDlayf SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My younger sister aren't baking at the neighborhood pastry shop tomorrow morning while her former mentor who lives in Vienna visits town.",
+        pron: "may YANGgır SİStır aarnt BEYking et dı NEYbırhud PEYStri şap tıMOrou MOORning vayl hör FOORmır MENtoor huu livz in viYEna Vİzıts taun",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'My older sister' tekil özne ('she') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
+        whyNotTR: "'My younger sister' tekil özne ('she') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "My older sister isn't volunteering at the wildlife sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır İzınt valınTİİring et dı VAYLDlayf SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My younger sister isn't baking at the neighborhood pastry shop tomorrow morning while her former mentor who lives in Vienna visits town.",
+        pron: "may YANGgır SİStır İzınt BEYking et dı NEYbırhud PEYStri şap tıMOrou MOORning vayl hör FOORmır MENtoor huu livz in viYEna Vİzıts taun",
         tag: "Present Continuous (Kesin Plan)",
         tagClass: "kt-prescont",
         whyNotTR: ""
       },
       {
-        en: "My older sister isn't volunteer at the wildlife sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır İzınt valınTİİR et dı VAYLDlayf SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My younger sister isn't bake at the neighborhood pastry shop tomorrow morning while her former mentor who lives in Vienna visits town.",
+        pron: "may YANGgır SİStır İzınt beyk et dı NEYbırhud PEYStri şap tıMOrou MOORning vayl hör FOORmır MENtoor huu livz in viYEna Vİzıts taun",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (volunteering)."
+        whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (baking)."
       },
       {
-        en: "My older sister doesn't volunteer at the wildlife sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır DAzınt valınTİİR et dı VAYLDlayf SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My younger sister doesn't bake at the neighborhood pastry shop tomorrow morning while her former mentor who lives in Vienna visits town.",
+        pron: "may YANGgır SİStır DAzınt beyk et dı NEYbırhud PEYStri şap tıMOrou MOORning vayl hör FOORmır MENtoor huu livz in viYEna Vİzıts taun",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'tomorrow morning' (yarın sabah) tek seferlik kesin bir program değişikliğidir; Geniş Zaman kullanılmaz."
       }
     ],
-    expTR: "'While' (-iken) zaman bağlacı ve 'who' ilgi zamiriyle bağlanan, yarın sabah için kesinleşmiş izin planlarında tekil öznelerle 'isn't + V-ing' ('isn't volunteering') kullanılır.",
-    expEN: "Use 'isn't + V-ing' ('isn't volunteering') with singular subjects for confirmed day-off arrangements tomorrow morning paired with 'while' and 'who'.",
-    expUA: "Для підтвердженого вихідного ранку на завтра зі сполучником 'while' і займенником 'who' в однині вживається 'isn't + V-ing' ('isn't volunteering')."
+    expTR: "'While' (-iken) zaman bağlacı ve 'who' ilgi zamiriyle bağlanan, yarın sabah için kesinleşmiş izin planlarında tekil öznelerle 'isn't + V-ing' ('isn't baking') kullanılır.",
+    expEN: "Use 'isn't + V-ing' ('isn't baking') with singular subjects for confirmed day-off arrangements tomorrow morning paired with 'while' and 'who'.",
+    expUA: "Для підтвердженого вихідного ранку на завтра зі сполучником 'while' і займенником 'who' в однині вживається 'isn't + V-ing' ('isn't baking')."
   },
   {
     level: "B1",
@@ -49788,54 +49788,54 @@
     expEN: "When asking for a future prediction with 'how do you think' after an 'as soon as' clause, use 'will + V1' ('the listeners will react').",
     expUA: "Коли запитуємо про припущення на майбутнє за допомогою 'how do you think' після підрядного речення з 'as soon as', вживається 'will + V1'."
   },
-  {
+ {
     level: "B1",
     sentenceType: "GOING_TO",
     category: "be going to - Niyet Wh- Sorusu ve 'Which' İlgi Zamiri (Intention Wh-)",
-    tr: "Tarihçinin geçen baharda yayımladığı keşif günlüğünü okuduktan sonra gelecek ay hangi antik hisarı keşfedeceksin?",
-    ua: "Яку́ старода́вню цитаде́ль ти збира́єшся досліди́ти насту́пного мі́сяця пі́сля того́, як прочита́єш експедиці́йний щоде́нник, яки́й істо́рик опублікува́в мину́лої весни́?",
-    uaPron: "yaKU staroDAVnyu tsıtaDEL tı zbıRAyeşsya dosliDItı naSTUPnoho Mİsyatsya PİSlya TOho, yak proçıTAyeş ekspedıTSİYnıy şçoDENnık, yaKIY isTOrık opublikuVAV mıNUloyi vesNI",
+    tr: "Deniz biyoloğunun geçen yaz hazırladığı resif haritasını inceledikten sonra gelecek ay hangi mercan lagününe dalacaksın?",
+    ua: "У яку́ кора́лову лагу́ну ти збира́єшся пірна́ти насту́пного мі́сяця пі́сля того́, як вивчиш ка́рту ри́фу, яку́ морськи́й біо́лог підготува́в мину́лого лі́та?",
+    uaPron: "u yaKU koRAlovu laHUnu tı zbıRAyeşsya pirNAtı naSTUPnoho Mİsyatsya PİSlya TOho, yak VIVçış KARtu RIfu, yaKU morsKIY biOloh pidhotuVAV mıNUloho Lİta",
     correctIndex: 3,
     options: [
       {
-        en: "Which ancient citadel will you explore next month after you read the expedition journal which the historian published last spring?",
-        pron: "viç EYNşınt Sİtıdel vil yuu iksPLOOR nekst manθ AFtır yuu riid di ekspıDİşın CÖRnıl viç dı hiSTOOriyın PABlişt lest spring",
+        en: "Which coral lagoon will you dive into next month after you study the reef map which the marine biologist prepared last summer?",
+        pron: "viç KOrıl lıGUUN vil yuu dayv İNtu nekst manθ AFtır yuu STAdi dı riif mep viç dı mıRİİN bayALıcist priPEIRD lest SAmır",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Gelecek ay için önceden düşünülmüş keşif niyetini sorarken 'will' yerine 'are you going to' kalıbı kullanılır."
+        whyNotTR: "Gelecek ay için önceden düşünülmüş dalış niyetini sorarken 'will' yerine 'are you going to' kalıbı kullanılır."
       },
       {
-        en: "Which ancient citadel you are going to explore next month after you read the expedition journal which the historian published last spring?",
-        pron: "viç EYNşınt Sİtıdel yuu aar GOUing tu iksPLOOR nekst manθ AFtır yuu riid di ekspıDİşın CÖRnıl viç dı hiSTOOriyın PABlişt lest spring",
+        en: "Which coral lagoon you are going to dive into next month after you study the reef map which the marine biologist prepared last summer?",
+        pron: "viç KOrıl lıGUUN yuu aar GOUing tu dayv İNtu nekst manθ AFtır yuu STAdi dı riif mep viç dı mıRİİN bayALıcist priPEIRD lest SAmır",
         tag: "Soru Hali",
         tagClass: "kt-trap",
         whyNotTR: "Soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce gelmelidir."
       },
       {
-        en: "Which ancient citadel do you going to explore next month after you read the expedition journal which the historian published last spring?",
-        pron: "viç EYNşınt Sİtıdel duu yuu GOUing tu iksPLOOR nekst manθ AFtır yuu riid di ekspıDİşın CÖRnıl viç dı hiSTOOriyın PABlişt lest spring",
+        en: "Which coral lagoon do you going to dive into next month after you study the reef map which the marine biologist prepared last summer?",
+        pron: "viç KOrıl lıGUUN duu yuu GOUing tu dayv İNtu nekst manθ AFtır yuu STAdi dı riif mep viç dı mıRİİN bayALıcist priPEIRD lest SAmır",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'going to' sorularında 'do' değil 'are' yardımcı fiili kullanılır."
       },
       {
-        en: "Which ancient citadel are you going to explore next month after you read the expedition journal which the historian published last spring?",
-        pron: "viç EYNşınt Sİtıdel aar yuu GOUing tu iksPLOOR nekst manθ AFtır yuu riid di ekspıDİşın CÖRnıl viç dı hiSTOOriyın PABlişt lest spring",
+        en: "Which coral lagoon are you going to dive into next month after you study the reef map which the marine biologist prepared last summer?",
+        pron: "viç KOrıl lıGUUN aar yuu GOUing tu dayv İNtu nekst manθ AFtır yuu STAdi dı riif mep viç dı mıRİİN bayALıcist priPEIRD lest SAmır",
         tag: "be going to (Niyet)",
         tagClass: "kt-goingto",
         whyNotTR: ""
       },
       {
-        en: "Which ancient citadel are you going to exploring next month after you read the expedition journal which the historian published last spring?",
-        pron: "viç EYNşınt Sİtıdel aar yuu GOUing tu iksPLOOring nekst manθ AFtır yuu riid di ekspıDİşın CÖRnıl viç dı hiSTOOriyın PABlişt lest spring",
+        en: "Which coral lagoon are you going to diving into next month after you study the reef map which the marine biologist prepared last summer?",
+        pron: "viç KOrıl lıGUUN aar yuu GOUing tu DAYving İNtu nekst manθ AFtır yuu STAdi dı riif mep viç dı mıRİİN bayALıcist priPEIRD lest SAmır",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('explore') gelir."
+        whyNotTR: "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('dive') gelir."
       }
     ],
-    expTR: "'After' ve 'which' ilgi zamiriyle genişletilen cümlede, gelecek ayki keşif niyetlerini sorarken 'Which ancient citadel + are + you + going to + V1?' kalıbı kullanılır.",
-    expEN: "When asking about citadel exploration intentions paired with 'after' and 'which', use 'Which ancient citadel + are + you + going to + V1?'.",
-    expUA: "Коли запитуємо про наміри дослідити стародавню цитадель наступного місяця зі сполучником 'after' і займенником 'which', вживається схема 'Which ancient citadel + are + you + going to + V1?'."
+    expTR: "'After' ve 'which' ilgi zamiriyle genişletilen cümlede, gelecek ayki dalış niyetlerini sorarken 'Which coral lagoon + are + you + going to + V1?' kalıbı kullanılır.",
+    expEN: "When asking about diving intentions paired with 'after' and 'which', use 'Which coral lagoon + are + you + going to + V1?'.",
+    expUA: "Коли запитуємо про наміри пірнати в коралову лагуну наступного місяця зі сполучником 'after' і займенником 'which', вживається схема 'Which coral lagoon + are + you + going to + V1?'."
   },
   {
     level: "B1",
@@ -50085,152 +50085,152 @@
     expEN: "For pre-arranged forge visits linked with 'as soon as' and 'where', use the Present Continuous ('are visiting').",
     expUA: "Для заздалегідь домовлених відвідувань кузні зі сполучником 'as soon as' і займенником 'where' вживається Present Continuous ('are visiting')."
   },
-  {
+{
     level: "B1",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Resmi Tarife ve 'Although' Bağlacı (Timetable)",
-    tr: "Sahil servis feribotu genellikle katı bir zaman çizelgesini takip etse de dış liman dalgakıranını yoğun sis kapladığında akşam teknesi yirmi dakika daha geç kalkıyor.",
-    ua: "Хоча́ берегови́й поро́м-шатл зазвича́й дотри́мується суво́рого ро́зкладу, вечі́рнє су́дно вируша́є на два́дцять хвили́н пізні́ше щора́зу, коли́ густи́й тума́н вкрива́є зо́внішній портови́й хвилері́з.",
-    uaPron: "hoÇA berehoVIY poROM-şatl zazvıÇAY dotRİmuyetsya suVOroho ROZkladu, veÇİRnye SUDno vıruŞAye na DVADtsyat hvıLIN pizNİşe şçoRAzu, koLI husTIY tuMAN vkrıVAye ZOVnişniy porTOvıy hvıleRİZ",
+    tr: "Dağ teleferiği genellikle katı bir programa göre çalışsa da üst sırtı şiddetli rüzgârlar vurduğunda akşam kabini on dakika daha geç kalkıyor.",
+    ua: "Хоча́ гірська́ кана́тна доро́га зазвича́й працю́є за суво́рим гра́фіком, вечі́рня кабі́на вируша́є на де́сять хвили́н пізні́ше щора́зу, коли́ си́льні вітри́ вдаря́ють по ве́рхньому хребту́.",
+    uaPron: "hoÇA hirsKA kaNATna doROha zazvıÇAY praTSYUye za suVOrım HRAfikom, veÇİRnya kaBİna vıruŞAye na DEsyat hvıLIN pizNİşe şçoRAzu, koLI SILni vitRI vdaRYAyut po VERHnyomu hrebTU",
     correctIndex: 4,
     options: [
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel will departs twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl vil diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
+        en: "Although the mountain cable car usually runs on a strict schedule, the evening cabin will departs ten minutes later whenever strong winds hit the upper ridge.",
+        pron: "oolDOU dı MAUNtın KEYbıl kaar YUUjuıli ranz on ı strikt SKEcuul, di İİVning KEbın vil diPAARTS ten Mİnıts LEYtır venEvır strong vindz hit di Apır ric",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra ana fiil '-s' takısı almaz; ayrıca düzenli tarife kurallarında Present Simple ('departs') tercih edilir."
       },
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel depart twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAART TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
+        en: "Although the mountain cable car usually runs on a strict schedule, the evening cabin depart ten minutes later whenever strong winds hit the upper ridge.",
+        pron: "oolDOU dı MAUNtın KEYbıl kaar YUUjuıli ranz on ı strikt SKEcuul, di İİVning KEbın diPAART ten Mİnıts LEYtır venEvır strong vindz hit di Apır ric",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'the evening vessel' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (departs)."
+        whyNotTR: "'the evening cabin' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (departs)."
       },
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel is departs twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl iz diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
+        en: "Although the mountain cable car usually runs on a strict schedule, the evening cabin is departs ten minutes later whenever strong winds hit the upper ridge.",
+        pron: "oolDOU dı MAUNtın KEYbıl kaar YUUjuıli ranz on ı strikt SKEcuul, di İİVning KEbın iz diPAARTS ten Mİnıts LEYtır venEvır strong vindz hit di Apır ric",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Present Simple olumlu cümlelerinde fiilin önüne 'is' yardımcı fiili getirilmez."
       },
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel departs twenty minutes later whenever dense fog will cover the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAARTS TVENti Mİnıts LEYtır venEvır dens faag vil KAvır di AUtır HAARbır BREYKvootır",
+        en: "Although the mountain cable car usually runs on a strict schedule, the evening cabin departs ten minutes later whenever strong winds will hit the upper ridge.",
+        pron: "oolDOU dı MAUNtın KEYbıl kaar YUUjuıli ranz on ı strikt SKEcuul, di İİVning KEbın diPAARTS ten Mİnıts LEYtır venEvır strong vindz vil hit di Apır ric",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "'whenever' (her ne zaman) zaman bağlacından sonra 'will' kullanılmaz; Present Simple ('covers') kullanılmalıdır."
+        whyNotTR: "'whenever' (her ne zaman) zaman bağlacından sonra 'will' kullanılmaz; Present Simple ('hit') kullanılmalıdır."
       },
       {
-        en: "Although the coastal shuttle ferry usually follows a strict timetable, the evening vessel departs twenty minutes later whenever dense fog covers the outer harbor breakwater.",
-        pron: "oolDOU dı KOUstıl ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz di AUtır HAARbır BREYKvootır",
+        en: "Although the mountain cable car usually runs on a strict schedule, the evening cabin departs ten minutes later whenever strong winds hit the upper ridge.",
+        pron: "oolDOU dı MAUNtın KEYbıl kaar YUUjuıli ranz on ı strikt SKEcuul, di İİVning KEbın diPAARTS ten Mİnıts LEYtır venEvır strong vindz hit di Apır ric",
         tag: "Present Simple (Tarife)",
         tagClass: "kt-pressimple",
         whyNotTR: ""
       }
     ],
-    expTR: "'Although' ve 'whenever' bağlaçlarıyla ifade edilen düzenli deniz ulaşımı çizelgesi kuralları için tüm cümleciklerde Present Simple ('follows ... departs ... covers') kullanılır.",
-    expEN: "Regular shuttle ferry timetable rules expressed with 'although' and 'whenever' use the Present Simple ('follows ... departs ... covers') across clauses.",
-    expUA: "Регулярні правила розкладу берегових поромів-шатлів зі сполучниками 'although' та 'whenever' передаються через Present Simple ('follows ... departs ... covers')."
+    expTR: "'Although' ve 'whenever' bağlaçlarıyla ifade edilen düzenli ulaşım çizelgesi kuralları için tüm cümleciklerde Present Simple ('runs ... departs ... hit') kullanılır.",
+    expEN: "Regular cable car schedule rules expressed with 'although' and 'whenever' use the Present Simple ('runs ... departs ... hit') across clauses.",
+    expUA: "Регулярні правила розкладу гірської канатної дороги зі сполучниками 'although' та 'whenever' передаються через Present Simple ('runs ... departs ... hit')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "WILL",
     category: "will - Olumsuz Anlık Karar ve 'So' Bağlacı (Negative Instant Decision)",
-    tr: "Şiddetli sağanak yağmur durduktan sonra yat limanının yanındaki taş gezinti yolu aşırı kaygan görünüyor, bu yüzden bu öğleden sonra orada hızlı yürümeyeceğiz.",
-    ua: "Ка́м'яний промена́д бі́ля яхт-клу́бу ви́глядає надзвича́йно слизьки́м пі́сля того́, як припини́лася си́льна зли́ва, тому́ ми не йти́мемо там шви́дко сього́дні пі́сля обі́ду.",
-    uaPron: "KAMyanıy promeNAD Bİlya yaht-KLUbu VIhlyadaye nadzvıÇAYno slızKIM PİSlya TOho, yak prıpıNIlasya SILna ZLIva, toMU mı ne yTImemo tam ŞVIDko syoHODni PİSlya oBİdu",
+    tr: "Seramik atölyesinin dışındaki kil avlu bahçe hortumu patladıktan sonra çamurlu görünüyor, bu yüzden bu öğleden sonra kasaları oradan taşımayacağız.",
+    ua: "Глиня́ний двори́к бі́ля керамі́чної майсте́рні ви́глядає брудню́щим пі́сля того́, як прорва́ло садо́вий шланг, тому́ ми не носи́тимемо я́щики туди́ сього́дні пі́сля обі́ду.",
+    uaPron: "hlınYAnıy dvoRIK Bİlya keraMİÇnoyi maySTERni VIhlyadaye brudNYUşçım PİSlya TOho, yak prorVAlo saDOvıy şlanh, toMU mı ne noSİtıme-mo YAŞçıki tuDI syoHODni PİSlya oBİdu",
     correctIndex: 2,
     options: [
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we aren't walking briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii aarnt VOOking BRİSKli deır dis eftırNUUN",
+        en: "The clay courtyard outside the pottery studio looks muddy after the garden hose burst, so we aren't carrying crates across it this afternoon.",
+        pron: "dı kley KOORTyaard autSAYD dı PAtıri STYUUdiou luks MAdi AFtır dı GAARdın houz börst, sou vii aarnt KEriing kreyts ıKROS it dis eftırNUUN",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Gezinti yolunun kaygan olduğunu görünce konuşma anında verilen vazgeçme kararı olduğu için Present Continuous yerine 'won't + V1' ('won't walk') kullanılır."
+        whyNotTR: "Avlunun çamurlu olduğunu görünce konuşma anında verilen vazgeçme kararı olduğu için Present Continuous yerine 'won't + V1' ('won't carry') kullanılır."
       },
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we won't to walk briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii vount tu vook BRİSKli deır dis eftırNUUN",
+        en: "The clay courtyard outside the pottery studio looks muddy after the garden hose burst, so we won't to carry crates across it this afternoon.",
+        pron: "dı kley KOORTyaard autSAYD dı PAtıri STYUUdiou luks MAdi AFtır dı GAARdın houz börst, sou vii vount tu KEri kreyts ıKROS it dis eftırNUUN",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'won't' (will not) yardımcı fiilinden sonra 'to' edatı kullanılmaz."
       },
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we won't walk briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii vount vook BRİSKli deır dis eftırNUUN",
+        en: "The clay courtyard outside the pottery studio looks muddy after the garden hose burst, so we won't carry crates across it this afternoon.",
+        pron: "dı kley KOORTyaard autSAYD dı PAtıri STYUUdiou luks MAdi AFtır dı GAARdın houz börst, sou vii vount KEri kreyts ıKROS it dis eftırNUUN",
         tag: "will (Anlık Karar)",
         tagClass: "kt-will",
         whyNotTR: ""
       },
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we won't walking briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii vount VOOking BRİSKli deır dis eftırNUUN",
+        en: "The clay courtyard outside the pottery studio looks muddy after the garden hose burst, so we won't carrying crates across it this afternoon.",
+        pron: "dı kley KOORTyaard autSAYD dı PAtıri STYUUdiou luks MAdi AFtır dı GAARdın houz börst, sou vii vount KEriing kreyts ıKROS it dis eftırNUUN",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'won't' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('walk') kalır."
+        whyNotTR: "'won't' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('carry') kalır."
       },
       {
-        en: "The stone promenade beside the marina looks extremely slick after the heavy downpour stopped, so we don't walk briskly there this afternoon.",
-        pron: "dı stoun pramıNAAD biSAYD dı mıRİİna luks iksTRİİMLi slik AFtır dı HEvi DAUNpoor stapt, sou vii dount vook BRİSKli deır dis eftırNUUN",
+        en: "The clay courtyard outside the pottery studio looks muddy after the garden hose burst, so we don't carry crates across it this afternoon.",
+        pron: "dı kley KOORTyaard autSAYD dı PAtıri STYUUdiou luks MAdi AFtır dı GAARdın houz börst, sou vii dount KEri kreyts ıKROS it dis eftırNUUN",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Sağanak sonrası oluşan mevcut duruma bakarak yeni verilen gelecek kararında genel alışkanlık bildiren Geniş Zaman ('don't walk') kullanılmaz."
+        whyNotTR: "Çamur sonrası oluşan mevcut duruma bakarak yeni verilen gelecek kararında genel alışkanlık bildiren Geniş Zaman ('don't carry') kullanılmaz."
       }
     ],
-    expTR: "'After' ve 'so' bağlaçlarıyla kurulan neden-sonuç ilişkisinde, mevcut duruma bakarak konuşma anında verilen olumsuz kararlar için 'won't + V1' ('won't walk') kullanılır.",
-    expEN: "Use 'won't + V1' ('won't walk') for negative spontaneous decisions made on the spot after a condition joined with 'so'.",
-    expUA: "Для заперечних спонтанних рішень, прийнятих на місці після причини зі сполучником 'so', вживається 'won't + V1' ('won't walk')."
+    expTR: "'After' ve 'so' bağlaçlarıyla kurulan neden-sonuç ilişkisinde, mevcut duruma bakarak konuşma anında verilen olumsuz kararlar için 'won't + V1' ('won't carry') kullanılır.",
+    expEN: "Use 'won't + V1' ('won't carry') for negative spontaneous decisions made on the spot after a condition joined with 'so'.",
+    expUA: "Для заперечних спонтанних рішень, прийнятих на місці після причини зі сполучником 'so', вживається 'won't + V1' ('won't carry')."
   },
   {
     level: "B1",
     sentenceType: "GOING_TO",
     category: "be going to - Olumsuz Niyet ve 'Even Though' Bağlacı (Negative Intention)",
-    tr: "Elena, kutup ekipmanları mağazası sıfırın altındaki kış keşif gezileri için kalın termal eldivenler satsa bile yarın o pahalı kışlık paltosunu satın almayacak.",
-    ua: "Еле́на не збира́ється купува́ти ту дорогу́ зимо́ву ку́ртку за́втра, на́віть якщо́ магази́н поля́рного споря́дження продає́ товсті́ терморукави́чки для зимо́вих експеди́цій за мінусови́х температу́р.",
-    uaPron: "eLEna ne zbıRAyetsya kupuVAtı tu doroHU zıMOvu KURtku ZAVtra, NAvit yakŞÇO mahaZIN poLYARnoho spoRYADjennya prodaYE tovsTİ termorukaVIÇkı dlya zıMOvıh ekspeDİtsiy za minusoVIH temperaTUR",
+    tr: "Nora, ev sahibi kış aylarında ücretsiz ısıtma sunsa bile gelecek ay o gürültülü daireyi kiralamayacak.",
+    ua: "Но́ра не збира́ється орендува́ти ту галасли́ву кварти́ру насту́пного мі́сяця, на́віть якщо́ орендода́вець пропону́є безкошто́вне опа́лення взи́мку.",
+    uaPron: "NOra ne zbıRAyetsya orenduVAtı tu halasLIvu kvarTIru naSTUPnoho Mİsyatsya, NAvit yakŞÇO orendoDAvets propoNUye bezkoŞTOVne oPAlennya VZIMku",
     correctIndex: 0,
     options: [
       {
-        en: "Elena isn't going to buy that expensive winter jacket tomorrow even though the polar gear store sells thick thermal gloves for subzero winter expeditions.",
-        pron: "eLEYnı İzınt GOUing tu bay det iksPENsıv VİNtır CEkıt tıMOrou İİvın dou dı POUlır giır stoor selz θik ΘÖRmıl glavz for sabZİİrou VİNtır ekspıDİşınz",
+        en: "Nora isn't going to rent that noisy apartment next month even though the landlord offers free heating during the winter months.",
+        pron: "NOOra İzınt GOUing tu rent det NOYzi ıPAARTmınt nekst manθ İİvın dou dı LENDloord Ofırz frii Hİİting DYUUring dı VİNtır manθs",
         tag: "be going to (Niyet)",
         tagClass: "kt-goingto",
         whyNotTR: ""
       },
       {
-        en: "Elena won't buy that expensive winter jacket tomorrow even though the polar gear store will sell thick thermal gloves for subzero winter expeditions.",
-        pron: "eLEYnı vount bay det iksPENsıv VİNtır CEkıt tıMOrou İİvın dou dı POUlır giır stoor vil sel θik ΘÖRmıl glavz for sabZİİrou VİNtır ekspıDİşınz",
+        en: "Nora won't rent that noisy apartment next month even though the landlord will offer free heating during the winter months.",
+        pron: "NOOra vount rent det NOYzi ıPAARTmınt nekst manθ İİvın dou dı LENDloord vil Ofır frii Hİİting DYUUring dı VİNtır manθs",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Mağazanın termal eldiven satması genel ve mevcut bir durumdur ('sells'); ayrıca önceden verilmiş satın almama niyetinde 'isn't going to buy' kullanılır."
+        whyNotTR: "Ev sahibinin ücretsiz ısıtma sunması genel ve mevcut bir tekliftir ('offers'); ayrıca önceden verilmiş kiralamama niyetinde 'isn't going to rent' kullanılır."
       },
       {
-        en: "Elena not going to buy that expensive winter jacket tomorrow even though the polar gear store sells thick thermal gloves for subzero winter expeditions.",
-        pron: "eLEYnı nat GOUing tu bay det iksPENsıv VİNtır CEkıt tıMOrou İİvın dou dı POUlır giır stoor selz θik ΘÖRmıl glavz for sabZİİrou VİNtır ekspıDİşınz",
+        en: "Nora not going to rent that noisy apartment next month even though the landlord offers free heating during the winter months.",
+        pron: "NOOra nat GOUing tu rent det NOYzi ıPAARTmınt nekst manθ İİvın dou dı LENDloord Ofırz frii Hİİting DYUUring dı VİNtır manθs",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "Olumsuz cümlede 'Elena' tekil öznesinden sonra 'isn't' yardımcı fiili eksik bırakılamaz."
+        whyNotTR: "Olumsuz cümlede 'Nora' tekil öznesinden sonra 'isn't' yardımcı fiili eksik bırakılamaz."
       },
       {
-        en: "Elena isn't going to buying that expensive winter jacket tomorrow even though the polar gear store sells thick thermal gloves for subzero winter expeditions.",
-        pron: "eLEYnı İzınt GOUing tu BAYing det iksPENsıv VİNtır CEkıt tıMOrou İİvın dou dı POUlır giır stoor selz θik ΘÖRmıl glavz for sabZİİrou VİNtır ekspıDİşınz",
+        en: "Nora isn't going to renting that noisy apartment next month even though the landlord offers free heating during the winter months.",
+        pron: "NOOra İzınt GOUing tu RENting det NOYzi ıPAARTmınt nekst manθ İİvın dou dı LENDloord Ofırz frii Hİİting DYUUring dı VİNtır manθs",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'isn't going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('buy') kalır."
+        whyNotTR: "'isn't going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('rent') kalır."
       },
       {
-        en: "Elena doesn't buy that expensive winter jacket tomorrow even though the polar gear store sells thick thermal gloves for subzero winter expeditions.",
-        pron: "eLEYnı DAzınt bay det iksPENsıv VİNtır CEkıt tıMOrou İİvın dou dı POUlır giır stoor selz θik ΘÖRmıl glavz for sabZİİrou VİNtır ekspıDİşınz",
+        en: "Nora doesn't rent that noisy apartment next month even though the landlord offers free heating during the winter months.",
+        pron: "NOOra DAzınt rent det NOYzi ıPAARTmınt nekst manθ İİvın dou dı LENDloord Ofırz frii Hİİting DYUUring dı VİNtır manθs",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "'tomorrow' (yarın) için verilmiş bireysel karar ve niyetlerde genel alışkanlık bildiren Geniş Zaman ('doesn't buy') kullanılmaz."
+        whyNotTR: "'next month' (gelecek ay) için verilmiş bireysel karar ve niyetlerde genel alışkanlık bildiren Geniş Zaman ('doesn't rent') kullanılmaz."
       }
     ],
-    expTR: "'Even though' (-se bile) zıtlık bağlacıyla kurulan cümlede, önceden düşünülüp karar verilmiş olumsuz niyetleri ifade etmek için 'isn't going to + V1' ('isn't going to buy') kullanılır.",
-    expEN: "Use 'isn't going to + V1' ('isn't going to buy') with singular subjects for pre-decided negative intentions paired with 'even though'.",
-    expUA: "Для заздалегідь прийнятих заперечних намірів в однині зі сполучником 'even though' вживається 'isn't going to + V1' ('isn't going to buy')."
+    expTR: "'Even though' (-se bile) zıtlık bağlacıyla kurulan cümlede, önceden düşünülüp karar verilmiş olumsuz niyetleri ifade etmek için 'isn't going to + V1' ('isn't going to rent') kullanılır.",
+    expEN: "Use 'isn't going to + V1' ('isn't going to rent') with singular subjects for pre-decided negative intentions paired with 'even though'.",
+    expUA: "Для заздалегідь прийнятих заперечних намірів в однині зі сполучником 'even though' вживається 'isn't going to + V1' ('isn't going to rent')."
   },
   {
     level: "B1",
@@ -50285,98 +50285,98 @@
     level: "B1",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Olumsuz Resmi Tarife ve 'Unless' Bağlacı (Negative Timetable)",
-    tr: "Küratörler önce antika tezgâhları denetlemeyi bitirmedikçe şehir tekstil müzesi perşembe sabahları duvar halısı mahzenini açmıyor.",
-    ua: "Міськи́й музе́й тексти́лю не відчиня́є своє́ схо́вище гобеле́нів у четве́р вра́нці, якщо́ кура́тори споча́тку не закі́нчать перевіря́ти антиква́рні верста́ти.",
-    uaPron: "misKIY muZEY teksTIlyu ne vidçıNYAye svoYE SHOvışçe hobeLEniv u çetVER VRANtsi, yakŞÇO kuRAtorı spoÇATku ne zaKİNçat pereviRYAtı antıkVARni verSTAtı",
-    correctIndex: 1,
+    tr: "Teknisyenler önce hassas teleskopları ayarlamayı bitirmedikçe dağ gözlemevi salı geceleri kubbesini açmıyor.",
+    ua: "Гірська́ обсервато́рія не відкрива́є свій ку́пол у вівто́рок вве́чері, якщо́ те́хніки споча́тку не закі́нчать налашто́вувати чутли́ві телеско́пи.",
+    uaPron: "hirsKA observatoRİya ne vidkrıVAye sviy KUpol u vivTOrok VVEçeri, yakŞÇO TEHnikı spoÇATku ne zaKİNçat nalaşTOvuvatı çutLIvi teleSKOpı",
+    correctIndex: 4,
     options: [
       {
-        en: "The city textile museum won't open its tapestry vault on Thursday mornings unless the curators finish inspecting the antique looms first.",
-        pron: "dı Sİti TEKstayl myuuZİİım vount OUpın its TEPıstri voolt on ΘÖRZdey MOORningz anLES dı KYUUreytırz Fİniş inSPEKting di enTİİK luumz först",
+        en: "The mountain observatory won't open its dome on Tuesday nights unless the technicians finish adjusting the sensitive telescopes first.",
+        pron: "dı MAUNtın ıbZÖRvıtoori vount OUpın its doum on TYUUZdey nayts anLES dı tekNİşınz Fİniş ıCASting dı SENsıtıv TELıskoups först",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Tekstil müzesinin haftalık açılış kuralları resmi kurum çizelgesine bağlı olduğu için 'won't' yerine Present Simple ('doesn't open') kullanılır."
+        whyNotTR: "Gözlemevinin haftalık çalışma kuralları resmi kurum çizelgesine bağlı olduğu için 'won't' yerine Present Simple ('doesn't open') kullanılır."
       },
       {
-        en: "The city textile museum doesn't open its tapestry vault on Thursday mornings unless the curators finish inspecting the antique looms first.",
-        pron: "dı Sİti TEKstayl myuuZİİım DAzınt OUpın its TEPıstri voolt on ΘÖRZdey MOORningz anLES dı KYUUreytırz Fİniş inSPEKting di enTİİK luumz först",
-        tag: "Present Simple (Tarife)",
-        tagClass: "kt-pressimple",
-        whyNotTR: ""
-      },
-      {
-        en: "The city textile museum don't open its tapestry vault on Thursday mornings unless the curators finish inspecting the antique looms first.",
-        pron: "dı Sİti TEKstayl myuuZİİım dount OUpın its TEPıstri voolt on ΘÖRZdey MOORningz anLES dı KYUUreytırz Fİniş inSPEKting di enTİİK luumz först",
+        en: "The mountain observatory don't open its dome on Tuesday nights unless the technicians finish adjusting the sensitive telescopes first.",
+        pron: "dı MAUNtın ıbZÖRvıtoori dount OUpın its doum on TYUUZdey nayts anLES dı tekNİşınz Fİniş ıCASting dı SENsıtıv TELıskoups först",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'The city textile museum' tekil özne ('it') olduğu için olumsuz yapıda 'don't' yerine 'doesn't' kullanılmalıdır."
+        whyNotTR: "'The mountain observatory' tekil özne ('it') olduğu için olumsuz yapıda 'don't' yerine 'doesn't' kullanılmalıdır."
       },
       {
-        en: "The city textile museum doesn't opens its tapestry vault on Thursday mornings unless the curators finish inspecting the antique looms first.",
-        pron: "dı Sİti TEKstayl myuuZİİım DAzınt OUpınz its TEPıstri voolt on ΘÖRZdey MOORningz anLES dı KYUUreytırz Fİniş inSPEKting di enTİİK luumz först",
+        en: "The mountain observatory doesn't opens its dome on Tuesday nights unless the technicians finish adjusting the sensitive telescopes first.",
+        pron: "dı MAUNtın ıbZÖRvıtoori DAzınt OUpınz its doum on TYUUZdey nayts anLES dı tekNİşınz Fİniş ıCASting dı SENsıtıv TELıskoups först",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'doesn't' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (open)."
       },
       {
-        en: "The city textile museum isn't opening its tapestry vault on Thursday mornings unless the curators finish inspecting the antique looms first.",
-        pron: "dı Sİti TEKstayl myuuZİİım İzınt OUpıning its TEPıstri voolt on ΘÖRZdey MOORningz anLES dı KYUUreytırz Fİniş inSPEKting di enTİİK luumz först",
+        en: "The mountain observatory isn't opening its dome on Tuesday nights unless the technicians finish adjusting the sensitive telescopes first.",
+        pron: "dı MAUNtın ıbZÖRvıtoori İzınt OUpıning its doum on TYUUZdey nayts anLES dı tekNİşınz Fİniş ıCASting dı SENsıtıv TELıskoups först",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "'on Thursday mornings' (perşembe sabahları) resmi çalışma çizelgesi kuralıdır; Present Simple ('doesn't open') tercih edilir."
+        whyNotTR: "'on Tuesday nights' (salı geceleri) düzenli program kuralıdır; Present Simple ('doesn't open') tercih edilir."
+      },
+      {
+        en: "The mountain observatory doesn't open its dome on Tuesday nights unless the technicians finish adjusting the sensitive telescopes first.",
+        pron: "dı MAUNtın ıbZÖRvıtoori DAzınt OUpın its doum on TYUUZdey nayts anLES dı tekNİşınz Fİniş ıCASting dı SENsıtıv TELıskoups först",
+        tag: "Present Simple (Tarife)",
+        tagClass: "kt-pressimple",
+        whyNotTR: ""
       }
     ],
-    expTR: "'Unless' (-medikçe / -madıkça) koşul bağlacıyla resmi müze çalışma kurallarını olumsuz bildirirken tekil öznelerle 'doesn't + V1' ('doesn't open') kullanılır.",
-    expEN: "Use 'doesn't + V1' ('doesn't open') with singular subjects to state negative official textile museum hours paired with 'unless'.",
-    expUA: "Для заперечення офіційного графіка роботи музею текстилю в однині зі сполучником 'unless' вживається 'doesn't + V1' ('doesn't open')."
+    expTR: "'Unless' (-medikçe) koşul bağlacıyla resmi kurum çalışma kurallarını olumsuz bildirirken tekil öznelerle 'doesn't + V1' ('doesn't open') kullanılır.",
+    expEN: "Use 'doesn't + V1' ('doesn't open') with singular subjects to state negative official observatory hours paired with 'unless'.",
+    expUA: "Для заперечення офіційного графіка роботи обсерваторії в однині зі сполучником 'unless' вживається 'doesn't + V1' ('doesn't open')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "WILL",
     category: "will - Tahmin Wh- Sorusu ve 'As Soon As' Bağlacı (Prediction Wh-)",
-    tr: "Bakır nefesliler üçlüsü bu gece botanik serasında narin serenadını çalmayı bitirir bitmez sence dinleyiciler nasıl tepki verecekler?",
-    ua: "Як ті́льки мі́дне трі́о закі́нчить гра́ти свою́ вито́нчену серена́ду в ботані́чній оранжере́ї сьогодні вве́чері, як ти ду́маєш, як відреагу́ють слухачі́?",
-    uaPron: "yak TİLkı MİDne TRİo zaKİNçıt HRAtı svoYU VItonçenu sereNAdu v botaNİÇniy oranjeREyi syoHODni VVEçeri, yak tı DUmayeş, yak vidreaHUyut sluhaÇİ",
+    tr: "Flüt dörtlüsü bu gece tarihi kütüphanede sakin sonatını çalmayı bitirir bitmez sence dinleyiciler nasıl tepki verecekler?",
+    ua: "Як ті́льки кварте́т флейти́стів закі́нчить гра́ти свою́ спокі́йну сона́ту в істори́чній бібліоте́ці сьогодні вве́чері, як ти ду́маєш, як відреагу́ють слухачі́?",
+    uaPron: "yak TİLkı kvarTET fleyTİStiv zaKİNçıt HRAtı svoYU spoKİYnu soNAtu v ıstoRIÇniy biblioTEtsi syoHODni VVEçeri, yak tı DUmayeş, yak vidreaHUyut sluhaÇİ",
     correctIndex: 4,
     options: [
       {
-        en: "As soon as the brass trio finishes playing its delicate serenade in the botanical conservatory tonight, how do you think the listeners react?",
-        pron: "ez suun ez dı bres TRİİou Fİnişız PLEYing its DELıkıt serıNEYD in dı bıTEnıkıl kınSÖRvıtoori tıNAYT, hau duu yuu tink dı Lİsınırz riEKT",
+        en: "As soon as the flute quartet finishes playing its calm sonata in the historic library tonight, how do you think the audience members react?",
+        pron: "ez suun ez dı fluut kvoorTET Fİnişız PLEYing its kaam sıNAAtı in dı hiSTOrik LAYbreri tıNAYT, hau duu yuu tink di OOdiıns MEMbırz riEKT",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'how do you think' (sence nasıl) ile geleceğe yönelik bir tahmin sorulurken Geniş Zaman yerine 'will' ('will react') kullanılır."
       },
       {
-        en: "As soon as the brass trio finishes playing its delicate serenade in the botanical conservatory tonight, how do you think will the listeners react?",
-        pron: "ez suun ez dı bres TRİİou Fİnişız PLEYing its DELıkıt serıNEYD in dı bıTEnıkıl kınSÖRvıtoori tıNAYT, hau duu yuu tink vil dı Lİsınırz riEKT",
+        en: "As soon as the flute quartet finishes playing its calm sonata in the historic library tonight, how do you think will the audience members react?",
+        pron: "ez suun ez dı fluut kvoorTET Fİnişız PLEYing its kaam sıNAAtı in dı hiSTOrik LAYbreri tıNAYT, hau duu yuu tink vil di OOdiıns MEMbırz riEKT",
         tag: "Soru Hali",
         tagClass: "kt-trap",
-        whyNotTR: "'how do you think' kalıbından sonra gelen yan cümle düz cümle sırasıyla ('the listeners will react') kurulur."
+        whyNotTR: "'how do you think' kalıbından sonra gelen yan cümle düz cümle sırasıyla ('the audience members will react') kurulur."
       },
       {
-        en: "As soon as the brass trio finishes playing its delicate serenade in the botanical conservatory tonight, how do you think the listeners will to react?",
-        pron: "ez suun ez dı bres TRİİou Fİnişız PLEYing its DELıkıt serıNEYD in dı bıTEnıkıl kınSÖRvıtoori tıNAYT, hau duu yuu tink dı Lİsınırz vil tu riEKT",
+        en: "As soon as the flute quartet finishes playing its calm sonata in the historic library tonight, how do you think the audience members will to react?",
+        pron: "ez suun ez dı fluut kvoorTET Fİnişız PLEYing its kaam sıNAAtı in dı hiSTOrik LAYbreri tıNAYT, hau duu yuu tink di OOdiıns MEMbırz vil tu riEKT",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
       },
       {
-        en: "As soon as the brass trio finishes playing its delicate serenade in the botanical conservatory tonight, how do you think the listeners will reacting?",
-        pron: "ez suun ez dı bres TRİİou Fİnişız PLEYing its DELıkıt serıNEYD in dı bıTEnıkıl kınSÖRvıtoori tıNAYT, hau duu yuu tink dı Lİsınırz vil riEKting",
+        en: "As soon as the flute quartet finishes playing its calm sonata in the historic library tonight, how do you think the audience members will reacting?",
+        pron: "ez suun ez dı fluut kvoorTET Fİnişız PLEYing its kaam sıNAAtı in dı hiSTOrik LAYbreri tıNAYT, hau duu yuu tink di OOdiıns MEMbırz vil riEKting",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz."
       },
       {
-        en: "As soon as the brass trio finishes playing its delicate serenade in the botanical conservatory tonight, how do you think the listeners will react?",
-        pron: "ez suun ez dı bres TRİİou Fİnişız PLEYing its DELıkıt serıNEYD in dı bıTEnıkıl kınSÖRvıtoori tıNAYT, hau duu yuu tink dı Lİsınırz vil riEKT",
+        en: "As soon as the flute quartet finishes playing its calm sonata in the historic library tonight, how do you think the audience members will react?",
+        pron: "ez suun ez dı fluut kvoorTET Fİnişız PLEYing its kaam sıNAAtı in dı hiSTOrik LAYbreri tıNAYT, hau duu yuu tink di OOdiıns MEMbırz vil riEKT",
         tag: "will (Anlık Karar)",
         tagClass: "kt-will",
         whyNotTR: ""
       }
     ],
-    expTR: "'As soon as' zaman bağlacıyla birlikte 'how do you think' üzerinden geleceğe dair tahmin sorarken 'will + V1' ('the listeners will react') kullanılır.",
-    expEN: "When asking for a future prediction with 'how do you think' after an 'as soon as' clause, use 'will + V1' ('the listeners will react').",
+    expTR: "'As soon as' zaman bağlacıyla birlikte 'how do you think' üzerinden geleceğe dair tahmin sorarken 'will + V1' ('the audience members will react') kullanılır.",
+    expEN: "When asking for a future prediction with 'how do you think' after an 'as soon as' clause, use 'will + V1' ('the audience members will react').",
     expUA: "Коли запитуємо про припущення на майбутнє за допомогою 'how do you think' після підрядного речення з 'as soon as', вживається 'will + V1'."
   },
   {
@@ -50428,103 +50428,103 @@
     expEN: "When asking about citadel exploration intentions paired with 'after' and 'which', use 'Which ancient citadel + are + you + going to + V1?'.",
     expUA: "Коли запитуємо про наміри дослідити стародавню цитадель наступного місяця зі сполучником 'after' і займенником 'which', вживається схема 'Which ancient citadel + are + you + going to + V1?'."
   },
-  {
-    level: "B1",
-    sentenceType: "PRES_CONT",
-    category: "Present Continuous - Kesin Plan Wh- Sorusu ve 'That' İlgi Zamiri (Fixed Plan Wh-)",
-    tr: "Saat onda açılan mineraloji müzesine girmeden önce yarın sabah liman fırınında kiminle buluşuyorsun?",
-    ua: "З ким ти зустріча́єшся в порто́вій пека́рні за́втра вра́нці пе́ред тим, як увійти́ в мінералогі́чний музе́й, яки́й відчиня́ється о деся́тій годи́ні?",
-    uaPron: "z kım tı zustriÇAyeşsya v porTOviy peKARni ZAVtra VRANtsi PEred tım, yak uviyTI v mineraloHİÇnıy muZEY, yaKIY vidçıNYAyetsya o deSYAtiy hoDİni",
-    correctIndex: 0,
-    options: [
-      {
-        en: "Who are you meeting at the harbor bakery tomorrow morning before you enter the mineralogy museum that opens at ten o'clock?",
-        pron: "huu aar yuu Mİİting et dı HAARbır BEYkıri tıMOrou MOORning biFOOR yuu ENtır dı minıRALıci myuuZİİım det OUpınz et ten ıKLAK",
-        tag: "Present Continuous (Kesin Plan)",
-        tagClass: "kt-prescont",
-        whyNotTR: ""
-      },
-      {
-        en: "Who will you meet at the harbor bakery tomorrow morning before you enter the mineralogy museum that opens at ten o'clock?",
-        pron: "huu vil yuu miit et dı HAARbır BEYkıri tıMOrou MOORning biFOOR yuu ENtır dı minıRALıci myuuZİİım det OUpınz et ten ıKLAK",
-        tag: "Bağlam Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "Yarın sabahki müze ziyareti öncesinde ayarlanmış kesin bir buluşma planı sorulurken Present Continuous ('are you meeting') kullanılır."
-      },
-      {
-        en: "Who you are meeting at the harbor bakery tomorrow morning before you enter the mineralogy museum that opens at ten o'clock?",
-        pron: "huu yuu aar Mİİting et dı HAARbır BEYkıri tıMOrou MOORning biFOOR yuu ENtır dı minıRALıci myuuZİİım det OUpınz et ten ıKLAK",
-        tag: "Soru Hali",
-        tagClass: "kt-trap",
-        whyNotTR: "Soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce gelmelidir."
-      },
-      {
-        en: "Who are you meet at the harbor bakery tomorrow morning before you enter the mineralogy museum that opens at ten o'clock?",
-        pron: "huu aar yuu miit et dı HAARbır BEYkıri tıMOrou MOORning biFOOR yuu ENtır dı minıRALıci myuuZİİım det OUpınz et ten ıKLAK",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (meeting)."
-      },
-      {
-        en: "Who do you meeting at the harbor bakery tomorrow morning before you enter the mineralogy museum that opens at ten o'clock?",
-        pron: "huu duu yuu Mİİting et dı HAARbır BEYkıri tıMOrou MOORning biFOOR yuu ENtır dı minıRALıci myuuZİİım det OUpınz et ten ıKLAK",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "Present Continuous sorularında 'do' değil 'are' yardımcı fiili kullanılır."
-      }
-    ],
-    expTR: "'Before' ve 'that' ilgi zamiriyle bağlanan kesinleşmiş liman fırını buluşmalarını sorarken Present Continuous ('Who are you meeting...?') kullanılır.",
-    expEN: "Use the Present Continuous ('Who are you meeting...?') to ask about fixed harbor bakery meetups paired with 'before' and 'that'.",
-    expUA: "Для запитань про домовлену зустріч у портовій пекарні перед входом до мінералогічного музею зі сполучником 'before' і займенником 'that' вживається Present Continuous ('Who are you meeting...?')."
-  },
-  {
+ {
     level: "B1",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Resmi Tarife Wh- Sorusu ve 'Whenever' Bağlacı (Timetable Wh-)",
-    tr: "Birçok yolcu treninin geçtiği yüksek kanyon viyadüğünü yoğun kar kapladığında sabah bölgesel treni dağ istasyonuna saat kaçta ulaşıyor?",
-    ua: "О ко́трій годи́ні ра́нковий регіона́льний по́їзд прибува́є на гірську́ ста́нцію щора́зу, коли́ густи́й сніг вкрива́є висо́кий віаду́к у каньйо́ні, яки́м прохо́дять числе́нні пасажи́рські по́їзди?",
-    uaPron: "o KOTriy hoDİni RANkovıy rehioNALnıy POyizd prıbuVAye na hirsKU STANtsiyu şçoRAzu, koLI husTIY snih vkrıVAye vıSOkıy viaDUK u kanYOni, yaKIM proHOdyat çısLENni pasaJIRski POyizdı",
+    tr: "Birçok yük treninin geçtiği taş demiryolu köprüsünü yoğun sis kapladığında sabah ekspres treni liman terminaline saat kaçta ulaşıyor?",
+    ua: "О ко́трій годи́ні ра́нковий експре́с прибува́є на порто́вий терміна́л щора́зу, коли́ густи́й тума́н вкрива́є ка́м'яний залізни́чний міст, яки́м прохо́дять ванта́жні по́їзди?",
+    uaPron: "o KOTriy hoDİni RANkovıy eksPRES prıbuVAye na porTOvıy termiNAL şçoRAzu, koLI husTIY tuMAN vkrıVAye KAMyanıy zalızNIÇnıy mist, yaKIM proHOdyat vanTAJni POyizdı",
     correctIndex: 1,
     options: [
       {
-        en: "What time will the morning regional train reach the mountain station whenever dense snow covers the high canyon viaduct across which passenger trains pass?",
-        pron: "vat taym vil dı MOORning Rİİcınıl treyn riiç dı MAUNtın STEYşın venEvır dens snou KAvırz dı hay KENyın VAYıdakt ıKROS viç PEsıncır treynz pes",
+        en: "What time will the morning express train reach the harbor terminal whenever dense fog covers the stone railway bridge across which freight trains pass?",
+        pron: "vat taym vil dı MOORning iksPRES treyn riiç dı HAARbır TÖRmınıl venEvır dens faag KAvırz dı stoun REYLvey bric ıKROS viç freyt treynz pes",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Sabah bölgesel treninin varış saati resmi demiryolu çizelgesine bağlı olduğu için Present Simple ('does ... reach') kullanılır."
+        whyNotTR: "Sabah ekspres treninin varış saati resmi demiryolu çizelgesine bağlı olduğu için Present Simple ('does ... reach') kullanılır."
       },
       {
-        en: "What time does the morning regional train reach the mountain station whenever dense snow covers the high canyon viaduct across which passenger trains pass?",
-        pron: "vat taym daz dı MOORning Rİİcınıl treyn riiç dı MAUNtın STEYşın venEvır dens snou KAvırz dı hay KENyın VAYıdakt ıKROS viç PEsıncır treynz pes",
+        en: "What time does the morning express train reach the harbor terminal whenever dense fog covers the stone railway bridge across which freight trains pass?",
+        pron: "vat taym daz dı MOORning iksPRES treyn riiç dı HAARbır TÖRmınıl venEvır dens faag KAvırz dı stoun REYLvey bric ıKROS viç freyt treynz pes",
         tag: "Present Simple (Tarife)",
         tagClass: "kt-pressimple",
         whyNotTR: ""
       },
       {
-        en: "What time do the morning regional train reach the mountain station whenever dense snow covers the high canyon viaduct across which passenger trains pass?",
-        pron: "vat taym duu dı MOORning Rİİcınıl treyn riiç dı MAUNtın STEYşın venEvır dens snou KAvırz dı hay KENyın VAYıdakt ıKROS viç PEsıncır treynz pes",
+        en: "What time do the morning express train reach the harbor terminal whenever dense fog covers the stone railway bridge across which freight trains pass?",
+        pron: "vat taym duu dı MOORning iksPRES treyn riiç dı HAARbır TÖRmınıl venEvır dens faag KAvırz dı stoun REYLvey bric ıKROS viç freyt treynz pes",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'the morning regional train' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+        whyNotTR: "'the morning express train' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "What time does the morning regional train reaches the mountain station whenever dense snow covers the high canyon viaduct across which passenger trains pass?",
-        pron: "vat taym daz dı MOORning Rİİcınıl treyn Rİİçız dı MAUNtın STEYşın venEvır dens snou KAvırz dı hay KENyın VAYıdakt ıKROS viç PEsıncır treynz pes",
+        en: "What time does the morning express train reaches the harbor terminal whenever dense fog covers the stone railway bridge across which freight trains pass?",
+        pron: "vat taym daz dı MOORning iksPRES treyn Rİİçız dı HAARbır TÖRmınıl venEvır dens faag KAvırz dı stoun REYLvey bric ıKROS viç freyt treynz pes",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken ana fiil yalın kalır, '-es' takısı almaz (reach)."
       },
       {
-        en: "What time the morning regional train does reach the mountain station whenever dense snow covers the high canyon viaduct across which passenger trains pass?",
-        pron: "vat taym dı MOORning Rİİcınıl treyn daz riiç dı MAUNtın STEYşın venEvır dens snou KAvırz dı hay KENyın VAYıdakt ıKROS viç PEsıncır treynz pes",
+        en: "What time the morning express train does reach the harbor terminal whenever dense fog covers the stone railway bridge across which freight trains pass?",
+        pron: "vat taym dı MOORning iksPRES treyn daz riiç dı HAARbır TÖRmınıl venEvır dens faag KAvırz dı stoun REYLvey bric ıKROS viç freyt treynz pes",
         tag: "Soru Hali",
         tagClass: "kt-trap",
-        whyNotTR: "Soru cümlesinde 'does' yardımcı fiili özneden ('the morning regional train') önce yer almalıdır."
+        whyNotTR: "Soru cümlesinde 'does' yardımcı fiili özneden ('the morning express train') önce yer almalıdır."
       }
     ],
-    expTR: "'Whenever' ve 'through which' ilgi zamiriyle birlikte resmi tren varış saatlerini sorarken tekil öznelerle 'What time + does + tekil özne + V1?' ('What time does the morning regional train reach...?') kullanılır.",
+    expTR: "'Whenever' ve 'across which' ilgi zamiriyle birlikte resmi tren varış saatlerini sorarken tekil öznelerle 'What time + does + tekil özne + V1?' kullanılır.",
     expEN: "When asking about official train arrival times paired with 'whenever' and 'across which', use 'What time + does + singular subject + V1?'.",
-    expUA: "Щоб запитати про час прибуття ранкового регіонального поїзда за розкладом в однині зі сполучником 'whenever' і конструкцією 'across which', вживається схема 'What time + does + підмет в однині + V1?'."
+    expUA: "Щоб запитати про час прибуття ранкового експреса за розкладом в однині зі сполучником 'whenever' і конструкцією 'across which', вживається схема 'What time + does + підмет в однині + V1?'."
+  },
+ {
+    level: "B1",
+    sentenceType: "PRES_SIMPLE",
+    category: "Present Simple - Resmi Tarife Wh- Sorusu ve 'Whenever' Bağlacı (Timetable Wh-)",
+    tr: "Birçok yolcu treninin geçtiği derin vadi viyadüğünü yoğun sis kapladığında öğleden sonra ekspres treni kuzey istasyonuna saat kaçta ulaşıyor?",
+    ua: "О ко́трій годи́ні пообі́дній експре́с прибува́є на півні́чну ста́нцію щора́зу, коли́ густи́й тума́н вкрива́є глибо́кий доли́нний віаду́к, яки́м прохо́дять пасажи́рські по́їзди?",
+    uaPron: "o KOTriy hoDİni poobİDniy eksPRES prıbuVAye na pivNİÇnu STANtsiyu şçoRAzu, koLI husTIY tuMAN vkrıVAye hlıBOkıy doLINnıy viaDUK, yaKIM proHOdyat pasaJIRski POyizdı",
+    correctIndex: 1,
+    options: [
+      {
+        en: "What time will the afternoon express train reach the northern station whenever thick fog covers the deep valley viaduct across which passenger trains pass?",
+        pron: "vat taym vil di eftırNUUN iksPRES treyn riiç dı NOORdırn STEYşın venEvır θik faag KAvırz dı diip VEli VAYıdakt ıKROS viç PEsıncır treynz pes",
+        tag: "Bağlam Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Öğleden sonra ekspres treninin varış saati resmi demiryolu çizelgesine bağlı olduğu için Present Simple ('does ... reach') kullanılır."
+      },
+      {
+        en: "What time does the afternoon express train reach the northern station whenever thick fog covers the deep valley viaduct across which passenger trains pass?",
+        pron: "vat taym daz di eftırNUUN iksPRES treyn riiç dı NOORdırn STEYşın venEvır θik faag KAvırz dı diip VEli VAYıdakt ıKROS viç PEsıncır treynz pes",
+        tag: "Present Simple (Tarife)",
+        tagClass: "kt-pressimple",
+        whyNotTR: ""
+      },
+      {
+        en: "What time do the afternoon express train reach the northern station whenever thick fog covers the deep valley viaduct across which passenger trains pass?",
+        pron: "vat taym duu di eftırNUUN iksPRES treyn riiç dı NOORdırn STEYşın venEvır θik faag KAvırz dı diip VEli VAYıdakt ıKROS viç PEsıncır treynz pes",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'the afternoon express train' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        en: "What time does the afternoon express train reaches the northern station whenever thick fog covers the deep valley viaduct across which passenger trains pass?",
+        pron: "vat taym daz di eftırNUUN iksPRES treyn Rİİçız dı NOORdırn STEYşın venEvır θik faag KAvırz dı diip VEli VAYıdakt ıKROS viç PEsıncır treynz pes",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken ana fiil yalın kalır, '-es' takısı almaz (reach)."
+      },
+      {
+        en: "What time the afternoon express train does reach the northern station whenever thick fog covers the deep valley viaduct across which passenger trains pass?",
+        pron: "vat taym di eftırNUUN iksPRES treyn daz riiç dı NOORdırn STEYşın venEvır θik faag KAvırz dı diip VEli VAYıdakt ıKROS viç PEsıncır treynz pes",
+        tag: "Soru Hali",
+        tagClass: "kt-trap",
+        whyNotTR: "Soru cümlesinde 'does' yardımcı fiili özneden ('the afternoon express train') önce yer almalıdır."
+      }
+    ],
+    expTR: "'Whenever' ve 'across which' ilgi zamiriyle birlikte resmi tren varış saatlerini sorarken tekil öznelerle 'What time + does + tekil özne + V1?' kullanılır.",
+    expEN: "When asking about official train arrival times paired with 'whenever' and 'across which', use 'What time + does + singular subject + V1?'.",
+    expUA: "Щоб запитати про час прибуття пообіднього експреса за розкладом в однині зі сполучником 'whenever' і конструкцією 'across which', вживається схема 'What time + does + підмет в однині + V1?'."
   },
 /* ==========================================================================
      B1 PART 26 (301-312 / SORULAR: 1011 - 1022) — future-forms-questions.js
@@ -51068,54 +51068,54 @@
     expEN: "Use the Present Continuous ('Who are you meeting...?') to ask about fixed harbor bakery meetups paired with 'before' and 'that'.",
     expUA: "Для запитань про домовлену зустріч у портовій пекарні перед входом до музею годинникарства зі сполучником 'before' і займенником 'that' вживається Present Continuous ('Who are you meeting...?')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Resmi Tarife Wh- Sorusu ve 'Whenever' Bağlacı (Timetable Wh-)",
-    tr: "Birçok yolcu treninin geçtiği dar dağ geçidini yoğun sis kapladığında sabah bölgesel treni vadi istasyonuna saat kaçta ulaşıyor?",
-    ua: "О ко́трій годи́ні ра́нковий регіона́льний по́їзд прибува́є на станці́ю в доли́ні щора́зу, коли́ густи́й тума́н вкрива́є вузьку́ гірську́ уще́лину, яко́ю прохо́дять числе́нні пасажи́рські по́їзди?",
-    uaPron: "o KOTriy hoDİni RANkovıy rehioNALnıy POyizd prıbuVAye na stanTSİyu v doLIni şçoRAzu, koLI husTIY tuMAN vkrıVAye vuzKU hirsKU uŞÇElınu, yaKOyu proHOdyat çısLENni pasaJIRski POyizdı",
+    tr: "Birçok şehirlerarası trenin geçtiği uzun nehir tünelini yoğun yağmur suları bastığında akşam banliyö treni merkez istasyona saat kaçta ulaşıyor?",
+    ua: "О ко́трій годи́ні вечі́рній приміськи́й по́їзд прибува́є на центра́льну ста́нцію щора́зу, коли́ си́льний дощ зато́плює до́вгий річкови́й туне́ль, яки́м прохо́дять міжміські́ по́їзди?",
+    uaPron: "o KOTriy hoDİni veÇİRniy prımisKIY POyizd prıbuVAye na tsenTRALnu STANtsiyu şçoRAzu, koLI SILnıy doşç zaTOPlyuye DOVhıy riçkoVIY tuNEL, yaKIM proHOdyat mijmisKİ POyizdı",
     correctIndex: 1,
     options: [
       {
-        en: "What time will the morning regional train reach the valley station whenever dense fog covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym vil dı MOORning Rİİcınıl treyn riiç dı VEli STEYşın venEvır dens faag KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time will the evening commuter train reach the central station whenever heavy rain floods the long river tunnel through which intercity trains pass?",
+        pron: "vat taym vil di İİVning kımYUUUtır treyn riiç dı SENtrıl STEYşın venEvır HEvi reyn fladz dı long Rİvır TAnıl θruu viç intırSİti treynz pes",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Sabah bölgesel treninin varış saati resmi demiryolu çizelgesine bağlı olduğu için Present Simple ('does ... reach') kullanılır."
+        whyNotTR: "Akşam banliyö treninin varış saati resmi demiryolu çizelgesine bağlı olduğu için Present Simple ('does ... reach') kullanılır."
       },
       {
-        en: "What time does the morning regional train reach the valley station whenever dense fog covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym daz dı MOORning Rİİcınıl treyn riiç dı VEli STEYşın venEvır dens faag KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time does the evening commuter train reach the central station whenever heavy rain floods the long river tunnel through which intercity trains pass?",
+        pron: "vat taym daz di İİVning kımYUUUtır treyn riiç dı SENtrıl STEYşın venEvır HEvi reyn fladz dı long Rİvır TAnıl θruu viç intırSİti treynz pes",
         tag: "Present Simple (Tarife)",
         tagClass: "kt-pressimple",
         whyNotTR: ""
       },
       {
-        en: "What time do the morning regional train reach the valley station whenever dense fog covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym duu dı MOORning Rİİcınıl treyn riiç dı VEli STEYşın venEvır dens faag KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time do the evening commuter train reach the central station whenever heavy rain floods the long river tunnel through which intercity trains pass?",
+        pron: "vat taym duu di İİVning kımYUUUtır treyn riiç dı SENtrıl STEYşın venEvır HEvi reyn fladz dı long Rİvır TAnıl θruu viç intırSİti treynz pes",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'the morning regional train' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+        whyNotTR: "'the evening commuter train' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "What time does the morning regional train reaches the valley station whenever dense fog covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym daz dı MOORning Rİİcınıl treyn Rİİçız dı VEli STEYşın venEvır dens faag KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time does the evening commuter train reaches the central station whenever heavy rain floods the long river tunnel through which intercity trains pass?",
+        pron: "vat taym daz di İİVning kımYUUUtır treyn Rİİçız dı SENtrıl STEYşın venEvır HEvi reyn fladz dı long Rİvır TAnıl θruu viç intırSİti treynz pes",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken ana fiil yalın kalır, '-es' takısı almaz (reach)."
       },
       {
-        en: "What time the morning regional train does reach the mountain station whenever dense fog covers the high canyon viaduct across which passenger trains pass?",
-        pron: "vat taym dı MOORning Rİİcınıl treyn daz riiç dı VEli STEYşın venEvır dens faag KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time the evening commuter train does reach the central station whenever heavy rain floods the long river tunnel through which intercity trains pass?",
+        pron: "vat taym di İİVning kımYUUUtır treyn daz riiç dı SENtrıl STEYşın venEvır HEvi reyn fladz dı long Rİvır TAnıl θruu viç intırSİti treynz pes",
         tag: "Soru Hali",
         tagClass: "kt-trap",
-        whyNotTR: "Soru cümlesinde 'does' yardımcı fiili özneden ('the morning regional train') önce yer almalıdır."
+        whyNotTR: "Soru cümlesinde 'does' yardımcı fiili özneden ('the evening commuter train') önce yer almalıdır."
       }
     ],
-    expTR: "'Whenever' ve 'through which' ilgi zamiriyle birlikte resmi tren varış saatlerini sorarken tekil öznelerle 'What time + does + tekil özne + V1?' ('What time does the morning regional train reach...?') kullanılır.",
+    expTR: "'Whenever' ve 'through which' ilgi zamiriyle birlikte resmi tren varış saatlerini sorarken tekil öznelerle 'What time + does + tekil özne + V1?' kullanılır.",
     expEN: "When asking about official train arrival times paired with 'whenever' and 'through which', use 'What time + does + singular subject + V1?'.",
-    expUA: "Щоб запитати про час прибуття ранкового регіонального поїзда за розкладом в однині зі сполучником 'whenever' і конструкцією 'through which', вживається схема 'What time + does + підмет в однині + V1?'."
+    expUA: "Щоб запитати про час прибуття вечірнього приміського поїзда за розкладом в однині зі сполучником 'whenever' і конструкцією 'through which', вживається схема 'What time + does + підмет в однині + V1?'."
   },
 /* ==========================================================================
      B1 PART 27 (313-324 / SORULAR: 1023 - 1034) — future-forms-questions.js
@@ -51414,54 +51414,54 @@
     expEN: "Use 'isn't going to + V1' ('isn't going to buy') with singular subjects for pre-decided negative intentions paired with 'even though'.",
     expUA: "Для заздалегідь прийнятих заперечних намірів в однині зі сполучником 'even though' вживається 'isn't going to + V1' ('isn't going to buy')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "PRES_CONT",
     category: "Present Continuous - Olumsuz Plan ve 'While' Bağlacı (Negative Arrangement)",
-    tr: "Yurt dışından seyahat eden eski sınıf arkadaşları aile evimizde kalırken ablam yarın sabah botanik koruma alanında gönüllü çalışmıyor.",
-    ua: "Моя́ ста́рша сестра́ не волонте́рить у ботані́чному запові́днику за́втра вра́нці, по́ки її́ коли́шні однокла́сники, які́ приї́хали з-за кордо́ну, зупиня́ються в на́шому сіме́йному до́мі.",
-    uaPron: "moYA STARşa sestRA ne volonTErıt u botaNİÇnomu zapoVİDnıku ZAVtra VRANtsi, POkı yiYİ koLIŞni odnoKLASnıkı, yaKİ prıYİhalı z-za korDOnu, zupıNYAyutsya v NAşomu siMEYnomu DOmi",
-    correctIndex: 2,
+    tr: "İspanya'dan seyahat eden eski takım arkadaşları yazlığında kalırken teyzem yarın sabah sahil kaplıcasında masaj yapmıyor.",
+    ua: "Моя́ ті́тка не ро́бить маса́ж у прибере́жному спа-це́нтрі за́втра вра́нці, по́ки її́ коли́шні товари́ші по кома́нді, які́ приї́хали з Іспа́нії, зупиня́ються в її́ лі́тньому буди́нку.",
+    uaPron: "moYA TİTka ne RObıt maSAJ u prıbeREJnomu spa-TSENtri ZAVtra VRANtsi, POkı yiYİ koLIŞni tovaRİşİ po koMANdi, yaKİ prıYİhalı z isPAniyi, zupıNYAyutsya v yiYİ LİTnyomu buDİNku",
+    correctIndex: 3,
     options: [
       {
-        en: "My older sister won't volunteer at the botanical sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır vount valınTİİR et dı bıTEnıkıl SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My aunt won't work at the seaside spa tomorrow morning while her former teammates who traveled from Spain stay at her summer cottage.",
+        pron: "may ent vount vörk et dı Sİİsayd spaa tıMOrou MOORning vayl hör FOORmır TİİMmeyts huu TREvıld fram speyn stey et hör SAmır KAtıc",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Yarın sabahki izin düzenlemesi önceden kesinleşmiş olduğu için Present Continuous ('isn't volunteering') kullanılır."
+        whyNotTR: "Yarın sabahki izin düzenlemesi önceden kesinleşmiş olduğu için Present Continuous ('isn't working') kullanılır."
       },
       {
-        en: "My older sister aren't volunteering at the botanical sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır aarnt valınTİİring et dı bıTEnıkıl SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My aunt aren't working at the seaside spa tomorrow morning while her former teammates who traveled from Spain stay at her summer cottage.",
+        pron: "may ent aarnt VÖRking et dı Sİİsayd spaa tıMOrou MOORning vayl hör FOORmır TİİMmeyts huu TREvıld fram speyn stey et hör SAmır KAtıc",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'My older sister' tekil özne ('she') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
+        whyNotTR: "'My aunt' tekil özne ('she') olduğu için 'aren't' yerine 'isn't' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "My older sister isn't volunteering at the botanical sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır İzınt valınTİİring et dı bıTEnıkıl SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My aunt isn't work at the seaside spa tomorrow morning while her former teammates who traveled from Spain stay at her summer cottage.",
+        pron: "may ent İzınt vörk et dı Sİİsayd spaa tıMOrou MOORning vayl hör FOORmır TİİMmeyts huu TREvıld fram speyn stey et hör SAmır KAtıc",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (working)."
+      },
+      {
+        en: "My aunt isn't working at the seaside spa tomorrow morning while her former teammates who traveled from Spain stay at her summer cottage.",
+        pron: "may ent İzınt VÖRking et dı Sİİsayd spaa tıMOrou MOORning vayl hör FOORmır TİİMmeyts huu TREvıld fram speyn stey et hör SAmır KAtıc",
         tag: "Present Continuous (Kesin Plan)",
         tagClass: "kt-prescont",
         whyNotTR: ""
       },
       {
-        en: "My older sister isn't volunteer at the botanical sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır İzınt valınTİİR et dı bıTEnıkıl SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'isn't' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (volunteering)."
-      },
-      {
-        en: "My older sister doesn't volunteer at the botanical sanctuary tomorrow morning while her former classmates who traveled from abroad stay at our family home.",
-        pron: "may OULdır SİStır DAzınt valınTİİR et dı bıTEnıkıl SENGKçuıri tıMOrou MOORning vayl hör FOORmır KLESmeyts huu TREvıld fram ıBROOD stey et aur FEmıli houm",
+        en: "My aunt doesn't work at the seaside spa tomorrow morning while her former teammates who traveled from Spain stay at her summer cottage.",
+        pron: "may ent DAzınt vörk et dı Sİİsayd spaa tıMOrou MOORning vayl hör FOORmır TİİMmeyts huu TREvıld fram speyn stey et hör SAmır KAtıc",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
         whyNotTR: "'tomorrow morning' (yarın sabah) tek seferlik kesin bir program değişikliğidir; Geniş Zaman kullanılmaz."
       }
     ],
-    expTR: "'While' (-iken) zaman bağlacı ve 'who' ilgi zamiriyle bağlanan, yarın sabah için kesinleşmiş izin planlarında tekil öznelerle 'isn't + V-ing' ('isn't volunteering') kullanılır.",
-    expEN: "Use 'isn't + V-ing' ('isn't volunteering') with singular subjects for confirmed day-off arrangements tomorrow morning paired with 'while' and 'who'.",
-    expUA: "Для підтвердженого вихідного ранку на завтра зі сполучником 'while' і займенником 'who' в однині вживається 'isn't + V-ing' ('isn't volunteering')."
+    expTR: "'While' (-iken) zaman bağlacı ve 'who' ilgi zamiriyle bağlanan, yarın sabah için kesinleşmiş izin planlarında tekil öznelerle 'isn't + V-ing' ('isn't working') kullanılır.",
+    expEN: "Use 'isn't + V-ing' ('isn't working') with singular subjects for confirmed day-off arrangements tomorrow morning paired with 'while' and 'who'.",
+    expUA: "Для підтвердженого вихідного ранку на завтра зі сполучником 'while' і займенником 'who' в однині вживається 'isn't + V-ing' ('isn't working')."
   },
   {
     level: "B1",
@@ -52254,50 +52254,50 @@
     level: "B1",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Resmi Tarife Wh- Sorusu ve 'Whenever' Bağlacı (Timetable Wh-)",
-    tr: "Birçok yolcu treninin geçtiği dar dağ geçidini yoğun kar kapladığında sabah dağ treni alp istasyonuna saat kaçta ulaşıyor?",
-    ua: "О ко́трій годи́ні ра́нковий гірськи́й по́їзд прибува́є на альпі́йську ста́нцію щора́зу, коли́ густи́й сніг вкрива́є вузьку́ гірську́ уще́лину, яко́ю прохо́дять числе́нні пасажи́рські по́їзди?",
-    uaPron: "o KOTriy hoDİni RANkovıy hirsKIY POyizd prıbuVAye na alPİYsku STANtsiyu şçoRAzu, koLI husTIY snih vkrıVAye vuzKU hirsKU uŞÇElınu, yaKOyu proHOdyat çısLENni pasaJIRski POyizdı",
+    tr: "Birçok banliyö treninin geçtiği taş kanyon kemerini yoğun kar kapladığında gece posta treni dağ terminaline saat kaçta ulaşıyor?",
+    ua: "О ко́трій годи́ні нічни́й пошто́вий по́їзд прибува́є на гірськи́й терміна́л щора́зу, коли́ густи́й сніг вкрива́є ка́м'яну арку́ каньйо́ну, яки́м прохо́дять приміські́ по́їзди?",
+    uaPron: "o KOTriy hoDİni niçNIY poşTOvıy POyizd prıbuVAye na hirsKIY termiNAL şçoRAzu, koLI husTIY snih vkrıVAye KAMyanu arKU kanYOnu, yaKIM proHOdyat prımisKİ POyizdı",
     correctIndex: 1,
     options: [
       {
-        en: "What time will the morning mountain train reach the alpine station whenever dense snow covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym vil dı MOORning MAUNtın treyn riiç di ELpayn STEYşın venEvır dens snou KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time will the night mail train reach the mountain terminal whenever dense snow covers the stone canyon arch through which commuter trains pass?",
+        pron: "vat taym vil dı nayt meyl treyn riiç dı MAUNtın TÖRmınıl venEvır dens snou KAvırz dı stoun KENyın aarç θruu viç kımYUUUtır treynz pes",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Sabah dağ treninin varış saati resmi demiryolu çizelgesine bağlı olduğu için Present Simple ('does ... reach') kullanılır."
+        whyNotTR: "Gece posta treninin varış saati resmi demiryolu çizelgesine bağlı olduğu için Present Simple ('does ... reach') kullanılır."
       },
       {
-        en: "What time does the morning mountain train reach the alpine station whenever dense snow covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym daz dı MOORning MAUNtın treyn riiç di ELpayn STEYşın venEvır dens snou KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time does the night mail train reach the mountain terminal whenever dense snow covers the stone canyon arch through which commuter trains pass?",
+        pron: "vat taym daz dı nayt meyl treyn riiç dı MAUNtın TÖRmınıl venEvır dens snou KAvırz dı stoun KENyın aarç θruu viç kımYUUUtır treynz pes",
         tag: "Present Simple (Tarife)",
         tagClass: "kt-pressimple",
         whyNotTR: ""
       },
       {
-        en: "What time do the morning mountain train reach the alpine station whenever dense snow covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym duu dı MOORning MAUNtın treyn riiç di ELpayn STEYşın venEvır dens snou KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time do the night mail train reach the mountain terminal whenever dense snow covers the stone canyon arch through which commuter trains pass?",
+        pron: "vat taym duu dı nayt meyl treyn riiç dı MAUNtın TÖRmınıl venEvır dens snou KAvırz dı stoun KENyın aarç θruu viç kımYUUUtır treynz pes",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'the morning mountain train' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+        whyNotTR: "'the night mail train' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "What time does the morning mountain train reaches the alpine station whenever dense snow covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym daz dı MOORning MAUNtın treyn Rİİçız di ELpayn STEYşın venEvır dens snou KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time does the night mail train reaches the mountain terminal whenever dense snow covers the stone canyon arch through which commuter trains pass?",
+        pron: "vat taym daz dı nayt meyl treyn Rİİçız dı MAUNtın TÖRmınıl venEvır dens snou KAvırz dı stoun KENyın aarç θruu viç kımYUUUtır treynz pes",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken ana fiil yalın kalır, '-es' takısı almaz (reach)."
       },
       {
-        en: "What time the morning mountain train does reach the alpine station whenever dense snow covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym dı MOORning MAUNtın treyn daz riiç di ELpayn STEYşın venEvır dens snou KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time the night mail train does reach the mountain terminal whenever dense snow covers the stone canyon arch through which commuter trains pass?",
+        pron: "vat taym dı nayt meyl treyn daz riiç dı MAUNtın TÖRmınıl venEvır dens snou KAvırz dı stoun KENyın aarç θruu viç kımYUUUtır treynz pes",
         tag: "Soru Hali",
         tagClass: "kt-trap",
-        whyNotTR: "Soru cümlesinde 'does' yardımcı fiili özneden ('the morning mountain train') önce yer almalıdır."
+        whyNotTR: "Soru cümlesinde 'does' yardımcı fiili özneden ('the night mail train') önce yer almalıdır."
       }
     ],
-    expTR: "'Whenever' ve 'through which' ilgi zamiriyle birlikte resmi tren varış saatlerini sorarken tekil öznelerle 'What time + does + tekil özne + V1?' ('What time does the morning mountain train reach...?') kullanılır.",
+    expTR: "'Whenever' ve 'through which' ilgi zamiriyle birlikte resmi tren varış saatlerini sorarken tekil öznelerle 'What time + does + tekil özne + V1?' kullanılır.",
     expEN: "When asking about official train arrival times paired with 'whenever' and 'through which', use 'What time + does + singular subject + V1?'.",
-    expUA: "Щоб запитати про час прибуття ранкового гірського поїзда за розкладом в однині зі сполучником 'whenever' і конструкцією 'through which', вживається схема 'What time + does + підмет в однині + V1?'."
+    expUA: "Щоб запитати про час прибуття нічного поштового поїзда за розкладом в однині зі сполучником 'whenever' і конструкцією 'through which', вживається схема 'What time + does + підмет в однині + V1?'."
   },
 /* ==========================================================================
      B1 PART 29 (337-350 / SORULAR: 1047 - 1060) — future-forms-questions.js (FINAL)
@@ -52449,54 +52449,54 @@
     expEN: "For pre-arranged guild visits linked with 'as soon as' and 'where', use the Present Continuous ('are visiting').",
     expUA: "Для заздалегідь домовлених відвідувань гільдії зі сполучником 'as soon as' і займенником 'where' вживається Present Continuous ('are visiting')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Resmi Tarife ve 'Although' Bağlacı (Timetable)",
-    tr: "Ada servis feribotu genellikle katı bir zaman çizelgesini takip etse de kayalık burunu yoğun sis kapladığında akşam teknesi yirmi dakika daha geç kalkıyor.",
-    ua: "Хоча́ острівни́й поро́м-шатл зазвича́й дотри́мується суво́рого ро́зкладу, вечі́рнє су́дно вируша́є на два́дцять хвили́н пізні́ше щора́зу, коли́ густи́й тума́н вкрива́є скеля́стий мис.",
-    uaPron: "hoÇA ostrivNIY poROM-şatl zazvıÇAY dotRİmuyetsya suVOroho ROZkladu, veÇİRnye SUDno vıruŞAye na DVADtsyat hvıLIN pizNİşe şçoRAzu, koLI husTIY tuMAN vkrıVAye skeLYAstıy mıs",
+    tr: "Körfez feribotu genellikle sabit bir zaman çizelgesini takip etse de dış iskeleyi kuvvetli dalgalar vurduğunda gece gemisi yirmi beş dakika daha geç kalkıyor.",
+    ua: "Хоча́ зато́ковий поро́м зазвича́й дотри́мується ста́лого ро́зкладу, нічне́ су́дно вируша́є на два́дцять п'ять хвили́н пізні́ше щора́зу, коли́ си́льні хви́лі б'ють у зо́внішній прича́л.",
+    uaPron: "hoÇA zaTOkovıy poROM zazvıÇAY dotRİmuyetsya STAloho ROZkladu, niçNE SUDno vıruŞAye na DVADtsyat pyat hvıLIN pizNİşe şçoRAzu, koLI SILni HVIli byut u ZOVnişniy prıÇAL",
     correctIndex: 4,
     options: [
       {
-        en: "Although the island shuttle ferry usually follows a strict timetable, the evening vessel will departs twenty minutes later whenever dense fog covers the rocky headland.",
-        pron: "oolDOU di AYlınd ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl vil diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz dı RAki HEDlınd",
+        en: "Although the bay ferry usually follows a fixed timetable, the night ship will departs twenty-five minutes later whenever strong waves hit the outer pier.",
+        pron: "oolDOU dı bey FEri YUUjuıli FAlouz ı fikst TAYMteybıl, dı nayt şip vil diPAARTS TVENti-fayv Mİnıts LEYtır venEvır strong veyvz hit di AUtır piır",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "'will' yardımcı fiilinden sonra ana fiil '-s' takısı almaz; ayrıca düzenli tarife kurallarında Present Simple ('departs') tercih edilir."
       },
       {
-        en: "Although the island shuttle ferry usually follows a strict timetable, the evening vessel depart twenty minutes later whenever dense fog covers the rocky headland.",
-        pron: "oolDOU di AYlınd ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAART TVENti Mİnıts LEYtır venEvır dens faag KAvırz dı RAki HEDlınd",
+        en: "Although the bay ferry usually follows a fixed timetable, the night ship depart twenty-five minutes later whenever strong waves hit the outer pier.",
+        pron: "oolDOU dı bey FEri YUUjuıli FAlouz ı fikst TAYMteybıl, dı nayt şip diPAART TVENti-fayv Mİnıts LEYtır venEvır strong veyvz hit di AUtır piır",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'the evening vessel' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (departs)."
+        whyNotTR: "'the night ship' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (departs)."
       },
       {
-        en: "Although the island shuttle ferry usually follows a strict timetable, the evening vessel is departs twenty minutes later whenever dense fog covers the rocky headland.",
-        pron: "oolDOU di AYlınd ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl iz diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz dı RAki HEDlınd",
+        en: "Although the bay ferry usually follows a fixed timetable, the night ship is departs twenty-five minutes later whenever strong waves hit the outer pier.",
+        pron: "oolDOU dı bey FEri YUUjuıli FAlouz ı fikst TAYMteybıl, dı nayt şip iz diPAARTS TVENti-fayv Mİnıts LEYtır venEvır strong veyvz hit di AUtır piır",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Present Simple olumlu cümlelerinde fiilin önüne 'is' yardımcı fiili getirilmez."
       },
       {
-        en: "Although the island shuttle ferry usually follows a strict timetable, the evening vessel departs twenty minutes later whenever dense fog will cover the rocky headland.",
-        pron: "oolDOU di AYlınd ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAARTS TVENti Mİnıts LEYtır venEvır dens faag vil KAvır dı RAki HEDlınd",
+        en: "Although the bay ferry usually follows a fixed timetable, the night ship departs twenty-five minutes later whenever strong waves will hit the outer pier.",
+        pron: "oolDOU dı bey FEri YUUjuıli FAlouz ı fikst TAYMteybıl, dı nayt şip diPAARTS TVENti-fayv Mİnıts LEYtır venEvır strong veyvz vil hit di AUtır piır",
         tag: "Zaman Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "'whenever' (her ne zaman) zaman bağlacından sonra 'will' kullanılmaz; Present Simple ('covers') kullanılmalıdır."
+        whyNotTR: "'whenever' (her ne zaman) zaman bağlacından sonra 'will' kullanılmaz; Present Simple ('hit') kullanılmalıdır."
       },
       {
-        en: "Although the island shuttle ferry usually follows a strict timetable, the evening vessel departs twenty minutes later whenever dense fog covers the rocky headland.",
-        pron: "oolDOU di AYlınd ŞAtıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning VEsıl diPAARTS TVENti Mİnıts LEYtır venEvır dens faag KAvırz dı RAki HEDlınd",
+        en: "Although the bay ferry usually follows a fixed timetable, the night ship departs twenty-five minutes later whenever strong waves hit the outer pier.",
+        pron: "oolDOU dı bey FEri YUUjuıli FAlouz ı fikst TAYMteybıl, dı nayt şip diPAARTS TVENti-fayv Mİnıts LEYtır venEvır strong veyvz hit di AUtır piır",
         tag: "Present Simple (Tarife)",
         tagClass: "kt-pressimple",
         whyNotTR: ""
       }
     ],
-    expTR: "'Although' ve 'whenever' bağlaçlarıyla ifade edilen düzenli deniz ulaşımı çizelgesi kuralları için tüm cümleciklerde Present Simple ('follows ... departs ... covers') kullanılır.",
-    expEN: "Regular shuttle ferry timetable rules expressed with 'although' and 'whenever' use the Present Simple ('follows ... departs ... covers') across clauses.",
-    expUA: "Регулярні правила розкладу острівних поромів-шатлів зі сполучниками 'although' та 'whenever' передаються через Present Simple ('follows ... departs ... covers')."
+    expTR: "'Although' ve 'whenever' bağlaçlarıyla ifade edilen düzenli deniz ulaşımı çizelgesi kuralları için tüm cümleciklerde Present Simple ('follows ... departs ... hit') kullanılır.",
+    expEN: "Regular bay ferry timetable rules expressed with 'although' and 'whenever' use the Present Simple ('follows ... departs ... hit') across clauses.",
+    expUA: "Регулярні правила розкладу затокового порома зі сполучниками 'although' та 'whenever' передаються через Present Simple ('follows ... departs ... hit')."
   },
   {
     level: "B1",
@@ -52841,54 +52841,54 @@
     expEN: "Use the Present Continuous ('Who are you meeting...?') to ask about fixed harbor teahouse meetups paired with 'before' and 'that'.",
     expUA: "Для запитань про домовлену зустріч у портовій чайній перед входом до геологічного музею зі сполучником 'before' і займенником 'that' вживається Present Continuous ('Who are you meeting...?')."
   },
-  {
+ {
     level: "B1",
     sentenceType: "PRES_SIMPLE",
     category: "Present Simple - Resmi Tarife Wh- Sorusu ve 'Whenever' Bağlacı (Timetable Wh-)",
-    tr: "Birçok yolcu treninin geçtiği dar dağ geçidini yoğun kar kapladığında sabah dağ treni alp istasyonuna saat kaçta ulaşıyor?",
-    ua: "О ко́трій годи́ні ра́нковий гірськи́й по́їзд прибува́є на альпі́йську ста́нцію щора́зу, коли́ густи́й сніг вкрива́є вузьку́ гірську́ уще́лину, яко́ю прохо́дять числе́нні пасажи́рські по́їзди?",
-    uaPron: "o KOTriy hoDİni RANkovıy hirsKIY POyizd prıbuVAye na alPİYsku STANtsiyu şçoRAzu, koLI husTIY snih vkrıVAye vuzKU hirsKU uŞÇElınu, yaKOyu proHOdyat çısLENni pasaJIRski POyizdı",
+    tr: "Birçok yük treninin geçtiği yüksek tepe geçidini kalın buz kapladığında öğleden sonra bölgesel treni vadi istasyonuna saat kaçta ulaşıyor?",
+    ua: "О ко́трій годи́ні пообі́дній регіона́льний по́їзд прибува́є на доли́нну ста́нцію щора́зу, коли́ товсти́й лід вкрива́є висо́кий гірськи́й перехід, яки́м прохо́дять ванта́жні по́їзди?",
+    uaPron: "o KOTriy hoDİni poobİDniy rehioNALnıy POyizd prıbuVAye na doLINnu STANtsiyu şçoRAzu, koLI tovSTIY lid vkrıVAye vıSOkıy hirsKIY pereHİD, yaKIM proHOdyat vanTAJni POyizdı",
     correctIndex: 1,
     options: [
       {
-        en: "What time will the morning mountain train reach the alpine station whenever dense snow covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym vil dı MOORning MAUNtın treyn riiç di ELpayn STEYşın venEvır dens snou KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time will the afternoon regional train reach the valley station whenever thick ice covers the high hill pass through which cargo trains pass?",
+        pron: "vat taym vil di eftırNUUN Rİİcınıl treyn riiç dı VEli STEYşın venEvır θik ays KAvırz dı hay hil pes θruu viç KAARgou treynz pes",
         tag: "Bağlam Hatası",
         tagClass: "kt-trap",
-        whyNotTR: "Sabah dağ treninin varış saati resmi demiryolu çizelgesine bağlı olduğu için Present Simple ('does ... reach') kullanılır."
+        whyNotTR: "Öğleden sonra bölgesel treninin varış saati resmi demiryolu çizelgesine bağlı olduğu için Present Simple ('does ... reach') kullanılır."
       },
       {
-        en: "What time does the morning mountain train reach the alpine station whenever dense snow covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym daz dı MOORning MAUNtın treyn riiç di ELpayn STEYşın venEvır dens snou KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time does the afternoon regional train reach the valley station whenever thick ice covers the high hill pass through which cargo trains pass?",
+        pron: "vat taym daz di eftırNUUN Rİİcınıl treyn riiç dı VEli STEYşın venEvır θik ays KAvırz dı hay hil pes θruu viç KAARgou treynz pes",
         tag: "Present Simple (Tarife)",
         tagClass: "kt-pressimple",
         whyNotTR: ""
       },
       {
-        en: "What time do the morning mountain train reach the alpine station whenever dense snow covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym duu dı MOORning MAUNtın treyn riiç di ELpayn STEYşın venEvır dens snou KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time do the afternoon regional train reach the valley station whenever thick ice covers the high hill pass through which cargo trains pass?",
+        pron: "vat taym duu di eftırNUUN Rİİcınıl treyn riiç dı VEli STEYşın venEvır θik ays KAvırz dı hay hil pes θruu viç KAARgou treynz pes",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
-        whyNotTR: "'the morning mountain train' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+        whyNotTR: "'the afternoon regional train' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
       },
       {
-        en: "What time does the morning mountain train reaches the alpine station whenever dense snow covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym daz dı MOORning MAUNtın treyn Rİİçız di ELpayn STEYşın venEvır dens snou KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time does the afternoon regional train reaches the valley station whenever thick ice covers the high hill pass through which cargo trains pass?",
+        pron: "vat taym daz di eftırNUUN Rİİcınıl treyn Rİİçız dı VEli STEYşın venEvır θik ays KAvırz dı hay hil pes θruu viç KAARgou treynz pes",
         tag: "Hatalı Kalıp",
         tagClass: "kt-trap",
         whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken ana fiil yalın kalır, '-es' takısı almaz (reach)."
       },
       {
-        en: "What time the morning mountain train does reach the alpine station whenever dense snow covers the narrow mountain gorge through which passenger trains pass?",
-        pron: "vat taym dı MOORning MAUNtın treyn daz riiç di ELpayn STEYşın venEvır dens snou KAvırz dı NErou MAUNtın goorc θruu viç PEsıncır treynz pes",
+        en: "What time the afternoon regional train does reach the valley station whenever thick ice covers the high hill pass through which cargo trains pass?",
+        pron: "vat taym di eftırNUUN Rİİcınıl treyn daz riiç dı VEli STEYşın venEvır θik ays KAvırz dı hay hil pes θruu viç KAARgou treynz pes",
         tag: "Soru Hali",
         tagClass: "kt-trap",
-        whyNotTR: "Soru cümlesinde 'does' yardımcı fiili özneden ('the morning mountain train') önce yer almalıdır."
+        whyNotTR: "Soru cümlesinde 'does' yardımcı fiili özneden ('the afternoon regional train') önce yer almalıdır."
       }
     ],
-    expTR: "'Whenever' ve 'through which' ilgi zamiriyle birlikte resmi tren varış saatlerini sorarken tekil öznelerle 'What time + does + tekil özne + V1?' ('What time does the morning mountain train reach...?') kullanılır.",
+    expTR: "'Whenever' ve 'through which' ilgi zamiriyle birlikte resmi tren varış saatlerini sorarken tekil öznelerle 'What time + does + tekil özne + V1?' kullanılır.",
     expEN: "When asking about official train arrival times paired with 'whenever' and 'through which', use 'What time + does + singular subject + V1?'.",
-    expUA: "Щоб запитати про час прибуття ранкового гірського поїзда за розкладом в однині зі сполучником 'whenever' і конструкцією 'through which', вживається схема 'What time + does + підмет в однині + V1?'."
+    expUA: "Щоб запитати про час прибуття пообіднього регіонального поїзда за розкладом в однині зі сполучником 'whenever' і конструкцією 'through which', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
     level: "B1",
