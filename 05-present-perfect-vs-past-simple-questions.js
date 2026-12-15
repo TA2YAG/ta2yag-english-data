@@ -2265,55 +2265,56 @@
 // ========================================================================
     // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PART 5 (SORULAR: 47 - 56 / HEDEF: 350)
     // ========================================================================
-    {
-      level: "A1",
-      sentenceType: "EXPERIENCE",
-      category: "Hiç Yapılmamış Deneyim - El Sanatları (Present Perfect - never)",
-      tr: "Owen hayatında hiç el yapımı çömlek yapmadı.",
-      ua: "О́уен ніко́ли в житті́ не роби́в кера́міку ручно́ї робо́ти.",
-      uaPron: "OUen niKOlı v jıtTİ ne roBIV keRAmiku ruçNOyi roBOtı",
-      correctIndex: 2,
-      options: [
-        {
-          en: "Owen hasn't never made handmade pottery in his life.",
-          pron: "OUın HEzınt NEvır meyd HENDmeyd PAtıri in hiz layf",
-          tag: "Hatalı Kalıp",
-          tagClass: "kt-trap",
-          whyNotTR: "'never' zaten olumsuz anlam taşır; 'hasn't' ile birlikte çift olumsuzluk oluşturmaz ('has never made' olmalıdır)."
-        },
-        {
-          en: "Owen made handmade pottery at the art studio last month.",
-          pron: "OUın meyd HENDmeyd PAtıri et di aart STUUdiou lest manθ",
-          tag: "Past Simple",
-          tagClass: "kt-past",
-          whyNotTR: "Bu seçenek geçen ay sanat atölyesinde çömlek yapıldığını bildiren olumlu bir Past Simple cümlesidir."
-        },
-        {
-          en: "Owen has never made handmade pottery in his life.",
-          pron: "OUın hez NEvır meyd HENDmeyd PAtıri in hiz layf",
-          tag: "Present Perfect",
-          tagClass: "kt-perfect",
-          whyNotTR: ""
-        },
-        {
-          en: "Owen have never made handmade pottery in his life.",
-          pron: "OUın hev NEvır meyd HENDmeyd PAtıri in hiz layf",
-          tag: "Hatalı Kalıp",
-          tagClass: "kt-trap",
-          whyNotTR: "'Owen' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
-        },
-        {
-          en: "Owen has never maked handmade pottery in his life.",
-          pron: "OUın hez NEvır meyd HENDmeyd PAtıri in hiz layf",
-          tag: "Hatalı Kalıp",
-          tagClass: "kt-trap",
-          whyNotTR: "'make' düzensiz bir fiildir; 3. hali '-ed' alarak 'maked' değil 'made' olur."
-        }
-      ],
-      expTR: "Hayat boyunca hiç yapılmamış deneyimleri anlatırken tekil öznelerle 'has + never + V3 (made)' kalıbı kullanılır.",
-      expEN: "Use 'has + never + V3 (made)' with singular subjects to describe experiences never had in life.",
-      expUA: "Для опису досвіду, якого ніколи не було в житті, з підметом в однині вживається 'has + never + V3 (made)'."
-    },
+      {
+    "level": "A1",
+    "sentenceType": "EXPERIENCE",
+    "category": "Hiç Yapılmamış Deneyim - El Sanatları (Present Perfect - never)",
+    "tr": "Owen hayatında hiç el yapımı çömlek yapmadı.",
+    "ua": "О́уен ніко́ли в житті́ не роби́в кера́міку ручно́ї робо́ти.",
+    "uaPron": "OUen niKOlı v jıtTİ ne roBIV keRAmiku ruçNOyi roBOtı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Owen hasn't never made handmade pottery in his life.",
+        "pron": "OUın HEzınt NEvır meyd HENDmeyd PAtıri in hiz layf",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' zaten olumsuz anlam taşır; 'hasn't' ile birlikte çift olumsuzluk oluşturmaz ('has never made' olmalıdır)."
+      },
+      {
+        "en": "Owen made handmade pottery at the art studio last month.",
+        "pron": "OUın meyd HENDmeyd PAtıri et di aart STUUdiou lest manθ",
+        "tag": "Past Simple",
+        "tagClass": "kt-past",
+        "whyNotTR": "Bu seçenek geçen ay sanat atölyesinde çömlek yapıldığını bildiren olumlu bir Past Simple cümlesidir."
+      },
+      {
+        "en": "Owen has never made handmade pottery in his life.",
+        "pron": "OUın hez NEvır meyd HENDmeyd PAtıri in hiz layf",
+        "tag": "Present Perfect",
+        "tagClass": "kt-perfect",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Owen have never made handmade pottery in his life.",
+        "pron": "OUın hev NEvır meyd HENDmeyd PAtıri in hiz layf",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Owen' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Owen has never maked handmade pottery in his life.",
+        "pron": "OUın hez NEvır meykt HENDmeyd PAtıri in hiz layf",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' düzensiz bir fiildir; 3. hali '-ed' alarak 'maked' değil 'made' olur."
+      }
+    ],
+    "expTR": "Hayat boyunca hiç yapılmamış deneyimleri anlatırken tekil öznelerle 'has + never + V3 (made)' kalıbı kullanılır.",
+    "expEN": "Use 'has + never + V3 (made)' with singular subjects to describe experiences never had in life.",
+    "expUA": "Для опису досвіду, якого ніколи не було в житті, з підметом в однині вживається 'has + never + V3 (made)'."
+  },
+
     {
       level: "A1",
       sentenceType: "EXPERIENCE",
@@ -6650,55 +6651,56 @@
       expEN: "Use 'When + did + subject + base verb (finish)' when asking about a specific completion time in the past.",
       expUA: "Для запитань із 'When' про точний час завершення в минулому вживається 'When + did + підмет + початкове дієслово (finish)'."
     },
-    {
-      level: "A1",
-      sentenceType: "CONTRAST",
-      category: "Düzensiz Fiil V3 - Kafe Hesabı (Present Perfect - paid)",
-      tr: "Grace az önce sıcak bitki çaylarımızın hesabını ödedi.",
-      ua: "Грейс що́йно заплати́ла за наш те́плий трав'яни́й чай.",
-      uaPron: "hreys ŞÇOYno zaplaTIla za naş TEPlıy travyaNIY çay",
-      correctIndex: 2,
-      options: [
-        {
-          en: "Grace has just payed for our warm herbal tea.",
-          pron: "greys hez cast peyd for aur voorm ÖRbıl tii",
-          tag: "Hatalı Kalıp",
-          tagClass: "kt-trap",
-          whyNotTR: "'pay' düzensiz bir fiildir; 3. hali 'payed' şeklinde değil 'paid' şeklinde yazılır."
-        },
-        {
-          en: "Grace paid for our warm herbal tea at the cafe yesterday.",
-          pron: "greys peyd for aur voorm ÖRbıl tii et dı kaFEY YEStırdey",
-          tag: "Past Simple",
-          tagClass: "kt-past",
-          whyNotTR: "Bu seçenek hesabın dün ödendiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
-        },
-        {
-          en: "Grace has just paid for our warm herbal tea.",
-          pron: "greys hez cast peyd for aur voorm ÖRbıl tii",
-          tag: "Present Perfect",
-          tagClass: "kt-perfect",
-          whyNotTR: ""
-        },
-        {
-          en: "Grace has just paid for our warm herbal tea yesterday.",
-          pron: "greys hez cast peyd for aur voorm ÖRbıl tii YEStırdey",
-          tag: "Zaman Hatası",
-          tagClass: "kt-trap",
-          whyNotTR: "'yesterday' (dün) kesin geçmiş zaman zarfı olduğu için 'has paid' ile kullanılamaz."
-        },
-        {
-          en: "Grace have just paid for our warm herbal tea.",
-          pron: "greys hev cast peyd for aur voorm ÖRbıl tii",
-          tag: "Hatalı Kalıp",
-          tagClass: "kt-trap",
-          whyNotTR: "'Grace' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
-        }
-      ],
-      expTR: "Düzensiz fiillerde Present Perfect kurulurken tekil öznelerle 'has + just + V3 (pay - paid - paid)' kullanılır.",
-      expEN: "Use 'has + just + V3 (pay - paid - paid)' with singular subjects in the Present Perfect.",
-      expUA: "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (pay - paid - paid)'."
-    },
+     {
+    "level": "A1",
+    "sentenceType": "CONTRAST",
+    "category": "Düzensiz Fiil V3 - Kafe Hesabı (Present Perfect - paid)",
+    "tr": "Grace az önce sıcak bitki çaylarımızın hesabını ödedi.",
+    "ua": "Грейс що́йно заплати́ла за наш те́плий трав'яни́й чай.",
+    "uaPron": "hreys ŞÇOYno zaplaTIla za naş TEPlıy travyaNIY çay",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Grace has just payed for our warm herbal tea.",
+        "pron": "greys hez cast pey-ıd for aur voorm ÖRbıl tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'pay' düzensiz bir fiildir; 3. hali 'payed' şeklinde değil 'paid' şeklinde yazılır."
+      },
+      {
+        "en": "Grace paid for our warm herbal tea at the cafe yesterday.",
+        "pron": "greys peyd for aur voorm ÖRbıl tii et dı kaFEY YEStırdey",
+        "tag": "Past Simple",
+        "tagClass": "kt-past",
+        "whyNotTR": "Bu seçenek hesabın dün ödendiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+      },
+      {
+        "en": "Grace has just paid for our warm herbal tea.",
+        "pron": "greys hez cast peyd for aur voorm ÖRbıl tii",
+        "tag": "Present Perfect",
+        "tagClass": "kt-perfect",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Grace has just paid for our warm herbal tea yesterday.",
+        "pron": "greys hez cast peyd for aur voorm ÖRbıl tii YEStırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'yesterday' (dün) kesin geçmiş zaman zarfı olduğu için 'has paid' ile kullanılamaz."
+      },
+      {
+        "en": "Grace have just paid for our warm herbal tea.",
+        "pron": "greys hev cast peyd for aur voorm ÖRbıl tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Grace' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "Düzensiz fiillerde Present Perfect kurulurken tekil öznelerle 'has + just + V3 (pay - paid - paid)' kullanılır.",
+    "expEN": "Use 'has + just + V3 (pay - paid - paid)' with singular subjects in the Present Perfect.",
+    "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (pay - paid - paid)'."
+  },
+
 // ========================================================================
     // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PART 14 (SORULAR: 137 - 146 / HEDEF: 350)
     // ========================================================================
@@ -12967,7 +12969,7 @@
       category: "Zamanı Belli Geçmiş Eylem - Tekne Gezisi (Past Simple - yesterday afternoon)",
       tr: "Dün öğleden sonra nehir kıyısındaki ahşap iskelede balık tuttuk.",
       ua: "Вчо́ра вдень ми лови́ли ри́бу з дерев'я́ного пі́рсу бі́ля рі́чки.",
-      uaPron: "VÇOra vden mı loVIlı RIbu z derevYAnоho PİRsu Bİlya RİÇkı",
+      "uaPron": "VÇOra vden mı loVIlı RIbu z derevYAnoho PİRsu Bİlya RİÇkı",
       correctIndex: 2,
       options: [
         {
@@ -30802,7 +30804,7 @@
       category: "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
       tr: "Aşçı az önce taze kavrulmuş balkabağı dilimlerinin üzerine susam taneleri serpti.",
       ua: "Ку́хар що́йно поси́пав свіжозапе́чені ски́бочки гарбуза́ насі́нням кунжу́ту.",
-      uaPron: "KUhar ŞÇOYno poSIpav svijozаPEçeni SKIboçkı harbuZA naSİNnyam kunJUtu",
+      "uaPron": "KUhar ŞÇOYno poSIpav svijozaPEçeni SKIboçkı harbuZA naSİNnyam kunJUtu",
       correctIndex: 0,
       options: [
         {
@@ -37793,7 +37795,7 @@
       category: "Düzensiz Fiil V3 - Havacılık ve Güvenlik (Present Perfect - ground / grounded)",
       tr: "Sivil havacılık kurumu az önce şiddetli yan rüzgar uyarısı nedeniyle bölgesel pervaneli uçuşları geçici olarak durdurdu.",
       ua: "Управлі́ння циві́льної авіа́ції що́йно тимчасо́во призупини́ло регіона́льні ре́йси че́рез си́льний бокови́й ві́тер.",
-      uaPron: "upravLİNnya tsıVİLnoї aviAtsiyi ŞÇOYno tımçaSOvo prızupıNIlo rehioNALni REYsy ÇErez SILnıy bokoVIY Vİter",
+      "uaPron": "upravLİNnya tsıVİLNOyi aviAtsiyi ŞÇOYno tımçaSOvo prızupıNIlo rehioNALni REYSI ÇErez SILnıy bokoVIY Vİter",
       correctIndex: 3,
       options: [
         {
@@ -39076,7 +39078,7 @@
       category: "Az Önce Tamamlanan Sonuç - Uzay ve İletişim (Present Perfect - just)",
       tr: "Uzay ajansı az önce kutup buzul örtüsünün ilk yüksek çözünürlüklü radar haritalarını iletti.",
       ua: "Космі́чне аге́нтство що́йно передало́ пе́рші рада́рні ка́рти поля́рного льодовико́вого щита́ висо́кої розді́льної зда́тності.",
-      uaPron: "kosMİÇne aHENTstvo ŞÇOYno peredaLO PERşi raDARni KARtı poLYARnoho lyodovıKOvoho şçıTA vıSOkoyi rozDİLnoї ZDATnosti",
+      "uaPron": "kosMİÇne aHENTstvo ŞÇOYno peredaLO PERşi raDARni KARtı poLYARnoho lyodovıKOvoho şçıTA vıSOkoyi rozDİLNOyi ZDATnosti",
       correctIndex: 0,
       options: [
         {
@@ -39419,7 +39421,7 @@
       category: "Belirli Geçmiş Zaman vs Deneyim - Jeoloji ve Hidroloji (Past Simple - in 2012)",
       tr: "Jeologlar kurak havzanın altında geniş bir yer altı tatlı su akiferini 2012 yılında keşfetti.",
       ua: "Гео́логи відкри́ли вели́кий підзе́мний водоно́сний горизо́нт прі́сної води́ під посу́шливою улого́виною у 2012 ро́ці.",
-      uaPron: "heOlohı vidKRIlı veLIkıy pidZEMnıy vodoNOSnıy horıZONT PRİSnoї voDI pid poSUŞlıvoyu uloHOvınoyu u 2012 ROtsi",
+      "uaPron": "heOlohı vidKRIlı veLIkıy pidZEMnıy vodoNOSnıy horıZONT PRİSNOyi voDI pid poSUŞlıvoyu uloHOvınoyu u 2012 ROtsi",
       correctIndex: 3,
       options: [
         {
@@ -43213,7 +43215,7 @@
       category: "Az Önce Tamamlanan Sonuç - Uzay ve İletişim (Present Perfect - just)",
       tr: "Yer istasyonu az önce kutup yörüngesindeki iklim uydusundan gelen yüksek çözünürlüklü buzul verilerini indirdi.",
       ua: "Назе́мна ста́нція що́йно заванта́жила льодовико́ві да́ні висо́кої розді́льної зда́тності з поля́рного супу́тника.",
-      uaPron: "naZEMna STANtsiya ŞÇOYno zavanTAjıla lyodovıKOvi DAni vıSOkoyi rozDİLnoї ZDATnosti z poLYARnoho suPUTnıka",
+      "uaPron": "naZEMna STANtsiya ŞÇOYno zavanTAjıla lyodovıKOvi DAni vıSOkoyi rozDİLNOyi ZDATnosti z poLYARnoho suPUTnıka",
       correctIndex: 3,
       options: [
         {
@@ -48532,7 +48534,7 @@
       category: "Az Önce Tamamlanan Sonuç - Uzay ve Bilim (Present Perfect - just)",
       tr: "Yörünge kontrol merkezi az önce kutup gözlem uydusunun yüksek çözünürlüklü kızılötesi görüntülerini yayımladı.",
       ua: "Центр орбіта́льного керува́ння що́йно опублікува́в інфрачерво́ні зні́мки висо́кої розді́льної зда́тності з поля́рного супу́тника.",
-      uaPron: "tsentr orbiTALnoho keruVANnya ŞÇOYno opublikuVAV infraçerVOni ZNİMky vıSOkoyi rozDİLnoї ZDATnosti z poLYARnoho suPUTnıka",
+      "uaPron": "tsentr orbiTALnoho keruVANnya ŞÇOYno opublikuVAV infraçerVOni ZNİMKı vıSOkoyi rozDİLNOyi ZDATnosti z poLYARnoho suPUTnıka",
       correctIndex: 0,
       options: [
         {
