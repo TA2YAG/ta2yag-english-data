@@ -1,4 +1,4 @@
-const questions = [
+const FF_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "WILL",
