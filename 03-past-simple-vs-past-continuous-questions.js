@@ -4713,36 +4713,36 @@ const PSPC_QUESTION_BANK = [
     "correctIndex": 3,
     "options": [
       {
-        "en": "Two young cyclists was riding along the quiet country road.",
-        "pron": "tuu yang SAYklists vaz RAYding ıLONG dı KVAYıt KANtri roud",
+        "en": "Two young cyclists was riding their bikes along the quiet country road.",
+        "pron": "tuu yang SAYklists vaz RAYding deır bayks ıLONG dı KVAYıt KANtri roud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'Two young cyclists' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Two young cyclists were ride along the quiet country road.",
-        "pron": "tuu yang SAYklists vöör rayd ıLONG dı KVAYıt KANtri roud",
+        "en": "Two young cyclists were ride their bikes along the quiet country road.",
+        "pron": "tuu yang SAYklists vöör rayd deır bayks ıLONG dı KVAYıt KANtri roud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('riding')."
       },
       {
-        "en": "Two young cyclists riding along the quiet country road.",
-        "pron": "tuu yang SAYklists RAYding ıLONG dı KVAYıt KANtri roud",
+        "en": "Two young cyclists riding their bikes along the quiet country road.",
+        "pron": "tuu yang SAYklists RAYding deır bayks ıLONG dı KVAYıt KANtri roud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Past Continuous yapısında özne ile '-ing' alan fiil arasında 'were' yardımcı fiili bulunmalıdır."
       },
       {
-        "en": "Two young cyclists were riding along the quiet country road.",
-        "pron": "tuu yang SAYklists vöör RAYding ıLONG dı KVAYıt KANtri roud",
+        "en": "Two young cyclists were riding their bikes along the quiet country road.",
+        "pron": "tuu yang SAYklists vöör RAYding deır bayks ıLONG dı KVAYıt KANtri roud",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "Two young cyclists did riding along the quiet country road.",
-        "pron": "tuu yang SAYklists did RAYding ıLONG dı KVAYıt KANtri roud",
+        "en": "Two young cyclists did riding their bikes along the quiet country road.",
+        "pron": "tuu yang SAYklists did RAYding deır bayks ıLONG dı KVAYıt KANtri roud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda 'did' yardımcı fiili kullanılmaz."
@@ -22249,50 +22249,50 @@ const PSPC_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PAST_CONT",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
-    "tr": "Yağmur durduğunda çocuklar artık verandanın altında beklemiyorlardı.",
-    "ua": "Ді́ти вже не чека́ли під ґа́нком, коли́ дощ припини́вся.",
-    "uaPron": "Dİtı vje ne çeKAlı pid GANkom, koLI doşç prıpıNIVsya",
+    "tr": "Otobüs durağa vardığında öğrenciler artık kaldırımda beklemiyordu.",
+    "ua": "Студе́нти вже не чека́ли на тротуа́рі, коли́ авто́бус під'ї́хав до зупи́нки.",
+    "uaPron": "stuDENtı vje ne çeKAlı na trotuAri, koLI avTObus pidYİhav do zuPINkı",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The children wasn't waiting under the porch anymore when the rain stopped.",
-        "pron": "dı ÇİLdrın VOzınt VEYting ANdır dı poorç eniMOOR ven dı reyn stapt",
+        "en": "The students wasn't waiting on the street anymore when the bus arrived at the stop.",
+        "pron": "dı STUUdınts VOzınt VEYting on dı striit eniMOOR ven dı bas ıRAYVD et dı stap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The children' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The students' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The children didn't waiting under the porch anymore when the rain stopped.",
-        "pron": "dı ÇİLdrın Dİdınt VEYting ANdır dı poorç eniMOOR ven dı reyn stapt",
+        "en": "The students didn't waiting on the street anymore when the bus arrived at the stop.",
+        "pron": "dı STUUdınts Dİdınt VEYting on dı striit eniMOOR ven dı bas ıRAYVD et dı stap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The children weren't waiting under the porch anymore when the rain stopped.",
-        "pron": "dı ÇİLdrın VÖÖRınt VEYting ANdır dı poorç eniMOOR ven dı reyn stapt",
+        "en": "The students weren't waiting on the street anymore when the bus arrived at the stop.",
+        "pron": "dı STUUdınts VÖÖRınt VEYting on dı striit eniMOOR ven dı bas ıRAYVD et dı stap",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The children weren't waiting under the porch anymore when the rain stop.",
-        "pron": "dı ÇİLdrın VÖÖRınt VEYting ANdır dı poorç eniMOOR ven dı reyn stap",
+        "en": "The students weren't waiting on the street anymore when the bus arrive at the stop.",
+        "pron": "dı STUUdınts VÖÖRınt VEYting on dı striit eniMOOR ven dı bas ıRAYV et dı stap",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişteki yağmur durma anını belirtmek için yalın fiil ('stop') değil Past Simple ('stopped') kullanılmalıdır."
+        "whyNotTR": "Geçmişteki varış anını belirtmek için yalın fiil ('arrive') değil Past Simple ('arrived') kullanılmalıdır."
       },
       {
-        "en": "The children weren't wait under the porch anymore when the rain stopped.",
-        "pron": "dı ÇİLdrın VÖÖRınt veyt ANdır dı poorç eniMOOR ven dı reyn stapt",
+        "en": "The students weren't wait on the street anymore when the bus arrived at the stop.",
+        "pron": "dı STUUdınts VÖÖRınt veyt on dı striit eniMOOR ven dı bas ıRAYVD et dı stap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('waiting')."
       }
     ],
-    "expTR": "Geçmişte yağmur durduğu anda ('when the rain stopped') artık devam etmeyen bekleme eylemi çoğul öznelerde 'weren't + V-ing' ('weren't waiting') ile ifade edilir.",
-    "expEN": "An action no longer in progress when the rain stopped ('when the rain stopped') uses 'weren't + V-ing' ('weren't waiting') with plural subjects.",
-    "expUA": "Дія, що вже не тривала в момент, коли дощ припинився ('when the rain stopped'), для множини передається через 'weren't + V-ing' ('weren't waiting')."
+    "expTR": "Geçmişte otobüs durağa vardığı anda ('when the bus arrived') artık devam etmeyen bekleme eylemi çoğul öznelerde 'weren't + V-ing' ('weren't waiting') ile ifade edilir.",
+    "expEN": "An action no longer in progress when the bus arrived ('when the bus arrived') uses 'weren't + V-ing' ('weren't waiting') with plural subjects.",
+    "expUA": "Дія, що вже не тривала в момент, коли автобус приїхав ('when the bus arrived'), для множини передається через 'weren't + V-ing' ('weren't waiting')."
   },
   {
     "level": "A2",
@@ -22690,50 +22690,50 @@ const PSPC_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PAST_SIMPLE",
     "category": "A2 Geçmiş Zaman - Mutfak Kazası ve Kesinti (Past Simple + while)",
-    "tr": "Mia mutfakta kahve hazırlarken cam kavanoz masadan kaydı ve yere düştü.",
-    "ua": "Скляна́ ба́нка зіслизну́ла зі сто́лу й упа́ла на підло́гу, по́ки Мі́я готува́ла ка́ву на ку́хні.",
-    "uaPron": "sklyaNA BANka zıslızNUla zi STOlu y uPAla na pidLOhu, POkı Mİya hotuVAla KAvu na KUHni",
+    "tr": "Annem akşam yemeği hazırlarken küçük elma masadan kaydı ve sandalyenin altına düştü.",
+    "ua": "Мале́ньке я́блуко зіслизну́ло зі сто́лу й упа́ло під стіле́ць, по́ки ма́ма готува́ла вече́рю.",
+    "uaPron": "maLENke YAbluko zıslızNUlo zi STOlu y uPAlo pid stiLETS, POkı MAma hotuVAla veÇEryu",
     "correctIndex": 4,
     "options": [
       {
-        "en": "The glass jar slipped off the table and falled onto the floor while Mia was making coffee in the kitchen.",
-        "pron": "dı gles caar slipt oof dı TEYbıl end foold ANtu dı floor vayl Mİİyı vaz MEYking KAfi in dı Kİçın",
+        "en": "The small apple slipped off the table and falled under the chair while my mother was cooking dinner.",
+        "pron": "dı smool Epıl slipt oof dı TEYbıl end foold ANdır dı çeır vayl may MAder vaz KUking Dİnır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'fall' düzensiz bir fiildir; 2. hâli 'falled' değil 'fell' olarak çekimlenir."
       },
       {
-        "en": "The glass jar slips off the table and falls onto the floor while Mia was making coffee in the kitchen.",
-        "pron": "dı gles caar slips oof dı TEYbıl end foolz ANtu dı floor vayl Mİİyı vaz MEYking KAfi in dı Kİçın",
+        "en": "The small apple slips off the table and falls under the chair while my mother was cooking dinner.",
+        "pron": "dı smool Epıl slips oof dı TEYbıl end foolz ANdır dı çeır vayl may MAder vaz KUking Dİnır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış anlık olayları anlatmak için Geniş Zaman ('slips / falls') yerine Past Simple ('slipped / fell') kullanılmalıdır."
       },
       {
-        "en": "The glass jar slipped off the table and fell onto the floor while Mia were making coffee in the kitchen.",
-        "pron": "dı gles caar slipt oof dı TEYbıl end fel ANtu dı floor vayl Mİİyı vöör MEYking KAfi in dı Kİçın",
+        "en": "The small apple slipped off the table and fell under the chair while my mother were cooking dinner.",
+        "pron": "dı smool Epıl slipt oof dı TEYbıl end fel ANdır dı çeır vayl may MAder vöör KUking Dİnır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Mia' tekil özne ('she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my mother' tekil özne ('she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The glass jar was slipping off the table and fell onto the floor while Mia was making coffee in the kitchen.",
-        "pron": "dı gles caar vaz SLİping oof dı TEYbıl end fel ANtu dı floor vayl Mİİyı vaz MEYking KAfi in dı Kİçın",
+        "en": "The small apple was slipping off the table and fell under the chair while my mother was cooking dinner.",
+        "pron": "dı smool Epıl vaz SLİping oof dı TEYbıl end fel ANdır dı çeır vayl may MAder vaz KUking Dİnır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Arka planda süren kahve hazırlama işini kesen ani kayma ve düşme olayları Past Simple ('slipped / fell') ile anlatılır."
+        "whyNotTR": "Arka planda süren yemek pişirme işini kesen ani kayma ve düşme olayları Past Simple ('slipped / fell') ile anlatılır."
       },
       {
-        "en": "The glass jar slipped off the table and fell onto the floor while Mia was making coffee in the kitchen.",
-        "pron": "dı gles caar slipt oof dı TEYbıl end fel ANtu dı floor vayl Mİİyı vaz MEYking KAfi in dı Kİçın",
+        "en": "The small apple slipped off the table and fell under the chair while my mother was cooking dinner.",
+        "pron": "dı smool Epıl slipt oof dı TEYbıl end fel ANdır dı çeır vayl may MAder vaz KUking Dİnır",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Geçmişte devam eden bir kahve hazırlama ('while Mia was making coffee') sırasında gerçekleşen ani kayma ve düşme olayları Past Simple ('slipped' ve 'fell') ile kurulur.",
-    "expEN": "Sudden events ('slipped' and 'fell') that happened during an ongoing action ('while Mia was making coffee') take the Past Simple.",
-    "expUA": "Раптові події ('slipped' і 'fell'), що сталися під час тривалого приготування кави ('while Mia was making coffee'), вживаються у Past Simple."
+    "expTR": "Geçmişte devam eden bir yemek hazırlama ('while my mother was cooking dinner') sırasında gerçekleşen ani kayma ve düşme olayları Past Simple ('slipped' ve 'fell') ile kurulur.",
+    "expEN": "Sudden events ('slipped' and 'fell') that happened during an ongoing action ('while my mother was cooking dinner') take the Past Simple.",
+    "expUA": "Раптові події ('slipped' і 'fell'), що сталися під час тривалого приготування вечері ('while my mother was cooking dinner'), вживаються у Past Simple."
   },
   {
     "level": "A2",
@@ -27002,50 +27002,50 @@ const PSPC_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PAST_SIMPLE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
-    "tr": "Soğuk yağmur yağmaya başladığında Daniel kalın paltosunu giydi ve tren istasyonuna acele etti.",
-    "ua": "Даніе́ль одягну́в те́пле пальто́ й поква́пився на залізни́чний вокза́л, коли́ поча́вся холо́дний дощ.",
-    "uaPron": "daniEL odyahNUV TEple palTO y pokVApıvsya na zalizNIÇnıy vokZAL, koLI poÇAVsya hoLODnıy doşç",
+    "tr": "Kar yağmaya başladığında kız kardeşim siyah ceketini giydi ve hızlıca mağazaya yürüdü.",
+    "ua": "Моя́ сестра́ одягну́ла чо́рну ку́ртку й шви́дко пішла́ до магази́ну, коли́ поча́вся сніг.",
+    "uaPron": "moYA sesTRA odyahNUla ÇORnu KURtku y ŞVIDko piŞLA do mahaZİnu, koLI poÇAVsya snih",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Daniel putted on his warm coat and hurried to the train station when cold rain began to fall.",
-        "pron": "DENyıl PUtıd on hiz voorm kout end HArid tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "My sister putted on her black jacket and walked quickly to the store when the snow began.",
+        "pron": "may SİStır PUtıd on hör blek CEkıt end vookt KVİkli tu dı stoor ven dı snou biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'put' düzensiz bir fiildir; 2. hâli 'putted' değil 'put' olarak kalır."
       },
       {
-        "en": "Daniel put on his warm coat and hurried to the train station when cold rain begin to fall.",
-        "pron": "DENyıl put on hiz voorm kout end HArid tu dı treyn STEYşın ven kould reyn biGİN tu fool",
+        "en": "My sister put on her black jacket and walked quickly to the store when the snow begin.",
+        "pron": "may SİStır put on hör blek CEkıt end vookt KVİkli tu dı stoor ven dı snou biGİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte gerçekleşen yağmur başlangıcı için yalın fiil ('begin') değil Past Simple ('began') kullanılmalıdır."
+        "whyNotTR": "Geçmişte gerçekleşen kar başlangıcı için yalın fiil ('begin') değil Past Simple ('began') kullanılmalıdır."
       },
       {
-        "en": "Daniel puts on his warm coat and hurries to the train station when cold rain began to fall.",
-        "pron": "DENyıl puts on hiz voorm kout end HAriz tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "My sister puts on her black jacket and walks quickly to the store when the snow began.",
+        "pron": "may SİStır puts on hör blek CEkıt end vooks KVİkli tu dı stoor ven dı snou biGEN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişteki ardışık eylemleri tamamlamak için Geniş Zaman ('puts / hurries') yerine Past Simple ('put / hurried') kullanılmalıdır."
+        "whyNotTR": "Geçmişteki ardışık eylemleri tamamlamak için Geniş Zaman ('puts / walks') yerine Past Simple ('put / walked') kullanılmalıdır."
       },
       {
-        "en": "Daniel put on his warm coat and hurried to the train station when cold rain began to fall.",
-        "pron": "DENyıl put on hiz voorm kout end HArid tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "My sister put on her black jacket and walked quickly to the store when the snow began.",
+        "pron": "may SİStır put on hör blek CEkıt end vookt KVİkli tu dı stoor ven dı snou biGEN",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "Daniel was put on his warm coat and hurried to the train station when cold rain began to fall.",
-        "pron": "DENyıl vaz put on hiz voorm kout end HArid tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "My sister was put on her black jacket and walked quickly to the store when the snow began.",
+        "pron": "may SİStır vaz put on hör blek CEkıt end vookt KVİkli tu dı stoor ven dı snou biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Etken geçmiş zaman cümlesinde yalın fiilden önce 'was' yardımcı fiili kullanılmaz."
       }
     ],
-    "expTR": "Geçmişte birbiri ardına gerçekleşen tamamlanmış eylemler ('put on', 'hurried' ve 'began') Past Simple yapısıyla anlatılır.",
-    "expEN": "Completed sequential actions in the past ('put on', 'hurried', and 'began') are expressed using the Past Simple.",
-    "expUA": "Завершені послідовні дії в минулому ('put on', 'hurried' і 'began') передаються за допомогою Past Simple."
+    "expTR": "Geçmişte birbiri ardına gerçekleşen tamamlanmış eylemler ('put on', 'walked' ve 'began') Past Simple yapısıyla anlatılır.",
+    "expEN": "Completed sequential actions in the past ('put on', 'walked', and 'began') are expressed using the Past Simple.",
+    "expUA": "Завершені послідовні дії в минулому ('put on', 'walked' і 'began') передаються за допомогою Past Simple."
   },
   {
     "level": "A2",
@@ -28619,50 +28619,50 @@ const PSPC_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PAST_CONT",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
-    "tr": "Yağmur durduğunda çocuklar artık verandanın altında saklanmıyorlardı.",
-    "ua": "Ді́ти вже не хова́лися під ґа́нком, коли́ дощ припини́вся.",
-    "uaPron": "Dİtı vje ne hoVAlısya pid GANkom, koLI doşç prıpıNIVsya",
+    "tr": "Anne babam eve döndüğünde çocuklar artık bahçede top oynamıyordu.",
+    "ua": "Ді́ти вже не гра́лися в м'яч у саду́, коли́ мої́ батьки́ поверну́лися додо́му.",
+    "uaPron": "Dİtı vje ne HRAlısya v myaç u saDU, koLI moYİ batKI poverNUlısya doDOmu",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The children wasn't hiding under the porch anymore when the rain stopped.",
-        "pron": "dı ÇİLdrın VOzınt HAYding ANdır dı poorç eniMOOR ven dı reyn stapt",
+        "en": "The children wasn't playing soccer in the garden anymore when my parents came home.",
+        "pron": "dı ÇİLdrın VOzınt PLEYing SAkır in dı GAARdın eniMOOR ven may PEırınts keym houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'The children' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The children didn't hiding under the porch anymore when the rain stopped.",
-        "pron": "dı ÇİLdrın Dİdınt HAYding ANdır dı poorç eniMOOR ven dı reyn stapt",
+        "en": "The children didn't playing soccer in the garden anymore when my parents came home.",
+        "pron": "dı ÇİLdrın Dİdınt PLEYing SAkır in dı GAARdın eniMOOR ven may PEırınts keym houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The children weren't hiding under the porch anymore when the rain stopped.",
-        "pron": "dı ÇİLdrın VÖÖRınt HAYding ANdır dı poorç eniMOOR ven dı reyn stapt",
+        "en": "The children weren't playing soccer in the garden anymore when my parents came home.",
+        "pron": "dı ÇİLdrın VÖÖRınt PLEYing SAkır in dı GAARdın eniMOOR ven may PEırınts keym houm",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The children weren't hiding under the porch anymore when the rain stop.",
-        "pron": "dı ÇİLdrın VÖÖRınt HAYding ANdır dı poorç eniMOOR ven dı reyn stap",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişteki yağmur durma anını belirtmek için yalın fiil ('stop') değil Past Simple ('stopped') kullanılmalıdır."
-      },
-      {
-        "en": "The children weren't hide under the porch anymore when the rain stopped.",
-        "pron": "dı ÇİLdrın VÖÖRınt hayd ANdır dı poorç eniMOOR ven dı reyn stapt",
+        "en": "The children weren't playing soccer in the garden anymore when my parents comed home.",
+        "pron": "dı ÇİLdrın VÖÖRınt PLEYing SAkır in dı GAARdın eniMOOR ven may PEırınts kamd houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('hiding')."
+        "whyNotTR": "'come' düzensiz bir fiildir; 2. hâli 'comed' değil 'came' olarak çekimlenir."
+      },
+      {
+        "en": "The children weren't play soccer in the garden anymore when my parents came home.",
+        "pron": "dı ÇİLdrın VÖÖRınt pley SAkır in dı GAARdın eniMOOR ven may PEırınts keym houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('playing')."
       }
     ],
-    "expTR": "Geçmişte yağmur durduğu anda ('when the rain stopped') artık devam etmeyen saklanma eylemi çoğul öznelerde 'weren't + V-ing' ('weren't hiding') ile ifade edilir.",
-    "expEN": "An action no longer in progress when the rain stopped ('when the rain stopped') uses 'weren't + V-ing' ('weren't hiding') with plural subjects.",
-    "expUA": "Дія, що вже не тривала в момент, коли дощ припинився ('when the rain stopped'), для множини передається через 'weren't + V-ing' ('weren't hiding')."
+    "expTR": "Geçmişte anne babam eve döndüğü anda ('when my parents came home') artık devam etmeyen oyun eylemi çoğul öznelerde 'weren't + V-ing' ('weren't playing') ile ifade edilir.",
+    "expEN": "An action no longer in progress when the parents came home ('when my parents came home') uses 'weren't + V-ing' ('weren't playing') with plural subjects.",
+    "expUA": "Дія, що вже не тривала в момент повернення батьків ('when my parents came home'), для множини передається через 'weren't + V-ing' ('weren't playing')."
   },
   {
     "level": "A2",
@@ -30971,99 +30971,99 @@ const PSPC_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PAST_CONT",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
-    "tr": "Dün gece ışıklar söndüğünde Daniel ve Lucas atölyede ne inşa ediyorlardı?",
-    "ua": "Що будува́ли Даніе́ль і Лу́кас у майсте́рні, коли́ мину́лої но́чі зга́сло сві́тло?",
-    "uaPron": "şço buduVAlı daniEL i LUkas u maySTERni, koLI mıNUloyi NOçi ZHASlo SVİTlo",
+    "tr": "Dün akşam telefonum çaldığında ev arkadaşların mutfakta ne pişiriyordu?",
+    "ua": "Що готува́ли твої́ сусі́ди по кімна́ті на ку́хні, коли́ вчо́ра вве́чері задзвони́в мій телефо́н?",
+    "uaPron": "şço hotuVAlı tvoYİ suSİdı po kimNAti na KUHni, koLI vÇOra VVEçeri zadzvoNIV miy teleFON",
     "correctIndex": 0,
     "options": [
       {
-        "en": "What were Daniel and Lucas building in the workshop when the lights went out last night?",
-        "pron": "vat vöör DENyıl end LUUkıs BİLding in dı VÖRKşap ven dı layts vent aut last nayt",
+        "en": "What were your roommates cooking in the kitchen when my phone rang last evening?",
+        "pron": "vat vöör yoor RUUMmeyts KUking in dı Kİçın ven may foun reng last İİVning",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "What was Daniel and Lucas building in the workshop when the lights went out last night?",
-        "pron": "vat vaz DENyıl end LUUkıs BİLding in dı VÖRKşap ven dı layts vent aut last nayt",
+        "en": "What was your roommates cooking in the kitchen when my phone rang last evening?",
+        "pron": "vat vaz yoor RUUMmeyts KUking in dı Kİçın ven may foun reng last İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Daniel and Lucas' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'your roommates' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "What Daniel and Lucas were building in the workshop when the lights went out last night?",
-        "pron": "vat DENyıl end LUUkıs vöör BİLding in dı VÖRKşap ven dı layts vent aut last nayt",
+        "en": "What your roommates were cooking in the kitchen when my phone rang last evening?",
+        "pron": "vat yoor RUUMmeyts vöör KUking in dı Kİçın ven may foun reng last İİVning",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('Daniel and Lucas') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('your roommates') önce gelmelidir."
       },
       {
-        "en": "What were Daniel and Lucas building in the workshop when the lights goed out last night?",
-        "pron": "vat vöör DENyıl end LUUkıs BİLding in dı VÖRKşap ven dı layts goud aut last nayt",
+        "en": "What were your roommates cooking in the kitchen when my phone ringed last evening?",
+        "pron": "vat vöör yoor RUUMmeyts KUking in dı Kİçın ven may foun ringd last İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'go' düzensiz bir fiildir; 2. hâli 'goed' değil 'went' olarak çekimlenir."
+        "whyNotTR": "'ring' düzensiz bir fiildir; 2. hâli 'ringed' değil 'rang' olarak çekimlenir."
       },
       {
-        "en": "What were Daniel and Lucas build in the workshop when the lights went out last night?",
-        "pron": "vat vöör DENyıl end LUUkıs bild in dı VÖRKşap ven dı layts vent aut last nayt",
+        "en": "What were your roommates cook in the kitchen when my phone rang last evening?",
+        "pron": "vat vöör yoor RUUMmeyts kuk in dı Kİçın ven may foun reng last İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('building')."
+        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('cooking')."
       }
     ],
-    "expTR": "Geçmişte ışıklar söndüğü anda ('when the lights went out') ne inşa ettiklerini çoğul öznede sorarken 'What + were + Özne + V-ing?' kalıbı kullanılır; 'go' fiilinin 2. hâli 'went'tir.",
-    "expEN": "Ask what plural subjects were building when the lights went out ('when the lights went out') using 'What + were + Subject + V-ing?'; 'went' is the irregular past of 'go'.",
-    "expUA": "Щоб запитати, що будували Даніель і Лукас в момент, коли згасло світло ('when the lights went out'), для множини вживається схема 'What + were + Підмет + V-ing?'; 'went' — форма минулого часу від 'go'."
+    "expTR": "Geçmişte telefon çaldığı anda ('when my phone rang') ne pişirdiklerini çoğul öznede sorarken 'What + were + Özne + V-ing?' kalıbı kullanılır; 'ring' fiilinin 2. hâli 'rang'dir.",
+    "expEN": "Ask what plural subjects were cooking when the phone rang ('when my phone rang') using 'What + were + Subject + V-ing?'; 'rang' is the irregular past of 'ring'.",
+    "expUA": "Щоб запитати, що готували сусіди в момент дзвінка ('when my phone rang'), для множини вживається схема 'What + were + Підмет + V-ing?'; 'rang' — форма минулого часу від 'ring'."
   },
   {
     "level": "A2",
     "sentenceType": "PAST_SIMPLE",
-    "category": "A2 Geçmiş Zaman - Veranda Keyfi ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Emma verandada kitap okurken parlak kırmızı bir kardinal kuşu bahçe çitinin üzerinden sessizce uçtu.",
-    "ua": "Яскра́во-черво́ний кардина́л ти́хо перелетів че́рез садо́вий парка́н, по́ки Е́мма чита́ла кни́гу на ґа́нку.",
-    "uaPron": "yaskRAvo-çerVOnıy kardıNAL TIho pereleTİV ÇErez saDOvıy parKAN, POkı EMma çıTAla KNIhu na GANku",
+    "category": "A2 Geçmiş Zaman - Parkta Yürüyüş ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Erkek kardeşim parkta yürürken siyah kedi ağaca hızlıca tırmandı ve bize baktı.",
+    "ua": "Чо́рний кіт шви́дко ви́ліз на де́рево й подиви́вся на нас, по́ки мій брат гуля́в у па́рку.",
+    "uaPron": "ÇORnıy kit ŞVIDko Vİliz na DErevo y podıVIVsya na nas, POkı miy brat huLYAV u PARku",
     "correctIndex": 4,
     "options": [
       {
-        "en": "A bright red cardinal flied quietly over the garden fence while Emma was reading a book on the porch.",
-        "pron": "ı brayt red KAARdınıl flayd KVAYıtli OUvır dı GAARdın fens vayl Emı vaz Rİİding ı buk on dı poorç",
+        "en": "The black cat runned up the tree and looked at us while my brother was walking in the park.",
+        "pron": "dı blek ket rand ap dı trii end lukt et as vayl may BRAder vaz VOOking in dı paark",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'fly' düzensiz bir fiildir; 2. hâli 'flied' değil 'flew' olarak çekimlenir."
+        "whyNotTR": "'run' düzensiz bir fiildir; 2. hâli 'runned' değil 'ran' olarak çekimlenir."
       },
       {
-        "en": "A bright red cardinal was flying quietly over the garden fence while Emma was reading a book on the porch.",
-        "pron": "ı brayt red KAARdınıl vaz FLAYing KVAYıtli OUvır dı GAARdın fens vayl Emı vaz Rİİding ı buk on dı poorç",
+        "en": "The black cat was running up the tree and looked at us while my brother was walking in the park.",
+        "pron": "dı blek ket vaz RAning ap dı trii end lukt et as vayl may BRAder vaz VOOking in dı paark",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Devam eden okuma sırasında aniden gerçekleşen kısa uçuş olayı Past Continuous değil Past Simple ('flew') ile ifade edilir."
+        "whyNotTR": "Devam eden yürüyüş sırasında aniden gerçekleşen kısa koşma olayı Past Continuous değil Past Simple ('ran') ile ifade edilir."
       },
       {
-        "en": "A bright red cardinal flew quietly over the garden fence while Emma were reading a book on the porch.",
-        "pron": "ı brayt red KAARdınıl fluu KVAYıtli OUvır dı GAARdın fens vayl Emı vöör Rİİding ı buk on dı poorç",
+        "en": "The black cat ran up the tree and looked at us while my brother were walking in the park.",
+        "pron": "dı blek ket ren ap dı trii end lukt et as vayl may BRAder vöör VOOking in dı paark",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Emma' tekil özne ('she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my brother' tekil özne ('he') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "A bright red cardinal fly quietly over the garden fence while Emma was reading a book on the porch.",
-        "pron": "ı brayt red KAARdınıl flay KVAYıtli OUvır dı GAARdın fens vayl Emı vaz Rİİding ı buk on dı poorç",
+        "en": "The black cat run up the tree and look at us while my brother was walking in the park.",
+        "pron": "dı blek ket ran ap dı trii end luk et as vayl may BRAder vaz VOOking in dı paark",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte yaşanmış bir uçuş eylemini anlatmak için yalın fiil ('fly') yerine Past Simple ('flew') kullanılmalıdır."
+        "whyNotTR": "Geçmişte yaşanmış bir olayı anlatmak için yalın fiil ('run / look') yerine Past Simple ('ran / looked') kullanılmalıdır."
       },
       {
-        "en": "A bright red cardinal flew quietly over the garden fence while Emma was reading a book on the porch.",
-        "pron": "ı brayt red KAARdınıl fluu KVAYıtli OUvır dı GAARdın fens vayl Emı vaz Rİİding ı buk on dı poorç",
+        "en": "The black cat ran up the tree and looked at us while my brother was walking in the park.",
+        "pron": "dı blek ket ren ap dı trii end lukt et as vayl may BRAder vaz VOOking in dı paark",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Geçmişte devam eden bir okuma ('while Emma was reading') sırasında çitin üzerinden geçen anlık uçuş düzensiz 'fly' fiilinin 2. hâli ('flew') ile kurulur.",
-    "expEN": "A sudden flight over the fence ('flew', past of 'fly') during an ongoing reading session ('while Emma was reading') is expressed in the Past Simple.",
-    "expUA": "Раптовий проліт птаха через паркан ('flew', минулий час від 'fly') під час тривалого читання на ґанку ('while Emma was reading') передається формою Past Simple."
+    "expTR": "Geçmişte devam eden bir yürüyüş ('while my brother was walking') sırasında aniden gerçekleşen eylem düzensiz 'run' fiilinin 2. hâli ('ran') ile kurulur.",
+    "expEN": "A sudden action ('ran', past of 'run') during an ongoing walk ('while my brother was walking') is expressed in the Past Simple.",
+    "expUA": "Раптова дія ('ran', минулий час від 'run') під час тривалої прогулянки ('while my brother was walking') передається формою Past Simple."
   },
   {
     "level": "A2",
@@ -31412,50 +31412,50 @@ const PSPC_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PAST_SIMPLE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
-    "tr": "Soğuk yağmur yağmaya başladığında Oliver kalın yağmurluğunu giydi ve tren istasyonuna koştu.",
-    "ua": "О́лівер одягну́в товсти́й дощови́к і побі́г до залізни́чного вокза́лу, коли́ поча́вся холо́дний дощ.",
-    "uaPron": "Oliver odyahNUV tovSTIY doşçoVIK i poBİH do zalizNIÇnoho vokZAlu, koLI poÇAVsya hoLODnıy doşç",
+    "tr": "Sınıf bittiğinde öğrenciler kitaplarını çantalarına koydu ve hızlıca okulu terk etti.",
+    "ua": "Коли́ уро́к закінчи́вся, студе́нти покла́ли свої́ кни́ги в су́мки й шви́дко ви́йшли зі шко́ли.",
+    "uaPron": "koLI uROK zakinÇIVsya, stuDENtı pokLAlı svoYİ KNIhı v SUMkı y ŞVIDko VİYşlı zi ŞKOlı",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Oliver putted on his thick raincoat and ran to the train station when cold rain began to fall.",
-        "pron": "Alıvır PUtıd on hiz θik REYNkout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "The students putted their books in their bags and left the school quickly when the class ended.",
+        "pron": "dı STUUdınts PUtıd deır buks in deır begz end left dı skuul KVİkli ven dı kles ENdıd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'put' düzensiz bir fiildir; 2. hâli 'putted' değil 'put' olarak kalır."
       },
       {
-        "en": "Oliver put on his thick raincoat and runned to the train station when cold rain began to fall.",
-        "pron": "Alıvır put on hiz θik REYNkout end rand tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "The students put their books in their bags and leaved the school quickly when the class ended.",
+        "pron": "dı STUUdınts put deır buks in deır begz end liivd dı skuul KVİkli ven dı kles ENdıd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'run' düzensiz bir fiildir; 2. hâli 'runned' değil 'ran' olarak çekimlenir."
+        "whyNotTR": "'leave' düzensiz bir fiildir; 2. hâli 'leaved' değil 'left' olarak çekimlenir."
       },
       {
-        "en": "Oliver put on his thick raincoat and ran to the train station when cold rain begin to fall.",
-        "pron": "Alıvır put on hiz θik REYNkout end ren tu dı treyn STEYşın ven kould reyn biGİN tu fool",
+        "en": "The students put their books in their bags and left the school quickly when the class end.",
+        "pron": "dı STUUdınts put deır buks in deır begz end left dı skuul KVİkli ven dı kles end",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte gerçekleşen yağmur başlangıcı için yalın fiil ('begin') değil Past Simple ('began') kullanılmalıdır."
+        "whyNotTR": "Geçmişte biten dersi belirtmek için yalın fiil ('end') değil Past Simple ('ended') kullanılmalıdır."
       },
       {
-        "en": "Oliver put on his thick raincoat and ran to the train station when cold rain began to fall.",
-        "pron": "Alıvır put on hiz θik REYNkout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "The students put their books in their bags and left the school quickly when the class ended.",
+        "pron": "dı STUUdınts put deır buks in deır begz end left dı skuul KVİkli ven dı kles ENdıd",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "Oliver was put on his thick raincoat and ran to the train station when cold rain began to fall.",
-        "pron": "Alıvır vaz put on hiz θik REYNkout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "The students were put their books in their bags and left the school quickly when the class ended.",
+        "pron": "dı STUUdınts vöör put deır buks in deır begz end left dı skuul KVİkli ven dı kles ENdıd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Etken geçmiş zaman cümlesinde yalın fiilden önce 'was' yardımcı fiili kullanılmaz."
+        "whyNotTR": "Etken geçmiş zaman cümlesinde yalın fiilden önce 'were' yardımcı fiili kullanılmaz."
       }
     ],
-    "expTR": "Geçmişte birbiri ardına gerçekleşen tamamlanmış eylemler ('put on', 'ran' ve 'began') düzensiz fiillerin Past Simple hâlleriyle anlatılır.",
-    "expEN": "Completed sequential actions in the past ('put on', 'ran', and 'began') use the Past Simple forms of irregular verbs.",
-    "expUA": "Завершені послідовні дії в минулому ('put on', 'ran' і 'began') передаються формами Past Simple неправильних дієслів."
+    "expTR": "Geçmişte birbiri ardına gerçekleşen tamamlanmış eylemler ('put', 'left' ve 'ended') Past Simple hâlleriyle anlatılır.",
+    "expEN": "Completed sequential actions in the past ('put', 'left', and 'ended') use the Past Simple.",
+    "expUA": "Завершені послідовні дії в минулому ('put', 'left' і 'ended') передаються формами Past Simple."
   },
   {
     "level": "A2",
@@ -31559,50 +31559,50 @@ const PSPC_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PAST_CONT",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
-    "tr": "Güneş tepelerin üzerinden doğduğunda gezginler artık eski taş köprünün yanında dinlenmiyorlardı.",
-    "ua": "Мандрі́вники вже не відпочива́ли бі́ля старо́го ка́м'яного мосту́, коли́ со́нце зійшло́ над па́горбами.",
-    "uaPron": "mandRİVnıkı vje ne vidpoçıVAlı Bİlya staROho KAMyanoho mosTU, koLI SONtse ziyŞLO nad PAhorbamı",
+    "tr": "Şoför geldiğinde turistler artık otelin önünde dinlenmiyordu.",
+    "ua": "Тури́сти вже не відпочива́ли пе́ред готе́лем, коли́ приї́хав воді́й.",
+    "uaPron": "tuRIStı vje ne vidpoçıVAlı PEred hoTElem, koLI prıYİhav voDİY",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The travelers wasn't resting near the old stone bridge anymore when the sun rose above the hills.",
-        "pron": "dı TREvılırz VOzınt RESting niır di ould stoun bric eniMOOR ven dı san rouz ıBAV dı hilz",
+        "en": "The tourists wasn't resting in front of the hotel anymore when the driver arrived.",
+        "pron": "dı TUUrısts VOzınt RESting in frant ov dı houTEL eniMOOR ven dı DRAYvır ıRAYVD",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The travelers' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The tourists' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The travelers didn't resting near the old stone bridge anymore when the sun rose above the hills.",
-        "pron": "dı TREvılırz Dİdınt RESting niır di ould stoun bric eniMOOR ven dı san rouz ıBAV dı hilz",
+        "en": "The tourists didn't resting in front of the hotel anymore when the driver arrived.",
+        "pron": "dı TUUrısts Dİdınt RESting in frant ov dı houTEL eniMOOR ven dı DRAYvır ıRAYVD",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The travelers weren't resting near the old stone bridge anymore when the sun rose above the hills.",
-        "pron": "dı TREvılırz VÖÖRınt RESting niır di ould stoun bric eniMOOR ven dı san rouz ıBAV dı hilz",
+        "en": "The tourists weren't resting in front of the hotel anymore when the driver arrived.",
+        "pron": "dı TUUrısts VÖÖRınt RESting in frant ov dı houTEL eniMOOR ven dı DRAYvır ıRAYVD",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The travelers weren't resting near the old stone bridge anymore when the sun rised above the hills.",
-        "pron": "dı TREvılırz VÖÖRınt RESting niır di ould stoun bric eniMOOR ven dı san rayzd ıBAV dı hilz",
-        "tag": "Hatalı Kalıp",
+        "en": "The tourists weren't resting in front of the hotel anymore when the driver arrive.",
+        "pron": "dı TUUrısts VÖÖRınt RESting in frant ov dı houTEL eniMOOR ven dı DRAYvır ıRAYV",
+        "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'rise' düzensiz bir fiildir; 2. hâli 'rised' değil 'rose' olarak çekimlenir."
+        "whyNotTR": "Geçmişteki varış anını belirtmek için yalın fiil ('arrive') değil Past Simple ('arrived') kullanılmalıdır."
       },
       {
-        "en": "The travelers weren't rest near the old stone bridge anymore when the sun rose above the hills.",
-        "pron": "dı TREvılırz VÖÖRınt rest niır di ould stoun bric eniMOOR ven dı san rouz ıBAV dı hilz",
+        "en": "The tourists weren't rest in front of the hotel anymore when the driver arrived.",
+        "pron": "dı TUUrısts VÖÖRınt rest in frant ov dı houTEL eniMOOR ven dı DRAYvır ıRAYVD",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('resting')."
       }
     ],
-    "expTR": "Geçmişte güneş doğduğu anda ('when the sun rose') artık devam etmeyen dinlenme eylemi çoğul öznelerde 'weren't + V-ing' ('weren't resting') ile ifade edilir; 'rise' fiilinin 2. hâli 'rose'dur.",
-    "expEN": "An action no longer in progress when the sun rose ('when the sun rose') uses 'weren't + V-ing' ('weren't resting'); 'rose' is the irregular past of 'rise'.",
-    "expUA": "Дія, що вже не тривала в момент сходу сонця ('when the sun rose'), для множини передається через 'weren't + V-ing' ('weren't resting'); 'rose' — форма минулого часу від 'rise'."
+    "expTR": "Geçmişte şoför geldiği anda ('when the driver arrived') artık devam etmeyen dinlenme eylemi çoğul öznelerde 'weren't + V-ing' ('weren't resting') ile ifade edilir.",
+    "expEN": "An action no longer in progress when the driver arrived ('when the driver arrived') uses 'weren't + V-ing' ('weren't resting').",
+    "expUA": "Дія, що вже не тривала в момент приїзду водія ('when the driver arrived'), для множини передається через 'weren't + V-ing' ('weren't resting')."
   },
   {
     "level": "A2",
@@ -32196,42 +32196,42 @@ const PSPC_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PAST_SIMPLE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
-    "tr": "Denizcilik müzesi kapılarını açtığında ziyaretçiler içeri girdi ve tarihi yelkenli gemi maketlerini gördü.",
-    "ua": "Коли́ морськи́й музе́й відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили маке́ти істори́чних вітри́льників.",
-    "uaPron": "koLI morSKIY muZEY vidçıNIV svoYİ DVEri, vidVİduvaçi zayŞLI vseREdınu y poBAçılı maKEtı ıstoRIÇnıh vitRILnıkiv",
+    "tr": "Yeni restoran kapılarını açtığında misafirler içeri girdi ve büyük bahçeyi gördü.",
+    "ua": "Коли́ нови́й рестора́н відчини́в свої́ две́рі, го́сті зайшли́ всере́дину й поба́чили вели́кий сад.",
+    "uaPron": "koLI noVIY restoRAN vidçıNIV svoYİ DVEri, HOSti zayŞLI vseREdınu y poBAçılı veLIkıy sad",
     "correctIndex": 0,
     "options": [
       {
-        "en": "When the maritime museum opened its doors, the visitors went inside and saw the historic sailing ship models.",
-        "pron": "ven dı MErıtaym myuuZİım OUpınd its doorz, dı Vİzıtırz vent inSAYD end soo dı hiSTOrik SEYling şip MAdılz",
+        "en": "When the new restaurant opened its doors, the guests went inside and saw the big garden.",
+        "pron": "ven dı nyuu REStırant OUpınd its doorz, dı gests vent inSAYD end soo dı big GAARdın",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "When the maritime museum opened its doors, the visitors goed inside and seed the historic sailing ship models.",
-        "pron": "ven dı MErıtaym myuuZİım OUpınd its doorz, dı Vİzıtırz goud inSAYD end siid dı hiSTOrik SEYling şip MAdılz",
+        "en": "When the new restaurant opened its doors, the guests goed inside and seed the big garden.",
+        "pron": "ven dı nyuu REStırant OUpınd its doorz, dı gests goud inSAYD end siid dı big GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'go' ve 'see' düzensiz fiillerdir; 2. hâlleri 'went' ve 'saw' olarak çekimlenir."
       },
       {
-        "en": "When the maritime museum open its doors, the visitors went inside and saw the historic sailing ship models.",
-        "pron": "ven dı MErıtaym myuuZİım OUpın its doorz, dı Vİzıtırz vent inSAYD end soo dı hiSTOrik SEYling şip MAdılz",
+        "en": "When the new restaurant open its doors, the guests went inside and saw the big garden.",
+        "pron": "ven dı nyuu REStırant OUpın its doorz, dı gests vent inSAYD end soo dı big GAARdın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte gerçekleşen açılma eylemi için yalın fiil ('open') değil Past Simple ('opened') kullanılmalıdır."
       },
       {
-        "en": "When the maritime museum opened its doors, the visitors go inside and see the historic sailing ship models.",
-        "pron": "ven dı MErıtaym myuuZİım OUpınd its doorz, dı Vİzıtırz gou inSAYD end sii dı hiSTOrik SEYling şip MAdılz",
+        "en": "When the new restaurant opened its doors, the guests go inside and see the big garden.",
+        "pron": "ven dı nyuu REStırant OUpınd its doorz, dı gests gou inSAYD end sii dı big GAARdın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemleri tamamlamak için yalın fiiller ('go / see') yerine Past Simple ('went / saw') kullanılmalıdır."
       },
       {
-        "en": "When the maritime museum opened its doors, the visitors were go inside and saw the historic sailing ship models.",
-        "pron": "ven dı MErıtaym myuuZİım OUpınd its doorz, dı Vİzıtırz vöör gou inSAYD end soo dı hiSTOrik SEYling şip MAdılz",
+        "en": "When the new restaurant opened its doors, the guests were go inside and saw the big garden.",
+        "pron": "ven dı nyuu REStırant OUpınd its doorz, dı gests vöör gou inSAYD end soo dı big GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Etken geçmiş zaman cümlesinde yalın fiilden önce 'were' yardımcı fiili kullanılmaz."
@@ -33127,42 +33127,42 @@ const PSPC_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PAST_SIMPLE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
-    "tr": "Havacılık müzesi kapılarını açtığında ziyaretçiler içeri girdi ve eski çift kanatlı uçakları gördü.",
-    "ua": "Коли́ музе́й авіа́ції відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили старі́ біпла́ни.",
-    "uaPron": "koLI muZEY aviAtsiyi vidçıNIV svoYİ DVEri, vidVİduvaçi zayŞLI vseREdınu y poBAçılı staRİ biPLAnı",
+    "tr": "Havacılık müzesi kapılarını açtığında ziyaretçiler içeri girdi ve eski uçakları gördü.",
+    "ua": "Коли́ музе́й авіа́ції відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили старі́ літаки́.",
+    "uaPron": "koLI muZEY aviAtsiyi vidçıNIV svoYİ DVEri, vidVİduvaçi zayŞLI vseREdınu y poBAçılı staRİ litaKI",
     "correctIndex": 0,
     "options": [
       {
-        "en": "When the aviation museum opened its doors, the visitors went inside and saw the old biplanes.",
-        "pron": "ven di eyviEYşın myuuZİım OUpınd its doorz, dı Vİzıtırz vent inSAYD end soo di ould BAYpleynz",
+        "en": "When the aviation museum opened its doors, the visitors went inside and saw the old planes.",
+        "pron": "ven di eyviEYşın myuuZİım OUpınd its doorz, dı Vİzıtırz vent inSAYD end soo di ould pleynz",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "When the aviation museum opened its doors, the visitors goed inside and seed the old biplanes.",
-        "pron": "ven di eyviEYşın myuuZİım OUpınd its doorz, dı Vİzıtırz goud inSAYD end siid di ould BAYpleynz",
+        "en": "When the aviation museum opened its doors, the visitors goed inside and seed the old planes.",
+        "pron": "ven di eyviEYşın myuuZİım OUpınd its doorz, dı Vİzıtırz goud inSAYD end siid di ould pleynz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'go' ve 'see' düzensiz fiillerdir; 2. hâlleri 'went' ve 'saw' olarak çekimlenir."
       },
       {
-        "en": "When the aviation museum open its doors, the visitors went inside and saw the old biplanes.",
-        "pron": "ven di eyviEYşın myuuZİım OUpın its doorz, dı Vİzıtırz vent inSAYD end soo di ould BAYpleynz",
+        "en": "When the aviation museum open its doors, the visitors went inside and saw the old planes.",
+        "pron": "ven di eyviEYşın myuuZİım OUpın its doorz, dı Vİzıtırz vent inSAYD end soo di ould pleynz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte gerçekleşen açılma eylemi için yalın fiil ('open') değil Past Simple ('opened') kullanılmalıdır."
       },
       {
-        "en": "When the aviation museum opened its doors, the visitors go inside and see the old biplanes.",
-        "pron": "ven di eyviEYşın myuuZİım OUpınd its doorz, dı Vİzıtırz gou inSAYD end sii di ould BAYpleynz",
+        "en": "When the aviation museum opened its doors, the visitors go inside and see the old planes.",
+        "pron": "ven di eyviEYşın myuuZİım OUpınd its doorz, dı Vİzıtırz gou inSAYD end sii di ould pleynz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemleri tamamlamak için yalın fiiller ('go / see') yerine Past Simple ('went / saw') kullanılmalıdır."
       },
       {
-        "en": "When the aviation museum opened its doors, the visitors were go inside and saw the old biplanes.",
-        "pron": "ven di eyviEYşın myuuZİım OUpınd its doorz, dı Vİzıtırz vöör gou inSAYD end soo di ould BAYpleynz",
+        "en": "When the aviation museum opened its doors, the visitors were go inside and saw the old planes.",
+        "pron": "ven di eyviEYşın myuuZİım OUpınd its doorz, dı Vİzıtırz vöör gou inSAYD end soo di ould pleynz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Etken geçmiş zaman cümlesinde yalın fiilden önce 'were' yardımcı fiili kullanılmaz."
@@ -33323,246 +33323,246 @@ const PSPC_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PAST_SIMPLE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
-    "tr": "Soğuk yağmur yağmaya başladığında Liam kalın yağmurluğunu giydi ve tren istasyonuna koştu.",
-    "ua": "Лі́ам одягну́в товсти́й дощови́к і побі́г до залізни́чного вокза́лу, коли́ поча́вся холо́дний дощ.",
-    "uaPron": "Lİam odyahNUV tovSTIY doşçoVIK i poBİH do zalizNIÇnoho vokZAlu, koLI poÇAVsya hoLODnıy doşç",
+    "tr": "Uçak indiğinde amcam pasaportunu aldı ve havaalanında bizi buldu.",
+    "ua": "Коли́ літа́к приземли́вся, мій дя́дько взяв свій па́спорт і знайшо́в нас в аеропорту́.",
+    "uaPron": "koLI liTAK prızemLIVsya, miy DYADko vzyav sviy PASport i znayŞOV nas v aeroporTU",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Liam putted on his thick raincoat and ran to the train station when cold rain began to fall.",
-        "pron": "Lİİım PUtıd on hiz θik REYNkout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "My uncle taked his passport and found us at the airport when our plane landed.",
+        "pron": "may ANkıl teykt hiz PEspoort end faund as et di EİRpoort ven aır pleyn LENdıd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'put' düzensiz bir fiildir; 2. hâli 'putted' değil 'put' olarak kalır."
+        "whyNotTR": "'take' düzensiz bir fiildir; 2. hâli 'taked' değil 'took' olarak çekimlenir."
       },
       {
-        "en": "Liam put on his thick raincoat and runned to the train station when cold rain began to fall.",
-        "pron": "Lİİım put on hiz θik REYNkout end rand tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "My uncle took his passport and finded us at the airport when our plane landed.",
+        "pron": "may ANkıl tuk hiz PEspoort end FAYNdıd as et di EİRpoort ven aır pleyn LENdıd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'run' düzensiz bir fiildir; 2. hâli 'runned' değil 'ran' olarak çekimlenir."
+        "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "Liam put on his thick raincoat and ran to the train station when cold rain begin to fall.",
-        "pron": "Lİİım put on hiz θik REYNkout end ren tu dı treyn STEYşın ven kould reyn biGİN tu fool",
+        "en": "My uncle took his passport and found us at the airport when our plane land.",
+        "pron": "may ANkıl tuk hiz PEspoort end faund as et di EİRpoort ven aır pleyn lend",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte gerçekleşen yağmur başlangıcı için yalın fiil ('begin') değil Past Simple ('began') kullanılmalıdır."
+        "whyNotTR": "Geçmişte gerçekleşen iniş anı için yalın fiil ('land') değil Past Simple ('landed') kullanılmalıdır."
       },
       {
-        "en": "Liam put on his thick raincoat and ran to the train station when cold rain began to fall.",
-        "pron": "Lİİım put on hiz θik REYNkout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "My uncle took his passport and found us at the airport when our plane landed.",
+        "pron": "may ANkıl tuk hiz PEspoort end faund as et di EİRpoort ven aır pleyn LENdıd",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "Liam was put on his thick raincoat and ran to the train station when cold rain began to fall.",
-        "pron": "Lİİım vaz put on hiz θik REYNkout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "My uncle was took his passport and found us at the airport when our plane landed.",
+        "pron": "may ANkıl vaz tuk hiz PEspoort end faund as et di EİRpoort ven aır pleyn LENdıd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Etken geçmiş zaman cümlesinde yalın fiilden önce 'was' yardımcı fiili kullanılmaz."
+        "whyNotTR": "Etken geçmiş zaman cümlesinde 'took' fiilinden önce 'was' yardımcı fiili kullanılmaz."
       }
     ],
-    "expTR": "Geçmişte birbiri ardına gerçekleşen tamamlanmış eylemler ('put on', 'ran' ve 'began') düzensiz fiillerin Past Simple hâlleriyle anlatılır.",
-    "expEN": "Completed sequential actions in the past ('put on', 'ran', and 'began') use the Past Simple forms of irregular verbs.",
-    "expUA": "Завершені послідовні дії в минулому ('put on', 'ran' і 'began') передаються формами Past Simple неправильних дієслів."
+    "expTR": "Geçmişte birbiri ardına gerçekleşen tamamlanmış eylemler ('took', 'found' ve 'landed') Past Simple yapısıyla anlatılır.",
+    "expEN": "Completed sequential actions in the past ('took', 'found', and 'landed') use the Past Simple.",
+    "expUA": "Завершені послідовні дії в минулому ('took', 'found' і 'landed') передаються формами Past Simple."
   },
   {
     "level": "A2",
     "sentenceType": "PAST_CONT",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
-    "tr": "Dün gece ışıklar söndüğünde Daniel ve Hannah atölyede ne inşa ediyorlardı?",
-    "ua": "Що будува́ли Даніе́ль і Ха́нна в майсте́рні, коли́ мину́лої но́чі зга́сло сві́тло?",
-    "uaPron": "şço buduVAlı daniEL i HANna v maySTERni, koLI mıNUloyi NOçi ZHASlo SVİTlo",
+    "tr": "Dün gece eve döndüğümde kuzenlerin oturma odasında ne izliyordu?",
+    "ua": "Що диви́лися твої́ двою́рідні брати́ у віта́льні, коли́ я поверну́вся додо́му вчо́ра вночі́?",
+    "uaPron": "şço dıVİlısya tvoYİ dvoyuRİdni braTI u viTALni, koLI ya poverNUVsya doDOmu vÇOra vnoÇİ",
     "correctIndex": 0,
     "options": [
       {
-        "en": "What were Daniel and Hannah building in the workshop when the lights went out last night?",
-        "pron": "vat vöör DENyıl end HEnı BİLding in dı VÖRKşap ven dı layts vent aut last nayt",
+        "en": "What were your cousins watching in the living room when I came home last night?",
+        "pron": "vat vöör yoor KAzınz VAçing in dı Lİving ruum ven ay keym houm last nayt",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "What was Daniel and Hannah building in the workshop when the lights went out last night?",
-        "pron": "vat vaz DENyıl end HEnı BİLding in dı VÖRKşap ven dı layts vent aut last nayt",
+        "en": "What was your cousins watching in the living room when I came home last night?",
+        "pron": "vat vaz yoor KAzınz VAçing in dı Lİving ruum ven ay keym houm last nayt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Daniel and Hannah' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'your cousins' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "What Daniel and Hannah were building in the workshop when the lights went out last night?",
-        "pron": "vat DENyıl end HEnı vöör BİLding in dı VÖRKşap ven dı layts vent aut last nayt",
+        "en": "What your cousins were watching in the living room when I came home last night?",
+        "pron": "vat yoor KAzınz vöör VAçing in dı Lİving ruum ven ay keym houm last nayt",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('Daniel and Hannah') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('your cousins') önce gelmelidir."
       },
       {
-        "en": "What were Daniel and Hannah building in the workshop when the lights goed out last night?",
-        "pron": "vat vöör DENyıl end HEnı BİLding in dı VÖRKşap ven dı layts goud aut last nayt",
+        "en": "What were your cousins watching in the living room when I comed home last night?",
+        "pron": "vat vöör yoor KAzınz VAçing in dı Lİving ruum ven ay kamd houm last nayt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'go' düzensiz bir fiildir; 2. hâli 'goed' değil 'went' olarak çekimlenir."
+        "whyNotTR": "'come' düzensiz bir fiildir; 2. hâli 'comed' değil 'came' olarak çekimlenir."
       },
       {
-        "en": "What were Daniel and Hannah build in the workshop when the lights went out last night?",
-        "pron": "vat vöör DENyıl end HEnı bild in dı VÖRKşap ven dı layts vent aut last nayt",
+        "en": "What were your cousins watch in the living room when I came home last night?",
+        "pron": "vat vöör yoor KAzınz vaç in dı Lİving ruum ven ay keym houm last nayt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('building')."
+        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('watching')."
       }
     ],
-    "expTR": "Geçmişte ışıklar söndüğü anda ('when the lights went out') ne inşa ettiklerini çoğul öznede sorarken 'What + were + Özne + V-ing?' kalıbı kullanılır; 'go' fiilinin 2. hâli 'went'tir.",
-    "expEN": "Ask what plural subjects were building when the lights went out ('when the lights went out') using 'What + were + Subject + V-ing?'; 'went' is the irregular past of 'go'.",
-    "expUA": "Щоб запитати, що будували Даніель і Ханна в момент, коли згасло світло ('when the lights went out'), для множини вживається схема 'What + were + Підмет + V-ing?'; 'went' — форма минулого часу від 'go'."
+    "expTR": "Geçmişte eve döndüğüm anda ('when I came home') ne izlediklerini çoğul öznede sorarken 'What + were + Özne + V-ing?' kalıbı kullanılır; 'come' fiilinin 2. hâli 'came'dir.",
+    "expEN": "Ask what plural subjects were watching when you came home ('when I came home') using 'What + were + Subject + V-ing?'; 'came' is the irregular past of 'come'.",
+    "expUA": "Щоб запитати, що дивилися двоюрідні брати в момент повернення додому ('when I came home'), для множини вживається схема 'What + were + Підмет + V-ing?'; 'came' — форма минулого часу від 'come'."
   },
   {
     "level": "A2",
     "sentenceType": "PAST_SIMPLE",
-    "category": "A2 Geçmiş Zaman - Veranda Keyfi ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Emma verandada kitap okurken parlak kırmızı bir ispinoz bahçe çitinin üzerinden sessizce uçtu.",
-    "ua": "Яскра́во-черво́ний зя́блик ти́хо перелеті́в че́рез садо́вий парка́н, по́ки Е́мма чита́ла кни́гу на ґа́нку.",
-    "uaPron": "yaskRAvo-çerVOnıy ZYABlık TIho pereleTİV ÇErez saDOvıy parKAN, POkı EMma çıTAla KNIhu na GANku",
+    "category": "A2 Geçmiş Zaman - Kafe Ziyareti ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Teyzem kafede çay içerken garson bize sıcak bir elmalı kek getirdi.",
+    "ua": "Офіціа́нт прині́с нам те́плий я́блучний пирі́г, по́ки моя́ ті́тка пила́ чай у кафе́.",
+    "uaPron": "ofitsiANT prıNİS nam TEplıy YAbluçnıy pıRİH, POkı moYA TİTka pıLA çay u kaFE",
     "correctIndex": 4,
     "options": [
       {
-        "en": "A bright red finch flied quietly over the garden fence while Emma was reading a book on the porch.",
-        "pron": "ı brayt red finç flayd KVAYıtli OUvır dı GAARdın fens vayl Emı vaz Rİİding ı buk on dı poorç",
+        "en": "The waiter bringed us a warm cake while my aunt was drinking tea at the cafe.",
+        "pron": "dı VEYtır bringd as ı voorm keyk vayl may ent vaz DRİngking tii et dı kaFEY",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'fly' düzensiz bir fiildir; 2. hâli 'flied' değil 'flew' olarak çekimlenir."
+        "whyNotTR": "'bring' düzensiz bir fiildir; 2. hâli 'bringed' değil 'brought' olarak çekimlenir."
       },
       {
-        "en": "A bright red finch was flying quietly over the garden fence while Emma was reading a book on the porch.",
-        "pron": "ı brayt red finç vaz FLAYing KVAYıtli OUvır dı GAARdın fens vayl Emı vaz Rİİding ı buk on dı poorç",
+        "en": "The waiter was bringing us a warm cake while my aunt was drinking tea at the cafe.",
+        "pron": "dı VEYtır vaz BRİnging as ı voorm keyk vayl may ent vaz DRİngking tii et dı kaFEY",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Devam eden okuma sırasında aniden gerçekleşen kısa uçuş olayı Past Continuous değil Past Simple ('flew') ile ifade edilir."
+        "whyNotTR": "Çay içilirken gerçekleşen anlık getirme eylemi Past Continuous değil Past Simple ('brought') ile ifade edilir."
       },
       {
-        "en": "A bright red finch flew quietly over the garden fence while Emma were reading a book on the porch.",
-        "pron": "ı brayt red finç fluu KVAYıtli OUvır dı GAARdın fens vayl Emı vöör Rİİding ı buk on dı poorç",
+        "en": "The waiter brought us a warm cake while my aunt were drinking tea at the cafe.",
+        "pron": "dı VEYtır broot as ı voorm keyk vayl may ent vöör DRİngking tii et dı kaFEY",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Emma' tekil özne ('she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my aunt' tekil özne ('she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "A bright red finch fly quietly over the garden fence while Emma was reading a book on the porch.",
-        "pron": "ı brayt red finç flay KVAYıtli OUvır dı GAARdın fens vayl Emı vaz Rİİding ı buk on dı poorç",
+        "en": "The waiter bring us a warm cake while my aunt was drinking tea at the cafe.",
+        "pron": "dı VEYtır bring as ı voorm keyk vayl may ent vaz DRİngking tii et dı kaFEY",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte yaşanmış bir uçuş eylemini anlatmak için yalın fiil ('fly') yerine Past Simple ('flew') kullanılmalıdır."
+        "whyNotTR": "Geçmişte yaşanmış bir getirme eylemini anlatmak için yalın fiil ('bring') yerine Past Simple ('brought') kullanılmalıdır."
       },
       {
-        "en": "A bright red finch flew quietly over the garden fence while Emma was reading a book on the porch.",
-        "pron": "ı brayt red finç fluu KVAYıtli OUvır dı GAARdın fens vayl Emı vaz Rİİding ı buk on dı poorç",
+        "en": "The waiter brought us a warm cake while my aunt was drinking tea at the cafe.",
+        "pron": "dı VEYtır broot as ı voorm keyk vayl may ent vaz DRİngking tii et dı kaFEY",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Geçmişte devam eden bir okuma ('while Emma was reading') sırasında çitin üzerinden geçen anlık uçuş düzensiz 'fly' fiilinin 2. hâli ('flew') ile kurulur.",
-    "expEN": "A sudden flight over the fence ('flew', past of 'fly') during an ongoing reading session ('while Emma was reading') is expressed in the Past Simple.",
-    "expUA": "Раптовий проліт зяблика через паркан ('flew', минулий час від 'fly') під час тривалого читання на ґанку ('while Emma was reading') передається формою Past Simple."
+    "expTR": "Geçmişte devam eden bir çay içme ('while my aunt was drinking') sırasında gerçekleşen anlık getirme eylemi düzensiz 'bring' fiilinin 2. hâli ('brought') ile kurulur.",
+    "expEN": "A sudden action ('brought', past of 'bring') occurring during an ongoing action ('while my aunt was drinking') takes the Past Simple.",
+    "expUA": "Раптова дія ('brought', минулий час від 'bring') під час тривалого чаювання ('while my aunt was drinking') передається формою Past Simple."
   },
   {
     "level": "A2",
     "sentenceType": "PAST_CONT",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
-    "tr": "Güneş tepelerin üzerinden doğduğunda gezginler artık eski taş kemerin yanında dinlenmiyorlardı.",
-    "ua": "Мандрі́вники вже не відпочива́ли бі́ля старо́ї ка́м'яної а́рки, коли́ со́нце зійшло́ над па́горбами.",
-    "uaPron": "mandRİVnıkı vje ne vidpoçıVAlı Bİlya staROyi KAMyanoyi ARkı, koLI SONtse ziyŞLO nad PAhorbamı",
+    "tr": "Öğretmen sınıfa girdiğinde öğrenciler artık birbirleriyle sohbet etmiyordu.",
+    "ua": "Студе́нти вже не бала́кали між собо́ю, коли́ вчи́тель зайшо́в до кла́су.",
+    "uaPron": "stuDENtı vje ne baLAkalı mij soBOyu, koLI VÇItel zayŞOV do KLAsu",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The travelers wasn't resting near the old stone arch anymore when the sun rose above the hills.",
-        "pron": "dı TREvılırz VOzınt RESting niır di ould stoun aarç eniMOOR ven dı san rouz ıBAV dı hilz",
+        "en": "The students wasn't chatting with each other anymore when the teacher walked into the class.",
+        "pron": "dı STUUdınts VOzınt ÇEting viθ iiç Ader eniMOOR ven dı Tİİçır vookt İNtu dı kles",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The travelers' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The students' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The travelers didn't resting near the old stone arch anymore when the sun rose above the hills.",
-        "pron": "dı TREvılırz Dİdınt RESting niır di ould stoun aarç eniMOOR ven dı san rouz ıBAV dı hilz",
+        "en": "The students didn't chatting with each other anymore when the teacher walked into the class.",
+        "pron": "dı STUUdınts Dİdınt ÇEting viθ iiç Ader eniMOOR ven dı Tİİçır vookt İNtu dı kles",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The travelers weren't resting near the old stone arch anymore when the sun rose above the hills.",
-        "pron": "dı TREvılırz VÖÖRınt RESting niır di ould stoun aarç eniMOOR ven dı san rouz ıBAV dı hilz",
+        "en": "The students weren't chatting with each other anymore when the teacher walked into the class.",
+        "pron": "dı STUUdınts VÖÖRınt ÇEting viθ iiç Ader eniMOOR ven dı Tİİçır vookt İNtu dı kles",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The travelers weren't resting near the old stone arch anymore when the sun rised above the hills.",
-        "pron": "dı TREvılırz VÖÖRınt RESting niır di ould stoun aarç eniMOOR ven dı san rayzd ıBAV dı hilz",
-        "tag": "Hatalı Kalıp",
+        "en": "The students weren't chatting with each other anymore when the teacher walk into the class.",
+        "pron": "dı STUUdınts VÖÖRınt ÇEting viθ iiç Ader eniMOOR ven dı Tİİçır vook İNtu dı kles",
+        "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'rise' düzensiz bir fiildir; 2. hâli 'rised' değil 'rose' olarak çekimlenir."
+        "whyNotTR": "Geçmişteki giriş anını belirtmek için yalın fiil ('walk') değil Past Simple ('walked') kullanılmalıdır."
       },
       {
-        "en": "The travelers weren't rest near the old stone arch anymore when the sun rose above the hills.",
-        "pron": "dı TREvılırz VÖÖRınt rest niır di ould stoun aarç eniMOOR ven dı san rouz ıBAV dı hilz",
+        "en": "The students weren't chat with each other anymore when the teacher walked into the class.",
+        "pron": "dı STUUdınts VÖÖRınt çet viθ iiç Ader eniMOOR ven dı Tİİçır vookt İNtu dı kles",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('resting')."
+        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('chatting')."
       }
     ],
-    "expTR": "Geçmişte güneş doğduğu anda ('when the sun rose') artık devam etmeyen dinlenme eylemi çoğul öznelerde 'weren't + V-ing' ('weren't resting') ile ifade edilir; 'rise' fiilinin 2. hâli 'rose'dur.",
-    "expEN": "An action no longer in progress when the sun rose ('when the sun rose') uses 'weren't + V-ing' ('weren't resting'); 'rose' is the irregular past of 'rise'.",
-    "expUA": "Дія, що вже не тривала в момент сходу сонця ('when the sun rose'), для множини передається через 'weren't + V-ing' ('weren't resting'); 'rose' — форма минулого часу від 'rise'."
+    "expTR": "Geçmişte öğretmen sınıfa girdiği anda ('when the teacher walked into the class') artık devam etmeyen sohbet eylemi çoğul öznelerde 'weren't + V-ing' ('weren't chatting') ile ifade edilir.",
+    "expEN": "An action no longer in progress when the teacher walked in ('when the teacher walked into the class') uses 'weren't + V-ing' ('weren't chatting').",
+    "expUA": "Дія, що вже не тривала в момент, коли вчитель зайшов до класу ('when the teacher walked into the class'), для множини передається через 'weren't + V-ing' ('weren't chatting')."
   },
   {
     "level": "A2",
     "sentenceType": "PAST_SIMPLE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Lucas mutfakta kahve hazırlarken cam kavanoz masadan kayıp yere düştü.",
-    "ua": "Скляна́ ба́нка зіслизну́ла зі сто́лу й упа́ла на підло́гу, по́ки Лу́кас готува́в ка́ву на ку́хні.",
-    "uaPron": "sklyaNA BANka zıslızNUla zi STOlu y uPAla na pidLOhu, POkı LUkas hotuVAva KAvu na KUHni",
+    "tr": "Komşum evinde müzik dinlerken telefonum çaldı ve kapı açıldı.",
+    "ua": "Мій телефо́н задзвони́в, і две́рі відчини́лися, по́ки сусі́д слу́хав му́зику вдо́ма.",
+    "uaPron": "miy teleFON zadzvoNIV, i DVEri vidçıNIlısya, POkı suSİD SLUhav MUzıku VDOma",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The glass jar slipped off the table and falled onto the floor while Lucas was making coffee in the kitchen.",
-        "pron": "dı gles caar slipt oof dı TEYbıl end foold ANtu dı floor vayl LUUkıs vaz MEYking KAfi in dı Kİçın",
+        "en": "My phone ringed and the door opened while my neighbor was listening to music at home.",
+        "pron": "may foun ringd end dı door OUpınd vayl may NEYbır vaz Lİsıning tu MYUUzık et houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'fall' düzensiz bir fiildir; 2. hâli 'falled' değil 'fell' olarak çekimlenir."
+        "whyNotTR": "'ring' düzensiz bir fiildir; 2. hâli 'ringed' değil 'rang' olarak çekimlenir."
       },
       {
-        "en": "The glass jar slipped off the table and fell onto the floor while Lucas was making coffee in the kitchen.",
-        "pron": "dı gles caar slipt oof dı TEYbıl end fel ANtu dı floor vayl LUUkıs vaz MEYking KAfi in dı Kİçın",
+        "en": "My phone rang and the door opened while my neighbor was listening to music at home.",
+        "pron": "may foun reng end dı door OUpınd vayl may NEYbır vaz Lİsıning tu MYUUzık et houm",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "The glass jar was slipping off the table and fell onto the floor while Lucas was making coffee in the kitchen.",
-        "pron": "dı gles caar vaz SLİping oof dı TEYbıl end fel ANtu dı floor vayl LUUkıs vaz MEYking KAfi in dı Kİçın",
+        "en": "My phone was ringing and the door opened while my neighbor was listening to music at home.",
+        "pron": "may foun vaz Rİnging end dı door OUpınd vayl may NEYbır vaz Lİsıning tu MYUUzık et houm",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Arka planda süren kahve hazırlama işini bölen anlık düşme olayı Past Continuous değil Past Simple ('fell') ile anlatılır."
+        "whyNotTR": "Arka planda süren müzik dinleme işini bölen anlık çalma olayı Past Continuous değil Past Simple ('rang') ile anlatılır."
       },
       {
-        "en": "The glass jar slipped off the table and fell onto the floor while Lucas were making coffee in the kitchen.",
-        "pron": "dı gles caar slipt oof dı TEYbıl end fel ANtu dı floor vayl LUUkıs vöör MEYking KAfi in dı Kİçın",
+        "en": "My phone rang and the door opened while my neighbor were listening to music at home.",
+        "pron": "may foun reng end dı door OUpınd vayl may NEYbır vöör Lİsıning tu MYUUzık et houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Lucas' tekil özne ('he') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my neighbor' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The glass jar slips off the table and falls onto the floor while Lucas was making coffee in the kitchen.",
-        "pron": "dı gles caar slips oof dı TEYbıl end foolz ANtu dı floor vayl LUUkıs vaz MEYking KAfi in dı Kİçın",
+        "en": "My phone rings and the door opens while my neighbor was listening to music at home.",
+        "pron": "may foun ringz end dı door OUpınz vayl may NEYbır vaz Lİsıning tu MYUUzık et houm",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte yaşanmış anlık olayları anlatmak için Geniş Zaman ('slips / falls') yerine Past Simple ('slipped / fell') kullanılmalıdır."
+        "whyNotTR": "Geçmişte yaşanmış anlık olayları anlatmak için Geniş Zaman ('rings / opens') yerine Past Simple ('rang / opened') kullanılmalıdır."
       }
     ],
-    "expTR": "'while' bağlacı cümle ortasında kullanıldığında virgül konmaz; arka planda süren eylemi ('was making') kesen ani düşme olayı düzensiz 'fall' fiilinin 2. hâli ('fell') ile kurulur.",
-    "expEN": "No comma is needed when 'while' appears in the middle; the sudden fall ('fell', past of 'fall') interrupting the ongoing action ('was making') takes the Past Simple.",
-    "expUA": "Коли 'while' стоїть у середині речення, кома не ставиться; раптове падіння ('fell', минулий час від 'fall'), що перервало тривалу дію ('was making'), вживається у Past Simple."
+    "expTR": "'while' bağlacı cümle ortasında kullanıldığında virgül konmaz; arka planda süren eylemi ('was listening') kesen ani çalma olayı düzensiz 'ring' fiilinin 2. hâli ('rang') ile kurulur.",
+    "expEN": "No comma is needed when 'while' appears in the middle; the sudden ring ('rang', past of 'ring') interrupting the ongoing action ('was listening') takes the Past Simple.",
+    "expUA": "Коли 'while' стоїть у середині речення, кома не ставиться; раптовий дзвінок ('rang', минулий час від 'ring'), що перервав тривалу дію ('was listening'), вживається у Past Simple."
   },
   {
     "level": "A2",
@@ -34254,50 +34254,50 @@ const PSPC_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PAST_SIMPLE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
-    "tr": "Soğuk yağmur yağmaya başladığında Daniel sıcak paltosunu giydi ve tren istasyonuna koştu.",
-    "ua": "Даніе́ль одягну́в те́пле пальто́ й побі́г до залізни́чного вокза́лу, коли́ поча́вся холо́дний дощ.",
-    "uaPron": "daniEL odyahNUV TEple palTO y poBİH do zalizNIÇnoho vokZAlu, koLI poÇAVsya hoLODnıy doşç",
+    "tr": "Akşam yemeği bittiğinde arkadaşım hesabı ödedi ve benimle metroya yürüdü.",
+    "ua": "Коли́ вече́ря закінчи́лася, мій друг заплати́в за раху́нок і пішо́в зі мно́ю до метро́.",
+    "uaPron": "koLI veÇErya zakinÇIlasya, miy druh zaplaTIV za raHUnok i piŞOV zi MNOyu do metRO",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Daniel putted on his warm coat and ran to the train station when cold rain began to fall.",
-        "pron": "DENyıl PUtıd on hiz voorm kout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "My friend payed for dinner and walked to the subway with me when the meal finished.",
+        "pron": "may frend peyd for Dİnır end vookt tu dı SABvey viθ mii ven dı miil Fİnişt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'put' düzensiz bir fiildir; 2. hâli 'putted' değil 'put' olarak kalır."
+        "whyNotTR": "'pay' düzensiz bir fiildir; 2. hâli 'payed' değil 'paid' olarak yazılır."
       },
       {
-        "en": "Daniel put on his warm coat and runned to the train station when cold rain began to fall.",
-        "pron": "DENyıl put on hiz voorm kout end rand tu dı treyn STEYşın ven kould reyn biGEN tu fool",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'run' düzensiz bir fiildir; 2. hâli 'runned' değil 'ran' olarak çekimlenir."
-      },
-      {
-        "en": "Daniel put on his warm coat and ran to the train station when cold rain begin to fall.",
-        "pron": "DENyıl put on hiz voorm kout end ren tu dı treyn STEYşın ven kould reyn biGİN tu fool",
+        "en": "My friend paid for dinner and walk to the subway with me when the meal finished.",
+        "pron": "may frend peyd for Dİnır end vook tu dı SABvey viθ mii ven dı miil Fİnişt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte gerçekleşen yağmur başlangıcı için yalın fiil ('begin') değil Past Simple ('began') kullanılmalıdır."
+        "whyNotTR": "Geçmişteki ardışık eylemi tamamlamak için yalın fiil ('walk') değil Past Simple ('walked') kullanılmalıdır."
       },
       {
-        "en": "Daniel put on his warm coat and ran to the train station when cold rain began to fall.",
-        "pron": "DENyıl put on hiz voorm kout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "My friend paid for dinner and walked to the subway with me when the meal finish.",
+        "pron": "may frend peyd for Dİnır end vookt tu dı SABvey viθ mii ven dı miil Fİniş",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmişte biten yemeği belirtmek için yalın fiil ('finish') değil Past Simple ('finished') kullanılmalıdır."
+      },
+      {
+        "en": "My friend paid for dinner and walked to the subway with me when the meal finished.",
+        "pron": "may frend peyd for Dİnır end vookt tu dı SABvey viθ mii ven dı miil Fİnişt",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "Daniel was put on his warm coat and ran to the train station when cold rain began to fall.",
-        "pron": "DENyıl vaz put on hiz voorm kout end ren tu dı treyn STEYşın ven kould reyn biGEN tu fool",
+        "en": "My friend was paid for dinner and walked to the subway with me when the meal finished.",
+        "pron": "may frend vaz peyd for Dİnır end vookt tu dı SABvey viθ mii ven dı miil Fİnişt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Etken geçmiş zaman cümlesinde yalın fiilden önce 'was' yardımcı fiili kullanılmaz."
+        "whyNotTR": "Etken geçmiş zaman cümlesinde 'paid' fiilinden önce 'was' yardımcı fiili kullanılmaz."
       }
     ],
-    "expTR": "Geçmişte birbiri ardına gerçekleşen tamamlanmış eylemler ('put on', 'ran' ve 'began') düzensiz fiillerin Past Simple hâlleriyle anlatılır.",
-    "expEN": "Completed sequential actions in the past ('put on', 'ran', and 'began') use the Past Simple forms of irregular verbs.",
-    "expUA": "Завершені послідовні дії в минулому ('put on', 'ran' і 'began') передаються формами Past Simple неправильних дієслів."
+    "expTR": "Geçmişte birbiri ardına gerçekleşen tamamlanmış eylemler ('paid', 'walked' ve 'finished') Past Simple yapısıyla anlatılır.",
+    "expEN": "Completed sequential actions in the past ('paid', 'walked', and 'finished') use the Past Simple.",
+    "expUA": "Завершені послідовні дії в минулому ('paid', 'walked' і 'finished') передаються формами Past Simple."
   },
   {
     "level": "A2",
@@ -35283,50 +35283,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
-    "tr": "Şiddetli muson yağmuru başladığında arkeologlar neden hâlâ doğu açmasını kazıyorlardı?",
-    "ua": "Чому́ архео́логи все ще розко́пували схі́дну транше́ю, коли́ поча́вся си́льний мусо́нний дощ?",
-    "uaPron": "çoMU arheOlohı vse şçe rozKOpuvalı SHİDnu tranŞEyu, koLI poÇAVsya SILnıy muSONnıy doşç",
+    "tr": "Şiddetli yağmur başladığında mahalle sakinleri neden hâlâ eski köprüyü boyuyorlardı?",
+    "ua": "Чому́ місце́ві жи́телі все ще фа́рбували стари́й міст, коли́ поча́вся си́льний дощ?",
+    "uaPron": "çoMU misTSEvi JIteli vse şçe FARbuvalı staRIY mist, koLI poÇAVsya SILnıy doşç",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Why were the archaeologists still excavating the eastern trench when the heavy monsoon rain began?",
-        "pron": "vay vöör di aarkiALıcists stil EKskıveyting di İİStırn trenç ven dı HEvi manSUUN reyn biGEN",
+        "en": "Why were the local residents still painting the old bridge when the heavy rain began?",
+        "pron": "vay vöör dı LOUkıl REzıdınts stil PEYNting di ould bric ven dı HEvi reyn biGEN",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "Why was the archaeologists still excavating the eastern trench when the heavy monsoon rain began?",
-        "pron": "vay vaz di aarkiALıcists stil EKskıveyting di İİStırn trenç ven dı HEvi manSUUN reyn biGEN",
+        "en": "Why was the local residents still painting the old bridge when the heavy rain began?",
+        "pron": "vay vaz dı LOUkıl REzıdınts stil PEYNting di ould bric ven dı HEvi reyn biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the archaeologists' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'the local residents' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Why the archaeologists were still excavating the eastern trench when the heavy monsoon rain began?",
-        "pron": "vay di aarkiALıcists vöör stil EKskıveyting di İİStırn trenç ven dı HEvi manSUUN reyn biGEN",
+        "en": "Why the local residents were still painting the old bridge when the heavy rain began?",
+        "pron": "vay dı LOUkıl REzıdınts vöör stil PEYNting di ould bric ven dı HEvi reyn biGEN",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('the archaeologists') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('the local residents') önce gelmelidir."
       },
       {
-        "en": "Why were the archaeologists still excavating the eastern trench when the heavy monsoon rain begined?",
-        "pron": "vay vöör di aarkiALıcists stil EKskıveyting di İİStırn trenç ven dı HEvi manSUUN reyn biGİND",
+        "en": "Why were the local residents still painting the old bridge when the heavy rain begined?",
+        "pron": "vay vöör dı LOUkıl REzıdınts stil PEYNting di ould bric ven dı HEvi reyn biGİND",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'begin' düzensiz bir fiildir; 2. hâli 'begined' değil 'began' olarak çekimlenir."
       },
       {
-        "en": "Why were the archaeologists still excavate the eastern trench when the heavy monsoon rain began?",
-        "pron": "vay vöör di aarkiALıcists stil EKskıveyt di İİStırn trenç ven dı HEvi manSUUN reyn biGEN",
+        "en": "Why were the local residents still paint the old bridge when the heavy rain began?",
+        "pron": "vay vöör dı LOUkıl REzıdınts stil peynt di ould bric ven dı HEvi reyn biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('excavating')."
+        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('painting')."
       }
     ],
-    "expTR": "Geçmişte belirli bir an ('when the heavy monsoon rain began') yaşandığı sırada sürmekte olan bir eylemin nedenini çoğul öznede sorarken 'Why + were + Özne + V-ing?' kalıbı kullanılır; 'begin' fiilinin 2. hâli 'began'dir.",
-    "expEN": "Ask why an action was still in progress at a past moment ('when the heavy monsoon rain began') using 'Why + were + Plural Subject + V-ing?'; 'began' is the irregular past of 'begin'.",
-    "expUA": "Щоб запитати, чому дія все ще тривала в певний момент минулого ('when the heavy monsoon rain began'), для множини вживається схема 'Why + were + Підмет + V-ing?'; 'began' — форма минулого часу від 'begin'."
+    "expTR": "Geçmişte belirli bir an ('when the heavy rain began') yaşandığı sırada sürmekte olan bir eylemin nedenini çoğul öznede sorarken 'Why + were + Özne + V-ing?' kalıbı kullanılır; 'begin' fiilinin 2. hâli 'began'dir.",
+    "expEN": "Ask why an action was still in progress at a past moment ('when the heavy rain began') using 'Why + were + Plural Subject + V-ing?'; 'began' is the irregular past of 'begin'.",
+    "expUA": "Щоб запитати, чому дія все ще тривала в певний момент минулого ('when the heavy rain began'), для множини вживається схема 'Why + were + Підмет + V-ing?'; 'began' — форма минулого часу від 'begin'."
   },
   {
     "level": "B1",
@@ -35381,50 +35381,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
-    "tr": "Güvenlik kameraları sonunda tekrar çevrimiçi olduğunda güvenlik görevlileri artık dış çevrede devriye gezmiyordu.",
-    "ua": "Охоро́нці вже не патрулюва́ли зо́внішній пери́метр, коли́ ка́мери спостере́ження наре́шті зно́ву запрацюва́ли.",
-    "uaPron": "ohoRONtsi vje ne patrulyuVAlı ZOVnişniy peRImetr, koLI KAmerı spostereJENnya naREŞti ZNOvu zapratsyuVAlı",
+    "tr": "İnternet bağlantısı sonunda geri geldiğinde iş arkadaşlarım artık proje takvimini kontrol etmiyordu.",
+    "ua": "Мої́ коле́ги вже не перевіря́ли гра́фік проє́кту, коли́ інтерне́т-з'є́днання наре́шті поверну́лося.",
+    "uaPron": "moYİ koLEhı vje ne pereviRYAlı HRAfik proYEKtu, koLI interNET-zYEDnannya naREŞti poverNUlosya",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The security guards wasn't patrolling the outer perimeter anymore when the surveillance cameras finally came back online.",
-        "pron": "dı siKYUUrıti gaardz VOzınt pıTROUling di AUtır pıRİmıtır eniMOOR ven dı sırVEYlıns KEMrız FAYnıli keym bek ANlayn",
+        "en": "My coworkers wasn't checking the project schedule anymore when the internet connection finally came back.",
+        "pron": "may kouVÖRKırz VOzınt ÇEking dı PRAcekt SKEcuul eniMOOR ven di İNtırnet kıNEKşın FAYnıli keym bek",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The security guards' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My coworkers' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The security guards didn't patrolling the outer perimeter anymore when the surveillance cameras finally came back online.",
-        "pron": "dı siKYUUrıti gaardz Dİdınt pıTROUling di AUtır pıRİmıtır eniMOOR ven dı sırVEYlıns KEMrız FAYnıli keym bek ANlayn",
+        "en": "My coworkers didn't checking the project schedule anymore when the internet connection finally came back.",
+        "pron": "may kouVÖRKırz Dİdınt ÇEking dı PRAcekt SKEcuul eniMOOR ven di İNtırnet kıNEKşın FAYnıli keym bek",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The security guards weren't patrolling the outer perimeter anymore when the surveillance cameras finally came back online.",
-        "pron": "dı siKYUUrıti gaardz VÖÖRınt pıTROUling di AUtır pıRİmıtır eniMOOR ven dı sırVEYlıns KEMrız FAYnıli keym bek ANlayn",
+        "en": "My coworkers weren't checking the project schedule anymore when the internet connection finally came back.",
+        "pron": "may kouVÖRKırz VÖÖRınt ÇEking dı PRAcekt SKEcuul eniMOOR ven di İNtırnet kıNEKşın FAYnıli keym bek",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The security guards weren't patrolling the outer perimeter anymore when the surveillance cameras finally comed back online.",
-        "pron": "dı siKYUUrıti gaardz VÖÖRınt pıTROUling di AUtır pıRİmıtır eniMOOR ven dı sırVEYlıns KEMrız FAYnıli kamd bek ANlayn",
+        "en": "My coworkers weren't checking the project schedule anymore when the internet connection finally comed back.",
+        "pron": "may kouVÖRKırz VÖÖRınt ÇEking dı PRAcekt SKEcuul eniMOOR ven di İNtırnet kıNEKşın FAYnıli kamd bek",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'come' düzensiz bir fiildir; 2. hâli 'comed' değil 'came' olarak çekimlenir."
       },
       {
-        "en": "The security guards weren't patrol the outer perimeter anymore when the surveillance cameras finally came back online.",
-        "pron": "dı siKYUUrıti gaardz VÖÖRınt pıTROUL di AUtır pıRİmıtır eniMOOR ven dı sırVEYlıns KEMrız FAYnıli keym bek ANlayn",
+        "en": "My coworkers weren't check the project schedule anymore when the internet connection finally came back.",
+        "pron": "may kouVÖRKırz VÖÖRınt çek dı PRAcekt SKEcuul eniMOOR ven di İNtırnet kıNEKşın FAYnıli keym bek",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('patrolling')."
+        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('checking')."
       }
     ],
-    "expTR": "Geçmişte kameralar tekrar çalıştığı anda ('when the surveillance cameras finally came back online') artık devam etmeyen devriye gezme eylemi çoğul özneyle 'weren't + V-ing' ('weren't patrolling') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
-    "expEN": "An action no longer in progress when the cameras came back online ('when the surveillance cameras finally came back online') uses 'weren't + V-ing' ('weren't patrolling'); 'came' is the irregular past of 'come'.",
-    "expUA": "Дія, що вже не тривала в момент відновлення роботи камер ('when the surveillance cameras finally came back online'), передається через 'weren't + V-ing' ('weren't patrolling'); 'came' — форма минулого часу від 'come'."
+    "expTR": "Geçmişte internet bağlantısı geri geldiği anda ('when the internet connection finally came back') artık devam etmeyen kontrol eylemi çoğul özneyle 'weren't + V-ing' ('weren't checking') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
+    "expEN": "An action no longer in progress when the internet came back ('when the internet connection finally came back') uses 'weren't + V-ing' ('weren't checking'); 'came' is the irregular past of 'come'.",
+    "expUA": "Дія, що вже не тривала в момент відновлення інтернету ('when the internet connection finally came back'), передається через 'weren't + V-ing' ('weren't checking'); 'came' — форма минулого часу від 'come'."
   },
   {
     "level": "B1",
@@ -35625,51 +35625,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Müze Olayı ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Güvenlik görevlisi yan salondaki ziyaretçilere yol tarif ederken maskeli bir hırsız nadir el yazmasını çaldı.",
-    "ua": "Зло́дій у ма́сці вкрав рі́дкісний руко́пис, по́ки охоро́нець пояснював доро́гу відві́дувачам у сусі́дній за́лі.",
-    "uaPron": "ZLOdiy u MAStsi vkrav RİDkisnıy ruKOpıs, POkı ohoROnets poYASnyuvav doROhu vidVİduvaçam u suSİDniy ZAli",
+    "category": "B1 Geçmiş Zaman - Ofis Olayı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Yöneticim ofiste müşterilere tavsiye verirken biri siyah sırt çantamı çaldı.",
+    "ua": "Хтось укра́в мій чо́рний рюкза́к, по́ки мій ме́неджер дава́в пора́ди кліє́нтам в о́фісі.",
+    "uaPron": "htos ukRAV miy ÇORnıy ryukZAK, POkı miy MEnejer daVAV poRAdı kliYENtam v Ofisi",
     "correctIndex": 2,
     "options": [
       {
-        "en": "A masked thief stealed the rare manuscript while the security guard was giving directions to visitors in the next hall.",
-        "pron": "ı meskt θiif stiild dı reır MENyuskript vayl dı siKYUUrıti gaard vaz Gİving dıREKşınz tu Vİzıtırz in dı nekst hool",
+        "en": "Someone stealed my black backpack while my manager was giving advice to customers in the office.",
+        "pron": "SAMvan stiild may blek BEKpek vayl may MEnıcır vaz Gİving edVAYS tu KAStımız in di Ofıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'steal' düzensiz bir fiildir; 2. hâli 'stealed' değil 'stole' olarak çekimlenir."
       },
       {
-        "en": "A masked thief steal the rare manuscript while the security guard was giving directions to visitors in the next hall.",
-        "pron": "ı meskt θiif stiil dı reır MENyuskript vayl dı siKYUUrıti gaard vaz Gİving dıREKşınz tu Vİzıtırz in dı nekst hool",
+        "en": "Someone steal my black backpack while my manager was giving advice to customers in the office.",
+        "pron": "SAMvan stiil may blek BEKpek vayl may MEnıcır vaz Gİving edVAYS tu KAStımız in di Ofıs",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış anlık bir hırsızlık eylemini anlatmak için yalın fiil ('steal') yerine Past Simple ('stole') kullanılmalıdır."
       },
       {
-        "en": "A masked thief stole the rare manuscript while the security guard was giving directions to visitors in the next hall.",
-        "pron": "ı meskt θiif stoul dı reır MENyuskript vayl dı siKYUUrıti gaard vaz Gİving dıREKşınz tu Vİzıtırz in dı nekst hool",
+        "en": "Someone stole my black backpack while my manager was giving advice to customers in the office.",
+        "pron": "SAMvan stoul may blek BEKpek vayl may MEnıcır vaz Gİving edVAYS tu KAStımız in di Ofıs",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "A masked thief was stealing the rare manuscript while the security guard was giving directions to visitors in the next hall.",
-        "pron": "ı meskt θiif vaz STİİling dı reır MENyuskript vayl dı siKYUUrıti gaard vaz Gİving dıREKşınz tu Vİzıtırz in dı nekst hool",
+        "en": "Someone was stealing my black backpack while my manager was giving advice to customers in the office.",
+        "pron": "SAMvan vaz STİİling may blek BEKpek vayl may MEnıcır vaz Gİving edVAYS tu KAStımız in di Ofıs",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Görevli yol tarif ederken gerçekleşen anlık çalma eylemi Past Continuous değil Past Simple ('stole') ile ifade edilir."
+        "whyNotTR": "Yönetici tavsiye verirken gerçekleşen anlık çalma eylemi Past Continuous değil Past Simple ('stole') ile ifade edilir."
       },
       {
-        "en": "A masked thief stole the rare manuscript while the security guard were giving directions to visitors in the next hall.",
-        "pron": "ı meskt θiif stoul dı reır MENyuskript vayl dı siKYUUrıti gaard vöör Gİving dıREKşınz tu Vİzıtırz in dı nekst hool",
+        "en": "Someone stole my black backpack while my manager were giving advice to customers in the office.",
+        "pron": "SAMvan stoul may blek BEKpek vayl may MEnıcır vöör Gİving edVAYS tu KAStımız in di Ofıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the security guard' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my manager' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte devam eden bir eylem ('while the security guard was giving') sırasında gerçekleşen anlık olay düzensiz 'steal' fiilinin 2. hâli ('stole') ile kurulur.",
-    "expEN": "A sudden theft ('stole', past of 'steal') occurring during an ongoing action ('while the security guard was giving') takes the Past Simple.",
-    "expUA": "Раптова крадіжка ('stole', минулий час від 'steal'), що сталася під час тривалої дії ('while the security guard was giving'), вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir eylem ('while my manager was giving') sırasında gerçekleşen anlık olay düzensiz 'steal' fiilinin 2. hâli ('stole') ile kurulur.",
+    "expEN": "A sudden theft ('stole', past of 'steal') occurring during an ongoing action ('while my manager was giving') takes the Past Simple.",
+    "expUA": "Раптова крадіжка ('stole', минулий час від 'steal'), що сталася під час тривалої дії ('while my manager was giving'), вживається у Past Simple."
   },
   {
     "level": "B1",
@@ -36115,51 +36115,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Arkeolojik Kazı ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Ekip tapınak avlusunun haritasını çıkarırken genç bir arkeolog mermer bloğun altında eski gümüş bir mühür buldu.",
-    "ua": "Молоди́й архео́лог знайшо́в старода́вню срі́бну печа́тку під мармуро́вим бло́ком, по́ки кома́нда картографува́ла хра́мове подві́р'я.",
-    "uaPron": "moloDIY arheOloh znayŞOV staroDAVnyu SRİBnu peÇATku pid marmuROvım BLOkom, POkı koMANda kartohrafuVAla HRAmove podVİRYA",
+    "category": "B1 Geçmiş Zaman - Ev Yaşamı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Ekip oturma odasını temizlerken ev arkadaşım sandalyenin altında kayıp bir kredi kartı buldu.",
+    "ua": "Мій сусі́д по кімна́ті знайшо́в загу́блену креди́тну ка́ртку під стільце́м, по́ки кома́нда прибира́ла віта́льню.",
+    "uaPron": "miy suSİD po kimNAti znayŞOV zaHUblenu kreDITnu KARTku pid stilTSEM, POkı koMANda prıbıRAla viTALnyu",
     "correctIndex": 2,
     "options": [
       {
-        "en": "A young archaeologist finded an ancient silver seal beneath a marble block while the team was mapping the temple courtyard.",
-        "pron": "ı yang aarkiALıcist FAYNdıd en EYNşınt SİLvır siil biNİİθ ı MAARbıl blak vayl dı tiim vaz MEping dı TEMpıl KOORTyaard",
+        "en": "My roommate finded a lost credit card under a chair while the team was cleaning the living room.",
+        "pron": "may RUUMmeyt FAYNdıd ı lost KREdıt kaard ANdır ı çeır vayl dı tiim vaz KLİİning dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "A young archaeologist find an ancient silver seal beneath a marble block while the team was mapping the temple courtyard.",
-        "pron": "ı yang aarkiALıcist faynd en EYNşınt SİLvır siil biNİİθ ı MAARbıl blak vayl dı tiim vaz MEping dı TEMpıl KOORTyaard",
+        "en": "My roommate find a lost credit card under a chair while the team was cleaning the living room.",
+        "pron": "may RUUMmeyt faynd ı lost KREdıt kaard ANdır ı çeır vayl dı tiim vaz KLİİning dı Lİving ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir bulma eylemini anlatmak için yalın fiil ('find') yerine Past Simple ('found') kullanılmalıdır."
       },
       {
-        "en": "A young archaeologist found an ancient silver seal beneath a marble block while the team was mapping the temple courtyard.",
-        "pron": "ı yang aarkiALıcist faund en EYNşınt SİLvır siil biNİİθ ı MAARbıl blak vayl dı tiim vaz MEping dı TEMpıl KOORTyaard",
+        "en": "My roommate found a lost credit card under a chair while the team was cleaning the living room.",
+        "pron": "may RUUMmeyt faund ı lost KREdıt kaard ANdır ı çeır vayl dı tiim vaz KLİİning dı Lİving ruum",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "A young archaeologist was finding an ancient silver seal beneath a marble block while the team was mapping the temple courtyard.",
-        "pron": "ı yang aarkiALıcist vaz FAYNding en EYNşınt SİLvır siil biNİİθ ı MAARbıl blak vayl dı tiim vaz MEping dı TEMpıl KOORTyaard",
+        "en": "My roommate was finding a lost credit card under a chair while the team was cleaning the living room.",
+        "pron": "may RUUMmeyt vaz FAYNding ı lost KREdıt kaard ANdır ı çeır vayl dı tiim vaz KLİİning dı Lİving ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Haritalama sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
+        "whyNotTR": "Temizlik sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
       },
       {
-        "en": "A young archaeologist found an ancient silver seal beneath a marble block while the team were mapping the temple courtyard.",
-        "pron": "ı yang aarkiALıcist faund en EYNşınt SİLvır siil biNİİθ ı MAARbıl blak vayl dı tiim vöör MEping dı TEMpıl KOORTyaard",
+        "en": "My roommate found a lost credit card under a chair while the team were cleaning the living room.",
+        "pron": "may RUUMmeyt faund ı lost KREdıt kaard ANdır ı çeır vayl dı tiim vöör KLİİning dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'the team' tekil bir topluluk adı ('it') olarak kullanıldığı için 'were' yerine 'was' yardımcı fiili tercih edilmelidir."
       }
     ],
-    "expTR": "Geçmişte devam eden bir haritalama çalışması ('while the team was mapping') sırasında gerçekleşen anlık keşif düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
-    "expEN": "A sudden discovery ('found', past of 'find') made during an ongoing mapping task ('while the team was mapping') takes the Past Simple.",
-    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого картографування ('while the team was mapping') вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir temizlik çalışması ('while the team was cleaning') sırasında gerçekleşen anlık bulma eylemi düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
+    "expEN": "A sudden find ('found', past of 'find') made during an ongoing cleaning task ('while the team was cleaning') takes the Past Simple.",
+    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого прибирання ('while the team was cleaning') вживається у Past Simple."
   },
   {
     "level": "B1",
@@ -36311,51 +36311,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Dağcılık Bağlamı ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Dağcılar dik buz duvarına tırmanırken gevşek bir kaya aşağı yuvarlandı ve güvenlik halatını kesti.",
-    "ua": "Незакрі́плений ка́мінь скоти́вся вниз і перері́зав страхува́льну моту́зку, по́ки альпіні́сти підійма́лися стрімко́ю крижано́ю стіно́ю.",
-    "uaPron": "nezakRİPlenıy KAmin skoTIVsya vnız i pereRİzav strahuVALnu moTUZku, POkı alpiNİStı pidiyMAlısya strimKOyu krıjaNOyu stiNOyu",
+    "category": "B1 Geçmiş Zaman - Taşınma Bağlamı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "İş arkadaşlarım ofis masasını taşırken gevşek bir kutu aşağı yuvarlandı ve çantayı kesti.",
+    "ua": "Незакрі́плена коро́бка скоти́лася вниз і розрі́зала су́мку, по́ки мої́ коле́ги пересува́ли о́фісний стіл.",
+    "uaPron": "nezakRİPlena koROBka skoTIlaysa vnız i rozRİzala SUMku, POkı moYİ koLEhı peresuVAlı Ofisnıy stil",
     "correctIndex": 4,
     "options": [
       {
-        "en": "A loose boulder rolled down and cutted the safety rope while the climbers were ascending the steep ice wall.",
-        "pron": "ı luus BOULdır rould daun end KAtıd dı SEYFti roup vayl dı KLAYmırz vöör ıSENding dı stiip ays vool",
+        "en": "A loose box rolled down and cutted the bag while my coworkers were moving the office table.",
+        "pron": "ı luus baks rould daun end KAtıd dı beg vayl may kouVÖRKırz vöör MUUving di Ofıs TEYbıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'cut' üç hâli de aynı kalan düzensiz bir fiildir; 2. hâli 'cutted' değil yine 'cut' olarak kullanılır."
       },
       {
-        "en": "A loose boulder was rolling down and cut the safety rope while the climbers were ascending the steep ice wall.",
-        "pron": "ı luus BOULdır vaz ROUling daun end kat dı SEYFti roup vayl dı KLAYmırz vöör ıSENding dı stiip ays vool",
+        "en": "A loose box was rolling down and cut the bag while my coworkers were moving the office table.",
+        "pron": "ı luus baks vaz ROUling daun end kat dı beg vayl may kouVÖRKırz vöör MUUving di Ofıs TEYbıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Tırmanış sürerken gerçekleşen anlık kaya düşmesi ve halat kesilmesi Past Continuous değil Past Simple ('rolled / cut') ile ifade edilir."
+        "whyNotTR": "Taşıma sürerken gerçekleşen anlık kutu düşmesi ve çantanın kesilmesi Past Continuous değil Past Simple ('rolled / cut') ile ifade edilir."
       },
       {
-        "en": "A loose boulder rolled down and cut the safety rope while the climbers was ascending the steep ice wall.",
-        "pron": "ı luus BOULdır rould daun end kat dı SEYFti roup vayl dı KLAYmırz vaz ıSENding dı stiip ays vool",
+        "en": "A loose box rolled down and cut the bag while my coworkers was moving the office table.",
+        "pron": "ı luus baks rould daun end kat dı beg vayl may kouVÖRKırz vaz MUUving di Ofıs TEYbıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the climbers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my coworkers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "A loose boulder roll down and cuts the safety rope while the climbers were ascending the steep ice wall.",
-        "pron": "ı luus BOULdır roul daun end kats dı SEYFti roup vayl dı KLAYmırz vöör ıSENding dı stiip ays vool",
+        "en": "A loose box roll down and cuts the bag while my coworkers were moving the office table.",
+        "pron": "ı luus baks roul daun end kats dı beg vayl may kouVÖRKırz vöör MUUving di Ofıs TEYbıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış anlık olayları anlatmak için Geniş Zaman ('roll / cuts') yerine Past Simple ('rolled / cut') kullanılmalıdır."
       },
       {
-        "en": "A loose boulder rolled down and cut the safety rope while the climbers were ascending the steep ice wall.",
-        "pron": "ı luus BOULdır rould daun end kat dı SEYFti roup vayl dı KLAYmırz vöör ıSENding dı stiip ays vool",
+        "en": "A loose box rolled down and cut the bag while my coworkers were moving the office table.",
+        "pron": "ı luus baks rould daun end kat dı beg vayl may kouVÖRKırz vöör MUUving di Ofıs TEYbıl",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Geçmişte devam eden bir tırmanış ('while the climbers were ascending') sırasında gerçekleşen ani olaylar Past Simple ('rolled' ve 'cut') ile kurulur; 'cut' üç hâli de aynı kalan düzensiz bir fiildir.",
-    "expEN": "Sudden events ('rolled' and 'cut') interrupting an ongoing climb ('while the climbers were ascending') use the Past Simple; 'cut' is an irregular verb whose past form remains 'cut'.",
-    "expUA": "Раптові події ('rolled' і 'cut'), що перервали тривалий підйом ('while the climbers were ascending'), передаються формою Past Simple; 'cut' — неправильне дієслово, що не змінює форму в минулому часі."
+    "expTR": "Geçmişte devam eden bir taşıma işi ('while my coworkers were moving') sırasında gerçekleşen ani olaylar Past Simple ('rolled' ve 'cut') ile kurulur; 'cut' üç hâli de aynı kalan düzensiz bir fiildir.",
+    "expEN": "Sudden events ('rolled' and 'cut') interrupting an ongoing move ('while my coworkers were moving') use the Past Simple; 'cut' is an irregular verb whose past form remains 'cut'.",
+    "expUA": "Раптові події ('rolled' і 'cut'), що перервали тривале перенесення столу ('while my coworkers were moving'), передаються формою Past Simple; 'cut' — неправильне дієслово, що не змінює форму в минулому часі."
   },
   {
     "level": "B1",
@@ -36409,43 +36409,43 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Restorasyon Çalışması ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Restoratör antik duvar resmini temizlerken dar bir çatlak alçı duvarı aniden ikiye böldü.",
-    "ua": "Вузька́ трі́щина ра́птом розколо́ла тинько́вану сті́ну, по́ки реставра́тор очи́щував анти́чну фре́ску.",
-    "uaPron": "vuzKA TRİşçına RAPtom rozkoLOla tınKOvanu STİnu, POkı restavRAtor oÇIşçuvav anTIÇnu FRESku",
+    "category": "B1 Geçmiş Zaman - Ev Bakımı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Komşum eski duvarı temizlerken büyük bir çatlak mutfak penceresini aniden ikiye ayırdı.",
+    "ua": "Вели́ка трі́щина ра́птом розколо́ла кухо́нне вікно́, по́ки мій сусі́д чи́стив стару́ сті́ну.",
+    "uaPron": "veLIka TRİşçına RAPtom rozkoLOla kuHONne vikNO, POkı miy suSİD ÇIStıv staRU STİnu",
     "correctIndex": 1,
     "options": [
       {
-        "en": "A narrow crack suddenly splitted the plaster wall while the restorer was cleaning the ancient fresco.",
-        "pron": "ı NErou krek SAdınli SPLİtıd dı PLEStır vool vayl dı riSTOOrır vaz KLİİning di EYNşınt FRESkou",
+        "en": "A big crack suddenly splitted the kitchen window while my neighbor was cleaning the old wall.",
+        "pron": "ı big krek SAdınli SPLİtıd dı Kİçın VİNdou vayl may NEYbır vaz KLİİning di ould vool",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'split' üç hâli de aynı kalan düzensiz bir fiildir; 2. hâli 'splitted' değil yine 'split' olarak kullanılır."
       },
       {
-        "en": "A narrow crack suddenly split the plaster wall while the restorer was cleaning the ancient fresco.",
-        "pron": "ı NErou krek SAdınli split dı PLEStır vool vayl dı riSTOOrır vaz KLİİning di EYNşınt FRESkou",
+        "en": "A big crack suddenly split the kitchen window while my neighbor was cleaning the old wall.",
+        "pron": "ı big krek SAdınli split dı Kİçın VİNdou vayl may NEYbır vaz KLİİning di ould vool",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "A narrow crack suddenly was splitting the plaster wall while the restorer was cleaning the ancient fresco.",
-        "pron": "ı NErou krek SAdınli vaz SPLİting dı PLEStır vool vayl dı riSTOOrır vaz KLİİning di EYNşınt FRESkou",
+        "en": "A big crack suddenly was splitting the kitchen window while my neighbor was cleaning the old wall.",
+        "pron": "ı big krek SAdınli vaz SPLİting dı Kİçın VİNdou vayl may NEYbır vaz KLİİning di ould vool",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Arka planda süren temizlik işini kesen ani yarılma olayı Past Continuous değil Past Simple ('split') ile anlatılır."
       },
       {
-        "en": "A narrow crack suddenly split the plaster wall while the restorer were cleaning the ancient fresco.",
-        "pron": "ı NErou krek SAdınli split dı PLEStır vool vayl dı riSTOOrır vöör KLİİning di EYNşınt FRESkou",
+        "en": "A big crack suddenly split the kitchen window while my neighbor were cleaning the old wall.",
+        "pron": "ı big krek SAdınli split dı Kİçın VİNdou vayl may NEYbır vöör KLİİning di ould vool",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the restorer' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my neighbor' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "A narrow crack suddenly splits the plaster wall while the restorer was cleaning the ancient fresco.",
-        "pron": "ı NErou krek SAdınli splits dı PLEStır vool vayl dı riSTOOrır vaz KLİİning di EYNşınt FRESkou",
+        "en": "A big crack suddenly splits the kitchen window while my neighbor was cleaning the old wall.",
+        "pron": "ı big krek SAdınli splits dı Kİçın VİNdou vayl may NEYbır vaz KLİİning di ould vool",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış anlık bir olayı anlatmak için Geniş Zaman ('splits') yerine Past Simple ('split') kullanılmalıdır."
@@ -36899,43 +36899,43 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Şantiye Güvenliği ve Düzensiz Fiiller (Past Simple + while)",
-    "tr": "Teknisyen yüksek gerilim hattını onarırken ağır çelik kanca rüzgârda aniden sallandı ve metal direğe çarptı.",
-    "ua": "Важки́й стале́вий гак ра́птом гойдну́вся на ві́трі й уда́рився об метале́вий стовп, по́ки те́хнік ла́годив високово́льтну лі́нію.",
-    "uaPron": "vajKIY staLEvıy hak RAPtom hoydNUVsya na Vİtri y uDArıvsya ob metaLEvıy stovp, POkı TEHnik LAhodıv vısokoVOLTnu Lİniyu",
+    "category": "B1 Geçmiş Zaman - Tamir İşi ve Düzensiz Fiiller (Past Simple + while)",
+    "tr": "Tamirci bisikleti onarırken ağır ahşap kapı rüzgârda aniden sallandı ve arabaya çarptı.",
+    "ua": "Важкі́ дерев'я́ні две́рі ра́птом гойдну́лися на ві́трі й уда́рили в маши́ну, по́ки меха́нік ла́годив велосипе́д.",
+    "uaPron": "vajKİ derevYAni DVEri RAPtom hoydNUlısya na Vİtri y uDArılı v maŞInu, POkı meHAnik LAhodıv velosıPED",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The heavy steel hook suddenly swinged in the wind and hitted the metal pole while the technician was repairing the high-voltage line.",
-        "pron": "dı HEvi stiil huk SAdınli svingd in dı vind end Hİtıd dı MEtıl poul vayl dı tekNİşın vaz riPEİring dı hay-VOULtıc layn",
+        "en": "The heavy wooden door suddenly swinged in the wind and hitted the car while the mechanic was repairing the bicycle.",
+        "pron": "dı HEvi VUdın door SAdınli svingd in dı vind end Hİtıd dı kaar vayl dı mıKEnık vaz riPEİring dı BAYsıkıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'swing' ve 'hit' düzensiz fiillerdir; 2. hâlleri 'swung' ve 'hit' olarak çekimlenir."
       },
       {
-        "en": "The heavy steel hook suddenly swung in the wind and hit the metal pole while the technician was repairing the high-voltage line.",
-        "pron": "dı HEvi stiil huk SAdınli svang in dı vind end hit dı MEtıl poul vayl dı tekNİşın vaz riPEİring dı hay-VOULtıc layn",
+        "en": "The heavy wooden door suddenly swung in the wind and hit the car while the mechanic was repairing the bicycle.",
+        "pron": "dı HEvi VUdın door SAdınli svang in dı vind end hit dı kaar vayl dı mıKEnık vaz riPEİring dı BAYsıkıl",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "The heavy steel hook suddenly was swinging in the wind and hit the metal pole while the technician was repairing the high-voltage line.",
-        "pron": "dı HEvi stiil huk SAdınli vaz SVİnging in dı vind end hit dı MEtıl poul vayl dı tekNİşın vaz riPEİring dı hay-VOULtıc layn",
+        "en": "The heavy wooden door suddenly was swinging in the wind and hit the car while the mechanic was repairing the bicycle.",
+        "pron": "dı HEvi VUdın door SAdınli vaz SVİnging in dı vind end hit dı kaar vayl dı mıKEnık vaz riPEİring dı BAYsıkıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Arka planda süren onarım işini bölen anlık sallanma ve çarpma olayı Past Continuous değil Past Simple ('swung / hit') ile anlatılır."
       },
       {
-        "en": "The heavy steel hook suddenly swung in the wind and hit the metal pole while the technician were repairing the high-voltage line.",
-        "pron": "dı HEvi stiil huk SAdınli svang in dı vind end hit dı MEtıl poul vayl dı tekNİşın vöör riPEİring dı hay-VOULtıc layn",
+        "en": "The heavy wooden door suddenly swung in the wind and hit the car while the mechanic were repairing the bicycle.",
+        "pron": "dı HEvi VUdın door SAdınli svang in dı vind end hit dı kaar vayl dı mıKEnık vöör riPEİring dı BAYsıkıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the technician' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'the mechanic' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The heavy steel hook suddenly swings in the wind and hits the metal pole while the technician was repairing the high-voltage line.",
-        "pron": "dı HEvi stiil huk SAdınli svingz in dı vind end hits dı MEtıl poul vayl dı tekNİşın vaz riPEİring dı hay-VOULtıc layn",
+        "en": "The heavy wooden door suddenly swings in the wind and hits the car while the mechanic was repairing the bicycle.",
+        "pron": "dı HEvi VUdın door SAdınli svingz in dı vind end hits dı kaar vayl dı mıKEnık vaz riPEİring dı BAYsıkıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış anlık olayları anlatmak için Geniş Zaman ('swings / hits') yerine Past Simple ('swung / hit') kullanılmalıdır."
@@ -37095,51 +37095,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Deniz Kurtarma ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Sahil güvenlik devriyesi kıyı şeridini izlerken deneyimli bir kaptan yoğun sisin içinde sürüklenen boş bir cankurtaran sandalını yakaladı.",
-    "ua": "Досві́дчений капіта́н перехопи́в поро́жню рятува́льну шлю́пку, що дрейфува́ла в густо́му тума́ні, по́ки патру́ль берегово́ї охоро́ни спостеріга́в за берегово́ю лі́нією.",
-    "uaPron": "dosVİDçenıy kapiTAN perehoPIV poROJnyu ryatuVALnu ŞLYUPku, şço dreyfuVAla v husTOmu tuMAni, POkı patRUL berehoVOyi ohoROnı spostereHAV za berehoVOyu Lİniyeyu",
+    "category": "B1 Geçmiş Zaman - Sokak Olayı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Polis memuru trafiği kontrol ederken nazik bir müşteri şiddetli yağmurda koşan köpeğimi yakaladı.",
+    "ua": "До́брий кліє́нт спійма́в мого́ соба́ку, що біг під си́льним доще́м, по́ки поліце́йський перевіря́в рух.",
+    "uaPron": "DObrıy kliYENT spiyMAV moHO soBAku, şço bih pid SILnım doşÇEM, POkı poliTSEYskıy pereviRYAV ruh",
     "correctIndex": 2,
     "options": [
       {
-        "en": "An experienced captain catched an empty lifeboat drifting in the dense fog while the coast guard patrol was monitoring the shoreline.",
-        "pron": "en iksPİİriınst KEPtın keçt en EMPti LAYFbout DRİFting in dı dens fag vayl dı koust gaard pıTROUL vaz MAnıtıring dı ŞOORlayn",
+        "en": "A kind customer catched my dog running in the heavy rain while the police officer was checking the traffic.",
+        "pron": "ı kaynd KAStımır keçt may dag RAning in dı HEvi reyn vayl dı pıLİİS Ofısır vaz ÇEking dı TREfik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'catch' düzensiz bir fiildir; 2. hâli 'catched' değil 'caught' olarak çekimlenir."
       },
       {
-        "en": "An experienced captain catch an empty lifeboat drifting in the dense fog while the coast guard patrol was monitoring the shoreline.",
-        "pron": "en iksPİİriınst KEPtın keç en EMPti LAYFbout DRİFting in dı dens fag vayl dı koust gaard pıTROUL vaz MAnıtıring dı ŞOORlayn",
+        "en": "A kind customer catch my dog running in the heavy rain while the police officer was checking the traffic.",
+        "pron": "ı kaynd KAStımır keç may dag RAning in dı HEvi reyn vayl dı pıLİİS Ofısır vaz ÇEking dı TREfik",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir yakalama eylemini anlatmak için yalın fiil ('catch') yerine Past Simple ('caught') kullanılmalıdır."
       },
       {
-        "en": "An experienced captain caught an empty lifeboat drifting in the dense fog while the coast guard patrol was monitoring the shoreline.",
-        "pron": "en iksPİİriınst KEPtın koot en EMPti LAYFbout DRİFting in dı dens fag vayl dı koust gaard pıTROUL vaz MAnıtıring dı ŞOORlayn",
+        "en": "A kind customer caught my dog running in the heavy rain while the police officer was checking the traffic.",
+        "pron": "ı kaynd KAStımır koot may dag RAning in dı HEvi reyn vayl dı pıLİİS Ofısır vaz ÇEking dı TREfik",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "An experienced captain was catching an empty lifeboat drifting in the dense fog while the coast guard patrol was monitoring the shoreline.",
-        "pron": "en iksPİİriınst KEPtın vaz KEçing en EMPti LAYFbout DRİFting in dı dens fag vayl dı koust gaard pıTROUL vaz MAnıtıring dı ŞOORlayn",
+        "en": "A kind customer was catching my dog running in the heavy rain while the police officer was checking the traffic.",
+        "pron": "ı kaynd KAStımır vaz KEçing may dag RAning in dı HEvi reyn vayl dı pıLİİS Ofısır vaz ÇEking dı TREfik",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Kıyı şeridi izlenirken gerçekleşen anlık yakalama eylemi Past Continuous değil Past Simple ('caught') ile ifade edilir."
+        "whyNotTR": "Trafik kontrol edilirken gerçekleşen anlık yakalama eylemi Past Continuous değil Past Simple ('caught') ile ifade edilir."
       },
       {
-        "en": "An experienced captain caught an empty lifeboat drifting in the dense fog while the coast guard patrol were monitoring the shoreline.",
-        "pron": "en iksPİİriınst KEPtın koot en EMPti LAYFbout DRİFting in dı dens fag vayl dı koust gaard pıTROUL vöör MAnıtıring dı ŞOORlayn",
+        "en": "A kind customer caught my dog running in the heavy rain while the police officer were checking the traffic.",
+        "pron": "ı kaynd KAStımır koot may dag RAning in dı HEvi reyn vayl dı pıLİİS Ofısır vöör ÇEking dı TREfik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the coast guard patrol' tekil özne ('it') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'the police officer' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte devam eden bir gözetleme ('while the coast guard patrol was monitoring') sırasında gerçekleşen anlık olay düzensiz 'catch' fiilinin 2. hâli ('caught') ile kurulur.",
-    "expEN": "A sudden action ('caught', past of 'catch') occurring during an ongoing patrol ('while the coast guard patrol was monitoring') takes the Past Simple.",
-    "expUA": "Раптова дія ('caught', минулий час від 'catch'), що сталася під час тривалого патрулювання ('while the coast guard patrol was monitoring'), вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir kontrol ('while the police officer was checking') sırasında gerçekleşen anlık olay düzensiz 'catch' fiilinin 2. hâli ('caught') ile kurulur.",
+    "expEN": "A sudden action ('caught', past of 'catch') occurring during an ongoing check ('while the police officer was checking') takes the Past Simple.",
+    "expUA": "Раптова дія ('caught', минулий час від 'catch'), що сталася під час тривалої перевірки ('while the police officer was checking'), вживається у Past Simple."
   },
   {
     "level": "B1",
@@ -38615,42 +38615,42 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
-    "tr": "Tam keşif botu kayalık koya girerken şiddetli bir gelgit dalgası tekneyi sığ resife doğru sürükledi.",
-    "ua": "Са́ме в той моме́нт, коли́ розві́дувальний ка́тер входи́в у скеля́сту бу́хту, си́льна припли́вна хви́ля потягну́ла чо́вен до мілково́дного ри́фу.",
-    "uaPron": "SAme v toy moMENT, koLI rozVİduvalnıy KAter vHOdıv u skeLYAstu BUHtu, SILna prıPLIVna HVIlya potyahNUla ÇOven do milkoVODnoho RIfu",
+    "tr": "Tam yolcu kalabalık otobüse binerken sert bir rüzgâr kapıyı caddeye doğru çekti.",
+    "ua": "Са́ме в той моме́нт, коли́ пасажи́р заходи́в у перепо́внений авто́бус, си́льний ві́тер потягну́в две́рі в бік ву́лиці.",
+    "uaPron": "SAme v toy moMENT, koLI pasaJIR zaHOdıv u perePOVnenıy avTObus, SILnıy Vİter potyahNUV DVEri v bik VUlıtsi",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Just as the patrol boat were entering the rocky cove, a strong tidal wave pulled the vessel toward the shallow reef.",
-        "pron": "cast ez dı pıTROUL bout vöör ENtıring dı RAki kouv, ı strong TAYdıl veyv puld dı VEsıl TOORD dı ŞElou riif",
+        "en": "Just as the passenger were entering the crowded bus, a strong wind pulled the door toward the street.",
+        "pron": "cast ez dı PEsıncır vöör ENtıring dı KRAUdıd bas, ı strong vind puld dı door TOORD dı striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the patrol boat' tekil özne ('it') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'the passenger' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Just as the patrol boat was entering the rocky cove, a strong tidal wave pulled the vessel toward the shallow reef.",
-        "pron": "cast ez dı pıTROUL bout vaz ENtıring dı RAki kouv, ı strong TAYdıl veyv puld dı VEsıl TOORD dı ŞElou riif",
+        "en": "Just as the passenger was entering the crowded bus, a strong wind pulled the door toward the street.",
+        "pron": "cast ez dı PEsıncır vaz ENtıring dı KRAUdıd bas, ı strong vind puld dı door TOORD dı striit",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "Just as the patrol boat was enter the rocky cove, a strong tidal wave pulled the vessel toward the shallow reef.",
-        "pron": "cast ez dı pıTROUL bout vaz ENtır dı RAki kouv, ı strong TAYdıl veyv puld dı VEsıl TOORD dı ŞElou riif",
+        "en": "Just as the passenger was enter the crowded bus, a strong wind pulled the door toward the street.",
+        "pron": "cast ez dı PEsıncır vaz ENtır dı KRAUdıd bas, ı strong vind puld dı door TOORD dı striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('entering')."
       },
       {
-        "en": "Just as the patrol boat was entering the rocky cove, a strong tidal wave pull the vessel toward the shallow reef.",
-        "pron": "cast ez dı pıTROUL bout vaz ENtıring dı RAki kouv, ı strong TAYdıl veyv pul dı VEsıl TOORD dı ŞElou riif",
+        "en": "Just as the passenger was entering the crowded bus, a strong wind pull the door toward the street.",
+        "pron": "cast ez dı PEsıncır vaz ENtıring dı KRAUdıd bas, ı strong vind pul dı door TOORD dı striit",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış çekme eylemi için yalın fiil ('pull') değil Past Simple ('pulled') kullanılmalıdır."
       },
       {
-        "en": "Just as the patrol boat entering the rocky cove, a strong tidal wave pulled the vessel toward the shallow reef.",
-        "pron": "cast ez dı pıTROUL bout ENtıring dı RAki kouv, ı strong TAYdıl veyv puld dı VEsıl TOORD dı ŞElou riif",
+        "en": "Just as the passenger entering the crowded bus, a strong wind pulled the door toward the street.",
+        "pron": "cast ez dı PEsıncır ENtıring dı KRAUdıd bas, ı strong vind puld dı door TOORD dı striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Past Continuous yapısında 'was' yardımcı fiili eksik bırakılamaz."
@@ -38664,42 +38664,42 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
-    "tr": "Soğutma borusu aşırı basınç altında patladığında mühendisler ana türbini durdurdu ve teknik rapor yazdı.",
-    "ua": "Коли́ охоло́джувальна труба́ ло́пнула під надмі́рним ти́ском, інжене́ри зупини́ли головну́ турбі́ну й написа́ли техні́чний звіт.",
-    "uaPron": "koLI ohoLODjuvalna truBA LOPnula pid nadMİRnım TISkom, injeNErı zupıNIlı holovNU turBInu y napıSAlı tehNİÇnıy zvit",
+    "tr": "Mutfaktaki su borusu patladığında anne babam ana suyu kapattı ve komşuya mesaj yazdı.",
+    "ua": "Коли́ водопрові́дна труба́ на ку́хні ло́пнула, мої́ батьки́ перекри́ли воду́ й написа́ли повідо́млення сусі́дові.",
+    "uaPron": "koLI vodoproVİDna truBA na KUHni LOPnula, moYİ batKI pereKRIlı VOdu y napıSAlı poviDOMlennya suSİdovi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "When the cooling pipe burst under excessive pressure, the engineers shutted down the main turbine and writed a technical report.",
-        "pron": "ven dı KUUling payp börst ANdır ikSEsiv PREşır, di encıNİİRz ŞAtıd daun dı meyn TÖRbın end RAYtıd ı TEKnıkıl riPOORT",
+        "en": "When the water pipe burst in the kitchen, my parents shutted down the main water and writed a message.",
+        "pron": "ven dı VOtır payp börst in dı Kİçın, may PEırınts ŞAtıd daun dı meyn VOtır end RAYtıd ı MEsıc",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'shut' ('shut') ve 'write' ('wrote') düzensiz fiillerdir; 2. hâlleri 'shutted' ve 'writed' olarak çekimlenmez."
       },
       {
-        "en": "When the cooling pipe bursted under excessive pressure, the engineers shut down the main turbine and wrote a technical report.",
-        "pron": "ven dı KUUling payp BÖRStıd ANdır ikSEsiv PREşır, di encıNİİRz şat daun dı meyn TÖRbın end rout ı TEKnıkıl riPOORT",
+        "en": "When the water pipe bursted in the kitchen, my parents shut down the main water and wrote a message.",
+        "pron": "ven dı VOtır payp BÖRStıd in dı Kİçın, may PEırınts şat daun dı meyn VOtır end rout ı MEsıc",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'burst' üç hâli de aynı kalan düzensiz bir fiildir; 2. hâli 'bursted' değil yine 'burst' olarak kullanılır."
       },
       {
-        "en": "When the cooling pipe burst under excessive pressure, the engineers shut down the main turbine and write a technical report.",
-        "pron": "ven dı KUUling payp börst ANdır ikSEsiv PREşır, di encıNİİRz şat daun dı meyn TÖRbın end rayt ı TEKnıkıl riPOORT",
+        "en": "When the water pipe burst in the kitchen, my parents shut down the main water and write a message.",
+        "pron": "ven dı VOtır payp börst in dı Kİçın, may PEırınts şat daun dı meyn VOtır end rayt ı MEsıc",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemi tamamlamak için yalın fiil ('write') değil Past Simple ('wrote') kullanılmalıdır."
       },
       {
-        "en": "When the cooling pipe burst under excessive pressure, the engineers shut down the main turbine and wrote a technical report.",
-        "pron": "ven dı KUUling payp börst ANdır ikSEsiv PREşır, di encıNİİRz şat daun dı meyn TÖRbın end rout ı TEKnıkıl riPOORT",
+        "en": "When the water pipe burst in the kitchen, my parents shut down the main water and wrote a message.",
+        "pron": "ven dı VOtır payp börst in dı Kİçın, may PEırınts şat daun dı meyn VOtır end rout ı MEsıc",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "When the cooling pipe was burst under excessive pressure, the engineers shut down the main turbine and wrote a technical report.",
-        "pron": "ven dı KUUling payp vaz börst ANdır ikSEsiv PREşır, di encıNİİRz şat daun dı meyn TÖRbın end rout ı TEKnıkıl riPOORT",
+        "en": "When the water pipe was burst in the kitchen, my parents shut down the main water and wrote a message.",
+        "pron": "ven dı VOtır payp vaz börst in dı Kİçın, may PEırınts şat daun dı meyn VOtır end rout ı MEsıc",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Etken geçmiş zaman cümlesinde 'burst' fiilinden önce 'was' yardımcı fiili kullanılmaz."
@@ -38908,51 +38908,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_CONT",
-    "category": "B1 Süren Geçmiş Zaman - Meteoroloji İstasyonu ve Düzensiz Fiil (Past Continuous + when)",
-    "tr": "Şiddetli bir fırtına ana anteni devirdiğinde baş meteorolog uydu haritalarını analiz ediyordu.",
-    "ua": "Головни́й метеоро́лог аналізува́в супу́тникові ка́рти, коли́ си́льний буреві́й повали́в головну́ анте́ну.",
-    "uaPron": "holovNIY meteoROloh analizuVAV suPUTnıkovi KARtı, koLI SILnıy bureVİY povaLIV holovNU anTEnu",
+    "category": "B1 Süren Geçmiş Zaman - İş Ortamı ve Ani Olay (Past Continuous + when)",
+    "tr": "Sert bir rüzgâr dışarıdaki büyük şemsiyeyi devirdiğinde patronum proje raporunu kontrol ediyordu.",
+    "ua": "Мій бос перевіря́в звіт про проє́кт, коли́ си́льний ві́тер повали́в вели́ку парасо́льку на ву́лиці.",
+    "uaPron": "miy bos pereviRYAV zvit pro proYEKT, koLI SILnıy Vİter povaLIV veLIku paraSOLku na VUlıtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The chief meteorologist were analyzing the satellite maps when a severe gale knocked down the main antenna.",
-        "pron": "dı çiif miitiıRAlıcist vöör Enılayzing dı SEtılayt meps ven ı sıVİİR geyl nakt daun dı meyn enTEnı",
+        "en": "My boss were checking the project report when a strong wind knocked down the big umbrella outside.",
+        "pron": "may bos vöör ÇEking dı PRAcekt riPOORT ven ı strong vind nakt daun dı big amBRElı autSAYD",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The chief meteorologist' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My boss' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The chief meteorologist was analyze the satellite maps when a severe gale knocked down the main antenna.",
-        "pron": "dı çiif miitiıRAlıcist vaz Enılayz dı SEtılayt meps ven ı sıVİİR geyl nakt daun dı meyn enTEnı",
+        "en": "My boss was check the project report when a strong wind knocked down the big umbrella outside.",
+        "pron": "may bos vaz çek dı PRAcekt riPOORT ven ı strong vind nakt daun dı big amBRElı autSAYD",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('analyzing')."
+        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('checking')."
       },
       {
-        "en": "The chief meteorologist was analyzing the satellite maps when a severe gale knock down the main antenna.",
-        "pron": "dı çiif miitiıRAlıcist vaz Enılayzing dı SEtılayt meps ven ı sıVİİR geyl nak daun dı meyn enTEnı",
+        "en": "My boss was checking the project report when a strong wind knock down the big umbrella outside.",
+        "pron": "may bos vaz ÇEking dı PRAcekt riPOORT ven ı strong vind nak daun dı big amBRElı autSAYD",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki devrilme anını belirtmek için yalın fiil ('knock') değil Past Simple ('knocked') kullanılmalıdır."
       },
       {
-        "en": "The chief meteorologist was analyzing the satellite maps when a severe gale knocked down the main antenna.",
-        "pron": "dı çiif miitiıRAlıcist vaz Enılayzing dı SEtılayt meps ven ı sıVİİR geyl nakt daun dı meyn enTEnı",
+        "en": "My boss was checking the project report when a strong wind knocked down the big umbrella outside.",
+        "pron": "may bos vaz ÇEking dı PRAcekt riPOORT ven ı strong vind nakt daun dı big amBRElı autSAYD",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The chief meteorologist analyzing the satellite maps when a severe gale knocked down the main antenna.",
-        "pron": "dı çiif miitiıRAlıcist Enılayzing dı SEtılayt meps ven ı sıVİİR geyl nakt daun dı meyn enTEnı",
+        "en": "My boss checking the project report when a strong wind knocked down the big umbrella outside.",
+        "pron": "may bos ÇEking dı PRAcekt riPOORT ven ı strong vind nakt daun dı big amBRElı autSAYD",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Past Continuous yapısında 'was' yardımcı fiili eksik bırakılamaz."
       }
     ],
-    "expTR": "Geçmişte fırtına anteni devirdiği anda ('when a severe gale knocked down') sürmekte olan analiz işi Past Continuous ('was analyzing') ile ifade edilir.",
-    "expEN": "An ongoing analysis in progress at the moment the gale knocked down the antenna ('when a severe gale knocked down') uses the Past Continuous ('was analyzing').",
-    "expUA": "Тривалий аналіз карт у момент, коли буревій повалив антену ('when a severe gale knocked down'), передається через Past Continuous ('was analyzing')."
+    "expTR": "Geçmişte rüzgâr şemsiyeyi devirdiği anda ('when a strong wind knocked down') sürmekte olan kontrol işi Past Continuous ('was checking') ile ifade edilir.",
+    "expEN": "An ongoing check in progress at the moment the wind knocked down the umbrella ('when a strong wind knocked down') uses the Past Continuous ('was checking').",
+    "expUA": "Тривала перевірка звіту в момент, коли вітер повалив парасольку ('when a strong wind knocked down'), передається через Past Continuous ('was checking')."
   },
   {
     "level": "B1",
@@ -39007,50 +39007,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
-    "tr": "Mekanik mühendisleri rüzgâr türbini kanatlarını test ederken elektrik teknisyenleri kontrol panellerini kabloluyordu.",
-    "ua": "По́ки інжене́ри-меха́ніки тестува́ли ло́паті вітрово́ї турбі́ни, електромонта́жники підключа́ли пане́лі керува́ння.",
-    "uaPron": "POkı injeNErı-meHAnikı testuVAlı LOpati vitroVOyi turBİnı, elektromonTAJnıkı pidklyuÇAlı paNEli keruVANnya",
+    "tr": "Tamirciler yeni araba motorunu test ederken iş arkadaşlarım fabrikanın garajını temizliyordu.",
+    "ua": "По́ки меха́ніки тестува́ли нови́й двигу́н автомобі́ля, мої́ коле́ги прибира́ли гара́ж на фа́бриці.",
+    "uaPron": "POkı meHAnikı testuVAlı noVIY dvıHUN avtomoBİlya, moYİ koLEhı prıbıRAlı haRAJ na FABrıtsi",
     "correctIndex": 4,
     "options": [
       {
-        "en": "While the mechanical engineers were testing the wind turbine blades, the electrical technicians was wiring the control panels.",
-        "pron": "vayl dı mıKEnıkıl encıNİİRz vöör TESting dı vind TÖRbın bleydz, di iLEKtrıkıl tekNİşınz vaz VAYring dı kınTROUL PEnılz",
+        "en": "While the mechanics were testing the new car engine, my coworkers was cleaning the factory garage.",
+        "pron": "vayl dı mıKEnıks vöör TESting dı nyuu kaar ENcın, may kouVÖRKırz vaz KLİİning dı FEKtıri gıRAAC",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the electrical technicians' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my coworkers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "While the mechanical engineers was testing the wind turbine blades, the electrical technicians were wiring the control panels.",
-        "pron": "vayl dı mıKEnıkıl encıNİİRz vaz TESting dı vind TÖRbın bleydz, di iLEKtrıkıl tekNİşınz vöör VAYring dı kınTROUL PEnılz",
+        "en": "While the mechanics was testing the new car engine, my coworkers were cleaning the factory garage.",
+        "pron": "vayl dı mıKEnıks vaz TESting dı nyuu kaar ENcın, may kouVÖRKırz vöör KLİİning dı FEKtıri gıRAAC",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the mechanical engineers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'the mechanics' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "While the mechanical engineers were testing the wind turbine blades, the electrical technicians wire the control panels.",
-        "pron": "vayl dı mıKEnıkıl encıNİİRz vöör TESting dı vind TÖRbın bleydz, di iLEKtrıkıl tekNİşınz vayr dı kınTROUL PEnılz",
+        "en": "While the mechanics were testing the new car engine, my coworkers clean the factory garage.",
+        "pron": "vayl dı mıKEnıks vöör TESting dı nyuu kaar ENcın, may kouVÖRKırz kliin dı FEKtıri gıRAAC",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte aynı anda devam eden paralel bir eylemi anlatmak için Geniş Zaman ('wire') yerine Past Continuous ('were wiring') kullanılmalıdır."
+        "whyNotTR": "Geçmişte aynı anda devam eden paralel bir eylemi anlatmak için Geniş Zaman ('clean') yerine Past Continuous ('were cleaning') kullanılmalıdır."
       },
       {
-        "en": "While the mechanical engineers were test the wind turbine blades, the electrical technicians were wiring the control panels.",
-        "pron": "vayl dı mıKEnıkıl encıNİİRz vöör test dı vind TÖRbın bleydz, di iLEKtrıkıl tekNİşınz vöör VAYring dı kınTROUL PEnılz",
+        "en": "While the mechanics were test the new car engine, my coworkers were cleaning the factory garage.",
+        "pron": "vayl dı mıKEnıks vöör test dı nyuu kaar ENcın, may kouVÖRKırz vöör KLİİning dı FEKtıri gıRAAC",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('testing')."
       },
       {
-        "en": "While the mechanical engineers were testing the wind turbine blades, the electrical technicians were wiring the control panels.",
-        "pron": "vayl dı mıKEnıkıl encıNİİRz vöör TESting dı vind TÖRbın bleydz, di iLEKtrıkıl tekNİşınz vöör VAYring dı kınTROUL PEnılz",
+        "en": "While the mechanics were testing the new car engine, my coworkers were cleaning the factory garage.",
+        "pron": "vayl dı mıKEnıks vöör TESting dı nyuu kaar ENcın, may kouVÖRKırz vöör KLİİning dı FEKtıri gıRAAC",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Cümle başında 'While' kullanıldığında iki yan cümle arasına virgül konur; geçmişte aynı anda devam eden iki süreç ('were testing' ve 'were wiring') Past Continuous ile ifade edilir.",
-    "expEN": "When 'While' starts the sentence, a comma separates the clauses; two simultaneous ongoing actions in the past ('were testing' and 'were wiring') take the Past Continuous.",
-    "expUA": "Коли речення починається зі сполучника 'While', між частинами ставиться кома; дві одночасні тривалі дії в минулому ('were testing' і 'were wiring') вживаються у Past Continuous."
+    "expTR": "Cümle başında 'While' kullanıldığında iki yan cümle arasına virgül konur; geçmişte aynı anda devam eden iki süreç ('were testing' ve 'were cleaning') Past Continuous ile ifade edilir.",
+    "expEN": "When 'While' starts the sentence, a comma separates the clauses; two simultaneous ongoing actions in the past ('were testing' and 'were cleaning') take the Past Continuous.",
+    "expUA": "Коли речення починається зі сполучника 'While', між частинами ставиться кома; дві одночасні тривалі дії в минулому ('were testing' і 'were cleaning') вживаються у Past Continuous."
   },
   {
     "level": "B1",
@@ -39497,99 +39497,99 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
-    "tr": "Jeofizikçiler sismik sensörleri yanardağ yamacına yerleştirirken teknisyenler uydu vericisini kalibre ediyordu.",
-    "ua": "По́ки геофі́зики встановлювали сейсмі́чні да́тчики на схи́лі вулка́на, те́хніки калібрува́ли супу́тниковий передава́ч.",
-    "uaPron": "POkı heoFİzıkı vstaNOVlyuvalı seysMİÇni DATçıkı na SHİli vulKAna, TEHnikı kalibruVAlı suPUTnıkovıy peredaVAÇ",
+    "tr": "Ev arkadaşlarım oturma odasının duvarını boyarken komşularım bahçe çitini tamir ediyordu.",
+    "ua": "По́ки мої́ сусі́ди по кімна́ті фа́рбували сті́ну у віта́льні, мої́ сусі́ди ла́годили парка́н у саду́.",
+    "uaPron": "POkı moYİ suSİdı po kimNAti FARbuvalı STİnu u viTALni, moYİ suSİdı LAhodılı parKAN u saDU",
     "correctIndex": 4,
     "options": [
       {
-        "en": "While the geophysicists were installing seismic sensors on the volcano slope, the technicians was calibrating the satellite transmitter.",
-        "pron": "vayl dı ciouFİzısists vöör inSTOOling SAYZmik SENsırz on dı valKEYnou sloup, dı tekNİşınz vaz KElıbreyting dı SEtılayt trenzMİtır",
+        "en": "While my roommates were painting the living room wall, my neighbors was fixing the garden fence.",
+        "pron": "vayl may RUUMmeyts vöör PEYNting dı Lİving ruum vool, may NEYbırz vaz FİKsing dı GAARdın fens",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the technicians' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my neighbors' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "While the geophysicists was installing seismic sensors on the volcano slope, the technicians were calibrating the satellite transmitter.",
-        "pron": "vayl dı ciouFİzısists vaz inSTOOling SAYZmik SENsırz on dı valKEYnou sloup, dı tekNİşınz vöör KElıbreyting dı SEtılayt trenzMİtır",
+        "en": "While my roommates was painting the living room wall, my neighbors were fixing the garden fence.",
+        "pron": "vayl may RUUMmeyts vaz PEYNting dı Lİving ruum vool, may NEYbırz vöör FİKsing dı GAARdın fens",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the geophysicists' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my roommates' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "While the geophysicists were installing seismic sensors on the volcano slope, the technicians calibrate the satellite transmitter.",
-        "pron": "vayl dı ciouFİzısists vöör inSTOOling SAYZmik SENsırz on dı valKEYnou sloup, dı tekNİşınz KElıbreyt dı SEtılayt trenzMİtır",
+        "en": "While my roommates were painting the living room wall, my neighbors fix the garden fence.",
+        "pron": "vayl may RUUMmeyts vöör PEYNting dı Lİving ruum vool, may NEYbırz fiks dı GAARdın fens",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte aynı anda devam eden paralel bir eylemi anlatmak için Geniş Zaman ('calibrate') yerine Past Continuous ('were calibrating') kullanılmalıdır."
+        "whyNotTR": "Geçmişte aynı anda devam eden paralel bir eylemi anlatmak için Geniş Zaman ('fix') yerine Past Continuous ('were fixing') kullanılmalıdır."
       },
       {
-        "en": "While the geophysicists were install seismic sensors on the volcano slope, the technicians were calibrating the satellite transmitter.",
-        "pron": "vayl dı ciouFİzısists vöör inSTOOL SAYZmik SENsırz on dı valKEYnou sloup, dı tekNİşınz vöör KElıbreyting dı SEtılayt trenzMİtır",
+        "en": "While my roommates were paint the living room wall, my neighbors were fixing the garden fence.",
+        "pron": "vayl may RUUMmeyts vöör peynt dı Lİving ruum vool, may NEYbırz vöör FİKsing dı GAARdın fens",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('installing')."
+        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('painting')."
       },
       {
-        "en": "While the geophysicists were installing seismic sensors on the volcano slope, the technicians were calibrating the satellite transmitter.",
-        "pron": "vayl dı ciouFİzısists vöör inSTOOling SAYZmik SENsırz on dı valKEYnou sloup, dı tekNİşınz vöör KElıbreyting dı SEtılayt trenzMİtır",
+        "en": "While my roommates were painting the living room wall, my neighbors were fixing the garden fence.",
+        "pron": "vayl may RUUMmeyts vöör PEYNting dı Lİving ruum vool, may NEYbırz vöör FİKsing dı GAARdın fens",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Cümle başında 'While' kullanıldığında iki yan cümle arasına virgül konur; geçmişte aynı anda devam eden iki süreç ('were installing' ve 'were calibrating') Past Continuous ile ifade edilir.",
-    "expEN": "When 'While' starts the sentence, a comma separates the clauses; two simultaneous ongoing actions in the past ('were installing' and 'were calibrating') take the Past Continuous.",
-    "expUA": "Коли речення починається зі сполучника 'While', між частинами ставиться кома; дві одночасні тривалі дії в минулому ('were installing' і 'were calibrating') вживаються у Past Continuous."
+    "expTR": "Cümle başında 'While' kullanıldığında iki yan cümle arasına virgül konur; geçmişte aynı anda devam eden iki süreç ('were painting' ve 'were fixing') Past Continuous ile ifade edilir.",
+    "expEN": "When 'While' starts the sentence, a comma separates the clauses; two simultaneous ongoing actions in the past ('were painting' and 'were fixing') take the Past Continuous.",
+    "expUA": "Коли речення починається зі сполучника 'While', між частинами ставиться кома; дві одночасні тривалі дії в минулому ('were painting' і 'were fixing') вживаються у Past Continuous."
   },
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Orman Koruma ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Korucular kuzey vadisinde devriye gezerken tecrübeli bir izci yosunlu bir kayanın altında eski pirinç bir pusula buldu.",
-    "ua": "Досві́дчений слідопи́т знайшо́в ста́рий лату́нний ко́мпас під мохови́тим ка́менем, по́ки є́гері патрулюва́ли півні́чну доли́ну.",
-    "uaPron": "dosVİDçenıy slidoPIT znayŞOV STArıy laTUNnıy KOMpas pid mohoVItım KAmenem, POkı YEheri patrulyuVAlı pivNİÇnu doLInu",
+    "category": "B1 Geçmiş Zaman - Spor Salonu ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Öğrenciler spor salonunu temizlerken takım arkadaşım koşu pistinin yakınında gümüş bir saat buldu.",
+    "ua": "Мій това́риш по кома́нді знайшо́в срі́бний годи́нник бі́ля бігово́ї дорі́жки, по́ки студе́нти прибира́ли спортза́л.",
+    "uaPron": "miy toVArış po koMANdi znayŞOV SRİBnıy hoDINnık Bİlya bihoVOyi doRİJkı, POkı stuDENtı prıbıRAlı sportZAL",
     "correctIndex": 2,
     "options": [
       {
-        "en": "An experienced tracker finded an old brass compass under a mossy rock while the rangers were patrolling the northern valley.",
-        "pron": "en iksPİİriınst TREkır FAYNdıd en ould bres KAMpıs ANdır ı MAsi rak vayl dı REYNcırz vöör pıTROUling dı NOORdırn VEli",
+        "en": "My teammate finded a silver watch near the running track while the students were cleaning the gym.",
+        "pron": "may TİİMmeyt FAYNdıd ı SİLvır vaç niır dı RAning trek vayl dı STUUdınts vöör KLİİning dı cim",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "An experienced tracker find an old brass compass under a mossy rock while the rangers were patrolling the northern valley.",
-        "pron": "en iksPİİriınst TREkır faynd en ould bres KAMpıs ANdır ı MAsi rak vayl dı REYNcırz vöör pıTROUling dı NOORdırn VEli",
+        "en": "My teammate find a silver watch near the running track while the students were cleaning the gym.",
+        "pron": "may TİİMmeyt faynd ı SİLvır vaç niır dı RAning trek vayl dı STUUdınts vöör KLİİning dı cim",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir bulma eylemini anlatmak için yalın fiil ('find') yerine Past Simple ('found') kullanılmalıdır."
       },
       {
-        "en": "An experienced tracker found an old brass compass under a mossy rock while the rangers were patrolling the northern valley.",
-        "pron": "en iksPİİriınst TREkır faund en ould bres KAMpıs ANdır ı MAsi rak vayl dı REYNcırz vöör pıTROUling dı NOORdırn VEli",
+        "en": "My teammate found a silver watch near the running track while the students were cleaning the gym.",
+        "pron": "may TİİMmeyt faund ı SİLvır vaç niır dı RAning trek vayl dı STUUdınts vöör KLİİning dı cim",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "An experienced tracker was finding an old brass compass under a mossy rock while the rangers were patrolling the northern valley.",
-        "pron": "en iksPİİriınst TREkır vaz FAYNding en ould bres KAMpıs ANdır ı MAsi rak vayl dı REYNcırz vöör pıTROUling dı NOORdırn VEli",
+        "en": "My teammate was finding a silver watch near the running track while the students were cleaning the gym.",
+        "pron": "may TİİMmeyt vaz FAYNding ı SİLvır vaç niır dı RAning trek vayl dı STUUdınts vöör KLİİning dı cim",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Devriye sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
+        "whyNotTR": "Temizlik sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
       },
       {
-        "en": "An experienced tracker found an old brass compass under a mossy rock while the rangers was patrolling the northern valley.",
-        "pron": "en iksPİİriınst TREkır faund en ould bres KAMpıs ANdır ı MAsi rak vayl dı REYNcırz vaz pıTROUling dı NOORdırn VEli",
+        "en": "My teammate found a silver watch near the running track while the students was cleaning the gym.",
+        "pron": "may TİİMmeyt faund ı SİLvır vaç niır dı RAning trek vayl dı STUUdınts vaz KLİİning dı cim",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the rangers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'the students' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte devam eden bir devriye ('while the rangers were patrolling') sırasında gerçekleşen anlık keşif düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
-    "expEN": "A sudden discovery ('found', past of 'find') made during an ongoing patrol ('while the rangers were patrolling') takes the Past Simple.",
-    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого патрулювання ('while the rangers were patrolling') вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir temizlik ('while the students were cleaning') sırasında gerçekleşen anlık bulma eylemi düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
+    "expEN": "A sudden find ('found', past of 'find') made during an ongoing cleaning ('while the students were cleaning') takes the Past Simple.",
+    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого прибирання ('while the students were cleaning') вживається у Past Simple."
   },
   {
     "level": "B1",
@@ -40477,50 +40477,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
-    "tr": "Arkeologlar antik mozaik zemini fırçalarken fotoğrafçılar duvar yazıtlarını belgeliyordu.",
-    "ua": "По́ки архео́логи очи́щували старода́вню моза́їчну підло́гу, фото́графи документува́ли насті́нні на́писи.",
-    "uaPron": "POkı arheOlohı oÇIşçuvalı staroDAVnyu moZAyiçnu pidLOhu, foTOhrafı dokumentuVAlı nasTİNni NApısı",
+    "tr": "Ev arkadaşlarım mutfak zeminini temizlerken arkadaşlarım oturma odasında kahve yapıyordu.",
+    "ua": "По́ки мої́ сусі́ди по кімна́ті прибира́ли підло́гу на ку́хні, дру́зі роби́ли ка́ву у віта́льні.",
+    "uaPron": "POkı moYİ suSİdı po kimNAti prıbıRAlı pidLOhu na KUHni, DRUzi roBIlı KAvu u viTALni",
     "correctIndex": 4,
     "options": [
       {
-        "en": "While the archaeologists were brushing the ancient mosaic floor, the photographers was documenting the wall inscriptions.",
-        "pron": "vayl di aarkiALıcists vöör BRAşing di EYNşınt mouZEYık floor, dı fıTAGrıfırz vaz DAKyımınting dı vool inSKRİPşınz",
+        "en": "While my roommates were cleaning the kitchen floor, my friends was making coffee in the living room.",
+        "pron": "vayl may RUUMmeyts vöör KLİİning dı Kİçın floor, may frendz vaz MEYking KAfi in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the photographers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my friends' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "While the archaeologists was brushing the ancient mosaic floor, the photographers were documenting the wall inscriptions.",
-        "pron": "vayl di aarkiALıcists vaz BRAşing di EYNşınt mouZEYık floor, dı fıTAGrıfırz vöör DAKyımınting dı vool inSKRİPşınz",
+        "en": "While my roommates was cleaning the kitchen floor, my friends were making coffee in the living room.",
+        "pron": "vayl may RUUMmeyts vaz KLİİning dı Kİçın floor, may frendz vöör MEYking KAfi in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the archaeologists' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my roommates' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "While the archaeologists were brushing the ancient mosaic floor, the photographers document the wall inscriptions.",
-        "pron": "vayl di aarkiALıcists vöör BRAşing di EYNşınt mouZEYık floor, dı fıTAGrıfırz DAKyıment dı vool inSKRİPşınz",
+        "en": "While my roommates were cleaning the kitchen floor, my friends make coffee in the living room.",
+        "pron": "vayl may RUUMmeyts vöör KLİİning dı Kİçın floor, may frendz meyk KAfi in dı Lİving ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte aynı anda devam eden paralel bir eylemi anlatmak için Geniş Zaman ('document') yerine Past Continuous ('were documenting') kullanılmalıdır."
+        "whyNotTR": "Geçmişte aynı anda devam eden paralel bir eylemi anlatmak için Geniş Zaman ('make') yerine Past Continuous ('were making') kullanılmalıdır."
       },
       {
-        "en": "While the archaeologists were brush the ancient mosaic floor, the photographers were documenting the wall inscriptions.",
-        "pron": "vayl di aarkiALıcists vöör braş di EYNşınt mouZEYık floor, dı fıTAGrıfırz vöör DAKyımınting dı vool inSKRİPşınz",
+        "en": "While my roommates were clean the kitchen floor, my friends were making coffee in the living room.",
+        "pron": "vayl may RUUMmeyts vöör kliin dı Kİçın floor, may frendz vöör MEYking KAfi in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('brushing')."
+        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('cleaning')."
       },
       {
-        "en": "While the archaeologists were brushing the ancient mosaic floor, the photographers were documenting the wall inscriptions.",
-        "pron": "vayl di aarkiALıcists vöör BRAşing di EYNşınt mouZEYık floor, dı fıTAGrıfırz vöör DAKyımınting dı vool inSKRİPşınz",
+        "en": "While my roommates were cleaning the kitchen floor, my friends were making coffee in the living room.",
+        "pron": "vayl may RUUMmeyts vöör KLİİning dı Kİçın floor, may frendz vöör MEYking KAfi in dı Lİving ruum",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Cümle başında 'While' kullanıldığında iki yan cümle arasına virgül konur; geçmişte aynı anda devam eden iki süreç ('were brushing' ve 'were documenting') Past Continuous ile ifade edilir.",
-    "expEN": "When 'While' starts the sentence, a comma separates the clauses; two simultaneous ongoing actions in the past ('were brushing' and 'were documenting') take the Past Continuous.",
-    "expUA": "Коли речення починається зі сполучника 'While', між частинами ставиться кома; дві одночасні тривалі дії в минулому ('were brushing' і 'were documenting') вживаються у Past Continuous."
+    "expTR": "Cümle başında 'While' kullanıldığında iki yan cümle arasına virgül konur; geçmişte aynı anda devam eden iki süreç ('were cleaning' ve 'were making') Past Continuous ile ifade edilir.",
+    "expEN": "When 'While' starts the sentence, a comma separates the clauses; two simultaneous ongoing actions in the past ('were cleaning' and 'were making') take the Past Continuous.",
+    "expUA": "Коли речення починається зі сполучника 'While', між частинами ставиться кома; дві одночасні тривалі дії в минулому ('were cleaning' і 'were making') вживаються у Past Continuous."
   },
   {
     "level": "B1",
@@ -40575,50 +40575,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
-    "tr": "Tam kargo uçağı dağlık havaalanına yaklaşırken şiddetli bir dolu fırtınası görüş mesafesini aniden kapattı.",
-    "ua": "Са́ме в той моме́нт, коли́ ванта́жний літа́к наближа́вся до гірсько́го аеропо́рту, си́льний град ра́птом закри́в ви́димість.",
-    "uaPron": "SAme v toy moMENT, koLI vanTAJnıy liTAK nablıJAVsya do hirSKOho aeroPORtu, SILnıy hrad RAPtom zakRIV VIdımist",
+    "tr": "Tam yolcu büyük mağazadan çıkarken sert bir rüzgâr ağır kapıyı aniden kapattı.",
+    "ua": "Са́ме в той моме́нт, коли́ кліє́нт вихо́див із вели́кого магази́ну, си́льний ві́тер ра́птом зачини́в важкі́ две́рі.",
+    "uaPron": "SAme v toy moMENT, koLI kliYENT vıHOdıv iz veLIkoho mahaZİnu, SILnıy Vİter RAPtom zaçıNIV vajKİ DVEri",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Just as the cargo plane were approaching the mountainous airport, a severe hailstorm suddenly blocked visibility.",
-        "pron": "cast ez dı KAARgou pleyn vöör ıPROUçing dı MAUNtınıs EİRpoort, ı sıVİİR HEYLstoorm SAdınli blakt vizıBİLıti",
+        "en": "Just as the customer were leaving the big store, a strong wind suddenly closed the heavy door.",
+        "pron": "cast ez dı KAStımır vöör Lİİving dı big stoor, ı strong vind SAdınli klouzd dı HEvi door",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the cargo plane' tekil özne ('it') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'the customer' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Just as the cargo plane was approaching the mountainous airport, a severe hailstorm suddenly blocked visibility.",
-        "pron": "cast ez dı KAARgou pleyn vaz ıPROUçing dı MAUNtınıs EİRpoort, ı sıVİİR HEYLstoorm SAdınli blakt vizıBİLıti",
+        "en": "Just as the customer was leaving the big store, a strong wind suddenly closed the heavy door.",
+        "pron": "cast ez dı KAStımır vaz Lİİving dı big stoor, ı strong vind SAdınli klouzd dı HEvi door",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "Just as the cargo plane was approach the mountainous airport, a severe hailstorm suddenly blocked visibility.",
-        "pron": "cast ez dı KAARgou pleyn vaz ıPROUÇ dı MAUNtınıs EİRpoort, ı sıVİİR HEYLstoorm SAdınli blakt vizıBİLıti",
+        "en": "Just as the customer was leave the big store, a strong wind suddenly closed the heavy door.",
+        "pron": "cast ez dı KAStımır vaz liiv dı big stoor, ı strong vind SAdınli klouzd dı HEvi door",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('approaching')."
+        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('leaving')."
       },
       {
-        "en": "Just as the cargo plane was approaching the mountainous airport, a severe hailstorm suddenly block visibility.",
-        "pron": "cast ez dı KAARgou pleyn vaz ıPROUçing dı MAUNtınıs EİRpoort, ı sıVİİR HEYLstoorm SAdınli blak vizıBİLıti",
+        "en": "Just as the customer was leaving the big store, a strong wind suddenly close the heavy door.",
+        "pron": "cast ez dı KAStımır vaz Lİİving dı big stoor, ı strong vind SAdınli klouz dı HEvi door",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte yaşanmış kapatma eylemi için yalın fiil ('block') değil Past Simple ('blocked') kullanılmalıdır."
+        "whyNotTR": "Geçmişte yaşanmış kapatma eylemi için yalın fiil ('close') değil Past Simple ('closed') kullanılmalıdır."
       },
       {
-        "en": "Just as the cargo plane approaching the mountainous airport, a severe hailstorm suddenly blocked visibility.",
-        "pron": "cast ez dı KAARgou pleyn ıPROUçing dı MAUNtınıs EİRpoort, ı sıVİİR HEYLstoorm SAdınli blakt vizıBİLıti",
+        "en": "Just as the customer leaving the big store, a strong wind suddenly closed the heavy door.",
+        "pron": "cast ez dı KAStımır Lİİving dı big stoor, ı strong vind SAdınli klouzd dı HEvi door",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Past Continuous yapısında 'was' yardımcı fiili eksik bırakılamaz."
       }
     ],
-    "expTR": "'Just as' (tam ... iken) bağlacı geçmişte bir hareketin tam gerçekleştiği esnada ('was approaching') meydana gelen ikinci bir olayı ('blocked') vurgular.",
-    "expEN": "'Just as' highlights an event ('blocked') occurring at the exact moment another action was in progress ('was approaching').",
-    "expUA": "Сполучник 'Just as' (саме в той момент, коли) підкреслює подію ('blocked'), що сталася в точний момент перебігу іншої дії ('was approaching')."
+    "expTR": "'Just as' (tam ... iken) bağlacı geçmişte bir hareketin tam gerçekleştiği esnada ('was leaving') meydana gelen ikinci bir olayı ('closed') vurgular.",
+    "expEN": "'Just as' highlights an event ('closed') occurring at the exact moment another action was in progress ('was leaving').",
+    "expUA": "Сполучник 'Just as' (саме в той момент, коли) підкреслює подію ('closed'), що сталася в точний момент перебігу іншої дії ('was leaving')."
   },
   {
     "level": "B1",
@@ -40771,50 +40771,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
-    "tr": "Kayıp keşif botu sonunda limana geri döndüğünde sahil güvenlik helikopterleri artık açık denizi taramıyordu.",
-    "ua": "Геліко́птери берегово́ї охоро́ни вже не обсте́жували відкри́те мо́ре, коли́ зни́клий патру́льний ка́тер наре́шті поверну́вся до га́вані.",
-    "uaPron": "heliKOPterı berehoVOyi ohoROnı vje ne obSTEjuvalı vidKRIte MOre, koLI ZNİKlıy patRULnıy KAter naREŞti poverNUVsya do HAvani",
+    "tr": "Yönetici sonunda ofise geri döndüğünde iş arkadaşlarım artık e-postalarını kontrol etmiyordu.",
+    "ua": "Мої́ коле́ги вже не перевіря́ли свої́ еме́йли, коли́ ме́неджер наре́шті поверну́вся в о́фіс.",
+    "uaPron": "moYİ koLEhı vje ne pereviRYAlı svoYİ eMEYlı, koLI MEnejer naREŞti poverNUVsya v Ofis",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The coast guard helicopters wasn't scanning the open sea anymore when the missing patrol boat finally came back to the harbor.",
-        "pron": "dı koust gaard HElıkaptırz VOzınt SKEning di OUpın sii eniMOOR ven dı Mİsing pıTROUL bout FAYnıli keym bek tu dı HAARbır",
+        "en": "My coworkers wasn't checking their emails anymore when the manager finally came back to the office.",
+        "pron": "may kouVÖRKırz VOzınt ÇEking deır İİmeylz eniMOOR ven dı MEnıcır FAYnıli keym bek tu di Ofıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The coast guard helicopters' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My coworkers' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The coast guard helicopters didn't scanning the open sea anymore when the missing patrol boat finally came back to the harbor.",
-        "pron": "dı koust gaard HElıkaptırz Dİdınt SKEning di OUpın sii eniMOOR ven dı Mİsing pıTROUL bout FAYnıli keym bek tu dı HAARbır",
+        "en": "My coworkers didn't checking their emails anymore when the manager finally came back to the office.",
+        "pron": "may kouVÖRKırz Dİdınt ÇEking deır İİmeylz eniMOOR ven dı MEnıcır FAYnıli keym bek tu di Ofıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The coast guard helicopters weren't scanning the open sea anymore when the missing patrol boat finally came back to the harbor.",
-        "pron": "dı koust gaard HElıkaptırz VÖÖRınt SKEning di OUpın sii eniMOOR ven dı Mİsing pıTROUL bout FAYnıli keym bek tu dı HAARbır",
+        "en": "My coworkers weren't checking their emails anymore when the manager finally came back to the office.",
+        "pron": "may kouVÖRKırz VÖÖRınt ÇEking deır İİmeylz eniMOOR ven dı MEnıcır FAYnıli keym bek tu di Ofıs",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The coast guard helicopters weren't scanning the open sea anymore when the missing patrol boat finally comed back to the harbor.",
-        "pron": "dı koust gaard HElıkaptırz VÖÖRınt SKEning di OUpın sii eniMOOR ven dı Mİsing pıTROUL bout FAYnıli kamd bek tu dı HAARbır",
+        "en": "My coworkers weren't checking their emails anymore when the manager finally comed back to the office.",
+        "pron": "may kouVÖRKırz VÖÖRınt ÇEking deır İİmeylz eniMOOR ven dı MEnıcır FAYnıli kamd bek tu di Ofıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'come' düzensiz bir fiildir; 2. hâli 'comed' değil 'came' olarak çekimlenir."
       },
       {
-        "en": "The coast guard helicopters weren't scan the open sea anymore when the missing patrol boat finally came back to the harbor.",
-        "pron": "dı koust gaard HElıkaptırz VÖÖRınt sken di OUpın sii eniMOOR ven dı Mİsing pıTROUL bout FAYnıli keym bek tu dı HAARbır",
+        "en": "My coworkers weren't check their emails anymore when the manager finally came back to the office.",
+        "pron": "may kouVÖRKırz VÖÖRınt çek deır İİmeylz eniMOOR ven dı MEnıcır FAYnıli keym bek tu di Ofıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('scanning')."
+        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('checking')."
       }
     ],
-    "expTR": "Geçmişte keşif botu limana döndüğü anda ('when the missing patrol boat finally came back') artık devam etmeyen tarama eylemi çoğul özneyle 'weren't + V-ing' ('weren't scanning') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
-    "expEN": "An action no longer in progress when the patrol boat returned ('when the missing patrol boat finally came back') uses 'weren't + V-ing' ('weren't scanning'); 'came' is the irregular past of 'come'.",
-    "expUA": "Дія, що вже не тривала в момент повернення патрульного катера ('when the missing patrol boat finally came back'), для множини передається через 'weren't + V-ing' ('weren't scanning'); 'came' — форма минулого часу від 'come'."
+    "expTR": "Geçmişte yönetici ofise döndüğü anda ('when the manager finally came back') artık devam etmeyen kontrol eylemi çoğul özneyle 'weren't + V-ing' ('weren't checking') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
+    "expEN": "An action no longer in progress when the manager returned ('when the manager finally came back') uses 'weren't + V-ing' ('weren't checking'); 'came' is the irregular past of 'come'.",
+    "expUA": "Дія, що вже не тривала в момент повернення менеджера ('when the manager finally came back'), для множини передається через 'weren't + V-ing' ('weren't checking'); 'came' — форма минулого часу від 'come'."
   },
   {
     "level": "B1",
@@ -40967,50 +40967,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
-    "tr": "Restoratörler antik freskleri temizlerken fotoğrafçılar tapınak sütunlarındaki oymaları belgeliyordu.",
-    "ua": "По́ки реставра́тори очи́щували старода́вні фре́ски, фото́графи документува́ли різьбле́ння на хра́мових коло́нах.",
-    "uaPron": "POkı restavRAtorı oÇIşçuvalı staroDAVni FRESkı, foTOhrafı dokumentuVAlı rizBLENnya na HRAmovıh koLOnah",
+    "tr": "Anne babam yatak odasının duvarlarını boyarken kuzenlerim bahçedeki kırık sandalyeleri tamir ediyordu.",
+    "ua": "По́ки мої́ батьки́ фа́рбували сті́ни у спа́льні, мої́ двою́рідні брати́ ла́годили зламані стільці́ в саду́.",
+    "uaPron": "POkı moYİ batKI FARbuvalı STİnı u SPALni, moYİ dvoyuRİdni braTI LAhodılı zlaMAni stilTSİ v saDU",
     "correctIndex": 4,
     "options": [
       {
-        "en": "While the restorers were cleaning the ancient frescoes, the photographers was documenting the carvings on the temple columns.",
-        "pron": "vayl dı riSTOOrırz vöör KLİİning di EYNşınt FRESkouz, dı fıTAGrıfırz vaz DAKyımınting dı KAARvingz on dı TEMpıl KAlımz",
+        "en": "While my parents were painting the bedroom walls, my cousins was fixing the broken chairs in the garden.",
+        "pron": "vayl may PEırınts vöör PEYNting dı BEDruum voolz, may KAzınz vaz FİKsing dı BROUkın çeırz in dı GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the photographers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my cousins' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "While the restorers was cleaning the ancient frescoes, the photographers were documenting the carvings on the temple columns.",
-        "pron": "vayl dı riSTOOrırz vaz KLİİning di EYNşınt FRESkouz, dı fıTAGrıfırz vöör DAKyımınting dı KAARvingz on dı TEMpıl KAlımz",
+        "en": "While my parents was painting the bedroom walls, my cousins were fixing the broken chairs in the garden.",
+        "pron": "vayl may PEırınts vaz PEYNting dı BEDruum voolz, may KAzınz vöör FİKsing dı BROUkın çeırz in dı GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the restorers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my parents' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "While the restorers were cleaning the ancient frescoes, the photographers document the carvings on the temple columns.",
-        "pron": "vayl dı riSTOOrırz vöör KLİİning di EYNşınt FRESkouz, dı fıTAGrıfırz DAKyıment dı KAARvingz on dı TEMpıl KAlımz",
+        "en": "While my parents were painting the bedroom walls, my cousins fix the broken chairs in the garden.",
+        "pron": "vayl may PEırınts vöör PEYNting dı BEDruum voolz, may KAzınz fiks dı BROUkın çeırz in dı GAARdın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte aynı anda devam eden paralel bir eylemi anlatmak için Geniş Zaman ('document') yerine Past Continuous ('were documenting') kullanılmalıdır."
+        "whyNotTR": "Geçmişte aynı anda devam eden paralel bir eylemi anlatmak için Geniş Zaman ('fix') yerine Past Continuous ('were fixing') kullanılmalıdır."
       },
       {
-        "en": "While the restorers were clean the ancient frescoes, the photographers were documenting the carvings on the temple columns.",
-        "pron": "vayl dı riSTOOrırz vöör kliin di EYNşınt FRESkouz, dı fıTAGrıfırz vöör DAKyımınting dı KAARvingz on dı TEMpıl KAlımz",
+        "en": "While my parents were paint the bedroom walls, my cousins were fixing the broken chairs in the garden.",
+        "pron": "vayl may PEırınts vöör peynt dı BEDruum voolz, may KAzınz vöör FİKsing dı BROUkın çeırz in dı GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('cleaning')."
+        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('painting')."
       },
       {
-        "en": "While the restorers were cleaning the ancient frescoes, the photographers were documenting the carvings on the temple columns.",
-        "pron": "vayl dı riSTOOrırz vöör KLİİning di EYNşınt FRESkouz, dı fıTAGrıfırz vöör DAKyımınting dı KAARvingz on dı TEMpıl KAlımz",
+        "en": "While my parents were painting the bedroom walls, my cousins were fixing the broken chairs in the garden.",
+        "pron": "vayl may PEırınts vöör PEYNting dı BEDruum voolz, may KAzınz vöör FİKsing dı BROUkın çeırz in dı GAARdın",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Cümle başında 'While' kullanıldığında iki yan cümle arasına virgül konur; geçmişte aynı anda devam eden iki süreç ('were cleaning' ve 'were documenting') Past Continuous ile ifade edilir.",
-    "expEN": "When 'While' starts the sentence, a comma separates the clauses; two simultaneous ongoing actions in the past ('were cleaning' and 'were documenting') take the Past Continuous.",
-    "expUA": "Коли речення починається зі сполучника 'While', між частинами ставиться кома; дві одночасні тривалі дії в минулому ('were cleaning' і 'were documenting') вживаються у Past Continuous."
+    "expTR": "Cümle başında 'While' kullanıldığında iki yan cümle arasına virgül konur; geçmişte aynı anda devam eden iki süreç ('were painting' ve 'were fixing') Past Continuous ile ifade edilir.",
+    "expEN": "When 'While' starts the sentence, a comma separates the clauses; two simultaneous ongoing actions in the past ('were painting' and 'were fixing') take the Past Continuous.",
+    "expUA": "Коли речення починається зі сполучника 'While', між частинами ставиться кома; дві одночасні тривалі дії в минулому ('were painting' і 'were fixing') вживаються у Past Continuous."
   },
   {
     "level": "B1",
@@ -41408,42 +41408,42 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
-    "tr": "Arkeolog gizli odaya girer girmez bronz sandığı açtı ve antik parşömenleri müzeye götürdü.",
-    "ua": "Щойно архео́лог увійшо́в до тає́мної кімна́ти, він відчини́в бро́нзову скри́ню й відві́з старода́вні перга́менти до музе́ю.",
-    "uaPron": "ŞÇOYno arheOloh uviyŞOV do taYEMnoyi kimNAtı, vin vidçıNIV BRONzovu SKRİnyu y vidVİZ staroDAVni perHAmentı do muZEyu",
+    "tr": "Erkek kardeşim daireye girer girmez çantayı açtı ve doğum günü hediyesini masaya getirdi.",
+    "ua": "Щойно мій брат зайшо́в до кварти́ри, він розстебну́в су́мку й прині́с подару́нок на день наро́дження на стіл.",
+    "uaPron": "ŞÇOYno miy brat zayŞOV do kvarTIrı, vin rozstebNUV SUMku y prıNİS podaRUnok na den naROdjennya na stil",
     "correctIndex": 0,
     "options": [
       {
-        "en": "As soon as the archaeologist went into the secret chamber, he unlocked the bronze chest and brought the ancient parchments to the museum.",
-        "pron": "ez suun ez di aarkiALıcist vent İNtu dı Sİİkrıt ÇEYMbır, hii anLAKT dı branz çest end broot di EYNşınt PAARÇmınts tu dı myuuZİım",
+        "en": "As soon as my brother went into the apartment, he unlocked the bag and brought the birthday gift to the table.",
+        "pron": "ez suun ez may BRAder vent İNtu di ıPAARTmınt, hii anLAKT dı beg end broot dı BÖRΘdey gift tu dı TEYbıl",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "As soon as the archaeologist goed into the secret chamber, he unlocked the bronze chest and bringed the ancient parchments to the museum.",
-        "pron": "ez suun ez di aarkiALıcist goud İNtu dı Sİİkrıt ÇEYMbır, hii anLAKT dı branz çest end bringd di EYNşınt PAARÇmınts tu dı myuuZİım",
+        "en": "As soon as my brother goed into the apartment, he unlocked the bag and bringed the birthday gift to the table.",
+        "pron": "ez suun ez may BRAder goud İNtu di ıPAARTmınt, hii anLAKT dı beg end bringd dı BÖRΘdey gift tu dı TEYbıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'go' ve 'bring' düzensiz fiillerdir; 2. hâlleri 'went' ve 'brought' olarak çekimlenir."
       },
       {
-        "en": "As soon as the archaeologist was going into the secret chamber, he unlocked the bronze chest and brought the ancient parchments to the museum.",
-        "pron": "ez suun ez di aarkiALıcist vaz GOUing İNtu dı Sİİkrıt ÇEYMbır, hii anLAKT dı branz çest end broot di EYNşınt PAARÇmınts tu dı myuuZİım",
+        "en": "As soon as my brother was going into the apartment, he unlocked the bag and brought the birthday gift to the table.",
+        "pron": "ez suun ez may BRAder vaz GOUing İNtu di ıPAARTmınt, hii anLAKT dı beg end broot dı BÖRΘdey gift tu dı TEYbıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('went / unlocked / brought') ile kurulur."
       },
       {
-        "en": "As soon as the archaeologist went into the secret chamber, he unlock the bronze chest and bring the ancient parchments to the museum.",
-        "pron": "ez suun ez di aarkiALıcist vent İNtu dı Sİİkrıt ÇEYMbır, hii anLAK dı branz çest end bring di EYNşınt PAARÇmınts tu dı myuuZİım",
+        "en": "As soon as my brother went into the apartment, he unlock the bag and bring the birthday gift to the table.",
+        "pron": "ez suun ez may BRAder vent İNtu di ıPAARTmınt, hii anLAK dı beg end bring dı BÖRΘdey gift tu dı TEYbıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemler için yalın fiiller ('unlock / bring') değil Past Simple ('unlocked / brought') kullanılmalıdır."
       },
       {
-        "en": "As soon as the archaeologist goes into the secret chamber, he unlocked the bronze chest and brought the ancient parchments to the museum.",
-        "pron": "ez suun ez di aarkiALıcist gouz İNtu dı Sİİkrıt ÇEYMbır, hii anLAKT dı branz çest end broot di EYNşınt PAARÇmınts tu dı myuuZİım",
+        "en": "As soon as my brother goes into the apartment, he unlocked the bag and brought the birthday gift to the table.",
+        "pron": "ez suun ez may BRAder gouz İNtu di ıPAARTmınt, hii anLAKT dı beg end broot dı BÖRΘdey gift tu dı TEYbıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('goes') kullanılamaz."
@@ -41751,50 +41751,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
-    "tr": "Kayıp keşif botu sonunda limana geri döndüğünde kurtarma ekipleri artık kayalık koyu taramıyordu.",
-    "ua": "Рятува́льні кома́нди вже не обсте́жували скеля́сту бу́хту, коли́ зни́клий патру́льний ка́тер наре́шті поверну́вся до га́вані.",
-    "uaPron": "ryatuVALni koMANdı vje ne obSTEjuvalı skeLYAstu BUHtu, koLI ZNİKlıy patRULnıy KAter naREŞti poverNUVsya do HAvani",
+    "tr": "Küçük köpek sonunda bahçeye geri döndüğünde komşularım artık kayıp köpeği aramıyordu.",
+    "ua": "Мої́ сусі́ди вже не шука́ли загу́бленого соба́ку, коли́ мале́ньке цуценя́ наре́шті поверну́лося у двір.",
+    "uaPron": "moYİ suSİdı vje ne şuKAlı zaHUblenoho soBAku, koLI maLENke tsutseNYA naREŞti poverNUlosya u dvir",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The rescue teams wasn't scanning the rocky cove anymore when the missing patrol boat finally came back to the harbor.",
-        "pron": "dı RESkyuu tiimz VOzınt SKEning dı RAki kouv eniMOOR ven dı Mİsing pıTROUL bout FAYnıli keym bek tu dı HAARbır",
+        "en": "My neighbors wasn't looking for the lost dog anymore when the little dog finally came back to the garden.",
+        "pron": "may NEYbırz VOzınt LUking for dı lost dag eniMOOR ven dı Lİtıl dag FAYnıli keym bek tu dı GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The rescue teams' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My neighbors' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The rescue teams didn't scanning the rocky cove anymore when the missing patrol boat finally came back to the harbor.",
-        "pron": "dı RESkyuu tiimz Dİdınt SKEning dı RAki kouv eniMOOR ven dı Mİsing pıTROUL bout FAYnıli keym bek tu dı HAARbır",
+        "en": "My neighbors didn't looking for the lost dog anymore when the little dog finally came back to the garden.",
+        "pron": "may NEYbırz Dİdınt LUking for dı lost dag eniMOOR ven dı Lİtıl dag FAYnıli keym bek tu dı GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The rescue teams weren't scanning the rocky cove anymore when the missing patrol boat finally came back to the harbor.",
-        "pron": "dı RESkyuu tiimz VÖÖRınt SKEning dı RAki kouv eniMOOR ven dı Mİsing pıTROUL bout FAYnıli keym bek tu dı HAARbır",
+        "en": "My neighbors weren't looking for the lost dog anymore when the little dog finally came back to the garden.",
+        "pron": "may NEYbırz VÖÖRınt LUking for dı lost dag eniMOOR ven dı Lİtıl dag FAYnıli keym bek tu dı GAARdın",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The rescue teams weren't scanning the rocky cove anymore when the missing patrol boat finally comed back to the harbor.",
-        "pron": "dı RESkyuu tiimz VÖÖRınt SKEning dı RAki kouv eniMOOR ven dı Mİsing pıTROUL bout FAYnıli kamd bek tu dı HAARbır",
+        "en": "My neighbors weren't looking for the lost dog anymore when the little dog finally comed back to the garden.",
+        "pron": "may NEYbırz VÖÖRınt LUking for dı lost dag eniMOOR ven dı Lİtıl dag FAYnıli kamd bek tu dı GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'come' düzensiz bir fiildir; 2. hâli 'comed' değil 'came' olarak çekimlenir."
       },
       {
-        "en": "The rescue teams weren't scan the rocky cove anymore when the missing patrol boat finally came back to the harbor.",
-        "pron": "dı RESkyuu tiimz VÖÖRınt sken dı RAki kouv eniMOOR ven dı Mİsing pıTROUL bout FAYnıli keym bek tu dı HAARbır",
+        "en": "My neighbors weren't look for the lost dog anymore when the little dog finally came back to the garden.",
+        "pron": "may NEYbırz VÖÖRınt luk for dı lost dag eniMOOR ven dı Lİtıl dag FAYnıli keym bek tu dı GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('scanning')."
+        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('looking')."
       }
     ],
-    "expTR": "Geçmişte keşif botu limana döndüğü anda ('when the missing patrol boat finally came back') artık devam etmeyen tarama eylemi çoğul özneyle 'weren't + V-ing' ('weren't scanning') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
-    "expEN": "An action no longer in progress when the patrol boat returned ('when the missing patrol boat finally came back') uses 'weren't + V-ing' ('weren't scanning'); 'came' is the irregular past of 'come'.",
-    "expUA": "Дія, що вже не тривала в момент повернення патрульного катера ('when the missing patrol boat finally came back'), для множини передається через 'weren't + V-ing' ('weren't scanning'); 'came' — форма минулого часу від 'come'."
+    "expTR": "Geçmişte küçük köpek bahçeye döndüğü anda ('when the little dog finally came back') artık devam etmeyen arama eylemi çoğul özneyle 'weren't + V-ing' ('weren't looking') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
+    "expEN": "An action no longer in progress when the dog returned ('when the little dog finally came back') uses 'weren't + V-ing' ('weren't looking'); 'came' is the irregular past of 'come'.",
+    "expUA": "Дія, що вже не тривала в момент повернення соба́ки ('when the little dog finally came back'), для множини передається через 'weren't + V-ing' ('weren't looking'); 'came' — форма минулого часу від 'come'."
   },
   {
     "level": "B1",
@@ -42241,50 +42241,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
-    "tr": "Kayıp dağcılar sonunda dağ evine geri döndüğünde dağ korucuları artık donmuş sırtı devriye gezmiyordu.",
-    "ua": "Гірські́ є́гері вже не патрулюва́ли обмерзли́й хребе́т, коли́ зни́клі альпіні́сти наре́шті поверну́лися до приту́лку.",
-    "uaPron": "hirSKİ YEheri vje ne patrulyuVAlı obmerzLIY hreBET, koLI ZNİKli alpiNİStı naREŞti poverNUlısya do prıTULku",
+    "tr": "Antrenör sonunda spor salonuna geri döndüğünde takım arkadaşlarım artık yağmurda antrenman yapmıyordu.",
+    "ua": "Мої́ това́риші по кома́нді вже не тренува́лися під доще́м, коли́ тре́нер наре́шті поверну́вся до спортза́лу.",
+    "uaPron": "moYİ toVArışi po koMANdi vje ne trenuVAlısya pid doşÇEM, koLI TREner naREŞti poverNUVsya do sportZAlu",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The mountain rangers wasn't patrolling the frozen ridge anymore when the missing climbers finally came back to the lodge.",
-        "pron": "dı MAUNtın REYNcırz VOzınt pıTROUling dı FROUzın ric eniMOOR ven dı Mİsing KLAYmırz FAYnıli keym bek tu dı lac",
+        "en": "My teammates wasn't practicing in the rain anymore when the coach finally came back to the gym.",
+        "pron": "may TİİMmeyts VOzınt PREKtising in dı reyn eniMOOR ven dı kouç FAYnıli keym bek tu dı cim",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The mountain rangers' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My teammates' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The mountain rangers didn't patrolling the frozen ridge anymore when the missing climbers finally came back to the lodge.",
-        "pron": "dı MAUNtın REYNcırz Dİdınt pıTROUling dı FROUzın ric eniMOOR ven dı Mİsing KLAYmırz FAYnıli keym bek tu dı lac",
+        "en": "My teammates didn't practicing in the rain anymore when the coach finally came back to the gym.",
+        "pron": "may TİİMmeyts Dİdınt PREKtising in dı reyn eniMOOR ven dı kouç FAYnıli keym bek tu dı cim",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The mountain rangers weren't patrolling the frozen ridge anymore when the missing climbers finally came back to the lodge.",
-        "pron": "dı MAUNtın REYNcırz VÖÖRınt pıTROUling dı FROUzın ric eniMOOR ven dı Mİsing KLAYmırz FAYnıli keym bek tu dı lac",
+        "en": "My teammates weren't practicing in the rain anymore when the coach finally came back to the gym.",
+        "pron": "may TİİMmeyts VÖÖRınt PREKtising in dı reyn eniMOOR ven dı kouç FAYnıli keym bek tu dı cim",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The mountain rangers weren't patrolling the frozen ridge anymore when the missing climbers finally comed back to the lodge.",
-        "pron": "dı MAUNtın REYNcırz VÖÖRınt pıTROUling dı FROUzın ric eniMOOR ven dı Mİsing KLAYmırz FAYnıli kamd bek tu dı lac",
+        "en": "My teammates weren't practicing in the rain anymore when the coach finally comed back to the gym.",
+        "pron": "may TİİMmeyts VÖÖRınt PREKtising in dı reyn eniMOOR ven dı kouç FAYnıli kamd bek tu dı cim",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'come' düzensiz bir fiildir; 2. hâli 'comed' değil 'came' olarak çekimlenir."
       },
       {
-        "en": "The mountain rangers weren't patrol the frozen ridge anymore when the missing climbers finally came back to the lodge.",
-        "pron": "dı MAUNtın REYNcırz VÖÖRınt pıTROUL dı FROUzın ric eniMOOR ven dı Mİsing KLAYmırz FAYnıli keym bek tu dı lac",
+        "en": "My teammates weren't practice in the rain anymore when the coach finally came back to the gym.",
+        "pron": "may TİİMmeyts VÖÖRınt PREKtis in dı reyn eniMOOR ven dı kouç FAYnıli keym bek tu dı cim",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('patrolling')."
+        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('practicing')."
       }
     ],
-    "expTR": "Geçmişte kayıp dağcılar dağ evine döndüğü anda ('when the missing climbers finally came back') artık devam etmeyen devriye eylemi çoğul özneyle 'weren't + V-ing' ('weren't patrolling') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
-    "expEN": "An action no longer in progress when the climbers returned ('when the missing climbers finally came back') uses 'weren't + V-ing' ('weren't patrolling'); 'came' is the irregular past of 'come'.",
-    "expUA": "Дія, що вже не тривала в момент повернення альпіністів ('when the missing climbers finally came back'), для множини передається через 'weren't + V-ing' ('weren't patrolling'); 'came' — форма минулого часу від 'come'."
+    "expTR": "Geçmişte antrenör spor salonuna döndüğü anda ('when the coach finally came back') artık devam etmeyen antrenman eylemi çoğul özneyle 'weren't + V-ing' ('weren't practicing') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
+    "expEN": "An action no longer in progress when the coach returned ('when the coach finally came back') uses 'weren't + V-ing' ('weren't practicing'); 'came' is the irregular past of 'come'.",
+    "expUA": "Дія, що вже не тривала в момент повернення тренера ('when the coach finally came back'), для множини передається через 'weren't + V-ing' ('weren't practicing'); 'came' — форма минулого часу від 'come'."
   },
   {
     "level": "B1",
@@ -42485,51 +42485,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Kıyı Arkeolojisi ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Ekip gelgit bölgesindeki kaya oluşumlarını incelerken genç bir arkeolog yosunların arasında eski bakır bir gemi çivisi buldu.",
-    "ua": "Молоди́й архео́лог знайшо́в старода́вній мі́дний корабе́льний цвях се́ред водоро́стей, по́ки кома́нда досліджувала скеля́сті утво́рення в припли́вній зо́ні.",
-    "uaPron": "moloDIY arheOloh znayŞOV staroDAVniy MİDnıy koraBELnıy tsvyah SEred vodoROstey, POkı koMANda dosLİDjuvala skeLYAsti utVOrennya v prıPLIVniy ZOni",
+    "category": "B1 Geçmiş Zaman - Ev Yaşamı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Annem mutfakta akşam yemeği pişirirken kız kardeşim ceketin cebinde eski gümüş bir anahtar buldu.",
+    "ua": "Моя́ сестра́ знайшла́ ста́рий срі́бний ключ у ки́шені ку́ртки, по́ки ма́ма готува́ла вече́рю на ку́хні.",
+    "uaPron": "moYA sesTRA znayŞLA staRIY SRİBnıy klyuç u kıŞEni KURtkı, POkı MAma hotuVAla veÇEryu na KUHni",
     "correctIndex": 2,
     "options": [
       {
-        "en": "A young archaeologist finded an ancient copper ship nail among the seaweed while the team was studying the rock formations in the tidal zone.",
-        "pron": "ı yang aarkiALıcist FAYNdıd en EYNşınt KApır şip neyl ıMANG dı Sİİviid vayl dı tiim vaz STAdiing dı rak foorMEYşınz in dı TAYdıl zoun",
+        "en": "My sister finded an old silver key inside the jacket while my mother was cooking dinner in the kitchen.",
+        "pron": "may SİStır FAYNdıd en ould SİLvır kii inSAYD dı CEkıt vayl may MAder vaz KUking Dİnır in dı Kİçın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "A young archaeologist find an ancient copper ship nail among the seaweed while the team was studying the rock formations in the tidal zone.",
-        "pron": "ı yang aarkiALıcist faynd en EYNşınt KApır şip neyl ıMANG dı Sİİviid vayl dı tiim vaz STAdiing dı rak foorMEYşınz in dı TAYdıl zoun",
+        "en": "My sister find an old silver key inside the jacket while my mother was cooking dinner in the kitchen.",
+        "pron": "may SİStır faynd en ould SİLvır kii inSAYD dı CEkıt vayl may MAder vaz KUking Dİnır in dı Kİçın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir bulma eylemini anlatmak için yalın fiil ('find') yerine Past Simple ('found') kullanılmalıdır."
       },
       {
-        "en": "A young archaeologist found an ancient copper ship nail among the seaweed while the team was studying the rock formations in the tidal zone.",
-        "pron": "ı yang aarkiALıcist faund en EYNşınt KApır şip neyl ıMANG dı Sİİviid vayl dı tiim vaz STAdiing dı rak foorMEYşınz in dı TAYdıl zoun",
+        "en": "My sister found an old silver key inside the jacket while my mother was cooking dinner in the kitchen.",
+        "pron": "may SİStır faund en ould SİLvır kii inSAYD dı CEkıt vayl may MAder vaz KUking Dİnır in dı Kİçın",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "A young archaeologist was finding an ancient copper ship nail among the seaweed while the team was studying the rock formations in the tidal zone.",
-        "pron": "ı yang aarkiALıcist vaz FAYNding en EYNşınt KApır şip neyl ıMANG dı Sİİviid vayl dı tiim vaz STAdiing dı rak foorMEYşınz in dı TAYdıl zoun",
+        "en": "My sister was finding an old silver key inside the jacket while my mother was cooking dinner in the kitchen.",
+        "pron": "may SİStır vaz FAYNding en ould SİLvır kii inSAYD dı CEkıt vayl may MAder vaz KUking Dİnır in dı Kİçın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "İnceleme sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
+        "whyNotTR": "Yemek pişirme sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
       },
       {
-        "en": "A young archaeologist found an ancient copper ship nail among the seaweed while the team were studying the rock formations in the tidal zone.",
-        "pron": "ı yang aarkiALıcist faund en EYNşınt KApır şip neyl ıMANG dı Sİİviid vayl dı tiim vöör STAdiing dı rak foorMEYşınz in dı TAYdıl zoun",
+        "en": "My sister found an old silver key inside the jacket while my mother were cooking dinner in the kitchen.",
+        "pron": "may SİStır faund en ould SİLvır kii inSAYD dı CEkıt vayl may MAder vöör KUking Dİnır in dı Kİçın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the team' tekil bir topluluk adı ('it') olarak kullanıldığı için 'were' yerine 'was' yardımcı fiili tercih edilmelidir."
+        "whyNotTR": "'my mother' tekil özne ('she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte devam eden bir inceleme ('while the team was studying') sırasında gerçekleşen anlık keşif düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
-    "expEN": "A sudden discovery ('found', past of 'find') made during an ongoing study ('while the team was studying') takes the Past Simple.",
-    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого дослідження ('while the team was studying') вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir yemek pişirme ('while my mother was cooking') sırasında gerçekleşen anlık bulma eylemi düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
+    "expEN": "A sudden find ('found', past of 'find') made during an ongoing action ('while my mother was cooking') takes the Past Simple.",
+    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалої дії ('while my mother was cooking') вживається у Past Simple."
   },
   {
     "level": "B1",
@@ -42828,51 +42828,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_CONT",
-    "category": "B1 Süren Geçmiş Zaman - Kutup Araştırması ve Düzensiz Fiil (Past Continuous + when)",
-    "tr": "Yedek ısıtma sistemi aniden devre dışı kaldığında baş araştırmacı buzul altı gölünün derinlik haritasını inceliyordu.",
-    "ua": "Головни́й дослі́дник вивча́в ка́рту глиби́н підльодовико́вого о́зера, коли́ резервна систе́ма опа́лення ра́птом ви́мкнулася.",
-    "uaPron": "holovNIY dosLİDnık vıvÇAV KARtu hlıBIN pidlyodovıKOvoho Ozera, koLI reZERVna sısTEma oPAlennya RAPtom VİMknulasya",
+    "category": "B1 Süren Geçmiş Zaman - İş Ortamı ve Düzensiz Fiil (Past Continuous + when)",
+    "tr": "Ofiste alarm aniden çaldığında iş arkadaşım dizüstü bilgisayarında haftalık programı okuyordu.",
+    "ua": "Моя́ коле́га чита́ла тижне́вий гра́фік на ноутбу́ці, коли́ в о́фісі ра́птом спрацюва́в сигна́л.",
+    "uaPron": "moYA koLEha çıTAla tıjNEvıy HRAfik na noutBUtsi, koLI v Ofisi RAPtom spratsyuVAV sıhNAL",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The chief researcher were examining the depth map of the subglacial lake when the backup heating system suddenly went off.",
-        "pron": "dı çiif riSÖRçır vöör igZEmining dı depθ mep ov dı sabGLEYşıl leyk ven dı BEKap Hİİting SİStım SAdınli vent oof",
+        "en": "My colleague were reading the weekly schedule on her laptop when the alarm suddenly went off in the office.",
+        "pron": "may KAliig vöör Rİİding dı Vİİkli SKEcuul on hör LEPtap ven di ıLAARM SAdınli vent oof in di Ofıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The chief researcher' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My colleague' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The chief researcher was examine the depth map of the subglacial lake when the backup heating system suddenly went off.",
-        "pron": "dı çiif riSÖRçır vaz igZEmın dı depθ mep ov dı sabGLEYşıl leyk ven dı BEKap Hİİting SİStım SAdınli vent oof",
+        "en": "My colleague was read the weekly schedule on her laptop when the alarm suddenly went off in the office.",
+        "pron": "may KAliig vaz riid dı Vİİkli SKEcuul on hör LEPtap ven di ıLAARM SAdınli vent oof in di Ofıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('examining')."
+        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('reading')."
       },
       {
-        "en": "The chief researcher was examining the depth map of the subglacial lake when the backup heating system suddenly goed off.",
-        "pron": "dı çiif riSÖRçır vaz igZEmining dı depθ mep ov dı sabGLEYşıl leyk ven dı BEKap Hİİting SİStım SAdınli goud oof",
+        "en": "My colleague was reading the weekly schedule on her laptop when the alarm suddenly goed off in the office.",
+        "pron": "may KAliig vaz Rİİding dı Vİİkli SKEcuul on hör LEPtap ven di ıLAARM SAdınli goud oof in di Ofıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'go' düzensiz bir fiildir; 2. hâli 'goed' değil 'went' olarak çekimlenir."
       },
       {
-        "en": "The chief researcher was examining the depth map of the subglacial lake when the backup heating system suddenly went off.",
-        "pron": "dı çiif riSÖRçır vaz igZEmining dı depθ mep ov dı sabGLEYşıl leyk ven dı BEKap Hİİting SİStım SAdınli vent oof",
+        "en": "My colleague was reading the weekly schedule on her laptop when the alarm suddenly went off in the office.",
+        "pron": "may KAliig vaz Rİİding dı Vİİkli SKEcuul on hör LEPtap ven di ıLAARM SAdınli vent oof in di Ofıs",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The chief researcher examining the depth map of the subglacial lake when the backup heating system suddenly went off.",
-        "pron": "dı çiif riSÖRçır igZEmining dı depθ mep ov dı sabGLEYşıl leyk ven dı BEKap Hİİting SİStım SAdınli vent oof",
+        "en": "My colleague reading the weekly schedule on her laptop when the alarm suddenly went off in the office.",
+        "pron": "may KAliig Rİİding dı Vİİkli SKEcuul on hör LEPtap ven di ıLAARM SAdınli vent oof in di Ofıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Past Continuous yapısında 'was' yardımcı fiili eksik bırakılamaz."
       }
     ],
-    "expTR": "Geçmişte ısıtma sistemi devre dışı kaldığı anda ('when the backup heating system suddenly went off') sürmekte olan inceleme işi Past Continuous ('was examining') ile ifade edilir; 'go' fiilinin 2. hâli 'went'tir.",
-    "expEN": "An ongoing examination in progress at the moment the heating system went off ('when the backup heating system suddenly went off') uses the Past Continuous ('was examining'); 'went' is the irregular past of 'go'.",
-    "expUA": "Тривале вивчення карти в момент, коли система опалення раптом вимкнулася ('when the backup heating system suddenly went off'), передається через Past Continuous ('was examining'); 'went' — форма минулого часу від 'go'."
+    "expTR": "Geçmişte alarm çaldığı anda ('when the alarm suddenly went off') sürmekte olan okuma işi Past Continuous ('was reading') ile ifade edilir; 'go' fiilinin 2. hâli 'went'tir.",
+    "expEN": "An ongoing reading action at the moment the alarm went off ('when the alarm suddenly went off') uses the Past Continuous ('was reading'); 'went' is the irregular past of 'go'.",
+    "expUA": "Тривале читання графіка в момент, коли спрацював сигнал ('when the alarm suddenly went off'), передається через Past Continuous ('was reading'); 'went' — форма минулого часу від 'go'."
   },
   {
     "level": "B1",
@@ -43269,51 +43269,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Rüzgâr Türbini Bakımı ve Düzensiz Fiiller (Past Simple + while)",
-    "tr": "Teknisyenler rüzgâr türbininin rotor kanatlarını incelerken şiddetli bir fırtına çelik destek kolunu aniden eğdi ve sensör kablolarını kopardı.",
-    "ua": "Си́льний шторм ра́птом зігну́в стале́вий опорний кронште́йн і розірва́в ка́белі да́тчиків, по́ки те́хніки огляда́ли ло́паті ро́тора вітрово́ї турбі́ни.",
-    "uaPron": "SILnıy ştorm RAPtom zihNUV staLEvıy oPORnıy kronŞTEYN i rozirVAV KAbeli DATçıkiv, POkı TEHnikı ohlyaDAlı LOpati ROtora vitroVOyi turBİnı",
+    "category": "B1 Geçmiş Zaman - Günlük Hava Olayı ve Düzensiz Fiiller (Past Simple + while)",
+    "tr": "Arkadaşlarım otobüs durağında beklerken sert bir rüzgâr şemsiyemi aniden eğdi ve alışveriş çantamı yırttı.",
+    "ua": "Си́льний ві́тер ра́птом зігну́в мою́ парасо́льку й порва́в су́мку для поку́пок, по́ки дру́зі чека́ли на зупи́нці.",
+    "uaPron": "SILnıy Vİter RAPtom zihNUV moYU paraSOLku y porVAV SUMku dlya poKUpok, POkı DRUzi çeKAlı na zuPINtsi",
     "correctIndex": 1,
     "options": [
       {
-        "en": "A severe storm suddenly bended the steel support bracket and teared the sensor cables while the technicians were inspecting the rotor blades of the wind turbine.",
-        "pron": "ı sıVİİR stoorm SAdınli BENdıd dı stiil sıPOORT BREkıt end teırd dı SENsır KEYbılz vayl dı tekNİşınz vöör inSPEKting dı ROUtır bleydz ov dı vind TÖRbın",
+        "en": "A strong wind suddenly bended my umbrella and teared my shopping bag while my friends were waiting at the bus stop.",
+        "pron": "ı strong vind SAdınli BENdıd may amBRElı end teırd may ŞAping beg vayl may frendz vöör VEYting et dı bas stap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'bend' ve 'tear' düzensiz fiillerdir; 2. hâlleri 'bent' ve 'tore' olarak çekimlenir."
       },
       {
-        "en": "A severe storm suddenly bent the steel support bracket and tore the sensor cables while the technicians were inspecting the rotor blades of the wind turbine.",
-        "pron": "ı sıVİİR stoorm SAdınli bent dı stiil sıPOORT BREkıt end toor dı SENsır KEYbılz vayl dı tekNİşınz vöör inSPEKting dı ROUtır bleydz ov dı vind TÖRbın",
+        "en": "A strong wind suddenly bent my umbrella and tore my shopping bag while my friends were waiting at the bus stop.",
+        "pron": "ı strong vind SAdınli bent may amBRElı end toor may ŞAping beg vayl may frendz vöör VEYting et dı bas stap",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "A severe storm suddenly was bending the steel support bracket and tore the sensor cables while the technicians were inspecting the rotor blades of the wind turbine.",
-        "pron": "ı sıVİİR stoorm SAdınli vaz BENding dı stiil sıPOORT BREkıt end toor dı SENsır KEYbılz vayl dı tekNİşınz vöör inSPEKting dı ROUtır bleydz ov dı vind TÖRbın",
+        "en": "A strong wind suddenly was bending my umbrella and tore my shopping bag while my friends were waiting at the bus stop.",
+        "pron": "ı strong vind SAdınli vaz BENding may amBRElı end toor may ŞAping beg vayl may frendz vöör VEYting et dı bas stap",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Arka planda süren inceleme işini bölen anlık eğilme ve kopma olayı Past Continuous değil Past Simple ('bent / tore') ile anlatılır."
+        "whyNotTR": "Arka planda süren bekleme işini bölen anlık eğilme ve yırtılma olayı Past Continuous değil Past Simple ('bent / tore') ile anlatılır."
       },
       {
-        "en": "A severe storm suddenly bent the steel support bracket and tore the sensor cables while the technicians was inspecting the rotor blades of the wind turbine.",
-        "pron": "ı sıVİİR stoorm SAdınli bent dı stiil sıPOORT BREkıt end toor dı SENsır KEYbılz vayl dı tekNİşınz vaz inSPEKting dı ROUtır bleydz ov dı vind TÖRbın",
+        "en": "A strong wind suddenly bent my umbrella and tore my shopping bag while my friends was waiting at the bus stop.",
+        "pron": "ı strong vind SAdınli bent may amBRElı end toor may ŞAping beg vayl may frendz vaz VEYting et dı bas stap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the technicians' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my friends' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "A severe storm suddenly bends the steel support bracket and tears the sensor cables while the technicians were inspecting the rotor blades of the wind turbine.",
-        "pron": "ı sıVİİR stoorm SAdınli bendz dı stiil sıPOORT BREkıt end teırz dı SENsır KEYbılz vayl dı tekNİşınz vöör inSPEKting dı ROUtır bleydz ov dı vind TÖRbın",
+        "en": "A strong wind suddenly bends my umbrella and tears my shopping bag while my friends were waiting at the bus stop.",
+        "pron": "ı strong vind SAdınli bendz may amBRElı end teırz may ŞAping beg vayl may frendz vöör VEYting et dı bas stap",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış anlık olayları anlatmak için Geniş Zaman ('bends / tears') yerine Past Simple ('bent / tore') kullanılmalıdır."
       }
     ],
-    "expTR": "'while' bağlacı cümle ortasında kullanıldığında virgül konmaz; arka planda süren eylemi ('were inspecting') kesen ani olaylar düzensiz 'bend' ('bent') ve 'tear' ('tore') fiillerinin 2. hâlleriyle kurulur.",
-    "expEN": "No comma is needed when 'while' appears in the middle; sudden events ('bent' and 'tore') interrupting an ongoing action ('were inspecting') use the Past Simple forms of irregular verbs.",
-    "expUA": "Коли 'while' стоїть у середині речення, кома не ставиться; раптові події ('bent' від 'bend' та 'tore' від 'tear'), що переривають тривалу фонову дію ('were inspecting'), вживаються у Past Simple."
+    "expTR": "'while' bağlacı cümle ortasında kullanıldığında virgül konmaz; arka planda süren eylemi ('were waiting') kesen ani olaylar düzensiz 'bend' ('bent') ve 'tear' ('tore') fiillerinin 2. hâlleriyle kurulur.",
+    "expEN": "No comma is needed when 'while' appears in the middle; sudden events ('bent' and 'tore') interrupting an ongoing action ('were waiting') use the Past Simple forms of irregular verbs.",
+    "expUA": "Коли 'while' стоїть у середині речення, кома не ставиться; раптові події ('bent' від 'bend' та 'tore' від 'tear'), що переривають тривалу фонову дію ('were waiting'), вживаються у Past Simple."
   },
   {
     "level": "B1",
@@ -43368,42 +43368,42 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
-    "tr": "Arkeolog gizli odayı açar açmaz taş tabletleri aldı ve araştırma kampına geri götürdü.",
-    "ua": "Щойно архео́лог відчини́в тає́мну кімна́ту, він узя́в ка́м'яні табли́чки й відні́с їх наза́д до дослі́дницького та́бору.",
-    "uaPron": "ŞÇOYno arheOloh vidçıNIV taYEMnu kimNAtu, vin uZYAV KAMyani tabLIÇkı y vidNİS yih naZAD do dosLİDnıts'koho TAboru",
+    "tr": "Babam arabanın kapısını açar açmaz poşetleri aldı ve mutfağa geri götürdü.",
+    "ua": "Щойно та́то відімкну́в две́рі маши́ни, він узя́в паке́ти й зані́с їх наза́д на ку́хню.",
+    "uaPron": "ŞÇOYno TAto vidimkNUV DVEri maŞInı, vin uZYAV paKEtı y zaNİS yih naZAD na KUHnyu",
     "correctIndex": 0,
     "options": [
       {
-        "en": "As soon as the archaeologist unlocked the secret room, he took the stone tablets and brought them back to the research camp.",
-        "pron": "ez suun ez di aarkiALıcist anLAKT dı Sİİkrıt ruum, hii tuk dı stoun TEBlıts end broot dem bek tu dı riSÖRÇ kemp",
+        "en": "As soon as my father unlocked the car door, he took the bags and brought them back to the kitchen.",
+        "pron": "ez suun ez may FAder anLAKT dı kaar door, hii tuk dı begz end broot dem bek tu dı Kİçın",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "As soon as the archaeologist unlocked the secret room, he taked the stone tablets and bringed them back to the research camp.",
-        "pron": "ez suun ez di aarkiALıcist anLAKT dı Sİİkrıt ruum, hii teykt dı stoun TEBlıts end bringd dem bek tu dı riSÖRÇ kemp",
+        "en": "As soon as my father unlocked the car door, he taked the bags and bringed them back to the kitchen.",
+        "pron": "ez suun ez may FAder anLAKT dı kaar door, hii teykt dı begz end bringd dem bek tu dı Kİçın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'take' ve 'bring' düzensiz fiillerdir; 2. hâlleri 'took' ve 'brought' olarak çekimlenir."
       },
       {
-        "en": "As soon as the archaeologist was unlocking the secret room, he took the stone tablets and brought them back to the research camp.",
-        "pron": "ez suun ez di aarkiALıcist vaz anLAking dı Sİİkrıt ruum, hii tuk dı stoun TEBlıts end broot dem bek tu dı riSÖRÇ kemp",
+        "en": "As soon as my father was unlocking the car door, he took the bags and brought them back to the kitchen.",
+        "pron": "ez suun ez may FAder vaz anLAking dı kaar door, hii tuk dı begz end broot dem bek tu dı Kİçın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('unlocked / took / brought') ile kurulur."
       },
       {
-        "en": "As soon as the archaeologist unlocked the secret room, he take the stone tablets and bring them back to the research camp.",
-        "pron": "ez suun ez di aarkiALıcist anLAKT dı Sİİkrıt ruum, hii teyk dı stoun TEBlıts end bring dem bek tu dı riSÖRÇ kemp",
+        "en": "As soon as my father unlocked the car door, he take the bags and bring them back to the kitchen.",
+        "pron": "ez suun ez may FAder anLAKT dı kaar door, hii teyk dı begz end bring dem bek tu dı Kİçın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemler için yalın fiiller ('take / bring') değil Past Simple ('took / brought') kullanılmalıdır."
       },
       {
-        "en": "As soon as the archaeologist unlocks the secret room, he took the stone tablets and brought them back to the research camp.",
-        "pron": "ez suun ez di aarkiALıcist anLAKS dı Sİİkrıt ruum, hii tuk dı stoun TEBlıts end broot dem bek tu dı riSÖRÇ kemp",
+        "en": "As soon as my father unlocks the car door, he took the bags and brought them back to the kitchen.",
+        "pron": "ez suun ez may FAder anLAKS dı kaar door, hii tuk dı begz end broot dem bek tu dı Kİçın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('unlocks') kullanılamaz."
@@ -43661,51 +43661,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Restorasyon Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
-    "tr": "Restoratörler antik freskleri temizlerken dikkatsiz bir asistan cam iksir şişesini tuttu ama mermer zeminde düşürüp kırdı.",
-    "ua": "Необа́чний асисте́нт трима́в скляни́й флако́н для елікси́ру, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори очи́щували анти́чні фре́ски.",
-    "uaPron": "neoBAÇnıy asısTENT trıMAV sklyaNIY flaKON dlya elıkSIru, aLE vpusTIV i rozBIV yoHO na marmuROviy pidLOzi, POkı restavRAtorı oÇIşçuvalı anTIÇni FRESkı",
+    "category": "B1 Geçmiş Zaman - Restoran Olayı ve Düzensiz Fiiller (Past Simple + while)",
+    "tr": "Misafirler akşam yemeği sipariş ederken yorgun bir garson cam su şişesini tuttu ama yerde düşürüp kırdı.",
+    "ua": "Вто́млений офіціа́нт трима́в скляну́ пля́шку води́, але́ впусти́в і розби́в її́ на підло́зі, по́ки го́сті замовля́ли вече́рю.",
+    "uaPron": "VTOmlenıy ofitsiANT trıMAV sklyaNU PLYAşku voDI, aLE vpusTIV i rozBIV yiYİ na pidLOzi, POkı HOSti zamovLYAlı veÇEryu",
     "correctIndex": 4,
     "options": [
       {
-        "en": "A careless assistant holded the glass elixir bottle, but dropped and breaked it on the marble floor while the restorers were cleaning the ancient frescoes.",
-        "pron": "ı KEIRlıs ıSİStınt HOULdıd dı gles iLİKsır BAtıl, bat drapt end breykt it on dı MAARbıl floor vayl dı riSTOOrırz vöör KLİİning di EYNşınt FRESkouz",
+        "en": "A tired waiter holded the glass water bottle, but dropped and breaked it on the floor while the guests were ordering dinner.",
+        "pron": "ı TAYırd VEYtır HOULdıd dı gles VOtır BAtıl, bat drapt end breykt it on dı floor vayl dı gests vöör OORdıring Dİnır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'hold' ('held') ve 'break' ('broke') düzensiz fiillerdir; 2. hâlleri 'holded' ve 'breaked' olarak çekimlenmez."
       },
       {
-        "en": "A careless assistant was holding the glass elixir bottle, but dropped and broke it on the marble floor while the restorers were cleaning the ancient frescoes.",
-        "pron": "ı KEIRlıs ıSİStınt vaz HOULding dı gles iLİKsır BAtıl, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör KLİİning di EYNşınt FRESkouz",
+        "en": "A tired waiter was holding the glass water bottle, but dropped and broke it on the floor while the guests were ordering dinner.",
+        "pron": "ı TAYırd VEYtır vaz HOULding dı gles VOtır BAtıl, bat drapt end brouk it on dı floor vayl dı gests vöör OORdıring Dİnır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Temizlik sürerken gerçekleşen anlık tutma, düşürme ve kırma eylemleri Past Simple ('held / dropped / broke') ile ifade edilir."
+        "whyNotTR": "Sipariş sürerken gerçekleşen anlık tutma, düşürme ve kırma eylemleri Past Simple ('held / dropped / broke') ile ifade edilir."
       },
       {
-        "en": "A careless assistant held the glass elixir bottle, but dropped and broke it on the marble floor while the restorers was cleaning the ancient frescoes.",
-        "pron": "ı KEIRlıs ıSİStınt held dı gles iLİKsır BAtıl, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vaz KLİİning di EYNşınt FRESkouz",
+        "en": "A tired waiter held the glass water bottle, but dropped and broke it on the floor while the guests was ordering dinner.",
+        "pron": "ı TAYırd VEYtır held dı gles VOtır BAtıl, bat drapt end brouk it on dı floor vayl dı gests vaz OORdıring Dİnır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the restorers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'the guests' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "A careless assistant holds the glass elixir bottle, but drops and breaks it on the marble floor while the restorers were cleaning the ancient frescoes.",
-        "pron": "ı KEIRlıs ıSİStınt houldz dı gles iLİKsır BAtıl, bat draps end breyks it on dı MAARbıl floor vayl dı riSTOOrırz vöör KLİİning di EYNşınt FRESkouz",
+        "en": "A tired waiter holds the glass water bottle, but drops and breaks it on the floor while the guests were ordering dinner.",
+        "pron": "ı TAYırd VEYtır houldz dı gles VOtır BAtıl, bat draps end breyks it on dı floor vayl dı gests vöör OORdıring Dİnır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış anlık olayları anlatmak için Geniş Zaman ('holds / drops / breaks') yerine Past Simple ('held / dropped / broke') kullanılmalıdır."
       },
       {
-        "en": "A careless assistant held the glass elixir bottle, but dropped and broke it on the marble floor while the restorers were cleaning the ancient frescoes.",
-        "pron": "ı KEIRlıs ıSİStınt held dı gles iLİKsır BAtıl, bat drapt end brouk it on dı MAARbıl floor vayl dı riSTOOrırz vöör KLİİning di EYNşınt FRESkouz",
+        "en": "A tired waiter held the glass water bottle, but dropped and broke it on the floor while the guests were ordering dinner.",
+        "pron": "ı TAYırd VEYtır held dı gles VOtır BAtıl, bat drapt end brouk it on dı floor vayl dı gests vöör OORdıring Dİnır",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Geçmişte devam eden bir temizlik ('while the restorers were cleaning') sırasında gerçekleşen ani olaylar düzensiz 'hold' ('held'), 'break' ('broke') ve düzenli 'drop' ('dropped') fiillerinin Past Simple hâlleriyle kurulur.",
-    "expEN": "Sudden events ('held', 'dropped', and 'broke') interrupting an ongoing cleaning task ('while the restorers were cleaning') use the Past Simple.",
-    "expUA": "Раптові події ('held' від 'hold', 'dropped' і 'broke' від 'break'), що перервали тривале очищення ('while the restorers were cleaning'), передаються формою Past Simple."
+    "expTR": "Geçmişte devam eden bir sipariş ('while the guests were ordering') sırasında gerçekleşen ani olaylar düzensiz 'hold' ('held'), 'break' ('broke') ve düzenli 'drop' ('dropped') fiillerinin Past Simple hâlleriyle kurulur.",
+    "expEN": "Sudden events ('held', 'dropped', and 'broke') interrupting an ongoing order ('while the guests were ordering') use the Past Simple.",
+    "expUA": "Раптові події ('held' від 'hold', 'dropped' і 'broke' від 'break'), що перервали тривале замовлення ('while the guests were ordering'), передаються формою Past Simple."
   },
   {
     "level": "B1",
@@ -44103,50 +44103,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
-    "tr": "Şiddetli fırtına kıyı kasabasını vurduğunda işçiler neden hâlâ deniz duvarındaki çelik kapakları kaynaklıyorlardı?",
-    "ua": "Чому́ робі́тники все ще зва́рювали стале́ві засу́вки на морські́й стіні́, коли́ си́льний шторм накри́в прибере́жне місте́чко?",
-    "uaPron": "çoMU roBİTnıkı vse şçe ZVAryuvalı staLEvi zaSUVkı na morSKİY stiNİ, koLI SILnıy ştorm naKRIV prıbeREJne misTEÇko",
+    "tr": "Şiddetli yağmur mahalleyi vurduğunda komşular neden hâlâ bahçe kapısını boyuyorlardı?",
+    "ua": "Чому́ сусі́ди все ще фа́рбували садо́ві воро́та, коли́ си́льний дощ накри́в райо́н?",
+    "uaPron": "çoMU suSİdı vse şçe FARbuvalı saDOvi voROta, koLI SILnıy doşç naKRIV raYON",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Why were the workers still welding the steel floodgates on the seawall when the severe storm struck the coastal town?",
-        "pron": "vay vöör dı VÖRkırz stil VELding dı stiil FLADgeyts on dı Sİİvool ven dı sıVİİR stoorm strak dı KOUstıl taun",
+        "en": "Why were the neighbors still painting the garden door when the heavy rain struck the neighborhood?",
+        "pron": "vay vöör dı NEYbırz stil PEYNting dı GAARdın door ven dı HEvi reyn strak dı NEYbırhud",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "Why was the workers still welding the steel floodgates on the seawall when the severe storm struck the coastal town?",
-        "pron": "vay vaz dı VÖRkırz stil VELding dı stiil FLADgeyts on dı Sİİvool ven dı sıVİİR stoorm strak dı KOUstıl taun",
+        "en": "Why was the neighbors still painting the garden door when the heavy rain struck the neighborhood?",
+        "pron": "vay vaz dı NEYbırz stil PEYNting dı GAARdın door ven dı HEvi reyn strak dı NEYbırhud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the workers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'the neighbors' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Why the workers were still welding the steel floodgates on the seawall when the severe storm struck the coastal town?",
-        "pron": "vay dı VÖRkırz vöör stil VELding dı stiil FLADgeyts on dı Sİİvool ven dı sıVİİR stoorm strak dı KOUstıl taun",
+        "en": "Why the neighbors were still painting the garden door when the heavy rain struck the neighborhood?",
+        "pron": "vay dı NEYbırz vöör stil PEYNting dı GAARdın door ven dı HEvi reyn strak dı NEYbırhud",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('the workers') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('the neighbors') önce gelmelidir."
       },
       {
-        "en": "Why were the workers still welding the steel floodgates on the seawall when the severe storm striked the coastal town?",
-        "pron": "vay vöör dı VÖRkırz stil VELding dı stiil FLADgeyts on dı Sİİvool ven dı sıVİİR stoorm straykt dı KOUstıl taun",
+        "en": "Why were the neighbors still painting the garden door when the heavy rain striked the neighborhood?",
+        "pron": "vay vöör dı NEYbırz stil PEYNting dı GAARdın door ven dı HEvi reyn straykt dı NEYbırhud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'strike' düzensiz bir fiildir; 2. hâli 'striked' değil 'struck' olarak çekimlenir."
       },
       {
-        "en": "Why were the workers still weld the steel floodgates on the seawall when the severe storm struck the coastal town?",
-        "pron": "vay vöör dı VÖRkırz stil veld dı stiil FLADgeyts on dı Sİİvool ven dı sıVİİR stoorm strak dı KOUstıl taun",
+        "en": "Why were the neighbors still paint the garden door when the heavy rain struck the neighborhood?",
+        "pron": "vay vöör dı NEYbırz stil peynt dı GAARdın door ven dı HEvi reyn strak dı NEYbırhud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('welding')."
+        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('painting')."
       }
     ],
-    "expTR": "Geçmişte belirli bir an ('when the severe storm struck the coastal town') yaşandığı sırada sürmekte olan bir eylemin nedenini çoğul öznede sorarken 'Why + were + Özne + V-ing?' kalıbı kullanılır; 'strike' fiilinin 2. hâli 'struck'tır.",
-    "expEN": "Ask why an action was still in progress at a past moment ('when the severe storm struck the coastal town') using 'Why + were + Plural Subject + V-ing?'; 'struck' is the irregular past of 'strike'.",
-    "expUA": "Щоб запитати, чому дія все ще тривала в певний момент минулого ('when the severe storm struck the coastal town'), для множини вживається схема 'Why + were + Підмет + V-ing?'; 'struck' — форма минулого часу від 'strike'."
+    "expTR": "Geçmişte belirli bir an ('when the heavy rain struck') yaşandığı sırada sürmekte olan bir eylemin nedenini çoğul öznede sorarken 'Why + were + Özne + V-ing?' kalıbı kullanılır; 'strike' fiilinin 2. hâli 'struck'tır.",
+    "expEN": "Ask why an action was still in progress at a past moment ('when the heavy rain struck') using 'Why + were + Plural Subject + V-ing?'; 'struck' is the irregular past of 'strike'.",
+    "expUA": "Щоб запитати, чому дія все ще тривала в певний момент минулого ('when the heavy rain struck'), для множини вживається схема 'Why + were + Підмет + V-ing?'; 'struck' — форма минулого часу від 'strike'."
   },
   {
     "level": "B1",
@@ -44201,99 +44201,99 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
-    "tr": "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık kuzey körfezini taramıyordu.",
-    "ua": "Рятува́льні геліко́птери вже не обсте́жували півні́чну зато́ку, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
-    "uaPron": "ryatuVALni heliKOPterı vje ne obSTEjuvalı pivNİÇnu zaTOku, koLI ZNİKle dosLİDnıts'ke SUDno naREŞti poverNUlosya do HAvani",
+    "tr": "Yolcu sonunda otobüs durağına döndüğünde şoförler artık caddede beklemiyordu.",
+    "ua": "Воді́ї вже не чека́ли на ву́лиці, коли́ пасажи́р наре́шті поверну́вся на автобу́сну зупи́нку.",
+    "uaPron": "vodiYİ vje ne çeKAlı na VUlıtsi, koLI pasaJIR naREŞti poverNUVsya na avTObusnu zuPINku",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The rescue helicopters wasn't scanning the northern bay anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VOzınt SKEning dı NOORdırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The drivers wasn't waiting on the street anymore when the passenger finally came back to the bus stop.",
+        "pron": "dı DRAYvırz VOzınt VEYting on dı striit eniMOOR ven dı PEsıncır FAYnıli keym bek tu dı bas stap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The rescue helicopters' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The drivers' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The rescue helicopters didn't scanning the northern bay anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz Dİdınt SKEning dı NOORdırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The drivers didn't waiting on the street anymore when the passenger finally came back to the bus stop.",
+        "pron": "dı DRAYvırz Dİdınt VEYting on dı striit eniMOOR ven dı PEsıncır FAYnıli keym bek tu dı bas stap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The rescue helicopters weren't scanning the northern bay anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı NOORdırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The drivers weren't waiting on the street anymore when the passenger finally came back to the bus stop.",
+        "pron": "dı DRAYvırz VÖÖRınt VEYting on dı striit eniMOOR ven dı PEsıncır FAYnıli keym bek tu dı bas stap",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The rescue helicopters weren't scanning the northern bay anymore when the missing research vessel finally comed back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı NOORdırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli kamd bek tu dı HAARbır",
+        "en": "The drivers weren't waiting on the street anymore when the passenger finally comed back to the bus stop.",
+        "pron": "dı DRAYvırz VÖÖRınt VEYting on dı striit eniMOOR ven dı PEsıncır FAYnıli kamd bek tu dı bas stap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'come' düzensiz bir fiildir; 2. hâli 'comed' değil 'came' olarak çekimlenir."
       },
       {
-        "en": "The rescue helicopters weren't scan the northern bay anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt sken dı NOORdırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The drivers weren't wait on the street anymore when the passenger finally came back to the bus stop.",
+        "pron": "dı DRAYvırz VÖÖRınt veyt on dı striit eniMOOR ven dı PEsıncır FAYnıli keym bek tu dı bas stap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('scanning')."
+        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('waiting')."
       }
     ],
-    "expTR": "Geçmişte keşif gemisi limana döndüğü anda ('when the missing research vessel finally came back') artık devam etmeyen tarama eylemi çoğul özneyle 'weren't + V-ing' ('weren't scanning') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
-    "expEN": "An action no longer in progress when the research vessel returned ('when the missing research vessel finally came back') uses 'weren't + V-ing' ('weren't scanning'); 'came' is the irregular past of 'come'.",
-    "expUA": "Дія, що вже не тривала в момент повернення судна ('when the missing research vessel finally came back'), для множини передається через 'weren't + V-ing' ('weren't scanning'); 'came' — форма минулого часу від 'come'."
+    "expTR": "Geçmişte yolcu durağa döndüğü anda ('when the passenger finally came back') artık devam etmeyen bekleme eylemi çoğul özneyle 'weren't + V-ing' ('weren't waiting') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
+    "expEN": "An action no longer in progress when the passenger returned ('when the passenger finally came back') uses 'weren't + V-ing' ('weren't waiting'); 'came' is the irregular past of 'come'.",
+    "expUA": "Дія, що вже не тривала в момент повернення пасажира ('when the passenger finally came back'), для множини передається через 'weren't + V-ing' ('weren't waiting'); 'came' — форма минулого часу від 'come'."
   },
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Cam Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
-    "tr": "Cam ustaları sıcak fırında kristal vazoları şekillendirirken şiddetli bir rüzgâr havalandırma kapağını aniden savurdu ve cam rafı kırdı.",
-    "ua": "Си́льний ві́тер ра́птом розчахну́в вентиляці́йну заслі́нку й розби́в скляну́ поли́цю, по́ки склоду́ви формува́ли криштале́ві ва́зи бі́ля гаря́чої пе́чі.",
-    "uaPron": "SILnıy Vİter RAPtom rozçahNUV ventılyaTSİYnu zasLİNku y rozBIV sklyaNU poLItsyu, POkı skloDUvı formuVAlı krıştaLEvi VAzı Bİlya haRYAçoyi PEçi",
+    "category": "B1 Geçmiş Zaman - Ev Olayı ve Düzensiz Fiiller (Past Simple + while)",
+    "tr": "Anne babam kanepede dinlenirken sert bir rüzgâr yatak odasının penceresini aniden savurarak açtı ve lambayı kırdı.",
+    "ua": "Си́льний ві́тер ра́птом розчахну́в вікно́ у спа́льні й розби́в ла́мпу, по́ки мої́ батьки́ відпочива́ли на дива́ні.",
+    "uaPron": "SILnıy Vİter RAPtom rozçahNUV vikNO u SPALni y rozBIV LAMpu, POkı moYİ batKI vidpoçıVAlı na dıVAni",
     "correctIndex": 1,
     "options": [
       {
-        "en": "A strong wind suddenly flang open the ventilation flap and breaked the glass shelf while the glassblowers were shaping crystal vases by the hot furnace.",
-        "pron": "ı strong vind SAdınli fleng OUpın dı ventıLEYşın flep end breykt dı gles şelf vayl dı GLESblouırz vöör ŞEYping KRİStıl VEYzız bay dı hat FÖRnıs",
+        "en": "A strong wind suddenly flang open the bedroom window and breaked the lamp while my parents were resting on the sofa.",
+        "pron": "ı strong vind SAdınli fleng OUpın dı BEDruum VİNdou end breykt dı lemp vayl may PEırınts vöör RESting on dı SOUfı",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'fling' ve 'break' düzensiz fiillerdir; 2. hâlleri 'flung' ve 'broke' olarak çekimlenir."
       },
       {
-        "en": "A strong wind suddenly flung open the ventilation flap and broke the glass shelf while the glassblowers were shaping crystal vases by the hot furnace.",
-        "pron": "ı strong vind SAdınli flang OUpın dı ventıLEYşın flep end brouk dı gles şelf vayl dı GLESblouırz vöör ŞEYping KRİStıl VEYzız bay dı hat FÖRnıs",
+        "en": "A strong wind suddenly flung open the bedroom window and broke the lamp while my parents were resting on the sofa.",
+        "pron": "ı strong vind SAdınli flang OUpın dı BEDruum VİNdou end brouk dı lemp vayl may PEırınts vöör RESting on dı SOUfı",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "A strong wind suddenly was flinging open the ventilation flap and broke the glass shelf while the glassblowers were shaping crystal vases by the hot furnace.",
-        "pron": "ı strong vind SAdınli vaz FLİnging OUpın dı ventıLEYşın flep end brouk dı gles şelf vayl dı GLESblouırz vöör ŞEYping KRİStıl VEYzız bay dı hat FÖRnıs",
+        "en": "A strong wind suddenly was flinging open the bedroom window and broke the lamp while my parents were resting on the sofa.",
+        "pron": "ı strong vind SAdınli vaz FLİnging OUpın dı BEDruum VİNdou end brouk dı lemp vayl may PEırınts vöör RESting on dı SOUfı",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Arka planda süren şekillendirme işini bölen anlık savrulma ve kırılma olayı Past Continuous değil Past Simple ('flung / broke') ile anlatılır."
+        "whyNotTR": "Arka planda süren dinlenme işini bölen anlık savrulma ve kırılma olayı Past Continuous değil Past Simple ('flung / broke') ile anlatılır."
       },
       {
-        "en": "A strong wind suddenly flung open the ventilation flap and broke the glass shelf while the glassblowers was shaping crystal vases by the hot furnace.",
-        "pron": "ı strong vind SAdınli flang OUpın dı ventıLEYşın flep end brouk dı gles şelf vayl dı GLESblouırz vaz ŞEYping KRİStıl VEYzız bay dı hat FÖRnıs",
+        "en": "A strong wind suddenly flung open the bedroom window and broke the lamp while my parents was resting on the sofa.",
+        "pron": "ı strong vind SAdınli flang OUpın dı BEDruum VİNdou end brouk dı lemp vayl may PEırınts vaz RESting on dı SOUfı",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the glassblowers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my parents' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "A strong wind suddenly flings open the ventilation flap and breaks the glass shelf while the glassblowers were shaping crystal vases by the hot furnace.",
-        "pron": "ı strong vind SAdınli flingz OUpın dı ventıLEYşın flep end breyks dı gles şelf vayl dı GLESblouırz vöör ŞEYping KRİStıl VEYzız bay dı hat FÖRnıs",
+        "en": "A strong wind suddenly flings open the bedroom window and breaks the lamp while my parents were resting on the sofa.",
+        "pron": "ı strong vind SAdınli flingz OUpın dı BEDruum VİNdou end breyks dı lemp vayl may PEırınts vöör RESting on dı SOUfı",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış anlık olayları anlatmak için Geniş Zaman ('flings / breaks') yerine Past Simple ('flung / broke') kullanılmalıdır."
       }
     ],
-    "expTR": "'while' bağlacı cümle ortasında kullanıldığında virgül konmaz; arka planda süren eylemi ('were shaping') kesen ani olaylar düzensiz 'fling' ('flung') ve 'break' ('broke') fiillerinin 2. hâlleriyle kurulur.",
-    "expEN": "No comma is needed when 'while' appears in the middle; sudden events ('flung' and 'broke') interrupting an ongoing action ('were shaping') use the Past Simple forms of irregular verbs.",
-    "expUA": "Коли 'while' стоїть у середині речення, кома не ставиться; раптові події ('flung' від 'fling' та 'broke' від 'break'), що переривають тривалу фонову дію ('were shaping'), вживаються у Past Simple."
+    "expTR": "'while' bağlacı cümle ortasında kullanıldığında virgül konmaz; arka planda süren eylemi ('were resting') kesen ani olaylar düzensiz 'fling' ('flung') ve 'break' ('broke') fiillerinin 2. hâlleriyle kurulur.",
+    "expEN": "No comma is needed when 'while' appears in the middle; sudden events ('flung' and 'broke') interrupting an ongoing action ('were resting') use the Past Simple forms of irregular verbs.",
+    "expUA": "Коли 'while' стоїть у середині речення, кома не ставиться; раптові події ('flung' від 'fling' та 'broke' від 'break'), що переривають тривалу фонову дію ('were resting'), вживаються у Past Simple."
   },
   {
     "level": "B1",
@@ -44348,42 +44348,42 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
-    "tr": "Müzeci gizli bölmeyi açar açmaz gümüş pusulayı aldı ve onu koruma kasasına geri götürdü.",
-    "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний ко́мпас і відні́с його́ наза́д до захисно́го се́йфа.",
-    "uaPron": "ŞÇOYno kuRAtor vidçıNIV taYEMne vidDİlennya, vin uZYAV SRİBnıy KOMpas i vidNİS yoHO naZAD do zahısNOho SEYfa",
+    "tr": "Yönetici ofis kapısını açar açmaz yeni sözleşmeyi aldı ve onu toplantı odasına getirdi.",
+    "ua": "Щойно ме́неджер відчини́в две́рі о́фісу, він узя́в нови́й контра́кт і прині́с його́ до перегові́рної кімна́ти.",
+    "uaPron": "ŞÇOYno MEnejer vidçıNIV DVEri Ofisu, vin uZYAV noVIY konTRAKT i prıNİS yoHO do perehoVİRnoyi kimNAtı",
     "correctIndex": 0,
     "options": [
       {
-        "en": "As soon as the curator opened the secret compartment, he took the silver compass and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır OUpınd dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır KAMpıs end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as the manager opened the office door, he took the new contract and brought it to the meeting room.",
+        "pron": "ez suun ez dı MEnıcır OUpınd di Ofıs door, hii tuk dı nyuu KANtrekt end broot it tu dı Mİİting ruum",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "As soon as the curator opened the secret compartment, he taked the silver compass and bringed it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır OUpınd dı Sİİkrıt kımPAARTmınt, hii teykt dı SİLvır KAMpıs end bringd it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as the manager opened the office door, he taked the new contract and bringed it to the meeting room.",
+        "pron": "ez suun ez dı MEnıcır OUpınd di Ofıs door, hii teykt dı nyuu KANtrekt end bringd it tu dı Mİİting ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'take' ve 'bring' düzensiz fiillerdir; 2. hâlleri 'took' ve 'brought' olarak çekimlenir."
       },
       {
-        "en": "As soon as the curator was opening the secret compartment, he took the silver compass and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır vaz OUpıning dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır KAMpıs end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as the manager was opening the office door, he took the new contract and brought it to the meeting room.",
+        "pron": "ez suun ez dı MEnıcır vaz OUpıning di Ofıs door, hii tuk dı nyuu KANtrekt end broot it tu dı Mİİting ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('opened / took / brought') ile kurulur."
       },
       {
-        "en": "As soon as the curator opened the secret compartment, he take the silver compass and bring it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır OUpınd dı Sİİkrıt kımPAARTmınt, hii teyk dı SİLvır KAMpıs end bring it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as the manager opened the office door, he take the new contract and bring it to the meeting room.",
+        "pron": "ez suun ez dı MEnıcır OUpınd di Ofıs door, hii teyk dı nyuu KANtrekt end bring it tu dı Mİİting ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemler için yalın fiiller ('take / bring') değil Past Simple ('took / brought') kullanılmalıdır."
       },
       {
-        "en": "As soon as the curator opens the secret compartment, he took the silver compass and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır OUpınz dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır KAMpıs end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as the manager opens the office door, he took the new contract and brought it to the meeting room.",
+        "pron": "ez suun ez dı MEnıcır OUpınz di Ofıs door, hii tuk dı nyuu KANtrekt end broot it tu dı Mİİting ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('opens') kullanılamaz."
@@ -45671,50 +45671,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
-    "tr": "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık güney boğazını taramıyordu.",
-    "ua": "Рятува́льні геліко́птери вже не обсте́жували півде́нну прото́ку, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
-    "uaPron": "ryatuVALni heliKOPterı vje ne obSTEjuvalı pivDENnu proTOku, koLI ZNİKle dosLİDnıts'ke SUDno naREŞti poverNUlosya do HAvani",
+    "tr": "Antrenör sonunda spor salonuna döndüğünde takım arkadaşlarım artık koşu pistinde koşmuyordu.",
+    "ua": "Мої́ това́риші по кома́нді вже не бі́гали на бігові́й дорі́жці, коли́ тре́нер наре́шті поверну́вся до спортза́лу.",
+    "uaPron": "moYİ toVArışi po koMANdi vje ne Bİhalı na bihoVİY doRİJtsi, koLI TREner naREŞti poverNUVsya do sportZAlu",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The rescue helicopters wasn't scanning the southern strait anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VOzınt SKEning dı SAdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "My teammates wasn't running on the track anymore when the coach finally came back to the gym.",
+        "pron": "may TİİMmeyts VOzınt RAning on dı trek eniMOOR ven dı kouç FAYnıli keym bek tu dı cim",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The rescue helicopters' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My teammates' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The rescue helicopters didn't scanning the southern strait anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz Dİdınt SKEning dı SAdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "My teammates didn't running on the track anymore when the coach finally came back to the gym.",
+        "pron": "may TİİMmeyts Dİdınt RAning on dı trek eniMOOR ven dı kouç FAYnıli keym bek tu dı cim",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The rescue helicopters weren't scanning the southern strait anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı SAdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "My teammates weren't running on the track anymore when the coach finally came back to the gym.",
+        "pron": "may TİİMmeyts VÖÖRınt RAning on dı trek eniMOOR ven dı kouç FAYnıli keym bek tu dı cim",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The rescue helicopters weren't scanning the southern strait anymore when the missing research vessel finally comed back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı SAdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli kamd bek tu dı HAARbır",
+        "en": "My teammates weren't running on the track anymore when the coach finally comed back to the gym.",
+        "pron": "may TİİMmeyts VÖÖRınt RAning on dı trek eniMOOR ven dı kouç FAYnıli kamd bek tu dı cim",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'come' düzensiz bir fiildir; 2. hâli 'comed' değil 'came' olarak çekimlenir."
       },
       {
-        "en": "The rescue helicopters weren't scan the southern strait anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt sken dı SAdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "My teammates weren't run on the track anymore when the coach finally came back to the gym.",
+        "pron": "may TİİMmeyts VÖÖRınt ran on dı trek eniMOOR ven dı kouç FAYnıli keym bek tu dı cim",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('scanning')."
+        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('running')."
       }
     ],
-    "expTR": "Geçmişte keşif gemisi limana döndüğü anda ('when the missing research vessel finally came back') artık devam etmeyen tarama eylemi çoğul özneyle 'weren't + V-ing' ('weren't scanning') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
-    "expEN": "An action no longer in progress when the research vessel returned ('when the missing research vessel finally came back') uses 'weren't + V-ing' ('weren't scanning'); 'came' is the irregular past of 'come'.",
-    "expUA": "Дія, що вже не тривала в момент повернення судна ('when the missing research vessel finally came back'), для множини передається через 'weren't + V-ing' ('weren't scanning'); 'came' — форма минулого часу від 'come'."
+    "expTR": "Geçmişte antrenör spor salonuna döndüğü anda ('when the coach finally came back') artık devam etmeyen koşu eylemi çoğul özneyle 'weren't + V-ing' ('weren't running') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
+    "expEN": "An action no longer in progress when the coach returned ('when the coach finally came back') uses 'weren't + V-ing' ('weren't running'); 'came' is the irregular past of 'come'.",
+    "expUA": "Дія, що вже не тривала в момент повернення тренера ('when the coach finally came back'), для множини передається через 'weren't + V-ing' ('weren't running'); 'came' — форма минулого часу від 'come'."
   },
   {
     "level": "B1",
@@ -45818,45 +45818,45 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
-    "tr": "Müzeci gizli bölmeyi açar açmaz gümüş pusulayı aldı ve onu koruma kasasına geri götürdü.",
-    "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний ко́мпас і відні́с його́ наза́д до захисно́го се́йфа.",
-    "uaPron": "ŞÇOYno kuRAtor vidçıNIV taYEMne vidDİlennya, vin uZYAV SRİBnıy KOMpas i vidNİS yoHO naZAD do zahısNOho SEYfa",
+    "tr": "Komşum arabasını park eder etmez alışveriş poşetlerini aldı ve onları mutfağa getirdi.",
+    "ua": "Щойно мій сусі́д припаркува́в маши́ну, він узя́в су́мки з поку́пками й прині́с їх на ку́хню.",
+    "uaPron": "ŞÇOYno miy suSİD prıparkuVAV maŞInu, vin uZYAV SUMkı z poKUPkamı y prıNİS yih na KUHnyu",
     "correctIndex": 0,
     "options": [
       {
-        "en": "As soon as the curator unlocked the secret compartment, he took the silver compass and brought it back to the security vault.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır KAMpıs end broot it bek tu dı siKYUUrıti voolt",
+        "en": "As soon as my neighbor parked the car, he took the grocery bags and brought them to the kitchen.",
+        "pron": "ez suun ez may NEYbır paarkt dı kaar, hii tuk dı GROUsıri begz end broot dem tu dı Kİçın",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he taked the silver compass and bringed it back to the security vault.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teykt dı SİLvır KAMpıs end bringd it bek tu dı siKYUUrıti voolt",
+        "en": "As soon as my neighbor parked the car, he taked the grocery bags and bringed them to the kitchen.",
+        "pron": "ez suun ez may NEYbır paarkt dı kaar, hii teykt dı GROUsıri begz end bringd dem tu dı Kİçın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'take' ve 'bring' düzensiz fiillerdir; 2. hâlleri 'took' ve 'brought' olarak çekimlenir."
       },
       {
-        "en": "As soon as the curator was unlocking the secret compartment, he took the silver compass and brought it back to the security vault.",
-        "pron": "ez suun ez dı kyuREYtır vaz anLAking dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır KAMpıs end broot it bek tu dı siKYUUrıti voolt",
+        "en": "As soon as my neighbor was parking the car, he took the grocery bags and brought them to the kitchen.",
+        "pron": "ez suun ez may NEYbır vaz PAARking dı kaar, hii tuk dı GROUsıri begz end broot dem tu dı Kİçın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('unlocked / took / brought') ile kurulur."
+        "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('parked / took / brought') ile kurulur."
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he take the silver compass and bring it back to the security vault.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teyk dı SİLvır KAMpıs end bring it bek tu dı siKYUUrıti voolt",
+        "en": "As soon as my neighbor parked the car, he take the grocery bags and bring them to the kitchen.",
+        "pron": "ez suun ez may NEYbır paarkt dı kaar, hii teyk dı GROUsıri begz end bring dem tu dı Kİçın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemler için yalın fiiller ('take / bring') değil Past Simple ('took / brought') kullanılmalıdır."
       },
       {
-        "en": "As soon as the curator unlocks the secret compartment, he took the silver compass and brought it back to the security vault.",
-        "pron": "ez suun ez dı kyuREYtır anLAKS dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır KAMpıs end broot it bek tu dı siKYUUrıti voolt",
+        "en": "As soon as my neighbor parks the car, he took the grocery bags and brought them to the kitchen.",
+        "pron": "ez suun ez may NEYbır paarks dı kaar, hii tuk dı GROUsıri begz end broot dem tu dı Kİçın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('unlocks') kullanılamaz."
+        "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('parks') kullanılamaz."
       }
     ],
     "expTR": "'As soon as' bağlacı geçmişte art arda gerçekleşen tamamlanmış eylemleri bağlar; 'take' ('took') ve 'bring' ('brought') düzensiz fiillerdir.",
@@ -46014,42 +46014,42 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
-    "tr": "Soğuk hava dalgası liman havuzunu dondurduğunda görevliler tersane vinçlerini kapattı ve nöbet odasında şömine yaktı.",
-    "ua": "Коли́ хви́ля хо́лоду заморо́зила порто́вий басе́йн, працівники́ ви́мкнули верфові́ кра́ни й розпали́ли камі́н у ва́ртовій кімна́ті.",
-    "uaPron": "koLI HVIlya HOlodu zamoROzıla porTOvıy baSEYN, pratsivnıKI VİMknulı verfoVİ KRAnı y rozpaLİlı kaMİN u VARtoviy kimNAti",
+    "tr": "Soğuk hava bahçe borusunu dondurduğunda anne babam ana suyu kapattı ve oturma odasında ateş yaktı.",
+    "ua": "Коли́ холо́дна пого́да заморо́зила садо́ву трубу́, мої́ батьки́ перекри́ли воду́ й розпали́ли вого́нь у віта́льні.",
+    "uaPron": "koLI hoLODna poHOda zamoROzıla saDOvu truBU, moYİ batKI pereKRIlı VOdu y rozpaLİlı voHON u viTALni",
     "correctIndex": 3,
     "options": [
       {
-        "en": "When the cold wave freezed the harbor basin, the staff shutted down the shipyard cranes and lighted a fireplace in the watch room.",
-        "pron": "ven dı kould veyv friizd dı HAARbır BEYsın, dı stef ŞAtıd daun dı ŞİPyaard kreynz end LAYtıd ı FAYRpleys in dı vaç ruum",
+        "en": "When the cold weather freezed the garden pipe, my parents shutted down the water and lighted a fire in the living room.",
+        "pron": "ven dı kould VEder friizd dı GAARdın payp, may PEırınts ŞAtıd daun dı VOtır end LAYtıd ı fayr in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'freeze' ('froze'), 'shut' ('shut') ve 'light' ('lit') düzensiz fiillerdir; 2. hâlleri 'freezed', 'shutted' ve 'lighted' olarak çekimlenmez."
       },
       {
-        "en": "When the cold wave froze the harbor basin, the staff shut down the shipyard cranes and light a fireplace in the watch room.",
-        "pron": "ven dı kould veyv frouz dı HAARbır BEYsın, dı stef şat daun dı ŞİPyaard kreynz end layt ı FAYRpleys in dı vaç ruum",
+        "en": "When the cold weather froze the garden pipe, my parents shut down the water and light a fire in the living room.",
+        "pron": "ven dı kould VEder frouz dı GAARdın payp, may PEırınts şat daun dı VOtır end layt ı fayr in dı Lİving ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemi tamamlamak için yalın fiil ('light') değil Past Simple ('lit') kullanılmalıdır."
       },
       {
-        "en": "When the cold wave freeze the harbor basin, the staff shut down the shipyard cranes and lit a fireplace in the watch room.",
-        "pron": "ven dı kould veyv friiz dı HAARbır BEYsın, dı stef şat daun dı ŞİPyaard kreynz end lit ı FAYRpleys in dı vaç ruum",
+        "en": "When the cold weather freeze the garden pipe, my parents shut down the water and lit a fire in the living room.",
+        "pron": "ven dı kould VEder friiz dı GAARdın payp, may PEırınts şat daun dı VOtır end lit ı fayr in dı Lİving ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki donma anını belirtmek için yalın fiil ('freeze') değil Past Simple ('froze') kullanılmalıdır."
       },
       {
-        "en": "When the cold wave froze the harbor basin, the staff shut down the shipyard cranes and lit a fireplace in the watch room.",
-        "pron": "ven dı kould veyv frouz dı HAARbır BEYsın, dı stef şat daun dı ŞİPyaard kreynz end lit ı FAYRpleys in dı vaç ruum",
+        "en": "When the cold weather froze the garden pipe, my parents shut down the water and lit a fire in the living room.",
+        "pron": "ven dı kould VEder frouz dı GAARdın payp, may PEırınts şat daun dı VOtır end lit ı fayr in dı Lİving ruum",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "When the cold wave was freeze the harbor basin, the staff shut down the shipyard cranes and lit a fireplace in the watch room.",
-        "pron": "ven dı kould veyv vaz friiz dı HAARbır BEYsın, dı stef şat daun dı ŞİPyaard kreynz end lit ı FAYRpleys in dı vaç ruum",
+        "en": "When the cold weather was freeze the garden pipe, my parents shut down the water and lit a fire in the living room.",
+        "pron": "ven dı kould VEder vaz friiz dı GAARdın payp, may PEırınts şat daun dı VOtır end lit ı fayr in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Etken geçmiş zaman cümlesinde yalın fiilden önce 'was' yardımcı fiili kullanılmaz."
@@ -46063,50 +46063,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
-    "tr": "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki çelik korkulukları kaynaklıyorlardı?",
-    "ua": "Чому́ робі́тники все ще зва́рювали стале́ві пору́ччя на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
-    "uaPron": "çoMU roBİTnıkı vse şçe ZVAryuvalı staLEvi poRUÇçya na hvıleRİzi, koLI SILnıy ştorm naKRIV prıbeREJnu HAvan",
+    "tr": "Büyük fırtına şehri vurduğunda gençler neden hâlâ parkta bisikletlerini tamir ediyorlardı?",
+    "ua": "Чому́ мо́лодь усе ще ла́годила свої́ велосипе́ди в па́рку, коли́ си́льний шторм накри́в мі́сто?",
+    "uaPron": "çoMU MOlod use şçe LAhodıla svoYİ velosıPEdı v PARku, koLI SILnıy ştorm naKRIV MİSto",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Why were the workers still welding the steel railings on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay vöör dı VÖRkırz stil VELding dı stiil REYlingz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why were the young people still repairing their bicycles in the park when the big storm struck the city?",
+        "pron": "vay vöör dı yang Pİİpıl stil riPEİring deır BAYsıkılz in dı paark ven dı big stoorm strak dı Sİti",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "Why was the workers still welding the steel railings on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay vaz dı VÖRkırz stil VELding dı stiil REYlingz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why was the young people still repairing their bicycles in the park when the big storm struck the city?",
+        "pron": "vay vaz dı yang Pİİpıl stil riPEİring deır BAYsıkılz in dı paark ven dı big stoorm strak dı Sİti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the workers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'the young people' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Why the workers were still welding the steel railings on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay dı VÖRkırz vöör stil VELding dı stiil REYlingz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why the young people were still repairing their bicycles in the park when the big storm struck the city?",
+        "pron": "vay dı yang Pİİpıl vöör stil riPEİring deır BAYsıkılz in dı paark ven dı big stoorm strak dı Sİti",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('the workers') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('the young people') önce gelmelidir."
       },
       {
-        "en": "Why were the workers still welding the steel railings on the breakwater when the severe storm striked the coastal harbor?",
-        "pron": "vay vöör dı VÖRkırz stil VELding dı stiil REYlingz on dı BREYKvotır ven dı sıVİİR stoorm straykt dı KOUstıl HAARbır",
+        "en": "Why were the young people still repairing their bicycles in the park when the big storm striked the city?",
+        "pron": "vay vöör dı yang Pİİpıl stil riPEİring deır BAYsıkılz in dı paark ven dı big stoorm straykt dı Sİti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'strike' düzensiz bir fiildir; 2. hâli 'striked' değil 'struck' olarak çekimlenir."
       },
       {
-        "en": "Why were the workers still weld the steel railings on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay vöör dı VÖRkırz stil veld dı stiil REYlingz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why were the young people still repair their bicycles in the park when the big storm struck the city?",
+        "pron": "vay vöör dı yang Pİİpıl stil riPEİR deır BAYsıkılz in dı paark ven dı big stoorm strak dı Sİti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('welding')."
+        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('repairing')."
       }
     ],
-    "expTR": "Geçmişte belirli bir an ('when the severe storm struck the coastal harbor') yaşandığı sırada sürmekte olan bir eylemin nedenini çoğul öznede sorarken 'Why + were + Özne + V-ing?' kalıbı kullanılır; 'strike' fiilinin 2. hâli 'struck'tır.",
-    "expEN": "Ask why an action was still in progress at a past moment ('when the severe storm struck the coastal harbor') using 'Why + were + Plural Subject + V-ing?'; 'struck' is the irregular past of 'strike'.",
-    "expUA": "Щоб запитати, чому дія все ще тривала в певний момент минулого ('when the severe storm struck the coastal harbor'), для множини вживається схема 'Why + were + Підмет + V-ing?'; 'struck' — форма минулого часу від 'strike'."
+    "expTR": "Geçmişte belirli bir an ('when the big storm struck') yaşandığı sırada sürmekte olan bir eylemin nedenini çoğul öznede sorarken 'Why + were + Özne + V-ing?' kalıbı kullanılır; 'strike' fiilinin 2. hâli 'struck'tır.",
+    "expEN": "Ask why an action was still in progress at a past moment ('when the big storm struck') using 'Why + were + Plural Subject + V-ing?'; 'struck' is the irregular past of 'strike'.",
+    "expUA": "Щоб запитати, чому дія все ще тривала в певний момент минулого ('when the big storm struck'), для множини вживається схема 'Why + were + Підмет + V-ing?'; 'struck' — форма минулого часу від 'strike'."
   },
   {
     "level": "B1",
@@ -46161,50 +46161,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
-    "tr": "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık batı koyunu taramıyordu.",
-    "ua": "Рятува́льні геліко́птери вже не обсте́жували за́хідну бу́хту, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
-    "uaPron": "ryatuVALni heliKOPterı vje ne obSTEjuvalı ZAhidnu BUHtu, koLI ZNİKle dosLİDnıts'ke SUDno naREŞti poverNUlosya do HAvani",
+    "tr": "Yönetici sonunda mağazaya geri döndüğünde müşteriler artık kasa sırasında beklemiyordu.",
+    "ua": "Кліє́нти вже не чека́ли в че́рзі, коли́ ме́неджер наре́шті поверну́вся до магази́ну.",
+    "uaPron": "kliYENtı vje ne çeKAlı v ÇERzi, koLI MEnejer naREŞti poverNUVsya do mahaZİnu",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The rescue helicopters wasn't scanning the western cove anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VOzınt SKEning dı VEStırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The customers wasn't waiting in the queue anymore when the manager finally came back to the store.",
+        "pron": "dı KAStımız VOzınt VEYting in dı kyuu eniMOOR ven dı MEnıcır FAYnıli keym bek tu dı stoor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The rescue helicopters' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The customers' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The rescue helicopters didn't scanning the western cove anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz Dİdınt SKEning dı VEStırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The customers didn't waiting in the queue anymore when the manager finally came back to the store.",
+        "pron": "dı KAStımız Dİdınt VEYting in dı kyuu eniMOOR ven dı MEnıcır FAYnıli keym bek tu dı stoor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The rescue helicopters weren't scanning the western cove anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı VEStırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The customers weren't waiting in the queue anymore when the manager finally came back to the store.",
+        "pron": "dı KAStımız VÖÖRınt VEYting in dı kyuu eniMOOR ven dı MEnıcır FAYnıli keym bek tu dı stoor",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The rescue helicopters weren't scanning the western cove anymore when the missing research vessel finally comed back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı VEStırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli kamd bek tu dı HAARbır",
+        "en": "The customers weren't waiting in the queue anymore when the manager finally comed back to the store.",
+        "pron": "dı KAStımız VÖÖRınt VEYting in dı kyuu eniMOOR ven dı MEnıcır FAYnıli kamd bek tu dı stoor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'come' düzensiz bir fiildir; 2. hâli 'comed' değil 'came' olarak çekimlenir."
       },
       {
-        "en": "The rescue helicopters weren't scan the western cove anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt sken dı VEStırn kouv eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The customers weren't wait in the queue anymore when the manager finally came back to the store.",
+        "pron": "dı KAStımız VÖÖRınt veyt in dı kyuu eniMOOR ven dı MEnıcır FAYnıli keym bek tu dı stoor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('scanning')."
+        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('waiting')."
       }
     ],
-    "expTR": "Geçmişte keşif gemisi limana döndüğü anda ('when the missing research vessel finally came back') artık devam etmeyen tarama eylemi çoğul özneyle 'weren't + V-ing' ('weren't scanning') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
-    "expEN": "An action no longer in progress when the research vessel returned ('when the missing research vessel finally came back') uses 'weren't + V-ing' ('weren't scanning'); 'came' is the irregular past of 'come'.",
-    "expUA": "Дія, що вже не тривала в момент повернення судна ('when the missing research vessel finally came back'), для множини передається через 'weren't + V-ing' ('weren't scanning'); 'came' — форма минулого часу від 'come'."
+    "expTR": "Geçmişte yönetici mağazaya döndüğü anda ('when the manager finally came back') artık devam etmeyen bekleme eylemi çoğul özneyle 'weren't + V-ing' ('weren't waiting') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
+    "expEN": "An action no longer in progress when the manager returned ('when the manager finally came back') uses 'weren't + V-ing' ('weren't waiting'); 'came' is the irregular past of 'come'.",
+    "expUA": "Дія, що вже не тривала в момент повернення менеджера ('when the manager finally came back'), для множини передається через 'weren't + V-ing' ('weren't waiting'); 'came' — форма минулого часу від 'come'."
   },
   {
     "level": "B1",
@@ -46308,45 +46308,45 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
-    "tr": "Müzeci gizli bölmeyi açar açmaz gümüş madalyonu aldı ve onu koruma kasasına geri götürdü.",
-    "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний медальйо́н і відні́с його́ наза́д до захисно́го се́йфа.",
-    "uaPron": "ŞÇOYno kuRAtor vidçıNIV taYEMne vidDİlennya, vin uZYAV SRİBnıy medalYON i vidNİS yoHO naZAD do zahısNOho SEYfa",
+    "tr": "Erkek kardeşim bavulunu açar açmaz temiz kıyafetlerini aldı ve onları yatak odasına götürdü.",
+    "ua": "Щойно мій брат відчини́в валі́зу, він узя́в чи́стий о́дяг і відні́с його́ до спа́льні.",
+    "uaPron": "ŞÇOYno miy brat vidçıNIV vaLİzu, vin uZYAV ÇIStıy Odyah i vidNİS yoHO do SPALni",
     "correctIndex": 0,
     "options": [
       {
-        "en": "As soon as the curator unlocked the secret compartment, he took the silver medallion and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır mıDELyın end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my brother opened his suitcase, he took his clean clothes and brought them to the bedroom.",
+        "pron": "ez suun ez may BRAder OUpınd hiz SUUTkeys, hii tuk hiz kliin kloudz end broot dem tu dı BEDruum",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he taked the silver medallion and bringed it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teykt dı SİLvır mıDELyın end bringd it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my brother opened his suitcase, he taked his clean clothes and bringed them to the bedroom.",
+        "pron": "ez suun ez may BRAder OUpınd hiz SUUTkeys, hii teykt hiz kliin kloudz end bringd dem tu dı BEDruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'take' ve 'bring' düzensiz fiillerdir; 2. hâlleri 'took' ve 'brought' olarak çekimlenir."
       },
       {
-        "en": "As soon as the curator was unlocking the secret compartment, he took the silver medallion and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır vaz anLAking dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır mıDELyın end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my brother was opening his suitcase, he took his clean clothes and brought them to the bedroom.",
+        "pron": "ez suun ez may BRAder vaz OUpıning hiz SUUTkeys, hii tuk hiz kliin kloudz end broot dem tu dı BEDruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('unlocked / took / brought') ile kurulur."
+        "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('opened / took / brought') ile kurulur."
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he take the silver medallion and bring it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teyk dı SİLvır mıDELyın end bring it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my brother opened his suitcase, he take his clean clothes and bring them to the bedroom.",
+        "pron": "ez suun ez may BRAder OUpınd hiz SUUTkeys, hii teyk hiz kliin kloudz end bring dem tu dı BEDruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemler için yalın fiiller ('take / bring') değil Past Simple ('took / brought') kullanılmalıdır."
       },
       {
-        "en": "As soon as the curator unlocks the secret compartment, he took the silver medallion and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKS dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır mıDELyın end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my brother opens his suitcase, he took his clean clothes and brought them to the bedroom.",
+        "pron": "ez suun ez may BRAder OUpınz hiz SUUTkeys, hii tuk hiz kliin kloudz end broot dem tu dı BEDruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('unlocks') kullanılamaz."
+        "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('opens') kullanılamaz."
       }
     ],
     "expTR": "'As soon as' bağlacı geçmişte art arda gerçekleşen tamamlanmış eylemleri bağlar; 'take' ('took') ve 'bring' ('brought') düzensiz fiillerdir.",
@@ -46405,100 +46405,100 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Ekip buzlu dağ geçidinin haritasını çıkarırken deneyimli bir rehber granit kayanın altında oymalı pirinç bir pusula buldu.",
-    "ua": "Досві́дчений провідни́к знайшо́в різьбле́ний лату́нний ко́мпас під грані́тною ске́лею, по́ки кома́нда картографува́ла крижани́й гірськи́й перева́л.",
-    "uaPron": "dosVİDçenıy providNIK znayŞOV rizBLEnıy laTUNnıy KOMpas pid hraNİTnoyu SKEleyu, POkı koMANda kartohrafuVAla krıjaNIY hirSKIY pereVAL",
+    "category": "B1 Geçmiş Zaman - Seyahat Olayı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Ben istasyonda bilet için ödeme yaparken nazik bir şoför arka koltuğun altında kayıp cüzdanımı buldu.",
+    "ua": "До́брий воді́й знайшо́в мій загу́блений гамане́ць під за́днім сиді́нням, по́ки я опла́чував квито́к на ста́нції.",
+    "uaPron": "DObrıy voDİY znayŞOV miy zaHUblenıy hamaNETS pid ZADnim sıDİNnyam, POkı ya oPLAçuvav kvıTOK na STANtsiyi",
     "correctIndex": 2,
     "options": [
       {
-        "en": "An experienced guide finded a carved brass compass beneath the granite boulder while the team was mapping the icy mountain pass.",
-        "pron": "en iksPİİriınst gayd FAYNdıd ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping di AYsi MAUNtın pes",
+        "en": "A kind driver finded my lost wallet under the back seat while I was paying for the ticket at the station.",
+        "pron": "ı kaynd DRAYvır FAYNdıd may lost VAlıt ANdır dı bek siit vayl ay vaz PEYing for dı Tİkıt et dı STEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "An experienced guide find a carved brass compass beneath the granite boulder while the team was mapping the icy mountain pass.",
-        "pron": "en iksPİİriınst gayd faynd ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping di AYsi MAUNtın pes",
+        "en": "A kind driver find my lost wallet under the back seat while I was paying for the ticket at the station.",
+        "pron": "ı kaynd DRAYvır faynd may lost VAlıt ANdır dı bek siit vayl ay vaz PEYing for dı Tİkıt et dı STEYşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir bulma eylemini anlatmak için yalın fiil ('find') yerine Past Simple ('found') kullanılmalıdır."
       },
       {
-        "en": "An experienced guide found a carved brass compass beneath the granite boulder while the team was mapping the icy mountain pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping di AYsi MAUNtın pes",
+        "en": "A kind driver found my lost wallet under the back seat while I was paying for the ticket at the station.",
+        "pron": "ı kaynd DRAYvır faund may lost VAlıt ANdır dı bek siit vayl ay vaz PEYing for dı Tİkıt et dı STEYşın",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "An experienced guide was finding a carved brass compass beneath the granite boulder while the team was mapping the icy mountain pass.",
-        "pron": "en iksPİİriınst gayd vaz FAYNding ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping di AYsi MAUNtın pes",
+        "en": "A kind driver was finding my lost wallet under the back seat while I was paying for the ticket at the station.",
+        "pron": "ı kaynd DRAYvır vaz FAYNding may lost VAlıt ANdır dı bek siit vayl ay vaz PEYing for dı Tİkıt et dı STEYşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Haritalama sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
+        "whyNotTR": "Ödeme sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
       },
       {
-        "en": "An experienced guide found a carved brass compass beneath the granite boulder while the team were mapping the icy mountain pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vöör MEping di AYsi MAUNtın pes",
+        "en": "A kind driver found my lost wallet under the back seat while I were paying for the ticket at the station.",
+        "pron": "ı kaynd DRAYvır faund may lost VAlıt ANdır dı bek siit vayl ay vöör PEYing for dı Tİkıt et dı STEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the team' tekil bir topluluk adı ('it') olarak kullanıldığı için 'were' yerine 'was' yardımcı fiili tercih edilmelidir."
+        "whyNotTR": "'I' öznesi ile 'were' değil 'was' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte devam eden bir haritalama çalışması ('while the team was mapping') sırasında gerçekleşen anlık keşif düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
-    "expEN": "A sudden discovery ('found', past of 'find') made during an ongoing mapping task ('while the team was mapping') takes the Past Simple.",
-    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого картографування ('while the team was mapping') вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir ödeme ('while I was paying') sırasında gerçekleşen anlık bulma eylemi düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
+    "expEN": "A sudden find ('found', past of 'find') made during an ongoing action ('while I was paying') takes the Past Simple.",
+    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалої дії ('while I was paying') вживається у Past Simple."
   },
   {
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
-    "tr": "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık resife doğru itti.",
-    "ua": "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ри́фу.",
-    "uaPron": "SAme v toy moMENT, koLI SUDno postaÇANnya proHOdılo vuzKIM krıjaNIM kaNAlom, SILna pidVODna TEçiya ştovhNUla koraBEL do skeLYAstoho RIfu",
+    "tr": "Tam iş arkadaşım kalabalık otoyolu geçerken büyük bir araba küçük çantasını hafifçe itti.",
+    "ua": "Са́ме в той моме́нт, коли́ мій коле́га перехо́див жва́ве шосе́, вели́ка маши́на штовхну́ла його́ мале́ньку су́мку.",
+    "uaPron": "SAme v toy moMENT, koLI miy koLEha pereHOdıv JVAvе şoSE, veLIka maŞIna ştovhNUla yoHO maLENku SUMku",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Just as the supply ship were passing through the narrow ice canal, a strong undercurrent pushed the vessel toward the rocky reef.",
-        "pron": "cast ez dı sıPLAY şip vöör PEsing θruu dı NErou ays kıNEL, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki riif",
+        "en": "Just as my colleague were crossing the busy highway, a big car accidentally pushed his small bag.",
+        "pron": "cast ez may KAliig vöör KROsing dı Bİzi HAYvey, ı big kaar eksıDENtıli puşt hiz smool beg",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the supply ship' tekil özne ('it') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my colleague' tekil özne ('he') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Just as the supply ship was passing through the narrow ice canal, a strong undercurrent pushed the vessel toward the rocky reef.",
-        "pron": "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays kıNEL, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki riif",
+        "en": "Just as my colleague was crossing the busy highway, a big car accidentally pushed his small bag.",
+        "pron": "cast ez may KAliig vaz KROsing dı Bİzi HAYvey, ı big kaar eksıDENtıli puşt hiz smool beg",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "Just as the supply ship was pass through the narrow ice canal, a strong undercurrent pushed the vessel toward the rocky reef.",
-        "pron": "cast ez dı sıPLAY şip vaz pes θruu dı NErou ays kıNEL, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki riif",
+        "en": "Just as my colleague was cross the busy highway, a big car accidentally pushed his small bag.",
+        "pron": "cast ez may KAliig vaz kros dı Bİzi HAYvey, ı big kaar eksıDENtıli puşt hiz smool beg",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('passing')."
+        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('crossing')."
       },
       {
-        "en": "Just as the supply ship was passing through the narrow ice canal, a strong undercurrent push the vessel toward the rocky reef.",
-        "pron": "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays kıNEL, ı strong ANdırkarınt puş dı VEsıl TOORD dı RAki riif",
+        "en": "Just as my colleague was crossing the busy highway, a big car accidentally push his small bag.",
+        "pron": "cast ez may KAliig vaz KROsing dı Bİzi HAYvey, ı big kaar eksıDENtıli puş hiz smool beg",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış itme eylemi için yalın fiil ('push') değil Past Simple ('pushed') kullanılmalıdır."
       },
       {
-        "en": "Just as the supply ship passing through the narrow ice canal, a strong undercurrent pushed the vessel toward the rocky reef.",
-        "pron": "cast ez dı sıPLAY şip PEsing θruu dı NErou ays kıNEL, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki riif",
+        "en": "Just as my colleague crossing the busy highway, a big car accidentally pushed his small bag.",
+        "pron": "cast ez may KAliig KROsing dı Bİzi HAYvey, ı big kaar eksıDENtıli puşt hiz smool beg",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Past Continuous yapısında 'was' yardımcı fiili eksik bırakılamaz."
       }
     ],
-    "expTR": "'Just as' (tam ... iken) bağlacı geçmişte bir hareketin tam gerçekleştiği esnada ('was passing') meydana gelen ikinci bir olayı ('pushed') vurgular.",
-    "expEN": "'Just as' highlights an event ('pushed') occurring at the exact moment another action was in progress ('was passing').",
-    "expUA": "Сполучник 'Just as' (саме в той момент, коли) підкреслює подію ('pushed'), що сталася в точний момент перебігу іншої дії ('was passing')."
+    "expTR": "'Just as' (tam ... iken) bağlacı geçmişte bir hareketin tam gerçekleştiği esnada ('was crossing') meydana gelen ikinci bir olayı ('pushed') vurgular.",
+    "expEN": "'Just as' highlights an event ('pushed') occurring at the exact moment another action was in progress ('was crossing').",
+    "expUA": "Сполучник 'Just as' (саме в той момент, коли) підкреслює подію ('pushed'), що сталася в точний момент перебігу іншої дії ('was crossing')."
   },
   {
     "level": "B1",
@@ -46601,100 +46601,100 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
-    "tr": "Restoratörler tarihi mermer kabartmaları temizlerken dikkatsiz bir asistan cam iksir şişesini tuttu ama taş zeminde düşürüp kırdı.",
-    "ua": "Необа́чний асисте́нт трима́в скляни́й флако́н для елікси́ру, але́ впусти́в і розби́в його́ на ка́м'яній підло́зі, по́ки реставра́тори очи́щували істори́чні мармуро́ві барельє́фи.",
-    "uaPron": "neoBAÇnıy asısTENT trıMAV sklyaNIY flaKON dlya elıkSIru, aLE vpusTIV i rozBIV yoHO na KAMyanıy pidLOzi, POkı restavRAtorı oÇIşçuvalı ıstoRIÇni marmuROvi barelYEfı",
+    "category": "B1 Geçmiş Zaman - Ev Kazası ve Düzensiz Fiiller (Past Simple + while)",
+    "tr": "Anne babam mutfak masasını temizlerken küçük kardeşim sıcak çay bardağını tuttu ama yerde düşürüp kırdı.",
+    "ua": "Мій моло́дший брат трима́в гаря́чу ча́шку ча́ю, але́ впусти́в і розби́в її́ на підло́зі, по́ки батьки́ прибира́ли кухо́нний стіл.",
+    "uaPron": "miy moLODşıy brat trıMAV haRYAçu ÇAşku ÇAyu, aLE vpusTIV i rozBIV yiYİ na pidLOzi, POkı batKI prıbıRAlı kuHONnıy stil",
     "correctIndex": 4,
     "options": [
       {
-        "en": "A careless assistant holded the glass elixir bottle, but dropped and breaked it on the stone floor while the restorers were cleaning the historic marble reliefs.",
-        "pron": "ı KEIRlıs ıSİStınt HOULdıd dı gles iLİKsır BAtıl, bat drapt end breykt it on dı stoun floor vayl dı riSTOOrırz vöör KLİİning dı hiSTOrik MAARbıl riLİİFS",
+        "en": "My little brother holded the hot tea cup, but dropped and breaked it on the floor while my parents were cleaning the table.",
+        "pron": "may Lİtıl BRAder HOULdıd dı hat tii kap, bat drapt end breykt it on dı floor vayl may PEırınts vöör KLİİning dı TEYbıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'hold' ('held') ve 'break' ('broke') düzensiz fiillerdir; 2. hâlleri 'holded' ve 'breaked' olarak çekimlenmez."
       },
       {
-        "en": "A careless assistant was holding the glass elixir bottle, but dropped and broke it on the stone floor while the restorers were cleaning the historic marble reliefs.",
-        "pron": "ı KEIRlıs ıSİStınt vaz HOULding dı gles iLİKsır BAtıl, bat drapt end brouk it on dı stoun floor vayl dı riSTOOrırz vöör KLİİning dı hiSTOrik MAARbıl riLİİFS",
+        "en": "My little brother was holding the hot tea cup, but dropped and broke it on the floor while my parents were cleaning the table.",
+        "pron": "may Lİtıl BRAder vaz HOULding dı hat tii kap, bat drapt end brouk it on dı floor vayl may PEırınts vöör KLİİning dı TEYbıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Temizlik sürerken gerçekleşen anlık tutma, düşürme ve kırma eylemleri Past Simple ('held / dropped / broke') ile ifade edilir."
       },
       {
-        "en": "A careless assistant held the glass elixir bottle, but dropped and broke it on the stone floor while the restorers was cleaning the historic marble reliefs.",
-        "pron": "ı KEIRlıs ıSİStınt held dı gles iLİKsır BAtıl, bat drapt end brouk it on dı stoun floor vayl dı riSTOOrırz vaz KLİİning dı hiSTOrik MAARbıl riLİİFS",
+        "en": "My little brother held the hot tea cup, but dropped and broke it on the floor while my parents was cleaning the table.",
+        "pron": "may Lİtıl BRAder held dı hat tii kap, bat drapt end brouk it on dı floor vayl may PEırınts vaz KLİİning dı TEYbıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the restorers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my parents' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "A careless assistant holds the glass elixir bottle, but drops and breaks it on the stone floor while the restorers were cleaning the historic marble reliefs.",
-        "pron": "ı KEIRlıs ıSİStınt houldz dı gles iLİKsır BAtıl, bat draps end breyks it on dı stoun floor vayl dı riSTOOrırz vöör KLİİning dı hiSTOrik MAARbıl riLİİFS",
+        "en": "My little brother holds the hot tea cup, but drops and breaks it on the floor while my parents were cleaning the table.",
+        "pron": "may Lİtıl BRAder houldz dı hat tii kap, bat draps end breyks it on dı floor vayl may PEırınts vöör KLİİning dı TEYbıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış anlık olayları anlatmak için Geniş Zaman ('holds / drops / breaks') yerine Past Simple ('held / dropped / broke') kullanılmalıdır."
       },
       {
-        "en": "A careless assistant held the glass elixir bottle, but dropped and broke it on the stone floor while the restorers were cleaning the historic marble reliefs.",
-        "pron": "ı KEIRlıs ıSİStınt held dı gles iLİKsır BAtıl, bat drapt end brouk it on dı stoun floor vayl dı riSTOOrırz vöör KLİİning dı hiSTOrik MAARbıl riLİİFS",
+        "en": "My little brother held the hot tea cup, but dropped and broke it on the floor while my parents were cleaning the table.",
+        "pron": "may Lİtıl BRAder held dı hat tii kap, bat drapt end brouk it on dı floor vayl may PEırınts vöör KLİİning dı TEYbıl",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Geçmişte devam eden bir temizlik ('while the restorers were cleaning') sırasında gerçekleşen ani olaylar düzensiz 'hold' ('held'), 'break' ('broke') ve düzenli 'drop' ('dropped') fiillerinin Past Simple hâlleriyle kurulur.",
-    "expEN": "Sudden events ('held', 'dropped', and 'broke') interrupting an ongoing cleaning task ('while the restorers were cleaning') use the Past Simple.",
-    "expUA": "Раптові події ('held' від 'hold', 'dropped' і 'broke' від 'break'), що перервали тривале очищення ('while the restorers were cleaning'), передаються формою Past Simple."
+    "expTR": "Geçmişte devam eden bir temizlik ('while my parents were cleaning') sırasında gerçekleşen ani olaylar düzensiz 'hold' ('held'), 'break' ('broke') ve düzenli 'drop' ('dropped') fiillerinin Past Simple hâlleriyle kurulur.",
+    "expEN": "Sudden events ('held', 'dropped', and 'broke') interrupting an ongoing cleaning task ('while my parents were cleaning') use the Past Simple.",
+    "expUA": "Раптові події ('held' від 'hold', 'dropped' і 'broke' від 'break'), що перервали тривале прибирання ('while my parents were cleaning'), передаються формою Past Simple."
   },
   {
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
-    "tr": "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık doğu körfezini taramıyordu.",
-    "ua": "Рятува́льні геліко́птери вже не обсте́жували схі́дну зато́ку, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
-    "uaPron": "ryatuVALni heliKOPterı vje ne obSTEjuvalı SHİDnu zaTOku, koLI ZNİKle dosLİDnıts'ke SUDno naREŞti poverNUlosya do HAvani",
+    "tr": "Yönetici sonunda toplantı odasına döndüğünde iş arkadaşlarım artık yeni projeyi tartışmıyordu.",
+    "ua": "Мої́ коле́ги вже не обгово́рювали нови́й проє́кт, коли́ ме́неджер наре́шті поверну́вся до перегові́рної кімна́ти.",
+    "uaPron": "moYİ koLEhı vje ne obhoVOryuvalı noVIY proYEKT, koLI MEnejer naREŞti poverNUVsya do perehoVİRnoyi kimNAtı",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The rescue helicopters wasn't scanning the eastern bay anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VOzınt SKEning di İİStırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "My colleagues wasn't discussing the new project anymore when the manager finally came back to the room.",
+        "pron": "may KAliigz VOzınt dısKAsing dı nyuu PRAcekt eniMOOR ven dı MEnıcır FAYnıli keym bek tu dı ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The rescue helicopters' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My colleagues' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The rescue helicopters didn't scanning the eastern bay anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz Dİdınt SKEning di İİStırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "My colleagues didn't discussing the new project anymore when the manager finally came back to the room.",
+        "pron": "may KAliigz Dİdınt dısKAsing dı nyuu PRAcekt eniMOOR ven dı MEnıcır FAYnıli keym bek tu dı ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The rescue helicopters weren't scanning the eastern bay anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt SKEning di İİStırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "My colleagues weren't discussing the new project anymore when the manager finally came back to the room.",
+        "pron": "may KAliigz VÖÖRınt dısKAsing dı nyuu PRAcekt eniMOOR ven dı MEnıcır FAYnıli keym bek tu dı ruum",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The rescue helicopters weren't scanning the eastern bay anymore when the missing research vessel finally comed back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt SKEning di İİStırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli kamd bek tu dı HAARbır",
+        "en": "My colleagues weren't discussing the new project anymore when the manager finally comed back to the room.",
+        "pron": "may KAliigz VÖÖRınt dısKAsing dı nyuu PRAcekt eniMOOR ven dı MEnıcır FAYnıli kamd bek tu dı ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'come' düzensiz bir fiildir; 2. hâli 'comed' değil 'came' olarak çekimlenir."
       },
       {
-        "en": "The rescue helicopters weren't scan the eastern bay anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt sken di İİStırn bey eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "My colleagues weren't discuss the new project anymore when the manager finally came back to the room.",
+        "pron": "may KAliigz VÖÖRınt dısKAS dı nyuu PRAcekt eniMOOR ven dı MEnıcır FAYnıli keym bek tu dı ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('scanning')."
+        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('discussing')."
       }
     ],
-    "expTR": "Geçmişte keşif gemisi limana döndüğü anda ('when the missing research vessel finally came back') artık devam etmeyen tarama eylemi çoğul özneyle 'weren't + V-ing' ('weren't scanning') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
-    "expEN": "An action no longer in progress when the research vessel returned ('when the missing research vessel finally came back') uses 'weren't + V-ing' ('weren't scanning'); 'came' is the irregular past of 'come'.",
-    "expUA": "Дія, що вже не тривала в момент повернення судна ('when the missing research vessel finally came back'), для множини передається через 'weren't + V-ing' ('weren't scanning'); 'came' — форма минулого часу від 'come'."
+    "expTR": "Geçmişte yönetici odaya döndüğü anda ('when the manager finally came back') artık devam etmeyen tartışma eylemi çoğul özneyle 'weren't + V-ing' ('weren't discussing') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
+    "expEN": "An action no longer in progress when the manager returned ('when the manager finally came back') uses 'weren't + V-ing' ('weren't discussing'); 'came' is the irregular past of 'come'.",
+    "expUA": "Дія, що вже не тривала в момент повернення менеджера ('when the manager finally came back'), для множини передається через 'weren't + V-ing' ('weren't discussing'); 'came' — форма минулого часу від 'come'."
   },
   {
     "level": "B1",
@@ -46798,45 +46798,45 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
-    "tr": "Müzeci gizli bölmeyi açar açmaz gümüş kadehi aldı ve onu koruma kasasına geri götürdü.",
-    "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний ку́бок і відні́с його́ наза́д до захисно́го се́йфа.",
-    "uaPron": "ŞÇOYno kuRAtor vidçıNIV taYEMne vidDİlennya, vin uZYAV SRİBnıy KUbok i vidNİS yoHO naZAD do zahısNOho SEYfa",
+    "tr": "Hemşire küçük odayı açar açmaz temiz ilacı aldı ve onu hastanın annesine getirdi.",
+    "ua": "Щойно медсестра́ відчини́ла мале́ньку кімна́ту, вона́ взяла́ лі́ки й принесла́ їх ма́мі паціє́нта.",
+    "uaPron": "ŞÇOYno medsesTRA vidçıNIla maLENku kimNAtu, voNA vzyaLA Lİkı y prınesLA yih MAmi patsiYENta",
     "correctIndex": 0,
     "options": [
       {
-        "en": "As soon as the curator unlocked the secret compartment, he took the silver goblet and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır GABlıt end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as the nurse opened the small room, she took the medicine and brought it to the mother.",
+        "pron": "ez suun ez dı nörs OUpınd dı smool ruum, şii tuk dı MEdısın end broot it tu dı MAder",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he taked the silver goblet and bringed it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teykt dı SİLvır GABlıt end bringd it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as the nurse opened the small room, she taked the medicine and bringed it to the mother.",
+        "pron": "ez suun ez dı nörs OUpınd dı smool ruum, şii teykt dı MEdısın end bringd it tu dı MAder",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'take' ve 'bring' düzensiz fiillerdir; 2. hâlleri 'took' ve 'brought' olarak çekimlenir."
       },
       {
-        "en": "As soon as the curator was unlocking the secret compartment, he took the silver goblet and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır vaz anLAking dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır GABlıt end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as the nurse was opening the small room, she took the medicine and brought it to the mother.",
+        "pron": "ez suun ez dı nörs vaz OUpıning dı smool ruum, şii tuk dı MEdısın end broot it tu dı MAder",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('unlocked / took / brought') ile kurulur."
+        "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('opened / took / brought') ile kurulur."
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he take the silver goblet and bring it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teyk dı SİLvır GABlıt end bring it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as the nurse opened the small room, she take the medicine and bring it to the mother.",
+        "pron": "ez suun ez dı nörs OUpınd dı smool ruum, şii teyk dı MEdısın end bring it tu dı MAder",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemler için yalın fiiller ('take / bring') değil Past Simple ('took / brought') kullanılmalıdır."
       },
       {
-        "en": "As soon as the curator unlocks the secret compartment, he took the silver goblet and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKS dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır GABlıt end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as the nurse opens the small room, she took the medicine and brought it to the mother.",
+        "pron": "ez suun ez dı nörs OUpınz dı smool ruum, şii tuk dı MEdısın end broot it tu dı MAder",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('unlocks') kullanılamaz."
+        "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('opens') kullanılamaz."
       }
     ],
     "expTR": "'As soon as' bağlacı geçmişte art arda gerçekleşen tamamlanmış eylemleri bağlar; 'take' ('took') ve 'bring' ('brought') düzensiz fiillerdir.",
@@ -46895,141 +46895,141 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Buzul Vadisi Keşfi ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber bazalt kayanın altında oymalı bakır bir usturlap buldu.",
-    "ua": "Досві́дчений провідни́к знайшо́в різьбле́ну мі́дну астроля́бію під база́льтовою ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
-    "uaPron": "dosVİDçenıy providNIK znayŞOV rizBLEnu MİDnu astroLYAbiyu pid baZALtovoyu SKEleyu, POkı koMANda kartohrafuVAla shıl lyodovıKOvoho pereVAlu",
+    "category": "B1 Geçmiş Zaman - Spor Merkezi ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Antrenör ailelerle konuşurken genç bir öğrenci yüzme havuzunun yakınında yepyeni bir saat buldu.",
+    "ua": "Молоди́й студе́нт знайшо́в нови́й годи́нник бі́ля басе́йну, по́ки тре́нер розмовля́в із батька́ми.",
+    "uaPron": "moloDIY stuDENT znayŞOV noVIY hoDINnık Bİlya baSEYNu, POkı TREner rozmovLYAV iz batKAmı",
     "correctIndex": 2,
     "options": [
       {
-        "en": "An experienced guide finded a carved copper astrolabe beneath the basalt boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd FAYNdıd ı kaarvd KApır EStrıleyb biNİİθ dı bıSOOLT BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "A young student finded a brand new watch near the swimming pool while the coach was talking to the parents.",
+        "pron": "ı yang STUUdınt FAYNdıd ı brend nyuu vaç niır dı SVİming puul vayl dı kouç vaz TOOking tu dı PEırınts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "An experienced guide find a carved copper astrolabe beneath the basalt boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faynd ı kaarvd KApır EStrıleyb biNİİθ dı bıSOOLT BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "A young student find a brand new watch near the swimming pool while the coach was talking to the parents.",
+        "pron": "ı yang STUUdınt faynd ı brend nyuu vaç niır dı SVİming puul vayl dı kouç vaz TOOking tu dı PEırınts",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir bulma eylemini anlatmak için yalın fiil ('find') yerine Past Simple ('found') kullanılmalıdır."
       },
       {
-        "en": "An experienced guide found a carved copper astrolabe beneath the basalt boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd KApır EStrıleyb biNİİθ dı bıSOOLT BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "A young student found a brand new watch near the swimming pool while the coach was talking to the parents.",
+        "pron": "ı yang STUUdınt faund ı brend nyuu vaç niır dı SVİming puul vayl dı kouç vaz TOOking tu dı PEırınts",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "An experienced guide was finding a carved copper astrolabe beneath the basalt boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd vaz FAYNding ı kaarvd KApır EStrıleyb biNİİθ dı bıSOOLT BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "A young student was finding a brand new watch near the swimming pool while the coach was talking to the parents.",
+        "pron": "ı yang STUUdınt vaz FAYNding ı brend nyuu vaç niır dı SVİming puul vayl dı kouç vaz TOOking tu dı PEırınts",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Haritalama sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
+        "whyNotTR": "Konuşma sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
       },
       {
-        "en": "An experienced guide found a carved copper astrolabe beneath the basalt boulder while the team were mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd KApır EStrıleyb biNİİθ dı bıSOOLT BOULdır vayl dı tiim vöör MEping dı sloup ov dı GLEYşıl pes",
+        "en": "A young student found a brand new watch near the swimming pool while the coach were talking to the parents.",
+        "pron": "ı yang STUUdınt faund ı brend nyuu vaç niır dı SVİming puul vayl dı kouç vöör TOOking tu dı PEırınts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the team' tekil bir topluluk adı ('it') olarak kullanıldığı için 'were' yerine 'was' yardımcı fiili tercih edilmelidir."
+        "whyNotTR": "'the coach' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte devam eden bir haritalama çalışması ('while the team was mapping') sırasında gerçekleşen anlık keşif düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
-    "expEN": "A sudden discovery ('found', past of 'find') made during an ongoing mapping task ('while the team was mapping') takes the Past Simple.",
-    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого картографування ('while the team was mapping') вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir konuşma ('while the coach was talking') sırasında gerçekleşen anlık bulma eylemi düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
+    "expEN": "A sudden find ('found', past of 'find') made during an ongoing conversation ('while the coach was talking') takes the Past Simple.",
+    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалої розмови ('while the coach was talking') вживається у Past Simple."
   },
   {
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
-    "tr": "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık burna doğru itti.",
-    "ua": "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ми́су.",
-    "uaPron": "SAme v toy moMENT, koLI SUDno postaÇANnya proHOdılo vuzKIM krıjaNIM kaNAlom, SILna pidVODna TEçiya ştovhNUla koraBEL do skeLYAstoho MIsu",
+    "tr": "Tam kız kardeşim uzun köprüden geçerken sert bir rüzgâr bisikletini kaldırıma doğru itti.",
+    "ua": "Са́ме в той моме́нт, коли́ моя́ сестра́ перехо́дила до́вгий міст, си́льний ві́тер штовхну́в її́ велосипе́д до ву́лиці.",
+    "uaPron": "SAme v toy moMENT, koLI moYA sesTRA pereHOdıla DOVhıy mist, SILnıy Vİter ştovhNUV yiYİ velosıPED do VUlıtsi",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Just as the supply ship were passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky cape.",
-        "pron": "cast ez dı sıPLAY şip vöör PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki keyp",
+        "en": "Just as my sister were crossing the long bridge, a strong wind pushed her bicycle toward the street.",
+        "pron": "cast ez may SİStır vöör KROsing dı long bric, ı strong vind puşt hör BAYsıkıl TOORD dı striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the supply ship' tekil özne ('it') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my sister' tekil özne ('she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Just as the supply ship was passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky cape.",
-        "pron": "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki keyp",
+        "en": "Just as my sister was crossing the long bridge, a strong wind pushed her bicycle toward the street.",
+        "pron": "cast ez may SİStır vaz KROsing dı long bric, ı strong vind puşt hör BAYsıkıl TOORD dı striit",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "Just as the supply ship was pass through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky cape.",
-        "pron": "cast ez dı sıPLAY şip vaz pes θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki keyp",
+        "en": "Just as my sister was cross the long bridge, a strong wind pushed her bicycle toward the street.",
+        "pron": "cast ez may SİStır vaz kros dı long bric, ı strong vind puşt hör BAYsıkıl TOORD dı striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('passing')."
+        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('crossing')."
       },
       {
-        "en": "Just as the supply ship was passing through the narrow ice channel, a strong undercurrent push the vessel toward the rocky cape.",
-        "pron": "cast ez dı sıPLAY şip vaz PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puş dı VEsıl TOORD dı RAki keyp",
+        "en": "Just as my sister was crossing the long bridge, a strong wind push her bicycle toward the street.",
+        "pron": "cast ez may SİStır vaz KROsing dı long bric, ı strong vind puş hör BAYsıkıl TOORD dı striit",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış itme eylemi için yalın fiil ('push') değil Past Simple ('pushed') kullanılmalıdır."
       },
       {
-        "en": "Just as the supply ship passing through the narrow ice channel, a strong undercurrent pushed the vessel toward the rocky cape.",
-        "pron": "cast ez dı sıPLAY şip PEsing θruu dı NErou ays ÇEnıl, ı strong ANdırkarınt puşt dı VEsıl TOORD dı RAki keyp",
+        "en": "Just as my sister crossing the long bridge, a strong wind pushed her bicycle toward the street.",
+        "pron": "cast ez may SİStır KROsing dı long bric, ı strong vind puşt hör BAYsıkıl TOORD dı striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Past Continuous yapısında 'was' yardımcı fiili eksik bırakılamaz."
       }
     ],
-    "expTR": "'Just as' (tam ... iken) bağlacı geçmişte bir hareketin tam gerçekleştiği esnada ('was passing') meydana gelen ikinci bir olayı ('pushed') vurgular.",
-    "expEN": "'Just as' highlights an event ('pushed') occurring at the exact moment another action was in progress ('was passing').",
-    "expUA": "Сполучник 'Just as' (саме в той момент, коли) підкреслює подію ('pushed'), що сталася в точний момент перебігу іншої дії ('was passing')."
+    "expTR": "'Just as' (tam ... iken) bağlacı geçmişte bir hareketin tam gerçekleştiği esnada ('was crossing') meydana gelen ikinci bir olayı ('pushed') vurgular.",
+    "expEN": "'Just as' highlights an event ('pushed') occurring at the exact moment another action was in progress ('was crossing').",
+    "expUA": "Сполучник 'Just as' (саме в той момент, коли) підкреслює подію ('pushed'), що сталася в точний момент перебігу іншої дії ('was crossing')."
   },
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
-    "tr": "Soğuk hava dalgası kasaba sarnıcını dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
-    "ua": "Коли́ хви́ля хо́лоду заморо́зила містечко́ву цисте́рну, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
-    "uaPron": "koLI HVIlya HOlodu zamoROzıla misteçKOvu tsısTERnu, pratsivnıKI perekRIlı holovNIY vodyaNIY KLApan i rozpaLİlı voHON u VARtoviy kimNAti",
+    "tr": "Soğuk hava dışarıdaki suyu dondurduğunda babam mutfak kapısını kapattı ve oturma odasında ateş yaktı.",
+    "ua": "Коли́ холо́дна пого́да заморо́зила во́ду надво́рі, та́то зачини́в две́рі ку́хні й розпали́в вого́нь у віта́льні.",
+    "uaPron": "koLI hoLODna poHOda zamoROzıla VOdu nadVOri, TAto zaçıNIV DVEri KUHni y rozpaLİlı voHON u viTALni",
     "correctIndex": 3,
     "options": [
       {
-        "en": "When the cold wave freezed the town cistern, the staff shutted the main water valve and lighted a fire in the watch room.",
-        "pron": "ven dı kould veyv friizd dı taun SİStırn, dı stef ŞAtıd dı meyn VOtır velv end LAYtıd ı fayr in dı vaç ruum",
+        "en": "When the cold weather freezed the water outside, my father shutted the kitchen door and lighted a fire in the living room.",
+        "pron": "ven dı kould VEder friizd dı VOtır autSAYD, may FAder ŞAtıd dı Kİçın door end LAYtıd ı fayr in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'freeze' ('froze'), 'shut' ('shut') ve 'light' ('lit') düzensiz fiillerdir; 2. hâlleri 'freezed', 'shutted' ve 'lighted' olarak çekimlenmez."
       },
       {
-        "en": "When the cold wave froze the town cistern, the staff shut the main water valve and light a fire in the watch room.",
-        "pron": "ven dı kould veyv frouz dı taun SİStırn, dı stef şat dı meyn VOtır velv end layt ı fayr in dı vaç ruum",
+        "en": "When the cold weather froze the water outside, my father shut the kitchen door and light a fire in the living room.",
+        "pron": "ven dı kould VEder frouz dı VOtır autSAYD, may FAder şat dı Kİçın door end layt ı fayr in dı Lİving ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemi tamamlamak için yalın fiil ('light') değil Past Simple ('lit') kullanılmalıdır."
       },
       {
-        "en": "When the cold wave freeze the town cistern, the staff shut the main water valve and lit a fire in the watch room.",
-        "pron": "ven dı kould veyv friiz dı taun SİStırn, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
+        "en": "When the cold weather freeze the water outside, my father shut the kitchen door and lit a fire in the living room.",
+        "pron": "ven dı kould VEder friiz dı VOtır autSAYD, may FAder şat dı Kİçın door end lit ı fayr in dı Lİving ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki donma anını belirtmek için yalın fiil ('freeze') değil Past Simple ('froze') kullanılmalıdır."
       },
       {
-        "en": "When the cold wave froze the town cistern, the staff shut the main water valve and lit a fire in the watch room.",
-        "pron": "ven dı kould veyv frouz dı taun SİStırn, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
+        "en": "When the cold weather froze the water outside, my father shut the kitchen door and lit a fire in the living room.",
+        "pron": "ven dı kould VEder frouz dı VOtır autSAYD, may FAder şat dı Kİçın door end lit ı fayr in dı Lİving ruum",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "When the cold wave was freeze the town cistern, the staff shut the main water valve and lit a fire in the watch room.",
-        "pron": "ven dı kould veyv vaz friiz dı taun SİStırn, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
+        "en": "When the cold weather was freeze the water outside, my father shut the kitchen door and lit a fire in the living room.",
+        "pron": "ven dı kould VEder vaz friiz dı VOtır autSAYD, may FAder şat dı Kİçın door end lit ı fayr in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Etken geçmiş zaman cümlesinde yalın fiilden önce 'was' yardımcı fiili kullanılmaz."
@@ -47141,50 +47141,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
-    "tr": "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık kuzey boğazını taramıyordu.",
-    "ua": "Рятува́льні геліко́птери вже не обсте́жували півні́чну прото́ку, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
-    "uaPron": "ryatuVALni heliKOPterı vje ne obSTEjuvalı pivNİÇnu proTOku, koLI ZNİKle dosLİDnıts'ke SUDno naREŞti poverNUlosya do HAvani",
+    "tr": "Yolcu sonunda havaalanına geri döndüğünde turistler artık hediyelik eşya aramıyordu.",
+    "ua": "Тури́сти вже не шука́ли подару́нки, коли́ пасажи́р наре́шті поверну́вся до аеропо́рту.",
+    "uaPron": "tuRIStı vje ne şuKAlı podaRUNkı, koLI pasaJIR naREŞti poverNUVsya do aeroPORtu",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The rescue helicopters wasn't scanning the northern strait anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VOzınt SKEning dı NOORdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The tourists wasn't looking for gifts anymore when the passenger finally came back to the airport.",
+        "pron": "dı TUUrısts VOzınt LUking for gifts eniMOOR ven dı PEsıncır FAYnıli keym bek tu di EİRpoort",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The rescue helicopters' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The tourists' çoğul özne olduğu için 'wasn't' yerine 'weren't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The rescue helicopters didn't scanning the northern strait anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz Dİdınt SKEning dı NOORdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The tourists didn't looking for gifts anymore when the passenger finally came back to the airport.",
+        "pron": "dı TUUrısts Dİdınt LUking for gifts eniMOOR ven dı PEsıncır FAYnıli keym bek tu di EİRpoort",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Süren geçmiş zamanda olumsuzluk 'didn't' ile değil 'weren't' ile kurulur."
       },
       {
-        "en": "The rescue helicopters weren't scanning the northern strait anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı NOORdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The tourists weren't looking for gifts anymore when the passenger finally came back to the airport.",
+        "pron": "dı TUUrısts VÖÖRınt LUking for gifts eniMOOR ven dı PEsıncır FAYnıli keym bek tu di EİRpoort",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The rescue helicopters weren't scanning the northern strait anymore when the missing research vessel finally comed back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt SKEning dı NOORdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli kamd bek tu dı HAARbır",
+        "en": "The tourists weren't looking for gifts anymore when the passenger finally comed back to the airport.",
+        "pron": "dı TUUrısts VÖÖRınt LUking for gifts eniMOOR ven dı PEsıncır FAYnıli kamd bek tu di EİRpoort",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'come' düzensiz bir fiildir; 2. hâli 'comed' değil 'came' olarak çekimlenir."
       },
       {
-        "en": "The rescue helicopters weren't scan the northern strait anymore when the missing research vessel finally came back to the harbor.",
-        "pron": "dı RESkyuu HElıkaptırz VÖÖRınt sken dı NOORdırn streyt eniMOOR ven dı Mİsing riSÖRÇ VEsıl FAYnıli keym bek tu dı HAARbır",
+        "en": "The tourists weren't look for gifts anymore when the passenger finally came back to the airport.",
+        "pron": "dı TUUrısts VÖÖRınt luk for gifts eniMOOR ven dı PEsıncır FAYnıli keym bek tu di EİRpoort",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('scanning')."
+        "whyNotTR": "'weren't' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('looking')."
       }
     ],
-    "expTR": "Geçmişte keşif gemisi limana döndüğü anda ('when the missing research vessel finally came back') artık devam etmeyen tarama eylemi çoğul özneyle 'weren't + V-ing' ('weren't scanning') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
-    "expEN": "An action no longer in progress when the research vessel returned ('when the missing research vessel finally came back') uses 'weren't + V-ing' ('weren't scanning'); 'came' is the irregular past of 'come'.",
-    "expUA": "Дія, що вже не тривала в момент повернення судна ('when the missing research vessel finally came back'), для множини передається через 'weren't + V-ing' ('weren't scanning'); 'came' — форма минулого часу від 'come'."
+    "expTR": "Geçmişte yolcu havaalanına döndüğü anda ('when the passenger finally came back') artık devam etmeyen arama eylemi çoğul özneyle 'weren't + V-ing' ('weren't looking') biçiminde kurulur; 'come' fiilinin 2. hâli 'came'dir.",
+    "expEN": "An action no longer in progress when the passenger returned ('when the passenger finally came back') uses 'weren't + V-ing' ('weren't looking'); 'came' is the irregular past of 'come'.",
+    "expUA": "Дія, що вже не тривала в момент повернення пасажира ('when the passenger finally came back'), для множини передається через 'weren't + V-ing' ('weren't looking'); 'came' — форма минулого часу від 'come'."
   },
   {
     "level": "B1",
@@ -47288,45 +47288,45 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
-    "tr": "Müzeci gizli bölmeyi açar açmaz gümüş mührü aldı ve onu koruma kasasına geri götürdü.",
-    "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бну печа́тку і відні́с її́ наза́д до захисно́го се́йфа.",
-    "uaPron": "ŞÇOYno kuRAtor vidçıNIV taYEMne vidDİlennya, vin uZYAV SRİBnu peÇATku i vidNİS yiYİ naZAD do zahısNOho SEYfa",
+    "tr": "Önceki kiracı daireyi açar açmaz yeni anahtarlarını aldı ve onları masaya getirdi.",
+    "ua": "Щойно мій друг відчини́в кварти́ру, він узя́в свої́ нові́ ключі́ й прині́с їх на стіл.",
+    "uaPron": "ŞÇOYno miy druh vidçıNIV kvarTIru, vin uZYAV svoYİ noVİ klyuÇİ y prıNİS yih na stil",
     "correctIndex": 0,
     "options": [
       {
-        "en": "As soon as the curator unlocked the secret compartment, he took the silver seal and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır siil end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my friend opened the apartment, he took the new keys and brought them to the table.",
+        "pron": "ez suun ez may frend OUpınd di ıPAARTmınt, hii tuk dı nyuu kiiz end broot dem tu dı TEYbıl",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he taked the silver seal and bringed it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teykt dı SİLvır siil end bringd it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my friend opened the apartment, he taked the new keys and bringed them to the table.",
+        "pron": "ez suun ez may frend OUpınd di ıPAARTmınt, hii teykt dı nyuu kiiz end bringd dem tu dı TEYbıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'take' ve 'bring' düzensiz fiillerdir; 2. hâlleri 'took' ve 'brought' olarak çekimlenir."
       },
       {
-        "en": "As soon as the curator was unlocking the secret compartment, he took the silver seal and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır vaz anLAking dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır siil end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my friend was opening the apartment, he took the new keys and brought them to the table.",
+        "pron": "ez suun ez may frend vaz OUpıning di ıPAARTmınt, hii tuk dı nyuu kiiz end broot dem tu dı TEYbıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('unlocked / took / brought') ile kurulur."
+        "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('opened / took / brought') ile kurulur."
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he take the silver seal and bring it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teyk dı SİLvır siil end bring it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my friend opened the apartment, he take the new keys and bring them to the table.",
+        "pron": "ez suun ez may frend OUpınd di ıPAARTmınt, hii teyk dı nyuu kiiz end bring dem tu dı TEYbıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemler için yalın fiiller ('take / bring') değil Past Simple ('took / brought') kullanılmalıdır."
       },
       {
-        "en": "As soon as the curator unlocks the secret compartment, he took the silver seal and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKS dı Sİİkrıt kımPAARTmınt, hii tuk dı SİLvır siil end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my friend opens the apartment, he took the new keys and brought them to the table.",
+        "pron": "ez suun ez may frend OUpınz di ıPAARTmınt, hii tuk dı nyuu kiiz end broot dem tu dı TEYbıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('unlocks') kullanılamaz."
+        "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('opens') kullanılamaz."
       }
     ],
     "expTR": "'As soon as' bağlacı geçmişte art arda gerçekleşen tamamlanmış eylemleri bağlar; 'take' ('took') ve 'bring' ('brought') düzensiz fiillerdir.",
@@ -47385,51 +47385,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber kireçtaşı kayasının altında oymalı pirinç bir usturlap buldu.",
-    "ua": "Досві́дчений провідни́к знайшо́в різьбле́ну лату́нну астроля́бію під вапняко́вою ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
-    "uaPron": "dosVİDçenıy providNIK znayŞOV rizBLEnu laTUNnu astroLYAbiyu pid vapnyaKOvoyu SKEleyu, POkı koMANda kartohrafuVAla shıl lyodovıKOvoho pereVAlu",
+    "category": "B1 Geçmiş Zaman - Ev Yaşamı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Annem oturma odasında televizyon izlerken kız kardeşim sandalyenin altında kayıp anahtarlarını buldu.",
+    "ua": "Моя́ сестра́ знайшла́ свої́ загу́блені ключі́ під стільце́м, по́ки ма́ма диви́лася телеві́зор у віта́льні.",
+    "uaPron": "moYA sesTRA znayŞLA svoYİ zaHUbleni klyuÇİ pid stilTSEM, POkı MAma dıVIlasya teleVİzor u viTALni",
     "correctIndex": 2,
     "options": [
       {
-        "en": "An experienced guide finded a carved brass astrolabe beneath the limestone boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd FAYNdıd ı kaarvd bres EStrıleyb biNİİθ dı LAYMstoun BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My sister finded her lost keys under the chair while my mother was watching TV in the living room.",
+        "pron": "may SİStır FAYNdıd hör lost kiiz ANdır dı çeır vayl may MAder vaz VAçing tii-vii in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "An experienced guide find a carved brass astrolabe beneath the limestone boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faynd ı kaarvd bres EStrıleyb biNİİθ dı LAYMstoun BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My sister find her lost keys under the chair while my mother was watching TV in the living room.",
+        "pron": "may SİStır faynd hör lost kiiz ANdır dı çeır vayl may MAder vaz VAçing tii-vii in dı Lİving ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir bulma eylemini anlatmak için yalın fiil ('find') yerine Past Simple ('found') kullanılmalıdır."
       },
       {
-        "en": "An experienced guide found a carved brass astrolabe beneath the limestone boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd bres EStrıleyb biNİİθ dı LAYMstoun BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My sister found her lost keys under the chair while my mother was watching TV in the living room.",
+        "pron": "may SİStır faund hör lost kiiz ANdır dı çeır vayl may MAder vaz VAçing tii-vii in dı Lİving ruum",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "An experienced guide was finding a carved brass astrolabe beneath the limestone boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd vaz FAYNding ı kaarvd bres EStrıleyb biNİİθ dı LAYMstoun BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My sister was finding her lost keys under the chair while my mother was watching TV in the living room.",
+        "pron": "may SİStır vaz FAYNding hör lost kiiz ANdır dı çeır vayl may MAder vaz VAçing tii-vii in dı Lİving ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Haritalama sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
+        "whyNotTR": "Televizyon izlenirken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
       },
       {
-        "en": "An experienced guide found a carved brass astrolabe beneath the limestone boulder while the team were mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd bres EStrıleyb biNİİθ dı LAYMstoun BOULdır vayl dı tiim vöör MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My sister found her lost keys under the chair while my mother were watching TV in the living room.",
+        "pron": "may SİStır faund hör lost kiiz ANdır dı çeır vayl may MAder vöör VAçing tii-vii in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the team' tekil bir topluluk adı ('it') olarak kullanıldığı için 'were' yerine 'was' yardımcı fiili tercih edilmelidir."
+        "whyNotTR": "'my mother' tekil özne ('she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte devam eden bir haritalama çalışması ('while the team was mapping') sırasında gerçekleşen anlık keşif düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
-    "expEN": "A sudden discovery ('found', past of 'find') made during an ongoing mapping task ('while the team was mapping') takes the Past Simple.",
-    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого картографування ('while the team was mapping') вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir eylem ('while my mother was watching') sırasında gerçekleşen anlık bulma işi düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
+    "expEN": "A sudden find ('found', past of 'find') made during an ongoing action ('while my mother was watching') takes the Past Simple.",
+    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалої дії ('while my mother was watching') вживається у Past Simple."
   },
   {
     "level": "B1",
@@ -47728,92 +47728,92 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Dağ Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Ekip karlı dağ sırtının haritasını çıkarırken deneyimli bir rehber granit kayanın altında oymalı bronz bir pusula buldu.",
-    "ua": "Досві́дчений провідни́к знайшо́в різьбле́ний бро́нзовий ко́мпас під грані́тною ске́лею, по́ки кома́нда картографува́ла засні́жений гірськи́й хребе́т.",
-    "uaPron": "dosVİDçenıy providNIK znayŞOV rizBLEnıy BRONzovıy KOMpas pid hraNİTnoyu SKEleyu, POkı koMANda kartohrafuVAla zasNİjenıy hirSKIY hreBET",
+    "category": "B1 Geçmiş Zaman - Restoran Olayı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Ailem restoranda yemek sipariş ederken garson masanın altında küçük bir cüzdan buldu.",
+    "ua": "Офіціа́нт знайшо́в мале́нький гамане́ць під столо́м, по́ки моя́ сім'я́ замовля́ла ї́жу в рестора́ні.",
+    "uaPron": "ofitsiANT znayŞOV maLENkıy hamaNETS pid stoLOM, POkı moYA simYA zamovLYAla Yİju v restoRAni",
     "correctIndex": 2,
     "options": [
       {
-        "en": "An experienced guide finded a carved bronze compass beneath the granite boulder while the team was mapping the snowy mountain ridge.",
-        "pron": "en iksPİİriınst gayd FAYNdıd ı kaarvd branz KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı SNOUi MAUNtın ric",
+        "en": "The waiter finded a small wallet under the table while my family was ordering food at the restaurant.",
+        "pron": "dı VEYtır FAYNdıd ı smool VAlıt ANdır dı TEYbıl vayl may FEmıli vaz OORdıring fuud et dı REStırant",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "An experienced guide find a carved bronze compass beneath the granite boulder while the team was mapping the snowy mountain ridge.",
-        "pron": "en iksPİİriınst gayd faynd ı kaarvd branz KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı SNOUi MAUNtın ric",
+        "en": "The waiter find a small wallet under the table while my family was ordering food at the restaurant.",
+        "pron": "dı VEYtır faynd ı smool VAlıt ANdır dı TEYbıl vayl may FEmıli vaz OORdıring fuud et dı REStırant",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir bulma eylemini anlatmak için yalın fiil ('find') yerine Past Simple ('found') kullanılmalıdır."
       },
       {
-        "en": "An experienced guide found a carved bronze compass beneath the granite boulder while the team was mapping the snowy mountain ridge.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd branz KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı SNOUi MAUNtın ric",
+        "en": "The waiter found a small wallet under the table while my family was ordering food at the restaurant.",
+        "pron": "dı VEYtır faund ı smool VAlıt ANdır dı TEYbıl vayl may FEmıli vaz OORdıring fuud et dı REStırant",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "An experienced guide was finding a carved bronze compass beneath the granite boulder while the team was mapping the snowy mountain ridge.",
-        "pron": "en iksPİİriınst gayd vaz FAYNding ı kaarvd branz KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı SNOUi MAUNtın ric",
+        "en": "The waiter was finding a small wallet under the table while my family was ordering food at the restaurant.",
+        "pron": "dı VEYtır vaz FAYNding ı smool VAlıt ANdır dı TEYbıl vayl may FEmıli vaz OORdıring fuud et dı REStırant",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Haritalama sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
+        "whyNotTR": "Sipariş sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
       },
       {
-        "en": "An experienced guide found a carved bronze compass beneath the granite boulder while the team were mapping the snowy mountain ridge.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd branz KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vöör MEping dı SNOUi MAUNtın ric",
+        "en": "The waiter found a small wallet under the table while my family were ordering food at the restaurant.",
+        "pron": "dı VEYtır faund ı smool VAlıt ANdır dı TEYbıl vayl may FEmıli vöör OORdıring fuud et dı REStırant",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the team' tekil bir topluluk adı ('it') olarak kullanıldığı için 'were' yerine 'was' yardımcı fiili tercih edilmelidir."
+        "whyNotTR": "'my family' tekil bir topluluk adı ('it') olarak kullanıldığı için 'were' yerine 'was' yardımcı fiili tercih edilmelidir."
       }
     ],
-    "expTR": "Geçmişte devam eden bir haritalama çalışması ('while the team was mapping') sırasında gerçekleşen anlık keşif düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
-    "expEN": "A sudden discovery ('found', past of 'find') made during an ongoing mapping task ('while the team was mapping') takes the Past Simple.",
-    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого картографування ('while the team was mapping') вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir sipariş ('while my family was ordering') sırasında gerçekleşen anlık bulma eylemi düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
+    "expEN": "A sudden find ('found', past of 'find') made during an ongoing order ('while my family was ordering') takes the Past Simple.",
+    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого замовлення ('while my family was ordering') вживається у Past Simple."
   },
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
-    "tr": "Soğuk hava dalgası kasaba kuyusunu dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
-    "ua": "Коли́ хви́ля хо́лоду заморо́зила містечко́вий коло́дязь, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
-    "uaPron": "koLI HVIlya HOlodu zamoROzıla misteçKOvıy koLOdyaz, pratsivnıKI perekRIlı holovNIY vodyaNIY KLApan i rozpaLİlı voHON u VARtoviy kimNAti",
+    "tr": "Soğuk rüzgâr nehir suyunu dondurduğunda komşular bahçe kapısını kapattı ve evde ateş yaktı.",
+    "ua": "Коли́ холо́дний ві́тер заморо́зив річкову́ во́ду, сусі́ди зачини́ли садо́ву хві́ртку й розпали́ли вого́нь удо́ма.",
+    "uaPron": "koLI hoLODnıy Vİter zamoROzıv riçkoVU VOdu, suSİdı zaçıNIlı saDOvu HVİRTku y rozpaLİlı voHON uDOma",
     "correctIndex": 3,
     "options": [
       {
-        "en": "When the cold wave freezed the town well, the staff shutted the main water valve and lighted a fire in the watch room.",
-        "pron": "ven dı kould veyv friizd dı taun vel, dı stef ŞAtıd dı meyn VOtır velv end LAYtıd ı fayr in dı vaç ruum",
+        "en": "When the cold wind freezed the river water, the neighbors shutted the garden gate and lighted a fire at home.",
+        "pron": "ven dı kould vind friizd dı Rİvır VOtır, dı NEYbırz ŞAtıd dı GAARdın geyt end LAYtıd ı fayr et houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'freeze' ('froze'), 'shut' ('shut') ve 'light' ('lit') düzensiz fiillerdir; 2. hâlleri 'freezed', 'shutted' ve 'lighted' olarak çekimlenmez."
       },
       {
-        "en": "When the cold wave froze the town well, the staff shut the main water valve and light a fire in the watch room.",
-        "pron": "ven dı kould veyv frouz dı taun vel, dı stef şat dı meyn VOtır velv end layt ı fayr in dı vaç ruum",
+        "en": "When the cold wind froze the river water, the neighbors shut the garden gate and light a fire at home.",
+        "pron": "ven dı kould vind frouz dı Rİvır VOtır, dı NEYbırz şat dı GAARdın geyt end layt ı fayr et houm",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemi tamamlamak için yalın fiil ('light') değil Past Simple ('lit') kullanılmalıdır."
       },
       {
-        "en": "When the cold wave freeze the town well, the staff shut the main water valve and lit a fire in the watch room.",
-        "pron": "ven dı kould veyv friiz dı taun vel, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
+        "en": "When the cold wind freeze the river water, the neighbors shut the garden gate and lit a fire at home.",
+        "pron": "ven dı kould vind friiz dı Rİvır VOtır, dı NEYbırz şat dı GAARdın geyt end lit ı fayr et houm",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki donma anını belirtmek için yalın fiil ('freeze') değil Past Simple ('froze') kullanılmalıdır."
       },
       {
-        "en": "When the cold wave froze the town well, the staff shut the main water valve and lit a fire in the watch room.",
-        "pron": "ven dı kould veyv frouz dı taun vel, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
+        "en": "When the cold wind froze the river water, the neighbors shut the garden gate and lit a fire at home.",
+        "pron": "ven dı kould vind frouz dı Rİvır VOtır, dı NEYbırz şat dı GAARdın geyt end lit ı fayr et houm",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "When the cold wave was freeze the town well, the staff shut the main water valve and lit a fire in the watch room.",
-        "pron": "ven dı kould veyv vaz friiz dı taun vel, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
+        "en": "When the cold wind was freeze the river water, the neighbors shut the garden gate and lit a fire at home.",
+        "pron": "ven dı kould vind vaz friiz dı Rİvır VOtır, dı NEYbırz şat dı GAARdın geyt end lit ı fayr et houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Etken geçmiş zaman cümlesinde yalın fiilden önce 'was' yardımcı fiili kullanılmaz."
@@ -47827,50 +47827,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
-    "tr": "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki çelik halatları sabitliyorlardı?",
-    "ua": "Чому́ робі́тники все ще закрі́плювали стале́ві тро́си на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
-    "uaPron": "çoMU roBİTnıkı vse şçe zakRİPlyuvalı staLEvi TROsı na hvıleRİzi, koLI SILnıy ştorm naKRIV prıbeREJnu HAvan",
+    "tr": "Şiddetli fırtına sokağımızı vurduğunda tamirciler neden hâlâ bahçedeki eski arabayı onarıyordu?",
+    "ua": "Чому́ меха́ніки все ще ла́годили стару́ маши́ну на подві́р'ї, коли́ си́льний шторм накри́в на́шу ву́лицю?",
+    "uaPron": "çoMU meHAnikı vse şçe LAhodılı staRU maŞInu na podVİryi, koLI SILnıy ştorm naKRIV NAşu VUlıtsyu",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Why were the workers still securing the steel cables on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay vöör dı VÖRkırz stil siKYUUring dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why were the mechanics still repairing the old car in the yard when the heavy storm struck our street?",
+        "pron": "vay vöör dı mıKEnıks stil riPEİring di ould kaar in dı yaard ven dı HEvi stoorm strak aır striit",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "Why was the workers still securing the steel cables on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay vaz dı VÖRkırz stil siKYUUring dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why was the mechanics still repairing the old car in the yard when the heavy storm struck our street?",
+        "pron": "vay vaz dı mıKEnıks stil riPEİring di ould kaar in dı yaard ven dı HEvi stoorm strak aır striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the workers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'the mechanics' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Why the workers were still securing the steel cables on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay dı VÖRkırz vöör stil siKYUUring dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why the mechanics were still repairing the old car in the yard when the heavy storm struck our street?",
+        "pron": "vay dı mıKEnıks vöör stil riPEİring di ould kaar in dı yaard ven dı HEvi stoorm strak aır striit",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('the workers') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('the mechanics') önce gelmelidir."
       },
       {
-        "en": "Why were the workers still securing the steel cables on the breakwater when the severe storm striked the coastal harbor?",
-        "pron": "vay vöör dı VÖRkırz stil siKYUUring dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm straykt dı KOUstıl HAARbır",
+        "en": "Why were the mechanics still repairing the old car in the yard when the heavy storm striked our street?",
+        "pron": "vay vöör dı mıKEnıks stil riPEİring di ould kaar in dı yaard ven dı HEvi stoorm straykt aır striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'strike' düzensiz bir fiildir; 2. hâli 'striked' değil 'struck' olarak çekimlenir."
       },
       {
-        "en": "Why were the workers still secure the steel cables on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay vöör dı VÖRkırz stil siKYUUR dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why were the mechanics still repair the old car in the yard when the heavy storm struck our street?",
+        "pron": "vay vöör dı mıKEnıks stil riPEİR di ould kaar in dı yaard ven dı HEvi stoorm strak aır striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('securing')."
+        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('repairing')."
       }
     ],
-    "expTR": "Geçmişte belirli bir an ('when the severe storm struck the coastal harbor') yaşandığı sırada sürmekte olan bir eylemin nedenini çoğul öznede sorarken 'Why + were + Özne + V-ing?' kalıbı kullanılır; 'strike' fiilinin 2. hâli 'struck'tır.",
-    "expEN": "Ask why an action was still in progress at a past moment ('when the severe storm struck the coastal harbor') using 'Why + were + Plural Subject + V-ing?'; 'struck' is the irregular past of 'strike'.",
-    "expUA": "Щоб запитати, чому дія все ще тривала в певний момент минулого ('when the severe storm struck the coastal harbor'), для множини вживається схема 'Why + were + Підмет + V-ing?'; 'struck' — форма минулого часу від 'strike'."
+    "expTR": "Geçmişte belirli bir an ('when the heavy storm struck our street') yaşandığı sırada sürmekte olan bir eylemin nedenini çoğul öznede sorarken 'Why + were + Özne + V-ing?' kalıbı kullanılır; 'strike' fiilinin 2. hâli 'struck'tır.",
+    "expEN": "Ask why an action was still in progress at a past moment ('when the heavy storm struck our street') using 'Why + were + Plural Subject + V-ing?'; 'struck' is the irregular past of 'strike'.",
+    "expUA": "Щоб запитати, чому дія все ще тривала в певний момент минулого ('when the heavy storm struck our street'), для множини вживається схема 'Why + were + Підмет + V-ing?'; 'struck' — форма минулого часу від 'strike'."
   },
   {
     "level": "B1",
@@ -48169,92 +48169,92 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Buzul Vadisi Keşfi ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber bazalt kayanın altında oymalı fildişi bir düdük buldu.",
-    "ua": "Досві́дчений провідни́к знайшо́в різьбле́ний свисто́к зі слоно́вої кі́стки під база́льтовою ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
-    "uaPron": "dosVİDçenıy providNIK znayŞOV rizBLEnıy svısTOK zi sloNOvoyi KİSTkı pid baZALtovoyu SKEleyu, POkı koMANda kartohrafuVAla shıl lyodovıKOvoho pereVAlu",
+    "category": "B1 Geçmiş Zaman - Park Olayı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Çocuklar parkta oyun oynarken arkadaşım büyük kapının yakınında siyah bir sırt çantası buldu.",
+    "ua": "Мій друг знайшо́в чо́рний рюкза́к бі́ля вели́ких две́рей, по́ки ді́ти гра́лися в гру в па́рку.",
+    "uaPron": "miy druh znayŞOV ÇORnıy ryukZAK Bİlya veLIkıh dveREY, POkı Dİtı HRAlısya v hru v PARku",
     "correctIndex": 2,
     "options": [
       {
-        "en": "An experienced guide finded a carved ivory whistle beneath the basalt boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd FAYNdıd ı kaarvd AYvıri Vİsıl biNİİθ dı bıSOOLT BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My friend finded a black backpack near the big door while the children were playing a game in the park.",
+        "pron": "may frend FAYNdıd ı blek BEKpek niır dı big door vayl dı ÇİLdrın vöör PLEYing ı geym in dı paark",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "An experienced guide find a carved ivory whistle beneath the basalt boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faynd ı kaarvd AYvıri Vİsıl biNİİθ dı bıSOOLT BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My friend find a black backpack near the big door while the children were playing a game in the park.",
+        "pron": "may frend faynd ı blek BEKpek niır dı big door vayl dı ÇİLdrın vöör PLEYing ı geym in dı paark",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir bulma eylemini anlatmak için yalın fiil ('find') yerine Past Simple ('found') kullanılmalıdır."
       },
       {
-        "en": "An experienced guide found a carved ivory whistle beneath the basalt boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd AYvıri Vİsıl biNİİθ dı bıSOOLT BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My friend found a black backpack near the big door while the children were playing a game in the park.",
+        "pron": "may frend faund ı blek BEKpek niır dı big door vayl dı ÇİLdrın vöör PLEYing ı geym in dı paark",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "An experienced guide was finding a carved ivory whistle beneath the basalt boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd vaz FAYNding ı kaarvd AYvıri Vİsıl biNİİθ dı bıSOOLT BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My friend was finding a black backpack near the big door while the children were playing a game in the park.",
+        "pron": "may frend vaz FAYNding ı blek BEKpek niır dı big door vayl dı ÇİLdrın vöör PLEYing ı geym in dı paark",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Haritalama sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
+        "whyNotTR": "Oyun sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
       },
       {
-        "en": "An experienced guide found a carved ivory whistle beneath the basalt boulder while the team were mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd AYvıri Vİsıl biNİİθ dı bıSOOLT BOULdır vayl dı tiim vöör MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My friend found a black backpack near the big door while the children was playing a game in the park.",
+        "pron": "may frend faund ı blek BEKpek niır dı big door vayl dı ÇİLdrın vaz PLEYing ı geym in dı paark",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the team' tekil bir topluluk adı ('it') olarak kullanıldığı için 'were' yerine 'was' yardımcı fiili tercih edilmelidir."
+        "whyNotTR": "'the children' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte devam eden bir haritalama çalışması ('while the team was mapping') sırasında gerçekleşen anlık keşif düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
-    "expEN": "A sudden discovery ('found', past of 'find') made during an ongoing mapping task ('while the team was mapping') takes the Past Simple.",
-    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого картографування ('while the team was mapping') вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir oyun ('while the children were playing') sırasında gerçekleşen anlık bulma eylemi düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
+    "expEN": "A sudden find ('found', past of 'find') made during an ongoing game ('while the children were playing') takes the Past Simple.",
+    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалої гри ('while the children were playing') вживається у Past Simple."
   },
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
-    "tr": "Soğuk hava dalgası kasaba çeşmesini dondurduğunda görevliler ana su vanasını kapattı ve nöbet odasında ateş yaktı.",
-    "ua": "Коли́ хви́ля хо́лоду заморо́зила містечко́вий фонта́н, працівники́ перекри́ли головни́й водяни́й кла́пан і розпали́ли вого́нь у ва́ртовій кімна́ті.",
-    "uaPron": "koLI HVIlya HOlodu zamoROzıla misteçKOvıy fonTAN, pratsivnıKI perekRIlı holovNIY vodyaNIY KLApan i rozpaLİlı voHON u VARtoviy kimNAti",
+    "tr": "Soğuk gece banyo borusunu dondurduğunda teyzem ön kapıyı kapattı ve sıcak bir ateş yaktı.",
+    "ua": "Коли́ холо́дна ніч заморо́зила трубу́ у ва́нній, моя́ ті́тка зачини́ла вхідні́ две́рі й розпали́ла те́плий вого́нь.",
+    "uaPron": "koLI hoLODna niç zamoROzıla truBU u VANniy, moYA TİTka zaçıNIla vhidNİ DVEri y rozpaLIla TEplıy voHON",
     "correctIndex": 3,
     "options": [
       {
-        "en": "When the cold wave freezed the town fountain, the staff shutted the main water valve and lighted a fire in the watch room.",
-        "pron": "ven dı kould veyv friizd dı taun FAUNtın, dı stef ŞAtıd dı meyn VOtır velv end LAYtıd ı fayr in dı vaç ruum",
+        "en": "When the cold night freezed the bathroom pipe, my aunt shutted the front door and lighted a warm fire.",
+        "pron": "ven dı kould nayt friizd dı BEΘruum payp, may ent ŞAtıd dı frant door end LAYtıd ı voorm fayr",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'freeze' ('froze'), 'shut' ('shut') ve 'light' ('lit') düzensiz fiillerdir; 2. hâlleri 'freezed', 'shutted' ve 'lighted' olarak çekimlenmez."
       },
       {
-        "en": "When the cold wave froze the town fountain, the staff shut the main water valve and light a fire in the watch room.",
-        "pron": "ven dı kould veyv frouz dı taun FAUNtın, dı stef şat dı meyn VOtır velv end layt ı fayr in dı vaç ruum",
+        "en": "When the cold night froze the bathroom pipe, my aunt shut the front door and light a warm fire.",
+        "pron": "ven dı kould nayt frouz dı BEΘruum payp, may ent şat dı frant door end layt ı voorm fayr",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemi tamamlamak için yalın fiil ('light') değil Past Simple ('lit') kullanılmalıdır."
       },
       {
-        "en": "When the cold wave freeze the town fountain, the staff shut the main water valve and lit a fire in the watch room.",
-        "pron": "ven dı kould veyv friiz dı taun FAUNtın, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
+        "en": "When the cold night freeze the bathroom pipe, my aunt shut the front door and lit a warm fire.",
+        "pron": "ven dı kould nayt friiz dı BEΘruum payp, may ent şat dı frant door end lit ı voorm fayr",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki donma anını belirtmek için yalın fiil ('freeze') değil Past Simple ('froze') kullanılmalıdır."
       },
       {
-        "en": "When the cold wave froze the town fountain, the staff shut the main water valve and lit a fire in the watch room.",
-        "pron": "ven dı kould veyv frouz dı taun FAUNtın, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
+        "en": "When the cold night froze the bathroom pipe, my aunt shut the front door and lit a warm fire.",
+        "pron": "ven dı kould nayt frouz dı BEΘruum payp, may ent şat dı frant door end lit ı voorm fayr",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "When the cold wave was freeze the town fountain, the staff shut the main water valve and lit a fire in the watch room.",
-        "pron": "ven dı kould veyv vaz friiz dı taun FAUNtın, dı stef şat dı meyn VOtır velv end lit ı fayr in dı vaç ruum",
+        "en": "When the cold night was freeze the bathroom pipe, my aunt shut the front door and lit a warm fire.",
+        "pron": "ven dı kould nayt vaz friiz dı BEΘruum payp, may ent şat dı frant door end lit ı voorm fayr",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Etken geçmiş zaman cümlesinde yalın fiilden önce 'was' yardımcı fiili kullanılmaz."
@@ -48316,51 +48316,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_CONT",
-    "category": "B1 Süren Geçmiş Zaman - Hidroelektrik Santrali ve Düzensiz Fiil (Past Continuous + when)",
-    "tr": "Yedek türbin ünitesi aniden devre dışı kaldığında baş mühendis baraj kapaklarındaki su akışını izliyordu.",
-    "ua": "Головни́й інжене́р відсте́жував поті́к води́ бі́ля шлю́зів гре́блі, коли́ резервний турбі́нний бло́к ра́птом ви́мкнувся.",
-    "uaPron": "holovNIY injeNER vidSTEjuvav poTİK voDI Bİlya ŞLYUziv HREBli, koLI reZERVnıy turBİNnıy blok RAPtom VİMknuvsya",
+    "category": "B1 Süren Geçmiş Zaman - İş Ortamı ve Düzensiz Fiil (Past Continuous + when)",
+    "tr": "İnternet aniden kesildiğinde iş arkadaşım yeni proje raporunu kontrol ediyordu.",
+    "ua": "Мій коле́га перевіря́в нови́й звіт про проє́кт, коли́ інтерне́т ра́птом зник.",
+    "uaPron": "miy koLEha pereviRYAV noVIY zvit pro proYEKT, koLI interNET RAPtom znık",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The chief engineer were monitoring the water flow at the dam gates when the backup turbine unit suddenly went offline.",
-        "pron": "dı çiif encıNİİR vöör MAnıtıring dı VOtır flou et dı dem geyts ven dı BEKap TÖRbın YUUıt SAdınli vent oofLAYN",
+        "en": "My colleague were checking the new project report when the internet suddenly went offline.",
+        "pron": "may KAliig vöör ÇEking dı nyuu PRAcekt riPOORT ven di İNtırnet SAdınli vent oofLAYN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The chief engineer' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My colleague' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The chief engineer was monitor the water flow at the dam gates when the backup turbine unit suddenly went offline.",
-        "pron": "dı çiif encıNİİR vaz MAnıtır dı VOtır flou et dı dem geyts ven dı BEKap TÖRbın YUUıt SAdınli vent oofLAYN",
+        "en": "My colleague was check the new project report when the internet suddenly went offline.",
+        "pron": "may KAliig vaz çek dı nyuu PRAcekt riPOORT ven di İNtırnet SAdınli vent oofLAYN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('monitoring')."
+        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('checking')."
       },
       {
-        "en": "The chief engineer was monitoring the water flow at the dam gates when the backup turbine unit suddenly goed offline.",
-        "pron": "dı çiif encıNİİR vaz MAnıtıring dı VOtır flou et dı dem geyts ven dı BEKap TÖRbın YUUıt SAdınli goud oofLAYN",
+        "en": "My colleague was checking the new project report when the internet suddenly goed offline.",
+        "pron": "may KAliig vaz ÇEking dı nyuu PRAcekt riPOORT ven di İNtırnet SAdınli goud oofLAYN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'go' düzensiz bir fiildir; 2. hâli 'goed' değil 'went' olarak çekimlenir."
       },
       {
-        "en": "The chief engineer was monitoring the water flow at the dam gates when the backup turbine unit suddenly went offline.",
-        "pron": "dı çiif encıNİİR vaz MAnıtıring dı VOtır flou et dı dem geyts ven dı BEKap TÖRbın YUUıt SAdınli vent oofLAYN",
+        "en": "My colleague was checking the new project report when the internet suddenly went offline.",
+        "pron": "may KAliig vaz ÇEking dı nyuu PRAcekt riPOORT ven di İNtırnet SAdınli vent oofLAYN",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The chief engineer monitoring the water flow at the dam gates when the backup turbine unit suddenly went offline.",
-        "pron": "dı çiif encıNİİR MAnıtıring dı VOtır flou et dı dem geyts ven dı BEKap TÖRbın YUUıt SAdınli vent oofLAYN",
+        "en": "My colleague checking the new project report when the internet suddenly went offline.",
+        "pron": "may KAliig ÇEking dı nyuu PRAcekt riPOORT ven di İNtırnet SAdınli vent oofLAYN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Past Continuous yapısında 'was' yardımcı fiili eksik bırakılamaz."
       }
     ],
-    "expTR": "Geçmişte türbin ünitesi devre dışı kaldığı anda ('when the backup turbine unit suddenly went offline') sürmekte olan izleme işi Past Continuous ('was monitoring') ile ifade edilir; 'go' fiilinin 2. hâli 'went'tir.",
-    "expEN": "An ongoing monitoring task in progress at the moment the turbine unit went offline ('when the backup turbine unit suddenly went offline') uses the Past Continuous ('was monitoring'); 'went' is the irregular past of 'go'.",
-    "expUA": "Тривале відстеження потоку води в момент, коли турбінний блок раптом вимкнувся ('when the backup turbine unit suddenly went offline'), передається через Past Continuous ('was monitoring'); 'went' — форма минулого часу від 'go'."
+    "expTR": "Geçmişte internet kesildiği anda ('when the internet suddenly went offline') sürmekte olan kontrol işi Past Continuous ('was checking') ile ifade edilir; 'go' fiilinin 2. hâli 'went'tir.",
+    "expEN": "An ongoing check in progress at the moment the internet went offline ('when the internet suddenly went offline') uses the Past Continuous ('was checking'); 'went' is the irregular past of 'go'.",
+    "expUA": "Тривала перевірка звіту в момент, коли інтернет раптом зник ('when the internet suddenly went offline'), передається через Past Continuous ('was checking'); 'went' — форма минулого часу від 'go'."
   },
   {
     "level": "B1",
@@ -48463,51 +48463,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber arduvaz kayasının altında oymalı bakır bir sekstant buldu.",
-    "ua": "Досві́дчений провідни́к знайшо́в різьбле́ний мі́дний секста́нт під сла́нцевою ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
-    "uaPron": "dosVİDçenıy providNIK znayŞOV rizBLEnıy MİDnıy sekSTANT pid SLANtsevoyu SKEleyu, POkı koMANda kartohrafuVAla shıl lyodovıKOvoho pereVAlu",
+    "category": "B1 Geçmiş Zaman - Aile Yolculuğu ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Kuzenim arabada müzik dinlerken babam ceketinin içinde eski bir mektup buldu.",
+    "ua": "Та́то знайшо́в стари́й лист у сво́їй ку́ртці, по́ки мій двою́рідний брат слу́хав му́зику в маши́ні.",
+    "uaPron": "TAto znayŞOV staRIY lıst u svoYİY KURttsi, POkı miy dvoyuRİdnıy brat SLUhav MUzıku v maŞİni",
     "correctIndex": 2,
     "options": [
       {
-        "en": "An experienced guide finded a carved copper sextant beneath the slate boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd FAYNdıd ı kaarvd KApır SEKstınt biNİİθ dı sleyt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My father finded an old letter inside his jacket while my cousin was listening to music in the car.",
+        "pron": "may FAder FAYNdıd en ould LEtır inSAYD hiz CEkıt vayl may KAzın vaz Lİsıning tu MYUUzık in dı kaar",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "An experienced guide find a carved copper sextant beneath the slate boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faynd ı kaarvd KApır SEKstınt biNİİθ dı sleyt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My father find an old letter inside his jacket while my cousin was listening to music in the car.",
+        "pron": "may FAder faynd en ould LEtır inSAYD hiz CEkıt vayl may KAzın vaz Lİsıning tu MYUUzık in dı kaar",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir bulma eylemini anlatmak için yalın fiil ('find') yerine Past Simple ('found') kullanılmalıdır."
       },
       {
-        "en": "An experienced guide found a carved copper sextant beneath the slate boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd KApır SEKstınt biNİİθ dı sleyt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My father found an old letter inside his jacket while my cousin was listening to music in the car.",
+        "pron": "may FAder faund en ould LEtır inSAYD hiz CEkıt vayl may KAzın vaz Lİsıning tu MYUUzık in dı kaar",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "An experienced guide was finding a carved copper sextant beneath the slate boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd vaz FAYNding ı kaarvd KApır SEKstınt biNİİθ dı sleyt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My father was finding an old letter inside his jacket while my cousin was listening to music in the car.",
+        "pron": "may FAder vaz FAYNding en ould LEtır inSAYD hiz CEkıt vayl may KAzın vaz Lİsıning tu MYUUzık in dı kaar",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Haritalama sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
+        "whyNotTR": "Müzik dinlenirken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
       },
       {
-        "en": "An experienced guide found a carved copper sextant beneath the slate boulder while the team were mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd KApır SEKstınt biNİİθ dı sleyt BOULdır vayl dı tiim vöör MEping dı sloup ov dı GLEYşıl pes",
+        "en": "My father found an old letter inside his jacket while my cousin were listening to music in the car.",
+        "pron": "may FAder faund en ould LEtır inSAYD hiz CEkıt vayl may KAzın vöör Lİsıning tu MYUUzık in dı kaar",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the team' tekil bir topluluk adı ('it') olarak kullanıldığı için 'were' yerine 'was' yardımcı fiili tercih edilmelidir."
+        "whyNotTR": "'my cousin' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte devam eden bir haritalama çalışması ('while the team was mapping') sırasında gerçekleşen anlık keşif düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
-    "expEN": "A sudden discovery ('found', past of 'find') made during an ongoing mapping task ('while the team was mapping') takes the Past Simple.",
-    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого картографування ('while the team was mapping') вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir eylem ('while my cousin was listening') sırasında gerçekleşen anlık bulma işi düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
+    "expEN": "A sudden find ('found', past of 'find') made during an ongoing action ('while my cousin was listening') takes the Past Simple.",
+    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалої дії ('while my cousin was listening') вживається у Past Simple."
   },
   {
     "level": "B1",
@@ -48659,51 +48659,51 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber granit kayanın altında oymalı pirinç bir pusula buldu.",
-    "ua": "Досві́дчений провідни́к знайшо́в різьбле́ний лату́нний ко́мпас під грані́тною ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
-    "uaPron": "dosVİDçenıy providNIK znayŞOV rizBLEnıy laTUNnıy KOMpas pid hraNİTnoyu SKEleyu, POkı koMANda kartohrafuVAla shıl lyodovıKOvoho pereVAlu",
+    "category": "B1 Geçmiş Zaman - Alışveriş Olayı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Müşteriler mağazada sırada beklerken kasiyer kapının yakınında mavi bir şemsiye buldu.",
+    "ua": "Каси́р знайшо́в си́ню парасо́льку бі́ля две́рей, по́ки кліє́нти чека́ли в че́рзі в магази́ні.",
+    "uaPron": "kaSIR znayŞOV SInyu paraSOLku Bİlya dveREY, POkı kliYENtı çeKAlı v ÇERzi v mahaZİni",
     "correctIndex": 2,
     "options": [
       {
-        "en": "An experienced guide finded a carved brass compass beneath the granite boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd FAYNdıd ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "The cashier finded a blue umbrella near the door while the customers were waiting in line at the store.",
+        "pron": "dı keŞİİR FAYNdıd ı bluu amBRElı niır dı door vayl dı KAStımız vöör VEYting in layn et dı stoor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "An experienced guide find a carved brass compass beneath the granite boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faynd ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "The cashier find a blue umbrella near the door while the customers were waiting in line at the store.",
+        "pron": "dı keŞİİR faynd ı bluu amBRElı niır dı door vayl dı KAStımız vöör VEYting in layn et dı stoor",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir bulma eylemini anlatmak için yalın fiil ('find') yerine Past Simple ('found') kullanılmalıdır."
       },
       {
-        "en": "An experienced guide found a carved brass compass beneath the granite boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "The cashier found a blue umbrella near the door while the customers were waiting in line at the store.",
+        "pron": "dı keŞİİR faund ı bluu amBRElı niır dı door vayl dı KAStımız vöör VEYting in layn et dı stoor",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "An experienced guide was finding a carved brass compass beneath the granite boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd vaz FAYNding ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "The cashier was finding a blue umbrella near the door while the customers were waiting in line at the store.",
+        "pron": "dı keŞİİR vaz FAYNding ı bluu amBRElı niır dı door vayl dı KAStımız vöör VEYting in layn et dı stoor",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Haritalama sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
+        "whyNotTR": "Bekleme sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
       },
       {
-        "en": "An experienced guide found a carved brass compass beneath the granite boulder while the team were mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd bres KAMpıs biNİİθ dı GREnıt BOULdır vayl dı tiim vöör MEping dı sloup ov dı GLEYşıl pes",
+        "en": "The cashier found a blue umbrella near the door while the customers was waiting in line at the store.",
+        "pron": "dı keŞİİR faund ı bluu amBRElı niır dı door vayl dı KAStımız vaz VEYting in layn et dı stoor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the team' tekil bir topluluk adı ('it') olarak kullanıldığı için 'were' yerine 'was' yardımcı fiili tercih edilmelidir."
+        "whyNotTR": "'the customers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte devam eden bir haritalama çalışması ('while the team was mapping') sırasında gerçekleşen anlık keşif düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
-    "expEN": "A sudden discovery ('found', past of 'find') made during an ongoing mapping task ('while the team was mapping') takes the Past Simple.",
-    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого картографування ('while the team was mapping') вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir bekleme ('while the customers were waiting') sırasında gerçekleşen anlık bulma eylemi düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
+    "expEN": "A sudden find ('found', past of 'find') made during an ongoing wait ('while the customers were waiting') takes the Past Simple.",
+    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого очікування ('while the customers were waiting') вживається у Past Simple."
   },
   {
     "level": "B1",
@@ -48757,92 +48757,92 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_CONT",
-    "category": "B1 Süren Geçmiş Zaman - Sualtı Araştırma Merkezi ve Düzensiz Fiil (Past Continuous + when)",
-    "tr": "Yedek sonar ekranı aniden devre dışı kaldığında baş oşinograf derin çukurdan geçen araştırma denizaltısını yönlendiriyordu.",
-    "ua": "Головни́й океано́граф скеро́вував дослі́дницький батиска́ф, що проходи́в глибоководним жолобом, коли́ резервний екра́н сона́ра ра́птом ви́мкнувся.",
-    "uaPron": "holovNIY okeanOHraf skeROvuvav dosLİDnıts'kıy batısKAF, şço proHOdıv hlıbokoVODnım JOlobom, koLI reZERVnıy ekRAN soNAra RAPtom VİMknuvsya",
+    "category": "B1 Süren Geçmiş Zaman - Ofis Toplantısı ve Düzensiz Fiil (Past Continuous + when)",
+    "tr": "Ofisteki büyük ekran aniden kapandığında patronum yeni haftalık programı açıklıyordu.",
+    "ua": "Мій бос пояснюва́в нови́й тижне́вий гра́фік, коли́ вели́кий екра́н в о́фісі ра́птом ви́мкнувся.",
+    "uaPron": "miy bos poYASnyuvav noVIY tıjNEvıy HRAfik, koLI veLIkıy ekRAN v Ofisi RAPtom VİMknuvsya",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The chief oceanographer were guiding the research submersible passing through the deep trench when the backup sonar screen suddenly went offline.",
-        "pron": "dı çiif ouşıNAGrıfır vöör GAYding dı riSÖRÇ sıbMÖRsıbıl PEsing θruu dı diip trenç ven dı BEKap SOUnaar skriin SAdınli vent oofLAYN",
+        "en": "My boss were explaining the new weekly schedule when the big office screen suddenly went offline.",
+        "pron": "may bos vöör iksPLEYning dı nyuu Vİİkli SKEcuul ven dı big Ofıs skriin SAdınli vent oofLAYN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The chief oceanographer' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My boss' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The chief oceanographer was guide the research submersible passing through the deep trench when the backup sonar screen suddenly went offline.",
-        "pron": "dı çiif ouşıNAGrıfır vaz gayd dı riSÖRÇ sıbMÖRsıbıl PEsing θruu dı diip trenç ven dı BEKap SOUnaar skriin SAdınli vent oofLAYN",
+        "en": "My boss was explain the new weekly schedule when the big office screen suddenly went offline.",
+        "pron": "may bos vaz iksPLEYN dı nyuu Vİİkli SKEcuul ven dı big Ofıs skriin SAdınli vent oofLAYN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('guiding')."
+        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('explaining')."
       },
       {
-        "en": "The chief oceanographer was guiding the research submersible passing through the deep trench when the backup sonar screen suddenly goed offline.",
-        "pron": "dı çiif ouşıNAGrıfır vaz GAYding dı riSÖRÇ sıbMÖRsıbıl PEsing θruu dı diip trenç ven dı BEKap SOUnaar skriin SAdınli goud oofLAYN",
+        "en": "My boss was explaining the new weekly schedule when the big office screen suddenly goed offline.",
+        "pron": "may bos vaz iksPLEYning dı nyuu Vİİkli SKEcuul ven dı big Ofıs skriin SAdınli goud oofLAYN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'go' düzensiz bir fiildir; 2. hâli 'goed' değil 'went' olarak çekimlenir."
       },
       {
-        "en": "The chief oceanographer was guiding the research submersible passing through the deep trench when the backup sonar screen suddenly went offline.",
-        "pron": "dı çiif ouşıNAGrıfır vaz GAYding dı riSÖRÇ sıbMÖRsıbıl PEsing θruu dı diip trenç ven dı BEKap SOUnaar skriin SAdınli vent oofLAYN",
+        "en": "My boss was explaining the new weekly schedule when the big office screen suddenly went offline.",
+        "pron": "may bos vaz iksPLEYning dı nyuu Vİİkli SKEcuul ven dı big Ofıs skriin SAdınli vent oofLAYN",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "The chief oceanographer guiding the research submersible passing through the deep trench when the backup sonar screen suddenly went offline.",
-        "pron": "dı çiif ouşıNAGrıfır GAYding dı riSÖRÇ sıbMÖRsıbıl PEsing θruu dı diip trenç ven dı BEKap SOUnaar skriin SAdınli vent oofLAYN",
+        "en": "My boss explaining the new weekly schedule when the big office screen suddenly went offline.",
+        "pron": "may bos iksPLEYning dı nyuu Vİİkli SKEcuul ven dı big Ofıs skriin SAdınli vent oofLAYN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Past Continuous yapısında 'was' yardımcı fiili eksik bırakılamaz."
       }
     ],
-    "expTR": "Geçmişte sonar ekranı devre dışı kaldığı anda ('when the backup sonar screen suddenly went offline') sürmekte olan yönlendirme işi Past Continuous ('was guiding') ile ifade edilir; 'go' fiilinin 2. hâli 'went'tir.",
-    "expEN": "An ongoing guiding task in progress at the moment the sonar screen went offline ('when the backup sonar screen suddenly went offline') uses the Past Continuous ('was guiding'); 'went' is the irregular past of 'go'.",
-    "expUA": "Тривале керування батискафом у момент, коли екран сонара раптом вимкнувся ('when the backup sonar screen suddenly went offline'), передається через Past Continuous ('was guiding'); 'went' — форма минулого часу від 'go'."
+    "expTR": "Geçmişte ekran kapandığı anda ('when the big office screen suddenly went offline') sürmekte olan açıklama işi Past Continuous ('was explaining') ile ifade edilir; 'go' fiilinin 2. hâli 'went'tir.",
+    "expEN": "An ongoing explanation at the moment the screen went offline ('when the big office screen suddenly went offline') uses the Past Continuous ('was explaining'); 'went' is the irregular past of 'go'.",
+    "expUA": "Тривале пояснення графіка в момент, коли екран раптом вимкнувся ('when the big office screen suddenly went offline'), передається через Past Continuous ('was explaining'); 'went' — форма минулого часу від 'go'."
   },
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
-    "tr": "Müzeci gizli bölmeyi açar açmaz oymalı gümüş mührü aldı ve onu koruma kasasına geri götürdü.",
-    "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в різьбле́ну срі́бну печа́тку й відні́с її́ наза́д до захисно́го се́йфа.",
-    "uaPron": "ŞÇOYno kuRAtor vidçıNIV taYEMne vidDİlennya, vin uZYAV rizBLEnu SRİBnu peÇATku y vidNİS yiYİ naZAD do zahısNOho SEYfa",
+    "tr": "İş arkadaşım ofis kapısını açar açmaz basılı raporu aldı ve onu patrona götürdü.",
+    "ua": "Щойно мій коле́га відчини́в две́рі о́фісу, він узя́в звіт і відні́с його́ бо́су.",
+    "uaPron": "ŞÇOYno miy koLEha vidçıNIV DVEri Ofisu, vin uZYAV zvit i vidNİS yoHO BOsu",
     "correctIndex": 0,
     "options": [
       {
-        "en": "As soon as the curator unlocked the secret compartment, he took the carved silver seal and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı kaarvd SİLvır siil end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my colleague unlocked the office door, he took the paper report and brought it to the boss.",
+        "pron": "ez suun ez may KAliig anLAKT di Ofıs door, hii tuk dı PEYpır riPOORT end broot it tu dı bos",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he taked the carved silver seal and bringed it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teykt dı kaarvd SİLvır siil end bringd it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my colleague unlocked the office door, he taked the paper report and bringed it to the boss.",
+        "pron": "ez suun ez may KAliig anLAKT di Ofıs door, hii teykt dı PEYpır riPOORT end bringd it tu dı bos",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'take' ve 'bring' düzensiz fiillerdir; 2. hâlleri 'took' ve 'brought' olarak çekimlenir."
       },
       {
-        "en": "As soon as the curator was unlocking the secret compartment, he took the carved silver seal and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır vaz anLAking dı Sİİkrıt kımPAARTmınt, hii tuk dı kaarvd SİLvır siil end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my colleague was unlocking the office door, he took the paper report and brought it to the boss.",
+        "pron": "ez suun ez may KAliig vaz anLAking di Ofıs door, hii tuk dı PEYpır riPOORT end broot it tu dı bos",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('unlocked / took / brought') ile kurulur."
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he take the carved silver seal and bring it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teyk dı kaarvd SİLvır siil end bring it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my colleague unlocked the office door, he take the paper report and bring it to the boss.",
+        "pron": "ez suun ez may KAliig anLAKT di Ofıs door, hii teyk dı PEYpır riPOORT end bring it tu dı bos",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemler için yalın fiiller ('take / bring') değil Past Simple ('took / brought') kullanılmalıdır."
       },
       {
-        "en": "As soon as the curator unlocks the secret compartment, he took the carved silver seal and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKS dı Sİİkrıt kımPAARTmınt, hii tuk dı kaarvd SİLvır siil end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my colleague unlocks the office door, he took the paper report and brought it to the boss.",
+        "pron": "ez suun ez may KAliig anLAKS di Ofıs door, hii tuk dı PEYpır riPOORT end broot it tu dı bos",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('unlocks') kullanılamaz."
@@ -48904,100 +48904,100 @@ const PSPC_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Buzul Geçidi Keşfi ve Düzensiz Fiil (Past Simple + while)",
-    "tr": "Ekip buzul geçidinin yamacını haritalarken deneyimli bir rehber granit kayanın altında oymalı bakır bir usturlap buldu.",
-    "ua": "Досві́дчений провідни́к знайшо́в різьбле́ну мі́дну астроля́бію під грані́тною ске́лею, по́ки кома́нда картографува́ла схил льодовико́вого перева́лу.",
-    "uaPron": "dosVİDçenıy providNIK znayŞOV rizBLEnu MİDnu astroLYAbiyu pid hraNİTnoyu SKEleyu, POkı koMANda kartohrafuVAla shıl lyodovıKOvoho pereVAlu",
+    "category": "B1 Geçmiş Zaman - Kütüphane Olayı ve Düzensiz Fiil (Past Simple + while)",
+    "tr": "Öğrenciler kütüphanede ders çalışırken öğretmen masanın altında yeni bir kitap buldu.",
+    "ua": "Вчи́тель знайшо́в нову́ кни́гу під столо́м, по́ки студе́нти вчи́лися в бібліоте́ці.",
+    "uaPron": "VÇItel znayŞOV noVU KNIhu pid stoLOM, POkı stuDENtı VÇIlısya v biblioTEtsi",
     "correctIndex": 2,
     "options": [
       {
-        "en": "An experienced guide finded a carved copper astrolabe beneath the granite boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd FAYNdıd ı kaarvd KApır EStrıleyb biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "The teacher finded a new book under the table while the students were studying at the library.",
+        "pron": "dı Tİİçır FAYNdıd ı nyuu buk ANdır dı TEYbıl vayl dı STUUdınts vöör STAdiing et dı LAYbreri",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hâli 'finded' değil 'found' olarak çekimlenir."
       },
       {
-        "en": "An experienced guide find a carved copper astrolabe beneath the granite boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faynd ı kaarvd KApır EStrıleyb biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "The teacher find a new book under the table while the students were studying at the library.",
+        "pron": "dı Tİİçır faynd ı nyuu buk ANdır dı TEYbıl vayl dı STUUdınts vöör STAdiing et dı LAYbreri",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış bir bulma eylemini anlatmak için yalın fiil ('find') yerine Past Simple ('found') kullanılmalıdır."
       },
       {
-        "en": "An experienced guide found a carved copper astrolabe beneath the granite boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd KApır EStrıleyb biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "The teacher found a new book under the table while the students were studying at the library.",
+        "pron": "dı Tİİçır faund ı nyuu buk ANdır dı TEYbıl vayl dı STUUdınts vöör STAdiing et dı LAYbreri",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "An experienced guide was finding a carved copper astrolabe beneath the granite boulder while the team was mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd vaz FAYNding ı kaarvd KApır EStrıleyb biNİİθ dı GREnıt BOULdır vayl dı tiim vaz MEping dı sloup ov dı GLEYşıl pes",
+        "en": "The teacher was finding a new book under the table while the students were studying at the library.",
+        "pron": "dı Tİİçır vaz FAYNding ı nyuu buk ANdır dı TEYbıl vayl dı STUUdınts vöör STAdiing et dı LAYbreri",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Haritalama sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
+        "whyNotTR": "Ders çalışma sürerken gerçekleşen anlık bulma eylemi Past Continuous değil Past Simple ('found') ile ifade edilir."
       },
       {
-        "en": "An experienced guide found a carved copper astrolabe beneath the granite boulder while the team were mapping the slope of the glacial pass.",
-        "pron": "en iksPİİriınst gayd faund ı kaarvd KApır EStrıleyb biNİİθ dı GREnıt BOULdır vayl dı tiim vöör MEping dı sloup ov dı GLEYşıl pes",
+        "en": "The teacher found a new book under the table while the students was studying at the library.",
+        "pron": "dı Tİİçır faund ı nyuu buk ANdır dı TEYbıl vayl dı STUUdınts vaz STAdiing et dı LAYbreri",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the team' tekil bir topluluk adı ('it') olarak kullanıldığı için 'were' yerine 'was' yardımcı fiili tercih edilmelidir."
+        "whyNotTR": "'the students' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte devam eden bir haritalama çalışması ('while the team was mapping') sırasında gerçekleşen anlık keşif düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
-    "expEN": "A sudden discovery ('found', past of 'find') made during an ongoing mapping task ('while the team was mapping') takes the Past Simple.",
-    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого картографування ('while the team was mapping') вживається у Past Simple."
+    "expTR": "Geçmişte devam eden bir ders çalışma ('while the students were studying') sırasında gerçekleşen anlık bulma eylemi düzensiz 'find' fiilinin 2. hâli ('found') ile kurulur.",
+    "expEN": "A sudden find ('found', past of 'find') made during an ongoing study session ('while the students were studying') takes the Past Simple.",
+    "expUA": "Раптова знахідка ('found', минулий час від 'find') під час тривалого навчання ('while the students were studying') вживається у Past Simple."
   },
   {
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
-    "category": "B1 Geçmiş Zaman - Rüzgâr Tüneli Testi ve Düzensiz Fiiller (Past Simple + while)",
-    "tr": "Mühendisler rüzgâr tünelinde yeni türbin kanadını test ederken şiddetli bir hava akımı çelik destek çubuğunu aniden eğdi ve sensör kablolarını kopardı.",
-    "ua": "Поту́жний поті́к пові́тря ра́птом зігну́в стале́вий опо́рний стри́жень і розірва́в ка́белі да́тчиків, по́ки інжене́ри тестува́ли но́ву ло́пать турбі́ни в аеродинамі́чній трубі́.",
-    "uaPron": "poTUJnıy poTİK poVİtrya RAPtom zihNUV staLEvıy oPORnıy STRIjen i rozirVAV KAbeli DATçıkiv, POkı injeNErı testuVAlı NOvu LOpat turBİnı v aerodinaMİÇniy truBİ",
+    "category": "B1 Geçmiş Zaman - Günlük Hava Olayı ve Düzensiz Fiiller (Past Simple + while)",
+    "tr": "Komşum bahçede bisikletini tamir ederken sert bir rüzgâr şemsiyemi aniden eğdi ve çantamı yırttı.",
+    "ua": "Си́льний ві́тер ра́птом зігну́в мою́ парасо́льку й порва́в мою́ су́мку, по́ки сусі́д ла́годив велосипе́д у саду́.",
+    "uaPron": "SILnıy Vİter RAPtom zihNUV moYU paraSOLku y porVAV moYU SUMku, POkı suSİD LAhodıv velosıPED u saDU",
     "correctIndex": 1,
     "options": [
       {
-        "en": "A powerful airflow suddenly bended the steel support rod and teared the sensor cables while the engineers were testing the new turbine blade in the wind tunnel.",
-        "pron": "ı PAUırfıl EİRflou SAdınli BENdıd dı stiil sıPOORT rad end teırd dı SENsır KEYbılz vayl di encıNİİRz vöör TESting dı nyuu TÖRbın bleyd in dı vind TAnıl",
+        "en": "A strong wind suddenly bended my umbrella and teared my bag while my neighbor was fixing his bicycle in the garden.",
+        "pron": "ı strong vind SAdınli BENdıd may amBRElı end teırd may beg vayl may NEYbır vaz FİKsing hiz BAYsıkıl in dı GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'bend' ve 'tear' düzensiz fiillerdir; 2. hâlleri 'bent' ve 'tore' olarak çekimlenir."
       },
       {
-        "en": "A powerful airflow suddenly bent the steel support rod and tore the sensor cables while the engineers were testing the new turbine blade in the wind tunnel.",
-        "pron": "ı PAUırfıl EİRflou SAdınli bent dı stiil sıPOORT rad end toor dı SENsır KEYbılz vayl di encıNİİRz vöör TESting dı nyuu TÖRbın bleyd in dı vind TAnıl",
+        "en": "A strong wind suddenly bent my umbrella and tore my bag while my neighbor was fixing his bicycle in the garden.",
+        "pron": "ı strong vind SAdınli bent may amBRElı end toor may beg vayl may NEYbır vaz FİKsing hiz BAYsıkıl in dı GAARdın",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "A powerful airflow suddenly was bending the steel support rod and tore the sensor cables while the engineers were testing the new turbine blade in the wind tunnel.",
-        "pron": "ı PAUırfıl EİRflou SAdınli vaz BENding dı stiil sıPOORT rad end toor dı SENsır KEYbılz vayl di encıNİİRz vöör TESting dı nyuu TÖRbın bleyd in dı vind TAnıl",
+        "en": "A strong wind suddenly was bending my umbrella and tore my bag while my neighbor was fixing his bicycle in the garden.",
+        "pron": "ı strong vind SAdınli vaz BENding may amBRElı end toor may beg vayl may NEYbır vaz FİKsing hiz BAYsıkıl in dı GAARdın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Arka planda süren test işlemini bölen anlık eğilme ve kopma olayı Past Continuous değil Past Simple ('bent / tore') ile anlatılır."
+        "whyNotTR": "Arka planda süren tamir işini bölen anlık eğilme ve yırtılma olayı Past Continuous değil Past Simple ('bent / tore') ile anlatılır."
       },
       {
-        "en": "A powerful airflow suddenly bent the steel support rod and tore the sensor cables while the engineers was testing the new turbine blade in the wind tunnel.",
-        "pron": "ı PAUırfıl EİRflou SAdınli bent dı stiil sıPOORT rad end toor dı SENsır KEYbılz vayl di encıNİİRz vaz TESting dı nyuu TÖRbın bleyd in dı vind TAnıl",
+        "en": "A strong wind suddenly bent my umbrella and tore my bag while my neighbor were fixing his bicycle in the garden.",
+        "pron": "ı strong vind SAdınli bent may amBRElı end toor may beg vayl may NEYbır vöör FİKsing hiz BAYsıkıl in dı GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the engineers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my neighbor' tekil özne ('he/she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "A powerful airflow suddenly bends the steel support rod and tears the sensor cables while the engineers were testing the new turbine blade in the wind tunnel.",
-        "pron": "ı PAUırfıl EİRflou SAdınli bendz dı stiil sıPOORT rad end teırz dı SENsır KEYbılz vayl di encıNİİRz vöör TESting dı nyuu TÖRbın bleyd in dı vind TAnıl",
+        "en": "A strong wind suddenly bends my umbrella and tears my bag while my neighbor was fixing his bicycle in the garden.",
+        "pron": "ı strong vind SAdınli bendz may amBRElı end teırz may beg vayl may NEYbır vaz FİKsing hiz BAYsıkıl in dı GAARdın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişte yaşanmış anlık olayları anlatmak için Geniş Zaman ('bends / tears') yerine Past Simple ('bent / tore') kullanılmalıdır."
       }
     ],
-    "expTR": "'while' bağlacı cümle ortasında kullanıldığında virgül konmaz; arka planda süren eylemi ('were testing') kesen ani olaylar düzensiz 'bend' ('bent') ve 'tear' ('tore') fiillerinin 2. hâlleriyle kurulur.",
-    "expEN": "No comma is needed when 'while' appears in the middle; sudden events ('bent' and 'tore') interrupting an ongoing action ('were testing') use the Past Simple forms of irregular verbs.",
-    "expUA": "Коли 'while' стоїть у середині речення, кома не ставиться; раптові події ('bent' від 'bend' та 'tore' від 'tear'), що переривають тривалу фонову дію ('were testing'), вживаються у Past Simple."
+    "expTR": "'while' bağlacı cümle ortasında kullanıldığında virgül konmaz; arka planda süren eylemi ('was fixing') kesen ani olaylar düzensiz 'bend' ('bent') ve 'tear' ('tore') fiillerinin 2. hâlleriyle kurulur.",
+    "expEN": "No comma is needed when 'while' appears in the middle; sudden events ('bent' and 'tore') interrupting an ongoing action ('was fixing') use the Past Simple forms of irregular verbs.",
+    "expUA": "Коли 'while' стоїть у середині речення, кома не ставиться; раптові події ('bent' від 'bend' та 'tore' від 'tear'), що переривають тривалу фонову дію ('was fixing'), вживаються у Past Simple."
   },
   {
     "level": "B1",
@@ -49101,50 +49101,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
-    "tr": "Arkeologlar antik mozaik zemini fırçalarken fotoğrafçılar tapınak duvarlarındaki yazıtları belgeliyordu.",
-    "ua": "По́ки архео́логи очи́щували старода́вню моза́їчну підло́гу, фото́графи документува́ли на́писи на хра́мових сті́нах.",
-    "uaPron": "POkı arheOlohı oÇIşçuvalı staroDAVnyu moZAyiçnu pidLOhu, foTOhrafı dokumentuVAlı NApısı na HRAmovıh STİnah",
+    "tr": "Babam dışarıda arabayı yıkarken kız kardeşim mutfakta kahvaltı hazırlıyordu.",
+    "ua": "По́ки та́то мив маши́ну надво́рі, моя́ сестра́ готува́ла сніда́нок на ку́хні.",
+    "uaPron": "POkı TAto mıv maŞInu nadVOri, moYA sesTRA hotuVAla sniDAnok na KUHni",
     "correctIndex": 4,
     "options": [
       {
-        "en": "While the archaeologists were brushing the ancient mosaic floor, the photographers was documenting the inscriptions on the temple walls.",
-        "pron": "vayl di aarkiALıcists vöör BRAşing di EYNşınt mouZEYık floor, dı fıTAGrıfırz vaz DAKyımınting di inSKRİPşınz on dı TEMpıl voolz",
+        "en": "While my father was washing the car outside, my sister were preparing breakfast in the kitchen.",
+        "pron": "vayl may FAder vaz VAşing dı kaar autSAYD, may SİStır vöör priPEİring BREKfıst in dı Kİçın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the photographers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my sister' tekil özne ('she') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "While the archaeologists was brushing the ancient mosaic floor, the photographers were documenting the inscriptions on the temple walls.",
-        "pron": "vayl di aarkiALıcists vaz BRAşing di EYNşınt mouZEYık floor, dı fıTAGrıfırz vöör DAKyımınting di inSKRİPşınz on dı TEMpıl voolz",
+        "en": "While my father were washing the car outside, my sister was preparing breakfast in the kitchen.",
+        "pron": "vayl may FAder vöör VAşing dı kaar autSAYD, may SİStır vaz priPEİring BREKfıst in dı Kİçın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the archaeologists' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'my father' tekil özne ('he') olduğu için 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "While the archaeologists were brushing the ancient mosaic floor, the photographers document the inscriptions on the temple walls.",
-        "pron": "vayl di aarkiALıcists vöör BRAşing di EYNşınt mouZEYık floor, dı fıTAGrıfırz DAKyıment di inSKRİPşınz on dı TEMpıl voolz",
+        "en": "While my father was washing the car outside, my sister prepares breakfast in the kitchen.",
+        "pron": "vayl may FAder vaz VAşing dı kaar autSAYD, may SİStır priPEİRZ BREKfıst in dı Kİçın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte aynı anda devam eden paralel bir eylemi anlatmak için Geniş Zaman ('document') yerine Past Continuous ('were documenting') kullanılmalıdır."
+        "whyNotTR": "Geçmişte aynı anda devam eden paralel bir eylemi anlatmak için Geniş Zaman ('prepares') yerine Past Continuous ('was preparing') kullanılmalıdır."
       },
       {
-        "en": "While the archaeologists were brush the ancient mosaic floor, the photographers were documenting the inscriptions on the temple walls.",
-        "pron": "vayl di aarkiALıcists vöör braş di EYNşınt mouZEYık floor, dı fıTAGrıfırz vöör DAKyımınting di inSKRİPşınz on dı TEMpıl voolz",
+        "en": "While my father was wash the car outside, my sister was preparing breakfast in the kitchen.",
+        "pron": "vayl may FAder vaz vaş dı kaar autSAYD, may SİStır vaz priPEİring BREKfıst in dı Kİçın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('brushing')."
+        "whyNotTR": "'was' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('washing')."
       },
       {
-        "en": "While the archaeologists were brushing the ancient mosaic floor, the photographers were documenting the inscriptions on the temple walls.",
-        "pron": "vayl di aarkiALıcists vöör BRAşing di EYNşınt mouZEYık floor, dı fıTAGrıfırz vöör DAKyımınting di inSKRİPşınz on dı TEMpıl voolz",
+        "en": "While my father was washing the car outside, my sister was preparing breakfast in the kitchen.",
+        "pron": "vayl may FAder vaz VAşing dı kaar autSAYD, may SİStır vaz priPEİring BREKfıst in dı Kİçın",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Cümle başında 'While' kullanıldığında iki yan cümle arasına virgül konur; geçmişte aynı anda devam eden iki süreç ('were brushing' ve 'were documenting') Past Continuous ile ifade edilir.",
-    "expEN": "When 'While' starts the sentence, a comma separates the clauses; two simultaneous ongoing actions in the past ('were brushing' and 'were documenting') take the Past Continuous.",
-    "expUA": "Коли речення починається зі сполучника 'While', між частинами ставиться кома; дві одночасні тривалі дії в минулому ('were brushing' і 'were documenting') вживаються у Past Continuous."
+    "expTR": "Cümle başında 'While' kullanıldığında iki yan cümle arasına virgül konur; geçmişte aynı anda devam eden iki süreç ('was washing' ve 'was preparing') Past Continuous ile ifade edilir.",
+    "expEN": "When 'While' starts the sentence, a comma separates the clauses; two simultaneous ongoing actions in the past ('was washing' and 'was preparing') take the Past Continuous.",
+    "expUA": "Коли речення починається зі сполучника 'While', між частинами ставиться кома; дві одночасні тривалі дії в минулому ('was washing' і 'was preparing') вживаються у Past Continuous."
   },
   {
     "level": "B1",
@@ -49542,50 +49542,50 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_CONT",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
-    "tr": "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki çelik halatları sabitliyorlardı?",
-    "ua": "Чому́ робі́тники все ще зва́рювали стале́ві тро́си на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
-    "uaPron": "çoMU roBİTnıkı vse şçe ZVAryuvalı staLEvi TROsı na hvıleRİzi, koLI SILnıy ştorm naKRIV prıbeREJnu HAvan",
+    "tr": "Ani fırtına stadyumu vurduğunda takım arkadaşların neden hâlâ açık sahada koşuyordu?",
+    "ua": "Чому́ твої́ това́риші по кома́нді все ще бі́гали на відкри́тому по́лі, коли́ рапто́вий шторм накри́в стадіо́н?",
+    "uaPron": "çoMU tvoYİ toVArışi po koMANdi vse şçe Bİhalı na vidKRItomu POli, koLI rapTOvıy ştorm naKRIV stadiON",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Why were the workers still welding the steel cables on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay vöör dı VÖRkırz stil VELding dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why were your teammates still running on the open field when the sudden storm struck the stadium?",
+        "pron": "vay vöör yoor TİİMmeyts stil RAning on di OUpın fiild ven dı SAdın stoorm strak dı STEYdiım",
         "tag": "Past Continuous",
         "tagClass": "kt-past-cont",
         "whyNotTR": ""
       },
       {
-        "en": "Why was the workers still welding the steel cables on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay vaz dı VÖRkırz stil VELding dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why was your teammates still running on the open field when the sudden storm struck the stadium?",
+        "pron": "vay vaz yoor TİİMmeyts stil RAning on di OUpın fiild ven dı SAdın stoorm strak dı STEYdiım",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the workers' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'your teammates' çoğul özne olduğu için 'was' yerine 'were' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Why the workers were still welding the steel cables on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay dı VÖRkırz vöör stil VELding dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why your teammates were still running on the open field when the sudden storm struck the stadium?",
+        "pron": "vay yoor TİİMmeyts vöör stil RAning on di OUpın fiild ven dı SAdın stoorm strak dı STEYdiım",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('the workers') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'were' yardımcı fiili özneden ('your teammates') önce gelmelidir."
       },
       {
-        "en": "Why were the workers still welding the steel cables on the breakwater when the severe storm striked the coastal harbor?",
-        "pron": "vay vöör dı VÖRkırz stil VELding dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm straykt dı KOUstıl HAARbır",
+        "en": "Why were your teammates still running on the open field when the sudden storm striked the stadium?",
+        "pron": "vay vöör yoor TİİMmeyts stil RAning on di OUpın fiild ven dı SAdın stoorm straykt dı STEYdiım",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'strike' düzensiz bir fiildir; 2. hâli 'striked' değil 'struck' olarak çekimlenir."
       },
       {
-        "en": "Why were the workers still weld the steel cables on the breakwater when the severe storm struck the coastal harbor?",
-        "pron": "vay vöör dı VÖRkırz stil veld dı stiil KEYbılz on dı BREYKvotır ven dı sıVİİR stoorm strak dı KOUstıl HAARbır",
+        "en": "Why were your teammates still run on the open field when the sudden storm struck the stadium?",
+        "pron": "vay vöör yoor TİİMmeyts stil ran on di OUpın fiild ven dı SAdın stoorm strak dı STEYdiım",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('welding')."
+        "whyNotTR": "'were' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir ('running')."
       }
     ],
-    "expTR": "Geçmişte belirli bir an ('when the severe storm struck the coastal harbor') yaşandığı sırada sürmekte olan bir eylemin nedenini çoğul öznede sorarken 'Why + were + Özne + V-ing?' kalıbı kullanılır; 'strike' fiilinin 2. hâli 'struck'tır.",
-    "expEN": "Ask why an action was still in progress at a past moment ('when the severe storm struck the coastal harbor') using 'Why + were + Plural Subject + V-ing?'; 'struck' is the irregular past of 'strike'.",
-    "expUA": "Щоб запитати, чому дія все ще тривала в певний момент минулого ('when the severe storm struck the coastal harbor'), для множини вживається схема 'Why + were + Підмет + V-ing?'; 'struck' — форма минулого часу від 'strike'."
+    "expTR": "Geçmişte belirli bir an ('when the sudden storm struck the stadium') yaşandığı sırada sürmekte olan bir eylemin nedenini çoğul öznede sorarken 'Why + were + Özne + V-ing?' kalıbı kullanılır; 'strike' fiilinin 2. hâli 'struck'tır.",
+    "expEN": "Ask why an action was still in progress at a past moment ('when the sudden storm struck the stadium') using 'Why + were + Plural Subject + V-ing?'; 'struck' is the irregular past of 'strike'.",
+    "expUA": "Щоб запитати, чому дія все ще тривала в певний момент минулого ('when the sudden storm struck the stadium'), для множини вживається схема 'Why + were + Підмет + V-ing?'; 'struck' — форма минулого часу від 'strike'."
   },
   {
     "level": "B1",
@@ -49689,45 +49689,45 @@ const PSPC_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PAST_SIMPLE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
-    "tr": "Müzeci gizli bölmeyi açar açmaz oymalı gümüş pusulayı aldı ve onu koruma kasasına geri götürdü.",
-    "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в різьбле́ний срі́бний ко́мпас і відні́с його́ наза́д до захисно́го се́йфа.",
-    "uaPron": "ŞÇOYno kuRAtor vidçıNIV taYEMne vidDİlennya, vin uZYAV rizBLEnıy SRİBnıy KOMpas i vidNİS yoHO naZAD do zahısNOho SEYfa",
+    "tr": "Kız kardeşim sırt çantasını açar açmaz yeni şemsiyesini aldı ve onu anneme götürdü.",
+    "ua": "Щойно моя́ сестра́ відчини́ла рюкза́к, вона́ взяла́ нову́ парасо́льку й віднесла́ її́ ма́мі.",
+    "uaPron": "ŞÇOYno moYA sesTRA vidçıNIla ryukZAK, voNA vzyaLA noVU paraSOLku y vidnesLA yiYİ MAmi",
     "correctIndex": 0,
     "options": [
       {
-        "en": "As soon as the curator unlocked the secret compartment, he took the carved silver compass and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii tuk dı kaarvd SİLvır KAMpıs end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my sister opened her backpack, she took her new umbrella and brought it to my mother.",
+        "pron": "ez suun ez may SİStır OUpınd hör BEKpek, şii tuk hör nyuu amBRElı end broot it tu may MAder",
         "tag": "Past Simple",
         "tagClass": "kt-past-simple",
         "whyNotTR": ""
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he taked the carved silver compass and bringed it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teykt dı kaarvd SİLvır KAMpıs end bringd it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my sister opened her backpack, she taked her new umbrella and bringed it to my mother.",
+        "pron": "ez suun ez may SİStır OUpınd hör BEKpek, şii teykt hör nyuu amBRElı end bringd it tu may MAder",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'take' ve 'bring' düzensiz fiillerdir; 2. hâlleri 'took' ve 'brought' olarak çekimlenir."
       },
       {
-        "en": "As soon as the curator was unlocking the secret compartment, he took the carved silver compass and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır vaz anLAking dı Sİİkrıt kımPAARTmınt, hii tuk dı kaarvd SİLvır KAMpıs end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my sister was opening her backpack, she took her new umbrella and brought it to my mother.",
+        "pron": "ez suun ez may SİStır vaz OUpıning hör BEKpek, şii tuk hör nyuu amBRElı end broot it tu may MAder",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('unlocked / took / brought') ile kurulur."
+        "whyNotTR": "'As soon as' bağlacıyla birbirini hemen izleyen tamamlanmış eylemler Past Simple ('opened / took / brought') ile kurulur."
       },
       {
-        "en": "As soon as the curator unlocked the secret compartment, he take the carved silver compass and bring it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKT dı Sİİkrıt kımPAARTmınt, hii teyk dı kaarvd SİLvır KAMpıs end bring it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my sister opened her backpack, she take her new umbrella and bring it to my mother.",
+        "pron": "ez suun ez may SİStır OUpınd hör BEKpek, şii teyk hör nyuu amBRElı end bring it tu may MAder",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki ardışık eylemler için yalın fiiller ('take / bring') değil Past Simple ('took / brought') kullanılmalıdır."
       },
       {
-        "en": "As soon as the curator unlocks the secret compartment, he took the carved silver compass and brought it back to the security safe.",
-        "pron": "ez suun ez dı kyuREYtır anLAKS dı Sİİkrıt kımPAARTmınt, hii tuk dı kaarvd SİLvır KAMpıs end broot it bek tu dı siKYUUrıti seyf",
+        "en": "As soon as my sister opens her backpack, she took her new umbrella and brought it to my mother.",
+        "pron": "ez suun ez may SİStır OUpınz hör BEKpek, şii tuk hör nyuu amBRElı end broot it tu may MAder",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('unlocks') kullanılamaz."
+        "whyNotTR": "Ana cümle geçmiş zaman olduğu için yan cümlede Geniş Zaman ('opens') kullanılamaz."
       }
     ],
     "expTR": "'As soon as' bağlacı geçmişte art arda gerçekleşen tamamlanmış eylemleri bağlar; 'take' ('took') ve 'bring' ('brought') düzensiz fiillerdir.",
