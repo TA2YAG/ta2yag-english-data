@@ -35900,55 +35900,7 @@ const FF_QUESTION_BANK = [
     "expEN": "For pre-arranged dinner meetups linked with 'as soon as' and 'who', use the Present Continuous ('are meeting').",
     "expUA": "Для заздалегідь домовлених зустрічей на вечерю зі сполучником 'as soon as' і займенником 'who' вживається Present Continuous ('are meeting')."
   },
-  {
-    "level": "B1",
-    "sentenceType": "PRES_SIMPLE",
-    "category": "Present Simple - Resmi Tarife ve 'Although' Bağlacı (Timetable)",
-    "tr": "Sahil feribotu genellikle katı bir zaman çizelgesini takip etse de körfezi sert rüzgârlar vurduğunda akşam teknesi otuz dakika daha geç kalkıyor.",
-    "ua": "Хоча́ берегови́й поро́м зазвича́й дотри́мується суво́рого ро́зкладу, вечі́рній ка́тер вируша́є на три́дцять хвили́н пізні́ше щора́зу, коли́ в зато́ці дмуть си́льні ві́три.",
-    "uaPron": "hoÇA berehoVIY poROM zazvıÇAY dotRİmuyetsya suVOroho ROZkladu, veÇİRniy KAter vıruŞAye na TRIDtsyat hvıLIN pizNİşe şçoRAzu, koLI v zaTOtsi dmut SILni Vİtrı",
-    "correctIndex": 1,
-    "options": [
-      {
-        "en": "Although the coastal ferry usually follows a strict timetable, the evening boat will departs thirty minutes later whenever strong winds hit the bay.",
-        "pron": "oolDOU dı KOUstıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning bout vil diPAARTS ΘÖRti Mİnıts LEYtır venEvır strong vindz hit dı bey",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiil '-s' takısı almaz; ayrıca düzenli tarife kurallarında Present Simple ('departs') tercih edilir."
-      },
-      {
-        "en": "Although the coastal ferry usually follows a strict timetable, the evening boat departs thirty minutes later whenever strong winds hit the bay.",
-        "pron": "oolDOU dı KOUstıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning bout diPAARTS ΘÖRti Mİnıts LEYtır venEvır strong vindz hit dı bey",
-        "tag": "Present Simple (Tarife)",
-        "tagClass": "kt-pressimple",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Although the coastal ferry usually follows a strict timetable, the evening boat depart thirty minutes later whenever strong winds hit the bay.",
-        "pron": "oolDOU dı KOUstıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning bout diPAART ΘÖRti Mİnıts LEYtır venEvır strong vindz hit dı bey",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'the evening boat' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (departs)."
-      },
-      {
-        "en": "Although the coastal ferry usually follows a strict timetable, the evening boat is departs thirty minutes later whenever strong winds hit the bay.",
-        "pron": "oolDOU dı KOUstıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning bout iz diPAARTS ΘÖRti Mİnıts LEYtır venEvır strong vindz hit dı bey",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Present Simple olumlu cümlelerinde fiilin önüne 'is' yardımcı fiili getirilmez."
-      },
-      {
-        "en": "Although the coastal ferry usually follows a strict timetable, the evening boat departs thirty minutes later whenever strong winds will hit the bay.",
-        "pron": "oolDOU dı KOUstıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning bout diPAARTS ΘÖRti Mİnıts LEYtır venEvır strong vindz vil hit dı bey",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'whenever' (her ne zaman) zaman bağlacından sonra 'will' kullanılmaz; Present Simple ('hit') kullanılmalıdır."
-      }
-    ],
-    "expTR": "'Although' ve 'whenever' bağlaçlarıyla ifade edilen düzenli deniz ulaşımı çizelgesi kuralları için tüm cümleciklerde Present Simple ('follows ... departs ... hit') kullanılır.",
-    "expEN": "Regular ferry timetable rules expressed with 'although' and 'whenever' use the Present Simple ('follows ... departs ... hit') across clauses.",
-    "expUA": "Регулярні правила розкладу поромів зі сполучниками 'although' та 'whenever' передаються через Present Simple ('follows ... departs ... hit')."
-  },
+  
   {
     "level": "B1",
     "sentenceType": "WILL",
@@ -52985,5 +52937,54 @@ const FF_QUESTION_BANK = [
     "expTR": "'Before' ve 'that' ilgi zamiriyle bağlanan kesinleşmiş liman fırını buluşmalarını sorarken Present Continuous ('Who are you meeting...?') kullanılır.",
     "expEN": "Use the Present Continuous ('Who are you meeting...?') to ask about fixed harbor bakery meetups paired with 'before' and 'that'.",
     "expUA": "Для запитань про домовлену зустріч у портовій пекарні перед входом до астрономічного музею зі сполучником 'before' і займенником 'that' вживається Present Continuous ('Who are you meeting...?')."
+  },
+{
+    "level": "B1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Resmi Tarife ve 'Although' Bağlacı (Timetable)",
+    "tr": "Sahil feribotu genellikle katı bir zaman çizelgesini takip etse de körfezi sert rüzgârlar vurduğunda akşam teknesi otuz dakika daha geç kalkıyor.",
+    "ua": "Хоча́ берегови́й поро́м зазвича́й дотри́мується суво́рого ро́зкладу, вечі́рній ка́тер вируша́є на три́дцять хвили́н пізні́ше щора́зу, коли́ в зато́ці дмуть си́льні ві́три.",
+    "uaPron": "hoÇA berehoVIY poROM zazvıÇAY dotRİmuyetsya suVOroho ROZkladu, veÇİRniy KAter vıruŞAye na TRIDtsyat hvıLIN pizNİşe şçoRAzu, koLI v zaTOtsi dmut SILni Vİtrı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Although the coastal ferry usually follows a strict timetable, the evening boat will departs thirty minutes later whenever strong winds hit the bay.",
+        "pron": "oolDOU dı KOUstıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning bout vil diPAARTS ΘÖRti Mİnıts LEYtır venEvır strong vindz hit dı bey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiil '-s' takısı almaz; ayrıca düzenli tarife kurallarında Present Simple ('departs') tercih edilir."
+      },
+      {
+        "en": "Although the coastal ferry usually follows a strict timetable, the evening boat departs thirty minutes later whenever strong winds hit the bay.",
+        "pron": "oolDOU dı KOUstıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning bout diPAARTS ΘÖRti Mİnıts LEYtır venEvır strong vindz hit dı bey",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Although the coastal ferry usually follows a strict timetable, the evening boat depart thirty minutes later whenever strong winds hit the bay.",
+        "pron": "oolDOU dı KOUstıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning bout diPAART ΘÖRti Mİnıts LEYtır venEvır strong vindz hit dı bey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the evening boat' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (departs)."
+      },
+      {
+        "en": "Although the coastal ferry usually follows a strict timetable, the evening boat is departs thirty minutes later whenever strong winds hit the bay.",
+        "pron": "oolDOU dı KOUstıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning bout iz diPAARTS ΘÖRti Mİnıts LEYtır venEvır strong vindz hit dı bey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Present Simple olumlu cümlelerinde fiilin önüne 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Although the coastal ferry usually follows a strict timetable, the evening boat departs thirty minutes later whenever strong winds will hit the bay.",
+        "pron": "oolDOU dı KOUstıl FEri YUUjuıli FAlouz ı strikt TAYMteybıl, di İİVning bout diPAARTS ΘÖRti Mİnıts LEYtır venEvır strong vindz vil hit dı bey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'whenever' (her ne zaman) zaman bağlacından sonra 'will' kullanılmaz; Present Simple ('hit') kullanılmalıdır."
+      }
+    ],
+    "expTR": "'Although' ve 'whenever' bağlaçlarıyla ifade edilen düzenli deniz ulaşımı çizelgesi kuralları için tüm cümleciklerde Present Simple ('follows ... departs ... hit') kullanılır.",
+    "expEN": "Regular ferry timetable rules expressed with 'although' and 'whenever' use the Present Simple ('follows ... departs ... hit') across clauses.",
+    "expUA": "Регулярні правила розкладу поромів зі сполучниками 'although' та 'whenever' передаються через Present Simple ('follows ... departs ... hit')."
   }
 ];
