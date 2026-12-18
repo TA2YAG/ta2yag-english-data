@@ -5389,5 +5389,2454 @@
   expEN: "Use 'the + adjective-est' (the warmest) for short superlative adjectives; always include 'the'.",
   expUA: "З короткими прикметниками для найвищого ступеня вживається 'the + прикметник-est' (the warmest); артикль 'the' не опускається."
 },
-
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+  tr: "Yeni müdürümüz eski müdürden daha düzenlidir.",
+  ua: "Наш нови́й ме́неджер більш організо́ваний, ніж ста́рий ме́неджер.",
+  uaPron: "naş noVIY MEnecer bilş orhaniZOVanıy, nij STAriy MEnecer",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Our new manager is organizeder than the old manager.",
+      pron: "aur nyuu MEnıcır iz OORgınayzdır den di ould MEnıcır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'organized' çok heceli bir sıfattır; sonuna '-er' almaz, önüne 'more' getirilir."
+    },
+    {
+      en: "Our new manager is more organized than the old manager.",
+      pron: "aur nyuu MEnıcır iz moor OORgınayzd den di ould MEnıcır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Our new manager is the most organized person in the company.",
+      pron: "aur nyuu MEnıcır iz dı moust OORgınayzd PÖRsın in dı KAMpıni",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eski müdürle kıyaslama yapmaz, şirketteki en düzenli kişiyi bildirir."
+    },
+    {
+      en: "Our new manager is more organizeder than the old manager.",
+      pron: "aur nyuu MEnıcır iz moor OORgınayzdır den di ould MEnıcır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+    },
+    {
+      en: "Our new manager is more organized then the old manager.",
+      pron: "aur nyuu MEnıcır iz moor OORgınayzd den di ould MEnıcır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "Çok heceli ve '-ed' biçimli sıfatlarla iki kişiyi kıyaslarken 'more + sıfat + than' (more organized than) kalıbı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more organized than) to compare two people with multi-syllable adjectives.",
+  expUA: "Для порівняння двох людей з багатоскладовими прикметниками вживається 'more + прикметник + than' (more organized than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz En Üstünlük (bad → the worst)",
+  tr: "O, projedeki en kötü hataydı.",
+  ua: "Це була́ найгі́рша по́милка в проє́кті.",
+  uaPron: "tse buLA nayHİRşa POmılka v proYEkti",
+  correctIndex: 4,
+  options: [
+    {
+      en: "That was worst mistake in the project.",
+      pron: "det vaz vörst mısTEYK in dı PRAcekt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative (en üstünlük) yapılarda 'worst' kelimesinin önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "That was the baddest mistake in the project.",
+      pron: "det vaz dı BEdıst mısTEYK in dı PRAcekt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; en üstünlük hali 'baddest' değil 'the worst' olur."
+    },
+    {
+      en: "That mistake was worse than the mistake yesterday.",
+      pron: "det mısTEYK vaz vörs den dı mısTEYK YEStırdey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak projedeki en kötü hatayı değil, dünkü hatayla kıyaslamayı bildirir."
+    },
+    {
+      en: "That was the most worst mistake in the project.",
+      pron: "det vaz dı moust vörst mısTEYK in dı PRAcekt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worst' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+    },
+    {
+      en: "That was the worst mistake in the project.",
+      pron: "det vaz dı vörst mısTEYK in dı PRAcekt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; en üstünlük hali her zaman 'the worst' şeklinde kurulur ve 'the' tanımlığı atlanmaz.",
+  expEN: "'Bad' is irregular; its superlative form is 'the worst', and 'the' should not be omitted.",
+  expUA: "'Bad' — виняток; його найвищий ступінь — 'the worst', і артикль 'the' не опускається."
+},
+{
+  level: "B1",
+  sentenceType: "EQUAL_ADVERB",
+  category: "Zarf Eşitliği (as + zarf + as)",
+  tr: "İş arkadaşım kuralları patronumuz kadar net açıklıyor.",
+  ua: "Мій коле́га поясню́є пра́вила так са́мо чі́тко, як наш бос.",
+  uaPron: "miy koLEha poYASnyuye PRAvıla tak SAmo ÇİTko, yak naş bos",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My coworker explains the rules as clearly as our boss.",
+      pron: "may KOUvörkır iksPLEYNZ dı ruulz ez KLİIrli ez aur bas",
+      tag: "Equality / Adverb",
+      tagClass: "kt-equal",
+      whyNotTR: ""
+    },
+    {
+      en: "My coworker explains the rules as clear as our boss.",
+      pron: "may KOUvörkır iksPLEYNZ dı ruulz ez kliır ez aur bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: 'explains' fiilini nitelemek için sıfat ('clear') değil zarf ('clearly') kullanılmalıdır."
+    },
+    {
+      en: "My coworker explains the rules as more clearly as our boss.",
+      pron: "may KOUvörkır iksPLEYNZ dı ruulz ez moor KLİIrli ez aur bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('clearly') gerekir."
+    },
+    {
+      en: "My coworker explains the rules more clearly than our boss.",
+      pron: "may KOUvörkır iksPLEYNZ dı ruulz moor KLİIrli den aur bas",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, daha net açıkladığını bildirir."
+    },
+    {
+      en: "My coworker explains the rules as clearly than our boss.",
+      pron: "may KOUvörkır iksPLEYNZ dı ruulz ez KLİIrli den aur bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+    }
+  ],
+  expTR: "Bir eylemin ('explains') aynı biçimde yapıldığını anlatırken 'as + zarf + as' (as clearly as) kalıbı kullanılır.",
+  expEN: "Use 'as + adverb + as' (as clearly as) to compare how an action is performed equally.",
+  expUA: "Для порівняння способу дії на рівних вживається 'as + прислівник + as' (as clearly as)."
+},
+{
+  level: "B1",
+  sentenceType: "EQUAL_ADVERB",
+  category: "Wh- Zarf Karşılaştırma Sorusu (Why ... more slowly)",
+  tr: "Sürücüler yoğun trafikte köprüyü neden daha yavaş geçiyorlar?",
+  ua: "Чому́ водії́ переїжджа́ють міст повільні́ше під час си́льного ру́ху?",
+  uaPron: "çoMU vodiYİ pereyijdJAyut mist povilNİşe pid ças SILnoho RUhu",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Why do drivers cross the bridge slowlier during heavy traffic?",
+      pron: "vay duu DRAYvırz kroos dı bric SLOUliır DYUring HEvi TREfik",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Zarf Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; 'more slowly' şeklinde kurulur."
+    },
+    {
+      en: "Why do drivers cross the bridge more slow during heavy traffic?",
+      pron: "vay duu DRAYvırz kroos dı bric moor slou DYUring HEvi TREfik",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'cross' fiilini nitelemek için sıfat ('slow') değil zarf ('more slowly') kullanılmalıdır."
+    },
+    {
+      en: "Why do drivers cross the bridge more slowly during heavy traffic?",
+      pron: "vay duu DRAYvırz kroos dı bric moor SLOuli DYUring HEvi TREfik",
+      tag: "Equality / Adverb",
+      tagClass: "kt-equal",
+      whyNotTR: ""
+    },
+    {
+      en: "This bridge has the slowest traffic in the neighborhood.",
+      pron: "dis bric hez dı SLOUıst TREfik in dı NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak bir soru değildir, en yavaş trafiği bildirir."
+    },
+    {
+      en: "Why drivers cross the bridge more slowly during heavy traffic?",
+      pron: "vay DRAYvırz kroos dı bric moor SLOuli DYUring HEvi TREfik",
+      tag: "Soru Hali",
+      tagClass: "kt-trap",
+      whyNotTR: "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('do') özneden önce gelmelidir."
+    }
+  ],
+  expTR: "Bir fiilin ('cross') daha yavaş yapıldığını sorarken Wh- soru dizilimiyle birlikte 'more slowly' zarfı kullanılır.",
+  expEN: "Use 'more slowly' with proper Wh- question word order ('Why do drivers cross...') to compare an action.",
+  expUA: "Щоб запитати про повільнішу дію, у правильному порядку слів спеціального питання вживається 'more slowly'."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (good → better than)",
+  tr: "Yeni dizüstü bilgisayarımın ekranı eskisinden daha iyidir.",
+  ua: "Екра́н мого́ ново́го ноутбу́ка кра́щий за ста́рий.",
+  uaPron: "ekRAN moHO noVOho noutBUka KRAşçıy za staRIY",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My new laptop screen is gooder than the old one.",
+      pron: "may nyuu LEptap skriin iz GUdır den di ould van",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' alarak 'gooder' olmaz, 'better' olur."
+    },
+    {
+      en: "My new laptop screen is more better than the old one.",
+      pron: "may nyuu LEptap skriin iz moor BEtır den di ould van",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+    },
+    {
+      en: "My new laptop has the best screen in the office.",
+      pron: "may nyuu LEptap hez dı best skriin in di Ofis",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eski ekranla kıyaslama yapmaz, ofisteki en iyi ekranı bildirir."
+    },
+    {
+      en: "My new laptop screen is better than the old one.",
+      pron: "may nyuu LEptap skriin iz BEtır den di ould van",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My new laptop screen is better then the old one.",
+      pron: "may nyuu LEptap skriin iz BEtır den di ould van",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki nesneyi kıyaslarken 'better than', en üstünlük bildirirken 'the best' kullanılır.",
+  expEN: "'Good' is irregular; use 'better than' for comparisons and 'the best' for superlatives.",
+  expUA: "'Good' — виняток; для порівняння вживається 'better than', а для найвищого ступеня — 'the best'."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+  tr: "Şehir merkezi hafta sonları mahallemizden daha kalabalıktır.",
+  ua: "Центр мі́ста лю́дніший за наш райо́н на вихідни́х.",
+  uaPron: "tsentr MİSta LYUDnişıy za naş raYON na vıhidNIH",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Downtown is crowdeder than our neighborhood on weekends.",
+      pron: "daunTAUN iz KRAUdıdır den aur NEYbırhud on Vİİkendz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'crowded' sıfatı sonuna '-er' takısı almaz; önüne 'more' getirilerek 'more crowded' şeklinde kurulur."
+    },
+    {
+      en: "Downtown is the most crowded place in the city on weekends.",
+      pron: "daunTAUN iz dı moust KRAUdıd pleys in dı Sİti on Vİİkendz",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak mahallemizle kıyaslama yapmaz, şehirdeki en kalabalık yeri bildirir."
+    },
+    {
+      en: "Downtown is more crowdeder than our neighborhood on weekends.",
+      pron: "daunTAUN iz moor KRAUdıdır den aur NEYbırhud on Vİİkendz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+    },
+    {
+      en: "Downtown is more crowded then our neighborhood on weekends.",
+      pron: "daunTAUN iz moor KRAUdıd den aur NEYbırhud on Vİİkendz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    },
+    {
+      en: "Downtown is more crowded than our neighborhood on weekends.",
+      pron: "daunTAUN iz moor KRAUdıd den aur NEYbırhud on Vİİkendz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Crowded' gibi çok heceli sıfatlarla iki yeri kıyaslarken 'more + sıfat + than' (more crowded than) kalıbı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more crowded than) to compare two places with multi-syllable adjectives.",
+  expUA: "Для порівняння двох місць з багатоскладовими прикметниками вживається 'more + прикметник + than' (more crowded than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Wh- En Üstünlük Sorusu (the most + sıfat)",
+  tr: "Yüzme havuzundaki en zor kural hangisidir?",
+  ua: "Яке́ пра́вило найскладні́ше в басе́йні?",
+  uaPron: "yaKE PRAvılo nayskladNİşe v baSEYni",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Which is most difficult rule at the swimming pool?",
+      pron: "viç iz moust Dİfıkılt ruul et dı SVİming puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most difficult') bulunmalıdır."
+    },
+    {
+      en: "Which is the most difficult rule at the swimming pool?",
+      pron: "viç iz dı moust Dİfıkılt ruul et dı SVİming puul",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Which is the difficultest rule at the swimming pool?",
+      pron: "viç iz dı Dİfıkıltıst ruul et dı SVİming puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'difficult' uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most difficult' olarak kullanılır."
+    },
+    {
+      en: "Is this rule more difficult than the old rule?",
+      pron: "iz dis ruul moor Dİfıkılt den di ould ruul",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en zor kuralı değil, iki kuralın kıyaslamasını sorar."
+    },
+    {
+      en: "Which is the more difficult rule at the swimming pool?",
+      pron: "viç iz dı moor Dİfıkılt ruul et dı SVİming puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: Grup içindeki en üstün seçeneği sorarken 'the more' değil 'the most' kullanılır."
+    }
+  ],
+  expTR: "Uzun sıfatlarla bir yerdeki en üstün kuralı sorarken 'Which is + the most + sıfat' kalıbı kullanılır.",
+  expEN: "Use 'Which is + the most + adjective' to ask for the superlative choice with long adjectives.",
+  expUA: "Щоб запитати про найвищий ступінь з довгим прикметником, вживається 'Which is + the most + прикметник'."
+},
+{
+  level: "B1",
+  sentenceType: "EQUAL_ADVERB",
+  category: "Zarf Eşitliği (as + zarf + as)",
+  tr: "Takım arkadaşım antrenörümüz kadar sıkı antrenman yapıyor.",
+  ua: "Мій това́риш по кома́нді трену́ється так са́мо ста́ранно, як наш тре́нер.",
+  uaPron: "miy toVArış po koMANdi treNUyetsya tak SAmo staRANno, yak naş TREner",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My teammate trains as harder as our coach.",
+      pron: "may Tİİmmeyt treynz ez HAARdır ez aur kouç",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('harder') konmaz; yalın zarf ('hard') gerekir."
+    },
+    {
+      en: "My teammate trains harder than our coach.",
+      pron: "may Tİİmmeyt treynz HAARdır den aur kouç",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, daha sıkı antrenman yaptığını bildirir."
+    },
+    {
+      en: "My teammate trains as hard than our coach.",
+      pron: "may Tİİmmeyt treynz ez haard den aur kouç",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+    },
+    {
+      en: "My teammate trains as hard as our coach.",
+      pron: "may Tİİmmeyt treynz ez haard ez aur kouç",
+      tag: "Equality / Adverb",
+      tagClass: "kt-equal",
+      whyNotTR: ""
+    },
+    {
+      en: "My teammate trains as more hard as our coach.",
+      pron: "may Tİİmmeyt treynz ez moor haard ez aur kouç",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Eşitlik kalıbının arasına 'more' kelimesi eklenmez."
+    }
+  ],
+  expTR: "'Hard' kelimesi 'sıkı/yoğun' anlamında zarftır; eşitlik bildirirken 'as hard as' kalıbı kullanılır.",
+  expEN: "'Hard' works as an adverb meaning with effort; use 'as hard as' to express equal action.",
+  expUA: "'Hard' виступає як прислівник; для вираження однакової дії вживається 'as hard as'."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (far → farther than)",
+  tr: "Stadyum kütüphaneden spor salonuna göre daha uzaktır.",
+  ua: "Стадіо́н да́лі від бібліоте́ки, ніж спортза́л.",
+  uaPron: "stadiON DAli vid biblioTEkı, nij sportZAL",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The stadium is farther from the library than the gym.",
+      pron: "dı STEYdiyım iz FAArdır fram dı LAYbreri den dı cim",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The stadium is farer from the library than the gym.",
+      pron: "dı STEYdiyım iz FAArır fram dı LAYbreri den dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; '-er' alarak 'farer' olmaz, 'farther' olur."
+    },
+    {
+      en: "The stadium is more far from the library than the gym.",
+      pron: "dı STEYdiyım iz moor faar fram dı LAYbreri den dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'far' sıfatı 'more far' biçiminde değil 'farther' olarak çekimlenir."
+    },
+    {
+      en: "The stadium is the farthest place from the library.",
+      pron: "dı STEYdiyım iz dı FAARdıst pleys fram dı LAYbreri",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak spor salonuyla kıyaslama yapmaz, kütüphaneden en uzak yeri bildirir."
+    },
+    {
+      en: "The stadium is farther from the library then the gym.",
+      pron: "dı STEYdiyım iz FAArdır fram dı LAYbreri den dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "'Far' mesafe anlamında düzensiz bir sıfattır; iki yeri kıyaslarken 'farther than' kalıbı kullanılır.",
+  expEN: "'Far' is irregular for distance; use 'farther than' when comparing two places.",
+  expUA: "'Far' для відстані є винятком; для порівняння двох місць вживається 'farther than'."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz En Üstünlük (good → the best)",
+  tr: "O, meslektaşımdan aldığım en iyi tavsiyeydi.",
+  ua: "Це була́ найкра́ща пора́да від мого́ коле́ги.",
+  uaPron: "tse buLA nayKRAşça poRAda vid moHO koLEhı",
+  correctIndex: 2,
+  options: [
+    {
+      en: "That was best advice from my colleague.",
+      pron: "det vaz best edVAYS fram may KAliig",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'best' kelimesinin önünde mutlaka 'the' ('the best') bulunmalıdır."
+    },
+    {
+      en: "That was the goodest advice from my colleague.",
+      pron: "det vaz dı GUdıst edVAYS fram may KAliig",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; en üstünlük hali 'goodest' değil 'the best' olur."
+    },
+    {
+      en: "That was the best advice from my colleague.",
+      pron: "det vaz dı best edVAYS fram may KAliig",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Her advice was better than the advice from my boss.",
+      pron: "hör edVAYS vaz BEtır den di edVAYS fram may bas",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak en iyi tavsiyeyi değil, patronun tavsiyesiyle kıyaslamayı bildirir."
+    },
+    {
+      en: "That was the most best advice from my colleague.",
+      pron: "det vaz dı moust best edVAYS fram may KAliig",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'best' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; en üstünlük hali her zaman 'the best' şeklinde kurulur ve 'the' tanımlığı atlanmaz.",
+  expEN: "'Good' is irregular; its superlative form is always 'the best', and 'the' must be included.",
+  expUA: "'Good' — виняток; його найвищий ступінь завжди має форму 'the best', і артикль 'the' не опускається."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+  tr: "Bugünkü toplantı dünkü toplantıdan daha önemlidir.",
+  ua: "Зу́стріч сього́дні важливі́ша за зу́стріч учо́ра.",
+  uaPron: "ZUstriç syoHODni vajlıVİşa za ZUstriç uÇOra",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The meeting today is importanter than the meeting yesterday.",
+      pron: "dı Mİİting tıDEY iz imPOORtıntır den dı Mİİting YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'important' çok heceli uzun bir sıfattır; sonuna '-er' almaz, önüne 'more' getirilir."
+    },
+    {
+      en: "The meeting today is the most important event in the company.",
+      pron: "dı Mİİting tıDEY iz dı moust imPOORtınt iVENT in dı KAMpıni",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak dünkü toplantıyla kıyaslama yapmaz, şirketteki en önemli etkinliği bildirir."
+    },
+    {
+      en: "The meeting today is more important than the meeting yesterday.",
+      pron: "dı Mİİting tıDEY iz moor imPOORtınt den dı Mİİting YEStırdey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The meeting today is more importanter than the meeting yesterday.",
+      pron: "dı Mİİting tıDEY iz moor imPOORtıntır den dı Mİİting YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+    },
+    {
+      en: "The meeting today is more important then the meeting yesterday.",
+      pron: "dı Mİİting tıDEY iz moor imPOORtınt den dı Mİİting YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "Çok heceli uzun sıfatlarla iki durumu kıyaslarken 'more + sıfat + than' (more important than) kalıbı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more important than) to compare two events with multi-syllable adjectives.",
+  expUA: "Для порівняння двох подій з багатоскладовими прикметниками вживається 'more + прикметник + than' (more important than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Kısa Sıfat En Üstünlük (Superlative - the -est)",
+  tr: "Bu, bugün üniversitedeki en uzun kuyruktur.",
+  ua: "Це найдо́вша че́рга в університе́ті сього́дні.",
+  uaPron: "tse nayDOVşa ÇERha v universiTEti syoHODni",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This is the longest queue at the university today.",
+      pron: "dis iz dı LONGgıst kyuu et dı yuuNİVÖRsıti tıDEY",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This is longest queue at the university today.",
+      pron: "dis iz LONGgıst kyuu et dı yuuNİVÖRsıti tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative (en üstünlük) sıfatların önünde mutlaka 'the' tanımlığı ('the longest') bulunmalıdır."
+    },
+    {
+      en: "This is the most longest queue at the university today.",
+      pron: "dis iz dı moust LONGgıst kyuu et dı yuuNİVÖRsıti tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: '-est' takısı almış sıfatın önüne tekrar 'most' getirilmez."
+    },
+    {
+      en: "This queue is longer than the line yesterday.",
+      pron: "dis kyuu iz LONGgır den dı layn YEStırdey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak en uzun kuyruğu değil, dünkü sırayla kıyaslamayı bildirir."
+    },
+    {
+      en: "This is the longer queue at the university today.",
+      pron: "dis iz dı LONGgır kyuu et dı yuuNİVÖRsıti tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: 'en uzun' anlamı için '-er' değil '-est' takısı ('the longest') kullanılmalıdır."
+    }
+  ],
+  expTR: "Kısa sıfatlarla bir yerdeki en üstün özelliği bildirirken 'the + sıfat-est' (the longest) kalıbı kullanılır.",
+  expEN: "Use 'the + adjective-est' (the longest) with short adjectives to show the highest degree in a place.",
+  expUA: "З короткими прикметниками для найвищого ступеня вживається 'the + прикметник-est' (the longest)."
+},
+{
+  level: "B1",
+  sentenceType: "EQUAL_ADVERB",
+  category: "Zarf Eşitliği (as + zarf + as)",
+  tr: "Tamirci bisikleti müşteri kadar dikkatli kontrol ediyor.",
+  ua: "Меха́нік перевіря́є велосипе́д так са́мо ува́жно, як кліє́нт.",
+  uaPron: "meHAnik pereviRYAye velosıPED tak SAmo uVAJno, yak kliYENT",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The mechanic checks the bicycle as careful as the customer.",
+      pron: "dı mıKEnik çeks dı BAYsıkıl ez KEIRful ez dı KAStımır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'checks' fiilini nitelemek için sıfat ('careful') değil zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "The mechanic checks the bicycle as more carefully as the customer.",
+      pron: "dı mıKEnik çeks dı BAYsıkıl ez moor KEIRfuli ez dı KAStımır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('carefully') gerekir."
+    },
+    {
+      en: "The mechanic checks the bicycle more carefully than the customer.",
+      pron: "dı mıKEnik çeks dı BAYsıkıl moor KEIRfuli den dı KAStımır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, daha dikkatli kontrol ettiğini bildirir."
+    },
+    {
+      en: "The mechanic checks the bicycle as carefully than the customer.",
+      pron: "dı mıKEnik çeks dı BAYsıkıl ez KEIRfuli den dı KAStımır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+    },
+    {
+      en: "The mechanic checks the bicycle as carefully as the customer.",
+      pron: "dı mıKEnik çeks dı BAYsıkıl ez KEIRfuli ez dı KAStımır",
+      tag: "Equality / Adverb",
+      tagClass: "kt-equal",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir eylemin ('checks') aynı biçimde yapıldığını anlatırken 'as + zarf + as' (as carefully as) kalıbı kullanılır.",
+  expEN: "Use 'as + adverb + as' (as carefully as) to compare how an action is performed equally.",
+  expUA: "Для порівняння способу дії на рівних вживається 'as + прислівник + as' (as carefully as)."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse than)",
+  tr: "Fabrika yakınındaki gürültü parktaki gürültüden daha kötüdür.",
+  ua: "Шум бі́ля фа́брики гі́рший за шум у па́рку.",
+  uaPron: "şum Bİlya FAbrikı HİRşıy za şum u PARku",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The noise near the factory is badder than the noise in the park.",
+      pron: "dı noyz niır dı FEKtıri iz BEdır den dı noyz in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' alarak 'badder' olmaz, 'worse' olur."
+    },
+    {
+      en: "The noise near the factory is worse than the noise in the park.",
+      pron: "dı noyz niır dı FEKtıri iz vörs den dı noyz in dı paark",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The noise near the factory is more worse than the noise in the park.",
+      pron: "dı noyz niır dı FEKtıri iz moor vörs den dı noyz in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+    },
+    {
+      en: "The factory has the worst noise in the city.",
+      pron: "dı FEKtıri hez dı vörst noyz in dı Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak parkla kıyaslama yapmaz, şehirdeki en kötü gürültüyü bildirir."
+    },
+    {
+      en: "The noise near the factory is more bad than the noise in the park.",
+      pron: "dı noyz niır dı FEKtıri iz moor bed den dı noyz in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' sıfatı 'more bad' biçiminde değil 'worse' olarak çekimlenir."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki durumu kıyaslarken 'worse than', en üstünlük bildirirken 'the worst' kullanılır.",
+  expEN: "'Bad' is irregular; use 'worse than' for comparisons and 'the worst' for superlatives.",
+  expUA: "'Bad' — виняток; для порівняння вживається 'worse than', а для найвищого ступеня — 'the worst'."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Uzun Sıfat En Üstünlük (the most + sıfat)",
+  tr: "O, arkadaşlığımızın en heyecan verici deneyimiydi.",
+  ua: "Це був найзахопли́віший до́свід на́шої дру́жби.",
+  uaPron: "tse buv nayzahopLIvişıy DOsvid NAşoyi DRUjbı",
+  correctIndex: 3,
+  options: [
+    {
+      en: "That was most exciting experience of our friendship.",
+      pron: "det vaz moust ikSAYting iksPİRIıns ov aur FRENDşip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most exciting') bulunmalıdır."
+    },
+    {
+      en: "That was the excitingest experience of our friendship.",
+      pron: "det vaz di ikSAYtingıst iksPİRIıns ov aur FRENDşip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'exciting' uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most exciting' olarak kurulur."
+    },
+    {
+      en: "That trip was more exciting than our vacation last year.",
+      pron: "det trip vaz moor ikSAYting den aur veyKEYşın last yiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak en heyecan verici deneyimi değil, geçen yılki tatille kıyaslamayı bildirir."
+    },
+    {
+      en: "That was the most exciting experience of our friendship.",
+      pron: "det vaz dı moust ikSAYting iksPİRIıns ov aur FRENDşip",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "That was the more exciting experience of our friendship.",
+      pron: "det vaz dı moor ikSAYting iksPİRIıns ov aur FRENDşip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: En üstünlük anlamı için 'the more' değil 'the most' kullanılır."
+    }
+  ],
+  expTR: "Çok heceli sıfatlarda en üstünlük derecesi her zaman 'the most + sıfat' (the most exciting) kalıbıyla kurulur.",
+  expEN: "For multi-syllable adjectives, always form the superlative with 'the most + adjective' (the most exciting).",
+  expUA: "Для багатоскладових прикметників найвищий ступінь утворюється за допомогою 'the most + прикметник' (the most exciting)."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+  tr: "Bu sözleşme eski sözleşmeden daha pahalıdır.",
+  ua: "Цей контра́кт доро́жчий за ста́рий контра́кт.",
+  uaPron: "tsey konTRAKT doROJçıy za staRIY konTRAKT",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This contract is more expensive than the old contract.",
+      pron: "dis KANtrekt iz moor iksPENsiv den di ould KANtrekt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "This contract is expensiver than the old contract.",
+      pron: "dis KANtrekt iz iksPENsivır den di ould KANtrekt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'expensive' çok heceli uzun bir sıfattır; sonuna '-er' almaz, önüne 'more' getirilir."
+    },
+    {
+      en: "This contract is the most expensive contract in the company.",
+      pron: "dis KANtrekt iz dı moust iksPENsiv KANtrekt in dı KAMpıni",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eski sözleşmeyle kıyaslama yapmaz, şirketteki en pahalı sözleşmeyi bildirir."
+    },
+    {
+      en: "This contract is more expensiver than the old contract.",
+      pron: "dis KANtrekt iz moor iksPENsivır den di ould KANtrekt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+    },
+    {
+      en: "This contract is more expensive then the old contract.",
+      pron: "dis KANtrekt iz moor iksPENsiv den di ould KANtrekt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "Çok heceli uzun sıfatlarla iki belgeyi veya nesneyi kıyaslarken 'more + sıfat + than' (more expensive than) kalıbı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more expensive than) to compare two things with multi-syllable adjectives.",
+  expUA: "Для порівняння двох речей з багатоскладовими прикметниками вживається 'more + прикметник + than' (more expensive than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Wh- En Üstünlük Sorusu (the + sıfat-est)",
+  tr: "Otoyola ulaşmanın en hızlı yolu hangisidir?",
+  ua: "Яки́й найшви́дший шлях діста́тися до шосе́?",
+  uaPron: "yaKIY nayŞVIDşıy şlyah disTAtısya do şoSE",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Which is fastest way to reach the highway?",
+      pron: "viç iz FAStıst vey tu riiç dı HAYvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the fastest') bulunmalıdır."
+    },
+    {
+      en: "Is this road faster than the old street?",
+      pron: "iz dis roud FAStır den di ould striit",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en hızlı yolu değil, iki yolun kıyaslamasını sorar."
+    },
+    {
+      en: "Which is the most fastest way to reach the highway?",
+      pron: "viç iz dı moust FAStıst vey tu riiç dı HAYvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: '-est' takısı almış sıfatın önüne tekrar 'most' getirilmez."
+    },
+    {
+      en: "Which is the fastest way to reach the highway?",
+      pron: "viç iz dı FAStıst vey tu riiç dı HAYvey",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Which is the faster way to reach the highway?",
+      pron: "viç iz dı FAStır vey tu riiç dı HAYvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: Grup içindeki en üstün seçeneği sorarken '-er' değil '-est' ('the fastest') kullanılır."
+    }
+  ],
+  expTR: "Kısa sıfatlarla tüm seçenekler arasından en üstün olanı sorarken 'Which is + the + sıfat-est' (the fastest) kalıbı kullanılır.",
+  expEN: "Use 'Which is + the + adjective-est' (the fastest) to ask for the superlative choice among options.",
+  expUA: "Щоб запитати про найвищий ступінь серед усіх варіантів, вживається 'Which is + the + прикметник-est' (the fastest)."
+},
+{
+  level: "B1",
+  sentenceType: "EQUAL_ADVERB",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "Buradaki internet bağlantısı şehir merkezindeki bağlantı kadar güçlü değil.",
+  ua: "Інтерне́т-з'єдна́ння тут не таке́ си́льне, як у це́нтрі мі́ста.",
+  uaPron: "interNET-zyedNANnya tut ne taKE SILne, yak u TSENtri MİSta",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The internet connection here is not as stronger as the connection downtown.",
+      pron: "di İNtırnet kıNEKşın hiır iz nat ez STRONGgır ez dı kıNEKşın daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('stronger') konmaz; yalın hal ('strong') gerekir."
+    },
+    {
+      en: "The internet connection here is not as strong as the connection downtown.",
+      pron: "di İNtırnet kıNEKşın hiır iz nat ez strong ez dı kıNEKşın daunTAUN",
+      tag: "Equality / Adverb",
+      tagClass: "kt-equal",
+      whyNotTR: ""
+    },
+    {
+      en: "The connection downtown is stronger than the internet connection here.",
+      pron: "dı kıNEKşın daunTAUN iz STRONGgır den di İNtırnet kıNEKşın hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik değil, daha güçlü olduğunu bildirir."
+    },
+    {
+      en: "The internet connection here is not as strong than the connection downtown.",
+      pron: "di İNtırnet kıNEKşın hiır iz nat ez strong den dı kıNEKşın daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+    },
+    {
+      en: "The internet connection here is not strong as the connection downtown.",
+      pron: "di İNtırnet kıNEKşın hiır iz nat strong ez dı kıNEKşın daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' atlanamaz."
+    }
+  ],
+  expTR: "'Kadar ... değil' anlamı vermek için 'not as + yalın sıfat + as' (not as strong as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as strong as) to express an unequal comparison.",
+  expUA: "Щоб сказати «не такий ..., як», вживається 'not as + початковий прикметник + as' (not as strong as)."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Zarf Karşılaştırması (well → better than)",
+  tr: "Takım arkadaşım koşu pistinde partnerinden daha iyi koşuyor.",
+  ua: "Мій това́риш по кома́нді бі́гає на бігові́й дорі́жці кра́ще за свого́ партне́ра.",
+  uaPron: "miy toVArış po koMANdi Bİhaye na bihoVİY doRİjtsi KRAşçe za svoHO partNEra",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My teammate runs gooder than his partner on the running track.",
+      pron: "may Tİİmmeyt ranz GUdır den hiz PAARTnır on dı RAning trek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Zarf Hatası: 'well' zarfının karşılaştırma hali 'gooder' değil 'better' olur."
+    },
+    {
+      en: "My teammate runs more well than his partner on the running track.",
+      pron: "may Tİİmmeyt ranz moor vel den hiz PAARTnır on dı RAning trek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Zarf Hatası: 'well' düzensizdir; 'more well' değil 'better' olarak kullanılır."
+    },
+    {
+      en: "My teammate runs the best on the running track.",
+      pron: "may Tİİmmeyt ranz dı best on dı RAning trek",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak partneriyle kıyaslama yapmaz, pistte en iyi koşan kişiyi bildirir."
+    },
+    {
+      en: "My teammate runs more better than his partner on the running track.",
+      pron: "may Tİİmmeyt ranz moor BEtır den hiz PAARTnır on dı RAning trek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+    },
+    {
+      en: "My teammate runs better than his partner on the running track.",
+      pron: "may Tİİmmeyt ranz BEtır den hiz PAARTnır on dı RAning trek",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Well' (iyi) zarfı düzensizdir; bir eylemin ('runs') daha iyi yapıldığını anlatırken 'better than' kullanılır.",
+  expEN: "'Well' is an irregular adverb; use 'better than' when comparing how well an action is performed.",
+  expUA: "'Well' — неправильний прислівник; для порівняння якості дії вживається 'better than'."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Uzun Sıfat En Üstünlük (the most + sıfat)",
+  tr: "Bu el feneri sırt çantamdaki en faydalı şeydir.",
+  ua: "Цей ліхта́рик — найкори́сніша річ у моє́му рюкзаку́.",
+  uaPron: "tsey lihTArik — naykoRİsnişa riç u moYEmu ryukzaKU",
+  correctIndex: 2,
+  options: [
+    {
+      en: "That flashlight is most useful thing in my backpack.",
+      pron: "det FLEŞlayt iz moust YUUSfıl θing in may BEKpek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most useful') bulunmalıdır."
+    },
+    {
+      en: "That flashlight is the usefulest thing in my backpack.",
+      pron: "det FLEŞlayt iz dı YUUSfılıst θing in may BEKpek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'useful' uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most useful' olarak kullanılır."
+    },
+    {
+      en: "That flashlight is the most useful thing in my backpack.",
+      pron: "det FLEŞlayt iz dı moust YUUSfıl θing in may BEKpek",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "That flashlight is more useful than my old phone.",
+      pron: "det FLEŞlayt iz moor YUUSfıl den may ould foun",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak sırt çantasındaki en faydalı şeyi değil, telefonla kıyaslamayı bildirir."
+    },
+    {
+      en: "That flashlight is the more useful thing in my backpack.",
+      pron: "det FLEŞlayt iz dı moor YUUSfıl θing in may BEKpek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: En üstünlük anlamı için 'the more' değil 'the most' kullanılır."
+    }
+  ],
+  expTR: "Çok heceli sıfatlarda en üstünlük derecesi 'the most + sıfat' (the most useful) kalıbıyla kurulur.",
+  expEN: "For multi-syllable adjectives, form the superlative with 'the most + adjective' (the most useful).",
+  expUA: "Для багатоскладових прикметників найвищий ступінь утворюється за допомогою 'the most + прикметник' (the most useful)."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+  tr: "Yeni program eski rapordan daha güvenilirdir.",
+  ua: "Нови́й гра́фік наді́йніший за ста́рий звіт.",
+  uaPron: "noVIY HRAfik naDİYnişıy za staRIY zvit",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The new schedule is reliabler than the old report.",
+      pron: "dı nyuu SKEcul iz riLAYıbılır den di ould riPOORT",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'reliable' çok heceli uzun bir sıfattır; sonuna '-er' almaz, önüne 'more' getirilir."
+    },
+    {
+      en: "The new schedule is the most reliable plan in the company.",
+      pron: "dı nyuu SKEcul iz dı moust riLAYıbıl plen in dı KAMpıni",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eski raporla kıyaslama yapmaz, şirketteki en güvenilir planı bildirir."
+    },
+    {
+      en: "The new schedule is more reliable than the old report.",
+      pron: "dı nyuu SKEcul iz moor riLAYıbıl den di ould riPOORT",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The new schedule is more reliabler than the old report.",
+      pron: "dı nyuu SKEcul iz moor riLAYıbılır den di ould riPOORT",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+    },
+    {
+      en: "The new schedule is more reliable then the old report.",
+      pron: "dı nyuu SKEcul iz moor riLAYıbıl den di ould riPOORT",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "Çok heceli uzun sıfatlarla iki belgeyi veya planı kıyaslarken 'more + sıfat + than' (more reliable than) kalıbı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more reliable than) to compare two things with multi-syllable adjectives.",
+  expUA: "Для порівняння двох речей з багатоскладовими прикметниками вживається 'more + прикметник + than' (more reliable than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz En Üstünlük (bad → the worst)",
+  tr: "Bu fatura şimdiye kadar gördüğüm en kötü faturaydı.",
+  ua: "Цей раху́нок був найгі́ршим раху́нком, яки́й я ба́чив.",
+  uaPron: "tsey raHUnok buv nayHİRşım raHUnkom, yaKIY ya BAçiv",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This bill was the worst bill I saw.",
+      pron: "dis bil vaz dı vörst bil ay soo",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This bill was worst bill I saw.",
+      pron: "dis bil vaz vörst bil ay soo",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'worst' kelimesinin önünde mutlaka 'the' ('the worst') bulunmalıdır."
+    },
+    {
+      en: "This bill was the baddest bill I saw.",
+      pron: "dis bil vaz dı BEdıst bil ay soo",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; en üstünlük hali 'baddest' değil 'the worst' olur."
+    },
+    {
+      en: "This bill was worse than the last receipt.",
+      pron: "dis bil vaz vörs den dı lest riSİİT",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak en kötü faturayı değil, son fişle kıyaslamayı bildirir."
+    },
+    {
+      en: "This bill was the most worst bill I saw.",
+      pron: "dis bil vaz dı moust vörst bil ay soo",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worst' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; en üstünlük hali 'the worst' şeklinde kurulur ve 'the' tanımlığı atlanmaz.",
+  expEN: "'Bad' is irregular; its superlative form is 'the worst', and 'the' should always be included.",
+  expUA: "'Bad' — виняток; його найвищий ступінь — 'the worst', і артикль 'the' не опускається."
+},
+{
+  level: "B1",
+  sentenceType: "EQUAL_ADVERB",
+  category: "Zarf Eşitliği (as + zarf + as)",
+  tr: "Gönüllü polis memuru kadar nazik konuşuyor.",
+  ua: "Волонте́р говори́ть так са́мо вві́чливо, як поліце́йський.",
+  uaPron: "volonTER hoVOrit tak SAmo vVİÇlıvo, yak poliTSEYskıy",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The volunteer speaks as polite as the police officer.",
+      pron: "dı valınTİIr spiiks ez pıLAYT ez dı pıLİİS Ofisır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'speaks' fiilini nitelemek için sıfat ('polite') değil zarf ('politely') kullanılmalıdır."
+    },
+    {
+      en: "The volunteer speaks as more politely as the police officer.",
+      pron: "dı valınTİIr spiiks ez moor pıLAYTli ez dı pıLİİS Ofisır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('politely') gerekir."
+    },
+    {
+      en: "The volunteer speaks more politely than the police officer.",
+      pron: "dı valınTİIr spiiks moor pıLAYTli den dı pıLİİS Ofisır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, daha nazik konuştuğunu bildirir."
+    },
+    {
+      en: "The volunteer speaks as politely than the police officer.",
+      pron: "dı valınTİIr spiiks ez pıLAYTli den dı pıLİİS Ofisır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+    },
+    {
+      en: "The volunteer speaks as politely as the police officer.",
+      pron: "dı valınTİIr spiiks ez pıLAYTli ez dı pıLİİS Ofisır",
+      tag: "Equality / Adverb",
+      tagClass: "kt-equal",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir eylemin ('speaks') eşit düzeyde yapıldığını belirtirken 'as + zarf + as' (as politely as) kalıbı kullanılır.",
+  expEN: "Use 'as + adverb + as' (as politely as) to compare how an action is performed equally.",
+  expUA: "Для порівняння способу дії на рівних вживається 'as + прислівник + as' (as politely as)."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "'-y' ile Biten Sıfat Karşılaştırması (Comparative -ier than)",
+  tr: "Bu şemsiye benim cüzdanımdan daha ağırdır.",
+  ua: "Ця парасо́лька ва́жча за мій гамане́ць.",
+  uaPron: "tsya paraSOLka VAJça za miy hamaNETS",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This umbrella is more heavier than my wallet.",
+      pron: "dis amBREla iz moor HEviır den may VAlıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'heavy' sıfatı '-ier' aldığı için önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "This umbrella is heavier than my wallet.",
+      pron: "dis amBREla iz HEviır den may VAlıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "This umbrella is the heaviest item in my bag.",
+      pron: "dis amBREla iz dı HEviıst AYtım in may beg",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak cüzdanla kıyaslama yapmaz, çantadaki en ağır eşyayı bildirir."
+    },
+    {
+      en: "This umbrella is heavyer than my wallet.",
+      pron: "dis amBREla iz HEviır den may VAlıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-ier' eklenir ('heavier')."
+    },
+    {
+      en: "This umbrella is heavier then my wallet.",
+      pron: "dis amBREla iz HEviır den may VAlıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten sıfatlarda iki nesneyi kıyaslarken 'y' düşer ve '-ier + than' (heavier than) kullanılır.",
+  expEN: "For adjectives ending in a consonant + 'y', drop the 'y' and add '-ier + than' (heavier than).",
+  expUA: "У прикметниках на приголосну + 'y' літера 'y' замінюється на '-ier + than' (heavier than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Wh- En Üstünlük Sorusu (the most + sıfat)",
+  tr: "Bu şirketteki en dikkatli itfaiyeci kimdir?",
+  ua: "Хто найобере́жніший поже́жник у цій компа́нії?",
+  uaPron: "hto nayobeREJnışıy poJEjnık u tsiy komPAniyi",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Who is most careful firefighter in this company?",
+      pron: "huu iz moust KEIRful FAYırfaytır in dis KAMpıni",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most careful') bulunmalıdır."
+    },
+    {
+      en: "Who is the carefulest firefighter in this company?",
+      pron: "huu iz dı KEIRfulıst FAYırfaytır in dis KAMpıni",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'careful' sıfatı '-est' almaz; 'the most careful' şeklinde kurulur."
+    },
+    {
+      en: "Is this firefighter more careful than the others?",
+      pron: "iz dis FAYırfaytır moor KEIRful den di Adırz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en dikkatli itfaiyeciyi sormaz, iki grubu kıyaslar."
+    },
+    {
+      en: "Who is the most careful firefighter in this company?",
+      pron: "huu iz dı moust KEIRful FAYırfaytır in dis KAMpıni",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Who is the more careful firefighter in this company?",
+      pron: "huu iz dı moor KEIRful FAYırfaytır in dis KAMpıni",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: Grup içindeki en üstün kişiyi sorarken 'the more' değil 'the most' kullanılır."
+    }
+  ],
+  expTR: "'Careful' gibi '-ful' ile biten sıfatlarla en üstün kişiyi sorarken 'Who is + the most + sıfat' kalıbı kullanılır.",
+  expEN: "Use 'Who is + the most + adjective' to ask for the superlative person with adjectives ending in '-ful'.",
+  expUA: "Щоб запитати про найвищий ступінь з прикметником на '-ful', вживається 'Who is + the most + прикметник'."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+  tr: "Antrenörümüz yeni takım arkadaşımızdan daha deneyimlidir.",
+  ua: "Наш тре́нер більш досві́дчений, ніж наш нови́й това́риш по кома́нді.",
+  uaPron: "naş TREner bilş dosVİDçenıy, nij naş noVIY toVArış po koMANdi",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Our coach is experienceder than our new teammate.",
+      pron: "aur kouç iz iksPİRIınstır den aur nyuu Tİİmmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'experienced' çok heceli uzun bir sıfattır; sonuna '-er' almaz, önüne 'more' getirilir."
+    },
+    {
+      en: "Our coach is the most experienced person at the stadium.",
+      pron: "aur kouç iz dı moust iksPİRIınst PÖRsın et dı STEYdiyım",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak takım arkadaşıyla kıyaslama yapmaz, stadyumdaki en deneyimli kişiyi bildirir."
+    },
+    {
+      en: "Our coach is more experienceder than our new teammate.",
+      pron: "aur kouç iz moor iksPİRIınstır den aur nyuu Tİİmmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+    },
+    {
+      en: "Our coach is more experienced then our new teammate.",
+      pron: "aur kouç iz moor iksPİRIınst den aur nyuu Tİİmmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    },
+    {
+      en: "Our coach is more experienced than our new teammate.",
+      pron: "aur kouç iz moor iksPİRIınst den aur nyuu Tİİmmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Çok heceli uzun sıfatlarla iki kişiyi kıyaslarken 'more + sıfat + than' (more experienced than) kalıbı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more experienced than) to compare two people with multi-syllable adjectives.",
+  expUA: "Для порівняння двох людей з багатоскладовими прикметниками вживається 'more + прикметник + than' (more experienced than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Kısa Sıfat En Üstünlük (Superlative - the -est)",
+  tr: "Kütüphane mahallemizdeki en sessiz yerdir.",
+  ua: "Бібліоте́ка — найтихі́ше мі́сце в на́шому райо́ні.",
+  uaPron: "biblioTEka — naytıHİşe MİStse v NAşomu raYOni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The library is quietest place in our neighborhood.",
+      pron: "dı LAYbreri iz KVAYıtıst pleys in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the quietest') bulunmalıdır."
+    },
+    {
+      en: "The library is the most quietest place in our neighborhood.",
+      pron: "dı LAYbreri iz dı moust KVAYıtıst pleys in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: '-est' takısı almış sıfatın önüne tekrar 'most' getirilmez."
+    },
+    {
+      en: "The library is the quietest place in our neighborhood.",
+      pron: "dı LAYbreri iz dı KVAYıtıst pleys in aur NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The library is quieter than the gym.",
+      pron: "dı LAYbreri iz KVAYıtır den dı cim",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak en sessiz yeri değil, spor salonuyla kıyaslamayı bildirir."
+    },
+    {
+      en: "The library is the quieter place in our neighborhood.",
+      pron: "dı LAYbreri iz dı KVAYıtır pleys in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: 'en sessiz' anlamı için '-er' değil '-est' takısı ('the quietest') kullanılmalıdır."
+    }
+  ],
+  expTR: "'Quiet' kısa sıfat olarak kabul edilir ve en üstünlük bildirirken 'the quietest' şeklinde kullanılır.",
+  expEN: "'Quiet' is treated as a short adjective and takes 'the quietest' in the superlative form.",
+  expUA: "'Quiet' вважається коротким прикметником і в найвищому ступені має форму 'the quietest'."
+},
+{
+  level: "B1",
+  sentenceType: "EQUAL_ADVERB",
+  category: "Zarf Eşitliği (as + zarf + as)",
+  tr: "Patronum ekranı meslektaşım kadar hızlı kontrol ediyor.",
+  ua: "Мій бос перевіря́є екра́н так са́мо шви́дко, як мій коле́га.",
+  uaPron: "miy bos pereviRYAye ekRAN tak SAmo ŞVIDko, yak miy koLEha",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My boss checks the screen as quickly as my colleague.",
+      pron: "may bas çeks dı skriin ez KVİKli ez may KAliig",
+      tag: "Equality / Adverb",
+      tagClass: "kt-equal",
+      whyNotTR: ""
+    },
+    {
+      en: "My boss checks the screen as quick as my colleague.",
+      pron: "may bas çeks dı skriin ez kvik ez may KAliig",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'checks' fiilini nitelemek için sıfat ('quick') değil zarf ('quickly') kullanılmalıdır."
+    },
+    {
+      en: "My boss checks the screen as more quickly as my colleague.",
+      pron: "may bas çeks dı skriin ez moor KVİKli ez may KAliig",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('quickly') gerekir."
+    },
+    {
+      en: "My boss checks the screen more quickly than my colleague.",
+      pron: "may bas çeks dı skriin moor KVİKli den may KAliig",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, daha hızlı kontrol ettiğini bildirir."
+    },
+    {
+      en: "My boss checks the screen as quickly than my colleague.",
+      pron: "may bas çeks dı skriin ez KVİKli den may KAliig",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+    }
+  ],
+  expTR: "Bir eylemin ('checks') aynı hızda yapıldığını anlatırken 'as + zarf + as' (as quickly as) kalıbı kullanılır.",
+  expEN: "Use 'as + adverb + as' (as quickly as) to compare how an action is performed equally.",
+  expUA: "Щоб порівняти швидкість дії на рівних, вживається 'as + прислівник + as' (as quickly as)."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse than)",
+  tr: "Bugünkü trafik kazası dünkü trafikten daha kötüydü.",
+  ua: "Дорожня ава́рія сього́дні була́ гі́ршою за вчора́шній рух.",
+  uaPron: "doROJnya aVAriya syoHODni buLA HİRşoyu za vçoRAŞniy ruh",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The traffic accident today was badder than the traffic yesterday.",
+      pron: "dı TREfik EKsidınt tıDEY vaz BEdır den dı TREfik YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' alarak 'badder' olmaz, 'worse' olur."
+    },
+    {
+      en: "The traffic accident today was more worse than the traffic yesterday.",
+      pron: "dı TREfik EKsidınt tıDEY vaz moor vörs den dı TREfik YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+    },
+    {
+      en: "Today had the worst traffic accident of the week.",
+      pron: "tıDEY hed dı vörst TREfik EKsidınt ov dı viik",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak dünkü trafikle kıyaslama yapmaz, haftanın en kötü kazasını bildirir."
+    },
+    {
+      en: "The traffic accident today was worse than the traffic yesterday.",
+      pron: "dı TREfik EKsidınt tıDEY vaz vörs den dı TREfik YEStırdey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The traffic accident today was more bad than the traffic yesterday.",
+      pron: "dı TREfik EKsidınt tıDEY vaz moor bed den dı TREfik YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' sıfatı 'more bad' biçiminde değil 'worse' olarak çekimlenir."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki durumu kıyaslarken 'worse than', en üstünlük bildirirken 'the worst' kullanılır.",
+  expEN: "'Bad' is irregular; use 'worse than' for comparisons and 'the worst' for superlatives.",
+  expUA: "'Bad' — виняток; для порівняння вживається 'worse than', а для найвищого ступеня — 'the worst'."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Wh- En Üstünlük Sorusu (the most + sıfat)",
+  tr: "Üniversite kütüphanesindeki en ilginç kitap hangisidir?",
+  ua: "Яка́ кни́га найцікаві́ша в університе́тській бібліоте́ці?",
+  uaPron: "yaKA KNIha naytsikaVİşa v universiTETskiy biblioTEtsi",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Which is most interesting book in the university library?",
+      pron: "viç iz moust İNtrısting buk in dı yuuNİVÖRsıti LAYbreri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most interesting') bulunmalıdır."
+    },
+    {
+      en: "Which is the most interesting book in the university library?",
+      pron: "viç iz dı moust İNtrısting buk in dı yuuNİVÖRsıti LAYbreri",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Which is the interestingest book in the university library?",
+      pron: "viç iz di İNtrıstingıst buk in dı yuuNİVÖRsıti LAYbreri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'interesting' uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most interesting' olarak kullanılır."
+    },
+    {
+      en: "Is this book more interesting than that report?",
+      pron: "iz dis buk moor İNtrısting den det riPOORT",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en ilginç kitabı değil, raporla yapılan kıyaslamayı sorar."
+    },
+    {
+      en: "Which is the more interesting book in the university library?",
+      pron: "viç iz dı moor İNtrısting buk in dı yuuNİVÖRsıti LAYbreri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: Grup içindeki en üstün seçeneği sorarken 'the more' değil 'the most' kullanılır."
+    }
+  ],
+  expTR: "Uzun sıfatlarla bir yerdeki en üstün seçeneği sorarken 'Which is + the most + sıfat' kalıbı kullanılır.",
+  expEN: "Use 'Which is + the most + adjective' to ask for the superlative choice with long adjectives.",
+  expUA: "Щоб запитати про найвищий ступінь з довгим прикметником, вживається 'Which is + the most + прикметник'."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+  tr: "Tamirci kasiyerden daha yardımseverdi.",
+  ua: "Меха́нік був чуйні́шим за каси́ра.",
+  uaPron: "meHAnik buv çuyNİşim za kaSIra",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The mechanic was helpfuler than the cashier.",
+      pron: "dı mıKEnik vaz HELPfılır den dı keŞİIr",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'helpful' sıfatı sonuna '-er' takısı almaz; önüne 'more' getirilerek 'more helpful' kurulur."
+    },
+    {
+      en: "The mechanic was the most helpful person in the company.",
+      pron: "dı mıKEnik vaz dı moust HELPfıl PÖRsın in dı KAMpıni",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak kasiyerle kıyaslama yapmaz, şirketteki en yardımsever kişiyi bildirir."
+    },
+    {
+      en: "The mechanic was more helpfuler than the cashier.",
+      pron: "dı mıKEnik vaz moor HELPfılır den dı keŞİIr",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+    },
+    {
+      en: "The mechanic was more helpful than the cashier.",
+      pron: "dı mıKEnik vaz moor HELPfıl den dı keŞİIr",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The mechanic was more helpful then the cashier.",
+      pron: "dı mıKEnik vaz moor HELPfıl den dı keŞİIr",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "'-ful' ile biten sıfatlarla iki kişiyi kıyaslarken 'more + sıfat + than' (more helpful than) kalıbı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more helpful than) to compare two people with adjectives ending in '-ful'.",
+  expUA: "З прикметниками на '-ful' для порівняння двох людей вживається 'more + прикметник + than' (more helpful than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz En Üstünlük (good → the best)",
+  tr: "O, oyundaki en iyi goldü.",
+  ua: "Це був найкра́щий гол у грі.",
+  uaPron: "tse buv nayKRAşçıy hol u hri",
+  correctIndex: 0,
+  options: [
+    {
+      en: "That was the best goal of the game.",
+      pron: "det vaz dı best goul ov dı geym",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "That was best goal of the game.",
+      pron: "det vaz best goul ov dı geym",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'best' kelimesinin önünde mutlaka 'the' ('the best') bulunmalıdır."
+    },
+    {
+      en: "That was the goodest goal of the game.",
+      pron: "det vaz dı GUdıst goul ov dı geym",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; en üstünlük hali 'goodest' değil 'the best' olur."
+    },
+    {
+      en: "That goal was better than the first goal.",
+      pron: "det goul vaz BEtır den dı först goul",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak oyundaki en iyi golü değil, ilk golle kıyaslamayı bildirir."
+    },
+    {
+      en: "That was the most best goal of the game.",
+      pron: "det vaz dı moust best goul ov dı geym",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'best' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; en üstünlük hali her zaman 'the best' şeklinde kurulur ve 'the' tanımlığı atlanmaz.",
+  expEN: "'Good' is irregular; its superlative form is 'the best', and 'the' should not be omitted.",
+  expUA: "'Good' — виняток; його найвищий ступінь — 'the best', і артикль 'the' не опускається."
+},
+{
+  level: "B1",
+  sentenceType: "EQUAL_ADVERB",
+  category: "Zarf Eşitliği (as + zarf + as)",
+  tr: "Partnerim akrabam kadar iyi yüzüyor.",
+  ua: "Мій партне́р пла́ває так са́мо до́бре, як мій ро́дич.",
+  uaPron: "miy partNER PLAvaye tak SAmo DObre, yak miy ROdıç",
+  correctIndex: 2,
+  options: [
+    {
+      en: "My partner swims as good as my relative.",
+      pron: "may PAARTnır svimz ez gud ez may RElıtiv",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'good' sıfattır; 'swims' fiilini nitelemek için zarf olan 'well' ('as well as') kullanılmalıdır."
+    },
+    {
+      en: "My partner swims better than my relative.",
+      pron: "may PAARTnır svimz BEtır den may RElıtiv",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, daha iyi yüzdüğünü bildirir."
+    },
+    {
+      en: "My partner swims as well as my relative.",
+      pron: "may PAARTnır svimz ez vel ez may RElıtiv",
+      tag: "Equality / Adverb",
+      tagClass: "kt-equal",
+      whyNotTR: ""
+    },
+    {
+      en: "My partner swims as better as my relative.",
+      pron: "may PAARTnır svimz ez BEtır ez may RElıtiv",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: İki 'as' arasına karşılaştırma hali ('better') konmaz; yalın zarf ('well') gerekir."
+    },
+    {
+      en: "My partner swims as well than my relative.",
+      pron: "may PAARTnır svimz ez vel den may RElıtiv",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+    }
+  ],
+  expTR: "Bir eylemin ('swims') eşit kalitede yapıldığını anlatırken sıfat ('good') değil zarf ('well') kullanılır: 'as well as'.",
+  expEN: "Use the adverb 'well' instead of the adjective 'good' to compare an action equally: 'as well as'.",
+  expUA: "Для порівняння дії на рівних замість прикметника 'good' вживається прислівник 'well': 'as well as'."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Kısa Sıfat Karşılaştırması (Comparative -r than)",
+  tr: "Bu köprü eski otoyoldan daha güvenlidir.",
+  ua: "Цей міст безпе́чніший за старе́ шосе́.",
+  uaPron: "tsey mist bezPEÇnişıy za staRE şoSE",
+  correctIndex: 4,
+  options: [
+    {
+      en: "This bridge is more safer than the old highway.",
+      pron: "dis bric iz moor SEYfır den di ould HAYvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'safe' kısa sıfatı '-r' aldığı için önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "This bridge is the safest place in the city.",
+      pron: "dis bric iz dı SEYfıst pleys in dı Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak otoyolla kıyaslama yapmaz, şehirdeki en güvenli yeri bildirir."
+    },
+    {
+      en: "This bridge is safe than the old highway.",
+      pron: "dis bric iz seyf den di ould HAYvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Karşılaştırma Eki Eksikliği: 'than' bağlacıyla iki yer kıyaslanırken sıfat '-r' ('safer') almalıdır."
+    },
+    {
+      en: "This bridge is safer then the old highway.",
+      pron: "dis bric iz SEYfır den di ould HAYvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    },
+    {
+      en: "This bridge is safer than the old highway.",
+      pron: "dis bric iz SEYfır den di ould HAYvey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Sonu 'e' ile biten tek heceli sıfatlarda karşılaştırma 'sıfat-r + than' (safer than) kalıbıyla kurulur.",
+  expEN: "For short adjectives ending in 'e', add '-r' to form the comparative: 'safer than'.",
+  expUA: "У коротких прикметниках на 'e' вищий ступінь утворюється за допомогою '-r': 'safer than'."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Wh- En Üstünlük Sorusu (the most + sıfat)",
+  tr: "Mağazadaki en pahalı bisiklet hangisidir?",
+  ua: "Яки́й велосипе́д найдоро́жчий у магази́ні?",
+  uaPron: "yaKIY velosıPED naydoROJçıy u mahaZIni",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Which is most expensive bicycle in the store?",
+      pron: "viç iz moust iksPENsiv BAYsıkıl in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most expensive') bulunmalıdır."
+    },
+    {
+      en: "Which is the most expensive bicycle in the store?",
+      pron: "viç iz dı moust iksPENsiv BAYsıkıl in dı stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Which is the expensivest bicycle in the store?",
+      pron: "viç iz di iksPENsivıst BAYsıkıl in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'expensive' uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most expensive' olarak kullanılır."
+    },
+    {
+      en: "Is this bicycle more expensive than the blue one?",
+      pron: "iz dis BAYsıkıl moor iksPENsiv den dı bluu van",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en pahalı bisikleti değil, mavi olanla kıyaslamayı sorar."
+    },
+    {
+      en: "Which is the more expensive bicycle in the store?",
+      pron: "viç iz dı moor iksPENsiv BAYsıkıl in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: Grup içindeki en üstün seçeneği sorarken 'the more' değil 'the most' kullanılır."
+    }
+  ],
+  expTR: "Uzun sıfatlarla bir yerdeki en üstün seçeneği sorarken 'Which is + the most + sıfat' kalıbı kullanılır.",
+  expEN: "Use 'Which is + the most + adjective' to ask for the superlative choice with long adjectives.",
+  expUA: "Щоб запитати про найвищий ступінь з довгим прикметником, вживається 'Which is + the most + прикметник'."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+  tr: "Yeni tiyatrodaki koltuklar eski salondaki koltuklardan daha rahattır.",
+  ua: "Місця́ в ново́му теа́трі зручні́ші за місця́ в старо́му за́лі.",
+  uaPron: "misTSYA v noVOmu teATri zručNİşi za misTSYA v staROmu ZAli",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The seats in the new theater are more comfortable than the seats in the old hall.",
+      pron: "dı siits in dı nyuu Θİİtır aar moor KAMfırtıbıl den dı siits in di ould hool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The seats in the new theater are comfortabler than the seats in the old hall.",
+      pron: "dı siits in dı nyuu Θİİtır aar KAMfırtıbılır den dı siits in di ould hool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'comfortable' çok heceli uzun bir sıfattır; sonuna '-er' almaz, önüne 'more' getirilir."
+    },
+    {
+      en: "The new theater has the most comfortable seats in the city.",
+      pron: "dı nyuu Θİİtır hez dı moust KAMfırtıbıl siits in dı Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eski salonla kıyaslama yapmaz, şehirdeki en rahat koltukları bildirir."
+    },
+    {
+      en: "The seats in the new theater are more comfortabler than the seats in the old hall.",
+      pron: "dı siits in dı nyuu Θİİtır aar moor KAMfırtıbılır den dı siits in di ould hool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+    },
+    {
+      en: "The seats in the new theater are more comfortable then the seats in the old hall.",
+      pron: "dı siits in dı nyuu Θİİtır aar moor KAMfırtıbıl den dı siits in di ould hool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "Çok heceli uzun sıfatlarla iki yeri veya nesneyi kıyaslarken 'more + sıfat + than' (more comfortable than) kalıbı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more comfortable than) to compare two things with multi-syllable adjectives.",
+  expUA: "Для порівняння двох речей з багатоскладовими прикметниками вживається 'more + прикметник + than' (more comfortable than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz En Üstünlük (bad → the worst)",
+  tr: "O fırtına kasabadaki en kötü sele neden oldu.",
+  ua: "Той шторм спричини́в найгі́ршу по́вінь у місте́чку.",
+  uaPron: "toy ştorm sprıçıNIV nayHİRşu POvin u misTEçku",
+  correctIndex: 2,
+  options: [
+    {
+      en: "That storm caused worst flood in the town.",
+      pron: "det stoorm koozd vörst flad in dı taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'worst' kelimesinin önünde mutlaka 'the' ('the worst') bulunmalıdır."
+    },
+    {
+      en: "That storm caused the baddest flood in the town.",
+      pron: "det stoorm koozd dı BEdıst flad in dı taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; en üstünlük hali 'baddest' değil 'the worst' olur."
+    },
+    {
+      en: "That storm caused the worst flood in the town.",
+      pron: "det stoorm koozd dı vörst flad in dı taun",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "That storm was worse than the storm last year.",
+      pron: "det stoorm vaz vörs den dı stoorm last yiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak en kötü seli değil, geçen yılki fırtınayla kıyaslamayı bildirir."
+    },
+    {
+      en: "That storm caused the most worst flood in the town.",
+      pron: "det stoorm koozd dı moust vörst flad in dı taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worst' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; en üstünlük hali 'the worst' şeklinde kurulur ve 'the' tanımlığı atlanmaz.",
+  expEN: "'Bad' is irregular; its superlative form is 'the worst', and 'the' should not be omitted.",
+  expUA: "'Bad' — виняток; його найвищий ступінь — 'the worst', і артикль 'the' не опускається."
+},
+{
+  level: "B1",
+  sentenceType: "EQUAL_ADVERB",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "Şehir merkezindeki kafe kütüphane kadar sessiz değil.",
+  ua: "Кафе́ в це́нтрі мі́ста не таке́ ти́хе, як бібліоте́ка.",
+  uaPron: "kaFE v TSENtri MİSta ne taKE TIhe, yak biblioTEka",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The cafe downtown is not as quieter as the library.",
+      pron: "dı kaFEY daunTAUN iz nat ez KVAYıtır ez dı LAYbreri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('quieter') konmaz; yalın hal ('quiet') gerekir."
+    },
+    {
+      en: "The library is quieter than the cafe downtown.",
+      pron: "dı LAYbreri iz KVAYıtır den dı kaFEY daunTAUN",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine kütüphanenin daha sessiz olduğunu bildirir."
+    },
+    {
+      en: "The cafe downtown is not as quiet than the library.",
+      pron: "dı kaFEY daunTAUN iz nat ez KVAYıt den dı LAYbreri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+    },
+    {
+      en: "The cafe downtown is not quiet as the library.",
+      pron: "dı kaFEY daunTAUN iz nat KVAYıt ez dı LAYbreri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' atlanamaz."
+    },
+    {
+      en: "The cafe downtown is not as quiet as the library.",
+      pron: "dı kaFEY daunTAUN iz nat ez KVAYıt ez dı LAYbreri",
+      tag: "Equality / Adverb",
+      tagClass: "kt-equal",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Kadar ... değil' anlamı vermek için 'not as + yalın sıfat + as' (not as quiet as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as quiet as) to express an unequal comparison.",
+  expUA: "Щоб сказати «не такий ..., як», вживається 'not as + початковий прикметник + as' (not as quiet as)."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Zarf Karşılaştırması (more + zarf + than)",
+  tr: "Hemşire etiketi hastadan daha dikkatli okuyor.",
+  ua: "Медсестра́ чита́є етике́тку ува́жніше за паціє́нта.",
+  uaPron: "medsesTRA çıTAye etıKETku uVAJnişe za patsiYEnta",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The nurse reads the label carefullier than the patient.",
+      pron: "dı nörs riidz dı LEYbıl KEIRfuliır den dı PEYşınt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Zarf Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; 'more carefully' şeklinde kurulur."
+    },
+    {
+      en: "The nurse reads the label more carefully than the patient.",
+      pron: "dı nörs riidz dı LEYbıl moor KEIRfuli den dı PEYşınt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The nurse is the most careful person at the hospital.",
+      pron: "dı nörs iz dı moust KEIRful PÖRsın et dı HAspıtıl",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hastayla kıyaslama yapmaz, hastanedeki en dikkatli kişiyi bildirir."
+    },
+    {
+      en: "The nurse reads the label more careful than the patient.",
+      pron: "dı nörs riidz dı LEYbıl moor KEIRful den dı PEYşınt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'reads' fiilini nitelemek için sıfat ('careful') değil zarf ('more carefully') kullanılmalıdır."
+    },
+    {
+      en: "The nurse reads the label more carefully then the patient.",
+      pron: "dı nörs riidz dı LEYbıl moor KEIRfuli den dı PEYşınt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "Bir fiilin ('reads') nasıl yapıldığını kıyaslarken '-ly' ile biten zarfların önüne 'more' getirilir: 'more carefully than'.",
+  expEN: "Use 'more + -ly adverb + than' (more carefully than) to compare how an action is performed.",
+  expUA: "Для порівняння способу дії з прислівниками на '-ly' вживається 'more + прислівник + than' (more carefully than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Wh- En Üstünlük Sorusu (the + sıfat-est)",
+  tr: "Tren istasyonu yakınındaki en ucuz otel hangisidir?",
+  ua: "Яки́й готе́ль найдеше́вший бі́ля залізни́чного вокза́лу?",
+  uaPron: "yaKIY hoTEL naydeŞEVşıy Bİlya zalizNIÇnoho vokZAlu",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Which is cheapest hotel near the train station?",
+      pron: "viç iz Çİİpıst houTEL niır dı treyn STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the cheapest') bulunmalıdır."
+    },
+    {
+      en: "Which is the most cheapest hotel near the train station?",
+      pron: "viç iz dı moust Çİİpıst houTEL niır dı treyn STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: '-est' takısı almış sıfatın önüne tekrar 'most' getirilmez."
+    },
+    {
+      en: "Is this hotel cheaper than the guest house?",
+      pron: "iz dis houTEL Çİİpır den dı gest haus",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en ucuz oteli değil, konukeviyle kıyaslamayı sorar."
+    },
+    {
+      en: "Which is the cheapest hotel near the train station?",
+      pron: "viç iz dı Çİİpıst houTEL niır dı treyn STEYşın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Which is the cheaper hotel near the train station?",
+      pron: "viç iz dı Çİİpır houTEL niır dı treyn STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: Grup içindeki en üstün seçeneği sorarken '-er' değil '-est' ('the cheapest') kullanılır."
+    }
+  ],
+  expTR: "Kısa sıfatlarla bir yerdeki en üstün seçeneği sorarken 'Which is + the + sıfat-est' (the cheapest) kalıbı kullanılır.",
+  expEN: "Use 'Which is + the + adjective-est' (the cheapest) to ask for the superlative choice in a place.",
+  expUA: "Щоб запитати про найвищий ступінь у групі, вживається 'Which is + the + прикметник-est' (the cheapest)."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+  tr: "Bu ayki teslimat hizmeti geçen ayki hizmetten daha güvenilirdir.",
+  ua: "Слу́жба доста́вки цьо́го мі́сяця наді́йніша за слу́жбу мину́лого мі́сяця.",
+  uaPron: "SLUJba dosTAVkı TSOho Mİsyatsya naDİYnişa za SLUJbu mıNUlloho Mİsyatsya",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The delivery service this month is reliabler than the service last month.",
+      pron: "dı diLİvıri SÖRvis dis manθ iz riLAYıbılır den dı SÖRvis lest manθ",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'reliable' çok heceli uzun bir sıfattır; sonuna '-er' almaz, önüne 'more' getirilir."
+    },
+    {
+      en: "This is the most reliable delivery service in the region.",
+      pron: "dis iz dı moust riLAYıbıl diLİvıri SÖRvis in dı Rİİcın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak geçen ayki hizmetle kıyaslama yapmaz, bölgedeki en güvenilir hizmeti bildirir."
+    },
+    {
+      en: "The delivery service this month is more reliable than the service last month.",
+      pron: "dı diLİvıri SÖRvis dis manθ iz moor riLAYıbıl den dı SÖRvis lest manθ",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The delivery service this month is more reliabler than the service last month.",
+      pron: "dı diLİvıri SÖRvis dis manθ iz moor riLAYıbılır den dı SÖRvis lest manθ",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+    },
+    {
+      en: "The delivery service this month is more reliable then the service last month.",
+      pron: "dı diLİvıri SÖRvis dis manθ iz moor riLAYıbıl den dı SÖRvis lest manθ",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "Çok heceli uzun sıfatlarla iki hizmeti veya durumu kıyaslarken 'more + sıfat + than' (more reliable than) kalıbı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more reliable than) to compare two services with multi-syllable adjectives.",
+  expUA: "Для порівняння двох послуг з багатоскладовими прикметниками вживається 'more + прикметник + than' (more reliable than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Wh- Düzensiz En Üstünlük Sorusu (far → the farthest)",
+  tr: "Limandan en uzak ada hangisidir?",
+  ua: "Яки́й о́стрів найда́лі від га́вані?",
+  uaPron: "yaKIY OStriv nayDAli vid HAvani",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Which is farthest island from the harbor?",
+      pron: "viç iz FAARdıst AYlınd fram dı HAARbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'farthest' kelimesinin önünde mutlaka 'the' ('the farthest') bulunmalıdır."
+    },
+    {
+      en: "Which is the farest island from the harbor?",
+      pron: "viç iz dı FAArıst AYlınd fram dı HAARbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; mesafe anlamında en üstünlük hali 'farest' değil 'the farthest' olur."
+    },
+    {
+      en: "Is this island farther from the harbor than the bridge?",
+      pron: "iz dis AYlınd FAArdır fram dı HAARbır den dı bric",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en uzak adayı değil, köprüyle yapılan kıyaslamayı sorar."
+    },
+    {
+      en: "Which is the most farthest island from the harbor?",
+      pron: "viç iz dı moust FAARdıst AYlınd fram dı HAARbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'farthest' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+    },
+    {
+      en: "Which is the farthest island from the harbor?",
+      pron: "viç iz dı FAARdıst AYlınd fram dı HAARbır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Far' mesafe anlamında düzensiz bir sıfattır; en uzak olanı sorarken 'Which is + the farthest' kalıbı kullanılır.",
+  expEN: "'Far' is irregular for distance; use 'Which is + the farthest' to ask for the most distant place.",
+  expUA: "'Far' для відстані є винятком; щоб запитати про найвіддаленіше місце, вживається 'Which is + the farthest'."
+},
+{
+  level: "B1",
+  sentenceType: "EQUAL_ADVERB",
+  category: "Zarf Eşitliği (as + zarf + as)",
+  tr: "Yeni gönüllü ekip lideri kadar sorunsuz çalışıyor.",
+  ua: "Нови́й волонте́р працю́є так са́мо зла́годжено, як лі́дер кома́нди.",
+  uaPron: "noVIY volonTER praTSUye tak SAmo ZLAhodjeno, yak Lİder koMANdı",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The new volunteer works as smooth as the team leader.",
+      pron: "dı nyuu valınTİIr vörks ez smuuθ ez dı tiim Lİİdır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'works' fiilini nitelemek için sıfat ('smooth') değil zarf ('smoothly') kullanılmalıdır."
+    },
+    {
+      en: "The new volunteer works as smoothly as the team leader.",
+      pron: "dı nyuu valınTİIr vörks ez SMUUθli ez dı tiim Lİİdır",
+      tag: "Equality / Adverb",
+      tagClass: "kt-equal",
+      whyNotTR: ""
+    },
+    {
+      en: "The new volunteer works as more smoothly as the team leader.",
+      pron: "dı nyuu valınTİIr vörks ez moor SMUUθli ez dı tiim Lİİdır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('smoothly') gerekir."
+    },
+    {
+      en: "The new volunteer works more smoothly than the team leader.",
+      pron: "dı nyuu valınTİIr vörks moor SMUUθli den dı tiim Lİİdır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, daha sorunsuz çalıştığını bildirir."
+    },
+    {
+      en: "The new volunteer works as smoothly than the team leader.",
+      pron: "dı nyuu valınTİIr vörks ez SMUUθli den dı tiim Lİİdır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+    }
+  ],
+  expTR: "Bir eylemin ('works') aynı akıcılıkta yapıldığını anlatırken 'as + zarf + as' (as smoothly as) kalıbı kullanılır.",
+  expEN: "Use 'as + adverb + as' (as smoothly as) to compare how an action is performed equally.",
+  expUA: "Для порівняння способу дії на рівних вживається 'as + прислівник + as' (as smoothly as)."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Zarf Karşılaştırması (well → better than)",
+  tr: "Geziden sonra Fransızcayı kuzeninden daha iyi konuşuyor.",
+  ua: "Пі́сля по́дорожі вона́ говори́ть францу́зькою кра́ще за свого́ кузе́на.",
+  uaPron: "Pİslya POdoroji voNA hoVOrit franTSUzkoyu KRAşçe za svoHO kuZEna",
+  correctIndex: 0,
+  options: [
+    {
+      en: "She speaks French better than her cousin after the trip.",
+      pron: "şii spiiks frenç BEtır den hör KAzın EFtır dı trip",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "She speaks French gooder than her cousin after the trip.",
+      pron: "şii spiiks frenç GUdır den hör KAzın EFtır dı trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Zarf Hatası: 'well' zarfının karşılaştırma hali 'gooder' değil 'better' olur."
+    },
+    {
+      en: "She speaks French more well than her cousin after the trip.",
+      pron: "şii spiiks frenç moor vel den hör KAzın EFtır dı trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Zarf Hatası: 'well' düzensizdir; 'more well' şeklinde değil 'better' olarak kullanılır."
+    },
+    {
+      en: "She speaks French the best in her family.",
+      pron: "şii spiiks frenç dı best in hör FEmıli",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak kuzeniyle kıyaslama yapmaz, ailesinde en iyi konuşanı bildirir."
+    },
+    {
+      en: "She speaks French better then her cousin after the trip.",
+      pron: "şii spiiks frenç BEtır den hör KAzın EFtır dı trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "'Well' (iyi) zarfı düzensizdir; bir eylemin ('speaks') daha iyi yapıldığını anlatırken 'better than' kalıbı kullanılır.",
+  expEN: "'Well' is an irregular adverb; use 'better than' when comparing how well an action is performed.",
+  expUA: "'Well' — неправильний прислівник; для порівняння якості дії вживається 'better than'."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Uzun Sıfat En Üstünlük (the most + sıfat)",
+  tr: "O tablo müzedeki en değerli eserdir.",
+  ua: "Та карти́на — найцінні́ший експона́т у музе́ї.",
+  uaPron: "ta karTIna — naytsinNİşıy ekspoNAT u muZEyi",
+  correctIndex: 3,
+  options: [
+    {
+      en: "That painting is most valuable piece in the museum.",
+      pron: "det PEYNting iz moust VELyuıbıl piis in dı myuuZİyım",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most valuable') bulunmalıdır."
+    },
+    {
+      en: "That painting is the valuablest piece in the museum.",
+      pron: "det PEYNting iz dı VELyuıbılıst piis in dı myuuZİyım",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'valuable' uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most valuable' olarak kullanılır."
+    },
+    {
+      en: "That painting is more valuable than the old clock.",
+      pron: "det PEYNting iz moor VELyuıbıl den di ould klak",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak müzedeki en değerli eseri değil, eski saatle kıyaslamayı bildirir."
+    },
+    {
+      en: "That painting is the most valuable piece in the museum.",
+      pron: "det PEYNting iz dı moust VELyuıbıl piis in dı myuuZİyım",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "That painting is the more valuable piece in the museum.",
+      pron: "det PEYNting iz dı moor VELyuıbıl piis in dı myuuZİyım",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: En üstünlük anlamı için 'the more' değil 'the most' kullanılır."
+    }
+  ],
+  expTR: "Çok heceli sıfatlarda en üstünlük derecesi her zaman 'the most + sıfat' (the most valuable) kalıbıyla kurulur.",
+  expEN: "For multi-syllable adjectives, always form the superlative with 'the most + adjective' (the most valuable).",
+  expUA: "Для багатоскладових прикметників найвищий ступінь утворюється за допомогою 'the most + прикметник' (the most valuable)."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+  tr: "Bu yeni güneş paneli eski jeneratörden daha verimlidir.",
+  ua: "Ця нова́ со́нячна пане́ль ефекти́вніша за ста́рий генера́тор.",
+  uaPron: "tsya noVA SOnyaçna paNEL efekTIVnişa za staRIY heneRAtor",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This new solar panel is efficienter than the old generator.",
+      pron: "dis nyuu SOUlır PEnıl iz iFİşıntır den di ould CEnıreytır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kalıp Hatası: 'efficient' çok heceli uzun bir sıfattır; sonuna '-er' almaz, önüne 'more' getirilir."
+    },
+    {
+      en: "This new solar panel is more efficient than the old generator.",
+      pron: "dis nyuu SOUlır PEnıl iz moor iFİşınt den di ould CEnıreytır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "This is the most efficient solar panel on the roof.",
+      pron: "dis iz dı moust iFİşınt SOUlır PEnıl on dı ruuf",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eski jeneratörle kıyaslama yapmaz, çatıdaki en verimli paneli bildirir."
+    },
+    {
+      en: "This new solar panel is more efficienter than the old generator.",
+      pron: "dis nyuu SOUlır PEnıl iz moor iFİşıntır den di ould CEnıreytır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+    },
+    {
+      en: "This new solar panel is more efficient then the old generator.",
+      pron: "dis nyuu SOUlır PEnıl iz moor iFİşınt den di ould CEnıreytır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    }
+  ],
+  expTR: "Çok heceli uzun sıfatlarla iki cihazı kıyaslarken 'more + sıfat + than' (more efficient than) kalıbı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more efficient than) to compare two devices with multi-syllable adjectives.",
+  expUA: "Для порівняння двох пристроїв з багатоскладовими прикметниками вживається 'more + прикметник + than' (more efficient than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz En Üstünlük (bad → the worst)",
+  tr: "O, bu kışın en kötü fırtınasıydı.",
+  ua: "Це був найгі́рший шторм цієї́ зими́.",
+  uaPron: "tse buv nayHİRşıy ştorm tsiYEyi zıMI",
+  correctIndex: 3,
+  options: [
+    {
+      en: "That was worst storm of this winter.",
+      pron: "det vaz vörst stoorm ov dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda 'worst' kelimesinin önünde mutlaka 'the' ('the worst') bulunmalıdır."
+    },
+    {
+      en: "That was the baddest storm of this winter.",
+      pron: "det vaz dı BEdıst stoorm ov dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; en üstünlük hali 'baddest' değil 'the worst' olur."
+    },
+    {
+      en: "That storm was worse than the storm last week.",
+      pron: "det stoorm vaz vörs den dı stoorm lest viik",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak bu kışın en kötü fırtınasını değil, geçen haftakiyle kıyaslamayı bildirir."
+    },
+    {
+      en: "That was the worst storm of this winter.",
+      pron: "det vaz dı vörst stoorm ov dis VİNtır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "That was the most worst storm of this winter.",
+      pron: "det vaz dı moust vörst stoorm ov dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worst' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; en üstünlük hali 'the worst' şeklinde kurulur ve 'the' tanımlığı atlanmaz.",
+  expEN: "'Bad' is irregular; its superlative form is 'the worst', and 'the' must be included.",
+  expUA: "'Bad' — виняток; його найвищий ступінь — 'the worst', і артикль 'the' не опускається."
+},
+{
+  level: "B1",
+  sentenceType: "EQUAL_ADVERB",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "Tren istasyonu havaalanı kadar kalabalık değil.",
+  ua: "Залізни́чний вокза́л не таки́й лю́дний, як аеропо́рт.",
+  uaPron: "zalizNIÇnıy vokZAL ne taKIY LYUDnıy, yak aeroPORT",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The train station is not as crowded as the airport.",
+      pron: "dı treyn STEYşın iz nat ez KRAUdıd ez di EERport",
+      tag: "Equality / Adverb",
+      tagClass: "kt-equal",
+      whyNotTR: ""
+    },
+    {
+      en: "The train station is not as more crowded as the airport.",
+      pron: "dı treyn STEYşın iz nat ez moor KRAUdıd ez di EERport",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; sıfat yalın ('crowded') olmalıdır."
+    },
+    {
+      en: "The airport is more crowded than the train station.",
+      pron: "di EERport iz moor KRAUdıd den dı treyn STEYşın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine havaalanının daha kalabalık olduğunu bildirir."
+    },
+    {
+      en: "The train station is not as crowded than the airport.",
+      pron: "dı treyn STEYşın iz nat ez KRAUdıd den di EERport",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+    },
+    {
+      en: "The train station is not crowded as the airport.",
+      pron: "dı treyn STEYşın iz nat KRAUdıd ez di EERport",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' atlanamaz."
+    }
+  ],
+  expTR: "'Kadar ... değil' anlamı vermek için 'not as + yalın sıfat + as' (not as crowded as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as crowded as) to express an unequal comparison.",
+  expUA: "Щоб сказати «не такий ..., як», вживається 'not as + початковий прикметник + as' (not as crowded as)."
+},
+{
+  level: "B1",
+  sentenceType: "COMPARATIVE",
+  category: "Zarf Karşılaştırması (more + zarf + than)",
+  tr: "Mimar planı asistandan daha dikkatli inceliyor.",
+  ua: "Архіте́ктор перевіря́є план ува́жніше за асисте́нта.",
+  uaPron: "arhiTEKtor pereviRYAye plan uVAJnişe za asısTEnta",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The architect checks the plan carefullier than the assistant.",
+      pron: "di AARkıtekt çeks dı plen KEIRfuliır den di ıSİStınt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Zarf Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; 'more carefully' şeklinde kurulur."
+    },
+    {
+      en: "The architect checks the plan more careful than the assistant.",
+      pron: "di AARkıtekt çeks dı plen moor KEIRful den di ıSİStınt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'checks' fiilini nitelemek için sıfat ('careful') değil zarf ('more carefully') kullanılmalıdır."
+    },
+    {
+      en: "The architect is the most careful person on the team.",
+      pron: "di AARkıtekt iz dı moust KEIRful PÖRsın on dı tiim",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak asistanla kıyaslama yapmaz, ekipteki en dikkatli kişiyi bildirir."
+    },
+    {
+      en: "The architect checks the plan more carefully then the assistant.",
+      pron: "di AARkıtekt çeks dı plen moor KEIRfuli den di ıSİStınt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Karşılaştırma yaparken 'then' (sonra) değil 'than' kullanılır."
+    },
+    {
+      en: "The architect checks the plan more carefully than the assistant.",
+      pron: "di AARkıtekt çeks dı plen moor KEIRfuli den di ıSİStınt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir fiilin ('checks') nasıl yapıldığını kıyaslarken '-ly' ile biten zarfların önüne 'more' getirilir: 'more carefully than'.",
+  expEN: "Use 'more + -ly adverb + than' (more carefully than) to compare how an action is performed.",
+  expUA: "Для порівняння способу дії з прислівниками на '-ly' вживається 'more + прислівник + than' (more carefully than)."
+},
+{
+  level: "B1",
+  sentenceType: "SUPERLATIVE",
+  category: "Wh- En Üstünlük Sorusu (the + sıfat-est)",
+  tr: "Şehir merkezindeki en yüksek bina hangisidir?",
+  ua: "Яка́ будівля найви́ща в це́нтрі мі́ста?",
+  uaPron: "yaKA buDİvlya nayVIşça v TSENtri MİSta",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Which is tallest building downtown?",
+      pron: "viç iz TOOLıst BİLding daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the tallest') bulunmalıdır."
+    },
+    {
+      en: "Is this building taller than the hotel?",
+      pron: "iz dis BİLding TOOLır den dı houTEL",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en yüksek binayı değil, otelle kıyaslamayı sorar."
+    },
+    {
+      en: "Which is the tallest building downtown?",
+      pron: "viç iz dı TOOLıst BİLding daunTAUN",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Which is the most tallest building downtown?",
+      pron: "viç iz dı moust TOOLıst BİLding daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: '-est' takısı almış sıfatın önüne tekrar 'most' getirilmez."
+    },
+    {
+      en: "Which is the taller building downtown?",
+      pron: "viç iz dı TOOLır BİLding daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Derece Hatası: Grup içindeki en üstün seçeneği sorarken '-er' değil '-est' ('the tallest') kullanılır."
+    }
+  ],
+  expTR: "Kısa sıfatlarla bir yerdeki en üstün seçeneği sorarken 'Which is + the + sıfat-est' (the tallest) kalıbı kullanılır.",
+  expEN: "Use 'Which is + the + adjective-est' (the tallest) to ask for the superlative choice in a place.",
+  expUA: "Щоб запитати про найвищий ступінь у групі, вживається 'Which is + the + прикметник-est' (the tallest)."
+},
   ];
