@@ -1,4 +1,4 @@
-const UTU_QUESTION_BANK = [
+﻿const UTU_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "USED_TO",
@@ -20190,51 +20190,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Yapı (There used to be)",
-    "tr": "Belediye yeni köprüyü inşa etmeden önce eski limanın yanında eskiden ahşap bir deniz feneri vardı.",
-    "ua": "По́руч зі старо́ю га́ванню рані́ше був дерев'я́ний мая́к, пе́рш ніж мі́сто збудува́ло нови́й міст.",
-    "uaPron": "POruç zi staROyu HAvannyu raNİşe buv derevYAnıy maYAK, perş nij MİSto zbuduVAlo noVIY mist",
+    "category": "Geçmiş Durum - Ev ve Mahalle (used to live)",
+    "tr": "Üniversiteden önce parkın yanında küçük bir dairede yaşardım.",
+    "ua": "Рані́ше я жив у мале́нькій кварти́рі бі́ля па́рку.",
+    "uaPron": "raNİşe ya jıv u maLENkiy kvarTIri Bİlya PARku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a wooden lighthouse beside the old harbor before the city built the new bridge.",
-        "pron": "deır yuus tuu bii ı VUdın LAYThaus biSAYD di ould HAARbır biFOOR dı Sİti bilt dı nyuu bric",
+        "en": "I use to live in a small apartment near the park.",
+        "pron": "ay yuus tuu liv in ı smool ıPAARTmınt niır dı paark",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş cümlelerde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a wooden lighthouse beside the old harbor before the city built the new bridge.",
-        "pron": "deır yuust tuu hev ı VUdın LAYThaus biSAYD di ould HAARbır biFOOR dı Sİti bilt dı nyuu bric",
+        "en": "I used to living in a small apartment near the park.",
+        "pron": "ay yuust tuu Lİving in ı smool ıPAARTmınt niır dı paark",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('live') kullanılır."
       },
       {
-        "en": "There usually is a wooden lighthouse beside the old harbor before the city built the new bridge.",
-        "pron": "deır YUUjuıli iz ı VUdın LAYThaus biSAYD di ould HAARbır biFOOR dı Sİti bilt dı nyuu bric",
+        "en": "I usually live in a small apartment near the park.",
+        "pron": "ay YUUjuıli liv in ı smool ıPAARTmınt niır dı paark",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually live' şimdiki zamanı anlatır; geçmişteki durum ('yaşardım') için 'used to live' gerekir."
       },
       {
-        "en": "There used to be a wooden lighthouse beside the old harbor before the city built the new bridge.",
-        "pron": "deır yuust tuu bii ı VUdın LAYThaus biSAYD di ould HAARbır biFOOR dı Sİti bilt dı nyuu bric",
+        "en": "I used to live in a small apartment near the park.",
+        "pron": "ay yuust tuu liv in ı smool ıPAARTmınt niır dı paark",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a wooden lighthouse beside the old harbor before the city built the new bridge.",
-        "pron": "deır vaz yuust tuu bii ı VUdın LAYThaus biSAYD di ould HAARbır biFOOR dı Sİti bilt dı nyuu bric",
+        "en": "I was used to live in a small apartment near the park.",
+        "pron": "ay vaz yuust tuu liv in ı smool ıPAARTmınt niır dı paark",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yaşanan bir durumu anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte yaşanılan yeri veya durumu anlatmak için 'used to + yalın fiil (live)' kalıbı kullanılır.",
+    "expEN": "Use 'used to + base verb (live)' to describe where someone lived in the past.",
+    "expUA": "Щоб описати, де хтось жив у минулому, вживається 'used to + початкове дієслово (live)'."
   },
   {
     "level": "A2",
@@ -20680,51 +20680,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni köprüyü inşa etmeden önce nehrin kıyısında eskiden küçük bir feribot iskelesi vardı.",
-    "ua": "На бе́резі рі́чки рані́ше був мале́нький поро́мний прича́л, пе́рш ніж мі́сто збудува́ло нови́й міст.",
-    "uaPron": "na BErezi RİÇkı raNİşe buv maLENkıy poROMnıy prıÇAL, perş nij MİSto zbuduVAlo noVIY mist",
+    "category": "Geçmiş Alışkanlık - Ulaşım (used to drive)",
+    "tr": "Anne babam eskiden işe arabayla giderdi, ama şimdi otobüse biniyorlar.",
+    "ua": "Мої́ батьки́ рані́ше ї́здили на робо́ту маши́ною, але́ тепе́р вони́ ї́здять авто́бусом.",
+    "uaPron": "moYİ batKI raNİşe YİZdılı na roBOtu maŞInoyu, aLE tePER voNI YİZdyat avTObusom",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a small ferry dock along the river before the city built the new bridge.",
-        "pron": "deır yuus tuu bii ı smool FEri dak ıLOONG dı Rİvır biFOOR dı Sİti bilt dı nyuu bric",
+        "en": "My parents use to drive to work, but now they take the bus.",
+        "pron": "may PERınts yuus tuu drayv tuu vörk, bat nau dey teyk dı bas",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a small ferry dock along the river before the city built the new bridge.",
-        "pron": "deır yuust tuu hev ı smool FEri dak ıLOONG dı Rİvır biFOOR dı Sİti bilt dı nyuu bric",
+        "en": "My parents used to driving to work, but now they take the bus.",
+        "pron": "may PERınts yuust tuu DRAYving tuu vörk, bat nau dey teyk dı bas",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('drive') kullanılır."
       },
       {
-        "en": "There usually is a small ferry dock along the river before the city built the new bridge.",
-        "pron": "deır YUUjuıli iz ı smool FEri dak ıLOONG dı Rİvır biFOOR dı Sİti bilt dı nyuu bric",
+        "en": "My parents usually drive to work, but now they take the bus.",
+        "pron": "may PERınts YUUjuıli drayv tuu vörk, bat nau dey teyk dı bas",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually drive' şimdiki alışkanlığı anlatır; geçmişteki rutin için 'used to drive' gerekir."
       },
       {
-        "en": "There used to be a small ferry dock along the river before the city built the new bridge.",
-        "pron": "deır yuust tuu bii ı smool FEri dak ıLOONG dı Rİvır biFOOR dı Sİti bilt dı nyuu bric",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My parents used to drive to work, but now they take the bus.",
+        "pron": "may PERınts yuust tuu drayv tuu vörk, bat nau dey teyk dı bas",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a small ferry dock along the river before the city built the new bridge.",
-        "pron": "deır vaz yuust tuu bii ı smool FEri dak ıLOONG dı Rİvır biFOOR dı Sİti bilt dı nyuu bric",
+        "en": "My parents were used to drive to work, but now they take the bus.",
+        "pron": "may PERınts vör yuust tuu drayv tuu vörk, bat nau dey teyk dı bas",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'were' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Artık değişmiş geçmiş ulaşım alışkanlıklarını anlatmak için 'used to + yalın fiil' kullanılır.",
+    "expEN": "Use 'used to + base verb' to talk about past travel habits that have changed.",
+    "expUA": "Для минулих звичок, які змінилися, вживається 'used to + початкове дієслово'."
   },
   {
     "level": "A2",
@@ -21660,51 +21660,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Yapı (There used to be)",
-    "tr": "Belediye yeni kültür merkezini inşa etmeden önce tren istasyonunun karşısında eskiden eski bir taş postane vardı.",
-    "ua": "Навпро́ти залізни́чного вокза́лу рані́ше було́ старе́ кам'яне́ пошто́ве відді́лення, пе́рш ніж мі́сто збудува́ло нови́й культу́рний центр.",
-    "uaPron": "navPROtı zalizNIÇnoho vokZAlu raNİşe buLO staRE kamyaNE poşTOve vidDİlennya, perş nij MİSto zbuduVAlo noVIY kulTURnıy tsentr",
+    "category": "Geçmiş Alışkanlık - Aile ve Hafta Sonu (used to visit)",
+    "tr": "Biz her hafta sonu eskiden amcamı ziyaret ederdik.",
+    "ua": "Ми рані́ше щовихідни́х наві́дували мого́ дя́дька.",
+    "uaPron": "mı raNİşe şçovıhidNIH naVİduvalı moHO DYADka",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be an old stone post office opposite the train station before the city built the new cultural center.",
-        "pron": "deır yuus tuu bii en ould stoun poust Ofis Apızıt dı treyn STEYşın biFOOR dı Sİti bilt dı nyuu KALçırıl SENtır",
+        "en": "We use to visit my uncle on weekends.",
+        "pron": "vii yuus tuu Vİzit may ANkıl on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have an old stone post office opposite the train station before the city built the new cultural center.",
-        "pron": "deır yuust tuu hev en ould stoun poust Ofis Apızıt dı treyn STEYşın biFOOR dı Sİti bilt dı nyuu KALçırıl SENtır",
+        "en": "We used to visiting my uncle on weekends.",
+        "pron": "vii yuust tuu Vİziting may ANkıl on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir binanın var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('visit') kullanılır."
       },
       {
-        "en": "There usually is an old stone post office opposite the train station before the city built the new cultural center.",
-        "pron": "deır YUUjuıli iz en ould stoun poust Ofis Apızıt dı treyn STEYşın biFOOR dı Sİti bilt dı nyuu KALçırıl SENtır",
+        "en": "We usually visit my uncle on weekends.",
+        "pron": "vii YUUjuıli Vİzit may ANkıl on VİİKendz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually visit' şimdiki zamanı anlatır; geçmişteki alışkanlık için 'used to visit' gerekir."
       },
       {
-        "en": "There used to be an old stone post office opposite the train station before the city built the new cultural center.",
-        "pron": "deır yuust tuu bii en ould stoun poust Ofis Apızıt dı treyn STEYşın biFOOR dı Sİti bilt dı nyuu KALçırıl SENtır",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "We used to visit my uncle on weekends.",
+        "pron": "vii yuust tuu Vİzit may ANkıl on VİİKendz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be an old stone post office opposite the train station before the city built the new cultural center.",
-        "pron": "deır vaz yuust tuu bii en ould stoun poust Ofis Apızıt dı treyn STEYşın biFOOR dı Sİti bilt dı nyuu KALçırıl SENtır",
+        "en": "We were used to visit my uncle on weekends.",
+        "pron": "vii vör yuust tuu Vİzit may ANkıl on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'were' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan aile ziyaretlerini anlatmak için 'used to + yalın fiil' kullanılır.",
+    "expEN": "Use 'used to + base verb' to describe regular family visits in the past.",
+    "expUA": "Для регулярних сімейних візитів у минулому вживається 'used to + початкове дієслово'."
   },
   {
     "level": "A2",
@@ -22150,51 +22150,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni bisiklet yolunu inşa etmeden önce nehir kıyısı boyunca eskiden dar bir toprak patika vardı.",
-    "ua": "Уздо́вж бе́рега рі́чки рані́ше була́ вузька́ ґрунто́ва сте́жка, пе́рш ніж мі́сто збудува́ло нову́ велодорі́жку.",
-    "uaPron": "uzDOVJ BEreha RİÇkı raNİşe buLA vuzKA hrunTOva STEJka, perş nij MİSto zbuduVAlo noVU velodoRİJku",
+    "category": "Geçmiş Alışkanlık - Ev ve Eğlence (used to watch)",
+    "tr": "Kuzenim eskiden hafta sonları akşamları arkadaşlarıyla film izlerdi.",
+    "ua": "Мій двою́рідний брат рані́ше диви́вся фі́льми з дру́зями вве́чері на вихідни́х.",
+    "uaPron": "miy dvoYURidnıy brat raNİşe dıVIVsya FİLmı z DRUzyamı VVEçeri na vıhidNIH",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a narrow dirt path along the riverbank before the city built the new bike lane.",
-        "pron": "deır yuus tuu bii ı NErou dört peθ ıLOONG dı Rİvırbenk biFOOR dı Sİti bilt dı nyuu bayk leyn",
+        "en": "My cousin use to watch movies with friends on weekend evenings.",
+        "pron": "may KAzın yuus tuu vaç MUUviz vid frendz on VİİKend İİVningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a narrow dirt path along the riverbank before the city built the new bike lane.",
-        "pron": "deır yuust tuu hev ı NErou dört peθ ıLOONG dı Rİvırbenk biFOOR dı Sİti bilt dı nyuu bayk leyn",
+        "en": "My cousin used to watching movies with friends on weekend evenings.",
+        "pron": "may KAzın yuust tuu VAçing MUUviz vid frendz on VİİKend İİVningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yolun var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('watch') kullanılır."
       },
       {
-        "en": "There usually is a narrow dirt path along the riverbank before the city built the new bike lane.",
-        "pron": "deır YUUjuıli iz ı NErou dört peθ ıLOONG dı Rİvırbenk biFOOR dı Sİti bilt dı nyuu bayk leyn",
+        "en": "My cousin usually watches movies with friends on weekend evenings.",
+        "pron": "may KAzın YUUjuıli VAçız MUUviz vid frendz on VİİKend İİVningz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş alanlar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually watches' şimdiki zamanı anlatır; geçmişteki alışkanlık için 'used to watch' gerekir."
       },
       {
-        "en": "There used to be a narrow dirt path along the riverbank before the city built the new bike lane.",
-        "pron": "deır yuust tuu bii ı NErou dört peθ ıLOONG dı Rİvırbenk biFOOR dı Sİti bilt dı nyuu bayk leyn",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My cousin used to watch movies with friends on weekend evenings.",
+        "pron": "may KAzın yuust tuu vaç MUUviz vid frendz on VİİKend İİVningz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a narrow dirt path along the riverbank before the city built the new bike lane.",
-        "pron": "deır vaz yuust tuu bii ı NErou dört peθ ıLOONG dı Rİvırbenk biFOOR dı Sİti bilt dı nyuu bayk leyn",
+        "en": "My cousin was used to watch movies with friends on weekend evenings.",
+        "pron": "may KAzın vaz yuust tuu vaç MUUviz vid frendz on VİİKend İİVningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe features that existed in the past before a change occurred.",
-    "expUA": "Щоб описати об'єкти, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan boş zaman etkinlikleri için 'used to + yalın fiil' kullanılır.",
+    "expEN": "Use 'used to + base verb' for regular free-time activities in the past.",
+    "expUA": "Для регулярних занять у вільний час у минулому вживається 'used to + початкове дієслово'."
   },
   {
     "level": "A2",
@@ -22640,51 +22640,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Yapı (There used to be)",
-    "tr": "Belediye yeni çocuk hastanesini inşa etmeden önce bu kavşağın köşesinde eskiden eski bir taş saat kulesi vardı.",
-    "ua": "На розі́ цьо́го перехре́стя рані́ше була́ стара́ кам'яна́ годиннико́ва ве́жа, пе́рш ніж мі́сто збудува́ло нову́ дитя́чу ліка́рню.",
-    "uaPron": "na roZİ TSYOho pereHREStya raNİşe buLA staRA kamyaNA hodınnıKOva VEja, perş nij MİSto zbuduVAlo noVU dıTYAçu liKARnyu",
+    "category": "Geçmiş Durum - Mahalle ve Alışveriş (There used to be)",
+    "tr": "Bu caddede eskiden küçük bir market vardı, ama geçen yıl kapandı.",
+    "ua": "На цій ву́лиці рані́ше був мале́нький магази́н, але́ мину́лого ро́ку він зачини́вся.",
+    "uaPron": "na tsiy VUlıtsi raNİşe buv maLENkıy mahaZIN, aLE mıNUloHo ROku vin zaçıNIVsya",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be an old stone clock tower on the corner of this intersection before the city built the new children's hospital.",
-        "pron": "deır yuus tuu bii en ould stoun klak TAUır on dı KOORnır ov dis intırSEKşın biFOOR dı Sİti bilt dı nyuu ÇİLdrınz HAspıtıl",
+        "en": "There use to be a small grocery store on this street, but it closed last year.",
+        "pron": "deır yuus tuu bii ı smool GROUsıri stoor on dis striit, bat it klouzd lest yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have an old stone clock tower on the corner of this intersection before the city built the new children's hospital.",
-        "pron": "deır yuust tuu hev en ould stoun klak TAUır on dı KOORnır ov dis intırSEKşın biFOOR dı Sİti bilt dı nyuu ÇİLdrınz HAspıtıl",
+        "en": "There used to have a small grocery store on this street, but it closed last year.",
+        "pron": "deır yuust tuu hev ı smool GROUsıri stoor on dis striit, bat it klouzd lest yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "Bir yerde bir dükkânın var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
       },
       {
-        "en": "There usually is an old stone clock tower on the corner of this intersection before the city built the new children's hospital.",
-        "pron": "deır YUUjuıli iz en ould stoun klak TAUır on dı KOORnır ov dis intırSEKşın biFOOR dı Sİti bilt dı nyuu ÇİLdrınz HAspıtıl",
+        "en": "There usually is a small grocery store on this street, but it closed last year.",
+        "pron": "deır YUUjuıli iz ı smool GROUsıri stoor on dis striit, bat it klouzd lest yiır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "Geçmişte kapanmış bir yer için şimdiki zaman ('usually is') kullanılamaz."
       },
       {
-        "en": "There used to be an old stone clock tower on the corner of this intersection before the city built the new children's hospital.",
-        "pron": "deır yuust tuu bii en ould stoun klak TAUır on dı KOORnır ov dis intırSEKşın biFOOR dı Sİti bilt dı nyuu ÇİLdrınz HAspıtıl",
+        "en": "There used to be a small grocery store on this street, but it closed last year.",
+        "pron": "deır yuust tuu bii ı smool GROUsıri stoor on dis striit, bat it klouzd lest yiır",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be an old stone clock tower on the corner of this intersection before the city built the new children's hospital.",
-        "pron": "deır vaz yuust tuu bii en ould stoun klak TAUır on dı KOORnır ov dis intırSEKşın biFOOR dı Sİti bilt dı nyuu ÇİLdrınz HAspıtıl",
+        "en": "There was used to be a small grocery store on this street, but it closed last year.",
+        "pron": "deır vaz yuust tuu bii ı smool GROUsıri stoor on dis striit, bat it klouzd lest yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte var olan ama artık kapanmış yerleri anlatmak için 'There used to be...' kalıbı kullanılır.",
+    "expEN": "Use 'There used to be...' to talk about places that existed in the past but are closed now.",
+    "expUA": "Щоб описати місця, які існували в минулому, але зараз закриті, вживається 'There used to be...'."
   },
   {
     "level": "A2",
@@ -23130,51 +23130,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Çevre (There used to be)",
-    "tr": "Belediye çok katlı otoparkı inşa etmeden önce eski hastanenin arkasında eskiden sessiz bir botanik bahçesi vardı.",
-    "ua": "За старо́ю ліка́рнею рані́ше був ти́хий ботані́чний сад, пе́рш ніж мі́сто збудува́ло паркі́нг.",
-    "uaPron": "za staROyu liKARneyu raNİşe buv TIhıy botaNİÇnıy sad, perş nij MİSto zbuduVAlo parKİNH",
+    "category": "Geçmiş Durum - Evcil Hayvanlar ve Komşular (used to have)",
+    "tr": "Komşumun eskiden bir köpeği vardı, ama şimdi bir kedisi var.",
+    "ua": "У моєї́ сусі́дки рані́ше був соба́ка, але́ тепе́р у не́ї є кіт.",
+    "uaPron": "u moYEyi suSİDkı raNİşe buv soBAka, aLE tePER u NEyi ye kit",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a quiet botanical garden behind the old hospital before the city built the parking garage.",
-        "pron": "deır yuus tuu bii ı KVAYıt bıTEnıkıl GAARdın biHAYND di ould HAspıtıl biFOOR dı Sİti bilt dı PAARking gıRAAJ",
+        "en": "My neighbor use to have a dog, but now she has a cat.",
+        "pron": "may NEYbır yuus tuu hev ı daag, bat nau şii hez ı ket",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş cümlelerde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a quiet botanical garden behind the old hospital before the city built the parking garage.",
-        "pron": "deır yuust tuu hev ı KVAYıt bıTEnıkıl GAARdın biHAYND di ould HAspıtıl biFOOR dı Sİti bilt dı PAARking gıRAAJ",
+        "en": "My neighbor used to having a dog, but now she has a cat.",
+        "pron": "may NEYbır yuust tuu HEving ı daag, bat nau şii hez ı ket",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir bahçenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('have') kullanılır."
       },
       {
-        "en": "There usually is a quiet botanical garden behind the old hospital before the city built the parking garage.",
-        "pron": "deır YUUjuıli iz ı KVAYıt bıTEnıkıl GAARdın biHAYND di ould HAspıtıl biFOOR dı Sİti bilt dı PAARking gıRAAJ",
+        "en": "My neighbor usually has a dog, but now she has a cat.",
+        "pron": "may NEYbır YUUjuıli hez ı daag, bat nau şii hez ı ket",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş alanlar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually has' şimdiki zamanı anlatır; geçmişteki durum ('eskiden vardı') için 'used to have' gerekir."
       },
       {
-        "en": "There used to be a quiet botanical garden behind the old hospital before the city built the parking garage.",
-        "pron": "deır yuust tuu bii ı KVAYıt bıTEnıkıl GAARdın biHAYND di ould HAspıtıl biFOOR dı Sİti bilt dı PAARking gıRAAJ",
+        "en": "My neighbor used to have a dog, but now she has a cat.",
+        "pron": "may NEYbır yuust tuu hev ı daag, bat nau şii hez ı ket",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a quiet botanical garden behind the old hospital before the city built the parking garage.",
-        "pron": "deır vaz yuust tuu bii ı KVAYıt bıTEnıkıl GAARdın biHAYND di ould HAspıtıl biFOOR dı Sİti bilt dı PAARking gıRAAJ",
+        "en": "My neighbor was used to have a dog, but now she has a cat.",
+        "pron": "may NEYbır vaz yuust tuu hev ı daag, bat nau şii hez ı ket",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Geçmişte sahip olunan şeyleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yerleri anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe places that existed in the past before a change occurred.",
-    "expUA": "Щоб описати місця, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte sahip olunan ama şimdi olmayan durumlar için 'used to have' kalıbı kullanılır.",
+    "expEN": "Use 'used to have' for past possession that is no longer true.",
+    "expUA": "Для минулої власності, якої зараз немає, вживається конструкція 'used to have'."
   },
   {
     "level": "A2",
@@ -23620,51 +23620,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Yapı (There used to be)",
-    "tr": "Belediye yeni bilim kütüphanesini inşa etmeden önce eski belediye binasının yanında eskiden tarihi bir taş kemer vardı.",
-    "ua": "По́руч зі старо́ю ра́тушею рані́ше була́ істори́чна кам'яна́ а́рка, пе́рш ніж мі́сто збудува́ло нову́ науко́ву бібліоте́ку.",
-    "uaPron": "POruç zi staROyu RAtuşeyu raNİşe buLA istoRIÇna kamyaNA ARka, perş nij MİSto zbuduVAlo noVU nauKOvu biblioTEku",
+    "category": "Geçmiş Alışkanlık - Ulaşım ve Sabah Rutini (used to wait)",
+    "tr": "Şoför her sabah eskiden tren istasyonunun önünde beklerdi.",
+    "ua": "Воді́й рані́ше щора́нку чека́в бі́ля залізни́чного вокза́лу.",
+    "uaPron": "voDİY raNİşe şçoRANku çeKAV Bİlya zalizNIÇnoho vokZAlu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic stone arch next to the old town hall before the city built the new science library.",
-        "pron": "deır yuus tuu bii ı hisTOrik stoun aarç nekst tuu di ould taun hool biFOOR dı Sİti bilt dı nyuu SAYıns LAYbreri",
+        "en": "The driver use to wait near the train station every morning.",
+        "pron": "dı DRAYvır yuus tuu veyt niır dı treyn STEYşın EVri MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic stone arch next to the old town hall before the city built the new science library.",
-        "pron": "deır yuust tuu hev ı hisTOrik stoun aarç nekst tuu di ould taun hool biFOOR dı Sİti bilt dı nyuu SAYıns LAYbreri",
+        "en": "The driver used to waiting near the train station every morning.",
+        "pron": "dı DRAYvır yuust tuu VEYting niır dı treyn STEYşın EVri MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('wait') kullanılır."
       },
       {
-        "en": "There usually is a historic stone arch next to the old town hall before the city built the new science library.",
-        "pron": "deır YUUjuıli iz ı hisTOrik stoun aarç nekst tuu di ould taun hool biFOOR dı Sİti bilt dı nyuu SAYıns LAYbreri",
+        "en": "The driver usually waits near the train station every morning.",
+        "pron": "dı DRAYvır YUUjuıli veyts niır dı treyn STEYşın EVri MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually waits' şimdiki zamanı anlatır; geçmişteki alışkanlık için 'used to wait' gerekir."
       },
       {
-        "en": "There used to be a historic stone arch next to the old town hall before the city built the new science library.",
-        "pron": "deır yuust tuu bii ı hisTOrik stoun aarç nekst tuu di ould taun hool biFOOR dı Sİti bilt dı nyuu SAYıns LAYbreri",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "The driver used to wait near the train station every morning.",
+        "pron": "dı DRAYvır yuust tuu veyt niır dı treyn STEYşın EVri MOORning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic stone arch next to the old town hall before the city built the new science library.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik stoun aarç nekst tuu di ould taun hool biFOOR dı Sİti bilt dı nyuu SAYıns LAYbreri",
+        "en": "The driver was used to wait near the train station every morning.",
+        "pron": "dı DRAYvır vaz yuust tuu veyt niır dı treyn STEYşın EVri MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte her gün tekrarlanan eylemler için 'used to + yalın fiil' kullanılır.",
+    "expEN": "Use 'used to + base verb' for repeated daily actions in the past.",
+    "expUA": "Для повторюваних щоденних дій у минулому вживається 'used to + початкове дієслово'."
   },
   {
     "level": "A2",
@@ -24110,51 +24110,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni spor kompleksini inşa etmeden önce nehir kıyısındaki parkın yanında eskiden eski bir ahşap köprü vardı.",
-    "ua": "По́руч із прибере́жним па́рком рані́ше був стари́й дерев'я́ний міст, пе́рш ніж мі́сто збудува́ло нови́й спорти́вний ко́мплекс.",
-    "uaPron": "POruç iz prıbeREJnım PARkom raNİşe buv staRIY derevYAnıy mist, perş nij MİSto zbuduVAlo noVIY sporTIVnıy KOMpleks",
+    "category": "Geçmiş Alışkanlık - Ev ve Yemek (used to cook)",
+    "tr": "Oda arkadaşım hafta sonları bize eskiden akşam yemeği pişirirdi.",
+    "ua": "Мій сусі́д по кімна́ті рані́ше готува́в нам вече́рю на вихідни́х.",
+    "uaPron": "miy suSİD po kimNAti raNİşe hotuVAV nam veÇEryu na vıhidNIH",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be an old wooden bridge next to the riverside park before the city built the new sports complex.",
-        "pron": "deır yuus tuu bii en ould VUdın bric nekst tuu dı Rİvırsayd paark biFOOR dı Sİti bilt dı nyuu spoorts KAMpleks",
+        "en": "My roommate use to cook dinner for us on weekends.",
+        "pron": "may RUUMmeyt yuus tuu kuk Dİnır for as on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have an old wooden bridge next to the riverside park before the city built the new sports complex.",
-        "pron": "deır yuust tuu hev en ould VUdın bric nekst tuu dı Rİvırsayd paark biFOOR dı Sİti bilt dı nyuu spoorts KAMpleks",
+        "en": "My roommate used to cooking dinner for us on weekends.",
+        "pron": "may RUUMmeyt yuust tuu KUking Dİnır for as on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('cook') kullanılır."
       },
       {
-        "en": "There usually is an old wooden bridge next to the riverside park before the city built the new sports complex.",
-        "pron": "deır YUUjuıli iz en ould VUdın bric nekst tuu dı Rİvırsayd paark biFOOR dı Sİti bilt dı nyuu spoorts KAMpleks",
+        "en": "My roommate usually cooks dinner for us on weekends.",
+        "pron": "may RUUMmeyt YUUjuıli kuks Dİnır for as on VİİKendz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually cooks' şimdiki zamanı anlatır; geçmişteki alışkanlık için 'used to cook' gerekir."
       },
       {
-        "en": "There used to be an old wooden bridge next to the riverside park before the city built the new sports complex.",
-        "pron": "deır yuust tuu bii en ould VUdın bric nekst tuu dı Rİvırsayd paark biFOOR dı Sİti bilt dı nyuu spoorts KAMpleks",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My roommate used to cook dinner for us on weekends.",
+        "pron": "may RUUMmeyt yuust tuu kuk Dİnır for as on VİİKendz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be an old wooden bridge next to the riverside park before the city built the new sports complex.",
-        "pron": "deır vaz yuust tuu bii en ould VUdın bric nekst tuu dı Rİvırsayd paark biFOOR dı Sİti bilt dı nyuu spoorts KAMpleks",
+        "en": "My roommate was used to cook dinner for us on weekends.",
+        "pron": "may RUUMmeyt vaz yuust tuu kuk Dİnır for as on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan ev içi alışkanlıklar için 'used to + yalın fiil' kullanılır.",
+    "expEN": "Use 'used to + base verb' for regular past habits at home.",
+    "expUA": "Для регулярних домашніх звичок у минулому вживається 'used to + початкове дієслово'."
   },
   {
     "level": "A2",
@@ -24600,51 +24600,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni yaya köprüsünü inşa etmeden önce kanalın kıyısında eskiden küçük bir taş değirmen vardı.",
-    "ua": "На бе́резі кана́лу рані́ше був мале́нький кам'яни́й млин, пе́рш ніж мі́сто збудува́ло нови́й пішохі́дний міст.",
-    "uaPron": "na BErezi kaNAlu raNİşe buv maLENkıy kamyaNIY mlın, perş nij MİSto zbuduVAlo noVIY pişoHİDnıy mist",
+    "category": "Geçmiş Alışkanlık - İletişim (used to write)",
+    "tr": "Arkadaşlarım eskiden bana her hafta mektup gönderirdi.",
+    "ua": "Мої́ дру́зі рані́ше надсила́ли мені́ листи́ щоти́жня.",
+    "uaPron": "moYİ DRUzi raNİşe nadsıLAlı meNİ lısTI şçoTIJnya",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a small stone mill beside the canal before the city built the new footbridge.",
-        "pron": "deır yuus tuu bii ı smool stoun mil biSAYD dı kıNEL biFOOR dı Sİti bilt dı nyuu FUTbric",
+        "en": "My friends use to send me letters every week.",
+        "pron": "may frendz yuus tuu send mii LEtırz EVri viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a small stone mill beside the canal before the city built the new footbridge.",
-        "pron": "deır yuust tuu hev ı smool stoun mil biSAYD dı kıNEL biFOOR dı Sİti bilt dı nyuu FUTbric",
+        "en": "My friends used to sending me letters every week.",
+        "pron": "may frendz yuust tuu SENding mii LEtırz EVri viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('send') kullanılır."
       },
       {
-        "en": "There usually is a small stone mill beside the canal before the city built the new footbridge.",
-        "pron": "deır YUUjuıli iz ı smool stoun mil biSAYD dı kıNEL biFOOR dı Sİti bilt dı nyuu FUTbric",
+        "en": "My friends usually send me letters every week.",
+        "pron": "may frendz YUUjuıli send mii LEtırz EVri viik",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually send' şimdiki zamanı anlatır; geçmişteki alışkanlık için 'used to send' gerekir."
       },
       {
-        "en": "There used to be a small stone mill beside the canal before the city built the new footbridge.",
-        "pron": "deır yuust tuu bii ı smool stoun mil biSAYD dı kıNEL biFOOR dı Sİti bilt dı nyuu FUTbric",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My friends used to send me letters every week.",
+        "pron": "may frendz yuust tuu send mii LEtırz EVri viik",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a small stone mill beside the canal before the city built the new footbridge.",
-        "pron": "deır vaz yuust tuu bii ı smool stoun mil biSAYD dı kıNEL biFOOR dı Sİti bilt dı nyuu FUTbric",
+        "en": "My friends were used to send me letters every week.",
+        "pron": "may frendz vör yuust tuu send mii LEtırz EVri viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'were' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte kalan iletişim alışkanlıkları için 'used to + yalın fiil' kullanılır.",
+    "expEN": "Use 'used to + base verb' for past communication habits.",
+    "expUA": "Для минулих звичок спілкування вживається 'used to + початкове дієслово'."
   },
   {
     "level": "A2",
@@ -25580,51 +25580,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni yeraltı metro hattını inşa etmeden önce merkez bulvar boyunca eskiden tarihi bir tramvay yolu vardı.",
-    "ua": "Уздо́вж центра́льного бульва́ру рані́ше була́ істори́чна трамва́йна ко́лія, пе́рш ніж мі́сто збудува́ло нову́ підзе́мну лі́нію метро́.",
-    "uaPron": "uzDOVJ tsentRALnoho bulVAru raNİşe buLA istoRIÇna tramVAYna KOliya, perş nij MİSto zbuduVAlo noVU pidZEMnu Lİniyu metRO",
+    "category": "Geçmiş Durum - İş ve Şehir Yaşamı (used to work)",
+    "tr": "Teyzem eskiden şehirde küçük bir kafede çalışırdı.",
+    "ua": "Моя́ ті́тка рані́ше працюва́ла в мале́нькій кав'я́рні в мі́сті.",
+    "uaPron": "moYA TİTka raNİşe pratsyuVAla v maLENkiy kavYARni v MİSti",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic tram track along the central boulevard before the city built the new underground subway line.",
-        "pron": "deır yuus tuu bii ı hisTOrik trem trek ıLOONG dı SENtrıl BUlıvaard biFOOR dı Sİti bilt dı nyuu ANdırgraund SABvey layn",
+        "en": "My aunt use to work at a small cafe in the city.",
+        "pron": "may ent yuus tuu vörk et ı smool keFEY in dı Sİti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş cümlelerde 'use to' değil, 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic tram track along the central boulevard before the city built the new underground subway line.",
-        "pron": "deır yuust tuu hev ı hisTOrik trem trek ıLOONG dı SENtrıl BUlıvaard biFOOR dı Sİti bilt dı nyuu ANdırgraund SABvey layn",
+        "en": "My aunt used to working at a small cafe in the city.",
+        "pron": "may ent yuust tuu VÖRking et ı smool keFEY in dı Sİti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir hattın var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('work') kullanılır."
       },
       {
-        "en": "There usually is a historic tram track along the central boulevard before the city built the new underground subway line.",
-        "pron": "deır YUUjuıli iz ı hisTOrik trem trek ıLOONG dı SENtrıl BUlıvaard biFOOR dı Sİti bilt dı nyuu ANdırgraund SABvey layn",
+        "en": "My aunt usually works at a small cafe in the city.",
+        "pron": "may ent YUUjuıli vörks et ı smool keFEY in dı Sİti",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually works' şimdiki zamanı anlatır; geçmişteki durum için 'used to work' gerekir."
       },
       {
-        "en": "There used to be a historic tram track along the central boulevard before the city built the new underground subway line.",
-        "pron": "deır yuust tuu bii ı hisTOrik trem trek ıLOONG dı SENtrıl BUlıvaard biFOOR dı Sİti bilt dı nyuu ANdırgraund SABvey layn",
+        "en": "My aunt used to work at a small cafe in the city.",
+        "pron": "may ent yuust tuu vörk et ı smool keFEY in dı Sİti",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic tram track along the central boulevard before the city built the new underground subway line.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik trem trek ıLOONG dı SENtrıl BUlıvaard biFOOR dı Sİti bilt dı nyuu ANdırgraund SABvey layn",
+        "en": "My aunt was used to work at a small cafe in the city.",
+        "pron": "may ent vaz yuust tuu vörk et ı smool keFEY in dı Sİti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden çalışılan yeri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe features that existed in the past before a change occurred.",
-    "expUA": "Щоб описати об'єкти, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte yapılan ama artık devam etmeyen işleri anlatmak için 'used to + yalın fiil' kullanılır.",
+    "expEN": "Use 'used to + base verb' for past jobs that have ended.",
+    "expUA": "Для минулої роботи, яка вже закінчилася, вживається 'used to + початкове дієслово'."
   },
   {
     "level": "A2",
@@ -26070,51 +26070,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni açık hava spor alanını inşa etmeden önce eski okul binasının yanında eskiden küçük bir sera vardı.",
-    "ua": "По́руч зі старо́ю буді́влею шко́ли рані́ше була́ мале́нька тепли́ця, пе́рш ніж мі́сто збудува́ло нови́й спорти́вний майда́нчик.",
-    "uaPron": "POruç zi staROyu buDİVleyu ŞKOlI raNİşe buLA maLENka tepLItsya, perş nij MİSto zbuduVAlo noVIY sporTIVnıy mayDANçık",
+    "category": "Geçmiş Alışkanlık - Sosyal Hayat ve Sinema (used to go)",
+    "tr": "Biz her akşam işten sonra eskiden sinemaya giderdik.",
+    "ua": "Ми рані́ше щове́чора ходи́ли в кінотеа́тр пі́сля робо́ти.",
+    "uaPron": "mı raNİşe şçoVEçora hoDIlı v kinoteATR PİSlya roBOtı",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a small greenhouse next to the old school building before the city built the new outdoor sports court.",
-        "pron": "deır yuus tuu bii ı smool GRİİNhaus nekst tuu di ould skuul BİLding biFOOR dı Sİti bilt dı nyuu AUTdoor spoorts koort",
+        "en": "We use to go to the movie theater every evening.",
+        "pron": "vii yuus tuu gou tuu dı MUUvi Θİİıtır EVri İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a small greenhouse next to the old school building before the city built the new outdoor sports court.",
-        "pron": "deır yuust tuu hev ı smool GRİİNhaus nekst tuu di ould skuul BİLding biFOOR dı Sİti bilt dı nyuu AUTdoor spoorts koort",
+        "en": "We used to going to the movie theater every evening.",
+        "pron": "vii yuust tuu GOUing tuu dı MUUvi Θİİıtır EVri İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('go') kullanılır."
       },
       {
-        "en": "There usually is a small greenhouse next to the old school building before the city built the new outdoor sports court.",
-        "pron": "deır YUUjuıli iz ı smool GRİİNhaus nekst tuu di ould skuul BİLding biFOOR dı Sİti bilt dı nyuu AUTdoor spoorts koort",
+        "en": "We usually go to the movie theater every evening.",
+        "pron": "vii YUUjuıli gou tuu dı MUUvi Θİİıtır EVri İİVning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually go' şimdiki zamanı anlatır; geçmişteki alışkanlık için 'used to go' gerekir."
       },
       {
-        "en": "There used to be a small greenhouse next to the old school building before the city built the new outdoor sports court.",
-        "pron": "deır yuust tuu bii ı smool GRİİNhaus nekst tuu di ould skuul BİLding biFOOR dı Sİti bilt dı nyuu AUTdoor spoorts koort",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "We used to go to the movie theater every evening.",
+        "pron": "vii yuust tuu gou tuu dı MUUvi Θİİıtır EVri İİVning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a small greenhouse next to the old school building before the city built the new outdoor sports court.",
-        "pron": "deır vaz yuust tuu bii ı smool GRİİNhaus nekst tuu di ould skuul BİLding biFOOR dı Sİti bilt dı nyuu AUTdoor spoorts koort",
+        "en": "We were used to go to the movie theater every evening.",
+        "pron": "vii vör yuust tuu gou tuu dı MUUvi Θİİıtır EVri İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'were' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan sosyal aktiviteler için 'used to + yalın fiil' kullanılır.",
+    "expEN": "Use 'used to + base verb' for regular past social activities.",
+    "expUA": "Для регулярних соціальних занять у минулому вживається 'used to + початкове дієслово'."
   },
   {
     "level": "A2",
@@ -26560,51 +26560,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni halk kütüphanesini inşa etmeden önce tren garının yanında eskiden küçük bir açık hava sineması vardı.",
-    "ua": "По́руч із залізни́чним вокза́лом рані́ше був мале́нький кінотеа́тр про́сто не́ба, пе́рш ніж мі́сто збудува́ло нову́ публі́чну бібліоте́ку.",
-    "uaPron": "POruç iz zalizNIÇnım vokZAlom raNİşe buv maLENkıy kinoteATR PROSto NEba, perş nij MİSto zbuduVAlo noVU pubLİÇnu biblioTEku",
+    "category": "Geçmiş Durum - Ev ve Bahçe (There used to be)",
+    "tr": "Evimizin arkasında eskiden güzel bir bahçe vardı.",
+    "ua": "Поза́ду на́шого буди́нку рані́ше був га́рний сад.",
+    "uaPron": "poZAdu NAşoho buDİNku raNİşe buv HARnyy sad",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a small open-air cinema next to the train station before the city built the new public library.",
-        "pron": "deır yuus tuu bii ı smool OUpın-eir Sİnımı nekst tuu dı treyn STEYşın biFOOR dı Sİti bilt dı nyuu PABlik LAYbreri",
+        "en": "There use to be a nice garden behind my house.",
+        "pron": "deır yuus tuu bii ı nays GAARdın biHAYND may haus",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a small open-air cinema next to the train station before the city built the new public library.",
-        "pron": "deır yuust tuu hev ı smool OUpın-eir Sİnımı nekst tuu dı treyn STEYşın biFOOR dı Sİti bilt dı nyuu PABlik LAYbreri",
+        "en": "There used to have a nice garden behind my house.",
+        "pron": "deır yuust tuu hev ı nays GAARdın biHAYND may haus",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir mekanın var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "Bir yerde bir bahçenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
       },
       {
-        "en": "There usually is a small open-air cinema next to the train station before the city built the new public library.",
-        "pron": "deır YUUjuıli iz ı smool OUpın-eir Sİnımı nekst tuu dı treyn STEYşın biFOOR dı Sİti bilt dı nyuu PABlik LAYbreri",
+        "en": "There usually is a nice garden behind my house.",
+        "pron": "deır YUUjuıli iz ı nays GAARdın biHAYND may haus",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "Geçmişte var olan ama artık olmayan yerler için şimdiki zaman ('usually is') kullanılamaz."
       },
       {
-        "en": "There used to be a small open-air cinema next to the train station before the city built the new public library.",
-        "pron": "deır yuust tuu bii ı smool OUpın-eir Sİnımı nekst tuu dı treyn STEYşın biFOOR dı Sİti bilt dı nyuu PABlik LAYbreri",
+        "en": "There used to be a nice garden behind my house.",
+        "pron": "deır yuust tuu bii ı nays GAARdın biHAYND may haus",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a small open-air cinema next to the train station before the city built the new public library.",
-        "pron": "deır vaz yuust tuu bii ı smool OUpın-eir Sİnımı nekst tuu dı treyn STEYşın biFOOR dı Sİti bilt dı nyuu PABlik LAYbreri",
+        "en": "There was used to be a nice garden behind my house.",
+        "pron": "deır vaz yuust tuu bii ı nays GAARdın biHAYND may haus",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte var olan ama artık bulunmayan yerleri anlatmak için 'There used to be...' kalıbı kullanılır.",
+    "expEN": "Use 'There used to be...' to talk about places that existed in the past.",
+    "expUA": "Щоб описати місця, які існували в минулому, вживається конструкція 'There used to be...'."
   },
   {
     "level": "A2",
@@ -27540,51 +27540,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni bilim merkezini inşa etmeden önce eski liman yolunun kenarında eskiden tarihi bir taş fener kulesi vardı.",
-    "ua": "На краю́ старо́ї порто́вої доро́ги рані́ше була́ істори́чна кам'яна́ сигна́льна ве́жа, пе́рш ніж мі́сто збудува́ло нови́й науко́вий центр.",
-    "uaPron": "na kraYU staROyi porTOvoyi doROhı raNİşe buLA istoRIÇna kamyaNA sıhNALna VEja, perş nij MİSto zbuduVAlo noVIY nauKOvıy tsentr",
+    "category": "Geçmiş Alışkanlık - Seyahat ve Tatil (used to stay)",
+    "tr": "Kuzenim tatildeyken havaalanı yakınındaki küçük bir otelde eskiden kalırdı.",
+    "ua": "Мій двою́рідний брат рані́ше зупиня́вся у мале́нькому готе́лі бі́ля аеропо́рту на відпочи́нку.",
+    "uaPron": "miy dvoYURidnıy brat raNİşe zupıNYAVsya u maLENkomu hoTEli Bİlya aeroPORtu na vidpoÇINku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic stone signal tower along the old harbor road before the city built the new science center.",
-        "pron": "deır yuus tuu bii ı hisTOrik stoun SİGnıl TAUır ıLOONG di ould HAARbır roud biFOOR dı Sİti bilt dı nyuu SAYıns SENtır",
+        "en": "My cousin use to stay at a small hotel near the airport on vacation.",
+        "pron": "may KAzın yuus tuu stey et ı smool houTEL niır di EIRpoort on veyKEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic stone signal tower along the old harbor road before the city built the new science center.",
-        "pron": "deır yuust tuu hev ı hisTOrik stoun SİGnıl TAUır ıLOONG di ould HAARbır roud biFOOR dı Sİti bilt dı nyuu SAYıns SENtır",
+        "en": "My cousin used to staying at a small hotel near the airport on vacation.",
+        "pron": "may KAzın yuust tuu STEYing et ı smool houTEL niır di EIRpoort on veyKEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('stay') kullanılır."
       },
       {
-        "en": "There usually is a historic stone signal tower along the old harbor road before the city built the new science center.",
-        "pron": "deır YUUjuıli iz ı hisTOrik stoun SİGnıl TAUır ıLOONG di ould HAARbır roud biFOOR dı Sİti bilt dı nyuu SAYıns SENtır",
+        "en": "My cousin usually stays at a small hotel near the airport on vacation.",
+        "pron": "may KAzın YUUjuıli steyz et ı smool houTEL niır di EIRpoort on veyKEYşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually stays' şimdiki zamanı anlatır; geçmişteki alışkanlık ('eskiden kalırdı') için 'used to stay' gerekir."
       },
       {
-        "en": "There used to be a historic stone signal tower along the old harbor road before the city built the new science center.",
-        "pron": "deır yuust tuu bii ı hisTOrik stoun SİGnıl TAUır ıLOONG di ould HAARbır roud biFOOR dı Sİti bilt dı nyuu SAYıns SENtır",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My cousin used to stay at a small hotel near the airport on vacation.",
+        "pron": "may KAzın yuust tuu stey et ı smool houTEL niır di EIRpoort on veyKEYşın",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic stone signal tower along the old harbor road before the city built the new science center.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik stoun SİGnıl TAUır ıLOONG di ould HAARbır roud biFOOR dı Sİti bilt dı nyuu SAYıns SENtır",
+        "en": "My cousin was used to stay at a small hotel near the airport on vacation.",
+        "pron": "may KAzın vaz yuust tuu stey et ı smool houTEL niır di EIRpoort on veyKEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan tatil alışkanlıklarını anlatmak için 'used to + yalın fiil (stay)' kalıbı kullanılır.",
+    "expEN": "Use 'used to + base verb (stay)' to describe regular vacation habits in the past.",
+    "expUA": "Для регулярних звичок під час відпустки в минулому вживається 'used to + початкове дієслово (stay)'."
   },
   {
     "level": "A2",
@@ -28030,51 +28030,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni yaya meydanını inşa etmeden önce eski opera binasının önünde eskiden küçük bir çiçekçi dükkanı vardı.",
-    "ua": "Пе́ред старо́ю буді́влею о́пери рані́ше була́ мале́нька квітко́ва крамни́ця, пе́рш ніж мі́сто збудува́ло нову́ пішохі́дну пло́щу.",
-    "uaPron": "PEred staROyu buDİVleyu Operı raNİşe buLA maLENka kvitKOva kramNItsya, perş nij MİSto zbuduVAlo noVU pişoHİDnu PLOşçu",
+    "category": "Geçmiş Alışkanlık - Alışveriş ve Günlük Yaşam (used to buy)",
+    "tr": "Teyzem her sabah sokağımızdaki mağazadan eskiden taze ekmek alırdı.",
+    "ua": "Моя́ ті́тка рані́ше щора́нку купува́ла сві́жий хліб у магази́ні на на́шій ву́лиці.",
+    "uaPron": "moYA TİTka raNİşe şçoRANku kupuVAla SVİjıy hlib u mahaZIni na NAşiy VUlıtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a small flower shop in front of the old opera house before the city built the new pedestrian square.",
-        "pron": "deır yuus tuu bii ı smool FLAUır şap in frant ov di ould Aprı haus biFOOR dı Sİti bilt dı nyuu pıDEStriın skveır",
+        "en": "My aunt use to buy fresh bread at the store on our street every morning.",
+        "pron": "may ent yuus tuu bay freş bred et dı stoor on aur striit EVri MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a small flower shop in front of the old opera house before the city built the new pedestrian square.",
-        "pron": "deır yuust tuu hev ı smool FLAUır şap in frant ov di ould Aprı haus biFOOR dı Sİti bilt dı nyuu pıDEStriın skveır",
+        "en": "My aunt used to buying fresh bread at the store on our street every morning.",
+        "pron": "may ent yuust tuu BAYing freş bred et dı stoor on aur striit EVri MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir dükkanın var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('buy') kullanılır."
       },
       {
-        "en": "There usually is a small flower shop in front of the old opera house before the city built the new pedestrian square.",
-        "pron": "deır YUUjuıli iz ı smool FLAUır şap in frant ov di ould Aprı haus biFOOR dı Sİti bilt dı nyuu pıDEStriın skveır",
+        "en": "My aunt usually buys fresh bread at the store on our street every morning.",
+        "pron": "may ent YUUjuıli bayz freş bred et dı stoor on aur striit EVri MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually buys' şimdiki zamanı anlatır; geçmişteki alışkanlık ('eskiden alırdı') için 'used to buy' gerekir."
       },
       {
-        "en": "There used to be a small flower shop in front of the old opera house before the city built the new pedestrian square.",
-        "pron": "deır yuust tuu bii ı smool FLAUır şap in frant ov di ould Aprı haus biFOOR dı Sİti bilt dı nyuu pıDEStriın skveır",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My aunt used to buy fresh bread at the store on our street every morning.",
+        "pron": "may ent yuust tuu bay freş bred et dı stoor on aur striit EVri MOORning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a small flower shop in front of the old opera house before the city built the new pedestrian square.",
-        "pron": "deır vaz yuust tuu bii ı smool FLAUır şap in frant ov di ould Aprı haus biFOOR dı Sİti bilt dı nyuu pıDEStriın skveır",
+        "en": "My aunt was used to buy fresh bread at the store on our street every morning.",
+        "pron": "may ent vaz yuust tuu bay freş bred et dı stoor on aur striit EVri MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte her sabah tekrarlanan alışveriş alışkanlıkları için 'used to + yalın fiil (buy)' kullanılır.",
+    "expEN": "Use 'used to + base verb (buy)' for repeated shopping habits in the past.",
+    "expUA": "Для повторюваних покупок у минулому вживається 'used to + початкове дієслово (buy)'."
   },
   {
     "level": "A2",
@@ -28177,51 +28177,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Havacılık ve Uçuş Güvenliği (Usually + Present Simple)",
-    "tr": "Helikopter pilotları kalkıştan önce genellikle rotor kanatlarını inceler ve yakıt göstergelerini kontrol ederler.",
-    "ua": "Піло́ти гелікопте́рів зазвича́й огляда́ють ло́паті ро́тора та перевіря́ють па́ливні при́лади пе́ред зльо́том.",
-    "uaPron": "piLOtı helikopTEriv zazvıÇAY ohlyaDAyut LOpati ROtora ta pereviRYAyut PAlıvni PRIladı PEred ZLYOtom",
+    "category": "Şimdiki Alışkanlık - Seyahat ve Ulaşım (Usually + Present Simple)",
+    "tr": "Turistler şehirde gezerken genellikle metroya binerler.",
+    "ua": "Тури́сти зазвича́й ї́здять метро́, коли́ подорожу́ють мі́стом.",
+    "uaPron": "tuRIStı zazvıÇAY YİZdyat metRO, koLI podoroJUyut MİStom",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Helicopter pilots use to inspect rotor blades and check fuel gauges before takeoff.",
-        "pron": "HElıkaptır PAYlıts yuus tuu inSPEKT ROUtır bleydz end çek FYUUıl GEYcız biFOOR TEYKoof",
+        "en": "The tourists use to take the subway when they travel in the city.",
+        "pron": "dı TUUrısts yuus tuu teyk dı SABvey ven dey TREvıl in dı Sİti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman uçuş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman ulaşım rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Helicopter pilots usually inspects rotor blades and checks fuel gauges before takeoff.",
-        "pron": "HElıkaptır PAYlıts YUUjuıli inSPEKTS ROUtır bleydz end çeks FYUUıl GEYcız biFOOR TEYKoof",
+        "en": "The tourists usually takes the subway when they travel in the city.",
+        "pron": "dı TUUrısts YUUjuıli teyks dı SABvey ven dey TREvıl in dı Sİti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Helicopter pilots' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'The tourists' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Helicopter pilots usually inspect rotor blades and check fuel gauges before takeoff.",
-        "pron": "HElıkaptır PAYlıts YUUjuıli inSPEKT ROUtır bleydz end çek FYUUıl GEYcız biFOOR TEYKoof",
+        "en": "The tourists usually take the subway when they travel in the city.",
+        "pron": "dı TUUrısts YUUjuıli teyk dı SABvey ven dey TREvıl in dı Sİti",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Helicopter pilots used to inspect rotor blades and check fuel gauges before takeoff.",
-        "pron": "HElıkaptır PAYlıts yuust tuu inSPEKT ROUtır bleydz end çek FYUUıl GEYcız biFOOR TEYKoof",
+        "en": "The tourists used to take the subway when they travel in the city.",
+        "pron": "dı TUUrısts yuust tuu teyk dı SABvey ven dey TREvıl in dı Sİti",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' pilotların artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "Yan cümle şimdiki zaman ('when they travel') olduğu için 'used to take' kullanılamaz."
       },
       {
-        "en": "Helicopter pilots inspect usually rotor blades and check fuel gauges before takeoff.",
-        "pron": "HElıkaptır PAYlıts inSPEKT YUUjuıli ROUtır bleydz end çek FYUUıl GEYcız biFOOR TEYKoof",
+        "en": "The tourists take usually the subway when they travel in the city.",
+        "pron": "dı TUUrısts teyk YUUjuıli dı SABvey ven dey TREvıl in dı Sİti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('take') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Helicopter pilots) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('inspect', 'check') kullanılır.",
-    "expEN": "With plural subjects (Helicopter pilots), use base verbs ('inspect', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Helicopter pilots) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'check')."
+    "expTR": "Çoğul öznelerle ('The tourists') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('take') kullanılır.",
+    "expEN": "With plural subjects ('The tourists'), use the base verb ('take') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('The tourists') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('take')."
   },
   {
     "level": "A2",
@@ -28520,51 +28520,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
-    "tr": "Belediye modern kültür merkezini inşa etmeden önce eski postanenin arkasında eskiden sessiz bir taş avlu vardı.",
-    "ua": "За стари́м пошто́вим відді́ленням рані́ше був ти́хий кам'яни́й двір, пе́рш ніж мі́сто збудува́ло суча́сний культу́рний центр.",
-    "uaPron": "za staRIM poşTOvım vidDİlennyam raNİşe buv TIhıy kamyaNIY dvir, perş nij MİSto zbuduVAlo suÇASnıy kulTURnıy tsentr",
+    "category": "Geçmiş Alışkanlık - Ev ve Ders Çalışma (used to study)",
+    "tr": "Oda arkadaşım her akşam yemekten önce eskiden oturma odasında ders çalışırdı.",
+    "ua": "Мій сусі́д по кімна́ті рані́ше щове́чора вчи́вся у віта́льні пе́ред вече́рею.",
+    "uaPron": "miy suSİD po kimNAti raNİşe şçoVEçora VÇIVsya u viTALni PEred veÇEreyu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a quiet stone courtyard behind the old post office before the city built the modern cultural center.",
-        "pron": "deır yuus tuu bii ı KVAYıt stoun KOORTyaard biHAYND di ould poust Ofis biFOOR dı Sİti bilt dı MAdırn KALçırıl SENtır",
+        "en": "My roommate use to study in the living room before dinner every evening.",
+        "pron": "may RUUMmeyt yuus tuu STAdi in dı Lİving ruum biFOOR Dİnır EVri İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a quiet stone courtyard behind the old post office before the city built the modern cultural center.",
-        "pron": "deır yuust tuu hev ı KVAYıt stoun KOORTyaard biHAYND di ould poust Ofis biFOOR dı Sİti bilt dı MAdırn KALçırıl SENtır",
+        "en": "My roommate used to studying in the living room before dinner every evening.",
+        "pron": "may RUUMmeyt yuust tuu STAdiing in dı Lİving ruum biFOOR Dİnır EVri İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir avlunun var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('study') kullanılır."
       },
       {
-        "en": "There usually is a quiet stone courtyard behind the old post office before the city built the modern cultural center.",
-        "pron": "deır YUUjuıli iz ı KVAYıt stoun KOORTyaard biHAYND di ould poust Ofis biFOOR dı Sİti bilt dı MAdırn KALçırıl SENtır",
+        "en": "My roommate usually studies in the living room before dinner every evening.",
+        "pron": "may RUUMmeyt YUUjuıli STAdiz in dı Lİving ruum biFOOR Dİnır EVri İİVning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually studies' şimdiki zamanı anlatır; geçmişteki alışkanlık ('ders çalışırdı') için 'used to study' gerekir."
       },
       {
-        "en": "There used to be a quiet stone courtyard behind the old post office before the city built the modern cultural center.",
-        "pron": "deır yuust tuu bii ı KVAYıt stoun KOORTyaard biHAYND di ould poust Ofis biFOOR dı Sİti bilt dı MAdırn KALçırıl SENtır",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My roommate used to study in the living room before dinner every evening.",
+        "pron": "may RUUMmeyt yuust tuu STAdi in dı Lİving ruum biFOOR Dİnır EVri İİVning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a quiet stone courtyard behind the old post office before the city built the modern cultural center.",
-        "pron": "deır vaz yuust tuu bii ı KVAYıt stoun KOORTyaard biHAYND di ould poust Ofis biFOOR dı Sİti bilt dı MAdırn KALçırıl SENtır",
+        "en": "My roommate was used to study in the living room before dinner every evening.",
+        "pron": "may RUUMmeyt vaz yuust tuu STAdi in dı Lİving ruum biFOOR Dİnır EVri İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan çalışma alışkanlıkları için 'used to + yalın fiil (study)' kullanılır.",
+    "expEN": "Use 'used to + base verb (study)' for regular study habits in the past.",
+    "expUA": "Для регулярних звичок навчання в минулому вживається 'used to + початкове дієслово (study)'."
   },
   {
     "level": "A2",
@@ -28667,51 +28667,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Dağcılık ve Güvenlik Rutini (Usually + Present Simple)",
-    "tr": "Dağ rehberleri grupları sırta çıkarmadan önce genellikle tırmanış kemerlerini inceler ve hava uyarılarını kontrol ederler.",
-    "ua": "Гірські́ гі́ди зазвича́й огляда́ють страхува́льні систе́ми та перевіря́ють пого́дні попере́дження пе́ред підйо́мом груп на хребе́т.",
-    "uaPron": "hirSKİ Hİdı zazvıÇAY ohlyaDAyut strahuVALni sısTEmı ta pereviRYAyut poHODni popeREDjennya PEred pidYOmom hrup na hreBET",
+    "category": "Şimdiki Alışkanlık - Aile ve Kahvaltı (Usually + Present Simple)",
+    "tr": "Anne babam hafta sonu bize genellikle büyük bir kahvaltı hazırlarlar.",
+    "ua": "Мої́ батьки́ зазвича́й готу́ють нам вели́кий сніда́нок на вихідни́х.",
+    "uaPron": "moYİ batKI zazvıÇAY hoTUyut nam veLIkıy sniDAnok na vıhidNIH",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Mountain guides use to inspect climbing harnesses and check weather alerts before leading groups up the ridge.",
-        "pron": "MAUNtın gaydz yuus tuu inSPEKT KLAYming HAARNısız end çek VEdır ıLÖRTS biFOOR Lİİding gruups ap dı ric",
+        "en": "My parents use to prepare a big breakfast for us on the weekend.",
+        "pron": "may PERınts yuus tuu priPEIR ı big BREKfıst for as on dı VİİKend",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman güvenlik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman aile rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Mountain guides usually inspects climbing harnesses and checks weather alerts before leading groups up the ridge.",
-        "pron": "MAUNtın gaydz YUUjuıli inSPEKTS KLAYming HAARNısız end çeks VEdır ıLÖRTS biFOOR Lİİding gruups ap dı ric",
+        "en": "My parents usually prepares a big breakfast for us on the weekend.",
+        "pron": "may PERınts YUUjuıli priPEIRZ ı big BREKfıst for as on dı VİİKend",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Mountain guides' çoğul özne olduğu için Geniş Zamanda fiile '-s' eklenmez."
+        "whyNotTR": "'My parents' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Mountain guides usually inspect climbing harnesses and check weather alerts before leading groups up the ridge.",
-        "pron": "MAUNtın gaydz YUUjuıli inSPEKT KLAYming HAARNısız end çek VEdır ıLÖRTS biFOOR Lİİding gruups ap dı ric",
+        "en": "My parents usually prepare a big breakfast for us on the weekend.",
+        "pron": "may PERınts YUUjuıli priPEIR ı big BREKfıst for as on dı VİİKend",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Mountain guides used to inspect climbing harnesses and check weather alerts before leading groups up the ridge.",
-        "pron": "MAUNtın gaydz yuust tuu inSPEKT KLAYming HAARNısız end çek VEdır ıLÖRTS biFOOR Lİİding gruups ap dı ric",
+        "en": "My parents used to prepare a big breakfast for us on the weekend.",
+        "pron": "may PERınts yuust tuu priPEIR ı big BREKfıst for as on dı VİİKend",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' rehberlerin artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to prepare' bu alışkanlığın artık bırakıldığını (geçmişte kaldığını) ifade eder."
       },
       {
-        "en": "Mountain guides inspect usually climbing harnesses and check weather alerts before leading groups up the ridge.",
-        "pron": "MAUNtın gaydz inSPEKT YUUjuıli KLAYming HAARNısız end çek VEdır ıLÖRTS biFOOR Lİİding gruups ap dı ric",
+        "en": "My parents prepare usually a big breakfast for us on the weekend.",
+        "pron": "may PERınts priPEIR YUUjuıli ı big BREKfıst for as on dı VİİKend",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('prepare') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Mountain guides) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('inspect', 'check') kullanılır.",
-    "expEN": "With plural subjects (Mountain guides), use base verbs ('inspect', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Mountain guides) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'check')."
+    "expTR": "Çoğul öznelerle ('My parents') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('prepare') kullanılır.",
+    "expEN": "With plural subjects ('My parents'), use the base verb ('prepare') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('My parents') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('prepare')."
   },
   {
     "level": "A2",
@@ -29010,51 +29010,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
-    "tr": "Belediye yeni konser salonunu inşa etmeden önce nehir köprüsünün yanında eskiden tarihi bir taş su değirmeni vardı.",
-    "ua": "По́руч із річкови́м мо́стом рані́ше був істори́чний кам'яни́й водяни́й млин, пе́рш ніж мі́сто збудува́ло нови́й конце́ртний зал.",
-    "uaPron": "POruç iz riçkoVIM MOStom raNİşe buv istoRIÇnıy kamyaNIY vodyaNIY mlın, perş nij MİSto zbuduVAlo noVIY konTSERTnıy zal",
+    "category": "Geçmiş Alışkanlık - Kafe ve Yeme İçme (used to bring)",
+    "tr": "Garson o kafede öğle yemeğimizden sonra bize eskiden sıcak çay getirirdi.",
+    "ua": "Офіціа́нт рані́ше прино́сив нам гаря́чий чай пі́сля обі́ду в ті́й кав'я́рні.",
+    "uaPron": "ofitsiANT raNİşe prıNOsıv nam haRYAçıy çay PİSlya oBİdu v tiy kavYARni",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic stone watermill beside the river bridge before the city built the new concert hall.",
-        "pron": "deır yuus tuu bii ı hisTOrik stoun VOtırmil biSAYD dı Rİvır bric biFOOR dı Sİti bilt dı nyuu KANsırt hool",
+        "en": "The waiter use to bring us hot tea after our lunch at that cafe.",
+        "pron": "dı VEYtır yuus tuu bring as hat tii AFtır aur lanç et det keFEY",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic stone watermill beside the river bridge before the city built the new concert hall.",
-        "pron": "deır yuust tuu hev ı hisTOrik stoun VOtırmil biSAYD dı Rİvır bric biFOOR dı Sİti bilt dı nyuu KANsırt hool",
+        "en": "The waiter used to bringing us hot tea after our lunch at that cafe.",
+        "pron": "dı VEYtır yuust tuu BRİNging as hat tii AFtır aur lanç et det keFEY",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('bring') kullanılır."
       },
       {
-        "en": "There usually is a historic stone watermill beside the river bridge before the city built the new concert hall.",
-        "pron": "deır YUUjuıli iz ı hisTOrik stoun VOtırmil biSAYD dı Rİvır bric biFOOR dı Sİti bilt dı nyuu KANsırt hool",
+        "en": "The waiter usually brings us hot tea after our lunch at that cafe.",
+        "pron": "dı VEYtır YUUjuıli bringz as hat tii AFtır aur lanç et det keFEY",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually brings' şimdiki zamanı anlatır; geçmişteki alışkanlık ('eskiden getirirdi') için 'used to bring' gerekir."
       },
       {
-        "en": "There used to be a historic stone watermill beside the river bridge before the city built the new concert hall.",
-        "pron": "deır yuust tuu bii ı hisTOrik stoun VOtırmil biSAYD dı Rİvır bric biFOOR dı Sİti bilt dı nyuu KANsırt hool",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "The waiter used to bring us hot tea after our lunch at that cafe.",
+        "pron": "dı VEYtır yuust tuu bring as hat tii AFtır aur lanç et det keFEY",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic stone watermill beside the river bridge before the city built the new concert hall.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik stoun VOtırmil biSAYD dı Rİvır bric biFOOR dı Sİti bilt dı nyuu KANsırt hool",
+        "en": "The waiter was used to bring us hot tea after our lunch at that cafe.",
+        "pron": "dı VEYtır vaz yuust tuu bring as hat tii AFtır aur lanç et det keFEY",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli tekrarlanan olaylar için 'used to + yalın fiil (bring)' kullanılır.",
+    "expEN": "Use 'used to + base verb (bring)' for regular repeated actions in the past.",
+    "expUA": "Для регулярних повторюваних дій у минулому вживається 'used to + початкове дієслово (bring)'."
   },
   {
     "level": "A2",
@@ -29157,51 +29157,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Denizcilik ve Yelken Güvenliği (Usually + Present Simple)",
-    "tr": "Yelken eğitmenleri kursiyerlerle denize açılmadan önce genellikle yelken iplerini inceler ve hava tahminini kontrol ederler.",
-    "ua": "Інстру́ктори з вітри́льного спо́рту зазвича́й огляда́ють сна́сті та перевіря́ють прогно́з пого́ди пе́ред ви́ходом у мо́ре з учня́ми.",
-    "uaPron": "insTRUKtorı z vitRILnoho SPORtu zazvıÇAY ohlyaDAyut SNASti ta pereviRYAyut prohNOZ poHOdı PEred VIhodom u MOre z UÇnyamı",
+    "category": "Şimdiki Alışkanlık - Okul ve Ev Ödevi (Usually + Present Simple)",
+    "tr": "Öğrenciler evde oyun oynamadan önce ödevlerini genellikle bitirirler.",
+    "ua": "У́чні зазвича́й закі́нчують дома́шнє завда́ння, пе́рш ніж гра́ти в і́гри вдо́ма.",
+    "uaPron": "UÇni zazvıÇAY zaKİNçuyut doMAşnye zavDANnya, perş nij HRAtı v İhrı VDOma",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Sailing instructors use to inspect sail ropes and check the weather forecast before setting out with trainees.",
-        "pron": "SEYling inSTRAKtırz yuus tuu inSPEKT seyl roups end çek dı VEdır FOORkest biFOOR SEting aut vid treyNİİZ",
+        "en": "The students use to finish their homework before they play games at home.",
+        "pron": "dı STYUUdınts yuus tuu Fİnış deır HOUMvörk biFOOR dey pley geymz et houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman güvenlik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman okul rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Sailing instructors usually inspects sail ropes and checks the weather forecast before setting out with trainees.",
-        "pron": "SEYling inSTRAKtırz YUUjuıli inSPEKTS seyl roups end çeks dı VEdır FOORkest biFOOR SEting aut vid treyNİİZ",
+        "en": "The students usually finishes their homework before they play games at home.",
+        "pron": "dı STYUUdınts YUUjuıli Fİnışız deır HOUMvörk biFOOR dey pley geymz et houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Sailing instructors' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'The students' çoğul özne olduğu için Geniş Zamanda fiile '-es' takısı eklenmez."
       },
       {
-        "en": "Sailing instructors usually inspect sail ropes and check the weather forecast before setting out with trainees.",
-        "pron": "SEYling inSTRAKtırz YUUjuıli inSPEKT seyl roups end çek dı VEdır FOORkest biFOOR SEting aut vid treyNİİZ",
+        "en": "The students usually finish their homework before they play games at home.",
+        "pron": "dı STYUUdınts YUUjuıli Fİnış deır HOUMvörk biFOOR dey pley geymz et houm",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Sailing instructors used to inspect sail ropes and check the weather forecast before setting out with trainees.",
-        "pron": "SEYling inSTRAKtırz yuust tuu inSPEKT seyl roups end çek dı VEdır FOORkest biFOOR SEting aut vid treyNİİZ",
+        "en": "The students used to finish their homework before they play games at home.",
+        "pron": "dı STYUUdınts yuust tuu Fİnış deır HOUMvörk biFOOR dey pley geymz et houm",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' eğitmenlerin artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "Yan cümle şimdiki zaman ('before they play') olduğu için 'used to finish' kullanılamaz."
       },
       {
-        "en": "Sailing instructors inspect usually sail ropes and check the weather forecast before setting out with trainees.",
-        "pron": "SEYling inSTRAKtırz inSPEKT YUUjuıli seyl roups end çek dı VEdır FOORkest biFOOR SEting aut vid treyNİİZ",
+        "en": "The students finish usually their homework before they play games at home.",
+        "pron": "dı STYUUdınts Fİnış YUUjuıli deır HOUMvörk biFOOR dey pley geymz et houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('finish') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Sailing instructors) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('inspect', 'check') kullanılır.",
-    "expEN": "With plural subjects (Sailing instructors), use base verbs ('inspect', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Sailing instructors) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'check')."
+    "expTR": "Çoğul öznelerle ('The students') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('finish') kullanılır.",
+    "expEN": "With plural subjects ('The students'), use the base verb ('finish') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('The students') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('finish')."
   },
   {
     "level": "A2",
@@ -29990,51 +29990,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni kürek kulübünü inşa etmeden önce göl iskelesinin yanında eskiden eski bir ahşap kayıkhane vardı.",
-    "ua": "По́руч з озе́рним прича́лом рані́ше був стари́й дерев'я́ний човнови́й сара́й, пе́рш ніж мі́сто збудува́ло нови́й веслува́льний клуб.",
-    "uaPron": "POruç z oZERnım prıÇAlom raNİşe buv staRIY derevYAnıy çovnoVIY saRAY, perş nij MİSto zbuduVAlo noVIY vesluVALnıy klub",
+    "category": "Geçmiş Alışkanlık - Okul ve Günlük Yaşam (used to lose)",
+    "tr": "Arkadaşım okulda eskiden her zaman telefonunu kaybederdi.",
+    "ua": "Мій друг рані́ше пості́йно губи́в свій телефо́н у шко́лі.",
+    "uaPron": "miy druh raNİşe posTİYno huBIV sviy teleFON u ŞKOli",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be an old wooden boathouse beside the lake pier before the city built the new rowing club.",
-        "pron": "deır yuus tuu bii en ould BOUThaus biSAYD dı leyk piır biFOOR dı Sİti bilt dı nyuu ROUing klab",
+        "en": "My friend use to lose his phone at school all the time.",
+        "pron": "may frend yuus tuu luuz hiz foun et skuul ool dı taym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have an old wooden boathouse beside the lake pier before the city built the new rowing club.",
-        "pron": "deır yuust tuu hev en ould BOUThaus biSAYD dı leyk piır biFOOR dı Sİti bilt dı nyuu ROUing klab",
+        "en": "My friend used to losing his phone at school all the time.",
+        "pron": "may frend yuust tuu LUUzing hiz foun et skuul ool dı taym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('lose') kullanılır."
       },
       {
-        "en": "There usually is an old wooden boathouse beside the lake pier before the city built the new rowing club.",
-        "pron": "deır YUUjuıli iz en ould BOUThaus biSAYD dı leyk piır biFOOR dı Sİti bilt dı nyuu ROUing klab",
+        "en": "My friend usually loses his phone at school all the time.",
+        "pron": "may frend YUUjuıli LUUzız hiz foun et skuul ool dı taym",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually loses' şimdiki zamanı anlatır; geçmişteki alışkanlık ('kaybederdi') için 'used to lose' gerekir."
       },
       {
-        "en": "There used to be an old wooden boathouse beside the lake pier before the city built the new rowing club.",
-        "pron": "deır yuust tuu bii en ould BOUThaus biSAYD dı leyk piır biFOOR dı Sİti bilt dı nyuu ROUing klab",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My friend used to lose his phone at school all the time.",
+        "pron": "may frend yuust tuu luuz hiz foun et skuul ool dı taym",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be an old wooden boathouse beside the lake pier before the city built the new rowing club.",
-        "pron": "deır vaz yuust tuu bii en ould BOUThaus biSAYD dı leyk piır biFOOR dı Sİti bilt dı nyuu ROUing klab",
+        "en": "My friend was used to lose his phone at school all the time.",
+        "pron": "may frend vaz yuust tuu luuz hiz foun et skuul ool dı taym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte sürekli tekrarlanan alışkanlıkları anlatmak için 'used to + yalın fiil (lose)' kullanılır.",
+    "expEN": "Use 'used to + base verb (lose)' to describe repeated past habits.",
+    "expUA": "Для повторюваних звичок у минулому вживається 'used to + початкове дієслово (lose)'."
   },
   {
     "level": "A2",
@@ -30137,51 +30137,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Denizcilik ve Plaj Güvenliği (Usually + Present Simple)",
-    "tr": "Cankurtaranlar plajı yüzücülere açmadan önce genellikle kurtarma şamandıralarını inceler ve bayrak sinyallerini kontrol ederler.",
-    "ua": "Рятува́льники зазвича́й огляда́ють рятува́льні буї́ та перевіря́ють прапо́рні сигна́ли пе́ред відкриття́м пля́жу для плавці́в.",
-    "uaPron": "ryatuVALnıkı zazvıÇAY ohlyaDAyut ryatuVALni buYI ta pereviRYAyut praPORni sıhNAlı PEred vidkrıtTYAM PLYAju dlya plavTSİV",
+    "category": "Şimdiki Alışkanlık - Ev ve Misafirlik (Usually + Present Simple)",
+    "tr": "Misafirler ceketlerini genellikle kapının yanındaki sandalyeye bırakırlar.",
+    "ua": "Го́сті зазвича́й залиша́ють свої́ ку́ртки на стільці́ бі́ля двере́й.",
+    "uaPron": "HOSti zazvıÇAY zalıŞAyut svoYİ KURtkı na stilTSİ Bİlya dveREY",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Lifeguards use to inspect rescue buoys and check flag signals before opening the beach to swimmers.",
-        "pron": "LAYFgaardz yuus tuu inSPEKT RESkyuu buuiz end çek fleg SİGnılz biFOOR OUpıning dı biiç tuu SVİmırz",
+        "en": "The guests use to leave their jackets on the chair near the door.",
+        "pron": "dı gests yuus tuu liiv deır CEkıts on dı çeır niır dı door",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman güvenlik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Lifeguards usually inspects rescue buoys and checks flag signals before opening the beach to swimmers.",
-        "pron": "LAYFgaardz YUUjuıli inSPEKTS RESkyuu buuiz end çeks fleg SİGnılz biFOOR OUpıning dı biiç tuu SVİmırz",
+        "en": "The guests usually leaves their jackets on the chair near the door.",
+        "pron": "dı gests YUUjuıli liivz deır CEkıts on dı çeır niır dı door",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Lifeguards' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'The guests' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Lifeguards usually inspect rescue buoys and check flag signals before opening the beach to swimmers.",
-        "pron": "LAYFgaardz YUUjuıli inSPEKT RESkyuu buuiz end çek fleg SİGnılz biFOOR OUpıning dı biiç tuu SVİmırz",
+        "en": "The guests usually leave their jackets on the chair near the door.",
+        "pron": "dı gests YUUjuıli liiv deır CEkıts on dı çeır niır dı door",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Lifeguards used to inspect rescue buoys and check flag signals before opening the beach to swimmers.",
-        "pron": "LAYFgaardz yuust tuu inSPEKT RESkyuu buuiz end çek fleg SİGnılz biFOOR OUpıning dı biiç tuu SVİmırz",
+        "en": "The guests used to leave their jackets on the chair near the door.",
+        "pron": "dı gests yuust tuu liiv deır CEkıts on dı çeır niır dı door",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' cankurtaranların artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to leave' bu alışkanlığın artık bırakıldığını (geçmişte kaldığını) ifade eder."
       },
       {
-        "en": "Lifeguards inspect usually rescue buoys and check flag signals before opening the beach to swimmers.",
-        "pron": "LAYFgaardz inSPEKT YUUjuıli RESkyuu buuiz end çek fleg SİGnılz biFOOR OUpıning dı biiç tuu SVİmırz",
+        "en": "The guests leave usually their jackets on the chair near the door.",
+        "pron": "dı gests liiv YUUjuıli deır CEkıts on dı çeır niır dı door",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('leave') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Lifeguards) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('inspect', 'check') kullanılır.",
-    "expEN": "With plural subjects (Lifeguards), use base verbs ('inspect', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Lifeguards) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'check')."
+    "expTR": "Çoğul öznelerle ('The guests') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('leave') kullanılır.",
+    "expEN": "With plural subjects ('The guests'), use the base verb ('leave') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('The guests') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('leave')."
   },
   {
     "level": "A2",
@@ -30480,51 +30480,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni bisiklet yolunu inşa etmeden önce kanal köprüsünün yanında eskiden küçük bir ahşap kayıkhane vardı.",
-    "ua": "По́руч із мо́стом че́рез кана́л рані́ше був мале́нький дерев'я́ний човнови́й сара́й, пе́рш ніж мі́сто збудува́ло нову́ велодорі́жку.",
-    "uaPron": "POruç iz MOStom ÇErez kaNAL raNİşe buv maLENkıy derevYAnıy çovnoVIY saRAY, perş nij MİSto zbuduVAlo noVU velodoRİJku",
+    "category": "Geçmiş Alışkanlık - Aile ve Hafta Sonu (used to fix)",
+    "tr": "Amcam güzel havalarda hafta sonları bahçede eskiden arabasını tamir ederdi.",
+    "ua": "Мій дя́дько рані́ше ла́годив свою́ маши́ну в саду́ на вихідни́х у га́рну пого́ду.",
+    "uaPron": "miy DYADko raNİşe LAhodıv svoYU maŞInu v saDU na vıhidNIH u HARnu poHOdu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a small wooden boathouse beside the canal bridge before the city built the new bike path.",
-        "pron": "deır yuus tuu bii ı smool VUdın BOUThaus biSAYD dı kıNEL bric biFOOR dı Sİti bilt dı nyuu bayk peθ",
+        "en": "My uncle use to fix his car in the garden on weekends when the weather was nice.",
+        "pron": "may ANkıl yuus tuu fiks hiz kaar in dı GAARdın on VİİKendz ven dı VEdır vaz nays",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a small wooden boathouse beside the canal bridge before the city built the new bike path.",
-        "pron": "deır yuust tuu hev ı smool VUdın BOUThaus biSAYD dı kıNEL bric biFOOR dı Sİti bilt dı nyuu bayk peθ",
+        "en": "My uncle used to fixing his car in the garden on weekends when the weather was nice.",
+        "pron": "may ANkıl yuust tuu FİKsing hiz kaar in dı GAARdın on VİİKendz ven dı VEdır vaz nays",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('fix') kullanılır."
       },
       {
-        "en": "There usually is a small wooden boathouse beside the canal bridge before the city built the new bike path.",
-        "pron": "deır YUUjuıli iz ı smool VUdın BOUThaus biSAYD dı kıNEL bric biFOOR dı Sİti bilt dı nyuu bayk peθ",
+        "en": "My uncle usually fixes his car in the garden on weekends when the weather was nice.",
+        "pron": "may ANkıl YUUjuıli FİKsız hiz kaar in dı GAARdın on VİİKendz ven dı VEdır vaz nays",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "Yan cümle geçmiş zaman ('was') olduğu için ana cümlede 'usually fixes' kullanılamaz."
       },
       {
-        "en": "There used to be a small wooden boathouse beside the canal bridge before the city built the new bike path.",
-        "pron": "deır yuust tuu bii ı smool VUdın BOUThaus biSAYD dı kıNEL bric biFOOR dı Sİti bilt dı nyuu bayk peθ",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My uncle used to fix his car in the garden on weekends when the weather was nice.",
+        "pron": "may ANkıl yuust tuu fiks hiz kaar in dı GAARdın on VİİKendz ven dı VEdır vaz nays",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a small wooden boathouse beside the canal bridge before the city built the new bike path.",
-        "pron": "deır vaz yuust tuu bii ı smool VUdın BOUThaus biSAYD dı kıNEL bric biFOOR dı Sİti bilt dı nyuu bayk peθ",
+        "en": "My uncle was used to fix his car in the garden on weekends when the weather was nice.",
+        "pron": "may ANkıl vaz yuust tuu fiks hiz kaar in dı GAARdın on VİİKendz ven dı VEdır vaz nays",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan işleri anlatmak için 'used to + yalın fiil (fix)' kullanılır.",
+    "expEN": "Use 'used to + base verb (fix)' to talk about regular past activities.",
+    "expUA": "Для регулярних занять у минулому вживається 'used to + початкове дієслово (fix)'."
   },
   {
     "level": "A2",
@@ -30970,51 +30970,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni açık hava amfitiyatrosunu inşa etmeden önce nehir kıyısındaki parkta eskiden tarihi bir taş çeşme vardı.",
-    "ua": "У прибере́жному па́рку рані́ше був істори́чний кам'яни́й фонта́н, пе́рш ніж мі́сто збудува́ло нови́й амфітеа́тр про́сто не́ба.",
-    "uaPron": "u prıbeREJnomu PARku raNİşe buv istoRIÇnıy kamyaNIY fonTAN, perş nij MİSto zbuduVAlo noVIY amfiteATR PROSto NEba",
+    "category": "Geçmiş Alışkanlık - Tatil ve Hava (used to swim)",
+    "tr": "Soğuk havalarda otelde eskiden kimse yüzmezdi.",
+    "ua": "Рані́ше ніхто́ не пла́вав у готе́лі в холо́дну пого́ду.",
+    "uaPron": "raNİşe nihTO ne PLAvav u hoTEli v hoLODnu poHOdu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic stone fountain in the riverside park before the city built the new open-air amphitheater.",
-        "pron": "deır yuus tuu bii ı hisTOrik stoun FAUNtın in dı Rİvırsayd paark biFOOR dı Sİti bilt dı nyuu OUpın-eir EMfiθiiıtır",
+        "en": "Nobody use to swim at the hotel in the cold weather.",
+        "pron": "NOUbadi yuus tuu svim et dı houTEL in dı kould VEdır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu yapıda ('Nobody' anlamca olumsuz olsa da) 'use to' değil, 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic stone fountain in the riverside park before the city built the new open-air amphitheater.",
-        "pron": "deır yuust tuu hev ı hisTOrik stoun FAUNtın in dı Rİvırsayd paark biFOOR dı Sİti bilt dı nyuu OUpın-eir EMfiθiiıtır",
+        "en": "Nobody used to swimming at the hotel in the cold weather.",
+        "pron": "NOUbadi yuust tuu SVİming et dı houTEL in dı kould VEdır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir çeşmenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('swim') kullanılır."
       },
       {
-        "en": "There usually is a historic stone fountain in the riverside park before the city built the new open-air amphitheater.",
-        "pron": "deır YUUjuıli iz ı hisTOrik stoun FAUNtın in dı Rİvırsayd paark biFOOR dı Sİti bilt dı nyuu OUpın-eir EMfiθiiıtır",
+        "en": "Nobody usually swims at the hotel in the cold weather.",
+        "pron": "NOUbadi YUUjuıli svimz et dı houTEL in dı kould VEdır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually swims' şimdiki zamanı anlatır; geçmişteki durum ('yüzmezdi') için 'used to swim' gerekir."
       },
       {
-        "en": "There used to be a historic stone fountain in the riverside park before the city built the new open-air amphitheater.",
-        "pron": "deır yuust tuu bii ı hisTOrik stoun FAUNtın in dı Rİvırsayd paark biFOOR dı Sİti bilt dı nyuu OUpın-eir EMfiθiiıtır",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "Nobody used to swim at the hotel in the cold weather.",
+        "pron": "NOUbadi yuust tuu svim et dı houTEL in dı kould VEdır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic stone fountain in the riverside park before the city built the new open-air amphitheater.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik stoun FAUNtın in dı Rİvırsayd paark biFOOR dı Sİti bilt dı nyuu OUpın-eir EMfiθiiıtır",
+        "en": "Nobody was used to swim at the hotel in the cold weather.",
+        "pron": "NOUbadi vaz yuust tuu svim et dı houTEL in dı kould VEdır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan veya yapılmayan düzenli eylemleri anlatırken 'used to' önüne 'was' getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "'Nobody' öznesiyle geçmişteki bir alışkanlığı olumsuz ifade ederken 'Nobody used to + yalın fiil' kullanılır.",
+    "expEN": "With the subject 'Nobody', use 'Nobody used to + base verb' to express a negative past habit.",
+    "expUA": "З підметом 'Nobody' для вираження заперечної звички в минулому вживається 'Nobody used to + початкове дієслово'."
   },
   {
     "level": "A2",
@@ -31607,51 +31607,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Denizcilik ve Balıkçılık Hazırlığı (Usually + Present Simple)",
-    "tr": "Derin deniz balıkçıları limandan ayrılmadan önce genellikle radar ekranlarını test eder ve hava bültenlerini kontrol ederler.",
-    "ua": "Глибоково́дні риба́лки зазвича́й перевіря́ють рада́рні екра́ни та зві́ти про пого́ду пе́ред ви́ходом із по́рту.",
-    "uaPron": "hlıbokoVODni rıBALkı zazvıÇAY pereviRYAyut raDARni ekRAnı ta ZVİtı pro poHOdu PEred VIhodom iz PORtu",
+    "category": "Şimdiki Alışkanlık - İş ve Hastane (Usually + Present Simple)",
+    "tr": "Hemşireler işlerini bitirdikten sonra genellikle mutfakta dinlenirler.",
+    "ua": "Медсе́стри зазвича́й відпочива́ють на ку́хні пі́сля заверше́ння робо́ти.",
+    "uaPron": "medSEStrı zazvıÇAY vidpoçıVAyut na KUHni PİSlya zaVERşennya roBOtı",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Deep-sea fishermen use to test radar screens and check weather bulletins before leaving the port.",
-        "pron": "diip-sii Fİşırmın yuus tuu test REYdaar skriinz end çek VEdır BUlıtınz biFOOR Lİİving dı poort",
+        "en": "The nurses use to rest in the kitchen after they finish their work.",
+        "pron": "dı NÖRsız yuus tuu rest in dı Kİçın AFtır dey Fİnış deır vörk",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman balıkçılık rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Deep-sea fishermen usually tests radar screens and checks weather bulletins before leaving the port.",
-        "pron": "diip-sii Fİşırmın YUUjuıli tests REYdaar skriinz end çeks VEdır BUlıtınz biFOOR Lİİving dı poort",
+        "en": "The nurses usually rests in the kitchen after they finish their work.",
+        "pron": "dı NÖRsız YUUjuıli rests in dı Kİçın AFtır dey Fİnış deır vörk",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Deep-sea fishermen' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'The nurses' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Deep-sea fishermen usually test radar screens and check weather bulletins before leaving the port.",
-        "pron": "diip-sii Fİşırmın YUUjuıli test REYdaar skriinz end çek VEdır BUlıtınz biFOOR Lİİving dı poort",
+        "en": "The nurses usually rest in the kitchen after they finish their work.",
+        "pron": "dı NÖRsız YUUjuıli rest in dı Kİçın AFtır dey Fİnış deır vörk",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Deep-sea fishermen used to test radar screens and check weather bulletins before leaving the port.",
-        "pron": "diip-sii Fİşırmın yuust tuu test REYdaar skriinz end çek VEdır BUlıtınz biFOOR Lİİving dı poort",
+        "en": "The nurses used to rest in the kitchen after they finish their work.",
+        "pron": "dı NÖRsız yuust tuu rest in dı Kİçın AFtır dey Fİnış deır vörk",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to test' balıkçıların artık kontrol yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "Yan cümle şimdiki zaman ('after they finish') olduğu için 'used to rest' kullanılamaz."
       },
       {
-        "en": "Deep-sea fishermen test usually radar screens and check weather bulletins before leaving the port.",
-        "pron": "diip-sii Fİşırmın test YUUjuıli REYdaar skriinz end çek VEdır BUlıtınz biFOOR Lİİving dı poort",
+        "en": "The nurses rest usually in the kitchen after they finish their work.",
+        "pron": "dı NÖRsız rest YUUjuıli in dı Kİçın AFtır dey Fİnış deır vörk",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('test') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('rest') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Deep-sea fishermen) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('test', 'check') kullanılır.",
-    "expEN": "With plural subjects (Deep-sea fishermen), use base verbs ('test', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Deep-sea fishermen) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('test', 'check')."
+    "expTR": "Çoğul öznelerle ('The nurses') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('rest') kullanılır.",
+    "expEN": "With plural subjects ('The nurses'), use the base verb ('rest') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('The nurses') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('rest')."
   },
   {
     "level": "A2",
@@ -31950,51 +31950,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
-    "tr": "Belediye yeni deniz akvaryumunu inşa etmeden önce eski liman bulvarının sonunda eskiden tarihi bir taş fener kulesi vardı.",
-    "ua": "Наприкінці́ старо́го порто́вого бульва́ру рані́ше була́ істори́чна кам'яна́ маяко́ва ве́жа, пе́рш ніж мі́сто збудува́ло нови́й морськи́й аква́ріум.",
-    "uaPron": "naprıkınTSİ staROho porTOvoho bulVAru raNİşe buLA istoRIÇna kamyaNA mayaKOva VEja, perş nij MİSto zbuduVAlo noVIY morSKIY akVArium",
+    "category": "Geçmiş Alışkanlık - Spor ve Günlük Yaşam (used to run)",
+    "tr": "Kuzenim eskiden her akşam parkta koşardı.",
+    "ua": "Мій двою́рідний брат рані́ше щове́чора бі́гав у па́рку.",
+    "uaPron": "miy dvoYURidnıy brat raNİşe şçoVEçora Bİhav u PARku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic stone beacon tower at the end of the old harbor boulevard before the city built the new marine aquarium.",
-        "pron": "deır yuus tuu bii ı hisTOrik stoun Bİİkın TAUır et di end ov di ould HAARbır BUlıvaard biFOOR dı Sİti bilt dı nyuu mıRİİN ıKVERiyım",
+        "en": "My cousin use to run in the park every evening.",
+        "pron": "may KAzın yuus tuu ran in dı paark EVri İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic stone beacon tower at the end of the old harbor boulevard before the city built the new marine aquarium.",
-        "pron": "deır yuust tuu hev ı hisTOrik stoun Bİİkın TAUır et di end ov di ould HAARbır BUlıvaard biFOOR dı Sİti bilt dı nyuu mıRİİN ıKVERiyım",
+        "en": "My cousin used to running in the park every evening.",
+        "pron": "may KAzın yuust tuu RAning in dı paark EVri İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir kulenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('run') kullanılır."
       },
       {
-        "en": "There usually is a historic stone beacon tower at the end of the old harbor boulevard before the city built the new marine aquarium.",
-        "pron": "deır YUUjuıli iz ı hisTOrik stoun Bİİkın TAUır et di end ov di ould HAARbır BUlıvaard biFOOR dı Sİti bilt dı nyuu mıRİİN ıKVERiyım",
+        "en": "My cousin usually runs in the park every evening.",
+        "pron": "may KAzın YUUjuıli ranz in dı paark EVri İİVning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually runs' şimdiki zamanı anlatır; geçmişteki alışkanlık ('eskiden koşardı') için 'used to run' gerekir."
       },
       {
-        "en": "There used to be a historic stone beacon tower at the end of the old harbor boulevard before the city built the new marine aquarium.",
-        "pron": "deır yuust tuu bii ı hisTOrik stoun Bİİkın TAUır et di end ov di ould HAARbır BUlıvaard biFOOR dı Sİti bilt dı nyuu mıRİİN ıKVERiyım",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My cousin used to run in the park every evening.",
+        "pron": "may KAzın yuust tuu ran in dı paark EVri İİVning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic stone beacon tower at the end of the old harbor boulevard before the city built the new marine aquarium.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik stoun Bİİkın TAUır et di end ov di ould HAARbır BUlıvaard biFOOR dı Sİti bilt dı nyuu mıRİİN ıKVERiyım",
+        "en": "My cousin was used to run in the park every evening.",
+        "pron": "may KAzın vaz yuust tuu ran in dı paark EVri İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan alışkanlıkları anlatmak için 'used to + yalın fiil (run)' kullanılır.",
+    "expEN": "Use 'used to + base verb (run)' to describe regular habits in the past.",
+    "expUA": "Для регулярних звичок у минулому вживається 'used to + початкове дієслово (run)'."
   },
   {
     "level": "A2",
@@ -32097,51 +32097,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Demiryolu ve Güvenlik Rutini (Usually + Present Simple)",
-    "tr": "Yüksek hızlı tren makinistleri sefer başlamadan önce genellikle fren basınçlarını test eder ve sinyal ekranlarını kontrol ederler.",
-    "ua": "Машині́сти швидкісни́х по́їздів зазвича́й перевіря́ють тиск у га́льмах та сигна́льні екра́ни пе́ред відпра́вленням ре́йсу.",
-    "uaPron": "maşıNİStı şvıdkısNIH POyizdiv zazvıÇAY pereviRYAyut tısk u HALmah ta sıhNALni ekRAnı PEred vidPRAVlennyam REYsu",
+    "category": "Şimdiki Alışkanlık - Seyahat ve Tatil (Usually + Present Simple)",
+    "tr": "Tatilimizden önceki gece genellikle bavullarımızı hazırlarız.",
+    "ua": "Ми зазвича́й паку́ємо валі́зи вве́чері пе́ред відпу́сткою.",
+    "uaPron": "mı zazvıÇAY paKUyemo vaLİzı VVEçeri PEred vidPUSTkoyu",
     "correctIndex": 2,
     "options": [
       {
-        "en": "High-speed train drivers use to test brake pressures and check signal screens before departure.",
-        "pron": "hay-spiid treyn DRAYvırz yuus tuu test breyk PREşırz end çek SİGnıl skriinz biFOOR diPAARçır",
+        "en": "We use to pack our suitcases the night before our vacation.",
+        "pron": "vii yuus tuu pek aur SUUTkeysız dı nayt biFOOR aur veyKEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman ulaşım rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "High-speed train drivers usually tests brake pressures and checks signal screens before departure.",
-        "pron": "hay-spiid treyn DRAYvırz YUUjuıli tests breyk PREşırz end çeks SİGnıl skriinz biFOOR diPAARçır",
+        "en": "We usually packs our suitcases the night before our vacation.",
+        "pron": "vii YUUjuıli peks aur SUUTkeysız dı nayt biFOOR aur veyKEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'High-speed train drivers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'We' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "High-speed train drivers usually test brake pressures and check signal screens before departure.",
-        "pron": "hay-spiid treyn DRAYvırz YUUjuıli test breyk PREşırz end çek SİGnıl skriinz biFOOR diPAARçır",
+        "en": "We usually pack our suitcases the night before our vacation.",
+        "pron": "vii YUUjuıli pek aur SUUTkeysız dı nayt biFOOR aur veyKEYşın",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "High-speed train drivers used to test brake pressures and check signal screens before departure.",
-        "pron": "hay-spiid treyn DRAYvırz yuust tuu test breyk PREşırz end çek SİGnıl skriinz biFOOR diPAARçır",
+        "en": "We used to pack our suitcases the night before our vacation.",
+        "pron": "vii yuust tuu pek aur SUUTkeysız dı nayt biFOOR aur veyKEYşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to test' makinistlerin artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to pack' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually pack' gerekir."
       },
       {
-        "en": "High-speed train drivers test usually brake pressures and check signal screens before departure.",
-        "pron": "hay-spiid treyn DRAYvırz test YUUjuıli breyk PREşırz end çek SİGnıl skriinz biFOOR diPAARçır",
+        "en": "We pack usually our suitcases the night before our vacation.",
+        "pron": "vii pek YUUjuıli aur SUUTkeysız dı nayt biFOOR aur veyKEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('test') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('pack') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (High-speed train drivers) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('test', 'check') kullanılır.",
-    "expEN": "With plural subjects (High-speed train drivers), use base verbs ('test', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (High-speed train drivers) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('test', 'check')."
+    "expTR": "Çoğul öznelerle ('We') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('pack') kullanılır.",
+    "expEN": "With plural subjects ('We'), use the base verb ('pack') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('We') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('pack')."
   },
   {
     "level": "A2",
@@ -32440,51 +32440,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Mahalle ve Günlük Yaşam (There used to be)",
-    "tr": "Belediye yeni apartmanı inşa etmeden önce istasyonun karşısında eskiden şirin bir dondurmacı vardı.",
-    "ua": "Напро́ти ста́нції рані́ше була́ за́тишна крамни́ця моро́зива, пе́рш ніж мі́сто збудува́ло нови́й багатокварти́рний буди́нок.",
-    "uaPron": "naPROtı STANtsiyi raNİşe buLA ZAtışna kramNItsya moROzıva, perş nij MİSto zbuduVAlo noVIY bahatokvarTIRnıy buDInok",
+    "category": "Geçmiş Alışkanlık - İş ve Ulaşım (used to drive)",
+    "tr": "Babam eskiden ofisine eski bir araba sürerek giderdi.",
+    "ua": "Мій та́то рані́ше ї́здив до о́фісу старо́ю маши́ною.",
+    "uaPron": "miy TAto raNİşe YİZdıv do Ofisu staROyu maŞInoyu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a cozy ice cream shop across from the station before the city built the new apartment block.",
-        "pron": "deır yuus tuu bii ı KOUzi ays kriim şap ıKROOS fram dı STEYşın biFOOR dı Sİti bilt dı nyuu ıPAARTmınt blak",
+        "en": "My father use to drive an old car to his office.",
+        "pron": "may FAAdır yuus tuu drayv en ould kaar tuu hiz Ofis",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a cozy ice cream shop across from the station before the city built the new apartment block.",
-        "pron": "deır yuust tuu hev ı KOUzi ays kriim şap ıKROOS fram dı STEYşın biFOOR dı Sİti bilt dı nyuu ıPAARTmınt blak",
+        "en": "My father used to driving an old car to his office.",
+        "pron": "may FAAdır yuust tuu DRAYving en ould kaar tuu hiz Ofis",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir dükkânın var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('drive') kullanılır."
       },
       {
-        "en": "There usually is a cozy ice cream shop across from the station before the city built the new apartment block.",
-        "pron": "deır YUUjuıli iz ı KOUzi ays kriim şap ıKROOS fram dı STEYşın biFOOR dı Sİti bilt dı nyuu ıPAARTmınt blak",
+        "en": "My father usually drives an old car to his office.",
+        "pron": "may FAAdır YUUjuıli drayvz en ould kaar tuu hiz Ofis",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually drives' şimdiki zamanı anlatır; geçmişteki alışkanlık için 'used to drive' gerekir."
       },
       {
-        "en": "There used to be a cozy ice cream shop across from the station before the city built the new apartment block.",
-        "pron": "deır yuust tuu bii ı KOUzi ays kriim şap ıKROOS fram dı STEYşın biFOOR dı Sİti bilt dı nyuu ıPAARTmınt blak",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My father used to drive an old car to his office.",
+        "pron": "may FAAdır yuust tuu drayv en ould kaar tuu hiz Ofis",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a cozy ice cream shop across from the station before the city built the new apartment block.",
-        "pron": "deır vaz yuust tuu bii ı KOUzi ays kriim şap ıKROOS fram dı STEYşın biFOOR dı Sİti bilt dı nyuu ıPAARTmınt blak",
+        "en": "My father was used to drive an old car to his office.",
+        "pron": "may FAAdır vaz yuust tuu drayv en ould kaar tuu hiz Ofis",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama değişimle ortadan kalkmış mekânları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe places that existed in the past before a change occurred.",
-    "expUA": "Щоб описати місця, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan ulaşım alışkanlıkları için 'used to + yalın fiil (drive)' kullanılır.",
+    "expEN": "Use 'used to + base verb (drive)' for regular past travel habits.",
+    "expUA": "Для регулярних звичок у минулому вживається 'used to + початкове дієслово (drive)'."
   },
   {
     "level": "A2",
@@ -32587,51 +32587,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Denizcilik ve Liman Güvenliği (Usually + Present Simple)",
-    "tr": "Kurtarma botu kaptanları denize açılmadan önce genellikle pusula ayarlarını kontrol eder ve can yeleklerini incelerler.",
-    "ua": "Капіта́ни рятува́льних катері́в зазвича́й перевіря́ють налаштува́ння ко́мпаса та огляда́ють рятува́льні жиле́ти пе́ред ви́ходом у мо́ре.",
-    "uaPron": "kapiTAnı ryatuVALnıh kateRİV zazvıÇAY pereviRYAyut nalaştuVANnya KOMpasa ta ohlyaDAyut ryatuVALni jıLEtı PEred VIhodom u MOre",
+    "category": "Şimdiki Alışkanlık - Alışveriş ve Günlük Yaşam (Usually + Present Simple)",
+    "tr": "Kasiyer süpermarkette herkese genellikle yardım eder.",
+    "ua": "Каси́р у суперма́ркеті зазвича́й допомага́є всім.",
+    "uaPron": "kaSIR u superMARketi zazvıÇAY dopomaHAye vsim",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Rescue boat captains use to check compass settings and inspect life jackets before heading out to sea.",
-        "pron": "RESkyuu bout KEPtınz yuus tuu çek KAMpıs SEtingz end inSPEKT layf CEkits biFOOR HEding aut tuu sii",
+        "en": "The cashier use to help everybody at the supermarket.",
+        "pron": "dı keŞİİR yuus tuu help EVribadi et dı SUUpırmarkıt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman güvenlik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Rescue boat captains usually checks compass settings and inspects life jackets before heading out to sea.",
-        "pron": "RESkyuu bout KEPtınz YUUjuıli çeks KAMpıs SEtingz end inSPEKTS layf CEkits biFOOR HEding aut tuu sii",
+        "en": "The cashier usually help everybody at the supermarket.",
+        "pron": "dı keŞİİR YUUjuıli help EVribadi et dı SUUpırmarkıt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Rescue boat captains' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'The cashier' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (helps)."
       },
       {
-        "en": "Rescue boat captains usually check compass settings and inspect life jackets before heading out to sea.",
-        "pron": "RESkyuu bout KEPtınz YUUjuıli çek KAMpıs SEtingz end inSPEKT layf CEkits biFOOR HEding aut tuu sii",
+        "en": "The cashier usually helps everybody at the supermarket.",
+        "pron": "dı keŞİİR YUUjuıli helps EVribadi et dı SUUpırmarkıt",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Rescue boat captains used to check compass settings and inspect life jackets before heading out to sea.",
-        "pron": "RESkyuu bout KEPtınz yuust tuu çek KAMpıs SEtingz end inSPEKT layf CEkits biFOOR HEding aut tuu sii",
+        "en": "The cashier used to help everybody at the supermarket.",
+        "pron": "dı keŞİİR yuust tuu help EVribadi et dı SUUpırmarkıt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to check' kaptanların artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to help' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually helps' gerekir."
       },
       {
-        "en": "Rescue boat captains check usually compass settings and inspect life jackets before heading out to sea.",
-        "pron": "RESkyuu bout KEPtınz çek YUUjuıli KAMpıs SEtingz end inSPEKT layf CEkits biFOOR HEding aut tuu sii",
+        "en": "The cashier helps usually everybody at the supermarket.",
+        "pron": "dı keŞİİR helps YUUjuıli EVribadi et dı SUUpırmarkıt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('check') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('helps') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Rescue boat captains) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('check', 'inspect') kullanılır.",
-    "expEN": "With plural subjects (Rescue boat captains), use base verbs ('check', 'inspect') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Rescue boat captains) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('check', 'inspect')."
+    "expTR": "Tekil öznelerle ('The cashier') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('The cashier'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('The cashier') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "A2",
@@ -32930,51 +32930,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
-    "tr": "Belediye yeni açık hava buz pistini inşa etmeden önce eski belediye parkının ortasında eskiden tarihi bir taş köşk vardı.",
-    "ua": "Посере́д старо́го місько́го па́рку рані́ше був істори́чний кам'яни́й павільйо́н, пе́рш ніж мі́сто збудува́ло нову́ відкри́ту ковза́нку.",
-    "uaPron": "poseRED staROho misKOho PARku raNİşe buv istoRIÇnıy kamyaNIY pavilYON, perş nij MİSto zbuduVAlo noVU vidKRItu kovZANku",
+    "category": "Geçmiş Alışkanlık - Tatil ve Konaklama (used to stay)",
+    "tr": "Anne babam tatilde eskiden parkın yakınındaki sakin bir otelde kalırdı.",
+    "ua": "Мої́ батьки́ рані́ше зупиня́лися в ти́хому готе́лі бі́ля па́рку на відпочи́нку.",
+    "uaPron": "moYİ batKI raNİşe zupıNYAlısya v TIhomu hoTEli Bİlya PARku na vidpoÇINku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic stone pavilion in the middle of the old city park before the city built the new outdoor ice rink.",
-        "pron": "deır yuus tuu bii ı hisTOrik stoun pıVİLyın in dı Mİdıl ov di ould Sİti paark biFOOR dı Sİti bilt dı nyuu AUTdoor ays rink",
+        "en": "My parents use to stay at a quiet hotel near the park on vacation.",
+        "pron": "may PERınts yuus tuu stey et ı KVAYıt houTEL niır dı paark on veyKEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic stone pavilion in the middle of the old city park before the city built the new outdoor ice rink.",
-        "pron": "deır yuust tuu hev ı hisTOrik stoun pıVİLyın in dı Mİdıl ov di ould Sİti paark biFOOR dı Sİti bilt dı nyuu AUTdoor ays rink",
+        "en": "My parents used to staying at a quiet hotel near the park on vacation.",
+        "pron": "may PERınts yuust tuu STEYing et ı KVAYıt houTEL niır dı paark on veyKEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir yapının var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('stay') kullanılır."
       },
       {
-        "en": "There usually is a historic stone pavilion in the middle of the old city park before the city built the new outdoor ice rink.",
-        "pron": "deır YUUjuıli iz ı hisTOrik stoun pıVİLyın in dı Mİdıl ov di ould Sİti paark biFOOR dı Sİti bilt dı nyuu AUTdoor ays rink",
+        "en": "My parents usually stay at a quiet hotel near the park on vacation.",
+        "pron": "may PERınts YUUjuıli stey et ı KVAYıt houTEL niır dı paark on veyKEYşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually stay' şimdiki zamanı anlatır; geçmişteki alışkanlık için 'used to stay' gerekir."
       },
       {
-        "en": "There used to be a historic stone pavilion in the middle of the old city park before the city built the new outdoor ice rink.",
-        "pron": "deır yuust tuu bii ı hisTOrik stoun pıVİLyın in dı Mİdıl ov di ould Sİti paark biFOOR dı Sİti bilt dı nyuu AUTdoor ays rink",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My parents used to stay at a quiet hotel near the park on vacation.",
+        "pron": "may PERınts yuust tuu stey et ı KVAYıt houTEL niır dı paark on veyKEYşın",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic stone pavilion in the middle of the old city park before the city built the new outdoor ice rink.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik stoun pıVİLyın in dı Mİdıl ov di ould Sİti paark biFOOR dı Sİti bilt dı nyuu AUTdoor ays rink",
+        "en": "My parents were used to stay at a quiet hotel near the park on vacation.",
+        "pron": "may PERınts vör yuust tuu stey et ı KVAYıt houTEL niır dı paark on veyKEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'were' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan tatil alışkanlıkları için 'used to + yalın fiil (stay)' kullanılır.",
+    "expEN": "Use 'used to + base verb (stay)' for regular vacation habits in the past.",
+    "expUA": "Для регулярних звичок під час відпустки в минулому вживається 'used to + початкове дієслово (stay)'."
   },
   {
     "level": "A2",
@@ -33420,51 +33420,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
-    "tr": "Belediye yeni yat limanını inşa etmeden önce eski balıkçı limanının yanında eskiden tarihi bir taş deniz feneri vardı.",
-    "ua": "По́руч зі стари́м риба́льським по́ртом рані́ше був істори́чний кам'яни́й мая́к, пе́рш ніж мі́сто збудува́ло нову́ мари́ну.",
-    "uaPron": "POruç zi staRIM rıBALskım PORtom raNİşe buv istoRIÇnıy kamyaNIY maYAK, perş nij MİSto zbuduVAlo noVU maRInu",
+    "category": "Geçmiş Alışkanlık - İletişim ve Arkadaşlık (used to write)",
+    "tr": "Kız kardeşim arkadaşlarına eskiden uzun mektuplar yazardı.",
+    "ua": "Моя́ сестра́ рані́ше писа́ла до́вгі листи́ свої́м дру́зям.",
+    "uaPron": "moYA sesTRA raNİşe pıSAla DOVhi lısTI svoYİM DRUzyam",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic stone lighthouse beside the old fishing harbor before the city built the new marina.",
-        "pron": "deır yuus tuu bii ı hisTOrik stoun LAYThaus biSAYD di ould Fİşing HAARbır biFOOR dı Sİti bilt dı nyuu mıRİİnı",
+        "en": "My sister use to write long letters to her friends.",
+        "pron": "may SİStır yuus tuu rayt loong LEtırz tuu hör frendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic stone lighthouse beside the old fishing harbor before the city built the new marina.",
-        "pron": "deır yuust tuu hev ı hisTOrik stoun LAYThaus biSAYD di ould Fİşing HAARbır biFOOR dı Sİti bilt dı nyuu mıRİİnı",
+        "en": "My sister used to writing long letters to her friends.",
+        "pron": "may SİStır yuust tuu RAYting loong LEtırz tuu hör frendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir fenerin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('write') kullanılır."
       },
       {
-        "en": "There usually is a historic stone lighthouse beside the old fishing harbor before the city built the new marina.",
-        "pron": "deır YUUjuıli iz ı hisTOrik stoun LAYThaus biSAYD di ould Fİşing HAARbır biFOOR dı Sİti bilt dı nyuu mıRİİnı",
+        "en": "My sister usually writes long letters to her friends.",
+        "pron": "may SİStır YUUjuıli rayts loong LEtırz tuu hör frendz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually writes' şimdiki zamanı anlatır; geçmişteki alışkanlık için 'used to write' gerekir."
       },
       {
-        "en": "There used to be a historic stone lighthouse beside the old fishing harbor before the city built the new marina.",
-        "pron": "deır yuust tuu bii ı hisTOrik stoun LAYThaus biSAYD di ould Fİşing HAARbır biFOOR dı Sİti bilt dı nyuu mıRİİnı",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My sister used to write long letters to her friends.",
+        "pron": "may SİStır yuust tuu rayt loong LEtırz tuu hör frendz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic stone lighthouse beside the old fishing harbor before the city built the new marina.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik stoun LAYThaus biSAYD di ould Fİşing HAARbır biFOOR dı Sİti bilt dı nyuu mıRİİnı",
+        "en": "My sister was used to write long letters to her friends.",
+        "pron": "may SİStır vaz yuust tuu rayt loong LEtırz tuu hör frendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte kalan iletişim alışkanlıkları için 'used to + yalın fiil (write)' kullanılır.",
+    "expEN": "Use 'used to + base verb (write)' for past communication habits.",
+    "expUA": "Для минулих звичок спілкування вживається 'used to + початкове дієслово (write)'."
   },
   {
     "level": "A2",
@@ -33567,51 +33567,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Denizcilik ve Ulaşım Güvenliği (Usually + Present Simple)",
-    "tr": "Feribot kaptanları ada limanından ayrılmadan önce genellikle motor göstergelerini kontrol eder ve cankurtaran filikalarının kilitlerini incelerler.",
-    "ua": "Капіта́ни поро́мів зазвича́й перевіря́ють при́лади двигуна́ та огляда́ють замки́ рятува́льних шлю́пок пе́ред відпра́вленням з острівно́го по́рту.",
-    "uaPron": "kapiTAnı poROmiv zazvıÇAY pereviRYAyut PRIladı dvıhuNA ta ohlyaDAyut zamKI ryatuVALnıh ŞLYUpok PEred vidPRAVlennyam z ostrivNOho PORtu",
+    "category": "Şimdiki Alışkanlık - Sosyal Hayat ve Hafta Sonu (Usually + Present Simple)",
+    "tr": "Hafta sonları arkadaşlarımla genellikle alışveriş merkezinde buluşurum.",
+    "ua": "Я зазвича́й зустріча́юся з дру́зями в торго́вому це́нтрі на вихідни́х.",
+    "uaPron": "ya zazvıÇAY zustriÇAyusya z DRUzyamı v torHOvomu TSENtri na vıhidNIH",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Ferry captains use to check engine gauges and inspect lifeboat latches before departing from the island port.",
-        "pron": "FEri KEPtınz yuus tuu çek ENcın GEYcız end inSPEKT LAYFbount LEçız biFOOR diPAARting fram di AYlınd poort",
+        "en": "I use to meet my friends at the shopping mall on weekends.",
+        "pron": "ay yuus tuu miit may frendz et dı ŞAping mool on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman güvenlik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Ferry captains usually checks engine gauges and inspects lifeboat latches before departing from the island port.",
-        "pron": "FEri KEPtınz YUUjuıli çeks ENcın GEYcız end inSPEKTS LAYFbount LEçız biFOOR diPAARting fram di AYlınd poort",
+        "en": "I usually meets my friends at the shopping mall on weekends.",
+        "pron": "ay YUUjuıli miits may frendz et dı ŞAping mool on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Ferry captains' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'I' öznesiyle Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Ferry captains usually check engine gauges and inspect lifeboat latches before departing from the island port.",
-        "pron": "FEri KEPtınz YUUjuıli çek ENcın GEYcız end inSPEKT LAYFbount LEçız biFOOR diPAARting fram di AYlınd poort",
+        "en": "I usually meet my friends at the shopping mall on weekends.",
+        "pron": "ay YUUjuıli miit may frendz et dı ŞAping mool on VİİKendz",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Ferry captains used to check engine gauges and inspect lifeboat latches before departing from the island port.",
-        "pron": "FEri KEPtınz yuust tuu çek ENcın GEYcız end inSPEKT LAYFbount LEçız biFOOR diPAARting fram di AYlınd poort",
+        "en": "I used to meet my friends at the shopping mall on weekends.",
+        "pron": "ay yuust tuu miit may frendz et dı ŞAping mool on VİİKendz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to check' kaptanların artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to meet' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually meet' gerekir."
       },
       {
-        "en": "Ferry captains check usually engine gauges and inspect lifeboat latches before departing from the island port.",
-        "pron": "FEri KEPtınz çek YUUjuıli ENcın GEYcız end inSPEKT LAYFbount LEçız biFOOR diPAARting fram di AYlınd poort",
+        "en": "I meet usually my friends at the shopping mall on weekends.",
+        "pron": "ay miit YUUjuıli may frendz et dı ŞAping mool on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('check') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('meet') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Ferry captains) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('check', 'inspect') kullanılır.",
-    "expEN": "With plural subjects (Ferry captains), use base verbs ('check', 'inspect') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Ferry captains) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('check', 'inspect')."
+    "expTR": "'I' öznesiyle günümüzdeki düzenli buluşmalar için 'usually + yalın fiil (meet)' kullanılır.",
+    "expEN": "With the subject 'I', use 'usually + base verb (meet)' for regular present meetups.",
+    "expUA": "З підметом 'I' для регулярних зустрічей у теперішньому часі вживається 'usually + початкове дієслово (meet)'."
   },
   {
     "level": "A2",
@@ -33910,51 +33910,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
-    "tr": "Belediye yeni tramvay hattını inşa etmeden önce dar kanalın üzerinde eskiden tarihi bir taş köprü vardı.",
-    "ua": "Над вузьки́м кана́лом рані́ше був істори́чний кам'яни́й міст, пе́рш ніж мі́сто збудува́ло нову́ трамва́йну лі́нію.",
-    "uaPron": "nad vuzKIM kaNAlom raNİşe buv istoRIÇnıy kamyaNIY mist, perş nij MİSto zbuduVAlo noVU tramVAYnu Lİniyu",
+    "category": "Geçmiş Alışkanlık - Okul ve Ev Ödevi (used to forget)",
+    "tr": "Eskiden her pazartesi ödevimi evde unuturdum.",
+    "ua": "Рані́ше я щопонеді́лка забува́в дома́шнє завда́ння вдо́ма.",
+    "uaPron": "raNİşe ya şçoponeDİLka zabuVAV doMAşnye zavDANnya VDOma",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic stone bridge over the narrow canal before the city built the new tramway.",
-        "pron": "deır yuus tuu bii ı hisTOrik stoun bric OUvır dı NErou kıNEL biFOOR dı Sİti bilt dı nyuu TREMvey",
+        "en": "I use to forget my homework at home every Monday.",
+        "pron": "ay yuus tuu fırGET may HOUMvörk et houm EVri MANdey",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic stone bridge over the narrow canal before the city built the new tramway.",
-        "pron": "deır yuust tuu hev ı hisTOrik stoun bric OUvır dı NErou kıNEL biFOOR dı Sİti bilt dı nyuu TREMvey",
+        "en": "I used to forgetting my homework at home every Monday.",
+        "pron": "ay yuust tuu fırGEting may HOUMvörk et houm EVri MANdey",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir köprünün var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('forget') kullanılır."
       },
       {
-        "en": "There usually is a historic stone bridge over the narrow canal before the city built the new tramway.",
-        "pron": "deır YUUjuıli iz ı hisTOrik stoun bric OUvır dı NErou kıNEL biFOOR dı Sİti bilt dı nyuu TREMvey",
+        "en": "I usually forget my homework at home every Monday.",
+        "pron": "ay YUUjuıli fırGET may HOUMvörk et houm EVri MANdey",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually forget' şimdiki zamanı anlatır; geçmişteki alışkanlık ('unuturdum') için 'used to forget' gerekir."
       },
       {
-        "en": "There used to be a historic stone bridge over the narrow canal before the city built the new tramway.",
-        "pron": "deır yuust tuu bii ı hisTOrik stoun bric OUvır dı NErou kıNEL biFOOR dı Sİti bilt dı nyuu TREMvey",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "I used to forget my homework at home every Monday.",
+        "pron": "ay yuust tuu fırGET may HOUMvörk et houm EVri MANdey",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic stone bridge over the narrow canal before the city built the new tramway.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik stoun bric OUvır dı NErou kıNEL biFOOR dı Sİti bilt dı nyuu TREMvey",
+        "en": "I was used to forget my homework at home every Monday.",
+        "pron": "ay vaz yuust tuu fırGET may HOUMvörk et houm EVri MANdey",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte tekrarlanan okul alışkanlıkları için 'used to + yalın fiil (forget)' kullanılır.",
+    "expEN": "Use 'used to + base verb (forget)' for repeated past school habits.",
+    "expUA": "Для повторюваних шкільних звичок у минулому вживається 'used to + початкове дієслово (forget)'."
   },
   {
     "level": "A2",
@@ -34057,51 +34057,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Denizcilik ve Liman Güvenliği (Usually + Present Simple)",
-    "tr": "Liman römorkör kaptanları gemileri rıhtıma yanaştırmadan önce genellikle çekme halatlarını inceler ve telsiz kanallarını test ederler.",
-    "ua": "Капіта́ни портови́х букси́рів зазвича́й огляда́ють букси́рні тро́си та перевіря́ють радіокана́ли пе́ред заво́дом су́ден у док.",
-    "uaPron": "kapiTAnı portoVIH bukSIriv zazvıÇAY ohlyaDAyut bukSIRni TROsı ta pereviRYAyut radiokaNAlı PEred zaVOdom SUden u dok",
+    "category": "Şimdiki Alışkanlık - Ev ve Müzik (Usually + Present Simple)",
+    "tr": "Erkek kardeşim akşamları yatak odasında genellikle müzik dinler.",
+    "ua": "Мій брат зазвича́й слу́хає му́зику у спа́льні вве́чері.",
+    "uaPron": "miy brat zazvıÇAY SLUhaye MUzıku u SPALni VVEçeri",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Harbor tugboat captains use to inspect tow ropes and test radio channels before guiding ships into the dock.",
-        "pron": "HAARbır TAGbout KEPtınz yuus tuu inSPEKT tou roups end test REYdiou ÇEnılz biFOOR GAYding şips İNtu dı dak",
+        "en": "My brother use to listen to music in his bedroom in the evening.",
+        "pron": "may BRAdır yuus tuu Lİsın tuu MYUUzik in hiz BEDruum in di İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman güvenlik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Harbor tugboat captains usually inspects tow ropes and tests radio channels before guiding ships into the dock.",
-        "pron": "HAARbır TAGbout KEPtınz YUUjuıli inSPEKTS tou roups end tests REYdiou ÇEnılz biFOOR GAYding şips İNtu dı dak",
+        "en": "My brother usually listen to music in his bedroom in the evening.",
+        "pron": "may BRAdır YUUjuıli Lİsın tuu MYUUzik in hiz BEDruum in di İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Harbor tugboat captains' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (listens)."
       },
       {
-        "en": "Harbor tugboat captains usually inspect tow ropes and test radio channels before guiding ships into the dock.",
-        "pron": "HAARbır TAGbout KEPtınz YUUjuıli inSPEKT tou roups end test REYdiou ÇEnılz biFOOR GAYding şips İNtu dı dak",
+        "en": "My brother usually listens to music in his bedroom in the evening.",
+        "pron": "may BRAdır YUUjuıli Lİsınz tuu MYUUzik in hiz BEDruum in di İİVning",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Harbor tugboat captains used to inspect tow ropes and test radio channels before guiding ships into the dock.",
-        "pron": "HAARbır TAGbout KEPtınz yuust tuu inSPEKT tou roups end test REYdiou ÇEnılz biFOOR GAYding şips İNtu dı dak",
+        "en": "My brother used to listen to music in his bedroom in the evening.",
+        "pron": "may BRAdır yuust tuu Lİsın tuu MYUUzik in hiz BEDruum in di İİVning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' kaptanların artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to listen' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually listens' gerekir."
       },
       {
-        "en": "Harbor tugboat captains inspect usually tow ropes and test radio channels before guiding ships into the dock.",
-        "pron": "HAARbır TAGbout KEPtınz inSPEKT YUUjuıli tou roups end test REYdiou ÇEnılz biFOOR GAYding şips İNtu dı dak",
+        "en": "My brother listens usually to music in his bedroom in the evening.",
+        "pron": "may BRAdır Lİsınz YUUjuıli tuu MYUUzik in hiz BEDruum in di İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('listens') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Harbor tugboat captains) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('inspect', 'test') kullanılır.",
-    "expEN": "With plural subjects (Harbor tugboat captains), use base verbs ('inspect', 'test') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Harbor tugboat captains) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'test')."
+    "expTR": "Tekil öznelerle ('My brother') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My brother'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('My brother') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "A2",
@@ -34400,51 +34400,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
-    "tr": "Belediye yeni teknoloji parkını inşa etmeden önce eski demiryolu köprüsünün yanında eskiden tarihi bir taş tahıl ambarı vardı.",
-    "ua": "По́руч зі стари́м залізни́чним мо́стом рані́ше був істори́чний кам'яни́й зернови́й амба́р, пе́рш ніж мі́сто збудува́ло нови́й технопа́рк.",
-    "uaPron": "POruç zi staRIM zalizNIÇnım MOStom raNİşe buv istoRIÇnıy kamyaNIY zernoVIY amBAR, perş nij MİSto zbuduVAlo noVIY tehnoPARK",
+    "category": "Geçmiş Alışkanlık - Komşuluk ve Sosyal Hayat (used to invite)",
+    "tr": "Komşumuz eskiden her hafta sonu bizi bahçesine davet ederdi.",
+    "ua": "На́ша сусі́дка рані́ше запро́шувала нас до свого́ са́ду щовихідни́х.",
+    "uaPron": "NAşa suSİDka raNİşe zaPROşuvala nas do svoHO SAdu şçovıhidNIH",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic stone granary beside the old railway bridge before the city built the new science park.",
-        "pron": "deır yuus tuu bii ı hisTOrik stoun GREYnıri biSAYD di ould REYLvey bric biFOOR dı Sİti bilt dı nyuu SAYıns paark",
+        "en": "My neighbor use to invite us to her garden every weekend.",
+        "pron": "may NEYbır yuus tuu inVAYT as tuu hör GAARdın EVri VİİKend",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic stone granary beside the old railway bridge before the city built the new science park.",
-        "pron": "deır yuust tuu hev ı hisTOrik stoun GREYnıri biSAYD di ould REYLvey bric biFOOR dı Sİti bilt dı nyuu SAYıns paark",
+        "en": "My neighbor used to inviting us to her garden every weekend.",
+        "pron": "may NEYbır yuust tuu inVAYting as tuu hör GAARdın EVri VİİKend",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir ambarın var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('invite') kullanılır."
       },
       {
-        "en": "There usually is a historic stone granary beside the old railway bridge before the city built the new science park.",
-        "pron": "deır YUUjuıli iz ı hisTOrik stoun GREYnıri biSAYD di ould REYLvey bric biFOOR dı Sİti bilt dı nyuu SAYıns paark",
+        "en": "My neighbor usually invites us to her garden every weekend.",
+        "pron": "may NEYbır YUUjuıli inVAYTS as tuu hör GAARdın EVri VİİKend",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually invites' şimdiki zamanı anlatır; geçmişteki alışkanlık için 'used to invite' gerekir."
       },
       {
-        "en": "There used to be a historic stone granary beside the old railway bridge before the city built the new science park.",
-        "pron": "deır yuust tuu bii ı hisTOrik stoun GREYnıri biSAYD di ould REYLvey bric biFOOR dı Sİti bilt dı nyuu SAYıns paark",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My neighbor used to invite us to her garden every weekend.",
+        "pron": "may NEYbır yuust tuu inVAYT as tuu hör GAARdın EVri VİİKend",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic stone granary beside the old railway bridge before the city built the new science park.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik stoun GREYnıri biSAYD di ould REYLvey bric biFOOR dı Sİti bilt dı nyuu SAYıns paark",
+        "en": "My neighbor was used to invite us to her garden every weekend.",
+        "pron": "may NEYbır vaz yuust tuu inVAYT as tuu hör GAARdın EVri VİİKend",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan sosyal alışkanlıklar için 'used to + yalın fiil (invite)' kullanılır.",
+    "expEN": "Use 'used to + base verb (invite)' for regular social habits in the past.",
+    "expUA": "Для регулярних соціальних звичок у минулому вживається 'used to + початкове дієслово (invite)'."
   },
   {
     "level": "A2",
@@ -34547,51 +34547,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Dağcılık ve Buzul Güvenliği (Usually + Present Simple)",
-    "tr": "Buzul rehberleri yürüyüşçüleri buzula çıkarmadan önce genellikle buz kramponlarını inceler ve hava bültenlerini kontrol ederler.",
-    "ua": "Льодовико́ві гі́ди зазвича́й огляда́ють льодові́ кі́шки та перевіря́ють пого́дні бюлете́ні пе́ред ви́ходом тури́стів на льодови́к.",
-    "uaPron": "lyodovıKOvi Hİdı zazvıÇAY ohlyaDAyut lyodoVİ KİŞkı ta pereviRYAyut poHODni byuleTEni PEred VIhodom tuRIStiv na lyodoVIK",
+    "category": "Şimdiki Alışkanlık - Seyahat ve İletişim (Usually + Present Simple)",
+    "tr": "Turistler şoföre genellikle iyi bir restoran sorarlar.",
+    "ua": "Тури́сти зазвича́й пита́ють водія́ про га́рний рестора́н.",
+    "uaPron": "tuRIStı zazvıÇAY pıTAyut vodiYA pro HARnyy restoRAN",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Glacier guides use to inspect ice crampons and check weather bulletins before leading hikers onto the glacier.",
-        "pron": "GLEYşır gaydz yuus tuu inSPEKT ays KREMpanz end çek VEdır BUlıtınz biFOOR Lİİding HAYkırz ANtu dı GLEYşır",
+        "en": "The tourists use to ask the driver about a good restaurant.",
+        "pron": "dı TUUrısts yuus tuu esk dı DRAYvır ıBAUT ı gud REStırant",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman güvenlik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Glacier guides usually inspects ice crampons and checks weather bulletins before leading hikers onto the glacier.",
-        "pron": "GLEYşır gaydz YUUjuıli inSPEKTS ays KREMpanz end çeks VEdır BUlıtınz biFOOR Lİİding HAYkırz ANtu dı GLEYşır",
+        "en": "The tourists usually asks the driver about a good restaurant.",
+        "pron": "dı TUUrısts YUUjuıli esks dı DRAYvır ıBAUT ı gud REStırant",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Glacier guides' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'The tourists' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Glacier guides usually inspect ice crampons and check weather bulletins before leading hikers onto the glacier.",
-        "pron": "GLEYşır gaydz YUUjuıli inSPEKT ays KREMpanz end çek VEdır BUlıtınz biFOOR Lİİding HAYkırz ANtu dı GLEYşır",
+        "en": "The tourists usually ask the driver about a good restaurant.",
+        "pron": "dı TUUrısts YUUjuıli esk dı DRAYvır ıBAUT ı gud REStırant",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Glacier guides used to inspect ice crampons and check weather bulletins before leading hikers onto the glacier.",
-        "pron": "GLEYşır gaydz yuust tuu inSPEKT ays KREMpanz end çek VEdır BUlıtınz biFOOR Lİİding HAYkırz ANtu dı GLEYşır",
+        "en": "The tourists used to ask the driver about a good restaurant.",
+        "pron": "dı TUUrısts yuust tuu esk dı DRAYvır ıBAUT ı gud REStırant",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' rehberlerin artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to ask' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually ask' gerekir."
       },
       {
-        "en": "Glacier guides inspect usually ice crampons and check weather bulletins before leading hikers onto the glacier.",
-        "pron": "GLEYşır gaydz inSPEKT YUUjuıli ays KREMpanz end çek VEdır BUlıtınz biFOOR Lİİding HAYkırz ANtu dı GLEYşır",
+        "en": "The tourists ask usually the driver about a good restaurant.",
+        "pron": "dı TUUrısts esk YUUjuıli dı DRAYvır ıBAUT ı gud REStırant",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('ask') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Glacier guides) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('inspect', 'check') kullanılır.",
-    "expEN": "With plural subjects (Glacier guides), use base verbs ('inspect', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Glacier guides) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'check')."
+    "expTR": "Çoğul öznelerle ('The tourists') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('ask') kullanılır.",
+    "expEN": "With plural subjects ('The tourists'), use the base verb ('ask') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('The tourists') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('ask')."
   },
   {
     "level": "A2",
@@ -34890,51 +34890,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
-    "tr": "Belediye yeni açık hava kültür meydanını inşa etmeden önce eski liman bulvarının ortasında eskiden tarihi bir taş saat kulesi vardı.",
-    "ua": "Посере́д старо́го порто́вого бульва́ру рані́ше була́ істори́чна кам'яна́ годиннико́ва ве́жа, пе́рш ніж мі́сто збудува́ло нову́ культу́рну пло́щу про́сто не́ба.",
-    "uaPron": "poseRED staROho porTOvoho bulVAru raNİşe buLA istoRIÇna kamyaNA hodınnıKOva VEja, perş nij MİSto zbuduVAlo noVU kulTURnu PLOşçu PROSto NEba",
+    "category": "Geçmiş Alışkanlık - Aile ve Sosyal Hayat (used to chat)",
+    "tr": "Akşam yemeğinden sonra herkes eskiden bahçede sohbet ederdi.",
+    "ua": "Рані́ше всі бала́кали в саду́ пі́сля вече́рі.",
+    "uaPron": "raNİşe vsi baLAkalı v saDU PİSlya veÇEri",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic stone clock tower in the middle of the old harbor avenue before the city built the new open-air cultural square.",
-        "pron": "deır yuus tuu bii ı hisTOrik stoun klak TAUır in dı Mİdıl ov di ould HAARbır Evınyuu biFOOR dı Sİti bilt dı nyuu OUpın-eir KALçırıl skveır",
+        "en": "Everybody use to chat in the garden after dinner.",
+        "pron": "EVribadi yuus tuu çet in dı GAARdın AFtır Dİnır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic stone clock tower in the middle of the old harbor avenue before the city built the new open-air cultural square.",
-        "pron": "deır yuust tuu hev ı hisTOrik stoun klak TAUır in dı Mİdıl ov di ould HAARbır Evınyuu biFOOR dı Sİti bilt dı nyuu OUpın-eir KALçırıl skveır",
+        "en": "Everybody used to chatting in the garden after dinner.",
+        "pron": "EVribadi yuust tuu ÇEting in dı GAARdın AFtır Dİnır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir kulenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('chat') kullanılır."
       },
       {
-        "en": "There usually is a historic stone clock tower in the middle of the old harbor avenue before the city built the new open-air cultural square.",
-        "pron": "deır YUUjuıli iz ı hisTOrik stoun klak TAUır in dı Mİdıl ov di ould HAARbır Evınyuu biFOOR dı Sİti bilt dı nyuu OUpın-eir KALçırıl skveır",
+        "en": "Everybody usually chats in the garden after dinner.",
+        "pron": "EVribadi YUUjuıli çets in dı GAARdın AFtır Dİnır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually chats' şimdiki zamanı anlatır; geçmişteki alışkanlık için 'used to chat' gerekir."
       },
       {
-        "en": "There used to be a historic stone clock tower in the middle of the old harbor avenue before the city built the new open-air cultural square.",
-        "pron": "deır yuust tuu bii ı hisTOrik stoun klak TAUır in dı Mİdıl ov di ould HAARbır Evınyuu biFOOR dı Sİti bilt dı nyuu OUpın-eir KALçırıl skveır",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "Everybody used to chat in the garden after dinner.",
+        "pron": "EVribadi yuust tuu çet in dı GAARdın AFtır Dİnır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic stone clock tower in the middle of the old harbor avenue before the city built the new open-air cultural square.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik stoun klak TAUır in dı Mİdıl ov di ould HAARbır Evınyuu biFOOR dı Sİti bilt dı nyuu OUpın-eir KALçırıl skveır",
+        "en": "Everybody was used to chat in the garden after dinner.",
+        "pron": "EVribadi vaz yuust tuu çet in dı GAARdın AFtır Dİnır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama şehirdeki değişimle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before a change occurred.",
-    "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan eylemler için 'used to + yalın fiil (chat)' kullanılır.",
+    "expEN": "Use 'used to + base verb (chat)' for regular actions in the past.",
+    "expUA": "Для регулярних дій у минулому вживається 'used to + початкове дієслово (chat)'."
   },
   {
     "level": "A2",
@@ -35037,51 +35037,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Havacılık ve Uçuş Hazırlığı (Usually + Present Simple)",
-    "tr": "Sıcak hava balonu pilotları şafakta havalanmadan önce genellikle brülör valflerini test eder ve rüzgar yönünü kontrol ederler.",
-    "ua": "Піло́ти пові́тряних куль зазвича́й перевіря́ють кла́пани па́льників та напря́мок ві́тру пе́ред зльо́том на світа́нку.",
-    "uaPron": "piLOtı poVİtryanıh kul zazvıÇAY pereviRYAyut KLApanı PALnıkiv ta NAPryamok Vİtru PEred ZLYOtom na sviTANku",
+    "category": "Şimdiki Alışkanlık - İş ve Hava Durumu (Usually + Present Simple)",
+    "tr": "Şoför sabahları genellikle sıcak tutan bir ceket giyer.",
+    "ua": "Воді́й зазвича́й одяга́є те́плу ку́ртку вра́нці.",
+    "uaPron": "voDİY zazvıÇAY odyaHAye TEPlu KURtku VRANtsi",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Hot-air balloon pilots use to test burner valves and check wind direction before lifting off at dawn.",
-        "pron": "hat-eir bıLUUN PAYlıts yuus tuu test BÖRnır velvz end çek vind dıREKşın biFOOR LİFting oof et doon",
+        "en": "The driver use to wear a warm jacket in the morning.",
+        "pron": "dı DRAYvır yuus tuu veır ı voorm CEkıt in dı MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman uçuş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Hot-air balloon pilots usually tests burner valves and checks wind direction before lifting off at dawn.",
-        "pron": "hat-eir bıLUUN PAYlıts YUUjuıli tests BÖRnır velvz end çeks vind dıREKşın biFOOR LİFting oof et doon",
+        "en": "The driver usually wear a warm jacket in the morning.",
+        "pron": "dı DRAYvır YUUjuıli veır ı voorm CEkıt in dı MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Hot-air balloon pilots' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'The driver' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (wears)."
       },
       {
-        "en": "Hot-air balloon pilots usually test burner valves and check wind direction before lifting off at dawn.",
-        "pron": "hat-eir bıLUUN PAYlıts YUUjuıli test BÖRnır velvz end çek vind dıREKşın biFOOR LİFting oof et doon",
+        "en": "The driver usually wears a warm jacket in the morning.",
+        "pron": "dı DRAYvır YUUjuıli veırz ı voorm CEkıt in dı MOORning",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Hot-air balloon pilots used to test burner valves and check wind direction before lifting off at dawn.",
-        "pron": "hat-eir bıLUUN PAYlıts yuust tuu test BÖRnır velvz end çek vind dıREKşın biFOOR LİFting oof et doon",
+        "en": "The driver used to wear a warm jacket in the morning.",
+        "pron": "dı DRAYvır yuust tuu veır ı voorm CEkıt in dı MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to test' pilotların artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to wear' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually wears' gerekir."
       },
       {
-        "en": "Hot-air balloon pilots test usually burner valves and check wind direction before lifting off at dawn.",
-        "pron": "hat-eir bıLUUN PAYlıts test YUUjuıli BÖRnır velvz end çek vind dıREKşın biFOOR LİFting oof et doon",
+        "en": "The driver wears usually a warm jacket in the morning.",
+        "pron": "dı DRAYvır veırz YUUjuıli ı voorm CEkıt in dı MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('test') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('wears') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Hot-air balloon pilots) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('test', 'check') kullanılır.",
-    "expEN": "With plural subjects (Hot-air balloon pilots), use base verbs ('test', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Hot-air balloon pilots) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('test', 'check')."
+    "expTR": "Tekil öznelerle ('The driver') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('The driver'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('The driver') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -35135,95 +35135,95 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Siber Güvenlik ve Sistem Yönetimi (Usually + Present Simple)",
-    "tr": "Ağ güvenliği uzmanları sistem güncellemelerini yayınlamadan önce genellikle güvenlik duvarı günlüklerini inceler ve yedekleme sunucularını doğrularlar.",
-    "ua": "Фахівці́ з мереже́вої безпе́ки зазвича́й аналізу́ють журна́ли брандма́уера та перевіря́ють резе́рвні се́рвери пе́ред ви́пуском оно́влень систе́ми.",
-    "uaPron": "fahivTSİ z mereJEvoyi bezPEkı zazvıÇAY analiZUyut jurNAlı brandMAuera ta pereviRYAyut reZERVni SERverı PEred VIpuskom oNOVlen sısTEmı",
+    "category": "Şimdiki Alışkanlık - İş ve İletişim (Usually + Present Simple)",
+    "tr": "İş arkadaşlarım pazartesi sabahı toplantıda fikirlerini genellikle paylaşırlar.",
+    "ua": "Мої́ коле́ги зазвича́й ді́ляться свої́ми іде́ями на нара́ді в понеді́лок ура́нці.",
+    "uaPron": "moYİ koLEhı zazvıÇAY Dİlyatsya svoYİmı iDEyamı na naRAdi v poneDİlok uRANtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Network security specialists use to review firewall logs and verify backup servers before deploying system updates.",
-        "pron": "NETvörk siKYUUrıti SPEşılısts yuus tuu riVYUU FAYırvool loogz end VErıfay BEkap SÖRvırz biFOOR diPLOYing SİStım APdeyts",
+        "en": "My coworkers use to share their ideas in the meeting on Monday morning.",
+        "pron": "may KOUvörkırz yuus tuu şeır deır ayDİİız in dı Mİİting on MANdey MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; yerine 'usually' kullanılır."
       },
       {
-        "en": "Network security specialists usually reviews firewall logs and verifies backup servers before deploying system updates.",
-        "pron": "NETvörk siKYUUrıti SPEşılısts YUUjuıli riVYUUZ FAYırvool loogz end VErıfayz BEkap SÖRvırz biFOOR diPLOYing SİStım APdeyts",
+        "en": "My coworkers usually shares their ideas in the meeting on Monday morning.",
+        "pron": "may KOUvörkırz YUUjuıli şeırz deır ayDİİız in dı Mİİting on MANdey MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Network security specialists' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My coworkers' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Network security specialists used to review firewall logs and verify backup servers before deploying system updates.",
-        "pron": "NETvörk siKYUUrıti SPEşılısts yuust tuu riVYUU FAYırvool loogz end VErıfay BEkap SÖRvırz biFOOR diPLOYing SİStım APdeyts",
+        "en": "My coworkers used to share their ideas in the meeting on Monday morning.",
+        "pron": "may KOUvörkırz yuust tuu şeır deır ayDİİız in dı Mİİting on MANdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to review' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually review' gerekir."
+        "whyNotTR": "'used to share' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually share' gerekir."
       },
       {
-        "en": "Network security specialists usually review firewall logs and verify backup servers before deploying system updates.",
-        "pron": "NETvörk siKYUUrıti SPEşılısts YUUjuıli riVYUU FAYırvool loogz end VErıfay BEkap SÖRvırz biFOOR diPLOYing SİStım APdeyts",
+        "en": "My coworkers usually share their ideas in the meeting on Monday morning.",
+        "pron": "may KOUvörkırz YUUjuıli şeır deır ayDİİız in dı Mİİting on MANdey MOORning",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Network security specialists review usually firewall logs and verify backup servers before deploying system updates.",
-        "pron": "NETvörk siKYUUrıti SPEşılısts riVYUU YUUjuıli FAYırvool loogz end VErıfay BEkap SÖRvırz biFOOR diPLOYing SİStım APdeyts",
+        "en": "My coworkers share usually their ideas in the meeting on Monday morning.",
+        "pron": "may KOUvörkırz şeır YUUjuıli deır ayDİİız in dı Mİİting on MANdey MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('review') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('share') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Çoğul öznelerle günümüzde devam eden alışkanlıklar için 'usually + yalın fiil' yapısı kullanılır.",
+    "expEN": "With plural subjects, use 'usually + base verb' for regular present habits.",
+    "expUA": "З підметом у множині для регулярних теперішніх звичок вживається 'usually + початкове дієслово'."
   },
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Alışkanlık Olumsuz - Akademi ve Araştırma (didn't use to)",
-    "tr": "Daniel dijital veri tabanlarına erişim kazanmadan önce akademik makalelerini eskiden çevrimiçi kaynaklarla karşılaştırmazdı.",
-    "ua": "Даніе́ль рані́ше не порівнюва́в свої́ науко́ві статті́ з онла́йн-джере́лами, пе́рш ніж отри́мав до́ступ до цифрови́х баз да́них.",
-    "uaPron": "daniYEL raNİşe ne poRİVnyuvav svoYİ nauKOvi statTİ z onLAYN-djeRElamı, perş nij otRImav DOStup do tsıfroVIH baz DAnıh",
+    "category": "Geçmiş Alışkanlık Olumsuz - Para ve Günlük Yaşam (didn't use to)",
+    "tr": "Daniel parasını eskiden bir banka hesabında biriktirmezdi.",
+    "ua": "Даніе́ль рані́ше не відклада́в свої́ гро́ші на ба́нківський раху́нок.",
+    "uaPron": "daniYEL raNİşe ne vidklaDAV svoYİ HROşi na BANkivskyy raHUnok",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Daniel didn't use to compare his academic papers with online sources before he gained access to digital databases.",
-        "pron": "DENyıl Dİdınt yuus tuu kımPEIR hiz ekıDEmik PEYpırz vid onLAYN SOORsız biFOOR hii geynd EKses tuu Dİcitıl DEYtıbeyzız",
+        "en": "Daniel didn't use to save his money in a bank account.",
+        "pron": "DENyıl Dİdınt yuus tuu seyv hiz MAni in ı benk ıKAUNT",
         "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "Daniel didn't used to compare his academic papers with online sources before he gained access to digital databases.",
-        "pron": "DENyıl Dİdınt yuust tuu kımPEIR hiz ekıDEmik PEYpırz vid onLAYN SOORsız biFOOR hii geynd EKses tuu Dİcitıl DEYtıbeyzız",
+        "en": "Daniel didn't used to save his money in a bank account.",
+        "pron": "DENyıl Dİdınt yuust tuu seyv hiz MAni in ı benk ıKAUNT",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
       },
       {
-        "en": "Daniel doesn't use to compare his academic papers with online sources before he gained access to digital databases.",
-        "pron": "DENyıl DAZınt yuus tuu kımPEIR hiz ekıDEmik PEYpırz vid onLAYN SOORsız biFOOR hii geynd EKses tuu Dİcitıl DEYtıbeyzız",
+        "en": "Daniel doesn't use to save his money in a bank account.",
+        "pron": "DENyıl DAZınt yuus tuu seyv hiz MAni in ı benk ıKAUNT",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki bir durumu olumsuz yaparken 'doesn't' değil 'didn't' yardımcı fiili kullanılır."
       },
       {
-        "en": "Daniel wasn't use to compare his academic papers with online sources before he gained access to digital databases.",
-        "pron": "DENyıl VOzınt yuus tuu kımPEIR hiz ekıDEmik PEYpırz vid onLAYN SOORsız biFOOR hii geynd EKses tuu Dİcitıl DEYtıbeyzız",
+        "en": "Daniel wasn't use to save his money in a bank account.",
+        "pron": "DENyıl VOzınt yuus tuu seyv hiz MAni in ı benk ıKAUNT",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
       },
       {
-        "en": "Daniel didn't use to compared his academic papers with online sources before he gained access to digital databases.",
-        "pron": "DENyıl Dİdınt yuus tuu kımPEIRD hiz ekıDEmik PEYpırz vid onLAYN SOORsız biFOOR hii geynd EKses tuu Dİcitıl DEYtıbeyzız",
+        "en": "Daniel didn't use to saved his money in a bank account.",
+        "pron": "DENyıl Dİdınt yuus tuu seyvd hiz MAni in ı benk ıKAUNT",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'didn't use to' kalıbından sonra fiilin 2. hâli ('compared') değil, yalın hâli ('compare') kullanılır."
+        "whyNotTR": "'didn't use to' kalıbından sonra fiilin 2. hâli ('saved') değil, yalın hâli ('save') kullanılır."
       }
     ],
     "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
@@ -35625,51 +35625,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Finans ve Denetim Rutini (Usually + Present Simple)",
-    "tr": "Finansal denetçiler yıllık mali raporları yayınlamadan önce genellikle vergi kayıtlarını inceler ve bilanço tablolarını doğrularlar.",
-    "ua": "Фіна́нсові ауди́тори зазвича́й перевіря́ють податко́ві ре́єстри та звіря́ють балансо́ві зві́ти пе́ред публіка́цією річно́ї фіна́нсової зві́тності.",
-    "uaPron": "fiNANsovi auDItorı zazvıÇAY pereviRYAyut podatKOvi reYEStrı ta zviRYAyut baLANsovi ZVİtı PEred publiKAtsiyeyu riçNOyi fiNANsovoyi ZVİTnosti",
+    "category": "Şimdiki Alışkanlık - İş ve Ofis (Usually + Present Simple)",
+    "tr": "Patronum cuma öğleden sonra genellikle kısa bir rapor yazar.",
+    "ua": "Мій бос зазвича́й пи́ше коро́ткий звіт у п'я́тницю вде́нь.",
+    "uaPron": "miy bos zazvıÇAY PIşe koROtkıy zvit u PYATnıtsyu vden",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Financial auditors use to examine tax records and verify balance sheets before publishing annual financial reports.",
-        "pron": "fayNENşıl OOdıtırz yuus tuu igZEmın teks REkırdz end VErıfay BElıns şiits biFOOR PABlişing ENyuıl fayNENşıl riPOORTS",
+        "en": "My boss use to write a short report on Friday afternoon.",
+        "pron": "may boos yuus tuu rayt ı şoort riPOORT on FRAYdey eftırNUUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Financial auditors usually examines tax records and verifies balance sheets before publishing annual financial reports.",
-        "pron": "fayNENşıl OOdıtırz YUUjuıli igZEmınz teks REkırdz end VErıfayz BElıns şiits biFOOR PABlişing ENyuıl fayNENşıl riPOORTS",
+        "en": "My boss usually write a short report on Friday afternoon.",
+        "pron": "may boos YUUjuıli rayt ı şoort riPOORT on FRAYdey eftırNUUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Financial auditors' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My boss' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (writes)."
       },
       {
-        "en": "Financial auditors used to examine tax records and verify balance sheets before publishing annual financial reports.",
-        "pron": "fayNENşıl OOdıtırz yuust tuu igZEmın teks REkırdz end VErıfay BElıns şiits biFOOR PABlişing ENyuıl fayNENşıl riPOORTS",
+        "en": "My boss used to write a short report on Friday afternoon.",
+        "pron": "may boos yuust tuu rayt ı şoort riPOORT on FRAYdey eftırNUUN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to examine' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually examine' gerekir."
+        "whyNotTR": "'used to write' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually writes' gerekir."
       },
       {
-        "en": "Financial auditors usually examine tax records and verify balance sheets before publishing annual financial reports.",
-        "pron": "fayNENşıl OOdıtırz YUUjuıli igZEmın teks REkırdz end VErıfay BElıns şiits biFOOR PABlişing ENyuıl fayNENşıl riPOORTS",
+        "en": "My boss usually writes a short report on Friday afternoon.",
+        "pron": "may boos YUUjuıli rayts ı şoort riPOORT on FRAYdey eftırNUUN",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Financial auditors examine usually tax records and verify balance sheets before publishing annual financial reports.",
-        "pron": "fayNENşıl OOdıtırz igZEmın YUUjuıli teks REkırdz end VErıfay BElıns şiits biFOOR PABlişing ENyuıl fayNENşıl riPOORTS",
+        "en": "My boss writes usually a short report on Friday afternoon.",
+        "pron": "may boos rayts YUUjuıli ı şoort riPOORT on FRAYdey eftırNUUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('examine') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('writes') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('My boss') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My boss'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('My boss') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -35870,51 +35870,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski sanayi bölgesini sürdürülebilir bir ekoloji parkına dönüştürmeden önce nehir kıyısında eskiden tarihi bir demir dökümhanesi vardı.",
-    "ua": "На бе́резі рі́чки рані́ше був істори́чний чавунолива́рний заво́д, пе́рш ніж мі́сто перетвори́ло стару́ промисло́ву зо́ну на ста́лий екологі́чний парк.",
-    "uaPron": "na BErezi RİÇkı raNİşe buv istoRIÇnıy çavunolıVARnıy zaVOD, perş nij MİSto peretvoRIlo staRU promısLOvu ZOnu na STAlyy ekoloHİÇnıy park",
+    "category": "Geçmiş Durum - Mahalle ve Spor (used to have)",
+    "tr": "Mahallemizde eskiden güzel bir yüzme havuzu vardı.",
+    "ua": "У на́шому райо́ні рані́ше був га́рний басе́йн.",
+    "uaPron": "u NAşomu raYOni raNİşe buv HARnyy baSEYN",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a historic iron foundry along the riverbank before the city converted the old industrial zone into a sustainable ecology park.",
-        "pron": "deır yuus tuu bii ı hisTOrik AYırn FAUNdri ıLOONG dı Rİvırbenk biFOOR dı Sİti kınVÖRtıd di ould inDAStriıl zoun İNtu ı sısTEYnıbıl iKAlıci paark",
+        "en": "We use to have a nice swimming pool in our neighborhood.",
+        "pron": "vii yuus tuu hev ı nays SVİming puul in aur NEYbırhud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş cümlelerde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a historic iron foundry along the riverbank before the city converted the old industrial zone into a sustainable ecology park.",
-        "pron": "deır yuust tuu hev ı hisTOrik AYırn FAUNdri ıLOONG dı Rİvırbenk biFOOR dı Sİti kınVÖRtıd di ould inDAStriıl zoun İNtu ı sısTEYnıbıl iKAlıci paark",
+        "en": "We used to having a nice swimming pool in our neighborhood.",
+        "pron": "vii yuust tuu HEving ı nays SVİming puul in aur NEYbırhud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir tesisin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('have') kullanılır."
       },
       {
-        "en": "There usually is a historic iron foundry along the riverbank before the city converted the old industrial zone into a sustainable ecology park.",
-        "pron": "deır YUUjuıli iz ı hisTOrik AYırn FAUNdri ıLOONG dı Rİvırbenk biFOOR dı Sİti kınVÖRtıd di ould inDAStriıl zoun İNtu ı sısTEYnıbıl iKAlıci paark",
+        "en": "We usually have a nice swimming pool in our neighborhood.",
+        "pron": "vii YUUjuıli hev ı nays SVİming puul in aur NEYbırhud",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually have' şimdiki zamanı anlatır; geçmişteki durum ('eskiden vardı') için 'used to have' gerekir."
       },
       {
-        "en": "There used to be a historic iron foundry along the riverbank before the city converted the old industrial zone into a sustainable ecology park.",
-        "pron": "deır yuust tuu bii ı hisTOrik AYırn FAUNdri ıLOONG dı Rİvırbenk biFOOR dı Sİti kınVÖRtıd di ould inDAStriıl zoun İNtu ı sısTEYnıbıl iKAlıci paark",
+        "en": "We used to have a nice swimming pool in our neighborhood.",
+        "pron": "vii yuust tuu hev ı nays SVİming puul in aur NEYbırhud",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a historic iron foundry along the riverbank before the city converted the old industrial zone into a sustainable ecology park.",
-        "pron": "deır vaz yuust tuu bii ı hisTOrik AYırn FAUNdri ıLOONG dı Rİvırbenk biFOOR dı Sİti kınVÖRtıd di ould inDAStriıl zoun İNtu ı sısTEYnıbıl iKAlıci paark",
+        "en": "We were used to have a nice swimming pool in our neighborhood.",
+        "pron": "vii vör yuust tuu hev ı nays SVİming puul in aur NEYbırhud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Geçmişteki sahiplik durumlarında 'used to' önüne 'were' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte sahip olunan ama artık olmayan durumları anlatmak için 'used to have' kalıbı kullanılır.",
+    "expEN": "Use 'used to have' to describe things people had in the past but no longer do.",
+    "expUA": "Для опису речей, які існували в минулому, вживається 'used to have'."
   },
   {
     "level": "B1",
@@ -36115,51 +36115,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - İlaç ve Kalite Kontrol Rutini (Usually + Present Simple)",
-    "tr": "İlaç kalite kontrol uzmanları yeni bir parti onaylamadan önce genellikle kimyasal bileşim raporlarını inceler ve sterilite testlerini doğrularlar.",
-    "ua": "Фахівці́ з контро́лю я́кості лі́ків зазвича́й аналізу́ють зві́ти про хімі́чний склад та перевіря́ють те́сти на стери́льність пе́ред схва́ленням ново́ї па́ртії.",
-    "uaPron": "fahivTSİ z konTROlyu YAkości Lİkiv zazvıÇAY analiZUyut ZVİtı pro hiMİÇnıy sklad ta pereviRYAyut TEStı na steRILnist PEred SHVAlennyam noVOyi PARtiyi",
+    "category": "Şimdiki Alışkanlık - Hava ve İş Yaşamı (Usually + Present Simple)",
+    "tr": "İş arkadaşım yağmur yağdığında genellikle bir şemsiye getirir.",
+    "ua": "Мій коле́га зазвича́й прино́сить парасо́льку, коли́ йде дощ.",
+    "uaPron": "miy koLEha zazvıÇAY prıNOsıt paraSOLku, koLI yde doşç",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Pharmaceutical quality specialists use to review chemical composition reports and verify sterility tests before approving a new batch.",
-        "pron": "faarmıSUUtıkıl KVAlıti SPEşılısts yuus tuu riVYUU KEMıkıl kampıZİşın riPOORTS end VErıfay stıRİlıti tests biFOOR ıPRUUVing ı nyuu beç",
+        "en": "My colleague use to bring an umbrella when it rains.",
+        "pron": "may KAliig yuus tuu bring en amBRElı ven it reynz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Pharmaceutical quality specialists usually reviews chemical composition reports and verifies sterility tests before approving a new batch.",
-        "pron": "faarmıSUUtıkıl KVAlıti SPEşılısts YUUjuıli riVYUUZ KEMıkıl kampıZİşın riPOORTS end VErıfayz stıRİlıti tests biFOOR ıPRUUVing ı nyuu beç",
+        "en": "My colleague usually bring an umbrella when it rains.",
+        "pron": "may KAliig YUUjuıli bring en amBRElı ven it reynz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Pharmaceutical quality specialists' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My colleague' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (brings)."
       },
       {
-        "en": "Pharmaceutical quality specialists used to review chemical composition reports and verify sterility tests before approving a new batch.",
-        "pron": "faarmıSUUtıkıl KVAlıti SPEşılısts yuust tuu riVYUU KEMıkıl kampıZİşın riPOORTS end VErıfay stıRİlıti tests biFOOR ıPRUUVing ı nyuu beç",
+        "en": "My colleague used to bring an umbrella when it rains.",
+        "pron": "may KAliig yuust tuu bring en amBRElı ven it reynz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to review' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually review' gerekir."
+        "whyNotTR": "Yan cümle şimdiki zaman ('when it rains') olduğu için 'used to bring' kullanılamaz."
       },
       {
-        "en": "Pharmaceutical quality specialists usually review chemical composition reports and verify sterility tests before approving a new batch.",
-        "pron": "faarmıSUUtıkıl KVAlıti SPEşılısts YUUjuıli riVYUU KEMıkıl kampıZİşın riPOORTS end VErıfay stıRİlıti tests biFOOR ıPRUUVing ı nyuu beç",
+        "en": "My colleague usually brings an umbrella when it rains.",
+        "pron": "may KAliig YUUjuıli bringz en amBRElı ven it reynz",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Pharmaceutical quality specialists review usually chemical composition reports and verify sterility tests before approving a new batch.",
-        "pron": "faarmıSUUtıkıl KVAlıti SPEşılısts riVYUU YUUjuıli KEMıkıl kampıZİşın riPOORTS end VErıfay stıRİlıti tests biFOOR ıPRUUVing ı nyuu beç",
+        "en": "My colleague brings usually an umbrella when it rains.",
+        "pron": "may KAliig bringz YUUjuıli en amBRElı ven it reynz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('review') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('brings') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('My colleague') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My colleague'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('My colleague') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -36360,51 +36360,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski demiryolu yük sahasını modern bir topluluk botanik merkezine dönüştürmeden önce kavşağın yanında eskiden tuğla bir lokomotif atölyesi vardı.",
-    "ua": "По́руч із перехре́стям рані́ше була́ цегляна́ локомоти́вна майсте́рня, пе́рш ніж мі́сто перетвори́ло стару́ ванта́жну залізни́чну ста́нцію на суча́сний грома́дський ботані́чний центр.",
-    "uaPron": "POruç iz pereHREStyam raNİşe buLA tsehlyaNA lokomoTIVna maySTERnya, perş nij MİSto peretvoRIlo staRU vanTAJnu zalizNIÇnu STANtsiyu na suÇASnıy hroMADskıy botaNİÇnıy tsentr",
+    "category": "Geçmiş Alışkanlık - Ulaşım ve Eğitim (used to ride)",
+    "tr": "Erkek kardeşim eskiden üniversiteye bisikletle giderdi.",
+    "ua": "Мій брат рані́ше ї́здив до університе́ту велосипе́дом.",
+    "uaPron": "miy brat raNİşe YİZdıv do universıTEtu velosıPEdom",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a brick locomotive workshop beside the junction before the city converted the old freight yard into a modern community botanical center.",
-        "pron": "deır yuus tuu bii ı brik loukıMOUtiv VÖRKşap biSAYD dı CANKşın biFOOR dı Sİti kınVÖRtıd di ould freyt yaard İNtu ı MAdırn kıMYUUnıti bıTEnıkıl SENtır",
+        "en": "My brother use to ride his bicycle to the university.",
+        "pron": "may BRAdır yuus tuu rayd hiz BAYsıkıl tuu dı yuunıVÖÖrsıti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a brick locomotive workshop beside the junction before the city converted the old freight yard into a modern community botanical center.",
-        "pron": "deır yuust tuu hev ı brik loukıMOUtiv VÖRKşap biSAYD dı CANKşın biFOOR dı Sİti kınVÖRtıd di ould freyt yaard İNtu ı MAdırn kıMYUUnıti bıTEnıkıl SENtır",
+        "en": "My brother used to riding his bicycle to the university.",
+        "pron": "may BRAdır yuust tuu RAYding hiz BAYsıkıl tuu dı yuunıVÖÖrsıti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir atölyenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('ride') kullanılır."
       },
       {
-        "en": "There usually is a brick locomotive workshop beside the junction before the city converted the old freight yard into a modern community botanical center.",
-        "pron": "deır YUUjuıli iz ı brik loukıMOUtiv VÖRKşap biSAYD dı CANKşın biFOOR dı Sİti kınVÖRtıd di ould freyt yaard İNtu ı MAdırn kıMYUUnıti bıTEnıkıl SENtır",
+        "en": "My brother usually rides his bicycle to the university.",
+        "pron": "may BRAdır YUUjuıli raydz hiz BAYsıkıl tuu dı yuunıVÖÖrsıti",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually rides' şimdiki zamanı anlatır; geçmişteki alışkanlık ('eskiden giderdi') için 'used to ride' gerekir."
       },
       {
-        "en": "There used to be a brick locomotive workshop beside the junction before the city converted the old freight yard into a modern community botanical center.",
-        "pron": "deır yuust tuu bii ı brik loukıMOUtiv VÖRKşap biSAYD dı CANKşın biFOOR dı Sİti kınVÖRtıd di ould freyt yaard İNtu ı MAdırn kıMYUUnıti bıTEnıkıl SENtır",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My brother used to ride his bicycle to the university.",
+        "pron": "may BRAdır yuust tuu rayd hiz BAYsıkıl tuu dı yuunıVÖÖrsıti",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a brick locomotive workshop beside the junction before the city converted the old freight yard into a modern community botanical center.",
-        "pron": "deır vaz yuust tuu bii ı brik loukıMOUtiv VÖRKşap biSAYD dı CANKşın biFOOR dı Sİti kınVÖRtıd di ould freyt yaard İNtu ı MAdırn kıMYUUnıti bıTEnıkıl SENtır",
+        "en": "My brother was used to ride his bicycle to the university.",
+        "pron": "may BRAdır vaz yuust tuu rayd hiz BAYsıkıl tuu dı yuunıVÖÖrsıti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan ulaşım alışkanlıkları için 'used to + yalın fiil (ride)' kullanılır.",
+    "expEN": "Use 'used to + base verb (ride)' for regular past travel habits.",
+    "expUA": "Для регулярних звичок у минулому вживається 'used to + початкове дієслово (ride)'."
   },
   {
     "level": "B1",
@@ -36507,51 +36507,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Havacılık ve Uçuş Operasyonu (Usually + Present Simple)",
-    "tr": "Hava trafik kontrolörleri yoğun sabah saatlerinde uçaklara iniş izni vermeden önce genellikle pist görünürlüğünü doğrular ve rüzgar yönü değişikliklerini izlerler.",
-    "ua": "Авіадиспе́тчери зазвича́й перевіря́ють ви́димість на злі́тно-поса́дковій сму́зі та відсте́жують змі́ни напря́мку ві́тру пе́ред надання́м до́зволу на поса́дку в ра́нкові годи́ни пік.",
-    "uaPron": "aviadısPETçerı zazvıÇAY pereviRYAyut VIdımist na ZLİTno-poSADkoviy SMUzİ ta vidSTEjuyut ZMİnı NAPryamku Vİtru PEred nadanNYAM DOZvolu na poSADku v RANkovi hoDInı pik",
+    "category": "Şimdiki Alışkanlık - Mahalle ve Günlük Yaşam (Usually + Present Simple)",
+    "tr": "Mahalle sakinleri akşamları genellikle köprünün karşısına yürürler.",
+    "ua": "Місце́ві ме́шканці зазвича́й хо́дять че́рез міст вве́чері.",
+    "uaPron": "misTSEvi MEşkantsi zazvıÇAY HOdyat ÇErez mist VVEçeri",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Air traffic controllers use to verify runway visibility and monitor wind direction shifts before clearing aircraft for landing during peak morning hours.",
-        "pron": "eir TREfik kınTROULırz yuus tuu VErıfay RANvey vizıBİlıti end MAnıtır vind dıREKşın şifts biFOOR KLİİring EIRkreft for LENding DYUUring piik MOORning aurz",
+        "en": "Local residents use to walk across the bridge in the evening.",
+        "pron": "LOUkıl REzıdınts yuus tuu vook ıKROOS dı bric in di İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman operasyon rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Air traffic controllers usually verifies runway visibility and monitors wind direction shifts before clearing aircraft for landing during peak morning hours.",
-        "pron": "eir TREfik kınTROULırz YUUjuıli VErıfayz RANvey vizıBİlıti end MAnıtırz vind dıREKşın şifts biFOOR KLİİring EIRkreft for LENding DYUUring piik MOORning aurz",
+        "en": "Local residents usually walks across the bridge in the evening.",
+        "pron": "LOUkıl REzıdınts YUUjuıli vooks ıKROOS dı bric in di İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Air traffic controllers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'Local residents' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Air traffic controllers usually verify runway visibility and monitor wind direction shifts before clearing aircraft for landing during peak morning hours.",
-        "pron": "eir TREfik kınTROULırz YUUjuıli VErıfay RANvey vizıBİlıti end MAnıtır vind dıREKşın şifts biFOOR KLİİring EIRkreft for LENding DYUUring piik MOORning aurz",
+        "en": "Local residents usually walk across the bridge in the evening.",
+        "pron": "LOUkıl REzıdınts YUUjuıli vook ıKROOS dı bric in di İİVning",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Air traffic controllers used to verify runway visibility and monitor wind direction shifts before clearing aircraft for landing during peak morning hours.",
-        "pron": "eir TREfik kınTROULırz yuust tuu VErıfay RANvey vizıBİlıti end MAnıtır vind dıREKşın şifts biFOOR KLİİring EIRkreft for LENding DYUUring piik MOORning aurz",
+        "en": "Local residents used to walk across the bridge in the evening.",
+        "pron": "LOUkıl REzıdınts yuust tuu vook ıKROOS dı bric in di İİVning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to verify' kontrolörlerin artık doğrulama yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to walk' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually walk' gerekir."
       },
       {
-        "en": "Air traffic controllers verify usually runway visibility and monitor wind direction shifts before clearing aircraft for landing during peak morning hours.",
-        "pron": "eir TREfik kınTROULırz VErıfay YUUjuıli RANvey vizıBİlıti end MAnıtır vind dıREKşın şifts biFOOR KLİİring EIRkreft for LENding DYUUring piik MOORning aurz",
+        "en": "Local residents walk usually across the bridge in the evening.",
+        "pron": "LOUkıl REzıdınts vook YUUjuıli ıKROOS dı bric in di İİVning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('verify') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('walk') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Air traffic controllers) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('verify', 'monitor') kullanılır.",
-    "expEN": "With plural subjects (Air traffic controllers), use base verbs ('verify', 'monitor') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Air traffic controllers) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('verify', 'monitor')."
+    "expTR": "Çoğul öznelerle ('Local residents') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('walk') kullanılır.",
+    "expEN": "With plural subjects ('Local residents'), use the base verb ('walk') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('Local residents') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('walk')."
   },
   {
     "level": "B1",
@@ -36605,51 +36605,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Yenilenebilir Enerji ve Şebeke Yönetimi (Usually + Present Simple)",
-    "tr": "Güneş enerjisi santrali mühendisleri şebekeye elektrik aktarmadan önce genellikle invertör verimliliğini izler ve voltaj dengesini doğrularlar.",
-    "ua": "Інжене́ри со́нячних електроста́нцій зазвича́й відсте́жують ефекти́вність інве́рторів та перевіря́ють бала́нс напру́ги пе́ред переда́чею електроене́ргії в мере́жу.",
-    "uaPron": "injeNErı SOnyaçnıh elektroSTANtsiy zazvıÇAY vidSTEjuyut efekTIVnist inVERtoriv ta pereviRYAyut baLANS naPRUhı PEred pereDAçeyu elektroenerHİyi v meREju",
+    "category": "Şimdiki Alışkanlık - Spor ve İletişim (Usually + Present Simple)",
+    "tr": "Antrenörüm maçtan sonra bize genellikle iyi tavsiyeler verir.",
+    "ua": "Мій тре́нер зазвича́й дає́ нам хоро́ші пора́ди пі́сля гри.",
+    "uaPron": "miy TREner zazvıÇAY daYE nam hoROşi poRAdı PİSlya hrı",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Solar power plant engineers use to monitor inverter efficiency and verify voltage balance before supplying electricity to the grid.",
-        "pron": "SOUlır PAUır plent encıNİİRZ yuus tuu MAnıtır inVÖRtır iFİşınci end VErıfay VOULtıc BElıns biFOOR sıPLAYing ilekTRİsıti tuu dı grid",
+        "en": "My coach use to give us good advice after the game.",
+        "pron": "may kouç yuus tuu giv as gud edVAYS AFtır dı geym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman spor rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Solar power plant engineers usually monitors inverter efficiency and verifies voltage balance before supplying electricity to the grid.",
-        "pron": "SOUlır PAUır plent encıNİİRZ YUUjuıli MAnıtırz inVÖRtır iFİşınci end VErıfayz VOULtıc BElıns biFOOR sıPLAYing ilekTRİsıti tuu dı grid",
+        "en": "My coach usually give us good advice after the game.",
+        "pron": "may kouç YUUjuıli giv as gud edVAYS AFtır dı geym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Solar power plant engineers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My coach' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (gives)."
       },
       {
-        "en": "Solar power plant engineers used to monitor inverter efficiency and verify voltage balance before supplying electricity to the grid.",
-        "pron": "SOUlır PAUır plent encıNİİRZ yuust tuu MAnıtır inVÖRtır iFİşınci end VErıfay VOULtıc BElıns biFOOR sıPLAYing ilekTRİsıti tuu dı grid",
+        "en": "My coach used to give us good advice after the game.",
+        "pron": "may kouç yuust tuu giv as gud edVAYS AFtır dı geym",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to monitor' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually monitor' gerekir."
+        "whyNotTR": "'used to give' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually gives' gerekir."
       },
       {
-        "en": "Solar power plant engineers usually monitor inverter efficiency and verify voltage balance before supplying electricity to the grid.",
-        "pron": "SOUlır PAUır plent encıNİİRZ YUUjuıli MAnıtır inVÖRtır iFİşınci end VErıfay VOULtıc BElıns biFOOR sıPLAYing ilekTRİsıti tuu dı grid",
+        "en": "My coach usually gives us good advice after the game.",
+        "pron": "may kouç YUUjuıli givz as gud edVAYS AFtır dı geym",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Solar power plant engineers monitor usually inverter efficiency and verify voltage balance before supplying electricity to the grid.",
-        "pron": "SOUlır PAUır plent encıNİİRZ MAnıtır YUUjuıli inVÖRtır iFİşınci end VErıfay VOULtıc BElıns biFOOR sıPLAYing ilekTRİsıti tuu dı grid",
+        "en": "My coach gives usually us good advice after the game.",
+        "pron": "may kouç givz YUUjuıli as gud edVAYS AFtır dı geym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('monitor') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('gives') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('My coach') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My coach'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('My coach') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -36997,51 +36997,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Tıp ve Laboratuvar Operasyonu (Usually + Present Simple)",
-    "tr": "Klinik laboratuvar teknisyenleri kan örneklerini analiz etmeden önce genellikle santrifüj makinelerini kalibre eder ve numune barkodlarını doğrularlar.",
-    "ua": "Техні́чні працівники́ кліні́чної лаборато́рії зазвича́й калібру́ють центрифу́ги та перевіря́ють штрих-ко́ди зразкі́в пе́ред ана́лізом кро́ві.",
-    "uaPron": "tehNİÇni pratsivnıKI kliNİÇnoyi laboraTOriyi zazvıÇAY kalibRUyut tsentrıFUhı ta pereviRYAyut ştrıh-KOdı zrazKİV PEred aNAlizom KROvi",
+    "category": "Şimdiki Alışkanlık - Seyahat ve Havaalanı (Usually + Present Simple)",
+    "tr": "Yolcular havaalanında genellikle uzun bir sırada beklerler.",
+    "ua": "Пасажи́ри зазвича́й чека́ють у до́вгій че́рзі в аеропо́рті.",
+    "uaPron": "pasaJIrı zazvıÇAY çeKAyut u DOVhiy ÇERzi v aeroPORti",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Clinical laboratory technicians use to calibrate centrifuges and verify sample barcodes before analyzing blood specimens.",
-        "pron": "KLİnıkıl LEbrıtoori tekNİşıns yuus tuu KElıbreyt SENtrıfyuucız end VErıfay SEMpıl BAARkoudz biFOOR Enılayzing blad SPEsımınz",
+        "en": "The passengers use to wait in a long line at the airport.",
+        "pron": "dı PEsıncırz yuus tuu veyt in ı loong layn et di EIRpoort",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman laboratuvar rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Clinical laboratory technicians usually calibrates centrifuges and verifies sample barcodes before analyzing blood specimens.",
-        "pron": "KLİnıkıl LEbrıtoori tekNİşıns YUUjuıli KElıbreyts SENtrıfyuucız end VErıfayz SEMpıl BAARkoudz biFOOR Enılayzing blad SPEsımınz",
+        "en": "The passengers usually waits in a long line at the airport.",
+        "pron": "dı PEsıncırz YUUjuıli veyts in ı loong layn et di EIRpoort",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Clinical laboratory technicians' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'The passengers' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Clinical laboratory technicians usually calibrate centrifuges and verify sample barcodes before analyzing blood specimens.",
-        "pron": "KLİnıkıl LEbrıtoori tekNİşıns YUUjuıli KElıbreyt SENtrıfyuucız end VErıfay SEMpıl BAARkoudz biFOOR Enılayzing blad SPEsımınz",
+        "en": "The passengers usually wait in a long line at the airport.",
+        "pron": "dı PEsıncırz YUUjuıli veyt in ı loong layn et di EIRpoort",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Clinical laboratory technicians used to calibrate centrifuges and verify sample barcodes before analyzing blood specimens.",
-        "pron": "KLİnıkıl LEbrıtoori tekNİşıns yuust tuu KElıbreyt SENtrıfyuucız end VErıfay SEMpıl BAARkoudz biFOOR Enılayzing blad SPEsımınz",
+        "en": "The passengers used to wait in a long line at the airport.",
+        "pron": "dı PEsıncırz yuust tuu veyt in ı loong layn et di EIRpoort",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to calibrate' teknisyenlerin artık kalibrasyon yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to wait' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually wait' gerekir."
       },
       {
-        "en": "Clinical laboratory technicians calibrate usually centrifuges and verify sample barcodes before analyzing blood specimens.",
-        "pron": "KLİnıkıl LEbrıtoori tekNİşıns KElıbreyt YUUjuıli SENtrıfyuucız end VErıfay SEMpıl BAARkoudz biFOOR Enılayzing blad SPEsımınz",
+        "en": "The passengers wait usually in a long line at the airport.",
+        "pron": "dı PEsıncırz veyt YUUjuıli in ı loong layn et di EIRpoort",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('calibrate') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('wait') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Clinical laboratory technicians) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('calibrate', 'verify') kullanılır.",
-    "expEN": "With plural subjects (Clinical laboratory technicians), use base verbs ('calibrate', 'verify') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Clinical laboratory technicians) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('calibrate', 'verify')."
+    "expTR": "Çoğul öznelerle ('The passengers') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('wait') kullanılır.",
+    "expEN": "With plural subjects ('The passengers'), use the base verb ('wait') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('The passengers') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('wait')."
   },
   {
     "level": "B1",
@@ -37095,51 +37095,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - İş ve Günlük Yaşam (Usually + Present Simple)",
-    "tr": "Restoran müdürleri kapıları misafirlere açmadan önce genellikle akşam yemeği rezervasyonlarını gözden geçirir ve mutfak malzemelerini kontrol ederler.",
-    "ua": "Керу́ючі рестора́нів зазвича́й перегляда́ють бронюва́ння на вече́рю та перевіря́ють ку́хонні запа́си, пе́рш ніж відкри́ти две́рі для го́стей.",
-    "uaPron": "keRUyuçi restoRAniv zazvıÇAY perehlyaDAyut bronyuVANnya na veÇEryu ta pereviRYAyut KUhonni zaPAsı, perş nij vidKRItı DV Eri dlya hosTEY",
+    "category": "Şimdiki Alışkanlık - İş ve İletişim (Usually + Present Simple)",
+    "tr": "Yöneticim haftalık programı genellikle e-posta ile gönderir.",
+    "ua": "Мій ме́неджер зазвича́й надсила́є тижне́вий ро́зклад електро́нною по́штою.",
+    "uaPron": "miy MEnejer zazvıÇAY nadsıLAye tıjNEvyy ROZklad elekTRONnoyu POŞtoyu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Restaurant managers use to review the dinner reservations and check the kitchen supplies before opening the doors to guests.",
-        "pron": "REStırant MEnıcırz yuus tuu riVYUU dı Dİnır rezırVEYşınz end çek dı Kİçın sıPLAYZ biFOOR OUpıning dı doorz tuu gests",
+        "en": "My manager use to send the weekly schedule by email.",
+        "pron": "may MEnıcır yuus tuu send dı VİİKli SKEcuul bay İİmeyl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Restaurant managers usually reviews the dinner reservations and checks the kitchen supplies before opening the doors to guests.",
-        "pron": "REStırant MEnıcırz YUUjuıli riVYUUZ dı Dİnır rezırVEYşınz end çeks dı Kİçın sıPLAYZ biFOOR OUpıning dı doorz tuu gests",
+        "en": "My manager usually send the weekly schedule by email.",
+        "pron": "may MEnıcır YUUjuıli send dı VİİKli SKEcuul bay İİmeyl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Restaurant managers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My manager' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (sends)."
       },
       {
-        "en": "Restaurant managers used to review the dinner reservations and check the kitchen supplies before opening the doors to guests.",
-        "pron": "REStırant MEnıcırz yuust tuu riVYUU dı Dİnır rezırVEYşınz end çek dı Kİçın sıPLAYZ biFOOR OUpıning dı doorz tuu gests",
+        "en": "My manager used to send the weekly schedule by email.",
+        "pron": "may MEnıcır yuust tuu send dı VİİKli SKEcuul bay İİmeyl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to review' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually review' gerekir."
+        "whyNotTR": "'used to send' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually sends' gerekir."
       },
       {
-        "en": "Restaurant managers usually review the dinner reservations and check the kitchen supplies before opening the doors to guests.",
-        "pron": "REStırant MEnıcırz YUUjuıli riVYUU dı Dİnır rezırVEYşınz end çek dı Kİçın sıPLAYZ biFOOR OUpıning dı doorz tuu gests",
+        "en": "My manager usually sends the weekly schedule by email.",
+        "pron": "may MEnıcır YUUjuıli sendz dı VİİKli SKEcuul bay İİmeyl",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Restaurant managers review usually the dinner reservations and check the kitchen supplies before opening the doors to guests.",
-        "pron": "REStırant MEnıcırz riVYUU YUUjuıli dı Dİnır rezırVEYşınz end çek dı Kİçın sıPLAYZ biFOOR OUpıning dı doorz tuu gests",
+        "en": "My manager sends usually the weekly schedule by email.",
+        "pron": "may MEnıcır sendz YUUjuıli dı VİİKli SKEcuul bay İİmeyl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('review') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('sends') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden düzenli iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current regular work routines.",
-    "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('My manager') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My manager'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('My manager') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -37340,51 +37340,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski yük koridorunu halka açık yeşil bir parka dönüştürmeden önce demiryolu setinin yanında eskiden tuğla bir sinyal kulesi vardı.",
-    "ua": "По́руч із залізни́чним на́сипом рані́ше була́ цегляна́ сигна́льна ве́жа, пе́рш ніж мі́сто перетвори́ло ста́рий ванта́жний коридо́р на зеле́ний парк.",
-    "uaPron": "POruç iz zalizNIÇnım NAsıpom raNİşe buLA tsehlyaNA sıhNALna VEja, perş nij MİSto peretvoRIlo staRIY vanTAJnıy korıDOR na zeLEnıy park",
+    "category": "Geçmiş Durum - İş ve Şehir Yaşamı (used to own)",
+    "tr": "Arkadaşım eskiden şehir merkezinde küçük bir kafeye sahipti.",
+    "ua": "Мій друг рані́ше володі́в мале́нькою кав'я́рнею в це́нтрі мі́ста.",
+    "uaPron": "miy druh raNİşe voloDİV maLENkoyu kavYARneyu v TSENtri MİSta",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a brick signal tower beside the railway embankment before the city converted the old freight corridor into a public greenway park.",
-        "pron": "deır yuus tuu bii ı brik SİGnıl TAUır biSAYD dı REYLvey imBENKmınt biFOOR dı Sİti kınVÖRtıd di ould freyt KOOrıdoor İNtu ı PABlik GRİİNvey paark",
+        "en": "My friend use to own a small cafe downtown.",
+        "pron": "may frend yuus tuu oun ı smool keFEY daunTAUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş cümlelerde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a brick signal tower beside the railway embankment before the city converted the old freight corridor into a public greenway park.",
-        "pron": "deır yuust tuu hev ı brik SİGnıl TAUır biSAYD dı REYLvey imBENKmınt biFOOR dı Sİti kınVÖRtıd di ould freyt KOOrıdoor İNtu ı PABlik GRİİNvey paark",
+        "en": "My friend used to owning a small cafe downtown.",
+        "pron": "may frend yuust tuu OUning ı smool keFEY daunTAUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir kulenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('own') kullanılır."
       },
       {
-        "en": "There usually is a brick signal tower beside the railway embankment before the city converted the old freight corridor into a public greenway park.",
-        "pron": "deır YUUjuıli iz ı brik SİGnıl TAUır biSAYD dı REYLvey imBENKmınt biFOOR dı Sİti kınVÖRtıd di ould freyt KOOrıdoor İNtu ı PABlik GRİİNvey paark",
+        "en": "My friend usually owns a small cafe downtown.",
+        "pron": "may frend YUUjuıli ounz ı smool keFEY daunTAUN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually owns' şimdiki zamanı anlatır; geçmişteki durum ('eskiden sahipti') için 'used to own' gerekir."
       },
       {
-        "en": "There used to be a brick signal tower beside the railway embankment before the city converted the old freight corridor into a public greenway park.",
-        "pron": "deır yuust tuu bii ı brik SİGnıl TAUır biSAYD dı REYLvey imBENKmınt biFOOR dı Sİti kınVÖRtıd di ould freyt KOOrıdoor İNtu ı PABlik GRİİNvey paark",
+        "en": "My friend used to own a small cafe downtown.",
+        "pron": "may frend yuust tuu oun ı smool keFEY daunTAUN",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a brick signal tower beside the railway embankment before the city converted the old freight corridor into a public greenway park.",
-        "pron": "deır vaz yuust tuu bii ı brik SİGnıl TAUır biSAYD dı REYLvey imBENKmınt biFOOR dı Sİti kınVÖRtıd di ould freyt KOOrıdoor İNtu ı PABlik GRİİNvey paark",
+        "en": "My friend was used to own a small cafe downtown.",
+        "pron": "may frend vaz yuust tuu oun ı smool keFEY daunTAUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Geçmişteki sahiplik durumlarında 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte sahip olunan ama artık olmayan durumları anlatmak için 'used to own' kalıbı kullanılır.",
+    "expEN": "Use 'used to own' to describe past ownership that has ended.",
+    "expUA": "Для опису минулої власності, якої зараз немає, вживається 'used to own'."
   },
   {
     "level": "B1",
@@ -37487,51 +37487,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Yer Bilimleri ve Araştırma Operasyonu (Usually + Present Simple)",
-    "tr": "Sismoloji araştırmacıları tektonik sarsıntıları analiz etmeden önce genellikle yer sensörlerini kalibre eder ve uydu telemetri verilerini doğrularlar.",
-    "ua": "Дослі́дники-сейсмо́логи зазвича́й калібру́ють назе́мні да́тчики та перевіря́ють супу́тникову телеме́трію пе́ред ана́лізом тектоні́чних по́штовхів.",
-    "uaPron": "dosLİDnıkı-seysMOlohı zazvıÇAY kalibRUyut naZEMni DATçıkı ta pereviRYAyut suPUTnıkovu teleMEtriyu PEred aNAlizom tektoNİÇnıh POŞtovhiv",
+    "category": "Şimdiki Alışkanlık - İletişim ve İnternet (Usually + Present Simple)",
+    "tr": "Gençler haberlerini genellikle internette paylaşırlar.",
+    "ua": "Мо́лодь зазвича́й ді́литься свої́ми нови́нами в інтерне́ті.",
+    "uaPron": "MOlod zazvıÇAY Dİlıtsya svoYİmı noVInamı v interNEti",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Seismology researchers use to calibrate ground sensors and verify satellite telemetry before analyzing tectonic tremors.",
-        "pron": "sayzMAlıci riSÖRçırz yuus tuu KElıbreyt graund SENsırz end VErıfay SEtılayt tıLEmıtri biFOOR Enılayzing tekTAnik TREmırz",
+        "en": "Young people use to share their news on the internet.",
+        "pron": "yang Pİİpıl yuus tuu şeır deır nyuuz on di İNtırnet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman araştırma rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Seismology researchers usually calibrates ground sensors and verifies satellite telemetry before analyzing tectonic tremors.",
-        "pron": "sayzMAlıci riSÖRçırz YUUjuıli KElıbreyts graund SENsırz end VErıfayz SEtılayt tıLEmıtri biFOOR Enılayzing tekTAnik TREmırz",
+        "en": "Young people usually shares their news on the internet.",
+        "pron": "yang Pİİpıl YUUjuıli şeırz deır nyuuz on di İNtırnet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Seismology researchers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'Young people' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Seismology researchers usually calibrate ground sensors and verify satellite telemetry before analyzing tectonic tremors.",
-        "pron": "sayzMAlıci riSÖRçırz YUUjuıli KElıbreyt graund SENsırz end VErıfay SEtılayt tıLEmıtri biFOOR Enılayzing tekTAnik TREmırz",
+        "en": "Young people usually share their news on the internet.",
+        "pron": "yang Pİİpıl YUUjuıli şeır deır nyuuz on di İNtırnet",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Seismology researchers used to calibrate ground sensors and verify satellite telemetry before analyzing tectonic tremors.",
-        "pron": "sayzMAlıci riSÖRçırz yuust tuu KElıbreyt graund SENsırz end VErıfay SEtılayt tıLEmıtri biFOOR Enılayzing tekTAnik TREmırz",
+        "en": "Young people used to share their news on the internet.",
+        "pron": "yang Pİİpıl yuust tuu şeır deır nyuuz on di İNtırnet",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to calibrate' araştırmacıların artık kalibrasyon yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to share' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually share' gerekir."
       },
       {
-        "en": "Seismology researchers calibrate usually ground sensors and verify satellite telemetry before analyzing tectonic tremors.",
-        "pron": "sayzMAlıci riSÖRçırz KElıbreyt YUUjuıli graund SENsırz end VErıfay SEtılayt tıLEmıtri biFOOR Enılayzing tekTAnik TREmırz",
+        "en": "Young people share usually their news on the internet.",
+        "pron": "yang Pİİpıl şeır YUUjuıli deır nyuuz on di İNtırnet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('calibrate') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('share') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Seismology researchers) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('calibrate', 'verify') kullanılır.",
-    "expEN": "With plural subjects (Seismology researchers), use base verbs ('calibrate', 'verify') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Seismology researchers) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('calibrate', 'verify')."
+    "expTR": "Çoğul öznelerle ('Young people') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('share') kullanılır.",
+    "expEN": "With plural subjects ('Young people'), use the base verb ('share') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('Young people') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('share')."
   },
   {
     "level": "B1",
@@ -37830,51 +37830,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski sanayi alanını bir çevre eğitimi yerleşkesine dönüştürmeden önce su deposunun yanında eskiden taş bir su pompalama istasyonu vardı.",
-    "ua": "По́руч із водосхо́вищем рані́ше була́ кам'яна́ водонасо́сна ста́нція, пе́рш ніж мі́сто перетвори́ло стару́ промисло́ву діля́нку на кампу́с екологі́чної осві́ти.",
-    "uaPron": "POruç iz vodoSHOvışçem raNİşe buLA kamyaNA vodonaSOSna STANtsiya, perş nij MİSto peretvoRIlo staRU promısLOvu diLYANku na KAMpus ekoloHİÇnoyi osVİtı",
+    "category": "Geçmiş Durum - Mahalle ve Eğitim (There used to be)",
+    "tr": "Stadyumun yanında eskiden sessiz bir kütüphane vardı.",
+    "ua": "По́руч зі стадіо́ном рані́ше була́ ти́ха бібліоте́ка.",
+    "uaPron": "POruç zi stadiOnom raNİşe buLA TIha biblioTEka",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a stone water pumping station beside the reservoir before the city transformed the industrial site into an eco-education campus.",
-        "pron": "deır yuus tuu bii ı stoun VOtır PAMping STEYşın biSAYD dı REzırvvaar biFOOR dı Sİti trensFOORMD di inDAStriıl sayt İNtu en İİkou-ecuKEYşın KEMpıs",
+        "en": "There use to be a quiet library near the stadium.",
+        "pron": "deır yuus tuu bii ı KVAYıt LAYbreri niır dı STEYdiım",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a stone water pumping station beside the reservoir before the city transformed the industrial site into an eco-education campus.",
-        "pron": "deır yuust tuu hev ı stoun VOtır PAMping STEYşın biSAYD dı REzırvvaar biFOOR dı Sİti trensFOORMD di inDAStriıl sayt İNtu en İİkou-ecuKEYşın KEMpıs",
+        "en": "There used to have a quiet library near the stadium.",
+        "pron": "deır yuust tuu hev ı KVAYıt LAYbreri niır dı STEYdiım",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir istasyonun var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "Bir yerde bir kütüphanenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
       },
       {
-        "en": "There usually is a stone water pumping station beside the reservoir before the city transformed the industrial site into an eco-education campus.",
-        "pron": "deır YUUjuıli iz ı stoun VOtır PAMping STEYşın biSAYD dı REzırvvaar biFOOR dı Sİti trensFOORMD di inDAStriıl sayt İNtu en İİkou-ecuKEYşın KEMpıs",
+        "en": "There usually is a quiet library near the stadium.",
+        "pron": "deır YUUjuıli iz ı KVAYıt LAYbreri niır dı STEYdiım",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "Geçmişte var olan ama artık olmayan yerler için şimdiki zaman ('usually is') kullanılamaz."
       },
       {
-        "en": "There used to be a stone water pumping station beside the reservoir before the city transformed the industrial site into an eco-education campus.",
-        "pron": "deır yuust tuu bii ı stoun VOtır PAMping STEYşın biSAYD dı REzırvvaar biFOOR dı Sİti trensFOORMD di inDAStriıl sayt İNtu en İİkou-ecuKEYşın KEMpıs",
+        "en": "There used to be a quiet library near the stadium.",
+        "pron": "deır yuust tuu bii ı KVAYıt LAYbreri niır dı STEYdiım",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a stone water pumping station beside the reservoir before the city transformed the industrial site into an eco-education campus.",
-        "pron": "deır vaz yuust tuu bii ı stoun VOtır PAMping STEYşın biSAYD dı REzırvvaar biFOOR dı Sİti trensFOORMD di inDAStriıl sayt İNtu en İİkou-ecuKEYşın KEMpıs",
+        "en": "There was used to be a quiet library near the stadium.",
+        "pron": "deır vaz yuust tuu bii ı KVAYıt LAYbreri niır dı STEYdiım",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban redevelopment.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte var olan ama artık bulunmayan mekânları anlatmak için 'There used to be...' kalıbı kullanılır.",
+    "expEN": "Use 'There used to be...' to describe places that existed in the past.",
+    "expUA": "Щоб описати місця, які існували в минулому, вживається конструкція 'There used to be...'."
   },
   {
     "level": "B1",
@@ -38075,51 +38075,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Biyoteknoloji ve Üretim Kontrolü (Usually + Present Simple)",
-    "tr": "Biyomedikal mühendisleri tıbbi cihazları hastanelere göndermeden önce genellikle sensör doğruluğunu test eder ve kalibrasyon sertifikalarını doğrularlar.",
-    "ua": "Біомеди́чні інжене́ри зазвича́й перевіря́ють то́чність да́тчиків та звіря́ють сертифіка́ти калібрува́ння пе́ред відпра́вленням меди́чних при́ладів до ліка́рень.",
-    "uaPron": "biomeDIÇni injeNErı zazvıÇAY pereviRYAyut TOÇnist DATçıkiv ta zviRYAyut sertıfiKAtı kalibruVANnya PEred vidPRAVlennyam meDIÇnıh PRIladiv do liKAren",
+    "category": "Şimdiki Alışkanlık - İş ve Günlük Yaşam (Usually + Present Simple)",
+    "tr": "Yöneticim haftalık toplantıdan önce genellikle e-postalarını okur.",
+    "ua": "Мій ме́неджер зазвича́й чита́є свої́ електро́нні листи́ пе́ред тижне́вою нара́дою.",
+    "uaPron": "miy MEnejer zazvıÇAY çıTAye svoYİ elekTRONni lısTI PEred tıjNEvoyu naRAdoju",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Biomedical engineers use to test sensor accuracy and verify calibration certificates before shipping medical devices to hospitals.",
-        "pron": "bayouMEdıkıl encıNİİRZ yuus tuu test SENsır Ekyurısi end VErıfay kelıBREYşın sırTİfıkıts biFOOR Şİping MEdıkıl diVAYsız tuu HAspıtılz",
+        "en": "My manager use to read her emails before the weekly meeting.",
+        "pron": "may MEnıcır yuus tuu riid hör İİmeylz biFOOR dı VİİKli Mİİting",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Biomedical engineers usually tests sensor accuracy and verifies calibration certificates before shipping medical devices to hospitals.",
-        "pron": "bayouMEdıkıl encıNİİRZ YUUjuıli tests SENsır Ekyurısi end VErıfayz kelıBREYşın sırTİfıkıts biFOOR Şİping MEdıkıl diVAYsız tuu HAspıtılz",
+        "en": "My manager usually read her emails before the weekly meeting.",
+        "pron": "may MEnıcır YUUjuıli riid hör İİmeylz biFOOR dı VİİKli Mİİting",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Biomedical engineers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My manager' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (reads)."
       },
       {
-        "en": "Biomedical engineers used to test sensor accuracy and verify calibration certificates before shipping medical devices to hospitals.",
-        "pron": "bayouMEdıkıl encıNİİRZ yuust tuu test SENsır Ekyurısi end VErıfay kelıBREYşın sırTİfıkıts biFOOR Şİping MEdıkıl diVAYsız tuu HAspıtılz",
+        "en": "My manager used to read her emails before the weekly meeting.",
+        "pron": "may MEnıcır yuust tuu riid hör İİmeylz biFOOR dı VİİKli Mİİting",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to test' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually test' gerekir."
+        "whyNotTR": "'used to read' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually reads' gerekir."
       },
       {
-        "en": "Biomedical engineers usually test sensor accuracy and verify calibration certificates before shipping medical devices to hospitals.",
-        "pron": "bayouMEdıkıl encıNİİRZ YUUjuıli test SENsır Ekyurısi end VErıfay kelıBREYşın sırTİfıkıts biFOOR Şİping MEdıkıl diVAYsız tuu HAspıtılz",
+        "en": "My manager usually reads her emails before the weekly meeting.",
+        "pron": "may MEnıcır YUUjuıli riidz hör İİmeylz biFOOR dı VİİKli Mİİting",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Biomedical engineers test usually sensor accuracy and verify calibration certificates before shipping medical devices to hospitals.",
-        "pron": "bayouMEdıkıl encıNİİRZ test YUUjuıli SENsır Ekyurısi end VErıfay kelıBREYşın sırTİfıkıts biFOOR Şİping MEdıkıl diVAYsız tuu HAspıtılz",
+        "en": "My manager reads usually her emails before the weekly meeting.",
+        "pron": "may MEnıcır riidz YUUjuıli hör İİmeylz biFOOR dı VİİKli Mİİting",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('test') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('reads') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('My manager') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My manager'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('My manager') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -38320,100 +38320,100 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski değirmen bölgesini yenilenebilir enerji araştırma merkezine dönüştürmeden önce nehir bendinin yanında eskiden taş bir tahıl silosu vardı.",
-    "ua": "По́руч із річково́ю гре́блею рані́ше був кам'яни́й зернови́й си́лос, пе́рш ніж мі́сто перетвори́ло ста́рий млино́вий райо́н на центр дослі́джень відновлювано́ї ене́ргії.",
-    "uaPron": "POruç iz riçkoVOyu HREbleyu raNİşe buv kamyaNIY zernoVIY SIlos, perş nij MİSto peretvoRIlo staRIY mlınOVıy raYON na tsentr dosLİDjen vidNOVlyuvanoyi eNERhiyi",
+    "category": "Geçmiş Durum - Mahalle ve Anılar (used to be)",
+    "tr": "Bu mahalle eskiden çok sessiz ve sakindi.",
+    "ua": "Цей райо́н рані́ше був ду́же ти́хим і спокі́йним.",
+    "uaPron": "tsey raYON raNİşe buv DUje TIhım i spoKİYnım",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a stone grain silo beside the river dam before the city converted the old mill district into a renewable energy research center.",
-        "pron": "deır yuus tuu bii ı stoun greyn SAYlou biSAYD dı Rİvır dem biFOOR dı Sİti kınVÖRtıd di ould mil DİStrikt İNtu ı riNYUUıbıl ENırci riSÖRÇ SENtır",
+        "en": "This neighborhood use to be very quiet and peaceful.",
+        "pron": "dis NEYbırhud yuus tuu bii VEri KVAYıt end PİİSfıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş cümlelerde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a stone grain silo beside the river dam before the city converted the old mill district into a renewable energy research center.",
-        "pron": "deır yuust tuu hev ı stoun greyn SAYlou biSAYD dı Rİvır dem biFOOR dı Sİti kınVÖRtıd di ould mil DİStrikt İNtu ı riNYUUıbıl ENırci riSÖRÇ SENtır",
+        "en": "This neighborhood used to being very quiet and peaceful.",
+        "pron": "dis NEYbırhud yuust tuu Bİİing VEri KVAYıt end PİİSfıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir silonun var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('be') kullanılır."
       },
       {
-        "en": "There usually is a stone grain silo beside the river dam before the city converted the old mill district into a renewable energy research center.",
-        "pron": "deır YUUjuıli iz ı stoun greyn SAYlou biSAYD dı Rİvır dem biFOOR dı Sİti kınVÖRtıd di ould mil DİStrikt İNtu ı riNYUUıbıl ENırci riSÖRÇ SENtır",
+        "en": "This neighborhood usually is very quiet and peaceful.",
+        "pron": "dis NEYbırhud YUUjuıli iz VEri KVAYıt end PİİSfıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually is' şimdiki zamanı anlatır; geçmişteki durum ('eskiden sakindi') için 'used to be' gerekir."
       },
       {
-        "en": "There used to be a stone grain silo beside the river dam before the city converted the old mill district into a renewable energy research center.",
-        "pron": "deır yuust tuu bii ı stoun greyn SAYlou biSAYD dı Rİvır dem biFOOR dı Sİti kınVÖRtıd di ould mil DİStrikt İNtu ı riNYUUıbıl ENırci riSÖRÇ SENtır",
+        "en": "This neighborhood used to be very quiet and peaceful.",
+        "pron": "dis NEYbırhud yuust tuu bii VEri KVAYıt end PİİSfıl",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a stone grain silo beside the river dam before the city converted the old mill district into a renewable energy research center.",
-        "pron": "deır vaz yuust tuu bii ı stoun greyn SAYlou biSAYD dı Rİvır dem biFOOR dı Sİti kınVÖRtıd di ould mil DİStrikt İNtu ı riNYUUıbıl ENırci riSÖRÇ SENtır",
+        "en": "This neighborhood was used to be very quiet and peaceful.",
+        "pron": "dis NEYbırhud vaz yuust tuu bii VEri KVAYıt end PİİSfıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Geçmişteki bir durumu anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişteki bir durumu anlatmak için 'used to be + sıfat' kalıbı kullanılır.",
+    "expEN": "Use 'used to be + adjective' to describe a past state that has changed.",
+    "expUA": "Для опису стану в минулому, який змінився, вживається 'used to be + прикметник'."
   },
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Bilişim ve Güvenlik Protokolü (Does ... usually?)",
-    "tr": "Baş bilgi güvenliği görevlisi yeni bir bulut hizmetini devreye almadan önce şifreleme protokollerini genellikle denetler mi?",
-    "ua": "Чи голо́вний офіце́р з інформаці́йної безпе́ки зазвича́й перевіря́є протоко́ли шифрува́ння пе́ред запу́ском ново́го хма́рного се́рвісу?",
-    "uaPron": "çı hoLOVnıy ofiTSER z informaTSİYnoyi bezPEkı zazvıÇAY pereviRYAye protoKOlı şıfruVANnya PEred ZApuskom noVOho HMARnoho SERvisu",
+    "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - İş ve Toplantı (Does ... usually?)",
+    "tr": "Yöneticin yeni kuralları sabah toplantısında genellikle açıklar mı?",
+    "ua": "Чи твій ме́неджер зазвича́й поясню́є нові́ пра́вила на ра́нковій нара́ді?",
+    "uaPron": "çı tviy MEnejer zazvıÇAY poYASnyuye noVİ PRAvıla na RANkoviy naRAdi",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Does the chief information security officer usually audit encryption protocols before launching a new cloud service?",
-        "pron": "daz dı çiif infırMEYşın siKYUUrıti Afısır YUUjuıli OOdıt enKRİPşın PROUtıkoolz biFOOR LOONçing ı nyuu klaud SÖRvis",
+        "en": "Does your manager usually explain the new rules in the morning meeting?",
+        "pron": "daz yor MEnıcır YUUjuıli iksPLEYN dı nyuu ruulz in dı MOORning Mİİting",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Does the chief information security officer use to audit encryption protocols before launching a new cloud service?",
-        "pron": "daz dı çiif infırMEYşın siKYUUrıti Afısır yuus tuu OOdıt enKRİPşın PROUtıkoolz biFOOR LOONçing ı nyuu klaud SÖRvis",
+        "en": "Does your manager use to explain the new rules in the morning meeting?",
+        "pron": "daz yor MEnıcır yuus tuu iksPLEYN dı nyuu ruulz in dı MOORning Mİİting",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman güvenlik protokollerini sorarken 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman rutinlerini sorarken 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Do the chief information security officer usually audit encryption protocols before launching a new cloud service?",
-        "pron": "duu dı çiif infırMEYşın siKYUUrıti Afısır YUUjuıli OOdıt enKRİPşın PROUtıkoolz biFOOR LOONçing ı nyuu klaud SÖRvis",
+        "en": "Do your manager usually explain the new rules in the morning meeting?",
+        "pron": "duu yor MEnıcır YUUjuıli iksPLEYN dı nyuu ruulz in dı MOORning Mİİting",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the chief information security officer' tekil özne ('he/she') olduğu için 'Do' değil 'Does' yardımcı fiili kullanılır."
+        "whyNotTR": "'your manager' tekil özne ('he/she') olduğu için 'Do' değil 'Does' yardımcı fiili kullanılır."
       },
       {
-        "en": "Did the chief information security officer use to audit encryption protocols before launching a new cloud service?",
-        "pron": "did dı çiif infırMEYşın siKYUUrıti Afısır yuus tuu OOdıt enKRİPşın PROUtıkoolz biFOOR LOONçing ı nyuu klaud SÖRvis",
+        "en": "Did your manager use to explain the new rules in the morning meeting?",
+        "pron": "did yor MEnıcır yuus tuu iksPLEYN dı nyuu ruulz in dı MOORning Mİİting",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Did ... use to' geçmişteki rutini sorar; günümüzdeki işleyiş için 'Does ... usually' gerekir."
+        "whyNotTR": "'Did ... use to' geçmişteki rutini sorar; günümüzdeki alışkanlık için 'Does ... usually' gerekir."
       },
       {
-        "en": "Does the chief information security officer usually audits encryption protocols before launching a new cloud service?",
-        "pron": "daz dı çiif infırMEYşın siKYUUrıti Afısır YUUjuıli OOdıts enKRİPşın PROUtıkoolz biFOOR LOONçing ı nyuu klaud SÖRvis",
+        "en": "Does your manager usually explains the new rules in the morning meeting?",
+        "pron": "daz yor MEnıcır YUUjuıli iksPLEYNZ dı nyuu ruulz in dı MOORning Mİİting",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (audit)."
+        "whyNotTR": "Soru cümlesinde 'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (explain)."
       }
     ],
-    "expTR": "Tekil yönetici öznelerle düzenli güvenlik protokollerini sorarken 'Does + tekil özne + usually + yalın fiil?' kalıbı kullanılır.",
-    "expEN": "Use 'Does + singular subject + usually + base verb?' when asking about regular security protocols.",
-    "expUA": "Для запитань про регулярні протоколи в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
+    "expTR": "Tekil öznelerle düzenli rutinleri sorarken 'Does + tekil özne + usually + yalın fiil?' kalıbı kullanılır.",
+    "expEN": "Use 'Does + singular subject + usually + base verb?' when asking about regular habits.",
+    "expUA": "Для запитань про регулярні звички в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
     "level": "B1",
@@ -38565,51 +38565,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Endüstriyel Tasarım ve Kalite Kontrolü (Usually + Present Simple)",
-    "tr": "Endüstriyel tasarımcılar seri üretime geçmeden önce genellikle 3D baskı prototiplerini inceler ve malzeme dayanıklılık testlerini doğrularlar.",
-    "ua": "Промисло́ві диза́йнери зазвича́й огляда́ють 3D-друко́вані прототи́пи та перевіря́ють те́сти на мі́цність матеріа́лів пе́ред запу́ском сері́йного виробни́цтва.",
-    "uaPron": "promısLOvi dıZAYnerı zazvıÇAY ohlyaDAyut 3D-druKOvani protoTIpı ta pereviRYAyut TEStı na MİTSnist mateRİAliv PEred ZApuskom seRİYnoho vırobNITStva",
+    "category": "Şimdiki Alışkanlık - Spor ve Sağlıklı Yaşam (Usually + Present Simple)",
+    "tr": "Takım arkadaşlarım antrenmandan sonra genellikle birlikte dinlenirler.",
+    "ua": "Мої́ това́риші по кома́нді зазвича́й відпочива́ють ра́зом пі́сля тренува́ння.",
+    "uaPron": "moYİ toVArışi po koMANdi zazvıÇAY vidpoçıVAyut RAzom PİSlya trenuVANnya",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Industrial designers use to examine 3D-printed prototypes and verify material durability tests before starting mass production.",
-        "pron": "inDAStriıl diZAYnırz yuus tuu igZEmın θrii-dii PRİNtıd PROUtıtayps end VErıfay mıTİİriıl dyuırıBİlıti tests biFOOR STAARting mes prıDAKşın",
+        "en": "My teammates use to rest together after training.",
+        "pron": "may TİİMmeyts yuus tuu rest tıGEdır AFtır TREYning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman spor rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Industrial designers usually examines 3D-printed prototypes and verifies material durability tests before starting mass production.",
-        "pron": "inDAStriıl diZAYnırz YUUjuıli igZEmınz θrii-dii PRİNtıd PROUtıtayps end VErıfayz mıTİİriıl dyuırıBİlıti tests biFOOR STAARting mes prıDAKşın",
+        "en": "My teammates usually rests together after training.",
+        "pron": "may TİİMmeyts YUUjuıli rests tıGEdır AFtır TREYning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Industrial designers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My teammates' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Industrial designers used to examine 3D-printed prototypes and verify material durability tests before starting mass production.",
-        "pron": "inDAStriıl diZAYnırz yuust tuu igZEmın θrii-dii PRİNtıd PROUtıtayps end VErıfay mıTİİriıl dyuırıBİlıti tests biFOOR STAARting mes prıDAKşın",
+        "en": "My teammates used to rest together after training.",
+        "pron": "may TİİMmeyts yuust tuu rest tıGEdır AFtır TREYning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to examine' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually examine' gerekir."
+        "whyNotTR": "'used to rest' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually rest' gerekir."
       },
       {
-        "en": "Industrial designers usually examine 3D-printed prototypes and verify material durability tests before starting mass production.",
-        "pron": "inDAStriıl diZAYnırz YUUjuıli igZEmın θrii-dii PRİNtıd PROUtıtayps end VErıfay mıTİİriıl dyuırıBİlıti tests biFOOR STAARting mes prıDAKşın",
+        "en": "My teammates usually rest together after training.",
+        "pron": "may TİİMmeyts YUUjuıli rest tıGEdır AFtır TREYning",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Industrial designers examine usually 3D-printed prototypes and verify material durability tests before starting mass production.",
-        "pron": "inDAStriıl diZAYnırz igZEmın YUUjuıli θrii-dii PRİNtıd PROUtıtayps end VErıfay mıTİİriıl dyuırıBİlıti tests biFOOR STAARting mes prıDAKşın",
+        "en": "My teammates rest usually together after training.",
+        "pron": "may TİİMmeyts rest YUUjuıli tıGEdır AFtır TREYning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('examine') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('rest') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Çoğul öznelerle ('My teammates') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('rest') kullanılır.",
+    "expEN": "With plural subjects ('My teammates'), use the base verb ('rest') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('My teammates') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('rest')."
   },
   {
     "level": "B1",
@@ -38810,51 +38810,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski dokuma fabrikasını çağdaş bir tasarım merkezine dönüştürmeden önce kanal kıyısında eskiden tuğla bir boyahane binası vardı.",
-    "ua": "На бе́резі кана́лу рані́ше була́ цегляна́ буді́вля фарбува́льні, пе́рш ніж мі́сто перетвори́ло стару́ тексти́льну фа́брику на суча́сний центр диза́йну.",
-    "uaPron": "na BErezi kaNAlu raNİşe buLA tsehlyaNA buDİVlya farbuVALni, perş nij MİSto peretvoRIlo staRU tekSTİLnu FAbrıku na suÇASnıy tsentr dıZAYnu",
+    "category": "Geçmiş Alışkanlık - İş ve Kariyer (used to work)",
+    "tr": "Akrabam eskiden şehir merkezindeki büyük bir şirkette çalışırdı.",
+    "ua": "Мій ро́дич рані́ше працюва́в у вели́кій компа́нії в це́нтрі мі́ста.",
+    "uaPron": "miy ROdıç raNİşe pratsyuVAV u veLIkiy komPAniyi v TSENtri MİSta",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a brick dye-works building along the canal before the city transformed the old textile factory into a contemporary design hub.",
-        "pron": "deır yuus tuu bii ı brik DAY-vörks BİLding ıLOONG dı kıNEL biFOOR dı Sİti trensFOORMD di ould TEKstayl FEKtıri İNtu ı kınTEMpıreri diZAYN hab",
+        "en": "My relative use to work at a big company downtown.",
+        "pron": "may RElıtiv yuus tuu vörk et ı big KAMpıni daunTAUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş cümlelerde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a brick dye-works building along the canal before the city transformed the old textile factory into a contemporary design hub.",
-        "pron": "deır yuust tuu hev ı brik DAY-vörks BİLding ıLOONG dı kıNEL biFOOR dı Sİti trensFOORMD di ould TEKstayl FEKtıri İNtu ı kınTEMpıreri diZAYN hab",
+        "en": "My relative used to working at a big company downtown.",
+        "pron": "may RElıtiv yuust tuu VÖRking et ı big KAMpıni daunTAUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir binanın var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('work') kullanılır."
       },
       {
-        "en": "There usually is a brick dye-works building along the canal before the city transformed the old textile factory into a contemporary design hub.",
-        "pron": "deır YUUjuıli iz ı brik DAY-vörks BİLding ıLOONG dı kıNEL biFOOR dı Sİti trensFOORMD di ould TEKstayl FEKtıri İNtu ı kınTEMpıreri diZAYN hab",
+        "en": "My relative usually works at a big company downtown.",
+        "pron": "may RElıtiv YUUjuıli vörks et ı big KAMpıni daunTAUN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually works' şimdiki zamanı anlatır; geçmişteki durum ('eskiden çalışırdı') için 'used to work' gerekir."
       },
       {
-        "en": "There used to be a brick dye-works building along the canal before the city transformed the old textile factory into a contemporary design hub.",
-        "pron": "deır yuust tuu bii ı brik DAY-vörks BİLding ıLOONG dı kıNEL biFOOR dı Sİti trensFOORMD di ould TEKstayl FEKtıri İNtu ı kınTEMpıreri diZAYN hab",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My relative used to work at a big company downtown.",
+        "pron": "may RElıtiv yuust tuu vörk et ı big KAMpıni daunTAUN",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a brick dye-works building along the canal before the city transformed the old textile factory into a contemporary design hub.",
-        "pron": "deır vaz yuust tuu bii ı brik DAY-vörks BİLding ıLOONG dı kıNEL biFOOR dı Sİti trensFOORMD di ould TEKstayl FEKtıri İNtu ı kınTEMpıreri diZAYN hab",
+        "en": "My relative was used to work at a big company downtown.",
+        "pron": "may RElıtiv vaz yuust tuu vörk et ı big KAMpıni daunTAUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden çalışılan yeri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban transformation.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte yapılan ama artık devam etmeyen işleri anlatmak için 'used to + yalın fiil (work)' kullanılır.",
+    "expEN": "Use 'used to + base verb (work)' for past jobs that have ended.",
+    "expUA": "Для минулої роботи, яка вже закінчилася, вживається 'used to + початкове дієслово (work)'."
   },
   {
     "level": "B1",
@@ -38957,51 +38957,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Lojistik ve Liman Operasyonu (Usually + Present Simple)",
-    "tr": "Liman kargo koordinatörleri konteynerleri gemilere yüklemeden önce genellikle gümrük beyannamelerini doğrular ve vinç ağırlık limitlerini kontrol ederler.",
-    "ua": "Порто́ві координа́тори вантажі́в зазвича́й перевіря́ють ми́тні деклара́ції та контролю́ють вагові́ обме́ження кра́нів пе́ред заванта́женням конте́йнерів на су́дна.",
-    "uaPron": "porTOvi koordıNAtorı vantaJİV zazvıÇAY pereviRYAyut MITni deklaRAtsiyi ta kontroLYUyut vahoVİ obMEjennya KRAniv PEred zavanTAjennyam konTEYneriv na SUDna",
+    "category": "Şimdiki Alışkanlık - Alışveriş ve Müşteri Deneyimi (Usually + Present Simple)",
+    "tr": "Müşteriler ödeme yaptıktan sonra genellikle fişlerini saklarlar.",
+    "ua": "Кліє́нти зазвича́й зберіга́ють свої́ че́ки пі́сля опла́ти.",
+    "uaPron": "kliYENTı zazvıÇAY zberiHAyut svoYİ ÇEkı PİSlya opLAtı",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Port cargo coordinators use to verify customs declarations and check crane weight limits before loading containers onto ships.",
-        "pron": "poort KAARgou kouOORdıneytırz yuus tuu VErıfay KAStımz deklıREYşınz end çek kreyn veyt Lİmıts biFOOR LOUding kınTEYnırz ANtu şips",
+        "en": "The customers use to keep their receipts after paying.",
+        "pron": "dı KAStımırz yuus tuu kiip deır riSİİTS AFtır PEYing",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman operasyon rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Port cargo coordinators usually verifies customs declarations and checks crane weight limits before loading containers onto ships.",
-        "pron": "poort KAARgou kouOORdıneytırz YUUjuıli VErıfayz KAStımz deklıREYşınz end çeks kreyn veyt Lİmıts biFOOR LOUding kınTEYnırz ANtu şips",
+        "en": "The customers usually keeps their receipts after paying.",
+        "pron": "dı KAStımırz YUUjuıli kiips deır riSİİTS AFtır PEYing",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Port cargo coordinators' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'The customers' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Port cargo coordinators usually verify customs declarations and check crane weight limits before loading containers onto ships.",
-        "pron": "poort KAARgou kouOORdıneytırz YUUjuıli VErıfay KAStımz deklıREYşınz end çek kreyn veyt Lİmıts biFOOR LOUding kınTEYnırz ANtu şips",
+        "en": "The customers usually keep their receipts after paying.",
+        "pron": "dı KAStımırz YUUjuıli kiip deır riSİİTS AFtır PEYing",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Port cargo coordinators used to verify customs declarations and check crane weight limits before loading containers onto ships.",
-        "pron": "poort KAARgou kouOORdıneytırz yuust tuu VErıfay KAStımz deklıREYşınz end çek kreyn veyt Lİmıts biFOOR LOUding kınTEYnırz ANtu şips",
+        "en": "The customers used to keep their receipts after paying.",
+        "pron": "dı KAStımırz yuust tuu kiip deır riSİİTS AFtır PEYing",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to verify' koordinatörlerin artık doğrulama yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to keep' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually keep' gerekir."
       },
       {
-        "en": "Port cargo coordinators verify usually customs declarations and check crane weight limits before loading containers onto ships.",
-        "pron": "poort KAARgou kouOORdıneytırz VErıfay YUUjuıli KAStımz deklıREYşınz end çek kreyn veyt Lİmıts biFOOR LOUding kınTEYnırz ANtu şips",
+        "en": "The customers keep usually their receipts after paying.",
+        "pron": "dı KAStımırz kiip YUUjuıli deır riSİİTS AFtır PEYing",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('verify') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('keep') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Port cargo coordinators) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('verify', 'check') kullanılır.",
-    "expEN": "With plural subjects (Port cargo coordinators), use base verbs ('verify', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Port cargo coordinators) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('verify', 'check')."
+    "expTR": "Çoğul öznelerle ('The customers') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('keep') kullanılır.",
+    "expEN": "With plural subjects ('The customers'), use the base verb ('keep') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('The customers') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('keep')."
   },
   {
     "level": "B1",
@@ -39300,51 +39300,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski matbaa bölgesini modern bir medya ve tasarım yerleşkesine dönüştürmeden önce meydanın köşesinde eskiden tuğla bir kağıt deposu vardı.",
-    "ua": "На розі пло́щі рані́ше був цегляни́й паперо́вий склад, пе́рш ніж мі́сто перетвори́ло ста́рий друка́рський райо́н на суча́сний ме́діа- та диза́йн-кампу́с.",
-    "uaPron": "na ROzi PLOşçi raNİşe buv tsehlyaNIY papeROvıy sklad, perş nij MİSto peretvoRIlo staRIY druKARskıy raYON na suÇASnıy MEdia- ta dıZAYN-KAMpus",
+    "category": "Geçmiş Durum - Mahalle ve Yaşam (There used to be)",
+    "tr": "Fabrikanın karşısında eskiden büyük bir otopark vardı.",
+    "ua": "Навпро́ти заво́ду рані́ше була́ вели́ка сто́янка.",
+    "uaPron": "navPROtı zaVOdu raNİşe buLA veLIka stoYANka",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a brick paper warehouse on the corner of the square before the city converted the old printing district into a modern media and design campus.",
-        "pron": "deır yuus tuu bii ı brik PEYpır VEIRhaus on dı KOORnır ov dı skveır biFOOR dı Sİti kınVÖRtıd di ould PRİNting DİStrikt İNtu ı MAdırn Mİİdiı end diZAYN KEMpıs",
+        "en": "There use to be a big parking lot across from the factory.",
+        "pron": "deır yuus tuu bii ı big PAARking lat ıKROOS fram dı FEKtıri",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a brick paper warehouse on the corner of the square before the city converted the old printing district into a modern media and design campus.",
-        "pron": "deır yuust tuu hev ı brik PEYpır VEIRhaus on dı KOORnır ov dı skveır biFOOR dı Sİti kınVÖRtıd di ould PRİNting DİStrikt İNtu ı MAdırn Mİİdiı end diZAYN KEMpıs",
+        "en": "There used to have a big parking lot across from the factory.",
+        "pron": "deır yuust tuu hev ı big PAARking lat ıKROOS fram dı FEKtıri",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir deponun var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "Bir yerde bir alanın var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
       },
       {
-        "en": "There usually is a brick paper warehouse on the corner of the square before the city converted the old printing district into a modern media and design campus.",
-        "pron": "deır YUUjuıli iz ı brik PEYpır VEIRhaus on dı KOORnır ov dı skveır biFOOR dı Sİti kınVÖRtıd di ould PRİNting DİStrikt İNtu ı MAdırn Mİİdiı end diZAYN KEMpıs",
+        "en": "There usually is a big parking lot across from the factory.",
+        "pron": "deır YUUjuıli iz ı big PAARking lat ıKROOS fram dı FEKtıri",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "Geçmişte var olan ama artık olmayan yerler için şimdiki zaman ('usually is') kullanılamaz."
       },
       {
-        "en": "There used to be a brick paper warehouse on the corner of the square before the city converted the old printing district into a modern media and design campus.",
-        "pron": "deır yuust tuu bii ı brik PEYpır VEIRhaus on dı KOORnır ov dı skveır biFOOR dı Sİti kınVÖRtıd di ould PRİNting DİStrikt İNtu ı MAdırn Mİİdiı end diZAYN KEMpıs",
+        "en": "There used to be a big parking lot across from the factory.",
+        "pron": "deır yuust tuu bii ı big PAARking lat ıKROOS fram dı FEKtıri",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a brick paper warehouse on the corner of the square before the city converted the old printing district into a modern media and design campus.",
-        "pron": "deır vaz yuust tuu bii ı brik PEYpır VEIRhaus on dı KOORnır ov dı skveır biFOOR dı Sİti kınVÖRtıd di ould PRİNting DİStrikt İNtu ı MAdırn Mİİdiı end diZAYN KEMpıs",
+        "en": "There was used to be a big parking lot across from the factory.",
+        "pron": "deır vaz yuust tuu bii ı big PAARking lat ıKROOS fram dı FEKtıri",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte var olan ama artık bulunmayan yerleri anlatmak için 'There used to be...' kalıbı kullanılır.",
+    "expEN": "Use 'There used to be...' to talk about places that existed in the past.",
+    "expUA": "Щоб описати місця, які існували в минулому, вживається конструкція 'There used to be...'."
   },
   {
     "level": "B1",
@@ -39447,51 +39447,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Lojistik ve Soğuk Zincir Operasyonu (Usually + Present Simple)",
-    "tr": "Soğuk zincir lojistik operatörleri tıbbi aşıları sevk etmeden önce genellikle soğutmalı konteyner sıcaklıklarını doğrular ve dijital veri kaydedicileri kalibre ederler.",
-    "ua": "Опера́тори холодо́вої логі́стики зазвича́й перевіря́ють температу́ру рефрижера́торних конте́йнерів та калібру́ють цифрові́ реєстра́тори да́них пе́ред відпра́вленням меди́чних вакци́н.",
-    "uaPron": "opeRAtorı holodoVOyi loHİStıkı zazvıÇAY pereviRYAyut temperaTUru refrıjeRAtornıh konTEYneriv ta kalibRUyut tsıfroVİ reyesTRAtorı DAnıh PEred vidPRAVlennyam meDIÇnıh vakTSIN",
+    "category": "Şimdiki Alışkanlık - İş ve Planlama (Usually + Present Simple)",
+    "tr": "Gönüllüler etkinliğe başlamadan önce genellikle sandalyeleri hazırlarlar.",
+    "ua": "Волонте́ри зазвича́й готу́ють стільці́ пе́ред початко́м захо́ду.",
+    "uaPron": "volonTErı zazvıÇAY hoTUyut stilTSİ PEred poçatKOM ZAhodu",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Cold-chain logistics operators use to verify refrigerated container temperatures and calibrate digital data loggers before shipping medical vaccines.",
-        "pron": "kould-çeyn lıCİStiks Apıreytırz yuus tuu VErıfay riFRİcıreytıd kınTEYnır TEMprıçırz end KElıbreyt Dİcitıl DEYtı LAAgırz biFOOR Şİping MEdıkıl vekSİİNZ",
+        "en": "The volunteers use to prepare the chairs before the event starts.",
+        "pron": "dı valınTİİRZ yuus tuu priPEIR dı çeırz biFOOR di iVENT staarts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman lojistik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Cold-chain logistics operators usually verifies refrigerated container temperatures and calibrates digital data loggers before shipping medical vaccines.",
-        "pron": "kould-çeyn lıCİStiks Apıreytırz YUUjuıli VErıfayz riFRİcıreytıd kınTEYnır TEMprıçırz end KElıbreyts Dİcitıl DEYtı LAAgırz biFOOR Şİping MEdıkıl vekSİİNZ",
+        "en": "The volunteers usually prepares the chairs before the event starts.",
+        "pron": "dı valınTİİRZ YUUjuıli priPEIRZ dı çeırz biFOOR di iVENT staarts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Cold-chain logistics operators' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'The volunteers' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Cold-chain logistics operators usually verify refrigerated container temperatures and calibrate digital data loggers before shipping medical vaccines.",
-        "pron": "kould-çeyn lıCİStiks Apıreytırz YUUjuıli VErıfay riFRİcıreytıd kınTEYnır TEMprıçırz end KElıbreyt Dİcitıl DEYtı LAAgırz biFOOR Şİping MEdıkıl vekSİİNZ",
+        "en": "The volunteers usually prepare the chairs before the event starts.",
+        "pron": "dı valınTİİRZ YUUjuıli priPEIR dı çeırz biFOOR di iVENT staarts",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Cold-chain logistics operators used to verify refrigerated container temperatures and calibrate digital data loggers before shipping medical vaccines.",
-        "pron": "kould-çeyn lıCİStiks Apıreytırz yuust tuu VErıfay riFRİcıreytıd kınTEYnır TEMprıçırz end KElıbreyt Dİcitıl DEYtı LAAgırz biFOOR Şİping MEdıkıl vekSİİNZ",
+        "en": "The volunteers used to prepare the chairs before the event starts.",
+        "pron": "dı valınTİİRZ yuust tuu priPEIR dı çeırz biFOOR di iVENT staarts",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to verify' operatörlerin artık doğrulama yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "Yan cümle şimdiki zaman ('before the event starts') olduğu için 'used to prepare' kullanılamaz."
       },
       {
-        "en": "Cold-chain logistics operators verify usually refrigerated container temperatures and calibrate digital data loggers before shipping medical vaccines.",
-        "pron": "kould-çeyn lıCİStiks Apıreytırz VErıfay YUUjuıli riFRİcıreytıd kınTEYnır TEMprıçırz end KElıbreyt Dİcitıl DEYtı LAAgırz biFOOR Şİping MEdıkıl vekSİİNZ",
+        "en": "The volunteers prepare usually the chairs before the event starts.",
+        "pron": "dı valınTİİRZ priPEIR YUUjuıli dı çeırz biFOOR di iVENT staarts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('verify') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('prepare') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Cold-chain logistics operators) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('verify', 'calibrate') kullanılır.",
-    "expEN": "With plural subjects (Cold-chain logistics operators), use base verbs ('verify', 'calibrate') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Cold-chain logistics operators) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('verify', 'calibrate')."
+    "expTR": "Çoğul öznelerle ('The volunteers') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('prepare') kullanılır.",
+    "expEN": "With plural subjects ('The volunteers'), use the base verb ('prepare') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('The volunteers') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('prepare')."
   },
   {
     "level": "B1",
@@ -39839,51 +39839,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Bilişim ve Kalite Protokolü (Does ... usually?)",
-    "tr": "Baş sistem mimarı yeni bir bulut veri tabanını devreye almadan önce yedekleme protokollerini ve yük dengeleme ayarlarını genellikle inceler mi?",
-    "ua": "Чи голо́вний систе́мний архіте́ктор зазвича́й перевіря́є протоко́ли резе́рвного копіюва́ння та налаштува́ння балансува́ння наванта́ження пе́ред запу́ском ново́ї хма́рної ба́зи да́них?",
-    "uaPron": "çı hoLOVnıy sısTEMnıy arhiTEKtor zazvıÇAY pereviRYAye protoKOlı reZERVnoho kopiyuVANnya ta nalaştuVANnya balansuVANnya navanTAjennya PEred ZApuskom noVOyi HMARnoyi BAzı DAnıh",
+    "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Günlük Yaşam ve Ulaşım (Does ... usually?)",
+    "tr": "Tamirci arabayı genellikle aynı gün tamir eder mi?",
+    "ua": "Чи меха́нік зазвича́й ла́годить маши́ну в той са́мий день?",
+    "uaPron": "çı meHAnik zazvıÇAY LAhodıt maŞInu v toy SAmyy den",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Does the chief systems architect usually review backup protocols and load-balancing settings before deploying a new cloud database?",
-        "pron": "daz dı çiif SİStımz AARkıtekt YUUjuıli riVYUU BEkap PROUtıkoolz end loud-BElınsing SEtingz biFOOR diPLOYing ı nyuu klaud DEYtıbeyz",
+        "en": "Does the mechanic usually fix the car on the same day?",
+        "pron": "daz dı mıKEnik YUUjuıli fiks dı kaar on dı seym dey",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Does the chief systems architect use to review backup protocols and load-balancing settings before deploying a new cloud database?",
-        "pron": "daz dı çiif SİStımz AARkıtekt yuus tuu riVYUU BEkap PROUtıkoolz end loud-BElınsing SEtingz biFOOR diPLOYing ı nyuu klaud DEYtıbeyz",
+        "en": "Does the mechanic use to fix the car on the same day?",
+        "pron": "daz dı mıKEnik yuus tuu fiks dı kaar on dı seym dey",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman mühendislik protokollerini sorarken 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş rutinlerini sorarken 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Do the chief systems architect usually review backup protocols and load-balancing settings before deploying a new cloud database?",
-        "pron": "duu dı çiif SİStımz AARkıtekt YUUjuıli riVYUU BEkap PROUtıkoolz end loud-BElınsing SEtingz biFOOR diPLOYing ı nyuu klaud DEYtıbeyz",
+        "en": "Do the mechanic usually fix the car on the same day?",
+        "pron": "duu dı mıKEnik YUUjuıli fiks dı kaar on dı seym dey",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'the chief systems architect' tekil özne ('he/she') olduğu için 'Do' değil 'Does' yardımcı fiili kullanılır."
+        "whyNotTR": "'the mechanic' tekil özne ('he/she') olduğu için 'Do' değil 'Does' yardımcı fiili kullanılır."
       },
       {
-        "en": "Did the chief systems architect use to review backup protocols and load-balancing settings before deploying a new cloud database?",
-        "pron": "did dı çiif SİStımz AARkıtekt yuus tuu riVYUU BEkap PROUtıkoolz end loud-BElınsing SEtingz biFOOR diPLOYing ı nyuu klaud DEYtıbeyz",
+        "en": "Did the mechanic use to fix the car on the same day?",
+        "pron": "did dı mıKEnik yuus tuu fiks dı kaar on dı seym dey",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'Did ... use to' geçmişteki rutini sorar; günümüzdeki işleyiş için 'Does ... usually' gerekir."
       },
       {
-        "en": "Does the chief systems architect usually reviews backup protocols and load-balancing settings before deploying a new cloud database?",
-        "pron": "daz dı çiif SİStımz AARkıtekt YUUjuıli riVYUUZ BEkap PROUtıkoolz end loud-BElınsing SEtingz biFOOR diPLOYing ı nyuu klaud DEYtıbeyz",
+        "en": "Does the mechanic usually fixes the car on the same day?",
+        "pron": "daz dı mıKEnik YUUjuıli FİKsız dı kaar on dı seym dey",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (review)."
+        "whyNotTR": "Soru cümlesinde 'Does' yardımcı fiili varken ana fiil yalın kalır, '-es' takısı almaz (fix)."
       }
     ],
-    "expTR": "Tekil uzman öznelerle düzenli mühendislik protokollerini sorarken 'Does + tekil özne + usually + yalın fiil?' kalıbı kullanılır.",
-    "expEN": "Use 'Does + singular subject + usually + base verb?' when asking about regular engineering protocols.",
-    "expUA": "Для запитань про регулярні протоколи в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
+    "expTR": "Tekil öznelerle düzenli iş rutinlerini sorarken 'Does + tekil özne + usually + yalın fiil?' kalıbı kullanılır.",
+    "expEN": "Use 'Does + singular subject + usually + base verb?' when asking about regular routines.",
+    "expUA": "Для запитань про регулярні звички в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
     "level": "B1",
@@ -40035,51 +40035,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Çevre Mühendisliği ve Arıtma Kontrolü (Usually + Present Simple)",
-    "tr": "Su arıtma mühendisleri suyu şehir şebekesine pompalamadan önce genellikle kimyasal saflık seviyelerini test eder ve filtrasyon membranlarını kontrol ederler.",
-    "ua": "Інжене́ри з очи́щення води́ зазвича́й перевіря́ють рі́вні хімі́чної чистоти́ та огляда́ють фільтраці́йні мембра́ни пе́ред пода́чею води́ в міську́ мере́жу.",
-    "uaPron": "injeNErı z oÇIşçennya voDI zazvıÇAY pereviRYAyut RİVni hiMİÇnoyi çıstoTI ta ohlyaDAyut filtraTSİYni memBRAnı PEred poDAçeyu voDI v misKU meREju",
+    "category": "Şimdiki Alışkanlık - Günlük Yaşam ve İletişim (Usually + Present Simple)",
+    "tr": "Ortağım yeni bir projeyi başlatmadan önce genellikle her detayı tartışır.",
+    "ua": "Мій партне́р зазвича́й обгово́рює ко́жну дета́ль пе́ред запу́ском ново́го проє́кту.",
+    "uaPron": "miy partNER zazvıÇAY obhoVOryuye KOJnu deTAL PEred ZApuskom noVOho proYEktu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Water treatment engineers use to test chemical purity levels and inspect filtration membranes before pumping water into the city network.",
-        "pron": "VOtır TRİİTmınt encıNİİRZ yuus tuu test KEMıkıl PYUUrıti LEvılz end inSPEKT filTREYşın MEMbreynz biFOOR PAMping VOtır İNtu dı Sİti NETvörk",
+        "en": "My partner use to discuss every detail before starting a new project.",
+        "pron": "may PAARTnır yuus tuu disKAS EVri diTEYL biFOOR STAARting ı nyuu PRAAcekt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Water treatment engineers usually tests chemical purity levels and inspects filtration membranes before pumping water into the city network.",
-        "pron": "VOtır TRİİTmınt encıNİİRZ YUUjuıli tests KEMıkıl PYUUrıti LEvılz end inSPEKTS filTREYşın MEMbreynz biFOOR PAMping VOtır İNtu dı Sİti NETvörk",
+        "en": "My partner usually discuss every detail before starting a new project.",
+        "pron": "may PAARTnır YUUjuıli disKAS EVri diTEYL biFOOR STAARting ı nyuu PRAAcekt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Water treatment engineers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My partner' tekil özne olduğu için Geniş Zamanda fiile '-es' takısı eklenmelidir (discusses)."
       },
       {
-        "en": "Water treatment engineers used to test chemical purity levels and inspect filtration membranes before pumping water into the city network.",
-        "pron": "VOtır TRİİTmınt encıNİİRZ yuust tuu test KEMıkıl PYUUrıti LEvılz end inSPEKT filTREYşın MEMbreynz biFOOR PAMping VOtır İNtu dı Sİti NETvörk",
+        "en": "My partner used to discuss every detail before starting a new project.",
+        "pron": "may PAARTnır yuust tuu disKAS EVri diTEYL biFOOR STAARting ı nyuu PRAAcekt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to test' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually test' gerekir."
+        "whyNotTR": "'used to discuss' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually discusses' gerekir."
       },
       {
-        "en": "Water treatment engineers usually test chemical purity levels and inspect filtration membranes before pumping water into the city network.",
-        "pron": "VOtır TRİİTmınt encıNİİRZ YUUjuıli test KEMıkıl PYUUrıti LEvılz end inSPEKT filTREYşın MEMbreynz biFOOR PAMping VOtır İNtu dı Sİti NETvörk",
+        "en": "My partner usually discusses every detail before starting a new project.",
+        "pron": "may PAARTnır YUUjuıli disKAsız EVri diTEYL biFOOR STAARting ı nyuu PRAAcekt",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Water treatment engineers test usually chemical purity levels and inspect filtration membranes before pumping water into the city network.",
-        "pron": "VOtır TRİİTmınt encıNİİRZ test YUUjuıli KEMıkıl PYUUrıti LEvılz end inSPEKT filTREYşın MEMbreynz biFOOR PAMping VOtır İNtu dı Sİti NETvörk",
+        "en": "My partner discusses usually every detail before starting a new project.",
+        "pron": "may PAARTnır disKAsız YUUjuıli EVri diTEYL biFOOR STAARting ı nyuu PRAAcekt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('test') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('discusses') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('My partner') şimdiki alışkanlıklarda 'usually + fiil(-es)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My partner'), use 'usually + verb(-es)' for present habits.",
+    "expUA": "З підметом в однині ('My partner') для теперішніх звичок вживається 'usually + дієслово(-es)'."
   },
   {
     "level": "B1",
@@ -40133,51 +40133,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık Olumsuz - Denizcilik ve Araştırma Operasyonu (doesn't usually)",
-    "tr": "Kıyı oşinografi enstitümüz şiddetli dip akıntılarının yaşandığı kış haftalarında genellikle derin deniz insansız su altı araçları konuşlandırmaz.",
-    "ua": "Наш прибере́жний інститу́т океаногра́фії зазвича́й не розгорта́є глибоково́дні безпіло́тні підво́дні апара́ти в зимо́ві ти́жні си́льних придо́нних те́чій.",
-    "uaPron": "naş prıbeREJnıy instıTUT okeanoHRAfiyi zazvıÇAY ne rozhorTAye hlıbokoVODni bezpiLOTni pidVODni apaRAtı v zıMOvi TIJni SILnıh prıDONnıh TEçiy",
+    "category": "Şimdiki Alışkanlık Olumsuz - Hava ve Günlük Yaşam (doesn't usually)",
+    "tr": "Komşum hava güzel olduğunda genellikle şemsiye taşımaz.",
+    "ua": "Мій сусі́д зазвича́й не но́сить парасо́льку, коли́ пого́да га́рна.",
+    "uaPron": "miy suSİD zazvıÇAY ne NOsıt paraSOLku, koLI poHOda HARna",
     "correctIndex": 4,
     "options": [
       {
-        "en": "Our coastal oceanography institute doesn't use to deploy deep-sea unmanned underwater vehicles during winter weeks with strong bottom currents.",
-        "pron": "aur KOUstıl ouşınAgrıfi İNstıtyuut DAZınt yuus tuu diPLOY diip-sii anMEND andırVOtır Vİİıkılz DYUUring VİNtır viiks vid stroong BAtım KArınts",
+        "en": "My neighbor doesn't use to carry an umbrella when the weather is nice.",
+        "pron": "may NEYbır DAZınt yuus tuu KEri en amBRElı ven dı VEdır iz nays",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "İngilizcede şimdiki zaman olumsuz cümleleri için 'doesn't use to' diye bir yapı yoktur; 'doesn't usually' kullanılır."
       },
       {
-        "en": "Our coastal oceanography institute didn't use to deploy deep-sea unmanned underwater vehicles during winter weeks with strong bottom currents.",
-        "pron": "aur KOUstıl ouşınAgrıfi İNstıtyuut Dİdınt yuus tuu diPLOY diip-sii anMEND andırVOtır Vİİıkılz DYUUring VİNtır viiks vid stroong BAtım KArınts",
+        "en": "My neighbor didn't use to carry an umbrella when the weather is nice.",
+        "pron": "may NEYbır Dİdınt yuus tuu KEri en amBRElı ven dı VEdır iz nays",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'didn't use to' geçmişteki durumu anlatır; günümüzdeki operasyon politikası için 'doesn't usually' kullanılmalıdır."
+        "whyNotTR": "'didn't use to' geçmişteki durumu anlatır; günümüzdeki alışkanlık için 'doesn't usually' kullanılmalıdır."
       },
       {
-        "en": "Our coastal oceanography institute don't usually deploy deep-sea unmanned underwater vehicles during winter weeks with strong bottom currents.",
-        "pron": "aur KOUstıl ouşınAgrıfi İNstıtyuut dount YUUjuıli diPLOY diip-sii anMEND andırVOtır Vİİıkılz DYUUring VİNtır viiks vid stroong BAtım KArınts",
+        "en": "My neighbor don't usually carry an umbrella when the weather is nice.",
+        "pron": "may NEYbır dount YUUjuıli KEri en amBRElı ven dı VEdır iz nays",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Our coastal oceanography institute' tekil özne ('it') olduğu için Geniş Zamanda 'don't' değil 'doesn't' yardımcı fiili kullanılır."
+        "whyNotTR": "'My neighbor' tekil özne ('he/she') olduğu için Geniş Zamanda 'don't' değil 'doesn't' yardımcı fiili kullanılır."
       },
       {
-        "en": "Our coastal oceanography institute doesn't usually deploys deep-sea unmanned underwater vehicles during winter weeks with strong bottom currents.",
-        "pron": "aur KOUstıl ouşınAgrıfi İNstıtyuut DAZınt YUUjuıli diPLOYZ diip-sii anMEND andırVOtır Vİİıkılz DYUUring VİNtır viiks vid stroong BAtım KArınts",
+        "en": "My neighbor doesn't usually carries an umbrella when the weather is nice.",
+        "pron": "may NEYbır DAZınt YUUjuıli KEriz en amBRElı ven dı VEdır iz nays",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'doesn't' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (deploy)."
+        "whyNotTR": "'doesn't' yardımcı fiili varken ana fiil yalın kalır, '-ies' takısı almaz (carry)."
       },
       {
-        "en": "Our coastal oceanography institute doesn't usually deploy deep-sea unmanned underwater vehicles during winter weeks with strong bottom currents.",
-        "pron": "aur KOUstıl ouşınAgrıfi İNstıtyuut DAZınt YUUjuıli diPLOY diip-sii anMEND andırVOtır Vİİıkılz DYUUring VİNtır viiks vid stroong BAtım KArınts",
+        "en": "My neighbor doesn't usually carry an umbrella when the weather is nice.",
+        "pron": "may NEYbır DAZınt YUUjuıli KEri en amBRElı ven dı VEdır iz nays",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Tekil kurumsal öznelerle (it) şimdiki programların olumsuzunda 'doesn't usually + yalın fiil' yapısı kullanılır.",
-    "expEN": "With singular organizational subjects (it), use 'doesn't usually + base verb' for negative present schedules.",
-    "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
+    "expTR": "Tekil öznelerle (he/she) şimdiki alışkanlıkların olumsuzunda 'doesn't usually + yalın fiil' yapısı kullanılır.",
+    "expEN": "With singular subjects (he/she), use 'doesn't usually + base verb' for negative present habits.",
+    "expUA": "З підметом в однині (he/she) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
     "level": "B1",
@@ -40280,51 +40280,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski demiryolu bakım bölgesini çağdaş bir inovasyon merkezine dönüştürmeden önce üst geçidin yanında eskiden tuğla bir vagon boyahanesi vardı.",
-    "ua": "По́руч із шляхопрово́дом рані́ше була́ цегляна́ маля́рня для ваго́нів, пе́рш ніж мі́сто перетвори́ло ста́ру залізни́чну ремо́нтну зо́ну на суча́сний центр іннова́цій.",
-    "uaPron": "POruç iz şlyahoproVOdom raNİşe buLA tsehlyaNA maLYARnya dlya vaHOniv, perş nij MİSto peretvoRIlo staRU zalizNIÇnu reMONTnu ZOnu na suÇASnıy tsentr innoVAtsiy",
+    "category": "Geçmiş Alışkanlık - Eğitim ve Spor (used to train)",
+    "tr": "Antrenörüm gençken her sabah koşu pistinde eskiden antrenman yapardı.",
+    "ua": "Мій тре́нер рані́ше тренува́вся щора́нку на бігові́й дорі́жці, коли́ був молоди́м.",
+    "uaPron": "miy TREner raNİşe trenuVAVsya şçoRANku na bihoVİY doRİJtsi, koLI buv moloDIM",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a brick carriage paint shop beside the overpass before the city converted the old railway maintenance zone into a contemporary innovation hub.",
-        "pron": "deır yuus tuu bii ı brik KEric peynt şap biSAYD di OUvırpes biFOOR dı Sİti kınVÖRtıd di ould REYLvey MEYNtınıns zoun İNtu ı kınTEMpıreri inıVEYşın hab",
+        "en": "My coach use to train on the running track every morning when he was young.",
+        "pron": "may kouç yuus tuu treyn on dı RAning trek EVri MOORning ven hii vaz yang",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a brick carriage paint shop beside the overpass before the city converted the old railway maintenance zone into a contemporary innovation hub.",
-        "pron": "deır yuust tuu hev ı brik KEric peynt şap biSAYD di OUvırpes biFOOR dı Sİti kınVÖRtıd di ould REYLvey MEYNtınıns zoun İNtu ı kınTEMpıreri inıVEYşın hab",
+        "en": "My coach used to training on the running track every morning when he was young.",
+        "pron": "may kouç yuust tuu TREYning on dı RAning trek EVri MOORning ven hii vaz yang",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir atölyenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('train') kullanılır."
       },
       {
-        "en": "There usually is a brick carriage paint shop beside the overpass before the city converted the old railway maintenance zone into a contemporary innovation hub.",
-        "pron": "deır YUUjuıli iz ı brik KEric peynt şap biSAYD di OUvırpes biFOOR dı Sİti kınVÖRtıd di ould REYLvey MEYNtınıns zoun İNtu ı kınTEMpıreri inıVEYşın hab",
+        "en": "My coach usually trains on the running track every morning when he was young.",
+        "pron": "may kouç YUUjuıli treynz on dı RAning trek EVri MOORning ven hii vaz yang",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "Yan cümle geçmiş zaman ('when he was young') olduğu için 'usually trains' kullanılamaz."
       },
       {
-        "en": "There used to be a brick carriage paint shop beside the overpass before the city converted the old railway maintenance zone into a contemporary innovation hub.",
-        "pron": "deır yuust tuu bii ı brik KEric peynt şap biSAYD di OUvırpes biFOOR dı Sİti kınVÖRtıd di ould REYLvey MEYNtınıns zoun İNtu ı kınTEMpıreri inıVEYşın hab",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My coach used to train on the running track every morning when he was young.",
+        "pron": "may kouç yuust tuu treyn on dı RAning trek EVri MOORning ven hii vaz yang",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a brick carriage paint shop beside the overpass before the city converted the old railway maintenance zone into a contemporary innovation hub.",
-        "pron": "deır vaz yuust tuu bii ı brik KEric peynt şap biSAYD di OUvırpes biFOOR dı Sİti kınVÖRtıd di ould REYLvey MEYNtınıns zoun İNtu ı kınTEMpıreri inıVEYşın hab",
+        "en": "My coach was used to train on the running track every morning when he was young.",
+        "pron": "may kouç vaz yuust tuu treyn on dı RAning trek EVri MOORning ven hii vaz yang",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişteki bir döneme ('when he was young') ait düzenli alışkanlıklar için 'used to + yalın fiil (train)' kullanılır.",
+    "expEN": "Use 'used to + base verb (train)' for regular habits during a past period.",
+    "expUA": "Для регулярних звичок у певний період минулого вживається 'used to + початкове дієслово (train)'."
   },
   {
     "level": "B1",
@@ -40917,51 +40917,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Denizcilik ve Liman Operasyonu (Usually + Present Simple)",
-    "tr": "Liman kılavuz kaptanları büyük tankerleri kanala yönlendirmeden önce genellikle gelgit akıntı çizelgelerini doğrular ve derinlik sensörlerini kontrol ederler.",
-    "ua": "Порто́ві ло́цмани зазвича́й перевіря́ють гра́фіки припли́вних те́чій та контролю́ють да́тчики глибини́ пе́ред прове́денням вели́ких та́нкерів кана́лом.",
-    "uaPron": "porTOvi LOTSmany zazvıÇAY pereviRYAyut HRAfikı prıpLIVnıh TEçiy ta kontroLYUyut DATçıkı hlıbıNI PEred proVEdennyam veLIkıh TANkeriv kaNAlom",
+    "category": "Şimdiki Alışkanlık - Trafik ve Güvenlik (Usually + Present Simple)",
+    "tr": "Polis memurları yoğun saatlerde genellikle otoyolun yakınında beklerler.",
+    "ua": "Офіце́ри полі́ції зазвича́й чека́ють бі́ля шосе́ в годи́ни пік.",
+    "uaPron": "ofiTSErı poLİtsiyi zazvıÇAY çeKAyut Bİlya şoSE v hoDInı pik",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Harbor pilots use to verify tidal current charts and check depth sensors before guiding large tankers into the channel.",
-        "pron": "HAARbır PAYlıts yuus tuu VErıfay TAYdıl KArınt çaarts end çek depθ SENsırz biFOOR GAYding laarc TENkırz İNtu dı ÇEnıl",
+        "en": "The police officers use to wait near the highway during rush hour.",
+        "pron": "dı pıLİİS Afısırz yuus tuu veyt niır dı HAYvey DYUUring raş aur",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman denizcilik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Harbor pilots usually verifies tidal current charts and checks depth sensors before guiding large tankers into the channel.",
-        "pron": "HAARbır PAYlıts YUUjuıli VErıfayz TAYdıl KArınt çaarts end çeks depθ SENsırz biFOOR GAYding laarc TENkırz İNtu dı ÇEnıl",
+        "en": "The police officers usually waits near the highway during rush hour.",
+        "pron": "dı pıLİİS Afısırz YUUjuıli veyts niır dı HAYvey DYUUring raş aur",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Harbor pilots' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'The police officers' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Harbor pilots usually verify tidal current charts and check depth sensors before guiding large tankers into the channel.",
-        "pron": "HAARbır PAYlıts YUUjuıli VErıfay TAYdıl KArınt çaarts end çek depθ SENsırz biFOOR GAYding laarc TENkırz İNtu dı ÇEnıl",
+        "en": "The police officers usually wait near the highway during rush hour.",
+        "pron": "dı pıLİİS Afısırz YUUjuıli veyt niır dı HAYvey DYUUring raş aur",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Harbor pilots used to verify tidal current charts and check depth sensors before guiding large tankers into the channel.",
-        "pron": "HAARbır PAYlıts yuust tuu VErıfay TAYdıl KArınt çaarts end çek depθ SENsırz biFOOR GAYding laarc TENkırz İNtu dı ÇEnıl",
+        "en": "The police officers used to wait near the highway during rush hour.",
+        "pron": "dı pıLİİS Afısırz yuust tuu veyt niır dı HAYvey DYUUring raş aur",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to verify' kılavuz kaptanların artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to wait' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually wait' gerekir."
       },
       {
-        "en": "Harbor pilots verify usually tidal current charts and check depth sensors before guiding large tankers into the channel.",
-        "pron": "HAARbır PAYlıts VErıfay YUUjuıli TAYdıl KArınt çaarts end çek depθ SENsırz biFOOR GAYding laarc TENkırz İNtu dı ÇEnıl",
+        "en": "The police officers wait usually near the highway during rush hour.",
+        "pron": "dı pıLİİS Afısırz veyt YUUjuıli niır dı HAYvey DYUUring raş aur",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('verify') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('wait') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Harbor pilots) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('verify', 'check') kullanılır.",
-    "expEN": "With plural subjects (Harbor pilots), use base verbs ('verify', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Harbor pilots) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('verify', 'check')."
+    "expTR": "Çoğul öznelerle ('The police officers') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('wait') kullanılır.",
+    "expEN": "With plural subjects ('The police officers'), use the base verb ('wait') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('The police officers') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('wait')."
   },
   {
     "level": "B1",
@@ -41015,51 +41015,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Otomotiv Mühendisliği ve Güvenlik Testi (Usually + Present Simple)",
-    "tr": "Otomotiv güvenlik mühendisleri yeni elektrikli araç modellerini onaylamadan önce genellikle çarpışma sensörlerini kalibre eder ve batarya soğutma sistemlerini test ederler.",
-    "ua": "Інжене́ри з автомобі́льної безпе́ки зазвича́й калібру́ють да́тчики зі́ткнення та тесту́ють систе́ми охоло́дження акумуля́торів пе́ред схва́ленням нови́х моде́лей електромобі́лів.",
-    "uaPron": "injeNErı z avtomoBİLNOyi bezPEkı zazvıÇAY kalibRUyut DATçıkı ZİTknennya ta tesTUyut sısTEmı ohoLODjennya akumulYAtoriv PEred SHVAlennyam noVIH moDEley elektromoBİliv",
+    "category": "Şimdiki Alışkanlık - Günlük Sorunlar ve İletişim (Usually + Present Simple)",
+    "tr": "İtfaiyeciler her zaman hızla yardım eder ve genellikle zor durumlarda sakin kalırlar.",
+    "ua": "Поже́жники за́вжди шви́дко допомага́ють і зазвича́й залиша́ються спокі́йними у скла́дних ситуа́ціях.",
+    "uaPron": "poJEJnıkı ZAVjdı ŞVIDko dopomaHAyut i zazvıÇAY zalıŞAyutsya spoKİYnımı u sklaDNIH situAtsiyah",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Automotive safety engineers use to calibrate collision sensors and test battery cooling systems before approving new electric vehicle models.",
-        "pron": "ootıMOUtiv SEYFti encıNİİRZ yuus tuu KElıbreyt kıLİjın SENsırz end test BEtıri KUUling SİStımz biFOOR ıPRUUVing nyuu iLEKtrik Vİİıkıl MAdılz",
+        "en": "Firefighters always help fast and use to stay calm in difficult situations.",
+        "pron": "FAYırfaytırz OOLveyz help fest end yuus tuu stey kaam in Dİfıkılt siçuEYşınz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Automotive safety engineers usually calibrates collision sensors and tests battery cooling systems before approving new electric vehicle models.",
-        "pron": "ootıMOUtiv SEYFti encıNİİRZ YUUjuıli KElıbreyts kıLİjın SENsırz end tests BEtıri KUUling SİStımz biFOOR ıPRUUVing nyuu iLEKtrik Vİİıkıl MAdılz",
+        "en": "Firefighters always help fast and usually stays calm in difficult situations.",
+        "pron": "FAYırfaytırz OOLveyz help fest end YUUjuıli steyz kaam in Dİfıkılt siçuEYşınz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Automotive safety engineers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'Firefighters' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Automotive safety engineers used to calibrate collision sensors and test battery cooling systems before approving new electric vehicle models.",
-        "pron": "ootıMOUtiv SEYFti encıNİİRZ yuust tuu KElıbreyt kıLİjın SENsırz end test BEtıri KUUling SİStımz biFOOR ıPRUUVing nyuu iLEKtrik Vİİıkıl MAdılz",
+        "en": "Firefighters always help fast and used to stay calm in difficult situations.",
+        "pron": "FAYırfaytırz OOLveyz help fest end yuust tuu stey kaam in Dİfıkılt siçuEYşınz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to calibrate' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually calibrate' gerekir."
+        "whyNotTR": "'used to stay' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually stay' gerekir."
       },
       {
-        "en": "Automotive safety engineers usually calibrate collision sensors and test battery cooling systems before approving new electric vehicle models.",
-        "pron": "ootıMOUtiv SEYFti encıNİİRZ YUUjuıli KElıbreyt kıLİjın SENsırz end test BEtıri KUUling SİStımz biFOOR ıPRUUVing nyuu iLEKtrik Vİİıkıl MAdılz",
+        "en": "Firefighters always help fast and usually stay calm in difficult situations.",
+        "pron": "FAYırfaytırz OOLveyz help fest end YUUjuıli stey kaam in Dİfıkılt siçuEYşınz",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Automotive safety engineers calibrate usually collision sensors and test battery cooling systems before approving new electric vehicle models.",
-        "pron": "ootıMOUtiv SEYFti encıNİİRZ KElıbreyt YUUjuıli kıLİjın SENsırz end test BEtıri KUUling SİStımz biFOOR ıPRUUVing nyuu iLEKtrik Vİİıkıl MAdılz",
+        "en": "Firefighters always help fast and stay usually calm in difficult situations.",
+        "pron": "FAYırfaytırz OOLveyz help fest end stey YUUjuıli kaam in Dİfıkılt siçuEYşınz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('calibrate') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('stay') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Çoğul öznelerle ('Firefighters') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('stay') kullanılır.",
+    "expEN": "With plural subjects ('Firefighters'), use the base verb ('stay') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('Firefighters') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('stay')."
   },
   {
     "level": "B1",
@@ -41260,51 +41260,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski liman demiryolu avlusunu sürdürülebilir bir kent tarımı yerleşkesine dönüştürmeden önce yük istasyonunun yanında eskiden tuğla bir soğuk hava deposu vardı.",
-    "ua": "По́руч із ванта́жною ста́нцією рані́ше був цегляни́й холоди́льний склад, пе́рш ніж мі́сто перетвори́ло ста́рий порто́вий залізни́чний двір на ка́мпус місько́го ферме́рства.",
-    "uaPron": "POruç iz vanTAJnoyu STANtsiyeyu raNİşe buv tsehlyaNIY holoDİLnyy sklad, perş nij MİSto peretvoRIlo STAryy porTOvyy zalizNIÇnyy dvir na KAMpus misKOho FERmerstva",
+    "category": "Geçmiş Alışkanlık - Seyahat ve İletişim (used to carry)",
+    "tr": "Babam dışarı çıkarken eskiden çantasında her zaman küçük bir el feneri taşırdı.",
+    "ua": "Мій та́то рані́ше за́вжди носи́в мале́нький ліхта́рик у су́мці, коли́ вихо́див на ву́лицю.",
+    "uaPron": "miy TAto raNİşe ZAVjdı noSIV maLENkıy lihTAryk u SUMtsi, koLI vıHOdıv na VUlıtsyu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a brick cold-storage warehouse beside the freight station before the city converted the old harbor rail yard into a sustainable urban farming campus.",
-        "pron": "deır yuus tuu bii ı brik kould-STOORıc VEIRhaus biSAYD dı freyt STEYşın biFOOR dı Sİti kınVÖRtıd di ould HAARbır reyl yaard İNtu ı sısTEYnıbıl ÖRbın FAARming KEMpıs",
+        "en": "My father use to carry a small flashlight in his bag.",
+        "pron": "may FAAdır yuus tuu KEri ı smool FLEŞlayt in hiz beg",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a brick cold-storage warehouse beside the freight station before the city converted the old harbor rail yard into a sustainable urban farming campus.",
-        "pron": "deır yuust tuu hev ı brik kould-STOORıc VEIRhaus biSAYD dı freyt STEYşın biFOOR dı Sİti kınVÖRtıd di ould HAARbır reyl yaard İNtu ı sısTEYnıbıl ÖRbın FAARming KEMpıs",
+        "en": "My father used to carrying a small flashlight in his bag.",
+        "pron": "may FAAdır yuust tuu KEriing ı smool FLEŞlayt in hiz beg",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir deponun var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('carry') kullanılır."
       },
       {
-        "en": "There usually is a brick cold-storage warehouse beside the freight station before the city converted the old harbor rail yard into a sustainable urban farming campus.",
-        "pron": "deır YUUjuıli iz ı brik kould-STOORıc VEIRhaus biSAYD dı freyt STEYşın biFOOR dı Sİti kınVÖRtıd di ould HAARbır reyl yaard İNtu ı sısTEYnıbıl ÖRbın FAARming KEMpıs",
+        "en": "My father usually carries a small flashlight in his bag.",
+        "pron": "may FAAdır YUUjuıli KEriz ı smool FLEŞlayt in hiz beg",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually carries' şimdiki zamanı anlatır; geçmişteki alışkanlık ('eskiden taşırdı') için 'used to carry' gerekir."
       },
       {
-        "en": "There used to be a brick cold-storage warehouse beside the freight station before the city converted the old harbor rail yard into a sustainable urban farming campus.",
-        "pron": "deır yuust tuu bii ı brik kould-STOORıc VEIRhaus biSAYD dı freyt STEYşın biFOOR dı Sİti kınVÖRtıd di ould HAARbır reyl yaard İNtu ı sısTEYnıbıl ÖRbın FAARming KEMpıs",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My father used to carry a small flashlight in his bag.",
+        "pron": "may FAAdır yuust tuu KEri ı smool FLEŞlayt in hiz beg",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a brick cold-storage warehouse beside the freight station before the city converted the old harbor rail yard into a sustainable urban farming campus.",
-        "pron": "deır vaz yuust tuu bii ı brik kould-STOORıc VEIRhaus biSAYD dı freyt STEYşın biFOOR dı Sİti kınVÖRtıd di ould HAARbır reyl yaard İNtu ı sısTEYnıbıl ÖRbın FAARming KEMpıs",
+        "en": "My father was used to carry a small flashlight in his bag.",
+        "pron": "may FAAdır vaz yuust tuu KEri ı smool FLEŞlayt in hiz beg",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan alışkanlıkları anlatmak için 'used to + yalın fiil (carry)' kullanılır.",
+    "expEN": "Use 'used to + base verb (carry)' to describe regular habits in the past.",
+    "expUA": "Для регулярних звичок у минулому вживається 'used to + початкове дієслово (carry)'."
   },
   {
     "level": "B1",
@@ -41505,51 +41505,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Malzeme Mühendisliği ve Kalite Testi (Usually + Present Simple)",
-    "tr": "Metalurji mühendisleri yeni köprü kirişlerini onaylamadan önce genellikle kaynak dikişlerini inceler ve çekme dayanımı testlerini doğrularlar.",
-    "ua": "Інжене́ри-металу́рги зазвича́й огляда́ють зва́рні шви та перевіря́ють те́сти на мі́цність при розтя́гуванні пе́ред схва́ленням нови́х мостови́х ба́лок.",
-    "uaPron": "injeNErı-metaLURhı zazvıÇAY ohlyaDAyut ZVARni şvı ta pereviRYAyut TEStı na MİTSnist prı rozTYAhuvanni PEred SHVAlennyam noVIH mostoVIH BAlok",
+    "category": "Şimdiki Alışkanlık - İş ve Planlama (Usually + Present Simple)",
+    "tr": "Patronum haftalık programı genellikle cuma öğleden sonra planlar.",
+    "ua": "Мій бос зазвича́й плану́є тижне́вий ро́зклад у п'я́тницю вде́нь.",
+    "uaPron": "miy bos zazvıÇAY plaNUye tıjNEvyy ROZklad u PYATnıtsyu vden",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Metallurgical engineers use to inspect weld seams and verify tensile strength tests before approving new bridge girders.",
-        "pron": "metıLÖRcıkıl encıNİİRZ yuus tuu inSPEKT veld siimz end VErıfay TENsıl strenθ tests biFOOR ıPRUUVing nyuu bric GÖRdırz",
+        "en": "My boss use to plan the weekly schedule on Friday afternoon.",
+        "pron": "may boos yuus tuu plen dı VİİKli SKEcuul on FRAYdey eftırNUUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Metallurgical engineers usually inspects weld seams and verifies tensile strength tests before approving new bridge girders.",
-        "pron": "metıLÖRcıkıl encıNİİRZ YUUjuıli inSPEKTS veld siimz end VErıfayz TENsıl strenθ tests biFOOR ıPRUUVing nyuu bric GÖRdırz",
+        "en": "My boss usually plan the weekly schedule on Friday afternoon.",
+        "pron": "may boos YUUjuıli plen dı VİİKli SKEcuul on FRAYdey eftırNUUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Metallurgical engineers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My boss' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (plans)."
       },
       {
-        "en": "Metallurgical engineers used to inspect weld seams and verify tensile strength tests before approving new bridge girders.",
-        "pron": "metıLÖRcıkıl encıNİİRZ yuust tuu inSPEKT veld siimz end VErıfay TENsıl strenθ tests biFOOR ıPRUUVing nyuu bric GÖRdırz",
+        "en": "My boss used to plan the weekly schedule on Friday afternoon.",
+        "pron": "may boos yuust tuu plen dı VİİKli SKEcuul on FRAYdey eftırNUUN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually inspect' gerekir."
+        "whyNotTR": "'used to plan' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually plans' gerekir."
       },
       {
-        "en": "Metallurgical engineers usually inspect weld seams and verify tensile strength tests before approving new bridge girders.",
-        "pron": "metıLÖRcıkıl encıNİİRZ YUUjuıli inSPEKT veld siimz end VErıfay TENsıl strenθ tests biFOOR ıPRUUVing nyuu bric GÖRdırz",
+        "en": "My boss usually plans the weekly schedule on Friday afternoon.",
+        "pron": "may boos YUUjuıli plenz dı VİİKli SKEcuul on FRAYdey eftırNUUN",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Metallurgical engineers inspect usually weld seams and verify tensile strength tests before approving new bridge girders.",
-        "pron": "metıLÖRcıkıl encıNİİRZ inSPEKT YUUjuıli veld siimz end VErıfay TENsıl strenθ tests biFOOR ıPRUUVing nyuu bric GÖRdırz",
+        "en": "My boss plans usually the weekly schedule on Friday afternoon.",
+        "pron": "may boos plenz YUUjuıli dı VİİKli SKEcuul on FRAYdey eftırNUUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('plans') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('My boss') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My boss'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('My boss') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -41897,51 +41897,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Denizcilik ve Sualtı Operasyonu (Usually + Present Simple)",
-    "tr": "Ticari dalgıç ekipleri su altı boru hatlarını onarmadan önce genellikle oksijen tüpü basınçlarını doğrular ve dalış iletişim hatlarını test ederler.",
-    "ua": "Комерці́йні водола́зні брига́ди зазвича́й перевіря́ють тиск у кисне́вих бало́нах та тесту́ють лі́нії водола́зного зв'язку́ пе́ред ремо́нтом підво́дних трубопрово́дів.",
-    "uaPron": "komerTSİYni vodoLAZni brıHAdı zazvıÇAY pereviRYAyut tısk u kısNEvıh baLOnah ta tesTUyut Lİniyi vodoLAZnoho zvyazKU PEred reMONtom pidVODnıh truboproVOdiv",
+    "category": "Şimdiki Alışkanlık - Mahalle ve Ulaşım (Usually + Present Simple)",
+    "tr": "Mahalle sakinleri şehir merkezine gitmek için genellikle eski köprüyü geçerler.",
+    "ua": "Місце́ві ме́шканці зазвича́й переходять стари́й міст, щоб піти́ в центр мі́ста.",
+    "uaPron": "misTSEvi MEşkantsi zazvıÇAY pereHOdyat staRIY mist, şçob piTI v tsentr MİSta",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Commercial diving teams use to verify oxygen tank pressures and test diving communication lines before repairing underwater pipelines.",
-        "pron": "kıMÖRşıl DAYving tiimz yuus tuu VErıfay AKsıcın tenk PREşırz end test DAYving kımyuunıKEYşın laynz biFOOR riPEIRing andırVOtır PAYPlaynz",
+        "en": "Local residents use to cross the old bridge to go downtown.",
+        "pron": "LOUkıl REzıdınts yuus tuu kroos di ould bric tuu gou daunTAUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman güvenlik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Commercial diving teams usually verifies oxygen tank pressures and tests diving communication lines before repairing underwater pipelines.",
-        "pron": "kıMÖRşıl DAYving tiimz YUUjuıli VErıfayz AKsıcın tenk PREşırz end tests DAYving kımyuunıKEYşın laynz biFOOR riPEIRing andırVOtır PAYPlaynz",
+        "en": "Local residents usually crosses the old bridge to go downtown.",
+        "pron": "LOUkıl REzıdınts YUUjuıli KROOsız di ould bric tuu gou daunTAUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Commercial diving teams' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'Local residents' çoğul özne olduğu için Geniş Zamanda fiile '-es' takısı eklenmez."
       },
       {
-        "en": "Commercial diving teams usually verify oxygen tank pressures and test diving communication lines before repairing underwater pipelines.",
-        "pron": "kıMÖRşıl DAYving tiimz YUUjuıli VErıfay AKsıcın tenk PREşırz end test DAYving kımyuunıKEYşın laynz biFOOR riPEIRing andırVOtır PAYPlaynz",
+        "en": "Local residents usually cross the old bridge to go downtown.",
+        "pron": "LOUkıl REzıdınts YUUjuıli kroos di ould bric tuu gou daunTAUN",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Commercial diving teams used to verify oxygen tank pressures and test diving communication lines before repairing underwater pipelines.",
-        "pron": "kıMÖRşıl DAYving tiimz yuust tuu VErıfay AKsıcın tenk PREşırz end test DAYving kımyuunıKEYşın laynz biFOOR riPEIRing andırVOtır PAYPlaynz",
+        "en": "Local residents used to cross the old bridge to go downtown.",
+        "pron": "LOUkıl REzıdınts yuust tuu kroos di ould bric tuu gou daunTAUN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to verify' dalgıç ekiplerinin artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to cross' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually cross' gerekir."
       },
       {
-        "en": "Commercial diving teams verify usually oxygen tank pressures and test diving communication lines before repairing underwater pipelines.",
-        "pron": "kıMÖRşıl DAYving tiimz VErıfay YUUjuıli AKsıcın tenk PREşırz end test DAYving kımyuunıKEYşın laynz biFOOR riPEIRing andırVOtır PAYPlaynz",
+        "en": "Local residents cross usually the old bridge to go downtown.",
+        "pron": "LOUkıl REzıdınts kroos YUUjuıli di ould bric tuu gou daunTAUN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('verify') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('cross') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Commercial diving teams) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('verify', 'test') kullanılır.",
-    "expEN": "With plural subjects (Commercial diving teams), use base verbs ('verify', 'test') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Commercial diving teams) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('verify', 'test')."
+    "expTR": "Çoğul öznelerle ('Local residents') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('cross') kullanılır.",
+    "expEN": "With plural subjects ('Local residents'), use the base verb ('cross') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('Local residents') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('cross')."
   },
   {
     "level": "B1",
@@ -41995,51 +41995,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Deniz Mühendisliği ve Tersane Kontrolü (Usually + Present Simple)",
-    "tr": "Gemi inşa mühendisleri yeni bir araştırma gemisini suya indirmeden önce genellikle pervane şaftlarını inceler ve denge tankı pompalarını test ederler.",
-    "ua": "Кораблебудівні інжене́ри зазвича́й огляда́ють гребні́ вали́ та тесту́ють насо́си бала́стних цисте́рн пе́ред спу́ском на во́ду ново́го дослі́дницького су́дна.",
-    "uaPron": "korablebudivNİ injeNErı zazvıÇAY ohlyaDAyut hrebNİ vaLI ta tesTUyut naSOsı baLAStnıh tsısTERN PEred SPUskom na VOdu noVOho dosLİDnıtskoho SUDna",
+    "category": "Şimdiki Alışkanlık - Spor ve Motivasyon (Usually + Present Simple)",
+    "tr": "Antrenör zor bir maçtan sonra genellikle takımı cesaretlendirir.",
+    "ua": "Тре́нер зазвича́й підбадьо́рює кома́нду пі́сля скла́дної гри.",
+    "uaPron": "TREner zazvıÇAY pidbaDYOryuye koMANdu PİSlya sklaDNOyi hrı",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Naval architects use to inspect propeller shafts and test ballast tank pumps before launching a new research vessel.",
-        "pron": "NEYvıl AARkıtekts yuus tuu inSPEKT prıPElır şefts end test BElıst tenk pamps biFOOR LOONçing ı nyuu riSÖRÇ VEsıl",
+        "en": "The coach use to encourage the team after a difficult game.",
+        "pron": "dı kouç yuus tuu inKÖric dı tiim AFtır ı Dİfıkılt geym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Naval architects usually inspects propeller shafts and tests ballast tank pumps before launching a new research vessel.",
-        "pron": "NEYvıl AARkıtekts YUUjuıli inSPEKTS prıPElır şefts end tests BElıst tenk pamps biFOOR LOONçing ı nyuu riSÖRÇ VEsıl",
+        "en": "The coach usually encourage the team after a difficult game.",
+        "pron": "dı kouç YUUjuıli inKÖric dı tiim AFtır ı Dİfıkılt geym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Naval architects' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'The coach' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (encourages)."
       },
       {
-        "en": "Naval architects used to inspect propeller shafts and test ballast tank pumps before launching a new research vessel.",
-        "pron": "NEYvıl AARkıtekts yuust tuu inSPEKT prıPElır şefts end test BElıst tenk pamps biFOOR LOONçing ı nyuu riSÖRÇ VEsıl",
+        "en": "The coach used to encourage the team after a difficult game.",
+        "pron": "dı kouç yuust tuu inKÖric dı tiim AFtır ı Dİfıkılt geym",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually inspect' gerekir."
+        "whyNotTR": "'used to encourage' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually encourages' gerekir."
       },
       {
-        "en": "Naval architects usually inspect propeller shafts and test ballast tank pumps before launching a new research vessel.",
-        "pron": "NEYvıl AARkıtekts YUUjuıli inSPEKT prıPElır şefts end test BElıst tenk pamps biFOOR LOONçing ı nyuu riSÖRÇ VEsıl",
+        "en": "The coach usually encourages the team after a difficult game.",
+        "pron": "dı kouç YUUjuıli inKÖricız dı tiim AFtır ı Dİfıkılt geym",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Naval architects inspect usually propeller shafts and test ballast tank pumps before launching a new research vessel.",
-        "pron": "NEYvıl AARkıtekts inSPEKT YUUjuıli prıPElır şefts end test BElıst tenk pamps biFOOR LOONçing ı nyuu riSÖRÇ VEsıl",
+        "en": "The coach encourages usually the team after a difficult game.",
+        "pron": "dı kouç inKÖricız YUUjuıli dı tiim AFtır ı Dİfıkılt geym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('encourages') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('The coach') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('The coach'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('The coach') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -42240,51 +42240,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski değirmen kompleksini sürdürülebilir bir temiz enerji sergi merkezine dönüştürmeden önce su kanalının yanında eskiden tuğla bir tahıl öğütme atölyesi vardı.",
-    "ua": "По́руч із водяни́м кана́лом рані́ше була́ цегляна́ зерноме́льна майсте́рня, пе́рш ніж мі́сто перетвори́ло ста́рий млино́вий ко́мплекс на виста́вковий центр чи́стої ене́ргії.",
-    "uaPron": "POruç iz vodyaNIM kaNAlom raNİşe buLA tsehlyaNA zernoMELna maySTERnya, perş nij MİSto peretvoRIlo STAryy mlınOVyy KOMpleks na vısTAVkovyy tsentr ÇIStiyi eNERhiyi",
+    "category": "Geçmiş Alışkanlık - Eğitim ve Kütüphane (used to borrow)",
+    "tr": "Üniversite kütüphanesinden eskiden her hafta kitap ödünç alırdım.",
+    "ua": "Рані́ше я щоти́жня брав книжки́ в університе́тській бібліоте́ці.",
+    "uaPron": "raNİşe ya şçoTIJnya brav knıjKI v universıTETskiy biblioTEtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a brick grain-milling workshop beside the water canal before the city converted the old mill complex into a sustainable clean-energy exhibition center.",
-        "pron": "deır yuus tuu bii ı brik greyn-Mİling VÖRKşap biSAYD dı VOtır kıNEL biFOOR dı Sİti kınVÖRtıd di ould mil KAMpleks İNtu ı sısTEYnıbıl kliin-ENırci eksıBİşın SENtır",
+        "en": "I use to borrow books from the university library every week.",
+        "pron": "ay yuus tuu BArou buks fram dı yuunıVÖÖrsıti LAYbreri EVri viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a brick grain-milling workshop beside the water canal before the city converted the old mill complex into a sustainable clean-energy exhibition center.",
-        "pron": "deır yuust tuu hev ı brik greyn-Mİling VÖRKşap biSAYD dı VOtır kıNEL biFOOR dı Sİti kınVÖRtıd di ould mil KAMpleks İNtu ı sısTEYnıbıl kliin-ENırci eksıBİşın SENtır",
+        "en": "I used to borrowing books from the university library every week.",
+        "pron": "ay yuust tuu BArouing buks fram dı yuunıVÖÖrsıti LAYbreri EVri viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir atölyenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('borrow') kullanılır."
       },
       {
-        "en": "There usually is a brick grain-milling workshop beside the water canal before the city converted the old mill complex into a sustainable clean-energy exhibition center.",
-        "pron": "deır YUUjuıli iz ı brik greyn-Mİling VÖRKşap biSAYD dı VOtır kıNEL biFOOR dı Sİti kınVÖRtıd di ould mil KAMpleks İNtu ı sısTEYnıbıl kliin-ENırci eksıBİşın SENtır",
+        "en": "I usually borrow books from the university library every week.",
+        "pron": "ay YUUjuıli BArou buks fram dı yuunıVÖÖrsıti LAYbreri EVri viik",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually borrow' şimdiki zamanı anlatır; geçmişteki alışkanlık ('eskiden alırdım') için 'used to borrow' gerekir."
       },
       {
-        "en": "There used to be a brick grain-milling workshop beside the water canal before the city converted the old mill complex into a sustainable clean-energy exhibition center.",
-        "pron": "deır yuust tuu bii ı brik greyn-Mİling VÖRKşap biSAYD dı VOtır kıNEL biFOOR dı Sİti kınVÖRtıd di ould mil KAMpleks İNtu ı sısTEYnıbıl kliin-ENırci eksıBİşın SENtır",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "I used to borrow books from the university library every week.",
+        "pron": "ay yuust tuu BArou buks fram dı yuunıVÖÖrsıti LAYbreri EVri viik",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a brick grain-milling workshop beside the water canal before the city converted the old mill complex into a sustainable clean-energy exhibition center.",
-        "pron": "deır vaz yuust tuu bii ı brik greyn-Mİling VÖRKşap biSAYD dı VOtır kıNEL biFOOR dı Sİti kınVÖRtıd di ould mil KAMpleks İNtu ı sısTEYnıbıl kliin-ENırci eksıBİşın SENtır",
+        "en": "I was used to borrow books from the university library every week.",
+        "pron": "ay vaz yuust tuu BArou buks fram dı yuunıVÖÖrsıti LAYbreri EVri viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan ama artık yapılmayan alışkanlıklar için 'used to + yalın fiil (borrow)' kullanılır.",
+    "expEN": "Use 'used to + base verb (borrow)' for regular habits in the past that have ended.",
+    "expUA": "Для регулярних звичок у минулому, які вже закінчилися, вживається 'used to + початкове дієслово (borrow)'."
   },
   {
     "level": "B1",
@@ -42485,95 +42485,95 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Yenilenebilir Enerji ve Şebeke Kontrolü (Usually + Present Simple)",
-    "tr": "Biyogaz santrali mühendisleri enerji üretimine başlamadan önce genellikle metan saflık sensörlerini kalibre eder ve basınç tahliye vanalarını kontrol ederler.",
-    "ua": "Інжене́ри біога́зових електроста́нцій зазвича́й калібру́ють да́тчики чистоти́ мета́ну та перевіря́ють кла́пани скида́ння ти́ску пе́ред початко́м виро́бництва ене́ргії.",
-    "uaPron": "injeNErı bioHAzovıh elektroSTANtsiy zazvıÇAY kalibRUyut DATçıkı çıstoTI meTAnu ta pereviRYAyut KLApanı skıDANnya TIsku PEred poçatKOM vırobNITStva eNERhiyi",
+    "category": "Şimdiki Alışkanlık - Günlük Sorunlar ve İletişim (Usually + Present Simple)",
+    "tr": "Tamirci bize sorunun nedenini genellikle açıkça söyler.",
+    "ua": "Меха́нік зазвича́й чі́тко поясню́є нам причи́ну пробле́ми.",
+    "uaPron": "meHAnik zazvıÇAY ÇİTko poYASnyuye nam prıÇInu proBLEmı",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Biogas plant engineers use to calibrate methane purity sensors and inspect pressure relief valves before starting power generation.",
-        "pron": "BAYouges plent encıNİİRZ yuus tuu KElıbreyt MEθeyn PYUUrıti SENsırz end inSPEKT PREşır riLİİF velvz biFOOR STAARting PAUır cenıREYşın",
+        "en": "The mechanic use to explain the reason for the problem to us.",
+        "pron": "dı mıKEnik yuus tuu iksPLEYN dı Rİİzın for dı PRAblım tuu as",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Biogas plant engineers usually calibrates methane purity sensors and inspects pressure relief valves before starting power generation.",
-        "pron": "BAYouges plent encıNİİRZ YUUjuıli KElıbreyts MEθeyn PYUUrıti SENsırz end inSPEKTS PREşır riLİİF velvz biFOOR STAARting PAUır cenıREYşın",
+        "en": "The mechanic usually explain the reason for the problem to us.",
+        "pron": "dı mıKEnik YUUjuıli iksPLEYN dı Rİİzın for dı PRAblım tuu as",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Biogas plant engineers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'The mechanic' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (explains)."
       },
       {
-        "en": "Biogas plant engineers used to calibrate methane purity sensors and inspect pressure relief valves before starting power generation.",
-        "pron": "BAYouges plent encıNİİRZ yuust tuu KElıbreyt MEθeyn PYUUrıti SENsırz end inSPEKT PREşır riLİİF velvz biFOOR STAARting PAUır cenıREYşın",
+        "en": "The mechanic used to explain the reason for the problem to us.",
+        "pron": "dı mıKEnik yuust tuu iksPLEYN dı Rİİzın for dı PRAblım tuu as",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to calibrate' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually calibrate' gerekir."
+        "whyNotTR": "'used to explain' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually explains' gerekir."
       },
       {
-        "en": "Biogas plant engineers usually calibrate methane purity sensors and inspect pressure relief valves before starting power generation.",
-        "pron": "BAYouges plent encıNİİRZ YUUjuıli KElıbreyt MEθeyn PYUUrıti SENsırz end inSPEKT PREşır riLİİF velvz biFOOR STAARting PAUır cenıREYşın",
+        "en": "The mechanic usually explains the reason for the problem to us.",
+        "pron": "dı mıKEnik YUUjuıli iksPLEYNZ dı Rİİzın for dı PRAblım tuu as",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Biogas plant engineers calibrate usually methane purity sensors and inspect pressure relief valves before starting power generation.",
-        "pron": "BAYouges plent encıNİİRZ KElıbreyt YUUjuıli MEθeyn PYUUrıti SENsırz end inSPEKT PREşır riLİİF velvz biFOOR STAARting PAUır cenıREYşın",
+        "en": "The mechanic explains usually the reason for the problem to us.",
+        "pron": "dı mıKEnik iksPLEYNZ YUUjuıli dı Rİİzın for dı PRAblım tuu as",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('calibrate') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('explains') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('The mechanic') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('The mechanic'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('The mechanic') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Yazılım Geliştirme (didn't use to)",
-    "tr": "Baş yazılım mimarımız otomatik dağıtım hatlarını kurmadan önce bulut sunucu güncellemelerini eskiden mesai saatleri dışında yayınlamazdı.",
-    "ua": "Наш голо́вний архіте́ктор програ́много забезпе́чення рані́ше не випуска́в оно́влення хма́рних се́рверів у неробо́чий час, пе́рш ніж налаштува́в автоматизо́вані конве́єри розгорта́ння.",
-    "uaPron": "naş hoLOVnyy arhiTEKtor proHRAMnoho zabezPEçennya raNİşe ne vıpusKAV oNOVlennya HMARnıh SERveriv u neroBOçıy ças, perş nij nalaştuVAV avtomatıZOvani konVEyerı rozhorTANnya",
+    "category": "Geçmiş Alışkanlık Olumsuz - İş ve Günlük Yaşam (didn't use to)",
+    "tr": "İş arkadaşım sabah toplantısından önce eskiden kahve içmezdi.",
+    "ua": "Мій коле́га рані́ше не пив ка́ву пе́ред ра́нковою нара́дою.",
+    "uaPron": "miy koLEha raNİşe ne pıv KAvu PEred RANkovoyu naRAdoyu",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Our lead software architect didn't use to deploy cloud server updates outside business hours before he configured automated deployment pipelines.",
-        "pron": "aur liid SOOFTveır AARkıtekt Dİdınt yuus tuu diPLOY klaud SÖRvır APdeyts autSAYD Bİznıs aurz biFOOR hii kınFİgyırd OOtımeytıd diPLOYmınt PAYPlaynz",
+        "en": "My colleague didn't use to drink coffee before the morning meeting.",
+        "pron": "may KAliig Dİdınt yuus tuu drink KOOFi biFOOR dı MOORning Mİİting",
         "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "Our lead software architect didn't used to deploy cloud server updates outside business hours before he configured automated deployment pipelines.",
-        "pron": "aur liid SOOFTveır AARkıtekt Dİdınt yuust tuu diPLOY klaud SÖRvır APdeyts autSAYD Bİznıs aurz biFOOR hii kınFİgyırd OOtımeytıd diPLOYmınt PAYPlaynz",
+        "en": "My colleague didn't used to drink coffee before the morning meeting.",
+        "pron": "may KAliig Dİdınt yuust tuu drink KOOFi biFOOR dı MOORning Mİİting",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
       },
       {
-        "en": "Our lead software architect doesn't use to deploy cloud server updates outside business hours before he configured automated deployment pipelines.",
-        "pron": "aur liid SOOFTveır AARkıtekt DAZınt yuus tuu diPLOY klaud SÖRvır APdeyts autSAYD Bİznıs aurz biFOOR hii kınFİgyırd OOtımeytıd diPLOYmınt PAYPlaynz",
+        "en": "My colleague doesn't use to drink coffee before the morning meeting.",
+        "pron": "may KAliig DAZınt yuus tuu drink KOOFi biFOOR dı MOORning Mİİting",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki bir durumu olumsuz yaparken 'doesn't' değil 'didn't' yardımcı fiili kullanılır."
       },
       {
-        "en": "Our lead software architect wasn't use to deploy cloud server updates outside business hours before he configured automated deployment pipelines.",
-        "pron": "aur liid SOOFTveır AARkıtekt VOzınt yuus tuu diPLOY klaud SÖRvır APdeyts autSAYD Bİznıs aurz biFOOR hii kınFİgyırd OOtımeytıd diPLOYmınt PAYPlaynz",
+        "en": "My colleague wasn't use to drink coffee before the morning meeting.",
+        "pron": "may KAliig VOzınt yuus tuu drink KOOFi biFOOR dı MOORning Mİİting",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
       },
       {
-        "en": "Our lead software architect didn't use to deployed cloud server updates outside business hours before he configured automated deployment pipelines.",
-        "pron": "aur liid SOOFTveır AARkıtekt Dİdınt yuus tuu diPLOYD klaud SÖRvır APdeyts autSAYD Bİznıs aurz biFOOR hii kınFİgyırd OOtımeytıd diPLOYmınt PAYPlaynz",
+        "en": "My colleague didn't use to drank coffee before the morning meeting.",
+        "pron": "may KAliig Dİdınt yuus tuu drenk KOOFi biFOOR dı MOORning Mİİting",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'didn't use to' kalıbından sonra fiilin 2. hâli ('deployed') değil, yalın hâli ('deploy') kullanılır."
+        "whyNotTR": "'didn't use to' kalıbından sonra fiilin 2. hâli ('drank') değil, yalın hâli ('drink') kullanılır."
       }
     ],
     "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
@@ -42877,51 +42877,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Enerji ve Şebeke Operasyonu (Usually + Present Simple)",
-    "tr": "Jeotermal saha teknisyenleri derin kuyu pompalarını çalıştırmadan önce genellikle kuyu başı basınç göstergelerini inceler ve mineral birikimi filtrelerini kontrol ederler.",
-    "ua": "Те́хніки геотерма́льних родо́вищ зазвича́й огляда́ють мано́метри на ги́рлі свердлови́ни та перевіря́ють фі́льтри мінера́льних ві́дкладень пе́ред за́пуском глиби́нних насо́сів.",
-    "uaPron": "TEHnikı heoterMALnıh roDOvışç zazvıÇAY ohlyaDAyut maNOmetrı na HIRli sverdloVInı ta pereviRYAyut FİLtrı mineRALnıh VIDkladen PEred ZApuskom hlıBINnıh naSOsiv",
+    "category": "Şimdiki Alışkanlık - İş ve Sosyal Yaşam (Usually + Present Simple)",
+    "tr": "İş arkadaşlarım öğle yemeklerini genellikle sessiz bahçede paylaşırlar.",
+    "ua": "Мої́ коле́ги зазвича́й ді́ляться обі́дом у ти́хому са́ді.",
+    "uaPron": "moYİ koLEhı zazvıÇAY Dİlyatsya oBİdom u TIhomu SAdi",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Geothermal field technicians use to inspect wellhead pressure gauges and check mineral deposit filters before starting deep-well pumps.",
-        "pron": "ciiouΘÖRmıl fiild tekNİşıns yuus tuu inSPEKT VELhed PREşır GEYcız end çek Mİnırıl diPAzıt FİLtırz biFOOR STAARting diip-vel pamps",
+        "en": "My colleagues use to share their lunch in the quiet garden.",
+        "pron": "may KAliigz yuus tuu şeır deır lanç in dı KVAYıt GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman güvenlik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Geothermal field technicians usually inspects wellhead pressure gauges and checks mineral deposit filters before starting deep-well pumps.",
-        "pron": "ciiouΘÖRmıl fiild tekNİşıns YUUjuıli inSPEKTS VELhed PREşır GEYcız end çeks Mİnırıl diPAzıt FİLtırz biFOOR STAARting diip-vel pamps",
+        "en": "My colleagues usually shares their lunch in the quiet garden.",
+        "pron": "may KAliigz YUUjuıli şeırz deır lanç in dı KVAYıt GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Geothermal field technicians' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'My colleagues' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Geothermal field technicians usually inspect wellhead pressure gauges and check mineral deposit filters before starting deep-well pumps.",
-        "pron": "ciiouΘÖRmıl fiild tekNİşıns YUUjuıli inSPEKT VELhed PREşır GEYcız end çek Mİnırıl diPAzıt FİLtırz biFOOR STAARting diip-vel pamps",
+        "en": "My colleagues usually share their lunch in the quiet garden.",
+        "pron": "may KAliigz YUUjuıli şeır deır lanç in dı KVAYıt GAARdın",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Geothermal field technicians used to inspect wellhead pressure gauges and check mineral deposit filters before starting deep-well pumps.",
-        "pron": "ciiouΘÖRmıl fiild tekNİşıns yuust tuu inSPEKT VELhed PREşır GEYcız end çek Mİnırıl diPAzıt FİLtırz biFOOR STAARting diip-vel pamps",
+        "en": "My colleagues used to share their lunch in the quiet garden.",
+        "pron": "may KAliigz yuust tuu şeır deır lanç in dı KVAYıt GAARdın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' teknisyenlerin artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to share' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually share' gerekir."
       },
       {
-        "en": "Geothermal field technicians inspect usually wellhead pressure gauges and check mineral deposit filters before starting deep-well pumps.",
-        "pron": "ciiouΘÖRmıl fiild tekNİşıns inSPEKT YUUjuıli VELhed PREşır GEYcız end çek Mİnırıl diPAzıt FİLtırz biFOOR STAARting diip-vel pamps",
+        "en": "My colleagues share usually their lunch in the quiet garden.",
+        "pron": "may KAliigz şeır YUUjuıli deır lanç in dı KVAYıt GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('share') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Geothermal field technicians) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('inspect', 'check') kullanılır.",
-    "expEN": "With plural subjects (Geothermal field technicians), use base verbs ('inspect', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Geothermal field technicians) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'check')."
+    "expTR": "Çoğul öznelerle ('My colleagues') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('share') kullanılır.",
+    "expEN": "With plural subjects ('My colleagues'), use the base verb ('share') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('My colleagues') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('share')."
   },
   {
     "level": "B1",
@@ -42975,95 +42975,95 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Tarım ve Gıda Teknolojisi Kontrolü (Usually + Present Simple)",
-    "tr": "Gıda güvenliği müfettişleri tahıl silolarını ihracat için onaylamadan önce genellikle nem sensörlerini kontrol eder ve mikotoksin laboratuvar testlerini doğrularlar.",
-    "ua": "Інспе́ктори з безпе́ки харчови́х проду́ктів зазвича́й перевіря́ють да́тчики воло́гості та звіря́ють лаборато́рні ана́лізи на мікотокси́ни пе́ред схва́ленням зернови́х си́лосів для е́кспорту.",
-    "uaPron": "insPEKtorı z bezPEkı harçoVIH proDUKtiv zazvıÇAY pereviRYAyut DATçıkı voLOhosti ta zviRYAyut laboraTORni aNAlizı na mikotokSInı PEred SHVAlennyam zernoVIH SIlosiv dlya EKSportu",
+    "category": "Şimdiki Alışkanlık - Şehir ve Yardımlaşma (Usually + Present Simple)",
+    "tr": "Polis memuru turistlerin doğru sokağı bulmasına genellikle yardım eder.",
+    "ua": "Офіце́р полі́ції зазвича́й допомага́є тури́стам знайти́ пра́вильну ву́лицю.",
+    "uaPron": "ofiTSER poLİtsiyi zazvıÇAY dopomaHAye tuRIStam znayTI PRAvılnu VUlıtsyu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Food safety inspectors use to check moisture sensors and verify mycotoxin lab tests before approving grain silos for export.",
-        "pron": "fuud SEYFti inSPEKtırz yuus tuu çek MOYSçır SENsırz end VErıfay maykouTAKsın leb tests biFOOR ıPRUUVing greyn SAYlouz for EKspoort",
+        "en": "The police officer use to help tourists find the right street.",
+        "pron": "dı pıLİİS Afısır yuus tuu help TUUrısts faynd dı rayt striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Food safety inspectors usually checks moisture sensors and verifies mycotoxin lab tests before approving grain silos for export.",
-        "pron": "fuud SEYFti inSPEKtırz YUUjuıli çeks MOYSçır SENsırz end VErıfayz maykouTAKsın leb tests biFOOR ıPRUUVing greyn SAYlouz for EKspoort",
+        "en": "The police officer usually help tourists find the right street.",
+        "pron": "dı pıLİİS Afısır YUUjuıli help TUUrısts faynd dı rayt striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Food safety inspectors' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'The police officer' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (helps)."
       },
       {
-        "en": "Food safety inspectors used to check moisture sensors and verify mycotoxin lab tests before approving grain silos for export.",
-        "pron": "fuud SEYFti inSPEKtırz yuust tuu çek MOYSçır SENsırz end VErıfay maykouTAKsın leb tests biFOOR ıPRUUVing greyn SAYlouz for EKspoort",
+        "en": "The police officer used to help tourists find the right street.",
+        "pron": "dı pıLİİS Afısır yuust tuu help TUUrısts faynd dı rayt striit",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to check' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually check' gerekir."
+        "whyNotTR": "'used to help' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually helps' gerekir."
       },
       {
-        "en": "Food safety inspectors usually check moisture sensors and verify mycotoxin lab tests before approving grain silos for export.",
-        "pron": "fuud SEYFti inSPEKtırz YUUjuıli çek MOYSçır SENsırz end VErıfay maykouTAKsın leb tests biFOOR ıPRUUVing greyn SAYlouz for EKspoort",
+        "en": "The police officer usually helps tourists find the right street.",
+        "pron": "dı pıLİİS Afısır YUUjuıli helps TUUrısts faynd dı rayt striit",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Food safety inspectors check usually moisture sensors and verify mycotoxin lab tests before approving grain silos for export.",
-        "pron": "fuud SEYFti inSPEKtırz çek YUUjuıli MOYSçır SENsırz end VErıfay maykouTAKsın leb tests biFOOR ıPRUUVing greyn SAYlouz for EKspoort",
+        "en": "The police officer helps usually tourists find the right street.",
+        "pron": "dı pıLİİS Afısır helps YUUjuıli TUUrısts faynd dı rayt striit",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('check') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('helps') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('The police officer') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('The police officer'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('The police officer') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Alışkanlık Olumsuz - Medya ve Dijital Prodüksiyon (didn't use to)",
-    "tr": "Belgesel yapımcımız bulut tabanlı kurgu iş akışına geçmeden önce ham kamera görüntülerini eskiden uzak sunuculara otomatik olarak yüklemezdi.",
-    "ua": "Наш продю́сер документа́льного кіно́ рані́ше не заванта́жував сирі́ ка́дри з ка́мери на відда́лені се́рвери автомати́чно, пе́рш ніж перейшо́в на хма́рний проце́с монтажу́.",
-    "uaPron": "naş proDYUser dokumenTALnoho kiNO raNİşe ne zavanTAjuvav sıRİ KADrı z KAmerı na vidDAleni SERverı avtomatIÇno, perş nij pereyŞOV na HMARnyy proTSES montaJU",
+    "category": "Geçmiş Alışkanlık Olumsuz - Trafik ve Ulaşım (didn't use to)",
+    "tr": "Kız kardeşim yoğun trafik yüzünden eskiden şehir merkezine araba sürmezdi.",
+    "ua": "Моя́ сестра́ рані́ше не ї́здила маши́ною в це́нтр мі́ста че́рез си́льний тра́фік.",
+    "uaPron": "moYA sesTRA raNİşe ne YİZdıla maŞInoyu v tsentr MİSta ÇErez SILnyy TRAfik",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Our documentary producer didn't use to upload raw camera footage to remote servers automatically before she switched to a cloud-based editing workflow.",
-        "pron": "aur dakyuMENtıri prıDYUUsır Dİdınt yuus tuu APLoud roo KEMrı FUtıc tuu riMOUT SÖRvırz ootıMEtıkli biFOOR şii sviçt tuu ı klaud-beyst Edıting VÖRKflou",
+        "en": "My sister didn't use to drive downtown because of the heavy traffic.",
+        "pron": "may SİStır Dİdınt yuus tuu drayv daunTAUN biKOOZ ov dı HEvi TREfik",
         "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "Our documentary producer didn't used to upload raw camera footage to remote servers automatically before she switched to a cloud-based editing workflow.",
-        "pron": "aur dakyuMENtıri prıDYUUsır Dİdınt yuust tuu APLoud roo KEMrı FUtıc tuu riMOUT SÖRvırz ootıMEtıkli biFOOR şii sviçt tuu ı klaud-beyst Edıting VÖRKflou",
+        "en": "My sister didn't used to drive downtown because of the heavy traffic.",
+        "pron": "may SİStır Dİdınt yuust tuu drayv daunTAUN biKOOZ ov dı HEvi TREfik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
       },
       {
-        "en": "Our documentary producer doesn't use to upload raw camera footage to remote servers automatically before she switched to a cloud-based editing workflow.",
-        "pron": "aur dakyuMENtıri prıDYUUsır DAZınt yuus tuu APLoud roo KEMrı FUtıc tuu riMOUT SÖRvırz ootıMEtıkli biFOOR şii sviçt tuu ı klaud-beyst Edıting VÖRKflou",
+        "en": "My sister doesn't use to drive downtown because of the heavy traffic.",
+        "pron": "may SİStır DAZınt yuus tuu drayv daunTAUN biKOOZ ov dı HEvi TREfik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki bir durumu olumsuz yaparken 'doesn't' değil 'didn't' yardımcı fiili kullanılır."
       },
       {
-        "en": "Our documentary producer wasn't use to upload raw camera footage to remote servers automatically before she switched to a cloud-based editing workflow.",
-        "pron": "aur dakyuMENtıri prıDYUUsır VOzınt yuus tuu APLoud roo KEMrı FUtıc tuu riMOUT SÖRvırz ootıMEtıkli biFOOR şii sviçt tuu ı klaud-beyst Edıting VÖRKflou",
+        "en": "My sister wasn't use to drive downtown because of the heavy traffic.",
+        "pron": "may SİStır VOzınt yuus tuu drayv daunTAUN biKOOZ ov dı HEvi TREfik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
       },
       {
-        "en": "Our documentary producer didn't use to uploaded raw camera footage to remote servers automatically before she switched to a cloud-based editing workflow.",
-        "pron": "aur dakyuMENtıri prıDYUUsır Dİdınt yuus tuu APLoudıd roo KEMrı FUtıc tuu riMOUT SÖRvırz ootıMEtıkli biFOOR şii sviçt tuu ı klaud-beyst Edıting VÖRKflou",
+        "en": "My sister didn't use to drove downtown because of the heavy traffic.",
+        "pron": "may SİStır Dİdınt yuus tuu drouv daunTAUN biKOOZ ov dı HEvi TREfik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'didn't use to' kalıbından sonra fiilin 2. hâli ('uploaded') değil, yalın hâli ('upload') kullanılır."
+        "whyNotTR": "'didn't use to' kalıbından sonra fiilin 2. hâli ('drove') değil, yalın hâli ('drive') kullanılır."
       }
     ],
     "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
@@ -43367,51 +43367,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Havacılık ve Uzay Gözlem Operasyonu (Usually + Present Simple)",
-    "tr": "Yüksek irtifa balon teknisyenleri stratosferik araştırma paketlerini fırlatmadan önce genellikle telemetri vericilerini test eder ve paraşüt açılma mekanizmalarını kontrol ederler.",
-    "ua": "Те́хніки висо́тних аероста́тів зазвича́й тесту́ють телеметри́чні передавачі́ та перевіря́ють механі́зми розкриття́ парашу́тів пе́ред за́пуском стратосфе́рних дослі́дницьких модулів.",
-    "uaPron": "TEHnikı vıSOTnıh aeroSTAtiv zazvıÇAY tesTUyut telemetRIÇni peredavaÇİ ta pereviRYAyut mehaNİZmı rozkrıtTYA paraŞUtiv PEred ZApuskom stratosFERnıh dosLİDnıtskıh MOduliv",
+    "category": "Şimdiki Alışkanlık - İletişim ve Sosyal Hayat (Usually + Present Simple)",
+    "tr": "Gençler uzun sohbetler için genellikle sessiz bir kafeyi tercih ederler.",
+    "ua": "Мо́лодь зазвича́й відда́є перева́гу ти́хій кав'я́рні для до́вгих розмо́в.",
+    "uaPron": "MOlod zazvıÇAY viddaYE pereVAhu TIhiy kavYARni dlya DOVhıh rozMOV",
     "correctIndex": 2,
     "options": [
       {
-        "en": "High-altitude balloon technicians use to test telemetry transmitters and check parachute release mechanisms before launching stratospheric research payloads.",
-        "pron": "hay-ELtıtyuud bıLUUN tekNİşıns yuus tuu test tıLEmıtri trensMİtırz end çek PErışuut riLİİS MEkınızımz biFOOR LOONçing stretısFErik riSÖRÇ PEYloudz",
+        "en": "Young people use to prefer a quiet cafe for long conversations.",
+        "pron": "yang Pİİpıl yuus tuu priFÖR ı KVAYıt keFEY for loong kanvırSEYşınz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman güvenlik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "High-altitude balloon technicians usually tests telemetry transmitters and checks parachute release mechanisms before launching stratospheric research payloads.",
-        "pron": "hay-ELtıtyuud bıLUUN tekNİşıns YUUjuıli tests tıLEmıtri trensMİtırz end çeks PErışuut riLİİS MEkınızımz biFOOR LOONçing stretısFErik riSÖRÇ PEYloudz",
+        "en": "Young people usually prefers a quiet cafe for long conversations.",
+        "pron": "yang Pİİpıl YUUjuıli priFÖRZ ı KVAYıt keFEY for loong kanvırSEYşınz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'High-altitude balloon technicians' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'Young people' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "High-altitude balloon technicians usually test telemetry transmitters and check parachute release mechanisms before launching stratospheric research payloads.",
-        "pron": "hay-ELtıtyuud bıLUUN tekNİşıns YUUjuıli test tıLEmıtri trensMİtırz end çek PErışuut riLİİS MEkınızımz biFOOR LOONçing stretısFErik riSÖRÇ PEYloudz",
+        "en": "Young people usually prefer a quiet cafe for long conversations.",
+        "pron": "yang Pİİpıl YUUjuıli priFÖR ı KVAYıt keFEY for loong kanvırSEYşınz",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "High-altitude balloon technicians used to test telemetry transmitters and check parachute release mechanisms before launching stratospheric research payloads.",
-        "pron": "hay-ELtıtyuud bıLUUN tekNİşıns yuust tuu test tıLEmıtri trensMİtırz end çek PErışuut riLİİS MEkınızımz biFOOR LOONçing stretısFErik riSÖRÇ PEYloudz",
+        "en": "Young people used to prefer a quiet cafe for long conversations.",
+        "pron": "yang Pİİpıl yuust tuu priFÖR ı KVAYıt keFEY for loong kanvırSEYşınz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to test' teknisyenlerin artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to prefer' geçmişte kalmış bir tercihi anlatır; günümüzdeki alışkanlık için 'usually prefer' gerekir."
       },
       {
-        "en": "High-altitude balloon technicians test usually telemetry transmitters and check parachute release mechanisms before launching stratospheric research payloads.",
-        "pron": "hay-ELtıtyuud bıLUUN tekNİşıns test YUUjuıli tıLEmıtri trensMİtırz end çek PErışuut riLİİS MEkınızımz biFOOR LOONçing stretısFErik riSÖRÇ PEYloudz",
+        "en": "Young people prefer usually a quiet cafe for long conversations.",
+        "pron": "yang Pİİpıl priFÖR YUUjuıli ı KVAYıt keFEY for loong kanvırSEYşınz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('test') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('prefer') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (High-altitude balloon technicians) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('test', 'check') kullanılır.",
-    "expEN": "With plural subjects (High-altitude balloon technicians), use base verbs ('test', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (High-altitude balloon technicians) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('test', 'check')."
+    "expTR": "Çoğul öznelerle ('Young people') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('prefer') kullanılır.",
+    "expEN": "With plural subjects ('Young people'), use the base verb ('prefer') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('Young people') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('prefer')."
   },
   {
     "level": "B1",
@@ -43857,51 +43857,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Denizcilik ve Araştırma Operasyonu (Usually + Present Simple)",
-    "tr": "Derin deniz robotik ekipleri uzaktan kumandalı su altı araçlarını indirmeden önce genellikle fiber optik bağlantı kablolarını inceler ve sonar vericilerini kalibre ederler.",
-    "ua": "Кома́нди глибоково́дної робототе́хніки зазвича́й огляда́ють оптоволоко́нні ка́белі зв'язку́ та калібру́ють сона́рні передавачі́ пе́ред зану́ренням дистанці́йно керо́ваних підво́дних апара́тів.",
-    "uaPron": "koMANdı hlıbokoVODnoyi robototehNİkı zazvıÇAY ohlyaDAyut optovoloKONni KAbeli zvyazKU ta kalibRUyut soNARni peredavaÇİ PEred zaNUrennyam dıstanTSİYno keROvanıh pidVODnıh apaRAtiv",
+    "category": "Şimdiki Alışkanlık - Ev ve Günlük Rutin (Usually + Present Simple)",
+    "tr": "Ortağım evden çıkmadan önce genellikle hava durumunu kontrol eder.",
+    "ua": "Мій партне́р зазвича́й перевіря́є пого́ду, пе́рш ніж ви́йти з до́му.",
+    "uaPron": "miy partNER zazvıÇAY pereviRYAye poHOdu, perş nij VIYtı z DOmu",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Deep-sea robotics teams use to inspect fiber-optic tether cables and calibrate sonar transponders before lowering remotely operated vehicles.",
-        "pron": "diip-sii rouBAtiks tiimz yuus tuu inSPEKT FAYbır-APtik TEdır KEYbılz end KElıbreyt SOUnaar trenSPANDırz biFOOR LOUıring riMOUTli Apıreytıd Vİİıkılz",
+        "en": "My partner use to check the weather before leaving the house.",
+        "pron": "may PAARTnır yuus tuu çek dı VEdır biFOOR Lİİving dı haus",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman operasyon rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Deep-sea robotics teams usually inspects fiber-optic tether cables and calibrates sonar transponders before lowering remotely operated vehicles.",
-        "pron": "diip-sii rouBAtiks tiimz YUUjuıli inSPEKTS FAYbır-APtik TEdır KEYbılz end KElıbreyts SOUnaar trenSPANDırz biFOOR LOUıring riMOUTli Apıreytıd Vİİıkılz",
+        "en": "My partner usually check the weather before leaving the house.",
+        "pron": "may PAARTnır YUUjuıli çek dı VEdır biFOOR Lİİving dı haus",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Deep-sea robotics teams' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'My partner' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (checks)."
       },
       {
-        "en": "Deep-sea robotics teams usually inspect fiber-optic tether cables and calibrate sonar transponders before lowering remotely operated vehicles.",
-        "pron": "diip-sii rouBAtiks tiimz YUUjuıli inSPEKT FAYbır-APtik TEdır KEYbılz end KElıbreyt SOUnaar trenSPANDırz biFOOR LOUıring riMOUTli Apıreytıd Vİİıkılz",
+        "en": "My partner usually checks the weather before leaving the house.",
+        "pron": "may PAARTnır YUUjuıli çeks dı VEdır biFOOR Lİİving dı haus",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Deep-sea robotics teams used to inspect fiber-optic tether cables and calibrate sonar transponders before lowering remotely operated vehicles.",
-        "pron": "diip-sii rouBAtiks tiimz yuust tuu inSPEKT FAYbır-APtik TEdır KEYbılz end KElıbreyt SOUnaar trenSPANDırz biFOOR LOUıring riMOUTli Apıreytıd Vİİıkılz",
+        "en": "My partner used to check the weather before leaving the house.",
+        "pron": "may PAARTnır yuust tuu çek dı VEdır biFOOR Lİİving dı haus",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' ekiplerin artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to check' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually checks' gerekir."
       },
       {
-        "en": "Deep-sea robotics teams inspect usually fiber-optic tether cables and calibrate sonar transponders before lowering remotely operated vehicles.",
-        "pron": "diip-sii rouBAtiks tiimz inSPEKT YUUjuıli FAYbır-APtik TEdır KEYbılz end KElıbreyt SOUnaar trenSPANDırz biFOOR LOUıring riMOUTli Apıreytıd Vİİıkılz",
+        "en": "My partner checks usually the weather before leaving the house.",
+        "pron": "may PAARTnır çeks YUUjuıli dı VEdır biFOOR Lİİving dı haus",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('checks') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Deep-sea robotics teams) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('inspect', 'calibrate') kullanılır.",
-    "expEN": "With plural subjects (Deep-sea robotics teams), use base verbs ('inspect', 'calibrate') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Deep-sea robotics teams) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'calibrate')."
+    "expTR": "Tekil öznelerle ('My partner') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My partner'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('My partner') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -44200,51 +44200,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski liman havzasını sürdürülebilir bir deniz eğitimi merkezine dönüştürmeden önce kanal havuzunun yanında eskiden tuğla bir halat büküm atölyesi vardı.",
-    "ua": "По́руч із кана́льним шлю́зом рані́ше була́ цегляна́ кана́тно-пряди́льна майсте́рня, пе́рш ніж мі́сто перетвори́ло ста́рий порто́вий басе́йн на ста́лий центр морсько́ї осві́ти.",
-    "uaPron": "POruç iz kaNALnım ŞLYUzom raNİşe buLA tsehlyaNA kaNATno-pryaDILna maySTERnya, perş nij MİSto peretvoRIlo STAryy porTOvyy baSEYN na STAlyy tsentr morSKOyi osVİtı",
+    "category": "Geçmiş Durum - İş ve Sahiplik (used to own)",
+    "tr": "Akrabamın eskiden parkın yakınında küçük bir restoranı vardı.",
+    "ua": "Мій ро́дич рані́ше володі́в мале́ньким рестора́ном бі́ля па́рку.",
+    "uaPron": "miy ROdıç raNİşe voloDİV maLENkım restoRAnom Bİlya PARku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a brick rope-spinning workshop beside the canal lock before the city converted the old harbor basin into a sustainable marine education center.",
-        "pron": "deır yuus tuu bii ı brik roup-SPİning VÖRKşap biSAYD dı kıNEL lak biFOOR dı Sİti kınVÖRtıd di ould HAARbır BEYsın İNtu ı sısTEYnıbıl mıRİİN ecuKEYşın SENtır",
+        "en": "My relative use to own a small restaurant near the park.",
+        "pron": "may RElıtiv yuus tuu oun ı smool REStırant niır dı paark",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş cümlelerde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a brick rope-spinning workshop beside the canal lock before the city converted the old harbor basin into a sustainable marine education center.",
-        "pron": "deır yuust tuu hev ı brik roup-SPİning VÖRKşap biSAYD dı kıNEL lak biFOOR dı Sİti kınVÖRtıd di ould HAARbır BEYsın İNtu ı sısTEYnıbıl mıRİİN ecuKEYşın SENtır",
+        "en": "My relative used to owning a small restaurant near the park.",
+        "pron": "may RElıtiv yuust tuu OUning ı smool REStırant niır dı paark",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir atölyenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('own') kullanılır."
       },
       {
-        "en": "There usually is a brick rope-spinning workshop beside the canal lock before the city converted the old harbor basin into a sustainable marine education center.",
-        "pron": "deır YUUjuıli iz ı brik roup-SPİning VÖRKşap biSAYD dı kıNEL lak biFOOR dı Sİti kınVÖRtıd di ould HAARbır BEYsın İNtu ı sısTEYnıbıl mıRİİN ecuKEYşın SENtır",
+        "en": "My relative usually owns a small restaurant near the park.",
+        "pron": "may RElıtiv YUUjuıli ounz ı smool REStırant niır dı paark",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually owns' şimdiki zamanı anlatır; geçmişteki durum ('eskiden vardı') için 'used to own' gerekir."
       },
       {
-        "en": "There used to be a brick rope-spinning workshop beside the canal lock before the city converted the old harbor basin into a sustainable marine education center.",
-        "pron": "deır yuust tuu bii ı brik roup-SPİning VÖRKşap biSAYD dı kıNEL lak biFOOR dı Sİti kınVÖRtıd di ould HAARbır BEYsın İNtu ı sısTEYnıbıl mıRİİN ecuKEYşın SENtır",
+        "en": "My relative used to own a small restaurant near the park.",
+        "pron": "may RElıtiv yuust tuu oun ı smool REStırant niır dı paark",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a brick rope-spinning workshop beside the canal lock before the city converted the old harbor basin into a sustainable marine education center.",
-        "pron": "deır vaz yuust tuu bii ı brik roup-SPİning VÖRKşap biSAYD dı kıNEL lak biFOOR dı Sİti kınVÖRtıd di ould HAARbır BEYsın İNtu ı sısTEYnıbıl mıRİİN ecuKEYşın SENtır",
+        "en": "My relative was used to own a small restaurant near the park.",
+        "pron": "may RElıtiv vaz yuust tuu oun ı smool REStırant niır dı paark",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Geçmişteki sahiplik durumlarında 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte sahip olunan ama artık olmayan durumları anlatmak için 'used to own' kalıbı kullanılır.",
+    "expEN": "Use 'used to own' to describe past ownership that has ended.",
+    "expUA": "Для опису минулої власності, якої зараз немає, вживається 'used to own'."
   },
   {
     "level": "B1",
@@ -44445,51 +44445,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Yenilenebilir Enerji ve Üretim Kontrolü (Usually + Present Simple)",
-    "tr": "Yeşil hidrojen tesisi mühendisleri depolama tanklarını doldurmadan önce genellikle elektrolizör zarlarını inceler ve gaz saflığı sensörlerini kalibre ederler.",
-    "ua": "Інжене́ри заво́ду зе́леного во́дню зазвича́й огляда́ють мембра́ни електролізе́рів та калібру́ють да́тчики чистоти́ га́зу пе́ред наповненням резервуа́рів зберіга́ння.",
-    "uaPron": "injeNErı zaVOdu ZElenoho VODnyu zazvıÇAY ohlyaDAyut memBRAnı elektroliZEriv ta kalibRUyut DATçıkı çıstoTI HAzu PEred naPOVnennyam rezervuAriv zberiHANnya",
+    "category": "Şimdiki Alışkanlık - Spor ve Antrenman (Usually + Present Simple)",
+    "tr": "Takım arkadaşım pratik yapmak için spor salonuna genellikle erken gelir.",
+    "ua": "Мій това́риш по кома́нді зазвича́й прихо́дить ра́но в спортза́л, щоб потренува́тися.",
+    "uaPron": "miy toVArış po koMANdi zazvıÇAY prıHOdıt RAno v sportZAL, şçob potrenuVAtısya",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Green hydrogen plant engineers use to inspect electrolyzer membranes and calibrate gas purity sensors before filling storage tanks.",
-        "pron": "griin HAYdrıcın plent encıNİİRZ yuus tuu inSPEKT ilekTRAlayzır MEMbreynz end KElıbreyt ges PYUUrıti SENsırz biFOOR Fİling STOOric tenks",
+        "en": "My teammate use to arrive early at the gym to practice.",
+        "pron": "may TİİMmeyt yuus tuu ıRAYV ÖRli et dı cim tuu PREktıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Green hydrogen plant engineers usually inspects electrolyzer membranes and calibrates gas purity sensors before filling storage tanks.",
-        "pron": "griin HAYdrıcın plent encıNİİRZ YUUjuıli inSPEKTS ilekTRAlayzır MEMbreynz end KElıbreyts ges PYUUrıti SENsırz biFOOR Fİling STOOric tenks",
+        "en": "My teammate usually arrive early at the gym to practice.",
+        "pron": "may TİİMmeyt YUUjuıli ıRAYV ÖRli et dı cim tuu PREktıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Green hydrogen plant engineers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My teammate' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (arrives)."
       },
       {
-        "en": "Green hydrogen plant engineers used to inspect electrolyzer membranes and calibrate gas purity sensors before filling storage tanks.",
-        "pron": "griin HAYdrıcın plent encıNİİRZ yuust tuu inSPEKT ilekTRAlayzır MEMbreynz end KElıbreyt ges PYUUrıti SENsırz biFOOR Fİling STOOric tenks",
+        "en": "My teammate used to arrive early at the gym to practice.",
+        "pron": "may TİİMmeyt yuust tuu ıRAYV ÖRli et dı cim tuu PREktıs",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually inspect' gerekir."
+        "whyNotTR": "'used to arrive' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually arrives' gerekir."
       },
       {
-        "en": "Green hydrogen plant engineers usually inspect electrolyzer membranes and calibrate gas purity sensors before filling storage tanks.",
-        "pron": "griin HAYdrıcın plent encıNİİRZ YUUjuıli inSPEKT ilekTRAlayzır MEMbreynz end KElıbreyt ges PYUUrıti SENsırz biFOOR Fİling STOOric tenks",
+        "en": "My teammate usually arrives early at the gym to practice.",
+        "pron": "may TİİMmeyt YUUjuıli ıRAYVZ ÖRli et dı cim tuu PREktıs",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Green hydrogen plant engineers inspect usually electrolyzer membranes and calibrate gas purity sensors before filling storage tanks.",
-        "pron": "griin HAYdrıcın plent encıNİİRZ inSPEKT YUUjuıli ilekTRAlayzır MEMbreynz end KElıbreyt ges PYUUrıti SENsırz biFOOR Fİling STOOric tenks",
+        "en": "My teammate arrives usually early at the gym to practice.",
+        "pron": "may TİİMmeyt ıRAYVZ YUUjuıli ÖRli et dı cim tuu PREktıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('arrives') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('My teammate') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My teammate'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('My teammate') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -44690,51 +44690,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski demiryolu yük bölgesini sürdürülebilir bir temiz teknoloji kuluçka merkezine dönüştürmeden önce rıhtım yolunun yanında eskiden tuğla bir kazan dökümhanesi vardı.",
-    "ua": "По́руч із прича́льною доро́гою рані́ше був цегляни́й коте́льний лива́рний цех, пе́рш ніж мі́сто перетвори́ло стару́ залізни́чну ванта́жну зо́ну на інкуба́тор чи́стих техноло́гій.",
-    "uaPron": "POruç iz prıÇALnoyu doROhoyu raNİşe buv tsehlyaNIY koTELnyy lıVARnyy tseh, perş nij MİSto peretvoRIlo staRU zalizNIÇnu vanTAJnu ZOnu na inkuBAtor ÇIStıh tehnoLOhiy",
+    "category": "Geçmiş Durum - Mahalle ve Yaşam (used to have)",
+    "tr": "Eski mahallemizde eskiden çok fazla gürültü vardı.",
+    "ua": "У на́шому старо́му райо́ні рані́ше було́ ду́же бага́то шу́му.",
+    "uaPron": "u NAşomu staROmu raYOni raNİşe buLO DUje baHAto ŞUmu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a brick boiler foundry beside the dock road before the city converted the old railway freight zone into a sustainable clean-tech incubator.",
-        "pron": "deır yuus tuu bii ı brik BOYLır FAUNdri biSAYD dı dak roud biFOOR dı Sİti kınVÖRtıd di ould REYLvey freyt zoun İNtu ı sısTEYnıbıl kliin-tek İNkyubeytır",
+        "en": "We use to have a lot of noise in our old neighborhood.",
+        "pron": "vii yuus tuu hev ı lat ov noyz in aur ould NEYbırhud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş cümlelerde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a brick boiler foundry beside the dock road before the city converted the old railway freight zone into a sustainable clean-tech incubator.",
-        "pron": "deır yuust tuu hev ı brik BOYLır FAUNdri biSAYD dı dak roud biFOOR dı Sİti kınVÖRtıd di ould REYLvey freyt zoun İNtu ı sısTEYnıbıl kliin-tek İNkyubeytır",
+        "en": "We used to having a lot of noise in our old neighborhood.",
+        "pron": "vii yuust tuu HEving ı lat ov noyz in aur ould NEYbırhud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir tesisin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('have') kullanılır."
       },
       {
-        "en": "There usually is a brick boiler foundry beside the dock road before the city converted the old railway freight zone into a sustainable clean-tech incubator.",
-        "pron": "deır YUUjuıli iz ı brik BOYLır FAUNdri biSAYD dı dak roud biFOOR dı Sİti kınVÖRtıd di ould REYLvey freyt zoun İNtu ı sısTEYnıbıl kliin-tek İNkyubeytır",
+        "en": "We usually have a lot of noise in our old neighborhood.",
+        "pron": "vii YUUjuıli hev ı lat ov noyz in aur ould NEYbırhud",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually have' şimdiki zamanı anlatır; geçmişteki durum ('eskiden vardı') için 'used to have' gerekir."
       },
       {
-        "en": "There used to be a brick boiler foundry beside the dock road before the city converted the old railway freight zone into a sustainable clean-tech incubator.",
-        "pron": "deır yuust tuu bii ı brik BOYLır FAUNdri biSAYD dı dak roud biFOOR dı Sİti kınVÖRtıd di ould REYLvey freyt zoun İNtu ı sısTEYnıbıl kliin-tek İNkyubeytır",
+        "en": "We used to have a lot of noise in our old neighborhood.",
+        "pron": "vii yuust tuu hev ı lat ov noyz in aur ould NEYbırhud",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a brick boiler foundry beside the dock road before the city converted the old railway freight zone into a sustainable clean-tech incubator.",
-        "pron": "deır vaz yuust tuu bii ı brik BOYLır FAUNdri biSAYD dı dak roud biFOOR dı Sİti kınVÖRtıd di ould REYLvey freyt zoun İNtu ı sısTEYnıbıl kliin-tek İNkyubeytır",
+        "en": "We were used to have a lot of noise in our old neighborhood.",
+        "pron": "vii vör yuust tuu hev ı lat ov noyz in aur ould NEYbırhud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Geçmişteki durumları anlatırken 'used to' önüne 'were' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte yaşanan ama artık devam etmeyen durumlar için 'used to have' kalıbı kullanılır.",
+    "expEN": "Use 'used to have' to describe past situations that no longer exist.",
+    "expUA": "Для опису минулих ситуацій, яких зараз немає, вживається 'used to have'."
   },
   {
     "level": "B1",
@@ -44935,51 +44935,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Deniz Mühendisliği ve Güvenlik Kontrolü (Usually + Present Simple)",
-    "tr": "Denizaltı mühendisleri derin dalış testlerine başlamadan önce genellikle basınç gövdesi mühürlerini inceler ve acil durum balast valflerini kalibre ederler.",
-    "ua": "Інжене́ри підво́дних човні́в зазвича́й огляда́ють ущі́льнення міцно́го ко́рпусу та калібру́ють аварі́йні бала́стні кла́пани пе́ред початко́м глибоково́дних випро́бувань.",
-    "uaPron": "injeNErı pidVODnıh çovNİV zazvıÇAY ohlyaDAyut uşÇİLnennya mitsNOho KORpusu ta kalibRUyut avaRİYni baLAStni KLApanı PEred poçatKOM hlıbokoVODnıh vıpRObuvan",
+    "category": "Şimdiki Alışkanlık - Günlük Yaşam (Usually + Present Simple)",
+    "tr": "Kız kardeşim evden çıkmadan önce anahtarlarını genellikle kontrol eder.",
+    "ua": "Моя́ сестра́ зазвича́й перевіря́є свої́ ключі́, пе́рш ніж ви́йти з до́му.",
+    "uaPron": "moYA sesTRA zazvıÇAY pereviRYAye svoYİ klyuÇİ, perş nij VIYtı z DOmu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Submarine engineers use to inspect pressure hull seals and calibrate emergency ballast valves before starting deep-diving trials.",
-        "pron": "sabmıRİİN encıNİİRZ yuus tuu inSPEKT PREşır hal siilz end KElıbreyt iMÖRcınsi BElıst velvz biFOOR STAARting diip-DAYving TRAYılz",
+        "en": "My sister use to check her keys before she leaves home.",
+        "pron": "may SİStır yuus tuu çek hör kiiz biFOOR şii liivz houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Submarine engineers usually inspects pressure hull seals and calibrates emergency ballast valves before starting deep-diving trials.",
-        "pron": "sabmıRİİN encıNİİRZ YUUjuıli inSPEKTS PREşır hal siilz end KElıbreyts iMÖRcınsi BElıst velvz biFOOR STAARting diip-DAYving TRAYılz",
+        "en": "My sister usually check her keys before she leaves home.",
+        "pron": "may SİStır YUUjuıli çek hör kiiz biFOOR şii liivz houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Submarine engineers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My sister' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (checks)."
       },
       {
-        "en": "Submarine engineers used to inspect pressure hull seals and calibrate emergency ballast valves before starting deep-diving trials.",
-        "pron": "sabmıRİİN encıNİİRZ yuust tuu inSPEKT PREşır hal siilz end KElıbreyt iMÖRcınsi BElıst velvz biFOOR STAARting diip-DAYving TRAYılz",
+        "en": "My sister used to check her keys before she leaves home.",
+        "pron": "may SİStır yuust tuu çek hör kiiz biFOOR şii liivz houm",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually inspect' gerekir."
+        "whyNotTR": "Yan cümle şimdiki zaman ('before she leaves') olduğu için geçmiş alışkanlık ('used to check') kullanılamaz."
       },
       {
-        "en": "Submarine engineers usually inspect pressure hull seals and calibrate emergency ballast valves before starting deep-diving trials.",
-        "pron": "sabmıRİİN encıNİİRZ YUUjuıli inSPEKT PREşır hal siilz end KElıbreyt iMÖRcınsi BElıst velvz biFOOR STAARting diip-DAYving TRAYılz",
+        "en": "My sister usually checks her keys before she leaves home.",
+        "pron": "may SİStır YUUjuıli çeks hör kiiz biFOOR şii liivz houm",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Submarine engineers inspect usually pressure hull seals and calibrate emergency ballast valves before starting deep-diving trials.",
-        "pron": "sabmıRİİN encıNİİRZ inSPEKT YUUjuıli PREşır hal siilz end KElıbreyt iMÖRcınsi BElıst velvz biFOOR STAARting diip-DAYving TRAYılz",
+        "en": "My sister checks usually her keys before she leaves home.",
+        "pron": "may SİStır çeks YUUjuıli hör kiiz biFOOR şii liivz houm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('checks') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('My sister') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My sister'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('My sister') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -45327,51 +45327,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Denizcilik ve Liman Operasyonu (Usually + Present Simple)",
-    "tr": "Römorkör kaptanları büyük sıvılaştırılmış doğal gaz tankerlerini limana yanaştırmadan önce genellikle çekme halatı vinçlerini test eder ve liman akıntı sensörlerini kontrol ederler.",
-    "ua": "Капіта́ни букси́рів зазвича́й тесту́ють лебі́дки букси́рних тро́сів та перевіря́ють порто́ві да́тчики течії́ пе́ред швартува́нням вели́ких та́нкерів зі скра́пленим приро́дним га́зом.",
-    "uaPron": "kapiTAnı bukSIriv zazvıÇAY tesTUyut leBİDkı bukSIRnıh TROsiv ta pereviRYAyut porTOvi DATçıkı teçiYİ PEred şvartuVANnyam veLIkıh TANkeriv zi SKRAplenım prıRODnım HAzom",
+    "category": "Şimdiki Alışkanlık - Hafta Sonu ve Mahalle (Usually + Present Simple)",
+    "tr": "Mahalle sakinleri hava sıcak olduğunda hafta sonunu genellikle parkta geçirirler.",
+    "ua": "Місце́ві ме́шканці зазвича́й прово́дять вихідні́ в па́рку, коли́ пого́да те́пла.",
+    "uaPron": "misTSEvi MEşkantsi zazvıÇAY proVOdyat vıhidNİ v PARku, koLI poHOda TEPla",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Tugboat captains use to test towline winches and check harbor current sensors before berthing large liquefied natural gas tankers.",
-        "pron": "TAGbout KEPtınz yuus tuu test TOUlayn VİNçız end çek HAARbır KArınt SENsırz biFOOR BÖRθing laarc Lİkvıfayd NEçırıl ges TENkırz",
+        "en": "Local residents use to spend the weekend at the park when the weather is warm.",
+        "pron": "LOUkıl REzıdınts yuus tuu spend dı VİİKend et dı paark ven dı VEdır iz voorm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman denizcilik rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Tugboat captains usually tests towline winches and checks harbor current sensors before berthing large liquefied natural gas tankers.",
-        "pron": "TAGbout KEPtınz YUUjuıli tests TOUlayn VİNçız end çeks HAARbır KArınt SENsırz biFOOR BÖRθing laarc Lİkvıfayd NEçırıl ges TENkırz",
+        "en": "Local residents usually spends the weekend at the park when the weather is warm.",
+        "pron": "LOUkıl REzıdınts YUUjuıli spendz dı VİİKend et dı paark ven dı VEdır iz voorm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Tugboat captains' çoğul özne olduğu için Geniş Zamanda fiillere '-s' eklenmez."
+        "whyNotTR": "'Local residents' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
       },
       {
-        "en": "Tugboat captains usually test towline winches and check harbor current sensors before berthing large liquefied natural gas tankers.",
-        "pron": "TAGbout KEPtınz YUUjuıli test TOUlayn VİNçız end çek HAARbır KArınt SENsırz biFOOR BÖRθing laarc Lİkvıfayd NEçırıl ges TENkırz",
+        "en": "Local residents usually spend the weekend at the park when the weather is warm.",
+        "pron": "LOUkıl REzıdınts YUUjuıli spend dı VİİKend et dı paark ven dı VEdır iz voorm",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Tugboat captains used to test towline winches and check harbor current sensors before berthing large liquefied natural gas tankers.",
-        "pron": "TAGbout KEPtınz yuust tuu test TOUlayn VİNçız end çek HAARbır KArınt SENsırz biFOOR BÖRθing laarc Lİkvıfayd NEçırıl ges TENkırz",
+        "en": "Local residents used to spend the weekend at the park when the weather is warm.",
+        "pron": "LOUkıl REzıdınts yuust tuu spend dı VİİKend et dı paark ven dı VEdır iz voorm",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to test' kaptanların artık güvenlik kontrolü yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "Yan cümle şimdiki zaman ('when the weather is') olduğu için 'used to spend' kullanılamaz."
       },
       {
-        "en": "Tugboat captains test usually towline winches and check harbor current sensors before berthing large liquefied natural gas tankers.",
-        "pron": "TAGbout KEPtınz test YUUjuıli TOUlayn VİNçız end çek HAARbır KArınt SENsırz biFOOR BÖRθing laarc Lİkvıfayd NEçırıl ges TENkırz",
+        "en": "Local residents spend usually the weekend at the park when the weather is warm.",
+        "pron": "LOUkıl REzıdınts spend YUUjuıli dı VİİKend et dı paark ven dı VEdır iz voorm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('test') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('spend') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Tugboat captains) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('test', 'check') kullanılır.",
-    "expEN": "With plural subjects (Tugboat captains), use base verbs ('test', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Tugboat captains) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('test', 'check')."
+    "expTR": "Çoğul öznelerle ('Local residents') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('spend') kullanılır.",
+    "expEN": "With plural subjects ('Local residents'), use the base verb ('spend') after 'usually' for present habits.",
+    "expUA": "З підметом у множині ('Local residents') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('spend')."
   },
   {
     "level": "B1",
@@ -45425,51 +45425,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Yenilenebilir Enerji ve Üretim Kontrolü (Usually + Present Simple)",
-    "tr": "Biyokütle enerji santrali mühendisleri kazanları ateşlemeden önce genellikle ahşap pelet nem seviyelerini test eder ve baca gazı filtrelerini incelerler.",
-    "ua": "Інжене́ри електроста́нцій на біома́сі зазвича́й тесту́ють рі́вень воло́гості дере́вних пеле́т та огляда́ють фі́льтри димови́х га́зів пе́ред розпа́люванням котлі́в.",
-    "uaPron": "injeNErı elektroSTANtsiy na bioMAsi zazvıÇAY tesTUyut Rİven voLOhosti deREVnıh peLET ta ohlyaDAyut FİLtrı dımoVIH HAziv PEred rozPAlyuvannyam kotLİV",
+    "category": "Şimdiki Alışkanlık - İş ve Ofis (Usually + Present Simple)",
+    "tr": "Patronum cuma sabahları toplantıyı genellikle erken bitirir.",
+    "ua": "Мій бос зазвича́й закі́нчує нара́ду ра́но в п'я́тницю вра́нці.",
+    "uaPron": "miy bos zazvıÇAY zaKİNçuye naRAdu RAno v PYATnıtsyu VRANtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Biomass power plant engineers use to test wood pellet moisture levels and inspect flue gas filters before firing the boilers.",
-        "pron": "BAYoumes PAUır plent encıNİİRZ yuus tuu test vud PElıt MOYSçır LEvılz end inSPEKT fluu ges FİLtırz biFOOR FAYıring dı BOYLırz",
+        "en": "My boss use to finish the meeting early on Friday mornings.",
+        "pron": "may boos yuus tuu Fİnış dı Mİİting ÖRli on FRAYdey MOORningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman iş rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Biomass power plant engineers usually tests wood pellet moisture levels and inspects flue gas filters before firing the boilers.",
-        "pron": "BAYoumes PAUır plent encıNİİRZ YUUjuıli tests vud PElıt MOYSçır LEvılz end inSPEKTS fluu ges FİLtırz biFOOR FAYıring dı BOYLırz",
+        "en": "My boss usually finish the meeting early on Friday mornings.",
+        "pron": "may boos YUUjuıli Fİnış dı Mİİting ÖRli on FRAYdey MOORningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Biomass power plant engineers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'My boss' tekil özne olduğu için Geniş Zamanda fiile '-es' takısı eklenmelidir (finishes)."
       },
       {
-        "en": "Biomass power plant engineers used to test wood pellet moisture levels and inspect flue gas filters before firing the boilers.",
-        "pron": "BAYoumes PAUır plent encıNİİRZ yuust tuu test vud PElıt MOYSçır LEvılz end inSPEKT fluu ges FİLtırz biFOOR FAYıring dı BOYLırz",
+        "en": "My boss used to finish the meeting early on Friday mornings.",
+        "pron": "may boos yuust tuu Fİnış dı Mİİting ÖRli on FRAYdey MOORningz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to test' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually test' gerekir."
+        "whyNotTR": "'used to finish' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually finishes' gerekir."
       },
       {
-        "en": "Biomass power plant engineers usually test wood pellet moisture levels and inspect flue gas filters before firing the boilers.",
-        "pron": "BAYoumes PAUır plent encıNİİRZ YUUjuıli test vud PElıt MOYSçır LEvılz end inSPEKT fluu ges FİLtırz biFOOR FAYıring dı BOYLırz",
+        "en": "My boss usually finishes the meeting early on Friday mornings.",
+        "pron": "may boos YUUjuıli Fİnışız dı Mİİting ÖRli on FRAYdey MOORningz",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Biomass power plant engineers test usually wood pellet moisture levels and inspect flue gas filters before firing the boilers.",
-        "pron": "BAYoumes PAUır plent encıNİİRZ test YUUjuıli vud PElıt MOYSçır LEvılz end inSPEKT fluu ges FİLtırz biFOOR FAYıring dı BOYLırz",
+        "en": "My boss finishes usually the meeting early on Friday mornings.",
+        "pron": "may boos Fİnışız YUUjuıli dı Mİİting ÖRli on FRAYdey MOORningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('test') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('finishes') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('My boss') şimdiki alışkanlıklarda 'usually + fiil(-es)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('My boss'), use 'usually + verb(-es)' for present habits.",
+    "expUA": "З підметом в однині ('My boss') для теперішніх звичок вживається 'usually + дієслово(-es)'."
   },
   {
     "level": "B1",
@@ -45670,51 +45670,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski demiryolu bakım sahasını sürdürülebilir bir yenilenebilir enerji eğitim yerleşkesine dönüştürmeden önce köprü ayağının yanında eskiden tuğla bir döküm atölyesi vardı.",
-    "ua": "По́руч із опо́рою мо́сту рані́ше була́ цегляна́ лива́рна майсте́рня, пе́рш ніж мі́сто перетвори́ло ста́ру залізни́чну ремо́нтну діля́нку на навча́льний ка́мпус відновлювано́ї ене́ргії.",
-    "uaPron": "POruç iz oPOroyu MOStu raNİşe buLA tsehlyaNA lıVARna maySTERnya, perş nij MİSto peretvoRIlo staRU zalizNIÇnu reMONTnu diLYANku na navÇALnyy KAMpus vidNOVlyuvanoyi eNERhiyi",
+    "category": "Geçmiş Durum - Ev ve Aile (used to live)",
+    "tr": "Anne babam eskiden köprünün yakınındaki sessiz bir dairede yaşardı.",
+    "ua": "Мої́ батьки́ рані́ше жи́ли в ти́хій кварти́рі бі́ля мо́сту.",
+    "uaPron": "moYİ batKI raNİşe jıLI v TIhiy kvarTIri Bİlya MOStu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a brick casting workshop beside the bridge pier before the city converted the old railway maintenance yard into a sustainable renewable energy training campus.",
-        "pron": "deır yuus tuu bii ı brik KESting VÖRKşap biSAYD dı bric piır biFOOR dı Sİti kınVÖRtıd di ould REYLvey MEYNtınıns yaard İNtu ı sısTEYnıbıl riNYUUıbıl ENırci TREYning KEMpıs",
+        "en": "My parents use to live in a quiet apartment near the bridge.",
+        "pron": "may PERınts yuus tuu liv in ı KVAYıt ıPAARTmınt niır dı bric",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş cümlelerde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a brick casting workshop beside the bridge pier before the city converted the old railway maintenance yard into a sustainable renewable energy training campus.",
-        "pron": "deır yuust tuu hev ı brik KESting VÖRKşap biSAYD dı bric piır biFOOR dı Sİti kınVÖRtıd di ould REYLvey MEYNtınıns yaard İNtu ı sısTEYnıbıl riNYUUıbıl ENırci TREYning KEMpıs",
+        "en": "My parents used to living in a quiet apartment near the bridge.",
+        "pron": "may PERınts yuust tuu Lİving in ı KVAYıt ıPAARTmınt niır dı bric",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir atölyenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('live') kullanılır."
       },
       {
-        "en": "There usually is a brick casting workshop beside the bridge pier before the city converted the old railway maintenance yard into a sustainable renewable energy training campus.",
-        "pron": "deır YUUjuıli iz ı brik KESting VÖRKşap biSAYD dı bric piır biFOOR dı Sİti kınVÖRtıd di ould REYLvey MEYNtınıns yaard İNtu ı sısTEYnıbıl riNYUUıbıl ENırci TREYning KEMpıs",
+        "en": "My parents usually live in a quiet apartment near the bridge.",
+        "pron": "may PERınts YUUjuıli liv in ı KVAYıt ıPAARTmınt niır dı bric",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually live' şimdiki zamanı anlatır; geçmişteki durum ('eskiden yaşardı') için 'used to live' gerekir."
       },
       {
-        "en": "There used to be a brick casting workshop beside the bridge pier before the city converted the old railway maintenance yard into a sustainable renewable energy training campus.",
-        "pron": "deır yuust tuu bii ı brik KESting VÖRKşap biSAYD dı bric piır biFOOR dı Sİti kınVÖRtıd di ould REYLvey MEYNtınıns yaard İNtu ı sısTEYnıbıl riNYUUıbıl ENırci TREYning KEMpıs",
+        "en": "My parents used to live in a quiet apartment near the bridge.",
+        "pron": "may PERınts yuust tuu liv in ı KVAYıt ıPAARTmınt niır dı bric",
         "tag": "Used to (Geçmiş Durum)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a brick casting workshop beside the bridge pier before the city converted the old railway maintenance yard into a sustainable renewable energy training campus.",
-        "pron": "deır vaz yuust tuu bii ı brik KESting VÖRKşap biSAYD dı bric piır biFOOR dı Sİti kınVÖRtıd di ould REYLvey MEYNtınıns yaard İNtu ı sısTEYnıbıl riNYUUıbıl ENırci TREYning KEMpıs",
+        "en": "My parents were used to live in a quiet apartment near the bridge.",
+        "pron": "may PERınts vör yuust tuu liv in ı KVAYıt ıPAARTmınt niır dı bric",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yaşanılan yeri anlatırken 'used to' önüne 'were' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte yaşanılan yeri veya durumu anlatmak için 'used to + yalın fiil (live)' kalıbı kullanılır.",
+    "expEN": "Use 'used to + base verb (live)' to describe where someone lived in the past.",
+    "expUA": "Щоб описати, де хтось жив у минулому, вживається 'used to + початкове дієслово (live)'."
   },
   {
     "level": "B1",
@@ -45817,51 +45817,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Havacılık ve Uydu Operasyonu (Usually + Present Simple)",
-    "tr": "Yer istasyonu anten ekipleri alçak dünya yörüngesindeki uyduları izlemeden önce genellikle sinyal alıcılarını kalibre eder ve azimut takip motorlarını kontrol ederler.",
-    "ua": "Кома́нди назе́мних анте́нних ста́нцій зазвича́й калібру́ють приймачі́ сигна́лу та перевіря́ють двигуни́ азимута́льного сте́ження пе́ред відсте́женням супу́тників на низькі́й навколозе́мній орбі́ті.",
-    "uaPron": "koMANdı naZEMnıh anTENnıh STANtsiy zazvıÇAY kalibRUyut prıymaÇİ sıhNAlu ta pereviRYAyut dvıhuNI azımuTALnoho STEjennya PEred vidSTEjennyam suPUTnıkiv na nızKİY navkoloZEMniy orBİti",
+    "category": "Şimdiki Alışkanlık - Spor ve Tavsiye (Usually + Present Simple)",
+    "tr": "Antrenörümüz her zor maçtan sonra bize genellikle faydalı tavsiyeler verir.",
+    "ua": "Наш тре́нер зазвича́й дає́ нам кори́сні пора́ди пі́сля ко́жної скла́дної гри.",
+    "uaPron": "naş TREner zazvıÇAY daYE nam koRİsni poRAdı PİSlya KOJnoyi sklaDNOyi hrı",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Ground station antenna crews use to calibrate signal receivers and check azimuth tracking motors before tracking low-Earth-orbit satellites.",
-        "pron": "graund STEYşın enTEnı kruuz yuus tuu KElıbreyt SİGnıl riSİİvırz end çek Ezımθ TREking MOUtırz biFOOR TREking lou-örθ-OORbıt SEtılayts",
+        "en": "Our coach use to give us helpful advice after every difficult game.",
+        "pron": "aur kouç yuus tuu giv as HELPfıl edVAYS AFtır EVri Dİfıkılt geym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki zaman operasyon rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman spor rutinleri için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Ground station antenna crews usually calibrates signal receivers and checks azimuth tracking motors before tracking low-Earth-orbit satellites.",
-        "pron": "graund STEYşın enTEnı kruuz YUUjuıli KElıbreyts SİGnıl riSİİvırz end çeks Ezımθ TREking MOUtırz biFOOR TREking lou-örθ-OORbıt SEtılayts",
+        "en": "Our coach usually give us helpful advice after every difficult game.",
+        "pron": "aur kouç YUUjuıli giv as HELPfıl edVAYS AFtır EVri Dİfıkılt geym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Ground station antenna crews' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'Our coach' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (gives)."
       },
       {
-        "en": "Ground station antenna crews usually calibrate signal receivers and check azimuth tracking motors before tracking low-Earth-orbit satellites.",
-        "pron": "graund STEYşın enTEnı kruuz YUUjuıli KElıbreyt SİGnıl riSİİvırz end çek Ezımθ TREking MOUtırz biFOOR TREking lou-örθ-OORbıt SEtılayts",
+        "en": "Our coach usually gives us helpful advice after every difficult game.",
+        "pron": "aur kouç YUUjuıli givz as HELPfıl edVAYS AFtır EVri Dİfıkılt geym",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Ground station antenna crews used to calibrate signal receivers and check azimuth tracking motors before tracking low-Earth-orbit satellites.",
-        "pron": "graund STEYşın enTEnı kruuz yuust tuu KElıbreyt SİGnıl riSİİvırz end çek Ezımθ TREking MOUtırz biFOOR TREking lou-örθ-OORbıt SEtılayts",
+        "en": "Our coach used to give us helpful advice after every difficult game.",
+        "pron": "aur kouç yuust tuu giv as HELPfıl edVAYS AFtır EVri Dİfıkılt geym",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to calibrate' ekiplerin artık kalibrasyon yapmadığını (geçmişte bıraktığını) ifade eder."
+        "whyNotTR": "'used to give' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually gives' gerekir."
       },
       {
-        "en": "Ground station antenna crews calibrate usually signal receivers and check azimuth tracking motors before tracking low-Earth-orbit satellites.",
-        "pron": "graund STEYşın enTEnı kruuz KElıbreyt YUUjuıli SİGnıl riSİİvırz end çek Ezımθ TREking MOUtırz biFOOR TREking lou-örθ-OORbıt SEtılayts",
+        "en": "Our coach gives usually us helpful advice after every difficult game.",
+        "pron": "aur kouç givz YUUjuıli as HELPfıl edVAYS AFtır EVri Dİfıkılt geym",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('calibrate') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('gives') önce gelmelidir."
       }
     ],
-    "expTR": "Çoğul öznelerle (Ground station antenna crews) şimdiki alışkanlıklarda 'usually' sonrası fiiller yalın halde ('calibrate', 'check') kullanılır.",
-    "expEN": "With plural subjects (Ground station antenna crews), use base verbs ('calibrate', 'check') after 'usually' for present habits.",
-    "expUA": "З підметом у множині (Ground station antenna crews) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('calibrate', 'check')."
+    "expTR": "Tekil öznelerle ('Our coach') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('Our coach'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('Our coach') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
@@ -45964,46 +45964,46 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Alışkanlık Olumsuz - Tıp ve Dijital Sağlık Sistemleri (didn't use to)",
-    "tr": "Klinik farmakoloğumuz elektronik reçete yazılımını benimsemeden önce ilaç etkileşimi veri tabanlarını eskiden her vardiya öncesinde dijital olarak çapraz kontrol etmezdi.",
-    "ua": "Наш кліні́чний фармако́лог рані́ше не звіря́в ба́зи да́них лікарсько́ї взаємоді́ї в електро́нному ви́гляді пе́ред ко́жною змі́ною, пе́рш ніж впрова́див програ́мне забезпе́чення для електро́нних реце́птів.",
-    "uaPron": "naş kliNİÇnyy farmaKOloh raNİşe ne zviRYAV BAzı DAnıh liKARskoyi vzayemoDİyi v elekTRONnomu VIhlyadi PEred KOJnoyu ZMİnoyu, perş nij vproVAdıv proHRAMne zabezPEçennya dlya elekTRONnıh reTSEPtiv",
+    "category": "Geçmiş Alışkanlık Olumsuz - Spor ve Antrenman (didn't use to)",
+    "tr": "Takım arkadaşım pazar akşamları eskiden spor salonunda antrenman yapmazdı.",
+    "ua": "Мій това́риш по кома́нді рані́ше не тренува́вся в спортза́лі в неді́лю вве́чері.",
+    "uaPron": "miy toVArış po koMANdi raNİşe ne trenuVAVsya v sportZAli v neDİlyu VVEçeri",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Our clinical pharmacologist didn't use to cross-check drug interaction databases digitally before each shift before he adopted electronic prescribing software.",
-        "pron": "aur KLİnıkıl faarmıKAlıcist Dİdınt yuus tuu kroos-çek drag intırEKşın DEYtıbeyzız Dİcitıli biFOOR iiç şift biFOOR hii ıDAPtıd ilekTRAnik priSKRAYbing SOOFTveır",
+        "en": "My teammate didn't use to train at the gym on Sunday evenings.",
+        "pron": "may TİİMmeyt Dİdınt yuus tuu treyn et dı cim on SANdey İİVningz",
         "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "Our clinical pharmacologist didn't used to cross-check drug interaction databases digitally before each shift before he adopted electronic prescribing software.",
-        "pron": "aur KLİnıkıl faarmıKAlıcist Dİdınt yuust tuu kroos-çek drag intırEKşın DEYtıbeyzız Dİcitıli biFOOR iiç şift biFOOR hii ıDAPtıd ilekTRAnik priSKRAYbing SOOFTveır",
+        "en": "My teammate didn't used to train at the gym on Sunday evenings.",
+        "pron": "may TİİMmeyt Dİdınt yuust tuu treyn et dı cim on SANdey İİVningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
       },
       {
-        "en": "Our clinical pharmacologist doesn't use to cross-check drug interaction databases digitally before each shift before he adopted electronic prescribing software.",
-        "pron": "aur KLİnıkıl faarmıKAlıcist DAZınt yuus tuu kroos-çek drag intırEKşın DEYtıbeyzız Dİcitıli biFOOR iiç şift biFOOR hii ıDAPtıd ilekTRAnik priSKRAYbing SOOFTveır",
+        "en": "My teammate doesn't use to train at the gym on Sunday evenings.",
+        "pron": "may TİİMmeyt DAZınt yuus tuu treyn et dı cim on SANdey İİVningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki bir durumu olumsuz yaparken 'doesn't' değil 'didn't' yardımcı fiili kullanılır."
       },
       {
-        "en": "Our clinical pharmacologist wasn't use to cross-check drug interaction databases digitally before each shift before he adopted electronic prescribing software.",
-        "pron": "aur KLİnıkıl faarmıKAlıcist VOzınt yuus tuu kroos-çek drag intırEKşın DEYtıbeyzız Dİcitıli biFOOR iiç şift biFOOR hii ıDAPtıd ilekTRAnik priSKRAYbing SOOFTveır",
+        "en": "My teammate wasn't use to train at the gym on Sunday evenings.",
+        "pron": "may TİİMmeyt VOzınt yuus tuu treyn et dı cim on SANdey İİVningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
       },
       {
-        "en": "Our clinical pharmacologist didn't use to cross-checked drug interaction databases digitally before each shift before he adopted electronic prescribing software.",
-        "pron": "aur KLİnıkıl faarmıKAlıcist Dİdınt yuus tuu kroos-çekt drag intırEKşın DEYtıbeyzız Dİcitıli biFOOR iiç şift biFOOR hii ıDAPtıd ilekTRAnik priSKRAYbing SOOFTveır",
+        "en": "My teammate didn't use to trained at the gym on Sunday evenings.",
+        "pron": "may TİİMmeyt Dİdınt yuus tuu treynd et dı cim on SANdey İİVningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'didn't use to' kalıbından sonra fiilin 2. hâli ('cross-checked') değil, yalın hâli ('cross-check') kullanılır."
+        "whyNotTR": "'didn't use to' kalıbından sonra fiilin 2. hâli ('trained') değil, yalın hâli ('train') kullanılır."
       }
     ],
     "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
@@ -46895,95 +46895,95 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USUALLY",
-    "category": "Şimdiki Alışkanlık - Endüstriyel Mühendislik ve Üretim Kontrolü (Usually + Present Simple)",
-    "tr": "Seramik malzeme mühendisleri yüksek sıcaklıklı sinterleme fırınlarını çalıştırmadan önce genellikle ısıtma elemanlarını inceler ve termokupl sıcaklık sensörlerini kalibre ederler.",
-    "ua": "Інжене́ри керамі́чних матеріа́лів зазвича́й огляда́ють нагріва́льні елеме́нти та калібру́ють термопа́рні да́тчики температу́ри пе́ред за́пуском високотемперату́рних пече́й спіка́ння.",
-    "uaPron": "injeNErı keraMİÇnıh mateRİAliv zazvıÇAY ohlyaDAyut nahriVALni eleMENtı ta kalibRUyut termoPARni DATçıkı temperaTUrı PEred ZApuskom vısokotemperaTURnıh peÇEY spiKANnya",
+    "category": "Şimdiki Alışkanlık - Alışveriş ve Ödeme (Usually + Present Simple)",
+    "tr": "Müşteri bu süpermarkette genellikle kredi kartıyla ödeme yapar.",
+    "ua": "Кліє́нт зазвича́й пла́тить креди́тною ка́рткою в цьо́му суперма́ркеті.",
+    "uaPron": "kliYENT zazvıÇAY PLAtıt kreDITnoyu KARTkoyu v TSYOmu superMARketi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Ceramic materials engineers use to inspect heating elements and calibrate thermocouple temperature sensors before operating high-temperature sintering kilns.",
-        "pron": "sıREmik mıTİİriılz encıNİİRZ yuus tuu inSPEKT Hİİting Elımınts end KElıbreyt ΘÖRmoukapıl TEMprıçır SENsırz biFOOR Apıreyting hay-TEMprıçır SİNtıring kilnz",
+        "en": "The customer use to pay with a credit card at this supermarket.",
+        "pron": "dı KAStımır yuus tuu pey vid ı KREdıt kaard et dis SUUpırmarkıt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "İngilizcede şimdiki zaman alışkanlıkları için 'use to' diye bir kalıp yoktur; yerine 'usually' kullanılır."
+        "whyNotTR": "Şimdiki zaman alışkanlıkları için 'use to' kalıbı kullanılmaz; 'usually' kullanılır."
       },
       {
-        "en": "Ceramic materials engineers usually inspects heating elements and calibrates thermocouple temperature sensors before operating high-temperature sintering kilns.",
-        "pron": "sıREmik mıTİİriılz encıNİİRZ YUUjuıli inSPEKTS Hİİting Elımınts end KElıbreyts ΘÖRmoukapıl TEMprıçır SENsırz biFOOR Apıreyting hay-TEMprıçır SİNtıring kilnz",
+        "en": "The customer usually pay with a credit card at this supermarket.",
+        "pron": "dı KAStımır YUUjuıli pey vid ı KREdıt kaard et dis SUUpırmarkıt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Ceramic materials engineers' çoğul özne olduğu için Geniş Zamanda fiillere '-s' takısı eklenmez."
+        "whyNotTR": "'The customer' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (pays)."
       },
       {
-        "en": "Ceramic materials engineers used to inspect heating elements and calibrate thermocouple temperature sensors before operating high-temperature sintering kilns.",
-        "pron": "sıREmik mıTİİriılz encıNİİRZ yuust tuu inSPEKT Hİİting Elımınts end KElıbreyt ΘÖRmoukapıl TEMprıçır SENsırz biFOOR Apıreyting hay-TEMprıçır SİNtıring kilnz",
+        "en": "The customer used to pay with a credit card at this supermarket.",
+        "pron": "dı KAStımır yuust tuu pey vid ı KREdıt kaard et dis SUUpırmarkıt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'used to inspect' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki profesyonel rutin için 'usually inspect' gerekir."
+        "whyNotTR": "'used to pay' geçmişte kalmış bir alışkanlığı anlatır; günümüzdeki rutin için 'usually pays' gerekir."
       },
       {
-        "en": "Ceramic materials engineers usually inspect heating elements and calibrate thermocouple temperature sensors before operating high-temperature sintering kilns.",
-        "pron": "sıREmik mıTİİriılz encıNİİRZ YUUjuıli inSPEKT Hİİting Elımınts end KElıbreyt ΘÖRmoukapıl TEMprıçır SENsırz biFOOR Apıreyting hay-TEMprıçır SİNtıring kilnz",
+        "en": "The customer usually pays with a credit card at this supermarket.",
+        "pron": "dı KAStımır YUUjuıli peyz vid ı KREdıt kaard et dis SUUpırmarkıt",
         "tag": "Usually (Şimdiki Alışkanlık)",
         "tagClass": "kt-usually",
         "whyNotTR": ""
       },
       {
-        "en": "Ceramic materials engineers inspect usually heating elements and calibrate thermocouple temperature sensors before operating high-temperature sintering kilns.",
-        "pron": "sıREmik mıTİİriılz encıNİİRZ inSPEKT YUUjuıli Hİİting Elımınts end KElıbreyt ΘÖRmoukapıl TEMprıçır SENsırz biFOOR Apıreyting hay-TEMprıçır SİNtıring kilnz",
+        "en": "The customer pays usually with a credit card at this supermarket.",
+        "pron": "dı KAStımır peyz YUUjuıli vid ı KREdıt kaard et dis SUUpırmarkıt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('inspect') önce gelmelidir."
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('pays') önce gelmelidir."
       }
     ],
-    "expTR": "Günümüzde devam eden profesyonel iş rutinleri için 'usually' sıklık zarfı ile Geniş Zaman (Present Simple) kullanılır.",
-    "expEN": "Use the frequency adverb 'usually' with the Present Simple for current professional work routines.",
-    "expUA": "Для регулярних професійних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
+    "expTR": "Tekil öznelerle ('The customer') şimdiki alışkanlıklarda 'usually + fiil(-s)' yapısı kullanılır.",
+    "expEN": "With singular subjects ('The customer'), use 'usually + verb(-s)' for present habits.",
+    "expUA": "З підметом в однині ('The customer') для теперішніх звичок вживається 'usually + дієслово(-s)'."
   },
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Alışkanlık Olumsuz - Bilişim ve Kurumsal Yönetim (didn't use to)",
-    "tr": "Bilgi sistemleri denetçimiz bulut tabanlı erişim izleme yazılımını uygulamaya koymadan önce sunucu oturum açma kayıtlarını eskiden haftalık olarak incelemezdi.",
-    "ua": "Наш ауди́тор інформаці́йних систе́м рані́ше не перевіря́в щоти́жня журна́ли вхо́ду на се́рвери, пе́рш ніж впрова́див хма́рне програ́мне забезпе́чення для моніто́рингу до́ступу.",
-    "uaPron": "naş auDItor informaTSİYnıh sısTEM raNİşe ne pereviRYAv şçoTIJnya jurNAly VHOdu na SERverı, perş nij vproVAdıv HMARne proHRAMne zabezPEçennya dlya moniTOrınhu DOStupu",
+    "category": "Geçmiş Alışkanlık Olumsuz - Alışveriş ve Ödeme (didn't use to)",
+    "tr": "Müşteri bu mağazada eskiden kredi kartıyla ödeme yapmazdı.",
+    "ua": "Кліє́нт рані́ше не плати́в креди́тною ка́рткою в цьо́му магази́ні.",
+    "uaPron": "kliYENT raNİşe ne plaTIV kreDITnoyu KARTkoyu v TSYOmu mahaZIni",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Our information systems auditor didn't use to review server login logs weekly before he implemented cloud-based access monitoring software.",
-        "pron": "aur infırMEYşın SİStımz OOdıtır Dİdınt yuus tuu riVYUU SÖRvır LOOGin loogz VİİKli biFOOR hii İMplımentıd klaud-beyst EKses MAnıtıring SOOFTveır",
+        "en": "The customer didn't use to pay with a credit card at this store.",
+        "pron": "dı KAStımır Dİdınt yuus tuu pey vid ı KREdıt kaard et dis stoor",
         "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "Our information systems auditor didn't used to review server login logs weekly before he implemented cloud-based access monitoring software.",
-        "pron": "aur infırMEYşın SİStımz OOdıtır Dİdınt yuust tuu riVYUU SÖRvır LOOGin loogz VİİKli biFOOR hii İMplımentıd klaud-beyst EKses MAnıtıring SOOFTveır",
+        "en": "The customer didn't used to pay with a credit card at this store.",
+        "pron": "dı KAStımır Dİdınt yuust tuu pey vid ı KREdıt kaard et dis stoor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
       },
       {
-        "en": "Our information systems auditor doesn't use to review server login logs weekly before he implemented cloud-based access monitoring software.",
-        "pron": "aur infırMEYşın SİStımz OOdıtır DAZınt yuus tuu riVYUU SÖRvır LOOGin loogz VİİKli biFOOR hii İMplımentıd klaud-beyst EKses MAnıtıring SOOFTveır",
+        "en": "The customer doesn't use to pay with a credit card at this store.",
+        "pron": "dı KAStımır DAZınt yuus tuu pey vid ı KREdıt kaard et dis stoor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişteki bir durumu olumsuz yaparken 'doesn't' değil 'didn't' yardımcı fiili kullanılır."
       },
       {
-        "en": "Our information systems auditor wasn't use to review server login logs weekly before he implemented cloud-based access monitoring software.",
-        "pron": "aur infırMEYşın SİStımz OOdıtır VOzınt yuus tuu riVYUU SÖRvır LOOGin loogz VİİKli biFOOR hii İMplımentıd klaud-beyst EKses MAnıtıring SOOFTveır",
+        "en": "The customer wasn't use to pay with a credit card at this store.",
+        "pron": "dı KAStımır VOzınt yuus tuu pey vid ı KREdıt kaard et dis stoor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
       },
       {
-        "en": "Our information systems auditor didn't use to reviewed server login logs weekly before he implemented cloud-based access monitoring software.",
-        "pron": "aur infırMEYşın SİStımz OOdıtır Dİdınt yuus tuu riVYUUd SÖRvır LOOGin loogz VİİKli biFOOR hii İMplımentıd klaud-beyst EKses MAnıtıring SOOFTveır",
+        "en": "The customer didn't use to paid with a credit card at this store.",
+        "pron": "dı KAStımır Dİdınt yuus tuu peyd vid ı KREdıt kaard et dis stoor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'didn't use to' kalıbından sonra fiilin 2. hâli ('reviewed') değil, yalın hâli ('review') kullanılır."
+        "whyNotTR": "'didn't use to' kalıbından sonra fiilin 2. hâli ('paid') değil, yalın hâli ('pay') kullanılır."
       }
     ],
     "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
@@ -47140,51 +47140,51 @@ const UTU_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "USED_TO",
-    "category": "Geçmiş Durum - Kentsel Dönüşüm ve Endüstriyel Miras (There used to be)",
-    "tr": "Belediye eski demiryolu yük garını sürdürülebilir bir kıyı yenilenebilir enerji enstitüsüne dönüştürmeden önce rıhtım kulesinin yanında eskiden tuğla bir gemi kazanı atölyesi vardı.",
-    "ua": "По́руч із прича́льною ве́жею рані́ше була́ цегляна́ майсте́рня суднови́х котлі́в, пе́рш ніж мі́сто перетвори́ло стару́ ванта́жну залізни́чну ста́нцію на інститу́т прибере́жної відновлювано́ї ене́ргії.",
-    "uaPron": "POruç iz prıÇALnoyu VEjeyu raNİşe buLA tsehlyaNA maySTERnya sudnoVIH kotLİV, perş nij MİSto peretvoRIlo staRU vanTAJnu zalizNIÇnu STANtsiyu na instıTUT prıbeREJnoyi vidNOVlyuvanoyi eNERhiyi",
+    "category": "Geçmiş Alışkanlık - Spor ve Hafta Sonu (used to play)",
+    "tr": "Kuzenim her hafta sonu eskiden stadyumda futbol oynardı.",
+    "ua": "Мій двою́рідний брат рані́ше грав у футбо́л на стадіо́ні щовихідни́х.",
+    "uaPron": "miy dvoYURidnıy brat raNİşe hrav u futBOL na stadiOni şçovıhidNIH",
     "correctIndex": 3,
     "options": [
       {
-        "en": "There use to be a brick marine-boiler workshop beside the dock tower before the city converted the old railway freight terminal into a sustainable coastal renewable energy institute.",
-        "pron": "deır yuus tuu bii ı brik mıRİİN-BOYLır VÖRKşap biSAYD dı dak TAUır biFOOR dı Sİti kınVÖRtıd di ould REYLvey freyt TÖRmınıl İNtu ı sısTEYnıbıl KOUstıl riNYUUıbıl ENırci İNstıtyuut",
+        "en": "My cousin use to play soccer at the stadium every weekend.",
+        "pron": "may KAzın yuus tuu pley SAkır et dı STEYdiım EVri VİİKend",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu cümlede 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, '-d' takısıyla 'used to' kullanılmalıdır."
       },
       {
-        "en": "There used to have a brick marine-boiler workshop beside the dock tower before the city converted the old railway freight terminal into a sustainable coastal renewable energy institute.",
-        "pron": "deır yuust tuu hev ı brik mıRİİN-BOYLır VÖRKşap biSAYD dı dak TAUır biFOOR dı Sİti kınVÖRtıd di ould REYLvey freyt TÖRmınıl İNtu ı sısTEYnıbıl KOUstıl riNYUUıbıl ENırci İNstıtyuut",
+        "en": "My cousin used to playing soccer at the stadium every weekend.",
+        "pron": "may KAzın yuust tuu PLEYing SAkır et dı STEYdiım EVri VİİKend",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Bir yerde bir atölyenin var olduğunu anlatmak için 'There used to have' değil, 'There used to be' kalıbı kullanılır."
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
       },
       {
-        "en": "There usually is a brick marine-boiler workshop beside the dock tower before the city converted the old railway freight terminal into a sustainable coastal renewable energy institute.",
-        "pron": "deır YUUjuıli iz ı brik mıRİİN-BOYLır VÖRKşap biSAYD dı dak TAUır biFOOR dı Sİti kınVÖRtıd di ould REYLvey freyt TÖRmınıl İNtu ı sısTEYnıbıl KOUstıl riNYUUıbıl ENırci İNstıtyuut",
+        "en": "My cousin usually plays soccer at the stadium every weekend.",
+        "pron": "may KAzın YUUjuıli pleyz SAkır et dı STEYdiım EVri VİİKend",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişte değişmiş kentsel yapılar için şimdiki zaman ('usually is') kullanılamaz."
+        "whyNotTR": "'usually plays' şimdiki zamanı anlatır; geçmişteki alışkanlık ('eskiden oynardı') için 'used to play' gerekir."
       },
       {
-        "en": "There used to be a brick marine-boiler workshop beside the dock tower before the city converted the old railway freight terminal into a sustainable coastal renewable energy institute.",
-        "pron": "deır yuust tuu bii ı brik mıRİİN-BOYLır VÖRKşap biSAYD dı dak TAUır biFOOR dı Sİti kınVÖRtıd di ould REYLvey freyt TÖRmınıl İNtu ı sısTEYnıbıl KOUstıl riNYUUıbıl ENırci İNstıtyuut",
-        "tag": "Used to (Geçmiş Durum)",
+        "en": "My cousin used to play soccer at the stadium every weekend.",
+        "pron": "may KAzın yuust tuu pley SAkır et dı STEYdiım EVri VİİKend",
+        "tag": "Used to (Geçmiş Alışkanlık)",
         "tagClass": "kt-usedto",
         "whyNotTR": ""
       },
       {
-        "en": "There was used to be a brick marine-boiler workshop beside the dock tower before the city converted the old railway freight terminal into a sustainable coastal renewable energy institute.",
-        "pron": "deır vaz yuust tuu bii ı brik mıRİİN-BOYLır VÖRKşap biSAYD dı dak TAUır biFOOR dı Sİti kınVÖRtıd di ould REYLvey freyt TÖRmınıl İNtu ı sısTEYnıbıl KOUstıl riNYUUıbıl ENırci İNstıtyuut",
+        "en": "My cousin was used to play soccer at the stadium every weekend.",
+        "pron": "may KAzın vaz yuust tuu pley SAkır et dı STEYdiım EVri VİİKend",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'There used to be' kalıbında araya 'was' yardımcı fiili girmez."
+        "whyNotTR": "Eskiden yapılan düzenli eylemleri anlatırken 'used to' önüne 'was' yardımcı fiili getirilmez."
       }
     ],
-    "expTR": "Geçmişte var olan ama kentsel dönüşümle ortadan kalkmış yapıları anlatmak için 'There used to be...' kalıbı kullanılır.",
-    "expEN": "Use 'There used to be...' to describe structures that existed in the past before urban conversion.",
-    "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
+    "expTR": "Geçmişte düzenli yapılan spor alışkanlıklarını anlatmak için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular sports habits in the past.",
+    "expUA": "Для регулярних спортивних звичок у минулому вживається 'used to + початкове дієслово (play)'."
   },
   {
     "level": "B1",
