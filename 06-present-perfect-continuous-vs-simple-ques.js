@@ -34711,55 +34711,55 @@ const PPCS_QUESTION_BANK = [
   /* ==========================================================================
      B1 PART 1 (SORULAR: 1 - 10) — 06-present-perfect-continuous-vs-simple-questions.js
      ========================================================================== */
-  {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
-    "category": "Süren Akademik Süreç - Arkeoloji Kazısı ve Veri Analizi (Perfect Continuous)",
-    "tr": "Araştırma ekibi, antik liman kalıntılarında yeni bir mozaik taban keşfettiğinden beri toprak örneklerini analiz ediyor.",
-    "ua": "Дослі́дницька гру́па аналізу́є зразки́ ґру́нту з того́ ча́су, як вияви́ла нову́ мозаї́чну підло́гу в руї́нах анти́чної га́вані.",
-    "uaPron": "dosLİDnıtska HRUpa analiZUye zrazKI HRUNtu z toHO ÇAsu yak VIyavıla noVU mozaYİÇnu pidLOhu v ruYİnah anTIÇnoyi HAvani",
-    "correctIndex": 1,
-    "options": [
-      {
-        "en": "The research team is analyzing soil samples since they discovered a new mosaic floor in the ancient harbor ruins.",
-        "pron": "dı riSÖRÇ tiim iz Enılayzing soyl SEmpılz sins dey disKAvırd ı nyuu mouZEYık floor in di EYNşınt HAARbır RUUınz",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: Geçmişteki bir keşiften ('since they discovered') bugüne kesintisiz süren eylemler Şimdiki Zamanla ('is analyzing') değil, Present Perfect Continuous ile kurulur."
-      },
-      {
-        "en": "The research team has been analyzing soil samples since they discovered a new mosaic floor in the ancient harbor ruins.",
-        "pron": "dı riSÖRÇ tiim hez biin Enılayzing soyl SEmpılz sins dey disKAvırd ı nyuu mouZEYık floor in di EYNşınt HAARbır RUUınz",
-        "tag": "Continuous (Süren Eylem)",
-        "tagClass": "kt-pcont",
-        "whyNotTR": ""
-      },
-      {
-        "en": "The research team has analyzing soil samples since they discovered a new mosaic floor in the ancient harbor ruins.",
-        "pron": "dı riSÖRÇ tiim hez Enılayzing soyl SEmpılz sins dey disKAvırd ı nyuu mouZEYık floor in di EYNşınt HAARbır RUUınz",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' fiili arasına mutlaka 'been' getirilmelidir."
-      },
-      {
-        "en": "The research team have been analyzing soil samples since they discovered a new mosaic floor in the ancient harbor ruins.",
-        "pron": "dı riSÖRÇ tiim hev biin Enılayzing soyl SEmpılz sins dey disKAvırd ı nyuu mouZEYık floor in di EYNşınt HAARbır RUUınz",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Özne-Yüklem Uyumu Hatası: 'The research team' tekil bir topluluk ismi olarak kullanıldığı için 'have' yerine 'has' tercih edilir."
-      },
-      {
-        "en": "The research team analyzed soil samples since they discovered a new mosaic floor in the ancient harbor ruins.",
-        "pron": "dı riSÖRÇ tiim Enılayzd soyl SEmpılz sins dey disKAvırd ı nyuu mouZEYık floor in di EYNşınt HAARbır RUUınz",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Simple Past Tuzağı: 'since + Simple Past' yan cümlesi eylemin başlangıcını verir; ana cümlede halen devam eden analiz süreci 'has been analyzing' olmalıdır."
-      }
-    ],
-    "expTR": "'Since + Simple Past' ('since they discovered') ile başlayan ve halen devam eden bilimsel araştırma süreçleri 'has/have been + V-ing' ile ifade edilir.",
-    "expEN": "Ongoing research processes starting from a 'since + Simple Past' clause ('since they discovered') use 'has/have been + V-ing'.",
-    "expUA": "Тривалі дослідницькі процеси, що почалися з моменту 'since + Simple Past' ('since they discovered') і тривають досі, передаються через 'has/have been + V-ing'."
-  },
+ {
+  "level": "B1",
+  "sentenceType": "PERFECT_CONT",
+  "category": "Süren Günlük Süreç - Müşteri Destek Ekibi ve Uygulama Güncellemesi (Perfect Continuous)",
+  "tr": "Destek ekibi, geçen hafta yeni mobil uygulamayı yayınladığından beri müşteri mesajlarını kontrol ediyor.",
+  "ua": "Кома́нда підтри́мки перевіря́є повідо́млення кліє́нтів з того́ ча́су, як мину́лого ти́жня запу́стила нови́й мобі́льний застосу́нок.",
+  "uaPron": "koMANda pidTRIMkı pereviRYAye poviDOMlennya kliYENtiv z toHO ÇAsu yak mıNUloho TIJnya zapusTIla noVIY moBİLniy zastoSUnok",
+  "correctIndex": 1,
+  "options": [
+    {
+      "en": "The support team is checking customer messages since they launched the new app last week.",
+      "pron": "dı sıPOORT tiim iz ÇEking KAstımır MEsıcız sins dey loonçt dı nyuu ep lest viik",
+      "tag": "Zaman Hatası",
+      "tagClass": "kt-trap",
+      "whyNotTR": "Şimdiki Zaman Tuzağı: Geçmişteki bir başlangıçtan ('since they launched') bugüne kesintisiz süren eylemler Şimdiki Zamanla ('is checking') değil, Present Perfect Continuous ile kurulur."
+    },
+    {
+      "en": "The support team has been checking customer messages since they launched the new app last week.",
+      "pron": "dı sıPOORT tiim hez biin ÇEking KAstımır MEsıcız sins dey loonçt dı nyuu ep lest viik",
+      "tag": "Continuous (Süren Eylem)",
+      "tagClass": "kt-pcont",
+      "whyNotTR": ""
+    },
+    {
+      "en": "The support team has checking customer messages since they launched the new app last week.",
+      "pron": "dı sıPOORT tiim hez ÇEking KAstımır MEsıcız sins dey loonçt dı nyuu ep lest viik",
+      "tag": "Hatalı Kalıp",
+      "tagClass": "kt-trap",
+      "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' fiili arasına mutlaka 'been' getirilmelidir."
+    },
+    {
+      "en": "The support team have been checking customer messages since they launched the new app last week.",
+      "pron": "dı sıPOORT tiim hev biin ÇEking KAstımır MEsıcız sins dey loonçt dı nyuu ep lest viik",
+      "tag": "Hatalı Kalıp",
+      "tagClass": "kt-trap",
+      "whyNotTR": "Özne-Yüklem Uyumu Hatası: 'The support team' tekil bir topluluk ismi olarak kullanıldığı için 'have' yerine 'has' tercih edilir."
+    },
+    {
+      "en": "The support team checked customer messages since they launched the new app last week.",
+      "pron": "dı sıPOORT tiim çekt KAstımır MEsıcız sins dey loonçt dı nyuu ep lest viik",
+      "tag": "Zaman Hatası",
+      "tagClass": "kt-trap",
+      "whyNotTR": "Simple Past Tuzağı: 'since + Simple Past' yan cümlesi eylemin başlangıcını verir; ana cümlede halen devam eden kontrol süreci 'has been checking' olmalıdır."
+    }
+  ],
+  "expTR": "'Since + Simple Past' ('since they launched') ile başlayan ve halen devam eden iş süreçleri tekil öznelerde 'has been + V-ing' ile ifade edilir.",
+  "expEN": "Ongoing work processes starting from a 'since + Simple Past' clause ('since they launched') use 'has been + V-ing' for singular subjects.",
+  "expUA": "Тривалі робочі процеси, що почалися з моменту 'since + Simple Past' ('since they launched') і тривають досі, для однини передаються через 'has been + V-ing'."
+},
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
