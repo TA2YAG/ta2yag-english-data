@@ -6670,53 +6670,1488 @@ const MOPA_QUESTION_BANK = [
     "expEN": "In positive health advice, both verbs joined by 'and' after 'should' remain in their base form.",
     "expUA": "У корисних порадах щодо здоров'я обидва дієслова, з'єднані сполучником 'and' після 'should', вживаються у початковій формі."
   },
+  /* ==========================================================================
+     PAKET 9 (SORULAR: 121 - 135 | A1: 5, A2: 5, B1: 5)
+     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
+     ========================================================================== */
+  // --- A1 SORULARI (121 - 125 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
+  {
+    "level": "A1",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Günlük Ulaşım Zorunluluğu (have to)",
+    "tr": "Otobüsü beklemek zorundayız.",
+    "ua": "Ми повинні́ чека́ти на авто́бус.",
+    "uaPron": "mı poVINni çeKAtı na avTObus",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "We have wait for the bus.",
+        "pron": "vii hev veyt for dı bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' zorunluluk anlamında 'to' olmadan kullanılmaz; 'have to wait' olmalıdır."
+      },
+      {
+        "en": "We must to wait for the bus.",
+        "pron": "vii mast tu veyt for dı bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipinden sonra asla 'to' getirilmez ('must wait')."
+      },
+      {
+        "en": "We have to wait for the bus.",
+        "pron": "vii hev tu veyt for dı bas",
+        "tag": "Obligation (have to)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We don't have to wait for the bus.",
+        "pron": "vii dount hev tu veyt for dı bas",
+        "tag": "Zıt Anlam Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't have to' beklemek zorunda değiliz anlamı verir; cümle olumlu zorunluluk bildirmektedir."
+      },
+      {
+        "en": "We has to wait for the bus.",
+        "pron": "vii hez tu veyt for dı bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile 'has to' değil 'have to' kullanılır."
+      }
+    ],
+    "expTR": "Çoğul öznelerde günlük zorunluluk bildirirken 'have to + yalın fiil (V1)' kalıbı kullanılır.",
+    "expEN": "Use 'have to + base verb' with plural subjects to express daily obligations.",
+    "expUA": "З підметами у множині для вираження обов'язку вживається 'have to + початкова форма дієслова'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Geçmiş Zaman Zorunluluğu (had to)",
+    "tr": "Öğretmen pencereyi açmak zorunda kaldı.",
+    "ua": "Вчи́тель му́сив відчини́ти вікно́.",
+    "uaPron": "VÇItel MUsıv vidçıNItı vikNO",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The teacher had to open the window.",
+        "pron": "dı Tİİçır hed tu OUpın dı VİNdou",
+        "tag": "Obligation (had to)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The teacher musted open the window.",
+        "pron": "dı Tİİçır MAStıd OUpın dı VİNdou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipinin '-ed' almış geçmiş hali yoktur ('musted' yanlıştır); geçmişte 'had to' kullanılır."
+      },
+      {
+        "en": "The teacher had open the window.",
+        "pron": "dı Tİİçır hed OUpın dı VİNdou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'had' zorunluluk anlamında 'to' olmadan kullanılmaz; 'had to open' olmalıdır."
+      },
+      {
+        "en": "The teacher didn't have to open the window.",
+        "pron": "dı Tİİçır Dİdınt hev tu OUpın dı VİNdou",
+        "tag": "Zıt Anlam Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't have to' açmak zorunda kalmadı anlamı verir; olumlu geçmiş zorunluluk için 'had to' şarttır."
+      },
+      {
+        "en": "The teacher has to open the window.",
+        "pron": "dı Tİİçır hez tu OUpın dı VİNdou",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Cümle geçmişte gerçekleşen bir zorunluluğu ('zorunda kaldı') anlattığı için 'has to' değil 'had to' kullanılır."
+      }
+    ],
+    "expTR": "Geçmişte yaşanan bir mecburiyeti anlatırken tüm öznelerle 'had to + yalın fiil (V1)' kullanılır.",
+    "expEN": "Use 'had to + base verb' to express a past obligation for any subject.",
+    "expUA": "Для вираження обов'язку в минулому для всіх підметів вживається 'had to + початкова форма дієслова'."
+  },
   {
     "level": "A1",
     "sentenceType": "PROHIBITION",
-    "category": "Prohibition - Ev İçi Yasak (mustn't)",
-    "tr": "Arkadaşım mutfak penceresini kapatmamalıdır (yasaktır).",
-    "ua": "Моє́му дру́гові заборо́нено зачиня́ти кухо́нне вікно́.",
-    "uaPron": "moYEmu DRUhovi zaboROneno zaçıNYAtı kuHONne vikNO",
+    "category": "Prohibition - Sınıf İçi Yasak (mustn't)",
+    "tr": "Öğrenciler sınıfta telefonlara bakmamalıdır (yasaktır).",
+    "ua": "У́чням заборо́нено диви́тися в телефо́ни в кла́сі.",
+    "uaPron": "UÇnyam zaboROneno dıVItısya v teleFOnı v KLAsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Students don't have to look at phones in class.",
+        "pron": "STUUdınts dount hev tu luk et founz in kles",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't have to' bakmak zorunda değiller anlamı verir; sınıf kuralı ve yasak için 'mustn't' kullanılmalıdır."
+      },
+      {
+        "en": "Students mustn't to look at phones in class.",
+        "pron": "STUUdınts MASınt tu luk et founz in kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra asla 'to' getirilmez ('mustn't look')."
+      },
+      {
+        "en": "Students mustn't looking at phones in class.",
+        "pron": "STUUdınts MASınt LUking et founz in kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra fiil '-ing' almaz, yalın ('look') olmalıdır."
+      },
+      {
+        "en": "Students must look at phones in class.",
+        "pron": "STUUdınts mast luk et founz in kles",
+        "tag": "Zıt Anlam Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu 'must' telefonlara bakmayı zorunlu kılar; oysa cümle yasak bildirmektedir."
+      },
+      {
+        "en": "Students mustn't look at phones in class.",
+        "pron": "STUUdınts MASınt luk et founz in kles",
+        "tag": "Prohibition (mustn't)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Kesin yasaklarda tüm öznelerle 'mustn't + yalın fiil (V1)' kullanılır; 'to' veya fiil eki almaz.",
+    "expEN": "For strict prohibitions, use 'mustn't + base verb' without 'to' or verb endings.",
+    "expUA": "Для суворих заборон вживається 'mustn't + початкова форма дієслова' без частки 'to'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PROHIBITION",
+    "category": "No Obligation - Ev İşi Gereksizliği (doesn't have to)",
+    "tr": "Annem akşam yemeği pişirmek zorunda değil.",
+    "ua": "Мої́й ма́мі не обов'язко́во готува́ти вече́рю.",
+    "uaPron": "moYİY MAmi ne obovyazKOvo hotuVAtı veÇEryu",
     "correctIndex": 1,
     "options": [
       {
-        "en": "My friend doesn't have to close the kitchen window.",
-        "pron": "may frend DAzınt hev tu klouz dı Kİçın VİNdou",
+        "en": "My mother mustn't cook dinner.",
+        "pron": "may MAdır MASınt kuk Dİnır",
         "tag": "mustn't vs. don't have to",
         "tagClass": "kt-trap",
-        "whyNotTR": "'doesn't have to' kapatmak zorunda değil anlamı verir; kesin yasak bildirmek için 'mustn't' kullanılmalıdır."
+        "whyNotTR": "'mustn't' pişirmesinin yasak olduğunu söyler; oysa cümle sadece zorunluluk olmadığını belirtiyor."
       },
       {
-        "en": "My friend mustn't close the kitchen window.",
-        "pron": "may frend MASınt klouz dı Kİçın VİNdou",
+        "en": "My mother doesn't have to cook dinner.",
+        "pron": "may MAdır DAzınt hev tu kuk Dİnır",
+        "tag": "No Obligation (doesn't have to)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My mother don't have to cook dinner.",
+        "pron": "may MAdır dount hev tu kuk Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My mother' (She) 3. tekil şahıs olduğu için 'don't' yerine 'doesn't have to' kullanılmalıdır."
+      },
+      {
+        "en": "My mother hasn't to cook dinner.",
+        "pron": "may MAdır HEzınt tu kuk Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Zorunluluk yokluğu 'hasn't to' ile değil 'doesn't have to' yardımcı fiiliyle kurulur."
+      },
+      {
+        "en": "My mother doesn't has to cook dinner.",
+        "pron": "may MAdır DAzınt hez tu kuk Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra 'has' değil yalın hali olan 'have to' gelir."
+      }
+    ],
+    "expTR": "3. tekil şahıslarda bir işi yapma zorunluluğu olmadığını belirtmek için 'doesn't have to + V1' kullanılır.",
+    "expEN": "With third-person singular subjects, use 'doesn't have to + base verb' to show lack of obligation.",
+    "expUA": "З підметами 3-ї особи однини для вираження відсутності обов'язку вживається 'doesn't have to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "ADVICE",
+    "category": "Advice - Sağlık Tavsiyesi (should)",
+    "tr": "Bugün doktoru dinlemelisin.",
+    "ua": "Тобі́ ва́рто послу́хати лі́каря сього́дні.",
+    "uaPron": "toBİ VARto poSLUhatı Lİkarya syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "You should to listen to the doctor today.",
+        "pron": "yuu şud tu Lİsın tu dı DAKtır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' kipinden sonra asla 'to' gelmez ('should listen')."
+      },
+      {
+        "en": "You should listening to the doctor today.",
+        "pron": "yuu şud Lİsınıng tu dı DAKtır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' kipinden sonra fiil '-ing' almaz, yalın ('listen') kalır."
+      },
+      {
+        "en": "You mustn't listen to the doctor today.",
+        "pron": "yuu MASınt Lİsın tu dı DAKtır tıDEY",
+        "tag": "Zıt Kip Çeldiricisi",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' doktoru dinlemeyi yasaklar; oysa cümle yapıcı bir tavsiye vermektedir."
+      },
+      {
+        "en": "You should listen to the doctor today.",
+        "pron": "yuu şud Lİsın tu dı DAKtır tıDEY",
+        "tag": "Advice (should)",
+        "tagClass": "kt-advice",
+        "whyNotTR": ""
+      },
+      {
+        "en": "You should listens to the doctor today.",
+        "pron": "yuu şud Lİsınz tu dı DAKtır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' sonrasında gelen fiile '-s' takısı eklenmez."
+      }
+    ],
+    "expTR": "Olumlu tavsiyelerde 'should + yalın fiil (V1)' kullanılır; 'to' veya fiil eki almaz.",
+    "expEN": "Use 'should + base verb' for positive advice without 'to' or verb endings.",
+    "expUA": "Для корисних порад вживається 'should + початкова форма дієслова' без частки 'to'."
+  },
+  // --- A2 SORULARI (126 - 130 | A1 + A2 Havuzu) ---
+  {
+    "level": "A2",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Wh- Kişi Zorunluluğu Sorusu (Who has to)",
+    "tr": "Bavulu otele kim getirmek zorunda?",
+    "ua": "Хто пови́нен привезти́ валі́зу в готе́ль?",
+    "uaPron": "hto poVInen prıvezTI vaLİzu v hoTEL",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Who have to bring the suitcase to the hotel?",
+        "pron": "huu hev tu bring dı SUUTkeys tu dı houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Who' özne konumunda 3. tekil şahıs gibi çekimlenir; 'have to' yerine 'has to' kullanılmalıdır."
+      },
+      {
+        "en": "Who has to bring the suitcase to the hotel?",
+        "pron": "huu hez tu bring dı SUUTkeys tu dı houTEL",
+        "tag": "Obligation (Wh- Soru)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who must to bring the suitcase to the hotel?",
+        "pron": "huu mast tu bring dı SUUTkeys tu dı houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipinden sonra asla 'to' getirilmez ('Who must bring')."
+      },
+      {
+        "en": "Who does has to bring the suitcase to the hotel?",
+        "pron": "huu daz hez tu bring dı SUUTkeys tu dı houTEL",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne soran 'Who' sorularında araya 'does' yardımcı fiili girmez."
+      },
+      {
+        "en": "Who has bring the suitcase to the hotel?",
+        "pron": "huu hez bring dı SUUTkeys tu dı houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'has' zorunluluk anlamında 'to' olmadan kullanılmaz; 'has to bring' olmalıdır."
+      }
+    ],
+    "expTR": "Sorumluluğun kimde olduğunu sorarken 'Who + has to + yalın fiil (V1)?' soru yapısı kullanılır.",
+    "expEN": "Use 'Who + has to + base verb?' when asking who is obligated to bring or do something.",
+    "expUA": "Коли запитуємо, хто повинен виконати дію, вживається 'Who + has to + початкова форма дієслова?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Geçmiş Zaman İş Zorunluluğu (had to)",
+    "tr": "Kasiyer dün markette parayı bulmak zorunda kaldı.",
+    "ua": "Каси́р учо́ра му́сив знайти́ гро́ші в продукто́вому магази́ні.",
+    "uaPron": "kaSIR uÇOra MUsıv znayTI HROşi v produkTOvomu mahaZIni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The cashier must find the money at the grocery store yesterday.",
+        "pron": "dı keŞİİR mast faynd dı MAni et dı GROUsıri stoor YEStırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'yesterday' (dün) geçmiş zaman belirttiği için 'must' yerine geçmiş zorunluluk bildiren 'had to' kullanılmalıdır."
+      },
+      {
+        "en": "The cashier musted find the money at the grocery store yesterday.",
+        "pron": "dı keŞİİR MAStıd faynd dı MAni et dı GROUsıri stoor YEStırdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipinin '-ed' almış geçmiş hali yoktur ('musted' yanlıştır); geçmişte 'had to' kullanılır."
+      },
+      {
+        "en": "The cashier has to find the money at the grocery store yesterday.",
+        "pron": "dı keŞİİR hez tu faynd dı MAni et dı GROUsıri stoor YEStırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'has to' şimdiki/geniş zaman zorunluluğudur; 'yesterday' ile 'had to' gerekir."
+      },
+      {
+        "en": "The cashier didn't have to find the money at the grocery store yesterday.",
+        "pron": "dı keŞİİR Dİdınt hev tu faynd dı MAni et dı GROUsıri stoor YEStırdey",
+        "tag": "Zıt Anlam Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't have to' bulmak zorunda kalmadı anlamı verir; olumlu geçmiş zorunluluk için 'had to' şarttır."
+      },
+      {
+        "en": "The cashier had to find the money at the grocery store yesterday.",
+        "pron": "dı keŞİİR hed tu faynd dı MAni et dı GROUsıri stoor YEStırdey",
+        "tag": "Obligation (had to)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte yaşanan bir mecburiyeti anlatırken 'had to + yalın fiil (V1)' yapısı kullanılır.",
+    "expEN": "Use 'had to + base verb' to describe a past obligation.",
+    "expUA": "Для вираження обов'язку в минулому вживається 'had to + початкова форма дієслова'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PROHIBITION",
+    "category": "Prohibition - Ev İçi Kural ve Yasak (mustn't)",
+    "tr": "Oturma odasında oyun oynamamalıyız (yasaktır).",
+    "ua": "Нам заборо́нено гра́ти в і́гри у віта́льні.",
+    "uaPron": "nam zaboROneno HRAtı v İhrı u viTALni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "We don't have to play games in the living room.",
+        "pron": "vii dount hev tu pley geymz in dı Lİving ruum",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't have to' oynamak zorunda değiliz anlamı verir; yasak bildirmek için 'mustn't' kullanılmalıdır."
+      },
+      {
+        "en": "We mustn't to play games in the living room.",
+        "pron": "vii MASınt tu pley geymz in dı Lİving ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra asla 'to' getirilmez ('mustn't play')."
+      },
+      {
+        "en": "We mustn't play games in the living room.",
+        "pron": "vii MASınt pley geymz in dı Lİving ruum",
         "tag": "Prohibition (mustn't)",
         "tagClass": "kt-prohibition",
         "whyNotTR": ""
       },
       {
-        "en": "My friend mustn't to close the kitchen window.",
-        "pron": "may frend MASınt tu klouz dı Kİçın VİNdou",
+        "en": "We mustn't playing games in the living room.",
+        "pron": "vii MASınt PLEYing geymz in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'mustn't' kipinden sonra asla 'to' getirilmez ('mustn't close')."
+        "whyNotTR": "'mustn't' kipinden sonra fiil '-ing' almaz, yalın ('play') olmalıdır."
       },
       {
-        "en": "My friend mustn't closes the kitchen window.",
-        "pron": "may frend MASınt KLOUzız dı Kİçın VİNdou",
-        "tag": "Hatalı Kalıp",
+        "en": "We must play games in the living room.",
+        "pron": "vii mast pley geymz in dı Lİving ruum",
+        "tag": "Zıt Anlam Tuzağı",
         "tagClass": "kt-trap",
-        "whyNotTR": "'mustn't' sonrasında ana fiil yalın ('close') kalır, '-s' takısı almaz."
+        "whyNotTR": "Olumlu 'must' oynamayı zorunlu kılar; oysa cümle yasak bildirmektedir."
+      }
+    ],
+    "expTR": "Kesin yasaklarda tüm öznelerle 'mustn't + yalın fiil (V1)' kullanılır; 'to' veya fiil eki almaz.",
+    "expEN": "Use 'mustn't + base verb' for strict prohibitions without 'to' or verb endings.",
+    "expUA": "Для суворих заборон вживається 'mustn't + початкова форма дієслова' без частки 'to'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PROHIBITION",
+    "category": "No Obligation - Hafta Sonu Gereksizliği (don't have to)",
+    "tr": "Hafta sonu ev ödevi yapmak zorunda değilsin.",
+    "ua": "Тобі́ не обов'язко́во роби́ти дома́шнє завда́ння на вихідни́х.",
+    "uaPron": "toBİ ne obovyazKOvo roBItı doMAŞnye zavDANnya na vıhidNIH",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "You don't have to do homework on the weekend.",
+        "pron": "yuu dount hev tu duu HOUMvörk on dı VİİKend",
+        "tag": "No Obligation (don't have to)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
       },
       {
-        "en": "My friend mustn't closing the kitchen window.",
-        "pron": "may frend MASınt KLOUzing dı Kİçın VİNdou",
+        "en": "You mustn't do homework on the weekend.",
+        "pron": "yuu MASınt duu HOUMvörk on dı VİİKend",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' ödev yapmanın yasak olduğunu söyler; oysa cümle sadece zorunluluk olmadığını belirtiyor."
+      },
+      {
+        "en": "You haven't to do homework on the weekend.",
+        "pron": "yuu HEvınt tu duu HOUMvörk on dı VİİKend",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'mustn't' kipinden sonra fiil '-ing' almaz, yalın ('close') olmalıdır."
+        "whyNotTR": "Zorunluluk yokluğu 'haven't to' ile değil 'don't have to' yardımcı fiiliyle kurulur."
+      },
+      {
+        "en": "You don't have do homework on the weekend.",
+        "pron": "yuu dount hev duu HOUMvörk on dı VİİKend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't have' sonrasında mutlaka 'to' ('don't have to do') bulunmalıdır."
+      },
+      {
+        "en": "You doesn't have to do homework on the weekend.",
+        "pron": "yuu DAzınt hev tu duu HOUMvörk on dı VİİKend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'You' öznesi ile 'doesn't' değil 'don't have to' kullanılır."
+      }
+    ],
+    "expTR": "Bir şeyi yapma zorunluluğu yoksa 'don't have to + yalın fiil (V1)' yapısı kullanılır.",
+    "expEN": "Use 'don't have to + base verb' when there is no obligation to do something.",
+    "expUA": "Коли немає обов'язку щось робити, вживається конструкція 'don't have to + початкова форма дієслова'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "ADVICE",
+    "category": "Advice - Tatil Hazırlığı Tavsiyesi (should)",
+    "tr": "Tatil için kıyafet ve ayakkabı seçmeliyiz.",
+    "ua": "Нам ва́рто обра́ти о́дяг і взуття́ для відпу́стки.",
+    "uaPron": "nam VARto obRAtı Odyah i vzutTYA dlya vidPUSTkı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "We should to choose clothes and shoes for the vacation.",
+        "pron": "vii şud tu çuuz kloudz end şuuz for dı veyKEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' kipinden sonra asla 'to' getirilmez ('should choose')."
+      },
+      {
+        "en": "We should choosing clothes and shoes for the vacation.",
+        "pron": "vii şud ÇUUzing kloudz end şuuz for dı veyKEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' kipinden sonra fiil '-ing' almaz, yalın ('choose') kalır."
+      },
+      {
+        "en": "We mustn't choose clothes and shoes for the vacation.",
+        "pron": "vii MASınt çuuz kloudz end şuuz for dı veyKEYşın",
+        "tag": "Zıt Kip Çeldiricisi",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kıyafet seçmeyi yasaklar; oysa cümle tatil hazırlığı için tavsiye vermektedir."
+      },
+      {
+        "en": "We should choose clothes and shoes for the vacation.",
+        "pron": "vii şud çuuz kloudz end şuuz for dı veyKEYşın",
+        "tag": "Advice (should)",
+        "tagClass": "kt-advice",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We should chose clothes and shoes for the vacation.",
+        "pron": "vii şud çouz kloudz end şuuz for dı veyKEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' sonrasında fiilin geçmiş hali ('chose') değil yalın hali ('choose') kullanılır."
+      }
+    ],
+    "expTR": "Olumlu hazırlık tavsiyelerinde 'should + yalın fiil (V1)' kullanılır; 'to' veya fiil eki almaz.",
+    "expEN": "Use 'should + base verb' for positive preparation advice without 'to' or verb endings.",
+    "expUA": "Для корисних порад щодо підготовки вживається 'should + початкова форма дієслова' без 'to'."
+  },
+  // --- B1 SORULARI (131 - 135 | A1 + A2 + B1 Havuzu) ---
+  {
+    "level": "B1",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Wh- Ulaşım Zamanı Sorusu (What time do we have to)",
+    "tr": "Havaalanına saat kaçta ulaşmak zorundayız?",
+    "ua": "О ко́трій годи́ні ми повинні́ діста́тися до аеропо́рту?",
+    "uaPron": "o KOTriy hoDIni mı poVINni disTAtısya do aeroPORtu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What time have we to reach the airport?",
+        "pron": "vat taym hev vii tu riiç di EERport",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have to' soru yapılırken özneden önce 'do' yardımcı fiili gelmelidir ('What time do we have to')."
+      },
+      {
+        "en": "What time do we must reach the airport?",
+        "pron": "vat taym duu vii mast riiç di EERport",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipi 'do' yardımcı fiiliyle birlikte kullanılmaz."
+      },
+      {
+        "en": "What time do we have reach the airport?",
+        "pron": "vat taym duu vii hev riiç di EERport",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' zorunluluk anlamında 'to' olmadan kullanılmaz; 'have to reach' olmalıdır."
+      },
+      {
+        "en": "What time do we have to reach the airport?",
+        "pron": "vat taym duu vii hev tu riiç di EERport",
+        "tag": "Obligation (Wh- Soru)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What time does we have to reach the airport?",
+        "pron": "vat taym daz vii hev tu riiç di EERport",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'we' çoğul özne olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "Varış saatini soran zorunluluk cümlelerinde 'What time + do/does + özne + have to + V1?' dizilimi kullanılır.",
+    "expEN": "Use 'What time + do/does + subject + have to + base verb?' when asking about required arrival times.",
+    "expUA": "Для запитання про необхідний час прибуття вживається 'What time + do/does + підмет + have to + V1?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Geçmiş Zaman İş Zorunluluğu (had to)",
+    "tr": "Yönetici dün şirketteki gürültü ve sorun hakkında tartışmak (görüşmek) zorunda kaldı.",
+    "ua": "Ме́неджер учо́ра му́сив обговори́ти шум і пробле́му в компа́нії.",
+    "uaPron": "MEnejer uÇOra MUsıv obhovoRItı şum i probLEmu v komPAniyi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The manager had to discuss the noise and problem at the company yesterday.",
+        "pron": "dı MEnıcır hed tu dıSKAS dı noyz end PRAblım et dı KAMpıni YEStırdey",
+        "tag": "Obligation (had to)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The manager must discuss the noise and problem at the company yesterday.",
+        "pron": "dı MEnıcır mast dıSKAS dı noyz end PRAblım et dı KAMpıni YEStırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'yesterday' (dün) geçmiş zaman belirttiği için 'must' yerine geçmiş zorunluluk bildiren 'had to' kullanılmalıdır."
+      },
+      {
+        "en": "The manager musted discuss the noise and problem at the company yesterday.",
+        "pron": "dı MEnıcır MAStıd dıSKAS dı noyz end PRAblım et dı KAMpıni YEStırdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipinin '-ed' almış geçmiş hali yoktur ('musted' yanlıştır); geçmişte 'had to' kullanılır."
+      },
+      {
+        "en": "The manager has to discuss the noise and problem at the company yesterday.",
+        "pron": "dı MEnıcır hez tu dıSKAS dı noyz end PRAblım et dı KAMpıni YEStırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'has to' şimdiki/geniş zaman zorunluluğudur; 'yesterday' ile 'had to' gerekir."
+      },
+      {
+        "en": "The manager didn't have to discuss the noise and problem at the company yesterday.",
+        "pron": "dı MEnıcır Dİdınt hev tu dıSKAS dı noyz end PRAblım et dı KAMpıni YEStırdey",
+        "tag": "Zıt Anlam Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't have to' görüşmek zorunda kalmadı anlamı verir; olumlu geçmiş zorunluluk için 'had to' şarttır."
+      }
+    ],
+    "expTR": "Geçmişteki bir iş görüşmesi veya sorun çözme zorunluluğunu anlatırken 'had to + yalın fiil (V1)' kullanılır.",
+    "expEN": "Use 'had to + base verb' to describe a past obligation to discuss an issue.",
+    "expUA": "Для вираження обов'язку обговорити проблему в минулому вживається 'had to + V1'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PROHIBITION",
+    "category": "Prohibition - Toplu Taşıma Uyarısı ve Yasak (mustn't)",
+    "tr": "Yolcular metroda veya otobüste çantalarını unutmamalıdır (kesinlikle unutmamalı).",
+    "ua": "Пасажи́ри не повинні́ забува́ти свої́ су́мки в метро́ або́ авто́бусі.",
+    "uaPron": "pasaJIrı ne poVINni zabuVAtı svoYİ SUMkı v metRO aBO avTObusi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Passengers don't have to forget their bags on the subway or bus.",
+        "pron": "PEsıncırz dount hev tu forGET deır begz on dı SABvey oor bas",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't have to' unutmak zorunda değiller anlamı verir; güvenlik uyarısı ve yasak için 'mustn't' gerekir."
+      },
+      {
+        "en": "Passengers mustn't to forget their bags on the subway or bus.",
+        "pron": "PEsıncırz MASınt tu forGET deır begz on dı SABvey oor bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra asla 'to' getirilmez ('mustn't forget')."
+      },
+      {
+        "en": "Passengers mustn't forgetting their bags on the subway or bus.",
+        "pron": "PEsıncırz MASınt forGEting deır begz on dı SABvey oor bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' sonrasında fiil '-ing' almaz, yalın ('forget') kalır."
+      },
+      {
+        "en": "Passengers mustn't forgot their bags on the subway or bus.",
+        "pron": "PEsıncırz MASınt forGAT deır begz on dı SABvey oor bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra fiilin 2. hali ('forgot') değil yalın hali ('forget') kullanılır."
+      },
+      {
+        "en": "Passengers mustn't forget their bags on the subway or bus.",
+        "pron": "PEsıncırz MASınt forGET deır begz on dı SABvey oor bas",
+        "tag": "Prohibition (mustn't)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Toplu taşımada eşya güvenliğiyle ilgili kesin uyarılarda 'mustn't + yalın fiil (V1)' kullanılır.",
+    "expEN": "Use 'mustn't + base verb' for critical reminders and safety rules on public transit.",
+    "expUA": "Для критичних застережень у громадському транспорті вживається 'mustn't + V1'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PROHIBITION",
+    "category": "No Obligation - Yardımlaşma ve Gereksizlik (don't have to)",
+    "tr": "Bugün arkadaşımıza şemsiye ödünç vermek zorunda değiliz.",
+    "ua": "Нам не обов'язко́во позича́ти парасо́льку на́шому дру́гові сього́дні.",
+    "uaPron": "nam ne obovyazKOvo pozıÇAtı paraSOLku NAşomu DRUhovi syoHODni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "We mustn't lend an umbrella to our friend today.",
+        "pron": "vii MASınt lend en amBREla tu aur frend tıDEY",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' ödünç vermenin yasak olduğunu söyler; oysa cümle sadece zorunluluk olmadığını belirtiyor."
+      },
+      {
+        "en": "We haven't to lend an umbrella to our friend today.",
+        "pron": "vii HEvınt tu lend en amBREla tu aur frend tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Zorunluluk yokluğu 'haven't to' ile değil 'don't have to' yardımcı fiiliyle kurulur."
+      },
+      {
+        "en": "We don't have to lend an umbrella to our friend today.",
+        "pron": "vii dount hev tu lend en amBREla tu aur frend tıDEY",
+        "tag": "No Obligation (don't have to)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We don't have lend an umbrella to our friend today.",
+        "pron": "vii dount hev lend en amBREla tu aur frend tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't have' sonrasında mutlaka 'to' ('don't have to lend') bulunmalıdır."
+      },
+      {
+        "en": "We doesn't have to lend an umbrella to our friend today.",
+        "pron": "vii DAzınt hev tu lend en amBREla tu aur frend tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' öznesi ile 'doesn't' değil 'don't have to' kullanılır."
+      }
+    ],
+    "expTR": "Bir şeyi yapma zorunluluğu olmadığını anlatırken 'don't have to + yalın fiil (V1)' yapısı kullanılır.",
+    "expEN": "Use 'don't have to + base verb' when there is no obligation to lend or provide something.",
+    "expUA": "Коли немає обов'язку щось позичати чи надавати, вживається 'don't have to + V1'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "ADVICE",
+    "category": "Advice - Sınav ve Alışkanlık Geliştirme Tavsiyesi (should)",
+    "tr": "Sınavdan önce alışkanlıklarımızı geliştirmeli ve kütüphanede ders çalışmalıyız.",
+    "ua": "Нам ва́рто покра́щити на́ші зви́чки та вчи́тися в бібліоте́ці пе́ред і́спитом.",
+    "uaPron": "nam VARto pokRAşçıtı NAşi ZVIçkı ta VÇItısya v biblioTEtsi PEred İSpıtom",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "We should to improve our habits and study at the library before the exam.",
+        "pron": "vii şud tu imPRUUV aur HEbıts end STAdi et dı LAYbreri biFOOR di igZEM",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' kipinden sonra asla 'to' getirilmez ('should improve and study')."
+      },
+      {
+        "en": "We should improve our habits and study at the library before the exam.",
+        "pron": "vii şud imPRUUV aur HEbıts end STAdi et dı LAYbreri biFOOR di igZEM",
+        "tag": "Advice (should)",
+        "tagClass": "kt-advice",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We mustn't improve our habits and study at the library before the exam.",
+        "pron": "vii MASınt imPRUUV aur HEbıts end STAdi et dı LAYbreri biFOOR di igZEM",
+        "tag": "Zıt Kip Çeldiricisi",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' ders çalışmayı yasaklar; oysa cümle yapıcı bir tavsiye vermektedir."
+      },
+      {
+        "en": "We should improved our habits and studied at the library before the exam.",
+        "pron": "vii şud imPRUUVD aur HEbıts end STAdid et dı LAYbreri biFOOR di igZEM",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' sonrasında fiiller '-ed' almaz, yalın ('improve and study') kalır."
+      },
+      {
+        "en": "We should improving our habits and studying at the library before the exam.",
+        "pron": "vii şud imPRUUving aur HEbıts end STAdiing et dı LAYbreri biFOOR di igZEM",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' kipinden sonra fiiller '-ing' almaz, yalın kalır."
+      }
+    ],
+    "expTR": "Olumlu çalışma tavsiyelerinde 'should' kipinden sonra 'and' ile bağlanan her iki fiil de yalın ('improve and study') kullanılır.",
+    "expEN": "In positive study advice, both verbs joined by 'and' after 'should' remain in their base form.",
+    "expUA": "У корисних порадах щодо навчання обидва дієслова, з'єднані сполучником 'and' після 'should', вживаються у початковій формі."
+  },
+  /* ==========================================================================
+     PAKET 10 (SORULAR: 136 - 150 | A1: 5, A2: 5, B1: 5)
+     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
+     ========================================================================== */
+  // --- A1 SORULARI (136 - 140 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
+  {
+    "level": "A1",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Geçmiş Zaman Zorunluluğu (had to)",
+    "tr": "Dün kitapları okumak zorunda kaldık.",
+    "ua": "Учо́ра ми му́сили прочита́ти книжки́.",
+    "uaPron": "uÇOra mı MUsılı proçıTAtı knıjKI",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "We must read the books yesterday.",
+        "pron": "vii mast riid dı buks YEStırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'yesterday' (dün) geçmiş zaman belirttiği için 'must' yerine geçmiş zorunluluk bildiren 'had to' kullanılmalıdır."
+      },
+      {
+        "en": "We had to read the books yesterday.",
+        "pron": "vii hed tu riid dı buks YEStırdey",
+        "tag": "Obligation (had to)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We musted read the books yesterday.",
+        "pron": "vii MAStıd riid dı buks YEStırdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipinin '-ed' almış geçmiş hali yoktur ('musted' yanlıştır); geçmişte 'had to' kullanılır."
+      },
+      {
+        "en": "We have to read the books yesterday.",
+        "pron": "vii hev tu riid dı buks YEStırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have to' şimdiki/geniş zaman zorunluluğudur; 'yesterday' ile 'had to' gerekir."
+      },
+      {
+        "en": "We didn't have to read the books yesterday.",
+        "pron": "vii Dİdınt hev tu riid dı buks YEStırdey",
+        "tag": "Zıt Anlam Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't have to' okumak zorunda kalmadık anlamı verir; olumlu geçmiş zorunluluk için 'had to' şarttır."
+      }
+    ],
+    "expTR": "Geçmişte yaşanan bir mecburiyeti anlatırken tüm öznelerle 'had to + yalın fiil (V1)' kullanılır.",
+    "expEN": "To express a past obligation for any subject, use 'had to + base verb'.",
+    "expUA": "Для вираження обов'язку в минулому для всіх підметів вживається 'had to + початкова форма дієслова'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Wh- Zaman Zorunluluğu Sorusu (When do ... have to)",
+    "tr": "Onlar ne zaman yemek pişirmek zorunda?",
+    "ua": "Коли́ вони́ повинні́ готува́ти ї́жу?",
+    "uaPron": "koLI voNI poVINni hotuVAtı Yİju",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "When have they to cook food?",
+        "pron": "ven hev dey tu kuk fuud",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have to' yapısı soru yapılırken özneden önce 'do' yardımcı fiili gelmelidir ('When do they have to')."
+      },
+      {
+        "en": "When does they have to cook food?",
+        "pron": "ven daz dey hev tu kuk fuud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'they' çoğul özne olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "When do they must cook food?",
+        "pron": "ven duu dey mast kuk fuud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipi 'do' yardımcı fiiliyle birlikte kullanılmaz."
+      },
+      {
+        "en": "When do they have to cook food?",
+        "pron": "ven duu dey hev tu kuk fuud",
+        "tag": "Obligation (Wh- Soru)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When do they have cook food?",
+        "pron": "ven duu dey hev kuk fuud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' zorunluluk anlamında 'to' olmadan kullanılmaz; 'have to cook' olmalıdır."
+      }
+    ],
+    "expTR": "Çoğul öznelerle zaman sorusu sorarken 'When + do + çoğul özne + have to + yalın fiil (V1)?' dizilimi kullanılır.",
+    "expEN": "To ask a 'When' question with plural subjects, use 'When + do + plural subject + have to + base verb?'.",
+    "expUA": "Для питання зі словом 'When' у множині вживайте схему 'When + do + підмет + have to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PROHIBITION",
+    "category": "Prohibition - Ev İçi Yasak (mustn't)",
+    "tr": "Köpek masada yemek yememelidir (yasaktır).",
+    "ua": "Соба́ці заборо́нено ї́сти за столо́м.",
+    "uaPron": "soBAtsi zaboROneno YİStı za stoLOM",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The dog mustn't eat at the table.",
+        "pron": "dı dog MASınt iit et dı TEYbıl",
+        "tag": "Prohibition (mustn't)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The dog doesn't have to eat at the table.",
+        "pron": "dı dog DAzınt hev tu iit et dı TEYbıl",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't have to' yemek zorunda değil anlamı verir; kesin yasak için 'mustn't' kullanılmalıdır."
+      },
+      {
+        "en": "The dog mustn't to eat at the table.",
+        "pron": "dı dog MASınt tu iit et dı TEYbıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra asla 'to' getirilmez ('mustn't eat')."
+      },
+      {
+        "en": "The dog mustn't eats at the table.",
+        "pron": "dı dog MASınt iits et dı TEYbıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' sonrasında ana fiil yalın ('eat') kalır, '-s' almaz."
+      },
+      {
+        "en": "The dog mustn't eating at the table.",
+        "pron": "dı dog MASınt İİting et dı TEYbıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra fiil '-ing' almaz, yalın ('eat') olmalıdır."
       }
     ],
     "expTR": "Kesin yasaklarda tüm öznelerle 'mustn't + yalın fiil (V1)' kullanılır; 'to' veya fiil eki almaz.",
     "expEN": "For strict prohibitions, use 'mustn't + base verb' without 'to' or verb endings.",
-    "expUA": "Для суворих заборон з усіма підметами вживається 'mustn't + початкова форма дієслова' без частки 'to'."
+    "expUA": "Для суворих заборон вживається 'mustn't + початкова форма дієслова' без частки 'to'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PROHIBITION",
+    "category": "No Obligation - Gereksizlik Durumu (don't have to)",
+    "tr": "Bugün ders çalışmak zorunda değilsin.",
+    "ua": "Тобі́ не обов'язко́во вчи́тися сього́дні.",
+    "uaPron": "toBİ ne obovyazKOvo VÇItısya syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "You mustn't study today.",
+        "pron": "yuu MASınt STAdi tıDEY",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' ders çalışmanın yasak olduğunu söyler; oysa cümle sadece zorunluluk olmadığını belirtiyor."
+      },
+      {
+        "en": "You haven't to study today.",
+        "pron": "yuu HEvınt tu STAdi tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Zorunluluk yokluğu 'haven't to' ile değil 'don't have to' yardımcı fiiliyle kurulur."
+      },
+      {
+        "en": "You don't have study today.",
+        "pron": "yuu dount hev STAdi tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't have' sonrasında mutlaka 'to' ('don't have to study') bulunmalıdır."
+      },
+      {
+        "en": "You doesn't have to study today.",
+        "pron": "yuu DAzınt hev tu STAdi tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'You' öznesi ile 'doesn't' değil 'don't have to' kullanılır."
+      },
+      {
+        "en": "You don't have to study today.",
+        "pron": "yuu dount hev tu STAdi tıDEY",
+        "tag": "No Obligation (don't have to)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir şeyi yapma zorunluluğu yoksa 'don't have to + yalın fiil (V1)' kalıbı kullanılır.",
+    "expEN": "When there is no obligation to do something, use 'don't have to + base verb'.",
+    "expUA": "Коли немає обов'язку щось робити, вживається конструкція 'don't have to + початкова форма дієслова'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "ADVICE",
+    "category": "Advice - Günlük Hareket Tavsiyesi (should)",
+    "tr": "Parkta yürümelisin.",
+    "ua": "Тобі́ ва́рто погуля́ти в па́рку.",
+    "uaPron": "toBİ VARto pohuLYAtı v PARku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "You should to walk in the park.",
+        "pron": "yuu şud tu vook in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' kipinden sonra asla 'to' gelmez ('should walk')."
+      },
+      {
+        "en": "You should walking in the park.",
+        "pron": "yuu şud VOOking in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' kipinden sonra fiil '-ing' almaz, yalın ('walk') kalır."
+      },
+      {
+        "en": "You should walk in the park.",
+        "pron": "yuu şud vook in dı paark",
+        "tag": "Advice (should)",
+        "tagClass": "kt-advice",
+        "whyNotTR": ""
+      },
+      {
+        "en": "You mustn't walk in the park.",
+        "pron": "yuu MASınt vook in dı paark",
+        "tag": "Zıt Kip Çeldiricisi",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' parkta yürümeyi yasaklar; oysa cümle sağlıklı bir tavsiye vermektedir."
+      },
+      {
+        "en": "You should walks in the park.",
+        "pron": "yuu şud vooks in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' sonrasında gelen fiile '-s' takısı eklenmez."
+      }
+    ],
+    "expTR": "Samimi tavsiyelerde 'should + yalın fiil (V1)' kullanılır; 'to' veya fiil eki almaz.",
+    "expEN": "Use 'should + base verb' for friendly advice without 'to' or verb endings.",
+    "expUA": "Для дружніх порад вживається 'should + початкова форма дієслова' без частки 'to'."
+  },
+  // --- A2 SORULARI (141 - 145 | A1 + A2 Havuzu) ---
+  {
+    "level": "A2",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Wh- Varış Zamanı Sorusu (What time do ... have to)",
+    "tr": "Misafirler restorana saat kaçta varmak zorunda?",
+    "ua": "О ко́трій годи́ні го́сті повинні́ прибу́ти до рестора́ну?",
+    "uaPron": "o KOTriy hoDIni HOSti poVINni prıBUtı do restoRAnu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What time have the guests to arrive at the restaurant?",
+        "pron": "vat taym hev dı gests tu ıRAYV et dı REstırant",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have to' soru yapılırken özneden önce 'do' yardımcı fiili gelmelidir ('What time do the guests have to')."
+      },
+      {
+        "en": "What time does the guests have to arrive at the restaurant?",
+        "pron": "vat taym daz dı gests hev tu ıRAYV et dı REstırant",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the guests' çoğul özne olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What time do the guests must arrive at the restaurant?",
+        "pron": "vat taym duu dı gests mast ıRAYV et dı REstırant",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipi 'do' yardımcı fiiliyle birlikte kullanılmaz."
+      },
+      {
+        "en": "What time do the guests have arrive at the restaurant?",
+        "pron": "vat taym duu dı gests hev ıRAYV et dı REstırant",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' zorunluluk anlamında 'to' olmadan kullanılmaz; 'have to arrive' olmalıdır."
+      },
+      {
+        "en": "What time do the guests have to arrive at the restaurant?",
+        "pron": "vat taym duu dı gests hev tu ıRAYV et dı REstırant",
+        "tag": "Obligation (Wh- Soru)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle programlı varış saatini sorarken 'What time + do + çoğul özne + have to + V1?' dizilimi kullanılır.",
+    "expEN": "Use 'What time + do + plural subject + have to + base verb?' when asking about scheduled arrival times.",
+    "expUA": "Для запитання про час прибуття за розкладом у множині вживається 'What time + do + підмет + have to + V1?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Geçmiş Zaman Sağlık Zorunluluğu (had to)",
+    "tr": "Hemşire dün çocuğa ilaç vermek zorunda kaldı.",
+    "ua": "Медсестра́ вчо́ра му́сила да́ти лі́ки дити́ні.",
+    "uaPron": "medsesTRA VÇOra MUsıla DAtı Lİkı dıTIni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The nurse must give medicine to the child yesterday.",
+        "pron": "dı nörs mast giv MEdısın tu dı çayld YEStırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'yesterday' (dün) geçmiş zaman belirttiği için 'must' yerine geçmiş zorunluluk bildiren 'had to' kullanılmalıdır."
+      },
+      {
+        "en": "The nurse had to give medicine to the child yesterday.",
+        "pron": "dı nörs hed tu giv MEdısın tu dı çayld YEStırdey",
+        "tag": "Obligation (had to)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The nurse musted give medicine to the child yesterday.",
+        "pron": "dı nörs MAStıd giv MEdısın tu dı çayld YEStırdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipinin '-ed' almış geçmiş hali yoktur ('musted' yanlıştır); geçmişte 'had to' kullanılır."
+      },
+      {
+        "en": "The nurse has to give medicine to the child yesterday.",
+        "pron": "dı nörs hez tu giv MEdısın tu dı çayld YEStırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'has to' şimdiki/geniş zaman zorunluluğudur; 'yesterday' ile 'had to' gerekir."
+      },
+      {
+        "en": "The nurse didn't have to give medicine to the child yesterday.",
+        "pron": "dı nörs Dİdınt hev tu giv MEdısın tu dı çayld YEStırdey",
+        "tag": "Zıt Anlam Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't have to' vermek zorunda kalmadı anlamı verir; olumlu geçmiş zorunluluk için 'had to' şarttır."
+      }
+    ],
+    "expTR": "Geçmişteki bir görev zorunluluğunu anlatırken tüm öznelerle 'had to + yalın fiil (V1)' kullanılır.",
+    "expEN": "Use 'had to + base verb' to describe a past obligation for any subject.",
+    "expUA": "Для вираження обов'язку в минулому для всіх підметів вживається 'had to + початкова форма дієслова'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PROHIBITION",
+    "category": "Prohibition - Ev İçi Kural ve Yasak (mustn't)",
+    "tr": "Ev arkadaşım yatak odasında müzik çalmamalıdır (yasaktır).",
+    "ua": "Моє́му сусі́дові по кімна́ті заборо́нено вмика́ти му́зику в спа́льні.",
+    "uaPron": "moYEmu suSİdovi po kimNAti zaboROneno vmıKAtı MUzıku v SPALni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My roommate doesn't have to play music in the bedroom.",
+        "pron": "may RUUMmeyt DAzınt hev tu pley MYUUzik in dı BEDruum",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't have to' çalmak zorunda değil anlamı verir; ev içi kural ve yasak için 'mustn't' kullanılmalıdır."
+      },
+      {
+        "en": "My roommate mustn't to play music in the bedroom.",
+        "pron": "may RUUMmeyt MASınt tu pley MYUUzik in dı BEDruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra asla 'to' getirilmez ('mustn't play')."
+      },
+      {
+        "en": "My roommate mustn't playing music in the bedroom.",
+        "pron": "may RUUMmeyt MASınt PLEYing MYUUzik in dı BEDruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra fiil '-ing' almaz, yalın ('play') olmalıdır."
+      },
+      {
+        "en": "My roommate mustn't play music in the bedroom.",
+        "pron": "may RUUMmeyt MASınt pley MYUUzik in dı BEDruum",
+        "tag": "Prohibition (mustn't)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My roommate mustn't plays music in the bedroom.",
+        "pron": "may RUUMmeyt MASınt pleyz MYUUzik in dı BEDruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' sonrasında ana fiil yalın ('play') kalır, '-s' almaz."
+      }
+    ],
+    "expTR": "Ortak yaşam alanlarındaki yasaklarda 'mustn't + yalın fiil (V1)' kullanılır; 'to' veya fiil eki almaz.",
+    "expEN": "Use 'mustn't + base verb' for strict house rules without 'to' or verb endings.",
+    "expUA": "Для суворих домашніх правил вживається 'mustn't + початкова форма дієслова' без частки 'to'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PROHIBITION",
+    "category": "No Obligation - Ev İşi Gereksizliği (doesn't have to)",
+    "tr": "Teyzem bugün akşam yemeği hazırlamak zorunda değil.",
+    "ua": "Мої́й ті́тці не обов'язко́во готува́ти вече́рю сього́дні.",
+    "uaPron": "moYİY TİTtsi ne obovyazKOvo hotuVAtı veÇEryu syoHODni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My aunt doesn't have to prepare dinner today.",
+        "pron": "may ent DAzınt hev tu priPEER Dİnır tıDEY",
+        "tag": "No Obligation (doesn't have to)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My aunt mustn't prepare dinner today.",
+        "pron": "may ent MASınt priPEER Dİnır tıDEY",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' hazırlamasının yasak olduğunu söyler; oysa cümle sadece zorunluluk olmadığını belirtiyor."
+      },
+      {
+        "en": "My aunt don't have to prepare dinner today.",
+        "pron": "may ent dount hev tu priPEER Dİnır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My aunt' (She) 3. tekil şahıs olduğu için 'don't' yerine 'doesn't have to' kullanılmalıdır."
+      },
+      {
+        "en": "My aunt hasn't to prepare dinner today.",
+        "pron": "may ent HEzınt tu priPEER Dİnır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Zorunluluk yokluğu 'hasn't to' ile değil 'doesn't have to' yardımcı fiiliyle kurulur."
+      },
+      {
+        "en": "My aunt doesn't has to prepare dinner today.",
+        "pron": "may ent DAzınt hez tu priPEER Dİnır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra 'has' değil yalın hali olan 'have to' gelir."
+      }
+    ],
+    "expTR": "3. tekil şahıslarda bir işi yapma zorunluluğu olmadığını belirtmek için 'doesn't have to + V1' kullanılır.",
+    "expEN": "With third-person singular subjects, use 'doesn't have to + base verb' to show lack of obligation.",
+    "expUA": "З підметами 3-ї особи однини для вираження відсутності обов'язку вживається 'doesn't have to + V1'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "ADVICE",
+    "category": "Advice - Alışveriş ve Bütçe Tavsiyesi (shouldn't)",
+    "tr": "Alışveriş merkezinde çok fazla para harcamamalısın.",
+    "ua": "Тобі́ не ва́рто ви́трачати бага́то гро́шей у торго́вому це́нтрі.",
+    "uaPron": "toBİ ne VARto Vİtraçatı baHAto HROşey u torHOvomu TSENtri",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "You shouldn't to spend much money at the shopping mall.",
+        "pron": "yuu ŞUdınt tu spend maç MAni et dı ŞAping mool",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'shouldn't' kipinden sonra asla 'to' getirilmez ('shouldn't spend')."
+      },
+      {
+        "en": "You don't have to spend much money at the shopping mall.",
+        "pron": "yuu dount hev tu spend maç MAni et dı ŞAping mool",
+        "tag": "Anlam Farkı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't have to' harcamak zorunda değilsin anlamı verir; burada bütçe koruma tavsiyesi ('shouldn't') vardır."
+      },
+      {
+        "en": "You shouldn't spend much money at the shopping mall.",
+        "pron": "yuu ŞUdınt spend maç MAni et dı ŞAping mool",
+        "tag": "Advice (shouldn't)",
+        "tagClass": "kt-advice",
+        "whyNotTR": ""
+      },
+      {
+        "en": "You shouldn't spends much money at the shopping mall.",
+        "pron": "yuu ŞUdınt spendz maç MAni et dı ŞAping mool",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'shouldn't' sonrasında fiil yalın ('spend') kalır, '-s' almaz."
+      },
+      {
+        "en": "You should spend much money at the shopping mall.",
+        "pron": "yuu şud spend maç MAni et dı ŞAping mool",
+        "tag": "Zıt Anlam Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu 'should' çok para harcamayı tavsiye eder; oysa cümle olumsuz tavsiye vermektedir."
+      }
+    ],
+    "expTR": "Yapılmaması önerilen harcama alışkanlıkları için 'shouldn't + yalın fiil (V1)' yapısı kullanılır.",
+    "expEN": "Use 'shouldn't + base verb' to advise against overspending.",
+    "expUA": "Щоб порадити не витрачати зайві гроші, вживається 'shouldn't + початкова форма дієслова'."
+  },
+  // --- B1 SORULARI (146 - 150 | A1 + A2 + B1 Havuzu) ---
+  {
+    "level": "B1",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Wh- Kişi Zorunluluğu Sorusu (Who do ... have to)",
+    "tr": "Gönüllüler şehir merkezinde kimi desteklemek zorunda?",
+    "ua": "Кого́ волонте́ри повинні́ підтри́мати в це́нтрі мі́ста?",
+    "uaPron": "koHO volonTErı poVINni pidTRImatı v TSENtri MİSta",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Who have the volunteers to support downtown?",
+        "pron": "huu hev dı valınTİİRZ tu sıPOORT daunTAUN",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have to' soru yapılırken özneden önce 'do' yardımcı fiili gelmelidir ('Who do the volunteers have to')."
+      },
+      {
+        "en": "Who does the volunteers have to support downtown?",
+        "pron": "huu daz dı valınTİİRZ hev tu sıPOORT daunTAUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the volunteers' çoğul özne olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Who do the volunteers must support downtown?",
+        "pron": "huu duu dı valınTİİRZ mast sıPOORT daunTAUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipi 'do' yardımcı fiiliyle birlikte kullanılmaz."
+      },
+      {
+        "en": "Who do the volunteers have to support downtown?",
+        "pron": "huu duu dı valınTİİRZ hev tu sıPOORT daunTAUN",
+        "tag": "Obligation (Wh- Soru)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who do the volunteers have support downtown?",
+        "pron": "huu duu dı valınTİİRZ hev sıPOORT daunTAUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' zorunluluk anlamında 'to' olmadan kullanılmaz; 'have to support' olmalıdır."
+      }
+    ],
+    "expTR": "Nesne konumundaki kişiyi soran zorunluluk sorularında 'Who + do/does + özne + have to + V1?' dizilimi kullanılır.",
+    "expEN": "When 'Who' asks about the object of an obligation, use 'Who + do/does + subject + have to + base verb?'.",
+    "expUA": "Коли 'Who' стосується об'єкта дії, вживається конструкція 'Who + do/does + підмет + have to + V1?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "OBLIGATION",
+    "category": "Obligation - Geçmiş Zaman Arama Zorunluluğu (had to)",
+    "tr": "Tamirci dün cüzdanı ve anahtarları aramak zorunda kaldı.",
+    "ua": "Меха́нік учо́ра му́сив шука́ти гамане́ць і ключі́.",
+    "uaPron": "meHAnik uÇOra MUsıv şuKAtı hamaNETS i klyuÇİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The mechanic must look for the wallet and keys yesterday.",
+        "pron": "dı mıKEnik mast luk for dı VAlıt end kiiz YEStırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'yesterday' (dün) geçmiş zaman belirttiği için 'must' yerine geçmiş zorunluluk bildiren 'had to' kullanılmalıdır."
+      },
+      {
+        "en": "The mechanic had to look for the wallet and keys yesterday.",
+        "pron": "dı mıKEnik hed tu luk for dı VAlıt end kiiz YEStırdey",
+        "tag": "Obligation (had to)",
+        "tagClass": "kt-obligation",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The mechanic musted look for the wallet and keys yesterday.",
+        "pron": "dı mıKEnik MAStıd luk for dı VAlıt end kiiz YEStırdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'must' kipinin '-ed' almış geçmiş hali yoktur ('musted' yanlıştır); geçmişte 'had to' kullanılır."
+      },
+      {
+        "en": "The mechanic has to look for the wallet and keys yesterday.",
+        "pron": "dı mıKEnik hez tu luk for dı VAlıt end kiiz YEStırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'has to' şimdiki/geniş zaman zorunluluğudur; 'yesterday' ile 'had to' gerekir."
+      },
+      {
+        "en": "The mechanic didn't have to look for the wallet and keys yesterday.",
+        "pron": "dı mıKEnik Dİdınt hev tu luk for dı VAlıt end kiiz YEStırdey",
+        "tag": "Zıt Anlam Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't have to' aramak zorunda kalmadı anlamı verir; olumlu geçmiş zorunluluk için 'had to' şarttır."
+      }
+    ],
+    "expTR": "Geçmişteki bir arayış veya işlem mecburiyetini anlatırken 'had to + yalın fiil (V1)' kullanılır.",
+    "expEN": "Use 'had to + base verb' to describe a past obligation to search for lost items.",
+    "expUA": "Для вираження вимушеного пошуку в минулому вживається 'had to + початкова форма дієслова'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PROHIBITION",
+    "category": "Prohibition - Düzen ve Sıra Yasağı (mustn't)",
+    "tr": "Yolcular kalabalıkta sırayı geçmemelidir (sıranın önüne geçmemelidir).",
+    "ua": "Пасажи́рам заборо́нено перетина́ти че́ргу в на́товпі.",
+    "uaPron": "pasaJIram zaboROneno peretıNAtı ÇERhu v NAtovpi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Passengers don't have to cross the queue in the crowd.",
+        "pron": "PEsıncırz dount hev tu kroos dı kyuu in dı kraud",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't have to' geçmek zorunda değiller anlamı verir; düzen kuralı ve yasak için 'mustn't' kullanılmalıdır."
+      },
+      {
+        "en": "Passengers mustn't to cross the queue in the crowd.",
+        "pron": "PEsıncırz MASınt tu kroos dı kyuu in dı kraud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra asla 'to' getirilmez ('mustn't cross')."
+      },
+      {
+        "en": "Passengers mustn't crossing the queue in the crowd.",
+        "pron": "PEsıncırz MASınt KROOsing dı kyuu in dı kraud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' sonrasında fiil '-ing' almaz, yalın ('cross') kalır."
+      },
+      {
+        "en": "Passengers must cross the queue in the crowd.",
+        "pron": "PEsıncırz mast kroos dı kyuu in dı kraud",
+        "tag": "Zıt Anlam Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu 'must' sırayı bozmayı emreder; oysa cümle yasak bildirmektedir."
+      },
+      {
+        "en": "Passengers mustn't cross the queue in the crowd.",
+        "pron": "PEsıncırz MASınt kroos dı kyuu in dı kraud",
+        "tag": "Prohibition (mustn't)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Toplumsal düzen ve kuyruk kurallarıyla ilgili yasaklarda 'mustn't + yalın fiil (V1)' kullanılır.",
+    "expEN": "Use 'mustn't + base verb' for strict rules maintaining order in crowds and queues.",
+    "expUA": "Для суворих правил дотримання порядку в черзі вживається 'mustn't + початкова форма дієслова'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PROHIBITION",
+    "category": "No Obligation - İş Yeri Gereksizliği (doesn't have to)",
+    "tr": "Meslektaşım bugün raporu açıklamak zorunda değil.",
+    "ua": "Моє́му коле́зі не обов'язко́во пояснюва́ти звіт сього́дні.",
+    "uaPron": "moYEmu koLEzi ne obovyazKOvo poYASnyuvatı zvit syoHODni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My colleague doesn't have to explain the report today.",
+        "pron": "may KAliig DAzınt hev tu ikSPLEYN dı riPOORT tıDEY",
+        "tag": "No Obligation (doesn't have to)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My colleague mustn't explain the report today.",
+        "pron": "may KAliig MASınt ikSPLEYN dı riPOORT tıDEY",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' açıklamasının yasak olduğunu söyler; oysa cümle sadece zorunluluk olmadığını belirtiyor."
+      },
+      {
+        "en": "My colleague don't have to explain the report today.",
+        "pron": "may KAliig dount hev tu ikSPLEYN dı riPOORT tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My colleague' 3. tekil şahıs olduğu için 'don't' yerine 'doesn't have to' kullanılmalıdır."
+      },
+      {
+        "en": "My colleague hasn't to explain the report today.",
+        "pron": "may KAliig HEzınt tu ikSPLEYN dı riPOORT tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Zorunluluk yokluğu 'hasn't to' ile değil 'doesn't have to' yardımcı fiiliyle kurulur."
+      },
+      {
+        "en": "My colleague doesn't has to explain the report today.",
+        "pron": "may KAliig DAzınt hez tu ikSPLEYN dı riPOORT tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra 'has' değil yalın hali olan 'have to' gelir."
+      }
+    ],
+    "expTR": "3. tekil şahıslarda bir görevi yapma zorunluluğu olmadığını belirtmek için 'doesn't have to + V1' kullanılır.",
+    "expEN": "With third-person singular subjects, use 'doesn't have to + base verb' to indicate lack of obligation.",
+    "expUA": "З підметами 3-ї особи однини для вираження відсутності обов'язку вживається 'doesn't have to + V1'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "ADVICE",
+    "category": "Advice - Takım Ruhu ve Destek Tavsiyesi (should)",
+    "tr": "Takım arkadaşlarımızı teşvik etmeli ve onlara güvenmeliyiz.",
+    "ua": "Нам ва́рто підбадьо́рювати на́ших това́ришів по кома́нді та дові́ряти їм.",
+    "uaPron": "nam VARto pidbaDYOryuvatı NAşıh toVArişiv po koMANdi ta doVİryatı yim",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "We should to encourage and trust our teammates.",
+        "pron": "vii şud tu inKÖrıc end trast aur TİİMmeyts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' kipinden sonra asla 'to' getirilmez ('should encourage and trust')."
+      },
+      {
+        "en": "We mustn't encourage and trust our teammates.",
+        "pron": "vii MASınt inKÖrıc end trast aur TİİMmeyts",
+        "tag": "Zıt Kip Çeldiricisi",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' teşvik etmeyi yasaklar; oysa cümle yapıcı bir takım tavsiyesi vermektedir."
+      },
+      {
+        "en": "We should encourage and trust our teammates.",
+        "pron": "vii şud inKÖrıc end trast aur TİİMmeyts",
+        "tag": "Advice (should)",
+        "tagClass": "kt-advice",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We should encouraged and trusted our teammates.",
+        "pron": "vii şud inKÖrıcd end TRAStıd aur TİİMmeyts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' sonrasında fiiller '-ed' almaz, yalın ('encourage and trust') kalır."
+      },
+      {
+        "en": "We should encouraging and trusting our teammates.",
+        "pron": "vii şud inKÖrıcing end TRASting aur TİİMmeyts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'should' kipinden sonra fiiller '-ing' almaz, yalın kalır."
+      }
+    ],
+    "expTR": "Olumlu takım tavsiyelerinde 'should' kipinden sonra 'and' ile bağlanan her iki fiil de yalın ('encourage and trust') kullanılır.",
+    "expEN": "In positive team advice, both verbs joined by 'and' after 'should' remain in their base form.",
+    "expUA": "У корисних командних порадах обидва дієслова, з'єднані сполучником 'and' після 'should', вживаються у початковій формі."
   }
 ];
