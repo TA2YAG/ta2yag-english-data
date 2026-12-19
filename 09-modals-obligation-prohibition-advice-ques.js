@@ -6669,5 +6669,54 @@ const MOPA_QUESTION_BANK = [
     "expTR": "Olumlu sağlık tavsiyelerinde 'should' kipinden sonra 'and' ile bağlanan her iki fiil de yalın ('rest and trust') kullanılır.",
     "expEN": "In positive health advice, both verbs joined by 'and' after 'should' remain in their base form.",
     "expUA": "У корисних порадах щодо здоров'я обидва дієслова, з'єднані сполучником 'and' після 'should', вживаються у початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PROHIBITION",
+    "category": "Prohibition - Ev İçi Yasak (mustn't)",
+    "tr": "Arkadaşım mutfak penceresini kapatmamalıdır (yasaktır).",
+    "ua": "Моє́му дру́гові заборо́нено зачиня́ти кухо́нне вікно́.",
+    "uaPron": "moYEmu DRUhovi zaboROneno zaçıNYAtı kuHONne vikNO",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My friend doesn't have to close the kitchen window.",
+        "pron": "may frend DAzınt hev tu klouz dı Kİçın VİNdou",
+        "tag": "mustn't vs. don't have to",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't have to' kapatmak zorunda değil anlamı verir; kesin yasak bildirmek için 'mustn't' kullanılmalıdır."
+      },
+      {
+        "en": "My friend mustn't close the kitchen window.",
+        "pron": "may frend MASınt klouz dı Kİçın VİNdou",
+        "tag": "Prohibition (mustn't)",
+        "tagClass": "kt-prohibition",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friend mustn't to close the kitchen window.",
+        "pron": "may frend MASınt tu klouz dı Kİçın VİNdou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra asla 'to' getirilmez ('mustn't close')."
+      },
+      {
+        "en": "My friend mustn't closes the kitchen window.",
+        "pron": "may frend MASınt KLOUzız dı Kİçın VİNdou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' sonrasında ana fiil yalın ('close') kalır, '-s' takısı almaz."
+      },
+      {
+        "en": "My friend mustn't closing the kitchen window.",
+        "pron": "may frend MASınt KLOUzing dı Kİçın VİNdou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mustn't' kipinden sonra fiil '-ing' almaz, yalın ('close') olmalıdır."
+      }
+    ],
+    "expTR": "Kesin yasaklarda tüm öznelerle 'mustn't + yalın fiil (V1)' kullanılır; 'to' veya fiil eki almaz.",
+    "expEN": "For strict prohibitions, use 'mustn't + base verb' without 'to' or verb endings.",
+    "expUA": "Для суворих заборон з усіма підметами вживається 'mustn't + початкова форма дієслова' без частки 'to'."
   }
 ];
