@@ -7180,6 +7180,254 @@
       expUA: "У спеціальних питаннях Second Conditional вживайте 'Who + would + підмет + V1 + if + Past Simple (V2)?'."
     },
 // ========================================================================
+    // B1 SEVİYESİ EK SORULAR — PAKET 7 (SORULAR: 31 - 35 / HEDEF: 50)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "ZERO_FIRST",
+      category: "First Conditional - Teknoloji ve İletişim (If + V1, will + V1)",
+      tr: "İnternet bağlantısı çalışırsa iş arkadaşım raporu müdüre gönderecek.",
+      ua: "Якщо́ інтерне́т-з'єдна́ння працюва́тиме, мій коле́га наді́шле звіт ме́неджеру.",
+      uaPron: "yakŞÇO interNET-zyedNANnya pratsyuVAtıme, miy koLEha naDİŞle zvit MEnejeru",
+      correctIndex: 3,
+      options: [
+        {
+          en: "If the internet connection will work, my colleague will send the report to the manager.",
+          pron: "if di İNtırnet kıNEKşın vil vörk, may KAliig vil send dı riPOORT tu dı MEnıcır",
+          tag: "If + will Tuzağı",
+          tagClass: "kt-trap",
+          whyNotTR: "'If' koşul cümleciğinin içine asla 'will' gelmez; Geniş Zaman ('If the internet connection works') kullanılmalıdır."
+        },
+        {
+          en: "If the internet connection work, my colleague will send the report to the manager.",
+          pron: "if di İNtırnet kıNEKşın vörk, may KAliig vil send dı riPOORT tu dı MEnıcır",
+          tag: "Tekil Özne -s Eksikliği",
+          tagClass: "kt-trap",
+          whyNotTR: "'the internet connection' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı ('works') eklenmelidir."
+        },
+        {
+          en: "If the internet connection worked, my colleague will send the report to the manager.",
+          pron: "if di İNtırnet kıNEKşın vörkt, may KAliig vil send dı riPOORT tu dı MEnıcır",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ana cümlede 'will send' varken 'If' kısmında geçmiş zaman ('worked') kullanılmaz."
+        },
+        {
+          en: "If the internet connection works, my colleague will send the report to the manager.",
+          pron: "if di İNtırnet kıNEKşın vörks, may KAliig vil send dı riPOORT tu dı MEnıcır",
+          tag: "First Conditional",
+          tagClass: "kt-zerofirst",
+          whyNotTR: ""
+        },
+        {
+          en: "In case the internet connection works, my colleague sends the report to the manager.",
+          pron: "in keys di İNtırnet kıNEKşın vörks, may KAliig sendz dı riPOORT tu dı MEnıcır",
+          tag: "Anlam Karışıklığı",
+          tagClass: "kt-trap",
+          whyNotTR: "Burada tedbir ('in case') değil doğrudan şarta bağlı gelecek eylemi ('If') vardır."
+        }
+      ],
+      expTR: "Gelecekteki gerçek bir şarta bağlı iş adımında 'If + Geniş Zaman, will + V1' (First Conditional) kalıbı kullanılır; tekil öznede fiil '-s' alır.",
+      expEN: "Use First Conditional ('If + Present Simple, will + base verb') for a real future work action, adding '-s' for singular subjects.",
+      expUA: "Для реальної робочої дії в майбутньому вживайте First Conditional ('If + Present Simple, will + V1'), додаючи '-s' в однині."
+    },
+    {
+      level: "B1",
+      sentenceType: "SECOND",
+      category: "Second Conditional - Acil Durum ve Mahalle (If + V2, would + V1)",
+      tr: "İtfaiyeci erken varsaydı mahalledeki kalabalığa yardım ederdi.",
+      ua: "Якби́ поже́жник прибу́в ра́но, він би допомі́г на́товпу в райо́ні.",
+      uaPron: "yakBI poJEjnık prıBUV RAno, vin bı dopoMİH NAtovpu v raYOni",
+      correctIndex: 1,
+      options: [
+        {
+          en: "If the firefighter would arrive early, he would help the crowd in the neighborhood.",
+          pron: "if dı FAYırfaytır vud ıRAYV ÖRli, hii vud help dı kraud in dı NEYbırhud",
+          tag: "If + would Tuzağı",
+          tagClass: "kt-trap",
+          whyNotTR: "'If' koşul cümleciğinin içine asla 'would' konmaz; fiilin 2. hâli ('arrived') kullanılmalıdır."
+        },
+        {
+          en: "If the firefighter arrived early, he would help the crowd in the neighborhood.",
+          pron: "if dı FAYırfaytır ıRAYVD ÖRli, hii vud help dı kraud in dı NEYbırhud",
+          tag: "Second Conditional",
+          tagClass: "kt-second",
+          whyNotTR: ""
+        },
+        {
+          en: "If the firefighter arrives early, he would help the crowd in the neighborhood.",
+          pron: "if dı FAYırfaytır ıRAYVZ ÖRli, hii vud help dı kraud in dı NEYbırhud",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Hayali bir durumdan bahsedildiği için 'If' kısmı Geniş Zaman ('arrives') değil V2 ('arrived') olmalıdır."
+        },
+        {
+          en: "If the firefighter arrived early, he will help the crowd in the neighborhood.",
+          pron: "if dı FAYırfaytır ıRAYVD ÖRli, hii vil help dı kraud in dı NEYbırhud",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Hayali durumlarda ana cümlede 'will' değil 'would' ('he would help') kullanılır."
+        },
+        {
+          en: "Unless the firefighter arrived early, he would help the crowd in the neighborhood.",
+          pron: "anLES dı FAYırfaytır ıRAYVD ÖRli, hii vud help dı kraud in dı NEYbırhud",
+          tag: "Zıt Anlam Tuzağı",
+          tagClass: "kt-trap",
+          whyNotTR: "'Unless' erken varmasaydı anlamı verir ve cümlenin mantığını tamamen tersine çevirir."
+        }
+      ],
+      expTR: "Şu anki gerçeğin aksini hayal ederken Second Conditional ('If + V2, would + V1') kalıbı kullanılır.",
+      expEN: "Use Second Conditional ('If + Past Simple, would + base verb') to imagine a situation contrary to the present.",
+      expUA: "Вживайте Second Conditional ('If + Past Simple, would + V1'), щоб уявити ситуацію, протилежну теперішній."
+    },
+    {
+      level: "B1",
+      sentenceType: "UNLESS_INCASE",
+      category: "Unless - Finans ve Banka Hesabı (will not + V1 + unless + V1)",
+      tr: "Müşteri bir banka hesabı açmazsa maaşını alamayacak.",
+      ua: "Кліє́нт не отри́має свою́ зарпла́ту, якщо́ не відкри́є ба́нківський раху́нок.",
+      uaPron: "kliYENT ne otRImaye svoYU zarpLAtu, yakŞÇO ne vidKRIye BANkivskıy raHUnok",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The customer will not receive her salary unless she doesn't open a bank account.",
+          pron: "dı KAStımır vil nat riSİİV hör SElıri anLES şii DAzınt OUpın ı benk ıKAUNT",
+          tag: "Unless + Olumsuz Tuzağı",
+          tagClass: "kt-trap",
+          whyNotTR: "'Unless' zaten 'if ... not' (açmazsa) anlamındadır; aynı cümlecikte tekrar 'doesn't' kullanılmaz."
+        },
+        {
+          en: "The customer will not receive her salary unless she will open a bank account.",
+          pron: "dı KAStımır vil nat riSİİV hör SElıri anLES şii vil OUpın ı benk ıKAUNT",
+          tag: "Unless + will Tuzağı",
+          tagClass: "kt-trap",
+          whyNotTR: "'Unless' bağlacından sonra 'will' gelmez; Geniş Zaman ('opens') kullanılmalıdır."
+        },
+        {
+          en: "The customer will not receive her salary unless she open a bank account.",
+          pron: "dı KAStımır vil nat riSİİV hör SElıri anLES şii OUpın ı benk ıKAUNT",
+          tag: "Tekil Özne -s Eksikliği",
+          tagClass: "kt-trap",
+          whyNotTR: "'she' tekil özne olduğu için Geniş Zamanda fiile '-s' takısı ('opens') eklenmelidir."
+        },
+        {
+          en: "The customer will not receive her salary in case she opens a bank account.",
+          pron: "dı KAStımır vil nat riSİİV hör SElıri in keys şii OUpınz ı benk ıKAUNT",
+          tag: "Anlam Karışıklığı",
+          tagClass: "kt-trap",
+          whyNotTR: "'In case' açarsa diye anlamı verir ve cümlenin anlamını bozar; doğrusu 'unless' (açmazsa) olmalıdır."
+        },
+        {
+          en: "The customer will not receive her salary unless she opens a bank account.",
+          pron: "dı KAStımır vil nat riSİİV hör SElıri anLES şii OUpınz ı benk ıKAUNT",
+          tag: "Unless (İstisna / Şart)",
+          tagClass: "kt-unless",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Unless + tekil özne + fiil(-s)' ('unless she opens'), olumsuz bir şartı olumlu fiil yapısıyla ifade eder.",
+      expEN: "'Unless + singular subject + verb(-s)' ('unless she opens') states a negative condition using an affirmative verb.",
+      expUA: "'Unless + однина + дієслово(-s)' ('unless she opens') передає заперечну умову за допомогою стверджувальної форми."
+    },
+    {
+      level: "B1",
+      sentenceType: "UNLESS_INCASE",
+      category: "In Case - Akşam Yürüyüşü Tedbiri (Emir Kipi + in case + V1)",
+      tr: "Köprü karanlık olur diye cebine küçük bir el feneri koy.",
+      ua: "Поклади́ мале́нький ліхта́рик у кише́ню на ви́падок, якщо́ на мосту́ бу́де те́мно.",
+      uaPron: "poklaDI maLENkıy lihTArık u kıŞEnyu na VIpadok, yakŞÇO na mosTU BUde TEMno",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Put a small flashlight in your pocket in case the bridge is dark.",
+          pron: "put ı smool FLEŞlayt in yor PAkıt in keys dı bric iz daark",
+          tag: "In Case (Tedbir)",
+          tagClass: "kt-unless",
+          whyNotTR: ""
+        },
+        {
+          en: "Put a small flashlight in your pocket in case the bridge will be dark.",
+          pron: "put ı smool FLEŞlayt in yor PAkıt in keys dı bric vil bii daark",
+          tag: "In case + will Tuzağı",
+          tagClass: "kt-trap",
+          whyNotTR: "'In case' bağlacından sonra asla 'will' kullanılmaz; Geniş Zaman ('is') gereklidir."
+        },
+        {
+          en: "Put a small flashlight in your pocket unless the bridge is dark.",
+          pron: "put ı smool FLEŞlayt in yor PAkıt anLES dı bric iz daark",
+          tag: "Anlam Karışıklığı",
+          tagClass: "kt-trap",
+          whyNotTR: "'Unless' karanlık olmazsa koy anlamı verir; tedbir ('karanlık olur diye') için 'in case' kullanılmalıdır."
+        },
+        {
+          en: "Put a small flashlight in your pocket in case the bridge was dark.",
+          pron: "put ı smool FLEŞlayt in yor PAkıt in keys dı bric vaz daark",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Gelecek ihtimaline karşı şimdiden alınan önlemlerde 'in case' sonrasında geçmiş zaman ('was') kullanılmaz."
+        },
+        {
+          en: "Put a small flashlight in your pocket in case the bridge are dark.",
+          pron: "put ı smool FLEŞlayt in yor PAkıt in keys dı bric aar daark",
+          tag: "Hatalı Kalıp",
+          tagClass: "kt-trap",
+          whyNotTR: "'the bridge' tekil özne olduğu için 'are' yerine 'is' kullanılmalıdır."
+        }
+      ],
+      expTR: "Karanlıkta kalma ihtimaline karşı önceden tedbir alırken 'in case + Geniş Zaman' ('in case the bridge is dark') kalıbı kullanılır.",
+      expEN: "Use 'in case + Present Simple' ('in case the bridge is dark') when taking a precaution before going out.",
+      expUA: "Вживайте 'in case + Present Simple' ('in case the bridge is dark'), коли берете ліхтарик заздалегідь для обережності."
+    },
+    {
+      level: "B1",
+      sentenceType: "SECOND",
+      category: "Second Conditional - Wh- Seçim Sorusu (Which schedule would you choose if...)",
+      tr: "Şirket sana yeni bir iş teklif etseydi hangi çalışma programını seçerdin?",
+      ua: "Яки́й гра́фік ти б обра́в, якби́ компа́нія запропонува́ла тобі́ нову́ робо́ту?",
+      uaPron: "yaKIY HRAFik tı b obRAV, yakBI komPAniya zapropoNuVAla toBİ noVU roBOtu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Which schedule would you choose if the company would offer you a new job?",
+          pron: "viç SKEcuul vud yuu çuuz if dı KAMpıni vud Ofır yuu ı nyuu cab",
+          tag: "If + would Tuzağı",
+          tagClass: "kt-trap",
+          whyNotTR: "'If' koşul cümleciğinin içine asla 'would' gelmez; fiilin 2. hâli ('offered') kullanılmalıdır."
+        },
+        {
+          en: "Which schedule will you choose if the company offered you a new job?",
+          pron: "viç SKEcuul vil yuu çuuz if dı KAMpıni Ofırd yuu ı nyuu cab",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'If' tarafı V2 ('offered') iken soru kısmı 'will' değil 'would' ile sorulmalıdır."
+        },
+        {
+          en: "Which schedule would you choose if the company offered you a new job?",
+          pron: "viç SKEcuul vud yuu çuuz if dı KAMpıni Ofırd yuu ı nyuu cab",
+          tag: "Second Conditional (Wh- Soru)",
+          tagClass: "kt-second",
+          whyNotTR: ""
+        },
+        {
+          en: "Which schedule you would choose if the company offered you a new job?",
+          pron: "viç SKEcuul yuu vud çuuz if dı KAMpıni Ofırd yuu ı nyuu cab",
+          tag: "Soru Hali",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'would' yardımcı fiili 'you' öznesinden önce gelmelidir ('Which schedule would you choose')."
+        },
+        {
+          en: "Which schedule would you choose if the company offers you a new job?",
+          pron: "viç SKEcuul vud yuu çuuz if dı KAMpıni Ofırz yuu ı nyuu cab",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Hayali bir durumu sorarken ('would you choose') 'If' kısmı Geniş Zaman ('offers') değil V2 ('offered') olmalıdır."
+        }
+      ],
+      expTR: "Hayali bir durumu soran Second Conditional Wh- sorularında 'Which + isim + would + özne + V1 + if + V2?' dizilimi kullanılır.",
+      expEN: "In Second Conditional Wh- questions, use 'Which + noun + would + subject + base verb + if + Past Simple (V2)?'.",
+      expUA: "У спеціальних питаннях Second Conditional вживайте 'Which + іменник + would + підмет + V1 + if + Past Simple (V2)?'."
+    },
+// ========================================================================
     // B1 SEVİYESİ EK SORULAR — PAKET 8 (SORULAR: 36 - 40 / HEDEF: 50)
     // ========================================================================
     {
