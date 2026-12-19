@@ -7530,5 +7530,201 @@ const PPS_QUESTION_BANK = [
     "expTR": "Fark etme anından ('realized') daha önce gerçekleşen bırakma eylemi 'had + V3' ('had left') ile ifade edilir.",
     "expEN": "Use 'had + V3' ('had left') for the action that occurred before your relative realized ('realized') it.",
     "expUA": "Для дії, що відбулася до того, як родич це зрозумів ('realized'), вживається 'had + V3' ('had left')."
+  },
+{
+    level: "B1",
+    sentenceType: "CLAUSE",
+    category: "Time Clauses - Maaş Birikimi ve Alışveriş (had + V3 + before + V2)",
+    tr: "Ortağım dizüstü bilgisayarı satın almadan önce maaşını biriktirmişti.",
+    ua: "Моя́ партне́рка заоща́дила свою́ зарпла́ту до то́го, як купи́ла ноутбу́к.",
+    uaPron: "moYA partNERka zaoŞÇAdıla svoYU zarPLAtu do TOho, yak kuPIla noutBUK",
+    correctIndex: 3,
+    options: [
+      {
+        en: "My partner saved her salary before she had bought the laptop.",
+        pron: "may PAARTnır seyvd hör SElıri biFOOR şii hed boot dı LEPtap",
+        tag: "Zaman Sırası Tersliği",
+        tagClass: "kt-trap",
+        whyNotTR: "Zaman Sırası Tersliği (V2 ile had + V3 Yer Değişimi): Önce yapılan para biriktirme eylemi 'had saved', sonra olan satın alma eylemi 'bought' olmalıdır."
+      },
+      {
+        en: "My partner had saved her salary before she had bought the laptop.",
+        pron: "may PAARTnır hed seyvd hör SElıri biFOOR şii hed boot dı LEPtap",
+        tag: "'before' Cümleciği Tuzağı",
+        tagClass: "kt-trap",
+        whyNotTR: "'before' ve 'by the time' Cümleciği Tuzağı: 'before' bağlacından hemen sonra 'had + V3' değil, Past Simple ('bought') gelir."
+      },
+      {
+        en: "My partner has saved her salary before she bought the laptop.",
+        pron: "may PAARTnır hez seyvd hör SElıri biFOOR şii boot dı LEPtap",
+        tag: "Present Perfect Karışıklığı",
+        tagClass: "kt-trap",
+        whyNotTR: "'have/has + V3' (Present Perfect) Karışıklığı: Geçmişteki 'bought' eyleminden öncesini anlatırken 'has saved' değil 'had saved' kullanılır."
+      },
+      {
+        en: "My partner had saved her salary before she bought the laptop.",
+        pron: "may PAARTnır hed seyvd hör SElıri biFOOR şii boot dı LEPtap",
+        tag: "Time Clause (before + V2)",
+        tagClass: "kt-clause",
+        whyNotTR: ""
+      },
+      {
+        en: "My partner had saved her salary in her bank account yesterday.",
+        pron: "may PAARTnır hed seyvd hör SElıri in hör benk ıKAUNT YEStırdey",
+        tag: "Tek Başına Past Perfect",
+        tagClass: "kt-trap",
+        whyNotTR: "Tek Başına Past Perfect Kullanımı: Kıyaslanacak ikinci bir geçmiş eylem veya zaman referansı yokken tek başına 'had + V3' kullanılmaz."
+      }
+    ],
+    expTR: "'before' bağlacından sonra ikinci eylem ('bought' — V2), ana cümlede ise daha önce biten ilk eylem ('had saved' — had + V3) yer alır.",
+    expEN: "Use Past Simple ('bought') after 'before' for the second event, and 'had + V3' ('had saved') for the earlier saving.",
+    expUA: "Після 'before' вживається друга дія ('bought' — V2), а в головному реченні — раніша дія ('had saved')."
+  },
+  {
+    level: "B1",
+    sentenceType: "CAUSE",
+    category: "Cause & Effect - Endişe ve Kayıp Sırt Çantası (V2 + because + had + V3)",
+    tr: "Yolcu havaalanında endişelendi çünkü sırt çantasını kaybetmişti.",
+    ua: "Пасажи́р хвилюва́вся в аеропо́рті, тому́ що загуби́в свій рюкза́к.",
+    uaPron: "pasaJIR hvılyuVAVsya v aeroPORti, toMU şço zahuBIV sviy ryukZAK",
+    correctIndex: 0,
+    options: [
+      {
+        en: "The passenger worried at the airport because he had lost his backpack.",
+        pron: "dı PEsıncır VÖriid et di EERport biKOZ hii hed lost hiz BEKpek",
+        tag: "Cause & Effect (because)",
+        tagClass: "kt-cause",
+        whyNotTR: ""
+      },
+      {
+        en: "The passenger had worried at the airport because he lost his backpack.",
+        pron: "dı PEsıncır hed VÖriid et di EERport biKOZ hii lost hiz BEKpek",
+        tag: "Zaman Sırası Tersliği",
+        tagClass: "kt-trap",
+        whyNotTR: "Zaman Sırası Tersliği (V2 ile had + V3 Yer Değişimi): Önce sırt çantasını kaybetme eylemi ('had lost'), sonra endişelenme eylemi ('worried') gerçekleşmiştir."
+      },
+      {
+        en: "The passenger worried at the airport because he has lost his backpack.",
+        pron: "dı PEsıncır VÖriid et di EERport biKOZ hii hez lost hiz BEKpek",
+        tag: "Present Perfect Karışıklığı",
+        tagClass: "kt-trap",
+        whyNotTR: "'have/has + V3' (Present Perfect) Karışıklığı: Geçmişteki endişe anından ('worried') önce gerçekleşen olay için 'has lost' değil 'had lost' kullanılır."
+      },
+      {
+        en: "The passenger worried at the airport because he had lose his backpack.",
+        pron: "dı PEsıncır VÖriid et di EERport biKOZ hii hed luuz hiz BEKpek",
+        tag: "'had' Sonrası Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'had' Sonrası Fiil Çekimi Hatası: 'had' yardımcı fiilinden sonra fiilin yalın hali ('lose') değil, 3. hali ('lost') gelmelidir."
+      },
+      {
+        en: "The passenger had lost his backpack at the train station yesterday.",
+        pron: "dı PEsıncır hed lost hiz BEKpek et dı treyn STEYşın YEStırdey",
+        tag: "Tek Başına Past Perfect",
+        tagClass: "kt-trap",
+        whyNotTR: "Tek Başına Past Perfect Kullanımı: İkinci bir geçmiş eylemle kıyaslama yokken tek başına 'had + V3' kullanılmaz."
+      }
+    ],
+    expTR: "Yolcunun geçmişte endişelenmesinin ('worried') daha önce gerçekleşen sebebini anlatmak için 'because + had + V3' ('because he had lost') kullanılır.",
+    expEN: "Use 'because + had + V3' ('because he had lost') to explain the earlier reason why the passenger worried at the airport.",
+    expUA: "Щоб пояснити ранішу причину минулої дії ('worried'), вживається 'because + had + V3' ('because he had lost')."
+  },
+  {
+    level: "B1",
+    sentenceType: "CLAUSE",
+    category: "Time Clauses - Kurallar ve Galibiyet (After + had + V3, V2)",
+    tr: "Antrenörüm kuralları açıkladıktan sonra takım arkadaşlarım oyunu kazandı.",
+    ua: "Пі́сля то́го як мій тре́нер поясни́в пра́вила, мої́ това́риші по кома́нді ви́грали гру.",
+    uaPron: "Pİslya TOho yak miy TREner poYASnıv PRAvıla, moYİ toVArişi po koMANdi VIhralı hru",
+    correctIndex: 4,
+    options: [
+      {
+        en: "After my coach explained the rules, my teammates had won the game.",
+        pron: "AFtır may kouç ikSPLEYND dı ruulz, may TİİMmeyts hed van dı geym",
+        tag: "Zaman Sırası Tersliği",
+        tagClass: "kt-trap",
+        whyNotTR: "Zaman Sırası Tersliği (V2 ile had + V3 Yer Değişimi): 'After' sonrasında ilk eylem ('had explained'), ana cümlede ikinci eylem ('won') olmalıdır."
+      },
+      {
+        en: "After my coach had explain the rules, my teammates won the game.",
+        pron: "AFtır may kouç hed ikSPLEYN dı ruulz, may TİİMmeyts van dı geym",
+        tag: "'had' Sonrası Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'had' Sonrası Fiil Çekimi Hatası: 'had' yardımcı fiilinden sonra fiilin yalın hali ('explain') değil, 3. hali ('explained') gelmelidir."
+      },
+      {
+        en: "After my coach has explained the rules, my teammates won the game.",
+        pron: "AFtır may kouç hez ikSPLEYND dı ruulz, may TİİMmeyts van dı geym",
+        tag: "Present Perfect Karışıklığı",
+        tagClass: "kt-trap",
+        whyNotTR: "'have/has + V3' (Present Perfect) Karışıklığı: Geçmişteki galibiyetten ('won') önce tamamlanan açıklama için 'has explained' değil 'had explained' kullanılır."
+      },
+      {
+        en: "My coach had explained the rules at the stadium yesterday afternoon.",
+        pron: "may kouç hed ikSPLEYND dı ruulz et dı STEYdiım YEStırdey eftırNUUN",
+        tag: "Tek Başına Past Perfect",
+        tagClass: "kt-trap",
+        whyNotTR: "Tek Başına Past Perfect Kullanımı: İkinci bir geçmiş zaman referansı olmadan tek başına 'had + V3' kullanılmaz."
+      },
+      {
+        en: "After my coach had explained the rules, my teammates won the game.",
+        pron: "AFtır may kouç hed ikSPLEYND dı ruulz, may TİİMmeyts van dı geym",
+        tag: "Time Clause (after + had V3)",
+        tagClass: "kt-clause",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "'After' bağlacından hemen sonra ilk gerçekleşen açıklama eylemi ('had explained'), ana cümlede ise ikinci eylem ('won') kullanılır.",
+    expEN: "Place the earlier explanation ('had explained') right after 'After', followed by the second action ('won').",
+    expUA: "Одразу після 'After' ставиться перша дія ('had explained'), а в головному реченні — друга дія ('won')."
+  },
+  {
+    level: "B1",
+    sentenceType: "EARLIER",
+    category: "Earlier Action - Wh- Sorusu ve Köprü Geçişi (Why had + Özne + V3 before + V2)",
+    tr: "Biz köprüyü geçmeden önce polis memuru trafiği neden durdurmuştu?",
+    ua: "Чому́ поліце́йський зупини́в рух до то́го, як ми перетну́ли міст?",
+    uaPron: "çoMU politSEYskıy zupıNIV ruh do TOho, yak mı peretNUlı mist",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Why did the police officer had stopped the traffic before we crossed the bridge?",
+        pron: "vay did dı pıLİİS Ofısır hed stapt dı TREfik biFOOR vii krost dı bric",
+        tag: "Hatalı Soru Kalıbı",
+        tagClass: "kt-trap",
+        whyNotTR: "Soru Kalıbı Hatası: Past Perfect sorusunda 'did' ve 'had' birlikte kullanılmaz; 'Why had the police officer stopped' şeklinde kurulmalıdır."
+      },
+      {
+        en: "Why had the police officer stop the traffic before we crossed the bridge?",
+        pron: "vay hed dı pıLİİS Ofısır stap dı TREfik biFOOR vii krost dı bric",
+        tag: "'had' Sonrası Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'had' Sonrası Fiil Çekimi Hatası: 'had' yardımcı fiilinden sonra fiilin yalın hali ('stop') değil, 3. hali ('stopped') gelmelidir."
+      },
+      {
+        en: "Why had the police officer stopped the traffic before we crossed the bridge?",
+        pron: "vay hed dı pıLİİS Ofısır stapt dı TREfik biFOOR vii krost dı bric",
+        tag: "Earlier Action (Wh- Sorusu)",
+        tagClass: "kt-earlier",
+        whyNotTR: ""
+      },
+      {
+        en: "Why had the police officer stopped the traffic before we had crossed the bridge?",
+        pron: "vay hed dı pıLİİS Ofısır stapt dı TREfik biFOOR vii hed krost dı bric",
+        tag: "'before' Cümleciği Tuzağı",
+        tagClass: "kt-trap",
+        whyNotTR: "'before' ve 'by the time' Cümleciği Tuzağı: 'before' bağlacından sonra ikinci eylem gelir ve Past Simple ('crossed') kullanılır."
+      },
+      {
+        en: "Why has the police officer stopped the traffic before we crossed the bridge?",
+        pron: "vay hez dı pıLİİS Ofısır stapt dı TREfik biFOOR vii krost dı bric",
+        tag: "Present Perfect Karışıklığı",
+        tagClass: "kt-trap",
+        whyNotTR: "'have/has + V3' (Present Perfect) Karışıklığı: Köprüyü geçmeden ('crossed') önce yapılan işlem sorulduğu için 'has' değil 'had' kullanılmalıdır."
+      }
+    ],
+    expTR: "'before + V2' yan cümlesiyle birlikte soru sorulurken daha önce gerçekleşen eylem 'Why + had + özne + V3' ('Why had the police officer stopped') sırasıyla kurulur.",
+    expEN: "When asking a question with 'before + V2', form the earlier action using 'Why + had + subject + V3'.",
+    expUA: "У питанні з 'before + V2' раніша дія утворюється за схемою 'Why + had + підмет + V3'."
   }
 ];
