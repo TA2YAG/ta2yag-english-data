@@ -7726,5 +7726,253 @@ const PPS_QUESTION_BANK = [
     expTR: "'before + V2' yan cümlesiyle birlikte soru sorulurken daha önce gerçekleşen eylem 'Why + had + özne + V3' ('Why had the police officer stopped') sırasıyla kurulur.",
     expEN: "When asking a question with 'before + V2', form the earlier action using 'Why + had + subject + V3'.",
     expUA: "У питанні з 'before + V2' раніша дія утворюється за схемою 'Why + had + підмет + V3'."
+  },
+/* ==========================================================================
+     B1 — PAKET 6 (SORULAR: 26–30 / 50) — past-perfect-simple-questions.js
+     ========================================================================== */
+  {
+    level: "B1",
+    sentenceType: "EARLIER",
+    category: "Earlier Action - Geçmiş Deneyim ve Taşınma (had never + V3 + before + V2)",
+    tr: "Gençler üniversiteye taşınmadan önce şehir merkezinde hiç yaşamamıştı.",
+    ua: "Мо́лодь ніко́ли не жила́ в це́нтрі мі́ста до то́го, як переї́хала до університе́ту.",
+    uaPron: "MOlod niKOlI ne jıLA v TSENtri MİSta do TOho, yak pereYİhala do universıTEtu",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Young people never lived downtown before they had moved to the university.",
+        pron: "yang Pİİpıl NEvır livd DAUNtaun biFOOR dey hed muuvd tu dı yuunıVÖRsıti",
+        tag: "Zaman Sırası Tersliği",
+        tagClass: "kt-trap",
+        whyNotTR: "Zaman Sırası Tersliği (V2 ile had + V3 Yer Değişimi): Taşınmadan ('moved') önceki yaşam deneyimi 'had never lived', 'before' sonrası ise 'moved' olmalıdır."
+      },
+      {
+        en: "Young people had never live downtown before they moved to the university.",
+        pron: "yang Pİİpıl hed NEvır liv DAUNtaun biFOOR dey muuvd tu dı yuunıVÖRsıti",
+        tag: "'had' Sonrası Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'had never' yapısından sonra fiilin yalın hali ('live') değil, 3. hali ('lived') gelmelidir."
+      },
+      {
+        en: "Young people had never lived downtown before they moved to the university.",
+        pron: "yang Pİİpıl hed NEvır livd DAUNtaun biFOOR dey muuvd tu dı yuunıVÖRsıti",
+        tag: "Earlier Action (had never + V3)",
+        tagClass: "kt-earlier",
+        whyNotTR: ""
+      },
+      {
+        en: "Young people have never lived downtown before they moved to the university.",
+        pron: "yang Pİİpıl hev NEvır livd DAUNtaun biFOOR dey muuvd tu dı yuunıVÖRsıti",
+        tag: "Present Perfect Karışıklığı",
+        tagClass: "kt-trap",
+        whyNotTR: "'have/has + V3' (Present Perfect) Karışıklığı: Geçmişteki taşınma anından ('moved') önceki deneyimi anlatırken 'have never lived' değil 'had never lived' kullanılır."
+      },
+      {
+        en: "Young people had never lived downtown in the city yesterday.",
+        pron: "yang Pİİpıl hed NEvır livd DAUNtaun in dı Sİti YEStırdey",
+        tag: "Tek Başına Past Perfect",
+        tagClass: "kt-trap",
+        whyNotTR: "Tek Başına Past Perfect Kullanımı: Kıyaslanacak ikinci bir geçmiş eylem veya zaman referansı yokken tek başına 'had + V3' kullanılmaz."
+      }
+    ],
+    expTR: "Geçmişteki bir olaydan ('moved') önceki hiç yaşanmamış deneyimleri ifade etmek için 'had never + V3' ('had never lived') kalıbı kullanılır.",
+    expEN: "Use 'had never + V3' ('had never lived') to express an experience that had not happened before a past event ('moved').",
+    expUA: "Для опису досвіду, якого не було до певної події в минулому ('moved'), вживається 'had never + V3' ('had never lived')."
+  },
+  {
+    level: "B1",
+    sentenceType: "CLAUSE",
+    category: "Time Clauses - Tavsiye ve Uzlaşma (After + had + V3, V2)",
+    tr: "Akrabam tavsiyeyi açıkladıktan sonra ortaklar bir hedef üzerinde anlaştı.",
+    ua: "Пі́сля то́го як мій ро́дич поясни́в пора́ду, партне́ри пого́дилися що́до мети́.",
+    uaPron: "Pİslya TOho yak miy ROdıç poYASnıv poRAdu, partNErı poHOdılısya ŞÇOdo meTI",
+    correctIndex: 0,
+    options: [
+      {
+        en: "After my relative had explained the advice, the partners agreed on a goal.",
+        pron: "AFtır may RElıtıv hed ikSPLEYND di ıDVAYS, dı PAARTnırz ıGRİİD on a goul",
+        tag: "Time Clause (after + had V3)",
+        tagClass: "kt-clause",
+        whyNotTR: ""
+      },
+      {
+        en: "After my relative explained the advice, the partners had agreed on a goal.",
+        pron: "AFtır may RElıtıv ikSPLEYND di ıDVAYS, dı PAARTnırz hed ıGRİİD on a goul",
+        tag: "Zaman Sırası Tersliği",
+        tagClass: "kt-trap",
+        whyNotTR: "Zaman Sırası Tersliği (V2 ile had + V3 Yer Değişimi): 'After' sonrasında ilk eylem ('had explained'), ana cümlede ikinci eylem ('agreed') olmalıdır."
+      },
+      {
+        en: "After my relative had explain the advice, the partners agreed on a goal.",
+        pron: "AFtır may RElıtıv hed ikSPLEYN di ıDVAYS, dı PAARTnırz ıGRİİD on a goul",
+        tag: "'had' Sonrası Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'had' yardımcı fiilinden sonra fiilin yalın hali ('explain') değil, 3. hali ('explained') gelmelidir."
+      },
+      {
+        en: "After my relative has explained the advice, the partners agreed on a goal.",
+        pron: "AFtır may RElıtıv hez ikSPLEYND di ıDVAYS, dı PAARTnırz ıGRİİD on a goul",
+        tag: "Present Perfect Karışıklığı",
+        tagClass: "kt-trap",
+        whyNotTR: "'have/has + V3' (Present Perfect) Karışıklığı: Geçmişteki anlaşmadan ('agreed') önce tamamlanan açıklama için 'has explained' değil 'had explained' kullanılır."
+      },
+      {
+        en: "My relative had explained the advice at the meeting yesterday.",
+        pron: "may RElıtıv hed ikSPLEYND di ıDVAYS et dı Mİİting YEStırdey",
+        tag: "Tek Başına Past Perfect",
+        tagClass: "kt-trap",
+        whyNotTR: "Tek Başına Past Perfect Kullanımı: İkinci bir geçmiş zaman referansı olmadan tek başına 'had + V3' kullanılmaz."
+      }
+    ],
+    expTR: "'After' bağlacından hemen sonra ilk gerçekleşen açıklama eylemi ('had explained'), ana cümlede ise ikinci eylem ('agreed') kullanılır.",
+    expEN: "Place the earlier explanation ('had explained') right after 'After', followed by the second action ('agreed').",
+    expUA: "Одразу після 'After' ставиться перша дія ('had explained'), а в головному реченні — друга дія ('agreed')."
+  },
+  {
+    level: "B1",
+    sentenceType: "CAUSE",
+    category: "Cause & Effect - Fark Etme ve Rapor Paylaşımı (noticed + had + V3)",
+    tr: "Müdür birisinin toplantıdan önce raporunu paylaştığını fark etti.",
+    ua: "Ме́неджер помі́тив, що хтось поділи́вся його́ зві́том до зу́стрічі.",
+    uaPron: "MEnejer poMİtıv, şço htos podiLIVsya yoHO ZVİtom do ZUStriçi",
+    correctIndex: 4,
+    options: [
+      {
+        en: "The manager had noticed that someone shared his report before the meeting.",
+        pron: "dı MEnıcır hed NOUtıst det SAMvan şeerd hiz riPOORT biFOOR dı Mİİting",
+        tag: "Zaman Sırası Tersliği",
+        tagClass: "kt-trap",
+        whyNotTR: "Zaman Sırası Tersliği (V2 ile had + V3 Yer Değişimi): Önce paylaşma eylemi ('had shared'), sonra fark etme eylemi ('noticed') gerçekleşmiştir."
+      },
+      {
+        en: "The manager noticed that someone has shared his report before the meeting.",
+        pron: "dı MEnıcır NOUtıst det SAMvan hez şeerd hiz riPOORT biFOOR dı Mİİting",
+        tag: "Present Perfect Karışıklığı",
+        tagClass: "kt-trap",
+        whyNotTR: "'have/has + V3' (Present Perfect) Karışıklığı: Geçmişteki fark etme anından ('noticed') önce gerçekleşen olay için 'has shared' değil 'had shared' kullanılır."
+      },
+      {
+        en: "The manager noticed that someone had share his report before the meeting.",
+        pron: "dı MEnıcır NOUtıst det SAMvan hed şeer hiz riPOORT biFOOR dı Mİİting",
+        tag: "'had' Sonrası Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'had' yardımcı fiilinden sonra fiilin yalın hali ('share') değil, 3. hali ('shared') gelmelidir."
+      },
+      {
+        en: "Someone had shared his report at the company yesterday morning.",
+        pron: "SAMvan hed şeerd hiz riPOORT et dı KAMpıni YEStırdey MOORning",
+        tag: "Tek Başına Past Perfect",
+        tagClass: "kt-trap",
+        whyNotTR: "Tek Başına Past Perfect Kullanımı: İkinci bir geçmiş eylemle kıyaslama yokken tek başına 'had + V3' kullanılmaz."
+      },
+      {
+        en: "The manager noticed that someone had shared his report before the meeting.",
+        pron: "dı MEnıcır NOUtıst det SAMvan hed şeerd hiz riPOORT biFOOR dı Mİİting",
+        tag: "Cause & Effect (noticed + had V3)",
+        tagClass: "kt-cause",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Fark etme anından ('noticed') daha önce gerçekleşen paylaşma eylemi 'had + V3' ('had shared') ile ifade edilir.",
+    expEN: "Use 'had + V3' ('had shared') for the action that occurred before the manager noticed ('noticed') it.",
+    expUA: "Для дії, що відбулася до того, як менеджер це помітив ('noticed'), вживається 'had + V3' ('had shared')."
+  },
+  {
+    level: "B1",
+    sentenceType: "CLAUSE",
+    category: "Time Clauses - Söz Verme ve Öneri (had + V3 + before + V2)",
+    tr: "Patronum projeyi önermeden önce iş arkadaşım fikri desteklemeye söz vermişti.",
+    ua: "Мій коле́га пообіця́в підтри́мати іде́ю до то́го, як мій бос запропонува́в проє́кт.",
+    uaPron: "miy koLEha poobiTSYAV pidTRImatı iDEyu do TOho, yak miy bos zaproponuVAV proYEKT",
+    correctIndex: 1,
+    options: [
+      {
+        en: "My colleague promised to support the idea before my boss had suggested the project.",
+        pron: "may KAliig PRAmist tu sıPOORT di ayDİİa biFOOR may bos hed sıCEStıd dı PRAcekt",
+        tag: "Zaman Sırası Tersliği",
+        tagClass: "kt-trap",
+        whyNotTR: "Zaman Sırası Tersliği (V2 ile had + V3 Yer Değişimi): Önce yapılan söz verme eylemi 'had promised', sonra olan önerme eylemi 'suggested' olmalıdır."
+      },
+      {
+        en: "My colleague had promised to support the idea before my boss suggested the project.",
+        pron: "may KAliig hed PRAmist tu sıPOORT di ayDİİa biFOOR may bos sıCEStıd dı PRAcekt",
+        tag: "Time Clause (before + V2)",
+        tagClass: "kt-clause",
+        whyNotTR: ""
+      },
+      {
+        en: "My colleague had promised to support the idea before my boss had suggested the project.",
+        pron: "may KAliig hed PRAmist tu sıPOORT di ayDİİa biFOOR may bos hed sıCEStıd dı PRAcekt",
+        tag: "'before' Cümleciği Tuzağı",
+        tagClass: "kt-trap",
+        whyNotTR: "'before' ve 'by the time' Cümleciği Tuzağı: 'before' bağlacından hemen sonra 'had + V3' değil, Past Simple ('suggested') gelir."
+      },
+      {
+        en: "My colleague has promised to support the idea before my boss suggested the project.",
+        pron: "may KAliig hez PRAmist tu sıPOORT di ayDİİa biFOOR may bos sıCEStıd dı PRAcekt",
+        tag: "Present Perfect Karışıklığı",
+        tagClass: "kt-trap",
+        whyNotTR: "'have/has + V3' (Present Perfect) Karışıklığı: Geçmişteki 'suggested' eyleminden öncesini anlatırken 'has promised' değil 'had promised' kullanılır."
+      },
+      {
+        en: "My colleague had promised to support the idea at the office yesterday.",
+        pron: "may KAliig hed PRAmist tu sıPOORT di ayDİİa et di Ofıs YEStırdey",
+        tag: "Tek Başına Past Perfect",
+        tagClass: "kt-trap",
+        whyNotTR: "Tek Başına Past Perfect Kullanımı: Kıyaslanacak ikinci bir geçmiş eylem veya zaman referansı yokken tek başına 'had + V3' kullanılmaz."
+      }
+    ],
+    expTR: "'before' bağlacından sonra ikinci eylem ('suggested' — V2), ana cümlede ise daha önce biten ilk eylem ('had promised' — had + V3) yer alır.",
+    expEN: "Use Past Simple ('suggested') after 'before' for the second event, and 'had + V3' ('had promised') for the earlier promise.",
+    expUA: "Після 'before' вживається друга дія ('suggested' — V2), а в головному реченні — раніша дія ('had promised')."
+  },
+  {
+    level: "B1",
+    sentenceType: "EARLIER",
+    category: "Earlier Action - Wh- Özneli Soru Kalıbı (Who had + V3 before + V2)",
+    tr: "Polis memuru gelmeden önce fabrikadaki gürültüyü kim fark etmişti?",
+    ua: "Хто помі́тив шум на фа́бриці до то́го, як приї́хав поліце́йський?",
+    uaPron: "hto poMİtıv şum na FAbrıtsi do TOho, yak prıYİhav politSEYskıy",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Who did noticed the noise at the factory before the police officer arrived?",
+        pron: "huu did NOUtıst dı noyz et dı FEktıri biFOOR dı pıLİİS Ofısır ıRAYVD",
+        tag: "Hatalı Soru Kalıbı",
+        tagClass: "kt-trap",
+        whyNotTR: "Soru Kalıbı Hatası: Özneyi soran Past Perfect sorusunda 'did' değil, doğrudan 'Who had noticed' yapısı kullanılır."
+      },
+      {
+        en: "Who had notice the noise at the factory before the police officer arrived?",
+        pron: "huu hed NOUtıs dı noyz et dı FEktıri biFOOR dı pıLİİS Ofısır ıRAYVD",
+        tag: "'had' Sonrası Fiil Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "'had' Sonrası Fiil Çekimi Hatası: 'had' yardımcı fiilinden sonra fiilin yalın hali ('notice') değil, 3. hali ('noticed') gelmelidir."
+      },
+      {
+        en: "Who had noticed the noise at the factory before the police officer had arrived?",
+        pron: "huu hed NOUtıst dı noyz et dı FEktıri biFOOR dı pıLİİS Ofısır hed ıRAYVD",
+        tag: "'before' Cümleciği Tuzağı",
+        tagClass: "kt-trap",
+        whyNotTR: "'before' ve 'by the time' Cümleciği Tuzağı: 'before' bağlacından sonra ikinci eylem gelir ve Past Simple ('arrived') kullanılır."
+      },
+      {
+        en: "Who had noticed the noise at the factory before the police officer arrived?",
+        pron: "huu hed NOUtıst dı noyz et dı FEktıri biFOOR dı pıLİİS Ofısır ıRAYVD",
+        tag: "Earlier Action (Wh- Özneli Soru)",
+        tagClass: "kt-earlier",
+        whyNotTR: ""
+      },
+      {
+        en: "Who has noticed the noise at the factory before the police officer arrived?",
+        pron: "huu hez NOUtıst dı noyz et dı FEktıri biFOOR dı pıLİİS Ofısır ıRAYVD",
+        tag: "Present Perfect Karışıklığı",
+        tagClass: "kt-trap",
+        whyNotTR: "'have/has + V3' (Present Perfect) Karışıklığı: Polis gelmeden ('arrived') önce gerçekleşen eylem sorulduğu için 'has' değil 'had' kullanılmalıdır."
+      }
+    ],
+    expTR: "Eylemi yapan kişiyi ('Who') sorarken 'before + V2' yan cümlesinden önce gerçekleşen eylem 'Who + had + V3' ('Who had noticed') sırasıyla kurulur.",
+    expEN: "When asking who performed the earlier action before 'before + V2', use 'Who + had + V3' ('Who had noticed').",
+    expUA: "Коли запитуємо, хто виконав дію до 'before + V2', використовується схема 'Who + had + V3' ('Who had noticed')."
   }
 ];
