@@ -1,4 +1,4 @@
-const COND_QUESTION_BANK = [
+ const PG_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "ADJ_PREP",
