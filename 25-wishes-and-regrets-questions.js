@@ -148,7 +148,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Feribot ve Hava Durumu",
     "tr": "Keşke yağmur dursa da feribot güvertesinde manzaranın tadını çıkarabilsek.",
     "ua": "Якби́ ті́льки дощ припини́вся, щоб ми могли́ насоло́дитися краєви́дом на па́лубі поро́ма.",
@@ -393,7 +393,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Dostluk Sohbetleri",
     "tr": "Keşke yakın arkadaşım biz birlikte kahve içerken sürekli telefonuna bakmasa.",
     "ua": "Якби́ мій бли́зький друг не диви́вся пості́йно в телефо́н, коли́ ми ра́зом п'ємо́ ка́ву.",
@@ -589,7 +589,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (Wh- Question: When) - Yolculuk Bekleyişi",
     "tr": "Havaalanındaki rötarlı uçuşumuzun ne zaman kalkmasını diliyorsun?",
     "ua": "Коли́ б ти хоті́в, щоб наш затри́маний рейс наре́шті ви́летів з аеропо́рту?",
@@ -3317,7 +3317,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve İstasyon",
     "tr": "Keşke yağmur dursa da tren istasyonuna yürüyebilsek.",
     "ua": "Якби́ ті́льки дощ припини́вся, щоб ми могли́ дійти́ пі́шки до залізни́чного вокза́лу.",
@@ -3565,7 +3565,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Trafik ve Yağmur",
     "tr": "Keşke şoför yağmurda hızlı araba kullanmasa!",
     "ua": "Якби́ ті́льки воді́й не ї́хав так шви́дко під доще́м!",
@@ -3813,7 +3813,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Sınıf ve Dakiklik İsteği",
     "tr": "Keşke bugün herkes derse zamanında gelse.",
     "ua": "Якби́ сього́дні всі прихо́дили на уро́к вча́сно.",
@@ -4061,7 +4061,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Kar Yağışı ve Alışveriş Merkezi",
     "tr": "Keşke kar yağışı dursa da alışveriş merkezine arabayla gidebilsek!",
     "ua": "Якби́ ті́льки сніг припини́вся, щоб ми могли́ пої́хати маши́ною до торго́вого це́нтру!",
@@ -4309,7 +4309,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Sinema ve İletişim Alışkanlığı",
     "tr": "Keşke kuzenim film sırasında mesajlaşmasa!",
     "ua": "Якби́ ті́льки мій двою́рідний брат не писа́в повідомле́ння під час фі́льму!",
@@ -4557,7 +4557,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Ev Arkadaşı ve Müzik Alışkanlığı",
     "tr": "Keşke ev arkadaşım her akşam oturma odasında müzik çalmasa!",
     "ua": "Якби́ ті́льки мій сусі́д по кімна́ті не вмика́в му́зику у віта́льні щове́чора!",
@@ -4805,7 +4805,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Ofis ve İletişim Alışkanlığı",
     "tr": "Keşke teyzem tatilde ofisini aramasa!",
     "ua": "Якби́ ті́льки моя́ ті́тка не телефонува́ла до свого́ о́фісу під час відпу́стки!",
@@ -5053,7 +5053,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Sinema Salonu Görgü Kuralları",
     "tr": "Keşke turistler film sırasında sinema salonunda konuşmasalar!",
     "ua": "Якби́ ті́льки тури́сти не розмовля́ли в кінотеа́трі під час фі́льму!",
@@ -5301,7 +5301,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Yatak Odası Düzeni",
     "tr": "Keşke çocuk ayakkabılarını yatağın üstüne koymasa!",
     "ua": "Якби́ ті́льки дити́на не кла́ла своє́ взуття́ на лі́жко!",
@@ -5549,7 +5549,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Yatak Odası Düzeni",
     "tr": "Keşke erkek kardeşim kıyafetlerini yatak odasındaki sandalyenin üstüne bırakmasa!",
     "ua": "Якби́ ті́льки мій брат не залиша́в сві́й о́дяг на стільці́ в спа́льні!",
@@ -5797,7 +5797,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Şehir Merkezi ve Gürültü",
     "tr": "Keşke şehir merkezindeki kalabalık akşamları bu kadar gürültü yapmasa!",
     "ua": "Якби́ ті́льки на́товп у це́нтрі мі́ста не створював сті́льки шу́му вве́чері!",
@@ -6045,7 +6045,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Sıra Bekleme ve Şikâyet",
     "tr": "Keşke kuyruktaki müşteri her kural hakkında şikâyet etmese!",
     "ua": "Якби́ ті́льки кліє́нт у че́рзі не ска́ржився на ко́жне пра́вило!",
@@ -6293,7 +6293,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Onarım ve Bekleyiş",
     "tr": "Keşke tamirci bugün bisikleti onarsa!",
     "ua": "Якби́ ті́льки меха́нік полаго́див велосипе́д сього́дні!",
@@ -6541,7 +6541,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Otoyol ve Trafik Güvenliği",
     "tr": "Keşke otoyoldaki sürücüler yağmurlu havalarda hızlarını artırmasalar!",
     "ua": "Якби́ ті́льки водії́ на шосе́ не збільшували шви́дкість у дощову́ пого́ду!",
@@ -6789,7 +6789,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Şirket ve Maaş Ödemesi",
     "tr": "Keşke şirket bugün maaşımızı geciktirmese!",
     "ua": "Якби́ ті́льки компа́нія не затри́мувала на́шу зарпла́ту сього́дні!",
@@ -7037,7 +7037,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Toplantı ve Endişe",
     "tr": "Keşke partnerim her toplantıda sonuç hakkında bu kadar endişelenmese!",
     "ua": "Якби́ ті́льки мій партне́р не хвилюва́вся так си́льно про результа́т на ко́жній зу́стрічі!",
@@ -7285,7 +7285,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Şirket ve Kurallar",
     "tr": "Keşke iş arkadaşım şirketteki kuralları ihlal etmese (bozmasa)!",
     "ua": "Якби́ ті́льки мій коле́га не пору́шував пра́вила в компа́нії!",
@@ -7533,7 +7533,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Toplantı ve İletişim",
     "tr": "Keşke patronum her toplantıda önerilerimize karşı çıkmasa (katılmamazlık etmese)!",
     "ua": "Якби́ ті́льки мій бос не запере́чував про́ти на́ших пропози́цій на ко́жній зу́стрічі!",
@@ -7781,7 +7781,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Stadyum ve Maç Atmosferi",
     "tr": "Keşke stadyumdaki kalabalık maç sırasında bu kadar gürültü yapmasa!",
     "ua": "Якби́ ті́льки на́товп на стадіо́ні не створював сті́льки шу́му під час гри!",
@@ -8029,7 +8029,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Ofis Ortamı ve Şikâyet",
     "tr": "Keşke iş arkadaşım ofiste her gün bu kadar şikâyet etmese!",
     "ua": "Якби́ ті́льки мій коле́га не ска́ржився так си́льно в о́фісі щодня́!",
@@ -8179,7 +8179,7 @@
   // ========================================================================
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Ev ve Oda Düzeni",
     "tr": "Keşke odasını temizlese.",
     "ua": "Якби́ він прибра́в свою́ кімна́ту.",
@@ -8228,7 +8228,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Ev ve Günlük İstek",
     "tr": "Keşke pencereyi açsa.",
     "ua": "Якби́ вона́ відчини́ла вікно́.",
@@ -8277,7 +8277,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Okul ve Sınıf",
     "tr": "Keşke sınıfta dinleseler.",
     "ua": "Якби́ ті́льки вони́ слу́хали в кла́сі.",
@@ -8326,7 +8326,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Telefon ve İletişim",
     "tr": "Keşke bugün beni arasan.",
     "ua": "Якби́ ти подзвони́в мені́ сього́дні.",
@@ -8375,7 +8375,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + wouldn't V1) - Yiyecek ve İçecek",
     "tr": "Keşke kahvemi içmese!",
     "ua": "Якби́ він не пив мою́ ка́ву!",
@@ -8427,7 +8427,7 @@
   // ========================================================================
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Aile ve Yardım İsteği",
     "tr": "Keşke erkek kardeşim bana yardım etse.",
     "ua": "Якби́ мій брат допомі́г мені́.",
@@ -8476,7 +8476,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Evcil Hayvan ve Ses",
     "tr": "Keşke köpek yüksek sesle havlamasa!",
     "ua": "Якби́ ті́льки соба́ка не га́вкав го́лосно!",
@@ -8525,7 +8525,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Ev ve Günlük İstek",
     "tr": "Keşke kapıyı kapatsan.",
     "ua": "Якби́ ти зачини́в две́рі.",
@@ -8574,7 +8574,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + wouldn't V1) - Ev ve Alışkanlıklar",
     "tr": "Keşke yatakta yemek yemeseler!",
     "ua": "Якби́ вони́ не ї́ли в лі́жку!",
@@ -8623,7 +8623,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Okuma ve Çalışma",
     "tr": "Keşke bu kitabı okusa.",
     "ua": "Якби́ ті́льки він прочита́в цю кни́гу.",
@@ -8675,7 +8675,7 @@
   // ========================================================================
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Alışveriş ve Aile",
     "tr": "Keşke annem bu şapkayı satın alsa.",
     "ua": "Якби́ моя́ ма́ма купи́ла цей капелю́х.",
@@ -8724,7 +8724,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Sınıf ve Ses Düzeni",
     "tr": "Keşke bugün yüksek sesle konuşmasalar!",
     "ua": "Якби́ ті́льки вони́ не говори́ли го́лосно сього́дні!",
@@ -8773,7 +8773,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Mesaj ve İletişim",
     "tr": "Keşke bana yazsa.",
     "ua": "Якби́ вона́ написа́ла мені́.",
@@ -8822,7 +8822,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + wouldn't V1) - Sokak ve Yürüyüş",
     "tr": "Keşke bu kadar hızlı yürümesen!",
     "ua": "Якби́ ти не йшов так шви́дко!",
@@ -8871,7 +8871,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Müzik ve Eğlence",
     "tr": "Keşke bu şarkıyı söylese.",
     "ua": "Якби́ ті́льки вона́ заспіва́ла цю пі́сню.",
@@ -8923,7 +8923,7 @@
   // ========================================================================
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Arkadaşlık ve Zaman",
     "tr": "Keşke arkadaşım erken gelse.",
     "ua": "Якби́ мій друг прийшо́в ра́но.",
@@ -8972,7 +8972,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Evcil Hayvan ve Ev",
     "tr": "Keşke kedi burada uyumasaydı (uyumasa)!",
     "ua": "Якби́ ті́льки кіт не спав тут!",
@@ -9021,7 +9021,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Temizlik ve Günlük İstek",
     "tr": "Keşke ellerini yıkasan.",
     "ua": "Якби́ ти поми́в руки́.",
@@ -9070,7 +9070,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + wouldn't V1) - Ev ve Televizyon",
     "tr": "Keşke şimdi televizyon izlemese!",
     "ua": "Якби́ він не диви́вся телеві́зор за́раз!",
@@ -9119,7 +9119,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE_CHANGE",
+       "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Duygular ve İletişim",
     "tr": "Keşke bana gülümsese.",
     "ua": "Якби́ ті́льки вона́ посміхну́лася мені́.",
@@ -23304,7 +23304,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Hava ve Oyun",
     "tr": "Hugo yağmurun yakında durmasını diliyor.",
     "ua": "Гю́го хо́че, щоб дощ ско́ро припини́вся.",
@@ -23353,7 +23353,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Doğa ve Kamp Keyfi",
     "tr": "Kampçılar güneşin parlamasını diliyor.",
     "ua": "Тури́сти хо́чуть, щоб со́нце світи́ло я́скраво.",
@@ -23402,7 +23402,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Fotoğraf",
     "tr": "Tessa köpek yavrusunun oturmasını diliyor.",
     "ua": "Те́сса хо́че, щоб цуценя́ сі́ло спокі́йно.",
@@ -23451,7 +23451,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Şehir ve Bekleyiş",
     "tr": "Yüzücüler otobüsün erken gelmesini diliyor.",
     "ua": "Плавці́ хо́чуть, щоб авто́бус приї́хав ра́но.",
@@ -23500,7 +23500,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sabah ve Doğa Neşesi",
     "tr": "Remi kuşların neşeyle ötmesini diliyor.",
     "ua": "Ре́мі хо́че, щоб пта́хи співа́ли ве́село.",
@@ -23552,7 +23552,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Rüzgar ve Oyun Keyfi",
     "tr": "Orin uçurtmanın yükseğe uçmasını diliyor.",
     "ua": "О́рін хо́че, щоб змій полетів високо́.",
@@ -23601,7 +23601,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Mutfak ve Tatlı Bekleyişi",
     "tr": "Fırıncılar pastanın soğumasını diliyor.",
     "ua": "Пекарі́ хо́чуть, щоб торт швидше охоло́в.",
@@ -23650,7 +23650,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Bahçe",
     "tr": "Maren kedi yavrusunun dışarıda oynamasını diliyor.",
     "ua": "Ма́рен хо́че, щоб кошеня́ погра́лося надво́рі.",
@@ -23699,7 +23699,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Gökyüzü ve Açık Hava",
     "tr": "Bisikletçiler bulutların dağılmasını diliyor.",
     "ua": "Велосипеди́сти хо́чуть, щоб хма́ри розві́ялися.",
@@ -23748,7 +23748,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Konser ve Eğlence",
     "tr": "Vance müziğin yakında başlamasını diliyor.",
     "ua": "Венс хо́че, щоб му́зика ско́ро почала́ся.",
@@ -23800,7 +23800,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Doğa ve Fotoğraf",
     "tr": "Gwen kelebeğin yakında konmasını diliyor.",
     "ua": "Гвен хо́че, щоб мете́лик ско́ро сів.",
@@ -23849,7 +23849,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Bahçe ve Büyüme",
     "tr": "Bahçıvanlar tohumların büyümesini diliyor.",
     "ua": "Садівники́ хо́чуть, щоб насі́ння швидше росло́.",
@@ -23898,7 +23898,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Mutfak ve Pişirme",
     "tr": "Caleb fırının ısınmasını diliyor.",
     "ua": "Ка́леб хо́че, щоб духо́вка швидше нагрі́лася.",
@@ -23947,7 +23947,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Deniz ve Yelken Keyfi",
     "tr": "Denizciler rüzgarın esmesini diliyor.",
     "ua": "Моряки́ хо́чуть, щоб ві́тер поду́в зно́ву.",
@@ -23996,7 +23996,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Seyahat ve Bekleyiş",
     "tr": "Zane trenin yakında gelmesini diliyor.",
     "ua": "Зейн хо́че, щоб по́їзд приї́хав ско́ро.",
@@ -24048,7 +24048,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Festival ve Gökyüzü",
     "tr": "Kira balonun yukarı süzülmesini diliyor.",
     "ua": "Кі́ра хо́че, щоб ку́лька полеті́ла вго́ру.",
@@ -24097,7 +24097,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Kış ve Spor Keyfi",
     "tr": "Paten kayanlar buzun donmasını diliyor.",
     "ua": "Фігури́сти хо́чуть, щоб лід швидше замерз.",
@@ -24146,7 +24146,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Evcil Hayvan ve Oyun",
     "tr": "Bo köpeğinin oyuncakları getirmesini diliyor.",
     "ua": "Бо хо́че, щоб його́ соба́ка прино́сив і́грашки.",
@@ -24195,7 +24195,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Resim ve Atölye",
     "tr": "Sanatçılar boyanın kurumasını diliyor.",
     "ua": "Худо́жники хо́чуть, щоб фа́рба швидше ви́сохла.",
@@ -24244,7 +24244,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Buluşma ve Heyecan",
     "tr": "Clea arkadaşlarının yakında gelmesini diliyor.",
     "ua": "Кле́а хо́че, щоб дру́зі ско́ро прийшли́.",
@@ -24296,7 +24296,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Film Akşamı ve Atıştırmalık",
     "tr": "Luka mısırın yakında patlamasını diliyor.",
     "ua": "Лука́ хо́че, щоб попко́рн ско́ро лу́снув.",
@@ -24345,7 +24345,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Spor ve Maç Heyecanı",
     "tr": "Oyuncular oyunun başlamasını diliyor.",
     "ua": "Гравці́ хо́чуть, щоб гра швидше почала́ся.",
@@ -24394,7 +24394,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Oyun",
     "tr": "Nori kedisinin uyanmasını diliyor.",
     "ua": "Но́рі хо́че, щоб її́ кіт проки́нувся.",
@@ -24443,7 +24443,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Sahne ve Gösteri",
     "tr": "Dansçılar gösterinin başlamasını diliyor.",
     "ua": "Танцюри́сти хо́чуть, щоб шо́у швидше почало́ся.",
@@ -24492,7 +24492,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Kamp ve Gece Gökyüzü",
     "tr": "Taro yıldızların parlak parlamasını diliyor.",
     "ua": "Та́ро хо́че, щоб зірки́ світи́ли я́скраво.",
@@ -24544,7 +24544,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Kış ve Kar Sevinci",
     "tr": "Zara karın yakında yağmasını diliyor.",
     "ua": "За́ра хо́че, щоб сніг ско́ро пішо́в.",
@@ -24593,7 +24593,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Şenlik ve Kutlama",
     "tr": "Komşular çanların çalmasını diliyor.",
     "ua": "Сусі́ди хо́чуть, щоб дзво́ни швидше задзвені́ли.",
@@ -24642,7 +24642,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Sohbet",
     "tr": "Elias papağanının yakında konuşmasını diliyor.",
     "ua": "Е́ліас хо́че, щоб його́ папу́га ско́ро заговори́в.",
@@ -24691,7 +24691,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Göl ve Macera",
     "tr": "Çocuklar teknenin yelken açmasını diliyor.",
     "ua": "Ді́ти хо́чуть, щоб чо́вен швидше попли́в.",
@@ -24740,7 +24740,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Akşam ve Gökyüzü",
     "tr": "Mateo ayın yakında doğmasını diliyor.",
     "ua": "Мате́о хо́че, щоб мі́сяць ско́ро зійшо́в.",
@@ -24792,7 +24792,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Bahar ve Bahçe Keyfi",
     "tr": "Lia çiçeklerin yakında açmasını diliyor.",
     "ua": "Лі́я хо́че, щоб кві́ти ско́ро розцвіли́.",
@@ -24841,7 +24841,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Spor ve Yarış Heyecanı",
     "tr": "Koşucular yarışın başlamasını diliyor.",
     "ua": "Бігуни́ хо́чуть, щоб забі́г швидше поча́вся.",
@@ -24890,7 +24890,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Yemek ve İştah",
     "tr": "Nico çorbanın yakında soğumasını diliyor.",
     "ua": "Ні́ко хо́че, щоб суп ско́ро охоло́в.",
@@ -24939,7 +24939,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Doğa ve Manzara",
     "tr": "Doğa yürüyüşçüleri sisin dağılmasını diliyor.",
     "ua": "Тури́сти хо́чуть, щоб тума́н швидше розві́явся.",
@@ -24988,7 +24988,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Neşe",
     "tr": "Rina tavşanının etrafta zıplamasını diliyor.",
     "ua": "Рі́на хо́че, щоб кро́лик постриба́в навко́ло.",
@@ -25040,7 +25040,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Neşe",
     "tr": "Sora kuşunun yakında ötmesini diliyor.",
     "ua": "Со́ра хо́че, щоб її́ пта́шка ско́ро заспіва́ла.",
@@ -25089,7 +25089,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Mutfak ve Yemek Hazırlığı",
     "tr": "Aşçılar tereyağının erimesini diliyor.",
     "ua": "Кухарі́ хо́чуть, щоб ма́сло швидше розта́нуло.",
@@ -25138,7 +25138,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Şehir ve Gezi Heyecanı",
     "tr": "Kael taksisinin yakında gelmesini diliyor.",
     "ua": "Ка́ел хо́че, щоб його́ таксі́ ско́ро приї́хало.",
@@ -25187,7 +25187,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Yenileme ve Renkler",
     "tr": "Boyacılar duvarın kurumasını diliyor.",
     "ua": "Малярі́ хо́чуть, щоб стіна́ швидше ви́сохла.",
@@ -25236,7 +25236,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Hava ve Piknik Keyfi",
     "tr": "Ayla güneşin çıkmasını diliyor.",
     "ua": "А́йла хо́че, щоб ви́йшло со́нечко.",
@@ -25288,7 +25288,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Şehir ve Yolculuk",
     "tr": "Milo otobüsün yakında gelmesini diliyor.",
     "ua": "Мі́ло хо́че, щоб авто́бус ско́ро приї́хав.",
@@ -25337,7 +25337,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Parti ve Misafirperverlik",
     "tr": "Ev sahipleri misafirlerin gelmesini diliyor.",
     "ua": "Госпо́дарі хо́чуть, щоб го́сті швидше прийшли́.",
@@ -25386,7 +25386,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Oyun",
     "tr": "Vera köpek yavrusunun yükseğe zıplamasını diliyor.",
     "ua": "Ве́ра хо́че, щоб цуценя́ стрибну́ло високо́.",
@@ -25435,7 +25435,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Okul ve Teneffüs Heyecanı",
     "tr": "Öğrenciler zilin çalmasını diliyor.",
     "ua": "У́чні хо́чуть, щоб дзвіно́к швидше задзвені́в.",
@@ -25484,7 +25484,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - İçecek ve Dinlenme",
     "tr": "Enzo çayın soğumasını diliyor.",
     "ua": "Е́нцо хо́че, щоб чай швидше охоло́в.",
@@ -25536,7 +25536,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Kamp ve Ateş Keyfi",
     "tr": "Yuna kamp ateşinin yakında yanmasını diliyor.",
     "ua": "Ю́на хо́че, щоб ба́гаття ско́ро розгорі́лося.",
@@ -25585,7 +25585,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Bahar ve Dükkan Hazırlığı",
     "tr": "Çiçekçiler güllerin açmasını diliyor.",
     "ua": "Флори́сти хо́чуть, щоб троя́нди швидше розцвіли́.",
@@ -25634,7 +25634,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Teknoloji ve Sohbet",
     "tr": "İdris telefonunun yakında çalmasını diliyor.",
     "ua": "І́дріс хо́че, щоб його́ телефо́н ско́ро задзвони́в.",
@@ -25683,7 +25683,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Spor ve Antrenman",
     "tr": "Antrenörler takımın hızlı koşmasını diliyor.",
     "ua": "Тре́нери хо́чуть, щоб кома́нда бі́гла шви́дко.",
@@ -25732,7 +25732,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Kahvaltı ve İştah",
     "tr": "Cami tostun yakında hazır olmasını diliyor.",
     "ua": "Ка́мі хо́че, щоб тост ско́ро приготува́вся.",
@@ -25784,7 +25784,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Oyun",
     "tr": "Arjun köpeğinin yakında gelmesini diliyor.",
     "ua": "А́рджун хо́че, щоб його́ соба́ка ско́ро прийшо́в.",
@@ -25833,7 +25833,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Tiyatro ve Sahne Heyecanı",
     "tr": "Oyuncular perdenin açılmasını diliyor.",
     "ua": "Акто́ри хо́чуть, щоб заві́са швидше відкри́лася.",
@@ -25882,7 +25882,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sürpriz ve Posta Keyfi",
     "tr": "Sia mektubun yakında gelmesini diliyor.",
     "ua": "Сі́я хо́че, щоб лист ско́ро прийшо́в.",
@@ -25931,7 +25931,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Müzik ve Festival Keyfi",
     "tr": "Müzisyenler konserin başlamasını diliyor.",
     "ua": "Музика́нти хо́чуть, щоб конце́рт швидше поча́вся.",
@@ -25980,7 +25980,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Yaz ve Ferahlık",
     "tr": "Ilan rüzgarın yakında esmesini diliyor.",
     "ua": "І́лан хо́че, щоб вітере́ць ско́ро поду́в.",
@@ -26032,7 +26032,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Kahvaltı ve Keyif",
     "tr": "Keiko kahvesinin yakında soğumasını diliyor.",
     "ua": "Ке́йко хо́че, щоб ка́ва ско́ро охоло́ла.",
@@ -26081,7 +26081,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Deniz ve Eğlence",
     "tr": "Kuzenler dalgaların büyümesini diliyor.",
     "ua": "Кузе́ни хо́чуть, щоб хви́лі ста́ли бі́льшими.",
@@ -26130,7 +26130,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Teknoloji ve Oyun",
     "tr": "Damon oyunun yakında yüklenmesini diliyor.",
     "ua": "Де́ймон хо́че, щоб гра ско́ро заванта́жилася.",
@@ -26179,7 +26179,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Doğa ve Bahçe",
     "tr": "Çiftçiler yağmurun yağmasını diliyor.",
     "ua": "Фе́рмери хо́чуть, щоб пішо́в те́плий дощ.",
@@ -26228,7 +26228,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Neşe",
     "tr": "Livia balığının yakında yüzmesini diliyor.",
     "ua": "Лі́вія хо́че, щоб її́ ри́бка ско́ро попливла́.",
@@ -26280,7 +26280,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Park ve Güneş Keyfi",
     "tr": "Tariq güneşin yakında parlamasını diliyor.",
     "ua": "Та́рік хо́че, щоб со́нце ско́ро зася́яло.",
@@ -26329,7 +26329,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Mutfak ve Fırın Keyfi",
     "tr": "Aşçılar ekmeğin pişmesini diliyor.",
     "ua": "Кухарі́ хо́чуть, щоб хліб швидше спі́кся.",
@@ -26378,7 +26378,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Doğa ve Sevimli Dostlar",
     "tr": "Farah sincabın aşağı inmesini diliyor.",
     "ua": "Фа́ра хо́че, щоб бі́лка спусти́лася вниз.",
@@ -26427,7 +26427,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Plaj ve Su Sporları",
     "tr": "Sörfçüler rüzgarın esmesini diliyor.",
     "ua": "Се́рфери хо́чуть, щоб поду́в сві́жий ві́тер.",
@@ -26476,7 +26476,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Konser ve Müzik Keyfi",
     "tr": "Devon grubun yakında çalmasını diliyor.",
     "ua": "Де́вон хо́че, щоб гурт ско́ро загра́в.",
@@ -26528,7 +26528,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Gezi ve Yolculuk Keyfi",
     "tr": "Amir trenin yakında gelmesini diliyor.",
     "ua": "Амі́р хо́че, щоб по́їзд ско́ро приї́хав.",
@@ -26577,7 +26577,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Kamp ve Akşam Keyfi",
     "tr": "İzciler kamp ateşinin parlamasını diliyor.",
     "ua": "Ска́ути хо́чуть, щоб ба́гаття швидше зася́яло.",
@@ -26626,7 +26626,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Oyun",
     "tr": "Mina yavru kedisinin yakında oynamasını diliyor.",
     "ua": "Мі́на хо́че, щоб кошеня́ ско́ро погра́лося.",
@@ -26675,7 +26675,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Bahçe ve Doğa Keyfi",
     "tr": "Bahçıvanlar çiçeklerin hızla büyümesini diliyor.",
     "ua": "Садівники́ хо́чуть, щоб кві́ти швидше росли́.",
@@ -26724,7 +26724,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Park ve Rüzgar Keyfi",
     "tr": "Rory uçurtmasının yükseğe uçmasını diliyor.",
     "ua": "Ро́рі хо́че, щоб змій злетів високо́.",
@@ -26776,7 +26776,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Bahar ve Neşeli Doğa",
     "tr": "Jade güneşin yakında çıkmasını diliyor.",
     "ua": "Дже́йд хо́че, щоб со́нце ско́ро ви́йшло.",
@@ -26825,7 +26825,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Doğa Yürüyüşü ve Hava",
     "tr": "Yürüyüşçüler yağmurun durmasını diliyor.",
     "ua": "Тури́сти хо́чуть, щоб дощ швидше припини́вся.",
@@ -26874,7 +26874,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Oyun",
     "tr": "Bram köpeğinin yakında koşmasını diliyor.",
     "ua": "Брем хо́че, щоб його́ соба́ка ско́ро побі́г.",
@@ -26923,7 +26923,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Havuz ve Yaz Eğlencesi",
     "tr": "Yüzücüler suyun ısınmasını diliyor.",
     "ua": "Плавці́ хо́чуть, щоб вода́ швидше нагрі́лася.",
@@ -26972,7 +26972,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Şehir ve Ulaşım Keyfi",
     "tr": "Faye otobüsün yakında durmasını diliyor.",
     "ua": "Фей хо́че, щоб авто́бус ско́ро зупини́вся.",
@@ -27024,7 +27024,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Bahçe ve Kelebek Keyfi",
     "tr": "Freya kelebeklerin yakında gelmesini diliyor.",
     "ua": "Фре́я хо́че, щоб мете́лики ско́ро прилеті́ли.",
@@ -27073,7 +27073,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - El Sanatları ve Kuruma",
     "tr": "Dokumacılar yünün kurumasını diliyor.",
     "ua": "Ткачі́ хо́чуть, щоб во́вна швидше ви́сохла.",
@@ -27122,7 +27122,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Masa Oyunu ve Eğlence",
     "tr": "Jules oyunun yakında başlamasını diliyor.",
     "ua": "Джулс хо́че, щоб гра ско́ро почала́ся.",
@@ -27171,7 +27171,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Göl ve Doğa Keyfi",
     "tr": "Kürekçiler gölün sakinleşmesini diliyor.",
     "ua": "Веслярі́ хо́чуть, щоб о́зеро ста́ло спокі́йним.",
@@ -27220,7 +27220,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Tatlı ve Keyif",
     "tr": "Nadia pudingin yakında soğumasını diliyor.",
     "ua": "На́дія хо́че, щоб пу́динг ско́ро охоло́в.",
@@ -27272,7 +27272,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Kamp ve Manzara Keyfi",
     "tr": "Dante sisin yakında dağılmasını diliyor.",
     "ua": "Да́нте хо́че, щоб тума́н ско́ро розві́явся.",
@@ -27321,7 +27321,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Şenlik ve Gökyüzü Keyfi",
     "tr": "Çocuklar balonların yukarı uçmasını diliyor.",
     "ua": "Ді́ти хо́чуть, щоб ку́льки полеті́ли вго́ру.",
@@ -27370,7 +27370,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Dinlenme",
     "tr": "Lydia köpek yavrusunun yakında uyumasını diliyor.",
     "ua": "Лі́дія хо́че, щоб цуценя́ ско́ро засну́ло.",
@@ -27419,7 +27419,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Doğa ve Bahar Yağmuru",
     "tr": "Bahçıvanlar yağmurun çabuk durmasını diliyor.",
     "ua": "Садівники́ хо́чуть, щоб дощ шви́дко припини́вся.",
@@ -27468,7 +27468,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Kahvaltı ve İkram",
     "tr": "Alec sütün yakında ısınmasını diliyor.",
     "ua": "А́лек хо́че, щоб молоко́ ско́ро нагрі́лося.",
@@ -27520,7 +27520,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Kamp ve Hava Keyfi",
     "tr": "Otis rüzgarın yakında durmasını diliyor.",
     "ua": "О́тіс хо́че, щоб ві́тер ско́ро стих.",
@@ -27569,7 +27569,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Şenlik ve Hazırlık Keyfi",
     "tr": "Yardımcılar ışıkların parlamasını diliyor.",
     "ua": "Помічники́ хо́чуть, щоб вогні́ зася́яли я́скраво.",
@@ -27618,7 +27618,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Neşe",
     "tr": "Nola ördeklerin yakında yüzmesini diliyor.",
     "ua": "Но́ла хо́че, щоб ка́чки ско́ро попливли́.",
@@ -27667,7 +27667,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Doğa Gezisi ve Yolculuk",
     "tr": "Rehberler otobüsün erken gelmesini diliyor.",
     "ua": "Гі́ди хо́чуть, щоб авто́бус приї́хав ра́но.",
@@ -27716,7 +27716,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Tatlı ve Keyif",
     "tr": "Sami dondurmanın yavaş erimesini diliyor.",
     "ua": "Са́мі хо́че, щоб моро́зиво та́нуло пові́льно.",
@@ -27768,7 +27768,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Bahçe ve Kuş Keyfi",
     "tr": "Inez kuşların yakında uçmasını diliyor.",
     "ua": "І́нес хо́че, щоб пта́хи ско́ро полеті́ли.",
@@ -27817,7 +27817,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Kamp ve Akşam Keyfi",
     "tr": "Kampçılar ateşin yanmasını diliyor.",
     "ua": "Тури́сти хо́чуть, щоб ба́гаття швидше розгорі́лося.",
@@ -27866,7 +27866,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Oyun",
     "tr": "Joel kedisinin yakında zıplamasını diliyor.",
     "ua": "Джо́ел хо́че, щоб його́ кіт ско́ро стри́бнув.",
@@ -27915,7 +27915,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Deniz ve Yelken Keyfi",
     "tr": "Denizciler gökyüzünün açılmasını diliyor.",
     "ua": "Моряки́ хо́чуть, щоб не́бо швидше проясни́лося.",
@@ -27964,7 +27964,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Şenlik ve Müzik Keyfi",
     "tr": "Talia çanların yakında çalmasını diliyor.",
     "ua": "Та́лія хо́че, щоб дзво́ни ско́ро задзвені́ли.",
@@ -28016,7 +28016,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Bahçe ve Oyun Keyfi",
     "tr": "Kaito yağmurun yakında durmasını diliyor.",
     "ua": "Ка́йто хо́че, щоб дощ ско́ро припини́вся.",
@@ -28065,7 +28065,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Şenlik ve Eğlence Keyfi",
     "tr": "Komşular müziğin başlamasını diliyor.",
     "ua": "Сусі́ди хо́чуть, щоб му́зика швидше почала́ся.",
@@ -28114,7 +28114,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Oyun",
     "tr": "Pema köpek yavrusunun geri gelmesini diliyor.",
     "ua": "Пе́ма хо́че, щоб цуценя́ поверну́лося наза́д.",
@@ -28163,7 +28163,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Kış ve Oyun Keyfi",
     "tr": "Çocuklar karın yağmasını diliyor.",
     "ua": "Ді́ти хо́чуть, щоб сніг шви́дше пішо́в.",
@@ -28212,7 +28212,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Kış ve Kar Eğlencesi",
     "tr": "Zuri karın yakında yağmasını diliyor.",
     "ua": "Зу́рі хо́че, щоб сніг ско́ро пішо́в.",
@@ -28264,7 +28264,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Komşu Bahçe ve Piknik",
     "tr": "Arlo bulutların yakında dağılmasını diliyor.",
     "ua": "А́рло хо́че, щоб хма́ри ско́ро розві́ялися.",
@@ -28313,7 +28313,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Bahçe Partisi ve İkram",
     "tr": "Misafirler ızgaranın ısınmasını diliyor.",
     "ua": "Го́сті хо́чуть, щоб гриль швидше нагрі́вся.",
@@ -28362,7 +28362,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Fotoğraf",
     "tr": "Eleni köpek yavrusunun sakin durmasını diliyor.",
     "ua": "Еле́ні хо́че, щоб цуценя́ сиді́ло спокі́йно.",
@@ -28411,7 +28411,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Eğlence ve Müzik Keyfi",
     "tr": "Arkadaşlar müziğin çalmasını diliyor.",
     "ua": "Дру́зі хо́чуть, щоб му́зика швидше загра́ла.",
@@ -28460,7 +28460,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Ferahlık ve İçecek",
     "tr": "Dario meyve suyunun soğumasını diliyor.",
     "ua": "Да́ріо хо́че, щоб сік швидше охоло́в.",
@@ -28512,7 +28512,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Doğa ve Renk Keyfi",
     "tr": "Leni gökkuşağının yakında çıkmasını diliyor.",
     "ua": "Ле́ні хо́че, щоб весе́лка ско́ро з'яви́лася.",
@@ -28561,7 +28561,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Deniz ve Keşif Keyfi",
     "tr": "Dalgıçlar denizin sakinleşmesini diliyor.",
     "ua": "Дайве́ри хо́чуть, щоб мо́ре ста́ло спокі́йним.",
@@ -28610,7 +28610,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Dinlenme",
     "tr": "Kian kedisinin yanına oturmasını diliyor.",
     "ua": "Кі́ан хо́че, щоб його́ кіт сів по́руч.",
@@ -28659,7 +28659,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Kutlama ve Akşam Keyfi",
     "tr": "Ev sahipleri mumların parlamasını diliyor.",
     "ua": "Госпо́дарі хо́чуть, щоб свічки́ зася́яли я́скраво.",
@@ -28708,7 +28708,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Tatlı ve Keyif",
     "tr": "Tessa dondurmanın yakında gelmesini diliyor.",
     "ua": "Те́сса хо́че, щоб моро́зиво ско́ро принесли́.",
@@ -28760,7 +28760,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Kış ve Oyun Keyfi",
     "tr": "Soren kardan adamın kalmasını diliyor.",
     "ua": "Со́рен хо́че, щоб снігови́к не розта́нув.",
@@ -28809,7 +28809,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Spor ve Açık Hava",
     "tr": "Bisikletçiler rüzgârın durmasını diliyor.",
     "ua": "Велосипеди́сти хо́чуть, щоб ві́тер швидше вщух.",
@@ -28858,7 +28858,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Müzik",
     "tr": "Malik papağanının yakında şarkı söylemesini diliyor.",
     "ua": "Ма́лік хо́че, щоб його́ папу́га ско́ро заспіва́в.",
@@ -28907,7 +28907,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Hafta Sonu ve Piknik",
     "tr": "Aileler güneşin parlamasını diliyor.",
     "ua": "Ро́дини хо́чуть, щоб со́нце я́скраво зася́яло.",
@@ -28956,7 +28956,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Mutfak ve Tatlı Keyfi",
     "tr": "Nora kurabiyelerin yakında pişmesini diliyor.",
     "ua": "Но́ра хо́че, щоб пе́чиво ско́ро спекло́ся.",
@@ -29008,7 +29008,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Akşam ve Gökyüzü Keyfi",
     "tr": "Oona yıldızların yakında parlamasını diliyor.",
     "ua": "У́на хо́че, щоб зірки́ ско́ро зася́яли.",
@@ -29057,7 +29057,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Fırın ve Hamur İşi Keyfi",
     "tr": "Fırıncılar hamurun kabarmasını diliyor.",
     "ua": "Пекарі́ хо́чуть, щоб ті́сто швидше підійшло́.",
@@ -29106,7 +29106,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Neşe",
     "tr": "Emre kaplumbağasının hızlı yürümesini diliyor.",
     "ua": "Е́мре хо́че, щоб його́ черепа́ха йшла шви́дко.",
@@ -29155,7 +29155,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Kış ve Spor Heyecanı",
     "tr": "Patinajcılar buzun donmasını diliyor.",
     "ua": "Фігури́сти хо́чуть, щоб лід швидше за́мерз.",
@@ -29204,7 +29204,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Meyve Bahçesi ve Hasat",
     "tr": "Linnea elmaların kızarmasını diliyor.",
     "ua": "Лінне́я хо́че, щоб я́блука ско́ро почервоні́ли.",
@@ -29256,7 +29256,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Bahçe ve Kuş Keyfi",
     "tr": "Selim kuşların yakında gelmesini diliyor.",
     "ua": "Селі́м хо́че, щоб птахи́ ско́ро прилеті́ли.",
@@ -29305,7 +29305,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Şenlik ve Gökyüzü Keyfi",
     "tr": "Ziyaretçiler balonların yükselmesini diliyor.",
     "ua": "Го́сті хо́чуть, щоб ку́льки швидше піднялися́.",
@@ -29354,7 +29354,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Dinlenme",
     "tr": "Anya kedisinin yakında mırlamasını diliyor.",
     "ua": "А́ня хо́че, щоб її́ кіт ско́ро замуркоті́в.",
@@ -29403,7 +29403,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Doğa ve Bahar Keyfi",
     "tr": "Yürüyüşçüler güneşin parlamasını diliyor.",
     "ua": "Тури́сти хо́чуть, щоб со́нце я́скраво зася́яло.",
@@ -29452,7 +29452,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Atölye ve Yaratıcılık",
     "tr": "Kenji yapıştırıcının yakında kurumasını diliyor.",
     "ua": "Ке́нджі хо́че, щоб клей ско́ро ви́сох.",
@@ -29504,7 +29504,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Deniz ve Ada Gezisi",
     "tr": "Cyrus vapurun yakında kalkmasını diliyor.",
     "ua": "Са́йрус хо́че, щоб поро́м ско́ро відпли́в.",
@@ -29553,7 +29553,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Doğa ve Binicilik Keyfi",
     "tr": "Biniciler atların koşmasını diliyor.",
     "ua": "Вершники́ хо́чуть, щоб ко́ні швидше побі́гли.",
@@ -29602,7 +29602,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Bakım",
     "tr": "Esme hamsterının yakında yemek yemesini diliyor.",
     "ua": "Е́сме хо́че, щоб її́ хом'я́к ско́ро пої́в.",
@@ -29651,7 +29651,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Spor ve Dostluk Maçı",
     "tr": "Oyuncular maçın başlamasını diliyor.",
     "ua": "Гравці́ хо́чуть, щоб матч швидше поча́вся.",
@@ -29700,7 +29700,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Mutfak ve Akşam Yemeği",
     "tr": "Bodhi çorbanın yakında pişmesini diliyor.",
     "ua": "Бо́дхі хо́че, щоб суп ско́ро звари́вся.",
@@ -29752,7 +29752,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Göl ve Tekne Keyfi",
     "tr": "Rami teknesinin yakında hareket etmesini diliyor.",
     "ua": "Ра́мі хо́че, щоб його́ чо́вен ско́ро попли́в.",
@@ -29801,7 +29801,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Sinema ve Eğlence Keyfi",
     "tr": "Kızlar filmin başlamasını diliyor.",
     "ua": "Дівча́та хо́чуть, щоб фільм швидше поча́вся.",
@@ -29850,7 +29850,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Balkon ve Bitki Keyfi",
     "tr": "Maren bitkisinin hızlı büyümesini diliyor.",
     "ua": "Ма́рен хо́че, щоб її́ росли́на росла́ шви́дко.",
@@ -29899,7 +29899,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Kış ve Kartopu Keyfi",
     "tr": "Çocuklar karın kalmasını diliyor.",
     "ua": "Хло́пці хо́чуть, щоб сніг не розта́нув.",
@@ -29948,7 +29948,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Tatil ve Tren Yolculuğu",
     "tr": "Zayd trenin yakında kalkmasını diliyor.",
     "ua": "За́йд хо́че, щоб по́їзд ско́ро ру́шив.",
@@ -30000,7 +30000,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Bahçe ve Bahar Keyfi",
     "tr": "Ida çiçeklerin yakında açmasını diliyor.",
     "ua": "І́да хо́че, щоб кві́ти ско́ро розкві́тли.",
@@ -30049,7 +30049,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Spor ve Sabah Keyfi",
     "tr": "Koşucular güneşin çıkmasını diliyor.",
     "ua": "Бігуни́ хо́чуть, щоб со́нце я́скраво зася́яло.",
@@ -30098,7 +30098,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Oyun",
     "tr": "Kofi köpeğinin top oynamasını diliyor.",
     "ua": "Ко́фі хо́че, щоб його́ соба́ка погра́в у м'яч.",
@@ -30147,7 +30147,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Mutfak ve İkram Keyfi",
     "tr": "Şefler çorbanın ısınmasını diliyor.",
     "ua": "Ше́фи хо́чуть, щоб суп швидше нагрі́вся.",
@@ -30196,7 +30196,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Dostluk ve Buluşma Keyfi",
     "tr": "Nori arkadaşının yakında gelmesini diliyor.",
     "ua": "Но́рі хо́че, щоб її́ по́друга ско́ро прийшла́.",
@@ -30248,7 +30248,7 @@
   // ========================================================================
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Gökyüzü ve Akşam Keyfi",
     "tr": "Milo ayın yakında çıkmasını diliyor.",
     "ua": "Ма́йло хо́че, щоб мі́сяць ско́ро зійшо́в.",
@@ -30297,7 +30297,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Tatil ve Tekne Gezisi",
     "tr": "Turistler teknenin gelmesini diliyor.",
     "ua": "Тури́сти хо́чуть, щоб чо́вен швидше припли́в.",
@@ -30346,7 +30346,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sevimli Dostlar ve Sabah Neşesi",
     "tr": "Yara kuşunun yakında ötmesini diliyor.",
     "ua": "Я́ра хо́че, щоб її́ пта́шка ско́ро заспіва́ла.",
@@ -30395,7 +30395,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Sahne ve Müzik Keyfi",
     "tr": "Şarkıcılar gösterinin başlamasını diliyor.",
     "ua": "Співаки́ хо́чуть, щоб шо́у швидше почало́ся.",
@@ -30444,7 +30444,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Kahvaltı ve Keyif",
     "tr": "Zeke çayının yakında soğumasını diliyor.",
     "ua": "Зік хо́че, щоб його́ чай ско́ро охоло́в.",
@@ -30493,7 +30493,7 @@
   },
   {
     "level": "A1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Mutfak ve Yemek Keyfi",
     "tr": "Aşçılar çorbanın çabuk kaynamasını diliyor.",
     "ua": "Кухарі́ хо́чуть, щоб суп швидше закипі́в.",
@@ -47112,7 +47112,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Komşum mesajlarına daha çabuk cevap vermelerini diliyor.",
     "ua": "Мій сусі́д хо́че, щоб вони́ відповіда́ли швидше.",
@@ -47161,7 +47161,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Onun mutfağı temizlemesini diliyorum.",
     "ua": "Я хо́чу, щоб він прибра́в ку́хню.",
@@ -47210,7 +47210,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke yağmur artık dursa!",
     "ua": "Якби́ ж дощ наре́шті припини́вся!",
@@ -47262,7 +47262,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + wouldn't V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kız kardeşim onun parayı boşa harcamamasını diliyor.",
     "ua": "Моя́ сестра́ хо́че, щоб він не витрача́в гро́ші.",
@@ -47311,7 +47311,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke tren artık gelse!",
     "ua": "Якби́ ж по́тяг наре́шті прибу́в!",
@@ -47360,7 +47360,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenör onların dikkatle dinlemesini diliyor.",
     "ua": "Тре́нер хо́че, щоб вони́ слу́хали ува́жно.",
@@ -47409,7 +47409,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Oda arkadaşımın bulaşıkları yıkamasını diliyorum.",
     "ua": "Я хо́чу, щоб мій сусі́д поми́в по́суд.",
@@ -47458,7 +47458,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Annem ve babam onun bot giymesini diliyor.",
     "ua": "Батьки́ хо́чуть, щоб вона́ взу́ла чо́боти.",
@@ -47510,7 +47510,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Amcam onun biraz para biriktirmesini diliyor.",
     "ua": "Мій дя́дько хо́че, щоб він заоща́джував гро́ші.",
@@ -47559,7 +47559,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke otobüs artık kalksa!",
     "ua": "Якби́ ж авто́бус наре́шті виру́шив!",
@@ -47608,7 +47608,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Müdür onların daha hızlı cevap vermesini diliyor.",
     "ua": "Ме́неджер хо́че, щоб вони́ відповіда́ли швидше.",
@@ -47657,7 +47657,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Erkek kardeşimin pencereleri kapatmasını diliyorum.",
     "ua": "Я хо́чу, щоб мій брат зачини́в ві́кна.",
@@ -47706,7 +47706,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke yanına bir şemsiye alsa!",
     "ua": "Якби́ ж вона́ взяла́ з собо́ю парасо́льку!",
@@ -47758,7 +47758,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kuzenim onun fiyatları kontrol etmesini diliyor.",
     "ua": "Мій кузе́н хо́че, щоб вона́ переві́рила ці́ни.",
@@ -47807,7 +47807,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke şoför daha dikkatli sürse!",
     "ua": "Якби́ ж воді́й кермува́в обере́жніше!",
@@ -47856,7 +47856,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Halam onun daha erken aramasını diliyor.",
     "ua": "Моя́ ті́тка хо́че, щоб він телефонува́в рані́ше.",
@@ -47905,7 +47905,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Komşumun bahçe kapısını tamir etmesini diliyorum.",
     "ua": "Я хо́чу, щоб мій сусі́д поремонтува́в хві́ртку.",
@@ -47954,7 +47954,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke ıslak ceketim artık kurusa!",
     "ua": "Якби́ ж моя́ мо́кра ку́ртка ви́сохла!",
@@ -48006,7 +48006,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Patronum onların hediyeleri seçmesini diliyor.",
     "ua": "Мій бос хо́че, щоб вони́ обра́ли подару́нки.",
@@ -48055,7 +48055,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke şoför burada beklese!",
     "ua": "Якби́ ж воді́й почека́в тут!",
@@ -48104,7 +48104,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenör onların yakında mesaj atmasını diliyor.",
     "ua": "Тре́нер хо́че, щоб вони́ написа́ли скорі́ше.",
@@ -48153,7 +48153,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Erkek kardeşimin akşam yemeğini pişirmesini diliyorum.",
     "ua": "Я хо́чу, щоб мій брат приготува́в вече́рю.",
@@ -48202,7 +48202,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke yanına bir ceket alsa!",
     "ua": "Якби́ ж вона́ взяла́ з собо́ю ку́ртку!",
@@ -48254,7 +48254,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Halam onların fiyatları karşılaştırmasını diliyor.",
     "ua": "Моя́ ті́тка хо́че, щоб вони́ порівня́ли ці́ни.",
@@ -48303,7 +48303,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke feribot artık gelse!",
     "ua": "Якби́ ж поро́м наре́шті прибу́в!",
@@ -48352,7 +48352,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü onların planları paylaşmasını diliyor.",
     "ua": "Волонте́р хо́че, щоб вони́ поділи́лися пла́нами.",
@@ -48401,7 +48401,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Oda arkadaşımın kapıları kilitlemesini diliyorum.",
     "ua": "Я хо́чу, щоб мій сусі́д замика́в две́рі.",
@@ -48450,7 +48450,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke gökyüzü artık açılsa!",
     "ua": "Якби́ ж не́бо наре́шті проясни́лося!",
@@ -48502,7 +48502,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "İş arkadaşım onun fişleri saklamasını diliyor.",
     "ua": "Мій коле́га хо́че, щоб він зберіга́в че́ки.",
@@ -48551,7 +48551,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke taksi artık gelse!",
     "ua": "Якби́ ж таксі́ наре́шті приї́хало!",
@@ -48600,7 +48600,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + wouldn't V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Yeğenim onların geç gelmemesini diliyor.",
     "ua": "Моя́ племі́нниця хо́че, щоб вони́ не спі́знювалися.",
@@ -48649,7 +48649,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Tesisatçının bugün gelmesini diliyoruz.",
     "ua": "Ми хо́чемо, щоб санте́хник прийшо́в сього́дні.",
@@ -48698,7 +48698,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke soğuk rüzgar artık dursa!",
     "ua": "Якби́ ж холо́дний ві́тер наре́шті вщух!",
@@ -48750,7 +48750,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Patronum onun nakit ödeme yapmasını diliyor.",
     "ua": "Мій бос хо́че, щоб він плати́в готі́вкою.",
@@ -48799,7 +48799,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke otobüs daha hızlı ilerlese!",
     "ua": "Якби́ ж авто́бус ї́хав тро́хи швидше!",
@@ -48848,7 +48848,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Kız kardeşim onların biraz yardım etmesini diliyor.",
     "ua": "Моя́ сестра́ хо́че, щоб вони́ допомогли́ тро́хи.",
@@ -48897,7 +48897,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Oda arkadaşımın çöpü boşaltmasını diliyorum.",
     "ua": "Я хо́чу, щоб мій сусі́д ви́ніс сміття́.",
@@ -48946,7 +48946,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Annem ve babam onun eldiven giymesini diliyor.",
     "ua": "Батьки́ хо́чуть, щоб вона́ одягла́ рукави́чки.",
@@ -48998,7 +48998,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Halam onun para üstünü saymasını diliyor.",
     "ua": "Моя́ ті́тка хо́че, щоб він рахува́в ре́шту.",
@@ -49047,7 +49047,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke tur artık başlasa!",
     "ua": "Якби́ ж екску́рсія наре́шті почала́ся!",
@@ -49096,7 +49096,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Kuzenim onların yakında ziyaret etmesini diliyor.",
     "ua": "Мій кузе́н хо́че, щоб вони́ завіта́ли скорі́ше.",
@@ -49145,7 +49145,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Erkek kardeşimin kıyafetleri katlamasını diliyorum.",
     "ua": "Я хо́чу, щоб мій брат скла́дав о́дяг.",
@@ -49194,7 +49194,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke yanına bir palto alsa!",
     "ua": "Якби́ ж вона́ спакува́ла па́льто!",
@@ -49246,7 +49246,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Gönüllü onların bağış kutusunu doldurmasını diliyor.",
     "ua": "Волонте́р хо́че, щоб вони́ підтрима́ли збір.",
@@ -49295,7 +49295,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke yolcular sıraya girse!",
     "ua": "Якби́ ж пасажи́ри ста́ли в че́ргу!",
@@ -49344,7 +49344,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Resepsiyonist onun açıkça konuşmasını diliyor.",
     "ua": "Адміністра́торка хо́че, щоб він говори́в чі́тко.",
@@ -49393,7 +49393,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Komşularımın çiçekleri sulamasını diliyorum.",
     "ua": "Я хо́чу, щоб сусі́ди полива́ли кві́ти.",
@@ -49442,7 +49442,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke güneş artık açsa!",
     "ua": "Якби́ ж со́нце наре́шті ви́йшло!",
@@ -49494,7 +49494,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + wouldn't V1) - Alışveriş ve Para Yönetimi",
     "tr": "Büyükannem ve büyükbabam onun çok fazla harcamamasını diliyor.",
     "ua": "Діду́сь і бабу́ся хо́чуть, щоб він не витрача́в ба́гато.",
@@ -49543,7 +49543,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke turistler yolu takip etse!",
     "ua": "Якби́ ж тури́сти трима́лися сте́жки!",
@@ -49592,7 +49592,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Kütüphaneci onların daha sessiz konuşmasını diliyor.",
     "ua": "Бібліоте́карка хо́че, щоб вони́ говори́ли тихі́ше.",
@@ -49641,7 +49641,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Kuzenimin ışıkları kapatmasını diliyorum.",
     "ua": "Я хо́чу, щоб мій кузе́н вимика́в сві́тло.",
@@ -49690,7 +49690,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke kar artık dursa!",
     "ua": "Якби́ ж сніг наре́шті припини́вся!",
@@ -49742,7 +49742,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Halam onun yanında nakit taşımasını diliyor.",
     "ua": "Моя́ ті́тка хо́че, щоб він мав готі́вку.",
@@ -49791,7 +49791,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke tekne artık gelse!",
     "ua": "Якби́ ж чо́вен наре́шті прибу́в!",
@@ -49840,7 +49840,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Rehber onların dikkatle dinlemesini diliyor.",
     "ua": "Гід хо́че, щоб вони́ слу́хали ува́жно.",
@@ -49889,7 +49889,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Kız kardeşimin ortalığı toplamasını diliyorum.",
     "ua": "Я хо́чу, щоб моя́ сестра́ прибра́ла.",
@@ -49938,7 +49938,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Annem ve babam onun bot giymesini diliyor.",
     "ua": "Батьки́ хо́чуть, щоб він взув чо́боти.",
@@ -49990,7 +49990,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kuzenim onların hesapları bölüşmesini diliyor.",
     "ua": "Мій кузе́н хо́че, щоб вони́ діли́ли раху́нки.",
@@ -50039,7 +50039,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke uçak artık kalksa!",
     "ua": "Якби́ ж рейс наре́шті ви́летів!",
@@ -50088,7 +50088,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + wouldn't V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Sunucu onların başkalarının sözünü kesmemesini diliyor.",
     "ua": "Веду́чий хо́че, щоб вони́ не перебива́ли і́нших.",
@@ -50137,7 +50137,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Oda arkadaşımın yerleri süpürmesini diliyorum.",
     "ua": "Я хо́чу, щоб мій сусі́д підмі́в підло́гу.",
@@ -50186,7 +50186,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke sis artık dağılsa!",
     "ua": "Якби́ ж тума́н наре́шті розві́явся!",
@@ -50238,7 +50238,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + wouldn't V1) - Alışveriş ve Para Yönetimi",
     "tr": "Halam onun fişleri kaybetmemesini diliyor.",
     "ua": "Моя́ ті́тка хо́че, щоб він не губи́в че́ки.",
@@ -50287,7 +50287,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke uçak artık inse!",
     "ua": "Якби́ ж літа́к наре́шті приземли́вся!",
@@ -50336,7 +50336,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Fotoğrafçı onların içtenlikle gülümsemesini diliyor.",
     "ua": "Фото́граф хо́че, щоб вони́ щи́ро посміха́лися.",
@@ -50385,7 +50385,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Erkek kardeşimin masaları silmesini diliyorum.",
     "ua": "Я хо́чу, щоб мій брат ви́тер столи́.",
@@ -50434,7 +50434,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke paltosunun fermuarını çekse!",
     "ua": "Якби́ ж вона́ застебну́ла своє́ па́льто!",
@@ -50486,7 +50486,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kız kardeşim onun indirim kuponlarını kullanmasını diliyor.",
     "ua": "Моя́ сестра́ хо́че, щоб він користа́вся купо́нами.",
@@ -50535,7 +50535,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke biniş kapısı artık açılsa!",
     "ua": "Якби́ ж ви́хід на поса́дку відкри́вся!",
@@ -50584,7 +50584,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenör onların yüksek sesle tezahürat yapmasını diliyor.",
     "ua": "Тре́нер хо́че, щоб вони́ гу́чно вболіва́ли.",
@@ -50633,7 +50633,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Erkek kardeşimin tabakları kurulamasını diliyorum.",
     "ua": "Я хо́чу, щоб мій брат ви́тер тарі́лки.",
@@ -50682,7 +50682,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke ıslak çoraplarını değiştirse!",
     "ua": "Якби́ ж він перевдягну́в мо́крі шкарпе́тки!",
@@ -50734,7 +50734,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Halam onun harcamalarını takip etmesini diliyor.",
     "ua": "Моя́ ті́тка хо́че, щоб він сте́жив за витра́тами.",
@@ -50783,7 +50783,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke servis aracı burada dursa!",
     "ua": "Якби́ ж шатл зупини́вся саме́ тут!",
@@ -50832,7 +50832,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Ev sahibi onların bize katılmasını diliyor.",
     "ua": "Госпо́дар хо́че, щоб вони́ приєдна́лися до нас.",
@@ -50881,7 +50881,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Kız kardeşimin odaları toplamasını diliyorum.",
     "ua": "Я хо́чу, щоб моя́ сестра́ прибира́ла кімна́ти.",
@@ -50930,7 +50930,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke paltosunu iliklese!",
     "ua": "Якби́ ж він застебну́в своє́ па́льто!",
@@ -50982,7 +50982,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kız kardeşim onların bez çanta getirmesini diliyor.",
     "ua": "Моя́ сестра́ хо́че, щоб вони́ бра́ли су́мки.",
@@ -51031,7 +51031,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke otobüs buraya dönse!",
     "ua": "Якби́ ж авто́бус поверну́в саме́ сюди́!",
@@ -51080,7 +51080,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Öğretmen onların misafirleri selamlamasını diliyor.",
     "ua": "Вчи́тель хо́че, щоб вони́ віта́ли госте́й.",
@@ -51129,7 +51129,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Oda arkadaşımın yerleri silmesini diliyorum.",
     "ua": "Я хо́чу, щоб мій сусі́д поми́в підло́гу.",
@@ -51178,7 +51178,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke atkı taksa!",
     "ua": "Якби́ ж він одягну́в те́плий шарф!",
@@ -51230,7 +51230,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Amcam onun etiketleri okumasını diliyor.",
     "ua": "Мій дя́дько хо́че, щоб вона́ чита́ла етике́тки.",
@@ -51279,7 +51279,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke şoför biraz yavaşlasa!",
     "ua": "Якби́ ж воді́й тро́хи спові́льнився!",
@@ -51328,7 +51328,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Ev sahibi onların şarkıya eşlik etmesini diliyor.",
     "ua": "Госпо́дар хо́че, щоб вони́ підспі́вували ра́зом.",
@@ -51377,7 +51377,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Komşumuzun arabasını düzgün park etmesini diliyoruz.",
     "ua": "Ми хо́чемо, щоб сусі́д паркува́вся рі́вно.",
@@ -51426,7 +51426,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke yanına bir şapka alsa!",
     "ua": "Якби́ ж він прихопи́в із собо́ю ша́пку!",
@@ -51478,7 +51478,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kız kardeşim onun ürünleri iade etmesini diliyor.",
     "ua": "Моя́ сестра́ хо́че, щоб він поверну́в това́ри.",
@@ -51527,7 +51527,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke rehber haritaları gösterse!",
     "ua": "Якби́ ж гід показа́в нам ка́рти!",
@@ -51576,7 +51576,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Komşum onların ev sahiplerine teşekkür etmesini diliyor.",
     "ua": "Мій сусі́д хо́че, щоб вони́ подя́кували господаря́м.",
@@ -51625,7 +51625,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Erkek kardeşimin evcil hayvanları beslemesini diliyorum.",
     "ua": "Я хо́чу, щоб мій брат погодува́в улю́бленців.",
@@ -51674,7 +51674,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke botlarını giyse!",
     "ua": "Якби́ ж вона́ взу́ла те́плі чо́боти!",
@@ -51726,7 +51726,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + wouldn't V1) - Alışveriş ve Para Yönetimi",
     "tr": "Halam onun gereksiz şeyler almamasını diliyor.",
     "ua": "Моя́ ті́тка хо́че, щоб він не купува́в дрібни́ці.",
@@ -51775,7 +51775,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke bilet sırası hızlı ilerlese!",
     "ua": "Якби́ ж че́рга ру́халася тро́хи швидше!",
@@ -51824,7 +51824,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Kuzenim onların arkadaşlarını davet etmesini diliyor.",
     "ua": "Мій кузе́н хо́че, щоб вони́ запроси́ли дру́зів.",
@@ -51873,7 +51873,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Erkek kardeşimin havluları asmasını diliyorum.",
     "ua": "Я хо́чу, щоб мій брат ві́шав рушники́.",
@@ -51922,7 +51922,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke hava biraz ısınsa!",
     "ua": "Якби́ ж пого́да тро́хи потеплі́шала!",
@@ -51974,7 +51974,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kuzenim onun etiketlere bakmasını diliyor.",
     "ua": "Мій кузе́н хо́че, щоб вона́ перевіря́ла бі́рки.",
@@ -52023,7 +52023,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke uçuş için biniş başlasa!",
     "ua": "Якби́ ж поса́дка на рейс почала́ся!",
@@ -52072,7 +52072,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Komşum onların geri aramasını diliyor.",
     "ua": "Мій сусі́д хо́че, щоб вони́ передзвони́ли.",
@@ -52121,7 +52121,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Oda arkadaşımın masaları toplamasını diliyorum.",
     "ua": "Я хо́чу, щоб мій сусі́д прибра́в зі сто́лу.",
@@ -52170,7 +52170,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bulutlar yakında dağılsa!",
     "ua": "Якби́ ж хма́ри шви́дше розійшли́ся!",
@@ -52222,7 +52222,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + wouldn't V1) - Alışveriş ve Para Yönetimi",
     "tr": "Halam onun listeleri unutmamasını diliyor.",
     "ua": "Моя́ ті́тка хо́че, щоб вона́ не забува́ла спи́ски.",
@@ -52271,7 +52271,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke tren biraz hızlansa!",
     "ua": "Якби́ ж по́тяг тро́хи приско́рився!",
@@ -52320,7 +52320,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenör onların kibarca cevap vermesini diliyor.",
     "ua": "Тре́нер хо́че, щоб вони́ відповіда́ли вві́чливо.",
@@ -52369,7 +52369,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Erkek kardeşimin yatakları toplamasını diliyorum.",
     "ua": "Я хо́чу, щоб мій брат застеля́в лі́жка.",
@@ -52418,7 +52418,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke eldivenlerini çıkarmasa!",
     "ua": "Якби́ ж вона́ не зніма́ла рукави́ці!",
@@ -52470,7 +52470,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Amcam onun indirimleri bulmasını diliyor.",
     "ua": "Мій дя́дько хо́че, щоб вона́ шука́ла зни́жки.",
@@ -52519,7 +52519,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke tramvay artık gelse!",
     "ua": "Якби́ ж трамва́й наре́шті прибу́в!",
@@ -52568,7 +52568,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Müdür onların geri el sallamasını diliyor.",
     "ua": "Ме́неджер хо́че, щоб вони́ маха́ли у ві́дповідь.",
@@ -52617,7 +52617,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Kız kardeşimin fincanları yıkamasını diliyorum.",
     "ua": "Я хо́чу, щоб моя́ сестра́ ми́ла ча́шки.",
@@ -52666,7 +52666,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke ceketinin fermuarını çekse!",
     "ua": "Якби́ ж він застебну́в свою́ ку́ртку!",
@@ -52718,7 +52718,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kuzenim onun para biriktirmesini diliyor.",
     "ua": "Мій кузе́н хо́че, щоб він відклада́в гро́ші.",
@@ -52767,7 +52767,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke feribot artık kalksa!",
     "ua": "Якби́ ж поро́м наре́шті відпли́в!",
@@ -52816,7 +52816,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Halam onların cevap yazmasını diliyor.",
     "ua": "Моя́ ті́тка хо́че, щоб вони́ відписа́ли.",
@@ -52865,7 +52865,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Oda arkadaşımın kapıları kapatmasını diliyorum.",
     "ua": "Я хо́чу, щоб мій сусі́д зачиня́в две́рі.",
@@ -52914,7 +52914,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke yağmurluk giyse!",
     "ua": "Якби́ ж вона́ одягла́ дощови́к!",
@@ -52966,7 +52966,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kız kardeşim onun fiyatları kontrol etmesini diliyor.",
     "ua": "Моя́ сестра́ хо́че, щоб він перевіря́в ці́ни.",
@@ -53015,7 +53015,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke tren şimdi gelse!",
     "ua": "Якби́ ж по́тяг приї́хав са́ме за́раз!",
@@ -53064,7 +53064,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenör onların dikkatle dinlemesini diliyor.",
     "ua": "Тре́нер хо́че, щоб вони́ слу́хали ува́жно.",
@@ -53113,7 +53113,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Erkek kardeşimin tabakları yıkamasını diliyorum.",
     "ua": "Я хо́чу, щоб мій брат мив тарі́лки.",
@@ -53162,7 +53162,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke yanına bir şemsiye alsa!",
     "ua": "Якби́ ж він взяв із собо́ю парасо́льку!",
@@ -53214,7 +53214,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + wouldn't V1) - Alışveriş ve Para Yönetimi",
     "tr": "Amcam onun parayı boşa harcamamasını diliyor.",
     "ua": "Мій дя́дько хо́че, щоб вона́ не марнува́ла гро́ші.",
@@ -53263,7 +53263,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke taksi yakında gelse!",
     "ua": "Якби́ ж таксі́ шви́дше приї́хало!",
@@ -53312,7 +53312,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Ev sahibi onların oyuna katılmasını diliyor.",
     "ua": "Госпо́дар хо́че, щоб вони́ долучи́лися до гри.",
@@ -53361,7 +53361,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Kız kardeşimin bitkileri sulamasını diliyorum.",
     "ua": "Я хо́чу, щоб сестра́ полива́ла росли́ни.",
@@ -53410,7 +53410,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke yağmur yakında dursa!",
     "ua": "Якби́ ж дощ шви́дше припини́вся!",
@@ -53462,7 +53462,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kuzenim onun fiyatları karşılaştırmasını diliyor.",
     "ua": "Мій кузе́н хо́че, щоб він порівнюва́в ці́ни.",
@@ -53511,7 +53511,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke otobüs yakında gelse!",
     "ua": "Якби́ ж авто́бус шви́дше приї́хав!",
@@ -53560,7 +53560,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Öğretmen onların sırayla konuşmasını diliyor.",
     "ua": "Вчи́тель хо́че, щоб вони́ говори́ли по че́рзі.",
@@ -53609,7 +53609,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Kız kardeşimin oyuncakları toplamasını diliyorum.",
     "ua": "Я хо́чу, щоб моя́ сестра́ скла́ла і́грашки.",
@@ -53658,7 +53658,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke sıcak bir kazak giyse!",
     "ua": "Якби́ ж вона́ одягла́ те́плий све́тр!",
@@ -53710,7 +53710,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + wouldn't V1) - Alışveriş ve Para Yönetimi",
     "tr": "Halam onun kredi kartlarını fazla kullanmamasını diliyor.",
     "ua": "Моя́ ті́тка хо́че, щоб він не зловжива́в ка́ртками.",
@@ -53759,7 +53759,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke yolcular kemerlerini bağlasa!",
     "ua": "Якби́ ж пасажи́ри пристебну́ли ре́мені!",
@@ -53808,7 +53808,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Müdür onların selam vermesini diliyor.",
     "ua": "Ме́неджер хо́че, щоб вони́ віта́лися.",
@@ -53857,7 +53857,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Kız kardeşimin pencereleri kapatmasını diliyorum.",
     "ua": "Я хо́чу, щоб моя́ сестра́ зачиня́ла ві́кна.",
@@ -53906,7 +53906,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke rüzgar yakında dinse!",
     "ua": "Якби́ ж ві́тер шви́дше вщух!",
@@ -53958,7 +53958,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kuzenim onun masrafları paylaşmasını diliyor.",
     "ua": "Мій кузе́н хо́че, щоб він діли́в ви́трати.",
@@ -54007,7 +54007,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke gemi yakında yola çıksa!",
     "ua": "Якби́ ж корабе́ль шви́дше відпли́в!",
@@ -54056,7 +54056,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Komşum onların daha çok sohbet etmesini diliyor.",
     "ua": "Мій сусі́д хо́че, щоб вони́ бі́льше спілкува́лися.",
@@ -54105,7 +54105,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + wouldn't V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Oda arkadaşımın kupaları ortada bırakmamasını diliyorum.",
     "ua": "Я хо́чу, щоб мій сусі́д не залиша́в ча́шки.",
@@ -54154,7 +54154,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke yanına atkısını alsa!",
     "ua": "Якби́ ж вона́ взяла́ свій шарф!",
@@ -54206,7 +54206,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Halam onun bozuk paraları saymasını diliyor.",
     "ua": "Моя́ ті́тка хо́че, щоб він рахува́в моне́ти.",
@@ -54255,7 +54255,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke otobüs burada beklese!",
     "ua": "Якби́ ж авто́бус почека́в са́ме тут!",
@@ -54304,7 +54304,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Komşum onların yakında cevap vermesini diliyor.",
     "ua": "Мій сусі́д хо́че, щоб вони́ шви́дше відповіли́.",
@@ -54353,7 +54353,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Kız kardeşimin kıyafetleri katlamasını diliyorum.",
     "ua": "Я хо́чу, щоб моя́ сестра́ склада́ла о́дяг.",
@@ -54402,7 +54402,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke sıcak tutan eldivenler taksa!",
     "ua": "Якби́ ж він одягну́в те́плі рукави́чки!",
@@ -54454,7 +54454,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Amcam onun fişleri saklamasını diliyor.",
     "ua": "Мій дя́дько хо́че, щоб вона́ зберіга́ла че́ки.",
@@ -54503,7 +54503,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke tren yakında hareket etse!",
     "ua": "Якби́ ж по́тяг шви́дше ру́шив!",
@@ -54552,7 +54552,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Kuzenim onların yakında ziyarete gelmesini diliyor.",
     "ua": "Мій кузе́н хо́че, щоб вони́ шви́дше приї́хали.",
@@ -54601,7 +54601,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Erkek kardeşimin bitkileri sulamasını diliyorum.",
     "ua": "Я хо́чу, щоб мій брат полива́в росли́ни.",
@@ -54650,7 +54650,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke güneş yakında açsa!",
     "ua": "Якби́ ж со́нце шви́дше вигля́нуло!",
@@ -54702,7 +54702,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kız kardeşim onun bütçe planlamasını diliyor.",
     "ua": "Моя́ сестра́ хо́че, щоб він планував бюдже́т.",
@@ -54751,7 +54751,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke yol yakında açılsa!",
     "ua": "Якби́ ж доро́га шви́дше звільни́лася!",
@@ -54800,7 +54800,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenör onların yüksek sesle konuşmasını diliyor.",
     "ua": "Тре́нер хо́че, щоб вони́ говори́ли гучні́ше.",
@@ -54849,7 +54849,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Oda arkadaşımın postaları ayırmasını diliyorum.",
     "ua": "Я хо́чу, щоб мій сусі́д сортува́в по́шту.",
@@ -54898,7 +54898,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke sıcak tutan botlar giyse!",
     "ua": "Якби́ ж вона́ взу́ла те́плі чо́боти!",
@@ -54950,7 +54950,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Amcam onun nakit ödemesini diliyor.",
     "ua": "Мій дя́дько хо́че, щоб він плати́в готі́вкою.",
@@ -54999,7 +54999,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke gecikme yakında sona erse!",
     "ua": "Якби́ ж затри́мка шви́дше закінчи́лася!",
@@ -55048,7 +55048,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Ev sahibi onların uğramasını diliyor.",
     "ua": "Госпо́дар хо́че, щоб вони́ завіта́ли в го́сті.",
@@ -55097,7 +55097,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Erkek kardeşimin çöp kutularını boşaltmasını diliyorum.",
     "ua": "Я хо́чу, щоб мій брат спорожни́в ко́шики.",
@@ -55146,7 +55146,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke kar yakında erise!",
     "ua": "Якби́ ж сніг шви́дше розта́нув!",
@@ -55198,7 +55198,7 @@
   // ========================================================================
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Kız kardeşim onun hesapları bölüşmesini diliyor.",
     "ua": "Моя́ сестра́ хо́че, щоб він діли́в раху́нки.",
@@ -55247,7 +55247,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke tekne yakında yanaşsa!",
     "ua": "Якби́ ж чо́вен шви́дше прича́лив!",
@@ -55296,7 +55296,7 @@
   },
   {
     "level": "A2",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenör onların neşelenmesini diliyor.",
     "ua": "Тре́нер хо́че, щоб вони́ підбадьо́рилися.",
@@ -69534,7 +69534,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Takım arkadaşlarımın planları paylaşmasını diliyorum.",
     "ua": "Я хо́чу, щоб коле́ги діли́лися пла́нами.",
@@ -69583,7 +69583,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Keşke oda arkadaşım kirli bulaşıkları yıkasa!",
     "ua": "Якби́ ж сусі́д по кімна́ті поми́в по́суд!",
@@ -69632,7 +69632,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Bu soğuk yağmurun artık durmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб холо́дний дощ припини́вся.",
@@ -69684,7 +69684,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri mağazaların fiyatları düşürmesini diliyor.",
     "ua": "Покупе́ць хо́че, щоб магази́ни зни́зили ці́ни.",
@@ -69733,7 +69733,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke otobüsler durağa zamanında gelse!",
     "ua": "Якби́ ж авто́буси приїжджа́ли вча́сно!",
@@ -69782,7 +69782,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Takım arkadaşım dostlarının mesajlara cevap vermesini diliyor.",
     "ua": "Мій коле́га хо́че, щоб дру́зі відповіда́ли.",
@@ -69831,7 +69831,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Çamaşır makinesinin düzgün çalışmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб пра́льна маши́на працюва́ла.",
@@ -69880,7 +69880,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bahçedeki yoğun kar artık erise!",
     "ua": "Якби́ ж густи́й сніг наре́шті розта́нув!",
@@ -69932,7 +69932,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Akrabam kasiyerlerin poşetleri dikkatle doldurmasını diliyor.",
     "ua": "Моя́ роди́чка хо́че, щоб каси́ри пакува́ли паке́ти.",
@@ -69981,7 +69981,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke sürücüler yol tabelalarını dikkatle okusa!",
     "ua": "Якби́ ж водії́ чита́ли доро́жні зна́ки!",
@@ -70030,7 +70030,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü komşuların mahalle etkinliklerine katılmasını diliyor.",
     "ua": "Волонте́рка хо́че, щоб сусі́ди приєднува́лися.",
@@ -70079,7 +70079,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Mutfaktaki fırının daha hızlı ısınmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб духо́вка грі́лася швидше.",
@@ -70128,7 +70128,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bu serin rüzgâr artık dursa!",
     "ua": "Якби́ ж холо́дний ві́тер наре́шті вщух!",
@@ -70180,7 +70180,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri görevlilerin fiyat etiketlerini kontrol etmesini diliyor.",
     "ua": "Покупе́ць хо́че, щоб продавці́ перевіря́ли ці́ни.",
@@ -70229,7 +70229,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke turistler işaretli patikaları takip etse!",
     "ua": "Якби́ ж тури́сти йшли́ за стежка́ми!",
@@ -70278,7 +70278,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların tavsiyelerini dikkatle dinlemesini diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ слу́хали пора́ди.",
@@ -70327,7 +70327,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Mutfaktaki buzdolabı kapısının düzgün kapanmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб две́рцята холоди́льника зачиня́лися.",
@@ -70376,7 +70376,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke sahildeki yoğun sis artık dağılsa!",
     "ua": "Якби́ ж густи́й тума́н наре́шті розві́явся!",
@@ -70428,7 +70428,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Yolcu satıcıların para üstünü dikkatle saymasını diliyor.",
     "ua": "Пасажи́р хо́че, щоб продавці́ рахува́ли ре́шту.",
@@ -70477,7 +70477,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke otobüsler duraklarda biraz daha beklese!",
     "ua": "Якби́ ж авто́буси чека́ли на зупи́нках!",
@@ -70526,7 +70526,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü konukların etkinliğe erken gelmesini diliyor.",
     "ua": "Волонте́рка хо́че, щоб го́сті приходи́ли ра́но.",
@@ -70575,7 +70575,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Mutfaktaki su ısıtıcısının daha hızlı kaynamasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб ча́йник закипа́в швидше.",
@@ -70624,7 +70624,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke gökyüzündeki gri bulutlar artık dağılsa!",
     "ua": "Якби́ ж сі́рі хма́ри наре́шті розійшли́ся!",
@@ -70676,7 +70676,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Eşim kasiyerlerin alışveriş poşeti önermesini diliyor.",
     "ua": "Мій партне́р хо́че, щоб каси́ри пропонува́ли паке́ти.",
@@ -70725,7 +70725,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke yolcular trenlere daha hızlı binse!",
     "ua": "Якби́ ж пасажи́ри сіда́ли у по́тяги шви́дше!",
@@ -70774,7 +70774,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların mesajlara yakında cevap vermesini diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ відпові́ли.",
@@ -70823,7 +70823,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Ekmek kızartma makinesinin yukarı atmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб то́стер ви́мкнувся вча́сно.",
@@ -70872,7 +70872,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bu soğuk yağmur artık sona erse!",
     "ua": "Якби́ ж холо́дний дощ наре́шті скінчи́вся!",
@@ -70924,7 +70924,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri mağazaların erken indirim başlatmasını diliyor.",
     "ua": "Покупе́ць хо́че, щоб магази́ни почали́ розпро́даж.",
@@ -70973,7 +70973,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke trenler istasyonlara vaktinde varsa!",
     "ua": "Якби́ ж по́тяги прибува́ли вча́сно!",
@@ -71022,7 +71022,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü komşuların topluluk toplantılarına katılmasını diliyor.",
     "ua": "Волонте́рка хо́че, щоб сусі́ди відві́дували збо́ри.",
@@ -71071,7 +71071,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Yatak odası ısıtıcısının daha hızlı ısınmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб обігріва́ч грі́вся шви́дше.",
@@ -71120,7 +71120,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bahar güneşi bulutların arasından çıksa!",
     "ua": "Якби́ ж весня́не со́нце ви́йшло з-за хмар!",
@@ -71172,7 +71172,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Yolcu mağaza görevlilerinin makbuzları hızlı vermesini diliyor.",
     "ua": "Пасажи́р хо́че, щоб продавці́ дава́ли че́ки.",
@@ -71221,7 +71221,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke otobüsler havaalanı terminalinden zamanında ayrılsa!",
     "ua": "Якби́ ж авто́буси від'їжджа́ли вча́сно!",
@@ -71270,7 +71270,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Akrabam genç kuzenlerinin daha sık yazmasını diliyor.",
     "ua": "Моя́ роди́чка хо́че, щоб кузе́ни писа́ли часті́ше.",
@@ -71319,7 +71319,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Yatak odası lambasının hemen yanmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб спа́льна ла́мпа ввімкну́лася.",
@@ -71368,7 +71368,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke soğuk akşam rüzgârı artık dinse!",
     "ua": "Якби́ ж холо́дний вечі́рній ві́тер вщух!",
@@ -71420,7 +71420,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Eşim mağazaların kredi kartı kabul etmesini diliyor.",
     "ua": "Мій партне́р хо́че, щоб магази́ни прийма́ли ка́ртки.",
@@ -71469,7 +71469,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke taksiler ana caddede daha yavaş sürse!",
     "ua": "Якби́ ж таксі́ ї́хали пові́льніше!",
@@ -71518,7 +71518,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm genç oyuncuların nazikçe paylaşmasını diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ діли́лися.",
@@ -71567,7 +71567,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Oturma odası kapısının sessizce kapanmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб две́рі зачиня́лися ти́хо.",
@@ -71616,7 +71616,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke kış havası yakında biraz ısınsa!",
     "ua": "Якби́ ж зимо́ва пого́да скорі́ше потеплі́шала!",
@@ -71668,7 +71668,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri mağazaların sabah erken açılmasını diliyor.",
     "ua": "Покупе́ць хо́че, щоб магази́ни відчиня́лися ра́но.",
@@ -71717,7 +71717,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke metrolar hafta sonları daha sık çalışsa!",
     "ua": "Якби́ ж метро́ ходи́ло часті́ше!",
@@ -71766,7 +71766,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü komşuların bahçe temizliğine yardım etmesini diliyor.",
     "ua": "Волонте́рка хо́че, щоб сусі́ди допомага́ли.",
@@ -71815,7 +71815,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Mutfak lavabosunun suyunun hızlıca akmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб вода́ в ра́ковині стіка́ла.",
@@ -71864,7 +71864,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke tepedeki yoğun sis artık kalksa!",
     "ua": "Якби́ ж густи́й тума́н наре́шті підня́вся!",
@@ -71916,7 +71916,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Akrabam görevlilerin para üstünü hızlıca vermesini diliyor.",
     "ua": "Моя́ роди́чка хо́че, щоб продавці́ поверта́ли ре́шту.",
@@ -71965,7 +71965,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke şehir içi otobüsler daha hızlı ilerlese!",
     "ua": "Якби́ ж авто́буси ру́халися тро́хи шви́дше!",
@@ -72014,7 +72014,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların daha sıkı çalışmasını diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ тренува́лися.",
@@ -72063,7 +72063,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Girişteki kapı zilinin düzgün çalmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб дверни́й дзвіно́к дзвені́в.",
@@ -72112,7 +72112,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bu bahar yağmuru artık dursa!",
     "ua": "Якби́ ж весня́ний дощ наре́шті припини́вся!",
@@ -72164,7 +72164,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri kasiyerlerin ürünleri hızlıca okutmasını diliyor.",
     "ua": "Покупе́ць хо́че, щоб каси́ри сканува́ли шви́дко.",
@@ -72213,7 +72213,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke vapurlar iskeleden tam vaktinde kalksa!",
     "ua": "Якби́ ж поро́ми відплива́ли вча́сно!",
@@ -72262,7 +72262,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü konukların etkinlik sonrası ortalığı toplamasını diliyor.",
     "ua": "Волонте́рка хо́че, щоб го́сті прибира́ли за собо́ю.",
@@ -72311,7 +72311,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Salondaki tavan vantilatörünün yeniden dönmesini diliyoruz.",
     "ua": "Ми хо́чемо, щоб вентиля́тор зно́ву крути́вся.",
@@ -72360,7 +72360,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke gökyüzündeki kara bulutlar artık dağılsa!",
     "ua": "Якби́ ж те́мні хма́ри наре́шті розві́ялися!",
@@ -72412,7 +72412,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Eşim mağazaların taze meyveleri doğru tartmasını diliyor.",
     "ua": "Мій партне́р хо́че, щоб магази́ни зва́жували фру́кти.",
@@ -72461,7 +72461,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke turistler müze önünde sessizce beklese!",
     "ua": "Якби́ ж тури́сти чека́ли ти́хо!",
@@ -72510,7 +72510,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların toplantıya erken katılmasını diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ приєднува́лися ра́но.",
@@ -72559,7 +72559,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Bahçe hortumunun yeniden düzgün akmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб вода́ зі шла́нгу текла́.",
@@ -72608,7 +72608,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bu sert fırtına artık dinse!",
     "ua": "Якби́ ж си́льний шторм наре́шті скінчи́вся!",
@@ -72660,7 +72660,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri satıcıların ürünleri dikkatlice paketlemesini diliyor.",
     "ua": "Покупе́ць хо́че, щоб продавці́ пакува́ли това́ри.",
@@ -72709,7 +72709,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke otobüs şoförleri virajlarda daha yavaş sürse!",
     "ua": "Якби́ ж водії́ авто́бусів ї́хали пові́льніше!",
@@ -72758,7 +72758,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü konukların isimlerini listeye açıkça yazmasını diliyor.",
     "ua": "Волонте́рка хо́че, щоб го́сті писа́ли чі́тко.",
@@ -72807,7 +72807,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Mutfak musluğunun damlatmayı hemen bırakmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб кран переста́в ка́пати.",
@@ -72856,7 +72856,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke gökyüzü öğleden önce biraz açılsa!",
     "ua": "Якби́ ж не́бо наре́шті проясни́лося!",
@@ -72908,7 +72908,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Akrabam satıcıların ürün fiyatlarını açıkça göstermesini diliyor.",
     "ua": "Моя́ роди́чка хо́че, щоб продавці́ пока́зували ці́ни.",
@@ -72957,7 +72957,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke trenler istasyona tam vaktinde gelse!",
     "ua": "Якби́ ж по́тяги приїжджа́ли вча́сно!",
@@ -73006,7 +73006,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların mesajlara hemen cevap vermesini diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ відповіда́ли.",
@@ -73055,7 +73055,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Sıkışan garaj kapısının sonunda açılmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб гара́жні воро́та відчини́лися.",
@@ -73104,7 +73104,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bu soğuk rüzgâr artık sakinleşse!",
     "ua": "Якби́ ж холо́дний ві́тер наре́шті вщух!",
@@ -73156,7 +73156,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri mağazaların indirim kuponlarını kabul etmesini diliyor.",
     "ua": "Покупе́ць хо́че, щоб магази́ни прийма́ли купо́ни.",
@@ -73205,7 +73205,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke metrolar istasyona tarifeye göre gelse!",
     "ua": "Якби́ ж метро́ прибува́ло за ро́зкладом!",
@@ -73254,7 +73254,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü komşuların yeni fikirlerini paylaşmasını diliyor.",
     "ua": "Волонте́рка хо́че, щоб сусі́ди діли́лися іде́ями.",
@@ -73303,7 +73303,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Mutfaktaki kahve makinesinin düzgün çalışmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб кавова́рка зно́ву працюва́ла.",
@@ -73352,7 +73352,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bu serin yağmur artık dursa!",
     "ua": "Якби́ ж прохоло́дний дощ наре́шті припини́вся!",
@@ -73404,7 +73404,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Akrabam kasiyerlerin ürünleri dikkatlice paketlemesini diliyor.",
     "ua": "Моя́ роди́чка хо́че, щоб каси́ри пакува́ли обере́жно.",
@@ -73453,7 +73453,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke sürücüler trafik tabelalarını dikkatle okusa!",
     "ua": "Якби́ ж водії́ чита́ли доро́жні зна́ки!",
@@ -73502,7 +73502,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların yönergeleri dikkatle dinlemesini diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ ува́жно слу́хали.",
@@ -73551,7 +73551,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Mutfaktaki bulaşık makinesinin tabakları temizlemesini diliyoruz.",
     "ua": "Ми хо́чемо, щоб посудоми́йна маши́на ми́ла тарі́лки.",
@@ -73600,7 +73600,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bu buz gibi rüzgâr artık dursa!",
     "ua": "Якби́ ж крижани́й ві́тер наре́шті припини́вся!",
@@ -73652,7 +73652,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri kasiyerlerin alışveriş makbuzlarını hemen basmasını diliyor.",
     "ua": "Покупе́ць хо́че, щоб каси́ри друкува́ли че́ки.",
@@ -73701,7 +73701,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke adaya giden vapurlar zamanında gelse!",
     "ua": "Якби́ ж поро́ми прибува́ли вча́сно!",
@@ -73750,7 +73750,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü konukların masaları toplamaya yardım etmesini diliyor.",
     "ua": "Волонте́рка хо́че, щоб го́сті допомага́ли прибира́ти.",
@@ -73799,7 +73799,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Paslanan ön kapı kilidinin kolayca dönmesini diliyoruz.",
     "ua": "Ми хо́чемо, щоб замо́к ле́гко поверта́вся.",
@@ -73848,7 +73848,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bahar güneşi serin sabahı biraz ısıtsa!",
     "ua": "Якби́ ж весня́не со́нце зігрі́ло ра́нок!",
@@ -73900,7 +73900,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Eşim görevlilerin hızla alışveriş poşeti getirmesini diliyor.",
     "ua": "Мій партне́р хо́че, щоб продавці́ прине́сли паке́ти.",
@@ -73949,7 +73949,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke yolcular istasyon merdivenlerinde daha hızlı yürüse!",
     "ua": "Якби́ ж пасажи́ри йшли́ тро́хи шви́дше!",
@@ -73998,7 +73998,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü komşuların etkinlik fotoğraflarını göndermesini diliyor.",
     "ua": "Волонте́рка хо́че, щоб сусі́ди надісла́ли фо́то.",
@@ -74047,7 +74047,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Veranda lambasının karanlıkta yeniden yanmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб ла́мпа зно́ву світи́ла.",
@@ -74096,7 +74096,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke kaldırımlardaki ince kar artık erise!",
     "ua": "Якби́ ж то́нкий сніг наре́шті розта́нув!",
@@ -74148,7 +74148,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri görevlilerin hediyeleri dikkatlice sarmasını diliyor.",
     "ua": "Покупе́ць хо́че, щоб продавці́ загорта́ли подару́нки.",
@@ -74197,7 +74197,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke sürücüler yol işaretlerine dikkatle baksa!",
     "ua": "Якби́ ж водії́ диви́лися на доро́жні зна́ки!",
@@ -74246,7 +74246,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların yanlarında su getirmesini diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ прино́сили во́ду.",
@@ -74295,7 +74295,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Kurutma makinesinin kıyafetleri düzgün kurutmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб суша́рка суши́ла о́дяг.",
@@ -74344,7 +74344,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bu şiddetli yağmur artık geçse!",
     "ua": "Якби́ ж си́льний дощ наре́шті мину́в!",
@@ -74396,7 +74396,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Eşim mağazaların hafta sonu indirimleri sunmasını diliyor.",
     "ua": "Мій партне́р хо́че, щоб магази́ни пропонува́ли зни́жки.",
@@ -74445,7 +74445,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke otobüs şoförleri tüm duraklarda dursa!",
     "ua": "Якби́ ж водії́ авто́бусів зупиня́лися всю́ди!",
@@ -74494,7 +74494,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü konukların masalarda sohbet etmesini diliyor.",
     "ua": "Волонте́рка хо́че, щоб го́сті спілкува́лися разом.",
@@ -74543,7 +74543,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Yatak odası radyatörünün hızla ısınmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб батаре́я грі́лася шви́дше.",
@@ -74592,7 +74592,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bahar meltemi sıcak öğleni biraz serinletse!",
     "ua": "Якби́ ж весня́ний вітере́ць освіжи́в день!",
@@ -74644,7 +74644,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Akrabam kasiyerlerin bozuk paraları dikkatlice saymasını diliyor.",
     "ua": "Моя́ роди́чка хо́че, щоб каси́ри рахува́ли моне́ти.",
@@ -74693,7 +74693,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke trenler peronlara vaktinden erken ulaşsa!",
     "ua": "Якби́ ж по́тяги прибува́ли ра́ніше!",
@@ -74742,7 +74742,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların mesajlara çabuk yanıt vermesini diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ відповіда́ли шви́дко.",
@@ -74791,7 +74791,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Sıkışan pencere kilidinin düzgün kapanmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб віко́нний замо́к зачиня́вся.",
@@ -74840,7 +74840,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke sahildeki serin sis artık kalksa!",
     "ua": "Якби́ ж прохоло́дний тума́н наре́шті підня́вся!",
@@ -74892,7 +74892,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri görevlilerin ürün etiketlerini düzenlemesini diliyor.",
     "ua": "Покупе́ць хо́че, щоб продавці́ впорядкува́ли цінники́.",
@@ -74941,7 +74941,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke şehir içi otobüsler vaktinde gelse!",
     "ua": "Якби́ ж авто́буси приїжджа́ли вча́сно!",
@@ -74990,7 +74990,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların aramalara geri dönüş yapmasını diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ передзво́нювали.",
@@ -75039,7 +75039,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Mutfaktaki fırın kapağının düzgün kapanmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб две́рцята духо́вки зачиня́лися.",
@@ -75088,7 +75088,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bu soğuk yağmur artık biraz hafiflese!",
     "ua": "Якби́ ж холо́дний дощ тро́хи вщух!",
@@ -75140,7 +75140,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Eşim kasiyerlerin bozuk paraları dikkatlice saymasını diliyor.",
     "ua": "Мій партне́р хо́че, щоб каси́ри рахува́ли ре́шту.",
@@ -75189,7 +75189,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke turistler müze girişinde sıraya geçse!",
     "ua": "Якби́ ж тури́сти ста́ли в че́ргу!",
@@ -75238,7 +75238,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü konukların etkinlik öncesi isim yazmasını diliyor.",
     "ua": "Волонте́рка хо́че, щоб го́сті запи́сувалися заздалегі́дь.",
@@ -75287,7 +75287,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Yatak odası perdesinin rayda rahatça kaymasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб што́ра ле́гко ру́халася.",
@@ -75336,7 +75336,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke gökyüzü öğleden sonra biraz aydınlansa!",
     "ua": "Якби́ ж не́бо пообі́ді проясни́лося!",
@@ -75388,7 +75388,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri görevlilerin fiyat etiketlerini dikkatlice kontrol etmesini diliyor.",
     "ua": "Покупе́ць хо́че, щоб продавці́ перевіря́ли цінники́.",
@@ -75437,7 +75437,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke adaya giden vapurlar tam vaktinde ayrılsa!",
     "ua": "Якби́ ж поро́ми відплива́ли вча́сно!",
@@ -75486,7 +75486,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların maçta topu daha sık paslamasını diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ часті́ше пасува́ли.",
@@ -75535,7 +75535,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Mutfak aspiratörünün sessizce dönmesini diliyoruz.",
     "ua": "Ми хо́чемо, щоб ку́хонна ви́тяжка працюва́ла ти́хо.",
@@ -75584,7 +75584,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bu serin rüzgâr yavaşça dinse!",
     "ua": "Якби́ ж прохоло́дний ві́тер поступо́во вщух!",
@@ -75636,7 +75636,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Eşim mağazaların güncel fiyatları zamanında yenilemesini diliyor.",
     "ua": "Мій партне́р хо́че, щоб магази́ни оновлюва́ли ці́ни.",
@@ -75685,7 +75685,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke taksi şoförleri haritadaki rotayı takip etse!",
     "ua": "Якби́ ж таксі́ дотри́мувалися ка́рти!",
@@ -75734,7 +75734,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü komşuların bahçe buluşmasına sandalye getirmesini diliyor.",
     "ua": "Волонте́рка хо́че, щоб сусі́ди прине́сли стільці́.",
@@ -75783,7 +75783,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Banyodaki çamaşır makinesinin hemen çalışmaya başlamasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб пра́льна маши́на запрацюва́ла.",
@@ -75832,7 +75832,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke sıcak güneş bulutların ardından görünse!",
     "ua": "Якби́ ж те́пле со́нце з'яви́лося!",
@@ -75884,7 +75884,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri görevlilerin hediye kartlarını hızlıca yüklemesini diliyor.",
     "ua": "Покупе́ць хо́че, щоб продавці́ попо́внювали ка́ртки.",
@@ -75933,7 +75933,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke turistler müze avlusunda yolu açsa!",
     "ua": "Якби́ ж тури́сти звільни́ли доро́гу!",
@@ -75982,7 +75982,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların idman planını dikkatle okumasını diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ чита́ли пла́ни.",
@@ -76031,7 +76031,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Mutfak ocağının tencereyi hızla ısıtmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб плита́ грі́ла шви́дше.",
@@ -76080,7 +76080,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke bahar meltemi sıcak havayı biraz serinletse!",
     "ua": "Якби́ ж весня́ний вітере́ць прині́с прохоло́ду!",
@@ -76132,7 +76132,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Eşim kasiyerlerin taze ekmeği nazikçe poşetlemesini diliyor.",
     "ua": "Мій партне́р хо́че, щоб каси́ри кла́ли хліб обере́жно.",
@@ -76181,7 +76181,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke sürücüler yaya geçitlerinde yayalara yol verse!",
     "ua": "Якби́ ж водії́ пропуска́ли пішохо́дів на перехо́дах!",
@@ -76230,7 +76230,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü konukların atölyeye erken gelmesini diliyor.",
     "ua": "Волонте́рка хо́че, щоб го́сті приходи́ли ра́но.",
@@ -76279,7 +76279,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Veranda kapısının mandalının düzgün kapanmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб хві́ртка на вера́нді замика́лася.",
@@ -76328,7 +76328,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke sabah sisi biraz incelip dağılsa!",
     "ua": "Якби́ ж ра́нковий тума́н тро́хи розсі́явся!",
@@ -76380,7 +76380,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Müşteri görevlilerin sıcak bir şekilde gülümsemesini diliyor.",
     "ua": "Покупе́ць хо́че, щоб продавці́ щи́ро усміха́лися.",
@@ -76429,7 +76429,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke vapurlar iskeleye daha hızlı yanaşsa!",
     "ua": "Якби́ ж поро́ми шва́ртувалися шви́дше!",
@@ -76478,7 +76478,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Antrenörüm oyuncuların maça daha fazla odaklanmasını diliyor.",
     "ua": "Мій тре́нер хо́че, щоб гравці́ зосере́джувалися.",
@@ -76527,7 +76527,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Buzdolabı kapağının tam olarak kapanmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб две́рцята холоди́льника зачиня́лися.",
@@ -76576,7 +76576,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke tepedeki yoğun sis artık yükselse!",
     "ua": "Якби́ ж густи́й тума́н наре́шті підня́вся!",
@@ -76628,7 +76628,7 @@
   // ========================================================================
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Alışveriş ve Para Yönetimi",
     "tr": "Akrabam mağazaların bozuk ürünleri hemen değiştirmesini diliyor.",
     "ua": "Моя́ роди́чка хо́че, щоб магази́ни міня́ли това́ри.",
@@ -76677,7 +76677,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Seyahat ve Yön Bulma",
     "tr": "Keşke turistler tren kapılarını boş bıraksa!",
     "ua": "Якби́ ж тури́сти звільни́ли две́рі по́тяга!",
@@ -76726,7 +76726,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wishes + would V1) - Sosyal İlişkiler ve İletişim",
     "tr": "Gönüllü konukların etkinlikte şarkılara eşlik etmesini diliyor.",
     "ua": "Волонте́рка хо́че, щоб го́сті співа́ли ра́зом.",
@@ -76775,7 +76775,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Salondaki eski radyonun net çalmasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб старе́ ра́діо гра́ло чі́тко.",
@@ -76824,7 +76824,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke güneş ışığı sabah bulutlarını delip geçse!",
     "ua": "Якби́ ж со́нце проби́лося крізь ра́нкові хма́ри!",
@@ -76873,7 +76873,7 @@
   },
   {
     "level": "B1",
-    "sentenceType": "ANNOYANCE_CHANGE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (wish + would V1) - Sosyal İlişkiler ve Kutlama",
     "tr": "Konukların yeni yılı neşeyle kutlamasını diliyoruz.",
     "ua": "Ми хо́чемо, щоб го́сті ве́село святкува́ли ра́зом.",
