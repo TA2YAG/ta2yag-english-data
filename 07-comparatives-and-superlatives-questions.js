@@ -25154,5 +25154,4766 @@
   expEN: "Use 'as + base adjective + as' (as warm as) to compare two days with the same warm weather.",
   expUA: "Для порівняння однакової теплої погоди двох днів вживається 'as + початковий прикметник + as' (as warm as)."
 },
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 10 (SORULAR: 46 - 50 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Mavi otobüs seninki kadar erken kalkar.",
+  ua: "Си́ній авто́бус вируша́є так са́мо ра́но, як твій.",
+  uaPron: "SIniy avTObus vıruŞAye tak SAmo RAno, yak tviy",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The blue bus leaves as earlier today.",
+      pron: "dı bluu bas liivz ez ÖRliır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-ier' almaz; 'early' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "The blue bus leaves as early than yours.",
+      pron: "dı bluu bas liivz ez ÖRli den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "The blue bus leaves early as yours.",
+      pron: "dı bluu bas liivz ÖRli ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as early as')."
+    },
+    {
+      en: "The blue bus leaves as early as yours.",
+      pron: "dı bluu bas liivz ez ÖRli ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "The blue bus leaves earlier than yours.",
+      pron: "dı bluu bas liivz ÖRliır den yoorz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha erken kalktığını söyler."
+    }
+  ],
+  expTR: "İki eylemin ('leaves') aynı erken vakitte gerçekleştiğini anlatırken 'as + yalın zarf + as' (as early as) kalıbı kullanılır.",
+  expEN: "Use 'as + base adverb + as' (as early as) to show that two actions happen at the same early time.",
+  expUA: "Для порівняння однакової дії вживається конструкція 'as + початковий прислівник + as' (as early as)."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (-ly Zarfı: quickly)",
+  tr: "Erkek kardeşim okula hızlı bir şekilde yürür.",
+  ua: "Мій брат шви́дко йде до шко́ли.",
+  uaPron: "miy brat ŞVIDko yde do ŞKOlı",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My brother walks quick to school.",
+      pron: "may BRAdır vooks kvik tu skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'quick' bir sıfattır ve ismi niteler; 'walks' fiilini nitelemek için 'quickly' zarfı gerekir."
+    },
+    {
+      en: "My brother walks quickly to school.",
+      pron: "may BRAdır vooks KVİKli tu skuul",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My brother walks quicklier to school.",
+      pron: "may BRAdır vooks KVİKliır tu skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar sonuna '-er' almaz ve karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My brother walks more quickly than me.",
+      pron: "may BRAdır vooks moor KVİKli den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "My brother walks quicklies to school.",
+      pron: "may BRAdır vooks KVİKliiz tu skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede zarflar çoğul '-s' eki almaz; doğrusu 'quickly' şeklindedir."
+    }
+  ],
+  expTR: "Fiilin ('walks') nasıl yapıldığını anlatmak için sıfatın ('quick') sonuna '-ly' eklenerek türetilen 'quickly' zarfı kullanılır.",
+  expEN: "Use the '-ly' adverb 'quickly' instead of the adjective 'quick' to describe how an action ('walks') happens.",
+  expUA: "Для опису дії ('walks') замість прикметника 'quick' вживається прислівник 'quickly'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "O, benim kadar genç değil.",
+  ua: "Вона́ не така́ молода́, як я.",
+  uaPron: "voNA ne taKA moloDA, yak ya",
+  correctIndex: 4,
+  options: [
+    {
+      en: "She is not as younger as me.",
+      pron: "şii iz nat ez YANGgır ez mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-er' almaz; 'young' yalın kullanılmalıdır."
+    },
+    {
+      en: "She is not as young than me.",
+      pron: "şii iz nat ez yang den mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "She is not young as my friend.",
+      pron: "şii iz nat yang ez may frend",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as young as')."
+    },
+    {
+      en: "She is younger than my friend today.",
+      pron: "şii iz YANGgır den may frend tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha genç olduğunu bildirir."
+    },
+    {
+      en: "She is not as young as me.",
+      pron: "şii iz nat ez yang ez mii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki kişinin yaş bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as young as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as young as) to show that two people are not the same young age.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as young as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu kutu seninki kadar küçüktür.",
+  ua: "Ця коро́бка така́ ж мале́нька, як твоя́.",
+  uaPron: "tsya koROBka taKA j maLENka, yak tvoYA",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This box is as small as yours.",
+      pron: "dis boks iz ez smool ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This box is as smaller as yours.",
+      pron: "dis boks iz ez SMOOLır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'small' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This box is as small than yours.",
+      pron: "dis boks iz ez smool den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as small as' olur."
+    },
+    {
+      en: "This box is small as your box.",
+      pron: "dis boks iz smool ez yor boks",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as small as' şeklindedir."
+    },
+    {
+      en: "This box is smaller than your box.",
+      pron: "dis boks iz SMOOLır den yor boks",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki kutunun aynı küçüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as small as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as small as) to show that two boxes are equally small.",
+  expUA: "Для порівняння однакового розміру коробок вживається 'as + початковий прикметник + as' (as small as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu kasaba dün kadar soğuktur.",
+  ua: "У цьо́му місте́чку так са́мо хо́лодно, як учо́ра.",
+  uaPron: "u TSOmu misTEÇku tak SAmo HOlodno, yak uÇOra",
+  correctIndex: 2,
+  options: [
+    {
+      en: "This town is as colder as yesterday.",
+      pron: "dis taun iz ez KOULdır ez YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'cold' yalın kullanılmalıdır."
+    },
+    {
+      en: "This town is as cold than yesterday.",
+      pron: "dis taun iz ez kould den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "This town is as cold as yesterday.",
+      pron: "dis taun iz ez kould ez YEStırdey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This town is cold as yesterday here.",
+      pron: "dis taun iz kould ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "This town is colder than yesterday here.",
+      pron: "dis taun iz KOULdır den YEStırdey hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha soğuk olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as cold as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as cold as) to compare two days with the same cold temperature.",
+  expUA: "Для порівняння однакової холодної погоди двох днів вживається 'as + початковий прикметник + as' (as cold as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 11 (SORULAR: 51 - 55 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Eski tren otobüsler kadar yavaş gider.",
+  ua: "Стари́й по́тяг ї́де так са́мо пові́льно, як авто́буси.",
+  uaPron: "staRIY POtyah Yİde tak SAmo poVİLno, yak avTObusı",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The old train goes as slow as buses.",
+      pron: "di ould treyn gouz ez slou ez BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'goes' fiilini nitelemek için sıfat ('slow') değil, zarf ('slowly') kullanılmalıdır."
+    },
+    {
+      en: "The old train goes as slowly than buses.",
+      pron: "di ould treyn gouz ez SLOUli den BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "The old train goes as slowly as buses.",
+      pron: "di ould treyn gouz ez SLOUli ez BAsız",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "The old train goes slowly as a bus.",
+      pron: "di ould treyn gouz SLOUli ez ı bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as slowly as')."
+    },
+    {
+      en: "The old train goes more slowly than buses.",
+      pron: "di ould treyn gouz moor SLOUli den BAsız",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha yavaş gittiğini söyler."
+    }
+  ],
+  expTR: "İki eylemin ('goes') aynı yavaşlıkta gerçekleştiğini anlatırken 'as + yalın zarf + as' (as slowly as) kalıbı kullanılır.",
+  expEN: "Use 'as + base adverb + as' (as slowly as) to show that two actions happen at the same slow speed.",
+  expUA: "Для порівняння однакової дії вживається конструкція 'as + початковий прислівник + as' (as slowly as)."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (-ly Zarfı: happily)",
+  tr: "Arkadaşım parkta mutlu bir şekilde oynar.",
+  ua: "Мій друг щасли́во гра́є в па́рку.",
+  uaPron: "miy druh şçasLIvo HRAye v PARku",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My friend plays happily in the park.",
+      pron: "may frend pleyz HEpili in dı paark",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My friend plays happy in the park.",
+      pron: "may frend pleyz HEpi in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'happy' bir sıfattır ve ismi niteler; 'plays' fiilini nitelemek için 'happily' zarfı gerekir."
+    },
+    {
+      en: "My friend plays happyly in the park.",
+      pron: "may frend pleyz HEpili in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlar '-ly' alırken 'y' düşer ve 'i' olur ('happily')."
+    },
+    {
+      en: "My friend plays more happily than me.",
+      pron: "may frend pleyz moor HEpili den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "My friend plays happilies in the park.",
+      pron: "may frend pleyz HEpiliiz in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede zarflar çoğul '-s' eki almaz; doğrusu 'happily' şeklindedir."
+    }
+  ],
+  expTR: "Fiilin ('plays') nasıl yapıldığını anlatmak için 'happy' sıfatının sonundaki 'y' harfi 'i'ye dönüştürülerek 'happily' zarfı kullanılır.",
+  expEN: "Change 'y' to 'i' and add '-ly' to form the adverb 'happily' to describe how an action ('plays') happens.",
+  expUA: "Для опису дії ('plays') від прикметника 'happy' утворюється прислівник 'happily'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "O, benim kadar meşgul değil.",
+  ua: "Він не таки́й за́йнятий, як я.",
+  uaPron: "vin ne taKIY ZAYnyatıy, yak ya",
+  correctIndex: 3,
+  options: [
+    {
+      en: "He is not as busier as me.",
+      pron: "hii iz nat ez Bİziır ez mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-ier' almaz; 'busy' yalın kullanılmalıdır."
+    },
+    {
+      en: "He is not as busy than me.",
+      pron: "hii iz nat ez Bİzi den mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "He is not busy as my friend.",
+      pron: "hii iz nat Bİzi ez may frend",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as busy as')."
+    },
+    {
+      en: "He is not as busy as me.",
+      pron: "hii iz nat ez Bİzi ez mii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "He is busier than my friend today.",
+      pron: "hii iz Bİziır den may frend tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha meşgul olduğunu bildirir."
+    }
+  ],
+  expTR: "İki kişinin yoğunluk bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as busy as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as busy as) to show that two people are not equally busy.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as busy as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu mağaza seninki kadar büyüktür.",
+  ua: "Цей магази́н таки́й же вели́кий, як твій.",
+  uaPron: "tsey mahaZIN taKIY je veLIkıy, yak tviy",
+  correctIndex: 4,
+  options: [
+    {
+      en: "This store is as bigger as yours.",
+      pron: "dis stoor iz ez Bİgır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'big' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This store is as big than yours.",
+      pron: "dis stoor iz ez big den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as big as' olur."
+    },
+    {
+      en: "This store is big as your store.",
+      pron: "dis stoor iz big ez yor stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as big as' şeklindedir."
+    },
+    {
+      en: "This store is bigger than your store.",
+      pron: "dis stoor iz Bİgır den yor stoor",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    },
+    {
+      en: "This store is as big as yours.",
+      pron: "dis stoor iz ez big ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki mağazanın aynı büyüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as big as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as big as) to show that two stores are the same size.",
+  expUA: "Для порівняння однакового розміру магазинів вживається 'as + початковий прикметник + as' (as big as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bugün burada dün kadar ılıktır.",
+  ua: "Сього́дні тут так са́мо те́пло, як учо́ра.",
+  uaPron: "syoHODni tut tak SAmo TEPlo, yak uÇOra",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Today is as warmer as yesterday here.",
+      pron: "tıDEY iz ez VOORmır ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'warm' yalın kullanılmalıdır."
+    },
+    {
+      en: "Today is as warm as yesterday here.",
+      pron: "tıDEY iz ez voorm ez YEStırdey hiır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Today is as warm than yesterday here.",
+      pron: "tıDEY iz ez voorm den YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Today is warm as yesterday right here.",
+      pron: "tıDEY iz voorm ez YEStırdey rayt hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "Today is colder than yesterday right here.",
+      pron: "tıDEY iz KOULdır den YEStırdey rayt hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha soğuk olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as warm as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as warm as) to compare two days with the same warm weather.",
+  expUA: "Для порівняння однакової теплої погоди двох днів вживається 'as + початковий прикметник + as' (as warm as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 12 (SORULAR: 56 - 60 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Kırmızı tren seninki kadar erken varır.",
+  ua: "Черво́ний по́тяг прибува́є так са́мо ра́но, як твій.",
+  uaPron: "çerVOnıy POtyah prıbuVAye tak SAmo RAno, yak tviy",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The red train arrives as earlier today.",
+      pron: "dı red treyn ıRAYVZ ez ÖRliır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-ier' almaz; 'early' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "The red train arrives as early than yours.",
+      pron: "dı red treyn ıRAYVZ ez ÖRli den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "The red train arrives early as yours.",
+      pron: "dı red treyn ıRAYVZ ÖRli ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as early as')."
+    },
+    {
+      en: "The red train arrives earlier than yours.",
+      pron: "dı red treyn ıRAYVZ ÖRliır den yoorz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha erken vardığını söyler."
+    },
+    {
+      en: "The red train arrives as early as yours.",
+      pron: "dı red treyn ıRAYVZ ez ÖRli ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki eylemin ('arrives') aynı erken vakitte gerçekleştiğini anlatırken 'as + yalın zarf + as' (as early as) kalıbı kullanılır.",
+  expEN: "Use 'as + base adverb + as' (as early as) to show that two actions happen at the same early time.",
+  expUA: "Для порівняння однакової дії вживається конструкція 'as + початковий прислівник + as' (as early as)."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (-ly Zarfı: quickly)",
+  tr: "Kız kardeşim bugün okulda hızlı koşar.",
+  ua: "Моя́ сестра́ сього́дні шви́дко бі́гає в шко́лі.",
+  uaPron: "moYA seSTRA syoHODni ŞVIDko Bİhaye v ŞKOli",
+  correctIndex: 2,
+  options: [
+    {
+      en: "My sister runs quick at school today.",
+      pron: "may SİStır ranz kvik et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'quick' bir sıfattır ve ismi niteler; 'runs' fiilini nitelemek için 'quickly' zarfı gerekir."
+    },
+    {
+      en: "My sister runs quicklier at school today.",
+      pron: "may SİStır ranz KVİKliır et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar sonuna '-er' almaz ve karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My sister runs quickly at school today.",
+      pron: "may SİStır ranz KVİKli et skuul tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My sister runs more quickly than me.",
+      pron: "may SİStır ranz moor KVİKli den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "My sister runs quicklies at school today.",
+      pron: "may SİStır ranz KVİKliiz et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede zarflar çoğul '-s' eki almaz; doğrusu 'quickly' şeklindedir."
+    }
+  ],
+  expTR: "Fiilin ('runs') nasıl yapıldığını anlatmak için sıfatın ('quick') sonuna '-ly' eklenerek türetilen 'quickly' zarfı kullanılır.",
+  expEN: "Use the '-ly' adverb 'quickly' instead of the adjective 'quick' to describe how an action ('runs') happens.",
+  expUA: "Для опису дії ('runs') замість прикметника 'quick' вживається прислівник 'quickly'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "O, benim kadar uzun değil.",
+  ua: "Він не таки́й висо́кий, як я.",
+  uaPron: "vin ne taKIY vıSOkıy, yak ya",
+  correctIndex: 0,
+  options: [
+    {
+      en: "He is not as tall as me.",
+      pron: "hii iz nat ez tool ez mii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "He is not as taller as me.",
+      pron: "hii iz nat ez TOOLır ez mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-er' almaz; 'tall' yalın kullanılmalıdır."
+    },
+    {
+      en: "He is not as tall than me.",
+      pron: "hii iz nat ez tool den mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "He is not tall as my friend.",
+      pron: "hii iz nat tool ez may frend",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as tall as')."
+    },
+    {
+      en: "He is taller than my friend today.",
+      pron: "hii iz TOOLır den may frend tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha uzun olduğunu bildirir."
+    }
+  ],
+  expTR: "İki kişinin boy bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as tall as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as tall as) to show that two people are not the same height.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as tall as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu telefon seninki kadar yenidir.",
+  ua: "Цей телефо́н таки́й же нови́й, як твій.",
+  uaPron: "tsey teleFON taKIY je noVIY, yak tviy",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This phone is as newer as yours.",
+      pron: "dis foun iz ez NYUUır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'new' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This phone is as new as yours.",
+      pron: "dis foun iz ez nyuu ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This phone is as new than yours.",
+      pron: "dis foun iz ez nyuu den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as new as' olur."
+    },
+    {
+      en: "This phone is new as your phone.",
+      pron: "dis foun iz nyuu ez yor foun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as new as' şeklindedir."
+    },
+    {
+      en: "This phone is newer than your phone.",
+      pron: "dis foun iz NYUUır den yor foun",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki telefonun aynı derecede yeni olduğunu göstermek için 'as + yalın sıfat + as' (as new as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as new as) to show that two phones are equally new.",
+  expUA: "Для порівняння однакових ознак предметів вживається 'as + початковий прикметник + as' (as new as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu şehir dün kadar soğuktur.",
+  ua: "У цьо́му мі́сті так са́мо хо́лодно, як учо́ра.",
+  uaPron: "u TSOmu MİSti tak SAmo HOlodno, yak uÇOra",
+  correctIndex: 3,
+  options: [
+    {
+      en: "This city is as colder as yesterday.",
+      pron: "dis Sİti iz ez KOULdır ez YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'cold' yalın kullanılmalıdır."
+    },
+    {
+      en: "This city is as cold than yesterday.",
+      pron: "dis Sİti iz ez kould den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "This city is cold as yesterday here.",
+      pron: "dis Sİti iz kould ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "This city is as cold as yesterday.",
+      pron: "dis Sİti iz ez kould ez YEStırdey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This city is colder than yesterday here.",
+      pron: "dis Sİti iz KOULdır den YEStırdey hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha soğuk olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as cold as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as cold as) to compare two days with the same cold temperature.",
+  expUA: "Для порівняння однакової холодної погоди двох днів вживається 'as + початковий прикметник + as' (as cold as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 13 (SORULAR: 61 - 65 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Yeni arabalar otobüsler kadar hızlı gider.",
+  ua: "Нові́ маши́ни ї́здять так са́мо шви́дко, як авто́буси.",
+  uaPron: "noVİ maŞInı YİZdyat tak SAmo ŞVIDko, yak avTObusı",
+  correctIndex: 1,
+  options: [
+    {
+      en: "New cars go as faster as buses.",
+      pron: "nyuu kaarz gou ez FAStır ez BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-er' almaz; 'fast' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "New cars go as fast as buses.",
+      pron: "nyuu kaarz gou ez fest ez BAsız",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "New cars go as fast than buses.",
+      pron: "nyuu kaarz gou ez fest den BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "New cars go fast as old buses.",
+      pron: "nyuu kaarz gou fest ez ould BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as fast as')."
+    },
+    {
+      en: "New cars go faster than old buses.",
+      pron: "nyuu kaarz gou FAStır den ould BAsız",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha hızlı gittiğini söyler."
+    }
+  ],
+  expTR: "'Fast' hem sıfat hem zarf olarak kullanılır; iki aracın aynı hızda hareket ettiğini anlatırken 'as + yalın zarf + as' (as fast as) kalıbı kurulur.",
+  expEN: "'Fast' works as both an adjective and an adverb; use 'as fast as' to show equal speed.",
+  expUA: "'Fast' є і прикметником, і прислівником; для позначення однакової швидкості вживається 'as fast as'."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Düzensiz Durum Zarfı (good → well)",
+  tr: "Erkek kardeşim bugün okulda iyi okur.",
+  ua: "Мій брат сього́дні до́бре чита́є в шко́лі.",
+  uaPron: "miy brat syoHODni DOBre çıTAye v ŞKOli",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My brother reads good at school today.",
+      pron: "may BRAdır riidz gud et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'good' bir sıfattır ve ismi niteler; 'reads' fiilini nitelemek için 'well' zarfı gerekir."
+    },
+    {
+      en: "My brother reads weller at school today.",
+      pron: "may BRAdır riidz VElır et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Zarf Hatası: 'well' düzensiz bir zarftır; '-er' eki almaz, karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My brother reads goodly at school today.",
+      pron: "may BRAdır riidz GUDli et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: 'good' sıfatına '-ly' eklenmez; 'iyi bir şekilde' anlamındaki zarf 'well'dir."
+    },
+    {
+      en: "My brother reads better than my friend.",
+      pron: "may BRAdır riidz BEtır den may frend",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "My brother reads well at school today.",
+      pron: "may BRAdır riidz vel et skuul tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Fiilin ('reads') nasıl yapıldığını anlatmak için sıfat ('good') değil, düzensiz durum zarfı olan 'well' kullanılır.",
+  expEN: "Use the irregular adverb 'well' instead of the adjective 'good' to describe how an action ('reads') is done.",
+  expUA: "Для опису дії ('reads') замість прикметника 'good' вживається неправильний прислівник 'well'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "O, benim kadar meşgul değil.",
+  ua: "Вона́ не така́ за́йнята, як я.",
+  uaPron: "voNA ne taKA ZAYnyata, yak ya",
+  correctIndex: 2,
+  options: [
+    {
+      en: "She is not as busier as me.",
+      pron: "şii iz nat ez Bİziır ez mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-ier' almaz; 'busy' yalın kullanılmalıdır."
+    },
+    {
+      en: "She is not as busy than me.",
+      pron: "şii iz nat ez Bİzi den mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "She is not as busy as me.",
+      pron: "şii iz nat ez Bİzi ez mii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "She is not busy as my friend.",
+      pron: "şii iz nat Bİzi ez may frend",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as busy as')."
+    },
+    {
+      en: "She is busier than my friend today.",
+      pron: "şii iz Bİziır den may frend tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha meşgul olduğunu bildirir."
+    }
+  ],
+  expTR: "İki kişinin yoğunluk bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as busy as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as busy as) to show that two people are not equally busy.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as busy as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu oda seninki kadar büyüktür.",
+  ua: "Ця кімна́та така́ ж вели́ка, як твоя́.",
+  uaPron: "tsya kimNAta taKA j veLIka, yak tvoYA",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This room is as big as yours.",
+      pron: "dis ruum iz ez big ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This room is as bigger as yours.",
+      pron: "dis ruum iz ez Bİgır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'big' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This room is as big than yours.",
+      pron: "dis ruum iz ez big den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as big as' olur."
+    },
+    {
+      en: "This room is big as your room.",
+      pron: "dis ruum iz big ez yor ruum",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as big as' şeklindedir."
+    },
+    {
+      en: "This room is bigger than your room.",
+      pron: "dis ruum iz Bİgır den yor ruum",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki odanın aynı büyüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as big as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as big as) to show that two rooms are the same size.",
+  expUA: "Для порівняння однакового розміру кімнат вживається 'as + початковий прикметник + as' (as big as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bugün burada dün kadar ılıktır.",
+  ua: "Сього́дні тут так са́мо те́пло, як учо́ра.",
+  uaPron: "syoHODni tut tak SAmo TEPlo, yak uÇOra",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Today is as warmer as yesterday here.",
+      pron: "tıDEY iz ez VOORmır ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'warm' yalın kullanılmalıdır."
+    },
+    {
+      en: "Today is as warm than yesterday here.",
+      pron: "tıDEY iz ez voorm den YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Today is warm as yesterday right here.",
+      pron: "tıDEY iz voorm ez YEStırdey rayt hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "Today is as warm as yesterday here.",
+      pron: "tıDEY iz ez voorm ez YEStırdey hiır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Today is warmer than yesterday right here.",
+      pron: "tıDEY iz VOORmır den YEStırdey rayt hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha ılık olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as warm as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as warm as) to compare two days with the same warm weather.",
+  expUA: "Для порівняння однакової теплої погоди двох днів вживається 'as + початковий прикметник + as' (as warm as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 14 (SORULAR: 66 - 70 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Yeşil otobüs seninki kadar geç gelir.",
+  ua: "Зеле́ний авто́бус приїжджа́є так са́мо пі́зно, як твій.",
+  uaPron: "zeLEnıy avTObus prıyijdJAye tak SAmo PİZno, yak tviy",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The green bus comes as later today.",
+      pron: "dı griin bas kamz ez LEYtır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-er' almaz; 'late' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "The green bus comes as late than yours.",
+      pron: "dı griin bas kamz ez leyt den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "The green bus comes as late as yours.",
+      pron: "dı griin bas kamz ez leyt ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "The green bus comes late as yours.",
+      pron: "dı griin bas kamz leyt ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as late as')."
+    },
+    {
+      en: "The green bus comes later than yours.",
+      pron: "dı griin bas kamz LEYtır den yoorz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha geç geldiğini söyler."
+    }
+  ],
+  expTR: "İki eylemin ('comes') aynı geç vakitte gerçekleştiğini anlatırken 'as + yalın zarf + as' (as late as) kalıbı kullanılır.",
+  expEN: "Use 'as + base adverb + as' (as late as) to show that two actions happen at the same late time.",
+  expUA: "Для порівняння однакової дії вживається конструкція 'as + початковий прислівник + as' (as late as)."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (-ly Zarfı: quietly)",
+  tr: "Kız kardeşim evde sessiz bir şekilde oynar.",
+  ua: "Моя́ сестра́ ти́хо гра́ється вдо́ма.",
+  uaPron: "moYA seSTRA TIho HRAyetsya VDOma",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My sister plays quietly at home.",
+      pron: "may SİStır pleyz KVAYıtli et houm",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My sister plays quiet at home.",
+      pron: "may SİStır pleyz KVAYıt et houm",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'quiet' bir sıfattır ve ismi niteler; 'plays' fiilini nitelemek için 'quietly' zarfı gerekir."
+    },
+    {
+      en: "My sister plays quietlier at home.",
+      pron: "may SİStır pleyz KVAYıtliır et houm",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar sonuna '-er' almaz ve karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My sister plays more quietly than me.",
+      pron: "may SİStır pleyz moor KVAYıtli den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "My sister plays quietlies at home.",
+      pron: "may SİStır pleyz KVAYıtliiz et houm",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede zarflar çoğul '-s' eki almaz; doğrusu 'quietly' şeklindedir."
+    }
+  ],
+  expTR: "Fiilin ('plays') nasıl yapıldığını anlatmak için sıfatın ('quiet') sonuna '-ly' eklenerek türetilen 'quietly' zarfı kullanılır.",
+  expEN: "Use the '-ly' adverb 'quietly' instead of the adjective 'quiet' to describe how an action ('plays') happens.",
+  expUA: "Для опису дії ('plays') замість прикметника 'quiet' вживається прислівник 'quietly'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "Arkadaşım senin kadar uzun değil.",
+  ua: "Мій друг не таки́й висо́кий, як ти.",
+  uaPron: "miy druh ne taKIY vıSOkıy, yak tı",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My friend is not as taller today.",
+      pron: "may frend iz nat ez TOOLır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-er' almaz; 'tall' yalın kullanılmalıdır."
+    },
+    {
+      en: "My friend is not as tall than you.",
+      pron: "may frend iz nat ez tool den yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "My friend is not tall as you.",
+      pron: "may frend iz nat tool ez yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as tall as')."
+    },
+    {
+      en: "My friend is taller than you today.",
+      pron: "may frend iz TOOLır den yuu tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha uzun olduğunu bildirir."
+    },
+    {
+      en: "My friend is not as tall as you.",
+      pron: "may frend iz nat ez tool ez yuu",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki kişinin boy bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as tall as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as tall as) to show that two people are not the same height.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as tall as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu kitap seninki kadar küçüktür.",
+  ua: "Ця кни́га така́ ж мале́нька, як твоя́.",
+  uaPron: "tsya KNIha taKA j maLENka, yak tvoYA",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This book is as smaller as yours.",
+      pron: "dis buk iz ez SMOOLır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'small' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This book is as small as yours.",
+      pron: "dis buk iz ez smool ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This book is as small than yours.",
+      pron: "dis buk iz ez smool den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as small as' olur."
+    },
+    {
+      en: "This book is small as your book.",
+      pron: "dis buk iz smool ez yor buk",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as small as' şeklindedir."
+    },
+    {
+      en: "This book is smaller than your book.",
+      pron: "dis buk iz SMOOLır den yor buk",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki kitabın aynı küçüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as small as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as small as) to show that two books are equally small.",
+  expUA: "Для порівняння однакового розміру книг вживається 'as + початковий прикметник + as' (as small as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Yarın bugün kadar soğuktur.",
+  ua: "За́втра так са́мо хо́лодно, як сього́дні.",
+  uaPron: "ZAVtra tak SAmo HOlodno, yak syoHODni",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Tomorrow is as colder as today.",
+      pron: "tıMOOrou iz ez KOULdır ez tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'cold' yalın kullanılmalıdır."
+    },
+    {
+      en: "Tomorrow is as cold than today.",
+      pron: "tıMOOrou iz ez kould den tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Tomorrow is cold as today here.",
+      pron: "tıMOOrou iz kould ez tıDEY hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "Tomorrow is as cold as today.",
+      pron: "tıMOOrou iz ez kould ez tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Tomorrow is colder than today here.",
+      pron: "tıMOOrou iz KOULdır den tıDEY hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha soğuk olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün sıcaklığını eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as cold as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as cold as) to compare two days with the same cold temperature.",
+  expUA: "Для порівняння однакової холодної погоди двох днів вживається 'as + початковий прикметник + as' (as cold as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 15 (SORULAR: 71 - 75 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Mavi arabalar trenler kadar hızlı gider.",
+  ua: "Си́ні маши́ни ї́здять так са́мо шви́дко, як по́тяги.",
+  uaPron: "SIni maŞInı YİZdyat tak SAmo ŞVIDko, yak POtyahı",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Blue cars go as fast as trains.",
+      pron: "bluu kaarz gou ez fest ez treynz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Blue cars go as faster as trains.",
+      pron: "bluu kaarz gou ez FAStır ez treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-er' almaz; 'fast' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "Blue cars go as fast than trains.",
+      pron: "bluu kaarz gou ez fest den treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Blue cars go fast as old trains.",
+      pron: "bluu kaarz gou fest ez ould treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as fast as')."
+    },
+    {
+      en: "Blue cars go faster than old trains.",
+      pron: "bluu kaarz gou FAStır den ould treynz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha hızlı gittiğini söyler."
+    }
+  ],
+  expTR: "'Fast' hem sıfat hem zarf olarak kullanılır; iki aracın aynı hızda hareket ettiğini anlatırken 'as + yalın zarf + as' (as fast as) kalıbı kurulur.",
+  expEN: "'Fast' works as both an adjective and an adverb; use 'as fast as' to show equal speed.",
+  expUA: "'Fast' є і прикметником, і прислівником; для позначення однакової швидкості вживається 'as fast as'."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Düzensiz Durum Zarfı (good → well)",
+  tr: "Öğrenci bugün sınıfta iyi yazar.",
+  ua: "У́чень сього́дні до́бре пи́ше в кла́сі.",
+  uaPron: "Uçen syoHODni DOBre PIşe v KLAsi",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The student writes good in class today.",
+      pron: "dı STUUdınt rayts gud in kles tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'good' bir sıfattır ve ismi niteler; 'writes' fiilini nitelemek için 'well' zarfı gerekir."
+    },
+    {
+      en: "The student writes weller in class today.",
+      pron: "dı STUUdınt rayts VElır in kles tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Zarf Hatası: 'well' düzensiz bir zarftır; '-er' eki almaz, karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "The student writes goodly in class today.",
+      pron: "dı STUUdınt rayts GUDli in kles tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: 'good' sıfatına '-ly' eklenmez; 'iyi bir şekilde' anlamındaki zarf 'well'dir."
+    },
+    {
+      en: "The student writes well in class today.",
+      pron: "dı STUUdınt rayts vel in kles tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "The student writes better than my friend.",
+      pron: "dı STUUdınt rayts BEtır den may frend",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    }
+  ],
+  expTR: "Fiilin ('writes') nasıl yapıldığını anlatmak için sıfat ('good') değil, düzensiz durum zarfı olan 'well' kullanılır.",
+  expEN: "Use the irregular adverb 'well' instead of the adjective 'good' to describe how an action ('writes') is done.",
+  expUA: "Для опису дії ('writes') замість прикметника 'good' вживається неправильний прислівник 'well'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "Kız kardeşim senin kadar meşgul değil.",
+  ua: "Моя́ сестра́ не така́ за́йнята, як ти.",
+  uaPron: "moYA seSTRA ne taKA ZAYnyata, yak tı",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My sister is not as busier today.",
+      pron: "may SİStır iz nat ez Bİziır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-ier' almaz; 'busy' yalın kullanılmalıdır."
+    },
+    {
+      en: "My sister is not as busy as you.",
+      pron: "may SİStır iz nat ez Bİzi ez yuu",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My sister is not as busy than you.",
+      pron: "may SİStır iz nat ez Bİzi den yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "My sister is not busy as you.",
+      pron: "may SİStır iz nat Bİzi ez yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as busy as')."
+    },
+    {
+      en: "My sister is busier than you today.",
+      pron: "may SİStır iz Bİziır den yuu tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha meşgul olduğunu bildirir."
+    }
+  ],
+  expTR: "İki kişinin yoğunluk bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as busy as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as busy as) to show that two people are not equally busy.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as busy as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu kutu seninki kadar büyüktür.",
+  ua: "Ця коро́бка така́ ж вели́ка, як твоя́.",
+  uaPron: "tsya koROBka taKA j veLIka, yak tvoYA",
+  correctIndex: 4,
+  options: [
+    {
+      en: "This box is as bigger as yours.",
+      pron: "dis boks iz ez Bİgır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'big' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This box is as big than yours.",
+      pron: "dis boks iz ez big den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as big as' olur."
+    },
+    {
+      en: "This box is big as your box.",
+      pron: "dis boks iz big ez yor boks",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as big as' şeklindedir."
+    },
+    {
+      en: "This box is bigger than your box.",
+      pron: "dis boks iz Bİgır den yor boks",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    },
+    {
+      en: "This box is as big as yours.",
+      pron: "dis boks iz ez big ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki kutunun aynı büyüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as big as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as big as) to show that two boxes are the same size.",
+  expUA: "Для порівняння однакового розміру коробок вживається 'as + початковий прикметник + as' (as big as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu kasaba dün kadar ılıktır.",
+  ua: "У цьо́му місте́чку так са́мо те́пло, як учо́ра.",
+  uaPron: "u TSOmu misTEÇku tak SAmo TEPlo, yak uÇOra",
+  correctIndex: 2,
+  options: [
+    {
+      en: "This town is as warmer as yesterday.",
+      pron: "dis taun iz ez VOORmır ez YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'warm' yalın kullanılmalıdır."
+    },
+    {
+      en: "This town is as warm than yesterday.",
+      pron: "dis taun iz ez voorm den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "This town is as warm as yesterday.",
+      pron: "dis taun iz ez voorm ez YEStırdey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This town is warm as yesterday here.",
+      pron: "dis taun iz voorm ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "This town is warmer than yesterday here.",
+      pron: "dis taun iz VOORmır den YEStırdey hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha ılık olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as warm as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as warm as) to compare two days with the same warm weather.",
+  expUA: "Для порівняння однакової теплої погоди двох днів вживається 'as + початковий прикметник + as' (as warm as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 16 (SORULAR: 76 - 80 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Benim trenim seninki kadar erken varır.",
+  ua: "Мій по́тяг прибува́є так са́мо ра́но, як твій.",
+  uaPron: "miy POtyah prıbuVAye tak SAmo RAno, yak tviy",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My train arrives as earlier today.",
+      pron: "may treyn ıRAYVZ ez ÖRliır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-ier' almaz; 'early' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "My train arrives as early than yours.",
+      pron: "may treyn ıRAYVZ ez ÖRli den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "My train arrives early as yours.",
+      pron: "may treyn ıRAYVZ ÖRli ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as early as')."
+    },
+    {
+      en: "My train arrives as early as yours.",
+      pron: "may treyn ıRAYVZ ez ÖRli ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My train arrives earlier than yours.",
+      pron: "may treyn ıRAYVZ ÖRliır den yoorz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha erken vardığını söyler."
+    }
+  ],
+  expTR: "İki eylemin ('arrives') aynı erken vakitte gerçekleştiğini anlatırken 'as + yalın zarf + as' (as early as) kalıbı kullanılır.",
+  expEN: "Use 'as + base adverb + as' (as early as) to show that two actions happen at the same early time.",
+  expUA: "Для порівняння однакової дії вживається конструкція 'as + початковий прислівник + as' (as early as)."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (-ly Zarfı: quickly)",
+  tr: "Erkek kardeşim parkta hızlı bir şekilde koşar.",
+  ua: "Мій брат шви́дко бі́гає в па́рку.",
+  uaPron: "miy brat ŞVIDko Bİhaye v PARku",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My brother runs quick in the park.",
+      pron: "may BRAdır ranz kvik in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'quick' bir sıfattır ve ismi niteler; 'runs' fiilini nitelemek için 'quickly' zarfı gerekir."
+    },
+    {
+      en: "My brother runs quickly in the park.",
+      pron: "may BRAdır ranz KVİKli in dı paark",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My brother runs quicklier in the park.",
+      pron: "may BRAdır ranz KVİKliır in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar sonuna '-er' almaz ve karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My brother runs more quickly than me.",
+      pron: "may BRAdır ranz moor KVİKli den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "My brother runs quicklies in the park.",
+      pron: "may BRAdır ranz KVİKliiz in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede zarflar çoğul '-s' eki almaz; doğrusu 'quickly' şeklindedir."
+    }
+  ],
+  expTR: "Fiilin ('runs') nasıl yapıldığını anlatmak için sıfatın ('quick') sonuna '-ly' eklenerek türetilen 'quickly' zarfı kullanılır.",
+  expEN: "Use the '-ly' adverb 'quickly' instead of the adjective 'quick' to describe how an action ('runs') happens.",
+  expUA: "Для опису дії ('runs') замість прикметника 'quick' вживається прислівник 'quickly'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "O, benim kadar uzun değil.",
+  ua: "Він не таки́й висо́кий, як я.",
+  uaPron: "vin ne taKIY vıSOkıy, yak ya",
+  correctIndex: 4,
+  options: [
+    {
+      en: "He is not as taller as me.",
+      pron: "hii iz nat ez TOOLır ez mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-er' almaz; 'tall' yalın kullanılmalıdır."
+    },
+    {
+      en: "He is not as tall than me.",
+      pron: "hii iz nat ez tool den mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "He is not tall as my friend.",
+      pron: "hii iz nat tool ez may frend",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as tall as')."
+    },
+    {
+      en: "He is taller than my friend today.",
+      pron: "hii iz TOOLır den may frend tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha uzun olduğunu bildirir."
+    },
+    {
+      en: "He is not as tall as me.",
+      pron: "hii iz nat ez tool ez mii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki kişinin boy bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as tall as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as tall as) to show that two people are not the same height.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as tall as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu telefon seninki kadar yenidir.",
+  ua: "Цей телефо́н таки́й же нови́й, як твій.",
+  uaPron: "tsey teleFON taKIY je noVIY, yak tviy",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This phone is as new as yours.",
+      pron: "dis foun iz ez nyuu ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This phone is as newer as yours.",
+      pron: "dis foun iz ez NYUUır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'new' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This phone is as new than yours.",
+      pron: "dis foun iz ez nyuu den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as new as' olur."
+    },
+    {
+      en: "This phone is new as your phone.",
+      pron: "dis foun iz nyuu ez yor foun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as new as' şeklindedir."
+    },
+    {
+      en: "This phone is newer than your phone.",
+      pron: "dis foun iz NYUUır den yor foun",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki telefonun aynı derecede yeni olduğunu göstermek için 'as + yalın sıfat + as' (as new as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as new as) to show that two phones are equally new.",
+  expUA: "Для порівняння однакових ознак предметів вживається 'as + початковий прикметник + as' (as new as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bugün burada dün kadar soğuktur.",
+  ua: "Сього́дні тут так са́мо хо́лодно, як учо́ра.",
+  uaPron: "syoHODni tut tak SAmo HOlodno, yak uÇOra",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Today is as colder as yesterday here.",
+      pron: "tıDEY iz ez KOULdır ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'cold' yalın kullanılmalıdır."
+    },
+    {
+      en: "Today is as cold than yesterday here.",
+      pron: "tıDEY iz ez kould den YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Today is as cold as yesterday here.",
+      pron: "tıDEY iz ez kould ez YEStırdey hiır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Today is cold as yesterday right here.",
+      pron: "tıDEY iz kould ez YEStırdey rayt hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "Today is colder than yesterday right here.",
+      pron: "tıDEY iz KOULdır den YEStırdey rayt hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha soğuk olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as cold as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as cold as) to compare two days with the same cold temperature.",
+  expUA: "Для порівняння однакової холодної погоди двох днів вживається 'as + початковий прикметник + as' (as cold as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 17 (SORULAR: 81 - 85 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Yeşil trenler otobüsler kadar yavaş gider.",
+  ua: "Зеле́ні по́тяги ї́здять так са́мо пові́льно, як авто́буси.",
+  uaPron: "zeLEni POtyahı YİZdyat tak SAmo poVİLno, yak avTObusı",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Green trains go as slow as buses.",
+      pron: "griin treynz gou ez slou ez BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'goes/go' fiilini nitelemek için sıfat ('slow') değil, zarf ('slowly') kullanılmalıdır."
+    },
+    {
+      en: "Green trains go as slowly than buses.",
+      pron: "griin treynz gou ez SLOUli den BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Green trains go slowly as a bus.",
+      pron: "griin treynz gou SLOUli ez ı bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as slowly as')."
+    },
+    {
+      en: "Green trains go more slowly than buses.",
+      pron: "griin treynz gou moor SLOUli den BAsız",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha yavaş gittiğini söyler."
+    },
+    {
+      en: "Green trains go as slowly as buses.",
+      pron: "griin treynz gou ez SLOUli ez BAsız",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki eylemin ('go') aynı yavaşlıkta gerçekleştiğini anlatırken 'as + yalın zarf + as' (as slowly as) kalıbı kullanılır.",
+  expEN: "Use 'as + base adverb + as' (as slowly as) to show that two actions happen at the same slow pace.",
+  expUA: "Для порівняння однакової дії вживається конструкція 'as + початковий прислівник + as' (as slowly as)."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Düzensiz Durum Zarfı (good → well)",
+  tr: "Küçük çocuk bugün okulda iyi oynar.",
+  ua: "Мале́нька дити́на сього́дні до́бре гра́є в шко́лі.",
+  uaPron: "maLENka dıTIna syoHODni DOBre HRAye v ŞKOli",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The young child plays well at school.",
+      pron: "dı yang çayld pleyz vel et skuul",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "The young child plays good at school.",
+      pron: "dı yang çayld pleyz gud et skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'good' bir sıfattır ve ismi niteler; 'plays' fiilini nitelemek için 'well' zarfı gerekir."
+    },
+    {
+      en: "The young child plays weller at school.",
+      pron: "dı yang çayld pleyz VElır et skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Zarf Hatası: 'well' düzensiz bir zarftır; '-er' eki almaz, karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "The young child plays goodly at school.",
+      pron: "dı yang çayld pleyz GUDli et skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: 'good' sıfatına '-ly' eklenmez; 'iyi bir şekilde' anlamındaki zarf 'well'dir."
+    },
+    {
+      en: "The young child plays better than me.",
+      pron: "dı yang çayld pleyz BEtır den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    }
+  ],
+  expTR: "Fiilin ('plays') nasıl yapıldığını anlatmak için sıfat ('good') değil, düzensiz durum zarfı olan 'well' kullanılır.",
+  expEN: "Use the irregular adverb 'well' instead of the adjective 'good' to describe how an action ('plays') is done.",
+  expUA: "Для опису дії ('plays') замість прикметника 'good' вживається неправильний прислівник 'well'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "O, senin kadar mutlu değil.",
+  ua: "Вона́ не така́ щасли́ва, як ти.",
+  uaPron: "voNA ne taKA şçasLIva, yak tı",
+  correctIndex: 2,
+  options: [
+    {
+      en: "She is not as happier as you.",
+      pron: "şii iz nat ez HEpiır ez yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-ier' almaz; 'happy' yalın kullanılmalıdır."
+    },
+    {
+      en: "She is not as happy than you.",
+      pron: "şii iz nat ez HEpi den yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "She is not as happy as you.",
+      pron: "şii iz nat ez HEpi ez yuu",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "She is not happy as you today.",
+      pron: "şii iz nat HEpi ez yuu tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as happy as')."
+    },
+    {
+      en: "She is happier than you right now.",
+      pron: "şii iz HEpiır den yuu rayt nau",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha mutlu olduğunu bildirir."
+    }
+  ],
+  expTR: "İki kişinin mutluluk bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as happy as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as happy as) to show that two people are not equally happy.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as happy as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu çanta seninki kadar büyüktür.",
+  ua: "Ця су́мка така́ ж вели́ка, як твоя́.",
+  uaPron: "tsya SUMka taKA j veLIka, yak tvoYA",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This bag is as bigger as yours.",
+      pron: "dis beg iz ez Bİgır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'big' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This bag is as big as yours.",
+      pron: "dis beg iz ez big ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This bag is as big than yours.",
+      pron: "dis beg iz ez big den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as big as' olur."
+    },
+    {
+      en: "This bag is big as your bag.",
+      pron: "dis beg iz big ez yor beg",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as big as' şeklindedir."
+    },
+    {
+      en: "This bag is bigger than your bag.",
+      pron: "dis beg iz Bİgır den yor beg",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki çantanın aynı boyutta olduğunu göstermek için 'as + yalın sıfat + as' (as big as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as big as) to show that two bags are the same size.",
+  expUA: "Для порівняння однакового розміру предметів вживається 'as + початковий прикметник + as' (as big as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu şehir dün kadar ılıktır.",
+  ua: "У цьо́му мі́сті так са́мо те́пло, як учо́ра.",
+  uaPron: "u TSOmu MİSti tak SAmo TEPlo, yak uÇOra",
+  correctIndex: 3,
+  options: [
+    {
+      en: "This city is as warmer as yesterday.",
+      pron: "dis Sİti iz ez VOORmır ez YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'warm' yalın kullanılmalıdır."
+    },
+    {
+      en: "This city is as warm than yesterday.",
+      pron: "dis Sİti iz ez voorm den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "This city is warm as yesterday here.",
+      pron: "dis Sİti iz voorm ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "This city is as warm as yesterday.",
+      pron: "dis Sİti iz ez voorm ez YEStırdey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This city is warmer than yesterday here.",
+      pron: "dis Sİti iz VOORmır den YEStırdey hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha ılık olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as warm as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as warm as) to compare two days with the same warm weather.",
+  expUA: "Для порівняння однакової теплої погоди двох днів вживається 'as + початковий прикметник + as' (as warm as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 18 (SORULAR: 86 - 90 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Benim arabam seninki kadar hızlı gider.",
+  ua: "Моя́ маши́на ї́де так са́мо шви́дко, як твоя́.",
+  uaPron: "moYA maŞIna Yİde tak SAmo ŞVIDko, yak tvoYA",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My car goes as faster as yours.",
+      pron: "may kaar gouz ez FAStır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-er' almaz; 'fast' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "My car goes as fast as yours.",
+      pron: "may kaar gouz ez fest ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My car goes as fast than yours.",
+      pron: "may kaar gouz ez fest den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "My car goes fast as your car.",
+      pron: "may kaar gouz fest ez yor kaar",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as fast as')."
+    },
+    {
+      en: "My car goes faster than your car.",
+      pron: "may kaar gouz FAStır den yor kaar",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha hızlı gittiğini söyler."
+    }
+  ],
+  expTR: "'Fast' hem sıfat hem zarf olarak kullanılır; iki aracın aynı hızda hareket ettiğini anlatırken 'as + yalın zarf + as' (as fast as) kalıbı kurulur.",
+  expEN: "'Fast' works as both an adjective and an adverb; use 'as fast as' to show equal speed.",
+  expUA: "'Fast' є і прикметником, і прислівником; для позначення однакової швидкості вживається 'as fast as'."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (-ly Zarfı: quickly)",
+  tr: "Arkadaşım parkta hızlı bir şekilde koşar.",
+  ua: "Мій друг шви́дко бі́гає в па́рку.",
+  uaPron: "miy druh ŞVIDko Bİhaye v PARku",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My friend runs quick in the park.",
+      pron: "may frend ranz kvik in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'quick' bir sıfattır ve ismi niteler; 'runs' fiilini nitelemek için 'quickly' zarfı gerekir."
+    },
+    {
+      en: "My friend runs quicklier in the park.",
+      pron: "may frend ranz KVİKliır in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar sonuna '-er' almaz ve karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My friend runs more quickly than me.",
+      pron: "may frend ranz moor KVİKli den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "My friend runs quickly in the park.",
+      pron: "may frend ranz KVİKli in dı paark",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My friend runs quicklies in the park.",
+      pron: "may frend ranz KVİKliiz in dı paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede zarflar çoğul '-s' eki almaz; doğrusu 'quickly' şeklindedir."
+    }
+  ],
+  expTR: "Fiilin ('runs') nasıl yapıldığını anlatmak için sıfatın ('quick') sonuna '-ly' eklenerek türetilen 'quickly' zarfı kullanılır.",
+  expEN: "Use the '-ly' adverb 'quickly' instead of the adjective 'quick' to describe how an action ('runs') happens.",
+  expUA: "Для опису дії ('runs') замість прикметника 'quick' вживається прислівник 'quickly'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "O, benim kadar yaşlı değil.",
+  ua: "Вона́ не така́ ста́рша, як я.",
+  uaPron: "voNA ne taKA STARşa, yak ya",
+  correctIndex: 0,
+  options: [
+    {
+      en: "She is not as old as me.",
+      pron: "şii iz nat ez ould ez mii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "She is not as older as me.",
+      pron: "şii iz nat ez OULdır ez mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-er' almaz; 'old' yalın kullanılmalıdır."
+    },
+    {
+      en: "She is not as old than me.",
+      pron: "şii iz nat ez ould den mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "She is not old as my friend.",
+      pron: "şii iz nat ould ez may frend",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as old as')."
+    },
+    {
+      en: "She is older than my friend today.",
+      pron: "şii iz OULdır den may frend tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha yaşlı olduğunu bildirir."
+    }
+  ],
+  expTR: "İki kişinin yaş bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as old as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as old as) to show that two people are not the same age.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as old as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu oda seninki kadar küçüktür.",
+  ua: "Ця кімна́та така́ ж мале́нька, як твоя́.",
+  uaPron: "tsya kimNAta taKA j maLENka, yak tvoYA",
+  correctIndex: 4,
+  options: [
+    {
+      en: "This room is as smaller as yours.",
+      pron: "dis ruum iz ez SMOOLır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'small' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This room is as small than yours.",
+      pron: "dis ruum iz ez smool den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as small as' olur."
+    },
+    {
+      en: "This room is small as your room.",
+      pron: "dis ruum iz smool ez yor ruum",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as small as' şeklindedir."
+    },
+    {
+      en: "This room is smaller than your room.",
+      pron: "dis ruum iz SMOOLır den yor ruum",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    },
+    {
+      en: "This room is as small as yours.",
+      pron: "dis ruum iz ez smool ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki odanın aynı küçüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as small as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as small as) to show that two rooms are equally small.",
+  expUA: "Для порівняння однакового розміру кімнат вживається 'as + початковий прикметник + as' (as small as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu şehir dün kadar soğuktur.",
+  ua: "У цьо́му мі́сті так са́мо хо́лодно, як учо́ра.",
+  uaPron: "u TSOmu MİSti tak SAmo HOlodno, yak uÇOra",
+  correctIndex: 2,
+  options: [
+    {
+      en: "This city is as colder as yesterday.",
+      pron: "dis Sİti iz ez KOULdır ez YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'cold' yalın kullanılmalıdır."
+    },
+    {
+      en: "This city is as cold than yesterday.",
+      pron: "dis Sİti iz ez kould den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "This city is as cold as yesterday.",
+      pron: "dis Sİti iz ez kould ez YEStırdey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This city is cold as yesterday here.",
+      pron: "dis Sİti iz kould ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "This city is colder than yesterday here.",
+      pron: "dis Sİti iz KOULdır den YEStırdey hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha soğuk olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as cold as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as cold as) to compare two days with the same cold temperature.",
+  expUA: "Для порівняння однакової холодної погоди двох днів вживається 'as + початковий прикметник + as' (as cold as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 19 (SORULAR: 91 - 95 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Sarı otobüs seninki kadar erken gelir.",
+  ua: "Жо́втий авто́бус приїжджа́є так са́мо ра́но, як твій.",
+  uaPron: "JOVtıy avTObus prıyijdJAye tak SAmo RAno, yak tviy",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The yellow bus comes as earlier today.",
+      pron: "dı YElou bas kamz ez ÖRliır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-ier' almaz; 'early' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "The yellow bus comes as early than yours.",
+      pron: "dı YElou bas kamz ez ÖRli den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "The yellow bus comes early as yours.",
+      pron: "dı YElou bas kamz ÖRli ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as early as')."
+    },
+    {
+      en: "The yellow bus comes as early as yours.",
+      pron: "dı YElou bas kamz ez ÖRli ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "The yellow bus comes earlier than yours.",
+      pron: "dı YElou bas kamz ÖRliır den yoorz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha erken geldiğini söyler."
+    }
+  ],
+  expTR: "İki eylemin ('comes') aynı erken vakitte gerçekleştiğini anlatırken 'as + yalın zarf + as' (as early as) kalıbı kullanılır.",
+  expEN: "Use 'as + base adverb + as' (as early as) to show that two actions happen at the same early time.",
+  expUA: "Для порівняння однакової дії вживається конструкція 'as + початковий прислівник + as' (as early as)."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Düzensiz Durum Zarfı (good → well)",
+  tr: "Erkek kardeşim bugün havuzda iyi yüzer.",
+  ua: "Мій брат сього́дні до́бре пла́ває в басе́йні.",
+  uaPron: "miy brat syoHODni DOBre PLAvaye v baSEYni",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My brother swims well in the pool.",
+      pron: "may BRAdır svimz vel in dı puul",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My brother swims good in the pool.",
+      pron: "may BRAdır svimz gud in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'good' bir sıfattır ve ismi niteler; 'swims' fiilini nitelemek için 'well' zarfı gerekir."
+    },
+    {
+      en: "My brother swims weller in the pool.",
+      pron: "may BRAdır svimz VElır in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Zarf Hatası: 'well' düzensiz bir zarftır; '-er' eki almaz, karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My brother swims goodly in the pool.",
+      pron: "may BRAdır svimz GUDli in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: 'good' sıfatına '-ly' eklenmez; 'iyi bir şekilde' anlamındaki zarf 'well'dir."
+    },
+    {
+      en: "My brother swims better than my friend.",
+      pron: "may BRAdır svimz BEtır den may frend",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    }
+  ],
+  expTR: "Fiilin ('swims') nasıl yapıldığını anlatmak için sıfat ('good') değil, düzensiz durum zarfı olan 'well' kullanılır.",
+  expEN: "Use the irregular adverb 'well' instead of the adjective 'good' to describe how an action ('swims') is done.",
+  expUA: "Для опису дії ('swims') замість прикметника 'good' вживається неправильний прислівник 'well'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "Arkadaşım senin kadar meşgul değil.",
+  ua: "Мій друг не таки́й за́йнятий, як ти.",
+  uaPron: "miy druh ne taKIY ZAYnyatıy, yak tı",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My friend is not as busier today.",
+      pron: "may frend iz nat ez Bİziır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-ier' almaz; 'busy' yalın kullanılmalıdır."
+    },
+    {
+      en: "My friend is not as busy than you.",
+      pron: "may frend iz nat ez Bİzi den yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "My friend is not busy as you.",
+      pron: "may frend iz nat Bİzi ez yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as busy as')."
+    },
+    {
+      en: "My friend is busier than you today.",
+      pron: "may frend iz Bİziır den yuu tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha meşgul olduğunu bildirir."
+    },
+    {
+      en: "My friend is not as busy as you.",
+      pron: "may frend iz nat ez Bİzi ez yuu",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki kişinin yoğunluk bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as busy as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as busy as) to show that two people are not equally busy.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as busy as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu mağaza seninki kadar büyüktür.",
+  ua: "Цей магази́н таки́й же вели́кий, як твій.",
+  uaPron: "tsey mahaZIN taKIY je veLIkıy, yak tviy",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This store is as bigger as yours.",
+      pron: "dis stoor iz ez Bİgır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'big' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This store is as big as yours.",
+      pron: "dis stoor iz ez big ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This store is as big than yours.",
+      pron: "dis stoor iz ez big den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as big as' olur."
+    },
+    {
+      en: "This store is big as your store.",
+      pron: "dis stoor iz big ez yor stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as big as' şeklindedir."
+    },
+    {
+      en: "This store is bigger than your store.",
+      pron: "dis stoor iz Bİgır den yor stoor",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki mağazanın aynı büyüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as big as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as big as) to show that two stores are the same size.",
+  expUA: "Для порівняння однакового розміру магазинів вживається 'as + початковий прикметник + as' (as big as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Yarın bugün kadar ılıktır.",
+  ua: "За́втра так са́мо те́пло, як сього́дні.",
+  uaPron: "ZAVtra tak SAmo TEPlo, yak syoHODni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Tomorrow is as warmer as today.",
+      pron: "tıMOOrou iz ez VOORmır ez tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'warm' yalın kullanılmalıdır."
+    },
+    {
+      en: "Tomorrow is as warm than today.",
+      pron: "tıMOOrou iz ez voorm den tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Tomorrow is as warm as today.",
+      pron: "tıMOOrou iz ez voorm ez tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Tomorrow is warm as today here.",
+      pron: "tıMOOrou iz voorm ez tıDEY hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "Tomorrow is warmer than today here.",
+      pron: "tıMOOrou iz VOORmır den tıDEY hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha ılık olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as warm as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as warm as) to compare two days with the same warm weather.",
+  expUA: "Для порівняння однакової теплої погоди двох днів вживається 'as + початковий прикметник + as' (as warm as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 20 (SORULAR: 96 - 100 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Kırmızı araba otobüsler kadar hızlı gider.",
+  ua: "Черво́на маши́на ї́де так са́мо шви́дко, як авто́буси.",
+  uaPron: "çerVOna maŞIna Yİde tak SAmo ŞVIDko, yak avTObusı",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The red car goes as faster today.",
+      pron: "dı red kaar gouz ez FAStır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-er' almaz; 'fast' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "The red car goes as fast than buses.",
+      pron: "dı red kaar gouz ez fest den BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "The red car goes fast as buses.",
+      pron: "dı red kaar gouz fest ez BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as fast as')."
+    },
+    {
+      en: "The red car goes faster than buses.",
+      pron: "dı red kaar gouz FAStır den BAsız",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha hızlı gittiğini söyler."
+    },
+    {
+      en: "The red car goes as fast as buses.",
+      pron: "dı red kaar gouz ez fest ez BAsız",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Fast' hem sıfat hem zarf olarak kullanılır; iki aracın aynı hızda hareket ettiğini anlatırken 'as + yalın zarf + as' (as fast as) kalıbı kurulur.",
+  expEN: "'Fast' works as both an adjective and an adverb; use 'as fast as' to show equal speed.",
+  expUA: "'Fast' є і прикметником, і прислівником; для позначення однакової швидкості вживається 'as fast as'."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (-ly Zarfı: quickly)",
+  tr: "Erkek kardeşim bugün okulda hızlı koşar.",
+  ua: "Мій брат сього́дні шви́дко бі́гає в шко́лі.",
+  uaPron: "miy brat syoHODni ŞVIDko Bİhaye v ŞKOli",
+  correctIndex: 2,
+  options: [
+    {
+      en: "My brother runs quick at school today.",
+      pron: "may BRAdır ranz kvik et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'quick' bir sıfattır ve ismi niteler; 'runs' fiilini nitelemek için 'quickly' zarfı gerekir."
+    },
+    {
+      en: "My brother runs quicklier at school today.",
+      pron: "may BRAdır ranz KVİKliır et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar sonuna '-er' almaz ve karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My brother runs quickly at school today.",
+      pron: "may BRAdır ranz KVİKli et skuul tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My brother runs more quickly than me.",
+      pron: "may BRAdır ranz moor KVİKli den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "My brother runs quicklies at school today.",
+      pron: "may BRAdır ranz KVİKliiz et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede zarflar çoğul '-s' eki almaz; doğrusu 'quickly' şeklindedir."
+    }
+  ],
+  expTR: "Fiilin ('runs') nasıl yapıldığını anlatmak için sıfatın ('quick') sonuna '-ly' eklenerek türetilen 'quickly' zarfı kullanılır.",
+  expEN: "Use the '-ly' adverb 'quickly' instead of the adjective 'quick' to describe how an action ('runs') happens.",
+  expUA: "Для опису дії ('runs') замість прикметника 'quick' вживається прислівник 'quickly'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "O, benim kadar uzun değil.",
+  ua: "Вона́ не така́ висо́ка, як я.",
+  uaPron: "voNA ne taKA vıSOka, yak ya",
+  correctIndex: 0,
+  options: [
+    {
+      en: "She is not as tall as me.",
+      pron: "şii iz nat ez tool ez mii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "She is not as taller as me.",
+      pron: "şii iz nat ez TOOLır ez mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-er' almaz; 'tall' yalın kullanılmalıdır."
+    },
+    {
+      en: "She is not as tall than me.",
+      pron: "şii iz nat ez tool den mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "She is not tall as my friend.",
+      pron: "şii iz nat tool ez may frend",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as tall as')."
+    },
+    {
+      en: "She is taller than my friend today.",
+      pron: "şii iz TOOLır den may frend tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha uzun olduğunu bildirir."
+    }
+  ],
+  expTR: "İki kişinin boy bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as tall as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as tall as) to show that two people are not the same height.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as tall as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu saat seninki kadar yenidir.",
+  ua: "Цей годи́нник таки́й же нови́й, як твій.",
+  uaPron: "tsey hoDINnık taKIY je noVIY, yak tviy",
+  correctIndex: 3,
+  options: [
+    {
+      en: "This watch is as newer as yours.",
+      pron: "dis vaç iz ez NYUUır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'new' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This watch is as new than yours.",
+      pron: "dis vaç iz ez nyuu den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as new as' olur."
+    },
+    {
+      en: "This watch is new as your watch.",
+      pron: "dis vaç iz nyuu ez yor vaç",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as new as' şeklindedir."
+    },
+    {
+      en: "This watch is as new as yours.",
+      pron: "dis vaç iz ez nyuu ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This watch is newer than your watch.",
+      pron: "dis vaç iz NYUUır den yor vaç",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki saatin aynı derecede yeni olduğunu göstermek için 'as + yalın sıfat + as' (as new as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as new as) to show that two watches are equally new.",
+  expUA: "Для порівняння однакових ознак предметів вживається 'as + початковий прикметник + as' (as new as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu kasaba dün kadar soğuktur.",
+  ua: "У цьо́му місте́чку так са́мо хо́лодно, як учо́ра.",
+  uaPron: "u TSOmu misTEÇku tak SAmo HOlodno, yak uÇOra",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This town is as colder as yesterday.",
+      pron: "dis taun iz ez KOULdır ez YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'cold' yalın kullanılmalıdır."
+    },
+    {
+      en: "This town is as cold as yesterday.",
+      pron: "dis taun iz ez kould ez YEStırdey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This town is as cold than yesterday.",
+      pron: "dis taun iz ez kould den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "This town is cold as yesterday here.",
+      pron: "dis taun iz kould ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "This town is colder than yesterday here.",
+      pron: "dis taun iz KOULdır den YEStırdey hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha soğuk olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as cold as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as cold as) to compare two days with the same cold temperature.",
+  expUA: "Для порівняння однакової холодної погоди двох днів вживається 'as + початковий прикметник + as' (as cold as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 21 (SORULAR: 101 - 105 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Sarı tren seninki kadar erken gelir.",
+  ua: "Жо́втий по́тяг приїжджа́є так са́мо ра́но, як твій.",
+  uaPron: "JOVtıy POtyah prıyijdJAye tak SAmo RAno, yak tviy",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The yellow train comes as earlier today.",
+      pron: "dı YElou treyn kamz ez ÖRliır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-ier' almaz; 'early' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "The yellow train comes as early than yours.",
+      pron: "dı YElou treyn kamz ez ÖRli den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "The yellow train comes as early as yours.",
+      pron: "dı YElou treyn kamz ez ÖRli ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "The yellow train comes early as yours.",
+      pron: "dı YElou treyn kamz ÖRli ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as early as')."
+    },
+    {
+      en: "The yellow train comes earlier than yours.",
+      pron: "dı YElou treyn kamz ÖRliır den yoorz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha erken geldiğini söyler."
+    }
+  ],
+  expTR: "İki eylemin ('comes') aynı erken vakitte gerçekleştiğini anlatırken 'as + yalın zarf + as' (as early as) kalıbı kullanılır.",
+  expEN: "Use 'as + base adverb + as' (as early as) to show that two actions happen at the same early time.",
+  expUA: "Для порівняння однакової дії вживається конструкція 'as + початковий прислівник + as' (as early as)."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Düzensiz Durum Zarfı (good → well)",
+  tr: "Arkadaşım bugün havuzda iyi yüzer.",
+  ua: "Мій друг сього́дні до́бре пла́ває в басе́йні.",
+  uaPron: "miy druh syoHODni DOBre PLAvaye v baSEYni",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My friend swims well in the pool.",
+      pron: "may frend svimz vel in dı puul",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My friend swims good in the pool.",
+      pron: "may frend svimz gud in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'good' bir sıfattır ve ismi niteler; 'swims' fiilini nitelemek için 'well' zarfı gerekir."
+    },
+    {
+      en: "My friend swims weller in the pool.",
+      pron: "may frend svimz VElır in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Zarf Hatası: 'well' düzensiz bir zarftır; '-er' eki almaz, karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My friend swims goodly in the pool.",
+      pron: "may frend svimz GUDli in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: 'good' sıfatına '-ly' eklenmez; 'iyi bir şekilde' anlamındaki zarf 'well'dir."
+    },
+    {
+      en: "My friend swims better than my brother.",
+      pron: "may frend svimz BEtır den may BRAdır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    }
+  ],
+  expTR: "Fiilin ('swims') nasıl yapıldığını anlatmak için sıfat ('good') değil, düzensiz durum zarfı olan 'well' kullanılır.",
+  expEN: "Use the irregular adverb 'well' instead of the adjective 'good' to describe how an action ('swims') is done.",
+  expUA: "Для опису дії ('swims') замість прикметника 'good' вживається неправильний прислівник 'well'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "Erkek kardeşim senin kadar meşgul değil.",
+  ua: "Мій брат не таки́й за́йнятий, як ти.",
+  uaPron: "miy brat ne taKIY ZAYnyatıy, yak tı",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My brother is not as busier today.",
+      pron: "may BRAdır iz nat ez Bİziır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-ier' almaz; 'busy' yalın kullanılmalıdır."
+    },
+    {
+      en: "My brother is not as busy than you.",
+      pron: "may BRAdır iz nat ez Bİzi den yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "My brother is not busy as you.",
+      pron: "may BRAdır iz nat Bİzi ez yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as busy as')."
+    },
+    {
+      en: "My brother is busier than you today.",
+      pron: "may BRAdır iz Bİziır den yuu tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha meşgul olduğunu bildirir."
+    },
+    {
+      en: "My brother is not as busy as you.",
+      pron: "may BRAdır iz nat ez Bİzi ez yuu",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki kişinin yoğunluk bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as busy as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as busy as) to show that two people are not equally busy.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as busy as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu şapka seninki kadar büyüktür.",
+  ua: "Цей капелю́х таки́й же вели́кий, як твій.",
+  uaPron: "tsey kapeLYUH taKIY je veLIkıy, yak tviy",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This hat is as bigger as yours.",
+      pron: "dis het iz ez Bİgır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'big' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This hat is as big as yours.",
+      pron: "dis het iz ez big ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This hat is as big than yours.",
+      pron: "dis het iz ez big den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as big as' olur."
+    },
+    {
+      en: "This hat is big as your hat.",
+      pron: "dis het iz big ez yor het",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as big as' şeklindedir."
+    },
+    {
+      en: "This hat is bigger than your hat.",
+      pron: "dis het iz Bİgır den yor het",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki şapkanın aynı büyüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as big as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as big as) to show that two hats are the same size.",
+  expUA: "Для порівняння однакового розміру речей вживається 'as + початковий прикметник + as' (as big as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Yarın bugün kadar ılıktır.",
+  ua: "За́втра так са́мо те́пло, як сього́дні.",
+  uaPron: "ZAVtra tak SAmo TEPlo, yak syoHODni",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Tomorrow is as warmer as today.",
+      pron: "tıMOOrou iz ez VOORmır ez tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'warm' yalın kullanılmalıdır."
+    },
+    {
+      en: "Tomorrow is as warm than today.",
+      pron: "tıMOOrou iz ez voorm den tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Tomorrow is warm as today here.",
+      pron: "tıMOOrou iz voorm ez tıDEY hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "Tomorrow is as warm as today.",
+      pron: "tıMOOrou iz ez voorm ez tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Tomorrow is warmer than today here.",
+      pron: "tıMOOrou iz VOORmır den tıDEY hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha ılık olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as warm as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as warm as) to compare two days with the same warm weather.",
+  expUA: "Для порівняння однакової теплої погоди двох днів вживається 'as + початковий прикметник + as' (as warm as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 22 (SORULAR: 106 - 110 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Eski trenler otobüsler kadar hızlı gider.",
+  ua: "Старі́ по́тяги ї́здять так са́мо шви́дко, як авто́буси.",
+  uaPron: "staRİ POtyahı YİZdyat tak SAmo ŞVIDko, yak avTObusı",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Old trains go as fast as buses.",
+      pron: "ould treynz gou ez fest ez BAsız",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Old trains go as faster as buses.",
+      pron: "ould treynz gou ez FAStır ez BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-er' almaz; 'fast' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "Old trains go as fast than buses.",
+      pron: "ould treynz gou ez fest den BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Old trains go fast as new buses.",
+      pron: "ould treynz gou fest ez nyuu BAsız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as fast as')."
+    },
+    {
+      en: "Old trains go faster than new buses.",
+      pron: "ould treynz gou FAStır den nyuu BAsız",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha hızlı gittiğini söyler."
+    }
+  ],
+  expTR: "'Fast' hem sıfat hem zarf olarak kullanılır; iki aracın aynı hızda hareket ettiğini anlatırken 'as + yalın zarf + as' (as fast as) kalıbı kurulur.",
+  expEN: "'Fast' works as both an adjective and an adverb; use 'as fast as' to show equal speed.",
+  expUA: "'Fast' є і прикметником, і прислівником; для позначення однакової швидкості вживається 'as fast as'."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (-ly Zarfı: quietly)",
+  tr: "Çocuk bugün sınıfta sessiz bir şekilde okur.",
+  ua: "Дити́на сього́дні ти́хо чита́є в кла́сі.",
+  uaPron: "dıTIna syoHODni TIho çıTAye v KLAsi",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The child reads quiet in class today.",
+      pron: "dı çayld riidz KVAYıt in kles tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'quiet' bir sıfattır ve ismi niteler; 'reads' fiilini nitelemek için 'quietly' zarfı gerekir."
+    },
+    {
+      en: "The child reads quietlier in class today.",
+      pron: "dı çayld riidz KVAYıtliır in kles tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar sonuna '-er' almaz ve karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "The child reads more quietly than me.",
+      pron: "dı çayld riidz moor KVAYıtli den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "The child reads quietlies in class today.",
+      pron: "dı çayld riidz KVAYıtliiz in kles tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede zarflar çoğul '-s' eki almaz; doğrusu 'quietly' şeklindedir."
+    },
+    {
+      en: "The child reads quietly in class today.",
+      pron: "dı çayld riidz KVAYıtli in kles tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Fiilin ('reads') nasıl yapıldığını anlatmak için sıfatın ('quiet') sonuna '-ly' eklenerek türetilen 'quietly' zarfı kullanılır.",
+  expEN: "Use the '-ly' adverb 'quickly/quietly' instead of the adjective 'quiet' to describe how an action ('reads') happens.",
+  expUA: "Для опису дії ('reads') замість прикметника 'quiet' вживається прислівник 'quietly'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "Arkadaşım kız kardeşim kadar yaşlı değil.",
+  ua: "Мій друг не таки́й ста́рший, як моя́ сестра́.",
+  uaPron: "miy druh ne taKIY STARşıy, yak moYA seSTRA",
+  correctIndex: 2,
+  options: [
+    {
+      en: "My friend is not as older as her.",
+      pron: "may frend iz nat ez OULdır ez hör",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-er' almaz; 'old' yalın kullanılmalıdır."
+    },
+    {
+      en: "My friend is not as old than her.",
+      pron: "may frend iz nat ez ould den hör",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "My friend is not as old as her.",
+      pron: "may frend iz nat ez ould ez hör",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My friend is not old as my sister.",
+      pron: "may frend iz nat ould ez may SİStır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as old as')."
+    },
+    {
+      en: "My friend is older than my sister.",
+      pron: "may frend iz OULdır den may SİStır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha yaşlı olduğunu bildirir."
+    }
+  ],
+  expTR: "İki kişinin yaş bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as old as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as old as) to show that two people are not the same age.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as old as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu gömlek seninki kadar küçüktür.",
+  ua: "Ця соро́чка така́ ж мале́нька, як твоя́.",
+  uaPron: "tsya soROÇka taKA j maLENka, yak tvoYA",
+  correctIndex: 3,
+  options: [
+    {
+      en: "This shirt is as smaller as yours.",
+      pron: "dis şört iz ez SMOOLır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'small' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This shirt is as small than yours.",
+      pron: "dis şört iz ez smool den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as small as' olur."
+    },
+    {
+      en: "This shirt is small as your shirt.",
+      pron: "dis şört iz smool ez yor şört",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as small as' şeklindedir."
+    },
+    {
+      en: "This shirt is as small as yours.",
+      pron: "dis şört iz ez smool ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This shirt is smaller than your shirt.",
+      pron: "dis şört iz SMOOLır den yor şört",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki gömleğin aynı küçüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as small as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as small as) to show that two shirts are equally small.",
+  expUA: "Для порівняння однакового розміру одягу вживається 'as + початковий прикметник + as' (as small as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu şehir dün kadar soğuktur.",
+  ua: "У цьо́му мі́сті так са́мо хо́лодно, як учо́ра.",
+  uaPron: "u TSOmu MİSti tak SAmo HOlodno, yak uÇOra",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This city is as colder as yesterday.",
+      pron: "dis Sİti iz ez KOULdır ez YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'cold' yalın kullanılmalıdır."
+    },
+    {
+      en: "This city is as cold as yesterday.",
+      pron: "dis Sİti iz ez kould ez YEStırdey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This city is as cold than yesterday.",
+      pron: "dis Sİti iz ez kould den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "This city is cold as yesterday here.",
+      pron: "dis Sİti iz kould ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "This city is colder than yesterday here.",
+      pron: "dis Sİti iz KOULdır den YEStırdey hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha soğuk olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as cold as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as cold as) to compare two days with the same cold temperature.",
+  expUA: "Для порівняння однакової холодної погоди двох днів вживається 'as + початковий прикметник + as' (as cold as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 23 (SORULAR: 111 - 115 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Mavi tren seninki kadar geç gelir.",
+  ua: "Си́ній по́тяг приїжджа́є так са́мо пі́зно, як твій.",
+  uaPron: "SIniy POtyah prıyijdJAye tak SAmo PİZno, yak tviy",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The blue train comes as later today.",
+      pron: "dı bluu treyn kamz ez LEYtır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-er' almaz; 'late' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "The blue train comes as late than yours.",
+      pron: "dı bluu treyn kamz ez leyt den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "The blue train comes late as yours.",
+      pron: "dı bluu treyn kamz leyt ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as early/late as')."
+    },
+    {
+      en: "The blue train comes as late as yours.",
+      pron: "dı bluu treyn kamz ez leyt ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "The blue train comes later than yours.",
+      pron: "dı bluu treyn kamz LEYtır den yoorz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha geç geldiğini söyler."
+    }
+  ],
+  expTR: "İki eylemin ('comes') aynı geç vakitte gerçekleştiğini anlatırken 'as + yalın zarf + as' (as late as) kalıbı kullanılır.",
+  expEN: "Use 'as + base adverb + as' (as late as) to show that two actions happen at the same late time.",
+  expUA: "Для порівняння однакової дії вживається конструкція 'as + початковий прислівник + as' (as late as)."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (-ly Zarfı: happily)",
+  tr: "Erkek kardeşim evde mutlu bir şekilde oynar.",
+  ua: "Мій брат щасли́во гра́ється вдо́ма.",
+  uaPron: "miy brat şçasLIvo HRAyetsya VDOma",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My brother plays happy at home.",
+      pron: "may BRAdır pleyz HEpi et houm",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'happy' bir sıfattır ve ismi niteler; 'plays' fiilini nitelemek için 'happily' zarfı gerekir."
+    },
+    {
+      en: "My brother plays happily at home.",
+      pron: "may BRAdır pleyz HEpili et houm",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My brother plays happyly at home.",
+      pron: "may BRAdır pleyz HEpili et houm",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlar '-ly' alırken 'y' düşer ve 'i' olur ('happily')."
+    },
+    {
+      en: "My brother plays more happily than me.",
+      pron: "may BRAdır pleyz moor HEpili den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "My brother plays happilies at home.",
+      pron: "may BRAdır pleyz HEpiliiz et houm",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede zarflar çoğul '-s' eki almaz; doğrusu 'happily' şeklindedir."
+    }
+  ],
+  expTR: "Fiilin ('plays') nasıl yapıldığını anlatmak için 'happy' sıfatının sonundaki 'y' harfi 'i'ye dönüştürülerek 'happily' zarfı kullanılır.",
+  expEN: "Change 'y' to 'i' and add '-ly' to form the adverb 'happily' to describe how an action ('plays') happens.",
+  expUA: "Для опису дії ('plays') від прикметника 'happy' утворюється прислівник 'happily'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "O, senin kadar uzun değil.",
+  ua: "Він не таки́й висо́кий, як ти.",
+  uaPron: "vin ne taKIY vıSOkıy, yak tı",
+  correctIndex: 4,
+  options: [
+    {
+      en: "He is not as taller as you.",
+      pron: "hii iz nat ez TOOLır ez yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-er' almaz; 'tall' yalın kullanılmalıdır."
+    },
+    {
+      en: "He is not as tall than you.",
+      pron: "hii iz nat ez tool den yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "He is not tall as you today.",
+      pron: "hii iz nat tool ez yuu tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as tall as')."
+    },
+    {
+      en: "He is taller than you right now.",
+      pron: "hii iz TOOLır den yuu rayt nau",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha uzun olduğunu bildirir."
+    },
+    {
+      en: "He is not as tall as you.",
+      pron: "hii iz nat ez tool ez yuu",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki kişinin boy bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as tall as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as tall as) to show that two people are not the same height.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as tall as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu oda seninki kadar büyüktür.",
+  ua: "Ця кімна́та така́ ж вели́ка, як твоя́.",
+  uaPron: "tsya kimNAta taKA j veLIka, yak tvoYA",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This room is as big as yours.",
+      pron: "dis ruum iz ez big ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This room is as bigger as yours.",
+      pron: "dis ruum iz ez Bİgır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'big' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This room is as big than yours.",
+      pron: "dis ruum iz ez big den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as big as' olur."
+    },
+    {
+      en: "This room is big as your room.",
+      pron: "dis ruum iz big ez yor ruum",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as big as' şeklindedir."
+    },
+    {
+      en: "This room is bigger than your room.",
+      pron: "dis ruum iz Bİgır den yor ruum",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki odanın aynı büyüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as big as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as big as) to show that two rooms are the same size.",
+  expUA: "Для порівняння однакового розміру кімнат вживається 'as + початковий прикметник + as' (as big as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Yarın bugün kadar ılıktır.",
+  ua: "За́втра так са́мо те́пло, як сього́дні.",
+  uaPron: "ZAVtra tak SAmo TEPlo, yak syoHODni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Tomorrow is as warmer as today.",
+      pron: "tıMOOrou iz ez VOORmır ez tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'warm' yalın kullanılmalıdır."
+    },
+    {
+      en: "Tomorrow is as warm than today.",
+      pron: "tıMOOrou iz ez voorm den tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Tomorrow is as warm as today.",
+      pron: "tıMOOrou iz ez voorm ez tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Tomorrow is warm as today here.",
+      pron: "tıMOOrou iz voorm ez tıDEY hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "Tomorrow is warmer than today here.",
+      pron: "tıMOOrou iz VOORmır den tıDEY hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha ılık olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as warm as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as warm as) to compare two days with the same warm weather.",
+  expUA: "Для порівняння однакової теплої погоди двох днів вживається 'as + початковий прикметник + as' (as warm as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 24 (SORULAR: 116 - 120 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Sarı arabalar trenler kadar hızlı gider.",
+  ua: "Жо́вті маши́ни ї́здять так са́мо шви́дко, як по́тяги.",
+  uaPron: "JOVti maŞInı YİZdyat tak SAmo ŞVIDko, yak POtyahı",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Yellow cars go as faster as trains.",
+      pron: "YElou kaarz gou ez FAStır ez treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-er' almaz; 'fast' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "Yellow cars go as fast as trains.",
+      pron: "YElou kaarz gou ez fest ez treynz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Yellow cars go as fast than trains.",
+      pron: "YElou kaarz gou ez fest den treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Yellow cars go fast as old trains.",
+      pron: "YElou kaarz gou fest ez ould treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as fast as')."
+    },
+    {
+      en: "Yellow cars go faster than old trains.",
+      pron: "YElou kaarz gou FAStır den ould treynz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha hızlı gittiğini söyler."
+    }
+  ],
+  expTR: "'Fast' hem sıfat hem zarf olarak kullanılır; iki aracın aynı hızda hareket ettiğini anlatırken 'as + yalın zarf + as' (as fast as) kalıbı kurulur.",
+  expEN: "'Fast' works as both an adjective and an adverb; use 'as fast as' to show equal speed.",
+  expUA: "'Fast' є і прикметником, і прислівником; для позначення однакової швидкості вживається 'as fast as'."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (-ly Zarfı: loudly)",
+  tr: "Çocuk bugün okulda yüksek sesle konuşur.",
+  ua: "Дити́на сього́дні го́лосно говори́ть у шко́лі.",
+  uaPron: "dıTIna syoHODni HOlosno hoVOrit u ŞKOli",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The child speaks loud at school today.",
+      pron: "dı çayld spiiks laud et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'loud' bir sıfattır ve ismi niteler; 'speaks' fiilini nitelemek için 'loudly' zarfı gerekir."
+    },
+    {
+      en: "The child speaks loudlier at school today.",
+      pron: "dı çayld spiiks LAUDliır et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar sonuna '-er' almaz ve karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "The child speaks more loudly than me.",
+      pron: "dı çayld spiiks moor LAUDli den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "The child speaks loudlies at school today.",
+      pron: "dı çayld spiiks LAUDliiz et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede zarflar çoğul '-s' eki almaz; doğrusu 'loudly' şeklindedir."
+    },
+    {
+      en: "The child speaks loudly at school today.",
+      pron: "dı çayld spiiks LAUDli et skuul tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Fiilin ('speaks') nasıl yapıldığını anlatmak için sıfatın ('loud') sonuna '-ly' eklenerek türetilen 'loudly' zarfı kullanılır.",
+  expEN: "Use the '-ly' adverb 'loudly' instead of the adjective 'loud' to describe how an action ('speaks') happens.",
+  expUA: "Для опису дії ('speaks') замість прикметника 'loud' вживається прислівник 'loudly'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "Arkadaşım kız kardeşim kadar meşgul değil.",
+  ua: "Мій друг не таки́й за́йнятий, як моя́ сестра́.",
+  uaPron: "miy druh ne taKIY ZAYnyatıy, yak moYA seSTRA",
+  correctIndex: 2,
+  options: [
+    {
+      en: "My friend is not as busier as her.",
+      pron: "may frend iz nat ez Bİziır ez hör",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-ier' almaz; 'busy' yalın kullanılmalıdır."
+    },
+    {
+      en: "My friend is not as busy than her.",
+      pron: "may frend iz nat ez Bİzi den hör",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "My friend is not as busy as her.",
+      pron: "may frend iz nat ez Bİzi ez hör",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My friend is not busy as my sister.",
+      pron: "may frend iz nat Bİzi ez may SİStır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as busy as')."
+    },
+    {
+      en: "My friend is busier than my sister.",
+      pron: "may frend iz Bİziır den may SİStır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha meşgul olduğunu bildirir."
+    }
+  ],
+  expTR: "İki kişinin yoğunluk bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as busy as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as busy as) to show that two people are not equally busy.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as busy as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu gömlek seninki kadar küçüktür.",
+  ua: "Ця соро́чка така́ ж мале́нька, як твоя́.",
+  uaPron: "tsya soROÇka taKA j maLENka, yak tvoYA",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This shirt is as small as yours.",
+      pron: "dis şört iz ez smool ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This shirt is as smaller as yours.",
+      pron: "dis şört iz ez SMOOLır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'small' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This shirt is as small than yours.",
+      pron: "dis şört iz ez smool den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as small as' olur."
+    },
+    {
+      en: "This shirt is small as your shirt.",
+      pron: "dis şört iz smool ez yor şört",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as small as' şeklindedir."
+    },
+    {
+      en: "This shirt is smaller than your shirt.",
+      pron: "dis şört iz SMOOLır den yor şört",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki gömleğin aynı küçüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as small as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as small as) to show that two shirts are equally small.",
+  expUA: "Для порівняння однакового розміру одягу вживається 'as + початковий прикметник + as' (as small as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu şehir dün kadar soğuktur.",
+  ua: "У цьо́му мі́сті так са́мо хо́лодно, як учо́ра.",
+  uaPron: "u TSOmu MİSti tak SAmo HOlodno, yak uÇOra",
+  correctIndex: 3,
+  options: [
+    {
+      en: "This city is as colder as yesterday.",
+      pron: "dis Sİti iz ez KOULdır ez YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'cold' yalın kullanılmalıdır."
+    },
+    {
+      en: "This city is as cold than yesterday.",
+      pron: "dis Sİti iz ez kould den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "This city is cold as yesterday here.",
+      pron: "dis Sİti iz kould ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "This city is as cold as yesterday.",
+      pron: "dis Sİti iz ez kould ez YEStırdey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This city is colder than yesterday here.",
+      pron: "dis Sİti iz KOULdır den YEStırdey hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha soğuk olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as cold as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as cold as) to compare two days with the same cold temperature.",
+  expUA: "Для порівняння однакової холодної погоди двох днів вживається 'as + початковий прикметник + as' (as cold as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 25 (SORULAR: 121 - 125 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Yeşil otobüs seninki kadar erken gelir.",
+  ua: "Зеле́ний авто́бус приїжджа́є так са́мо ра́но, як твій.",
+  uaPron: "zeLEnıy avTObus prıyijdJAye tak SAmo RAno, yak tviy",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The green bus comes as earlier today.",
+      pron: "dı griin bas kamz ez ÖRliır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-ier' almaz; 'early' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "The green bus comes as early than yours.",
+      pron: "dı griin bas kamz ez ÖRli den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "The green bus comes early as yours.",
+      pron: "dı griin bas kamz ÖRli ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as early as')."
+    },
+    {
+      en: "The green bus comes as early as yours.",
+      pron: "dı griin bas kamz ez ÖRli ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "The green bus comes earlier than yours.",
+      pron: "dı griin bas kamz ÖRliır den yoorz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha erken geldiğini söyler."
+    }
+  ],
+  expTR: "İki eylemin ('comes') aynı erken vakitte gerçekleştiğini anlatırken 'as + yalın zarf + as' (as early as) kalıbı kullanılır.",
+  expEN: "Use 'as + base adverb + as' (as early as) to show that two actions happen at the same early time.",
+  expUA: "Для порівняння однакової дії вживається конструкція 'as + початковий прислівник + as' (as early as)."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Düzensiz Durum Zarfı (good → well)",
+  tr: "Erkek kardeşim bugün havuzda iyi yüzer.",
+  ua: "Мій брат сього́дні до́бре пла́ває в басе́йні.",
+  uaPron: "miy brat syoHODni DOBre PLAvaye v baSEYni",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My brother swims good in the pool.",
+      pron: "may BRAdır svimz gud in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'good' bir sıfattır ve ismi niteler; 'swims' fiilini nitelemek için 'well' zarfı gerekir."
+    },
+    {
+      en: "My brother swims well in the pool.",
+      pron: "may BRAdır svimz vel in dı puul",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My brother swims weller in the pool.",
+      pron: "may BRAdır svimz VElır in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Zarf Hatası: 'well' düzensiz bir zarftır; '-er' eki almaz, karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My brother swims goodly in the pool.",
+      pron: "may BRAdır svimz GUDli in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: 'good' sıfatına '-ly' eklenmez; 'iyi bir şekilde' anlamındaki zarf 'well'dir."
+    },
+    {
+      en: "My brother swims better than my friend.",
+      pron: "may BRAdır svimz BEtır den may frend",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    }
+  ],
+  expTR: "Fiilin ('swims') nasıl yapıldığını anlatmak için sıfat ('good') değil, düzensiz durum zarfı olan 'well' kullanılır.",
+  expEN: "Use the irregular adverb 'well' instead of the adjective 'good' to describe how an action ('swims') is done.",
+  expUA: "Для опису дії ('swims') замість прикметника 'good' вживається неправильний прислівник 'well'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "O, benim kadar uzun değil.",
+  ua: "Він не таки́й висо́кий, як я.",
+  uaPron: "vin ne taKIY vıSOkıy, yak ya",
+  correctIndex: 4,
+  options: [
+    {
+      en: "He is not as taller as me.",
+      pron: "hii iz nat ez TOOLır ez mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-er' almaz; 'tall' yalın kullanılmalıdır."
+    },
+    {
+      en: "He is not as tall than me.",
+      pron: "hii iz nat ez tool den mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "He is not tall as my friend.",
+      pron: "hii iz nat tool ez may frend",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as tall as')."
+    },
+    {
+      en: "He is taller than my friend today.",
+      pron: "hii iz TOOLır den may frend tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha uzun olduğunu bildirir."
+    },
+    {
+      en: "He is not as tall as me.",
+      pron: "hii iz nat ez tool ez mii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki kişinin boy bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as tall as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as tall as) to show that two people are not the same height.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as tall as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu telefon seninki kadar yenidir.",
+  ua: "Цей телефо́н таки́й же нови́й, як твій.",
+  uaPron: "tsey teleFON taKIY je noVIY, yak tviy",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This phone is as new as yours.",
+      pron: "dis foun iz ez nyuu ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This phone is as newer as yours.",
+      pron: "dis foun iz ez NYUUır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'new' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This phone is as new than yours.",
+      pron: "dis foun iz ez nyuu den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as new as' olur."
+    },
+    {
+      en: "This phone is new as your phone.",
+      pron: "dis foun iz nyuu ez yor foun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as new as' şeklindedir."
+    },
+    {
+      en: "This phone is newer than your phone.",
+      pron: "dis foun iz NYUUır den yor foun",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki telefonun aynı derecede yeni olduğunu göstermek için 'as + yalın sıfat + as' (as new as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as new as) to show that two phones are equally new.",
+  expUA: "Для порівняння однакових ознак предметів вживається 'as + початковий прикметник + as' (as new as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Yarın bugün kadar ılıktır.",
+  ua: "За́втра так са́мо те́пло, як сього́дні.",
+  uaPron: "ZAVtra tak SAmo TEPlo, yak syoHODni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Tomorrow is as warmer as today.",
+      pron: "tıMOOrou iz ez VOORmır ez tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'warm' yalın kullanılmalıdır."
+    },
+    {
+      en: "Tomorrow is as warm than today.",
+      pron: "tıMOOrou iz ez voorm den tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Tomorrow is as warm as today.",
+      pron: "tıMOOrou iz ez voorm ez tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Tomorrow is warm as today here.",
+      pron: "tıMOOrou iz voorm ez tıDEY hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "Tomorrow is warmer than today here.",
+      pron: "tıMOOrou iz VOORmır den tıDEY hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha ılık olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as warm as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as warm as) to compare two days with the same warm weather.",
+  expUA: "Для порівняння однакової теплої погоди двох днів вживається 'as + початковий прикметник + as' (as warm as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: EK PAKET 26 (SORULAR: 126 - 130 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Mavi arabalar trenler kadar hızlı gider.",
+  ua: "Си́ні маши́ни ї́здять так са́мо шви́дко, як по́тяги.",
+  uaPron: "SIni maŞInı YİZdyat tak SAmo ŞVIDko, yak POtyahı",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Blue cars go as faster as trains.",
+      pron: "bluu kaarz gou ez FAStır ez treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-er' almaz; 'fast' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "Blue cars go as fast than trains.",
+      pron: "bluu kaarz gou ez fest den treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Blue cars go fast as old trains.",
+      pron: "bluu kaarz gou fest ez ould treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as fast as')."
+    },
+    {
+      en: "Blue cars go faster than old trains.",
+      pron: "bluu kaarz gou FAStır den ould treynz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha hızlı gittiğini söyler."
+    },
+    {
+      en: "Blue cars go as fast as trains.",
+      pron: "bluu kaarz gou ez fest ez treynz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Fast' hem sıfat hem zarf olarak kullanılır; iki aracın aynı hızda hareket ettiğini anlatırken 'as + yalın zarf + as' (as fast as) kalıbı kurulur.",
+  expEN: "'Fast' works as both an adjective and an adverb; use 'as fast as' to show equal speed.",
+  expUA: "'Fast' є і прикметником, і прислівником; для позначення однакової швидкості вживається 'as fast as'."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (-ly Zarfı: slowly)",
+  tr: "Arkadaşım okulda yavaş bir şekilde yürür.",
+  ua: "Мій друг пові́льно йде в шко́лі.",
+  uaPron: "miy druh poVİLno yde v ŞKOli",
+  correctIndex: 2,
+  options: [
+    {
+      en: "My friend walks slow at school today.",
+      pron: "may frend vooks slou et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'slow' bir sıfattır ve ismi niteler; 'walks' fiilini nitelemek için 'slowly' zarfı gerekir."
+    },
+    {
+      en: "My friend walks slowlier at school today.",
+      pron: "may frend vooks SLOUliır et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar sonuna '-er' almaz ve karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My friend walks slowly at school today.",
+      pron: "may frend vooks SLOUli et skuul tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My friend walks more slowly than me.",
+      pron: "may frend vooks moor SLOUli den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "My friend walks slowlies at school today.",
+      pron: "may frend vooks SLOUliiz et skuul tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede zarflar çoğul '-s' eki almaz; doğrusu 'slowly' şeklindedir."
+    }
+  ],
+  expTR: "Fiilin ('walks') nasıl yapıldığını anlatmak için sıfatın ('slow') sonuna '-ly' eklenerek türetilen 'slowly' zarfı kullanılır.",
+  expEN: "Use the '-ly' adverb 'slowly' instead of the adjective 'slow' to describe how an action ('walks') happens.",
+  expUA: "Для опису дії ('walks') замість прикметника 'slow' вживається прислівник 'slowly'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "O, benim kadar meşgul değil.",
+  ua: "Вона́ не така́ за́йнята, як я.",
+  uaPron: "voNA ne taKA ZAYnyata, yak ya",
+  correctIndex: 0,
+  options: [
+    {
+      en: "She is not as busy as me.",
+      pron: "şii iz nat ez Bİzi ez mii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "She is not as busier as me.",
+      pron: "şii iz nat ez Bİziır ez mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-ier' almaz; 'busy' yalın kullanılmalıdır."
+    },
+    {
+      en: "She is not as busy than me.",
+      pron: "şii iz nat ez Bİzi den mii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "She is not busy as my friend.",
+      pron: "şii iz nat Bİzi ez may frend",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as busy as')."
+    },
+    {
+      en: "She is busier than my friend today.",
+      pron: "şii iz Bİziır den may frend tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha meşgul olduğunu bildirir."
+    }
+  ],
+  expTR: "İki kişinin yoğunluk bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as busy as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as busy as) to show that two people are not equally busy.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as busy as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu kutu seninki kadar küçüktür.",
+  ua: "Ця коро́бка така́ ж мале́нька, як твоя́.",
+  uaPron: "tsya koROBka taKA j maLENka, yak tvoYA",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This box is as smaller as yours.",
+      pron: "dis boks iz ez SMOOLır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'small' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This box is as small as yours.",
+      pron: "dis boks iz ez smool ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This box is as small than yours.",
+      pron: "dis boks iz ez smool den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as small as' olur."
+    },
+    {
+      en: "This box is small as your box.",
+      pron: "dis boks iz smool ez yor boks",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as small as' şeklindedir."
+    },
+    {
+      en: "This box is smaller than your box.",
+      pron: "dis boks iz SMOOLır den yor boks",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    }
+  ],
+  expTR: "İki kutunun aynı küçüklükte olduğunu göstermek için 'as + yalın sıfat + as' (as small as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as small as) to show that two boxes are equally small.",
+  expUA: "Для порівняння однакового розміру коробок вживається 'as + початковий прикметник + as' (as small as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu kasaba dün kadar soğuktur.",
+  ua: "У цьо́му місте́чку так са́мо хо́лодно, як учо́ра.",
+  uaPron: "u TSOmu misTEÇku tak SAmo HOlodno, yak uÇOra",
+  correctIndex: 3,
+  options: [
+    {
+      en: "This town is as colder as yesterday.",
+      pron: "dis taun iz ez KOULdır ez YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'cold' yalın kullanılmalıdır."
+    },
+    {
+      en: "This town is as cold than yesterday.",
+      pron: "dis taun iz ez kould den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "This town is cold as yesterday here.",
+      pron: "dis taun iz kould ez YEStırdey hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "This town is as cold as yesterday.",
+      pron: "dis taun iz ez kould ez YEStırdey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "This town is colder than yesterday here.",
+      pron: "dis taun iz KOULdır den YEStırdey hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha soğuk olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as cold as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as cold as) to compare two days with the same cold temperature.",
+  expUA: "Для порівняння однакової холодної погоди двох днів вживається 'as + початковий прикметник + as' (as cold as)."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A1 EQUALITY & ADVERBS: KAPANIŞ PAKETİ 27 (SORULAR: 131 - 136 / +136)
+// ============================================================================
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Zarf ile Eşitlik (as + zarf + as)",
+  tr: "Mavi arabalar trenler kadar hızlı gider.",
+  ua: "Си́ні маши́ни ї́здять так са́мо шви́дко, як по́тяги.",
+  uaPron: "SIni maŞInı YİZdyat tak SAmo ŞVIDko, yak POtyahı",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Blue cars go as fast as trains.",
+      pron: "bluu kaarz gou ez fest ez treynz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Blue cars go as faster as trains.",
+      pron: "bluu kaarz gou ez FAStır ez treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında zarf '-er' almaz; 'fast' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "Blue cars go as fast than trains.",
+      pron: "bluu kaarz gou ez fest den treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Blue cars go fast as old trains.",
+      pron: "bluu kaarz gou fest ez ould treynz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Tam eşitlik karşılaştırması için zarfın önüne de ilk 'as' getirilmelidir ('as fast as')."
+    },
+    {
+      en: "Blue cars go faster than old trains.",
+      pron: "bluu kaarz gou FAStır den ould treynz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, birinin diğerinden daha hızlı gittiğini söyler."
+    }
+  ],
+  expTR: "'Fast' hem sıfat hem zarf olarak kullanılır; iki aracın aynı hızda hareket ettiğini anlatırken 'as + yalın zarf + as' (as fast as) kalıbı kurulur.",
+  expEN: "'Fast' works as both an adjective and an adverb; use 'as fast as' to show equal speed.",
+  expUA: "'Fast' є і прикметником, і прислівником; для позначення однакової швидкості вживається 'as fast as'."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Düzensiz Durum Zarfı (good → well)",
+  tr: "Arkadaşım bugün havuzda iyi yüzer.",
+  ua: "Мій друг сього́дні до́бре пла́ває в басе́йні.",
+  uaPron: "miy druh syoHODni DOBre PLAvaye v baSEYni",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My friend swims good in the pool.",
+      pron: "may frend svimz gud in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'good' bir sıfattır ve ismi niteler; 'swims' fiilini nitelemek için 'well' zarfı gerekir."
+    },
+    {
+      en: "My friend swims weller in the pool.",
+      pron: "may frend svimz VElır in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Zarf Hatası: 'well' düzensiz bir zarftır; '-er' eki almaz, karşılaştırma yoksa yalın kullanılır."
+    },
+    {
+      en: "My friend swims goodly in the pool.",
+      pron: "may frend svimz GUDli in dı puul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: 'good' sıfatına '-ly' eklenmez; 'iyi bir şekilde' anlamındaki zarf 'well'dir."
+    },
+    {
+      en: "My friend swims well in the pool.",
+      pron: "may frend svimz vel in dı puul",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My friend swims better than my brother.",
+      pron: "may frend svimz BEtır den may BRAdır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    }
+  ],
+  expTR: "Fiilin ('swims') nasıl yapıldığını anlatmak için sıfat ('good') değil, düzensiz durum zarfı olan 'well' kullanılır.",
+  expEN: "Use the irregular adverb 'well' instead of the adjective 'good' to describe how an action ('swims') is done.",
+  expUA: "Для опису дії ('swims') замість прикметника 'good' вживається неправильний прислівник 'well'."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Olumsuz Eşitlik (not as + sıfat + as)",
+  tr: "Kız kardeşim senin kadar uzun değil.",
+  ua: "Моя́ сестра́ не така́ висо́ка, як ти.",
+  uaPron: "moYA seSTRA ne taKA vıSOka, yak tı",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My sister is not as taller today.",
+      pron: "may SİStır iz nat ez TOOLır tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Olumsuz 'not as ... as' kalıbında sıfat '-er' almaz; 'tall' yalın kullanılmalıdır."
+    },
+    {
+      en: "My sister is not as tall as you.",
+      pron: "may SİStır iz nat ez tool ez yuu",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "My sister is not as tall than you.",
+      pron: "may SİStır iz nat ez tool den yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: 'not as' yapısı 'than' ile değil, ikinci bir 'as' ile tamamlanır."
+    },
+    {
+      en: "My sister is not tall as you.",
+      pron: "may SİStır iz nat tool ez yuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Olumsuz eşitlik cümlesinde sıfatın önündeki ilk 'as' unutulmamalıdır ('not as tall as')."
+    },
+    {
+      en: "My sister is taller than you today.",
+      pron: "may SİStır iz TOOLır den yuu tıDEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle anlamca zıttır; eşit olmadığını değil, daha uzun olduğunu bildirir."
+    }
+  ],
+  expTR: "İki kişinin boy bakımından eşit olmadığını anlatırken 'not as + yalın sıfat + as' (not as tall as) kalıbı kullanılır.",
+  expEN: "Use 'not as + base adjective + as' (not as tall as) to show that two people are not the same height.",
+  expUA: "Для заперечення рівності вживається конструкція 'not as + початковий прикметник + as' (not as tall as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Bu telefon seninki kadar yenidir.",
+  ua: "Цей телефо́н таки́й же нови́й, як твій.",
+  uaPron: "tsey teleFON taKIY je noVIY, yak tviy",
+  correctIndex: 4,
+  options: [
+    {
+      en: "This phone is as newer as yours.",
+      pron: "dis foun iz ez NYUUır ez yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbında sıfat '-er' almaz; 'new' yalın haliyle kullanılmalıdır."
+    },
+    {
+      en: "This phone is as new than yours.",
+      pron: "dis foun iz ez nyuu den yoorz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik yapısında 'than' kullanılmaz; doğrusu 'as new as' olur."
+    },
+    {
+      en: "This phone is new as your phone.",
+      pron: "dis foun iz nyuu ez yor foun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önündeki ilk 'as' eksik bırakılmıştır; tam kalıp 'as new as' şeklindedir."
+    },
+    {
+      en: "This phone is newer than your phone.",
+      pron: "dis foun iz NYUUır den yor foun",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, üstünlük karşılaştırması yapar."
+    },
+    {
+      en: "This phone is as new as yours.",
+      pron: "dis foun iz ez nyuu ez yoorz",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki telefonun aynı derecede yeni olduğunu göstermek için 'as + yalın sıfat + as' (as new as) kalıbı kurulur.",
+  expEN: "Use 'as + base adjective + as' (as new as) to show that two phones are equally new.",
+  expUA: "Для порівняння однакових ознак предметів вживається 'as + початковий прикметник + as' (as new as)."
+},
+{
+  level: "A1",
+  sentenceType: "EQUALITY",
+  category: "Sıfat ile Eşitlik (as + sıfat + as)",
+  tr: "Yarın bugün kadar ılıktır.",
+  ua: "За́втра так са́мо те́пло, як сього́дні.",
+  uaPron: "ZAVtra tak SAmo TEPlo, yak syoHODni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Tomorrow is as warmer as today.",
+      pron: "tıMOOrou iz ez VOORmır ez tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: 'as ... as' kalıbı içinde sıfat ek almaz; 'warm' yalın kullanılmalıdır."
+    },
+    {
+      en: "Tomorrow is as warm than today.",
+      pron: "tıMOOrou iz ez voorm den tıDEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Bağlaç Hatası: Eşitlik karşılaştırmasında 'than' değil, ikinci bir 'as' kullanılır."
+    },
+    {
+      en: "Tomorrow is as warm as today.",
+      pron: "tıMOOrou iz ez voorm ez tıDEY",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "Tomorrow is warm as today here.",
+      pron: "tıMOOrou iz voorm ez tıDEY hiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Eksik Yapı: Sıfatın önüne ilk 'as' getirilmeden kurulan eşitlik yapısı eksiktir."
+    },
+    {
+      en: "Tomorrow is warmer than today here.",
+      pron: "tıMOOrou iz VOORmır den tıDEY hiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak hava sıcaklığının eşit olduğunu değil, daha ılık olduğunu söyler."
+    }
+  ],
+  expTR: "İki günün hava durumunu eşit olarak karşılaştırırken 'as + yalın sıfat + as' (as warm as) yapısı kullanılır.",
+  expEN: "Use 'as + base adjective + as' (as warm as) to compare two days with the same warm weather.",
+  expUA: "Для порівняння однакової теплої погоди двох днів вживається 'as + початковий прикметник + as' (as warm as)."
+},
+{
+  level: "A1",
+  sentenceType: "ADVERB",
+  category: "Durum Zarfı Kullanımı (hard)",
+  tr: "Öğrenci her gün okulda çok çalışır.",
+  ua: "У́чень щодня́ наполе́гливо працю́є в шко́лі.",
+  uaPron: "Uçen şçoDNYA napoLEHlıvo praTSYUye v ŞKOli",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The student works hard at school.",
+      pron: "dı STUUdınt vörks haard et skuul",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: ""
+    },
+    {
+      en: "The student works hardly at school.",
+      pron: "dı STUUdınt vörks HAARDli et skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Anlam/Zarf Hatası: 'hardly' 'neredeyse hiç' demektir; 'çok/sıkı çalışmak' için zarf hali de 'hard'dır."
+    },
+    {
+      en: "The student works harder than me.",
+      pron: "dı STUUdınt vörks HAARdır den mii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yalın durum değil, iki kişi arasında karşılaştırma yapar."
+    },
+    {
+      en: "The student works harding at school.",
+      pron: "dı STUUdınt vörks HAARding et skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Durum zarflarına '-ing' takısı getirilmez; doğrusu yalın 'hard'dır."
+    },
+    {
+      en: "The student works hards at school.",
+      pron: "dı STUUdınt vörks haardz et skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Ek Hatası: Zarflar çoğul '-s' eki almaz; doğrusu 'hard' şeklindedir."
+    }
+  ],
+  expTR: "'Hard' hem sıfat hem zarftır; fiili ('works') nitelerken '-ly' almaz, çünkü 'hardly' bambaşka bir anlama ('neredeyse hiç') gelir.",
+  expEN: "'Hard' is both an adjective and an adverb; do not add '-ly' because 'hardly' means 'almost not'.",
+  expUA: "'Hard' є і прикметником, і прислівником; не додавайте '-ly', оскільки 'hardly' означає 'майже ні'."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 1 (SORULAR: 1 - 5 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Uzun Sıfat (much + more + sıfat + than)",
+  tr: "Gece uçuşu, kalabalık trenden çok daha rahattır.",
+  ua: "Нічни́й рейс набага́то комфортні́ший, ніж перепо́внений по́тяг.",
+  uaPron: "niçNIY reys nabaHAto komFORTnişıy, nij perePOVnenıy POtyah",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The night flight is much comfortabler than the crowded train.",
+      pron: "dı nayt flayt iz maç KAMfırtıbılır den dı KRAUdıd treyn",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-er' almaz; önüne 'more' getirilmelidir."
+    },
+    {
+      en: "The night flight is very more comfortable than the train.",
+      pron: "dı nayt flayt iz VEri moor KAMfırtıbıl den dı treyn",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "The night flight is much more comfortable than the crowded train.",
+      pron: "dı nayt flayt iz maç moor KAMfırtıbıl den dı KRAUdıd treyn",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The night flight is the most comfortable than the train.",
+      pron: "dı nayt flayt iz dı moust KAMfırtıbıl den dı treyn",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım aracı karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "The night flight is as comfortable as the crowded train.",
+      pron: "dı nayt flayt iz ez KAMfırtıbıl ez dı KRAUdıd treyn",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak birinin daha rahat olduğunu değil, eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatının karşılaştırma derecesi 'more comfortable'dır; farkı vurgulamak için önüne 'much' getirilir.",
+  expEN: "Use 'much' before 'more comfortable' to emphasize a big difference when comparing two things.",
+  expUA: "Для підсилення різниці перед 'more comfortable' вживається підсилювач 'much'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "Antrenmandan sonra takım arkadaşımın diz ağrısı dünden daha kötüydü.",
+  ua: "Пі́сля тренува́ння біль у колі́ні мого́ това́риша по кома́нді був гі́ршим, ніж учо́ра.",
+  uaPron: "PİSlya trenuVANnya bil u koLİni moHO toVArişa po koMANdi buv HİRşım, nij uÇOra",
+  correctIndex: 4,
+  options: [
+    {
+      en: "After practice, my teammate felt badder than yesterday.",
+      pron: "EFtır PREKtis, may TİİMmeyt felt BEdır den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "After practice, my teammate felt more worse than yesterday.",
+      pron: "EFtır PREKtis, may TİİMmeyt felt moor vörs den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "After practice, my teammate felt worst than yesterday.",
+      pron: "EFtır PREKtis, may TİİMmeyt felt vörst den YEStırdey",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: 'worst' en üstünlük derecesidir; 'than' ile iki gün karşılaştırılırken 'worse' kullanılır."
+    },
+    {
+      en: "After practice, my teammate felt badly than yesterday.",
+      pron: "EFtır PREKtis, may TİİMmeyt felt BEDli den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'feel' duygu/durum fiilinden sonra sıfat gerekir ve 'than' ile 'worse' kullanılmalıdır."
+    },
+    {
+      en: "After practice, my teammate felt worse than yesterday.",
+      pron: "EFtır PREKtis, may TİİMmeyt felt vörs den YEStırdey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki günü ('after practice' ve 'yesterday') karşılaştırırken 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "İki Heceli '-y' Sıfatı (friendly → friendlier)",
+  tr: "Yeni ev arkadaşım, eski komşumdan çok daha cana yakın.",
+  ua: "Мій нови́й сусі́д по кімна́ті набага́то приві́тніший, ніж мій стари́й сусі́д.",
+  uaPron: "miy noVIY suSİD po kimNAti nabaHAto prıVİTnişıy, nij miy staRIY suSİD",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My new roommate is friendlyer than my old neighbor.",
+      pron: "may nyuu RUUMmeyt iz FRENDliır den may ould NEYbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('friendlier')."
+    },
+    {
+      en: "My new roommate is friendlier than my old neighbor.",
+      pron: "may nyuu RUUMmeyt iz FRENDliır den may ould NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My new roommate is more friendlier than my neighbor.",
+      pron: "may nyuu RUUMmeyt iz moor FRENDliır den may NEYbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-ier' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "My new roommate is the friendliest than my neighbor.",
+      pron: "may nyuu RUUMmeyt iz dı FRENDliıst den may NEYbır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the friendliest' değil, 'friendlier than' kullanılır."
+    },
+    {
+      en: "My new roommate is as friendly as my neighbor.",
+      pron: "may nyuu RUUMmeyt iz ez FRENDli ez may NEYbır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha cana yakın olduğunu değil, eşit olduğunu bildirir."
+    }
+  ],
+  expTR: "İki heceli ve '-y' ile biten 'friendly' sıfatı karşılaştırma yaparken '-ier' alır ('friendlier than').",
+  expEN: "Two-syllable adjectives ending in '-y' like 'friendly' change '-y' to '-ier' in the comparative ('friendlier').",
+  expUA: "Двоскладові прикметники на '-y', як 'friendly', змінюють '-y' на '-ier' у вищому ступені ('friendlier')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Bu süpermarketteki taze meyveler alışveriş merkezindekilerden daha az pahalı.",
+  ua: "Сві́жі фру́кти в цьо́му суперма́ркеті менш дорогі́, ніж у торго́вому це́нтрі.",
+  uaPron: "SVİji FRUKtı v TSOmu superMARketi menş doroHİ, nij u torHOvomu TSENtri",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Fresh fruit here is lesser expensive than at the mall.",
+      pron: "freş fruut hiır iz LEsır ikSPENsiv den et dı mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "Fresh fruit here is less expensiver than at the mall.",
+      pron: "freş fruut hiır iz les ikSPENsivır den et dı mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-er' almaz."
+    },
+    {
+      en: "Fresh fruit here is the least expensive than at the mall.",
+      pron: "freş fruut hiır iz dı liist ikSPENsiv den et dı mool",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yer karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "Fresh fruit here is less expensive than at the mall.",
+      pron: "freş fruut hiır iz les ikSPENsiv den et dı mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Fresh fruit here is more expensive than at the mall.",
+      pron: "freş fruut hiır iz moor ikSPENsiv den et dı mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az pahalı değil, daha pahalı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir özelliğin daha düşük derecede olduğunu göstermek için 'less + yalın sıfat + than' (less expensive than) kalıbı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less expensive than) to show a lower degree of a quality.",
+  expUA: "Для позначення меншого ступеня якості вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Yağmurlu havalarda otobüs şoförü turistlerden daha dikkatli araba kullanır.",
+  ua: "У дощову́ пого́ду воді́й авто́буса керу́є авто́м обере́жніше, ніж тури́сти.",
+  uaPron: "u doşçoVU poHOdu voDİY avTObusa keRUye avTOM obeREJnişe, nij tuRIstı",
+  correctIndex: 0,
+  options: [
+    {
+      en: "In rainy weather, the bus driver drives more carefully than tourists.",
+      pron: "in REYni VEdır, dı bas DRAYvır drayvz moor KERfıli den TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "In rainy weather, the bus driver drives more careful than tourists.",
+      pron: "in REYni VEdır, dı bas DRAYvır drayvz moor KERfıl den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' eylemini nitelemek için sıfat ('careful') değil, zarf ('carefully') gerekir."
+    },
+    {
+      en: "In rainy weather, the bus driver drives carefullier than tourists.",
+      pron: "in REYni VEdır, dı bas DRAYvır drayvz KERfıliır den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more carefully' ile yapılır."
+    },
+    {
+      en: "In rainy weather, the bus driver drives the most carefully than tourists.",
+      pron: "in REYni VEdır, dı bas DRAYvır drayvz dı moust KERfıli den TUUrists",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki taraf karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "In rainy weather, the bus driver drives as carefully as tourists.",
+      pron: "in REYni VEdır, dı bas DRAYvır drayvz ez KERfıli ez TUUrists",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha dikkatli değil, eşit dikkatte sürdüğünü bildirir."
+    }
+  ],
+  expTR: "Bir eylemin ('drives') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more carefully than').",
+  expEN: "Use 'more + adverb + than' (more carefully than) when comparing how an action ('drives') is performed.",
+  expUA: "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more carefully than')."
+},
 
   ];
