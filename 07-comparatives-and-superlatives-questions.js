@@ -22927,7 +22927,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Yeni otobüs araba kadar hızlıdır.",
   ua: "Нови́й авто́бус таки́й же швидки́й, як маши́на.",
@@ -22976,7 +22976,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Düzensiz Durum Zarfı (good → well)",
   tr: "Erkek kardeşim parkta çok iyi koşar.",
   ua: "Мій брат ду́же до́бре бі́гає в па́рку.",
@@ -23025,7 +23025,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "Arkadaşım kız kardeşim kadar uzun değil.",
   ua: "Мій друг не таки́й висо́кий, як моя́ сестра́.",
@@ -23074,7 +23074,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu kitap benim telefonum kadar yenidir.",
   ua: "Ця кни́га така́ ж нова́, як мій телефо́н.",
@@ -23123,7 +23123,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bugün dün kadar soğuktur.",
   ua: "Сього́дні так са́мо хо́лодно, як учо́ра.",
@@ -23175,7 +23175,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Eski otobüs seninki kadar yavaş gider.",
   ua: "Стари́й авто́бус ї́де так са́мо пові́льно, як твій.",
@@ -23224,7 +23224,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: quickly)",
   tr: "Kız kardeşim parkta hızlı bir şekilde koşar.",
   ua: "Моя́ сестра́ шви́дко бі́гає в па́рку.",
@@ -23273,7 +23273,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, senin kadar meşgul değil.",
   ua: "Він не таки́й за́йнятий, як ти.",
@@ -23322,7 +23322,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu çanta seninki kadar büyüktür.",
   ua: "Ця су́мка така́ ж вели́ка, як твоя́.",
@@ -23371,7 +23371,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bugün dün kadar ılıktır.",
   ua: "Сього́дні так са́мо те́пло, як учо́ра.",
@@ -23423,7 +23423,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Benim otobüsüm seninki kadar erken gelir.",
   ua: "Мій авто́бус приїжджа́є так са́мо ра́но, як твій.",
@@ -23472,7 +23472,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: happily)",
   tr: "Çocuk parkta mutlu bir şekilde oynar.",
   ua: "Дити́на щасли́во гра́ється в па́рку.",
@@ -23521,7 +23521,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, senin kadar genç değil.",
   ua: "Вона́ не така́ молода́, як ти.",
@@ -23570,7 +23570,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu oda seninki kadar küçüktür.",
   ua: "Ця кімна́та така́ ж мале́нька, як твоя́.",
@@ -23619,7 +23619,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bugün dün kadar sıcaktır.",
   ua: "Сього́дні так са́мо спеко́тно, як учо́ра.",
@@ -23671,7 +23671,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Otobüs seninki kadar geç gelir.",
   ua: "Авто́бус приїжджа́є так са́мо пі́зно, як твій.",
@@ -23720,7 +23720,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: quietly)",
   tr: "Öğrenci odada sessiz bir şekilde okur.",
   ua: "У́чень ти́хо чита́є в кімна́ті.",
@@ -23769,7 +23769,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar kısa değil.",
   ua: "Він не таки́й низьки́й, як я.",
@@ -23818,7 +23818,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu kalem seninki kadar uzundur.",
   ua: "Ця ру́чка така́ ж до́вга, як твоя́.",
@@ -23867,7 +23867,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bugün burada dün kadar kötüdür.",
   ua: "Сього́дні тут так са́мо пога́но, як учо́ра.",
@@ -23919,7 +23919,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Eski araba otobüs kadar hızlı gider.",
   ua: "Стара́ маши́на ї́де так са́мо шви́дко, як авто́бус.",
@@ -23968,7 +23968,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: loudly)",
   tr: "Erkek kardeşim parkta yüksek sesle konuşur.",
   ua: "Мій брат го́лосно говори́ть у па́рку.",
@@ -24017,7 +24017,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "Arkadaşım kız kardeşim kadar yaşlı değil.",
   ua: "Мій друг не таки́й ста́рший, як моя́ сестра́.",
@@ -24066,7 +24066,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu kutu benim çantam kadar küçüktür.",
   ua: "Ця коро́бка така́ ж мале́нька, як моя́ су́мка.",
@@ -24115,7 +24115,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bugün burada dün kadar iyidir.",
   ua: "Сього́дні тут так са́мо до́бре, як учо́ра.",
@@ -24167,7 +24167,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Kırmızı otobüs seninki kadar erken gelir.",
   ua: "Черво́ний авто́бус приїжджа́є так са́мо ра́но, як твій.",
@@ -24216,7 +24216,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Düzensiz Durum Zarfı (hard → hard)",
   tr: "Arkadaşım parkta çok sıkı oynar.",
   ua: "Мій друг наполе́гливо гра́є в па́рку.",
@@ -24265,7 +24265,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, erkek kardeşim kadar uzun değil.",
   ua: "Вона́ не така́ висо́ка, як мій брат.",
@@ -24314,7 +24314,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu sandalye seninki kadar büyüktür.",
   ua: "Цей стіле́ць таки́й же вели́кий, як твій.",
@@ -24363,7 +24363,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bugün burada dün kadar soğuktur.",
   ua: "Сього́дні тут так са́мо хо́лодно, як учо́ра.",
@@ -24415,7 +24415,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Yeşil otobüsler arabalar kadar hızlı gider.",
   ua: "Зеле́ні авто́буси ї́здять так са́мо шви́дко, як маши́ни.",
@@ -24464,7 +24464,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: easily)",
   tr: "Kız kardeşim bugün oyunu kolayca kazanır.",
   ua: "Моя́ сестра́ сього́дні ле́гко виграє́ гру.",
@@ -24513,7 +24513,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, senin kadar mutlu değil.",
   ua: "Він не таки́й щасли́вий, як ти.",
@@ -24562,7 +24562,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu telefon seninki kadar yenidir.",
   ua: "Цей телефо́н таки́й же нови́й, як твій.",
@@ -24611,7 +24611,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bugün burada dün kadar ılıktır.",
   ua: "Сього́дні тут так са́мо те́пло, як учо́ра.",
@@ -24663,7 +24663,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Benim otobüsüm seninki kadar erken varır.",
   ua: "Мій авто́бус прибува́є так са́мо ра́но, як твій.",
@@ -24712,7 +24712,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: slowly)",
   tr: "Arkadaşım parkta yavaş bir şekilde yürür.",
   ua: "Мій друг пові́льно йде в па́рку.",
@@ -24761,7 +24761,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar meşgul değil.",
   ua: "Вона́ не така́ за́йнята, як я.",
@@ -24810,7 +24810,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu çanta seninki kadar küçüktür.",
   ua: "Ця су́мка така́ ж мале́нька, як твоя́.",
@@ -24859,7 +24859,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bugün burada dün kadar soğuktur.",
   ua: "Сього́дні тут так са́мо хо́лодно, як учо́ра.",
@@ -24911,7 +24911,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Yeni trenler arabalar kadar hızlı gider.",
   ua: "Нові́ по́тяги ї́здять так са́мо шви́дко, як маши́ни.",
@@ -24960,7 +24960,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Düzensiz Durum Zarfı (good → well)",
   tr: "Kız kardeşim bugün iyi yüzer.",
   ua: "Моя́ сестра́ сього́дні до́бре пла́ває.",
@@ -25009,7 +25009,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar uzun değil.",
   ua: "Він не таки́й висо́кий, як я.",
@@ -25058,7 +25058,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu mağaza seninki kadar büyüktür.",
   ua: "Цей магази́н таки́й же вели́кий, як твій.",
@@ -25107,7 +25107,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu şehir dün kadar ılıktır.",
   ua: "У цьо́му мі́сті так са́мо те́пло, як учо́ра.",
@@ -25159,7 +25159,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Mavi otobüs seninki kadar erken kalkar.",
   ua: "Си́ній авто́бус вируша́є так са́мо ра́но, як твій.",
@@ -25208,7 +25208,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: quickly)",
   tr: "Erkek kardeşim okula hızlı bir şekilde yürür.",
   ua: "Мій брат шви́дко йде до шко́ли.",
@@ -25257,7 +25257,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar genç değil.",
   ua: "Вона́ не така́ молода́, як я.",
@@ -25306,7 +25306,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu kutu seninki kadar küçüktür.",
   ua: "Ця коро́бка така́ ж мале́нька, як твоя́.",
@@ -25355,7 +25355,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu kasaba dün kadar soğuktur.",
   ua: "У цьо́му місте́чку так са́мо хо́лодно, як учо́ра.",
@@ -25407,7 +25407,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Eski tren otobüsler kadar yavaş gider.",
   ua: "Стари́й по́тяг ї́де так са́мо пові́льно, як авто́буси.",
@@ -25456,7 +25456,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: happily)",
   tr: "Arkadaşım parkta mutlu bir şekilde oynar.",
   ua: "Мій друг щасли́во гра́є в па́рку.",
@@ -25505,7 +25505,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar meşgul değil.",
   ua: "Він не таки́й за́йнятий, як я.",
@@ -25554,7 +25554,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu mağaza seninki kadar büyüktür.",
   ua: "Цей магази́н таки́й же вели́кий, як твій.",
@@ -25603,7 +25603,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bugün burada dün kadar ılıktır.",
   ua: "Сього́дні тут так са́мо те́пло, як учо́ра.",
@@ -25655,7 +25655,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Kırmızı tren seninki kadar erken varır.",
   ua: "Черво́ний по́тяг прибува́є так са́мо ра́но, як твій.",
@@ -25704,7 +25704,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: quickly)",
   tr: "Kız kardeşim bugün okulda hızlı koşar.",
   ua: "Моя́ сестра́ сього́дні шви́дко бі́гає в шко́лі.",
@@ -25753,7 +25753,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar uzun değil.",
   ua: "Він не таки́й висо́кий, як я.",
@@ -25802,7 +25802,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu telefon seninki kadar yenidir.",
   ua: "Цей телефо́н таки́й же нови́й, як твій.",
@@ -25851,7 +25851,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu şehir dün kadar soğuktur.",
   ua: "У цьо́му мі́сті так са́мо хо́лодно, як учо́ра.",
@@ -25903,7 +25903,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Yeni arabalar otobüsler kadar hızlı gider.",
   ua: "Нові́ маши́ни ї́здять так са́мо шви́дко, як авто́буси.",
@@ -25952,7 +25952,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Düzensiz Durum Zarfı (good → well)",
   tr: "Erkek kardeşim bugün okulda iyi okur.",
   ua: "Мій брат сього́дні до́бре чита́є в шко́лі.",
@@ -26001,7 +26001,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar meşgul değil.",
   ua: "Вона́ не така́ за́йнята, як я.",
@@ -26050,7 +26050,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu oda seninki kadar büyüktür.",
   ua: "Ця кімна́та така́ ж вели́ка, як твоя́.",
@@ -26099,7 +26099,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bugün burada dün kadar ılıktır.",
   ua: "Сього́дні тут так са́мо те́пло, як учо́ра.",
@@ -26151,7 +26151,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Yeşil otobüs seninki kadar geç gelir.",
   ua: "Зеле́ний авто́бус приїжджа́є так са́мо пі́зно, як твій.",
@@ -26200,7 +26200,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: quietly)",
   tr: "Kız kardeşim evde sessiz bir şekilde oynar.",
   ua: "Моя́ сестра́ ти́хо гра́ється вдо́ма.",
@@ -26249,7 +26249,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "Arkadaşım senin kadar uzun değil.",
   ua: "Мій друг не таки́й висо́кий, як ти.",
@@ -26298,7 +26298,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu kitap seninki kadar küçüktür.",
   ua: "Ця кни́га така́ ж мале́нька, як твоя́.",
@@ -26347,7 +26347,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Yarın bugün kadar soğuktur.",
   ua: "За́втра так са́мо хо́лодно, як сього́дні.",
@@ -26399,7 +26399,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Mavi arabalar trenler kadar hızlı gider.",
   ua: "Си́ні маши́ни ї́здять так са́мо шви́дко, як по́тяги.",
@@ -26448,7 +26448,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Düzensiz Durum Zarfı (good → well)",
   tr: "Öğrenci bugün sınıfta iyi yazar.",
   ua: "У́чень сього́дні до́бре пи́ше в кла́сі.",
@@ -26497,7 +26497,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "Kız kardeşim senin kadar meşgul değil.",
   ua: "Моя́ сестра́ не така́ за́йнята, як ти.",
@@ -26546,7 +26546,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu kutu seninki kadar büyüktür.",
   ua: "Ця коро́бка така́ ж вели́ка, як твоя́.",
@@ -26595,7 +26595,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu kasaba dün kadar ılıktır.",
   ua: "У цьо́му місте́чку так са́мо те́пло, як учо́ра.",
@@ -26647,7 +26647,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Benim trenim seninki kadar erken varır.",
   ua: "Мій по́тяг прибува́є так са́мо ра́но, як твій.",
@@ -26696,7 +26696,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: quickly)",
   tr: "Erkek kardeşim parkta hızlı bir şekilde koşar.",
   ua: "Мій брат шви́дко бі́гає в па́рку.",
@@ -26745,7 +26745,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar uzun değil.",
   ua: "Він не таки́й висо́кий, як я.",
@@ -26794,7 +26794,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu telefon seninki kadar yenidir.",
   ua: "Цей телефо́н таки́й же нови́й, як твій.",
@@ -26843,7 +26843,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bugün burada dün kadar soğuktur.",
   ua: "Сього́дні тут так са́мо хо́лодно, як учо́ра.",
@@ -26895,7 +26895,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Yeşil trenler otobüsler kadar yavaş gider.",
   ua: "Зеле́ні по́тяги ї́здять так са́мо пові́льно, як авто́буси.",
@@ -26944,7 +26944,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Düzensiz Durum Zarfı (good → well)",
   tr: "Küçük çocuk bugün okulda iyi oynar.",
   ua: "Мале́нька дити́на сього́дні до́бре гра́є в шко́лі.",
@@ -26993,7 +26993,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, senin kadar mutlu değil.",
   ua: "Вона́ не така́ щасли́ва, як ти.",
@@ -27042,7 +27042,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu çanta seninki kadar büyüktür.",
   ua: "Ця су́мка така́ ж вели́ка, як твоя́.",
@@ -27091,7 +27091,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu şehir dün kadar ılıktır.",
   ua: "У цьо́му мі́сті так са́мо те́пло, як учо́ра.",
@@ -27143,7 +27143,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Benim arabam seninki kadar hızlı gider.",
   ua: "Моя́ маши́на ї́де так са́мо шви́дко, як твоя́.",
@@ -27192,7 +27192,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: quickly)",
   tr: "Arkadaşım parkta hızlı bir şekilde koşar.",
   ua: "Мій друг шви́дко бі́гає в па́рку.",
@@ -27241,7 +27241,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar yaşlı değil.",
   ua: "Вона́ не така́ ста́рша, як я.",
@@ -27290,7 +27290,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu oda seninki kadar küçüktür.",
   ua: "Ця кімна́та така́ ж мале́нька, як твоя́.",
@@ -27339,7 +27339,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu şehir dün kadar soğuktur.",
   ua: "У цьо́му мі́сті так са́мо хо́лодно, як учо́ра.",
@@ -27391,7 +27391,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Sarı otobüs seninki kadar erken gelir.",
   ua: "Жо́втий авто́бус приїжджа́є так са́мо ра́но, як твій.",
@@ -27440,7 +27440,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Düzensiz Durum Zarfı (good → well)",
   tr: "Erkek kardeşim bugün havuzda iyi yüzer.",
   ua: "Мій брат сього́дні до́бре пла́ває в басе́йні.",
@@ -27489,7 +27489,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "Arkadaşım senin kadar meşgul değil.",
   ua: "Мій друг не таки́й за́йнятий, як ти.",
@@ -27538,7 +27538,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu mağaza seninki kadar büyüktür.",
   ua: "Цей магази́н таки́й же вели́кий, як твій.",
@@ -27587,7 +27587,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Yarın bugün kadar ılıktır.",
   ua: "За́втра так са́мо те́пло, як сього́дні.",
@@ -27639,7 +27639,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Kırmızı araba otobüsler kadar hızlı gider.",
   ua: "Черво́на маши́на ї́де так са́мо шви́дко, як авто́буси.",
@@ -27688,7 +27688,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: quickly)",
   tr: "Erkek kardeşim bugün okulda hızlı koşar.",
   ua: "Мій брат сього́дні шви́дко бі́гає в шко́лі.",
@@ -27737,7 +27737,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar uzun değil.",
   ua: "Вона́ не така́ висо́ка, як я.",
@@ -27786,7 +27786,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu saat seninki kadar yenidir.",
   ua: "Цей годи́нник таки́й же нови́й, як твій.",
@@ -27835,7 +27835,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu kasaba dün kadar soğuktur.",
   ua: "У цьо́му місте́чку так са́мо хо́лодно, як учо́ра.",
@@ -27887,7 +27887,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Sarı tren seninki kadar erken gelir.",
   ua: "Жо́втий по́тяг приїжджа́є так са́мо ра́но, як твій.",
@@ -27936,7 +27936,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Düzensiz Durum Zarfı (good → well)",
   tr: "Arkadaşım bugün havuzda iyi yüzer.",
   ua: "Мій друг сього́дні до́бре пла́ває в басе́йні.",
@@ -27985,7 +27985,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "Erkek kardeşim senin kadar meşgul değil.",
   ua: "Мій брат не таки́й за́йнятий, як ти.",
@@ -28034,7 +28034,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu şapka seninki kadar büyüktür.",
   ua: "Цей капелю́х таки́й же вели́кий, як твій.",
@@ -28083,7 +28083,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Yarın bugün kadar ılıktır.",
   ua: "За́втра так са́мо те́пло, як сього́дні.",
@@ -28135,7 +28135,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Eski trenler otobüsler kadar hızlı gider.",
   ua: "Старі́ по́тяги ї́здять так са́мо шви́дко, як авто́буси.",
@@ -28184,7 +28184,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: quietly)",
   tr: "Çocuk bugün sınıfta sessiz bir şekilde okur.",
   ua: "Дити́на сього́дні ти́хо чита́є в кла́сі.",
@@ -28233,7 +28233,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "Arkadaşım kız kardeşim kadar yaşlı değil.",
   ua: "Мій друг не таки́й ста́рший, як моя́ сестра́.",
@@ -28282,7 +28282,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu gömlek seninki kadar küçüktür.",
   ua: "Ця соро́чка така́ ж мале́нька, як твоя́.",
@@ -28331,7 +28331,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu şehir dün kadar soğuktur.",
   ua: "У цьо́му мі́сті так са́мо хо́лодно, як учо́ра.",
@@ -28383,7 +28383,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Mavi tren seninki kadar geç gelir.",
   ua: "Си́ній по́тяг приїжджа́є так са́мо пі́зно, як твій.",
@@ -28432,7 +28432,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: happily)",
   tr: "Erkek kardeşim evde mutlu bir şekilde oynar.",
   ua: "Мій брат щасли́во гра́ється вдо́ма.",
@@ -28481,7 +28481,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, senin kadar uzun değil.",
   ua: "Він не таки́й висо́кий, як ти.",
@@ -28530,7 +28530,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu oda seninki kadar büyüktür.",
   ua: "Ця кімна́та така́ ж вели́ка, як твоя́.",
@@ -28579,7 +28579,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Yarın bugün kadar ılıktır.",
   ua: "За́втра так са́мо те́пло, як сього́дні.",
@@ -28631,7 +28631,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Sarı arabalar trenler kadar hızlı gider.",
   ua: "Жо́вті маши́ни ї́здять так са́мо шви́дко, як по́тяги.",
@@ -28680,7 +28680,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: loudly)",
   tr: "Çocuk bugün okulda yüksek sesle konuşur.",
   ua: "Дити́на сього́дні го́лосно говори́ть у шко́лі.",
@@ -28729,7 +28729,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "Arkadaşım kız kardeşim kadar meşgul değil.",
   ua: "Мій друг не таки́й за́йнятий, як моя́ сестра́.",
@@ -28778,7 +28778,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu gömlek seninki kadar küçüktür.",
   ua: "Ця соро́чка така́ ж мале́нька, як твоя́.",
@@ -28827,7 +28827,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu şehir dün kadar soğuktur.",
   ua: "У цьо́му мі́сті так са́мо хо́лодно, як учо́ра.",
@@ -28879,7 +28879,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Yeşil otobüs seninki kadar erken gelir.",
   ua: "Зеле́ний авто́бус приїжджа́є так са́мо ра́но, як твій.",
@@ -28928,7 +28928,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Düzensiz Durum Zarfı (good → well)",
   tr: "Erkek kardeşim bugün havuzda iyi yüzer.",
   ua: "Мій брат сього́дні до́бре пла́ває в басе́йні.",
@@ -28977,7 +28977,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar uzun değil.",
   ua: "Він не таки́й висо́кий, як я.",
@@ -29026,7 +29026,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu telefon seninki kadar yenidir.",
   ua: "Цей телефо́н таки́й же нови́й, як твій.",
@@ -29075,7 +29075,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Yarın bugün kadar ılıktır.",
   ua: "За́втра так са́мо те́пло, як сього́дні.",
@@ -29127,7 +29127,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Mavi arabalar trenler kadar hızlı gider.",
   ua: "Си́ні маши́ни ї́здять так са́мо шви́дко, як по́тяги.",
@@ -29176,7 +29176,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (-ly Zarfı: slowly)",
   tr: "Arkadaşım okulda yavaş bir şekilde yürür.",
   ua: "Мій друг пові́льно йде в шко́лі.",
@@ -29225,7 +29225,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "O, benim kadar meşgul değil.",
   ua: "Вона́ не така́ за́йнята, як я.",
@@ -29274,7 +29274,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu kutu seninki kadar küçüktür.",
   ua: "Ця коро́бка така́ ж мале́нька, як твоя́.",
@@ -29323,7 +29323,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu kasaba dün kadar soğuktur.",
   ua: "У цьо́му місте́чку так са́мо хо́лодно, як учо́ра.",
@@ -29375,7 +29375,7 @@
 // ============================================================================
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Zarf ile Eşitlik (as + zarf + as)",
   tr: "Mavi arabalar trenler kadar hızlı gider.",
   ua: "Си́ні маши́ни ї́здять так са́мо шви́дко, як по́тяги.",
@@ -29424,7 +29424,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Düzensiz Durum Zarfı (good → well)",
   tr: "Arkadaşım bugün havuzda iyi yüzer.",
   ua: "Мій друг сього́дні до́бре пла́ває в басе́йні.",
@@ -29473,7 +29473,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Olumsuz Eşitlik (not as + sıfat + as)",
   tr: "Kız kardeşim senin kadar uzun değil.",
   ua: "Моя́ сестра́ не така́ висо́ка, як ти.",
@@ -29522,7 +29522,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Bu telefon seninki kadar yenidir.",
   ua: "Цей телефо́н таки́й же нови́й, як твій.",
@@ -29571,7 +29571,7 @@
 },
 {
   level: "A1",
-  sentenceType: "EQUALITY",
+  sentenceType: "EQUAL_ADVERB",
   category: "Sıfat ile Eşitlik (as + sıfat + as)",
   tr: "Yarın bugün kadar ılıktır.",
   ua: "За́втра так са́мо те́пло, як сього́дні.",
@@ -29620,7 +29620,7 @@
 },
 {
   level: "A1",
-  sentenceType: "ADVERB",
+  sentenceType: "EQUAL_ADVERB",
   category: "Durum Zarfı Kullanımı (hard)",
   tr: "Öğrenci her gün okulda çok çalışır.",
   ua: "У́чень щодня́ наполе́гливо працю́є в шко́лі.",
@@ -29914,6 +29914,12703 @@
   expTR: "Bir eylemin ('drives') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more carefully than').",
   expEN: "Use 'more + adverb + than' (more carefully than) when comparing how an action ('drives') is performed.",
   expUA: "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more carefully than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 1 (SORULAR: 1 - 5 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Uzun Sıfat (much + more + sıfat + than)",
+  tr: "Gece uçuşu, kalabalık trenden çok daha rahattır.",
+  ua: "Нічни́й рейс набага́то комфортні́ший, ніж перепо́внений по́тяг.",
+  uaPron: "niçNIY reys nabaHAto komFORTnişıy, nij perePOVnenıy POtyah",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The night flight is much comfortabler than the crowded train.",
+      pron: "dı nayt flayt iz maç KAMfırtıbılır den dı KRAUdıd treyn",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-er' almaz; önüne 'more' getirilmelidir."
+    },
+    {
+      en: "The night flight is very more comfortable than the train.",
+      pron: "dı nayt flayt iz VEri moor KAMfırtıbıl den dı treyn",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "The night flight is much more comfortable than the crowded train.",
+      pron: "dı nayt flayt iz maç moor KAMfırtıbıl den dı KRAUdıd treyn",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The night flight is the most comfortable than the train.",
+      pron: "dı nayt flayt iz dı moust KAMfırtıbıl den dı treyn",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım aracı karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "The night flight is as comfortable as the crowded train.",
+      pron: "dı nayt flayt iz ez KAMfırtıbıl ez dı KRAUdıd treyn",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak birinin daha rahat olduğunu değil, eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatının karşılaştırma derecesi 'more comfortable'dır; farkı vurgulamak için önüne 'much' getirilir.",
+  expEN: "Use 'much' before 'more comfortable' to emphasize a big difference when comparing two things.",
+  expUA: "Для підсилення різниці перед 'more comfortable' вживається підсилювач 'much'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "Antrenmandan sonra takım arkadaşımın diz ağrısı dünden daha kötüydü.",
+  ua: "Пі́сля тренува́ння біль у колі́ні мого́ това́риша по кома́нді був гі́ршим, ніж учо́ра.",
+  uaPron: "PİSlya trenuVANnya bil u koLİni moHO toVArişa po koMANdi buv HİRşım, nij uÇOra",
+  correctIndex: 4,
+  options: [
+    {
+      en: "After practice, my teammate felt badder than yesterday.",
+      pron: "EFtır PREKtis, may TİİMmeyt felt BEdır den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "After practice, my teammate felt more worse than yesterday.",
+      pron: "EFtır PREKtis, may TİİMmeyt felt moor vörs den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "After practice, my teammate felt worst than yesterday.",
+      pron: "EFtır PREKtis, may TİİMmeyt felt vörst den YEStırdey",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: 'worst' en üstünlük derecesidir; 'than' ile iki gün karşılaştırılırken 'worse' kullanılır."
+    },
+    {
+      en: "After practice, my teammate felt badly than yesterday.",
+      pron: "EFtır PREKtis, may TİİMmeyt felt BEDli den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'feel' duygu/durum fiilinden sonra sıfat gerekir ve 'than' ile 'worse' kullanılmalıdır."
+    },
+    {
+      en: "After practice, my teammate felt worse than yesterday.",
+      pron: "EFtır PREKtis, may TİİMmeyt felt vörs den YEStırdey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki günü ('after practice' ve 'yesterday') karşılaştırırken 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "İki Heceli '-y' Sıfatı (friendly → friendlier)",
+  tr: "Yeni ev arkadaşım, eski komşumdan çok daha cana yakın.",
+  ua: "Мій нови́й сусі́д по кімна́ті набага́то приві́тніший, ніж мій стари́й сусі́д.",
+  uaPron: "miy noVIY suSİD po kimNAti nabaHAto prıVİTnişıy, nij miy staRIY suSİD",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My new roommate is friendlyer than my old neighbor.",
+      pron: "may nyuu RUUMmeyt iz FRENDliır den may ould NEYbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('friendlier')."
+    },
+    {
+      en: "My new roommate is friendlier than my old neighbor.",
+      pron: "may nyuu RUUMmeyt iz FRENDliır den may ould NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My new roommate is more friendlier than my neighbor.",
+      pron: "may nyuu RUUMmeyt iz moor FRENDliır den may NEYbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-ier' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "My new roommate is the friendliest than my neighbor.",
+      pron: "may nyuu RUUMmeyt iz dı FRENDliıst den may NEYbır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the friendliest' değil, 'friendlier than' kullanılır."
+    },
+    {
+      en: "My new roommate is as friendly as my neighbor.",
+      pron: "may nyuu RUUMmeyt iz ez FRENDli ez may NEYbır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha cana yakın olduğunu değil, eşit olduğunu bildirir."
+    }
+  ],
+  expTR: "İki heceli ve '-y' ile biten 'friendly' sıfatı karşılaştırma yaparken '-ier' alır ('friendlier than').",
+  expEN: "Two-syllable adjectives ending in '-y' like 'friendly' change '-y' to '-ier' in the comparative ('friendlier').",
+  expUA: "Двоскладові прикметники на '-y', як 'friendly', змінюють '-y' на '-ier' у вищому ступені ('friendlier')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Bu süpermarketteki taze meyveler alışveriş merkezindekilerden daha az pahalı.",
+  ua: "Сві́жі фру́кти в цьо́му суперма́ркеті менш дорогі́, ніж у торго́вому це́нтрі.",
+  uaPron: "SVİji FRUKtı v TSOmu superMARketi menş doroHİ, nij u torHOvomu TSENtri",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Fresh fruit here is lesser expensive than at the mall.",
+      pron: "freş fruut hiır iz LEsır ikSPENsiv den et dı mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "Fresh fruit here is less expensiver than at the mall.",
+      pron: "freş fruut hiır iz les ikSPENsivır den et dı mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-er' almaz."
+    },
+    {
+      en: "Fresh fruit here is the least expensive than at the mall.",
+      pron: "freş fruut hiır iz dı liist ikSPENsiv den et dı mool",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yer karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "Fresh fruit here is less expensive than at the mall.",
+      pron: "freş fruut hiır iz les ikSPENsiv den et dı mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Fresh fruit here is more expensive than at the mall.",
+      pron: "freş fruut hiır iz moor ikSPENsiv den et dı mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az pahalı değil, daha pahalı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir özelliğin daha düşük derecede olduğunu göstermek için 'less + yalın sıfat + than' (less expensive than) kalıbı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less expensive than) to show a lower degree of a quality.",
+  expUA: "Для позначення меншого ступеня якості вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Yağmurlu havalarda otobüs şoförü turistlerden daha dikkatli araba kullanır.",
+  ua: "У дощову́ пого́ду воді́й авто́буса керу́є авто́м обере́жніше, ніж тури́сти.",
+  uaPron: "u doşçoVU poHOdu voDİY avTObusa keRUye avTOM obeREJnişe, nij tuRIstı",
+  correctIndex: 0,
+  options: [
+    {
+      en: "In rainy weather, the bus driver drives more carefully than tourists.",
+      pron: "in REYni VEdır, dı bas DRAYvır drayvz moor KERfıli den TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "In rainy weather, the bus driver drives more careful than tourists.",
+      pron: "in REYni VEdır, dı bas DRAYvır drayvz moor KERfıl den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' eylemini nitelemek için sıfat ('careful') değil, zarf ('carefully') gerekir."
+    },
+    {
+      en: "In rainy weather, the bus driver drives carefullier than tourists.",
+      pron: "in REYni VEdır, dı bas DRAYvır drayvz KERfıliır den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more carefully' ile yapılır."
+    },
+    {
+      en: "In rainy weather, the bus driver drives the most carefully than tourists.",
+      pron: "in REYni VEdır, dı bas DRAYvır drayvz dı moust KERfıli den TUUrists",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki taraf karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "In rainy weather, the bus driver drives as carefully as tourists.",
+      pron: "in REYni VEdır, dı bas DRAYvır drayvz ez KERfıli ez TUUrists",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha dikkatli değil, eşit dikkatte sürdüğünü bildirir."
+    }
+  ],
+  expTR: "Bir eylemin ('drives') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more carefully than').",
+  expEN: "Use 'more + adverb + than' (more carefully than) when comparing how an action ('drives') is performed.",
+  expUA: "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more carefully than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 2 (SORULAR: 6 - 10 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Kısa Sıfat Karşılaştırması (-er + than)",
+  tr: "Sabah metro bileti, öğleden sonraki uçuş biletinden daha ucuzdur.",
+  ua: "Ра́нковий квито́к на метро́ деше́вший за пообі́дній авіаквито́к.",
+  uaPron: "RANkovıy kvıTOK na metRO deŞEVşıy za pooBİDniy aviakvıTOK",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The morning subway ticket is more cheap than the afternoon flight.",
+      pron: "dı MOORning SABvey Tİkıt iz moor çiip den dı EFtırnuun flayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'cheap' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-er' eklenir ('cheaper')."
+    },
+    {
+      en: "The morning subway ticket is cheaper than the afternoon flight.",
+      pron: "dı MOORning SABvey Tİkıt iz Çİİpır den dı EFtırnuun flayt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The morning subway ticket is the cheapest than the afternoon flight.",
+      pron: "dı MOORning SABvey Tİkıt iz dı Çİİpıst den dı EFtırnuun flayt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki bilet karşılaştırılırken 'the cheapest' değil, 'cheaper than' kullanılır."
+    },
+    {
+      en: "The morning subway ticket is more cheaper than the afternoon flight.",
+      pron: "dı MOORning SABvey Tİkıt iz moor Çİİpır den dı EFtırnuun flayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-er' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "The morning subway ticket is as cheap as the afternoon flight.",
+      pron: "dı MOORning SABvey Tİkıt iz ez çiip ez dı EFtırnuun flayt",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha ucuz olduğunu değil, fiyatların eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Tek heceli 'cheap' sıfatıyla iki ulaşım seçeneğini karşılaştırırken sonuna '-er' getirilerek 'cheaper than' kalıbı kurulur.",
+  expEN: "Add '-er' to the one-syllable adjective 'cheap' to compare two things ('cheaper than').",
+  expUA: "До односкладового прикметника 'cheap' додається '-er' для порівняння двох речей ('cheaper than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Kısa Sıfat (a lot + -er + than)",
+  tr: "Takım arkadaşım spor salonunda dinlendikten sonra kendini çok daha güçlü hissediyor.",
+  ua: "Мій това́риш по кома́нді почува́ється набага́то сильні́шим пі́сля відпочи́нку в спортза́лі.",
+  uaPron: "miy toVAriş po koMANdi poçuVAyetsya nabaHAto sılNİşim PİSlya vidpoÇINku v sportZAli",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My teammate feels a lot more strong after resting at the gym.",
+      pron: "may TİİMmeyt fiilz ı lat moor strong EFtır RESting et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli olduğu için 'more strong' değil, 'stronger' şeklinde çekimlenir."
+    },
+    {
+      en: "My teammate feels very stronger after resting at the gym.",
+      pron: "may TİİMmeyt fiilz VEri STRONGgır EFtır RESting et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarından önce 'very' kullanılmaz; 'a lot' veya 'much' tercih edilir."
+    },
+    {
+      en: "My teammate feels the strongest after resting at the gym.",
+      pron: "may TİİMmeyt fiilz dı STRONGgıst EFtır RESting et dı cim",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: Önceki durumuna göre artış anlatılırken en üstünlük ('the strongest') değil, 'stronger' gerekir."
+    },
+    {
+      en: "My teammate feels a lot stronger after resting at the gym.",
+      pron: "may TİİMmeyt fiilz ı lat STRONGgır EFtır RESting et dı cim",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My teammate feels a lot strongly after resting at the gym.",
+      pron: "may TİİMmeyt fiilz ı lat STRONGli EFtır RESting et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'feel' fiilinden sonra zarf ('strongly') değil, sıfat ('stronger') kullanılır."
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatı '-er' alarak 'stronger' olur; anlamı güçlendirmek için önüne 'a lot' getirilir.",
+  expEN: "Use 'a lot' before 'stronger' to emphasize a big improvement in how someone feels.",
+  expUA: "Для підсилення великої різниці перед 'stronger' вживається 'a lot'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (good → better)",
+  tr: "Halam, amcamdan daha iyi bir şeftir.",
+  ua: "Моя́ ті́тка кра́щий шеф-ку́хар, ніж мій дя́дько.",
+  uaPron: "moYA TİTka KRAşçıy şef-KUhar, nij miy DYADko",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My aunt is a better chef than my uncle.",
+      pron: "may ent iz ı BEtır şef den may ANkıl",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My aunt is a gooder chef than my uncle.",
+      pron: "may ent iz ı GUdır şef den may ANkıl",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "My aunt is a more better chef than my uncle.",
+      pron: "may ent iz ı moor BEtır şef den may ANkıl",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "My aunt is the best chef than my uncle.",
+      pron: "may ent iz dı best şef den may ANkıl",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the best' değil, 'better than' kullanılır."
+    },
+    {
+      en: "My aunt is as good a chef as my uncle.",
+      pron: "may ent iz ez gud ı şef ez may ANkıl",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha iyi olduğunu değil, eşit derecede iyi olduklarını belirtir."
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki kişiyi karşılaştırırken 'gooder' yerine 'better than' yapısı kullanılır.",
+  expEN: "'Good' is an irregular adjective; its comparative form is 'better' (not 'gooder' or 'more better').",
+  expUA: "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Küçük kitapçı, alışveriş merkezinden daha az kalabalıktır.",
+  ua: "Мале́нька книга́рня менш лю́дна, ніж торго́вий центр.",
+  uaPron: "maLENka knıHARnya menş LYUDna, nij torHOvıy tsentr",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The small bookstore is lesser crowded than the shopping mall.",
+      pron: "dı smool BUKstoor iz LEsır KRAUdıd den dı ŞAping mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "The small bookstore is less crowdeder than the shopping mall.",
+      pron: "dı smool BUKstoor iz les KRAUdıdır den dı ŞAping mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-er' almaz."
+    },
+    {
+      en: "The small bookstore is the least crowded than the shopping mall.",
+      pron: "dı smool BUKstoor iz dı liist KRAUdıd den dı ŞAping mool",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki mekan karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "The small bookstore is more crowded than the shopping mall.",
+      pron: "dı smool BUKstoor iz moor KRAUdıd den dı ŞAping mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az kalabalık değil, daha kalabalık olduğunu söyler."
+    },
+    {
+      en: "The small bookstore is less crowded than the shopping mall.",
+      pron: "dı smool BUKstoor iz les KRAUdıd den dı ŞAping mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir yerin diğerine göre daha az kalabalık olduğunu anlatmak için 'less + yalın sıfat + than' (less crowded than) kalıbı kurulur.",
+  expEN: "Use 'less + base adjective + than' (less crowded than) to show a lower degree of crowdedness.",
+  expUA: "Для позначення меншої людності місця вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Tur rehberi, resepsiyonistten daha net konuşur.",
+  ua: "Екскурсово́д говори́ть чіткі́ше, ніж адміністра́тор.",
+  uaPron: "ekskursoVOD hoVOrit çitKİşe, nij administRAtor",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The tour guide speaks more clear than the receptionist.",
+      pron: "dı tuur gayd spiiks moor kliır den dı riSEPşınıst",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'speaks' fiilini nitelemek için sıfat ('clear') değil, zarf ('clearly') kullanılmalıdır."
+    },
+    {
+      en: "The tour guide speaks clearlier than the receptionist.",
+      pron: "dı tuur gayd spiiks KLİİRliır den dı riSEPşınıst",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more clearly' ile yapılır."
+    },
+    {
+      en: "The tour guide speaks more clearly than the receptionist.",
+      pron: "dı tuur gayd spiiks moor KLİİRli den dı riSEPşınıst",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The tour guide speaks the most clearly than the receptionist.",
+      pron: "dı tuur gayd spiiks dı moust KLİİRli den dı riSEPşınıst",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "The tour guide speaks as clearly as the receptionist.",
+      pron: "dı tuur gayd spiiks ez KLİİRli ez dı riSEPşınıst",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha net konuştuğunu değil, aynı netlikte konuştuğunu bildirir."
+    }
+  ],
+  expTR: "Bir eylemin ('speaks') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more clearly than').",
+  expEN: "Use 'more + adverb + than' (more clearly than) when comparing how an action ('speaks') is performed.",
+  expUA: "Для порівняння способу дії ('speaks') перед прислівниками на '-ly' вживається 'more' ('more clearly than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 3 (SORULAR: 11 - 15 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "İki Heceli '-y' Sıfatı (heavy → heavier)",
+  tr: "Havaalanında büyük bavulum, sırt çantamdan çok daha ağırdı.",
+  ua: "В аеропорту́ моя́ вели́ка валі́за була́ набага́то важчо́ю за мій рюкза́к.",
+  uaPron: "v aeroporTU moYA veLIka vaLİza buLA nabaHAto VAJçoyu za miy ryukZAK",
+  correctIndex: 3,
+  options: [
+    {
+      en: "At the airport, my big suitcase was heavyer than my backpack.",
+      pron: "et di ERpoort, may big SUUTkeys vaz HEviır den may BEKpek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' harfi 'i'ye dönüşür ('heavier')."
+    },
+    {
+      en: "At the airport, my big suitcase was more heavier than my backpack.",
+      pron: "et di ERpoort, may big SUUTkeys vaz moor HEviır den may BEKpek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-ier' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "At the airport, my big suitcase was the heaviest than my backpack.",
+      pron: "et di ERpoort, may big SUUTkeys vaz dı HEviıst den may BEKpek",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the heaviest' değil, 'heavier than' kullanılır."
+    },
+    {
+      en: "At the airport, my big suitcase was heavier than my backpack.",
+      pron: "et di ERpoort, may big SUUTkeys vaz HEviır den may BEKpek",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "At the airport, my big suitcase was as heavy as my backpack.",
+      pron: "et di ERpoort, may big SUUTkeys vaz ez HEvi ez may BEKpek",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha ağır olduğunu değil, ağırlıklarının eşit olduğunu bildirir."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten iki heceli 'heavy' sıfatı karşılaştırma yaparken '-ier' alır ('heavier than').",
+  expEN: "Two-syllable adjectives ending in consonant + '-y' like 'heavy' change '-y' to '-ier' ('heavier than').",
+  expUA: "Двоскладові прикметники на приголосну + '-y', як 'heavy', змінюють '-y' на '-ier' ('heavier than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Sonu '-e' ile Biten Kısa Sıfat (safe → safer)",
+  tr: "Çocuklar için yüzme havuzunda yüzmek, plajda yüzmekten daha güvenlidir.",
+  ua: "Для діте́й пла́вати в басе́йні безпечні́ше, ніж на пля́жі.",
+  uaPron: "dlya diTEY PLAvatı v baSEYni bezPEÇnişe, nij na PLYAji",
+  correctIndex: 0,
+  options: [
+    {
+      en: "For children, swimming in the pool is safer than at the beach.",
+      pron: "for ÇİLdrın, SVİming in dı puul iz SEYfır den et dı biiç",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "For children, swimming in the pool is more safe than at the beach.",
+      pron: "for ÇİLdrın, SVİming in dı puul iz moor seyf den et dı biiç",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'safe' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-r' eklenir ('safer')."
+    },
+    {
+      en: "For children, swimming in the pool is the safest than at the beach.",
+      pron: "for ÇİLdrın, SVİming in dı puul iz dı SEYfıst den et dı biiç",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yer karşılaştırılırken 'the safest' değil, 'safer than' kullanılır."
+    },
+    {
+      en: "For children, swimming in the pool is safely than at the beach.",
+      pron: "for ÇİLdrın, SVİming in dı puul iz SEYFli den et dı biiç",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra zarf ('safely') değil, karşılaştırma sıfatı ('safer') gerekir."
+    },
+    {
+      en: "For children, swimming in the pool is as safe as at the beach.",
+      pron: "for ÇİLdrın, SVİming in dı puul iz ez seyf ez et dı biiç",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha güvenli olduğunu değil, eşit derecede güvenli olduğunu söyler."
+    }
+  ],
+  expTR: "Sonu '-e' harfiyle biten tek heceli 'safe' sıfatı sadece '-r' alarak 'safer than' biçiminde karşılaştırma yapar.",
+  expEN: "Add '-r' to the one-syllable adjective 'safe' ending in '-e' to form the comparative 'safer than'.",
+  expUA: "До односкладового прикметника 'safe', що закінчується на '-e', додається '-r' ('safer than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Uzun Sıfat (a bit + more + sıfat + than)",
+  tr: "Kuzenim, garsonlarla konuşurken komşumdan biraz daha naziktir.",
+  ua: "Мій двою́рідний брат тро́хи вві́чливіший за мого́ сусі́да, коли́ говори́ть з офіціа́нтами.",
+  uaPron: "miy dvoYUrıdnıy brat TROhı vVİÇlıvişıy za moHO suSİda, koLI hoVOrit z ofitsiANtamı",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My cousin is a bit politer than my neighbor with waiters.",
+      pron: "may KAzın iz ı bit pıLAYtır den may NEYbır vid VEYtırz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yaygın Kullanım Hatası: A2 düzeyinde iki heceli 'polite' sıfatının standart karşılaştırma biçimi 'more polite'tır."
+    },
+    {
+      en: "My cousin is very more polite than my neighbor with waiters.",
+      pron: "may KAzın iz VEri moor pıLAYt den may NEYbır vid VEYtırz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma yapılarından önce 'very' kullanılmaz; 'a bit' veya 'much' getirilir."
+    },
+    {
+      en: "My cousin is the most polite than my neighbor with waiters.",
+      pron: "may KAzın iz dı moust pıLAYt den may NEYbır vid VEYtırz",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "My cousin is a bit more politely than my neighbor with waiters.",
+      pron: "may KAzın iz ı bit moor pıLAYtli den may NEYbır vid VEYtırz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('politely') değil, sıfat ('polite') gerekir."
+    },
+    {
+      en: "My cousin is a bit more polite than my neighbor with waiters.",
+      pron: "may KAzın iz ı bit moor pıLAYt den may NEYbır vid VEYtırz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Küçük bir farkı ifade etmek için 'more polite than' yapısının önüne 'a bit' pekiştiricisi getirilir.",
+  expEN: "Use 'a bit' before 'more polite than' to express a small difference between two people.",
+  expUA: "Для вираження невеликої різниці перед 'more polite than' вживається 'a bit'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Eski bir gezi rehberi, yeni bir haritadan daha az kullanışlıdır.",
+  ua: "Стари́й путівни́к менш кори́сний, ніж нова́ ма́па.",
+  uaPron: "staRIY putivNIK menş koRISnıy, nij noVA MApa",
+  correctIndex: 2,
+  options: [
+    {
+      en: "An old guidebook is lesser useful than a new map.",
+      pron: "en ould GAYDbuk iz LEsır YUUSfıl den ı nyuu mep",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "An old guidebook is less usefuller than a new map.",
+      pron: "en ould GAYDbuk iz les YUUSfılır den ı nyuu mep",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'useful' sonuna '-er' almaz."
+    },
+    {
+      en: "An old guidebook is less useful than a new map.",
+      pron: "en ould GAYDbuk iz les YUUSfıl den ı nyuu mep",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "An old guidebook is the least useful than a new map.",
+      pron: "en ould GAYDbuk iz dı liist YUUSfıl den ı nyuu mep",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "An old guidebook is more useful than a new map.",
+      pron: "en ould GAYDbuk iz moor YUUSfıl den ı nyuu mep",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az kullanışlı değil, daha kullanışlı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir nesnenin diğerine göre daha az işlevsel olduğunu anlatmak için 'less + yalın sıfat + than' (less useful than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less useful than) to show that something has a lower level of usefulness.",
+  expUA: "Для позначення меншої корисності предмета вживається 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Şehirde kar yağarken şoför, ev arkadaşımdan daha güvenli araba kullanır.",
+  ua: "Коли́ в мі́сті йде сніг, воді́й керу́є авто́м безпечні́ше, ніж мій сусі́д по кімна́ті.",
+  uaPron: "koLI v MİSti yde snih, voDİY keRUye avTOM bezPEÇnişe, nij miy suSİD po kimNAti",
+  correctIndex: 1,
+  options: [
+    {
+      en: "When it snows in the city, the driver drives more safe than my roommate.",
+      pron: "ven it snouz in dı Sİti, dı DRAYvır drayvz moor seyf den may RUUMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' eylemini nitelemek için sıfat ('safe') değil, zarf ('safely') kullanılmalıdır."
+    },
+    {
+      en: "When it snows in the city, the driver drives more safely than my roommate.",
+      pron: "ven it snouz in dı Sİti, dı DRAYvır drayvz moor SEYFli den may RUUMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "When it snows in the city, the driver drives safelier than my roommate.",
+      pron: "ven it snouz in dı Sİti, dı DRAYvır drayvz SEYFliır den may RUUMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more safely' ile yapılır."
+    },
+    {
+      en: "When it snows in the city, the driver drives the most safely than my roommate.",
+      pron: "ven it snouz in dı Sİti, dı DRAYvır drayvz dı moust SEYFli den may RUUMmeyt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "When it snows in the city, the driver drives as safely as my roommate.",
+      pron: "ven it snouz in dı Sİti, dı DRAYvır drayvz ez SEYFli ez may RUUMmeyt",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha güvenli değil, aynı güvenlikte sürdüğünü bildirir."
+    }
+  ],
+  expTR: "Fiilin ('drives') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more safely than').",
+  expEN: "Use 'more + adverb + than' (more safely than) when comparing how an action ('drives') is performed.",
+  expUA: "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more safely than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 4 (SORULAR: 16 - 20 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (far → further)",
+  tr: "Yeni havaalanı, otelimizden tren istasyonuna göre çok daha uzaktır.",
+  ua: "Нови́й аеропо́рт набага́то да́лі від на́шого готе́лю, ніж залізни́чний вокза́л.",
+  uaPron: "noVIY aeroPORT nabaHAto DAli vid NAşoho hoTElyu, nij zalizNIÇnıy vokZAL",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The new airport is much farer from our hotel than the train station.",
+      pron: "dı nyuu ERpoort iz maç FAArır fram aur houTEL den dı treyn STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; '-er' alarak 'farer' olmaz, 'further' veya 'farther' kullanılır."
+    },
+    {
+      en: "The new airport is very further from our hotel than the train station.",
+      pron: "dı nyuu ERpoort iz VEri FÖRdır fram aur houTEL den dı treyn STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "The new airport is the furthest from our hotel than the train station.",
+      pron: "dı nyuu ERpoort iz dı FÖRdıst fram aur houTEL den dı treyn STEYşın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yer karşılaştırılırken en üstünlük ('the furthest') değil, 'further ... than' kullanılır."
+    },
+    {
+      en: "The new airport is more further from our hotel than the train station.",
+      pron: "dı nyuu ERpoort iz moor FÖRdır fram aur houTEL den dı treyn STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'further' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "The new airport is much further from our hotel than the train station.",
+      pron: "dı nyuu ERpoort iz maç FÖRdır fram aur houTEL den dı treyn STEYşın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Far' düzensiz bir sıfattır; iki mesafeyi karşılaştırırken 'further than' yapısı kullanılır ve büyük fark 'much' ile vurgulanır.",
+  expEN: "'Far' is an irregular adjective; use 'much further ... than' to emphasize a big difference in distance.",
+  expUA: "'Far' — неправильний прикметник; для підсилення великої різниці у відстані вживається 'much further ... than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "İki Heceli '-y' Sıfatı (healthy → healthier)",
+  tr: "Egzersizden sonra taze elmalar tatlı atıştırmalıklardan daha sağlıklıdır.",
+  ua: "Пі́сля тренува́ння сві́жі я́блука кори́сніші за соло́дкі переку́си.",
+  uaPron: "PİSlya trenuVANnya SVİji YABluka koRISnişi za soLODki pereKUsı",
+  correctIndex: 1,
+  options: [
+    {
+      en: "After exercise, fresh apples are healthyer than sweet snacks.",
+      pron: "EFtır EK sırsayz, freş Epılz aar HELtiır den sviit sneks",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('healthier')."
+    },
+    {
+      en: "After exercise, fresh apples are healthier than sweet snacks.",
+      pron: "EFtır EK sırsayz, freş Epılz aar HELtiır den sviit sneks",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "After exercise, fresh apples are more healthier than sweet snacks.",
+      pron: "EFtır EK sırsayz, freş Epılz aar moor HELtiır den sviit sneks",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-ier' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "After exercise, fresh apples are the healthiest than sweet snacks.",
+      pron: "EFtır EK sırsayz, freş Epılz aar dı HELtiıst den sviit sneks",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yiyecek türü karşılaştırılırken 'the healthiest' değil, 'healthier than' kullanılır."
+    },
+    {
+      en: "After exercise, fresh apples are as healthy as sweet snacks.",
+      pron: "EFtır EK sırsayz, freş Epılz aar ez HELti ez sviit sneks",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sağlıklı olduğunu değil, eşit derecede sağlıklı olduklarını söyler."
+    }
+  ],
+  expTR: "İki heceli ve '-y' ile biten 'healthy' sıfatı karşılaştırma yaparken '-ier' alarak 'healthier than' biçimine girer.",
+  expEN: "Two-syllable adjectives ending in '-y' like 'healthy' change '-y' to '-ier' ('healthier than').",
+  expUA: "Двоскладові прикметники на '-y', як 'healthy', змінюють '-y' на '-ier' у вищому ступені ('healthier than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Kısa Sıfat (a little + -er + than)",
+  tr: "Bir sürpriz sırasında büyükanne ve büyükbabam, anne babamdan biraz daha sakindir.",
+  ua: "Під час сюрпри́зу мої́ діду́сь і бабу́ся тро́хи спокійні́ші за мої́х батькі́в.",
+  uaPron: "pid ças syurPRIzu moYİ diDUS i baBUsya TROhı spokiyNİşi za moYİH batKİV",
+  correctIndex: 3,
+  options: [
+    {
+      en: "During a surprise, my grandparents are a little more calm than my parents.",
+      pron: "DYUUring ı sırPRAYZ, may GRENDperınts aar ı Lİtıl moor kaam den may PERınts",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'calm' tek heceli bir sıfattır; 'more calm' değil, '-er' alarak 'calmer' olur."
+    },
+    {
+      en: "During a surprise, my grandparents are very calmer than my parents.",
+      pron: "DYUUring ı sırPRAYZ, may GRENDperınts aar VEri KAAmır den may PERınts",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarının önüne 'very' getirilmez; 'a little' veya 'much' kullanılır."
+    },
+    {
+      en: "During a surprise, my grandparents are the calmest than my parents.",
+      pron: "DYUUring ı sırPRAYZ, may GRENDperınts aar dı KAAmıst den may PERınts",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki grup karşılaştırılırken 'the calmest' değil, 'calmer than' kullanılır."
+    },
+    {
+      en: "During a surprise, my grandparents are a little calmer than my parents.",
+      pron: "DYUUring ı sırPRAYZ, may GRENDperınts aar ı Lİtıl KAAmır den may PERınts",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "During a surprise, my grandparents are a little calmly than my parents.",
+      pron: "DYUUring ı sırPRAYZ, may GRENDperınts aar ı Lİtıl KAAMli den may PERınts",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'are' fiilinden sonra özneyi nitelemek için zarf ('calmly') değil, sıfat ('calmer') gerekir."
+    }
+  ],
+  expTR: "Tek heceli 'calm' sıfatı '-er' alarak 'calmer' olur; az miktardaki farkı belirtmek için önüne 'a little' getirilir.",
+  expEN: "Use 'a little' before the one-syllable comparative 'calmer' to express a slight difference.",
+  expUA: "Для вираження незначної різниці перед 'calmer' вживається 'a little'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Koridordaki eski sandalye, yatağımdan daha az rahattır.",
+  ua: "Стари́й стіле́ць у коридо́рі менш зручни́й, ніж моє́ лі́жко.",
+  uaPron: "staRIY stiLETS u korıDOri menş zruçNIY, nij moYE LİJko",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The old chair in the hallway is less comfortable than my bed.",
+      pron: "di ould çer in dı HOOLvey iz les KAMfırtıbıl den may bed",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The old chair in the hallway is lesser comfortable than my bed.",
+      pron: "di ould çer in dı HOOLvey iz LEsır KAMfırtıbıl den may bed",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "The old chair in the hallway is less comfortabler than my bed.",
+      pron: "di ould çer in dı HOOLvey iz les KAMfırtıbılır den may bed",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'comfortable' sonuna '-er' almaz."
+    },
+    {
+      en: "The old chair in the hallway is the least comfortable than my bed.",
+      pron: "di ould çer in dı HOOLvey iz dı liist KAMfırtıbıl den may bed",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "The old chair in the hallway is more comfortable than my bed.",
+      pron: "di ould çer in dı HOOLvey iz moor KAMfırtıbıl den may bed",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az rahat değil, daha rahat olduğunu söyler."
+    }
+  ],
+  expTR: "Bir eşyanın diğerine göre daha düşük konfor sunduğunu anlatmak için 'less + yalın sıfat + than' (less comfortable than) kalıbı kurulur.",
+  expEN: "Use 'less + base adjective + than' (less comfortable than) to show a lower level of comfort.",
+  expUA: "Для позначення меншого комфорту вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Tatilde dağlarda, plajdakinden daha şiddetli yağmur yağdı.",
+  ua: "Під час відпу́стки в гора́х дощ ішо́в сильні́ше, ніж на пля́жі.",
+  uaPron: "pid ças vidPUSTkı v hoRAH doşç iŞOV sılNİşe, nij na PLYAji",
+  correctIndex: 2,
+  options: [
+    {
+      en: "During the holiday, it rained more heavy in the mountains than at the beach.",
+      pron: "DYUUring dı HAlıdey, it reynd moor HEvi in dı MAUNtınz den et dı biiç",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'rained' fiilini nitelemek için sıfat ('heavy') değil, zarf ('heavily') kullanılmalıdır."
+    },
+    {
+      en: "During the holiday, it rained heavilier in the mountains than at the beach.",
+      pron: "DYUUring dı HAlıdey, it reynd HEviliır in dı MAUNtınz den et dı biiç",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more heavily' ile yapılır."
+    },
+    {
+      en: "During the holiday, it rained more heavily in the mountains than at the beach.",
+      pron: "DYUUring dı HAlıdey, it reynd moor HEvili in dı MAUNtınz den et dı biiç",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "During the holiday, it rained the most heavily in the mountains than at the beach.",
+      pron: "DYUUring dı HAlıdey, it reynd dı moust HEvili in dı MAUNtınz den et dı biiç",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yer karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "During the holiday, it rained as heavily in the mountains as at the beach.",
+      pron: "DYUUring dı HAlıdey, it reynd ez HEvili in dı MAUNtınz ez et dı biiç",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha şiddetli yağdığını değil, eşit yağdığını bildirir."
+    }
+  ],
+  expTR: "Yağmurun ('rained') nasıl yağdığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more heavily than').",
+  expEN: "Use 'more + adverb + than' (more heavily than) when comparing how an action ('rained') happens.",
+  expUA: "Для порівняння інтенсивності дії ('rained') перед прислівниками на '-ly' вживається 'more' ('more heavily than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 5 (SORULAR: 21 - 25 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Uzun Sıfat (much + more + sıfat + than)",
+  tr: "Bir uçak bileti, bir otobüs biletinden çok daha pahalıdır.",
+  ua: "Авіаквито́к набага́то доро́жчий за квито́к на авто́бус.",
+  uaPron: "aviakvıTOK nabaHAto doROJçıy za kvıTOK na avTObus",
+  correctIndex: 2,
+  options: [
+    {
+      en: "A flight ticket is much expensiver than a bus ticket.",
+      pron: "ı flayt Tİkıt iz maç ikSPENsivır den ı bas Tİkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'expensive' sıfatı '-er' almaz; önüne 'more' getirilmelidir."
+    },
+    {
+      en: "A flight ticket is very more expensive than a bus ticket.",
+      pron: "ı flayt Tİkıt iz VEri moor ikSPENsiv den ı bas Tİkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "A flight ticket is much more expensive than a bus ticket.",
+      pron: "ı flayt Tİkıt iz maç moor ikSPENsiv den ı bas Tİkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "A flight ticket is the most expensive than a bus ticket.",
+      pron: "ı flayt Tİkıt iz dı moust ikSPENsiv den ı bas Tİkıt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki bilet türü karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "A flight ticket is as expensive as a bus ticket.",
+      pron: "ı flayt Tİkıt iz ez ikSPENsiv ez ı bas Tİkıt",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha pahalı olduğunu değil, fiyatlarının eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Çok heceli 'expensive' sıfatının karşılaştırma biçimi 'more expensive'dir; farkı vurgulamak için önüne 'much' getirilir.",
+  expEN: "Use 'much' before 'more expensive' to emphasize a big price difference between two tickets.",
+  expUA: "Для підсилення великої різниці в ціні перед 'more expensive' вживається 'much'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (good → better)",
+  tr: "Bir sporcu için yatakta uyumak, sağlık açısından sandalyede dinlenmekten daha iyidir.",
+  ua: "Для спортсме́на спа́ти в лі́жку кра́ще для здоро́в'я, ніж відпочива́ти на стільці́.",
+  uaPron: "dlya sportsMEna SPAtı v LİJku KRAşçe dlya zdoROvya, nij vidpoçıVAtı na stilTSİ",
+  correctIndex: 4,
+  options: [
+    {
+      en: "For an athlete, sleeping in bed is gooder for health than resting in a chair.",
+      pron: "for en ETliit, SLİİping in bed iz GUdır for helt den RESting in ı çer",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "For an athlete, sleeping in bed is more better for health than resting in a chair.",
+      pron: "for en ETliit, SLİİping in bed iz moor BEtır for helt den RESting in ı çer",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "For an athlete, sleeping in bed is the best for health than resting in a chair.",
+      pron: "for en ETliit, SLİİping in bed iz dı best for helt den RESting in ı çer",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki dinlenme şekli karşılaştırılırken 'the best' değil, 'better ... than' kullanılır."
+    },
+    {
+      en: "For an athlete, sleeping in bed is well for health than resting in a chair.",
+      pron: "for en ETliit, SLİİping in bed iz vel for helt den RESting in ı çer",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra karşılaştırma sıfatı gerekir; 'well' karşılaştırma yapısında 'better' olur."
+    },
+    {
+      en: "For an athlete, sleeping in bed is better for health than resting in a chair.",
+      pron: "for en ETliit, SLİİping in bed iz BEtır for helt den RESting in ı çer",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki eylemi ('sleeping in bed' ve 'resting in a chair') karşılaştırırken 'better ... than' kullanılır.",
+  expEN: "'Good' is an irregular adjective; use 'better ... than' when comparing two options.",
+  expUA: "'Good' — неправильний прикметник; для порівняння двох варіантів вживається 'better ... than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "İki Heceli '-y' Sıfatı (funny → funnier)",
+  tr: "Küçük yeğenim, doğum günü partisindeki herkesten daha komiktir.",
+  ua: "Мій моло́дший племі́нник смішні́ший за всіх на святкува́нні дня наро́дження.",
+  uaPron: "miy moLODşıy pleMİNnık smişNİşıy za vsih na svyatkuVANni dnya naRODjennya",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My younger nephew is funnier than everyone at the birthday party.",
+      pron: "may YANGgır NEFyuu iz FAniır den EVrivan et dı BÖRTdey PAARti",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My younger nephew is funnyer than everyone at the birthday party.",
+      pron: "may YANGgır NEFyuu iz FAniır den EVrivan et dı BÖRTdey PAARti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('funnier')."
+    },
+    {
+      en: "My younger nephew is more funnier than everyone at the birthday party.",
+      pron: "may YANGgır NEFyuu iz moor FAniır den EVrivan et dı BÖRTdey PAARti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-ier' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "My younger nephew is the funniest than everyone at the birthday party.",
+      pron: "may YANGgır NEFyuu iz dı FAniıst den EVrivan et dı BÖRTdey PAARti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: 'than' bağlacı en üstünlük ('the funniest') ile değil, karşılaştırma ('funnier') ile kullanılır."
+    },
+    {
+      en: "My younger nephew is as funny as everyone at the birthday party.",
+      pron: "may YANGgır NEFyuu iz ez FAni ez EVrivan et dı BÖRTdey PAARti",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha komik olduğunu değil, herkesle eşit olduğunu söyler."
+    }
+  ],
+  expTR: "İki heceli ve ünsüz + 'y' ile biten 'funny' sıfatı karşılaştırma yaparken '-ier' alarak 'funnier than' olur.",
+  expEN: "Two-syllable adjectives ending in consonant + '-y' like 'funny' change '-y' to '-ier' ('funnier than').",
+  expUA: "Двоскладові прикметники на приголосну + '-y', як 'funny', змінюють '-y' на '-ier' ('funnier than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Yeni bakkal, büyük süpermarketten daha az kalabalıktır.",
+  ua: "Нови́й продукто́вий магази́н менш лю́дний, ніж вели́кий суперма́ркет.",
+  uaPron: "noVIY produkTOvıy mahaZIN menş LYUDnıy, nij veLIkıy superMARket",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The new grocery store is lesser crowded than the big supermarket.",
+      pron: "dı nyuu GROUsıri stoor iz LEsır KRAUdıd den dı big SUUpırmarkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "The new grocery store is less crowded than the big supermarket.",
+      pron: "dı nyuu GROUsıri stoor iz les KRAUdıd den dı big SUUpırmarkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The new grocery store is less crowdeder than the big supermarket.",
+      pron: "dı nyuu GROUsıri stoor iz les KRAUdıdır den dı big SUUpırmarkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-er' almaz."
+    },
+    {
+      en: "The new grocery store is the least crowded than the big supermarket.",
+      pron: "dı nyuu GROUsıri stoor iz dı liist KRAUdıd den dı big SUUpırmarkıt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki mağaza karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "The new grocery store is more crowded than the big supermarket.",
+      pron: "dı nyuu GROUsıri stoor iz moor KRAUdıd den dı big SUUpırmarkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az kalabalık değil, daha kalabalık olduğunu söyler."
+    }
+  ],
+  expTR: "Bir yerin diğerine göre daha az kalabalık olduğunu anlatmak için 'less + yalın sıfat + than' (less crowded than) kalıbı kurulur.",
+  expEN: "Use 'less + base adjective + than' (less crowded than) to show a lower level of crowdedness.",
+  expUA: "Для позначення меншої людності місця вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Yağmurlu havalarda turistler caddeden eskisinden daha dikkatli geçer.",
+  ua: "У дощову́ пого́ду тури́сти переходять ву́лицю обере́жніше, ніж рані́ше.",
+  uaPron: "u doşçoVU poHOdu tuRIstı pereHOdyat VUlıtsyu obeREJnişe, nij raNİşe",
+  correctIndex: 3,
+  options: [
+    {
+      en: "In rainy weather, tourists cross the street more careful than before.",
+      pron: "in REYni VEdır, TUUrists kroos dı striit moor KERfıl den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'cross' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "In rainy weather, tourists cross the street carefullier than before.",
+      pron: "in REYni VEdır, TUUrists kroos dı striit KERfıliır den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more carefully' ile yapılır."
+    },
+    {
+      en: "In rainy weather, tourists cross the street the most carefully than before.",
+      pron: "in REYni VEdır, TUUrists kroos dı striit dı moust KERfıli den biFOOR",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki durum karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "In rainy weather, tourists cross the street more carefully than before.",
+      pron: "in REYni VEdır, TUUrists kroos dı striit moor KERfıli den biFOOR",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "In rainy weather, tourists cross the street as carefully as before.",
+      pron: "in REYni VEdır, TUUrists kroos dı striit ez KERfıli ez biFOOR",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha dikkatli geçtiklerini değil, eskisiyle aynı dikkatte geçtiklerini bildirir."
+    }
+  ],
+  expTR: "Bir eylemin ('cross') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more carefully than').",
+  expEN: "Use 'more + adverb + than' (more carefully than) when comparing how an action ('cross') is performed.",
+  expUA: "Для порівняння способу дії ('cross') перед прислівниками на '-ly' вживається 'more' ('more carefully than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 6 (SORULAR: 26 - 30 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Kısa Sıfat Karşılaştırması (-er + than)",
+  tr: "Yeni sırt çantam, kuzenimin ağır bavulundan daha hafiftir.",
+  ua: "Мій нови́й рюкза́к ле́гший за важку́ валі́зу мого́ двою́рідного бра́та.",
+  uaPron: "miy noVIY ryukZAK LEHşıy za vajKU vaLİzu moHO dvoYUrıdnoho BRAta",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My new backpack is more light than my cousin's heavy suitcase.",
+      pron: "may nyuu BEKpek iz moor layt den may KAzınz HEvi SUUTkeys",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'light' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-er' eklenir ('lighter')."
+    },
+    {
+      en: "My new backpack is lighter than my cousin's heavy suitcase.",
+      pron: "may nyuu BEKpek iz LAYtır den may KAzınz HEvi SUUTkeys",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My new backpack is the lightest than my cousin's heavy suitcase.",
+      pron: "may nyuu BEKpek iz dı LAYtıst den may KAzınz HEvi SUUTkeys",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken en üstünlük ('the lightest') değil, 'lighter than' kullanılır."
+    },
+    {
+      en: "My new backpack is more lighter than my cousin's heavy suitcase.",
+      pron: "may nyuu BEKpek iz moor LAYtır den may KAzınz HEvi SUUTkeys",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-er' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "My new backpack is as light as my cousin's heavy suitcase.",
+      pron: "may nyuu BEKpek iz ez layt ez may KAzınz HEvi SUUTkeys",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha hafif olduğunu değil, ağırlıklarının eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Tek heceli 'light' sıfatıyla iki eşyayı karşılaştırırken sonuna '-er' getirilerek 'lighter than' kalıbı kurulur.",
+  expEN: "Add '-er' to the one-syllable adjective 'light' to compare two items ('lighter than').",
+  expUA: "До односкладового прикметника 'light' додається '-er' для порівняння двох речей ('lighter than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Kısa Sıfat (a bit + -er + than)",
+  tr: "İlacı almadan önce hasta sporcu kendini dünden biraz daha halsiz hissediyordu.",
+  ua: "Пе́ред прийо́мом лі́ків хво́рий спортсме́н почува́вся тро́хи слабши́м, ніж учо́ра.",
+  uaPron: "PEred prıYOmom Lİkiv HVOriy sportsMEN poçuVAVsya TROhı slabŞIM, nij uÇOra",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Before taking the medicine, the sick athlete felt a bit more weak than yesterday.",
+      pron: "biFOOR TEYking dı MEdısın, dı sik ETliit felt ı bit moor viik den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'weak' tek heceli olduğu için 'more weak' değil, '-er' alarak 'weaker' olur."
+    },
+    {
+      en: "Before taking the medicine, the sick athlete felt very weaker than yesterday.",
+      pron: "biFOOR TEYking dı MEdısın, dı sik ETliit felt VEri Vİİkır den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarının önüne 'very' getirilmez; 'a bit' veya 'much' kullanılır."
+    },
+    {
+      en: "Before taking the medicine, the sick athlete felt the weakest than yesterday.",
+      pron: "biFOOR TEYking dı MEdısın, dı sik ETliit felt dı Vİİkıst den YEStırdey",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki gün karşılaştırılırken 'the weakest' değil, 'weaker than' kullanılır."
+    },
+    {
+      en: "Before taking the medicine, the sick athlete felt a bit weaker than yesterday.",
+      pron: "biFOOR TEYking dı MEdısın, dı sik ETliit felt ı bit Vİİkır den YEStırdey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Before taking the medicine, the sick athlete felt a bit weakly than yesterday.",
+      pron: "biFOOR TEYking dı MEdısın, dı sik ETliit felt ı bit VİİKli den YEStırdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'felt' fiilinden sonra zarf ('weakly') değil, karşılaştırma sıfatı ('weaker') gerekir."
+    }
+  ],
+  expTR: "Tek heceli 'weak' sıfatı '-er' alarak 'weaker' olur; küçük bir farkı anlatmak için önüne 'a bit' getirilir.",
+  expEN: "Use 'a bit' before the one-syllable comparative 'weaker' to express a slight difference.",
+  expUA: "Для вираження невеликої різниці перед 'weaker' вживається 'a bit'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "En iyi arkadaşımın doğum günü partisini kaçırmak, cüzdanımı kaybetmekten daha kötüydü.",
+  ua: "Пропусти́ти день наро́дження мого́ найкра́щого дру́га бу́ло гі́рше, ніж загуби́ти гамане́ць.",
+  uaPron: "propusTItı den naRODjennya moHO nayKRAşçoho DRUha BUlo HİRşe, nij zahuBItı hamaNETS",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Missing my best friend's birthday party was worse than losing my wallet.",
+      pron: "Mİsing may best frendz BÖRTdey PAARti vaz vörs den LUUzing may VOlıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Missing my best friend's birthday party was badder than losing my wallet.",
+      pron: "Mİsing may best frendz BÖRTdey PAARti vaz BEdır den LUUzing may VOlıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "Missing my best friend's birthday party was more worse than losing my wallet.",
+      pron: "Mİsing may best frendz BÖRTdey PAARti vaz moor vörs den LUUzing may VOlıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "Missing my best friend's birthday party was worst than losing my wallet.",
+      pron: "Mİsing may best frendz BÖRTdey PAARti vaz vörst den LUUzing may VOlıt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki olay karşılaştırılırken 'worst' değil, 'worse than' kullanılır."
+    },
+    {
+      en: "Missing my best friend's birthday party was as bad as losing my wallet.",
+      pron: "Mİsing may best frendz BÖRTdey PAARti vaz ez bed ez LUUzing may VOlıt",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha kötü olduğunu değil, ikisinin eşit derecede kötü olduğunu söyler."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki olumsuz durumu karşılaştırırken 'badder' yerine 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Bakkaldaki taze elmalar, bu tatlıdan daha az tatlıdır.",
+  ua: "Сві́жі я́блука в продукто́вому магази́ні менш соло́дкі, ніж цей десе́рт.",
+  uaPron: "SVİji YABluka v produkTOvomu mahaZİni menş soLODki, nij tsey deSERT",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The fresh apples at the grocery store are lesser sweet than this dessert.",
+      pron: "dı freş Epılz et dı GROUsıri stoor aar LEsır sviit den dis diZÖRT",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "The fresh apples at the grocery store are less sweeter than this dessert.",
+      pron: "dı freş Epılz et dı GROUsıri stoor aar les SVİİtır den dis diZÖRT",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'sweet' sonuna '-er' almaz."
+    },
+    {
+      en: "The fresh apples at the grocery store are the least sweet than this dessert.",
+      pron: "dı freş Epılz et dı GROUsıri stoor aar dı liist sviit den dis diZÖRT",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yiyecek karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "The fresh apples at the grocery store are sweeter than this dessert.",
+      pron: "dı freş Epılz et dı GROUsıri stoor aar SVİİtır den dis diZÖRT",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az tatlı değil, daha tatlı olduğunu söyler."
+    },
+    {
+      en: "The fresh apples at the grocery store are less sweet than this dessert.",
+      pron: "dı freş Epılz et dı GROUsıri stoor aar les sviit den dis diZÖRT",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir özelliğin daha düşük derecede olduğunu göstermek için 'less + yalın sıfat + than' (less sweet than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less sweet than) to show a lower degree of sweetness.",
+  expUA: "Для позначення меншої солодкості вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Şehir otelinde resepsiyonist, misafirleri güvenlik görevlisinden daha nazik karşılar.",
+  ua: "У місько́му готе́лі адміністра́тор віта́є госте́й вві́чливіше, ніж охоро́нець.",
+  uaPron: "u misKOmu hoTEli administRAtor viTAye hosTEY vVİÇlıvişe, nij ohoROnets",
+  correctIndex: 2,
+  options: [
+    {
+      en: "At the city hotel, the receptionist welcomes guests more polite than the security guard.",
+      pron: "et dı Sİti houTEL, dı riSEPşınıst VELkımz gests moor pıLAYt den dı siKYUUrıti gaard",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'welcomes' fiilini nitelemek için sıfat ('polite') değil, zarf ('politely') kullanılmalıdır."
+    },
+    {
+      en: "At the city hotel, the receptionist welcomes guests politelier than the security guard.",
+      pron: "et dı Sİti houTEL, dı riSEPşınıst VELkımz gests pıLAYtliır den dı siKYUUrıti gaard",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more politely' ile yapılır."
+    },
+    {
+      en: "At the city hotel, the receptionist welcomes guests more politely than the security guard.",
+      pron: "et dı Sİti houTEL, dı riSEPşınıst VELkımz gests moor pıLAYtli den dı siKYUUrıti gaard",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "At the city hotel, the receptionist welcomes guests the most politely than the guard.",
+      pron: "et dı Sİti houTEL, dı riSEPşınıst VELkımz gests dı moust pıLAYtli den dı gaard",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "At the city hotel, the receptionist welcomes guests as politely as the security guard.",
+      pron: "et dı Sİti houTEL, dı riSEPşınıst VELkımz gests ez pıLAYtli ez dı siKYUUrıti gaard",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha nazik karşıladığını değil, aynı nezakette karşıladığını bildirir."
+    }
+  ],
+  expTR: "Bir eylemin ('welcomes') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more politely than').",
+  expEN: "Use 'more + adverb + than' (more politely than) when comparing how an action ('welcomes') is performed.",
+  expUA: "Для порівняння способу дії ('welcomes') перед прислівниками на '-ly' вживається 'more' ('more politely than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 7 (SORULAR: 31 - 35 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Uzun Sıfat Karşılaştırması (more + sıfat + than)",
+  tr: "Kalabalık bir caddeden karşıya geçmek, yaya geçidini kullanmaktan daha tehlikelidir.",
+  ua: "Перехо́дити лю́дну ву́лицю небезпечні́ше, ніж користа́тися пішохі́дним перехо́дом.",
+  uaPron: "pereHOdıtı LYUDnu VUlıtsyu nezPEÇnişe, nij korısTAtısya pişoHİDnım pereHOdom",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Crossing a crowded street is dangerouser than using the crosswalk.",
+      pron: "KROOsing ı KRAUdıd striit iz DEYNcırısır den YUUzing dı KROOSvook",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'dangerous' sıfatı '-er' almaz; önüne 'more' getirilmelidir."
+    },
+    {
+      en: "Crossing a crowded street is the most dangerous than using the crosswalk.",
+      pron: "KROOsing ı KRAUdıd striit iz dı moust DEYNcırıs den YUUzing dı KROOSvook",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eylem karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "Crossing a crowded street is more dangerously than using the crosswalk.",
+      pron: "KROOsing ı KRAUdıd striit iz moor DEYNcırısli den YUUzing dı KROOSvook",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra durumu nitelemek için zarf ('dangerously') değil, sıfat ('dangerous') gerekir."
+    },
+    {
+      en: "Crossing a crowded street is more dangerous than using the crosswalk.",
+      pron: "KROOsing ı KRAUdıd striit iz moor DEYNcırıs den YUUzing dı KROOSvook",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Crossing a crowded street is as dangerous as using the crosswalk.",
+      pron: "KROOsing ı KRAUdıd striit iz ez DEYNcırıs ez YUUzing dı KROOSvook",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha tehlikeli olduğunu değil, eşit derecede tehlikeli olduğunu söyler."
+    }
+  ],
+  expTR: "Çok heceli 'dangerous' sıfatıyla iki durumu karşılaştırırken 'more + sıfat + than' (more dangerous than) yapısı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more dangerous than) to compare two actions with a multi-syllable adjective.",
+  expUA: "Для порівняння двох дій із багатоскладовим прикметником вживається 'more + прикметник + than' (more dangerous than)."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili '-y' Sıfatı (much + healthier + than)",
+  tr: "Spor salonunda taze su içmek, tatlı çay içmekten çok daha sağlıklıdır.",
+  ua: "Пи́ти сві́жу во́ду в спортза́лі набага́то кори́сніше, ніж пи́ти соло́дкий чай.",
+  uaPron: "PItı SVİju VOdu v sportZAli nabaHAto koRISnişe, nij PItı soLODkıy çay",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Drinking fresh water at the gym is much healthier than drinking sweet tea.",
+      pron: "DRİNking freş VOOtır et dı cim iz maç HELtiır den DRİNking sviit tii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Drinking fresh water at the gym is very healthier than drinking sweet tea.",
+      pron: "DRİNking freş VOOtır et dı cim iz VEri HELtiır den DRİNking sviit tii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "Drinking fresh water at the gym is much healthyer than drinking sweet tea.",
+      pron: "DRİNking freş VOOtır et dı cim iz maç HELtiır den DRİNking sviit tii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('healthier')."
+    },
+    {
+      en: "Drinking fresh water at the gym is the healthiest than drinking sweet tea.",
+      pron: "DRİNking freş VOOtır et dı cim iz dı HELtiıst den DRİNking sviit tii",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki içecek karşılaştırılırken 'the healthiest' değil, 'healthier than' kullanılır."
+    },
+    {
+      en: "Drinking fresh water at the gym is as healthy as drinking sweet tea.",
+      pron: "DRİNking freş VOOtır et dı cim iz ez HELti ez DRİNking sviit tii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sağlıklı olduğunu değil, eşit olduğunu bildirir."
+    }
+  ],
+  expTR: "İki heceli 'healthy' sıfatı '-ier' alarak 'healthier' olur; büyük bir farkı vurgulamak için önüne 'much' getirilir.",
+  expEN: "Use 'much' before 'healthier' to emphasize a big difference when comparing two healthy habits.",
+  expUA: "Для підсилення великої різниці перед 'healthier' вживається підсилювач 'much'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (good → better)",
+  tr: "Büyük kuzenim, ev arkadaşımdan daha iyi bir şofördür.",
+  ua: "Мій ста́рший двою́рідний брат кра́щий воді́й, ніж мій сусі́д по кімна́ті.",
+  uaPron: "miy STARşıy dvoYUrıdnıy brat KRAşçıy voDİY, nij miy suSİD po kimNAti",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My older cousin is a gooder driver than my roommate.",
+      pron: "may OULdır KAzın iz ı GUdır DRAYvır den may RUUMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "My older cousin is a more better driver than my roommate.",
+      pron: "may OULdır KAzın iz ı moor BEtır DRAYvır den may RUUMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "My older cousin is the best driver than my roommate.",
+      pron: "may OULdır KAzın iz dı best DRAYvır den may RUUMmeyt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the best' değil, 'better than' kullanılır."
+    },
+    {
+      en: "My older cousin is a well driver than my roommate.",
+      pron: "may OULdır KAzın iz ı vel DRAYvır den may RUUMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'driver' ismini nitelemek ve 'than' ile karşılaştırma yapmak için 'better' gerekir."
+    },
+    {
+      en: "My older cousin is a better driver than my roommate.",
+      pron: "may OULdır KAzın iz ı BEtır DRAYvır den may RUUMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki kişiyi karşılaştırırken 'gooder' yerine 'better ... than' kalıbı kullanılır.",
+  expEN: "'Good' is an irregular adjective; its comparative form is 'better' (not 'gooder' or 'more better').",
+  expUA: "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Mağazadaki küçük bir havlu, büyük bir battaniyeden daha az pahalıdır.",
+  ua: "Мале́нький рушни́к у магази́ні менш доро́гий, ніж вели́ка ко́вдра.",
+  uaPron: "maLENkıy ruşNIK u mahaZİni menş doroHIY, nij veLIka KOVdra",
+  correctIndex: 2,
+  options: [
+    {
+      en: "A small towel at the store is lesser expensive than a big blanket.",
+      pron: "ı smool TAUıl et dı stoor iz LEsır ikSPENsiv den ı big BLENkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "A small towel at the store is less expensiver than a big blanket.",
+      pron: "ı smool TAUıl et dı stoor iz les ikSPENsivır den ı big BLENkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-er' almaz."
+    },
+    {
+      en: "A small towel at the store is less expensive than a big blanket.",
+      pron: "ı smool TAUıl et dı stoor iz les ikSPENsiv den ı big BLENkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "A small towel at the store is the least expensive than a big blanket.",
+      pron: "ı smool TAUıl et dı stoor iz dı liist ikSPENsiv den ı big BLENkıt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "A small towel at the store is more expensive than a big blanket.",
+      pron: "ı smool TAUıl et dı stoor iz moor ikSPENsiv den ı big BLENkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az pahalı değil, daha pahalı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir ürünün diğerine göre daha az maliyetli olduğunu anlatmak için 'less + yalın sıfat + than' (less expensive than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less expensive than) to show a lower price level.",
+  expUA: "Для позначення меншої вартості товару вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Yeni metro, müzeye eski otobüsten daha doğrudan gider.",
+  ua: "Нове́ метро́ ї́де до музе́ю прямі́ше, ніж стари́й авто́бус.",
+  uaPron: "noVE metRO Yİde do muZEyu pryaMİşe, nij staRIY avTObus",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The new subway goes more direct to the museum than the old bus.",
+      pron: "dı nyuu SABvey gouz moor dıREKT tı dı myuuZİım den di ould bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'goes' fiilini nitelemek için sıfat ('direct') değil, zarf ('directly') kullanılmalıdır."
+    },
+    {
+      en: "The new subway goes more directly to the museum than the old bus.",
+      pron: "dı nyuu SABvey gouz moor dıREKTli tı dı myuuZİım den di ould bas",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The new subway goes directlier to the museum than the old bus.",
+      pron: "dı nyuu SABvey gouz dıREKTliır tı dı myuuZİım den di ould bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more directly' ile yapılır."
+    },
+    {
+      en: "The new subway goes the most directly to the museum than the old bus.",
+      pron: "dı nyuu SABvey gouz dı moust dıREKTli tı dı myuuZİım den di ould bas",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım aracı karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "The new subway goes as directly to the museum as the old bus.",
+      pron: "dı nyuu SABvey gouz ez dıREKTli tı dı myuuZİım ez di ould bas",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha doğrudan gittiğini değil, aynı güzergahta gittiğini bildirir."
+    }
+  ],
+  expTR: "Fiilin ('goes') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more directly than').",
+  expEN: "Use 'more + adverb + than' (more directly than) when comparing how an action ('goes') is performed.",
+  expUA: "Для порівняння способу дії ('goes') перед прислівниками на '-ly' вживається 'more' ('more directly than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 8 (SORULAR: 36 - 40 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Uzun Sıfat Karşılaştırması (more + sıfat + than)",
+  tr: "Hafta sonları tren istasyonu havaalanından daha kalabalıktır.",
+  ua: "У вихідні́ залізни́чний вокза́л лю́дніший, ніж аеропо́рт.",
+  uaPron: "u vıhidNİ zalizNIÇnıy vokZAL LYUDnişıy, nij aeroPORT",
+  correctIndex: 2,
+  options: [
+    {
+      en: "On weekends, the train station is crowdeder than the airport.",
+      pron: "aan Vİİkendz, dı treyn STEYşın iz KRAUdıdır den di ERpoort",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: İki heceli 'crowded' sıfatı '-er' almaz; önüne 'more' getirilmelidir."
+    },
+    {
+      en: "On weekends, the train station is the most crowded than the airport.",
+      pron: "aan Vİİkendz, dı treyn STEYşın iz dı moust KRAUdıd den di ERpoort",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yer karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "On weekends, the train station is more crowded than the airport.",
+      pron: "aan Vİİkendz, dı treyn STEYşın iz moor KRAUdıd den di ERpoort",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "On weekends, the train station is more crowdedly than the airport.",
+      pron: "aan Vİİkendz, dı treyn STEYşın iz moor KRAUdıdli den di ERpoort",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('crowdedly') değil, sıfat ('crowded') gerekir."
+    },
+    {
+      en: "On weekends, the train station is as crowded as the airport.",
+      pron: "aan Vİİkendz, dı treyn STEYşın iz ez KRAUdıd ez di ERpoort",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha kalabalık olduğunu değil, eşit derecede kalabalık olduğunu söyler."
+    }
+  ],
+  expTR: "İki heceli 'crowded' sıfatıyla iki mekanı karşılaştırırken 'more + sıfat + than' (more crowded than) yapısı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more crowded than) to compare two places with the adjective 'crowded'.",
+  expUA: "Для порівняння двох місць із прикметником 'crowded' вживається конструкція 'more + прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Zarf Karşılaştırması (much + faster + than)",
+  tr: "Yüzme havuzunda sporcu, kuzenimden çok daha hızlı yüzer.",
+  ua: "У басе́йні спортсме́н пла́ває набага́то шви́дше, ніж мій двою́рідний брат.",
+  uaPron: "u baSEYni sportsMEN PLAvaye nabaHAto ŞVIDşe, nij miy dvoYUrıdnıy brat",
+  correctIndex: 4,
+  options: [
+    {
+      en: "In the swimming pool, the athlete swims much more fast than my cousin.",
+      pron: "in dı SVİming puul, di ETliit svimz maç moor fest den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Zarf Hatası: 'fast' tek heceli bir zarftır; önüne 'more' almaz, sonuna '-er' eklenir ('faster')."
+    },
+    {
+      en: "In the swimming pool, the athlete swims very faster than my cousin.",
+      pron: "in dı SVİming puul, di ETliit svimz VEri FAStır den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma yapılarından önce 'very' kullanılmaz; 'much' veya 'a lot' tercih edilir."
+    },
+    {
+      en: "In the swimming pool, the athlete swims the fastest than my cousin.",
+      pron: "in dı SVİming puul, di ETliit svimz dı FAStıst den may KAzın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the fastest') değil, 'faster than' kullanılır."
+    },
+    {
+      en: "In the swimming pool, the athlete swims much fastly than my cousin.",
+      pron: "in dı SVİming puul, di ETliit svimz maç FESTli den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede 'fastly' diye bir kelime yoktur; 'fast' zarf olarak '-er' alıp 'faster' olur."
+    },
+    {
+      en: "In the swimming pool, the athlete swims much faster than my cousin.",
+      pron: "in dı SVİming puul, di ETliit svimz maç FAStır den may KAzın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Fast' tek heceli bir zarftır; eylemi ('swims') karşılaştırırken '-er' alarak 'faster' olur ve fark 'much' ile vurgulanır.",
+  expEN: "'Fast' is a one-syllable adverb; add '-er' ('faster') and use 'much' before it to emphasize a big difference.",
+  expUA: "'Fast' — односкладовий прислівник; для підсилення великої різниці вживається 'much faster than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "Halamın doğum gününü unutmak, ev anahtarımı kaybetmekten daha kötüydü.",
+  ua: "Забу́ти про день наро́дження моє́ї ті́тки бу́ло гі́рше, ніж загуби́ти ключ від до́му.",
+  uaPron: "zaBUtı pro den naRODjennya moYEyi TİTkı BUlo HİRşe, nij zahuBItı klyuç vid DOmu",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Forgetting my aunt's birthday was worse than losing my house key.",
+      pron: "forGEting may ents BÖRTdey vaz vörs den LUUzing may haus kii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Forgetting my aunt's birthday was badder than losing my house key.",
+      pron: "forGEting may ents BÖRTdey vaz BEdır den LUUzing may haus kii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "Forgetting my aunt's birthday was more worse than losing my house key.",
+      pron: "forGEting may ents BÖRTdey vaz moor vörs den LUUzing may haus kii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "Forgetting my aunt's birthday was worst than losing my house key.",
+      pron: "forGEting may ents BÖRTdey vaz vörst den LUUzing may haus kii",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki durum karşılaştırılırken 'worst' değil, 'worse than' kullanılır."
+    },
+    {
+      en: "Forgetting my aunt's birthday was as bad as losing my house key.",
+      pron: "forGEting may ents BÖRTdey vaz ez bed ez LUUzing may haus kii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha kötü olduğunu değil, ikisinin eşit derecede kötü olduğunu söyler."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki olumsuz olayı karşılaştırırken 'badder' yerine 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Yeni paltom, eski yağmurluğumdan daha az ağırdır.",
+  ua: "Моє́ нове́ пальто́ менш важке́, ніж мій стари́й плащ.",
+  uaPron: "moYE noVE palTO menş vajKE, nij miy staRIY plaşç",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My new coat is lesser heavy than my old raincoat.",
+      pron: "may nyuu kout iz LEsır HEvi den may ould REYNkout",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "My new coat is less heavier than my old raincoat.",
+      pron: "may nyuu kout iz les HEviır den may ould REYNkout",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'heavy' sonuna '-ier' almaz."
+    },
+    {
+      en: "My new coat is the least heavy than my old raincoat.",
+      pron: "may nyuu kout iz dı liist HEvi den may ould REYNkout",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki giysi karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "My new coat is less heavy than my old raincoat.",
+      pron: "may nyuu kout iz les HEvi den may ould REYNkout",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My new coat is heavier than my old raincoat.",
+      pron: "may nyuu kout iz HEviır den may ould REYNkout",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az ağır değil, daha ağır olduğunu söyler."
+    }
+  ],
+  expTR: "Bir eşyanın diğerine göre daha düşük ağırlıkta olduğunu anlatmak için 'less + yalın sıfat + than' (less heavy than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less heavy than) to show a lower degree of weight.",
+  expUA: "Для позначення меншої ваги предмета вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Yoğun trafik sırasında tur rehberi, kuryeden daha sakin konuşur.",
+  ua: "Під час си́льного тра́фіку екскурсово́д говори́ть спокійні́ше, ніж кур'є́р.",
+  uaPron: "pid ças SILnoho TRAfiku ekskursoVOD hoVOrit spokiyNİşe, nij kurYER",
+  correctIndex: 1,
+  options: [
+    {
+      en: "During heavy traffic, the tour guide speaks more calm than the delivery person.",
+      pron: "DYUUring HEvi TREfik, dı tuur gayd spiiks moor kaam den dı diLİvıri PÖRsın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'speaks' fiilini nitelemek için sıfat ('calm') değil, zarf ('calmly') kullanılmalıdır."
+    },
+    {
+      en: "During heavy traffic, the tour guide speaks more calmly than the delivery person.",
+      pron: "DYUUring HEvi TREfik, dı tuur gayd spiiks moor KAAMli den dı diLİvıri PÖRsın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "During heavy traffic, the tour guide speaks calmlier than the delivery person.",
+      pron: "DYUUring HEvi TREfik, dı tuur gayd spiiks KAAMliır den dı diLİvıri PÖRsın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more calmly' ile yapılır."
+    },
+    {
+      en: "During heavy traffic, the tour guide speaks the most calmly than the delivery person.",
+      pron: "DYUUring HEvi TREfik, dı tuur gayd spiiks dı moust KAAMli den dı diLİvıri PÖRsın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "During heavy traffic, the tour guide speaks as calmly as the delivery person.",
+      pron: "DYUUring HEvi TREfik, dı tuur gayd spiiks ez KAAMli ez dı diLİvıri PÖRsın",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sakin konuştuğunu değil, aynı sakinlikte konuştuğunu bildirir."
+    }
+  ],
+  expTR: "Bir eylemin ('speaks') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more calmly than').",
+  expEN: "Use 'more + adverb + than' (more calmly than) when comparing how an action ('speaks') is performed.",
+  expUA: "Для порівняння способу дії ('speaks') перед прислівниками на '-ly' вживається 'more' ('more calmly than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 9 (SORULAR: 41 - 45 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Kısa Sıfat Karşılaştırması (-er + than)",
+  tr: "Yeni havaalanı otobüsü, eski şehir metrosundan daha temizdir.",
+  ua: "Нови́й аеропо́ртівський авто́бус чисті́ший за старе́ міське́ метро́.",
+  uaPron: "noVIY aeroPORtivskıy avTObus çısTİşıy za staRE misKE metRO",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The new airport bus is more clean than the old city subway.",
+      pron: "dı nyuu ERpoort bas iz moor kliin den di ould Sİti SABvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'clean' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-er' eklenir ('cleaner')."
+    },
+    {
+      en: "The new airport bus is cleaner than the old city subway.",
+      pron: "dı nyuu ERpoort bas iz KLİİnır den di ould Sİti SABvey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The new airport bus is the cleanest than the old city subway.",
+      pron: "dı nyuu ERpoort bas iz dı KLİİnıst den di ould Sİti SABvey",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım aracı karşılaştırılırken en üstünlük ('the cleanest') değil, 'cleaner than' kullanılır."
+    },
+    {
+      en: "The new airport bus is more cleaner than the old city subway.",
+      pron: "dı nyuu ERpoort bas iz moor KLİİnır den di ould Sİti SABvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-er' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "The new airport bus is as clean as the old city subway.",
+      pron: "dı nyuu ERpoort bas iz ez kliin ez di ould Sİti SABvey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha temiz olduğunu değil, temizliklerinin eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Tek heceli 'clean' sıfatıyla iki aracı karşılaştırırken sonuna '-er' getirilerek 'cleaner than' kalıbı kurulur.",
+  expEN: "Add '-er' to the one-syllable adjective 'clean' to compare two vehicles ('cleaner than').",
+  expUA: "До односкладового прикметника 'clean' додається '-er' для порівняння двох транспортних засобів ('cleaner than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili '-y' Sıfatı (a lot + healthier + than)",
+  tr: "Her sabah spor salonunda egzersiz yapmak, bütün gün televizyon izlemekten çok daha sağlıklıdır.",
+  ua: "Займа́тися спо́ртом у спортза́лі щора́нку набага́то кори́сніше, ніж диви́тися телеві́зор уве́сь день.",
+  uaPron: "zayMAtısya SPORtom u sportZAli şçoRANku nabaHAto koRISnişe, nij dıVItısya teleVİzor uVES den",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Exercising at the gym every morning is a lot healthyer than watching TV.",
+      pron: "EKsırsayzing et dı cim EVri MOORning iz ı lat HELtiır den VAÇing tii-vii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('healthier')."
+    },
+    {
+      en: "Exercising at the gym every morning is very healthier than watching TV.",
+      pron: "EKsırsayzing et dı cim EVri MOORning iz VEri HELtiır den VAÇing tii-vii",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'a lot' veya 'much' kullanılır."
+    },
+    {
+      en: "Exercising at the gym every morning is the healthiest than watching TV.",
+      pron: "EKsırsayzing et dı cim EVri MOORning iz dı HELtiıst den VAÇing tii-vii",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki alışkanlık karşılaştırılırken 'the healthiest' değil, 'healthier than' kullanılır."
+    },
+    {
+      en: "Exercising at the gym every morning is a lot healthier than watching TV.",
+      pron: "EKsırsayzing et dı cim EVri MOORning iz ı lat HELtiır den VAÇing tii-vii",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Exercising at the gym every morning is as healthy as watching TV.",
+      pron: "EKsırsayzing et dı cim EVri MOORning iz ez HELti ez VAÇing tii-vii",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sağlıklı olduğunu değil, eşit olduğunu bildirir."
+    }
+  ],
+  expTR: "İki heceli 'healthy' sıfatı '-ier' alarak 'healthier' olur; büyük bir farkı vurgulamak için önüne 'a lot' getirilir.",
+  expEN: "Use 'a lot' before 'healthier' to emphasize a big difference when comparing two daily habits.",
+  expUA: "Для підсилення великої різниці перед 'healthier' вживається 'a lot'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (good → better)",
+  tr: "İş arkadaşım, patronumdan daha iyi bir aşçıdır.",
+  ua: "Мій коле́га кра́щий ку́хар, ніж мій бос.",
+  uaPron: "miy koLEha KRAşçıy KUhar, nij miy bos",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My coworker is a gooder cook than my boss.",
+      pron: "may KOUvörkır iz ı GUdır kuk den may boos",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "My coworker is a more better cook than my boss.",
+      pron: "may KOUvörkır iz ı moor BEtır kuk den may boos",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "My coworker is the best cook than my boss.",
+      pron: "may KOUvörkır iz dı best kuk den may boos",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the best' değil, 'better than' kullanılır."
+    },
+    {
+      en: "My coworker is a well cook than my boss.",
+      pron: "may KOUvörkır iz ı vel kuk den may boos",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'cook' ismini nitelemek ve 'than' ile karşılaştırma yapmak için 'better' gerekir."
+    },
+    {
+      en: "My coworker is a better cook than my boss.",
+      pron: "may KOUvörkır iz ı BEtır kuk den may boos",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki kişiyi karşılaştırırken 'gooder' yerine 'better ... than' kalıbı kullanılır.",
+  expEN: "'Good' is an irregular adjective; its comparative form is 'better' (not 'gooder' or 'more better').",
+  expUA: "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Bu kazak, vitrindeki ağır paltodan daha az pahalıdır.",
+  ua: "Цей све́тр менш доро́гий, ніж важке́ пальто́ у вітри́ні.",
+  uaPron: "tsey SVEtr menş doroHIY, nij vajKE palTO u vitRİni",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This sweater is less expensive than the heavy coat in the store.",
+      pron: "dis SVEtır iz les ikSPENsiv den dı HEvi kout in dı stoor",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "This sweater is lesser expensive than the heavy coat in the store.",
+      pron: "dis SVEtır iz LEsır ikSPENsiv den dı HEvi kout in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "This sweater is less expensiver than the heavy coat in the store.",
+      pron: "dis SVEtır iz les ikSPENsivır den dı HEvi kout in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-er' almaz."
+    },
+    {
+      en: "This sweater is the least expensive than the heavy coat in the store.",
+      pron: "dis SVEtır iz dı liist ikSPENsiv den dı HEvi kout in dı stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki giysi karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "This sweater is more expensive than the heavy coat in the store.",
+      pron: "dis SVEtır iz moor ikSPENsiv den dı HEvi kout in dı stoor",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az pahalı değil, daha pahalı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir ürünün diğerine göre daha düşük fiyatlı olduğunu anlatmak için 'less + yalın sıfat + than' (less expensive than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less expensive than) to show a lower price level.",
+  expUA: "Для позначення меншої вартості одягу вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Şehir festivali sırasında tur rehberi, programı müdürden daha net açıklar.",
+  ua: "Під час місько́го фестива́лю екскурсово́д поясню́є розкла́д чіткі́ше, ніж ме́неджер.",
+  uaPron: "pid ças misKOho festıVAlyu ekskursoVOD poYASnyuye ROZklad çitKİşe, nij MEnejer",
+  correctIndex: 2,
+  options: [
+    {
+      en: "During the city festival, the tour guide explains the schedule more clear than the manager.",
+      pron: "DYUUring dı Sİti FEStıvıl, dı tuur gayd ikSPLEYNZ dı SKEcuul moor kliır den dı MEnıcır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'explains' fiilini nitelemek için sıfat ('clear') değil, zarf ('clearly') kullanılmalıdır."
+    },
+    {
+      en: "During the city festival, the tour guide explains the schedule clearlier than the manager.",
+      pron: "DYUUring dı Sİti FEStıvıl, dı tuur gayd ikSPLEYNZ dı SKEcuul KLİİRliır den dı MEnıcır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more clearly' ile yapılır."
+    },
+    {
+      en: "During the city festival, the tour guide explains the schedule more clearly than the manager.",
+      pron: "DYUUring dı Sİti FEStıvıl, dı tuur gayd ikSPLEYNZ dı SKEcuul moor KLİİRli den dı MEnıcır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "During the city festival, the tour guide explains the schedule the most clearly than the manager.",
+      pron: "DYUUring dı Sİti FEStıvıl, dı tuur gayd ikSPLEYNZ dı moust KLİİRli den dı MEnıcır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "During the city festival, the tour guide explains the schedule as clearly as the manager.",
+      pron: "DYUUring dı Sİti FEStıvıl, dı tuur gayd ikSPLEYNZ dı SKEcuul ez KLİİRli ez dı MEnıcır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha net açıkladığını değil, aynı netlikte açıkladığını bildirir."
+    }
+  ],
+  expTR: "Fiilin ('explains') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more clearly than').",
+  expEN: "Use 'more + adverb + than' (more clearly than) when comparing how an action ('explains') is performed.",
+  expUA: "Для порівняння способу дії ('explains') перед прислівниками на '-ly' вживається 'more' ('more clearly than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 10 (SORULAR: 46 - 50 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (far → further)",
+  tr: "Dağ oteli, havaalanına plajdan daha uzaktır.",
+  ua: "Гірськи́й готе́ль да́лі від аеропо́рту, ніж пляж.",
+  uaPron: "hirsKIY hoTEL DAli vid aeroPORTu, nij plyaj",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The mountain hotel is farer from the airport than the beach.",
+      pron: "dı MAUNtın houTEL iz FAArır fram di ERpoort den dı biiç",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; '-er' alarak 'farer' olmaz, 'further' veya 'farther' kullanılır."
+    },
+    {
+      en: "The mountain hotel is more further from the airport than the beach.",
+      pron: "dı MAUNtın houTEL iz moor FÖRdır fram di ERpoort den dı biiç",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'further' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "The mountain hotel is the furthest from the airport than the beach.",
+      pron: "dı MAUNtın houTEL iz dı FÖRdıst fram di ERpoort den dı biiç",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yer karşılaştırılırken en üstünlük ('the furthest') değil, 'further ... than' kullanılır."
+    },
+    {
+      en: "The mountain hotel is as far from the airport as the beach.",
+      pron: "dı MAUNtın houTEL iz ez faar fram di ERpoort ez dı biiç",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha uzak olduğunu değil, mesafelerin eşit olduğunu söyler."
+    },
+    {
+      en: "The mountain hotel is further from the airport than the beach.",
+      pron: "dı MAUNtın houTEL iz FÖRdır fram di ERpoort den dı biiç",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Far' düzensiz bir sıfattır; iki nokta arasındaki mesafeyi karşılaştırırken 'farer' yerine 'further ... than' yapısı kullanılır.",
+  expEN: "'Far' is an irregular adjective; use 'further ... than' (or 'farther ... than') to compare distances.",
+  expUA: "'Far' — неправильний прикметник; для порівняння відстаней вживається 'further ... than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Kısa Sıfat (a lot + -er + than)",
+  tr: "Stadyumda antrenman yaptıktan sonra genç sporcu kendini eskisinden çok daha güçlü hissetti.",
+  ua: "Пі́сля тренува́ння на стадіо́ні молоди́й спортсме́н почува́вся набага́то сильні́шим, ніж рані́ше.",
+  uaPron: "PİSlya trenuVANnya na stadiOni moloDIY sportsMEN poçuVAVsya nabaHAto sılNİşim, nij raNİşe",
+  correctIndex: 1,
+  options: [
+    {
+      en: "After practicing at the stadium, the young athlete felt a lot more strong than before.",
+      pron: "EFtır PREKtısing et dı STEYdiım, dı yang ETliit felt ı lat moor strong den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli olduğu için 'more strong' değil, '-er' alarak 'stronger' olur."
+    },
+    {
+      en: "After practicing at the stadium, the young athlete felt a lot stronger than before.",
+      pron: "EFtır PREKtısing et dı STEYdiım, dı yang ETliit felt ı lat STRONGgır den biFOOR",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "After practicing at the stadium, the young athlete felt very stronger than before.",
+      pron: "EFtır PREKtısing et dı STEYdiım, dı yang ETliit felt VEri STRONGgır den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarının önüne 'very' getirilmez; 'a lot' veya 'much' kullanılır."
+    },
+    {
+      en: "After practicing at the stadium, the young athlete felt the strongest than before.",
+      pron: "EFtır PREKtısing et dı STEYdiım, dı yang ETliit felt dı STRONGgıst den biFOOR",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki durum karşılaştırılırken 'the strongest' değil, 'stronger than' kullanılır."
+    },
+    {
+      en: "After practicing at the stadium, the young athlete felt a lot strongly than before.",
+      pron: "EFtır PREKtısing et dı STEYdiım, dı yang ETliit felt ı lat STRONGli den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'felt' fiilinden sonra zarf ('strongly') değil, karşılaştırma sıfatı ('stronger') gerekir."
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatı '-er' alarak 'stronger' olur; büyük bir gelişimi vurgulamak için önüne 'a lot' getirilir.",
+  expEN: "Use 'a lot' before the one-syllable comparative 'stronger' to emphasize a big improvement.",
+  expUA: "Для підсилення великої різниці перед 'stronger' вживається 'a lot'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "Ev arkadaşımın doğum günü hediyesini unutmak, telefon şarj aletimi kaybetmekten daha kötüydü.",
+  ua: "Забу́ти про подару́нок на день наро́дження сусі́да по кімна́ті бу́ло гі́рше, ніж загуби́ти заря́дку.",
+  uaPron: "zaBUtı pro podaRUnok na den naRODjennya suSİda po kimNAti BUlo HİRşe, nij zahuBItı zaRYADku",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Forgetting my roommate's birthday gift was badder than losing my charger.",
+      pron: "forGEting may RUUMmeyts BÖRTdey gift vaz BEdır den LUUzing may ÇAARcır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "Forgetting my roommate's birthday gift was more worse than losing my charger.",
+      pron: "forGEting may RUUMmeyts BÖRTdey gift vaz moor vörs den LUUzing may ÇAARcır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "Forgetting my roommate's birthday gift was worst than losing my charger.",
+      pron: "forGEting may RUUMmeyts BÖRTdey gift vaz vörst den LUUzing may ÇAARcır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki olay karşılaştırılırken 'worst' değil, 'worse than' kullanılır."
+    },
+    {
+      en: "Forgetting my roommate's birthday gift was worse than losing my charger.",
+      pron: "forGEting may RUUMmeyts BÖRTdey gift vaz vörs den LUUzing may ÇAARcır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Forgetting my roommate's birthday gift was as bad as losing my charger.",
+      pron: "forGEting may RUUMmeyts BÖRTdey gift vaz ez bed ez LUUzing may ÇAARcır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha kötü olduğunu değil, ikisinin eşit derecede kötü olduğunu söyler."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki olumsuz durumu karşılaştırırken 'badder' yerine 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Eski bir harita, bir gezi sırasında yeni bir gezi rehberinden daha az kullanışlıdır.",
+  ua: "Стара́ ма́па під час подоро́жі менш кори́сна, ніж нови́й путівни́к.",
+  uaPron: "staRA MApa pid ças POdoroji menş koRISna, nij noVIY putivNIK",
+  correctIndex: 0,
+  options: [
+    {
+      en: "An old map is less useful than a new guidebook during a trip.",
+      pron: "en ould mep iz les YUUSfıl den ı nyuu GAYDbuk DYUUring ı trip",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "An old map is lesser useful than a new guidebook during a trip.",
+      pron: "en ould mep iz LEsır YUUSfıl den ı nyuu GAYDbuk DYUUring ı trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "An old map is less usefuller than a new guidebook during a trip.",
+      pron: "en ould mep iz les YUUSfılır den ı nyuu GAYDbuk DYUUring ı trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'useful' sonuna '-er' almaz."
+    },
+    {
+      en: "An old map is the least useful than a new guidebook during a trip.",
+      pron: "en ould mep iz dı liist YUUSfıl den ı nyuu GAYDbuk DYUUring ı trip",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "An old map is more useful than a new guidebook during a trip.",
+      pron: "en ould mep iz moor YUUSfıl den ı nyuu GAYDbuk DYUUring ı trip",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az kullanışlı değil, daha kullanışlı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir eşyanın diğerine göre daha az yararlı olduğunu anlatmak için 'less + yalın sıfat + than' (less useful than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less useful than) to show a lower level of usefulness.",
+  expUA: "Для позначення меншої корисності предмета вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Rüzgarlı bir akşamda kabin memuru, gergin turistlerden daha sakin konuşur.",
+  ua: "Вітряно́го ве́чора бортпровідни́к говори́ть спокійні́ше, ніж знерво́вані тури́сти.",
+  uaPron: "vitryaNOho VEçora bortprovidNIK hoVOrit spokiyNİşe, nij znerVOvani tuRIstı",
+  correctIndex: 2,
+  options: [
+    {
+      en: "On a windy evening, the flight attendant speaks more calm than the nervous tourists.",
+      pron: "aan ı VİNdi İİVning, dı flayt ıTENdınt spiiks moor kaam den dı NÖRvıs TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'speaks' fiilini nitelemek için sıfat ('calm') değil, zarf ('calmly') kullanılmalıdır."
+    },
+    {
+      en: "On a windy evening, the flight attendant speaks calmlier than the nervous tourists.",
+      pron: "aan ı VİNdi İİVning, dı flayt ıTENdınt spiiks KAAMliır den dı NÖRvıs TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more calmly' ile yapılır."
+    },
+    {
+      en: "On a windy evening, the flight attendant speaks more calmly than the nervous tourists.",
+      pron: "aan ı VİNdi İİVning, dı flayt ıTENdınt spiiks moor KAAMli den dı NÖRvıs TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "On a windy evening, the flight attendant speaks the most calmly than the nervous tourists.",
+      pron: "aan ı VİNdi İİVning, dı flayt ıTENdınt spiiks dı moust KAAMli den dı NÖRvıs TUUrists",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki taraf karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "On a windy evening, the flight attendant speaks as calmly as the nervous tourists.",
+      pron: "aan ı VİNdi İİVning, dı flayt ıTENdınt spiiks ez KAAMli ez dı NÖRvıs TUUrists",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sakin konuştuğunu değil, aynı sakinlikte konuştuğunu bildirir."
+    }
+  ],
+  expTR: "Fiilin ('speaks') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more calmly than').",
+  expEN: "Use 'more + adverb + than' (more calmly than) when comparing how an action ('speaks') is performed.",
+  expUA: "Для порівняння способу дії ('speaks') перед прислівниками на '-ly' вживається 'more' ('more calmly than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 11 (SORULAR: 51 - 55 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "İki Heceli '-er' Sıfatı Karşılaştırması (quiet → quieter)",
+  tr: "Sabah erken saatlerdeki tren, akşam metrosundan daha sessizdir.",
+  ua: "Ра́нній ра́нковий по́тяг тихі́ший за вечі́рнє метро́.",
+  uaPron: "RANniy ranKOvıy POtyah tıHİşıy za veÇİRnye metRO",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The early morning train is quieter than the evening subway.",
+      pron: "di ÖRli MOORning treyn iz KVAYıtır den di İİVning SABvey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The early morning train is more quiet than the evening subway.",
+      pron: "di ÖRli MOORning treyn iz moor KVAYıt den di İİVning SABvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek/İki Heceli Sıfat Hatası: 'quiet' sıfatının standart karşılaştırma biçimi '-er' eklenerek yapılan 'quieter'dır."
+    },
+    {
+      en: "The early morning train is the quietest than the evening subway.",
+      pron: "di ÖRli MOORning treyn iz dı KVAYıtıst den di İİVning SABvey",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım aracı karşılaştırılırken en üstünlük ('the quietest') değil, 'quieter than' kullanılır."
+    },
+    {
+      en: "The early morning train is quietly than the evening subway.",
+      pron: "di ÖRli MOORning treyn iz KVAYıtli den di İİVning SABvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('quietly') değil, karşılaştırma sıfatı ('quieter') gerekir."
+    },
+    {
+      en: "The early morning train is as quiet as the evening subway.",
+      pron: "di ÖRli MOORning treyn iz ez KVAYıt ez di İİVning SABvey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sessiz olduğunu değil, eşit derecede sessiz olduğunu söyler."
+    }
+  ],
+  expTR: "İki heceli 'quiet' sıfatıyla iki ulaşım aracını karşılaştırırken sonuna '-er' getirilerek 'quieter than' kalıbı kurulur.",
+  expEN: "Add '-er' to the two-syllable adjective 'quiet' to compare two things ('quieter than').",
+  expUA: "До двоскладового прикметника 'quiet' додається '-er' для порівняння двох речей ('quieter than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Düzensiz Sıfat (much + better + than)",
+  tr: "Evde taze yemek pişirmek, sağlık açısından restoranda yemek yemekten çok daha iyidir.",
+  ua: "Готува́ти сві́жу ї́жу вдо́ма набага́то кра́ще для здоро́в'я, ніж ї́сти в рестора́ні.",
+  uaPron: "hotuVAtı SVİju Yİju VDOma nabaHAto KRAşçe dlya zdoROvya, nij Yİstı v restoRAni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Cooking fresh food at home is much gooder for health than eating at a restaurant.",
+      pron: "KUking freş fuud et houm iz maç GUdır for helt den İİting et ı REstırant",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "Cooking fresh food at home is very better for health than eating at a restaurant.",
+      pron: "KUking freş fuud et houm iz VEri BEtır for helt den İİting et ı REstırant",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "Cooking fresh food at home is much better for health than eating at a restaurant.",
+      pron: "KUking freş fuud et houm iz maç BEtır for helt den İİting et ı REstırant",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Cooking fresh food at home is the best for health than eating at a restaurant.",
+      pron: "KUking freş fuud et houm iz dı best for helt den İİting et ı REstırant",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki alışkanlık karşılaştırılırken en üstünlük ('the best') değil, 'better ... than' kullanılır."
+    },
+    {
+      en: "Cooking fresh food at home is as good for health as eating at a restaurant.",
+      pron: "KUking freş fuud et houm iz ez gud for helt ez İİting et ı REstırant",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha iyi olduğunu değil, eşit derecede iyi olduğunu bildirir."
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki seçeneği karşılaştırırken 'better ... than' kullanılır ve büyük fark 'much' ile vurgulanır.",
+  expEN: "'Good' is an irregular adjective; use 'much better ... than' to emphasize a big difference between two habits.",
+  expUA: "'Good' — неправильний прикметник; для підсилення великої різниці вживається 'much better ... than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Kısa Sıfat Karşılaştırması (kind → kinder)",
+  tr: "Büyükannem ve büyükbabam, yeni komşumuzdan daha naziktir.",
+  ua: "Мої́ діду́сь і бабу́ся добрі́ші за на́шого ново́го сусі́да.",
+  uaPron: "moYİ diDUS i baBUsya dobRİşi za NAşoho noVOho suSİda",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My grandparents are more kind than our new neighbor.",
+      pron: "may GRENDperınts aar moor kaynd den aur nyuu NEYbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'kind' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-er' eklenir ('kinder')."
+    },
+    {
+      en: "My grandparents are more kinder than our new neighbor.",
+      pron: "may GRENDperınts aar moor KAYNdır den aur nyuu NEYbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-er' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "My grandparents are the kindest than our new neighbor.",
+      pron: "may GRENDperınts aar dı KAYNdıst den aur nyuu NEYbır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki taraf karşılaştırılırken en üstünlük ('the kindest') değil, 'kinder than' kullanılır."
+    },
+    {
+      en: "My grandparents are as kind as our new neighbor.",
+      pron: "may GRENDperınts aar ez kaynd ez aur nyuu NEYbır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha nazik olduklarını değil, eşit olduklarını söyler."
+    },
+    {
+      en: "My grandparents are kinder than our new neighbor.",
+      pron: "may GRENDperınts aar KAYNdır den aur nyuu NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Tek heceli 'kind' sıfatıyla iki tarafı karşılaştırırken sonuna '-er' getirilerek 'kinder than' kalıbı kurulur.",
+  expEN: "Add '-er' to the one-syllable adjective 'kind' to compare two people or groups ('kinder than').",
+  expUA: "До односкладового прикметника 'kind' додається '-er' для порівняння людей ('kinder than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Fırındaki taze ekmek, kafedeki tatlıdan daha az pahalıdır.",
+  ua: "Сві́жий хліб у пека́рні менш доро́гий, ніж десе́рт у кафе́.",
+  uaPron: "SVİjıy hlib u peKARni menş doroHIY, nij deSERT u kaFE",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Fresh bread at the bakery is lesser expensive than dessert at the cafe.",
+      pron: "freş bred et dı BEYkıri iz LEsır ikSPENsiv den diZÖRT et dı keFEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "Fresh bread at the bakery is less expensive than dessert at the cafe.",
+      pron: "freş bred et dı BEYkıri iz les ikSPENsiv den diZÖRT et dı keFEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Fresh bread at the bakery is less expensiver than dessert at the cafe.",
+      pron: "freş bred et dı BEYkıri iz les ikSPENsivır den diZÖRT et dı keFEY",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-er' almaz."
+    },
+    {
+      en: "Fresh bread at the bakery is the least expensive than dessert at the cafe.",
+      pron: "freş bred et dı BEYkıri iz dı liist ikSPENsiv den diZÖRT et dı keFEY",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yiyecek karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "Fresh bread at the bakery is more expensive than dessert at the cafe.",
+      pron: "freş bred et dı BEYkıri iz moor ikSPENsiv den diZÖRT et dı keFEY",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az pahalı değil, daha pahalı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir ürünün diğerine göre daha düşük fiyatlı olduğunu anlatmak için 'less + yalın sıfat + than' (less expensive than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less expensive than) to show a lower price level.",
+  expUA: "Для позначення меншої вартості продукту вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Yağmurlu gecelerde şoförler, turistlerden daha güvenli araba kullanır.",
+  ua: "Дощови́ми ноча́ми водії́ керу́ють авто́м безпечні́ше, ніж тури́сти.",
+  uaPron: "doşçoVImı noÇAmı voDİyi keRUyut avTOM bezPEÇnişe, nij tuRIstı",
+  correctIndex: 3,
+  options: [
+    {
+      en: "On rainy nights, drivers drive more safe than tourists.",
+      pron: "aan REYni nayts, DRAYvırz drayv moor seyf den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drive' fiilini nitelemek için sıfat ('safe') değil, zarf ('safely') kullanılmalıdır."
+    },
+    {
+      en: "On rainy nights, drivers drive safelier than tourists.",
+      pron: "aan REYni nayts, DRAYvırz drayv SEYFliır den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more safely' ile yapılır."
+    },
+    {
+      en: "On rainy nights, drivers drive the most safely than tourists.",
+      pron: "aan REYni nayts, DRAYvırz drayv dı moust SEYFli den TUUrists",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki grup karşılaştırılırken 'the most' değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "On rainy nights, drivers drive more safely than tourists.",
+      pron: "aan REYni nayts, DRAYvırz drayv moor SEYFli den TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "On rainy nights, drivers drive as safely as tourists.",
+      pron: "aan REYni nayts, DRAYvırz drayv ez SEYFli ez TUUrists",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha güvenli sürdüklerini değil, aynı güvenlikte sürdüklerini bildirir."
+    }
+  ],
+  expTR: "Fiilin ('drive') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more safely than').",
+  expEN: "Use 'more + adverb + than' (more safely than) when comparing how an action ('drive') is performed.",
+  expUA: "Для порівняння способу дії ('drive') перед прислівниками на '-ly' вживається 'more' ('more safely than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 12 (SORULAR: 56 - 60 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili '-y' Sıfatı (much + heavier + than)",
+  tr: "Havaalanında turistin bavulu, benim sırt çantamdan çok daha ağırdı.",
+  ua: "В аеропорту́ валі́за тури́ста була́ набага́то важчо́ю за мій рюкза́к.",
+  uaPron: "v aeroporTU vaLİza tuRIsta buLA nabaHAto VAJçoyu za miy ryukZAK",
+  correctIndex: 2,
+  options: [
+    {
+      en: "At the airport, the tourist's suitcase was much heavyer than my backpack.",
+      pron: "et di ERpoort, dı TUUrists SUUTkeys vaz maç HEviır den may BEKpek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('heavier')."
+    },
+    {
+      en: "At the airport, the tourist's suitcase was very heavier than my backpack.",
+      pron: "et di ERpoort, dı TUUrists SUUTkeys vaz VEri HEviır den may BEKpek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "At the airport, the tourist's suitcase was much heavier than my backpack.",
+      pron: "et di ERpoort, dı TUUrists SUUTkeys vaz maç HEviır den may BEKpek",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "At the airport, the tourist's suitcase was the heaviest than my backpack.",
+      pron: "et di ERpoort, dı TUUrists SUUTkeys vaz dı HEviıst den may BEKpek",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken en üstünlük ('the heaviest') değil, 'heavier than' kullanılır."
+    },
+    {
+      en: "At the airport, the tourist's suitcase was as heavy as my backpack.",
+      pron: "et di ERpoort, dı TUUrists SUUTkeys vaz ez HEvi ez may BEKpek",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha ağır olduğunu değil, ağırlıklarının eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'heavy' sıfatı '-ier' alarak 'heavier' olur; büyük bir farkı vurgulamak için önüne 'much' getirilir.",
+  expEN: "Change '-y' to '-ier' in 'heavy' ('heavier') and use 'much' before it to emphasize a big weight difference.",
+  expUA: "У прикметнику 'heavy' '-y' змінюється на '-ier' ('heavier'), а 'much' підсилює велику різницю у вазі."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "Maçtan sonra takım arkadaşım kendini eskisinden daha kötü hissetti.",
+  ua: "Пі́сля гри мій това́риш по кома́нді почува́вся гі́рше, ніж рані́ше.",
+  uaPron: "PİSlya hrı miy toVAriş po koMANdi poçuVAVsya HİRşe, nij raNİşe",
+  correctIndex: 0,
+  options: [
+    {
+      en: "After the game, my teammate felt worse than before.",
+      pron: "EFtır dı geym, may TİİMmeyt felt vörs den biFOOR",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "After the game, my teammate felt badder than before.",
+      pron: "EFtır dı geym, may TİİMmeyt felt BEdır den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "After the game, my teammate felt more worse than before.",
+      pron: "EFtır dı geym, may TİİMmeyt felt moor vörs den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "After the game, my teammate felt worst than before.",
+      pron: "EFtır dı geym, may TİİMmeyt felt vörst den biFOOR",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki durum karşılaştırılırken en üstünlük ('worst') değil, 'worse than' kullanılır."
+    },
+    {
+      en: "After the game, my teammate felt badly than before.",
+      pron: "EFtır dı geym, may TİİMmeyt felt BEDli den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'felt' duygu/durum fiilinden sonra zarf ('badly') değil, sıfat ('worse') kullanılmalıdır."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki durumu karşılaştırırken 'badder' yerine 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Uzun Sıfat Karşılaştırması (more + sıfat + than)",
+  tr: "Kız yeğenim, küçük erkek yeğenimden daha naziktir.",
+  ua: "Моя́ племі́нниця вві́чливіша за мого́ моло́дшого племі́нника.",
+  uaPron: "moYA pleMİNnıtsya vVİÇlıvişa za moHO moLODşoho pleMİNnıka",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My niece is politer than my younger nephew.",
+      pron: "may niis iz pıLAYtır den may YANGgır NEFyuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yaygın Kullanım Hatası: A2 düzeyinde 'polite' sıfatının standart karşılaştırma biçimi 'more polite'tır."
+    },
+    {
+      en: "My niece is more politer than my younger nephew.",
+      pron: "may niis iz moor pıLAYtır den may YANGgır NEFyuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'more' ile '-er' eki aynı sıfat üzerinde birlikte kullanılmaz."
+    },
+    {
+      en: "My niece is the most polite than my younger nephew.",
+      pron: "may niis iz dı moust pıLAYt den may YANGgır NEFyuu",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "My niece is more politely than my younger nephew.",
+      pron: "may niis iz moor pıLAYtli den may YANGgır NEFyuu",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('politely') değil, sıfat ('polite') gerekir."
+    },
+    {
+      en: "My niece is more polite than my younger nephew.",
+      pron: "may niis iz moor pıLAYt den may YANGgır NEFyuu",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki kişiyi nezaket bakımından karşılaştırırken 'more + polite + than' yapısı kullanılır.",
+  expEN: "Use 'more polite than' to compare two people with the two-syllable adjective 'polite'.",
+  expUA: "Для порівняння двох людей за ввічливістю вживається форма 'more polite than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Hafta sonları küçük eczane, alışveriş merkezinden daha az kalabalıktır.",
+  ua: "У вихідні́ мале́нька апте́ка менш лю́дна, ніж торго́вий центр.",
+  uaPron: "u vıhidNİ maLENka apTEka menş LYUDna, nij torHOvıy tsentr",
+  correctIndex: 1,
+  options: [
+    {
+      en: "On weekends, the small pharmacy is lesser crowded than the shopping mall.",
+      pron: "aan Vİİkendz, dı smool FAARmısi iz LEsır KRAUdıd den dı ŞAping mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "On weekends, the small pharmacy is less crowded than the shopping mall.",
+      pron: "aan Vİİkendz, dı smool FAARmısi iz les KRAUdıd den dı ŞAping mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "On weekends, the small pharmacy is less crowdeder than the shopping mall.",
+      pron: "aan Vİİkendz, dı smool FAARmısi iz les KRAUdıdır den dı ŞAping mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-er' almaz."
+    },
+    {
+      en: "On weekends, the small pharmacy is the least crowded than the shopping mall.",
+      pron: "aan Vİİkendz, dı smool FAARmısi iz dı liist KRAUdıd den dı ŞAping mool",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki mekan karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "On weekends, the small pharmacy is more crowded than the shopping mall.",
+      pron: "aan Vİİkendz, dı smool FAARmısi iz moor KRAUdıd den dı ŞAping mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az kalabalık değil, daha kalabalık olduğunu söyler."
+    }
+  ],
+  expTR: "Bir yerin diğerine göre daha az kalabalık olduğunu anlatmak için 'less + yalın sıfat + than' (less crowded than) kalıbı kurulur.",
+  expEN: "Use 'less + base adjective + than' (less crowded than) to show a lower level of crowdedness.",
+  expUA: "Для позначення меншої людності місця вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Kışın dağlarda, şehirdekinden daha yoğun kar yağar.",
+  ua: "Взи́мку в гора́х сніг іде́ сильні́ше, ніж у мі́сті.",
+  uaPron: "VZIMku v hoRAH snih iDE sılNİşe, nij u MİSti",
+  correctIndex: 3,
+  options: [
+    {
+      en: "In the mountains, it snows more heavy than in the city.",
+      pron: "in dı MAUNtınz, it snouz moor HEvi den in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'snows' fiilini nitelemek için sıfat ('heavy') değil, zarf ('heavily') kullanılmalıdır."
+    },
+    {
+      en: "In the mountains, it snows heavilier than in the city.",
+      pron: "in dı MAUNtınz, it snouz HEviliır den in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more heavily' ile yapılır."
+    },
+    {
+      en: "In the mountains, it snows the most heavily than in the city.",
+      pron: "in dı MAUNtınz, it snouz dı moust HEvili den in dı Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yer karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "In the mountains, it snows more heavily than in the city.",
+      pron: "in dı MAUNtınz, it snouz moor HEvili den in dı Sİti",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "In the mountains, it snows as heavily as in the city.",
+      pron: "in dı MAUNtınz, it snouz ez HEvili ez in dı Sİti",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha yoğun kar yağdığını değil, eşit yağdığını bildirir."
+    }
+  ],
+  expTR: "Kar yağışının ('snows') şiddetini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more heavily than').",
+  expEN: "Use 'more + adverb + than' (more heavily than) when comparing how an action ('snows') happens.",
+  expUA: "Для порівняння інтенсивності дії ('snows') перед прислівниками на '-ly' вживається 'more' ('more heavily than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 13 (SORULAR: 61 - 65 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Uzun Sıfat Karşılaştırması (more + sıfat + than)",
+  tr: "Sabah uçuşu, gece otobüsünden daha rahattır.",
+  ua: "Ра́нковий рейс комфортні́ший за нічни́й авто́бус.",
+  uaPron: "RANkovıy reys komFORTnişıy za niçNIY avTObus",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The morning flight is comfortabler than the night bus.",
+      pron: "dı MOORning flayt iz KAMfırtıbılır den dı nayt bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-er' almaz; önüne 'more' getirilmelidir."
+    },
+    {
+      en: "The morning flight is the most comfortable than the night bus.",
+      pron: "dı MOORning flayt iz dı moust KAMfırtıbıl den dı nayt bas",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım seçeneği karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "The morning flight is more comfortably than the night bus.",
+      pron: "dı MOORning flayt iz moor KAMfırtıbli den dı nayt bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('comfortably') değil, sıfat ('comfortable') gerekir."
+    },
+    {
+      en: "The morning flight is more comfortable than the night bus.",
+      pron: "dı MOORning flayt iz moor KAMfırtıbıl den dı nayt bas",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The morning flight is as comfortable as the night bus.",
+      pron: "dı MOORning flayt iz ez KAMfırtıbıl ez dı nayt bas",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha rahat olduğunu değil, konforlarının eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatıyla iki ulaşım aracını karşılaştırırken 'more + sıfat + than' (more comfortable than) yapısı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more comfortable than) to compare two travel options with a multi-syllable adjective.",
+  expUA: "Для порівняння двох варіантів подорожі з багатоскладовим прикметником вживається 'more + прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Zarf Karşılaştırması (much + faster + than)",
+  tr: "Yüzme havuzunda takım arkadaşım, kuzenimden çok daha hızlı yüzer.",
+  ua: "У басе́йні мій това́риш по кома́нді пла́ває набага́то шви́дше, ніж мій двою́рідний брат.",
+  uaPron: "u baSEYni miy toVAriş po koMANdi PLAvaye nabaHAto ŞVIDşe, nij miy dvoYUrıdnıy brat",
+  correctIndex: 1,
+  options: [
+    {
+      en: "In the swimming pool, my teammate swims much more fast than my cousin.",
+      pron: "in dı SVİming puul, may TİİMmeyt svimz maç moor fest den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Zarf Hatası: 'fast' tek heceli bir zarftır; önüne 'more' almaz, sonuna '-er' eklenir ('faster')."
+    },
+    {
+      en: "In the swimming pool, my teammate swims much faster than my cousin.",
+      pron: "in dı SVİming puul, may TİİMmeyt svimz maç FAStır den may KAzın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "In the swimming pool, my teammate swims very faster than my cousin.",
+      pron: "in dı SVİming puul, may TİİMmeyt svimz VEri FAStır den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma yapılarından önce 'very' kullanılmaz; 'much' veya 'a lot' tercih edilir."
+    },
+    {
+      en: "In the swimming pool, my teammate swims the fastest than my cousin.",
+      pron: "in dı SVİming puul, may TİİMmeyt svimz dı FAStıst den may KAzın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the fastest') değil, 'faster than' kullanılır."
+    },
+    {
+      en: "In the swimming pool, my teammate swims much fastly than my cousin.",
+      pron: "in dı SVİming puul, may TİİMmeyt svimz maç FESTli den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede 'fastly' diye bir sözcük yoktur; 'fast' zarf olarak '-er' alıp 'faster' olur."
+    }
+  ],
+  expTR: "'Fast' tek heceli bir zarftır; eylemi ('swims') karşılaştırırken '-er' alarak 'faster' olur ve büyük fark 'much' ile vurgulanır.",
+  expEN: "'Fast' is a one-syllable adverb; add '-er' ('faster') and use 'much' before it to emphasize a big speed difference.",
+  expUA: "'Fast' — односкладовий прислівник; для підсилення великої різниці у швидкості вживається 'much faster than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (good → better)",
+  tr: "Ablam, ev arkadaşımdan daha iyi bir tur rehberidir.",
+  ua: "Моя́ ста́рша сестра́ кра́щий екскурсово́д, ніж мій сусі́д по кімна́ті.",
+  uaPron: "moYA STARşa seSTRA KRAşçıy ekskursoVOD, nij miy suSİD po kimNAti",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My older sister is a gooder tour guide than my roommate.",
+      pron: "may OULdır SİStır iz ı GUdır tuur gayd den may RUUMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "My older sister is a more better tour guide than my roommate.",
+      pron: "may OULdır SİStır iz ı moor BEtır tuur gayd den may RUUMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "My older sister is the best tour guide than my roommate.",
+      pron: "may OULdır SİStır iz dı best tuur gayd den may RUUMmeyt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the best' değil, 'better than' kullanılır."
+    },
+    {
+      en: "My older sister is a well tour guide than my roommate.",
+      pron: "may OULdır SİStır iz ı vel tuur gayd den may RUUMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'tour guide' ismini nitelemek ve 'than' ile karşılaştırma yapmak için 'better' gerekir."
+    },
+    {
+      en: "My older sister is a better tour guide than my roommate.",
+      pron: "may OULdır SİStır iz ı BEtır tuur gayd den may RUUMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki kişiyi karşılaştırırken 'gooder' yerine 'better ... than' kalıbı kullanılır.",
+  expEN: "'Good' is an irregular adjective; its comparative form is 'better' (not 'gooder' or 'more better').",
+  expUA: "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Kitapçıdaki küçük bir hediye, yeni bir kameradan daha az pahalıdır.",
+  ua: "Мале́нький подару́нок у книга́рні менш доро́гий, ніж нова́ ка́мера.",
+  uaPron: "maLENkıy podaRUnok u knıHARni menş doroHIY, nij noVA KAmera",
+  correctIndex: 0,
+  options: [
+    {
+      en: "A small gift at the bookstore is less expensive than a new camera.",
+      pron: "ı smool gift et dı BUKstoor iz les ikSPENsiv den ı nyuu KEMrı",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "A small gift at the bookstore is lesser expensive than a new camera.",
+      pron: "ı smool gift et dı BUKstoor iz LEsır ikSPENsiv den ı nyuu KEMrı",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "A small gift at the bookstore is less expensiver than a new camera.",
+      pron: "ı smool gift et dı BUKstoor iz les ikSPENsivır den ı nyuu KEMrı",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-er' almaz."
+    },
+    {
+      en: "A small gift at the bookstore is the least expensive than a new camera.",
+      pron: "ı smool gift et dı BUKstoor iz dı liist ikSPENsiv den ı nyuu KEMrı",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "A small gift at the bookstore is more expensive than a new camera.",
+      pron: "ı smool gift et dı BUKstoor iz moor ikSPENsiv den ı nyuu KEMrı",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az pahalı değil, daha pahalı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir ürünün diğerine göre daha düşük maliyetli olduğunu anlatmak için 'less + yalın sıfat + than' (less expensive than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less expensive than) to show a lower price level.",
+  expUA: "Для позначення меншої вартості товару вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Yağmurlu bir günde güvenlik görevlisi, programı kasiyerden daha net açıklar.",
+  ua: "Дощово́го дня охоро́нець поясню́є розкла́д чіткі́ше, ніж каси́р.",
+  uaPron: "doşçoVOho dnya ohoROnets poYASnyuye ROZklad çitKİşe, nij kaSIR",
+  correctIndex: 2,
+  options: [
+    {
+      en: "On a rainy day, the security guard explains the schedule more clear than the cashier.",
+      pron: "aan ı REYni dey, dı siKYUUrıti gaard ikSPLEYNZ dı SKEcuul moor kliır den dı keŞİİR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'explains' fiilini nitelemek için sıfat ('clear') değil, zarf ('clearly') kullanılmalıdır."
+    },
+    {
+      en: "On a rainy day, the security guard explains the schedule clearlier than the cashier.",
+      pron: "aan ı REYni dey, dı siKYUUrıti gaard ikSPLEYNZ dı SKEcuul KLİİRliır den dı keŞİİR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more clearly' ile yapılır."
+    },
+    {
+      en: "On a rainy day, the security guard explains the schedule more clearly than the cashier.",
+      pron: "aan ı REYni dey, dı siKYUUrıti gaard ikSPLEYNZ dı SKEcuul moor KLİİRli den dı keŞİİR",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "On a rainy day, the security guard explains the schedule the most clearly than the cashier.",
+      pron: "aan ı REYni dey, dı siKYUUrıti gaard ikSPLEYNZ dı moust KLİİRli den dı keŞİİR",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "On a rainy day, the security guard explains the schedule as clearly as the cashier.",
+      pron: "aan ı REYni dey, dı siKYUUrıti gaard ikSPLEYNZ dı SKEcuul ez KLİİRli ez dı keŞİİR",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha net açıkladığını değil, aynı netlikte açıkladığını bildirir."
+    }
+  ],
+  expTR: "Fiilin ('explains') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more clearly than').",
+  expEN: "Use 'more + adverb + than' (more clearly than) when comparing how an action ('explains') is performed.",
+  expUA: "Для порівняння способу дії ('explains') перед прислівниками на '-ly' вживається 'more' ('more clearly than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 14 (SORULAR: 66 - 70 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili '-y' Sıfatı (much + busier + than)",
+  tr: "Tatil sırasında havaalanı, tren istasyonundan çok daha yoğundur.",
+  ua: "Під час відпу́стки аеропо́рт набага́то заванта́женіший, ніж залізни́чний вокза́л.",
+  uaPron: "pid ças vidPUSTkı aeroPORT nabaHAto zavanTAjenişıy, nij zalizNIÇnıy vokZAL",
+  correctIndex: 0,
+  options: [
+    {
+      en: "During the holiday, the airport is much busier than the train station.",
+      pron: "DYUUring dı HAlıdey, di ERpoort iz maç Bİziır den dı treyn STEYşın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "During the holiday, the airport is much busyer than the train station.",
+      pron: "DYUUring dı HAlıdey, di ERpoort iz maç Bİziır den dı treyn STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('busier')."
+    },
+    {
+      en: "During the holiday, the airport is very busier than the train station.",
+      pron: "DYUUring dı HAlıdey, di ERpoort iz VEri Bİziır den dı treyn STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "During the holiday, the airport is the busiest than the train station.",
+      pron: "DYUUring dı HAlıdey, di ERpoort iz dı Bİziıst den dı treyn STEYşın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki mekan karşılaştırılırken en üstünlük ('the busiest') değil, 'busier than' kullanılır."
+    },
+    {
+      en: "During the holiday, the airport is as busy as the train station.",
+      pron: "DYUUring dı HAlıdey, di ERpoort iz ez Bİzi ez dı treyn STEYşın",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha yoğun olduğunu değil, yoğunluklarının eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'busy' sıfatı '-ier' alarak 'busier' olur; büyük bir farkı vurgulamak için önüne 'much' getirilir.",
+  expEN: "Change '-y' to '-ier' in 'busy' ('busier') and use 'much' before it to emphasize a big difference.",
+  expUA: "У прикметнику 'busy' '-y' змінюється на '-ier' ('busier'), а 'much' підсилює велику різницю."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "Yorgun bir sporcu için sıcak havada antrenman yapmak, evde dinlenmekten daha kötüdür.",
+  ua: "Для вто́мленого спортсме́на тренува́тися в спеко́тну пого́ду гі́рше, ніж відпочива́ти вдо́ма.",
+  uaPron: "dlya VTOMlenoho sportsMEna trenuVAtısya v speKOTnu poHOdu HİRşe, nij vidpoçıVAtı VDOma",
+  correctIndex: 2,
+  options: [
+    {
+      en: "For a tired athlete, practicing in hot weather is badder than resting at home.",
+      pron: "for ı TAYırd ETliit, PREKtısing in hat VEdır iz BEdır den RESting et houm",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "For a tired athlete, practicing in hot weather is more worse than resting at home.",
+      pron: "for ı TAYırd ETliit, PREKtısing in hat VEdır iz moor vörs den RESting et houm",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "For a tired athlete, practicing in hot weather is worse than resting at home.",
+      pron: "for ı TAYırd ETliit, PREKtısing in hat VEdır iz vörs den RESting et houm",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "For a tired athlete, practicing in hot weather is worst than resting at home.",
+      pron: "for ı TAYırd ETliit, PREKtısing in hat VEdır iz vörst den RESting et houm",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki seçenek karşılaştırılırken en üstünlük ('worst') değil, 'worse than' kullanılır."
+    },
+    {
+      en: "For a tired athlete, practicing in hot weather is badly than resting at home.",
+      pron: "for ı TAYırd ETliit, PREKtısing in hat VEdır iz BEDli den RESting et houm",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra zarf ('badly') değil, karşılaştırma sıfatı ('worse') gerekir."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki eylemi karşılaştırırken 'badder' yerine 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "İki Heceli '-y' Sıfatı (friendly → friendlier)",
+  tr: "Yeni iş arkadaşım, ofisteki eski müdürümden daha cana yakındır.",
+  ua: "Мій нови́й коле́га приві́тніший за мого́ ста́рого ме́неджера в о́фісі.",
+  uaPron: "miy noVIY koLEha prıVİTnişıy za moHO STAroho MEnejera v Ofisi",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My new colleague is friendlyer than my old manager at the office.",
+      pron: "may nyuu KAliig iz FRENDliır den may ould MEnıcır et di OOfıs",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('friendlier')."
+    },
+    {
+      en: "My new colleague is friendlier than my old manager at the office.",
+      pron: "may nyuu KAliig iz FRENDliır den may ould MEnıcır et di OOfıs",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My new colleague is more friendlier than my old manager at the office.",
+      pron: "may nyuu KAliig iz moor FRENDliır den may ould MEnıcır et di OOfıs",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-ier' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "My new colleague is the friendliest than my old manager at the office.",
+      pron: "may nyuu KAliig iz dı FRENDliıst den may ould MEnıcır et di OOfıs",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the friendliest') değil, 'friendlier than' kullanılır."
+    },
+    {
+      en: "My new colleague is as friendly as my old manager at the office.",
+      pron: "may nyuu KAliig iz ez FRENDli ez may ould MEnıcır et di OOfıs",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha cana yakın olduğunu değil, eşit olduklarını bildirir."
+    }
+  ],
+  expTR: "İki heceli ve ünsüz + 'y' ile biten 'friendly' sıfatı karşılaştırma yaparken '-ier' alarak 'friendlier than' olur.",
+  expEN: "Two-syllable adjectives ending in consonant + '-y' like 'friendly' change '-y' to '-ier' ('friendlier than').",
+  expUA: "Двоскладові прикметники на приголосну + '-y', як 'friendly', змінюють '-y' на '-ier' ('friendlier than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Yağmurlu bir günde eski bir şemsiye, sıcak tutan bir yağmurluktan daha az kullanışlıdır.",
+  ua: "Дощово́го дня стара́ парасо́лька менш кори́сна, ніж те́плий плащ.",
+  uaPron: "doşçoVOho dnya staRA paraSOLka menş koRISna, nij TEPlıy plaşç",
+  correctIndex: 4,
+  options: [
+    {
+      en: "An old umbrella is lesser useful than a warm raincoat on a rainy day.",
+      pron: "en ould amBRElı iz LEsır YUUSfıl den ı voorm REYNkout aan ı REYni dey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "An old umbrella is less usefuller than a warm raincoat on a rainy day.",
+      pron: "en ould amBRElı iz les YUUSfılır den ı voorm REYNkout aan ı REYni dey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'useful' sonuna '-er' almaz."
+    },
+    {
+      en: "An old umbrella is the least useful than a warm raincoat on a rainy day.",
+      pron: "en ould amBRElı iz dı liist YUUSfıl den ı voorm REYNkout aan ı REYni dey",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "An old umbrella is more useful than a warm raincoat on a rainy day.",
+      pron: "en ould amBRElı iz moor YUUSfıl den ı voorm REYNkout aan ı REYni dey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az kullanışlı değil, daha kullanışlı olduğunu söyler."
+    },
+    {
+      en: "An old umbrella is less useful than a warm raincoat on a rainy day.",
+      pron: "en ould amBRElı iz les YUUSfıl den ı voorm REYNkout aan ı REYni dey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir eşyanın diğerine göre daha az yararlı olduğunu anlatmak için 'less + yalın sıfat + than' (less useful than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less useful than) to show a lower level of usefulness.",
+  expUA: "Для позначення меншої корисності предмета вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Ofiste resepsiyonist, telefona öfkeli müdürden daha nazik cevap verir.",
+  ua: "В о́фісі адміністра́тор відповіда́є на телефо́н вві́чливіше, ніж розлю́чений ме́неджер.",
+  uaPron: "v Ofisi administRAtor vidpoviDAye na teleFON vVİÇlıvişe, nij rozLYUçenıy MEnejer",
+  correctIndex: 3,
+  options: [
+    {
+      en: "At the office, the receptionist answers the phone more polite than the angry manager.",
+      pron: "et di OOfıs, dı riSEPşınıst ENsırz dı foun moor pıLAYt den di ENGgri MEnıcır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'answers' fiilini nitelemek için sıfat ('polite') değil, zarf ('politely') kullanılmalıdır."
+    },
+    {
+      en: "At the office, the receptionist answers the phone politelier than the angry manager.",
+      pron: "et di OOfıs, dı riSEPşınıst ENsırz dı foun pıLAYtliır den di ENGgri MEnıcır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more politely' ile yapılır."
+    },
+    {
+      en: "At the office, the receptionist answers the phone the most politely than the manager.",
+      pron: "et di OOfıs, dı riSEPşınıst ENsırz dı foun dı moust pıLAYtli den dı MEnıcır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "At the office, the receptionist answers the phone more politely than the angry manager.",
+      pron: "et di OOfıs, dı riSEPşınıst ENsırz dı foun moor pıLAYtli den di ENGgri MEnıcır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "At the office, the receptionist answers the phone as politely as the angry manager.",
+      pron: "et di OOfıs, dı riSEPşınıst ENsırz dı foun ez pıLAYtli ez di ENGgri MEnıcır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha nazik cevap verdiğini değil, aynı nezakette davrandığını bildirir."
+    }
+  ],
+  expTR: "Fiilin ('answers') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more politely than').",
+  expEN: "Use 'more + adverb + than' (more politely than) when comparing how an action ('answers') is performed.",
+  expUA: "Для порівняння способу дії ('answers') перед прислівниками на '-ly' вживається 'more' ('more politely than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 15 (SORULAR: 71 - 75 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Kısa Sıfat Karşılaştırması (-er + than)",
+  tr: "Sabah uçuşu, uzun otobüs yolculuğundan daha hızlıdır.",
+  ua: "Ра́нковий рейс шви́дший за до́вгу пої́здку авто́бусом.",
+  uaPron: "RANkovıy reys ŞVIDşıy za DOVhu poYİZDku avTObusom",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The morning flight is more fast than the long bus trip.",
+      pron: "dı MOORning flayt iz moor fest den dı long bas trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'fast' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-er' eklenir ('faster')."
+    },
+    {
+      en: "The morning flight is faster than the long bus trip.",
+      pron: "dı MOORning flayt iz FAStır den dı long bas trip",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The morning flight is the fastest than the long bus trip.",
+      pron: "dı MOORning flayt iz dı FAStıst den dı long bas trip",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım seçeneği karşılaştırılırken en üstünlük ('the fastest') değil, 'faster than' kullanılır."
+    },
+    {
+      en: "The morning flight is more faster than the long bus trip.",
+      pron: "dı MOORning flayt iz moor FAStır den dı long bas trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-er' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "The morning flight is as fast as the long bus trip.",
+      pron: "dı MOORning flayt iz ez fest ez dı long bas trip",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha hızlı olduğunu değil, sürelerinin eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Tek heceli 'fast' sıfatıyla iki seyahat seçeneğini karşılaştırırken sonuna '-er' getirilerek 'faster than' kalıbı kurulur.",
+  expEN: "Add '-er' to the one-syllable adjective 'fast' to compare two travel options ('faster than').",
+  expUA: "До односкладового прикметника 'fast' додається '-er' для порівняння двох варіантів подорожі ('faster than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Kısa Sıfat (much + -er + than)",
+  tr: "Her hafta sonu antrenman yaptıktan sonra genç sporcu kendini eskisinden çok daha güçlü hissediyor.",
+  ua: "Пі́сля тренува́нь щовихідни́х молоди́й спортсме́н почува́ється набага́то сильні́шим, ніж рані́ше.",
+  uaPron: "PİSlya trenuVAN şçovıhidNIH moloDIY sportsMEN poçuVAyetsya nabaHAto sılNİşim, nij raNİşe",
+  correctIndex: 4,
+  options: [
+    {
+      en: "After practicing every weekend, the young athlete feels much more strong than before.",
+      pron: "EFtır PREKtısing EVri Vİİkend, dı yang ETliit fiilz maç moor strong den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli olduğu için 'more strong' değil, '-er' alarak 'stronger' olur."
+    },
+    {
+      en: "After practicing every weekend, the young athlete feels very stronger than before.",
+      pron: "EFtır PREKtısing EVri Vİİkend, dı yang ETliit fiilz VEri STRONGgır den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarının önüne 'very' getirilmez; 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "After practicing every weekend, the young athlete feels the strongest than before.",
+      pron: "EFtır PREKtısing EVri Vİİkend, dı yang ETliit fiilz dı STRONGgıst den biFOOR",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki durum karşılaştırılırken en üstünlük ('the strongest') değil, 'stronger than' kullanılır."
+    },
+    {
+      en: "After practicing every weekend, the young athlete feels much strongly than before.",
+      pron: "EFtır PREKtısing EVri Vİİkend, dı yang ETliit fiilz maç STRONGli den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'feels' fiilinden sonra zarf ('strongly') değil, karşılaştırma sıfatı ('stronger') gerekir."
+    },
+    {
+      en: "After practicing every weekend, the young athlete feels much stronger than before.",
+      pron: "EFtır PREKtısing EVri Vİİkend, dı yang ETliit fiilz maç STRONGgır den biFOOR",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatı '-er' alarak 'stronger' olur; büyük bir gelişimi vurgulamak için önüne 'much' getirilir.",
+  expEN: "Use 'much' before the one-syllable comparative 'stronger' to emphasize a big improvement.",
+  expUA: "Для підсилення великої різниці перед 'stronger' вживається підсилювач 'much'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (good → better)",
+  tr: "Kuzenim, ev arkadaşımdan daha iyi bir şeftir.",
+  ua: "Мій двою́рідний брат кра́щий шеф-ку́хар, ніж мій сусі́д по кімна́ті.",
+  uaPron: "miy dvoYUrıdnıy brat KRAşçıy şef-KUhar, nij miy suSİD po kimNAti",
+  correctIndex: 2,
+  options: [
+    {
+      en: "My cousin is a gooder chef than my roommate.",
+      pron: "may KAzın iz ı GUdır şef den may RUUMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "My cousin is a more better chef than my roommate.",
+      pron: "may KAzın iz ı moor BEtır şef den may RUUMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "My cousin is a better chef than my roommate.",
+      pron: "may KAzın iz ı BEtır şef den may RUUMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My cousin is the best chef than my roommate.",
+      pron: "may KAzın iz dı best şef den may RUUMmeyt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the best' değil, 'better than' kullanılır."
+    },
+    {
+      en: "My cousin is a well chef than my roommate.",
+      pron: "may KAzın iz ı vel şef den may RUUMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'chef' ismini nitelemek ve 'than' ile karşılaştırma yapmak için 'better' gerekir."
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki kişiyi karşılaştırırken 'gooder' yerine 'better ... than' kalıbı kullanılır.",
+  expEN: "'Good' is an irregular adjective; its comparative form is 'better' (not 'gooder' or 'more better').",
+  expUA: "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Mağazadaki sıcak tutan bir kazak, ağır bir paltodan daha az pahalıdır.",
+  ua: "Те́плий све́тр у магази́ні менш доро́гий, ніж важке́ пальто́.",
+  uaPron: "TEPlıy SVEtr u mahaZİni menş doroHIY, nij vajKE palTO",
+  correctIndex: 0,
+  options: [
+    {
+      en: "A warm sweater at the store is less expensive than a heavy coat.",
+      pron: "ı voorm SVEtır et dı stoor iz les ikSPENsiv den ı HEvi kout",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "A warm sweater at the store is lesser expensive than a heavy coat.",
+      pron: "ı voorm SVEtır et dı stoor iz LEsır ikSPENsiv den ı HEvi kout",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "A warm sweater at the store is less expensiver than a heavy coat.",
+      pron: "ı voorm SVEtır et dı stoor iz les ikSPENsivır den ı HEvi kout",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-er' almaz."
+    },
+    {
+      en: "A warm sweater at the store is the least expensive than a heavy coat.",
+      pron: "ı voorm SVEtır et dı stoor iz dı liist ikSPENsiv den ı HEvi kout",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki giysi karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "A warm sweater at the store is more expensive than a heavy coat.",
+      pron: "ı voorm SVEtır et dı stoor iz moor ikSPENsiv den ı HEvi kout",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az pahalı değil, daha pahalı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir giysinin diğerine göre daha düşük fiyatlı olduğunu anlatmak için 'less + yalın sıfat + than' (less expensive than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less expensive than) to show a lower price level.",
+  expUA: "Для позначення меншої вартості одягу вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Rüzgarlı havalarda kurye, köprüden turistlerden daha dikkatli geçer.",
+  ua: "У вітряну́ пого́ду кур'є́р перехо́дить міст обере́жніше, ніж тури́сти.",
+  uaPron: "u vitryaNU poHOdu kurYER pereHOdıt mist obeREJnişe, nij tuRIstı",
+  correctIndex: 3,
+  options: [
+    {
+      en: "In windy weather, the delivery person crosses the bridge more careful than tourists.",
+      pron: "in VİNdi VEdır, dı diLİvıri PÖRsın KROOsız dı bric moor KERfıl den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'crosses' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "In windy weather, the delivery person crosses the bridge carefullier than tourists.",
+      pron: "in VİNdi VEdır, dı diLİvıri PÖRsın KROOsız dı bric KERfıliır den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more carefully' ile yapılır."
+    },
+    {
+      en: "In windy weather, the delivery person crosses the bridge the most carefully than tourists.",
+      pron: "in VİNdi VEdır, dı diLİvıri PÖRsın KROOsız dı bric dı moust KERfıli den TUUrists",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki taraf karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "In windy weather, the delivery person crosses the bridge more carefully than tourists.",
+      pron: "in VİNdi VEdır, dı diLİvıri PÖRsın KROOsız dı bric moor KERfıli den TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "In windy weather, the delivery person crosses the bridge as carefully as tourists.",
+      pron: "in VİNdi VEdır, dı diLİvıri PÖRsın KROOsız dı bric ez KERfıli ez TUUrists",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha dikkatli geçtiğini değil, aynı dikkatte geçtiğini bildirir."
+    }
+  ],
+  expTR: "Fiilin ('crosses') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more carefully than').",
+  expEN: "Use 'more + adverb + than' (more carefully than) when comparing how an action ('crosses') is performed.",
+  expUA: "Для порівняння способу дії ('crosses') перед прислівниками на '-ly' вживається 'more' ('more carefully than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 16 (SORULAR: 76 - 80 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "İki Heceli '-er' Sıfatı Karşılaştırması (quiet → quieter)",
+  tr: "Akşam treni, kalabalık metrodan daha sessizdir.",
+  ua: "Вечі́рній по́тяг тихі́ший за лю́дне метро́.",
+  uaPron: "veÇİRniy POtyah tıHİşıy za LYUDne metRO",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The evening train is more quiet than the crowded subway.",
+      pron: "di İİVning treyn iz moor KVAYıt den dı KRAUdıd SABvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek/İki Heceli Sıfat Hatası: 'quiet' sıfatının standart karşılaştırma biçimi '-er' eklenerek yapılan 'quieter'dır."
+    },
+    {
+      en: "The evening train is the quietest than the crowded subway.",
+      pron: "di İİVning treyn iz dı KVAYıtıst den dı KRAUdıd SABvey",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım aracı karşılaştırılırken en üstünlük ('the quietest') değil, 'quieter than' kullanılır."
+    },
+    {
+      en: "The evening train is quietly than the crowded subway.",
+      pron: "di İİVning treyn iz KVAYıtli den dı KRAUdıd SABvey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('quietly') değil, sıfat ('quieter') gerekir."
+    },
+    {
+      en: "The evening train is as quiet as the crowded subway.",
+      pron: "di İİVning treyn iz ez KVAYıt ez dı KRAUdıd SABvey",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sessiz olduğunu değil, gürültü düzeylerinin eşit olduğunu söyler."
+    },
+    {
+      en: "The evening train is quieter than the crowded subway.",
+      pron: "di İİVning treyn iz KVAYıtır den dı KRAUdıd SABvey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "İki heceli 'quiet' sıfatıyla iki ulaşım aracını karşılaştırırken sonuna '-er' getirilerek 'quieter than' kalıbı kurulur.",
+  expEN: "Add '-er' to the two-syllable adjective 'quiet' to compare two vehicles ('quieter than').",
+  expUA: "До двоскладового прикметника 'quiet' додається '-er' для порівняння двох видів транспорту ('quieter than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili '-y' Sıfatı (much + healthier + than)",
+  tr: "Taze elma yemek, tatlı atıştırmalıklar yemekten çok daha sağlıklıdır.",
+  ua: "Ї́сти сві́жі я́блука набага́то кори́сніше, ніж ї́сти соло́дкі переку́си.",
+  uaPron: "Yİstı SVİji YABluka nabaHAto koRISnişe, nij Yİstı soLODki pereKUsı",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Eating fresh apples is much healthyer than eating sweet snacks.",
+      pron: "İİting freş Epılz iz maç HELtiır den İİting sviit sneks",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('healthier')."
+    },
+    {
+      en: "Eating fresh apples is very healthier than eating sweet snacks.",
+      pron: "İİting freş Epılz iz VEri HELtiır den İİting sviit sneks",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "Eating fresh apples is much healthier than eating sweet snacks.",
+      pron: "İİting freş Epılz iz maç HELtiır den İİting sviit sneks",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Eating fresh apples is the healthiest than eating sweet snacks.",
+      pron: "İİting freş Epılz iz dı HELtiıst den İİting sviit sneks",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki beslenme alışkanlığı karşılaştırılırken 'the healthiest' değil, 'healthier than' kullanılır."
+    },
+    {
+      en: "Eating fresh apples is as healthy as eating sweet snacks.",
+      pron: "İİting freş Epılz iz ez HELti ez İİting sviit sneks",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sağlıklı olduğunu değil, eşit olduğunu bildirir."
+    }
+  ],
+  expTR: "İki heceli 'healthy' sıfatı '-ier' alarak 'healthier' olur; büyük bir farkı vurgulamak için önüne 'much' getirilir.",
+  expEN: "Use 'much' before 'healthier' to emphasize a big difference when comparing two eating habits.",
+  expUA: "Для підсилення великої різниці перед 'healthier' вживається підсилювач 'much'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "Amcamın doğum gününü unutmak, pikniği kaçırmaktan daha kötüydü.",
+  ua: "Забу́ти про день наро́дження мого́ дя́дька бу́ло гі́рше, ніж пропусти́ти пікні́к.",
+  uaPron: "zaBUtı pro den naRODjennya moHO DYADka BUlo HİRşe, nij propusTItı pikNİK",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Forgetting my uncle's birthday was worse than missing the picnic.",
+      pron: "forGEting may ANkılz BÖRTdey vaz vörs den Mİsing dı PİKnik",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Forgetting my uncle's birthday was badder than missing the picnic.",
+      pron: "forGEting may ANkılz BÖRTdey vaz BEdır den Mİsing dı PİKnik",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "Forgetting my uncle's birthday was more worse than missing the picnic.",
+      pron: "forGEting may ANkılz BÖRTdey vaz moor vörs den Mİsing dı PİKnik",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "Forgetting my uncle's birthday was worst than missing the picnic.",
+      pron: "forGEting may ANkılz BÖRTdey vaz vörst den Mİsing dı PİKnik",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki olay karşılaştırılırken en üstünlük ('worst') değil, 'worse than' kullanılır."
+    },
+    {
+      en: "Forgetting my uncle's birthday was as bad as missing the picnic.",
+      pron: "forGEting may ANkılz BÖRTdey vaz ez bed ez Mİsing dı PİKnik",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha kötü olduğunu değil, ikisinin eşit derecede kötü olduğunu söyler."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki olumsuz durumu karşılaştırırken 'badder' yerine 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Yeni spor ayakkabılarım, eski botlarımdan daha az ağırdır.",
+  ua: "Мої́ нові́ кросі́вки менш важкі́, ніж мої́ старі́ череви́ки.",
+  uaPron: "moYİ noVİ kroSİVkı menş vajKİ, nij moYİ staRİ çereVIkı",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My new sneakers are lesser heavy than my old boots.",
+      pron: "may nyuu SNİİkırz aar LEsır HEvi den may ould buuts",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "My new sneakers are less heavier than my old boots.",
+      pron: "may nyuu SNİİkırz aar les HEviır den may ould buuts",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'heavy' sonuna '-ier' almaz."
+    },
+    {
+      en: "My new sneakers are the least heavy than my old boots.",
+      pron: "may nyuu SNİİkırz aar dı liist HEvi den may ould buuts",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ayakkabı türü karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "My new sneakers are less heavy than my old boots.",
+      pron: "may nyuu SNİİkırz aar les HEvi den may ould buuts",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My new sneakers are heavier than my old boots.",
+      pron: "may nyuu SNİİkırz aar HEviır den may ould buuts",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az ağır değil, daha ağır olduğunu söyler."
+    }
+  ],
+  expTR: "Bir eşyanın diğerine göre daha düşük ağırlıkta olduğunu anlatmak için 'less + yalın sıfat + than' (less heavy than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less heavy than) to show a lower degree of weight.",
+  expUA: "Для позначення меншої ваги взуття вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Şehir festivali sırasında güvenlik görevlisi, öfkeli turistten daha nazik konuşur.",
+  ua: "Під час місько́го фестива́лю охоро́нець говори́ть вві́чливіше, ніж розлю́чений тури́ст.",
+  uaPron: "pid ças misKOho festıVAlyu ohoROnets hoVOrit vVİÇlıvişe, nij rozLYUçenıy tuRIST",
+  correctIndex: 1,
+  options: [
+    {
+      en: "During the city festival, the security guard speaks more polite than the angry tourist.",
+      pron: "DYUUring dı Sİti FEStıvıl, dı siKYUUrıti gaard spiiks moor pıLAYt den di ENGgri TUUrıst",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'speaks' fiilini nitelemek için sıfat ('polite') değil, zarf ('politely') kullanılmalıdır."
+    },
+    {
+      en: "During the city festival, the security guard speaks more politely than the angry tourist.",
+      pron: "DYUUring dı Sİti FEStıvıl, dı siKYUUrıti gaard spiiks moor pıLAYtli den di ENGgri TUUrıst",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "During the city festival, the security guard speaks politelier than the angry tourist.",
+      pron: "DYUUring dı Sİti FEStıvıl, dı siKYUUrıti gaard spiiks pıLAYtliır den di ENGgri TUUrıst",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more politely' ile yapılır."
+    },
+    {
+      en: "During the city festival, the security guard speaks the most politely than the tourist.",
+      pron: "DYUUring dı Sİti FEStıvıl, dı siKYUUrıti gaard spiiks dı moust pıLAYtli den dı TUUrıst",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "During the city festival, the security guard speaks as politely as the angry tourist.",
+      pron: "DYUUring dı Sİti FEStıvıl, dı siKYUUrıti gaard spiiks ez pıLAYtli ez di ENGgri TUUrıst",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha nazik konuştuğunu değil, aynı nezakette konuştuğunu bildirir."
+    }
+  ],
+  expTR: "Fiilin ('speaks') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more politely than').",
+  expEN: "Use 'more + adverb + than' (more politely than) when comparing how an action ('speaks') is performed.",
+  expUA: "Для порівняння способу дії ('speaks') перед прислівниками на '-ly' вживається 'more' ('more politely than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 17 (SORULAR: 81 - 85 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Kısa Sıfat Karşılaştırması (safe → safer)",
+  tr: "Gündüz trenle seyahat etmek, gece araba kullanmaktan daha güvenlidir.",
+  ua: "Подорожува́ти по́тягом уде́нь безпечні́ше, ніж ї́хати маши́ною вночі́.",
+  uaPron: "podorojuVAtı POtyahom uDEN bezPEÇnişe, nij Yİhatı maŞInoyu vnoÇİ",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Traveling by train during the day is more safe than driving at night.",
+      pron: "TREvıling bay treyn DYUUring dı dey iz moor seyf den DRAYving et nayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'safe' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-r' eklenir ('safer')."
+    },
+    {
+      en: "Traveling by train during the day is safer than driving at night.",
+      pron: "TREvıling bay treyn DYUUring dı dey iz SEYfır den DRAYving et nayt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Traveling by train during the day is the safest than driving at night.",
+      pron: "TREvıling bay treyn DYUUring dı dey iz dı SEYfıst den DRAYving et nayt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki seyahat şekli karşılaştırılırken en üstünlük ('the safest') değil, 'safer than' kullanılır."
+    },
+    {
+      en: "Traveling by train during the day is safely than driving at night.",
+      pron: "TREvıling bay treyn DYUUring dı dey iz SEYFli den DRAYving et nayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('safely') değil, karşılaştırma sıfatı ('safer') gerekir."
+    },
+    {
+      en: "Traveling by train during the day is as safe as driving at night.",
+      pron: "TREvıling bay treyn DYUUring dı dey iz ez seyf ez DRAYving et nayt",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha güvenli olduğunu değil, güvenlik düzeylerinin eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Sonu '-e' harfiyle biten tek heceli 'safe' sıfatı yalnızca '-r' alarak 'safer than' biçiminde karşılaştırma yapar.",
+  expEN: "Add '-r' to the one-syllable adjective 'safe' ending in '-e' to form the comparative 'safer than'.",
+  expUA: "До односкладового прикметника 'safe', що закінчується на '-e', додається '-r' ('safer than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Düzensiz Sıfat (a lot + better + than)",
+  tr: "Antrenmandan sonra yeterince uyumak, sporcular için tatlı yemekten çok daha iyidir.",
+  ua: "Доста́тньо спа́ти пі́сля тренува́ння набага́то кра́ще для спортсме́нів, ніж ї́сти соло́дке.",
+  uaPron: "dosTATnyo SPAtı PİSlya trenuVANnya nabaHAto KRAşçe dlya sportsMEniv, nij Yİstı soLODke",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Sleeping enough after practice is a lot gooder for athletes than eating dessert.",
+      pron: "SLİİping iNAF EFtır PREKtis iz ı lat GUdır for ETliits den İİting diZÖRT",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "Sleeping enough after practice is very better for athletes than eating dessert.",
+      pron: "SLİİping iNAF EFtır PREKtis iz VEri BEtır for ETliits den İİting diZÖRT",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'a lot' veya 'much' kullanılır."
+    },
+    {
+      en: "Sleeping enough after practice is the best for athletes than eating dessert.",
+      pron: "SLİİping iNAF EFtır PREKtis iz dı best for ETliits den İİting diZÖRT",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki alışkanlık karşılaştırılırken en üstünlük ('the best') değil, 'better ... than' kullanılır."
+    },
+    {
+      en: "Sleeping enough after practice is a lot better for athletes than eating dessert.",
+      pron: "SLİİping iNAF EFtır PREKtis iz ı lat BEtır for ETliits den İİting diZÖRT",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Sleeping enough after practice is as good for athletes as eating dessert.",
+      pron: "SLİİping iNAF EFtır PREKtis iz ez gud for ETliits ez İİting diZÖRT",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha iyi olduğunu değil, ikisinin eşit derecede iyi olduğunu söyler."
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki alışkanlığı karşılaştırırken 'better ... than' kullanılır ve büyük fark 'a lot' ile vurgulanır.",
+  expEN: "'Good' is an irregular adjective; use 'a lot better ... than' to emphasize a big difference between two habits.",
+  expUA: "'Good' — неправильний прикметник; для підсилення великої різниці вживається 'a lot better ... than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "İki Heceli '-y' Sıfatı (friendly → friendlier)",
+  tr: "Yeni komşumuz, apartmanımızdaki eski kiracıdan daha cana yakındır.",
+  ua: "Наш нови́й сусі́д приві́тніший за ста́рого ме́шканця в на́шому буди́нку.",
+  uaPron: "naş noVIY suSİD prıVİTnişıy za STAroho MEşkantsya v NAşomu buDINku",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Our new neighbor is friendlyer than the old guest in our apartment.",
+      pron: "aur nyuu NEYbır iz FRENDliır den di ould gest in aur ıPAARTmınt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('friendlier')."
+    },
+    {
+      en: "Our new neighbor is more friendlier than the old guest in our apartment.",
+      pron: "aur nyuu NEYbır iz moor FRENDliır den di ould gest in aur ıPAARTmınt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-ier' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "Our new neighbor is friendlier than the old guest in our apartment.",
+      pron: "aur nyuu NEYbır iz FRENDliır den di ould gest in aur ıPAARTmınt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Our new neighbor is the friendliest than the old guest in our apartment.",
+      pron: "aur nyuu NEYbır iz dı FRENDliıst den di ould gest in aur ıPAARTmınt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the friendliest') değil, 'friendlier than' kullanılır."
+    },
+    {
+      en: "Our new neighbor is as friendly as the old guest in our apartment.",
+      pron: "aur nyuu NEYbır iz ez FRENDli ez di ould gest in aur ıPAARTmınt",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha cana yakın olduğunu değil, eşit olduklarını bildirir."
+    }
+  ],
+  expTR: "İki heceli ve ünsüz + 'y' ile biten 'friendly' sıfatı karşılaştırma yaparken '-ier' alarak 'friendlier than' olur.",
+  expEN: "Two-syllable adjectives ending in consonant + '-y' like 'friendly' change '-y' to '-ier' ('friendlier than').",
+  expUA: "Двоскладові прикметники на приголосну + '-y', як 'friendly', змінюють '-y' на '-ier' ('friendlier than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Sabah saatlerinde fırın, süpermarketten daha az kalabalıktır.",
+  ua: "У ра́нкові годи́ни пека́рня менш лю́дна, ніж суперма́ркет.",
+  uaPron: "u RANkovi hoDInı peKARnya menş LYUDna, nij superMARket",
+  correctIndex: 0,
+  options: [
+    {
+      en: "In the morning, the bakery is less crowded than the supermarket.",
+      pron: "in dı MOORning, dı BEYkıri iz les KRAUdıd den dı SUUpırmarkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "In the morning, the bakery is lesser crowded than the supermarket.",
+      pron: "in dı MOORning, dı BEYkıri iz LEsır KRAUdıd den dı SUUpırmarkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "In the morning, the bakery is less crowdeder than the supermarket.",
+      pron: "in dı MOORning, dı BEYkıri iz les KRAUdıdır den dı SUUpırmarkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-er' almaz."
+    },
+    {
+      en: "In the morning, the bakery is the least crowded than the supermarket.",
+      pron: "in dı MOORning, dı BEYkıri iz dı liist KRAUdıd den dı SUUpırmarkıt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki mekan karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "In the morning, the bakery is more crowded than the supermarket.",
+      pron: "in dı MOORning, dı BEYkıri iz moor KRAUdıd den dı SUUpırmarkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az kalabalık değil, daha kalabalık olduğunu söyler."
+    }
+  ],
+  expTR: "Bir mekanın diğerine göre daha az kalabalık olduğunu anlatmak için 'less + yalın sıfat + than' (less crowded than) kalıbı kurulur.",
+  expEN: "Use 'less + base adjective + than' (less crowded than) to show a lower level of crowdedness.",
+  expUA: "Для позначення меншої людності місця вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Kar yağarken otobüs şoförü, köprüyü turistlerden daha dikkatli geçer.",
+  ua: "Коли́ йде сніг, воді́й авто́буса переїжджа́є міст обере́жніше, ніж тури́сти.",
+  uaPron: "koLI yde snih, voDİY avTObusa pereyijDJAye mist obeREJnişe, nij tuRIstı",
+  correctIndex: 4,
+  options: [
+    {
+      en: "When it snows, the bus driver crosses the bridge more careful than tourists.",
+      pron: "ven it snouz, dı bas DRAYvır KROOsız dı bric moor KERfıl den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'crosses' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "When it snows, the bus driver crosses the bridge carefullier than tourists.",
+      pron: "ven it snouz, dı bas DRAYvır KROOsız dı bric KERfıliır den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more carefully' ile yapılır."
+    },
+    {
+      en: "When it snows, the bus driver crosses the bridge the most carefully than tourists.",
+      pron: "ven it snouz, dı bas DRAYvır KROOsız dı bric dı moust KERfıli den TUUrists",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki taraf karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "When it snows, the bus driver crosses the bridge as carefully as tourists.",
+      pron: "ven it snouz, dı bas DRAYvır KROOsız dı bric ez KERfıli ez TUUrists",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha dikkatli geçtiğini değil, aynı dikkatte geçtiğini bildirir."
+    },
+    {
+      en: "When it snows, the bus driver crosses the bridge more carefully than tourists.",
+      pron: "ven it snouz, dı bas DRAYvır KROOsız dı bric moor KERfıli den TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Fiilin ('crosses') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more carefully than').",
+  expEN: "Use 'more + adverb + than' (more carefully than) when comparing how an action ('crosses') is performed.",
+  expUA: "Для порівняння способу дії ('crosses') перед прислівниками на '-ly' вживається 'more' ('more carefully than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 18 (SORULAR: 86 - 90 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Kısa Sıfat Karşılaştırması (-er + than)",
+  tr: "Öğleden sonraki metro, sabah havaalanı otobüsünden daha ucuzdur.",
+  ua: "Пообі́днє метро́ деше́вше за ра́нковий аеропо́ртівський авто́бус.",
+  uaPron: "pooBİDnye metRO deŞEVşe za RANkovıy aeroPORtivskıy avTObus",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The afternoon subway is more cheap than the morning airport bus.",
+      pron: "di EFtırnuun SABvey iz moor çiip den dı MOORning ERpoort bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'cheap' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-er' eklenir ('cheaper')."
+    },
+    {
+      en: "The afternoon subway is the cheapest than the morning airport bus.",
+      pron: "di EFtırnuun SABvey iz dı Çİİpıst den dı MOORning ERpoort bas",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım aracı karşılaştırılırken en üstünlük ('the cheapest') değil, 'cheaper than' kullanılır."
+    },
+    {
+      en: "The afternoon subway is cheaper than the morning airport bus.",
+      pron: "di EFtırnuun SABvey iz Çİİpır den dı MOORning ERpoort bas",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The afternoon subway is more cheaper than the morning airport bus.",
+      pron: "di EFtırnuun SABvey iz moor Çİİpır den dı MOORning ERpoort bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-er' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "The afternoon subway is as cheap as the morning airport bus.",
+      pron: "di EFtırnuun SABvey iz ez çiip ez dı MOORning ERpoort bas",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha ucuz olduğunu değil, ücretlerinin eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Tek heceli 'cheap' sıfatıyla iki ulaşım seçeneğini karşılaştırırken sonuna '-er' getirilerek 'cheaper than' kalıbı kurulur.",
+  expEN: "Add '-er' to the one-syllable adjective 'cheap' to compare two transit options ('cheaper than').",
+  expUA: "До односкладового прикметника 'cheap' додається '-er' для порівняння двох варіантів транспорту ('cheaper than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Zarf Karşılaştırması (much + faster + than)",
+  tr: "Stadyumda genç sporcu, takım arkadaşımdan çok daha hızlı koşar.",
+  ua: "На стадіо́ні молоди́й спортсме́н бі́гає набага́то шви́дше, ніж мій това́риш по кома́нді.",
+  uaPron: "na stadiOni moloDIY sportsMEN Bİhaye nabaHAto ŞVIDşe, nij miy toVAriş po koMANdi",
+  correctIndex: 0,
+  options: [
+    {
+      en: "At the stadium, the young athlete runs much faster than my teammate.",
+      pron: "et dı STEYdiım, dı yang ETliit ranz maç FAStır den may TİİMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "At the stadium, the young athlete runs much more fast than my teammate.",
+      pron: "et dı STEYdiım, dı yang ETliit ranz maç moor fest den may TİİMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Zarf Hatası: 'fast' tek heceli bir zarftır; önüne 'more' almaz, sonuna '-er' eklenir ('faster')."
+    },
+    {
+      en: "At the stadium, the young athlete runs very faster than my teammate.",
+      pron: "et dı STEYdiım, dı yang ETliit ranz VEri FAStır den may TİİMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma yapılarından önce 'very' kullanılmaz; 'much' veya 'a lot' tercih edilir."
+    },
+    {
+      en: "At the stadium, the young athlete runs the fastest than my teammate.",
+      pron: "et dı STEYdiım, dı yang ETliit ranz dı FAStıst den may TİİMmeyt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the fastest') değil, 'faster than' kullanılır."
+    },
+    {
+      en: "At the stadium, the young athlete runs much fastly than my teammate.",
+      pron: "et dı STEYdiım, dı yang ETliit ranz maç FESTli den may TİİMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede 'fastly' diye bir sözcük yoktur; 'fast' zarf olarak '-er' alıp 'faster' olur."
+    }
+  ],
+  expTR: "'Fast' tek heceli bir zarftır; eylemi ('runs') karşılaştırırken '-er' alarak 'faster' olur ve büyük fark 'much' ile vurgulanır.",
+  expEN: "'Fast' is a one-syllable adverb; add '-er' ('faster') and use 'much' before it to emphasize a big speed difference.",
+  expUA: "'Fast' — односкладовий прислівник; для підсилення великої різниці у швидкості вживається 'much faster than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "Kız yeğenimin doğum gününü unutmak, güneş gözlüğümü kırmaktan daha kötüydü.",
+  ua: "Забу́ти про день наро́дження моє́ї племі́нниці бу́ло гі́рше, ніж розби́ти сонцезахисні́ окуля́ри.",
+  uaPron: "zaBUtı pro den naRODjennya moYEyi pleMİNnıtsi BUlo HİRşe, nij rozBItı sontsezahısNİ okuLYArı",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Forgetting my niece's birthday was badder than breaking my sunglasses.",
+      pron: "forGEting may niisız BÖRTdey vaz BEdır den BREYking may SANglesız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "Forgetting my niece's birthday was more worse than breaking my sunglasses.",
+      pron: "forGEting may niisız BÖRTdey vaz moor vörs den BREYking may SANglesız",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "Forgetting my niece's birthday was worst than breaking my sunglasses.",
+      pron: "forGEting may niisız BÖRTdey vaz vörst den BREYking may SANglesız",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki olay karşılaştırılırken en üstünlük ('worst') değil, 'worse than' kullanılır."
+    },
+    {
+      en: "Forgetting my niece's birthday was as bad as breaking my sunglasses.",
+      pron: "forGEting may niisız BÖRTdey vaz ez bed ez BREYking may SANglesız",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha kötü olduğunu değil, ikisinin eşit derecede kötü olduğunu söyler."
+    },
+    {
+      en: "Forgetting my niece's birthday was worse than breaking my sunglasses.",
+      pron: "forGEting may niisız BÖRTdey vaz vörs den BREYking may SANglesız",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki olumsuz olayı karşılaştırırken 'badder' yerine 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Mağazadaki küçük battaniye, sıcak tutan paltodan daha az pahalıdır.",
+  ua: "Мале́нька ко́вдра в магази́ні менш доро́га, ніж те́пле пальто́.",
+  uaPron: "maLENka KOVdra v mahaZİni menş doroHA, nij TEple palTO",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The small blanket at the store is lesser expensive than the warm coat.",
+      pron: "dı smool BLENkıt et dı stoor iz LEsır ikSPENsiv den dı voorm kout",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "The small blanket at the store is less expensive than the warm coat.",
+      pron: "dı smool BLENkıt et dı stoor iz les ikSPENsiv den dı voorm kout",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The small blanket at the store is less expensiver than the warm coat.",
+      pron: "dı smool BLENkıt et dı stoor iz les ikSPENsivır den dı voorm kout",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-er' almaz."
+    },
+    {
+      en: "The small blanket at the store is the least expensive than the warm coat.",
+      pron: "dı smool BLENkıt et dı stoor iz dı liist ikSPENsiv den dı voorm kout",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "The small blanket at the store is more expensive than the warm coat.",
+      pron: "dı smool BLENkıt et dı stoor iz moor ikSPENsiv den dı voorm kout",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az pahalı değil, daha pahalı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir ürünün diğerine göre daha düşük fiyatlı olduğunu anlatmak için 'less + yalın sıfat + than' (less expensive than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less expensive than) to show a lower price level.",
+  expUA: "Для позначення меншої вартості товару вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Yağmurlu bir akşamda otobüs şoförü, turistten daha güvenli araba kullanır.",
+  ua: "Дощово́го ве́чора воді́й авто́буса керу́є авто́м безпечні́ше, ніж тури́ст.",
+  uaPron: "doşçoVOho VEçora voDİY avTObusa keRUye avTOM bezPEÇnişe, nij tuRIST",
+  correctIndex: 3,
+  options: [
+    {
+      en: "On a rainy evening, the bus driver drives more safe than the tourist.",
+      pron: "aan ı REYni İİVning, dı bas DRAYvır drayvz moor seyf den dı TUUrıst",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('safe') değil, zarf ('safely') kullanılmalıdır."
+    },
+    {
+      en: "On a rainy evening, the bus driver drives safelier than the tourist.",
+      pron: "aan ı REYni İİVning, dı bas DRAYvır drayvz SEYFliır den dı TUUrıst",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more safely' ile yapılır."
+    },
+    {
+      en: "On a rainy evening, the bus driver drives the most safely than the tourist.",
+      pron: "aan ı REYni İİVning, dı bas DRAYvır drayvz dı moust SEYFli den dı TUUrıst",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "On a rainy evening, the bus driver drives more safely than the tourist.",
+      pron: "aan ı REYni İİVning, dı bas DRAYvır drayvz moor SEYFli den dı TUUrıst",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "On a rainy evening, the bus driver drives as safely as the tourist.",
+      pron: "aan ı REYni İİVning, dı bas DRAYvır drayvz ez SEYFli ez dı TUUrıst",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha güvenli sürdüğünü değil, aynı güvenlikte sürdüğünü bildirir."
+    }
+  ],
+  expTR: "Fiilin ('drives') nasıl yapıldığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more safely than').",
+  expEN: "Use 'more + adverb + than' (more safely than) when comparing how an action ('drives') is performed.",
+  expUA: "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more safely than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 19 (SORULAR: 91 - 95 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili '-y' Sıfatı (much + busier + than)",
+  tr: "Hafta sonları şehirdeki otopark, tren istasyonundan çok daha yoğundur.",
+  ua: "У вихідні́ міська́ автостоя́нка набага́то заванта́женіша, ніж залізни́чний вокза́л.",
+  uaPron: "u vıhidNİ misKA avtostoYANka nabaHAto zavanTAjenişa, nij zalizNIÇnıy vokZAL",
+  correctIndex: 4,
+  options: [
+    {
+      en: "On weekends, the city parking lot is much busyer than the train station.",
+      pron: "aan Vİİkendz, dı Sİti PAARking lat iz maç Bİziır den dı treyn STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('busier')."
+    },
+    {
+      en: "On weekends, the city parking lot is very busier than the train station.",
+      pron: "aan Vİİkendz, dı Sİti PAARking lat iz VEri Bİziır den dı treyn STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "On weekends, the city parking lot is the busiest than the train station.",
+      pron: "aan Vİİkendz, dı Sİti PAARking lat iz dı Bİziıst den dı treyn STEYşın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki mekan karşılaştırılırken en üstünlük ('the busiest') değil, 'busier than' kullanılır."
+    },
+    {
+      en: "On weekends, the city parking lot is as busy as the train station.",
+      pron: "aan Vİİkendz, dı Sİti PAARking lat iz ez Bİzi ez dı treyn STEYşın",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha yoğun olduğunu değil, yoğunluklarının eşit olduğunu söyler."
+    },
+    {
+      en: "On weekends, the city parking lot is much busier than the train station.",
+      pron: "aan Vİİkendz, dı Sİti PAARking lat iz maç Bİziır den dı treyn STEYşın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'busy' sıfatı '-ier' alarak 'busier' olur; büyük bir farkı vurgulamak için önüne 'much' getirilir.",
+  expEN: "Change '-y' to '-ier' in 'busy' ('busier') and use 'much' before it to emphasize a big difference.",
+  expUA: "У прикметнику 'busy' '-y' змінюється на '-ier' ('busier'), а 'much' підсилює велику різницю."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Kısa Sıfat Karşılaştırması (-er + than)",
+  tr: "Spor salonunda egzersiz yaptıktan sonra genç sporcu kendini eski takım arkadaşından daha güçlü hissediyor.",
+  ua: "Пі́сля тренува́ння в спортза́лі молоди́й спортсме́н почува́ється сильні́шим за свого́ ста́рого това́риша по кома́нді.",
+  uaPron: "PİSlya trenuVANnya v sportZAli moloDIY sportsMEN poçuVAyetsya sılNİşim za svoHO STAroho toVArişa po koMANdi",
+  correctIndex: 1,
+  options: [
+    {
+      en: "After exercising at the gym, the young athlete feels more strong than his old teammate.",
+      pron: "EFtır EKsırsayzing et dı cim, dı yang ETliit fiilz moor strong den hiz ould TİİMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli olduğu için 'more strong' değil, '-er' alarak 'stronger' olur."
+    },
+    {
+      en: "After exercising at the gym, the young athlete feels stronger than his old teammate.",
+      pron: "EFtır EKsırsayzing et dı cim, dı yang ETliit fiilz STRONGgır den hiz ould TİİMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "After exercising at the gym, the young athlete feels the strongest than his old teammate.",
+      pron: "EFtır EKsırsayzing et dı cim, dı yang ETliit fiilz dı STRONGgıst den hiz ould TİİMmeyt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the strongest') değil, 'stronger than' kullanılır."
+    },
+    {
+      en: "After exercising at the gym, the young athlete feels strongly than his old teammate.",
+      pron: "EFtır EKsırsayzing et dı cim, dı yang ETliit fiilz STRONGli den hiz ould TİİMmeyt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'feels' fiilinden sonra zarf ('strongly') değil, karşılaştırma sıfatı ('stronger') gerekir."
+    },
+    {
+      en: "After exercising at the gym, the young athlete feels as strong as his old teammate.",
+      pron: "EFtır EKsırsayzing et dı cim, dı yang ETliit fiilz ez strong ez hiz ould TİİMmeyt",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha güçlü olduğunu değil, güçlerinin eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatıyla iki kişiyi karşılaştırırken sonuna '-er' getirilerek 'stronger than' kalıbı kurulur.",
+  expEN: "Add '-er' to the one-syllable adjective 'strong' to compare two people ('stronger than').",
+  expUA: "До односкладового прикметника 'strong' додається '-er' для порівняння двох людей ('stronger than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (good → better)",
+  tr: "Kız kardeşim, kuzenimden daha iyi bir ev arkadaşıdır.",
+  ua: "Моя́ сестра́ кра́ща сусі́дка по кімна́ті, ніж мій двою́рідний брат.",
+  uaPron: "moYA seSTRA KRAşça suSİDka po kimNAti, nij miy dvoYUrıdnıy brat",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My sister is a gooder roommate than my cousin.",
+      pron: "may SİStır iz ı GUdır RUUMmeyt den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "My sister is a more better roommate than my cousin.",
+      pron: "may SİStır iz ı moor BEtır RUUMmeyt den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "My sister is the best roommate than my cousin.",
+      pron: "may SİStır iz dı best RUUMmeyt den may KAzın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the best' değil, 'better than' kullanılır."
+    },
+    {
+      en: "My sister is a better roommate than my cousin.",
+      pron: "may SİStır iz ı BEtır RUUMmeyt den may KAzın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My sister is a well roommate than my cousin.",
+      pron: "may SİStır iz ı vel RUUMmeyt den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'roommate' ismini nitelemek ve 'than' ile karşılaştırma yapmak için 'better' gerekir."
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki kişiyi karşılaştırırken 'gooder' yerine 'better ... than' kalıbı kullanılır.",
+  expEN: "'Good' is an irregular adjective; its comparative form is 'better' (not 'gooder' or 'more better').",
+  expUA: "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Balkondaki küçük masa, oturma odasındaki büyük masadan daha az ağırdır.",
+  ua: "Мале́нький стіл на балко́ні менш важки́й, ніж вели́кий стіл у віта́льні.",
+  uaPron: "maLENkıy stil na balKOni menş vajKIY, nij veLIkıy stil u viTALni",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The small table on the balcony is less heavy than the big table in the living room.",
+      pron: "dı smool TEYbıl aan dı BELkıni iz les HEvi den dı big TEYbıl in dı Lİving ruum",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The small table on the balcony is lesser heavy than the big table in the living room.",
+      pron: "dı smool TEYbıl aan dı BELkıni iz LEsır HEvi den dı big TEYbıl in dı Lİving ruum",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "The small table on the balcony is less heavier than the big table in the living room.",
+      pron: "dı smool TEYbıl aan dı BELkıni iz les HEviır den dı big TEYbıl in dı Lİving ruum",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'heavy' sonuna '-ier' almaz."
+    },
+    {
+      en: "The small table on the balcony is the least heavy than the big table in the living room.",
+      pron: "dı smool TEYbıl aan dı BELkıni iz dı liist HEvi den dı big TEYbıl in dı Lİving ruum",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "The small table on the balcony is heavier than the big table in the living room.",
+      pron: "dı smool TEYbıl aan dı BELkıni iz HEviır den dı big TEYbıl in dı Lİving ruum",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az ağır değil, daha ağır olduğunu söyler."
+    }
+  ],
+  expTR: "Bir eşyanın diğerine göre daha düşük ağırlıkta olduğunu anlatmak için 'less + yalın sıfat + than' (less heavy than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less heavy than) to show a lower degree of weight.",
+  expUA: "Для позначення меншої ваги предмета вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Güneşli bir günde tur rehberi, haritayı kasiyerden daha net açıklar.",
+  ua: "Со́нячного дня екскурсово́д поясню́є ма́пу чіткі́ше, ніж каси́р.",
+  uaPron: "SOnyaçnoho dnya ekskursoVOD poYASnyuye MApu çitKİşe, nij kaSIR",
+  correctIndex: 2,
+  options: [
+    {
+      en: "On a sunny day, the tour guide explains the map more clear than the cashier.",
+      pron: "aan ı SAni dey, dı tuur gayd ikSPLEYNZ dı mep moor kliır den dı keŞİİR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'explains' fiilini nitelemek için sıfat ('clear') değil, zarf ('clearly') kullanılmalıdır."
+    },
+    {
+      en: "On a sunny day, the tour guide explains the map clearlier than the cashier.",
+      pron: "aan ı SAni dey, dı tuur gayd ikSPLEYNZ dı mep KLİİRliır den dı keŞİİR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more clearly' ile yapılır."
+    },
+    {
+      en: "On a sunny day, the tour guide explains the map more clearly than the cashier.",
+      pron: "aan ı SAni dey, dı tuur gayd ikSPLEYNZ dı mep moor KLİİRli den dı keŞİİR",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "On a sunny day, the tour guide explains the map the most clearly than the cashier.",
+      pron: "aan ı SAni dey, dı tuur gayd ikSPLEYNZ dı moust KLİİRli den dı keŞİİR",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "On a sunny day, the tour guide explains the map as clearly as the cashier.",
+      pron: "aan ı SAni dey, dı tuur gayd ikSPLEYNZ dı mep ez KLİİRli ez dı keŞİİR",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha net açıkladığını değil, aynı netlikte açıkladığını bildirir."
+    }
+  ],
+  expTR: "Fiilin ('explains') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more clearly than').",
+  expEN: "Use 'more + adverb + than' (more clearly than) when comparing how an action ('explains') is performed.",
+  expUA: "Для порівняння способу дії ('explains') перед прислівниками на '-ly' вживається 'more' ('more clearly than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 20 (SORULAR: 96 - 100 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Uzun Sıfat Karşılaştırması (more + sıfat + than)",
+  tr: "Yeni metro, eski şehir otobüsünden daha rahattır.",
+  ua: "Нове́ метро́ комфортні́ше за ста́рий міськи́й авто́бус.",
+  uaPron: "noVE metRO komFORTnişe za STAriy misKIY avTObus",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The new subway is comfortabler than the old city bus.",
+      pron: "dı nyuu SABvey iz KAMfırtıbılır den di ould Sİti bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-er' almaz; önüne 'more' getirilmelidir."
+    },
+    {
+      en: "The new subway is more comfortable than the old city bus.",
+      pron: "dı nyuu SABvey iz moor KAMfırtıbıl den di ould Sİti bas",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The new subway is the most comfortable than the old city bus.",
+      pron: "dı nyuu SABvey iz dı moust KAMfırtıbıl den di ould Sİti bas",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım aracı karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "The new subway is more comfortably than the old city bus.",
+      pron: "dı nyuu SABvey iz moor KAMfırtıbli den di ould Sİti bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('comfortably') değil, sıfat ('comfortable') gerekir."
+    },
+    {
+      en: "The new subway is as comfortable as the old city bus.",
+      pron: "dı nyuu SABvey iz ez KAMfırtıbıl ez di ould Sİti bas",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha rahat olduğunu değil, konforlarının eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatıyla iki ulaşım aracını karşılaştırırken 'more + sıfat + than' (more comfortable than) yapısı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more comfortable than) to compare two transit options with a multi-syllable adjective.",
+  expUA: "Для порівняння двох видів транспорту з багатоскладовим прикметником вживається 'more + прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili '-y' Sıfatı (a lot + healthier + than)",
+  tr: "Her sabah parkta yürümek, tatlı atıştırmalıklar yemekten çok daha sağlıklıdır.",
+  ua: "Гуля́ти в па́рку щора́нку набага́то кори́сніше, ніж ї́сти соло́дкі переку́си.",
+  uaPron: "huLYAtı v PARku şçoRANku nabaHAto koRISnişe, nij Yİstı soLODki pereKUsı",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Walking in the park every morning is a lot healthyer than eating sweet snacks.",
+      pron: "VOoking in dı paark EVri MOORning iz ı lat HELtiır den İİting sviit sneks",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('healthier')."
+    },
+    {
+      en: "Walking in the park every morning is very healthier than eating sweet snacks.",
+      pron: "VOoking in dı paark EVri MOORning iz VEri HELtiır den İİting sviit sneks",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'a lot' veya 'much' kullanılır."
+    },
+    {
+      en: "Walking in the park every morning is the healthiest than eating sweet snacks.",
+      pron: "VOoking in dı paark EVri MOORning iz dı HELtiıst den İİting sviit sneks",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki alışkanlık karşılaştırılırken 'the healthiest' değil, 'healthier than' kullanılır."
+    },
+    {
+      en: "Walking in the park every morning is a lot healthier than eating sweet snacks.",
+      pron: "VOoking in dı paark EVri MOORning iz ı lat HELtiır den İİting sviit sneks",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Walking in the park every morning is as healthy as eating sweet snacks.",
+      pron: "VOoking in dı paark EVri MOORning iz ez HELti ez İİting sviit sneks",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sağlıklı olduğunu değil, eşit derecede sağlıklı olduklarını söyler."
+    }
+  ],
+  expTR: "İki heceli 'healthy' sıfatı '-ier' alarak 'healthier' olur; büyük bir farkı vurgulamak için önüne 'a lot' getirilir.",
+  expEN: "Use 'a lot' before 'healthier' to emphasize a big difference when comparing two daily habits.",
+  expUA: "Для підсилення великої різниці перед 'healthier' вживається 'a lot'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "Tatilde pasaportumu kaybetmek, uçağı kaçırmaktan daha kötüydü.",
+  ua: "Загуби́ти па́спорт у відпу́стці бу́ло гі́рше, ніж запізни́тися на рейс.",
+  uaPron: "zahuBItı PASport u vidPUSTtsi BUlo HİRşe, nij zapizNItısya na reys",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Losing my passport on vacation was worse than missing the flight.",
+      pron: "LUUzing may PESpoort aan veyKEYşın vaz vörs den Mİsing dı flayt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Losing my passport on vacation was badder than missing the flight.",
+      pron: "LUUzing may PESpoort aan veyKEYşın vaz BEdır den Mİsing dı flayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "Losing my passport on vacation was more worse than missing the flight.",
+      pron: "LUUzing may PESpoort aan veyKEYşın vaz moor vörs den Mİsing dı flayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "Losing my passport on vacation was worst than missing the flight.",
+      pron: "LUUzing may PESpoort aan veyKEYşın vaz vörst den Mİsing dı flayt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki olay karşılaştırılırken en üstünlük ('worst') değil, 'worse than' kullanılır."
+    },
+    {
+      en: "Losing my passport on vacation was as bad as missing the flight.",
+      pron: "LUUzing may PESpoort aan veyKEYşın vaz ez bed ez Mİsing dı flayt",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha kötü olduğunu değil, ikisinin eşit derecede kötü olduğunu söyler."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki olumsuz durumu karşılaştırırken 'badder' yerine 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Bu küçük sırt çantası, şu büyük bavuldan daha az pahalıdır.",
+  ua: "Цей мале́нький рюкза́к менш доро́гий, ніж та вели́ка валі́за.",
+  uaPron: "tsey maLENkıy ryukZAK menş doroHIY, nij ta veLIka vaLİza",
+  correctIndex: 2,
+  options: [
+    {
+      en: "This small backpack is lesser expensive than that big suitcase.",
+      pron: "dis smool BEKpek iz LEsır ikSPENsiv den det big SUUTkeys",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "This small backpack is less expensiver than that big suitcase.",
+      pron: "dis smool BEKpek iz les ikSPENsivır den det big SUUTkeys",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-er' almaz."
+    },
+    {
+      en: "This small backpack is less expensive than that big suitcase.",
+      pron: "dis smool BEKpek iz les ikSPENsiv den det big SUUTkeys",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "This small backpack is the least expensive than that big suitcase.",
+      pron: "dis smool BEKpek iz dı liist ikSPENsiv den det big SUUTkeys",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "This small backpack is more expensive than that big suitcase.",
+      pron: "dis smool BEKpek iz moor ikSPENsiv den det big SUUTkeys",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az pahalı değil, daha pahalı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir eşyanın diğerine göre daha düşük fiyatlı olduğunu anlatmak için 'less + yalın sıfat + than' (less expensive than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less expensive than) to show a lower price level.",
+  expUA: "Для позначення меншої вартості речі вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Rüzgarlı havalarda şoför, turistten daha dikkatli araba kullanır.",
+  ua: "У вітряну́ пого́ду воді́й керу́є авто́м обере́жніше, ніж тури́ст.",
+  uaPron: "u vitryaNU poHOdu voDİY keRUye avTOM obeREJnişe, nij tuRIST",
+  correctIndex: 4,
+  options: [
+    {
+      en: "In windy weather, the driver drives more careful than the tourist.",
+      pron: "in VİNdi VEdır, dı DRAYvır drayvz moor KERfıl den dı TUUrıst",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "In windy weather, the driver drives carefullier than the tourist.",
+      pron: "in VİNdi VEdır, dı DRAYvır drayvz KERfıliır den dı TUUrıst",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more carefully' ile yapılır."
+    },
+    {
+      en: "In windy weather, the driver drives the most carefully than the tourist.",
+      pron: "in VİNdi VEdır, dı DRAYvır drayvz dı moust KERfıli den dı TUUrıst",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "In windy weather, the driver drives as carefully as the tourist.",
+      pron: "in VİNdi VEdır, dı DRAYvır drayvz ez KERfıli ez dı TUUrıst",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha dikkatli sürdüğünü değil, aynı dikkatte sürdüğünü bildirir."
+    },
+    {
+      en: "In windy weather, the driver drives more carefully than the tourist.",
+      pron: "in VİNdi VEdır, dı DRAYvır drayvz moor KERfıli den dı TUUrıst",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Fiilin ('drives') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more carefully than').",
+  expEN: "Use 'more + adverb + than' (more carefully than) when comparing how an action ('drives') is performed.",
+  expUA: "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more carefully than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 21 (SORULAR: 101 - 105 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Düzensiz Sıfat (much + further + than)",
+  tr: "Yeni tren istasyonu, şehir merkezine eski otobüs durağından çok daha uzaktır.",
+  ua: "Нови́й залізни́чний вокза́л набага́то да́лі від це́нтру мі́ста, ніж стара́ авто́бусна зупи́нка.",
+  uaPron: "noVIY zalizNIÇnıy vokZAL nabaHAto DAli vid TSENtru MİSta, nij staRA avTObusna zuPINka",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The new train station is much further from downtown than the old bus stop.",
+      pron: "dı nyuu treyn STEYşın iz maç FÖRdır fram daunTAUN den di ould bas stap",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The new train station is much farer from downtown than the old bus stop.",
+      pron: "dı nyuu treyn STEYşın iz maç FAArır fram daunTAUN den di ould bas stap",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; '-er' alarak 'farer' olmaz, 'further' veya 'farther' kullanılır."
+    },
+    {
+      en: "The new train station is very further from downtown than the old bus stop.",
+      pron: "dı nyuu treyn STEYşın iz VEri FÖRdır fram daunTAUN den di ould bas stap",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "The new train station is the furthest from downtown than the old bus stop.",
+      pron: "dı nyuu treyn STEYşın iz dı FÖRdıst fram daunTAUN den di ould bas stap",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yer karşılaştırılırken en üstünlük ('the furthest') değil, 'further ... than' kullanılır."
+    },
+    {
+      en: "The new train station is as far from downtown as the old bus stop.",
+      pron: "dı nyuu treyn STEYşın iz ez faar fram daunTAUN ez di ould bas stap",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha uzak olduğunu değil, mesafelerin eşit olduğunu söyler."
+    }
+  ],
+  expTR: "'Far' düzensiz bir sıfattır; iki mesafeyi karşılaştırırken 'further ... than' kullanılır ve büyük fark 'much' ile vurgulanır.",
+  expEN: "'Far' is an irregular adjective; use 'much further ... than' to emphasize a big difference in distance.",
+  expUA: "'Far' — неправильний прикметник; для підсилення великої різниці у відстані вживається 'much further ... than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Kısa Sıfat (a lot + -er + than)",
+  tr: "İki gün dinlendikten sonra takım arkadaşım kendini geçen haftadan çok daha güçlü hissediyor.",
+  ua: "Пі́сля двох днів відпочи́нку мій това́риш по кома́нді почува́ється набага́то сильні́шим, ніж мину́лого ти́жня.",
+  uaPron: "PİSlya dvoh dniv vidpoÇINku miy toVAriş po koMANdi poçuVAyetsya nabaHAto sılNİşim, nij mıNUlaho TIJnya",
+  correctIndex: 2,
+  options: [
+    {
+      en: "After resting for two days, my teammate feels a lot more strong than last week.",
+      pron: "EFtır RESting for tuu deyz, may TİİMmeyt fiilz ı lat moor strong den lest viik",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli olduğu için 'more strong' değil, '-er' alarak 'stronger' olur."
+    },
+    {
+      en: "After resting for two days, my teammate feels very stronger than last week.",
+      pron: "EFtır RESting for tuu deyz, may TİİMmeyt fiilz VEri STRONGgır den lest viik",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarının önüne 'very' getirilmez; 'a lot' veya 'much' kullanılır."
+    },
+    {
+      en: "After resting for two days, my teammate feels a lot stronger than last week.",
+      pron: "EFtır RESting for two deyz, may TİİMmeyt fiilz ı lat STRONGgır den lest viik",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "After resting for two days, my teammate feels the strongest than last week.",
+      pron: "EFtır RESting for tuu deyz, may TİİMmeyt fiilz dı STRONGgıst den lest viik",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki zaman dilimi karşılaştırılırken en üstünlük ('the strongest') değil, 'stronger than' kullanılır."
+    },
+    {
+      en: "After resting for two days, my teammate feels a lot strongly than last week.",
+      pron: "EFtır RESting for tuu deyz, may TİİMmeyt fiilz ı lat STRONGli den lest viik",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'feels' fiilinden sonra zarf ('strongly') değil, karşılaştırma sıfatı ('stronger') gerekir."
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatı '-er' alarak 'stronger' olur; büyük bir farkı vurgulamak için önüne 'a lot' getirilir.",
+  expEN: "Use 'a lot' before the one-syllable comparative 'stronger' to emphasize a big improvement.",
+  expUA: "Для підсилення великої різниці перед 'stronger' вживається 'a lot'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (good → better)",
+  tr: "Halam, yeni komşumuzdan daha iyi bir aşçıdır.",
+  ua: "Моя́ ті́тка кра́щий ку́хар, ніж наш нови́й сусі́д.",
+  uaPron: "moYA TİTka KRAşçıy KUhar, nij naş noVIY suSİD",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My aunt is a gooder cook than our new neighbor.",
+      pron: "may ent iz ı GUdır kuk den aur nyuu NEYbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "My aunt is a more better cook than our new neighbor.",
+      pron: "may ent iz ı moor BEtır kuk den aur nyuu NEYbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "My aunt is the best cook than our new neighbor.",
+      pron: "may ent iz dı best kuk den aur nyuu NEYbır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the best' değil, 'better than' kullanılır."
+    },
+    {
+      en: "My aunt is a well cook than our new neighbor.",
+      pron: "may ent iz ı vel kuk den aur nyuu NEYbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'cook' ismini nitelemek ve 'than' ile karşılaştırma yapmak için 'better' gerekir."
+    },
+    {
+      en: "My aunt is a better cook than our new neighbor.",
+      pron: "may ent iz ı BEtır kuk den aur nyuu NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki kişiyi karşılaştırırken 'gooder' yerine 'better ... than' kalıbı kullanılır.",
+  expEN: "'Good' is an irregular adjective; its comparative form is 'better' (not 'gooder' or 'more better').",
+  expUA: "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Salı sabahları mahalledeki bakkal, alışveriş merkezinden daha az kalabalıktır.",
+  ua: "Щові́вто́рка вра́нці місце́вий продукто́вий магази́н менш лю́дний, ніж торго́вий центр.",
+  uaPron: "şçovivTORka VRANtsi misTSEvıy produkTOvıy mahaZIN menş LYUDnıy, nij torHOvıy tsentr",
+  correctIndex: 1,
+  options: [
+    {
+      en: "On Tuesday mornings, the neighborhood grocery store is lesser crowded than the shopping mall.",
+      pron: "aan TUUSdey MOORningz, dı NEYbırhud GROUsıri stoor iz LEsır KRAUdıd den dı ŞAping mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "On Tuesday mornings, the neighborhood grocery store is less crowded than the shopping mall.",
+      pron: "aan TUUSdey MOORningz, dı NEYbırhud GROUsıri stoor iz les KRAUdıd den dı ŞAping mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "On Tuesday mornings, the neighborhood grocery store is less crowdeder than the shopping mall.",
+      pron: "aan TUUSdey MOORningz, dı NEYbırhud GROUsıri stoor iz les KRAUdıdır den dı ŞAping mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-er' almaz."
+    },
+    {
+      en: "On Tuesday mornings, the neighborhood grocery store is the least crowded than the shopping mall.",
+      pron: "aan TUUSdey MOORningz, dı NEYbırhud GROUsıri stoor iz dı liist KRAUdıd den dı ŞAping mool",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki mekan karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "On Tuesday mornings, the neighborhood grocery store is more crowded than the shopping mall.",
+      pron: "aan TUUSdey MOORningz, dı NEYbırhud GROUsıri stoor iz moor KRAUdıd den dı ŞAping mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az kalabalık değil, daha kalabalık olduğunu söyler."
+    }
+  ],
+  expTR: "Bir mekanın diğerine göre daha az kalabalık olduğunu anlatmak için 'less + yalın sıfat + than' (less crowded than) kalıbı kurulur.",
+  expEN: "Use 'less + base adjective + than' (less crowded than) to show a lower level of crowdedness.",
+  expUA: "Для позначення меншої людності місця вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Fırtına sırasında güvenlik görevlisi, gergin turistlerden daha sakin konuştu.",
+  ua: "Під час бу́рі охоро́нець говори́в спокійні́ше, ніж знерво́вані тури́сти.",
+  uaPron: "pid ças BUri ohoROnets hoVOrit spokiyNİşe, nij znerVOvani tuRIstı",
+  correctIndex: 3,
+  options: [
+    {
+      en: "During the storm, the security guard spoke more calm than the nervous tourists.",
+      pron: "DYUUring dı stoorm, dı siKYUUrıti gaard spouk moor kaam den dı NÖRvıs TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'spoke' fiilini nitelemek için sıfat ('calm') değil, zarf ('calmly') kullanılmalıdır."
+    },
+    {
+      en: "During the storm, the security guard spoke calmlier than the nervous tourists.",
+      pron: "DYUUring dı stoorm, dı siKYUUrıti gaard spouk KAAMliır den dı NÖRvıs TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more calmly' ile yapılır."
+    },
+    {
+      en: "During the storm, the security guard spoke the most calmly than the nervous tourists.",
+      pron: "DYUUring dı stoorm, dı siKYUUrıti gaard spouk dı moust KAAMli den dı NÖRvıs TUUrists",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki taraf karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "During the storm, the security guard spoke more calmly than the nervous tourists.",
+      pron: "DYUUring dı stoorm, dı siKYUUrıti gaard spouk moor KAAMli den dı NÖRvıs TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "During the storm, the security guard spoke as calmly as the nervous tourists.",
+      pron: "DYUUring dı stoorm, dı siKYUUrıti gaard spouk ez KAAMli ez dı NÖRvıs TUUrists",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sakin konuştuğunu değil, aynı sakinlikte konuştuğunu bildirir."
+    }
+  ],
+  expTR: "Fiilin ('spoke') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more calmly than').",
+  expEN: "Use 'more + adverb + than' (more calmly than) when comparing how an action ('spoke') is performed.",
+  expUA: "Для порівняння способу дії ('spoke') перед прислівниками на '-ly' вживається 'more' ('more calmly than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 22 (SORULAR: 106 - 110 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "İki Heceli '-er' Sıfatı Karşılaştırması (quiet → quieter)",
+  tr: "Gece treni, kalabalık havaalanı otobüsünden daha sessizdir.",
+  ua: "Нічни́й по́тяг тихі́ший за лю́дний аеропо́ртівський авто́бус.",
+  uaPron: "niçNIY POtyah tıHİşıy za LYUDnıy aeroPORtivskıy avTObus",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The night train is more quiet than the crowded airport bus.",
+      pron: "dı nayt treyn iz moor KVAYıt den dı KRAUdıd ERpoort bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek/İki Heceli Sıfat Hatası: 'quiet' sıfatının standart karşılaştırma biçimi '-er' eklenerek yapılan 'quieter'dır."
+    },
+    {
+      en: "The night train is the quietest than the crowded airport bus.",
+      pron: "dı nayt treyn iz dı KVAYıtıst den dı KRAUdıd ERpoort bas",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım aracı karşılaştırılırken en üstünlük ('the quietest') değil, 'quieter than' kullanılır."
+    },
+    {
+      en: "The night train is quieter than the crowded airport bus.",
+      pron: "dı nayt treyn iz KVAYıtır den dı KRAUdıd ERpoort bas",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The night train is quietly than the crowded airport bus.",
+      pron: "dı nayt treyn iz KVAYıtli den dı KRAUdıd ERpoort bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('quietly') değil, sıfat ('quieter') gerekir."
+    },
+    {
+      en: "The night train is as quiet as the crowded airport bus.",
+      pron: "dı nayt treyn iz ez KVAYıt ez dı KRAUdıd ERpoort bas",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sessiz olduğunu değil, gürültü düzeylerinin eşit olduğunu söyler."
+    }
+  ],
+  expTR: "İki heceli 'quiet' sıfatıyla iki ulaşım aracını karşılaştırırken sonuna '-er' getirilerek 'quieter than' kalıbı kurulur.",
+  expEN: "Add '-er' to the two-syllable adjective 'quiet' to compare two vehicles ('quieter than').",
+  expUA: "До двоскладового прикметника 'quiet' додається '-er' для порівняння двох видів транспорту ('quieter than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Zarf Karşılaştırması (much + faster + than)",
+  tr: "Stadyumda kardeşim, kuzenimden çok daha hızlı koşar.",
+  ua: "На стадіо́ні мій брат бі́гає набага́то шви́дше, ніж мій двою́рідний брат.",
+  uaPron: "na stadiOni miy brat Bİhaye nabaHAto ŞVIDşe, nij miy dvoYUrıdnıy brat",
+  correctIndex: 4,
+  options: [
+    {
+      en: "At the stadium, my brother runs much more fast than my cousin.",
+      pron: "et dı STEYdiım, may BRAdır ranz maç moor fest den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Zarf Hatası: 'fast' tek heceli bir zarftır; önüne 'more' almaz, sonuna '-er' eklenir ('faster')."
+    },
+    {
+      en: "At the stadium, my brother runs very faster than my cousin.",
+      pron: "et dı STEYdiım, may BRAdır ranz VEri FAStır den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma yapılarından önce 'very' kullanılmaz; 'much' veya 'a lot' tercih edilir."
+    },
+    {
+      en: "At the stadium, my brother runs the fastest than my cousin.",
+      pron: "et dı STEYdiım, may BRAdır ranz dı FAStıst den may KAzın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the fastest') değil, 'faster than' kullanılır."
+    },
+    {
+      en: "At the stadium, my brother runs much fastly than my cousin.",
+      pron: "et dı STEYdiım, may BRAdır ranz maç FESTli den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede 'fastly' diye bir sözcük yoktur; 'fast' zarf olarak '-er' alıp 'faster' olur."
+    },
+    {
+      en: "At the stadium, my brother runs much faster than my cousin.",
+      pron: "et dı STEYdiım, may BRAdır ranz maç FAStır den may KAzın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Fast' tek heceli bir zarftır; eylemi ('runs') karşılaştırırken '-er' alarak 'faster' olur ve büyük fark 'much' ile vurgulanır.",
+  expEN: "'Fast' is a one-syllable adverb; add '-er' ('faster') and use 'much' before it to emphasize a big speed difference.",
+  expUA: "'Fast' — односкладовий прислівник; для підсилення великої різниці у швидкості вживається 'much faster than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "Ev anahtarımı kaybetmek, otobüsü kaçırmaktan daha kötüydü.",
+  ua: "Загуби́ти ключ від до́му бу́ло гі́рше, ніж запізни́тися на авто́бус.",
+  uaPron: "zahuBItı klyuç vid DOmu BUlo HİRşe, nij zapizNItısya na avTObus",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Losing my house key was badder than missing the bus.",
+      pron: "LUUzing may haus kii vaz BEdır den Mİsing dı bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "Losing my house key was worse than missing the bus.",
+      pron: "LUUzing may haus kii vaz vörs den Mİsing dı bas",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Losing my house key was more worse than missing the bus.",
+      pron: "LUUzing may haus kii vaz moor vörs den Mİsing dı bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "Losing my house key was worst than missing the bus.",
+      pron: "LUUzing may haus kii vaz vörst den Mİsing dı bas",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki olay karşılaştırılırken en üstünlük ('worst') değil, 'worse than' kullanılır."
+    },
+    {
+      en: "Losing my house key was as bad as missing the bus.",
+      pron: "LUUzing may haus kii vaz ez bed ez Mİsing dı bas",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha kötü olduğunu değil, ikisinin eşit derecede kötü olduğunu söyler."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki olumsuz durumu karşılaştırırken 'badder' yerine 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Bu yeni havlu, büyük battaniyeden daha az pahalıdır.",
+  ua: "Цей нови́й рушни́к менш доро́гий, ніж вели́ка ко́вдра.",
+  uaPron: "tsey noVIY ruşNIK menş doroHIY, nij veLIka KOVdra",
+  correctIndex: 3,
+  options: [
+    {
+      en: "This new towel is lesser expensive than the big blanket.",
+      pron: "dis nyuu TAUıl iz LEsır ikSPENsiv den dı big BLENkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "This new towel is less expensiver than the big blanket.",
+      pron: "dis nyuu TAUıl iz les ikSPENsivır den dı big BLENkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-er' almaz."
+    },
+    {
+      en: "This new towel is the least expensive than the big blanket.",
+      pron: "dis nyuu TAUıl iz dı liist ikSPENsiv den dı big BLENkıt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "This new towel is less expensive than the big blanket.",
+      pron: "dis nyuu TAUıl iz les ikSPENsiv den dı big BLENkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "This new towel is more expensive than the big blanket.",
+      pron: "dis nyuu TAUıl iz moor ikSPENsiv den dı big BLENkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az pahalı değil, daha pahalı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir ürünün diğerine göre daha düşük fiyatlı olduğunu anlatmak için 'less + yalın sıfat + than' (less expensive than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less expensive than) to show a lower price level.",
+  expUA: "Для позначення меншої вартості товару вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Sonbaharda dağlarda, şehir merkezindekinden daha şiddetli yağmur yağar.",
+  ua: "Восени́ в гора́х дощ іде́ сильні́ше, ніж у це́нтрі мі́ста.",
+  uaPron: "voseNI v hoRAH doşç iDE sılNİşe, nij u TSENtri MİSta",
+  correctIndex: 0,
+  options: [
+    {
+      en: "In the fall, it rains more heavily in the mountains than downtown.",
+      pron: "in dı fool, it reynz moor HEvili in dı MAUNtınz den daunTAUN",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "In the fall, it rains more heavy in the mountains than downtown.",
+      pron: "in dı fool, it reynz moor HEvi in dı MAUNtınz den daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'rains' fiilini nitelemek için sıfat ('heavy') değil, zarf ('heavily') kullanılmalıdır."
+    },
+    {
+      en: "In the fall, it rains heavilier in the mountains than downtown.",
+      pron: "in dı fool, it reynz HEviliır in dı MAUNtınz den daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more heavily' ile yapılır."
+    },
+    {
+      en: "In the fall, it rains the most heavily in the mountains than downtown.",
+      pron: "in dı fool, it reynz dı moust HEvili in dı MAUNtınz den daunTAUN",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yer karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "In the fall, it rains as heavily in the mountains as downtown.",
+      pron: "in dı fool, it reynz ez HEvili in dı MAUNtınz ez daunTAUN",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha şiddetli yağdığını değil, eşit yağdığını bildirir."
+    }
+  ],
+  expTR: "Yağmurun ('rains') nasıl yağdığını karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more heavily than').",
+  expEN: "Use 'more + adverb + than' (more heavily than) when comparing how an action ('rains') happens.",
+  expUA: "Для порівняння інтенсивності дії ('rains') перед прислівниками на '-ly' вживається 'more' ('more heavily than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 23 (SORULAR: 111 - 115 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Kısa Sıfat Karşılaştırması (safe → safer)",
+  tr: "Karlı havada trenle seyahat etmek, araba kullanmaktan daha güvenlidir.",
+  ua: "Подорожува́ти по́тягом у сніг безпечні́ше, ніж керува́ти автомобі́лем.",
+  uaPron: "podorojuVAtı POtyahom u snih bezPEÇnişe, nij keruVAtı avtomoBİlem",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Traveling by train in the snow is more safe than driving a car.",
+      pron: "TREvıling bay treyn in dı snou iz moor seyf den DRAYving ı kaar",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'safe' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-r' eklenir ('safer')."
+    },
+    {
+      en: "Traveling by train in the snow is the safest than driving a car.",
+      pron: "TREvıling bay treyn in dı snou iz dı SEYfıst den DRAYving ı kaar",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım şekli karşılaştırılırken en üstünlük ('the safest') değil, 'safer than' kullanılır."
+    },
+    {
+      en: "Traveling by train in the snow is safely than driving a car.",
+      pron: "TREvıling bay treyn in dı snou iz SEYFli den DRAYving ı kaar",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('safely') değil, karşılaştırma sıfatı ('safer') gerekir."
+    },
+    {
+      en: "Traveling by train in the snow is safer than driving a car.",
+      pron: "TREvıling bay treyn in dı snou iz SEYfır den DRAYving ı kaar",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Traveling by train in the snow is as safe as driving a car.",
+      pron: "TREvıling bay treyn in dı snou iz ez seyf ez DRAYving ı kaar",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha güvenli olduğunu değil, güvenlik düzeylerinin eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Sonu '-e' harfiyle biten tek heceli 'safe' sıfatı yalnızca '-r' alarak 'safer than' biçiminde karşılaştırma yapar.",
+  expEN: "Add '-r' to the one-syllable adjective 'safe' ending in '-e' to form the comparative 'safer than'.",
+  expUA: "До односкладового прикметника 'safe', що закінчується на '-e', додається '-r' ('safer than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili '-y' Sıfatı (much + healthier + than)",
+  tr: "Antrenmandan sonra taze meyve yemek, tatlı kek yemekten çok daha sağlıklıdır.",
+  ua: "Ї́сти сві́жі фру́кти пі́сля тренува́ння набага́то кори́сніше, ніж ї́сти соло́дкий торт.",
+  uaPron: "Yİstı SVİji FRUKtı PİSlya trenuVANnya nabaHAto koRISnişe, nij Yİstı soLODkıy tort",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Eating fresh fruit after practice is much healthier than eating sweet cake.",
+      pron: "İİting freş fruut EFtır PREKtis iz maç HELtiır den İİting sviit keyk",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Eating fresh fruit after practice is much healthyer than eating sweet cake.",
+      pron: "İİting freş fruut EFtır PREKtis iz maç HELtiır den İİting sviit keyk",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('healthier')."
+    },
+    {
+      en: "Eating fresh fruit after practice is very healthier than eating sweet cake.",
+      pron: "İİting freş fruut EFtır PREKtis iz VEri HELtiır den İİting sviit keyk",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "Eating fresh fruit after practice is the healthiest than eating sweet cake.",
+      pron: "İİting freş fruut EFtır PREKtis iz dı HELtiıst den İİting sviit keyk",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yiyecek karşılaştırılırken 'the healthiest' değil, 'healthier than' kullanılır."
+    },
+    {
+      en: "Eating fresh fruit after practice is as healthy as eating sweet cake.",
+      pron: "İİting freş fruut EFtır PREKtis iz ez HELti ez İİting sviit keyk",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sağlıklı olduğunu değil, eşit olduğunu bildirir."
+    }
+  ],
+  expTR: "İki heceli 'healthy' sıfatı '-ier' alarak 'healthier' olur; büyük bir farkı vurgulamak için önüne 'much' getirilir.",
+  expEN: "Use 'much' before 'healthier' to emphasize a big difference when comparing two eating habits.",
+  expUA: "Для підсилення великої різниці перед 'healthier' вживається підсилювач 'much'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (good → better)",
+  tr: "Ağabeyim, kuzenimden daha iyi bir şofördür.",
+  ua: "Мій ста́рший брат кра́щий воді́й, ніж мій двою́рідний брат.",
+  uaPron: "miy STARşıy brat KRAşçıy voDİY, nij miy dvoYUrıdnıy brat",
+  correctIndex: 2,
+  options: [
+    {
+      en: "My older brother is a gooder driver than my cousin.",
+      pron: "may OULdır BRAdır iz ı GUdır DRAYvır den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "My older brother is a more better driver than my cousin.",
+      pron: "may OULdır BRAdır iz ı moor BEtır DRAYvır den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "My older brother is a better driver than my cousin.",
+      pron: "may OULdır BRAdır iz ı BEtır DRAYvır den may KAzın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My older brother is the best driver than my cousin.",
+      pron: "may OULdır BRAdır iz dı best DRAYvır den may KAzın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the best' değil, 'better than' kullanılır."
+    },
+    {
+      en: "My older brother is a well driver than my cousin.",
+      pron: "may OULdır BRAdır iz ı vel DRAYvır den may KAzın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'driver' ismini nitelemek ve 'than' ile karşılaştırma yapmak için 'better' gerekir."
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki kişiyi karşılaştırırken 'gooder' yerine 'better ... than' kalıbı kullanılır.",
+  expEN: "'Good' is an irregular adjective; its comparative form is 'better' (not 'gooder' or 'more better').",
+  expUA: "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Hafta içi sabahları küçük fırın, büyük süpermarketten daha az kalabalıktır.",
+  ua: "У бу́дні вранці мале́нька пека́рня менш лю́дна, ніж вели́кий суперма́ркет.",
+  uaPron: "u BUDni VRANtsi maLENka peKARnya menş LYUDna, nij veLIkıy superMARket",
+  correctIndex: 4,
+  options: [
+    {
+      en: "On weekday mornings, the small bakery is lesser crowded than the big supermarket.",
+      pron: "aan VİİKdey MOORningz, dı smool BEYkıri iz LEsır KRAUdıd den dı big SUUpırmarkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "On weekday mornings, the small bakery is less crowdeder than the big supermarket.",
+      pron: "aan VİİKdey MOORningz, dı smool BEYkıri iz les KRAUdıdır den dı big SUUpırmarkıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-er' almaz."
+    },
+    {
+      en: "On weekday mornings, the small bakery is the least crowded than the big supermarket.",
+      pron: "aan VİİKdey MOORningz, dı smool BEYkıri iz dı liist KRAUdıd den dı big SUUpırmarkıt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki mekan karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "On weekday mornings, the small bakery is more crowded than the big supermarket.",
+      pron: "aan VİİKdey MOORningz, dı smool BEYkıri iz moor KRAUdıd den dı big SUUpırmarkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az kalabalık değil, daha kalabalık olduğunu söyler."
+    },
+    {
+      en: "On weekday mornings, the small bakery is less crowded than the big supermarket.",
+      pron: "aan VİİKdey MOORningz, dı smool BEYkıri iz les KRAUdıd den dı big SUUpırmarkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir mekanın diğerine göre daha az kalabalık olduğunu anlatmak için 'less + yalın sıfat + than' (less crowded than) kalıbı kurulur.",
+  expEN: "Use 'less + base adjective + than' (less crowded than) to show a lower level of crowdedness.",
+  expUA: "Для позначення меншої людності місця вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Şiddetli yağmur sırasında otobüs şoförü, genç turistten daha güvenli araba kullanır.",
+  ua: "Під час си́льного дощу́ воді́й авто́буса керу́є авто́м безпечні́ше, ніж молоди́й тури́ст.",
+  uaPron: "pid ças SILnoho doşÇU voDİY avTObusa keRUye avTOM bezPEÇnişe, nij moloDIY tuRIST",
+  correctIndex: 1,
+  options: [
+    {
+      en: "During heavy rain, the bus driver drives more safe than the young tourist.",
+      pron: "DYUUring HEvi reyn, dı bas DRAYvır drayvz moor seyf den dı yang TUUrıst",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('safe') değil, zarf ('safely') kullanılmalıdır."
+    },
+    {
+      en: "During heavy rain, the bus driver drives more safely than the young tourist.",
+      pron: "DYUUring HEvi reyn, dı bas DRAYvır drayvz moor SEYFli den dı yang TUUrıst",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "During heavy rain, the bus driver drives safelier than the young tourist.",
+      pron: "DYUUring HEvi reyn, dı bas DRAYvır drayvz SEYFliır den dı yang TUUrıst",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more safely' ile yapılır."
+    },
+    {
+      en: "During heavy rain, the bus driver drives the most safely than the young tourist.",
+      pron: "DYUUring HEvi reyn, dı bas DRAYvır drayvz dı moust SEYFli den dı yang TUUrıst",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "During heavy rain, the bus driver drives as safely as the young tourist.",
+      pron: "DYUUring HEvi reyn, dı bas DRAYvır drayvz ez SEYFli ez dı yang TUUrıst",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha güvenli sürdüğünü değil, aynı güvenlikte sürdüğünü bildirir."
+    }
+  ],
+  expTR: "Fiilin ('drives') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more safely than').",
+  expEN: "Use 'more + adverb + than' (more safely than) when comparing how an action ('drives') is performed.",
+  expUA: "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more safely than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 24 (SORULAR: 116 - 120 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Uzun Sıfat Karşılaştırması (more + sıfat + than)",
+  tr: "Hızlı tren, uzun mesafeli bir otobüsten daha rahattır.",
+  ua: "Швидкісни́й по́тяг комфортні́ший за міжміськи́й авто́бус.",
+  uaPron: "şvıdkısNIY POtyah komFORTnişıy za mijmisKIY avTObus",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The express train is comfortabler than a long-distance bus.",
+      pron: "di ikSPRES treyn iz KAMfırtıbılır den ı long-DİStıns bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-er' almaz; önüne 'more' getirilmelidir."
+    },
+    {
+      en: "The express train is the most comfortable than a long-distance bus.",
+      pron: "di ikSPRES treyn iz dı moust KAMfırtıbıl den ı long-DİStıns bas",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ulaşım aracı karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "The express train is more comfortably than a long-distance bus.",
+      pron: "di ikSPRES treyn iz moor KAMfırtıbli den ı long-DİStıns bas",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('comfortably') değil, sıfat ('comfortable') gerekir."
+    },
+    {
+      en: "The express train is as comfortable as a long-distance bus.",
+      pron: "di ikSPRES treyn iz ez KAMfırtıbıl ez ı long-DİStıns bas",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha rahat olduğunu değil, konforlarının eşit olduğunu söyler."
+    },
+    {
+      en: "The express train is more comfortable than a long-distance bus.",
+      pron: "di ikSPRES treyn iz moor KAMfırtıbıl den ı long-DİStıns bas",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatıyla iki ulaşım aracını karşılaştırırken 'more + sıfat + than' (more comfortable than) yapısı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more comfortable than) to compare two transit options with a multi-syllable adjective.",
+  expUA: "Для порівняння двох видів транспорту з багатоскладовим прикметником вживається 'more + прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Düzensiz Sıfat (a lot + further + than)",
+  tr: "Şehir stadyumu, evimizden yerel parktan çok daha uzaktır.",
+  ua: "Міськи́й стадіо́н набага́то да́лі від на́шого до́му, ніж місце́вий парк.",
+  uaPron: "misKIY stadiON nabaHAto DAli vid NAşoho DOmu, nij misTSEvıy park",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The city stadium is a lot farer from our house than the local park.",
+      pron: "dı Sİti STEYdiım iz ı lat FAArır fram aur haus den dı LOUkıl paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; '-er' alarak 'farer' olmaz, 'further' veya 'farther' kullanılır."
+    },
+    {
+      en: "The city stadium is a lot further from our house than the local park.",
+      pron: "dı Sİti STEYdiım iz ı lat FÖRdır fram aur haus den dı LOUkıl paark",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The city stadium is very further from our house than the local park.",
+      pron: "dı Sİti STEYdiım iz VEri FÖRdır fram aur haus den dı LOUkıl paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'a lot' veya 'much' kullanılır."
+    },
+    {
+      en: "The city stadium is the furthest from our house than the local park.",
+      pron: "dı Sİti STEYdiım iz dı FÖRdıst fram aur haus den dı LOUkıl paark",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki yer karşılaştırılırken en üstünlük ('the furthest') değil, 'further ... than' kullanılır."
+    },
+    {
+      en: "The city stadium is as far from our house as the local park.",
+      pron: "dı Sİti STEYdiım iz ez faar fram aur haus ez dı LOUkıl paark",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha uzak olduğunu değil, mesafelerin eşit olduğunu söyler."
+    }
+  ],
+  expTR: "'Far' düzensiz bir sıfattır; iki mesafeyi karşılaştırırken 'further ... than' kullanılır ve büyük fark 'a lot' ile vurgulanır.",
+  expEN: "'Far' is an irregular adjective; use 'a lot further ... than' to emphasize a big difference in distance.",
+  expUA: "'Far' — неправильний прикметник; для підсилення великої різниці у відстані вживається 'a lot further ... than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "İki Heceli '-y' Sıfatı (friendly → friendlier)",
+  tr: "Yeni sınıf arkadaşım, eski komşumdan daha cana yakındır.",
+  ua: "Мій нови́й однокла́сник приві́тніший за мого́ ста́рого сусі́да.",
+  uaPron: "miy noVIY odnoKLASnık prıVİTnişıy za moHO STAroho suSİda",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My new classmate is friendlyer than my old neighbor.",
+      pron: "may nyuu KLESmeyt iz FRENDliır den may ould NEYbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('friendlier')."
+    },
+    {
+      en: "My new classmate is more friendlier than my old neighbor.",
+      pron: "may nyuu KLESmeyt iz moor FRENDliır den may ould NEYbır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-ier' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "My new classmate is the friendliest than my old neighbor.",
+      pron: "may nyuu KLESmeyt iz dı FRENDliıst den may ould NEYbır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the friendliest') değil, 'friendlier than' kullanılır."
+    },
+    {
+      en: "My new classmate is friendlier than my old neighbor.",
+      pron: "may nyuu KLESmeyt iz FRENDliır den may ould NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My new classmate is as friendly as my old neighbor.",
+      pron: "may nyuu KLESmeyt iz ez FRENDli ez may ould NEYbır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha cana yakın olduğunu değil, eşit olduklarını bildirir."
+    }
+  ],
+  expTR: "İki heceli ve ünsüz + 'y' ile biten 'friendly' sıfatı karşılaştırma yaparken '-ier' alarak 'friendlier than' olur.",
+  expEN: "Two-syllable adjectives ending in consonant + '-y' like 'friendly' change '-y' to '-ier' ('friendlier than').",
+  expUA: "Двоскладові прикметники на приголосну + '-y', як 'friendly', змінюють '-y' на '-ier' ('friendlier than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Bu küçük cep feneri, büyük masa lambasından daha az kullanışlıdır.",
+  ua: "Цей мале́нький кишенько́вий ліхта́рик менш кори́сний, ніж вели́ка насті́льна ла́мпа.",
+  uaPron: "tsey maLENkıy kışenKOvıy lihTArık menş koRISnıy, nij veLIka naSTİLna LAMpa",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This small flashlight is less useful than the big desk lamp.",
+      pron: "dis smool FLEŞlayt iz les YUUSfıl den dı big desk lemp",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "This small flashlight is lesser useful than the big desk lamp.",
+      pron: "dis smool FLEŞlayt iz LEsır YUUSfıl den dı big desk lemp",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "This small flashlight is less usefuller than the big desk lamp.",
+      pron: "dis smool FLEŞlayt iz les YUUSfılır den dı big desk lemp",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'useful' sonuna '-er' almaz."
+    },
+    {
+      en: "This small flashlight is the least useful than the big desk lamp.",
+      pron: "dis smool FLEŞlayt iz dı liist YUUSfıl den dı big desk lemp",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "This small flashlight is more useful than the big desk lamp.",
+      pron: "dis smool FLEŞlayt iz moor YUUSfıl den dı big desk lemp",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az kullanışlı değil, daha kullanışlı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir eşyanın diğerine göre daha az yararlı olduğunu anlatmak için 'less + yalın sıfat + than' (less useful than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less useful than) to show a lower level of usefulness.",
+  expUA: "Для позначення меншої корисності предмета вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Şiddetli yağmurda tur rehberi, gergin turistlerden daha sakin konuşur.",
+  ua: "У си́льний дощ екскурсово́д говори́ть спокійні́ше, ніж знерво́вані тури́сти.",
+  uaPron: "u SILnıy doşç ekskursoVOD hoVOrit spokiyNİşe, nij znerVOvani tuRIstı",
+  correctIndex: 2,
+  options: [
+    {
+      en: "In heavy rain, the tour guide speaks more calm than the nervous tourists.",
+      pron: "in HEvi reyn, dı tuur gayd spiiks moor kaam den dı NÖRvıs TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'speaks' fiilini nitelemek için sıfat ('calm') değil, zarf ('calmly') kullanılmalıdır."
+    },
+    {
+      en: "In heavy rain, the tour guide speaks calmlier than the nervous tourists.",
+      pron: "in HEvi reyn, dı tuur gayd spiiks KAAMliır den dı NÖRvıs TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more calmly' ile yapılır."
+    },
+    {
+      en: "In heavy rain, the tour guide speaks more calmly than the nervous tourists.",
+      pron: "in HEvi reyn, dı tuur gayd spiiks moor KAAMli den dı NÖRvıs TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "In heavy rain, the tour guide speaks the most calmly than the nervous tourists.",
+      pron: "in HEvi reyn, dı tuur gayd spiiks dı moust KAAMli den dı NÖRvıs TUUrists",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki taraf karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "In heavy rain, the tour guide speaks as calmly as the nervous tourists.",
+      pron: "in HEvi reyn, dı tuur gayd spiiks ez KAAMli ez dı NÖRvıs TUUrists",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha sakin konuştuğunu değil, aynı sakinlikte konuştuğunu bildirir."
+    }
+  ],
+  expTR: "Fiilin ('speaks') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more calmly than').",
+  expEN: "Use 'more + adverb + than' (more calmly than) when comparing how an action ('speaks') is performed.",
+  expUA: "Для порівняння способу дії ('speaks') перед прислівниками на '-ly' вживається 'more' ('more calmly than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 25 (SORULAR: 121 - 125 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Kısa Sıfat Karşılaştırması (-er + than)",
+  tr: "Hafta içi bir otobüs bileti, tatilde bir uçak biletinden daha ucuzdur.",
+  ua: "Квито́к на авто́бус у бу́дній день деше́вший за авіаквито́к у відпу́стці.",
+  uaPron: "kvıTOK na avTObus u BUDniy den deŞEVşıy za aviakvıTOK u vidPUSTtsi",
+  correctIndex: 2,
+  options: [
+    {
+      en: "A bus ticket on a weekday is more cheap than a flight ticket on vacation.",
+      pron: "ı bas Tİkıt aan ı VİİKdey iz moor çiip den ı flayt Tİkıt aan veyKEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'cheap' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-er' eklenir ('cheaper')."
+    },
+    {
+      en: "A bus ticket on a weekday is the cheapest than a flight ticket on vacation.",
+      pron: "ı bas Tİkıt aan ı VİİKdey iz dı Çİİpıst den ı flayt Tİkıt aan veyKEYşın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki bilet türü karşılaştırılırken en üstünlük ('the cheapest') değil, 'cheaper than' kullanılır."
+    },
+    {
+      en: "A bus ticket on a weekday is cheaper than a flight ticket on vacation.",
+      pron: "ı bas Tİkıt aan ı VİİKdey iz Çİİpır den ı flayt Tİkıt aan veyKEYşın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "A bus ticket on a weekday is more cheaper than a flight ticket on vacation.",
+      pron: "ı bas Tİkıt aan ı VİİKdey iz moor Çİİpır den ı flayt Tİkıt aan veyKEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: Hem 'more' hem '-er' eki aynı anda kullanılamaz."
+    },
+    {
+      en: "A bus ticket on a weekday is as cheap as a flight ticket on vacation.",
+      pron: "ı bas Tİkıt aan ı VİİKdey iz ez çiip ez ı flayt Tİkıt aan veyKEYşın",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha ucuz olduğunu değil, fiyatlarının eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Tek heceli 'cheap' sıfatıyla iki ulaşım biletini karşılaştırırken sonuna '-er' getirilerek 'cheaper than' kalıbı kurulur.",
+  expEN: "Add '-er' to the one-syllable adjective 'cheap' to compare two tickets ('cheaper than').",
+  expUA: "До односкладового прикметника 'cheap' додається '-er' для порівняння двох квитків ('cheaper than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili Kısa Sıfat (much + -er + than)",
+  tr: "Düzenli egzersiz yaptıktan sonra sporcu, eskiden olduğundan çok daha güçlüdür.",
+  ua: "Пі́сля регуля́рних тренува́нь спортсме́н набага́то сильні́ший, ніж рані́ше.",
+  uaPron: "PİSlya rehuLYARnıh trenuVAN sportsMEN nabaHAto sılNİşıy, nij raNİşe",
+  correctIndex: 4,
+  options: [
+    {
+      en: "After regular exercise, the athlete is much more strong than before.",
+      pron: "EFtır REGyulır EKsırsayz, di ETliit iz maç moor strong den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli olduğu için 'more strong' değil, '-er' alarak 'stronger' olur."
+    },
+    {
+      en: "After regular exercise, the athlete is very stronger than before.",
+      pron: "EFtır REGyulır EKsırsayz, di ETliit iz VEri STRONGgır den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarının önüne 'very' getirilmez; 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "After regular exercise, the athlete is the strongest than before.",
+      pron: "EFtır REGyulır EKsırsayz, di ETliit iz dı STRONGgıst den biFOOR",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki durum karşılaştırılırken en üstünlük ('the strongest') değil, 'stronger than' kullanılır."
+    },
+    {
+      en: "After regular exercise, the athlete is much strongly than before.",
+      pron: "EFtır REGyulır EKsırsayz, di ETliit iz maç STRONGli den biFOOR",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra zarf ('strongly') değil, karşılaştırma sıfatı ('stronger') gerekir."
+    },
+    {
+      en: "After regular exercise, the athlete is much stronger than before.",
+      pron: "EFtır REGyulır EKsırsayz, di ETliit iz maç STRONGgır den biFOOR",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatı '-er' alarak 'stronger' olur; büyük bir farkı vurgulamak için önüne 'much' getirilir.",
+  expEN: "Use 'much' before the one-syllable comparative 'stronger' to emphasize a big difference.",
+  expUA: "Для підсилення великої різниці перед 'stronger' вживається підсилювач 'much'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (good → better)",
+  tr: "En iyi arkadaşım, iş arkadaşımdan daha iyi bir yüzücüdür.",
+  ua: "Мій найкра́щий друг кра́щий плаве́ць, ніж мій коле́га.",
+  uaPron: "miy nayKRAşçıy druh KRAşçıy plaVETS, nij miy koLEha",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My best friend is a better swimmer than my coworker.",
+      pron: "may best frend iz ı BEtır SVİmır den may KOUvörkır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "My best friend is a gooder swimmer than my coworker.",
+      pron: "may best frend iz ı GUdır SVİmır den may KOUvörkır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'better' olur."
+    },
+    {
+      en: "My best friend is a more better swimmer than my coworker.",
+      pron: "may best frend iz ı moor BEtır SVİmır den may KOUvörkır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "My best friend is the best swimmer than my coworker.",
+      pron: "may best frend iz dı best SVİmır den may KOUvörkır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken 'the best' değil, 'better than' kullanılır."
+    },
+    {
+      en: "My best friend is a well swimmer than my coworker.",
+      pron: "may best frend iz ı vel SVİmır den may KOUvörkır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'swimmer' ismini nitelemek ve 'than' ile karşılaştırma yapmak için 'better' gerekir."
+    }
+  ],
+  expTR: "'Good' düzensiz bir sıfattır; iki kişiyi karşılaştırırken 'gooder' yerine 'better ... than' kalıbı kullanılır.",
+  expEN: "'Good' is an irregular adjective; its comparative form is 'better' (not 'gooder' or 'more better').",
+  expUA: "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Eczanedeki basit bir sabun, mağazadaki yeni bir parfümden daha az pahalıdır.",
+  ua: "Просте́ ми́ло в апте́ці менш доро́ге, ніж нові́ парфу́ми в магази́ні.",
+  uaPron: "proSTE MIlo v apTEtsi menş doroHE, nij noVİ parFUmı v mahaZİni",
+  correctIndex: 3,
+  options: [
+    {
+      en: "A simple soap at the pharmacy is lesser expensive than a new perfume at the store.",
+      pron: "ı SİMpıl soup et dı FAARmısi iz LEsır ikSPENsiv den ı nyuu PÖRfyuum et dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "A simple soap at the pharmacy is less expensiver than a new perfume at the store.",
+      pron: "ı SİMpıl soup et dı FAARmısi iz les ikSPENsivır den ı nyuu PÖRfyuum et dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-er' almaz."
+    },
+    {
+      en: "A simple soap at the pharmacy is the least expensive than a new perfume at the store.",
+      pron: "ı SİMpıl soup et dı FAARmısi iz dı liist ikSPENsiv den ı nyuu PÖRfyuum et dı stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki ürün karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "A simple soap at the pharmacy is less expensive than a new perfume at the store.",
+      pron: "ı SİMpıl soup et dı FAARmısi iz les ikSPENsiv den ı nyuu PÖRfyuum et dı stoor",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "A simple soap at the pharmacy is more expensive than a new perfume at the store.",
+      pron: "ı SİMpıl soup et dı FAARmısi iz moor ikSPENsiv den ı nyuu PÖRfyuum et dı stoor",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az pahalı değil, daha pahalı olduğunu söyler."
+    }
+  ],
+  expTR: "Bir ürünün diğerine göre daha düşük fiyatlı olduğunu anlatmak için 'less + yalın sıfat + than' (less expensive than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less expensive than) to show a lower price level.",
+  expUA: "Для позначення меншої вартості товару вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Şehir müzesinde rehber, ziyaretçilerle güvenlik görevlisinden daha nazik konuşur.",
+  ua: "У місько́му музе́ї гід говори́ть із відві́дувачами вві́чливіше, ніж охоро́нець.",
+  uaPron: "u misKOmu muZEyi hid hoVOrit iz vidVİduvaçamı vVİÇlıvişe, nij ohoROnets",
+  correctIndex: 1,
+  options: [
+    {
+      en: "At the city museum, the guide speaks to visitors more polite than the security guard.",
+      pron: "et dı Sİti myuuZİım, dı gayd spiiks tı Vİzıtırz moor pıLAYt den dı siKYUUrıti gaard",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'speaks' fiilini nitelemek için sıfat ('polite') değil, zarf ('politely') kullanılmalıdır."
+    },
+    {
+      en: "At the city museum, the guide speaks to visitors more politely than the security guard.",
+      pron: "et dı Sİti myuuZİım, dı gayd spiiks tı Vİzıtırz moor pıLAYtli den dı siKYUUrıti gaard",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "At the city museum, the guide speaks to visitors politelier than the security guard.",
+      pron: "et dı Sİti myuuZİım, dı gayd spiiks tı Vİzıtırz pıLAYtliır den dı siKYUUrıti gaard",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more politely' ile yapılır."
+    },
+    {
+      en: "At the city museum, the guide speaks to visitors the most politely than the guard.",
+      pron: "et dı Sİti myuuZİım, dı gayd spiiks tı Vİzıtırz dı moust pıLAYtli den dı gaard",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki kişi karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "At the city museum, the guide speaks to visitors as politely as the security guard.",
+      pron: "et dı Sİti myuuZİım, dı gayd spiiks tı Vİzıtırz ez pıLAYtli ez dı siKYUUrıti gaard",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha nazik konuştuğunu değil, aynı nezakette konuştuğunu bildirir."
+    }
+  ],
+  expTR: "Fiilin ('speaks') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more politely than').",
+  expEN: "Use 'more + adverb + than' (more politely than) when comparing how an action ('speaks') is performed.",
+  expUA: "Для порівняння способу дії ('speaks') перед прислівниками на '-ly' вживається 'more' ('more politely than')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 COMPARATIVES: EK PAKET 26 — FİNAL (SORULAR: 126 - 131 / +131)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Kısa Sıfat Karşılaştırması (close → closer)",
+  tr: "Yeni metro istasyonu, otele eski otobüs durağından daha yakındır.",
+  ua: "Нова́ ста́нція метро́ бли́жча до готе́лю, ніж стара́ авто́бусна зупи́нка.",
+  uaPron: "noVA STANtsiya metRO BLIJça do hoTElyu, nij staRA avTObusna zuPINka",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The new subway station is more close to the hotel than the old bus stop.",
+      pron: "dı nyuu SABvey STEYşın iz moor klous tı dı houTEL den di ould bas stap",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'close' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-r' eklenir ('closer')."
+    },
+    {
+      en: "The new subway station is the closest to the hotel than the old bus stop.",
+      pron: "dı nyuu SABvey STEYşın iz dı KLOUzıst tı dı houTEL den di ould bas stap",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki durak karşılaştırılırken en üstünlük ('the closest') değil, 'closer ... than' kullanılır."
+    },
+    {
+      en: "The new subway station is closely to the hotel than the old bus stop.",
+      pron: "dı nyuu SABvey STEYşın iz KLOUSli tı dı houTEL den di ould bas stap",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra konumu nitelemek için zarf ('closely') değil, sıfat ('closer') gerekir."
+    },
+    {
+      en: "The new subway station is closer to the hotel than the old bus stop.",
+      pron: "dı nyuu SABvey STEYşın iz KLOUzır tı dı houTEL den di ould bas stap",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "The new subway station is as close to the hotel as the old bus stop.",
+      pron: "dı nyuu SABvey STEYşın iz ez klous tı dı houTEL ez di ould bas stap",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha yakın olduğunu değil, mesafelerinin eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Sonu '-e' harfiyle biten tek heceli 'close' sıfatı yalnızca '-r' alarak 'closer ... than' kalıbıyla karşılaştırma yapar.",
+  expEN: "Add '-r' to the one-syllable adjective 'close' ending in '-e' to form the comparative 'closer ... than'.",
+  expUA: "До односкладового прикметника 'close', що закінчується на '-e', додається '-r' ('closer ... than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Pekiştiricili '-y' Sıfatı (much + easier + than)",
+  tr: "Sıcak bir havuzda yüzmek, yeni başlayanlar için sıcak havada koşmaktan çok daha kolaydır.",
+  ua: "Пла́вати в те́плому басе́йні для початкі́вців набага́то ле́гше, ніж бі́гати в спе́ку.",
+  uaPron: "PLAvatı v TEPlomu baSEYni dlya poçatKİVtsiv nabaHAto LEHşe, nij Bİhatı v SPEku",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Swimming in a warm pool is much easier for beginners than running in hot weather.",
+      pron: "SVİming in ı voorm puul iz maç İİziır for biGİnırz den RAning in hat VEdır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "Swimming in a warm pool is much easyer for beginners than running in hot weather.",
+      pron: "SVİming in ı voorm puul iz maç İİziır for biGİnırz den RAning in hat VEdır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-er' eklenmeden önce 'y' düşer ve 'i' olur ('easier')."
+    },
+    {
+      en: "Swimming in a warm pool is very easier for beginners than running in hot weather.",
+      pron: "SVİming in ı voorm puul iz VEri İİziır for biGİnırz den RAning in hat VEdır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Pekiştirici Hatası: Karşılaştırma sıfatlarını güçlendirmek için 'very' değil, 'much' veya 'a lot' kullanılır."
+    },
+    {
+      en: "Swimming in a warm pool is the easiest for beginners than running in hot weather.",
+      pron: "SVİming in ı voorm puul iz di İİziıst for biGİnırz den RAning in hat VEdır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki spor aktivitesi karşılaştırılırken 'the easiest' değil, 'easier ... than' kullanılır."
+    },
+    {
+      en: "Swimming in a warm pool is as easy for beginners as running in hot weather.",
+      pron: "SVİming in ı voorm puul iz ez İİzi for biGİnırz ez RAning in hat VEdır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha kolay olduğunu değil, zorluklarının eşit olduğunu söyler."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'easy' sıfatı '-ier' alarak 'easier' olur; büyük bir farkı vurgulamak için önüne 'much' getirilir.",
+  expEN: "Change '-y' to '-ier' in 'easy' ('easier') and use 'much' before it to emphasize a big difference.",
+  expUA: "У прикметнику 'easy' '-y' змінюється на '-ier' ('easier'), а 'much' підсилює велику різницю."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Düzensiz Sıfat Karşılaştırması (bad → worse)",
+  tr: "Kuzenimin düğününü unutmak, telefon şarj aletimi kaybetmekten daha kötüydü.",
+  ua: "Забу́ти про весі́лля мого́ двою́рідного бра́та бу́ло гі́рше, ніж загуби́ти заря́дку.",
+  uaPron: "zaBUtı pro veSİLlya moHO dvoYUrıdnoho BRAta BUlo HİRşe, nij zahuBItı zaRYADku",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Forgetting my cousin's wedding was badder than losing my phone charger.",
+      pron: "forGEting may KAzınz VEding vaz BEdır den LUUzing may foun ÇAARcır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' almaz, karşılaştırma hali 'worse' olur."
+    },
+    {
+      en: "Forgetting my cousin's wedding was more worse than losing my phone charger.",
+      pron: "forGEting may KAzınz VEding vaz moor vörs den LUUzing may foun ÇAARcır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma halidir; önüne ayrıca 'more' getirilmez."
+    },
+    {
+      en: "Forgetting my cousin's wedding was worst than losing my phone charger.",
+      pron: "forGEting may KAzınz VEding vaz vörst den LUUzing may foun ÇAARcır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki olay karşılaştırılırken en üstünlük ('worst') değil, 'worse than' kullanılır."
+    },
+    {
+      en: "Forgetting my cousin's wedding was as bad as losing my phone charger.",
+      pron: "forGEting may KAzınz VEding vaz ez bed ez LUUzing may foun ÇAARcır",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha kötü olduğunu değil, ikisinin eşit derecede kötü olduğunu söyler."
+    },
+    {
+      en: "Forgetting my cousin's wedding was worse than losing my phone charger.",
+      pron: "forGEting may KAzınz VEding vaz vörs den LUUzing may foun ÇAARcır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; iki olumsuz durumu karşılaştırırken 'badder' yerine 'worse than' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its comparative form is 'worse' (not 'badder' or 'more worse').",
+  expUA: "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Azlık Karşılaştırması (less + sıfat + than)",
+  tr: "Bu küçük pamuklu battaniye, kışlık paltomdan daha az ağırdır.",
+  ua: "Ця мале́нька баво́вняна ко́вдра менш важка́, ніж моє́ зимо́ве пальто́.",
+  uaPron: "tsya maLENka baVOVnyana KOVdra menş vajKA, nij moYE zıMOve palTO",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This small cotton blanket is lesser heavy than my winter coat.",
+      pron: "dis smool KAtın BLENkıt iz LEsır HEvi den may VİNtır kout",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: Azlık karşılaştırmasında 'lesser' değil, yalın 'less + sıfat + than' kalıbı kullanılır."
+    },
+    {
+      en: "This small cotton blanket is less heavy than my winter coat.",
+      pron: "dis smool KAtın BLENkıt iz les HEvi den may VİNtır kout",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "This small cotton blanket is less heavier than my winter coat.",
+      pron: "dis smool KAtın BLENkıt iz les HEviır den may VİNtır kout",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Karşılaştırma Hatası: 'less' kullanıldığında sıfat yalın kalır; 'heavy' sonuna '-ier' almaz."
+    },
+    {
+      en: "This small cotton blanket is the least heavy than my winter coat.",
+      pron: "dis smool KAtın BLENkıt iz dı liist HEvi den may VİNtır kout",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki eşya karşılaştırılırken 'the least' değil, 'less ... than' kullanılır."
+    },
+    {
+      en: "This small cotton blanket is heavier than my winter coat.",
+      pron: "dis smool KAtın BLENkıt iz HEviır den may VİNtır kout",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha az ağır değil, daha ağır olduğunu söyler."
+    }
+  ],
+  expTR: "Bir eşyanın diğerine göre daha düşük ağırlıkta olduğunu anlatmak için 'less + yalın sıfat + than' (less heavy than) yapısı kullanılır.",
+  expEN: "Use 'less + base adjective + than' (less heavy than) to show a lower degree of weight.",
+  expUA: "Для позначення меншої ваги предмета вживається конструкція 'less + початковий прикметник + than'."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Eylem Zarfı Karşılaştırması (more + zarf + than)",
+  tr: "Yoğun kar yağışı sırasında şehir otobüsü şoförü, turistlerden daha dikkatli araba kullanır.",
+  ua: "Під час си́льного снігопа́ду воді́й місько́го авто́буса керу́є авто́м обере́жніше, ніж тури́сти.",
+  uaPron: "pid ças SILnoho snihoPAdu voDİY misKOho avTObusa keRUye avTOM obeREJnişe, nij tuRIstı",
+  correctIndex: 2,
+  options: [
+    {
+      en: "During heavy snow, the city bus driver drives more careful than tourists.",
+      pron: "DYUUring HEvi snou, dı Sİti bas DRAYvır drayvz moor KERfıl den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "During heavy snow, the city bus driver drives carefullier than tourists.",
+      pron: "DYUUring HEvi snou, dı Sİti bas DRAYvır drayvz KERfıliır den TUUrists",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-er' almaz; karşılaştırma 'more carefully' ile yapılır."
+    },
+    {
+      en: "During heavy snow, the city bus driver drives more carefully than tourists.",
+      pron: "DYUUring HEvi snou, dı Sİti bas DRAYvır drayvz moor KERfıli den TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "During heavy snow, the city bus driver drives the most carefully than tourists.",
+      pron: "DYUUring HEvi snou, dı Sİti bas DRAYvır drayvz dı moust KERfıli den TUUrists",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki taraf karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "During heavy snow, the city bus driver drives as carefully as tourists.",
+      pron: "DYUUring HEvi snou, dı Sİti bas DRAYvır drayvz ez KERfıli ez TUUrists",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha dikkatli sürdüğünü değil, aynı dikkatte sürdüğünü bildirir."
+    }
+  ],
+  expTR: "Fiilin ('drives') nasıl gerçekleştiğini karşılaştırırken '-ly' ile biten zarfların önüne 'more' getirilir ('more carefully than').",
+  expEN: "Use 'more + adverb + than' (more carefully than) when comparing how an action ('drives') is performed.",
+  expUA: "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more carefully than')."
+},
+{
+  level: "A2",
+  sentenceType: "COMPARATIVE",
+  category: "Klasik Uzun Sıfat Karşılaştırması (more + sıfat + than)",
+  tr: "Güneşli hafta sonlarında şehir plajı, sessiz dağ parkından daha kalabalıktır.",
+  ua: "У со́нячні вихідні́ міськи́й пляж лю́дніший, ніж ти́хий гірськи́й парк.",
+  uaPron: "u SOnyaçni vıhidNİ misKIY plyaj LYUDnişıy, nij TIhıy hirsKIY park",
+  correctIndex: 0,
+  options: [
+    {
+      en: "On sunny weekends, the city beach is more crowded than the quiet mountain park.",
+      pron: "aan SAni Vİİkendz, dı Sİti biiç iz moor KRAUdıd den dı KVAYıt MAUNtın paark",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: ""
+    },
+    {
+      en: "On sunny weekends, the city beach is crowdeder than the quiet mountain park.",
+      pron: "aan SAni Vİİkendz, dı Sİti biiç iz KRAUdıdır den dı KVAYıt MAUNtın paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: İki heceli 'crowded' sıfatı '-er' almaz; önüne 'more' getirilmelidir."
+    },
+    {
+      en: "On sunny weekends, the city beach is the most crowded than the quiet mountain park.",
+      pron: "aan SAni Vİİkendz, dı Sİti biiç iz dı moust KRAUdıd den dı KVAYıt MAUNtın paark",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Derece Hatası: İki mekan karşılaştırılırken en üstünlük ('the most') değil, 'more ... than' kullanılır."
+    },
+    {
+      en: "On sunny weekends, the city beach is more crowdedly than the quiet mountain park.",
+      pron: "aan SAni Vİİkendz, dı Sİti biiç iz moor KRAUdıdli den dı KVAYıt MAUNtın paark",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'is' fiilinden sonra özneyi nitelemek için zarf ('crowdedly') değil, sıfat ('crowded') gerekir."
+    },
+    {
+      en: "On sunny weekends, the city beach is as crowded as the quiet mountain park.",
+      pron: "aan SAni Vİİkendz, dı Sİti biiç iz ez KRAUdıd ez dı KVAYıt MAUNtın paark",
+      tag: "Equality & Adverbs (as ... as)",
+      tagClass: "kt-eq",
+      whyNotTR: "Anlam Çeldiricisi: Bu cümle kurallıdır ancak daha kalabalık olduğunu değil, yoğunluklarının eşit olduğunu söyler."
+    }
+  ],
+  expTR: "İki heceli 'crowded' sıfatıyla iki mekanı karşılaştırırken 'more + sıfat + than' (more crowded than) yapısı kullanılır.",
+  expEN: "Use 'more + adjective + than' (more crowded than) to compare two places with the adjective 'crowded'.",
+  expUA: "Для порівняння двох місць із прикметником 'crowded' вживається конструкція 'more + прикметник + than'."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 1 (SORULAR: 1 - 5)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
+  tr: "Hızlı tren, şehrimizdeki en rahat ulaşım seçeneğidir.",
+  ua: "Швидкісни́й по́тяг — найкомфортні́ший варіа́нт подоро́жі в на́шому мі́сті.",
+  uaPron: "şvıdkısNIY POtyah — naykomFORTnişıy variANT POdoroji v NAşomu MİSti",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The express train is the comfortablest travel option in our city.",
+      pron: "di ikSPRES treyn iz dı KAMfırtıbılıst TREvıl APşın in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-est' almaz; önüne 'the most' getirilmelidir."
+    },
+    {
+      en: "The express train is the more comfortable travel option in our city.",
+      pron: "di ikSPRES treyn iz dı moor KAMfırtıbıl TREvıl APşın in aur Sİti",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Şehirdeki tüm seçenekler arasında en üstünlük bildirilirken 'more' değil, 'the most' kullanılır."
+    },
+    {
+      en: "The express train is the most comfortable travel option in our city.",
+      pron: "di ikSPRES treyn iz dı moust KAMfırtıbıl TREvıl APşın in aur Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The express train is most comfortable travel option in our city.",
+      pron: "di ikSPRES treyn iz moust KAMfırtıbıl TREvıl APşın in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The express train is the most comfortably travel option in our city.",
+      pron: "di ikSPRES treyn iz dı moust KAMfırtıbli TREvıl APşın in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'travel option' isim tamlamasını nitelemek için zarf ('comfortably') değil, sıfat ('comfortable') gerekir."
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatıyla bir grup içindeki en üstün özelliği anlatırken 'the most + sıfat' (the most comfortable) kalıbı kullanılır.",
+  expEN: "Use 'the most + adjective' (the most comfortable) with multi-syllable adjectives to show the highest degree in a group.",
+  expUA: "З багатоскладовими прикметниками для найвищого ступеня вживається 'the most + прикметник' (the most comfortable)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Taze meyve ve su, sporcular için en sağlıklı seçimdir.",
+  ua: "Сві́жі фру́кти та вода́ — найкори́сніший ви́бір для спортсме́нів.",
+  uaPron: "SVİji FRUKtı ta voDA — naykoRISnişıy VIbir dlya sportsMEniv",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Fresh fruit and water are the healthyest choice for athletes.",
+      pron: "freş fruut end VOOtır aar dı HELtiıst çoys for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('healthiest')."
+    },
+    {
+      en: "Fresh fruit and water are the most healthiest choice for athletes.",
+      pron: "freş fruut end VOOtır aar dı moust HELtiıst çoys for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'healthiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Fresh fruit and water are healthiest choice for athletes.",
+      pron: "freş fruut end VOOtır aar HELtiıst çoys for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Fresh fruit and water are healthier than sweet snacks for athletes.",
+      pron: "freş fruut end VOOtır aar HELtiır den sviit sneks for ETliits",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm seçenekler içindeki en iyiyi değil, yalnızca iki şeyi kıyaslar."
+    },
+    {
+      en: "Fresh fruit and water are the healthiest choice for athletes.",
+      pron: "freş fruut end VOOtır aar dı HELtiıst çoys for ETliits",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'healthy' sıfatı en üstünlük derecesinde '-iest' alarak 'the healthiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'healthy' drop the '-y' and take '-iest' ('the healthiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'healthy', змінюють '-y' на '-iest' ('the healthiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my best ...)",
+  tr: "Kuzenim, okul takımındaki en iyi arkadaşımdır.",
+  ua: "Мій двою́рідний брат — мій найкра́щий друг у шкільні́й кома́нді.",
+  uaPron: "miy dvoYUrıdnıy brat — miy nayKRAşçıy druh u şkilNİY koMANdi",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My cousin is my best friend on the school team.",
+      pron: "may KAzın iz may best frend aan dı skuul tiim",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My cousin is my the best friend on the school team.",
+      pron: "may KAzın iz may dı best frend aan dı skuul tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my best'tir."
+    },
+    {
+      en: "My cousin is my goodest friend on the school team.",
+      pron: "may KAzın iz may GUdıst frend aan dı skuul tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'best' olur."
+    },
+    {
+      en: "My cousin is my most best friend on the school team.",
+      pron: "may KAzın iz may moust best frend aan dı skuul tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'best' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My cousin is a better friend than my neighbor.",
+      pron: "may KAzın iz ı BEtır frend den may NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak takımdaki en iyi arkadaşı değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Good' düzensiz sıfatının en üstünlük hali 'best'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my best friend').",
+  expEN: "The superlative of 'good' is 'best'; omit 'the' after a possessive adjective like 'my' ('my best friend').",
+  expUA: "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best friend')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Fırındaki taze ekmek, bu mağazadaki en az pahalı üründür.",
+  ua: "Сві́жий хліб у пека́рні — найме́нш доро́гий това́р у цьо́му магази́ні.",
+  uaPron: "SVİjıy hlib u peKARni — nayMENŞ doroHIY toVAR u TSOmu mahaZİni",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Fresh bread at the bakery is the less expensive item in this store.",
+      pron: "freş bred et dı BEYkıri iz dı les ikSPENsiv AYtım in dis stoor",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki ürün değil mağazadaki tüm ürünler kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "Fresh bread at the bakery is least expensive item in this store.",
+      pron: "freş bred et dı BEYkıri iz liist ikSPENsiv AYtım in dis stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Fresh bread at the bakery is the least expensivest item in this store.",
+      pron: "freş bred et dı BEYkıri iz dı liist ikSPENsivıst AYtım in dis stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "Fresh bread at the bakery is the least expensive item in this store.",
+      pron: "freş bred et dı BEYkıri iz dı liist ikSPENsiv AYtım in dis stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Fresh bread at the bakery is the most expensive item in this store.",
+      pron: "freş bred et dı BEYkıri iz dı moust ikSPENsiv AYtım in dis stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı ürün olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük dereceli özelliği belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest degree in a group.",
+  expUA: "Для позначення найменшого ступеня якості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Karlı havalarda otobüs şoförü, şehirdeki tüm şoförler arasında en dikkatli şekilde araba kullanır.",
+  ua: "У сні́жну пого́ду воді́й авто́буса керу́є авто́м найобере́жніше сере́д усіх водії́в у мі́сті.",
+  uaPron: "u SNİJnu poHOdu voDİY avTObusa keRUye avTOM nayobeREJnişe seRED uSİH voDİyiv u MİSti",
+  correctIndex: 1,
+  options: [
+    {
+      en: "In snowy weather, the bus driver drives the most careful of all drivers in the city.",
+      pron: "in SNOUi VEdır, dı bas DRAYvır drayvz dı moust KERfıl ov ool DRAYvırz in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "In snowy weather, the bus driver drives the most carefully of all drivers in the city.",
+      pron: "in SNOUi VEdır, dı bas DRAYvır drayvz dı moust KERfıli ov ool DRAYvırz in dı Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "In snowy weather, the bus driver drives the carefulliest of all drivers in the city.",
+      pron: "in SNOUi VEdır, dı bas DRAYvır drayvz dı KERfıliıst ov ool DRAYvırz in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most carefully' ile kurulur."
+    },
+    {
+      en: "In snowy weather, the bus driver drives most carefully of all drivers in the city.",
+      pron: "in SNOUi VEdır, dı bas DRAYvır drayvz moust KERfıli ov ool DRAYvırz in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "In snowy weather, the bus driver drives more carefully than tourists in the city.",
+      pron: "in SNOUi VEdır, dı bas DRAYvır drayvz moor KERfıli den TUUrists in dı Sİti",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm şoförleri değil, yalnızca iki grubu kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('drives') en üst düzeyde nasıl yapıldığını anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most carefully').",
+  expEN: "Use 'the most + adverb' (the most carefully) to show the highest degree of how an action ('drives') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 2 (SORULAR: 6 - 10)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Hafta sonları havaalanı, şehirdeki en yoğun yerdir.",
+  ua: "У вихідні́ аеропо́рт — найзаванта́женіше мі́сце в мі́сті.",
+  uaPron: "u vıhidNİ aeroPORT — nayzavanTAjenişe MİStse v MİSti",
+  correctIndex: 1,
+  options: [
+    {
+      en: "On weekends, the airport is the busyest place in the city.",
+      pron: "aan Vİİkendz, di ERpoort iz dı Bİziıst pleys in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('busiest')."
+    },
+    {
+      en: "On weekends, the airport is the busiest place in the city.",
+      pron: "aan Vİİkendz, di ERpoort iz dı Bİziıst pleys in dı Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On weekends, the airport is the most busiest place in the city.",
+      pron: "aan Vİİkendz, di ERpoort iz dı moust Bİziıst pleys in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'busiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "On weekends, the airport is busiest place in the city.",
+      pron: "aan Vİİkendz, di ERpoort iz Bİziıst pleys in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On weekends, the airport is busier than the train station.",
+      pron: "aan Vİİkendz, di ERpoort iz Bİziır den dı treyn STEYşın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak şehirdeki tüm yerleri değil, yalnızca iki mekanı kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'busy' sıfatı en üstünlük derecesinde '-iest' alarak 'the busiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'busy' drop the '-y' and take '-iest' ('the busiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'busy', змінюють '-y' на '-iest' ('the busiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the + zarf-est)",
+  tr: "Stadyumdaki yarışta genç sporcu, takımdaki herkes arasında en hızlı koştu.",
+  ua: "У забі́гу на стадіо́ні молоди́й спортсме́н біг найшви́дше сере́д усіх у кома́нді.",
+  uaPron: "u zaBİhu na stadiOni moloDIY sportsMEN bih nayŞVIDşe seRED uSİH u koMANdi",
+  correctIndex: 3,
+  options: [
+    {
+      en: "In the race at the stadium, the young athlete ran the most fast on the team.",
+      pron: "in dı reys et dı STEYdiım, dı yang ETliit ren dı moust fest aan dı tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Zarf Hatası: 'fast' tek heceli bir zarftır; önüne 'most' almaz, sonuna '-est' eklenir ('the fastest')."
+    },
+    {
+      en: "In the race at the stadium, the young athlete ran fastest on the team.",
+      pron: "in dı reys et dı STEYdiım, dı yang ETliit ren FAStıst aan dı tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında zarfın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "In the race at the stadium, the young athlete ran the fastliest on the team.",
+      pron: "in dı reys et dı STEYdiım, dı yang ETliit ren dı FESTliıst aan dı tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede 'fastly' diye bir sözcük yoktur; 'fast' zarfının en üstünlük hali 'the fastest'tır."
+    },
+    {
+      en: "In the race at the stadium, the young athlete ran the fastest on the team.",
+      pron: "in dı reys et dı STEYdiım, dı yang ETliit ren dı FAStıst aan dı tiim",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "In the race at the stadium, the young athlete ran faster than his teammate.",
+      pron: "in dı reys et dı STEYdiım, dı yang ETliit ren FAStır den hiz TİİMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm takımı değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Fast' tek heceli bir zarftır; bir eylemin ('ran') en hızlı yapıldığını anlatırken 'the + zarf-est' (the fastest) kalıbı kullanılır.",
+  expEN: "'Fast' is a one-syllable adverb; use 'the + adverb-est' (the fastest) to show the highest speed in a group.",
+  expUA: "'Fast' — односкладовий прислівник; для найвищого ступеня швидкості в групі вживається 'the fastest'."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my oldest ...)",
+  tr: "En büyük kuzenim, pazar günü düğünü için bir parti veriyor.",
+  ua: "Мій найста́рший двою́рідний брат влашто́вує вечі́рку на своє́ весі́лля в неді́лю.",
+  uaPron: "miy naySTARşıy dvoYUrıdnıy brat vlaşTOvuye veÇİRku na svoYE veSİLlya v neDİlyu",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My the oldest cousin is having a party for his wedding on Sunday.",
+      pron: "may dı OULdıst KAzın iz HEving ı PAARti for hiz VEding aan SANdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my oldest'tır."
+    },
+    {
+      en: "My most oldest cousin is having a party for his wedding on Sunday.",
+      pron: "may moust OULdıst KAzın iz HEving ı PAARti for hiz VEding aan SANdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: Tek heceli 'old' sıfatı '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My olddest cousin is having a party for his wedding on Sunday.",
+      pron: "may OULdıst KAzın iz HEving ı PAARti for hiz VEding aan SANdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: 'old' sıfatı iki sessiz harfle bittiği için son harf ikizleşmez; doğrusu 'oldest' olur."
+    },
+    {
+      en: "My older cousin is having a party for his wedding on Sunday.",
+      pron: "may OULdır KAzın iz HEving ı PAARti for hiz VEding aan SANdey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki kuzen arasındaki yaş farkını değil, tüm kuzenler içindeki en büyüğünü belirtir ('oldest')."
+    },
+    {
+      en: "My oldest cousin is having a party for his wedding on Sunday.",
+      pron: "may OULdıst KAzın iz HEving ı PAARti for hiz VEding aan SANdey",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Tek heceli 'old' sıfatının en üstünlük hali 'oldest'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my oldest cousin').",
+  expEN: "The superlative of 'old' is 'oldest'; omit 'the' after a possessive adjective like 'my' ('my oldest cousin').",
+  expUA: "Найвищий ступінь від 'old' — 'oldest'; після присвійного займенника 'my' артикль 'the' опускається ('my oldest cousin')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Salı sabahları küçük eczane, kasabadaki en az kalabalık mağazadır.",
+  ua: "Щові́вто́рка вра́нці мале́нька апте́ка — найме́нш лю́дний магази́н у місте́чку.",
+  uaPron: "şçovivTORka VRANtsi maLENka apTEka — nayMENŞ LYUDnıy mahaZIN u misTEÇku",
+  correctIndex: 0,
+  options: [
+    {
+      en: "On Tuesday mornings, the small pharmacy is the least crowded store in town.",
+      pron: "aan TUUSdey MOORningz, dı smool FAARmısi iz dı liist KRAUdıd stoor in taun",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On Tuesday mornings, the small pharmacy is the less crowded store in town.",
+      pron: "aan TUUSdey MOORningz, dı smool FAARmısi iz dı les KRAUdıd stoor in taun",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Kasabadaki tüm mağazalar arasında en üstünlük bildirilirken 'less' değil, 'the least' kullanılır."
+    },
+    {
+      en: "On Tuesday mornings, the small pharmacy is least crowded store in town.",
+      pron: "aan TUUSdey MOORningz, dı smool FAARmısi iz liist KRAUdıd stoor in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On Tuesday mornings, the small pharmacy is the least crowdedest store in town.",
+      pron: "aan TUUSdey MOORningz, dı smool FAARmısi iz dı liist KRAUdıdıst stoor in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-est' almaz."
+    },
+    {
+      en: "On Tuesday mornings, the small pharmacy is the most crowded store in town.",
+      pron: "aan TUUSdey MOORningz, dı smool FAARmısi iz dı moust KRAUdıd stoor in taun",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az kalabalık değil, en kalabalık mağaza olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük yoğunluk derecesini anlatmak için 'the least + yalın sıfat' (the least crowded) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least crowded) to show the lowest degree in a group.",
+  expUA: "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
+  tr: "Fırtınalı gecede yoğun trafik, bu kış şehirdeki en kötü sorundu.",
+  ua: "У штормову́ ніч си́льний тра́фік був найгі́ршою пробле́мою в мі́сті цієї зими́.",
+  uaPron: "u ştormoVU niç SILnıy TRAfik buv nayHİRşoyu probLEmoyu v MİSti tsiYEyi zıMI",
+  correctIndex: 2,
+  options: [
+    {
+      en: "On the stormy night, the heavy traffic was the baddest problem in the city this winter.",
+      pron: "aan dı STOORmi nayt, dı HEvi TREfik vaz dı BEdıst PRAblım in dı Sİti dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'the worst' olur."
+    },
+    {
+      en: "On the stormy night, the heavy traffic was the worse problem in the city this winter.",
+      pron: "aan dı STOORmi nayt, dı HEvi TREfik vaz dı vörs PRAblım in dı Sİti dis VİNtır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki sorun değil tüm kış boyunca yaşanan tüm sorunlar kıyaslandığı için 'worse' değil, 'the worst' gerekir."
+    },
+    {
+      en: "On the stormy night, the heavy traffic was the worst problem in the city this winter.",
+      pron: "aan dı STOORmi nayt, dı HEvi TREfik vaz dı vörst PRAblım in dı Sİti dis VİNtır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On the stormy night, the heavy traffic was worst problem in the city this winter.",
+      pron: "aan dı STOORmi nayt, dı HEvi TREfik vaz vörst PRAblım in dı Sİti dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'worst' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On the stormy night, the heavy traffic was the most worst problem in the city this winter.",
+      pron: "aan dı STOORmi nayt, dı HEvi TREfik vaz dı moust vörst PRAblım in dı Sİti dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'worst' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; bir grup veya zaman dilimi içindeki en kötü durumu anlatırken 'the worst' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its superlative form is 'the worst' (not 'the baddest' or 'the most worst').",
+  expUA: "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 3 (SORULAR: 11 - 15)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (far → the furthest)",
+  tr: "Dağ oteli, havaalanına kasabadaki en uzak yerdir.",
+  ua: "Гірськи́й готе́ль — найві́ддаленіше мі́сце від аеропо́рту в місте́чку.",
+  uaPron: "hirsKIY hoTEL — nayvidDAlenişe MİStse vid aeroPORTu v misTEÇku",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The mountain hotel is the farest place from the airport in town.",
+      pron: "dı MAUNtın houTEL iz dı FAArıst pleys fram di ERpoort in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; '-est' alarak 'farest' olmaz, 'the furthest' veya 'the farthest' kullanılır."
+    },
+    {
+      en: "The mountain hotel is furthest place from the airport in town.",
+      pron: "dı MAUNtın houTEL iz FÖRdıst pleys fram di ERpoort in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The mountain hotel is the most furthest place from the airport in town.",
+      pron: "dı MAUNtın houTEL iz dı moust FÖRdıst pleys fram di ERpoort in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'furthest' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "The mountain hotel is the furthest place from the airport in town.",
+      pron: "dı MAUNtın houTEL iz dı FÖRdıst pleys fram di ERpoort in taun",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The mountain hotel is further from the airport than the beach.",
+      pron: "dı MAUNtın houTEL iz FÖRdır fram di ERpoort den dı biiç",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak kasabadaki tüm yerleri değil, yalnızca iki noktayı kıyaslar."
+    }
+  ],
+  expTR: "'Far' düzensiz bir sıfattır; bir grup veya kasaba içindeki en uzak konumu belirtirken 'the furthest' (veya 'the farthest') kalıbı kullanılır.",
+  expEN: "'Far' is an irregular adjective; use 'the furthest' (or 'the farthest') to show the greatest distance in a group.",
+  expUA: "'Far' — неправильний прикметник; для найвищого ступеня відстані в групі вживається 'the furthest'."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Takım kaptanımız, spor salonundaki en güçlü sporcudur.",
+  ua: "Наш капіта́н кома́нди — найсильні́ший спортсме́н у спортза́лі.",
+  uaPron: "naş kapiTAN koMANdı — naysılNİşıy sportsMEN u sportZAli",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Our team captain is the strongest athlete at the gym.",
+      pron: "aur tiim KEPtın iz dı STRONGgıst ETliit et dı cim",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Our team captain is the most strong athlete at the gym.",
+      pron: "aur tiim KEPtın iz dı moust strong ETliit et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the strongest')."
+    },
+    {
+      en: "Our team captain is strongest athlete at the gym.",
+      pron: "aur tiim KEPtın iz STRONGgıst ETliit et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Our team captain is the most strongest athlete at the gym.",
+      pron: "aur tiim KEPtın iz dı moust STRONGgıst ETliit et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'strongest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Our team captain is stronger than the young beginner at the gym.",
+      pron: "aur tiim KEPtın iz STRONGgır den dı yang biGİnır et dı cim",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak spor salonundaki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatıyla bir grup içindeki en üstün fiziksel gücü anlatırken 'the + sıfat-est' (the strongest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'strong' ('the strongest') to show the highest degree in a group.",
+  expUA: "До односкладового прикметника 'strong' додається артикль 'the' і закінчення '-est' ('the strongest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen '-y' Sıfatı (my friendliest ...)",
+  tr: "Yeni komşumuz, apartmanımdaki en cana yakın kişidir.",
+  ua: "Наш нови́й сусі́д — мій найприві́тніший знайо́мий у буди́нку.",
+  uaPron: "naş noVIY suSİD — miy nayprıVİTnişıy znaYOmıy u buDINku",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Our new neighbor is my the friendliest person in the apartment.",
+      pron: "aur nyuu NEYbır iz may dı FRENDliıst PÖRsın in di ıPAARTmınt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my friendliest'tır."
+    },
+    {
+      en: "Our new neighbor is my friendlyest person in the apartment.",
+      pron: "aur nyuu NEYbır iz may FRENDliıst PÖRsın in di ıPAARTmınt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('friendliest')."
+    },
+    {
+      en: "Our new neighbor is my friendliest person in the apartment.",
+      pron: "aur nyuu NEYbır iz may FRENDliıst PÖRsın in di ıPAARTmınt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Our new neighbor is my most friendliest person in the apartment.",
+      pron: "aur nyuu NEYbır iz may moust FRENDliıst PÖRsın in di ıPAARTmınt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'friendliest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Our new neighbor is friendlier than my old coworker.",
+      pron: "aur nyuu NEYbır iz FRENDliır den may ould KOUvörkır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak apartmandaki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Friendly' sıfatı '-iest' alarak 'friendliest' olur; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my friendliest person').",
+  expEN: "'Friendly' changes '-y' to '-iest' ('friendliest'); omit 'the' after a possessive adjective like 'my' ('my friendliest').",
+  expUA: "У прикметнику 'friendly' '-y' змінюється на '-iest' ('friendliest'); після 'my' артикль 'the' опускається."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Eski harita, seyahat sırt çantamdaki en az kullanışlı eşyadır.",
+  ua: "Стара́ ма́па — найме́нш кори́сна річ у моє́му доро́жньому рюкзаку́.",
+  uaPron: "staRA MApa — nayMENŞ koRISna riç u moYEmu doROJnyomu ryukzaKU",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The old map is the less useful item in my travel backpack.",
+      pron: "di ould mep iz dı les YUUSfıl AYtım in may TREvıl BEKpek",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Sırt çantasındaki tüm eşyalar kıyaslandığı için 'less' değil, 'the least' kullanılmalıdır."
+    },
+    {
+      en: "The old map is least useful item in my travel backpack.",
+      pron: "di ould mep iz liist YUUSfıl AYtım in may TREvıl BEKpek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The old map is the least usefullest item in my travel backpack.",
+      pron: "di ould mep iz dı liist YUUSfılıst AYtım in may TREvıl BEKpek",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'useful' sonuna '-est' almaz."
+    },
+    {
+      en: "The old map is the most useful item in my travel backpack.",
+      pron: "di ould mep iz dı moust YUUSfıl AYtım in may TREvıl BEKpek",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az kullanışlı değil, en kullanışlı eşya olduğunu söyler."
+    },
+    {
+      en: "The old map is the least useful item in my travel backpack.",
+      pron: "di ould mep iz dı liist YUUSfıl AYtım in may TREvıl BEKpek",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir grup eşya içindeki en düşük yarar derecesini anlatmak için 'the least + yalın sıfat' (the least useful) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least useful) to show the lowest degree of usefulness in a group.",
+  expUA: "Для позначення найменшого ступеня корисності в групі вживається 'the least + початковий прикметник' (the least useful)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Fırtına sırasında müdür, ofisteki herkes arasında en sakin şekilde konuştu.",
+  ua: "Під час бу́рі ме́неджер говори́в найспокійні́ше сере́д усіх в о́фісі.",
+  uaPron: "pid ças BUri MEnejer hoVOrit nayspokiyNİşe seRED uSİH v Ofisi",
+  correctIndex: 1,
+  options: [
+    {
+      en: "During the storm, the manager spoke the most calm of everyone in the office.",
+      pron: "DYUUring dı stoorm, dı MEnıcır spouk dı moust kaam ov EVrivan in di OOfıs",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'spoke' fiilini nitelemek için sıfat ('calm') değil, zarf ('calmly') kullanılmalıdır."
+    },
+    {
+      en: "During the storm, the manager spoke the most calmly of everyone in the office.",
+      pron: "DYUUring dı stoorm, dı MEnıcır spouk dı moust KAAMli ov EVrivan in di OOfıs",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "During the storm, the manager spoke the calmliest of everyone in the office.",
+      pron: "DYUUring dı stoorm, dı MEnıcır spouk dı KAAMliıst ov EVrivan in di OOfıs",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most calmly' ile kurulur."
+    },
+    {
+      en: "During the storm, the manager spoke most calmly of everyone in the office.",
+      pron: "DYUUring dı stoorm, dı MEnıcır spouk moust KAAMli ov EVrivan in di OOfıs",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "During the storm, the manager spoke more calmly than the nervous tourists.",
+      pron: "DYUUring dı stoorm, dı MEnıcır spouk moor KAAMli den dı NÖRvıs TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ofisteki herkesi değil, yalnızca iki tarafı kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('spoke') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most calmly').",
+  expEN: "Use 'the most + adverb' (the most calmly) to show the highest degree of how an action ('spoke') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('spoke') перед прислівниками на '-ly' вживається 'the most' ('the most calmly')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 4 (SORULAR: 16 - 20)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (safe → the safest)",
+  tr: "Sabah treni, yoğun kar yağışı sırasında seyahat etmenin en güvenli yoludur.",
+  ua: "Ра́нковий по́тяг — найбезпечні́ший спо́сіб подорожува́ти під час си́льного снігопа́ду.",
+  uaPron: "RANkovıy POtyah — naybezPEÇnişıy SPOsib podorojuVAtı pid ças SILnoho snihoPAdu",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The morning train is the most safe way to travel during heavy snow.",
+      pron: "dı MOORning treyn iz dı moust seyf vey tı TREvıl DYUUring HEvi snou",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'safe' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-st' eklenir ('the safest')."
+    },
+    {
+      en: "The morning train is safest way to travel during heavy snow.",
+      pron: "dı MOORning treyn iz SEYfıst vey tı TREvıl DYUUring HEvi snou",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The morning train is the most safest way to travel during heavy snow.",
+      pron: "dı MOORning treyn iz dı moust SEYfıst vey tı TREvıl DYUUring HEvi snou",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'safest' zaten '-st' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "The morning train is safer than driving a car during heavy snow.",
+      pron: "dı MOORning treyn iz SEYfır den DRAYving ı kaar DYUUring HEvi snou",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm seçenekler içindeki en güvenlisini değil, yalnızca iki seçeneği kıyaslar."
+    },
+    {
+      en: "The morning train is the safest way to travel during heavy snow.",
+      pron: "dı MOORning treyn iz dı SEYfıst vey tı TREvıl DYUUring HEvi snou",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Sonu '-e' harfiyle biten tek heceli 'safe' sıfatı en üstünlük derecesinde yalnızca '-st' alarak 'the safest' biçimine dönüşür.",
+  expEN: "Add '-st' with 'the' to the one-syllable adjective 'safe' ending in '-e' ('the safest') to show the highest degree.",
+  expUA: "До односкладового прикметника 'safe', що закінчується на '-e', додається артикль 'the' і закінчення '-st' ('the safest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Antrenmandan sonra taze su içmek, genç sporcular için en sağlıklı alışkanlıktır.",
+  ua: "Пи́ти сві́жу во́ду пі́сля тренува́ння — найкори́сніша зви́чка для молоди́х спортсме́нів.",
+  uaPron: "PItı SVİju VOdu PİSlya trenuVANnya — naykoRISnişa ZVIçka dlya moloDIH sportsMEniv",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Drinking fresh water after practice is the healthyest habit for young athletes.",
+      pron: "DRİNKcing freş VOOtır EFtır PREKtis iz dı HELtiıst HEbıt for yang ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('healthiest')."
+    },
+    {
+      en: "Drinking fresh water after practice is the healthiest habit for young athletes.",
+      pron: "DRİNKcing freş VOOtır EFtır PREKtis iz dı HELtiıst HEbıt for yang ETliits",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Drinking fresh water after practice is the most healthiest habit for young athletes.",
+      pron: "DRİNKcing freş VOOtır EFtır PREKtis iz dı moust HELtiıst HEbıt for yang ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'healthiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Drinking fresh water after practice is healthiest habit for young athletes.",
+      pron: "DRİNKcing freş VOOtır EFtır PREKtis iz HELtiıst HEbıt for yang ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Drinking fresh water after practice is healthier than drinking sweet soda.",
+      pron: "DRİNKcing freş VOOtır EFtır PREKtis iz HELtiır den DRİNKcing sviit SOUdı",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm alışkanlıkları değil, yalnızca iki içeceği kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'healthy' sıfatı en üstünlük derecesinde '-iest' alarak 'the healthiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'healthy' drop the '-y' and take '-iest' ('the healthiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'healthy', змінюють '-y' на '-iest' ('the healthiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my youngest ...)",
+  tr: "En küçük kız yeğenim, pazar günü aile pikniğimizde oyun oynamayı çok seviyor.",
+  ua: "Моя́ наймоло́дша племі́нниця ду́же лю́бить гра́ти в і́гри на на́шому сіме́йному пікніку́ в неді́лю.",
+  uaPron: "moYA naymoLODşa pleMİNnıtsya DUje LYUbıt HRAtı v İhrı na NAşomu siMEynomu pikniKU v neDİlyu",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My youngest niece loves playing games at our family picnic on Sunday.",
+      pron: "may YANGgıst niis lavz PLEYing geymz et aur FEMıli PİKnik aan SANdey",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My the youngest niece loves playing games at our family picnic on Sunday.",
+      pron: "may dı YANGgıst niis lavz PLEYing geymz et aur FEMıli PİKnik aan SANdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my youngest'tır."
+    },
+    {
+      en: "My most youngest niece loves playing games at our family picnic on Sunday.",
+      pron: "may moust YANGgıst niis lavz PLEYing geymz et aur FEMıli PİKnik aan SANdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: Tek heceli 'young' sıfatı '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My younggest niece loves playing games at our family picnic on Sunday.",
+      pron: "may YANGgıst niis lavz PLEYing geymz et aur FEMıli PİKnik aan SANdey",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: 'young' sıfatı iki sessiz harfle bittiği için son harf ikizleşmez; doğrusu 'youngest' olur."
+    },
+    {
+      en: "My younger niece loves playing games at our family picnic on Sunday.",
+      pron: "may YANGgır niis lavz PLEYing geymz et aur FEMıli PİKnik aan SANdey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki yeğen arasındaki yaş farkını değil, tüm yeğenler içindeki en küçüğünü belirtir ('youngest')."
+    }
+  ],
+  expTR: "Tek heceli 'young' sıfatının en üstünlük hali 'youngest'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my youngest niece').",
+  expEN: "The superlative of 'young' is 'youngest'; omit 'the' after a possessive adjective like 'my' ('my youngest niece').",
+  expUA: "Найвищий ступінь від 'young' — 'youngest'; після присвійного займенника 'my' артикль 'the' опускається ('my youngest niece')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu küçük pamuklu havlu, mağazadaki en az pahalı üründür.",
+  ua: "Цей мале́нький баво́вняний рушни́к — найме́нш доро́гий това́р у магази́ні.",
+  uaPron: "tsey maLENkıy baVOVnyanıy ruşNIK — nayMENŞ doroHIY toVAR u mahaZİni",
+  correctIndex: 3,
+  options: [
+    {
+      en: "This small cotton towel is the less expensive item in the store.",
+      pron: "dis smool KAtın TAUıl iz dı les ikSPENsiv AYtım in dı stoor",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki ürün değil mağazadaki tüm ürünler kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This small cotton towel is least expensive item in the store.",
+      pron: "dis smool KAtın TAUıl iz liist ikSPENsiv AYtım in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This small cotton towel is the least expensivest item in the store.",
+      pron: "dis smool KAtın TAUıl iz dı liist ikSPENsivıst AYtım in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "This small cotton towel is the least expensive item in the store.",
+      pron: "dis smool KAtın TAUıl iz dı liist ikSPENsiv AYtım in dı stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This small cotton towel is the most expensive item in the store.",
+      pron: "dis smool KAtın TAUıl iz dı moust ikSPENsiv AYtım in dı stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı ürün olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük fiyat düzeyini belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest price degree in a group.",
+  expUA: "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Kalabalık şehir müzesinde tur rehberi, herkes arasında en nazik şekilde konuşur.",
+  ua: "У лю́дному місько́му музе́ї екскурсово́д говори́ть найвві́чливіше сере́д усіх.",
+  uaPron: "u LYUDnomu misKOmu muZEyi ekskursoVOD hoVOrit nayvVİÇlıvişe seRED uSİH",
+  correctIndex: 2,
+  options: [
+    {
+      en: "At the crowded city museum, the tour guide speaks the most polite of everyone.",
+      pron: "et dı KRAUdıd Sİti myuuZİım, dı tuur gayd spiiks dı moust pıLAYt ov EVrivan",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'speaks' fiilini nitelemek için sıfat ('polite') değil, zarf ('politely') kullanılmalıdır."
+    },
+    {
+      en: "At the crowded city museum, the tour guide speaks the politeliest of everyone.",
+      pron: "et dı KRAUdıd Sİti myuuZİım, dı tuur gayd spiiks dı pıLAYtliıst ov EVrivan",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most politely' ile kurulur."
+    },
+    {
+      en: "At the crowded city museum, the tour guide speaks the most politely of everyone.",
+      pron: "et dı KRAUdıd Sİti myuuZİım, dı tuur gayd spiiks dı moust pıLAYtli ov EVrivan",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "At the crowded city museum, the tour guide speaks most politely of everyone.",
+      pron: "et dı KRAUdıd Sİti myuuZİım, dı tuur gayd spiiks moust pıLAYtli ov EVrivan",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "At the crowded city museum, the tour guide speaks more politely than the security guard.",
+      pron: "et dı KRAUdıd Sİti myuuZİım, dı tuur gayd spiiks moor pıLAYtli den dı siKYUUrıti gaard",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak müzedeki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('speaks') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most politely').",
+  expEN: "Use 'the most + adverb' (the most politely) to show the highest degree of how an action ('speaks') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('speaks') перед прислівниками на '-ly' вживається 'the most' ('the most politely')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 5 (SORULAR: 21 - 25)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Hızlı tren, şehir merkezinden havaalanına ulaşmanın en hızlı yoludur.",
+  ua: "Швидкісни́й по́тяг — найшви́дший спо́сіб діста́тися з це́нтру мі́ста до аеропо́рту.",
+  uaPron: "şvıdkısNIY POtyah — nayŞVIDşıy SPOsib disTAtısya z TSENtru MİSta do aeroPORTu",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The express train is the most fast way to reach the airport from downtown.",
+      pron: "di ikSPRES treyn iz dı moust fest vey tı riiç di ERpoort fram daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'fast' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the fastest')."
+    },
+    {
+      en: "The express train is fastest way to reach the airport from downtown.",
+      pron: "di ikSPRES treyn iz FAStıst vey tı riiç di ERpoort fram daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The express train is the fastest way to reach the airport from downtown.",
+      pron: "di ikSPRES treyn iz dı FAStıst vey tı riiç di ERpoort fram daunTAUN",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The express train is the most fastest way to reach the airport from downtown.",
+      pron: "di ikSPRES treyn iz dı moust FAStıst vey tı riiç di ERpoort fram daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'fastest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "The express train is faster than the city bus to the airport.",
+      pron: "di ikSPRES treyn iz FAStır den dı Sİti bas tı di ERpoort",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm ulaşım yolları içindeki en hızlısını değil, yalnızca iki aracı kıyaslar."
+    }
+  ],
+  expTR: "Tek heceli 'fast' sıfatıyla bir grup ulaşım seçeneği içindeki en yüksek hızı belirtirken 'the + sıfat-est' (the fastest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'fast' ('the fastest') to show the highest speed in a group.",
+  expUA: "До односкладового прикметника 'fast' додається артикль 'the' і закінчення '-est' ('the fastest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Antrenörümüz, spor kulübümüzdeki en güçlü yüzücüdür.",
+  ua: "Наш тре́нер — найсильні́ший плаве́ць у на́шому спорти́вному клу́бі.",
+  uaPron: "naş TREner — naysılNİşıy plaVETS u NAşomu sporTIVnomu KLUbi",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Our coach is the most strong swimmer in our sports club.",
+      pron: "aur kouç iz dı moust strong SVİmır in aur spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the strongest')."
+    },
+    {
+      en: "Our coach is strongest swimmer in our sports club.",
+      pron: "aur kouç iz STRONGgıst SVİmır in aur spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Our coach is the most strongest swimmer in our sports club.",
+      pron: "aur kouç iz dı moust STRONGgıst SVİmır in aur spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'strongest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Our coach is stronger than the young swimmer in our sports club.",
+      pron: "aur kouç iz STRONGgır den dı yang SVİmır in aur spoorts klab",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak kulüpteki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    },
+    {
+      en: "Our coach is the strongest swimmer in our sports club.",
+      pron: "aur kouç iz dı STRONGgıst SVİmır in aur spoorts klab",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatıyla bir grup içindeki en üstün fiziksel gücü anlatırken 'the + sıfat-est' (the strongest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'strong' ('the strongest') to show the highest degree in a group.",
+  expUA: "До односкладового прикметника 'strong' додається артикль 'the' і закінчення '-est' ('the strongest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my closest ...)",
+  tr: "Ev arkadaşım, üniversitedeki en yakın arkadaşımdır.",
+  ua: "Мій сусі́д по кімна́ті — мій найбли́жчий друг в університе́ті.",
+  uaPron: "miy suSİD po kimNAti — miy nayBLIJçıy druh v universıTEti",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My roommate is my the closest friend at college.",
+      pron: "may RUUMmeyt iz may dı KLOUzıst frend et KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my closest'tır."
+    },
+    {
+      en: "My roommate is my closest friend at college.",
+      pron: "may RUUMmeyt iz may KLOUzıst frend et KAlıc",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My roommate is my most closest friend at college.",
+      pron: "may RUUMmeyt iz may moust KLOUzıst frend et KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: Tek heceli 'close' sıfatı '-st' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My roommate is my closeest friend at college.",
+      pron: "may RUUMmeyt iz may KLOUzıst frend et KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Sonu '-e' harfiyle biten 'close' sıfatına yalnızca '-st' eklenir; ikinci bir 'e' yazılmaz ('closest')."
+    },
+    {
+      en: "My roommate is a closer friend than my new neighbor.",
+      pron: "may RUUMmeyt iz ı KLOUzır frend den may nyuu NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak üniversitedeki tüm arkadaşları değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Sonu '-e' ile biten 'close' sıfatının en üstünlük hali 'closest'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my closest friend').",
+  expEN: "The superlative of 'close' is 'closest'; omit 'the' after a possessive adjective like 'my' ('my closest friend').",
+  expUA: "Найвищий ступінь від 'close' — 'closest'; після присвійного займенника 'my' артикль 'the' опускається ('my closest friend')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu küçük sırt çantası, mağazadaki en az ağır çantadır.",
+  ua: "Цей мале́нький рюкза́к — найме́нш важка́ су́мка в магази́ні.",
+  uaPron: "tsey maLENkıy ryukZAK — nayMENŞ vajKA SUMka v mahaZİni",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This small backpack is the least heavy bag in the store.",
+      pron: "dis smool BEKpek iz dı liist HEvi beg in dı stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This small backpack is the less heavy bag in the store.",
+      pron: "dis smool BEKpek iz dı les HEvi beg in dı stoor",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki çanta değil mağazadaki tüm çantalar kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This small backpack is least heavy bag in the store.",
+      pron: "dis smool BEKpek iz liist HEvi beg in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This small backpack is the least heaviest bag in the store.",
+      pron: "dis smool BEKpek iz dı liist HEviıst beg in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'heavy' sonuna '-iest' almaz."
+    },
+    {
+      en: "This small backpack is the heaviest bag in the store.",
+      pron: "dis smool BEKpek iz dı HEviıst beg in dı stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az ağır değil, en ağır çanta olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük ağırlık derecesini anlatmak için 'the least + yalın sıfat' (the least heavy) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least heavy) to show the lowest degree of weight in a group.",
+  expUA: "Для позначення найменшого ступеня ваги в групі вживається 'the least + початковий прикметник' (the least heavy)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Şehir turunda rehberimiz, kuralları tüm rehberler arasında en net şekilde açıklar.",
+  ua: "Під час екску́рсії мі́стом наш гід поясню́є пра́вила найчіткі́ше сере́д усіх гі́дів.",
+  uaPron: "pid ças eksKURsiyi MİStom naş hid poYASnyuye PRAvıla nayçitKİşe seRED uSİH Hİdiv",
+  correctIndex: 3,
+  options: [
+    {
+      en: "On the city tour, our guide explains the rules the most clear of all the guides.",
+      pron: "aan dı Sİti tuur, aur gayd ikSPLEYNZ dı ruulz dı moust kliır ov ool dı gaydz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'explains' fiilini nitelemek için sıfat ('clear') değil, zarf ('clearly') kullanılmalıdır."
+    },
+    {
+      en: "On the city tour, our guide explains the rules the clearliest of all the guides.",
+      pron: "aan dı Sİti tuur, aur gayd ikSPLEYNZ dı KLİİRliıst ov ool dı gaydz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most clearly' ile kurulur."
+    },
+    {
+      en: "On the city tour, our guide explains the rules most clearly of all the guides.",
+      pron: "aan dı Sİti tuur, aur gayd ikSPLEYNZ dı ruulz moust KLİİRli ov ool dı gaydz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On the city tour, our guide explains the rules the most clearly of all the guides.",
+      pron: "aan dı Sİti tuur, aur gayd ikSPLEYNZ dı ruulz dı moust KLİİRli ov ool dı gaydz",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On the city tour, our guide explains the rules more clearly than the security guard.",
+      pron: "aan dı Sİti tuur, aur gayd ikSPLEYNZ dı ruulz moor KLİİRli den dı siKYUUrıti gaard",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm rehberleri değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('explains') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most clearly').",
+  expEN: "Use 'the most + adverb' (the most clearly) to show the highest degree of how an action ('explains') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('explains') перед прислівниками на '-ly' вживається 'the most' ('the most clearly')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 6 (SORULAR: 26 - 30)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
+  tr: "Yeni metro, şehrimizde seyahat etmenin en rahat yoludur.",
+  ua: "Нове́ метро́ — найкомфортні́ший спо́сіб подорожува́ти в на́шому мі́сті.",
+  uaPron: "noVE metRO — naykomFORTnişıy SPOsib podorojuVAtı v NAşomu MİSti",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The new subway is the comfortablest way to travel in our city.",
+      pron: "dı nyuu SABvey iz dı KAMfırtıbılıst vey tı TREvıl in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-est' almaz; önüne 'the most' getirilmelidir."
+    },
+    {
+      en: "The new subway is the most comfortable way to travel in our city.",
+      pron: "dı nyuu SABvey iz dı moust KAMfırtıbıl vey tı TREvıl in aur Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The new subway is the more comfortable way to travel in our city.",
+      pron: "dı nyuu SABvey iz dı moor KAMfırtıbıl vey tı TREvıl in aur Sİti",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Şehirdeki tüm ulaşım yolları arasında en üstünlük bildirilirken 'more' değil, 'the most' kullanılır."
+    },
+    {
+      en: "The new subway is most comfortable way to travel in our city.",
+      pron: "dı nyuu SABvey iz moust KAMfırtıbıl vey tı TREvıl in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The new subway is the most comfortably way to travel in our city.",
+      pron: "dı nyuu SABvey iz dı moust KAMfırtıbli vey tı TREvıl in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'way' ismini nitelemek için zarf ('comfortably') değil, sıfat ('comfortable') gerekir."
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatıyla bir grup içindeki en üstün özelliği anlatırken 'the most + sıfat' (the most comfortable) kalıbı kullanılır.",
+  expEN: "Use 'the most + adjective' (the most comfortable) with multi-syllable adjectives to show the highest degree in a group.",
+  expUA: "З багатоскладовими прикметниками для найвищого ступеня вживається 'the most + прикметник' (the most comfortable)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Her gün taze elma yemek, sporcular için en sağlıklı alışkanlıktır.",
+  ua: "Ї́сти сві́жі я́блука щодня́ — найкори́сніша зви́чка для спортсме́нів.",
+  uaPron: "Yİstı SVİji YABluka şçoDNYA — naykoRISnişa ZVIçka dlya sportsMEniv",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Eating fresh apples every day is the healthyest habit for athletes.",
+      pron: "İİting freş Epılz EVri dey iz dı HELtiıst HEbıt for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('healthiest')."
+    },
+    {
+      en: "Eating fresh apples every day is the most healthiest habit for athletes.",
+      pron: "İİting freş Epılz EVri dey iz dı moust HELtiıst HEbıt for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'healthiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Eating fresh apples every day is healthiest habit for athletes.",
+      pron: "İİting freş Epılz EVri dey iz HELtiıst HEbıt for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Eating fresh apples every day is the healthiest habit for athletes.",
+      pron: "İİting freş Epılz EVri dey iz dı HELtiıst HEbıt for ETliits",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Eating fresh apples every day is healthier than eating sweet cake.",
+      pron: "İİting freş Epılz EVri dey iz HELtiır den İİting sviit keyk",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm alışkanlıkları değil, yalnızca iki yiyeceği kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'healthy' sıfatı en üstünlük derecesinde '-iest' alarak 'the healthiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'healthy' drop the '-y' and take '-iest' ('the healthiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'healthy', змінюють '-y' на '-iest' ('the healthiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my best ...)",
+  tr: "Ablam, ailemizdeki en iyi arkadaşımdır.",
+  ua: "Моя́ ста́рша сестра́ — мій найкра́щий друг у на́шій роди́ні.",
+  uaPron: "moYA STARşa seSTRA — miy nayKRAşçıy druh u NAşiy roDIni",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My older sister is my the best friend in our family.",
+      pron: "may OULdır SİStır iz may dı best frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my best'tir."
+    },
+    {
+      en: "My older sister is my goodest friend in our family.",
+      pron: "may OULdır SİStır iz may GUdıst frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'best' olur."
+    },
+    {
+      en: "My older sister is my most best friend in our family.",
+      pron: "may OULdır SİStır iz may moust best frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'best' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My older sister is a better friend than my cousin.",
+      pron: "may OULdır SİStır iz ı BEtır frend den may KAzın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ailedeki en iyi arkadaşı değil, yalnızca iki kişiyi kıyaslar."
+    },
+    {
+      en: "My older sister is my best friend in our family.",
+      pron: "may OULdır SİStır iz may best frend in aur FEMıli",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Good' düzensiz sıfatının en üstünlük hali 'best'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my best friend').",
+  expEN: "The superlative of 'good' is 'best'; omit 'the' after a possessive adjective like 'my' ('my best friend').",
+  expUA: "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best friend')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu basit pamuklu gömlek, mağazadaki en az pahalı üründür.",
+  ua: "Ця проста́ баво́вняна соро́чка — найме́нш доро́гий това́р у магази́ні.",
+  uaPron: "tsya proSTA baVOVnyana soROÇka — nayMENŞ doroHIY toVAR u mahaZİni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "This simple cotton shirt is the less expensive item in the store.",
+      pron: "dis SİMpıl KAtın şört iz dı les ikSPENsiv AYtım in dı stoor",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki ürün değil mağazadaki tüm ürünler kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This simple cotton shirt is least expensive item in the store.",
+      pron: "dis SİMpıl KAtın şört iz liist ikSPENsiv AYtım in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This simple cotton shirt is the least expensive item in the store.",
+      pron: "dis SİMpıl KAtın şört iz dı liist ikSPENsiv AYtım in dı stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This simple cotton shirt is the least expensivest item in the store.",
+      pron: "dis SİMpıl KAtın şört iz dı liist ikSPENsivıst AYtım in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "This simple cotton shirt is the most expensive item in the store.",
+      pron: "dis SİMpıl KAtın şört iz dı moust ikSPENsiv AYtım in dı stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı ürün olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük fiyat düzeyini belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest price degree in a group.",
+  expUA: "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Şiddetli yağmur sırasında otobüs şoförü, kasabadaki en dikkatli şekilde araba kullanır.",
+  ua: "Під час си́льного дощу́ воді́й авто́буса керу́є авто́м найобере́жніше в місте́чку.",
+  uaPron: "pid ças SILnoho doşÇU voDİY avTObusa keRUye avTOM nayobeREJnişe v misTEÇku",
+  correctIndex: 0,
+  options: [
+    {
+      en: "During heavy rain, the bus driver drives the most carefully in town.",
+      pron: "DYUUring HEvi reyn, dı bas DRAYvır drayvz dı moust KERfıli in taun",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "During heavy rain, the bus driver drives the most careful in town.",
+      pron: "DYUUring HEvi reyn, dı bas DRAYvır drayvz dı moust KERfıl in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "During heavy rain, the bus driver drives the carefulliest in town.",
+      pron: "DYUUring HEvi reyn, dı bas DRAYvır drayvz dı KERfıliıst in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most carefully' ile kurulur."
+    },
+    {
+      en: "During heavy rain, the bus driver drives most carefully in town.",
+      pron: "DYUUring HEvi reyn, dı bas DRAYvır drayvz moust KERfıli in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "During heavy rain, the bus driver drives more carefully than the young tourist.",
+      pron: "DYUUring HEvi reyn, dı bas DRAYvır drayvz moor KERfıli den dı yang TUUrıst",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak kasabadaki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('drives') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most carefully').",
+  expEN: "Use 'the most + adverb' (the most carefully) to show the highest degree of how an action ('drives') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 7 (SORULAR: 31 - 35)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Yaz tatilinde bu havaalanı, ülkedeki en yoğun istasyondur.",
+  ua: "Під час лі́тньої відпу́стки цей аеропо́рт — найзаванта́женіша ста́нція в краї́ні.",
+  uaPron: "pid ças LİTnyoyi vidPUSTkı tsey aeroPORT — nayzavanTAjenişa STANtsiya v kraYİni",
+  correctIndex: 4,
+  options: [
+    {
+      en: "During the summer holiday, this airport is the busyest station in the country.",
+      pron: "DYUUring dı SAmır HAlıdey, dis ERpoort iz dı Bİziıst STEYşın in dı KANtri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('busiest')."
+    },
+    {
+      en: "During the summer holiday, this airport is the most busiest station in the country.",
+      pron: "DYUUring dı SAmır HAlıdey, dis ERpoort iz dı moust Bİziıst STEYşın in dı KANtri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'busiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "During the summer holiday, this airport is busiest station in the country.",
+      pron: "DYUUring dı SAmır HAlıdey, dis ERpoort iz Bİziıst STEYşın in dı KANtri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "During the summer holiday, this airport is busier than the central train station.",
+      pron: "DYUUring dı SAmır HAlıdey, dis ERpoort iz Bİziır den dı SENtrıl treyn STEYşın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ülkedeki tüm istasyonları değil, yalnızca iki yeri kıyaslar."
+    },
+    {
+      en: "During the summer holiday, this airport is the busiest station in the country.",
+      pron: "DYUUring dı SAmır HAlıdey, dis ERpoort iz dı Bİziıst STEYşın in dı KANtri",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'busy' sıfatı en üstünlük derecesinde '-iest' alarak 'the busiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'busy' drop the '-y' and take '-iest' ('the busiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'busy', змінюють '-y' на '-iest' ('the busiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the + zarf-est)",
+  tr: "Yüzme havuzunda takım arkadaşım, okul takımımızda en hızlı yüzer.",
+  ua: "У басе́йні мій това́риш по кома́нді пла́ває найшви́дше в на́шій шкільні́й кома́нді.",
+  uaPron: "u baSEYni miy toVAriş po koMANdi PLAvaye nayŞVIDşe v NAşiy şkilNİY koMANdi",
+  correctIndex: 0,
+  options: [
+    {
+      en: "In the swimming pool, my teammate swims the fastest on our school team.",
+      pron: "in dı SVİming puul, may TİİMmeyt svimz dı FAStıst aan aur skuul tiim",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "In the swimming pool, my teammate swims the most fast on our school team.",
+      pron: "in dı SVİming puul, may TİİMmeyt svimz dı moust fest aan aur skuul tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Zarf Hatası: 'fast' tek heceli bir zarftır; önüne 'most' almaz, sonuna '-est' eklenir ('the fastest')."
+    },
+    {
+      en: "In the swimming pool, my teammate swims fastest on our school team.",
+      pron: "in dı SVİming puul, may TİİMmeyt svimz FAStıst aan aur skuul tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında zarfın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "In the swimming pool, my teammate swims the fastliest on our school team.",
+      pron: "in dı SVİming puul, may TİİMmeyt svimz dı FESTliıst aan aur skuul tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede 'fastly' diye bir sözcük yoktur; 'fast' zarfının en üstünlük hali 'the fastest'tır."
+    },
+    {
+      en: "In the swimming pool, my teammate swims faster than my cousin.",
+      pron: "in dı SVİming puul, may TİİMmeyt svimz FAStır den may KAzın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm takımı değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Fast' tek heceli bir zarftır; bir eylemin ('swims') en hızlı yapıldığını anlatırken 'the + zarf-est' (the fastest) kalıbı kullanılır.",
+  expEN: "'Fast' is a one-syllable adverb; use 'the + adverb-est' (the fastest) to show the highest speed in a group.",
+  expUA: "'Fast' — односкладовий прислівник; для найвищого ступеня швидкості в групі вживається 'the fastest'."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen '-y' Sıfatı (my friendliest ...)",
+  tr: "Halam, büyük ailemizdeki en cana yakın akrabamdır.",
+  ua: "Моя́ ті́тка — моя́ найприві́тніша ро́дичка в на́шій вели́кій роди́ні.",
+  uaPron: "moYA TİTka — moYA nayprıVİTnişa ROdıçka v NAşiy veLIkiy roDIni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "My aunt is my the friendliest relative in our big family.",
+      pron: "may ent iz may dı FRENDliıst RElıtiv in aur big FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my friendliest'tır."
+    },
+    {
+      en: "My aunt is my friendlyest relative in our big family.",
+      pron: "may ent iz may FRENDliıst RElıtiv in aur big FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('friendliest')."
+    },
+    {
+      en: "My aunt is my friendliest relative in our big family.",
+      pron: "may ent iz may FRENDliıst RElıtiv in aur big FEMıli",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My aunt is my most friendliest relative in our big family.",
+      pron: "may ent iz may moust FRENDliıst RElıtiv in aur big FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'friendliest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My aunt is friendlier than our new neighbor.",
+      pron: "may ent iz FRENDliır den aur nyuu NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ailedeki tüm akrabaları değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Friendly' sıfatı '-iest' alarak 'friendliest' olur; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my friendliest relative').",
+  expEN: "'Friendly' changes '-y' to '-iest' ('friendliest'); omit 'the' after a possessive adjective like 'my' ('my friendliest').",
+  expUA: "У прикметнику 'friendly' '-y' змінюється на '-iest' ('friendliest'); після 'my' артикль 'the' опускається."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Pazartesi sabahları mahalledeki fırın, kasabadaki en az kalabalık dükkandır.",
+  ua: "Щопонеді́лка вра́нці місце́ва пека́рня — найме́нш лю́дна крамни́ця в місте́чку.",
+  uaPron: "şçoponeDİLka VRANtsi misTSEva peKARnya — nayMENŞ LYUDna kramNItsya v misTEÇku",
+  correctIndex: 1,
+  options: [
+    {
+      en: "On Monday mornings, the neighborhood bakery is the less crowded shop in town.",
+      pron: "aan MANdey MOORningz, dı NEYbırhud BEYkıri iz dı les KRAUdıd şap in taun",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Kasabadaki tüm dükkanlar arasında en üstünlük bildirilirken 'less' değil, 'the least' kullanılır."
+    },
+    {
+      en: "On Monday mornings, the neighborhood bakery is the least crowded shop in town.",
+      pron: "aan MANdey MOORningz, dı NEYbırhud BEYkıri iz dı liist KRAUdıd şap in taun",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On Monday mornings, the neighborhood bakery is least crowded shop in town.",
+      pron: "aan MANdey MOORningz, dı NEYbırhud BEYkıri iz liist KRAUdıd şap in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On Monday mornings, the neighborhood bakery is the least crowdedest shop in town.",
+      pron: "aan MANdey MOORningz, dı NEYbırhud BEYkıri iz dı liist KRAUdıdıst şap in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-est' almaz."
+    },
+    {
+      en: "On Monday mornings, the neighborhood bakery is the most crowded shop in town.",
+      pron: "aan MANdey MOORningz, dı NEYbırhud BEYkıri iz dı moust KRAUdıd şap in taun",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az kalabalık değil, en kalabalık dükkan olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük yoğunluk derecesini anlatmak için 'the least + yalın sıfat' (the least crowded) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least crowded) to show the lowest degree in a group.",
+  expUA: "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
+  tr: "Dün geceki şiddetli fırtına, yılın en kötü havasıydı.",
+  ua: "Мину́лої но́чі си́льна бу́ря була́ найгі́ршою пого́дою ро́ку.",
+  uaPron: "mıNUloyi NOçi SILna BUrya buLA nayHİRşoyu poHOdoyu ROku",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The heavy storm last night was the baddest weather of the year.",
+      pron: "dı HEvi stoorm lest nayt vaz dı BEdıst VEdır ov dı yiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'the worst' olur."
+    },
+    {
+      en: "The heavy storm last night was the worse weather of the year.",
+      pron: "dı HEvi stoorm lest nayt vaz dı vörs VEdır ov dı yiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki gün değil yılın tamamı kıyaslandığı için 'worse' değil, 'the worst' gerekir."
+    },
+    {
+      en: "The heavy storm last night was worst weather of the year.",
+      pron: "dı HEvi stoorm lest nayt vaz vörst VEdır ov dı yiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'worst' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The heavy storm last night was the worst weather of the year.",
+      pron: "dı HEvi stoorm lest nayt vaz dı vörst VEdır ov dı yiır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The heavy storm last night was the most worst weather of the year.",
+      pron: "dı HEvi stoorm lest nayt vaz dı moust vörst VEdır ov dı yiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'worst' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; bir zaman dilimi içindeki en kötü durumu anlatırken 'the worst' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its superlative form is 'the worst' (not 'the baddest' or 'the most worst').",
+  expUA: "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 8 (SORULAR: 36 - 40)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (far → the furthest)",
+  tr: "Eski tren istasyonu, şehrimizdeki havaalanına en uzak yerdir.",
+  ua: "Стари́й залізни́чний вокза́л — найві́ддаленіше мі́сце від аеропо́рту в на́шому мі́сті.",
+  uaPron: "staRIY zalizNIÇnıy vokZAL — nayvidDAlenişe MİStse vid aeroPORTu v NAşomu MİSti",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The old train station is the furthest place from the airport in our city.",
+      pron: "di ould treyn STEYşın iz dı FÖRdıst pleys fram di ERpoort in aur Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The old train station is the farest place from the airport in our city.",
+      pron: "di ould treyn STEYşın iz dı FAArıst pleys fram di ERpoort in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; '-est' alarak 'farest' olmaz, 'the furthest' veya 'the farthest' kullanılır."
+    },
+    {
+      en: "The old train station is furthest place from the airport in our city.",
+      pron: "di ould treyn STEYşın iz FÖRdıst pleys fram di ERpoort in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The old train station is the most furthest place from the airport in our city.",
+      pron: "di ould treyn STEYşın iz dı moust FÖRdıst pleys fram di ERpoort in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'furthest' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "The old train station is further from the airport than the downtown hotel.",
+      pron: "di ould treyn STEYşın iz FÖRdır fram di ERpoort den dı daunTAUN houTEL",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak şehirdeki tüm yerleri değil, yalnızca iki yeri kıyaslar."
+    }
+  ],
+  expTR: "'Far' düzensiz bir sıfattır; bir şehir veya grup içindeki en uzak mesafeyi belirtirken 'the furthest' (veya 'the farthest') kalıbı kullanılır.",
+  expEN: "'Far' is an irregular adjective; use 'the furthest' (or 'the farthest') to show the greatest distance in a group.",
+  expUA: "'Far' — неправильний прикметник; для найвищого ступеня відстані в групі вживається 'the furthest'."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Antrenmanlardan sonra kardeşim, genç sporcularımız arasındaki en güçlü koşucudur.",
+  ua: "Пі́сля тренува́нь мій брат — найсильні́ший бігу́н сере́д на́ших молоди́х спортсме́нів.",
+  uaPron: "PİSlya trenuVAN miy brat — naysılNİşıy biHUN seRED NAşıh moloDIH sportsMEniv",
+  correctIndex: 2,
+  options: [
+    {
+      en: "After practice, my brother is the most strong runner among our young athletes.",
+      pron: "EFtır PREKtis, may BRAdır iz dı moust strong RAnır ıMANG aur yang ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the strongest')."
+    },
+    {
+      en: "After practice, my brother is strongest runner among our young athletes.",
+      pron: "EFtır PREKtis, may BRAdır iz STRONGgıst RAnır ıMANG aur yang ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "After practice, my brother is the strongest runner among our young athletes.",
+      pron: "EFtır PREKtis, may BRAdır iz dı STRONGgıst RAnır ıMANG aur yang ETliits",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "After practice, my brother is the most strongest runner among our young athletes.",
+      pron: "EFtır PREKtis, may BRAdır iz dı moust STRONGgıst RAnır ıMANG aur yang ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'strongest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "After practice, my brother is stronger than his old teammate.",
+      pron: "EFtır PREKtis, may BRAdır iz STRONGgır den hiz ould TİİMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak gruptaki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatıyla bir grup içindeki en üstün fiziksel gücü anlatırken 'the + sıfat-est' (the strongest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'strong' ('the strongest') to show the highest degree in a group.",
+  expUA: "До односкладового прикметника 'strong' додається артикль 'the' і закінчення '-est' ('the strongest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my best ...)",
+  tr: "Amcam, ailemizdeki en iyi aşçıdır.",
+  ua: "Мій дя́дько — мій найкра́щий ку́хар у на́шій роди́ні.",
+  uaPron: "miy DYADko — miy nayKRAşçıy KUhar u NAşiy roDIni",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My uncle is my the best cook in our family.",
+      pron: "may ANkıl iz may dı best kuk in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my best'tir."
+    },
+    {
+      en: "My uncle is my goodest cook in our family.",
+      pron: "may ANkıl iz may GUdıst kuk in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'best' olur."
+    },
+    {
+      en: "My uncle is my most best cook in our family.",
+      pron: "may ANkıl iz may moust best kuk in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'best' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My uncle is a better cook than my roommate.",
+      pron: "may ANkıl iz ı BEtır kuk den may RUUMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ailedeki tüm kişileri değil, yalnızca iki kişiyi kıyaslar."
+    },
+    {
+      en: "My uncle is my best cook in our family.",
+      pron: "may ANkıl iz may best kuk in aur FEMıli",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Good' düzensiz sıfatının en üstünlük hali 'best'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my best cook').",
+  expEN: "The superlative of 'good' is 'best'; omit 'the' after a possessive adjective like 'my' ('my best cook').",
+  expUA: "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best cook')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Eczanedeki basit sabun, alışveriş sepetimdeki en az pahalı üründür.",
+  ua: "Просте́ ми́ло в апте́ці — найме́нш доро́гий това́р у моє́му ко́шику для поку́пок.",
+  uaPron: "proSTE MIlo v apTEtsi — nayMENŞ doroHIY toVAR u moYEmu KOşıku dlya poKUpok",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The simple soap at the pharmacy is the less expensive item in my shopping basket.",
+      pron: "dı SİMpıl soup et dı FAARmısi iz dı les ikSPENsiv AYtım in may ŞAping BEskıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Sepetteki tüm ürünler kıyaslandığı için 'less' yerine 'the least' kullanılmalıdır."
+    },
+    {
+      en: "The simple soap at the pharmacy is the least expensive item in my shopping basket.",
+      pron: "dı SİMpıl soup et dı FAARmısi iz dı liist ikSPENsiv AYtım in may ŞAping BEskıt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The simple soap at the pharmacy is least expensive item in my shopping basket.",
+      pron: "dı SİMpıl soup et dı FAARmısi iz liist ikSPENsiv AYtım in may ŞAping BEskıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The simple soap at the pharmacy is the least expensivest item in my shopping basket.",
+      pron: "dı SİMpıl soup et dı FAARmısi iz dı liist ikSPENsivıst AYtım in may ŞAping BEskıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "The simple soap at the pharmacy is the most expensive item in my shopping basket.",
+      pron: "dı SİMpıl soup et dı FAARmısi iz dı moust ikSPENsiv AYtım in may ŞAping BEskıt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı ürün olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük fiyat düzeyini belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest price degree in a group.",
+  expUA: "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Yoğun kar yağışı sırasında şehir polisi, caddedeki herkes arasında en sakin şekilde konuştu.",
+  ua: "Під час си́льного снігопа́ду міська́ полі́ція говори́ла найспокійні́ше сере́д усіх на ву́лиці.",
+  uaPron: "pid ças SILnoho snihoPAdu misKA poLİtsiya hoVOryla nayspokiyNİşe seRED uSİH na VUlıtsi",
+  correctIndex: 3,
+  options: [
+    {
+      en: "During heavy snow, the city police spoke the most calm of everyone on the street.",
+      pron: "DYUUring HEvi snou, dı Sİti pıLİİS spouk dı moust kaam ov EVrivan aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'spoke' fiilini nitelemek için sıfat ('calm') değil, zarf ('calmly') kullanılmalıdır."
+    },
+    {
+      en: "During heavy snow, the city police spoke the calmliest of everyone on the street.",
+      pron: "DYUUring HEvi snou, dı Sİti pıLİİS spouk dı KAAMliıst ov EVrivan aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most calmly' ile kurulur."
+    },
+    {
+      en: "During heavy snow, the city police spoke most calmly of everyone on the street.",
+      pron: "DYUUring HEvi snou, dı Sİti pıLİİS spouk moust KAAMli ov EVrivan aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "During heavy snow, the city police spoke the most calmly of everyone on the street.",
+      pron: "DYUUring HEvi snou, dı Sİti pıLİİS spouk dı moust KAAMli ov EVrivan aan dı striit",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "During heavy snow, the city police spoke more calmly than the nervous tourists.",
+      pron: "DYUUring HEvi snou, dı Sİti pıLİİS spouk moor KAAMli den dı NÖRvıs TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak caddedeki herkesi değil, yalnızca iki tarafı kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('spoke') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most calmly').",
+  expEN: "Use 'the most + adverb' (the most calmly) to show the highest degree of how an action ('spoke') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('spoke') перед прислівниками на '-ly' вживається 'the most' ('the most calmly')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 9 (SORULAR: 41 - 45)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
+  tr: "Gece treni, uzun bir yolculuk için en rahat seçenektir.",
+  ua: "Нічни́й по́тяг — найкомфортні́ший варіа́нт для до́вгої подоро́жі.",
+  uaPron: "niçNIY POtyah — naykomFORTnişıy variANT dlya DOVhoyi POdoroji",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The night train is the comfortablest option for a long trip.",
+      pron: "dı nayt treyn iz dı KAMfırtıbılıst APşın for ı long trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-est' almaz; önüne 'the most' getirilmelidir."
+    },
+    {
+      en: "The night train is the more comfortable option for a long trip.",
+      pron: "dı nayt treyn iz dı moor KAMfırtıbıl APşın for ı long trip",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Tüm ulaşım seçenekleri arasında en üstünlük bildirilirken 'more' değil, 'the most' kullanılır."
+    },
+    {
+      en: "The night train is the most comfortable option for a long trip.",
+      pron: "dı nayt treyn iz dı moust KAMfırtıbıl APşın for ı long trip",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The night train is most comfortable option for a long trip.",
+      pron: "dı nayt treyn iz moust KAMfırtıbıl APşın for ı long trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The night train is the most comfortably option for a long trip.",
+      pron: "dı nayt treyn iz dı moust KAMfırtıbli APşın for ı long trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'option' ismini nitelemek için zarf ('comfortably') değil, sıfat ('comfortable') gerekir."
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatıyla bir grup içindeki en üstün özelliği anlatırken 'the most + sıfat' (the most comfortable) kalıbı kullanılır.",
+  expEN: "Use 'the most + adjective' (the most comfortable) with multi-syllable adjectives to show the highest degree in a group.",
+  expUA: "З багатоскладовими прикметниками для найвищого ступеня вживається 'the most + прикметник' (the most comfortable)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Her sabah taze sebze yemek, en sağlıklı alışkanlıktır.",
+  ua: "Ї́сти сві́жі о́вочі щора́нку — найкори́сніша зви́чка.",
+  uaPron: "Yİstı SVİji Ovoçi şçoRANku — naykoRISnişa ZVIçka",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Eating fresh vegetables every morning is the healthyest habit.",
+      pron: "İİting freş VECtıbılz EVri MOORning iz dı HELtiıst HEbıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('healthiest')."
+    },
+    {
+      en: "Eating fresh vegetables every morning is the most healthiest habit.",
+      pron: "İİting freş VECtıbılz EVri MOORning iz dı moust HELtiıst HEbıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'healthiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Eating fresh vegetables every morning is healthiest habit.",
+      pron: "İİting freş VECtıbılz EVri MOORning iz HELtiıst HEbıt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Eating fresh vegetables every morning is healthier than eating sweet snacks.",
+      pron: "İİting freş VECtıbılz EVri MOORning iz HELtiır den İİting sviit sneks",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm alışkanlıkları değil, yalnızca iki yiyeceği kıyaslar."
+    },
+    {
+      en: "Eating fresh vegetables every morning is the healthiest habit.",
+      pron: "İİting freş VECtıbılz EVri MOORning iz dı HELtiıst HEbıt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'healthy' sıfatı en üstünlük derecesinde '-iest' alarak 'the healthiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'healthy' drop the '-y' and take '-iest' ('the healthiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'healthy', змінюють '-y' на '-iest' ('the healthiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen '-y' Sıfatı (my friendliest ...)",
+  tr: "Yeni sınıf arkadaşım, okulumuzdaki en cana yakın kişidir.",
+  ua: "Мій нови́й однокла́сник — мій найприві́тніший знайо́мий у на́шій шко́лі.",
+  uaPron: "miy noVIY odnoKLASnık — miy nayprıVİTnişıy znaYOmıy u NAşiy ŞKOli",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My new classmate is my the friendliest person at our school.",
+      pron: "may nyuu KLESmeyt iz may dı FRENDliıst PÖRsın et aur skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my friendliest'tır."
+    },
+    {
+      en: "My new classmate is my friendliest person at our school.",
+      pron: "may nyuu KLESmeyt iz may FRENDliıst PÖRsın et aur skuul",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My new classmate is my friendlyest person at our school.",
+      pron: "may nyuu KLESmeyt iz may FRENDliıst PÖRsın et aur skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('friendliest')."
+    },
+    {
+      en: "My new classmate is my most friendliest person at our school.",
+      pron: "may nyuu KLESmeyt iz may moust FRENDliıst PÖRsın et aur skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'friendliest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My new classmate is friendlier than my old roommate.",
+      pron: "may nyuu KLESmeyt iz FRENDliır den may ould RUUMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak okuldaki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Friendly' sıfatı '-iest' alarak 'friendliest' olur; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my friendliest person').",
+  expEN: "'Friendly' changes '-y' to '-iest' ('friendliest'); omit 'the' after a possessive adjective like 'my' ('my friendliest').",
+  expUA: "У прикметнику 'friendly' '-y' змінюється на '-iest' ('friendliest'); після 'my' артикль 'the' опускається."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Çarşamba sabahları küçük bakkal, mahallemizdeki en az kalabalık mağazadır.",
+  ua: "Щосереди́ вра́нці мале́нький продукто́вий магази́н — найме́нш лю́дна крамни́ця в на́шому райо́ні.",
+  uaPron: "şçosereDI VRANtsi maLENkıy produkTOvıy mahaZIN — nayMENŞ LYUDna kramNItsya v NAşomu raYOni",
+  correctIndex: 3,
+  options: [
+    {
+      en: "On Wednesday mornings, the small grocery store is the less crowded shop in our neighborhood.",
+      pron: "aan VENZdey MOORningz, dı smool GROUsıri stoor iz dı les KRAUdıd şap in aur NEYbırhud",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Mahalledeki tüm mağazalar arasında en üstünlük bildirilirken 'less' değil, 'the least' kullanılır."
+    },
+    {
+      en: "On Wednesday mornings, the small grocery store is least crowded shop in our neighborhood.",
+      pron: "aan VENZdey MOORningz, dı smool GROUsıri stoor iz liist KRAUdıd şap in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On Wednesday mornings, the small grocery store is the least crowdedest shop in our neighborhood.",
+      pron: "aan VENZdey MOORningz, dı smool GROUsıri stoor iz dı liist KRAUdıdıst şap in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-est' almaz."
+    },
+    {
+      en: "On Wednesday mornings, the small grocery store is the least crowded shop in our neighborhood.",
+      pron: "aan VENZdey MOORningz, dı smool GROUsıri stoor iz dı liist KRAUdıd şap in aur NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On Wednesday mornings, the small grocery store is the most crowded shop in our neighborhood.",
+      pron: "aan VENZdey MOORningz, dı smool GROUsıri stoor iz dı moust KRAUdıd şap in aur NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az kalabalık değil, en kalabalık mağaza olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük yoğunluk derecesini anlatmak için 'the least + yalın sıfat' (the least crowded) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least crowded) to show the lowest degree in a group.",
+  expUA: "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Rüzgarlı havalarda kurye, şehir merkezindeki herkes arasında en dikkatli şekilde araba kullanır.",
+  ua: "У вітряну́ пого́ду кур'є́р керу́є авто́м найобере́жніше сере́д усіх у це́нтрі мі́ста.",
+  uaPron: "u vitryaNU poHOdu kurYER keRUye avTOM nayobeREJnişe seRED uSİH u TSENtri MİSta",
+  correctIndex: 0,
+  options: [
+    {
+      en: "In windy weather, the delivery person drives the most carefully of everyone downtown.",
+      pron: "in VİNdi VEdır, dı diLİvıri PÖRsın drayvz dı moust KERfıli ov EVrivan daunTAUN",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "In windy weather, the delivery person drives the most careful of everyone downtown.",
+      pron: "in VİNdi VEdır, dı diLİvıri PÖRsın drayvz dı moust KERfıl ov EVrivan daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "In windy weather, the delivery person drives the carefulliest of everyone downtown.",
+      pron: "in VİNdi VEdır, dı diLİvıri PÖRsın drayvz dı KERfıliıst ov EVrivan daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most carefully' ile kurulur."
+    },
+    {
+      en: "In windy weather, the delivery person drives most carefully of everyone downtown.",
+      pron: "in VİNdi VEdır, dı diLİvıri PÖRsın drayvz moust KERfıli ov EVrivan daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "In windy weather, the delivery person drives more carefully than the tourists downtown.",
+      pron: "in VİNdi VEdır, dı diLİvıri PÖRsın drayvz moor KERfıli den dı TUUrists daunTAUN",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak şehir merkezindeki herkesi değil, yalnızca iki grubu kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('drives') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most carefully').",
+  expEN: "Use 'the most + adverb' (the most carefully) to show the highest degree of how an action ('drives') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 10 (SORULAR: 46 - 50)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Hafta içi otobüs bileti, şehirde seyahat etmenin en ucuz yoludur.",
+  ua: "Квито́к на авто́бус у бу́дній день — найдеше́вший спо́сіб подорожува́ти мі́стом.",
+  uaPron: "kvıTOK na avTObus u BUDniy den — naydeŞEVşıy SPOsib podorojuVAtı MİStom",
+  correctIndex: 3,
+  options: [
+    {
+      en: "A weekday bus ticket is the most cheap way to travel around the city.",
+      pron: "ı VİİKdey bas Tİkıt iz dı moust çiip vey tı TREvıl ıRAUND dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'cheap' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the cheapest')."
+    },
+    {
+      en: "A weekday bus ticket is cheapest way to travel around the city.",
+      pron: "ı VİİKdey bas Tİkıt iz Çİİpıst vey tı TREvıl ıRAUND dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "A weekday bus ticket is the most cheapest way to travel around the city.",
+      pron: "ı VİİKdey bas Tİkıt iz dı moust Çİİpıst vey tı TREvıl ıRAUND dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'cheapest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "A weekday bus ticket is the cheapest way to travel around the city.",
+      pron: "ı VİİKdey bas Tİkıt iz dı Çİİpıst vey tı TREvıl ıRAUND dı Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "A weekday bus ticket is cheaper than a flight ticket.",
+      pron: "ı VİİKdey bas Tİkıt iz Çİİpır den ı flayt Tİkıt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak şehirdeki tüm seçenekleri değil, yalnızca iki bileti kıyaslar."
+    }
+  ],
+  expTR: "Tek heceli 'cheap' sıfatıyla bir grup ulaşım seçeneği içindeki en düşük ücreti belirtirken 'the + sıfat-est' (the cheapest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'cheap' ('the cheapest') to show the lowest price in a group.",
+  expUA: "До односкладового прикметника 'cheap' додається артикль 'the' і закінчення '-est' ('the cheapest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Sıcak bir havuzda yüzmek, yeni başlayanlar için en kolay egzersizdir.",
+  ua: "Пла́вання в те́плому басе́йні — найле́гша впра́ва для початкі́вців.",
+  uaPron: "PLAvannya v TEPlomu baSEYni — nayLEHşa VPRAva dlya poçatKİVtsiv",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Swimming in a warm pool is the easyest exercise for beginners.",
+      pron: "SVİming in ı voorm puul iz di İİziıst EKsırsayz for biGİnırz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('easiest')."
+    },
+    {
+      en: "Swimming in a warm pool is the easiest exercise for beginners.",
+      pron: "SVİming in ı voorm puul iz di İİziıst EKsırsayz for biGİnırz",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Swimming in a warm pool is the most easiest exercise for beginners.",
+      pron: "SVİming in ı voorm puul iz dı moust İİziıst EKsırsayz for biGİnırz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'easiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Swimming in a warm pool is easiest exercise for beginners.",
+      pron: "SVİming in ı voorm puul iz İİziıst EKsırsayz for biGİnırz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Swimming in a warm pool is easier than running in the snow.",
+      pron: "SVİming in ı voorm puul iz İİziır den RAning in dı snou",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm egzersizleri değil, yalnızca iki sporu kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'easy' sıfatı en üstünlük derecesinde '-iest' alarak 'the easiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'easy' drop the '-y' and take '-iest' ('the easiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'easy', змінюють '-y' на '-iest' ('the easiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my best ...)",
+  tr: "Kız yeğenim, ailemizdeki en iyi arkadaşımdır.",
+  ua: "Моя́ племі́нниця — моя́ найкра́ща по́друга в на́шій роди́ні.",
+  uaPron: "moYA pleMİNnıtsya — moYA nayKRAşça POdruha v NAşiy roDIni",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My niece is my the best friend in our family.",
+      pron: "may niis iz may dı best frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my best'tir."
+    },
+    {
+      en: "My niece is my goodest friend in our family.",
+      pron: "may niis iz may GUdıst frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'best' olur."
+    },
+    {
+      en: "My niece is my most best friend in our family.",
+      pron: "may niis iz may moust best frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'best' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My niece is a better friend than my neighbor.",
+      pron: "may niis iz ı BEtır frend den may NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ailedeki tüm kişileri değil, yalnızca iki kişiyi kıyaslar."
+    },
+    {
+      en: "My niece is my best friend in our family.",
+      pron: "may niis iz may best frend in aur FEMıli",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Good' düzensiz sıfatının en üstünlük hali 'best'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my best friend').",
+  expEN: "The superlative of 'good' is 'best'; omit 'the' after a possessive adjective like 'my' ('my best friend').",
+  expUA: "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best friend')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu küçük yastık, yatak odamdaki en az pahalı eşyadır.",
+  ua: "Ця мале́нька поду́шка — найме́нш доро́га річ у мої́й спа́льні.",
+  uaPron: "tsya maLENka poDUŞka — nayMENŞ doroHA riç u moYİY SPALni",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This small pillow is the least expensive item in my bedroom.",
+      pron: "dis smool Pİlou iz dı liist ikSPENsiv AYtım in may BEDruum",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This small pillow is the less expensive item in my bedroom.",
+      pron: "dis smool Pİlou iz dı les ikSPENsiv AYtım in may BEDruum",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki eşya değil yatak odasındaki tüm eşyalar kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This small pillow is least expensive item in my bedroom.",
+      pron: "dis smool Pİlou iz liist ikSPENsiv AYtım in may BEDruum",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This small pillow is the least expensivest item in my bedroom.",
+      pron: "dis smool Pİlou iz dı liist ikSPENsivıst AYtım in may BEDruum",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "This small pillow is the most expensive item in my bedroom.",
+      pron: "dis smool Pİlou iz dı moust ikSPENsiv AYtım in may BEDruum",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı eşya olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük fiyat düzeyini belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest price degree in a group.",
+  expUA: "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Kalabalık tren istasyonunda güvenlik görevlisi, herkes arasında en nazik şekilde konuşur.",
+  ua: "На лю́дному залізни́чному вокза́лі охоро́нець говори́ть найвві́чливіше сере́д усіх.",
+  uaPron: "na LYUDnomu zalizNIÇnomu vokZAli ohoROnets hoVOrit nayvVİÇlıvişe seRED uSİH",
+  correctIndex: 2,
+  options: [
+    {
+      en: "At the crowded train station, the security guard speaks the most polite of everyone.",
+      pron: "et dı KRAUdıd treyn STEYşın, dı siKYUUrıti gaard spiiks dı moust pıLAYt ov EVrivan",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'speaks' fiilini nitelemek için sıfat ('polite') değil, zarf ('politely') kullanılmalıdır."
+    },
+    {
+      en: "At the crowded train station, the security guard speaks the politeliest of everyone.",
+      pron: "et dı KRAUdıd treyn STEYşın, dı siKYUUrıti gaard spiiks dı pıLAYtliıst ov EVrivan",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most politely' ile kurulur."
+    },
+    {
+      en: "At the crowded train station, the security guard speaks the most politely of everyone.",
+      pron: "et dı KRAUdıd treyn STEYşın, dı siKYUUrıti gaard spiiks dı moust pıLAYtli ov EVrivan",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "At the crowded train station, the security guard speaks most politely of everyone.",
+      pron: "et dı KRAUdıd treyn STEYşın, dı siKYUUrıti gaard spiiks moust pıLAYtli ov EVrivan",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "At the crowded train station, the security guard speaks more politely than the angry tourist.",
+      pron: "et dı KRAUdıd treyn STEYşın, dı siKYUUrıti gaard spiiks moor pıLAYtli den di ENGgri TUUrıst",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak istasyondaki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('speaks') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most politely').",
+  expEN: "Use 'the most + adverb' (the most politely) to show the highest degree of how an action ('speaks') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('speaks') перед прислівниками на '-ly' вживається 'the most' ('the most politely')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 11 (SORULAR: 51 - 55)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
+  tr: "Yeni uçak, uzun bir uçuş için en rahat seçenektir.",
+  ua: "Нови́й літа́к — найкомфортні́ший варіа́нт для трива́лого перельо́ту.",
+  uaPron: "noVIY liTAK — naykomFORTnişıy variANT dlya trıVAloho pereLYOtu",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The new airplane is the comfortablest option for a long flight.",
+      pron: "dı nyuu ERpleyn iz dı KAMfırtıbılıst APşın for ı long flayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-est' almaz; önüne 'the most' getirilmelidir."
+    },
+    {
+      en: "The new airplane is the most comfortable option for a long flight.",
+      pron: "dı nyuu ERpleyn iz dı moust KAMfırtıbıl APşın for ı long flayt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The new airplane is the more comfortable option for a long flight.",
+      pron: "dı nyuu ERpleyn iz dı moor KAMfırtıbıl APşın for ı long flayt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Tüm ulaşım seçenekleri arasında en üstünlük bildirilirken 'more' değil, 'the most' kullanılır."
+    },
+    {
+      en: "The new airplane is most comfortable option for a long flight.",
+      pron: "dı nyuu ERpleyn iz moust KAMfırtıbıl APşın for ı long flayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The new airplane is the most comfortably option for a long flight.",
+      pron: "dı nyuu ERpleyn iz dı moust KAMfırtıbli APşın for ı long flayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'option' ismini nitelemek için zarf ('comfortably') değil, sıfat ('comfortable') gerekir."
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatıyla bir grup içindeki en üstün özelliği anlatırken 'the most + sıfat' (the most comfortable) kalıbı kullanılır.",
+  expEN: "Use 'the most + adjective' (the most comfortable) with multi-syllable adjectives to show the highest degree in a group.",
+  expUA: "З багатоскладовими прикметниками для найвищого ступеня вживається 'the most + прикметник' (the most comfortable)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Her sabah taze meyve yemek, sporcular için en sağlıklı kahvaltıdır.",
+  ua: "Ї́сти сві́жі фру́кти щора́нку — найкори́сніший сніда́нок для спортсме́нів.",
+  uaPron: "Yİstı SVİji FRUKtı şçoRANku — naykoRISnişıy sniDAnok dlya sportsMEniv",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Eating fresh fruit every morning is the healthyest breakfast for athletes.",
+      pron: "İİting freş fruut EVri MOORning iz dı HELtiıst BREKfıst for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('healthiest')."
+    },
+    {
+      en: "Eating fresh fruit every morning is the most healthiest breakfast for athletes.",
+      pron: "İİting freş fruut EVri MOORning iz dı moust HELtiıst BREKfıst for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'healthiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Eating fresh fruit every morning is healthiest breakfast for athletes.",
+      pron: "İİting freş fruut EVri MOORning iz HELtiıst BREKfıst for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Eating fresh fruit every morning is healthier than eating sweet cookies.",
+      pron: "İİting freş fruut EVri MOORning iz HELtiır den İİting sviit KUkiz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm kahvaltıları değil, yalnızca iki yiyeceği kıyaslar."
+    },
+    {
+      en: "Eating fresh fruit every morning is the healthiest breakfast for athletes.",
+      pron: "İİting freş fruut EVri MOORning iz dı HELtiıst BREKfıst for ETliits",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'healthy' sıfatı en üstünlük derecesinde '-iest' alarak 'the healthiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'healthy' drop the '-y' and take '-iest' ('the healthiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'healthy', змінюють '-y' на '-iest' ('the healthiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen '-y' Sıfatı (my friendliest ...)",
+  tr: "İş arkadaşım, ofisimizdeki en cana yakın kişidir.",
+  ua: "Мій коле́га — мій найприві́тніший знайо́мий у на́шому о́фісі.",
+  uaPron: "miy koLEha — miy nayprıVİTnişıy znaYOmıy u NAşomu Ofisi",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My coworker is my friendliest person in our office.",
+      pron: "may KOUvörkır iz may FRENDliıst PÖRsın in aur OOfıs",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My coworker is my the friendliest person in our office.",
+      pron: "may KOUvörkır iz may dı FRENDliıst PÖRsın in aur OOfıs",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my friendliest'tır."
+    },
+    {
+      en: "My coworker is my friendlyest person in our office.",
+      pron: "may KOUvörkır iz may FRENDliıst PÖRsın in aur OOfıs",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('friendliest')."
+    },
+    {
+      en: "My coworker is my most friendliest person in our office.",
+      pron: "may KOUvörkır iz may moust FRENDliıst PÖRsın in aur OOfıs",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'friendliest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My coworker is friendlier than our new neighbor.",
+      pron: "may KOUvörkır iz FRENDliır den aur nyuu NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ofisteki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Friendly' sıfatı '-iest' alarak 'friendliest' olur; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my friendliest person').",
+  expEN: "'Friendly' changes '-y' to '-iest' ('friendliest'); omit 'the' after a possessive adjective like 'my' ('my friendliest').",
+  expUA: "У прикметнику 'friendly' '-y' змінюється на '-iest' ('friendliest'); після 'my' артикль 'the' опускається."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Perşembe sabahları küçük kitapçı, alışveriş merkezindeki en az kalabalık mağazadır.",
+  ua: "Щочетверга́ вра́нці мале́нька книга́рня — найме́нш лю́дна крамни́ця в торго́вому це́нтрі.",
+  uaPron: "şçoçetverHA VRANtsi maLENka knıHARnya — nayMENŞ LYUDna kramNItsya v torHOvomu TSENtri",
+  correctIndex: 2,
+  options: [
+    {
+      en: "On Thursday mornings, the small bookstore is the less crowded shop in the shopping mall.",
+      pron: "aan TÖRZdey MOORningz, dı smool BUKstoor iz dı les KRAUdıd şap in dı ŞAping mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Alışveriş merkezindeki tüm mağazalar arasında en üstünlük bildirilirken 'less' değil, 'the least' kullanılır."
+    },
+    {
+      en: "On Thursday mornings, the small bookstore is least crowded shop in the shopping mall.",
+      pron: "aan TÖRZdey MOORningz, dı smool BUKstoor iz liist KRAUdıd şap in dı ŞAping mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On Thursday mornings, the small bookstore is the least crowded shop in the shopping mall.",
+      pron: "aan TÖRZdey MOORningz, dı smool BUKstoor iz dı liist KRAUdıd şap in dı ŞAping mool",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On Thursday mornings, the small bookstore is the least crowdedest shop in the shopping mall.",
+      pron: "aan TÖRZdey MOORningz, dı smool BUKstoor iz dı liist KRAUdıdıst şap in dı ŞAping mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-est' almaz."
+    },
+    {
+      en: "On Thursday mornings, the small bookstore is the most crowded shop in the shopping mall.",
+      pron: "aan TÖRZdey MOORningz, dı smool BUKstoor iz dı moust KRAUdıd şap in dı ŞAping mool",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az kalabalık değil, en kalabalık mağaza olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük yoğunluk derecesini anlatmak için 'the least + yalın sıfat' (the least crowded) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least crowded) to show the lowest degree in a group.",
+  expUA: "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Şiddetli yağmur sırasında şoför, şehirdeki herkes arasında en dikkatli şekilde araba kullanır.",
+  ua: "Під час си́льного дощу́ воді́й керу́є авто́м найобере́жніше сере́д усіх у мі́сті.",
+  uaPron: "pid ças SILnoho doşÇU voDİY keRUye avTOM nayobeREJnişe seRED uSİH u MİSti",
+  correctIndex: 3,
+  options: [
+    {
+      en: "During heavy rain, the driver drives the most careful of everyone in the city.",
+      pron: "DYUUring HEvi reyn, dı DRAYvır drayvz dı moust KERfıl ov EVrivan in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "During heavy rain, the driver drives the carefulliest of everyone in the city.",
+      pron: "DYUUring HEvi reyn, dı DRAYvır drayvz dı KERfıliıst ov EVrivan in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most carefully' ile kurulur."
+    },
+    {
+      en: "During heavy rain, the driver drives most carefully of everyone in the city.",
+      pron: "DYUUring HEvi reyn, dı DRAYvır drayvz moust KERfıli ov EVrivan in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "During heavy rain, the driver drives the most carefully of everyone in the city.",
+      pron: "DYUUring HEvi reyn, dı DRAYvır drayvz dı moust KERfıli ov EVrivan in dı Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "During heavy rain, the driver drives more carefully than the tourists in the city.",
+      pron: "DYUUring HEvi reyn, dı DRAYvır drayvz moor KERfıli den dı TUUrists in dı Sİti",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak şehirdeki herkesi değil, yalnızca iki grubu kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('drives') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most carefully').",
+  expEN: "Use 'the most + adverb' (the most carefully) to show the highest degree of how an action ('drives') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 12 (SORULAR: 56 - 60)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Sabah saat sekizde ana tren istasyonu, şehirdeki en yoğun yerdir.",
+  ua: "О восьмій ра́нку головни́й залізни́чний вокза́л — найзаванта́женіше мі́сце в мі́сті.",
+  uaPron: "o VOSmiy RANku holovNIY zalizNIÇnıy vokZAL — nayzavanTAjenişe MİStse v MİSti",
+  correctIndex: 4,
+  options: [
+    {
+      en: "At eight in the morning, the main train station is the busyest place in the city.",
+      pron: "et eyt in dı MOORning, dı meyn treyn STEYşın iz dı Bİziıst pleys in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('busiest')."
+    },
+    {
+      en: "At eight in the morning, the main train station is the most busiest place in the city.",
+      pron: "et eyt in dı MOORning, dı meyn treyn STEYşın iz dı moust Bİziıst pleys in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'busiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "At eight in the morning, the main train station is busiest place in the city.",
+      pron: "et eyt in dı MOORning, dı meyn treyn STEYşın iz Bİziıst pleys in dı Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "At eight in the morning, the main train station is busier than the local bus stop.",
+      pron: "et eyt in dı MOORning, dı meyn treyn iz Bİziır den dı LOUkıl bas stap",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak şehirdeki tüm yerleri değil, yalnızca iki yeri kıyaslar."
+    },
+    {
+      en: "At eight in the morning, the main train station is the busiest place in the city.",
+      pron: "et eyt in dı MOORning, dı meyn treyn STEYşın iz dı Bİziıst pleys in dı Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'busy' sıfatı en üstünlük derecesinde '-iest' alarak 'the busiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'busy' drop the '-y' and take '-iest' ('the busiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'busy', змінюють '-y' на '-iest' ('the busiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Ağabeyim, yerel spor kulübümüzdeki en güçlü tenis oyuncusudur.",
+  ua: "Мій ста́рший брат — найсильні́ший теніси́ст у на́шому місце́вому спорти́вному клу́бі.",
+  uaPron: "miy STARşıy brat — naysılNİşıy teniSIST u NAşomu misTSEvomu sporTIVnomu KLUbi",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My older brother is the most strong tennis player in our local sports club.",
+      pron: "may OULdır BRAdır iz dı moust strong TEnıs PLEYır in aur LOUkıl spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the strongest')."
+    },
+    {
+      en: "My older brother is the strongest tennis player in our local sports club.",
+      pron: "may OULdır BRAdır iz dı STRONGgıst TEnıs PLEYır in aur LOUkıl spoorts klab",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My older brother is strongest tennis player in our local sports club.",
+      pron: "may OULdır BRAdır iz STRONGgıst TEnıs PLEYır in aur LOUkıl spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "My older brother is the most strongest tennis player in our local sports club.",
+      pron: "may OULdır BRAdır iz dı moust STRONGgıst TEnıs PLEYır in aur LOUkıl spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'strongest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My older brother is stronger than his teammate on the court.",
+      pron: "may OULdır BRAdır iz STRONGgır den hiz TİİMmeyt aan dı koort",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak kulüpteki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatıyla bir grup içindeki en üstün fiziksel gücü anlatırken 'the + sıfat-est' (the strongest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'strong' ('the strongest') to show the highest degree in a group.",
+  expUA: "До односкладового прикметника 'strong' додається артикль 'the' і закінчення '-est' ('the strongest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my best ...)",
+  tr: "Eski komşumuz, mahallemizdeki en iyi arkadaşımdır.",
+  ua: "Наш ста́рий сусі́д — мій найкра́щий друг у на́шому райо́ні.",
+  uaPron: "naş STAriy suSİD — miy nayKRAşçıy druh u NAşomu raYOni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Our old neighbor is my the best friend in our neighborhood.",
+      pron: "aur ould NEYbır iz may dı best frend in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my best'tir."
+    },
+    {
+      en: "Our old neighbor is my goodest friend in our neighborhood.",
+      pron: "aur ould NEYbır iz may GUdıst frend in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'best' olur."
+    },
+    {
+      en: "Our old neighbor is my best friend in our neighborhood.",
+      pron: "aur ould NEYbır iz may best frend in aur NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Our old neighbor is my most best friend in our neighborhood.",
+      pron: "aur ould NEYbır iz may moust best frend in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'best' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Our old neighbor is a better friend than my cousin.",
+      pron: "aur ould NEYbır iz ı BEtır frend den may KAzın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak mahalledeki tüm kişileri değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Good' düzensiz sıfatının en üstünlük hali 'best'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my best friend').",
+  expEN: "The superlative of 'good' is 'best'; omit 'the' after a possessive adjective like 'my' ('my best friend').",
+  expUA: "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best friend')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu küçük plastik kase, mutfaktaki en az pahalı üründür.",
+  ua: "Ця мале́нька пла́стикова ми́ска — найме́нш доро́гий това́р на ку́хні.",
+  uaPron: "tsya maLENka PLAstıkova MISka — nayMENŞ doroHIY toVAR na KUHni",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This small plastic bowl is the least expensive item in the kitchen.",
+      pron: "dis smool PLEStik boul iz dı liist ikSPENsiv AYtım in dı Kİçın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This small plastic bowl is the less expensive item in the kitchen.",
+      pron: "dis smool PLEStik boul iz dı les ikSPENsiv AYtım in dı Kİçın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki eşya değil mutfaktaki tüm ürünler kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This small plastic bowl is least expensive item in the kitchen.",
+      pron: "dis smool PLEStik boul iz liist ikSPENsiv AYtım in dı Kİçın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This small plastic bowl is the least expensivest item in the kitchen.",
+      pron: "dis smool PLEStik boul iz dı liist ikSPENsivıst AYtım in dı Kİçın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "This small plastic bowl is the most expensive item in the kitchen.",
+      pron: "dis smool PLEStik boul iz dı moust ikSPENsiv AYtım in dı Kİçın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı ürün olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük fiyat düzeyini belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest price degree in a group.",
+  expUA: "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
+  tr: "Pazar günkü soğuk yağmur, tatilimizdeki en kötü havaydı.",
+  ua: "Холо́дний дощ у неді́лю був найгі́ршою пого́дою під час на́шої відпу́стки.",
+  uaPron: "hoLODnıy doşç u neDİlyu buv nayHİRşoyu poHOdoyu pid ças NAşoyi vidPUSTkı",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The cold rain on Sunday was the baddest weather of our vacation.",
+      pron: "dı kould reyn aan SANdey vaz dı BEdıst VEdır ov aur veyKEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'the worst' olur."
+    },
+    {
+      en: "The cold rain on Sunday was the worse weather of our vacation.",
+      pron: "dı kould reyn aan SANdey vaz dı vörs VEdır ov aur veyKEYşın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki gün değil tatilin tamamı kıyaslandığı için 'worse' değil, 'the worst' gerekir."
+    },
+    {
+      en: "The cold rain on Sunday was worst weather of our vacation.",
+      pron: "dı kould reyn aan SANdey vaz vörst VEdır ov aur veyKEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'worst' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The cold rain on Sunday was the worst weather of our vacation.",
+      pron: "dı kould reyn aan SANdey vaz dı vörst VEdır ov aur veyKEYşın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The cold rain on Sunday was the most worst weather of our vacation.",
+      pron: "dı kould reyn aan SANdey vaz dı moust vörst VEdır ov aur veyKEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'worst' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; bir zaman dilimi içindeki en kötü durumu anlatırken 'the worst' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its superlative form is 'the worst' (not 'the baddest' or 'the most worst').",
+  expUA: "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 13 (SORULAR: 61 - 65)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (far → the furthest)",
+  tr: "Göl kenarındaki kamp alanı, şehir merkezine bölgemizdeki en uzak yerdir.",
+  ua: "Ке́мпінг бі́ля о́зера — найві́ддаленіше мі́сце від це́нтру мі́ста в на́шому райо́ні.",
+  uaPron: "KEMpinh Bİlya Ozera — nayvidDAlenişe MİStse vid TSENtru MİSta v NAşomu raYOni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The campsite by the lake is the farest place from downtown in our area.",
+      pron: "dı KEMPsite bay dı leyk iz dı FAArıst pleys fram daunTAUN in aur Eriı",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; '-est' alarak 'farest' olmaz, 'the furthest' veya 'the farthest' kullanılır."
+    },
+    {
+      en: "The campsite by the lake is furthest place from downtown in our area.",
+      pron: "dı KEMPsite bay dı leyk iz FÖRdıst pleys fram daunTAUN in aur Eriı",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The campsite by the lake is the furthest place from downtown in our area.",
+      pron: "dı KEMPsite bay dı leyk iz dı FÖRdıst pleys fram daunTAUN in aur Eriı",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The campsite by the lake is the most furthest place from downtown in our area.",
+      pron: "dı KEMPsite bay dı leyk iz dı moust FÖRdıst pleys fram daunTAUN in aur Eriı",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'furthest' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "The campsite by the lake is further from downtown than the new train station.",
+      pron: "dı KEMPsite bay dı leyk iz FÖRdır fram daunTAUN den dı nyuu treyn STEYşın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak bölgedeki tüm yerleri değil, yalnızca iki noktayı kıyaslar."
+    }
+  ],
+  expTR: "'Far' düzensiz bir sıfattır; bir bölge veya grup içindeki en uzak mesafeyi belirtirken 'the furthest' (veya 'the farthest') kalıbı kullanılır.",
+  expEN: "'Far' is an irregular adjective; use 'the furthest' (or 'the farthest') to show the greatest distance in an area.",
+  expUA: "'Far' — неправильний прикметник; для найвищого ступеня відстані в районі вживається 'the furthest'."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Sabahları parkta koşmak, genç sporcular için en sağlıklı alışkanlıktır.",
+  ua: "Бі́гати в па́рку вра́нці — найкори́сніша зви́чка для молоди́х спортсме́нів.",
+  uaPron: "Bİhatı v PARku VRANtsi — naykoRISnişa ZVIçka dlya moloDIH sportsMEniv",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Running in the park in the morning is the healthiest habit for young athletes.",
+      pron: "RAning in dı paark in dı MOORning iz dı HELtiıst HEbıt for yang ETliits",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Running in the park in the morning is the healthyest habit for young athletes.",
+      pron: "RAning in dı paark in dı MOORning iz dı HELtiıst HEbıt for yang ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('healthiest')."
+    },
+    {
+      en: "Running in the park in the morning is the most healthiest habit for young athletes.",
+      pron: "RAning in dı paark in dı MOORning iz dı moust HELtiıst HEbıt for yang ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'healthiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Running in the park in the morning is healthiest habit for young athletes.",
+      pron: "RAning in dı paark in dı MOORning iz HELtiıst HEbıt for yang ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Running in the park in the morning is healthier than watching TV all day.",
+      pron: "RAning in dı paark in dı MOORning iz HELtiır den VAçing tii-vii ool dey",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm alışkanlıkları değil, yalnızca iki aktiviteyi kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'healthy' sıfatı en üstünlük derecesinde '-iest' alarak 'the healthiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'healthy' drop the '-y' and take '-iest' ('the healthiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'healthy', змінюють '-y' на '-iest' ('the healthiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my closest ...)",
+  tr: "Kız kardeşim, ailemizdeki en yakın sırdaşımdır.",
+  ua: "Моя́ сестра́ — моя́ найбли́жча по́друга в на́шій роди́ні.",
+  uaPron: "moYA seSTRA — moYA nayBLIJça POdruha v NAşiy roDIni",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My sister is my the closest friend in our family.",
+      pron: "may SİStır iz may dı KLOUzıst frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my closest'tır."
+    },
+    {
+      en: "My sister is my most closest friend in our family.",
+      pron: "may SİStır iz may moust KLOUzıst frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: Tek heceli 'close' sıfatı '-st' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My sister is my closeest friend in our family.",
+      pron: "may SİStır iz may KLOUzıst frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Sonu '-e' harfiyle biten 'close' sıfatına yalnızca '-st' eklenir; ikinci bir 'e' yazılmaz ('closest')."
+    },
+    {
+      en: "My sister is my closest friend in our family.",
+      pron: "may SİStır iz may KLOUzıst frend in aur FEMıli",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My sister is a closer friend than my coworker.",
+      pron: "may SİStır iz ı KLOUzır frend den may KOUvörkır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ailedeki tüm kişileri değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Sonu '-e' ile biten 'close' sıfatının en üstünlük hali 'closest'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my closest friend').",
+  expEN: "The superlative of 'close' is 'closest'; omit 'the' after a possessive adjective like 'my' ('my closest friend').",
+  expUA: "Найвищий ступінь від 'close' — 'closest'; після присвійного займенника 'my' артикль 'the' опускається ('my closest friend')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Cuma sabahları küçük manav, caddedeki en az kalabalık dükkandır.",
+  ua: "Щоп'я́тниці вра́нці мале́нька овоче́ва крамни́ця — найме́нш лю́дний магази́н на ву́лиці.",
+  uaPron: "şçopYATnıtsi VRANtsi maLENka ovoÇEva kramNItsya — nayMENŞ LYUDnıy mahaZIN na VUlıtsi",
+  correctIndex: 4,
+  options: [
+    {
+      en: "On Friday mornings, the small fruit shop is the less crowded store on the street.",
+      pron: "aan FRAYdey MOORningz, dı smool fruut şap iz dı les KRAUdıd stoor aan dı striit",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Caddedeki tüm mağazalar arasında en üstünlük bildirilirken 'less' değil, 'the least' kullanılır."
+    },
+    {
+      en: "On Friday mornings, the small fruit shop is least crowded store on the street.",
+      pron: "aan FRAYdey MOORningz, dı smool fruut şap iz liist KRAUdıd stoor aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On Friday mornings, the small fruit shop is the least crowdedest store on the street.",
+      pron: "aan FRAYdey MOORningz, dı smool fruut şap iz dı liist KRAUdıdıst stoor aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-est' almaz."
+    },
+    {
+      en: "On Friday mornings, the small fruit shop is the most crowded store on the street.",
+      pron: "aan FRAYdey MOORningz, dı smool fruut şap iz dı moust KRAUdıd stoor aan dı striit",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az kalabalık değil, en kalabalık dükkan olduğunu söyler."
+    },
+    {
+      en: "On Friday mornings, the small fruit shop is the least crowded store on the street.",
+      pron: "aan FRAYdey MOORningz, dı smool fruut şap iz dı liist KRAUdıd stoor aan dı striit",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük yoğunluk derecesini anlatmak için 'the least + yalın sıfat' (the least crowded) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least crowded) to show the lowest degree in a group.",
+  expUA: "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Soğuk kış günlerinde taksi şoförü, mahalledeki herkes arasında en dikkatli şekilde araba kullanır.",
+  ua: "У холо́дні зимо́ві дні воді́й таксі́ керу́є авто́м найобере́жніше сере́д усіх у райо́ні.",
+  uaPron: "u hoLODni zıMOvi dni voDİY takSİ keRUye avTOM nayobeREJnişe seRED uSİH u raYOni",
+  correctIndex: 1,
+  options: [
+    {
+      en: "On cold winter days, the taxi driver drives the most careful of everyone in the neighborhood.",
+      pron: "aan kould VİNtır deyz, dı TEKsi DRAYvır drayvz dı moust KERfıl ov EVrivan in dı NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "On cold winter days, the taxi driver drives the most carefully of everyone in the neighborhood.",
+      pron: "aan kould VİNtır deyz, dı TEKsi DRAYvır drayvz dı moust KERfıli ov EVrivan in dı NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On cold winter days, the taxi driver drives the carefulliest of everyone in the neighborhood.",
+      pron: "aan kould VİNtır deyz, dı TEKsi DRAYvır drayvz dı KERfıliıst ov EVrivan in dı NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most carefully' ile kurulur."
+    },
+    {
+      en: "On cold winter days, the taxi driver drives most carefully of everyone in the neighborhood.",
+      pron: "aan kould VİNtır deyz, dı TEKsi DRAYvır drayvz moust KERfıli ov EVrivan in dı NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On cold winter days, the taxi driver drives more carefully than the young tourists.",
+      pron: "aan kould VİNtır deyz, dı TEKsi DRAYvır drayvz moor KERfıli den dı yang TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak mahalledeki herkesi değil, yalnızca iki grubu kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('drives') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most carefully').",
+  expEN: "Use 'the most + adverb' (the most carefully) to show the highest degree of how an action ('drives') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 14 (SORULAR: 66 - 70)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (safe → the safest)",
+  tr: "Şehir metrosu, gece geç saatlerde eve gitmenin en güvenli yoludur.",
+  ua: "Міське́ метро́ — найбезпечні́ший спо́сіб діста́тися додо́му пі́зно вве́чері.",
+  uaPron: "misKE metRO — naybezPEÇnişıy SPOsib disTAtısya doDOmu PİZno vVEçeri",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The city subway is the most safe way to go home late at night.",
+      pron: "dı Sİti SABvey iz dı moust seyf vey tı gou houm leyt et nayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'safe' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-st' eklenir ('the safest')."
+    },
+    {
+      en: "The city subway is safest way to go home late at night.",
+      pron: "dı Sİti SABvey iz SEYfıst vey tı gou houm leyt et nayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The city subway is the most safest way to go home late at night.",
+      pron: "dı Sİti SABvey iz dı moust SEYfıst vey tı gou houm leyt et nayt",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'safest' zaten '-st' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "The city subway is safer than walking alone late at night.",
+      pron: "dı Sİti SABvey iz SEYfır den VOoking ıLOUN leyt et nayt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm ulaşım yolları içindeki en güvenlisini değil, yalnızca iki seçeneği kıyaslar."
+    },
+    {
+      en: "The city subway is the safest way to go home late at night.",
+      pron: "dı Sİti SABvey iz dı SEYfıst vey tı gou houm leyt et nayt",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Sonu '-e' harfiyle biten tek heceli 'safe' sıfatı en üstünlük derecesinde yalnızca '-st' alarak 'the safest' biçimine dönüşür.",
+  expEN: "Add '-st' with 'the' to the one-syllable adjective 'safe' ending in '-e' ('the safest') to show the highest degree.",
+  expUA: "До односкладового прикметника 'safe', що закінчується на '-e', додається артикль 'the' і закінчення '-st' ('the safest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Kuzenim, okul basketbol takımındaki en güçlü oyuncudur.",
+  ua: "Мій двою́рідний брат — найсильні́ший граве́ць у шкільні́й баскетбо́льній кома́нді.",
+  uaPron: "miy dvoYUrıdnıy brat — naysılNİşıy hraVETS u şkilNİY basketBOLniy koMANdi",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My cousin is the most strong player on the school basketball team.",
+      pron: "may KAzın iz dı moust strong PLEYır aan dı skuul BEskıtbool tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the strongest')."
+    },
+    {
+      en: "My cousin is the strongest player on the school basketball team.",
+      pron: "may KAzın iz dı STRONGgıst PLEYır aan dı skuul BEskıtbool tiim",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My cousin is strongest player on the school basketball team.",
+      pron: "may KAzın iz STRONGgıst PLEYır aan dı skuul BEskıtbool tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "My cousin is the most strongest player on the school basketball team.",
+      pron: "may KAzın iz dı moust STRONGgıst PLEYır aan dı skuul BEskıtbool tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'strongest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My cousin is stronger than his teammate on the court.",
+      pron: "may KAzın iz STRONGgır den hiz TİİMmeyt aan dı koort",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak takımdaki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatıyla bir grup içindeki en üstün fiziksel gücü anlatırken 'the + sıfat-est' (the strongest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'strong' ('the strongest') to show the highest degree in a group.",
+  expUA: "До односкладового прикметника 'strong' додається артикль 'the' і закінчення '-est' ('the strongest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my best ...)",
+  tr: "Ev arkadaşım, üniversitedeki en iyi arkadaşımdır.",
+  ua: "Мій сусі́д по кімна́ті — мій найкра́щий друг в університе́ті.",
+  uaPron: "miy suSİD po kimNAti — miy nayKRAşçıy druh v universıTEti",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My roommate is my best friend at college.",
+      pron: "may RUUMmeyt iz may best frend et KAlıc",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My roommate is my the best friend at college.",
+      pron: "may RUUMmeyt iz may dı best frend et KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my best'tir."
+    },
+    {
+      en: "My roommate is my goodest friend at college.",
+      pron: "may RUUMmeyt iz may GUdıst frend et KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'best' olur."
+    },
+    {
+      en: "My roommate is my most best friend at college.",
+      pron: "may RUUMmeyt iz may moust best frend et KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'best' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My roommate is a better friend than my old neighbor.",
+      pron: "may RUUMmeyt iz ı BEtır frend den may ould NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak üniversitedeki tüm kişileri değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Good' düzensiz sıfatının en üstünlük hali 'best'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my best friend').",
+  expEN: "The superlative of 'good' is 'best'; omit 'the' after a possessive adjective like 'my' ('my best friend').",
+  expUA: "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best friend')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu küçük ahşap kaşık, mutfaktaki en az pahalı üründür.",
+  ua: "Ця мале́нька дерев'я́на ло́жка — найме́нш доро́гий това́р на ку́хні.",
+  uaPron: "tsya maLENka derevYAna LOJka — nayMENŞ doroHIY toVAR na KUHni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "This small wooden spoon is the less expensive item in the kitchen.",
+      pron: "dis smool VUdın spuun iz dı les ikSPENsiv AYtım in dı Kİçın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki eşya değil mutfaktaki tüm ürünler kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This small wooden spoon is least expensive item in the kitchen.",
+      pron: "dis smool VUdın spuun iz liist ikSPENsiv AYtım in dı Kİçın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This small wooden spoon is the least expensive item in the kitchen.",
+      pron: "dis smool VUdın spuun iz dı liist ikSPENsiv AYtım in dı Kİçın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This small wooden spoon is the least expensivest item in the kitchen.",
+      pron: "dis smool VUdın spuun iz dı liist ikSPENsivıst AYtım in dı Kİçın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "This small wooden spoon is the most expensive item in the kitchen.",
+      pron: "dis smool VUdın spuun iz dı moust ikSPENsiv AYtım in dı Kİçın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı ürün olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük fiyat düzeyini belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest price degree in a group.",
+  expUA: "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
+  tr: "Dün öğleden sonraki şiddetli rüzgar, bu ay şehirdeki en kötü havaydı.",
+  ua: "Си́льний ві́тер учо́ра вде́нь був найгі́ршою пого́дою в мі́сті цьо́го мі́сяця.",
+  uaPron: "SILnıy Vİter uÇOra vDEN buv nayHİRşoyu poHOdoyu v MİSti TSOho Mİsyatsya",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The strong wind yesterday afternoon was the baddest weather in the city this month.",
+      pron: "dı strong vind YEStırdey eftırNUUN vaz dı BEdıst VEdır in dı Sİti dis mant",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'the worst' olur."
+    },
+    {
+      en: "The strong wind yesterday afternoon was the worse weather in the city this month.",
+      pron: "dı strong vind YEStırdey eftırNUUN vaz dı vörs VEdır in dı Sİti dis mant",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki gün değil ayın tamamı kıyaslandığı için 'worse' değil, 'the worst' gerekir."
+    },
+    {
+      en: "The strong wind yesterday afternoon was worst weather in the city this month.",
+      pron: "dı strong vind YEStırdey eftırNUUN vaz vörst VEdır in dı Sİti dis mant",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'worst' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The strong wind yesterday afternoon was the worst weather in the city this month.",
+      pron: "dı strong vind YEStırdey eftırNUUN vaz dı vörst VEdır in dı Sİti dis mant",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The strong wind yesterday afternoon was the most worst weather in the city this month.",
+      pron: "dı strong vind YEStırdey eftırNUUN vaz dı moust vörst VEdır in dı Sİti dis mant",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'worst' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; bir zaman dilimi içindeki en kötü durumu anlatırken 'the worst' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its superlative form is 'the worst' (not 'the baddest' or 'the most worst').",
+  expUA: "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 15 (SORULAR: 71 - 75)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
+  tr: "Hızlı tren, havaalanına gitmenin en rahat yoludur.",
+  ua: "Швидкісни́й по́тяг — найкомфортні́ший спо́сіб діста́тися до аеропо́рту.",
+  uaPron: "şvıdkısNIY POtyah — naykomFORTnişıy SPOsib disTAtısya do aeroPORTu",
+  correctIndex: 1,
+  options: [
+    {
+      en: "The express train is the comfortablest way to get to the airport.",
+      pron: "di ikSPRES treyn iz dı KAMfırtıbılıst vey tı get tı di ERpoort",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-est' almaz; önüne 'the most' getirilmelidir."
+    },
+    {
+      en: "The express train is the most comfortable way to get to the airport.",
+      pron: "di ikSPRES treyn iz dı moust KAMfırtıbıl vey tı get tı di ERpoort",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The express train is the more comfortable way to get to the airport.",
+      pron: "di ikSPRES treyn iz dı moor KAMfırtıbıl vey tı get tı di ERpoort",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Tüm ulaşım seçenekleri arasında en üstünlük bildirilirken 'more' değil, 'the most' kullanılır."
+    },
+    {
+      en: "The express train is most comfortable way to get to the airport.",
+      pron: "di ikSPRES treyn iz moust KAMfırtıbıl vey tı get tı di ERpoort",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The express train is the most comfortably way to get to the airport.",
+      pron: "di ikSPRES treyn iz dı moust KAMfırtıbli vey tı get tı di ERpoort",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'way' ismini nitelemek için zarf ('comfortably') değil, sıfat ('comfortable') gerekir."
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatıyla bir grup içindeki en üstün özelliği anlatırken 'the most + sıfat' (the most comfortable) kalıbı kullanılır.",
+  expEN: "Use 'the most + adjective' (the most comfortable) with multi-syllable adjectives to show the highest degree in a group.",
+  expUA: "З багатоскладовими прикметниками для найвищого ступеня вживається 'the most + прикметник' (the most comfortable)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Antrenmandan sonra taze sebze ve su, sporcular için en sağlıklı öğündür.",
+  ua: "Сві́жі о́вочі та вода́ пі́сля тренува́ння — найкори́сніша ї́жа для спортсме́нів.",
+  uaPron: "SVİji Ovoçi ta voDA PİSlya trenuVANnya — naykoRISnişa Yİja dlya sportsMEniv",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Fresh vegetables and water after practice are the healthyest meal for athletes.",
+      pron: "freş VECtıbılz end VOOtır EFtır PREKtis aar dı HELtiıst miil for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('healthiest')."
+    },
+    {
+      en: "Fresh vegetables and water after practice are the most healthiest meal for athletes.",
+      pron: "freş VECtıbılz end VOOtır EFtır PREKtis aar dı moust HELtiıst miil for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'healthiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Fresh vegetables and water after practice are healthiest meal for athletes.",
+      pron: "freş VECtıbılz end VOOtır EFtır PREKtis aar HELtiıst miil for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Fresh vegetables and water after practice are the healthiest meal for athletes.",
+      pron: "freş VECtıbılz end VOOtır EFtır PREKtis aar dı HELtiıst miil for ETliits",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Fresh vegetables and water after practice are healthier than fast food for athletes.",
+      pron: "freş VECtıbılz end VOOtır EFtır PREKtis aar HELtiır den fest fuud for ETliits",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm öğünleri değil, yalnızca iki seçeneği kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'healthy' sıfatı en üstünlük derecesinde '-iest' alarak 'the healthiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'healthy' drop the '-y' and take '-iest' ('the healthiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'healthy', змінюють '-y' на '-iest' ('the healthiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen '-y' Sıfatı (my friendliest ...)",
+  tr: "Yeni komşumuz, sokağımızdaki en cana yakın kişidir.",
+  ua: "Наш нови́й сусі́д — мій найприві́тніший знайо́мий на на́шій ву́лиці.",
+  uaPron: "naş noVIY suSİD — miy nayprıVİTnişıy znaYOmıy na NAşiy VUlıtsi",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Our new neighbor is my the friendliest person on our street.",
+      pron: "aur nyuu NEYbır iz may dı FRENDliıst PÖRsın aan aur striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my friendliest'tır."
+    },
+    {
+      en: "Our new neighbor is my friendlyest person on our street.",
+      pron: "aur nyuu NEYbır iz may FRENDliıst PÖRsın aan aur striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('friendliest')."
+    },
+    {
+      en: "Our new neighbor is my friendliest person on our street.",
+      pron: "aur nyuu NEYbır iz may FRENDliıst PÖRsın aan aur striit",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Our new neighbor is my most friendliest person on our street.",
+      pron: "aur nyuu NEYbır iz may moust FRENDliıst PÖRsın aan aur striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'friendliest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Our new neighbor is friendlier than my old coworker.",
+      pron: "aur nyuu NEYbır iz FRENDliır den may ould KOUvörkır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak sokaktaki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Friendly' sıfatı '-iest' alarak 'friendliest' olur; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my friendliest person').",
+  expEN: "'Friendly' changes '-y' to '-iest' ('friendliest'); omit 'the' after a possessive adjective like 'my' ('my friendliest').",
+  expUA: "У прикметнику 'friendly' '-y' змінюється на '-iest' ('friendliest'); після 'my' артикль 'the' опускається."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Pazar sabahları küçük fırın, mahalledeki en az kalabalık dükkandır.",
+  ua: "Щонеді́лі вра́нці мале́нька пека́рня — найме́нш лю́дна крамни́ця в райо́ні.",
+  uaPron: "şçoneDİli VRANtsi maLENka peKARnya — nayMENŞ LYUDna kramNItsya v raYOni",
+  correctIndex: 4,
+  options: [
+    {
+      en: "On Sunday mornings, the small bakery is the less crowded shop in the neighborhood.",
+      pron: "aan SANdey MOORningz, dı smool BEYkıri iz dı les KRAUdıd şap in dı NEYbırhud",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Mahalledeki tüm dükkanlar arasında en üstünlük bildirilirken 'less' değil, 'the least' kullanılır."
+    },
+    {
+      en: "On Sunday mornings, the small bakery is least crowded shop in the neighborhood.",
+      pron: "aan SANdey MOORningz, dı smool BEYkıri iz liist KRAUdıd şap in dı NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On Sunday mornings, the small bakery is the least crowdedest shop in the neighborhood.",
+      pron: "aan SANdey MOORningz, dı smool BEYkıri iz dı liist KRAUdıdıst şap in dı NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-est' almaz."
+    },
+    {
+      en: "On Sunday mornings, the small bakery is the most crowded shop in the neighborhood.",
+      pron: "aan SANdey MOORningz, dı smool BEYkıri iz dı moust KRAUdıd şap in dı NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az kalabalık değil, en kalabalık dükkan olduğunu söyler."
+    },
+    {
+      en: "On Sunday mornings, the small bakery is the least crowded shop in the neighborhood.",
+      pron: "aan SANdey MOORningz, dı smool BEYkıri iz dı liist KRAUdıd şap in dı NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük yoğunluk derecesini anlatmak için 'the least + yalın sıfat' (the least crowded) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least crowded) to show the lowest degree in a group.",
+  expUA: "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Yoğun yağmurda otobüs şoförü, caddedeki herkes arasında en dikkatli şekilde araba kullanır.",
+  ua: "У си́льний дощ воді́й авто́буса керу́є авто́м найобере́жніше сере́д усіх на ву́лиці.",
+  uaPron: "u SILnıy doşç voDİY avTObusa keRUye avTOM nayobeREJnişe seRED uSİH na VUlıtsi",
+  correctIndex: 0,
+  options: [
+    {
+      en: "In heavy rain, the bus driver drives the most carefully of everyone on the street.",
+      pron: "in HEvi reyn, dı bas DRAYvır drayvz dı moust KERfıli ov EVrivan aan dı striit",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "In heavy rain, the bus driver drives the most careful of everyone on the street.",
+      pron: "in HEvi reyn, dı bas DRAYvır drayvz dı moust KERfıl ov EVrivan aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "In heavy rain, the bus driver drives the carefulliest of everyone on the street.",
+      pron: "in HEvi reyn, dı bas DRAYvır drayvz dı KERfıliıst ov EVrivan aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most carefully' ile kurulur."
+    },
+    {
+      en: "In heavy rain, the bus driver drives most carefully of everyone on the street.",
+      pron: "in HEvi reyn, dı bas DRAYvır drayvz moust KERfıli ov EVrivan aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "In heavy rain, the bus driver drives more carefully than the young tourists.",
+      pron: "in HEvi reyn, dı bas DRAYvır drayvz moor KERfıli den dı yang TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak caddedeki herkesi değil, yalnızca iki grubu kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('drives') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most carefully').",
+  expEN: "Use 'the most + adverb' (the most carefully) to show the highest degree of how an action ('drives') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 16 (SORULAR: 76 - 80)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Sabah treni, şehir merkezinden havaalanına ulaşmanın en hızlı yoludur.",
+  ua: "Ра́нковий по́тяг — найшви́дший спо́сіб діста́тися з це́нтру мі́ста до аеропо́рту.",
+  uaPron: "RANkovıy POtyah — nayŞVIDşıy SPOsib disTAtısya z TSENtru MİSta do aeroPORTu",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The morning train is the most fast way to reach the airport from downtown.",
+      pron: "dı MOORning treyn iz dı moust fest vey tı riiç di ERpoort fram daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'fast' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the fastest')."
+    },
+    {
+      en: "The morning train is fastest way to reach the airport from downtown.",
+      pron: "dı MOORning treyn iz FAStıst vey tı riiç di ERpoort fram daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The morning train is the most fastest way to reach the airport from downtown.",
+      pron: "dı MOORning treyn iz dı moust FAStıst vey tı riiç di ERpoort fram daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'fastest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "The morning train is the fastest way to reach the airport from downtown.",
+      pron: "dı MOORning treyn iz dı FAStıst vey tı riiç di ERpoort fram daunTAUN",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The morning train is faster than the city bus to the airport.",
+      pron: "dı MOORning treyn iz FAStır den dı Sİti bas tı di ERpoort",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm ulaşım seçeneklerini değil, yalnızca iki aracı kıyaslar."
+    }
+  ],
+  expTR: "Tek heceli 'fast' sıfatıyla bir grup ulaşım seçeneği içindeki en yüksek hızı belirtirken 'the + sıfat-est' (the fastest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'fast' ('the fastest') to show the highest speed in a group.",
+  expUA: "До односкладового прикметника 'fast' додається артикль 'the' і закінчення '-est' ('the fastest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Antrenörümüz, spor salonundaki en güçlü yüzücüdür.",
+  ua: "Наш тре́нер — найсильні́ший плаве́ць у спортза́лі.",
+  uaPron: "naş TREner — naysılNİşıy plaVETS u sportZAli",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Our coach is the strongest swimmer at the gym.",
+      pron: "aur kouç iz dı STRONGgıst SVİmır et dı cim",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Our coach is the most strong swimmer at the gym.",
+      pron: "aur kouç iz dı moust strong SVİmır et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the strongest')."
+    },
+    {
+      en: "Our coach is strongest swimmer at the gym.",
+      pron: "aur kouç iz STRONGgıst SVİmır et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Our coach is the most strongest swimmer at the gym.",
+      pron: "aur kouç iz dı moust STRONGgıst SVİmır et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'strongest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Our coach is stronger than the young beginner at the gym.",
+      pron: "aur kouç iz STRONGgır den dı yang biGİnır et dı cim",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak spor salonundaki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatıyla bir grup içindeki en üstün fiziksel gücü anlatırken 'the + sıfat-est' (the strongest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'strong' ('the strongest') to show the highest degree in a group.",
+  expUA: "До односкладового прикметника 'strong' додається артикль 'the' і закінчення '-est' ('the strongest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my best ...)",
+  tr: "Kuzenim, okul takımındaki en iyi arkadaşımdır.",
+  ua: "Мій двою́рідний брат — мій найкра́щий друг у шкільні́й кома́нді.",
+  uaPron: "miy dvoYUrıdnıy brat — miy nayKRAşçıy druh u şkilNİY koMANdi",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My cousin is my the best friend on the school team.",
+      pron: "may KAzın iz may dı best frend aan dı skuul tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my best'tir."
+    },
+    {
+      en: "My cousin is my goodest friend on the school team.",
+      pron: "may KAzın iz may GUdıst frend aan dı skuul tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'best' olur."
+    },
+    {
+      en: "My cousin is my most best friend on the school team.",
+      pron: "may KAzın iz may moust best frend aan dı skuul tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'best' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My cousin is a better friend than my new neighbor.",
+      pron: "may KAzın iz ı BEtır frend den may nyuu NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak takımdaki en iyi arkadaşı değil, yalnızca iki kişiyi kıyaslar."
+    },
+    {
+      en: "My cousin is my best friend on the school team.",
+      pron: "may KAzın iz may best frend aan dı skuul tiim",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Good' düzensiz sıfatının en üstünlük hali 'best'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my best friend').",
+  expEN: "The superlative of 'good' is 'best'; omit 'the' after a possessive adjective like 'my' ('my best friend').",
+  expUA: "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best friend')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu küçük pamuklu havlu, banyodaki en az pahalı üründür.",
+  ua: "Цей мале́нький баво́вняний рушни́к — найме́нш доро́гий това́р у ва́нній кімна́ті.",
+  uaPron: "tsey maLENkıy baVOVnyanıy ruşNIK — nayMENŞ doroHIY toVAR u VANniy kimNAti",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This small cotton towel is the less expensive item in the bathroom.",
+      pron: "dis smool KAtın TAUıl iz dı les ikSPENsiv AYtım in dı BETHruum",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki eşya değil banyodaki tüm ürünler kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This small cotton towel is the least expensive item in the bathroom.",
+      pron: "dis smool KAtın TAUıl iz dı liist ikSPENsiv AYtım in dı BETHruum",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This small cotton towel is least expensive item in the bathroom.",
+      pron: "dis smool KAtın TAUıl iz liist ikSPENsiv AYtım in dı BETHruum",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This small cotton towel is the least expensivest item in the bathroom.",
+      pron: "dis smool KAtın TAUıl iz dı liist ikSPENsivıst AYtım in dı BETHruum",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "This small cotton towel is the most expensive item in the bathroom.",
+      pron: "dis smool KAtın TAUıl iz dı moust ikSPENsiv AYtım in dı BETHruum",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı ürün olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük fiyat düzeyini belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest price degree in a group.",
+  expUA: "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Fırtına sırasında tur rehberi, şehir meydanındaki herkes arasında en sakin şekilde konuştu.",
+  ua: "Під час бу́рі екскурсово́д говори́в найспокійні́ше сере́д усіх на міські́й пло́щі.",
+  uaPron: "pid ças BUri ekskursoVOD hoVOrit nayspokiyNİşe seRED uSİH na misKİY PLOşçi",
+  correctIndex: 2,
+  options: [
+    {
+      en: "During the storm, the tour guide spoke the most calm of everyone in the city square.",
+      pron: "DYUUring dı stoorm, dı tuur gayd spouk dı moust kaam ov EVrivan in dı Sİti skver",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'spoke' fiilini nitelemek için sıfat ('calm') değil, zarf ('calmly') kullanılmalıdır."
+    },
+    {
+      en: "During the storm, the tour guide spoke the calmliest of everyone in the city square.",
+      pron: "DYUUring dı stoorm, dı tuur gayd spouk dı KAAMliıst ov EVrivan in dı Sİti skver",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most calmly' ile kurulur."
+    },
+    {
+      en: "During the storm, the tour guide spoke the most calmly of everyone in the city square.",
+      pron: "DYUUring dı stoorm, dı tuur gayd spouk dı moust KAAMli ov EVrivan in dı Sİti skver",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "During the storm, the tour guide spoke most calmly of everyone in the city square.",
+      pron: "DYUUring dı stoorm, dı tuur gayd spouk moust KAAMli ov EVrivan in dı Sİti skver",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "During the storm, the tour guide spoke more calmly than the nervous tourists in the square.",
+      pron: "DYUUring dı stoorm, dı tuur gayd spouk moor KAAMli den dı NÖRvıs TUUrists in dı skver",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak meydandaki herkesi değil, yalnızca iki tarafı kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('spoke') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most calmly').",
+  expEN: "Use 'the most + adverb' (the most calmly) to show the highest degree of how an action ('spoke') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('spoke') перед прислівниками на '-ly' вживається 'the most' ('the most calmly')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 17 (SORULAR: 81 - 85)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
+  tr: "Hızlı tren, şehrimizde seyahat etmenin en rahat yoludur.",
+  ua: "Швидкісни́й по́тяг — найкомфортні́ший спо́сіб подорожува́ти на́шим мі́стом.",
+  uaPron: "şvıdkısNIY POtyah — naykomFORTnişıy SPOsib podorojuVAtı NAşım MİStom",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The express train is the comfortablest way to travel in our city.",
+      pron: "di ikSPRES treyn iz dı KAMfırtıbılıst vey tı TREvıl in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-est' almaz; önüne 'the most' getirilmelidir."
+    },
+    {
+      en: "The express train is the more comfortable way to travel in our city.",
+      pron: "di ikSPRES treyn iz dı moor KAMfırtıbıl vey tı TREvıl in aur Sİti",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Şehirdeki tüm ulaşım seçenekleri arasında en üstünlük bildirilirken 'more' değil, 'the most' kullanılır."
+    },
+    {
+      en: "The express train is the most comfortable way to travel in our city.",
+      pron: "di ikSPRES treyn iz dı moust KAMfırtıbıl vey tı TREvıl in aur Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The express train is most comfortable way to travel in our city.",
+      pron: "di ikSPRES treyn iz moust KAMfırtıbıl vey tı TREvıl in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The express train is the most comfortably way to travel in our city.",
+      pron: "di ikSPRES treyn iz dı moust KAMfırtıbli vey tı TREvıl in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'way' ismini nitelemek için zarf ('comfortably') değil, sıfat ('comfortable') gerekir."
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatıyla bir grup içindeki en üstün özelliği anlatırken 'the most + sıfat' (the most comfortable) kalıbı kullanılır.",
+  expEN: "Use 'the most + adjective' (the most comfortable) with multi-syllable adjectives to show the highest degree in a group.",
+  expUA: "З багатоскладовими прикметниками для найвищого ступеня вживається 'the most + прикметник' (the most comfortable)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Antrenmandan sonra taze sebze yemek, sporcular için en sağlıklı seçenektir.",
+  ua: "Ї́сти сві́жі о́вочі пі́сля тренува́ння — найкори́сніший ви́бір для спортсме́нів.",
+  uaPron: "Yİstı SVİji Ovoçi PİSlya trenuVANnya — naykoRISnişıy VIbir dlya sportsMEniv",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Eating fresh vegetables after practice is the healthyest choice for athletes.",
+      pron: "İİting freş VECtıbılz EFtır PREKtis iz dı HELtiıst çoys for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('healthiest')."
+    },
+    {
+      en: "Eating fresh vegetables after practice is the most healthiest choice for athletes.",
+      pron: "İİting freş VECtıbılz EFtır PREKtis iz dı moust HELtiıst çoys for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'healthiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Eating fresh vegetables after practice is healthiest choice for athletes.",
+      pron: "İİting freş VECtıbılz EFtır PREKtis iz HELtiıst çoys for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Eating fresh vegetables after practice is healthier than eating sweet snacks.",
+      pron: "İİting freş VECtıbılz EFtır PREKtis iz HELtiır den İİting sviit sneks",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm seçenekleri değil, yalnızca iki yiyeceği kıyaslar."
+    },
+    {
+      en: "Eating fresh vegetables after practice is the healthiest choice for athletes.",
+      pron: "İİting freş VECtıbılz EFtır PREKtis iz dı HELtiıst çoys for ETliits",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'healthy' sıfatı en üstünlük derecesinde '-iest' alarak 'the healthiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'healthy' drop the '-y' and take '-iest' ('the healthiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'healthy', змінюють '-y' на '-iest' ('the healthiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen '-y' Sıfatı (my friendliest ...)",
+  tr: "Yeni sınıf arkadaşım, üniversitedeki en cana yakın kişidir.",
+  ua: "Мій нови́й однокла́сник — мій найприві́тніший знайо́мий в університе́ті.",
+  uaPron: "miy noVIY odnoKLASnık — miy nayprıVİTnişıy znaYOmıy v universıTEti",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My new classmate is my the friendliest person at college.",
+      pron: "may nyuu KLESmeyt iz may dı FRENDliıst PÖRsın et KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my friendliest'tır."
+    },
+    {
+      en: "My new classmate is my friendliest person at college.",
+      pron: "may nyuu KLESmeyt iz may FRENDliıst PÖRsın et KAlıc",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My new classmate is my friendlyest person at college.",
+      pron: "may nyuu KLESmeyt iz may FRENDliıst PÖRsın et KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('friendliest')."
+    },
+    {
+      en: "My new classmate is my most friendliest person at college.",
+      pron: "may nyuu KLESmeyt iz may moust FRENDliıst PÖRsın et KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'friendliest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My new classmate is friendlier than my old neighbor.",
+      pron: "may nyuu KLESmeyt iz FRENDliır den may ould NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak üniversitedeki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Friendly' sıfatı '-iest' alarak 'friendliest' olur; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my friendliest person').",
+  expEN: "'Friendly' changes '-y' to '-iest' ('friendliest'); omit 'the' after a possessive adjective like 'my' ('my friendliest').",
+  expUA: "У прикметнику 'friendly' '-y' змінюється на '-iest' ('friendliest'); після 'my' артикль 'the' опускається."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Salı sabahları küçük eczane, mahallemizdeki en az kalabalık mağazadır.",
+  ua: "Щові́вто́рка вра́нці мале́нька апте́ка — найме́нш лю́дний магази́н у на́шому райо́ні.",
+  uaPron: "şçovivTORka VRANtsi maLENka apTEka — nayMENŞ LYUDnıy mahaZIN u NAşomu raYOni",
+  correctIndex: 0,
+  options: [
+    {
+      en: "On Tuesday mornings, the small pharmacy is the least crowded store in our neighborhood.",
+      pron: "aan TUUSdey MOORningz, dı smool FAARmısi iz dı liist KRAUdıd stoor in aur NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On Tuesday mornings, the small pharmacy is the less crowded store in our neighborhood.",
+      pron: "aan TUUSdey MOORningz, dı smool FAARmısi iz dı les KRAUdıd stoor in aur NEYbırhud",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Mahalledeki tüm mağazalar arasında en üstünlük bildirilirken 'less' değil, 'the least' kullanılır."
+    },
+    {
+      en: "On Tuesday mornings, the small pharmacy is least crowded store in our neighborhood.",
+      pron: "aan TUUSdey MOORningz, dı smool FAARmısi iz liist KRAUdıd stoor in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On Tuesday mornings, the small pharmacy is the least crowdedest store in our neighborhood.",
+      pron: "aan TUUSdey MOORningz, dı smool FAARmısi iz dı liist KRAUdıdıst stoor in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-est' almaz."
+    },
+    {
+      en: "On Tuesday mornings, the small pharmacy is the most crowded store in our neighborhood.",
+      pron: "aan TUUSdey MOORningz, dı smool FAARmısi iz dı moust KRAUdıd stoor in aur NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az kalabalık değil, en kalabalık mağaza olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük yoğunluk derecesini anlatmak için 'the least + yalın sıfat' (the least crowded) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least crowded) to show the lowest degree in a group.",
+  expUA: "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
+  tr: "Dün geceki şiddetli kar fırtınası, bu yıl şehirdeki en kötü havaydı.",
+  ua: "Мину́лої но́чі си́льна снігова́ бу́ря була́ найгі́ршою пого́дою в мі́сті цьо́го ро́ку.",
+  uaPron: "mıNUloyi NOçi SILna snihoVA BUrya buLA nayHİRşoyu poHOdoyu v MİSti TSOho ROku",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The heavy snowstorm last night was the baddest weather in the city this year.",
+      pron: "dı HEvi SNOUstoorm lest nayt vaz dı BEdıst VEdır in dı Sİti dis yiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'the worst' olur."
+    },
+    {
+      en: "The heavy snowstorm last night was the worse weather in the city this year.",
+      pron: "dı HEvi SNOUstoorm lest nayt vaz dı vörs VEdır in dı Sİti dis yiır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki gün değil yılın tamamı kıyaslandığı için 'worse' değil, 'the worst' gerekir."
+    },
+    {
+      en: "The heavy snowstorm last night was worst weather in the city this year.",
+      pron: "dı HEvi SNOUstoorm lest nayt vaz vörst VEdır in dı Sİti dis yiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'worst' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The heavy snowstorm last night was the worst weather in the city this year.",
+      pron: "dı HEvi SNOUstoorm lest nayt vaz dı vörst VEdır in dı Sİti dis yiır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The heavy snowstorm last night was the most worst weather in the city this year.",
+      pron: "dı HEvi SNOUstoorm lest nayt vaz dı moust vörst VEdır in dı Sİti dis yiır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'worst' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; bir zaman dilimi içindeki en kötü durumu anlatırken 'the worst' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its superlative form is 'the worst' (not 'the baddest' or 'the most worst').",
+  expUA: "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 18 (SORULAR: 86 - 90)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Gece otobüsü, şehir merkezine gitmenin en hızlı yoludur.",
+  ua: "Нічни́й авто́бус — найшви́дший спо́сіб діста́тися до це́нтру мі́ста.",
+  uaPron: "niçNIY avTObus — nayŞVIDşıy SPOsib disTAtısya do TSENtru MİSta",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The night bus is the most fast way to get downtown.",
+      pron: "dı nayt bas iz dı moust fest vey tı get daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'fast' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the fastest')."
+    },
+    {
+      en: "The night bus is fastest way to get downtown.",
+      pron: "dı nayt bas iz FAStıst vey tı get daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The night bus is the most fastest way to get downtown.",
+      pron: "dı nayt bas iz dı moust FAStıst vey tı get daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'fastest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "The night bus is faster than walking downtown.",
+      pron: "dı nayt bas iz FAStır den VOoking daunTAUN",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm ulaşım yolları içindeki en hızlısını değil, yalnızca iki seçeneği kıyaslar."
+    },
+    {
+      en: "The night bus is the fastest way to get downtown.",
+      pron: "dı nayt bas iz dı FAStıst vey tı get daunTAUN",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Tek heceli 'fast' sıfatıyla bir grup ulaşım seçeneği içindeki en yüksek hızı belirtirken 'the + sıfat-est' (the fastest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'fast' ('the fastest') to show the highest speed in a group.",
+  expUA: "До односкладового прикметника 'fast' додається артикль 'the' і закінчення '-est' ('the fastest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Ilık bir havuzda yürümek, yeni başlayanlar için en kolay egzersizdir.",
+  ua: "Ходьба́ в те́плому басе́йні — найле́гша впра́ва для початкі́вців.",
+  uaPron: "hodBA v TEPlomu baSEYni — nayLEHşa VPRAva dlya poçatKİVtsiv",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Walking in a warm pool is the easyest exercise for beginners.",
+      pron: "VOoking in ı voorm puul iz di İİziıst EKsırsayz for biGİnırz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('easiest')."
+    },
+    {
+      en: "Walking in a warm pool is the easiest exercise for beginners.",
+      pron: "VOoking in ı voorm puul iz di İİziıst EKsırsayz for biGİnırz",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Walking in a warm pool is the most easiest exercise for beginners.",
+      pron: "VOoking in ı voorm puul iz dı moust İİziıst EKsırsayz for biGİnırz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'easiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Walking in a warm pool is easiest exercise for beginners.",
+      pron: "VOoking in ı voorm puul iz İİziıst EKsırsayz for biGİnırz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Walking in a warm pool is easier than running in cold weather.",
+      pron: "VOoking in ı voorm puul iz İİziır den RAning in kould VEdır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm egzersizleri değil, yalnızca iki aktiviteyi kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'easy' sıfatı en üstünlük derecesinde '-iest' alarak 'the easiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'easy' drop the '-y' and take '-iest' ('the easiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'easy', змінюють '-y' на '-iest' ('the easiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my best ...)",
+  tr: "Ev arkadaşım, üniversitemizdeki en iyi arkadaşımdır.",
+  ua: "Мій сусі́д по кімна́ті — мій найкра́щий друг у на́шому університе́ті.",
+  uaPron: "miy suSİD po kimNAti — miy nayKRAşçıy druh u NAşomu universıTEti",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My roommate is my the best friend at our college.",
+      pron: "may RUUMmeyt iz may dı best frend et aur KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my best'tir."
+    },
+    {
+      en: "My roommate is my goodest friend at our college.",
+      pron: "may RUUMmeyt iz may GUdıst frend et aur KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'best' olur."
+    },
+    {
+      en: "My roommate is my most best friend at our college.",
+      pron: "may RUUMmeyt iz may moust best frend et aur KAlıc",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'best' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My roommate is my best friend at our college.",
+      pron: "may RUUMmeyt iz may best frend et aur KAlıc",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My roommate is a better friend than my new neighbor.",
+      pron: "may RUUMmeyt iz ı BEtır frend den may nyuu NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak üniversitedeki tüm kişileri değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Good' düzensiz sıfatının en üstünlük hali 'best'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my best friend').",
+  expEN: "The superlative of 'good' is 'best'; omit 'the' after a possessive adjective like 'my' ('my best friend').",
+  expUA: "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best friend')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu küçük plastik bardak, mutfaktaki en az pahalı üründür.",
+  ua: "Ця мале́нька пла́стикова ча́шка — найме́нш доро́гий това́р на ку́хні.",
+  uaPron: "tsya maLENka PLAstıkova ÇAŞka — nayMENŞ doroHIY toVAR na KUHni",
+  correctIndex: 0,
+  options: [
+    {
+      en: "This small plastic cup is the least expensive item in the kitchen.",
+      pron: "dis smool PLEStik kap iz dı liist ikSPENsiv AYtım in dı Kİçın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This small plastic cup is the less expensive item in the kitchen.",
+      pron: "dis smool PLEStik kap iz dı les ikSPENsiv AYtım in dı Kİçın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki eşya değil mutfaktaki tüm ürünler kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This small plastic cup is least expensive item in the kitchen.",
+      pron: "dis smool PLEStik kap iz liist ikSPENsiv AYtım in dı Kİçın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This small plastic cup is the least expensivest item in the kitchen.",
+      pron: "dis smool PLEStik kap iz dı liist ikSPENsivıst AYtım in dı Kİçın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "This small plastic cup is the most expensive item in the kitchen.",
+      pron: "dis smool PLEStik kap iz dı moust ikSPENsiv AYtım in dı Kİçın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı ürün olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük fiyat düzeyini belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest price degree in a group.",
+  expUA: "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Karlı havalarda otobüs şoförü, caddedeki herkes arasında en dikkatli şekilde araba kullanır.",
+  ua: "У сні́жну пого́ду воді́й авто́буса керу́є авто́м найобере́жніше сере́д усіх на ву́лиці.",
+  uaPron: "u SNİJnu poHOdu voDİY avTObusa keRUye avTOM nayobeREJnişe seRED uSİH na VUlıtsi",
+  correctIndex: 2,
+  options: [
+    {
+      en: "In snowy weather, the bus driver drives the most careful of everyone on the street.",
+      pron: "in SNOUi VEdır, dı bas DRAYvır drayvz dı moust KERfıl ov EVrivan aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "In snowy weather, the bus driver drives the carefulliest of everyone on the street.",
+      pron: "in SNOUi VEdır, dı bas DRAYvır drayvz dı KERfıliıst ov EVrivan aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most carefully' ile kurulur."
+    },
+    {
+      en: "In snowy weather, the bus driver drives the most carefully of everyone on the street.",
+      pron: "in SNOUi VEdır, dı bas DRAYvır drayvz dı moust KERfıli ov EVrivan aan dı striit",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "In snowy weather, the bus driver drives most carefully of everyone on the street.",
+      pron: "in SNOUi VEdır, dı bas DRAYvır drayvz moust KERfıli ov EVrivan aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "In snowy weather, the bus driver drives more carefully than the young tourists on the street.",
+      pron: "in SNOUi VEdır, dı bas DRAYvır drayvz moor KERfıli den dı yang TUUrists aan dı striit",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak caddedeki herkesi değil, yalnızca iki grubu kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('drives') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most carefully').",
+  expEN: "Use 'the most + adverb' (the most carefully) to show the highest degree of how an action ('drives') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 19 (SORULAR: 91 - 95)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Cuma öğleden sonraları havaalanı, ülkedeki en yoğun yerdir.",
+  ua: "У п'я́тницю вде́нь аеропо́рт — найзаванта́женіше мі́сце в краї́ні.",
+  uaPron: "u pYATnıtsyu vDEN aeroPORT — nayzavanTAjenişe MİStse v kraYİni",
+  correctIndex: 1,
+  options: [
+    {
+      en: "On Friday afternoons, the airport is the busyest place in the country.",
+      pron: "aan FRAYdey eftırNUUNZ, di ERpoort iz dı Bİziıst pleys in dı KANtri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('busiest')."
+    },
+    {
+      en: "On Friday afternoons, the airport is the busiest place in the country.",
+      pron: "aan FRAYdey eftırNUUNZ, di ERpoort iz dı Bİziıst pleys in dı KANtri",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On Friday afternoons, the airport is the most busiest place in the country.",
+      pron: "aan FRAYdey eftırNUUNZ, di ERpoort iz dı moust Bİziıst pleys in dı KANtri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'busiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "On Friday afternoons, the airport is busiest place in the country.",
+      pron: "aan FRAYdey eftırNUUNZ, di ERpoort iz Bİziıst pleys in dı KANtri",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On Friday afternoons, the airport is busier than the central bus station.",
+      pron: "aan FRAYdey eftırNUUNZ, di ERpoort iz Bİziır den dı SENtrıl bas STEYşın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ülkedeki tüm yerleri değil, yalnızca iki noktayı kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'busy' sıfatı en üstünlük derecesinde '-iest' alarak 'the busiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'busy' drop the '-y' and take '-iest' ('the busiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'busy', змінюють '-y' на '-iest' ('the busiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Takım kaptanımız, spor salonundaki en güçlü koşucudur.",
+  ua: "Наш капіта́н кома́нди — найсильні́ший бігу́н у спортза́лі.",
+  uaPron: "naş kapiTAN koMANdı — naysılNİşıy biHUN u sportZAli",
+  correctIndex: 3,
+  options: [
+    {
+      en: "Our team captain is the most strong runner at the gym.",
+      pron: "aur tiim KEPtın iz dı moust strong RAnır et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the strongest')."
+    },
+    {
+      en: "Our team captain is strongest runner at the gym.",
+      pron: "aur tiim KEPtın iz STRONGgıst RAnır et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Our team captain is the most strongest runner at the gym.",
+      pron: "aur tiim KEPtın iz dı moust STRONGgıst RAnır et dı cim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'strongest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Our team captain is the strongest runner at the gym.",
+      pron: "aur tiim KEPtın iz dı STRONGgıst RAnır et dı cim",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Our team captain is stronger than his young teammate.",
+      pron: "aur tiim KEPtın iz STRONGgır den hiz yang TİİMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak spor salonundaki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatıyla bir grup içindeki en üstün fiziksel gücü anlatırken 'the + sıfat-est' (the strongest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'strong' ('the strongest') to show the highest degree in a group.",
+  expUA: "До односкладового прикметника 'strong' додається артикль 'the' і закінчення '-est' ('the strongest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen '-y' Sıfatı (my friendliest ...)",
+  tr: "Amcam, büyük ailemizdeki en cana yakın kişidir.",
+  ua: "Мій дя́дько — мій найприві́тніший знайо́мий у на́шій вели́кій роди́ні.",
+  uaPron: "miy DYADko — miy nayprıVİTnişıy znaYOmıy u NAşiy veLIkiy roDIni",
+  correctIndex: 0,
+  options: [
+    {
+      en: "My uncle is my friendliest person in our big family.",
+      pron: "may ANkıl iz may FRENDliıst PÖRsın in aur big FEMıli",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My uncle is my the friendliest person in our big family.",
+      pron: "may ANkıl iz may dı FRENDliıst PÖRsın in aur big FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my friendliest'tır."
+    },
+    {
+      en: "My uncle is my friendlyest person in our big family.",
+      pron: "may ANkıl iz may FRENDliıst PÖRsın in aur big FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('friendliest')."
+    },
+    {
+      en: "My uncle is my most friendliest person in our big family.",
+      pron: "may ANkıl iz may moust FRENDliıst PÖRsın in aur big FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'friendliest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My uncle is friendlier than my old neighbor.",
+      pron: "may ANkıl iz FRENDliır den may ould NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ailedeki tüm kişileri değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Friendly' sıfatı '-iest' alarak 'friendliest' olur; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my friendliest person').",
+  expEN: "'Friendly' changes '-y' to '-iest' ('friendliest'); omit 'the' after a possessive adjective like 'my' ('my friendliest').",
+  expUA: "У прикметнику 'friendly' '-y' змінюється на '-iest' ('friendliest'); після 'my' артикль 'the' опускається."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Perşembe sabahları küçük kitapçı, kasabadaki en az kalabalık dükkandır.",
+  ua: "Щочетверга́ вра́нці мале́нька книга́рня — найме́нш лю́дна крамни́ця в місте́чку.",
+  uaPron: "şçoçetverHA VRANtsi maLENka knıHARnya — nayMENŞ LYUDna kramNItsya v misTEÇku",
+  correctIndex: 4,
+  options: [
+    {
+      en: "On Thursday mornings, the small bookstore is the less crowded shop in town.",
+      pron: "aan TÖRZdey MOORningz, dı smool BUKstoor iz dı les KRAUdıd şap in taun",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Kasabadaki tüm dükkanlar arasında en üstünlük bildirilirken 'less' değil, 'the least' kullanılır."
+    },
+    {
+      en: "On Thursday mornings, the small bookstore is least crowded shop in town.",
+      pron: "aan TÖRZdey MOORningz, dı smool BUKstoor iz liist KRAUdıd şap in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On Thursday mornings, the small bookstore is the least crowdedest shop in town.",
+      pron: "aan TÖRZdey MOORningz, dı smool BUKstoor iz dı liist KRAUdıdıst şap in taun",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-est' almaz."
+    },
+    {
+      en: "On Thursday mornings, the small bookstore is the most crowded shop in town.",
+      pron: "aan TÖRZdey MOORningz, dı smool BUKstoor iz dı moust KRAUdıd şap in taun",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az kalabalık değil, en kalabalık dükkan olduğunu söyler."
+    },
+    {
+      en: "On Thursday mornings, the small bookstore is the least crowded shop in town.",
+      pron: "aan TÖRZdey MOORningz, dı smool BUKstoor iz dı liist KRAUdıd şap in taun",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük yoğunluk derecesini anlatmak için 'the least + yalın sıfat' (the least crowded) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least crowded) to show the lowest degree in a group.",
+  expUA: "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
+  tr: "Dün sabahki yoğun sis, bu kış şehirdeki en kötü havaydı.",
+  ua: "Густи́й тума́н учо́ра вра́нці був найгі́ршою пого́дою в мі́сті цієї зими́.",
+  uaPron: "husTIY tuMAN uÇOra VRANtsi buv nayHİRşoyu poHOdoyu v MİSti tsiYEyi zıMI",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The thick fog yesterday morning was the baddest weather in the city this winter.",
+      pron: "dı tik fag YEStırdey MOORning vaz dı BEdıst VEdır in dı Sİti dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'the worst' olur."
+    },
+    {
+      en: "The thick fog yesterday morning was the worse weather in the city this winter.",
+      pron: "dı tik fag YEStırdey MOORning vaz dı vörs VEdır in dı Sİti dis VİNtır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki gün değil kışın tamamı kıyaslandığı için 'worse' değil, 'the worst' gerekir."
+    },
+    {
+      en: "The thick fog yesterday morning was the worst weather in the city this winter.",
+      pron: "dı tik fag YEStırdey MOORning vaz dı vörst VEdır in dı Sİti dis VİNtır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The thick fog yesterday morning was worst weather in the city this winter.",
+      pron: "dı tik fag YEStırdey MOORning vaz vörst VEdır in dı Sİti dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'worst' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The thick fog yesterday morning was the most worst weather in the city this winter.",
+      pron: "dı tik fag YEStırdey MOORning vaz dı moust vörst VEdır in dı Sİti dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'worst' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; bir zaman dilimi içindeki en kötü durumu anlatırken 'the worst' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its superlative form is 'the worst' (not 'the baddest' or 'the most worst').",
+  expUA: "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 20 (SORULAR: 96 - 100)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
+  tr: "Hızlı tren, uzun bir tatil gezisi için en rahat ulaşım aracıdır.",
+  ua: "Швидкісни́й по́тяг — найкомфортні́ший тра́нспорт для трива́лої відпу́стки.",
+  uaPron: "şvıdkısNIY POtyah — naykomFORTnişıy TRANsport dlya trıVAloyi vidPUSTkı",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The express train is the comfortablest vehicle for a long vacation trip.",
+      pron: "di ikSPRES treyn iz dı KAMfırtıbılıst Vİİıkıl for ı long veyKEYşın trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-est' almaz; önüne 'the most' getirilmelidir."
+    },
+    {
+      en: "The express train is the more comfortable vehicle for a long vacation trip.",
+      pron: "di ikSPRES treyn iz dı moor KAMfırtıbıl Vİİıkıl for ı long veyKEYşın trip",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Tüm ulaşım seçenekleri arasında en üstünlük bildirilirken 'more' değil, 'the most' kullanılır."
+    },
+    {
+      en: "The express train is most comfortable vehicle for a long vacation trip.",
+      pron: "di ikSPRES treyn iz moust KAMfırtıbıl Vİİıkıl for ı long veyKEYşın trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The express train is the most comfortably vehicle for a long vacation trip.",
+      pron: "di ikSPRES treyn iz dı moust KAMfırtıbli Vİİıkıl for ı long veyKEYşın trip",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'vehicle' ismini nitelemek için zarf ('comfortably') değil, sıfat ('comfortable') gerekir."
+    },
+    {
+      en: "The express train is the most comfortable vehicle for a long vacation trip.",
+      pron: "di ikSPRES treyn iz dı moust KAMfırtıbıl Vİİıkıl for ı long veyKEYşın trip",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatıyla bir grup içindeki en üstün özelliği anlatırken 'the most + sıfat' (the most comfortable) kalıbı kullanılır.",
+  expEN: "Use 'the most + adjective' (the most comfortable) with multi-syllable adjectives to show the highest degree in a group.",
+  expUA: "З багатоскладовими прикметниками для найвищого ступеня вживається 'the most + прикметник' (the most comfortable)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Her gün parkta yürüyüş yapmak, yaşlı insanlar için en sağlıklı alışkanlıktır.",
+  ua: "Щоде́нні прогу́лянки в па́рку — найкори́сніша зви́чка для лі́тніх люде́й.",
+  uaPron: "şçoDENni proHUlyankı v PARku — naykoRISnişa ZVIçka dlya LİTnih lyuDEY",
+  correctIndex: 0,
+  options: [
+    {
+      en: "Walking in the park every day is the healthiest habit for older people.",
+      pron: "VOoking in dı paark EVri dey iz dı HELtiıst HEbıt for OULdır Pİİpıl",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Walking in the park every day is the healthyest habit for older people.",
+      pron: "VOoking in dı paark EVri dey iz dı HELtiıst HEbıt for OULdır Pİİpıl",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('healthiest')."
+    },
+    {
+      en: "Walking in the park every day is the most healthiest habit for older people.",
+      pron: "VOoking in dı paark EVri dey iz dı moust HELtiıst HEbıt for OULdır Pİİpıl",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'healthiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Walking in the park every day is healthiest habit for older people.",
+      pron: "VOoking in dı paark EVri dey iz HELtiıst HEbıt for OULdır Pİİpıl",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Walking in the park every day is healthier than sitting at home all afternoon.",
+      pron: "VOoking in dı paark EVri dey iz HELtiır den Sİting et houm ool eftırNUUN",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm alışkanlıkları değil, yalnızca iki aktiviteyi kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'healthy' sıfatı en üstünlük derecesinde '-iest' alarak 'the healthiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'healthy' drop the '-y' and take '-iest' ('the healthiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'healthy', змінюють '-y' на '-iest' ('the healthiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my best ...)",
+  tr: "Erkek kardeşim, ailemizdeki en iyi arkadaşımdır.",
+  ua: "Мій брат — мій найкра́щий друг у на́шій роди́ні.",
+  uaPron: "miy brat — miy nayKRAşçıy druh u NAşiy roDIni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "My brother is my the best friend in our family.",
+      pron: "may BRAdır iz may dı best frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my best'tir."
+    },
+    {
+      en: "My brother is my goodest friend in our family.",
+      pron: "may BRAdır iz may GUdıst frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'best' olur."
+    },
+    {
+      en: "My brother is my best friend in our family.",
+      pron: "may BRAdır iz may best frend in aur FEMıli",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My brother is my most best friend in our family.",
+      pron: "may BRAdır iz may moust best frend in aur FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'best' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My brother is a better friend than my coworker.",
+      pron: "may BRAdır iz ı BEtır frend den may KOUvörkır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ailedeki tüm kişileri değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Good' düzensiz sıfatının en üstünlük hali 'best'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my best friend').",
+  expEN: "The superlative of 'good' is 'best'; omit 'the' after a possessive adjective like 'my' ('my best friend').",
+  expUA: "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best friend')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu küçük pamuklu çorap çifti, mağazadaki en az pahalı üründür.",
+  ua: "Ця мале́нька па́ра баво́вняних шкарпе́ток — найме́нш доро́гий това́р у магази́ні.",
+  uaPron: "tsya maLENka PAra baVOVnyanıh şkarPEtok — nayMENŞ doroHIY toVAR u mahaZİni",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This small pair of cotton socks is the less expensive item in the store.",
+      pron: "dis smool per ov KAtın saks iz dı les ikSPENsiv AYtım in dı stoor",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki ürün değil mağazadaki tüm ürünler kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This small pair of cotton socks is the least expensive item in the store.",
+      pron: "dis smool per ov KAtın saks iz dı liist ikSPENsiv AYtım in dı stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This small pair of cotton socks is least expensive item in the store.",
+      pron: "dis smool per ov KAtın saks iz liist ikSPENsiv AYtım in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This small pair of cotton socks is the least expensivest item in the store.",
+      pron: "dis smool per ov KAtın saks iz dı liist ikSPENsivıst AYtım in dı stoor",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "This small pair of cotton socks is the most expensive item in the store.",
+      pron: "dis smool per ov KAtın saks iz dı moust ikSPENsiv AYtım in dı stoor",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı ürün olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük fiyat düzeyini belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest price degree in a group.",
+  expUA: "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Yoğun kar fırtınasında otobüs şoförü, şehir merkezindeki herkes arasında en dikkatli şekilde araba kullanır.",
+  ua: "Під час си́льної снігово́ї бу́рі воді́й авто́буса керу́є авто́м найобере́жніше сере́д усіх у це́нтрі мі́ста.",
+  uaPron: "pid ças SILnoyi snihoVOyi BUri voDİY avTObusa keRUye avTOM nayobeREJnişe seRED uSİH u TSENtri MİSta",
+  correctIndex: 3,
+  options: [
+    {
+      en: "In a heavy snowstorm, the bus driver drives the most careful of everyone downtown.",
+      pron: "in ı HEvi SNOUstoorm, dı bas DRAYvır drayvz dı moust KERfıl ov EVrivan daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "In a heavy snowstorm, the bus driver drives the carefulliest of everyone downtown.",
+      pron: "in ı HEvi SNOUstoorm, dı bas DRAYvır drayvz dı KERfıliıst ov EVrivan daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most carefully' ile kurulur."
+    },
+    {
+      en: "In a heavy snowstorm, the bus driver drives most carefully of everyone downtown.",
+      pron: "in ı HEvi SNOUstoorm, dı bas DRAYvır drayvz moust KERfıli ov EVrivan daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "In a heavy snowstorm, the bus driver drives the most carefully of everyone downtown.",
+      pron: "in ı HEvi SNOUstoorm, dı bas DRAYvır drayvz dı moust KERfıli ov EVrivan daunTAUN",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "In a heavy snowstorm, the bus driver drives more carefully than the tourists downtown.",
+      pron: "in ı HEvi SNOUstoorm, dı bas DRAYvır drayvz moor KERfıli den dı TUUrists daunTAUN",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak şehir merkezindeki herkesi değil, yalnızca iki grubu kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('drives') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most carefully').",
+  expEN: "Use 'the most + adverb' (the most carefully) to show the highest degree of how an action ('drives') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 21 (SORULAR: 101 - 105)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Yaz tatilinde merkez tren istasyonu, şehrimizdeki en yoğun yerdir.",
+  ua: "Під час лі́тньої відпу́стки центра́льний залізни́чний вокза́л — найзаванта́женіше мі́сце в на́шому мі́сті.",
+  uaPron: "pid ças LİTnyoyi vidPUSTkı tsentRALnıy zalizNIÇnıy vokZAL — nayzavanTAjenişe MİStse v NAşomu MİSti",
+  correctIndex: 1,
+  options: [
+    {
+      en: "During the summer vacation, the central train station is the busyest place in our city.",
+      pron: "DYUUring dı SAmır veyKEYşın, dı SENtrıl treyn STEYşın iz dı Bİziıst pleys in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('busiest')."
+    },
+    {
+      en: "During the summer vacation, the central train station is the busiest place in our city.",
+      pron: "DYUUring dı SAmır veyKEYşın, dı SENtrıl treyn STEYşın iz dı Bİziıst pleys in aur Sİti",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "During the summer vacation, the central train station is the most busiest place in our city.",
+      pron: "DYUUring dı SAmır veyKEYşın, dı SENtrıl treyn STEYşın iz dı moust Bİziıst pleys in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'busiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "During the summer vacation, the central train station is busiest place in our city.",
+      pron: "DYUUring dı SAmır veyKEYşın, dı SENtrıl treyn STEYşın iz Bİziıst pleys in aur Sİti",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "During the summer vacation, the central train station is busier than the neighborhood bus stop.",
+      pron: "DYUUring dı SAmır veyKEYşın, dı SENtrıl treyn STEYşın iz Bİziır den dı NEYbırhud bas stap",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak şehirdeki tüm yerleri değil, yalnızca iki yeri kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'busy' sıfatı en üstünlük derecesinde '-iest' alarak 'the busiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'busy' drop the '-y' and take '-iest' ('the busiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'busy', змінюють '-y' на '-iest' ('the busiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the + zarf-est)",
+  tr: "Okul yarışında genç koşucu, takımdaki herkes arasında en hızlı koşar.",
+  ua: "У шкільно́му забі́гу молоди́й бігу́н бі́гає найшви́дше сере́д усіх у кома́нді.",
+  uaPron: "u şkilNOmu zaBİhu moloDIY biHUN Bİhaye nayŞVIDşe seRED uSİH u koMANdi",
+  correctIndex: 3,
+  options: [
+    {
+      en: "In the school race, the young runner runs the most fast of everyone on the team.",
+      pron: "in dı skuul reys, dı yang RAnır ranz dı moust fest ov EVrivan aan dı tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Zarf Hatası: 'fast' tek heceli bir zarftır; önüne 'most' almaz, sonuna '-est' eklenir ('the fastest')."
+    },
+    {
+      en: "In the school race, the young runner runs fastest of everyone on the team.",
+      pron: "in dı skuul reys, dı yang RAnır ranz FAStıst ov EVrivan aan dı tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında zarfın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "In the school race, the young runner runs the fastliest of everyone on the team.",
+      pron: "in dı skuul reys, dı yang RAnır ranz dı FESTliıst ov EVrivan aan dı tiim",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Kelime Hatası: İngilizcede 'fastly' diye bir sözcük yoktur; 'fast' zarfının en üstünlük hali 'the fastest'tır."
+    },
+    {
+      en: "In the school race, the young runner runs the fastest of everyone on the team.",
+      pron: "in dı skuul reys, dı yang RAnır ranz dı FAStıst ov EVrivan aan dı tiim",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "In the school race, the young runner runs faster than his older teammate.",
+      pron: "in dı skuul reys, dı yang RAnır ranz FAStır den hiz OULdır TİİMmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm takımı değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Fast' tek heceli bir zarftır; bir eylemin ('runs') en hızlı yapıldığını anlatırken 'the + zarf-est' (the fastest) kalıbı kullanılır.",
+  expEN: "'Fast' is a one-syllable adverb; use 'the + adverb-est' (the fastest) to show the highest speed in a group.",
+  expUA: "'Fast' — односкладовий прислівник; для найвищого ступеня швидкості в групі вживається 'the fastest'."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen '-y' Sıfatı (my friendliest ...)",
+  tr: "Teyzem, geniş ailemizdeki en cana yakın kişidir.",
+  ua: "Моя́ ті́тка — моя́ найприві́тніша лю́дина в на́шій вели́кій роди́ні.",
+  uaPron: "moYA TİTka — moYA nayprıVİTnişa LYUdına v NAşiy veLIkiy roDIni",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My aunt is my the friendliest person in our large family.",
+      pron: "may ent iz may dı FRENDliıst PÖRsın in aur laarc FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my friendliest'tır."
+    },
+    {
+      en: "My aunt is my friendlyest person in our large family.",
+      pron: "may ent iz may FRENDliıst PÖRsın in aur laarc FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('friendliest')."
+    },
+    {
+      en: "My aunt is my most friendliest person in our large family.",
+      pron: "may ent iz may moust FRENDliıst PÖRsın in aur laarc FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'friendliest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My aunt is friendlier than our new neighbor.",
+      pron: "may ent iz FRENDliır den aur nyuu NEYbır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ailedeki tüm kişileri değil, yalnızca iki kişiyi kıyaslar."
+    },
+    {
+      en: "My aunt is my friendliest person in our large family.",
+      pron: "may ent iz may FRENDliıst PÖRsın in aur laarc FEMıli",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "'Friendly' sıfatı '-iest' alarak 'friendliest' olur; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my friendliest person').",
+  expEN: "'Friendly' changes '-y' to '-iest' ('friendliest'); omit 'the' after a possessive adjective like 'my' ('my friendliest').",
+  expUA: "У прикметнику 'friendly' '-y' змінюється на '-iest' ('friendliest'); після 'my' артикль 'the' опускається."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Çarşamba sabahları küçük kitapçı, caddedeki en az kalabalık dükkandır.",
+  ua: "Щосереди́ вра́нці мале́нька книга́рня — найме́нш лю́дний магази́н на ву́лиці.",
+  uaPron: "şçosereDI VRANtsi maLENka knıHARnya — nayMENŞ LYUDnıy mahaZIN na VUlıtsi",
+  correctIndex: 2,
+  options: [
+    {
+      en: "On Wednesday mornings, the small bookstore is the less crowded shop on the street.",
+      pron: "aan VENZdey MOORningz, dı smool BUKstoor iz dı les KRAUdıd şap aan dı striit",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Caddedeki tüm dükkanlar arasında en üstünlük bildirilirken 'less' değil, 'the least' kullanılır."
+    },
+    {
+      en: "On Wednesday mornings, the small bookstore is least crowded shop on the street.",
+      pron: "aan VENZdey MOORningz, dı smool BUKstoor iz liist KRAUdıd şap aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On Wednesday mornings, the small bookstore is the least crowded shop on the street.",
+      pron: "aan VENZdey MOORningz, dı smool BUKstoor iz dı liist KRAUdıd şap aan dı striit",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On Wednesday mornings, the small bookstore is the least crowdedest shop on the street.",
+      pron: "aan VENZdey MOORningz, dı smool BUKstoor iz dı liist KRAUdıdıst şap aan dı striit",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-est' almaz."
+    },
+    {
+      en: "On Wednesday mornings, the small bookstore is the most crowded shop on the street.",
+      pron: "aan VENZdey MOORningz, dı smool BUKstoor iz dı moust KRAUdıd şap aan dı striit",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az kalabalık değil, en kalabalık dükkan olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük yoğunluk derecesini anlatmak için 'the least + yalın sıfat' (the least crowded) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least crowded) to show the lowest degree in a group.",
+  expUA: "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
+  tr: "Dün akşamki soğuk yağmur fırtınası, bu ay şehirdeki en kötü havaydı.",
+  ua: "Холо́дна зли́ва вчо́ра вве́чері була́ найгі́ршою пого́дою в мі́сті цьо́го мі́сяця.",
+  uaPron: "hoLODna ZLIva vÇOra vVEçeri buLA nayHİRşoyu poHOdoyu v MİSti TSOho Mİsyatsya",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The cold rainstorm yesterday evening was the worst weather in the city this month.",
+      pron: "dı kould REYNstoorm YEStırdey İİVning vaz dı vörst VEdır in dı Sİti dis mant",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The cold rainstorm yesterday evening was the baddest weather in the city this month.",
+      pron: "dı kould REYNstoorm YEStırdey İİVning vaz dı BEdıst VEdır in dı Sİti dis mant",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'the worst' olur."
+    },
+    {
+      en: "The cold rainstorm yesterday evening was the worse weather in the city this month.",
+      pron: "dı kould REYNstoorm YEStırdey İİVning vaz dı vörs VEdır in dı Sİti dis mant",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki gün değil ayın tamamı kıyaslandığı için 'worse' değil, 'the worst' gerekir."
+    },
+    {
+      en: "The cold rainstorm yesterday evening was worst weather in the city this month.",
+      pron: "dı kould REYNstoorm YEStırdey İİVning vaz vörst VEdır in dı Sİti dis mant",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'worst' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The cold rainstorm yesterday evening was the most worst weather in the city this month.",
+      pron: "dı kould REYNstoorm YEStırdey İİVning vaz dı moust vörst VEdır in dı Sİti dis mant",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'worst' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; bir zaman dilimi içindeki en kötü durumu anlatırken 'the worst' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its superlative form is 'the worst' (not 'the baddest' or 'the most worst').",
+  expUA: "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 22 (SORULAR: 106 - 110)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (far → the furthest)",
+  tr: "Kuzey plajı, şehir merkezine bölgemizdeki en uzak yerdir.",
+  ua: "Півні́чний пляж — найві́ддаленіше мі́сце від це́нтру мі́ста в на́шому райо́ні.",
+  uaPron: "pivNİÇnıy plyaj — nayvidDAlenişe MİStse vid TSENtru MİSta v NAşomu raYOni",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The north beach is the farest place from downtown in our area.",
+      pron: "dı noorth biiç iz dı FAArıst pleys fram daunTAUN in aur Eriı",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; '-est' alarak 'farest' olmaz, 'the furthest' veya 'the farthest' kullanılır."
+    },
+    {
+      en: "The north beach is furthest place from downtown in our area.",
+      pron: "dı noorth biiç iz FÖRdıst pleys fram daunTAUN in aur Eriı",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The north beach is the most furthest place from downtown in our area.",
+      pron: "dı noorth biiç iz dı moust FÖRdıst pleys fram daunTAUN in aur Eriı",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'furthest' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "The north beach is the furthest place from downtown in our area.",
+      pron: "dı noorth biiç iz dı FÖRdıst pleys fram daunTAUN in aur Eriı",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The north beach is further from downtown than the city park.",
+      pron: "dı noorth biiç iz FÖRdır fram daunTAUN den dı Sİti paark",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak bölgedeki tüm yerleri değil, yalnızca iki yeri kıyaslar."
+    }
+  ],
+  expTR: "'Far' düzensiz bir sıfattır; bir bölge veya grup içindeki en uzak mesafeyi belirtirken 'the furthest' (veya 'the farthest') kalıbı kullanılır.",
+  expEN: "'Far' is an irregular adjective; use 'the furthest' (or 'the farthest') to show the greatest distance in an area.",
+  expUA: "'Far' — неправильний прикметник; для найвищого ступеня відстані в районі вживається 'the furthest'."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Antrenmanlardan sonra takım arkadaşım, spor kulübümüzdeki en güçlü yüzücüdür.",
+  ua: "Пі́сля тренува́нь мій това́риш по кома́нді — найсильні́ший плаве́ць у на́шому спорти́вному клу́бі.",
+  uaPron: "PİSlya trenuVAN miy toVAriş po koMANdi — naysılNİşıy plaVETS u NAşomu sporTIVnomu KLUbi",
+  correctIndex: 0,
+  options: [
+    {
+      en: "After practice, my teammate is the strongest swimmer in our sports club.",
+      pron: "EFtır PREKtis, may TİİMmeyt iz dı STRONGgıst SVİmır in aur spoorts klab",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "After practice, my teammate is the most strong swimmer in our sports club.",
+      pron: "EFtır PREKtis, may TİİMmeyt iz dı moust strong SVİmır in aur spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the strongest')."
+    },
+    {
+      en: "After practice, my teammate is strongest swimmer in our sports club.",
+      pron: "EFtır PREKtis, may TİİMmeyt iz STRONGgıst SVİmır in aur spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "After practice, my teammate is the most strongest swimmer in our sports club.",
+      pron: "EFtır PREKtis, may TİİMmeyt iz dı moust STRONGgıst SVİmır in aur spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'strongest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "After practice, my teammate is stronger than the young beginner.",
+      pron: "EFtır PREKtis, may TİİMmeyt iz STRONGgır den dı yang biGİnır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak kulüpteki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatıyla bir grup içindeki en üstün fiziksel gücü anlatırken 'the + sıfat-est' (the strongest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'strong' ('the strongest') to show the highest degree in a group.",
+  expUA: "До односкладового прикметника 'strong' додається артикль 'the' і закінчення '-est' ('the strongest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my best ...)",
+  tr: "Büyükbabam, geniş ailemizdeki en iyi hikaye anlatıcısıdır.",
+  ua: "Мій діду́сь — мій найкра́щий оповіда́ч у на́шій вели́кій роди́ні.",
+  uaPron: "miy diDUS — miy nayKRAşçıy opoviDAÇ u NAşiy veLIkiy roDIni",
+  correctIndex: 2,
+  options: [
+    {
+      en: "My grandfather is my the best storyteller in our large family.",
+      pron: "may GRENDfaadır iz may dı best STOORitelır in aur laarc FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my best'tir."
+    },
+    {
+      en: "My grandfather is my goodest storyteller in our large family.",
+      pron: "may GRENDfaadır iz may GUdıst STOORitelır in aur laarc FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'best' olur."
+    },
+    {
+      en: "My grandfather is my best storyteller in our large family.",
+      pron: "may GRENDfaadır iz may best STOORitelır in aur laarc FEMıli",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My grandfather is my most best storyteller in our large family.",
+      pron: "may GRENDfaadır iz may moust best STOORitelır in aur laarc FEMıli",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'best' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My grandfather is a better storyteller than my uncle.",
+      pron: "may GRENDfaadır iz ı BEtır STOORitelır den may ANkıl",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ailedeki tüm kişileri değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Good' düzensiz sıfatının en üstünlük hali 'best'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my best storyteller').",
+  expEN: "The superlative of 'good' is 'best'; omit 'the' after a possessive adjective like 'my' ('my best storyteller').",
+  expUA: "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best storyteller')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu küçük cam bardak, oturma odasındaki en az pahalı eşyadır.",
+  ua: "Ця мале́нька скляна́ скля́нка — найме́нш доро́га річ у віта́льні.",
+  uaPron: "tsya maLENka sklyaNA SKLYANka — nayMENŞ doroHA riç u viTALni",
+  correctIndex: 4,
+  options: [
+    {
+      en: "This small glass cup is the less expensive item in the living room.",
+      pron: "dis smool gles kap iz dı les ikSPENsiv AYtım in dı Lİving ruum",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki eşya değil oturma odasındaki tüm eşyalar kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This small glass cup is least expensive item in the living room.",
+      pron: "dis smool gles kap iz liist ikSPENsiv AYtım in dı Lİving ruum",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This small glass cup is the least expensivest item in the living room.",
+      pron: "dis smool gles kap iz dı liist ikSPENsivıst AYtım in dı Lİving ruum",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "This small glass cup is the most expensive item in the living room.",
+      pron: "dis smool gles kap iz dı moust ikSPENsiv AYtım in dı Lİving ruum",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı eşya olduğunu söyler."
+    },
+    {
+      en: "This small glass cup is the least expensive item in the living room.",
+      pron: "dis smool gles kap iz dı liist ikSPENsiv AYtım in dı Lİving ruum",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük fiyat düzeyini belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest price degree in a group.",
+  expUA: "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Soğuk kış sabahlarında okul otobüsü şoförü, mahalledeki herkes arasında en dikkatli şekilde araba kullanır.",
+  ua: "Холо́дними зимо́вими ра́нками воді́й шкільно́го авто́буса керу́є авто́м найобере́жніше сере́д усіх у райо́ні.",
+  uaPron: "hoLODnımı zıMOvımı RANkamı voDİY şkilNOho avTObusa keRUye avTOM nayobeREJnişe seRED uSİH u raYOni",
+  correctIndex: 1,
+  options: [
+    {
+      en: "On cold winter mornings, the school bus driver drives the most careful of everyone in the neighborhood.",
+      pron: "aan kould VİNtır MOORningz, dı skuul bas DRAYvır drayvz dı moust KERfıl ov EVrivan in dı NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'drives' fiilini nitelemek için sıfat ('careful') değil, zarf ('carefully') kullanılmalıdır."
+    },
+    {
+      en: "On cold winter mornings, the school bus driver drives the most carefully of everyone in the neighborhood.",
+      pron: "aan kould VİNtır MOORningz, dı skuul bas DRAYvır drayvz dı moust KERfıli ov EVrivan in dı NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On cold winter mornings, the school bus driver drives the carefulliest of everyone in the neighborhood.",
+      pron: "aan kould VİNtır MOORningz, dı skuul bas DRAYvır drayvz dı KERfıliıst ov EVrivan in dı NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most carefully' ile kurulur."
+    },
+    {
+      en: "On cold winter mornings, the school bus driver drives most carefully of everyone in the neighborhood.",
+      pron: "aan kould VİNtır MOORningz, dı skuul bas DRAYvır drayvz moust KERfıli ov EVrivan in dı NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On cold winter mornings, the school bus driver drives more carefully than the young tourists.",
+      pron: "aan kould VİNtır MOORningz, dı skuul bas DRAYvır drayvz moor KERfıli den dı yang TUUrists",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak mahalledeki herkesi değil, yalnızca iki grubu kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('drives') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most carefully').",
+  expEN: "Use 'the most + adverb' (the most carefully) to show the highest degree of how an action ('drives') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 23 (SORULAR: 111 - 115)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Sabah feribotu, adaya seyahat etmenin en ucuz yoludur.",
+  ua: "Ра́нковий поро́м — найдеше́вший спо́сіб подорожува́ти на о́стрів.",
+  uaPron: "RANkovıy poROM — naydeŞEVşıy SPOsib podorojuVAtı na OStriv",
+  correctIndex: 0,
+  options: [
+    {
+      en: "The morning ferry is the cheapest way to travel to the island.",
+      pron: "dı MOORning FEri iz dı Çİİpıst vey tı TREvıl tı di AYlınd",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The morning ferry is the most cheap way to travel to the island.",
+      pron: "dı MOORning FEri iz dı moust çiip vey tı TREvıl tı di AYlınd",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'cheap' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the cheapest')."
+    },
+    {
+      en: "The morning ferry is cheapest way to travel to the island.",
+      pron: "dı MOORning FEri iz Çİİpıst vey tı TREvıl tı di AYlınd",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The morning ferry is the most cheapest way to travel to the island.",
+      pron: "dı MOORning FEri iz dı moust Çİİpıst vey tı TREvıl tı di AYlınd",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'cheapest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "The morning ferry is cheaper than a private boat to the island.",
+      pron: "dı MOORning FEri iz Çİİpır den ı PRAYvıt bout tı di AYlınd",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm ulaşım seçeneklerini değil, yalnızca iki aracı kıyaslar."
+    }
+  ],
+  expTR: "Tek heceli 'cheap' sıfatıyla bir grup ulaşım seçeneği içindeki en düşük ücreti belirtirken 'the + sıfat-est' (the cheapest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'cheap' ('the cheapest') to show the lowest price in a group.",
+  expUA: "До односкладового прикметника 'cheap' додається артикль 'the' і закінчення '-est' ('the cheapest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Her gün taze salata yemek, sporcular için en sağlıklı öğle yemeğidir.",
+  ua: "Ї́сти сві́жий сала́т щодня́ — найкори́сніший обі́д для спортсме́нів.",
+  uaPron: "Yİstı SVİjıy saLAT şçoDNYA — naykoRISnişıy oBİD dlya sportsMEniv",
+  correctIndex: 2,
+  options: [
+    {
+      en: "Eating fresh salad every day is the healthyest lunch for athletes.",
+      pron: "İİting freş SElıd EVri dey iz dı HELtiıst lanç for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('healthiest')."
+    },
+    {
+      en: "Eating fresh salad every day is the most healthiest lunch for athletes.",
+      pron: "İİting freş SElıd EVri dey iz dı moust HELtiıst lanç for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'healthiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Eating fresh salad every day is the healthiest lunch for athletes.",
+      pron: "İİting freş SElıd EVri dey iz dı HELtiıst lanç for ETliits",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Eating fresh salad every day is healthiest lunch for athletes.",
+      pron: "İİting freş SElıd EVri dey iz HELtiıst lanç for ETliits",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Eating fresh salad every day is healthier than eating fried potatoes.",
+      pron: "İİting freş SElıd EVri dey iz HELtiır den İİting frayd pıTEYtouz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm yemekleri değil, yalnızca iki yiyeceği kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'healthy' sıfatı en üstünlük derecesinde '-iest' alarak 'the healthiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'healthy' drop the '-y' and take '-iest' ('the healthiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'healthy', змінюють '-y' на '-iest' ('the healthiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my youngest ...)",
+  tr: "En küçük erkek yeğenim, hafta sonları büyükbabamla satranç oynamayı sever.",
+  ua: "Мій наймоло́дший племі́нник лю́бить гра́ти в ша́хи з дідусе́м на вихідни́х.",
+  uaPron: "miy naymoLODşıy pleMİNnık LYUbıt HRAtı v ŞAhı z diduSEM na vıhidNIH",
+  correctIndex: 4,
+  options: [
+    {
+      en: "My the youngest nephew likes playing chess with my grandfather on weekends.",
+      pron: "may dı YANGgıst NEFyuu layks PLEYing çes vid may GRENDfaadır aan VİİKendz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my youngest'tır."
+    },
+    {
+      en: "My most youngest nephew likes playing chess with my grandfather on weekends.",
+      pron: "may moust YANGgıst NEFyuu layks PLEYing çes vid may GRENDfaadır aan VİİKendz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: Tek heceli 'young' sıfatı '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My younggest nephew likes playing chess with my grandfather on weekends.",
+      pron: "may YANGgıst NEFyuu layks PLEYing çes vid may GRENDfaadır aan VİİKendz",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: 'young' sıfatı iki sessiz harfle bittiği için son harf ikizleşmez; doğrusu 'youngest' olur."
+    },
+    {
+      en: "My younger nephew likes playing chess with my grandfather on weekends.",
+      pron: "may YANGgır NEFyuu layks PLEYing çes vid may GRENDfaadır aan VİİKendz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki yeğen arasındaki yaş farkını değil, tüm yeğenler içindeki en küçüğünü belirtir ('youngest')."
+    },
+    {
+      en: "My youngest nephew likes playing chess with my grandfather on weekends.",
+      pron: "may YANGgıst NEFyuu layks PLEYing çes vid may GRENDfaadır aan VİİKendz",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Tek heceli 'young' sıfatının en üstünlük hali 'youngest'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my youngest nephew').",
+  expEN: "The superlative of 'young' is 'youngest'; omit 'the' after a possessive adjective like 'my' ('my youngest nephew').",
+  expUA: "Найвищий ступінь від 'young' — 'youngest'; після присвійного займенника 'my' артикль 'the' опускається ('my youngest nephew')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu küçük plastik sandalye, bahçedeki en az ağır eşyadır.",
+  ua: "Цей мале́нький пла́стиковий стіле́ць — найме́нш важки́й предме́т у саду́.",
+  uaPron: "tsey maLENkıy PLAstıkovıy stiLETS — nayMENŞ vajKIY predMET u saDU",
+  correctIndex: 1,
+  options: [
+    {
+      en: "This small plastic chair is the less heavy item in the garden.",
+      pron: "dis smool PLEStik çer iz dı les HEvi AYtım in dı GAARdın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki eşya değil bahçedeki tüm eşyalar kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This small plastic chair is the least heavy item in the garden.",
+      pron: "dis smool PLEStik çer iz dı liist HEvi AYtım in dı GAARdın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This small plastic chair is least heavy item in the garden.",
+      pron: "dis smool PLEStik çer iz liist HEvi AYtım in dı GAARdın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This small plastic chair is the least heaviest item in the garden.",
+      pron: "dis smool PLEStik çer iz dı liist HEviıst AYtım in dı GAARdın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'heavy' sonuna '-iest' almaz."
+    },
+    {
+      en: "This small plastic chair is the heaviest item in the garden.",
+      pron: "dis smool PLEStik çer iz dı HEviıst AYtım in dı GAARdın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az ağır değil, en ağır eşya olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük ağırlık derecesini anlatmak için 'the least + yalın sıfat' (the least heavy) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least heavy) to show the lowest degree of weight in a group.",
+  expUA: "Для позначення найменшого ступеня ваги в групі вживається 'the least + початковий прикметник' (the least heavy)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
+  tr: "Dün geceki dondurucu yağmur, bu kış şehirdeki en kötü havaydı.",
+  ua: "Крижани́й дощ мину́лої но́чі був найгі́ршою пого́дою в мі́сті цієї зими́.",
+  uaPron: "krıjaNIY doşç mıNUloyi NOçi buv nayHİRşoyu poHOdoyu v MİSti tsiYEyi zıMI",
+  correctIndex: 3,
+  options: [
+    {
+      en: "The freezing rain last night was the baddest weather in the city this winter.",
+      pron: "dı FRİİzing reyn lest nayt vaz dı BEdıst VEdır in dı Sİti dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'the worst' olur."
+    },
+    {
+      en: "The freezing rain last night was the worse weather in the city this winter.",
+      pron: "dı FRİİzing reyn lest nayt vaz dı vörs VEdır in dı Sİti dis VİNtır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki gece değil kışın tamamı kıyaslandığı için 'worse' değil, 'the worst' gerekir."
+    },
+    {
+      en: "The freezing rain last night was worst weather in the city this winter.",
+      pron: "dı FRİİzing reyn lest nayt vaz vörst VEdır in dı Sİti dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'worst' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The freezing rain last night was the worst weather in the city this winter.",
+      pron: "dı FRİİzing reyn lest nayt vaz dı vörst VEdır in dı Sİti dis VİNtır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The freezing rain last night was the most worst weather in the city this winter.",
+      pron: "dı FRİİzing reyn lest nayt vaz dı moust vörst VEdır in dı Sİti dis VİNtır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'worst' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; bir zaman dilimi içindeki en kötü durumu anlatırken 'the worst' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its superlative form is 'the worst' (not 'the baddest' or 'the most worst').",
+  expUA: "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 24 (SORULAR: 116 - 120)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (safe → the safest)",
+  tr: "Büyük feribot, rüzgarlı havalarda adaya gitmenin en güvenli yoludur.",
+  ua: "Вели́кий поро́м — найбезпечні́ший спо́сіб діста́тися до о́строва у вітряну́ пого́ду.",
+  uaPron: "veLIkıy poROM — naybezPEÇnişıy SPOsib disTAtısya do OStrova u vitryaNU poHOdu",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The big ferry is the most safe way to go to the island in windy weather.",
+      pron: "dı big FEri iz dı moust seyf vey tı gou tı di AYlınd in VİNdi VEdır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'safe' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-st' eklenir ('the safest')."
+    },
+    {
+      en: "The big ferry is safest way to go to the island in windy weather.",
+      pron: "dı big FEri iz SEYfıst vey tı gou tı di AYlınd in VİNdi VEdır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The big ferry is the safest way to go to the island in windy weather.",
+      pron: "dı big FEri iz dı SEYfıst vey tı gou tı di AYlınd in VİNdi VEdır",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The big ferry is the most safest way to go to the island in windy weather.",
+      pron: "dı big FEri iz dı moust SEYfıst vey tı gou tı di AYlınd in VİNdi VEdır",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'safest' zaten '-st' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "The big ferry is safer than a small boat in windy weather.",
+      pron: "dı big FEri iz SEYfır den ı smool bout in VİNdi VEdır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm ulaşım yolları içindeki en güvenlisini değil, yalnızca iki aracı kıyaslar."
+    }
+  ],
+  expTR: "Sonu '-e' harfiyle biten tek heceli 'safe' sıfatı en üstünlük derecesinde yalnızca '-st' alarak 'the safest' biçimine dönüşür.",
+  expEN: "Add '-st' with 'the' to the one-syllable adjective 'safe' ending in '-e' ('the safest') to show the highest degree.",
+  expUA: "До односкладового прикметника 'safe', що закінчується на '-e', додається артикль 'the' і закінчення '-st' ('the safest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
+  tr: "Yüzme antrenörümüz, yerel spor kulübümüzdeki en güçlü sporcudur.",
+  ua: "Наш тре́нер із пла́вання — найсильні́ший спортсме́н у на́шому місце́вому спорти́вному клу́бі.",
+  uaPron: "naş TREner iz PLAvannya — naysılNİşıy sportsMEN u NAşomu misTSEvomu sporTIVnomu KLUbi",
+  correctIndex: 4,
+  options: [
+    {
+      en: "Our swim coach is the most strong athlete in our local sports club.",
+      pron: "aur svim kouç iz dı moust strong ETliit in aur LOUkıl spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Tek Heceli Sıfat Hatası: 'strong' tek heceli bir sıfattır; önüne 'most' almaz, sonuna '-est' eklenir ('the strongest')."
+    },
+    {
+      en: "Our swim coach is strongest athlete in our local sports club.",
+      pron: "aur svim kouç iz STRONGgıst ETliit in aur LOUkıl spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Our swim coach is the most strongest athlete in our local sports club.",
+      pron: "aur svim kouç iz dı moust STRONGgıst ETliit in aur LOUkıl spoorts klab",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'strongest' zaten '-est' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Our swim coach is stronger than the young runner in our club.",
+      pron: "aur svim kouç iz STRONGgır den dı yang RAnır in aur klab",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak kulüpteki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    },
+    {
+      en: "Our swim coach is the strongest athlete in our local sports club.",
+      pron: "aur svim kouç iz dı STRONGgıst ETliit in aur LOUkıl spoorts klab",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Tek heceli 'strong' sıfatıyla bir grup içindeki en üstün fiziksel gücü anlatırken 'the + sıfat-est' (the strongest) kalıbı kullanılır.",
+  expEN: "Add '-est' with 'the' to the one-syllable adjective 'strong' ('the strongest') to show the highest degree in a group.",
+  expUA: "До односкладового прикметника 'strong' додається артикль 'the' і закінчення '-est' ('the strongest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen '-y' Sıfatı (my friendliest ...)",
+  tr: "Ablam, mahallemizdeki en cana yakın kişidir.",
+  ua: "Моя́ ста́рша сестра́ — моя́ найприві́тніша лю́дина в на́шому райо́ні.",
+  uaPron: "moYA STARşa seSTRA — moYA nayprıVİTnişa LYUdına v NAşomu raYOni",
+  correctIndex: 1,
+  options: [
+    {
+      en: "My older sister is my the friendliest person in our neighborhood.",
+      pron: "may OULdır SİStır iz may dı FRENDliıst PÖRsın in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my friendliest'tır."
+    },
+    {
+      en: "My older sister is my friendliest person in our neighborhood.",
+      pron: "may OULdır SİStır iz may FRENDliıst PÖRsın in aur NEYbırhud",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My older sister is my friendlyest person in our neighborhood.",
+      pron: "may OULdır SİStır iz may FRENDliıst PÖRsın in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('friendliest')."
+    },
+    {
+      en: "My older sister is my most friendliest person in our neighborhood.",
+      pron: "may OULdır SİStır iz may moust FRENDliıst PÖRsın in aur NEYbırhud",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'friendliest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My older sister is friendlier than our new coworker.",
+      pron: "may OULdır SİStır iz FRENDliır den aur nyuu KOUvörkır",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak mahalledeki herkesi değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Friendly' sıfatı '-iest' alarak 'friendliest' olur; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my friendliest person').",
+  expEN: "'Friendly' changes '-y' to '-iest' ('friendliest'); omit 'the' after a possessive adjective like 'my' ('my friendliest').",
+  expUA: "У прикметнику 'friendly' '-y' змінюється на '-iest' ('friendliest'); після 'my' артикль 'the' опускається."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Bu küçük plastik tabak, mutfaktaki en az pahalı üründür.",
+  ua: "Ця мале́нька пла́стикова тарі́лка — найме́нш доро́гий това́р на ку́хні.",
+  uaPron: "tsya maLENka PLAstıkova taRİLka — nayMENŞ doroHIY toVAR na KUHni",
+  correctIndex: 3,
+  options: [
+    {
+      en: "This small plastic plate is the less expensive item in the kitchen.",
+      pron: "dis smool PLEStik pleyt iz dı les ikSPENsiv AYtım in dı Kİçın",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki eşya değil mutfaktaki tüm ürünler kıyaslandığı için 'less' yerine 'the least' kullanılır."
+    },
+    {
+      en: "This small plastic plate is least expensive item in the kitchen.",
+      pron: "dis smool PLEStik pleyt iz liist ikSPENsiv AYtım in dı Kİçın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "This small plastic plate is the least expensivest item in the kitchen.",
+      pron: "dis smool PLEStik pleyt iz dı liist ikSPENsivıst AYtım in dı Kİçın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'expensive' sonuna '-est' almaz."
+    },
+    {
+      en: "This small plastic plate is the least expensive item in the kitchen.",
+      pron: "dis smool PLEStik pleyt iz dı liist ikSPENsiv AYtım in dı Kİçın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "This small plastic plate is the most expensive item in the kitchen.",
+      pron: "dis smool PLEStik pleyt iz dı moust ikSPENsiv AYtım in dı Kİçın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az pahalı değil, en pahalı ürün olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük fiyat düzeyini belirtmek için 'the least + yalın sıfat' (the least expensive) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least expensive) to show the lowest price degree in a group.",
+  expUA: "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
+  tr: "Yoğun tatil günlerinde bilet memuru, istasyondaki herkes arasında en nazik şekilde konuşur.",
+  ua: "У напру́жені святко́ві дні каси́р говори́ть найвві́чливіше сере́д усіх на ста́нції.",
+  uaPron: "u naPRUjeni svyatKOvi dni kaSIR hoVOrit nayvVİÇlıvişe seRED uSİH na STANtsiyi",
+  correctIndex: 0,
+  options: [
+    {
+      en: "On busy holidays, the ticket clerk speaks the most politely of everyone at the station.",
+      pron: "aan Bİzi HAlıdeyz, dı Tİkıt klörk spiiks dı moust pıLAYtli ov EVrivan et dı STEYşın",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On busy holidays, the ticket clerk speaks the most polite of everyone at the station.",
+      pron: "aan Bİzi HAlıdeyz, dı Tİkıt klörk spiiks dı moust pıLAYt ov EVrivan et dı STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'speaks' fiilini nitelemek için sıfat ('polite') değil, zarf ('politely') kullanılmalıdır."
+    },
+    {
+      en: "On busy holidays, the ticket clerk speaks the politeliest of everyone at the station.",
+      pron: "aan Bİzi HAlıdeyz, dı Tİkıt klörk spiiks dı pıLAYtliıst ov EVrivan et dı STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yanlış Çekim Hatası: '-ly' ile biten zarflar '-est' almaz; üstünlük derecesi 'the most politely' ile kurulur."
+    },
+    {
+      en: "On busy holidays, the ticket clerk speaks most politely of everyone at the station.",
+      pron: "aan Bİzi HAlıdeyz, dı Tİkıt klörk spiiks moust pıLAYtli ov EVrivan et dı STEYşın",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On busy holidays, the ticket clerk speaks more politely than the tired passengers.",
+      pron: "aan Bİzi HAlıdeyz, dı Tİkıt klörk spiiks moor pıLAYtli den dı TAYırd PEsıncırz",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak istasyondaki herkesi değil, yalnızca iki tarafı kıyaslar."
+    }
+  ],
+  expTR: "Fiilin ('speaks') en üst düzeyde nasıl gerçekleştiğini anlatmak için '-ly' ile biten zarfların önüne 'the most' getirilir ('the most politely').",
+  expEN: "Use 'the most + adverb' (the most politely) to show the highest degree of how an action ('speaks') is performed.",
+  expUA: "Для найвищого ступеня способу дії ('speaks') перед прислівниками на '-ly' вживається 'the most' ('the most politely')."
+},
+// ============================================================================
+// 1.350 HEDEFİ — A2 SUPERLATIVES: EK PAKET 25 (SORULAR: 121 - 125)
+// ============================================================================
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
+  tr: "Yeni havaalanı otobüsü, şehir merkezine ulaşmanın en rahat yoludur.",
+  ua: "Нови́й аеропо́ртівський авто́бус — найкомфортні́ший спо́сіб діста́тися до це́нтру мі́ста.",
+  uaPron: "noVIY aeroPORtivskıy avTObus — naykomFORTnişıy SPOsib disTAtısya do TSENtru MİSta",
+  correctIndex: 4,
+  options: [
+    {
+      en: "The new airport bus is the comfortablest way to reach downtown.",
+      pron: "dı nyuu ERpoort bas iz dı KAMfırtıbılıst vey tı riiç daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Uzun Sıfat Hatası: Çok heceli 'comfortable' sıfatı '-est' almaz; önüne 'the most' getirilmelidir."
+    },
+    {
+      en: "The new airport bus is the more comfortable way to reach downtown.",
+      pron: "dı nyuu ERpoort bas iz dı moor KAMfırtıbıl vey tı riiç daunTAUN",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Tüm ulaşım seçenekleri arasında en üstünlük bildirilirken 'more' değil, 'the most' kullanılır."
+    },
+    {
+      en: "The new airport bus is most comfortable way to reach downtown.",
+      pron: "dı nyuu ERpoort bas iz moust KAMfırtıbıl vey tı riiç daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük (Superlative) yapılarında 'most' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The new airport bus is the most comfortably way to reach downtown.",
+      pron: "dı nyuu ERpoort bas iz dı moust KAMfırtıbli vey tı riiç daunTAUN",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Sıfat/Zarf Hatası: 'way' ismini nitelemek için zarf ('comfortably') değil, sıfat ('comfortable') gerekir."
+    },
+    {
+      en: "The new airport bus is the most comfortable way to reach downtown.",
+      pron: "dı nyuu ERpoort bas iz dı moust KAMfırtıbıl vey tı riiç daunTAUN",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    }
+  ],
+  expTR: "Çok heceli 'comfortable' sıfatıyla bir grup içindeki en üstün özelliği anlatırken 'the most + sıfat' (the most comfortable) kalıbı kullanılır.",
+  expEN: "Use 'the most + adjective' (the most comfortable) with multi-syllable adjectives to show the highest degree in a group.",
+  expUA: "З багатоскладовими прикметниками для найвищого ступеня вживається 'the most + прикметник' (the most comfortable)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
+  tr: "Her gün bol su içmek ve yürümek, herkes için en sağlıklı rutindir.",
+  ua: "Пи́ти бага́то води́ та ходи́ти пі́шки щодня́ — найкори́сніший розпоря́док для ко́жного.",
+  uaPron: "PItı baHAto voDI ta hoDItı PİŞkı şçoDNYA — naykoRISnişıy rozpoRYAdok dlya KOJnoho",
+  correctIndex: 1,
+  options: [
+    {
+      en: "Drinking plenty of water and walking every day is the healthyest routine for everyone.",
+      pron: "DRİNking PLENti ov VOOtır end VOoking EVri dey iz dı HELtiıst ruuTİİN for EVrivan",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda '-est' eklenmeden önce 'y' düşer ve 'i' olur ('healthiest')."
+    },
+    {
+      en: "Drinking plenty of water and walking every day is the healthiest routine for everyone.",
+      pron: "DRİNking PLENti ov VOOtır end VOoking EVri dey iz dı HELtiıst ruuTİİN for EVrivan",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "Drinking plenty of water and walking every day is the most healthiest routine for everyone.",
+      pron: "DRİNking PLENti ov VOOtır end VOoking EVri dey iz dı moust HELtiıst ruuTİİN for EVrivan",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'healthiest' zaten '-iest' aldığı için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "Drinking plenty of water and walking every day is healthiest routine for everyone.",
+      pron: "DRİNking PLENti ov VOOtır end VOoking EVri dey iz HELtiıst ruuTİİN for EVrivan",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında sıfatın önünde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "Drinking plenty of water and walking every day is healthier than drinking sweet soda.",
+      pron: "DRİNking PLENti ov VOOtır end VOoking EVri dey iz HELtiır den DRİNking sviit SOUdı",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak tüm rutinleri değil, yalnızca iki alışkanlığı kıyaslar."
+    }
+  ],
+  expTR: "Ünsüz + 'y' ile biten 'healthy' sıfatı en üstünlük derecesinde '-iest' alarak 'the healthiest' biçimine dönüşür.",
+  expEN: "Adjectives ending in consonant + '-y' like 'healthy' drop the '-y' and take '-iest' ('the healthiest').",
+  expUA: "Прикметники на приголосну + '-y', як 'healthy', змінюють '-y' на '-iest' ('the healthiest')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "İyelik Sıfatı ile 'the' Düşen Üstünlük (my best ...)",
+  tr: "Kız kardeşim, okuldaki en iyi takım arkadaşımdır.",
+  ua: "Моя́ сестра́ — мій найкра́щий това́риш по кома́нді в шко́лі.",
+  uaPron: "moYA seSTRA — miy nayKRAşçıy toVAriş po koMANdi v ŞKOli",
+  correctIndex: 3,
+  options: [
+    {
+      en: "My sister is my the best teammate at school.",
+      pron: "may SİStır iz may dı best TİİMmeyt et skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "İyelik + 'the' Tuzağı: 'my' gibi iyelik sıfatlarından sonra 'the' kullanılmaz; doğrusu 'my best'tır."
+    },
+    {
+      en: "My sister is my goodest teammate at school.",
+      pron: "may SİStır iz may GUdıst TİİMmeyt et skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'best' olur."
+    },
+    {
+      en: "My sister is my most best teammate at school.",
+      pron: "may SİStır iz may moust best TİİMmeyt et skuul",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'best' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    },
+    {
+      en: "My sister is my best teammate at school.",
+      pron: "may SİStır iz may best TİİMmeyt et skuul",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "My sister is a better teammate than my new classmate.",
+      pron: "may SİStır iz ı BEtır TİİMmeyt den may nyuu KLESmeyt",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak okuldaki tüm kişileri değil, yalnızca iki kişiyi kıyaslar."
+    }
+  ],
+  expTR: "'Good' düzensiz sıfatının en üstünlük hali 'best'tir; önünde 'my' iyelik sıfatı bulunduğunda 'the' düşer ('my best teammate').",
+  expEN: "The superlative of 'good' is 'best'; omit 'the' after a possessive adjective like 'my' ('my best teammate').",
+  expUA: "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best teammate')."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "En Azlık Üstünlük Derecesi (the least + sıfat)",
+  tr: "Salı öğleden sonraları küçük mobilya mağazası, alışveriş merkezindeki en az kalabalık dükkandır.",
+  ua: "У вівто́рок вде́нь мале́нький ме́блевий магази́н — найме́нш лю́дна крамни́ця в торго́вому це́нтрі.",
+  uaPron: "u vivTOrok vDEN maLENkıy MEblevıy mahaZIN — nayMENŞ LYUDna kramNItsya v torHOvomu TSENtri",
+  correctIndex: 0,
+  options: [
+    {
+      en: "On Tuesday afternoons, the small furniture store is the least crowded shop in the mall.",
+      pron: "aan TUUSdey eftırNUUNZ, dı smool FÖRnıçır stoor iz dı liist KRAUdıd şap in dı mool",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "On Tuesday afternoons, the small furniture store is the less crowded shop in the mall.",
+      pron: "aan TUUSdey eftırNUUNZ, dı smool FÖRnıçır stoor iz dı les KRAUdıd şap in dı mool",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: Alışveriş merkezindeki tüm dükkanlar arasında en üstünlük bildirilirken 'less' değil, 'the least' kullanılır."
+    },
+    {
+      en: "On Tuesday afternoons, the small furniture store is least crowded shop in the mall.",
+      pron: "aan TUUSdey eftırNUUNZ, dı smool FÖRnıçır stoor iz liist KRAUdıd şap in dı mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En azlık üstünlük yapılarında 'least' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "On Tuesday afternoons, the small furniture store is the least crowdedest shop in the mall.",
+      pron: "aan TUUSdey eftırNUUNZ, dı smool FÖRnıçır stoor iz dı liist KRAUdıdıst şap in dı mool",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'the least' kullanıldığında sıfat yalın kalır; 'crowded' sonuna '-est' almaz."
+    },
+    {
+      en: "On Tuesday afternoons, the small furniture store is the most crowded shop in the mall.",
+      pron: "aan TUUSdey eftırNUUNZ, dı smool FÖRnıçır stoor iz dı moust KRAUdıd şap in dı mool",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: "Zıt Anlam Çeldiricisi: Bu cümle kurallıdır ancak en az kalabalık değil, en kalabalık dükkan olduğunu söyler."
+    }
+  ],
+  expTR: "Bir grup içindeki en düşük yoğunluk derecesini anlatmak için 'the least + yalın sıfat' (the least crowded) kalıbı kullanılır.",
+  expEN: "Use 'the least + base adjective' (the least crowded) to show the lowest degree in a group.",
+  expUA: "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
+},
+{
+  level: "A2",
+  sentenceType: "SUPERLATIVE",
+  category: "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
+  tr: "Dün sabahki soğuk rüzgar ve yağmur, bu bahar şehirdeki en kötü havaydı.",
+  ua: "Холо́дний ві́тер і дощ учо́ра вра́нці були́ найгі́ршою пого́дою в мі́сті цієї весни́.",
+  uaPron: "hoLODnıy Vİter i doşç uÇOra VRANtsi buLI nayHİRşoyu poHOdoyu v MİSti tsiYEyi vesNI",
+  correctIndex: 2,
+  options: [
+    {
+      en: "The cold wind and rain yesterday morning was the baddest weather in the city this spring.",
+      pron: "dı kould vind end reyn YEStırdey MOORning vaz dı BEdıst VEdır in dı Sİti dis spring",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-est' almaz, en üstünlük hali 'the worst' olur."
+    },
+    {
+      en: "The cold wind and rain yesterday morning was the worse weather in the city this spring.",
+      pron: "dı kould vind end reyn YEStırdey MOORning vaz dı vörs VEdır in dı Sİti dis spring",
+      tag: "Comparative (-er / more)",
+      tagClass: "kt-comp",
+      whyNotTR: "Derece Hatası: İki gün değil baharın tamamı kıyaslandığı için 'worse' değil, 'the worst' gerekir."
+    },
+    {
+      en: "The cold wind and rain yesterday morning was the worst weather in the city this spring.",
+      pron: "dı kould vind end reyn YEStırdey MOORning vaz dı vörst VEdır in dı Sİti dis spring",
+      tag: "Superlative (the -est / most)",
+      tagClass: "kt-sup",
+      whyNotTR: ""
+    },
+    {
+      en: "The cold wind and rain yesterday morning was worst weather in the city this spring.",
+      pron: "dı kould vind end reyn YEStırdey MOORning vaz vörst VEdır in dı Sİti dis spring",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "'the' Eksikliği: En üstünlük yapılarında 'worst' öncesinde mutlaka 'the' bulunmalıdır."
+    },
+    {
+      en: "The cold wind and rain yesterday morning was the most worst weather in the city this spring.",
+      pron: "dı kould vind end reyn YEStırdey MOORning vaz dı moust vörst VEdır in dı Sİti dis spring",
+      tag: "Hatalı Kalıp",
+      tagClass: "kt-trap",
+      whyNotTR: "Çift Üstünlük Hatası: 'worst' zaten en üstünlük bildirdiği için önüne ayrıca 'most' getirilmez."
+    }
+  ],
+  expTR: "'Bad' düzensiz bir sıfattır; bir zaman dilimi içindeki en kötü durumu anlatırken 'the worst' kalıbı kullanılır.",
+  expEN: "'Bad' is an irregular adjective; its superlative form is 'the worst' (not 'the baddest' or 'the most worst').",
+  expUA: "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
 },
 
   ];
