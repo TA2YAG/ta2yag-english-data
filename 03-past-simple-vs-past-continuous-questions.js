@@ -98,7 +98,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Для дій, що тривали в певний момент у минулому ('at five yesterday'), вживається 'was / were + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WHEN_WHILE",
     "category": "Bağlaçlı Yapı - Kesilen Eylem (When & While)",
     "tr": "Havaalanında pasaportumu ararken eski bir dostumu gördüm.",
@@ -147,7 +147,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Після сполучника 'while' вживається тривала дія (was looking), а в головному реченні — коротка дія (saw)."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_SIMPLE",
     "category": "Geçmiş Zaman - Olumsuz Cümle (Past Simple Negative)",
     "tr": "Sabah marketten taze ekmek almadım çünkü fırın kapalıydı.",
@@ -196,7 +196,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Заперечні речення в Past Simple утворюються за допомогою 'didn't (did not) + початкове дієслово (V1)'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WHEN_WHILE",
     "category": "Süren Geçmiş Zaman - Wh- Sebep Sorusu (Past Continuous Wh-)",
     "tr": "Yağmur başladığında parkta neden şemsiyesiz yürüyordun?",
@@ -245,7 +245,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "У спеціальних питаннях Past Continuous порядок слів такий: 'Питальне слово + was/were + Підмет + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WHEN_WHILE",
     "category": "Bağlaçlı Yapı - Tren İstasyonu (When & While)",
     "tr": "Hızlı tren istasyona vardığında biz peronda kahve içiyorduk.",
@@ -343,7 +343,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Оскільки 'know' є дієсловом стану, воно вживається в Past Simple (knew), а не в Past Continuous."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WHEN_WHILE",
     "category": "Süren Geçmiş Zaman - Feribot Yolculuğu (Past Continuous)",
     "tr": "Feribot limandan ayrılırken martılar gökyüzünde uçuyordu.",
@@ -441,7 +441,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Конструкція 'What + did + Підмет + Початкове дієслово (buy)' вживається для запитань про завершені дії в минулому."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WHEN_WHILE",
     "category": "Bağlaçlı Yapı - Spor Salonu (When & While)",
     "tr": "Koşu bandında koşarken telefonum çaldı.",
@@ -490,7 +490,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "'While' вводить тривалу дію (was running), а коротка дія, що її перериває, вживається в Past Simple (rang)."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WHEN_WHILE",
     "category": "Süren Geçmiş Zaman - Olumsuz Cümle (Past Continuous Negative)",
     "tr": "Turistler yağmur yağarken dışarıda beklemiyorlardı.",
@@ -588,7 +588,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Коли 'Who' запитує про виконавця дії, допоміжне дієслово 'did' не вживається, а використовується форма V2 (showed)."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WHEN_WHILE",
     "category": "Bağlaçlı Yapı - Şaşırma ve Karar Anı (When & While)",
     "tr": "Yolcu çantasını açtığında cüzdanının evde kaldığını fark etti.",
@@ -1323,7 +1323,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Дія, що тривала в певний час у минулому ('at four'), для однини передається через 'was + V-ing' ('was washing')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WHEN_WHILE",
     "category": "Geçmiş Zaman - Wh- Zaman Sorusu ve Tren Garı (Past Simple Wh-)",
     "tr": "Amcan dün gece tren istasyonuna ne zaman vardı?",
@@ -2548,7 +2548,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "'Break' (розбивати) є неправильним дієсловом і в стверджувальному реченні Past Simple має форму 'broke'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WHEN_WHILE",
     "category": "Süren Geçmiş Zaman - Wh- Zaman Sorusu ve Çalışma (Past Continuous When)",
     "tr": "Kardeşlerin dün gece ne zaman masa oyunları oynuyorlardı?",
@@ -2891,7 +2891,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Для однини ('The driver') дія, що не тривала в певний період у минулому, передається через 'wasn't + V-ing' ('wasn't driving')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_SIMPLE",
     "category": "Geçmiş Zaman - Olumsuz Cümle ve Kamp Gezisi (Past Simple Negative)",
     "tr": "Kampçılar yağmurlu gecede ormanda büyük bir ateş yakmadı.",
@@ -2989,7 +2989,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Загальне питання про дію, що тривала в певний час у минулому, для множини будується за схемою 'Were + Підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_SIMPLE",
     "category": "Geçmiş Zaman - Yemek Yarışması ve Düzensiz Fiil (Past Simple)",
     "tr": "Genç aşçı geçen ay ulusal yemek yarışmasında birincilik ödülünü kazandı.",
@@ -3136,7 +3136,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Загальне питання про завершену дію в минулому ставиться за схемою 'Did + Підмет + початкове дієслово?' ('Did Mia take?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_CONT",
     "category": "Süren Geçmiş Zaman - Akşam Üzeri Pazar Yeri (Past Continuous)",
     "tr": "Yerel çiftçiler akşamüzeri köy meydanında taze kiraz satıyordu.",
@@ -4214,7 +4214,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Для завершених дій у певний час у минулому ('yesterday afternoon') до правильних дієслів додається '-ed' ('baked')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_CONT",
     "category": "Süren Geçmiş Zaman - Kütüphane ve Not Alma (Past Continuous)",
     "tr": "Genç üniversite öğrencileri sabahleyin sessiz salonda ders notları yazıyordu.",
@@ -4263,7 +4263,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Дія, що тривала вранці у минулому, для множини передається через 'were + V-ing' ('were writing')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_SIMPLE",
     "category": "Geçmiş Zaman - Taksi ve Wh- Zaman Sorusu (Past Simple Wh-)",
     "tr": "Sarı taksi dün gece otelin önüne saat kaçta geldi?",
@@ -4606,7 +4606,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Загальне питання про завершену дію в минулому ставиться за схемою 'Did + Підмет + початкове дієслово?' ('Did Selin return?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_CONT",
     "category": "Süren Geçmiş Zaman - Kıyı Yürüyüşü ve Gün Batımı (Past Continuous)",
     "tr": "Genç çift gün batımında ahşap iskelede el ele yürüyordu.",
@@ -5537,7 +5537,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Щоб запитати, хто виконував тривалу роботу в минулому, вживається схема 'Who + was + V-ing?' ('Who was repairing?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_SIMPLE",
     "category": "Geçmiş Zaman - Hayvan Barınağı ve Evet/Hayır Sorusu (Past Simple Yes/No)",
     "tr": "Gönüllüler dün barınaktaki sevimli kedilere taze mama verdiler mi?",
@@ -5880,7 +5880,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Заперечні речення в Past Simple утворюються за допомогою 'didn't + початкове дієслово' ('didn't put')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_CONT",
     "category": "Süren Geçmiş Zaman - Evet/Hayır Sorusu ve Yelkenli Tekne (Past Continuous Yes/No)",
     "tr": "Denizciler öğleden sonra sakin körfezde beyaz yelkenliyi sürüyorlar mıydı?",
@@ -7252,7 +7252,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Щоб запитати, як хтось дістався кудись у минулому, вживається схема 'How + did + Підмет + початкове дієслово?' ('How did your cousin go?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_CONT",
     "category": "Süren Geçmiş Zaman - Akşam Vakti ve Olumsuz Eylem (Past Continuous Negative)",
     "tr": "Komşularımız dün gece saat dokuzda bahçede yüksek sesle müzik dinlemiyordu.",
@@ -10143,7 +10143,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Тривала дія в минулому для множини передається за допомогою 'were + V-ing' ('were gliding')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WHEN_WHILE",
     "category": "Geçmiş Zaman - Kütüphane ve Wh- Zaman Sorusu (Past Simple Wh-)",
     "tr": "Sınıf arkadaşların geçen Salı akşamı çalışma grubu toplantısını ne zaman bitirdi?",
@@ -10192,7 +10192,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Щоб запитати, коли закінчилася зустріч у минулому, вживається схема 'When + did + Підмет + початкове дієслово?' ('When did your classmates finish?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_CONT",
     "category": "Süren Geçmiş Zaman - Kış Akşamı ve Olumsuz Eylem (Past Continuous Negative)",
     "tr": "Küçük kardeşim dün saat altıda oturma odasında ödevini yapmıyordu.",
@@ -10437,7 +10437,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Щоб запитати, хто співав у минулому, вживається схема 'Who + was + V-ing?' ('Who was singing?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_SIMPLE",
     "category": "Geçmiş Zaman - Kargo Teslimatı ve Evet/Hayır Sorusu (Past Simple Yes/No)",
     "tr": "Kurye bu sabah kapının önüne büyük kahverengi paketi bıraktı mı?",
@@ -12495,7 +12495,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Тривале поливання газону на заході сонця в минулому для однини передається через 'was + V-ing' ('was watering')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_SIMPLE",
     "category": "Geçmiş Zaman - Okul Bahçesi ve Düzensiz Fiil (Past Simple)",
     "tr": "Çocuklar dün öğle arasında bahçedeki uzun meşe ağacının altında oturdu.",
@@ -12789,7 +12789,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Загальне питання про тривале виконання домашнього завдання вчора після обіду для множини будується за схемою 'Were + Підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_SIMPLE",
     "category": "Geçmiş Zaman - Sabah Yürüyüşü ve Düzensiz Fiil (Past Simple)",
     "tr": "Halam bu sabah parktaki uzun çam ağaçlarının arasında neşeli kuşlar gördü.",
@@ -16709,7 +16709,7 @@ const PSPC_QUESTION_BANK = [
     "expUA": "Загальне питання про тривалу репетицію вчора після обіду для множини будується за схемою 'Were + Підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PAST_SIMPLE",
     "category": "Geçmiş Zaman - Çiftçi Pazarı ve Düzensiz Fiil (Past Simple)",
     "tr": "Yaşlı çiftçi dün sabah pazarda beş sepet taze çilek sattı.",
