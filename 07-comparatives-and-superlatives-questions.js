@@ -64146,7 +64146,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Şehir merkezi otobüsü daha eski olmasına rağmen, yeni havaalanı treni kadar rahattır.",
     "ua": "Хоча́ авто́бус у це́нтрі мі́ста старі́ший, він та́кий са́мий комфо́ртний, як і нови́й по́тяг до аеропо́рту.",
@@ -64195,7 +64195,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Dağ yolu dün buzlu olduğu için, yerel sürücüler her zamanki kadar hızlı seyahat etmedi.",
     "ua": "Оскі́льки гірська́ доро́га вчо́ра була́ слизько́ю, місце́ві водії́ не ї́хали так шви́дко, як зазвича́й.",
@@ -64244,7 +64244,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Takım doktorumuz güvenlik kurallarını açıkladığında, genç yüzücüler kıdemli sporcular kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ лі́кар на́шої кома́нди поясню́є пра́вила безпе́ки, молоді́ плавці́ розмина́ються так са́мо ува́жно, як і ста́рші спортсме́ни.",
@@ -64293,7 +64293,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu küçük ahşap sandalye sade görünmesine rağmen, deri kanepe kadar pahalı değildir.",
     "ua": "По́при те що цей мале́нький дерев'я́ний стіле́ць вигляда́є про́сто, він не та́кий дороги́й, як шкіряни́й дива́н.",
@@ -64342,7 +64342,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Antrenörümüz yeni pas çalışmaları öğrettiğinden beri, genç oyuncularımız rakip takımımız kadar iyi performans gösteriyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х вправ із переда́ч, на́ші молоді́ гравці́ виступа́ють так са́мо до́бре, як і на́ша кома́нда-супе́рник.",
@@ -64394,7 +64394,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece otobüsü şehir merkezinden daha yavaş geçmesine rağmen, yeni havaalanı treni kadar güvenlidir.",
     "ua": "Хоча́ нічни́й авто́бус ї́де че́рез центр мі́ста пові́льніше, він та́кий са́мий безпе́чний, як і нови́й по́тяг до аеропо́рту.",
@@ -64443,7 +64443,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Komşumuz dün gece erken uyuduğu için, genç müzisyenler oturma odasında her zamanki kadar yüksek sesle çalmadı.",
     "ua": "Оскі́льки наш сусі́д учо́ра вве́чері ра́но ліг спа́ти, молоді́ музика́нти не гра́ли у віта́льні так гу́чно, як зазвича́й.",
@@ -64492,7 +64492,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler zor sorular sorduğunda, mağaza müdürümüz kıdemli satış danışmanı kadar sabırlı şekilde dinler.",
     "ua": "Коли́ нові́ кліє́нти ста́влять складні́ запита́ння, ме́неджер на́шого магази́ну слу́хає так са́мо терпля́че, як і ста́рший консульта́нт.",
@@ -64541,7 +64541,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Şehir merkezindeki yeni kafe hafta içi kalabalık olmasına rağmen, üniversite kantini kadar ucuz değildir.",
     "ua": "По́при те що нове́ кафе́ в це́нтрі мі́ста перепо́внене в бу́дні, воно́ не та́ке деше́ве, як університе́тська їда́льня.",
@@ -64590,7 +64590,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz havuzda yeni dönüş teknikleri öğrettiğinden beri, genç yüzücülerimiz kıdemli takım arkadaşlarımız kadar hızlı yüzüyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х те́хнік поворо́ту в басе́йні, на́ші молоді́ плавці́ пливу́ть так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
@@ -64642,7 +64642,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Şehir merkezindeki metro istasyonu kalabalık olmasına rağmen, yeni elektrikli tren bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ ста́нція метро́ в це́нтрі мі́ста перепо́внена, нови́й електри́чний по́тяг та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -64691,7 +64691,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Sınıf mikrofonu dün bozuk olduğu için, tarih profesörümüz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки аудито́рний мікрофо́н учо́ра був злама́ний, наш профе́сор істо́рії не говори́в так чі́тко, як зазвича́й.",
@@ -64740,7 +64740,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım mühendisimiz mobil uygulamayı güncellediğinde, yeni müşteriler düzenli alışveriş yapanlar kadar kolayca market siparişi verir.",
     "ua": "Коли́ наш інжене́р-програмі́ст оновлю́є мобі́льний дода́ток, нові́ кліє́нти замовля́ють проду́кти так са́мо ле́гко, як і пості́йні покупці́.",
@@ -64789,7 +64789,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu modern alüminyum dizüstü bilgisayar büyük görünmesine rağmen, eski sırt çantam kadar ağır değildir.",
     "ua": "По́при те що цей суча́сний алюмі́нієвий ноутбу́к вигляда́є вели́ким, він не та́кий важки́й, як мій ста́рий рюкза́к.",
@@ -64838,7 +64838,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz yeni sabah antrenmanları planladığından beri, genç oyuncularımız kıdemli kaptanlarımız kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер спланува́в нові́ ра́нкові тренува́ння, на́ші молоді́ гравці́ працю́ють так са́мо напо́легливо, як і на́ші ста́рші капіта́ни.",
@@ -64890,7 +64890,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski mahalle treni daha yavaş hareket etmesine rağmen, yeni metro hattı kadar temizdir.",
     "ua": "Хоча́ ста́рий райо́нний по́тяг ру́хається пові́льніше, він та́кий са́мий чи́стий, як і нова́ лі́нія метро́.",
@@ -64939,7 +64939,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Şehir merkezindeki trafik dün gece açık olduğu için, taksi şoförümüz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки рух у це́нтрі мі́ста вчо́ра вве́чері був ві́льним, наш воді́й таксі́ не ї́хав так пові́льно, як зазвича́й.",
@@ -64988,7 +64988,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler yerel mağazamızı aradığında, genç asistanımız kıdemli müdürümüz kadar nazik şekilde konuşur.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шого місце́вого магази́ну, наш молоди́й асисте́нт гово́рить так са́мо вві́чливо, як і наш ста́рший ме́неджер.",
@@ -65037,7 +65037,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu ceket rahat görünmesine rağmen, kalın kışlık paltom kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна ку́ртка вигляда́є комфо́ртною, вона́ не та́ка те́пла, як моє́ товсте́ зимо́ве пальто́.",
@@ -65086,7 +65086,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz yeni sabah kurallarını açıkladığından beri, genç yüzücülerimiz kıdemli takım kaptanlarımız kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поясни́в нові́ ра́нкові пра́вила, на́ші молоді́ плавці́ прихо́дять так са́мо ра́но, як і на́ші ста́рші капіта́ни кома́нди.",
@@ -65138,7 +65138,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Yerel tren şehir merkezine daha uzun sürede gitmesine rağmen, ekspres havaalanı otobüsü kadar rahattır.",
     "ua": "Хоча́ місце́вий по́тяг ї́де до це́нтру мі́ста до́вше, він та́кий са́мий комфо́ртний, як і експре́с-авто́бус до аеропо́рту.",
@@ -65187,7 +65187,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis interneti bu sabah yavaş olduğu için, ekibimiz raporları her zamanki kadar hızlı bitirmedi.",
     "ua": "Оскі́льки о́фісний інтерне́т сього́дні вра́нці працюва́в пові́льно, на́ша кома́нда не закінчи́ла зві́ти так шви́дко, як зазвича́й.",
@@ -65236,7 +65236,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Fitness antrenörümüz yeni egzersizler gösterdiğinde, genç koşucular kıdemli sporcularımız kadar dikkatli şekilde esner.",
     "ua": "Коли́ наш фі́тнес-тре́нер пока́зує нові́ впра́ви, молоді́ бігуни́ розтя́гуються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -65285,7 +65285,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu taze meyve pazarı modern görünmesine rağmen, şehir merkezindeki mağaza kadar pahalı değildir.",
     "ua": "По́при те що цей ри́нок сві́жих фру́ктів вигляда́є суча́сним, він не та́кий дороги́й, як магази́н у це́нтрі мі́ста.",
@@ -65334,7 +65334,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Müzik öğretmenimiz faydalı çalışma ipuçları paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi piyano çalıyor.",
     "ua": "Відто́ді як наш учи́тель му́зики поділи́вся кори́сними пора́дами для заня́ть, молоді́ у́чні гра́ють на піані́но так са́мо до́бре, як і ста́рші у́чні.",
@@ -65386,7 +65386,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Akşam otobüsü şehir merkezine daha uzun sürede gitmesine rağmen, ekspres havaalanı treni kadar güvenlidir.",
     "ua": "Хоча́ вечі́рній авто́бус ї́де до це́нтру мі́ста до́вше, він та́кий са́мий безпе́чний, як і експре́с-по́тяг до аеропо́рту.",
@@ -65435,7 +65435,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Komşumuz dün gece erken uyuduğu için, genç müzisyenler her zamanki kadar yüksek sesle çalmadı.",
     "ua": "Оскі́льки наш сусі́д учо́ра вве́чері ра́но ліг спа́ти, молоді́ музика́нти не гра́ли так гу́чно, як зазвича́й.",
@@ -65484,7 +65484,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni misafirler otelimize geldiğinde, genç resepsiyonistimiz kıdemli müdürümüz kadar nazik şekilde herkesi karşılar.",
     "ua": "Коли́ нові́ го́сті прибува́ють до на́шого готе́лю, наш молоди́й адміністра́тор віта́є всі́х так са́мо вві́чливо, як і наш ста́рший ме́неджер.",
@@ -65533,7 +65533,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Köşedeki fırın hafta sonları yoğun olmasına rağmen, merkez tren istasyonu kadar gürültülü değildir.",
     "ua": "По́при те що кутова́ пека́рня заванта́жена у вихідні́, вона́ не така́ гучна́, як центра́льний залізни́чний вокза́л.",
@@ -65582,7 +65582,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz sabah programını değiştirdiğinden beri, genç koşucularımız kıdemli takım kaptanlarımız kadar erken piste geliyor.",
     "ua": "Відто́ді як наш тре́нер зміни́в ра́нковий ро́зклад, на́ші молоді́ бігуни́ прихо́дять на дорі́жку так са́мо ра́но, як і на́ші ста́рші капіта́ни кома́нди.",
@@ -65634,7 +65634,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki istasyon kalabalık olmasına rağmen, yeni elektrikli otobüs bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ нічна́ ста́нція в це́нтрі мі́ста перепо́внена, нови́й електри́чний авто́бус та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -65683,7 +65683,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Toplantı odası hoparlörü dün bozuk olduğu için, proje yöneticimiz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки дина́мік у кімна́ті для перегово́рів учо́ра був злама́ний, наш керівни́к прое́кту не говори́в так чі́тко, як зазвича́й.",
@@ -65732,7 +65732,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım geliştiricimiz ödeme sayfasını güncellediğinde, yeni kullanıcılar düzenli alışveriş yapanlar kadar kolayca kitap siparişi verir.",
     "ua": "Коли́ наш розро́бник програ́много забезпе́чення оновлю́є сторі́нку опла́ти, нові́ користувачі́ замовля́ють кни́ги так са́мо ле́гко, як і пості́йні покупці́.",
@@ -65781,7 +65781,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni kumaş bavul büyük görünmesine rağmen, eski deri çantam kadar ağır değildir.",
     "ua": "По́при те що ця нова́ ткани́нна валі́за вигляда́є вели́кою, вона́ не та́ка важка́, як моя́ стара́ шкіряна́ су́мка.",
@@ -65830,7 +65830,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz havuzda yeni antrenman hedefleri belirlediğinden beri, genç yüzücülerimiz kıdemli takım kaptanlarımız kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер встанови́в нові́ тренува́льні ці́лі в басе́йні, на́ші молоді́ плавці́ трену́ються так са́мо напо́легливо, як і на́ші ста́рші капіта́ни кома́нди.",
@@ -65882,7 +65882,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Bölgesel otobüs kıyı boyunca daha uzun sürede gitmesine rağmen, yeni ekspres tren kadar rahattır.",
     "ua": "Хоча́ регіона́льний авто́бус ї́де вздовж узбере́жжя до́вше, він та́кий са́мий комфо́ртний, як і нови́й експре́с-по́тяг.",
@@ -65931,7 +65931,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis interneti dün sabah yavaş olduğu için, ekibimiz raporları her zamanki kadar hızlı göndermedi.",
     "ua": "Оскі́льки о́фісний інтерне́т учо́ра вра́нці працюва́в пові́льно, на́ша кома́нда не надісла́ла зві́ти так шви́дко, як зазвича́й.",
@@ -65980,7 +65980,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Baş aşçımız akşam yemeği için taze yemekler hazırladığında, genç aşçılarımız kıdemli şeflerimiz kadar dikkatli şekilde sebze doğrar.",
     "ua": "Коли́ наш шеф-ку́хар готу́є сві́жі стра́ви на вече́рю, на́ші молоді́ кухарі́ наріза́ють о́вочі так са́мо ува́жно, як і ста́рші ше́фи.",
@@ -66029,7 +66029,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu el yapımı deri çanta şık görünmesine rağmen, tasarımcı paltosu kadar pahalı değildir.",
     "ua": "По́при те що ця шкіряна́ су́мка ручно́ї робо́ти вигляда́є сти́льно, вона́ не така́ дорога́, як диза́йнерське пальто́.",
@@ -66078,7 +66078,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Müzik öğretmenimiz yeni çalışma ipuçları paylaştığından beri, genç öğrencilerimiz kıdemli öğrenciler kadar iyi gitar çalıyor.",
     "ua": "Відто́ді як наш учи́тель му́зики поділи́вся нови́ми пора́дами для заня́ть, на́ші молоді́ у́чні гра́ють на гіта́рі так са́мо до́бре, як і ста́рші у́чні.",
@@ -66130,7 +66130,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Yerel metro şehir merkezine daha uzun sürede gitmesine rağmen, ekspres havaalanı treni kadar rahattır.",
     "ua": "Хоча́ місце́ве метро́ ї́де до це́нтру мі́ста до́вше, воно́ таке́ са́ме комфо́ртне, як і експре́с-по́тяг до аеропо́рту.",
@@ -66179,7 +66179,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Kütüphane bilgisayarı bu öğleden sonra yavaş olduğu için, araştırma grubumuz görevleri her zamanki kadar hızlı bitirmedi.",
     "ua": "Оскі́льки бібліоте́чний комп'ю́тер сього́дні по́полудні працюва́в пові́льно, на́ша дослі́дницька гру́па не закінчи́ла завда́ння так шви́дко, як зазвича́й.",
@@ -66228,7 +66228,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Antrenörümüz yeni güvenlik alışkanlıklarını açıkladığında, genç yüzücüler kıdemli sporcularımız kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ наш тре́нер поясню́є нові́ зви́чки безпе́ки, молоді́ плавці́ розмина́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -66277,7 +66277,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Şehir merkezindeki bu modern kafe şık görünmesine rağmen, otel restoranı kadar pahalı değildir.",
     "ua": "По́при те що це суча́сне кафе́ в це́нтрі мі́ста вигляда́є сти́льно, воно́ не таке́ дороге́, як готе́льний рестора́н.",
@@ -66326,7 +66326,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Öğretmenimiz faydalı çalışma alışkanlıkları paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi kompozisyon yazıyor.",
     "ua": "Відто́ді як наш учи́тель поділи́вся кори́сними зви́чками навча́ння, молоді́ у́чні пи́шуть тво́ри так са́мо до́бре, як і ста́рші у́чні.",
@@ -66378,7 +66378,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki metro daha kalabalık olmasına rağmen, yeni havaalanı otobüsü kadar güvenlidir.",
     "ua": "Хоча́ нічне́ метро́ в це́нтрі мі́ста більш перепо́внене, воно́ таке́ са́ме безпе́чне, як і нови́й авто́бус до аеропо́рту.",
@@ -66427,7 +66427,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Bebek dün gece üst katta erken uyuduğu için, komşularımız oturma odasında her zamanki kadar yüksek sesle konuşmadı.",
     "ua": "Оскі́льки немовля́ вчо́ра вве́чері ра́но засну́ло нагорі́, на́ші сусі́ди не розмовля́ли у віта́льні так гу́чно, як зазвича́й.",
@@ -66476,7 +66476,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler çevrimiçi destek masamızı aradığında, genç çalışanımız kıdemli ekip liderimiz kadar sabırlı şekilde dinler.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шої онла́йн-служби підтри́мки, наш молоди́й працівни́к слу́хає так са́мо терпля́че, як і наш ста́рший лі́дер кома́нди.",
@@ -66525,7 +66525,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni mahalle fırını her sabah kalabalık olmasına rağmen, büyük süpermarket kadar ucuz değildir.",
     "ua": "По́при те що ця нова́ райо́нна пека́рня перепо́внена щора́нку, вона́ не та́ка деше́ва, як вели́кий суперма́ркет.",
@@ -66574,7 +66574,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz stadyumda yeni koşu adımları öğrettiğinden beri, genç sporcularımız kıdemli takım arkadaşlarımız kadar hızlı koşuyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х бігови́х кро́ків на стадіо́ні, на́ші молоді́ спортсме́ни бі́гають так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
@@ -66626,7 +66626,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki cadde kalabalık olmasına rağmen, yeni elektrikli metro bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ нічна́ ву́лиця в це́нтрі мі́ста перепо́внена, нове́ електри́чне метро́ таке́ са́ме ти́хе, як і бібліоте́ка.",
@@ -66675,7 +66675,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Sınıf hoparlörü dün bozuk olduğu için, bilim profesörümüz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки аудито́рний дина́мік учо́ра був злама́ний, наш профе́сор нау́ки не говори́в так чі́тко, як зазвича́й.",
@@ -66724,7 +66724,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım mühendisimiz arama çubuğunu güncellediğinde, yeni müşteriler düzenli alışveriş yapanlar kadar kolayca taze yiyecek bulur.",
     "ua": "Коли́ наш інжене́р-програмі́ст оновлю́є рядо́к по́шуку, нові́ кліє́нти знахо́дять сві́жу ї́жу так са́мо ле́гко, як і пості́йні покупці́.",
@@ -66773,7 +66773,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni alüminyum masa büyük görünmesine rağmen, eski ahşap kitaplığım kadar ağır değildir.",
     "ua": "По́при те що цей нови́й алюмі́нієвий стіл вигляда́є вели́ким, він не та́кий важки́й, як моя́ стара́ дерев'я́на книжко́ва ша́фа.",
@@ -66822,7 +66822,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz havuzda yeni takım hedefleri belirlediğinden beri, genç yüzücülerimiz kıdemli kaptanlarımız kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер встанови́в нові́ кома́ндні ці́лі в басе́йні, на́ші молоді́ плавці́ працю́ють так са́мо напо́легливо, як і на́ші ста́рші капіта́ни.",
@@ -66874,7 +66874,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski mahalle otobüsü daha yavaş hareket etmesine rağmen, yeni havaalanı treni kadar temizdir.",
     "ua": "Хоча́ ста́рий райо́нний авто́бус ру́хається пові́льніше, він та́кий са́мий чи́стий, як і нови́й по́тяг до аеропо́рту.",
@@ -66923,7 +66923,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Nehir köprüsü dün gece açık olduğu için, teslimat şoförümüz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки річкови́й міст учо́ра вве́чері був ві́льним, наш воді́й доста́вки не ї́хав так пові́льно, як зазвича́й.",
@@ -66972,7 +66972,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler çevrimiçi mağazamızı aradığında, genç asistanımız kıdemli ekip liderimiz kadar nazik şekilde konuşur.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шого онла́йн-магази́ну, наш молоди́й асисте́нт гово́рить так са́мо вві́чливо, як і наш ста́рший лі́дер кома́нди.",
@@ -67021,7 +67021,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu gömlek rahat görünmesine rağmen, kalın yün kazağım kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна соро́чка вигляда́є комфо́ртною, вона́ не та́ка те́пла, як мій товсти́й вовняни́й све́тр.",
@@ -67070,7 +67070,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz havuzda yeni sabah kurallarını açıkladığından beri, genç yüzücülerimiz kıdemli takım arkadaşlarımız kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поясни́в нові́ ра́нкові пра́вила в басе́йні, на́ші молоді́ плавці́ прихо́дять так са́мо ра́но, як і на́ші ста́рші това́риші по кома́нді.",
@@ -67122,7 +67122,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Akşam otobüsü şehir merkezine daha uzun sürede gitmesine rağmen, ekspres havaalanı treni kadar rahattır.",
     "ua": "Хоча́ вечі́рній авто́бус ї́де до це́нтру мі́ста до́вше, він та́кий са́мий комфо́ртний, як і експре́с-по́тяг до аеропо́рту.",
@@ -67171,7 +67171,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis yazıcısı bu sabah yavaş olduğu için, ekibimiz görevleri her zamanki kadar hızlı bitirmedi.",
     "ua": "Оскі́льки о́фісний при́нтер сього́дні вра́нці працюва́в пові́льно, на́ша кома́нда не закінчи́ла завда́ння так шви́дко, як зазвича́й.",
@@ -67220,7 +67220,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Fitness antrenörümüz yeni egzersizler gösterdiğinde, genç yüzücüler kıdemli sporcularımız kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ наш фі́тнес-тре́нер пока́зує нові́ впра́ви, молоді́ плавці́ розмина́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -67269,7 +67269,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Şehir merkezindeki bu modern kafe şık görünmesine rağmen, havaalanı restoranı kadar pahalı değildir.",
     "ua": "По́при те що це суча́сне кафе́ в це́нтрі мі́ста вигляда́є сти́льно, воно́ не таке́ дороге́, як рестора́н в аеропо́рті.",
@@ -67318,7 +67318,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Müzik öğretmenimiz faydalı çalışma ipuçları paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi gitar çalıyor.",
     "ua": "Відто́ді як наш учи́тель му́зики поділи́вся кори́сними пора́дами для заня́ть, молоді́ у́чні гра́ють на гіта́рі так са́мо до́бре, як і ста́рші у́чні.",
@@ -67370,7 +67370,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki otobüs daha yavaş gitmesine rağmen, yeni havaalanı treni kadar güvenlidir.",
     "ua": "Хоча́ нічни́й авто́бус у це́нтрі мі́ста ї́де пові́льніше, він та́кий са́мий безпе́чний, як і нови́й по́тяг до аеропо́рту.",
@@ -67419,7 +67419,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Büyükannemiz dün gece erken uyuduğu için, çocuklar oturma odasında her zamanki kadar yüksek sesle gülmedi.",
     "ua": "Оскі́льки на́ша бабу́ся вчо́ра вве́чері ра́но лягла́ спа́ти, ді́ти не смія́лися у віта́льні так гу́чно, як зазвича́й.",
@@ -67468,7 +67468,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler yerel mağazamıza geldiğinde, genç çalışanımız kıdemli ekip liderimiz kadar sabırlı şekilde yardım eder.",
     "ua": "Коли́ нові́ кліє́нти прихо́дять до на́шого місце́вого магази́ну, наш молоди́й працівни́к допомага́є так са́мо терпля́че, як і наш ста́рший лі́дер кома́нди.",
@@ -67517,7 +67517,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu küçük kitapçı hafta sonları popüler olmasına rağmen, çevrimiçi kitap mağazası kadar ucuz değildir.",
     "ua": "По́при те що ця мале́нька книга́рня популя́рна у вихідні́, вона́ не та́ка деше́ва, як онла́йн-магази́н книг.",
@@ -67566,7 +67566,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz havuzda yeni yüzme hareketleri öğrettiğinden beri, genç öğrencilerimiz kıdemli takım arkadaşlarımız kadar hızlı yüzüyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х пла́вальних ру́хів у басе́йні, на́ші молоді́ у́чні пливу́ть так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
@@ -67618,7 +67618,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki metro istasyonu kalabalık olmasına rağmen, yeni elektrikli tren bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ ста́нція метро́ в це́нтрі мі́ста перепо́внена вночі́, нови́й електри́чний по́тяг та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -67667,7 +67667,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Konferans salonu mikrofonu dün bozuk olduğu için, tarih profesörümüz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки мікрофо́н у лекці́йній за́лі вчо́ра був злама́ний, наш профе́сор істо́рії не говори́в так чі́тко, як зазвича́й.",
@@ -67716,7 +67716,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım mühendisimiz ödeme sayfasını güncellediğinde, yeni müşteriler düzenli alışveriş yapanlar kadar kolayca yiyecek satın alır.",
     "ua": "Коли́ наш інжене́р-програмі́ст оновлю́є сторі́нку опла́ти, нові́ кліє́нти купу́ють проду́кти так са́мо ле́гко, як і пості́йні покупці́.",
@@ -67765,7 +67765,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu modern alüminyum bavul büyük görünmesine rağmen, eski deri çantam kadar ağır değildir.",
     "ua": "По́при те що ця суча́сна алюмі́нієва валі́за вигляда́є вели́кою, вона́ не та́ка важка́, як моя́ стара́ шкіряна́ су́мка.",
@@ -67814,7 +67814,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz stadyumda yeni sabah antrenmanları planladığından beri, genç koşucularımız kıdemli kaptanlarımız kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер спланува́в нові́ ра́нкові тренува́ння на стадіо́ні, на́ші молоді́ бігуни́ працю́ють так са́мо напо́легливо, як і на́ші ста́рші капіта́ни.",
@@ -67866,7 +67866,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski sahil treni daha yavaş hareket etmesine rağmen, yeni havaalanı otobüsü kadar temizdir.",
     "ua": "Хоча́ ста́рий берегови́й по́тяг ру́хається пові́льніше, він та́кий са́мий чи́стий, як і нови́й авто́бус до аеропо́рту.",
@@ -67915,7 +67915,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Şehir merkezindeki ana yol dün gece açık olduğu için, kuryemiz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки головна́ доро́га в це́нтрі мі́ста вчо́ра вве́чері була́ ві́льною, наш кур'є́р не ї́хав так пові́льно, як зазвича́й.",
@@ -67964,7 +67964,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler yerel eczanemizi aradığında, genç çalışanımız kıdemli eczacımız kadar nazik şekilde cevap verir.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шої місце́вої апте́ки, наш молоди́й працівни́к відповіда́є так са́мо вві́чливо, як і наш ста́рший фармаце́вт.",
@@ -68013,7 +68013,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu battaniye yumuşak görünmesine rağmen, kalın yün yorganım kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна ко́вдра вигляда́є м'яко́ю, вона́ не та́ка те́пла, як моя́ товста́ вовняна́ ко́вдра.",
@@ -68062,7 +68062,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz stadyumda yeni sabah kurallarını açıkladığından beri, genç oyuncularımız kıdemli takım kaptanlarımız kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поясни́в нові́ ра́нкові пра́вила на стадіо́ні, на́ші молоді́ гравці́ прихо́дять так са́мо ра́но, як і на́ші ста́рші капіта́ни кома́нди.",
@@ -68114,7 +68114,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki metro daha kalabalık olmasına rağmen, yeni havaalanı treni kadar rahattır.",
     "ua": "Хоча́ нічне́ метро́ в це́нтрі мі́ста більш перепо́внене, воно́ таке́ са́ме комфо́ртне, як і нови́й по́тяг до аеропо́рту.",
@@ -68163,7 +68163,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis ağı bu öğleden sonra yavaş olduğu için, ekibimiz dosyaları her zamanki kadar hızlı göndermedi.",
     "ua": "Оскі́льки о́фісна мере́жа сього́дні по́полудні працюва́ла пові́льно, на́ша кома́нда не надісла́ла фа́йли так шви́дко, як зазвича́й.",
@@ -68212,7 +68212,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Takım doktorumuz yeni sağlık kurallarını açıkladığında, genç yüzücüler kıdemli sporcularımız kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ лі́кар на́шої кома́нди поясню́є нові́ пра́вила здоро́в'я, молоді́ плавці́ розмина́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -68261,7 +68261,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni ahşap masa modern görünmesine rağmen, deri kanepe kadar pahalı değildir.",
     "ua": "По́при те що цей нови́й дерев'я́ний стіл вигляда́є суча́сним, він не та́кий дороги́й, як шкіряни́й дива́н.",
@@ -68310,7 +68310,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Müzik öğretmenimiz faydalı çalışma teknikleri paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi keman çalıyor.",
     "ua": "Відто́ді як наш учи́тель му́зики поділи́вся кори́сними те́хніками заня́ть, молоді́ у́чні гра́ють на скри́пці так са́мо до́бре, як і ста́рші у́чні.",
@@ -68362,7 +68362,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski kıyı otobüsü şehir merkezinden daha yavaş geçmesine rağmen, yeni havaalanı treni kadar güvenlidir.",
     "ua": "Хоча́ ста́рий берегови́й авто́бус ї́де че́рез центр мі́ста пові́льніше, він та́кий са́мий безпе́чний, як і нови́й по́тяг до аеропо́рту.",
@@ -68411,7 +68411,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Küçük kız kardeşimiz dün gece erken uyuduğu için, misafirlerimiz mutfakta her zamanki kadar yüksek sesle konuşmadı.",
     "ua": "Оскі́льки на́ша моло́дша сестра́ вчо́ра вве́чері ра́но засну́ла, на́ші го́сті не розмовля́ли на ку́хні так гу́чно, як зазвича́й.",
@@ -68460,7 +68460,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler otel resepsiyonumuza geldiğinde, genç çalışanımız kıdemli müdürümüz kadar sabırlı şekilde yardım eder.",
     "ua": "Коли́ нові́ кліє́нти прихо́дять на ресе́пшн на́шого готе́лю, наш молоди́й працівни́к допомага́є так са́мо терпля́че, як і наш ста́рший ме́неджер.",
@@ -68509,7 +68509,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni köşe fırını hafta sonları kalabalık olmasına rağmen, mahalle süpermarketi kadar ucuz değildir.",
     "ua": "По́при те що ця нова́ кутова́ пека́рня перепо́внена у вихідні́, вона́ не та́ка деше́ва, як райо́нний суперма́ркет.",
@@ -68558,7 +68558,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz pistte yeni başlangıç teknikleri öğrettiğinden beri, genç koşucularımız kıdemli takım arkadaşlarımız kadar hızlı koşuyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х те́хнік ста́рту на дорі́жці, на́ші молоді́ бігуни́ бі́гають так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
@@ -68610,7 +68610,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Akşam feribotu körfezi daha yavaş geçmesine rağmen, bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ вечі́рній поро́м перетина́є зато́ку пові́льніше, він та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -68659,7 +68659,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Toplantı odası hoparlörü dün bozuk olduğu için, ekip liderimiz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки дина́мік у кімна́ті для перегово́рів учо́ра був злама́ний, наш лі́дер кома́нди не говори́в так чі́тко, як зазвича́й.",
@@ -68708,7 +68708,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım geliştiricimiz mobil menüyü güncellediğinde, yeni müşteriler düzenli yemek yiyenler kadar kolayca taze yemekler bulur.",
     "ua": "Коли́ наш розро́бник програ́много забезпе́чення оновлю́є мобі́льне меню́, нові́ кліє́нти знахо́дять сві́жі стра́ви так са́мо ле́гко, як і пості́йні відві́дувачі.",
@@ -68757,7 +68757,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu modern metal bavul büyük görünmesine rağmen, eski ahşap kutum kadar ağır değildir.",
     "ua": "По́при те що ця суча́сна метале́ва валі́за вигляда́є вели́кою, вона́ не та́ка важка́, як моя́ стара́ дерев'я́на коро́бка.",
@@ -68806,7 +68806,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz spor salonunda yeni antrenman programları paylaştığından beri, genç sporcularımız kıdemli kaptanlarımız kadar sıkı egzersiz yapıyor.",
     "ua": "Відто́ді як наш тре́нер поділи́вся нови́ми тренува́льними програ́мами в спортза́лі, на́ші молоді́ спортсме́ни трену́ються так са́мо напо́легливо, як і на́ші ста́рші капіта́ни.",
@@ -68858,7 +68858,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Akşam otobüsü hafta sonları kalabalık olmasına rağmen, yeni havaalanı treni bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ вечі́рній авто́бус перепо́внений у вихідні́, нови́й по́тяг до аеропо́рту та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -68907,7 +68907,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Sınıf hoparlörü dün bozuk olduğu için, tarih öğretmenimiz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки аудито́рний дина́мік учо́ра був злама́ний, наш учи́тель істо́рії не говори́в так чі́тко, як зазвича́й.",
@@ -68956,7 +68956,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Aile doktorumuz basit ev egzersizlerini açıkladığında, yaşlı hastalar programı genç sporcular kadar kolayca takip eder.",
     "ua": "Коли́ наш сіме́йний лі́кар поясню́є прості́ дома́шні впра́ви, лі́тні паціє́нти вико́нують програ́му так са́мо ле́гко, як і молоді́ спортсме́ни.",
@@ -69005,7 +69005,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni kışlık ceket çok kalın görünmesine rağmen, eski yün paltom kadar ağır değildir.",
     "ua": "По́при те що ця нова́ зимо́ва ку́ртка вигляда́є ду́же товсто́ю, вона́ не така́ важка́, як моє́ старе́ вовняне́ пальто́.",
@@ -69054,7 +69054,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz havuzda yeni sabah antrenmanları planladığından beri, genç yüzücüler kıdemli kaptanlar kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер спланува́в нові́ ра́нкові тренува́ння в басе́йні, молоді́ плавці́ трену́ються так са́мо напо́легливо, як і ста́рші капіта́ни.",
@@ -69106,7 +69106,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski kıyı otobüsü şehir merkezinden daha yavaş geçmesine rağmen, yeni havaalanı treni kadar temizdir.",
     "ua": "Хоча́ ста́рий берегови́й авто́бус ї́де че́рез центр мі́ста пові́льніше, він та́кий са́мий чи́стий, як і нови́й по́тяг до аеропо́рту.",
@@ -69155,7 +69155,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Gece otoyolu dün boş olduğu için, kurye şoförümüz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки нічне́ шосе́ вчо́ра було́ поро́жнім, наш кур'є́р-воді́й не ї́хав так пові́льно, як зазвича́й.",
@@ -69204,7 +69204,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler yerel bankamızı aradığında, genç çalışanımız kıdemli müdürümüz kadar nazik şekilde cevap verir.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шого місце́вого ба́нку, наш молоди́й працівни́к відповіда́є так са́мо вві́чливо, як і наш ста́рший ме́неджер.",
@@ -69253,7 +69253,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu elbise rahat görünmesine rağmen, kalın yün paltom kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна су́кня вигляда́є комфо́ртною, вона́ не та́ка те́пла, як моє́ товсте́ вовняне́ пальто́.",
@@ -69302,7 +69302,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz stadyumda yeni sabah kurallarını açıkladığından beri, genç sporcularımız kıdemli takım kaptanlarımız kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поясни́в нові́ ра́нкові пра́вила на стадіо́ні, на́ші молоді́ спортсме́ни прихо́дять так са́мо ра́но, як і на́ші ста́рші капіта́ни кома́нди.",
@@ -69354,7 +69354,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Sabah feribotu şehir merkezine daha uzun sürede gitmesine rağmen, yeni ekspres otobüs kadar rahattır.",
     "ua": "Хоча́ ранко́вий поро́м ї́де до це́нтру мі́ста до́вше, він та́кий са́мий комфо́ртний, як і нови́й експре́с-авто́бус.",
@@ -69403,7 +69403,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis yazıcısı bu sabah yavaş olduğu için, ekibimiz belgeleri her zamanki kadar hızlı hazırlamadı.",
     "ua": "Оскі́льки о́фісний при́нтер сього́дні вра́нці працюва́в пові́льно, на́ша кома́нда не підготува́ла докуме́нти так шви́дко, як зазвича́й.",
@@ -69452,7 +69452,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Antrenörümüz yeni ısınma hareketleri gösterdiğinde, genç yüzücüler kıdemli sporcularımız kadar dikkatli şekilde antrenman yapar.",
     "ua": "Коли́ наш тре́нер пока́зує нові́ розмино́чні впра́ви, молоді́ плавці́ трену́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -69501,7 +69501,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni köşe restoranı hafta sonları popüler olmasına rağmen, şehir merkezindeki otel kadar pahalı değildir.",
     "ua": "По́при те що цей нови́й кутови́й рестора́н популя́рний у вихідні́, він не та́кий дороги́й, як готе́ль у це́нтрі мі́ста.",
@@ -69550,7 +69550,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Müzik öğretmenimiz faydalı çalışma yöntemleri paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi piyano çalıyor.",
     "ua": "Відто́ді як наш учи́тель му́зики поділи́вся кори́сними ме́тодами заня́ть, молоді́ у́чні гра́ють на піані́но так са́мо до́бре, як і ста́рші у́чні.",
@@ -69602,7 +69602,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki otobüs daha yavaş gitmesine rağmen, yeni havaalanı metrosu kadar güvenlidir.",
     "ua": "Хоча́ нічни́й авто́бус у це́нтрі мі́ста ї́де пові́льніше, він та́кий са́мий безпе́чний, як і нове́ метро́ до аеропо́рту.",
@@ -69651,7 +69651,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Komşumuz dün gece üst katta erken uyuduğu için, genç öğrenciler oturma odasında her zamanki kadar yüksek sesle şarkı söylemedi.",
     "ua": "Оскі́льки наш сусі́д учо́ра вве́чері ра́но засну́в нагорі́, молоді́ студе́нти не співа́ли у віта́льні так гу́чно, як зазвича́й.",
@@ -69700,7 +69700,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler yerel ofisimizi ziyaret ettiğinde, genç danışmanımız kıdemli ekip liderimiz kadar sabırlı şekilde açıklar.",
     "ua": "Коли́ нові́ кліє́нти відві́дують наш місце́вий о́фіс, наш молоди́й консульта́нт поясню́є так са́мо терпля́че, як і наш ста́рший лі́дер кома́нди.",
@@ -69749,7 +69749,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu küçük çiçekçi hafta sonları kalabalık olmasına rağmen, mahalle bahçe pazarı kadar ucuz değildir.",
     "ua": "По́при те що ця мале́нька квітко́ва крамни́ця перепо́внена у вихідні́, вона́ не та́ка деше́ва, як райо́нний садо́вий ри́нок.",
@@ -69798,7 +69798,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz havuzda yeni nefes teknikleri öğrettiğinden beri, genç yüzücülerimiz kıdemli takım arkadaşlarımız kadar hızlı yüzüyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х те́хнік ди́хання в басе́йні, на́ші молоді́ плавці́ пливу́ть так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
@@ -69850,7 +69850,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Akşam feribotu körfezi yavaş geçmesine rağmen, bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ вечі́рній поро́м перетина́є зато́ку пові́льно, він та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -69899,7 +69899,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Sınıf mikrofonu dün bozuk olduğu için, fen öğretmenimiz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки аудито́рний мікрофо́н учо́ра був злама́ний, наш учи́тель природозна́вства не говори́в так чі́тко, як зазвича́й.",
@@ -69948,7 +69948,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım mühendisimiz mobil menüyü güncellediğinde, yeni müşteriler düzenli alışveriş yapanlar kadar kolayca market siparişi verir.",
     "ua": "Коли́ наш інжене́р-програмі́ст оновлю́є мобі́льне меню́, нові́ кліє́нти замовля́ють проду́кти так са́мо ле́гко, як і пості́йні покупці́.",
@@ -69997,7 +69997,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu modern metal bavul büyük görünmesine rağmen, eski sırt çantam kadar ağır değildir.",
     "ua": "По́при те що ця суча́сна метале́ва валі́за вигляда́є вели́кою, вона́ не та́ка важка́, як мій ста́рий рюкза́к.",
@@ -70046,7 +70046,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz stadyumda yeni sabah antrenmanları planladığından beri, genç yüzücüler kıdemli kaptanlar kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер спланува́в нові́ ра́нкові тренува́ння на стадіо́ні, молоді́ плавці́ трену́ються так са́мо напо́легливо, як і ста́рші капіта́ни.",
@@ -70098,7 +70098,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski liman feribotu daha yavaş hareket etmesine rağmen, yeni havaalanı treni kadar temizdir.",
     "ua": "Хоча́ ста́рий портови́й поро́м ру́хається пові́льніше, він та́кий са́мий чи́стий, як і нови́й по́тяг до аеропо́рту.",
@@ -70147,7 +70147,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Sahil otoyolu dün gece boş olduğu için, otobüs şoförümüz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки берегове́ шосе́ вчо́ра вночі́ було́ поро́жнім, наш воді́й авто́буса не ї́хав так пові́льно, як зазвича́й.",
@@ -70196,7 +70196,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler yerel fırınımızı ziyaret ettiğinde, genç çalışanımız kıdemli müdürümüz kadar nazik şekilde cevap verir.",
     "ua": "Коли́ нові́ кліє́нти відві́дують на́шу місце́ву пека́рню, наш молоди́й працівни́к відповіда́є так са́мо вві́чливо, як і наш ста́рший ме́неджер.",
@@ -70245,7 +70245,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu ceket şık görünmesine rağmen, kalın yün paltom kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна ку́ртка вигляда́є сти́льно, вона́ не та́ка те́пла, як моє́ товсте́ вовняне́ пальто́.",
@@ -70294,7 +70294,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz havuzda yeni sabah kurallarını paylaştığından beri, genç yüzücüler kıdemli kaptanlar kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поділи́вся нови́ми ра́нковими пра́вилами в басе́йні, молоді́ плавці́ прихо́дять так са́мо ра́но, як і ста́рші капіта́ни.",
@@ -70346,7 +70346,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Bölgesel tren dağ yolunda daha uzun sürede gitmesine rağmen, yeni ekspres otobüs kadar rahattır.",
     "ua": "Хоча́ регіона́льний по́тяг ї́де гірськи́м маршру́том до́вше, він та́кий са́мий комфо́ртний, як і нови́й експре́с-авто́бус.",
@@ -70395,7 +70395,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Şirket sunucusu bu öğleden sonra yavaş olduğu için, tasarımcılarımız sayfaları her zamanki kadar hızlı yüklemedi.",
     "ua": "Оскі́льки компа́нійний се́рвер сього́дні по́полудні працюва́в пові́льно, на́ші диза́йнери не заванта́жили сторі́нки так шви́дко, як зазвича́й.",
@@ -70444,7 +70444,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Antrenörümüz yeni esneme kuralları gösterdiğinde, genç koşucular kıdemli sporcularımız kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ наш тре́нер пока́зує нові́ пра́вила розтя́жки, молоді́ бігуни́ розмина́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -70493,7 +70493,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni cam yemek masası modern görünmesine rağmen, meşe kitaplık kadar pahalı değildir.",
     "ua": "По́при те що цей нови́й скляни́й обі́дній стіл вигляда́є суча́сним, він не та́кий дороги́й, як дубо́ва книжко́ва ша́фа.",
@@ -70542,7 +70542,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Sanat öğretmenimiz faydalı çizim ipuçları paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi portre çiziyor.",
     "ua": "Відто́ді як наш учи́тель мисте́цтва поділи́вся кори́сними пора́дами з малюва́ння, молоді́ у́чні малю́ють портре́ти так са́мо до́бре, як і ста́рші у́чні.",
@@ -70594,7 +70594,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Köy yolu dar olmasına rağmen, orada bisiklete binmek yeni park yolunu kullanmak kadar güvenlidir.",
     "ua": "Хоча́ сільська́ доро́га вузька́, ї́здити там велосипе́дом так са́мо безпе́чно, як і користува́тися ново́ю па́рковою дорі́жкою.",
@@ -70643,7 +70643,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Bebek dün gece üst katta erken uyuduğu için, misafirlerimiz salonda her zamanki kadar yüksek sesle konuşmadı.",
     "ua": "Оскі́льки немовля́ вчо́ра вве́чері ра́но засну́ло нагорі́, на́ші го́сті не розмовля́ли у віта́льні так гу́чно, як зазвича́й.",
@@ -70692,7 +70692,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler yerel eczanemizi ziyaret ettiğinde, genç çalışanımız kıdemli eczacımız kadar sabırlı şekilde dinler.",
     "ua": "Коли́ нові́ кліє́нти відві́дують на́шу місце́ву апте́ку, наш молоди́й працівни́к слу́хає так са́мо терпля́че, як і наш ста́рший фармаце́вт.",
@@ -70741,7 +70741,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu küçük şehir merkezi fırını hafta sonları kalabalık olmasına rağmen, mahalle süpermarketi kadar ucuz değildir.",
     "ua": "По́при те що ця мале́нька пека́рня в це́нтрі мі́ста перепо́внена у вихідні́, вона́ не та́ка деше́ва, як райо́нний суперма́ркет.",
@@ -70790,7 +70790,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Bisiklet antrenörümüz yol bisikletlerini ayarladığından beri, genç sürücüler dik tepeye kıdemli bisikletçiler kadar hızlı tırmanıyor.",
     "ua": "Відто́ді як наш тре́нер з велоспо́рту налаштува́в шосе́йні велосипе́ди, молоді́ го́нщики підійма́ються на крути́й па́горб так са́мо шви́дко, як і ста́рші велосипеди́сти.",
@@ -70842,7 +70842,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki cadde kalabalık olmasına rağmen, yeni elektrikli metro bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ нічна́ ву́лиця в це́нтрі мі́ста перепо́внена, нове́ електри́чне метро́ таке́ са́ме ти́хе, як і бібліоте́ка.",
@@ -70891,7 +70891,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Sınıf hoparlörü dün bozuk olduğu için, tarih profesörümüz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки аудито́рний дина́мік учо́ра був злама́ний, наш профе́сор істо́рії не говори́в так чі́тко, як зазвича́й.",
@@ -70940,7 +70940,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım geliştiricimiz arama çubuğunu güncellediğinde, yeni müşteriler düzenli alışveriş yapanlar kadar kolayca taze yiyecek bulur.",
     "ua": "Коли́ наш інжене́р-програмі́ст оновлю́є рядо́к по́шуку, нові́ кліє́нти знахо́дять сві́жу ї́жу так са́мо ле́гко, як і пості́йні покупці́.",
@@ -70989,7 +70989,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni plastik masa büyük görünmesine rağmen, eski meşe kitaplığım kadar ağır değildir.",
     "ua": "По́при те що цей нови́й пла́стиковий стіл вигляда́є вели́ким, він не та́кий важки́й, як моя́ стара́ дубо́ва книжко́ва ша́фа.",
@@ -71038,7 +71038,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz pistte yeni takım hedefleri belirlediğinden beri, genç koşucular kıdemli kaptanlar kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер встанови́в нові́ кома́ндні ці́лі на дорі́жці, молоді́ бігуни́ працю́ють так са́мо напо́легливо, як і ста́рші капіта́ни.",
@@ -71090,7 +71090,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski kıyı feribotu daha yavaş hareket etmesine rağmen, yeni havaalanı metrosu kadar temizdir.",
     "ua": "Хоча́ ста́рий берегови́й поро́м ру́хається пові́льніше, він та́кий са́мий чи́стий, як і нове́ метро́ до аеропо́рту.",
@@ -71139,7 +71139,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Şehir merkezindeki köprü dün gece açık olduğu için, teslimat şoförümüz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки міст у це́нтрі мі́ста вчо́ра вве́чері був ві́льним, наш воді́й доста́вки не ї́хав так пові́льно, як зазвича́й.",
@@ -71188,7 +71188,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler otel resepsiyonumuzu aradığında, genç çalışanımız kıdemli müdürümüz kadar nazik şekilde konuşur.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують на ресе́пшн на́шого готе́лю, наш молоди́й працівни́к гово́рить так са́мо вві́чливо, як і наш ста́рший ме́неджер.",
@@ -71237,7 +71237,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu şal şık görünmesine rağmen, kalın yün atkım kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна шаль вигляда́є сти́льно, вона́ не та́ка те́пла, як мій товсти́й вовняни́й шарф.",
@@ -71286,7 +71286,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz spor salonunda yeni sabah kurallarını açıkladığından beri, genç sporcular kıdemli kaptanlar kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поясни́в нові́ ра́нкові пра́вила в спортза́лі, молоді́ спортсме́ни прихо́дять так са́мо ра́но, як і ста́рші капіта́ни.",
@@ -71338,7 +71338,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Yerel servis aracı şehir içinde daha uzun sürede gitmesine rağmen, yeni havaalanı treni kadar rahattır.",
     "ua": "Хоча́ місце́вий шатл ї́де че́рез мі́сто до́вше, він та́кий са́мий комфо́ртний, як і нови́й по́тяг до аеропо́рту.",
@@ -71387,7 +71387,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis tarayıcısı bu sabah yavaş olduğu için, personelimiz dosyaları her zamanki kadar hızlı kaydetmedi.",
     "ua": "Оскі́льки о́фісний ска́нер сього́дні вра́нці працюва́в пові́льно, наш персона́л не збері́г фа́йли так шви́дко, як зазвича́й.",
@@ -71436,7 +71436,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Fitness antrenörümüz yeni esneme adımlarını açıkladığında, genç koşucular kıdemli sporcularımız kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ наш фі́тнес-тре́нер поясню́є нові́ кро́ки розтя́жки, молоді́ бігуни́ розмина́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -71485,7 +71485,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni ahşap çalışma masası modern görünmesine rağmen, deri koltuk kadar pahalı değildir.",
     "ua": "По́при те що цей нови́й дерев'я́ний робо́чий стіл вигляда́є суча́сним, він не та́кий дороги́й, як шкіряне́ крі́сло.",
@@ -71534,7 +71534,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Sanat öğretmenimiz faydalı boyama ipuçları paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi manzara resmi yapıyor.",
     "ua": "Відто́ді як наш учи́тель мисте́цтва поділи́вся кори́сними пора́дами з живо́пису, молоді́ у́чні малю́ють пейза́жі так са́мо до́бре, як і ста́рші у́чні.",
@@ -71586,7 +71586,7 @@ const CS_QUESTION_BANK = [
   // ============================================================================
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki otobüs daha yavaş hareket etmesine rağmen, yeni havaalanı treni kadar güvenlidir.",
     "ua": "Хоча́ нічни́й авто́бус у це́нтрі мі́ста ру́хається пові́льніше, він та́кий са́мий безпе́чний, як і нови́й по́тяг до аеропо́рту.",
@@ -71635,7 +71635,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Küçük kardeşimiz dün gece üst katta erken uyuduğu için, çocuklarımız salonda her zamanki kadar yüksek sesle gülmedi.",
     "ua": "Оскі́льки наш моло́дший брат учо́ра вве́чері ра́но засну́в нагорі́, на́ші ді́ти не смія́лися у віта́льні так гу́чно, як зазвича́й.",
@@ -71684,7 +71684,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler yerel mağazamızı aradığında, genç çalışanımız kıdemli ekip liderimiz kadar sabırlı şekilde yardım eder.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шого місце́вого магази́ну, наш молоди́й працівни́к допомага́є так са́мо терпля́че, як і наш ста́рший лі́дер кома́нди.",
@@ -71733,7 +71733,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu küçük şehir merkezi kitapçısı hafta sonları popüler olmasına rağmen, çevrimiçi kitap mağazası kadar ucuz değildir.",
     "ua": "По́при те що ця мале́нька книга́рня в це́нтрі мі́ста популя́рна у вихідні́, вона́ не та́ка деше́ва, як онла́йн-магази́н книг.",
@@ -71782,7 +71782,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz havuzda yeni yüzme teknikleri öğrettiğinden beri, genç yüzücülerimiz kıdemli takım arkadaşlarımız kadar hızlı yüzüyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х пла́вальних те́хнік у басе́йні, на́ші молоді́ плавці́ пливу́ть так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
