@@ -31196,7 +31196,4470 @@
       expEN: "To express wanting a service done in everyday English, use 'want to get + object (our family photos) + past participle (framed)'.",
       expUA: "Щоб висловити бажання замовити послугу в розмовній мові, вживайте 'want to get + додаток (our family photos) + V3 (framed)'."
     },
-
+// ========================================================================
+    // A2 SEVİYESİ — "DONE" (HAVE / GET SOMETHING DONE) — PAKET 12 (54 - 58 / 130)
+    // ========================================================================
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Planlama Fiili (plan to have + Nesne + V3)",
+      tr: "Gelecek ilkbaharda bahçemize küçük bir havuz yaptırmayı planlıyoruz.",
+      ua: "Насту́пної весни́ ми плану́ємо збудува́ти мале́нький басе́йн у саду́.",
+      uaPron: "nasTUPnoyi vesNI mı plaNUyemo zbuduVAtı maLENkıy baSEYN u saDU",
+      correctIndex: 4,
+      options: [
+        {
+          en: "We plan to have a small pool build in our garden next spring.",
+          pron: "vii plen tuu hev ı smool puul bild in aur GAARdın nekst spring",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' yapısından sonra yalın fiil ('build') değil, fiilin 3. hâli ('built') gelmelidir."
+        },
+        {
+          en: "We plan to have a small pool building in our garden next spring.",
+          pron: "vii plen tuu hev ı smool puul BİLding in aur GAARdın nekst spring",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('built') kullanılır."
+        },
+        {
+          en: "We plan having a small pool built in our garden next spring.",
+          pron: "vii plen HEving ı smool puul bilt in aur GAARdın nekst spring",
+          tag: "Mastar / '-ing' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'plan' fiilinden sonra gelen fiil '-ing' almaz, mastar hâlinde ('plan to have') kullanılır."
+        },
+        {
+          en: "We plan to have built a small pool in our garden next spring.",
+          pron: "vii plen tuu hev bilt ı smool puul in aur GAARdın nekst spring",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İnşaat işini ustalara yaptıracağımızı vurgulamak için nesne ('a small pool') 'have' ile 'built' arasına gelmelidir."
+        },
+        {
+          en: "We plan to have a small pool built in our garden next spring.",
+          pron: "vii plen tuu hev ı smool puul bilt in aur GAARdın nekst spring",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Geleceğe yönelik bir projeyi veya hizmeti uzmanlara yaptırma planımızı anlatırken 'plan to have + nesne (a small pool) + fiilin 3. hâli (built)' kalıbı kullanılır.",
+      expEN: "To talk about plans to arrange a construction or service, use 'plan to have + object (a small pool) + past participle (built)'.",
+      expUA: "Щоб розповісти про плани замовити будівництво чи послугу, вживайте 'plan to have + додаток (a small pool) + V3 (built)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz İstenmeyen Durum (had + Nesne + V3)",
+      tr: "Dün havaalanında bavulu yanlışlıkla başka bir yolcu tarafından alındı.",
+      ua: "Учо́ра в аеропорту́ його́ валі́зу випадко́во забра́в і́нший пасажи́р.",
+      uaPron: "uÇOra v aeroporTU yoHO vaLİzu vıpadKOvo zabRAV İNşıy pasaJIR",
+      correctIndex: 1,
+      options: [
+        {
+          en: "He had his suitcase take by another passenger by mistake at the airport yesterday.",
+          pron: "hii hed hiz SUUTkeys teyk bay ıNAdır PEsıncır bay misTEYK et dı EERpoort YESTırdey",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' yapısından sonra yalın fiil ('take') değil, fiilin 3. hâli ('taken') gelmelidir."
+        },
+        {
+          en: "He had his suitcase taken by another passenger by mistake at the airport yesterday.",
+          pron: "hii hed hiz SUUTkeys TEYkın bay ıNAdır PEsıncır bay misTEYK et dı EERpoort YESTırdey",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "He had his suitcase took by another passenger by mistake at the airport yesterday.",
+          pron: "hii hed hiz SUUTkeys tuk bay ıNAdır PEsıncır bay misTEYK et dı EERpoort YESTırdey",
+          tag: "V2 / V3 Karışıklığı",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında fiilin 2. hâli ('took') değil, 3. hâli ('taken') kullanılır."
+        },
+        {
+          en: "He had his suitcase taking by another passenger by mistake at the airport yesterday.",
+          pron: "hii hed hiz SUUTkeys TEYking bay ıNAdır PEsıncır bay misTEYK et dı EERpoort YESTırdey",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' yapısında fiile '-ing' eklenmez; fiilin 3. hâli ('taken') kullanılır."
+        },
+        {
+          en: "He had taken his suitcase by another passenger by mistake at the airport yesterday.",
+          pron: "hii hed TEYkın hiz SUUTkeys bay ıNAdır PEsıncır bay misTEYK et dı EERpoort YESTırdey",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kişinin başına gelen olayı anlatmak için nesne ('his suitcase') 'had' ile 'taken' arasına yerleştirilmelidir."
+        }
+      ],
+      expTR: "Kişinin kontrolü dışında eşyasının alınması gibi istenmeyen durumları anlatırken 'had + nesne (his suitcase) + fiilin 3. hâli (taken) + by + kişi' yapısı kullanılır.",
+      expEN: "To describe an unwanted event such as someone taking your bag, use 'had + object (his suitcase) + past participle (taken) + by + agent'.",
+      expUA: "Щоб описати неприємний випадок, коли хтось забрав вашу річ, вживайте 'had + додаток (his suitcase) + V3 (taken) + by + особа'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Maliyet Sorusu (How much did it cost to have + Nesne + V3)",
+      tr: "Oturma odanı boyatmak ne kadara mal oldu?",
+      ua: "Скі́льки ко́штувало пофарбува́ти твою́ віта́льню?",
+      uaPron: "SKİLkı KOŞtuvalo pofarbuVAtı tvoYU viTALnyu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "How much did it cost to have your living room paint?",
+          pron: "hau maç did it kost tuu hev yor Lİving ruum peynt",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' yapısından sonra yalın fiil ('paint') değil, fiilin 3. hâli ('painted') gelmelidir."
+        },
+        {
+          en: "How much did it cost to have your living room painting?",
+          pron: "hau maç did it kost tuu hev yor Lİving ruum PEYNting",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('painted') kullanılır."
+        },
+        {
+          en: "How much did it cost having your living room painted?",
+          pron: "hau maç did it kost HEving yor Lİving ruum PEYNtıd",
+          tag: "Mastar / '-ing' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'How much did it cost...' kalıbından sonra gelen eylem 'to + yalın fiil' ('to have') ile bağlanır."
+        },
+        {
+          en: "How much did it cost to have your living room painted?",
+          pron: "hau maç did it kost tuu hev yor Lİving ruum PEYNtıd",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "How much did it cost to has your living room painted?",
+          pron: "hau maç did it kost tuu hez yor Lİving ruum PEYNtıd",
+          tag: "'to' Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'to' mastar edatından sonra fiil çekimlenmez ('has' olmaz), yalın ('have') kalır."
+        }
+      ],
+      expTR: "Bir hizmetin maliyetini sorarken 'How much did it cost to have + nesne (your living room) + fiilin 3. hâli (painted)?' kalıbı kullanılır.",
+      expEN: "To ask about the price of a service, use 'How much did it cost to have + object (your living room) + past participle (painted)?'.",
+      expUA: "Щоб запитати про вартість послуги, вживайте 'How much did it cost to have + додаток (your living room) + V3 (painted)?'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Get Something Done - İmkân / Yetenek (can get + Nesne + V3)",
+      tr: "Bu caddedeki ayakkabıcıda çizmelerini tamir ettirebilirsin.",
+      ua: "Ти мо́жеш поремонтува́ти свої́ чо́боти у шевця́ на цій ву́лиці.",
+      uaPron: "tı MOjeş poremontuVAtı svoYİ ÇObotı u şevTSYA na tsiy VUlıtsi",
+      correctIndex: 0,
+      options: [
+        {
+          en: "You can get your boots repaired at the shoemaker's on this street.",
+          pron: "yuu ken get yor buuts rıPEERD et dı ŞUUmeykırz an dis striit",
+          tag: "Get Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "You can get your boots repair at the shoemaker's on this street.",
+          pron: "yuu ken get yor buuts rıPEER et dı ŞUUmeykırz an dis striit",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' yapısından sonra yalın fiil ('repair') değil, fiilin 3. hâli ('repaired') gelmelidir."
+        },
+        {
+          en: "You can get your boots repairing at the shoemaker's on this street.",
+          pron: "yuu ken get yor buuts rıPEEring et dı ŞUUmeykırz an dis striit",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('repaired') kullanılır."
+        },
+        {
+          en: "You can to get your boots repaired at the shoemaker's on this street.",
+          pron: "yuu ken tuu get yor buuts rıPEERD et dı ŞUUmeykırz an dis striit",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' getirilmez."
+        },
+        {
+          en: "You can get repaired your boots at the shoemaker's on this street.",
+          pron: "yuu ken get rıPEERD yor buuts et dı ŞUUmeykırz an dis striit",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamir işini ustaya yaptırabileceğimizi vurgulamak için nesne ('your boots') 'get' ile 'repaired' arasına gelmelidir."
+        }
+      ],
+      expTR: "Günlük konuşma dilinde bir hizmeti nerede yaptırabileceğimizi söylerken 'can get + nesne (your boots) + fiilin 3. hâli (repaired)' kalıbı kullanılır.",
+      expEN: "In everyday speech, to say where someone can get a repair done, use 'can get + object (your boots) + past participle (repaired)'.",
+      expUA: "У розмовній мові, щоб сказати, де можна полагодити річ, вживайте 'can get + додаток (your boots) + V3 (repaired)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Şimdiki Zaman (is not having + Nesne + V3)",
+      tr: "Bu hafta saçını boyatmıyor çünkü doğal rengini seviyor.",
+      ua: "Цьо́го ти́жня вона́ не фа́рбує воло́сся в сало́ні, бо їй подо́бається її́ приро́дний ко́лір.",
+      uaPron: "TSOho TIJnya voNA ne FARbuye voLOSsya v saLOni bo yiy poDObayetsya yiYİ prıRODniy KOlir",
+      correctIndex: 2,
+      options: [
+        {
+          en: "She is not having her hair dye this week because she likes her natural color.",
+          pron: "şii iz nat HEving hör heer day dis viik biKOZ şii layks hör NEçırıl KAlır",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' yapısından sonra yalın fiil ('dye') değil, fiilin 3. hâli ('dyed') gelmelidir."
+        },
+        {
+          en: "She is not having her hair dyeing this week because she likes her natural color.",
+          pron: "şii iz nat HEving hör heer DAYing dis viik biKOZ şii layks hör NEçırıl KAlır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('dyed') kullanılır."
+        },
+        {
+          en: "She is not having her hair dyed this week because she likes her natural color.",
+          pron: "şii iz nat HEving hör heer dayd dis viik biKOZ şii layks hör NEçırıl KAlır",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "She does not having her hair dyed this week because she likes her natural color.",
+          pron: "şii daz nat HEving hör heer dayd dis viik biKOZ şii layks hör NEçırıl KAlır",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki Zaman ('having') olumsuz cümlesinde 'does not' değil, 'is not' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "She is not have her hair dyed this week because she likes her natural color.",
+          pron: "şii iz nat hev hör heer dayd dis viik biKOZ şii layks hör NEçırıl KAlır",
+          tag: "Şimdiki Zaman Eksik -ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'is not' yardımcı fiiliyle Şimdiki Zaman kurarken 'have' fiiline '-ing' eklenmelidir ('is not having')."
+        }
+      ],
+      expTR: "Tekil öznelerle ('She') yakın dönemde yapılmayacak bir kişisel bakım hizmetini anlatırken 'is not having + nesne (her hair) + fiilin 3. hâli (dyed)' kalıbı kullanılır.",
+      expEN: "With singular subjects ('She'), to say a beauty service is not being done this week, use 'is not having + object (her hair) + past participle (dyed)'.",
+      expUA: "З підметом в однині ('She'), щоб сказати, що послугу не замовляють цього тижня, вживайте 'is not having + додаток (her hair) + V3 (dyed)'."
+    },
+// ========================================================================
+    // A2 SEVİYESİ — "DONE" (HAVE / GET SOMETHING DONE) — PAKET 8 (34 - 38 / 130)
+    // ========================================================================
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'be going to' Soru Kalıbı (Are/Is + Özne + going to have + Nesne + V3)",
+      tr: "Uzun yolculuktan önce arabanı yıkatacak mısın?",
+      ua: "Ти збира́єшся поми́ти свою́ маши́ну на автоми́йці пе́ред до́вгою пої́здкою?",
+      uaPron: "tı zbıRAyeşsya poMItı svoYU maŞInu na avtoMIYtsi PEred DOVhoyu poYİZDkoyu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Are you going to have your car wash before the road trip?",
+          pron: "aar yuu GOUing tuu hev yor kaar vaş biFOOR dı roud trip",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' yapısından sonra yalın fiil ('wash') değil, fiilin 3. hâli ('washed') gelmelidir."
+        },
+        {
+          en: "Are you going to have your car washed before the road trip?",
+          pron: "aar yuu GOUing tuu hev yor kaar vaşt biFOOR dı roud trip",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "Are you going to have your car washing before the road trip?",
+          pron: "aar yuu GOUing tuu hev yor kaar VAşing biFOOR dı roud trip",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('washed') kullanılır."
+        },
+        {
+          en: "Do you going to have your car washed before the road trip?",
+          pron: "duu yuu GOUing tuu hev yor kaar vaşt biFOOR dı roud trip",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'going to' gelecek zaman sorusunda yardımcı fiil olarak 'Do' değil, 'Are' kullanılmalıdır."
+        },
+        {
+          en: "Are you going to has your car washed before the road trip?",
+          pron: "aar yuu GOUing tuu hez yor kaar vaşt biFOOR dı roud trip",
+          tag: "'to' Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'going to' yapısından sonra fiil çekimlenmez ('has' olmaz), yalın ('have') kalır."
+        }
+      ],
+      expTR: "Gelecekte planlanan bir hizmeti başkasına yaptırıp yaptırmayacağımızı sorarken 'Am/Is/Are + özne + going to have + nesne (your car) + fiilin 3. hâli (washed)?' kalıbı kullanılır.",
+      expEN: "To ask if someone plans to get a service done in the future, use 'Am/Is/Are + subject + going to have + object (your car) + past participle (washed)?'.",
+      expUA: "Щоб запитати, чи планує людина замовити послугу в майбутньому, вживайте 'Am/Is/Are + підмет + going to have + додаток (your car) + V3 (washed)?'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Get Something Done - Tavsiye Kipi (should get + Nesne + V3)",
+      tr: "Kırık gözlüklerini optikçide tamir ettirmelisin.",
+      ua: "Тобі́ слід відремонтува́ти злама́ні окуля́ри в о́птиці.",
+      uaPron: "toBİ slid vidremontuVAtı zlaMAni okuLYArı v OPtıtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "You should get your broken glasses fix at the optician's.",
+          pron: "yuu şud get yor BROUkın GLAsız fiks et di apTİşınz",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' yapısından sonra yalın fiil ('fix') değil, fiilin 3. hâli ('fixed') gelmelidir."
+        },
+        {
+          en: "You should get your broken glasses fixing at the optician's.",
+          pron: "yuu şud get yor BROUkın GLAsız FİKsing et di apTİşınz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('fixed') kullanılır."
+        },
+        {
+          en: "You should to get your broken glasses fixed at the optician's.",
+          pron: "yuu şud tuu get yor BROUkın GLAsız fikst et di apTİşınz",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'should' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' getirilmez."
+        },
+        {
+          en: "You should get your broken glasses fixed at the optician's.",
+          pron: "yuu şud get yor BROUkın GLAsız fikst et di apTİşınz",
+          tag: "Get Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "You should get fixed your broken glasses at the optician's.",
+          pron: "yuu şud get fikst yor BROUkın GLAsız et di apTİşınz",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamir işini uzmanına yaptıracağımızı vurgulamak için nesne ('your broken glasses') 'get' ile 'fixed' arasına gelmelidir."
+        }
+      ],
+      expTR: "Günlük konuşma dilinde birine bir eşyasını uzmanına tamir ettirmesini tavsiye ederken 'should get + nesne (your broken glasses) + fiilin 3. hâli (fixed)' kalıbı kullanılır.",
+      expEN: "In everyday English, to advise someone to have an item fixed by a specialist, use 'should get + object (your broken glasses) + past participle (fixed)'.",
+      expUA: "У розмовній мові, щоб порадити полагодити річ у фахівця, вживайте 'should get + додаток (your broken glasses) + V3 (fixed)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz İstenmeyen Durum (had + Nesne + V3)",
+      tr: "Dün geceki fırtına sırasında mutfak penceresi kırıldı.",
+      ua: "Під час учора́шнього шторму́ у ньо́го розби́лося вікно́ на ку́хні.",
+      uaPron: "pid ças uçoRAŞnyoho ŞTORmu u NYOho rozBIlosya vikNO na KUHni",
+      correctIndex: 0,
+      options: [
+        {
+          en: "He had his kitchen window broken during the storm last night.",
+          pron: "hii hed hiz KİÇın VİNdou BROUkın DYUring dı stoorm lest nayt",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "He had his kitchen window break during the storm last night.",
+          pron: "hii hed hiz KİÇın VİNdou breyk DYUring dı stoorm lest nayt",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' yapısından sonra yalın fiil ('break') değil, fiilin 3. hâli ('broken') gelmelidir."
+        },
+        {
+          en: "He had his kitchen window broke during the storm last night.",
+          pron: "hii hed hiz KİÇın VİNdou brouk DYUring dı stoorm lest nayt",
+          tag: "V2 / V3 Karışıklığı",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında fiilin 2. hâli ('broke') değil, 3. hâli ('broken') kullanılır."
+        },
+        {
+          en: "He had broken his kitchen window during the storm last night.",
+          pron: "hii hed BROUkın hiz KİÇın VİNdou DYUring dı stoorm lest nayt",
+          tag: "Anlam / Etken Yapı Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had broken his kitchen window' pencereyi kendisi kırdığı anlamını verir; fırtına yüzünden başına gelen hasarı anlatmak için nesne ortaya gelmelidir."
+        },
+        {
+          en: "He had his kitchen window breaking during the storm last night.",
+          pron: "hii hed hiz KİÇın VİNdou BREYking DYUring dı stoorm lest nayt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' yapısında fiile '-ing' eklenmez; fiilin 3. hâli ('broken') kullanılır."
+        }
+      ],
+      expTR: "Kişinin kontrolü dışında hava olayları veya kazalar sonucu eşyasına zarar gelmesini anlatırken 'had + nesne (his kitchen window) + fiilin 3. hâli (broken)' kullanılır.",
+      expEN: "To describe damage caused to someone's property by weather or an accident, use 'had + object (his kitchen window) + past participle (broken)'.",
+      expUA: "Щоб описати пошкодження майна через негоду чи випадок, вживайте 'had + додаток (his kitchen window) + V3 (broken)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'Wh-' Geniş Zaman Sorusu (Where do + Özne + have + Nesne + V3)",
+      tr: "Genellikle takım elbiselerini nerede temizletirsin?",
+      ua: "Де ти зазвича́й чи́стиш свої́ костю́ми в хімчи́стці?",
+      uaPron: "de tı zazvıÇAY ÇIStış svoYİ kosTYUmı v himÇISTtsi",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Where do you usually have your suits clean?",
+          pron: "veer duu yuu YUUjuıli hev yor suuts kliin",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' yapısından sonra yalın fiil ('clean') değil, fiilin 3. hâli ('cleaned') gelmelidir."
+        },
+        {
+          en: "Where do you usually have your suits cleaning?",
+          pron: "veer duu yuu YUUjuıli hev yor suuts KLİİning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('cleaned') kullanılır."
+        },
+        {
+          en: "Where are you usually have your suits cleaned?",
+          pron: "veer aar yuu YUUjuıli hev yor suuts kliind",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Düzenli alışkanlıkları ('usually') Geniş Zaman sorusuyla sorarken 'are' değil, 'do' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Where do you usually has your suits cleaned?",
+          pron: "veer duu yuu YUUjuıli hez yor suuts kliind",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'you' öznesiyle ve 'do' yardımcı fiili varken 'has' değil, yalın 'have' kullanılmalıdır."
+        },
+        {
+          en: "Where do you usually have your suits cleaned?",
+          pron: "veer duu yuu YUUjuıli hev yor suuts kliind",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Düzenli olarak alınan bir hizmetin yerini sorarken Geniş Zaman soru kalıbı olan 'Where do/does + özne + have + nesne (your suits) + fiilin 3. hâli (cleaned)?' kullanılır.",
+      expEN: "To ask where someone regularly gets a service done, use the present simple question form 'Where do/does + subject + have + object (your suits) + past participle (cleaned)?'.",
+      expUA: "Щоб запитати, де людина зазвичай замовляє послугу, вживайте 'Where do/does + підмет + have + додаток (your suits) + V3 (cleaned)?'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Get Something Done - Yakın Geçmiş Zaman (have/has got + Nesne + V3)",
+      tr: "Nihayet oturma odasına yeni klimasını taktırdı.",
+      ua: "Вона́ наре́шті встанови́ла нови́й кондиціоне́р у віта́льні за допомо́гою майстра́.",
+      uaPron: "voNA naREŞti vstanoVIla noVIY kondıtsioNER u viTALni za dopoMOHOyu MAYStra",
+      correctIndex: 2,
+      options: [
+        {
+          en: "She has finally got her new air conditioner install in the living room.",
+          pron: "şii hez FAYnıli gat hör nyuu eer kınDİşınIr inSTOOL in dı Lİving ruum",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + nesne' yapısından sonra yalın fiil ('install') değil, fiilin 3. hâli ('installed') gelmelidir."
+        },
+        {
+          en: "She has finally got her new air conditioner installing in the living room.",
+          pron: "şii hez FAYnıli gat hör nyuu eer kınDİşınIr inSTOOling in dı Lİving ruum",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('installed') kullanılır."
+        },
+        {
+          en: "She has finally got her new air conditioner installed in the living room.",
+          pron: "şii hez FAYnıli gat hör nyuu eer kınDİşınIr inSTOOLD in dı Lİving ruum",
+          tag: "Get Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "She have finally got her new air conditioner installed in the living room.",
+          pron: "şii hev FAYnıli gat hör nyuu eer kınDİşınIr inSTOOLD in dı Lİving ruum",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'She' tekil özne olduğu için Present Perfect yapısında 'have' değil, 'has' kullanılmalıdır."
+        },
+        {
+          en: "She has finally get her new air conditioner installed in the living room.",
+          pron: "şii hez FAYnıli get hör nyuu eer kınDİşınIr inSTOOLD in dı Lİving ruum",
+          tag: "V3 Eksikliği Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Present Perfect ('She has...') yapısında yardımcı fiilden sonra yalın 'get' değil, 3. hâli olan 'got' (veya 'gotten') gelmelidir."
+        }
+      ],
+      expTR: "Bir montaj veya hizmetin yakın zamanda tamamlandığını konuşma dilinde ifade etmek için 'has/have got + nesne (her new air conditioner) + fiilin 3. hâli (installed)' kalıbı kullanılır.",
+      expEN: "To express in everyday speech that an installation or service has recently been completed, use 'has/have got + object (her new air conditioner) + past participle (installed)'.",
+      expUA: "Щоб сказати в розмовній мові, що монтаж чи послугу нещодавно завершено майстром, вживайте 'has/have got + додаток (her new air conditioner) + V3 (installed)'."
+    },
+// ========================================================================
+    // A2 SEVİYESİ — "DONE" (HAVE / GET SOMETHING DONE) — PAKET 9 (39 - 43 / 130)
+    // ========================================================================
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'have to' Zorunluluk Yapısı (have to have + Nesne + V3)",
+      tr: "Yarın işten önce arabamızın lastiklerini değiştirtmek zorundayız.",
+      ua: "За́втра пе́ред робо́тою нам доведе́ться заміни́ти ши́ни на маши́ні.",
+      uaPron: "ZAVtra PEred roBOtoyu nam doveDETsya zamiNItı ŞInı na maŞIni",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We have to have our car tires change before work tomorrow.",
+          pron: "vii hev tuu hev aur kaar TAYırz çeync biFOOR vörk tuMArou",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' yapısından sonra yalın fiil ('change') değil, fiilin 3. hâli ('changed') gelmelidir."
+        },
+        {
+          en: "We have to have our car tires changing before work tomorrow.",
+          pron: "vii hev tuu hev aur kaar TAYırz ÇEYNcing biFOOR vörk tuMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('changed') kullanılır."
+        },
+        {
+          en: "We have to have our car tires changed before work tomorrow.",
+          pron: "vii hev tuu hev aur kaar TAYırz çeyncd biFOOR vörk tuMArou",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "We have to has our car tires changed before work tomorrow.",
+          pron: "vii hev tuu hez aur kaar TAYırz çeyncd biFOOR vörk tuMArou",
+          tag: "'to' Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have to' kalıbındaki 'to' edatından sonra fiil çekimlenmez ('has' olmaz), yalın ('have') kalır."
+        },
+        {
+          en: "We have to have changed our car tires before work tomorrow.",
+          pron: "vii hev tuu hev çeyncd aur kaar TAYırz biFOOR vörk tuMArou",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Lastikleri serviste değiştirteceğimizi vurgulamak için nesne ('our car tires') 'have' ile 'changed' arasına gelmelidir."
+        }
+      ],
+      expTR: "Dış koşullardan kaynaklanan bir zorunlulukla bir hizmeti başkasına yaptırmamız gerektiğinde 'have/has to have + nesne (our car tires) + fiilin 3. hâli (changed)' kalıbı kullanılır.",
+      expEN: "When external circumstances require you to get a service done, use 'have/has to have + object (our car tires) + past participle (changed)'.",
+      expUA: "Коли обставини змушують звернутися до фахівців, вживайте 'have/has to have + додаток (our car tires) + V3 (changed)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Get Something Done - Emir / Öneri Cümlesi (Get + Nesne + V3)",
+      tr: "Yolculuğa çıkmadan önce klimanı tamir ettir.",
+      ua: "Відремонту́й кондиціоне́р пе́ред ти́м, як вируши́ти в пої́здку.",
+      uaPron: "vidremonTUY kondıtsioNER PEred tım yak vıruŞItı v poYİZDku",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Get your air conditioner repaired before you go on the trip.",
+          pron: "get yor eer kınDİşınIr rıPEERD biFOOR yuu gou an dı trip",
+          tag: "Get Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "Get your air conditioner repair before you go on the trip.",
+          pron: "get yor eer kınDİşınIr rıPEER biFOOR yuu gou an dı trip",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Get + nesne' yapısından sonra yalın fiil ('repair') değil, fiilin 3. hâli ('repaired') gelmelidir."
+        },
+        {
+          en: "Get your air conditioner repairing before you go on the trip.",
+          pron: "get yor eer kınDİşınIr rıPEEring biFOOR yuu gou an dı trip",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Get + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('repaired') kullanılır."
+        },
+        {
+          en: "To get your air conditioner repaired before you go on the trip.",
+          pron: "tuu get yor eer kınDİşınIr rıPEERD biFOOR yuu gou an dı trip",
+          tag: "Emir Cümlesi Yapısı Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İngilizcede emir ve tavsiye cümleleri 'To' ile değil, doğrudan yalın fiille ('Get...') başlar."
+        },
+        {
+          en: "Get repaired your air conditioner before you go on the trip.",
+          pron: "get rıPEERD yor eer kınDİşınIr biFOOR yuu gou an dı trip",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tamir işini ustaya yaptırmayı önermek için nesne ('your air conditioner') 'Get' ile 'repaired' arasına gelmelidir."
+        }
+      ],
+      expTR: "Birine bir eşyasını uzmanına tamir ettirmesini veya yaptırmasını doğrudan önerirken emir kipinde 'Get + nesne (your air conditioner) + fiilin 3. hâli (repaired)' kalıbı kullanılır.",
+      expEN: "To directly tell or advise someone to arrange a repair, use the imperative form 'Get + object (your air conditioner) + past participle (repaired)'.",
+      expUA: "Щоб прямо порадити комусь полагодити річ у майстра, вживайте наказовий спосіб 'Get + додаток (your air conditioner) + V3 (repaired)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'Wh-' Gelecek Zaman Sorusu (When will + Özne + have + Nesne + V3)",
+      tr: "Yeni perdelerini ne zaman taktıracaksın?",
+      ua: "Коли́ тобі́ пові́сять нові́ штори́?",
+      uaPron: "koLI toBİ poVİsyat noVİ ŞTOrı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "When will you have your new curtains hang?",
+          pron: "ven vil yuu hev yor nyuu KÖRtinz heng",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' yapısından sonra yalın fiil ('hang') değil, fiilin 3. hâli ('hung') gelmelidir."
+        },
+        {
+          en: "When will you have your new curtains hanging?",
+          pron: "ven vil yuu hev yor nyuu KÖRtinz HENging",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('hung') kullanılır."
+        },
+        {
+          en: "When will you have your new curtains hanged?",
+          pron: "ven vil yuu hev yor nyuu KÖRtinz hengd",
+          tag: "Düzensiz Fiil (V3) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Perde veya resim asmak anlamındaki 'hang' fiilinin 3. hâli 'hanged' değil, 'hung' olur."
+        },
+        {
+          en: "When do you will have your new curtains hung?",
+          pron: "ven duu yuu vil hev yor nyuu KÖRtinz hang",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Gelecek zaman ('will') sorusunda ayrıca 'do' yardımcı fiili kullanılmaz."
+        },
+        {
+          en: "When will you have your new curtains hung?",
+          pron: "ven vil yuu hev yor nyuu KÖRtinz hang",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Gelecekte bir montaj veya hizmetin ne zaman yaptırılacağını sorarken 'When will + özne + have + nesne (your new curtains) + fiilin 3. hâli (hung)?' kalıbı kullanılır.",
+      expEN: "To ask when a service or installation will be done in the future, use 'When will + subject + have + object (your new curtains) + past participle (hung)?'.",
+      expUA: "Щоб запитати, коли саме виконають монтаж чи послугу в майбутньому, вживайте 'When will + підмет + have + додаток (your new curtains) + V3 (hung)?'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz İstenmeyen Durum (had + Nesne + V3)",
+      tr: "Dün kalabalık otobüste çantası kesildi ve telefonu çalındı.",
+      ua: "Учо́ра в перепо́вненому авто́бусі їй порі́зали су́мку та вкра́ли телефо́н.",
+      uaPron: "uÇOra v perePOVnenomu avTObusi yiy poRİzalı SUMku ta VKRAli teleFON",
+      correctIndex: 1,
+      options: [
+        {
+          en: "She had her bag cut and her phone steal on the crowded bus yesterday.",
+          pron: "şii hed hör beg kat end hör foun stiil an dı KRAUdıd bas YESTırdey",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İkinci fiil de 'had + nesne' yapısına bağlı olduğu için yalın ('steal') değil, 3. hâlde ('stolen') olmalıdır."
+        },
+        {
+          en: "She had her bag cut and her phone stolen on the crowded bus yesterday.",
+          pron: "şii hed hör beg kat end hör foun STOUlın an dı KRAUdıd bas YESTırdey",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "She had her bag cutted and her phone stolen on the crowded bus yesterday.",
+          pron: "şii hed hör beg KAtıd end hör foun STOUlın an dı KRAUdıd bas YESTırdey",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'cut' düzensiz bir fiildir; 3. hâli '-ed' almaz, yine 'cut' olarak kalır."
+        },
+        {
+          en: "She had her bag cut and her phone stole on the crowded bus yesterday.",
+          pron: "şii hed hör beg kat end hör foun stoul an dı KRAUdıd bas YESTırdey",
+          tag: "V2 / V3 Karışıklığı",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında fiilin 2. hâli ('stole') değil, 3. hâli ('stolen') kullanılır."
+        },
+        {
+          en: "She had cut her bag and stolen her phone on the crowded bus yesterday.",
+          pron: "şii hed kat hör beg end STOUlın hör foun an dı KRAUdıd bas YESTırdey",
+          tag: "Anlam / Etken Yapı Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Nesneler ('her bag', 'her phone') fiillerin önüne gelmezse eylemi öznenin kendisi yapmış gibi görünür."
+        }
+      ],
+      expTR: "Kişinin başına arka arkaya gelen olumsuz olayları anlatırken tek bir 'had' ile iki nesne ve V3 bağlanabilir: 'had + nesne1 (her bag) + V3 (cut) and + nesne2 (her phone) + V3 (stolen)'.",
+      expEN: "You can link two unfortunate events happening to someone under one 'had': 'had + object 1 (her bag) + V3 (cut) and + object 2 (her phone) + V3 (stolen)'.",
+      expUA: "Можна поєднати дві неприємні події під одним 'had': 'had + додаток 1 (her bag) + V3 (cut) and + додаток 2 (her phone) + V3 (stolen)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Get Something Done - Gelecek Zaman Olumsuz (will not get + Nesne + V3)",
+      tr: "Bu yıl eski garajımızı yıktırmayacağız; onu depo olarak kullanacağız.",
+      ua: "Цьо́го ро́ку ми не зно́ситимемо ста́рий гара́ж; ми ви́користаємо його́ як склад.",
+      uaPron: "TSOho ROku mı ne ZNOsıtımemo staRIY haRAJ mı VIkorıstayemo yoHO yak sklad",
+      correctIndex: 3,
+      options: [
+        {
+          en: "We will not get our old garage demolish this year; we will use it as storage.",
+          pron: "vii vil nat get aur ould geRAAJ dıMOliş dis yiır vii vil yuuz it ez STOOric",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' yapısından sonra yalın fiil ('demolish') değil, fiilin 3. hâli ('demolished') gelmelidir."
+        },
+        {
+          en: "We will not get our old garage demolishing this year; we will use it as storage.",
+          pron: "vii vil nat get aur ould geRAAJ dıMOlişing dis yiır vii vil yuuz it ez STOOric",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('demolished') kullanılır."
+        },
+        {
+          en: "We will not to get our old garage demolished this year; we will use it as storage.",
+          pron: "vii vil nat tuu get aur ould geRAAJ dıMOlişt dis yiır vii vil yuuz it ez STOOric",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will not' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' getirilmez."
+        },
+        {
+          en: "We will not get our old garage demolished this year; we will use it as storage.",
+          pron: "vii vil nat get aur ould geRAAJ dıMOlişt dis yiır vii vil yuuz it ez STOOric",
+          tag: "Get Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "We will not get demolished our old garage this year; we will use it as storage.",
+          pron: "vii vil nat get dıMOlişt aur ould geRAAJ dis yiır vii vil yuuz it ez STOOric",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Yıkım işini ekibe yaptırmayacağımızı vurgulamak için nesne ('our old garage') 'get' ile 'demolished' arasına gelmelidir."
+        }
+      ],
+      expTR: "Gelecekte bir yapıyı yıktırmayacağımızı veya bir hizmeti yaptırmayacağımızı günlük dilde ifade etmek için 'will not get + nesne (our old garage) + fiilin 3. hâli (demolished)' kullanılır.",
+      expEN: "To say in everyday English that you will not arrange for something to be demolished or done, use 'will not get + object (our old garage) + past participle (demolished)'.",
+      expUA: "Щоб сказати в розмовній мові, що ви не замовлятимете знесення чи іншу послугу, вживайте 'will not get + додаток (our old garage) + V3 (demolished)'."
+    },
+// ========================================================================
+    // A2 SEVİYESİ — "DONE" (HAVE / GET SOMETHING DONE) — PAKET 10 (44 - 48 / 130)
+    // ========================================================================
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmiş Alışkanlık (used to have + Nesne + V3)",
+      tr: "Eskiden her yaz bahçemizdeki ağaçları budatırdık.",
+      ua: "Рані́ше ми щолі́та обріза́ли дере́ва в на́шому саду́ за допомо́гою садівника́.",
+      uaPron: "raNİşe mı şçoLİta obriZAli deREva v NAşomu saDU za dopoMOHOyu sadivnıKA",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We used to have the trees in our garden prune every summer.",
+          pron: "vii yuust tuu hev dı triiz in aur GAARdın pruun EVri SAmır",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' yapısından sonra yalın fiil ('prune') değil, fiilin 3. hâli ('pruned') gelmelidir."
+        },
+        {
+          en: "We used to have the trees in our garden pruned every summer.",
+          pron: "vii yuust tuu hev dı triiz in aur GAARdın pruund EVri SAmır",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "We used to have the trees in our garden pruning every summer.",
+          pron: "vii yuust tuu hev dı triiz in aur GAARdın PRUUning EVri SAmır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('pruned') kullanılır."
+        },
+        {
+          en: "We used to having the trees in our garden pruned every summer.",
+          pron: "vii yuust tuu HEving dı triiz in aur GAARdın pruund EVri SAmır",
+          tag: "Mastar Sonrası '-ing' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş alışkanlık bildiren 'used to' yapısından sonra '-ing' değil, yalın fiil ('have') kullanılır."
+        },
+        {
+          en: "We used to have pruned the trees in our garden every summer.",
+          pron: "vii yuust tuu hev pruund dı triiz in aur GAARdın EVri SAmır",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Budama işini bahçıvana yaptırdığımızı vurgulamak için nesne ('the trees in our garden') 'have' ile 'pruned' arasına gelmelidir."
+        }
+      ],
+      expTR: "Geçmişte düzenli olarak yaptırdığımız alışkanlıkları anlatmak için 'used to have + nesne (the trees in our garden) + fiilin 3. hâli (pruned)' kalıbı kullanılır.",
+      expEN: "To talk about services you regularly arranged in the past, use 'used to have + object (the trees in our garden) + past participle (pruned)'.",
+      expUA: "Щоб розповісти про послуги, якими ви регулярно користувалися в минулому, вживайте 'used to have + додаток (the trees in our garden) + V3 (pruned)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olasılık Kipi (might have + Nesne + V3)",
+      tr: "Gelecek hafta oturma odasına yeni bir halı döşetebiliriz.",
+      ua: "Насту́пного ти́жня ми, можли́во, посте́лимо нови́й ки́лим у віта́льні за допомо́гою майстрі́в.",
+      uaPron: "nasTUPnoho TIJnya mı mojLIvo posTElımo noVIY KIlIm u viTALni za dopoMOHOyu maysTRİV",
+      correctIndex: 3,
+      options: [
+        {
+          en: "We might have a new carpet fit in the living room next week.",
+          pron: "vii mayt hev ı nyuu KAARpıt fit in dı Lİving ruum nekst viik",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' yapısından sonra yalın fiil ('fit') değil, fiilin 3. hâli ('fitted') gelmelidir."
+        },
+        {
+          en: "We might have a new carpet fitting in the living room next week.",
+          pron: "vii mayt hev ı nyuu KAARpıt Fİting in dı Lİving ruum nekst viik",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('fitted') kullanılır."
+        },
+        {
+          en: "We might to have a new carpet fitted in the living room next week.",
+          pron: "vii mayt tuu hev ı nyuu KAARpıt Fİtıd in dı Lİving ruum nekst viik",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'might' yardımcı fiilinden sonra gelen 'have' fiilinin önüne 'to' getirilmez."
+        },
+        {
+          en: "We might have a new carpet fitted in the living room next week.",
+          pron: "vii mayt hev ı nyuu KAARpıt Fİtıd in dı Lİving ruum nekst viik",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "We might has a new carpet fitted in the living room next week.",
+          pron: "vii mayt hez ı nyuu KAARpıt Fİtıd in dı Lİving ruum nekst viik",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'might' yardımcı fiilinden sonra gelen fiil çekimlenmez ('has' olmaz), yalın ('have') kalır."
+        }
+      ],
+      expTR: "Gelecekte bir döşeme veya montaj hizmetini başkasına yaptırma ihtimalini ifade etmek için 'might have + nesne (a new carpet) + fiilin 3. hâli (fitted)' kalıbı kullanılır.",
+      expEN: "To express the possibility of arranging a fitting or installation service, use 'might have + object (a new carpet) + past participle (fitted)'.",
+      expUA: "Щоб виразити ймовірність замовлення укладання чи монтажу, вживайте 'might have + додаток (a new carpet) + V3 (fitted)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Get Something Done - 'Wh-' Geniş Zaman Sorusu (Why do + Özne + get + Nesne + V3)",
+      tr: "Neden her hafta gömleklerini kuru temizlemecide ütületiyorsun?",
+      ua: "Чому́ ти щоти́жня прасу́єш свої́ соро́чки в хімчи́стці?",
+      uaPron: "çoMU tı şçoTIJnya praSUyeş svoYİ soROÇkı v himÇISTtsi",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Why do you get your shirts ironed at the dry cleaner's every week?",
+          pron: "vay duu yuu get yor şörts AYırnd et dı dray KLİİnırz EVri viik",
+          tag: "Get Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "Why do you get your shirts iron at the dry cleaner's every week?",
+          pron: "vay duu yuu get yor şörts AYırn et dı dray KLİİnırz EVri viik",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' yapısından sonra yalın fiil ('iron') değil, fiilin 3. hâli ('ironed') gelmelidir."
+        },
+        {
+          en: "Why do you get your shirts ironing at the dry cleaner's every week?",
+          pron: "vay duu yuu get yor şörts AYırning et dı dray KLİİnırz EVri viik",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('ironed') kullanılır."
+        },
+        {
+          en: "Why are you get your shirts ironed at the dry cleaner's every week?",
+          pron: "vay aar yuu get yor şörts AYırnd et dı dray KLİİnırz EVri viik",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Düzenli tekrarlanan eylemlerde ('every week') Geniş Zaman sorusu kurarken 'are' değil, 'do' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Why do you gets your shirts ironed at the dry cleaner's every week?",
+          pron: "vay duu yuu gets yor şörts AYırnd et dı dray KLİİnırz EVri viik",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'do' yardımcı fiili varken ve özne 'you' iken 'get' fiiline '-s' eklenmez."
+        }
+      ],
+      expTR: "Düzenli olarak yaptırılan bir hizmetin nedenini sorarken Geniş Zaman soru kalıbı olan 'Why do/does + özne + get + nesne (your shirts) + V3 (ironed)?' kullanılır.",
+      expEN: "To ask the reason for a regular service, use the present simple question form 'Why do/does + subject + get + object (your shirts) + past participle (ironed)?'.",
+      expUA: "Щоб запитати про причину регулярного замовлення послуги, вживайте 'Why do/does + підмет + get + додаток (your shirts) + V3 (ironed)?'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz İstenmeyen Durum (had + Nesne + V3)",
+      tr: "Dün tren istasyonunda sırt çantası çalındı.",
+      ua: "Учо́ра на залізни́чному вокза́лі у не́ї вкра́ли рюкза́к.",
+      uaPron: "uÇOra na zalizNIÇnomu vokZAli u NEyi VKRAli ryukZAK",
+      correctIndex: 4,
+      options: [
+        {
+          en: "She had her backpack steal at the train station yesterday.",
+          pron: "şii hed hör BEKpek stiil et dı treyn STEYşın YESTırdey",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' yapısından sonra yalın fiil ('steal') değil, fiilin 3. hâli ('stolen') gelmelidir."
+        },
+        {
+          en: "She had her backpack stole at the train station yesterday.",
+          pron: "şii hed hör BEKpek stoul et dı treyn STEYşın YESTırdey",
+          tag: "V2 / V3 Karışıklığı",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında fiilin 2. hâli ('stole') değil, 3. hâli ('stolen') kullanılır."
+        },
+        {
+          en: "She had her backpack stealing at the train station yesterday.",
+          pron: "şii hed hör BEKpek STİİling et dı treyn STEYşın YESTırdey",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' yapısında fiile '-ing' eklenmez; fiilin 3. hâli ('stolen') kullanılır."
+        },
+        {
+          en: "She had stolen her backpack at the train station yesterday.",
+          pron: "şii hed STOUlın hör BEKpek et dı treyn STEYşın YESTırdey",
+          tag: "Anlam / Etken Yapı Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'She had stolen her backpack' kendi çantasını kendisi çalmış anlamı verir; hırsızlığa uğradığını anlatmak için nesne ortaya gelmelidir."
+        },
+        {
+          en: "She had her backpack stolen at the train station yesterday.",
+          pron: "şii hed hör BEKpek STOUlın et dı treyn STEYşın YESTırdey",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Kişinin başına gelen hırsızlık gibi istenmeyen olayları ifade etmek için 'had + nesne (her backpack) + fiilin 3. hâli (stolen)' yapısı kullanılır.",
+      expEN: "To describe an unfortunate event like theft happening to someone, use 'had + object (her backpack) + past participle (stolen)'.",
+      expUA: "Щоб описати неприємну подію, як-от крадіжка, що трапилася з людиною, вживайте 'had + додаток (her backpack) + V3 (stolen)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Get Something Done - Olumsuz Geniş Zaman (do not get + Nesne + V3)",
+      tr: "Genellikle pizzamızı eve teslim ettirmeyiz; onu kendimiz alırız.",
+      ua: "Зазвича́й ми не замовля́ємо доста́вку пі́ци; ми забира́ємо її́ са́мі.",
+      uaPron: "zazvıÇAY mı ne zamovLYAyemo dosTAVku Pİtsı mı zabıRAyemo yiYİ saMİ",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We do not usually get our pizza deliver; we pick it up ourselves.",
+          pron: "vii duu nat YUUjuıli get aur Pİİtsı dıLİvır vii pik it ap aurSELVZ",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' yapısından sonra yalın fiil ('deliver') değil, fiilin 3. hâli ('delivered') gelmelidir."
+        },
+        {
+          en: "We do not usually get our pizza delivering; we pick it up ourselves.",
+          pron: "vii duu nat YUUjuıli get aur Pİİtsı dıLİvıring vii pik it ap aurSELVZ",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('delivered') kullanılır."
+        },
+        {
+          en: "We do not usually get our pizza delivered; we pick it up ourselves.",
+          pron: "vii duu nat YUUjuıli get aur Pİİtsı dıLİvırd vii pik it ap aurSELVZ",
+          tag: "Get Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "We does not usually get our pizza delivered; we pick it up ourselves.",
+          pron: "vii daz nat YUUjuıli get aur Pİİtsı dıLİvırd vii pik it ap aurSELVZ",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'We' çoğul özne olduğu için olumsuz geniş zamanda 'does not' değil, 'do not' kullanılır."
+        },
+        {
+          en: "We do not usually get delivered our pizza; we pick it up ourselves.",
+          pron: "vii duu nat YUUjuıli get dıLİvırd aur Pİİtsı vii pik it ap aurSELVZ",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Teslimat hizmetini başkasına yaptırmadığımızı vurgulamak için nesne ('our pizza') 'get' ile 'delivered' arasına gelmelidir."
+        }
+      ],
+      expTR: "Bir işi dışarıdan hizmet alarak yaptırmadığımızı genel bir alışkanlık olarak anlatırken 'do/does not get + nesne (our pizza) + fiilin 3. hâli (delivered)' kalıbı kullanılır.",
+      expEN: "To state that you generally do not outsource a service, use 'do/does not get + object (our pizza) + past participle (delivered)'.",
+      expUA: "Щоб сказати, що ви зазвичай не замовляєте послугу зі сторони, вживайте 'do/does not get + додаток (our pizza) + V3 (delivered)'."
+    },
+// ========================================================================
+    // A2 SEVİYESİ — "DONE" (HAVE / GET SOMETHING DONE) — PAKET 11 (49 - 53 / 130)
+    // ========================================================================
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmiş Zaman Zarf Cümleciği (had + Nesne + V3)",
+      tr: "Kış gelmeden önce ısıtma sistemimizi kontrol ettirdik.",
+      ua: "Пе́ред прихо́дом зими́ ми переві́рили на́шу систе́му опа́лення за допомо́гою майстра́.",
+      uaPron: "PEred prıHOdom zıMI mı pereVİrılı NAşu sısTEmu oPAlennya za dopoMOHOyu MAYStra",
+      correctIndex: 3,
+      options: [
+        {
+          en: "We had our heating system check before winter arrived.",
+          pron: "vii hed aur Hİİting SİStım çek biFOOR VİNtır ıRAYVD",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' yapısından sonra yalın fiil ('check') değil, fiilin 3. hâli ('checked') gelmelidir."
+        },
+        {
+          en: "We had our heating system checking before winter arrived.",
+          pron: "vii hed aur Hİİting SİStım ÇEking biFOOR VİNtır ıRAYVD",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('checked') kullanılır."
+        },
+        {
+          en: "We haved our heating system checked before winter arrived.",
+          pron: "vii hevd aur Hİİting SİStım çekt biFOOR VİNtır ıRAYVD",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'had' olur."
+        },
+        {
+          en: "We had our heating system checked before winter arrived.",
+          pron: "vii hed aur Hİİting SİStım çekt biFOOR VİNtır ıRAYVD",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "We had checked our heating system before winter arrived.",
+          pron: "vii hed çekt aur Hİİting SİStım biFOOR VİNtır ıRAYVD",
+          tag: "Anlam / Etken Yapı Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'We had checked our heating system' kontrolü kendimiz yaptığımız anlamını verir; teknisyene yaptırdığımızı vurgulamak için nesne ortaya gelmelidir."
+        }
+      ],
+      expTR: "Geçmişte bir teknisyene veya uzmana bakım yaptırdığımızı anlatırken 'had + nesne (our heating system) + fiilin 3. hâli (checked)' kalıbı kullanılır.",
+      expEN: "To say that you arranged for a technician or specialist to check something in the past, use 'had + object (our heating system) + past participle (checked)'.",
+      expUA: "Щоб сказати, що ви викликали техніка чи фахівця в минулому, вживайте 'had + додаток (our heating system) + V3 (checked)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Get Something Done - Gelecek Zaman Sorusu (Will + Özne + get + Nesne + V3)",
+      tr: "Yarın bisikletçide bisikletini tamir ettirecek misin?",
+      ua: "Ти за́втра відремонту́єш свій велосипе́д у майсте́рні?",
+      uaPron: "tı ZAVtra vidremonTUyeş sviy velosıPED u maysTERni",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Will you get your bicycle repaired at the bike shop tomorrow?",
+          pron: "vil yuu get yor BAYsıkıl rıPEERD et dı bayk şap tuMArou",
+          tag: "Get Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "Will you get your bicycle repair at the bike shop tomorrow?",
+          pron: "vil yuu get yor BAYsıkıl rıPEER et dı bayk şap tuMArou",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' yapısından sonra yalın fiil ('repair') değil, fiilin 3. hâli ('repaired') gelmelidir."
+        },
+        {
+          en: "Will you get your bicycle repairing at the bike shop tomorrow?",
+          pron: "vil yuu get yor BAYsıkıl rıPEEring et dı bayk şap tuMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('repaired') kullanılır."
+        },
+        {
+          en: "Do you will get your bicycle repaired at the bike shop tomorrow?",
+          pron: "duu yuu vil get yor BAYsıkıl rıPEERD et dı bayk şap tuMArou",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Gelecek zaman ('Will') sorusunda ayrıca 'Do' yardımcı fiili kullanılmaz."
+        },
+        {
+          en: "Will you gets your bicycle repaired at the bike shop tomorrow?",
+          pron: "vil yuu gets yor BAYsıkıl rıPEERD et dı bayk şap tuMArou",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Will' yardımcı fiiliyle kurulan sorularda 'get' fiiline '-s' takısı eklenmez, yalın kalır."
+        }
+      ],
+      expTR: "Gelecekte bir tamir veya hizmeti yaptırıp yaptırmayacağımızı günlük dilde sorarken 'Will + özne + get + nesne (your bicycle) + fiilin 3. hâli (repaired)?' kalıbı kullanılır.",
+      expEN: "To ask informally whether someone will arrange a repair in the future, use 'Will + subject + get + object (your bicycle) + past participle (repaired)?'.",
+      expUA: "Щоб невимушено запитати, чи замовить людина ремонт у майбутньому, вживайте 'Will + підмет + get + додаток (your bicycle) + V3 (repaired)?'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz İstenmeyen Durum (had + Nesne + V3)",
+      tr: "Çantasını yere düşürünce telefonunun ekranı çatladı.",
+      ua: "Коли́ вона́ впусти́ла су́мку, у не́ї трі́снув екра́н телефо́ну.",
+      uaPron: "koLI voNA vpusTIla SUMku u NEyi TRİSnuv ekRAN teleFOnu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "She had her phone screen crack when she dropped her bag.",
+          pron: "şii hed hör foun skriin krek ven şii drapt hör beg",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' yapısından sonra yalın fiil ('crack') değil, fiilin 3. hâli ('cracked') gelmelidir."
+        },
+        {
+          en: "She had her phone screen cracking when she dropped her bag.",
+          pron: "şii hed hör foun skriin KREking ven şii drapt hör beg",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' yapısında fiile '-ing' eklenmez; fiilin 3. hâli ('cracked') kullanılır."
+        },
+        {
+          en: "She had cracked her phone screen when she dropped her bag.",
+          pron: "şii hed krekt hör foun skriin ven şii drapt hör beg",
+          tag: "Anlam / Etken Yapı Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had cracked her phone screen' ekranı kasten kırdığı gibi bir etken anlam taşır; başına gelen kaza/hasar durumunu ifade etmek için nesne ortaya gelmelidir."
+        },
+        {
+          en: "She haved her phone screen cracked when she dropped her bag.",
+          pron: "şii hevd hör foun skriin krekt ven şii drapt hör beg",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'had' olur."
+        },
+        {
+          en: "She had her phone screen cracked when she dropped her bag.",
+          pron: "şii hed hör foun skriin krekt ven şii drapt hör beg",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Kişinin başına gelen kaza veya eşya hasarı gibi istenmeyen durumları anlatırken 'had + nesne (her phone screen) + fiilin 3. hâli (cracked)' kullanılır.",
+      expEN: "To describe accidental damage happening to someone's item, use 'had + object (her phone screen) + past participle (cracked)'.",
+      expUA: "Щоб описати випадкове пошкодження речі, вживайте 'had + додаток (her phone screen) + V3 (cracked)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Yakın Geçmiş (has not had + Nesne + V3)",
+      tr: "Henüz ehliyetini yeniletmedi ama gelecek hafta başvuracak.",
+      ua: "Він ще не онови́в воді́йське посві́дчення, але́ насту́пного ти́жня пода́сть зая́ву.",
+      uaPron: "vin şçe ne onoVIV voDİYske posVİDçennya aLE nasTUPnoho TIJnya poDAST zaYAvu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "He has not had his driver's license renew yet, but he will apply next week.",
+          pron: "hii hez nat hed hiz DRAYvırz LAYsıns rıNYUU yet bat hii vil ıPLAY nekst viik",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'has not had + nesne' yapısından sonra yalın fiil ('renew') değil, fiilin 3. hâli ('renewed') gelmelidir."
+        },
+        {
+          en: "He has not had his driver's license renewed yet, but he will apply next week.",
+          pron: "hii hez nat hed hiz DRAYvırz LAYsıns rıNYUUD yet bat hii vil ıPLAY nekst viik",
+          tag: "Have Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "He has not have his driver's license renewed yet, but he will apply next week.",
+          pron: "hii hez nat hev hiz DRAYvırz LAYsıns rıNYUUD yet bat hii vil ıPLAY nekst viik",
+          tag: "V3 Eksikliği Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Present Perfect olumsuz yapısında ('has not...') ana fiilin 3. hâli olan 'had' kullanılmalıdır ('has not had')."
+        },
+        {
+          en: "He have not had his driver's license renewed yet, but he will apply next week.",
+          pron: "hii hev nat hed hiz DRAYvırz LAYsıns rıNYUUD yet bat hii vil ıPLAY nekst viik",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'He' tekil özne olduğu için Present Perfect olumsuz cümlesinde 'have not' değil, 'has not' kullanılır."
+        },
+        {
+          en: "He has not had his driver's license renewing yet, but he will apply next week.",
+          pron: "hii hez nat hed hiz DRAYvırz LAYsıns rıNYUUing yet bat hii vil ıPLAY nekst viik",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('renewed') kullanılır."
+        }
+      ],
+      expTR: "Tekil öznelerle ('He') resmi bir belgenin henüz yenilenmediğini anlatmak için 'has not had + nesne (his driver's license) + fiilin 3. hâli (renewed)' kalıbı kullanılır.",
+      expEN: "With singular subjects ('He'), to say an official license has not been renewed yet, use 'has not had + object (his driver's license) + past participle (renewed)'.",
+      expUA: "З підметом в однині ('He'), щоб сказати, що посвідчення ще не оновили, вживайте 'has not had + додаток (his driver's license) + V3 (renewed)'."
+    },
+    {
+      level: "A2",
+      sentenceType: "DONE",
+      category: "Get Something Done - İstek / Plan (want to get + Nesne + V3)",
+      tr: "Partiden önce aile fotoğraflarımızı çerçeveletmek istiyoruz.",
+      ua: "Ми хо́чемо вста́вити на́ші сіме́йні фо́то в ра́мки пе́ред вечі́ркою.",
+      uaPron: "mı HOçemo VStavıtı NAşi siMEYni FOto v RAMkı PEred veÇİRkoyu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We want to get our family photos frame before the party.",
+          pron: "vii vant tuu get aur FEmıli FOUtouz freym biFOOR dı PAARti",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' yapısından sonra yalın fiil ('frame') değil, fiilin 3. hâli ('framed') gelmelidir."
+        },
+        {
+          en: "We want to get our family photos framing before the party.",
+          pron: "vii vant tuu get aur FEmıli FOUtouz FREYming biFOOR dı PAARti",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında fiile '-ing' eklenmez; fiilin 3. hâli ('framed') kullanılır."
+        },
+        {
+          en: "We want to get our family photos framed before the party.",
+          pron: "vii vant tuu get aur FEmıli FOUtouz freymd biFOOR dı PAARti",
+          tag: "Get Something Done",
+          tagClass: "kt-done",
+          whyNotTR: ""
+        },
+        {
+          en: "We want get our family photos framed before the party.",
+          pron: "vii vant get aur FEmıli FOUtouz freymd biFOOR dı PAARti",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'want' fiilinden sonra başka bir fiil geldiğinde araya mutlaka 'to' edatı konmalıdır ('want to get')."
+        },
+        {
+          en: "We want to get framed our family photos before the party.",
+          pron: "vii vant tuu get freymd aur FEmıli FOUtouz biFOOR dı PAARti",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Çerçeveleme işini ustaya yaptıracağımızı vurgulamak için nesne ('our family photos') 'get' ile 'framed' arasına gelmelidir."
+        }
+      ],
+      expTR: "Bir hizmeti yaptırma isteğimizi günlük konuşma dilinde ifade ederken 'want to get + nesne (our family photos) + fiilin 3. hâli (framed)' kalıbı kullanılır.",
+      expEN: "To express wanting a service done in everyday English, use 'want to get + object (our family photos) + past participle (framed)'.",
+      expUA: "Щоб висловити бажання замовити послугу в розмовній мові, вживайте 'want to get + додаток (our family photos) + V3 (framed)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 5 (21 - 25 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmişe Dair Güçlü Çıkarım (must have had + Nesne + V3)",
+      tr: "Bahçe tamamen farklı görünüyor; peyzajı profesyonel bir mimara yeniden tasarlattırmış olmalılar.",
+      ua: "Сад ви́глядає зо́всім іна́кше; вони́, напе́вно, замо́вили редиза́йн ландша́фту у професі́йного архіте́ктора.",
+      uaPron: "sad VIHlyadaye ZOVsim iNAKşe voNI naPEVno zaMOvılı redıZAYN landŞAFtu u profeSİYnoho arhiTEKtora",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The garden looks completely different; they must had the landscape redesigned by a professional architect.",
+          pron: "dı GAARdın luks kıMPLİİTli Dİfrınt dey mast hed dı LENDskeyp riidıZAYND bay ı prıFEşınıl AARkıtekt",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'must' yardımcı fiilinden sonra gelen ilk fiil 'had' değil, yalın 'have' olmalıdır ('must have had')."
+        },
+        {
+          en: "The garden looks completely different; they must have had the landscape redesign by a professional architect.",
+          pron: "dı GAARdın luks kıMPLİİTli Dİfrınt dey mast hev hed dı LENDskeyp riidıZAYN bay ı prıFEşınıl AARkıtekt",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had + nesne' kalıbında eylem peyzaja uygulandığı için yalın fiil ('redesign') değil, V3 ('redesigned') kullanılmalıdır."
+        },
+        {
+          en: "The garden looks completely different; they must have redesigned the landscape by a professional architect.",
+          pron: "dı GAARdın luks kıMPLİİTli Dİfrınt dey mast hev riidıZAYND dı LENDskeyp bay ı prıFEşınıl AARkıtekt",
+          tag: "Eksik Ettirgen Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İşi bir uzmana ('by a professional architect') yaptırma anlamı için 'must have' yapısına ettirgen fiil ('had') eklenmelidir."
+        },
+        {
+          en: "The garden looks completely different; they must have had redesigned the landscape by a professional architect.",
+          pron: "dı GAARdın luks kıMPLİİTli Dİfrınt dey mast hev hed riidıZAYND dı LENDskeyp bay ı prıFEşınıl AARkıtekt",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the landscape'), 'have had' ile fiilin 3. hâli ('redesigned') arasında yer almalıdır."
+        },
+        {
+          en: "The garden looks completely different; they must have had the landscape redesigned by a professional architect.",
+          pron: "dı GAARdın luks kıMPLİİTli Dİfrınt dey mast hev hed dı LENDskeyp riidıZAYND bay ı prıFEşınıl AARkıtekt",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Mevcut bir kanıta bakarak geçmişte bir uzmanlık hizmetinin alındığına dair güçlü bir çıkarımda bulunurken 'must have had + nesne (the landscape) + V3 (redesigned)' kalıbı kullanılır.",
+      expEN: "To make a strong deduction based on present evidence that a professional service was arranged in the past, use 'must have had + object (the landscape) + V3 (redesigned)'.",
+      expUA: "Щоб зробити впевнений висновок на основі очевидних змін про замовлену в минулому послугу, вживайте 'must have had + додаток (the landscape) + V3 (redesigned)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Edat Sonrası İsim-Fiil (after having + Nesne + V3)",
+      tr: "Gözlükçüye gözlerini muayene ettirdikten sonra yeni bir çift gözlük sipariş etti.",
+      ua: "Пі́сля того́ як вона́ переві́рила зір в о́птика, вона́ замо́вила нову́ па́ру окуля́рів.",
+      uaPron: "PİSlya TOho yak voNA pereVİrıla zir v OPtıka voNA zaMOvıla noVU PAru okuLYAriv",
+      correctIndex: 0,
+      options: [
+        {
+          en: "After having her eyes tested by an optician, she ordered a new pair of glasses.",
+          pron: "EFtır HEving hör ayz TEStıd bay en apTİşın şii OORdırd ı nyuu peer ov GLESız",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "After have her eyes tested by an optician, she ordered a new pair of glasses.",
+          pron: "EFtır hev hör ayz TEStıd bay en apTİşın şii OORdırd ı nyuu peer ov GLESız",
+          tag: "Edat Sonrası Yalın Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'After' edatından doğrudan sonra gelen fiil yalın ('have') değil, isim-fiil ('having') biçiminde olmalıdır."
+        },
+        {
+          en: "After having her eyes test by an optician, she ordered a new pair of glasses.",
+          pron: "EFtır HEving hör ayz test bay en apTİşın şii OORdırd ı nyuu peer ov GLESız",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem gözlere uygulandığı için yalın fiil ('test') değil, V3 ('tested') kullanılmalıdır."
+        },
+        {
+          en: "After having tested her eyes by an optician, she ordered a new pair of glasses.",
+          pron: "EFtır HEving TEStıd hör ayz bay en apTİşın şii OORdırd ı nyuu peer ov GLESız",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('her eyes'), 'having' ile fiilin 3. hâli ('tested') arasında yer almalıdır."
+        },
+        {
+          en: "After having her eyes testing by an optician, she ordered a new pair of glasses.",
+          pron: "EFtır HEving hör ayz TESting bay en apTİşın şii OORdırd ı nyuu peer ov GLESız",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Gözler muayene edilen nesne olduğu için '-ing' değil, fiilin 3. hâli ('tested') kullanılır."
+        }
+      ],
+      expTR: "'After' veya 'before' gibi edatlardan hemen sonra bir hizmet alındığını ifade ederken 'edat + having + nesne (her eyes) + V3 (tested)' kalıbı kullanılır.",
+      expEN: "When describing receiving a professional service right after a preposition like 'after', use 'preposition + having + object (her eyes) + V3 (tested)'.",
+      expUA: "Щоб описати отримання послуги одразу після прийменника 'after', вживайте 'прийменник + having + додаток (her eyes) + V3 (tested)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Gelecekte Süreklilik (will be having + Nesne + V3)",
+      tr: "Yarın sabah saat onda çatıya güneş panellerimizi kurduruyor olacağız.",
+      ua: "За́втра вра́нці о деся́тій нам бу́дуть встановлювати со́нячні пане́лі на да́ху.",
+      uaPron: "ZAVtra VRANtsi o deSYAtiy nam BUdut vstaNOVlyuvatı SOnyaçni paNEli na daHU",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Tomorrow morning at ten, we will be having our solar panels install on the roof.",
+          pron: "tuMArou MOORning et ten vii vil bii HEving aur SOUlır PEnılz inSTOOL an dı ruuf",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem panellere uygulandığı için yalın fiil ('install') değil, V3 ('installed') kullanılmalıdır."
+        },
+        {
+          en: "Tomorrow morning at ten, we will having our solar panels installed on the roof.",
+          pron: "tuMArou MOORning et ten vii vil HEving aur SOUlır PEnılz inSTOOLD an dı ruuf",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Future Continuous yapısında 'will' yardımcı fiilinden sonra 'be' eksik bırakılamaz ('will be having')."
+        },
+        {
+          en: "Tomorrow morning at ten, we will be having our solar panels installed on the roof.",
+          pron: "tuMArou MOORning et ten vii vil bii HEving aur SOUlır PEnılz inSTOOLD an dı ruuf",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Tomorrow morning at ten, we will be having installed our solar panels on the roof.",
+          pron: "tuMArou MOORning et ten vii vil bii HEving inSTOOLD aur SOUlır PEnılz an dı ruuf",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our solar panels'), 'having' ile fiilin 3. hâli ('installed') arasında yer almalıdır."
+        },
+        {
+          en: "Tomorrow morning at ten, we will be having our solar panels installing on the roof.",
+          pron: "tuMArou MOORning et ten vii vil bii HEving aur SOUlır PEnılz inSTOOling an dı ruuf",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Güneş panelleri kurulan nesne olduğu için '-ing' değil, fiilin 3. hâli ('installed') kullanılır."
+        }
+      ],
+      expTR: "Gelecekte belirli bir saatte veya zaman diliminde devam etmekte olacak bir montaj ya da teknik hizmeti anlatırken Future Continuous yapısıyla 'will be having + nesne (our solar panels) + V3 (installed)' kalıbı kullanılır.",
+      expEN: "To describe an installation service that will be in progress at a specific future time, use 'will be having + object (our solar panels) + V3 (installed)'.",
+      expUA: "Щоб описати монтаж чи послугу, яка триватиме в певний момент у майбутньому, вживайте 'will be having + додаток (our solar panels) + V3 (installed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Geçmiş Zaman Sorusu (Didn't + Özne + have + Nesne + V3)",
+      tr: "Yaz sıcakları başlamadan önce klimanın bakımını yaptırmadın mı?",
+      ua: "Хіба́ ти не замо́вив техні́чне обслуго́вування кондиціоне́ра до того́, як почала́ся лі́тня спе́ка?",
+      uaPron: "hiBA tı ne zaMOvıv tehNİÇne obsluHOvuvannya kondıtsioNEra do TOho yak poçaLAsya LİTnya SPEka",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Didn't you had the air conditioning serviced before the summer heat started?",
+          pron: "Dİdınt yuu hed di eer kınDİşınıng SÖRvıst biFOOR dı SAmır hiit STAARtıd",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman olumsuz sorusunda 'Didn't' yardımcı fiili varken 'had' değil, yalın 'have' kullanılmalıdır."
+        },
+        {
+          en: "Didn't you have the air conditioning serviced before the summer heat started?",
+          pron: "Dİdınt yuu hev di eer kınDİşınıng SÖRvıst biFOOR dı SAmır hiit STAARtıd",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Didn't you have the air conditioning service before the summer heat started?",
+          pron: "Dİdınt yuu hev di eer kınDİşınıng SÖRvıs biFOOR dı SAmır hiit STAARtıd",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem klimaya uygulandığı için yalın fiil ('service') değil, V3 ('serviced') kullanılmalıdır."
+        },
+        {
+          en: "Didn't you have serviced the air conditioning before the summer heat started?",
+          pron: "Dİdınt yuu hev SÖRvıst di eer kınDİşınıng biFOOR dı SAmır hiit STAARtıd",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the air conditioning'), 'have' ile fiilin 3. hâli ('serviced') arasında yer almalıdır."
+        },
+        {
+          en: "Weren't you have the air conditioning serviced before the summer heat started?",
+          pron: "VÖRınt yuu hev di eer kınDİşınıng SÖRvıst biFOOR dı SAmır hiit STAARtıd",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda 'have' fiiliyle olumsuz soru sorarken 'Weren't' değil, 'Didn't' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "Geçmişte bir bakım veya kontrol işleminin yaptırılıp yaptırılmadığını şaşkınlık veya teyit amacıyla sorarken 'Didn't + özne + have + nesne (the air conditioning) + V3 (serviced)?' kalıbı kullanılır.",
+      expEN: "To ask a negative confirmation question about arranging a maintenance service in the past, use 'Didn't + subject + have + object (the air conditioning) + V3 (serviced)?'.",
+      expUA: "Щоб поставити заперечне запитання про замовлення техобслуговування в минулому, вживайте 'Didn't + підмет + have + додаток (the air conditioning) + V3 (serviced)?'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Başarı / Çaba Vurgusu (got + Nesne + V3)",
+      tr: "Sıkı teslim tarihine rağmen editör tüm el yazması metni iki uzmana kontrol ettirmeyi başardı (ettirdi).",
+      ua: "По́при сти́слі те́рміни, реда́ктор зумів організува́ти ви́читку всьо́го руко́пису двома́ експе́ртами.",
+      uaPron: "POprı STISli TERminı reDAKtor zuMİV orhanizuVAtı VIçıtku VSYOho ruKOpısu dvoMA eksPERtamı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Despite the tight deadline, the editor got the entire manuscript proofreaded by two experts.",
+          pron: "dıSPAYT dı tayt DEDlayn di Edıtır gat di inTAYR MENyuskript PRUUFriidıd bay tuu EKspörts",
+          tag: "Düzensiz Fiil (V3) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'proofread' düzensiz bir fiildir; 3. hâli '-ed' almaz, yine 'proofread' biçiminde yazılır."
+        },
+        {
+          en: "Despite the tight deadline, the editor got proofread the entire manuscript by two experts.",
+          pron: "dıSPAYT dı tayt DEDlayn di Edıtır gat PRUUFred di inTAYR MENyuskript bay tuu EKspörts",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the entire manuscript'), 'got' ile fiilin 3. hâli ('proofread') arasında yer almalıdır."
+        },
+        {
+          en: "Despite the tight deadline, the editor got the entire manuscript proofreading by two experts.",
+          pron: "dıSPAYT dı tayt DEDlayn di Edıtır gat di inTAYR MENyuskript PRUUFriiding bay tuu EKspörts",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "El yazması metin kontrol edilen nesne olduğu için '-ing' değil, fiilin 3. hâli ('proofread') kullanılır."
+        },
+        {
+          en: "Despite the tight deadline, the editor got the entire manuscript proofread by two experts.",
+          pron: "dıSPAYT dı tayt DEDlayn di Edıtır gat di inTAYR MENyuskript PRUUFred bay tuu EKspörts",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Despite the tight deadline, the editor getted the entire manuscript proofread by two experts.",
+          pron: "dıSPAYT dı tayt DEDlayn di Edıtır GEtıd di inTAYR MENyuskript PRUUFred bay tuu EKspörts",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'got' olur."
+        }
+      ],
+      expTR: "Kısıtlı zaman veya zorlu bir koşul altında bir uzmanlık işini yaptırmayı başardığımızı vurgularken 'got + nesne (the entire manuscript) + V3 (proofread)' kalıbı kullanılır.",
+      expEN: "To emphasize managing to get an expert task completed under a tight deadline, use 'got + object (the entire manuscript) + V3 (proofread)'.",
+      expUA: "Щоб підкреслити, що вдалося організувати фахову роботу попри стислі терміни, вживайте 'got + додаток (the entire manuscript) + V3 (proofread)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 6 (26 - 30 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'worth' Yapısı (worth having + Nesne + V3)",
+      tr: "Taşınmadan önce çatı yalıtımını bir uzmana kontrol ettirmeye kesinlikle değer; kışın faturaları yarıya düşürür.",
+      ua: "Пе́ред переї́здом бе́зумовно ва́рто переві́рити ізоля́цію да́ху у фахівця́; взи́мку це зменшить раху́нки вдві́чі.",
+      uaPron: "PEred pereYİZdom bezuMOVno VARto pereVİrıtı izoLYAtsiyu daHU u fahivTSYA VZIMku tse ZMENşıt raHUNkı VDVİçi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "It is definitely worth to have the roof insulation inspected by a specialist before moving in; it cuts bills in half in winter.",
+          pron: "it iz DEfınıtli vört tuu hev dı ruuf insyuLEYşın inSPEKtıd bay ı SPEşılıst biFOOR MUUving in it kats bilz in hef in VİNtır",
+          tag: "'worth' Sonrası Mastar Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'be worth' kalıbından sonra 'to + fiil' ('to have') değil, '-ing' takılı isim-fiil ('having') kullanılmalıdır."
+        },
+        {
+          en: "It is definitely worth having the roof insulation inspected by a specialist before moving in; it cuts bills in half in winter.",
+          pron: "it iz DEfınıtli vört HEving dı ruuf insyuLEYşın inSPEKtıd bay ı SPEşılıst biFOOR MUUving in it kats bilz in hef in VİNtır",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "It is definitely worth having the roof insulation inspect by a specialist before moving in; it cuts bills in half in winter.",
+          pron: "it iz DEfınıtli vört HEving dı ruuf insyuLEYşın inSPEKT bay ı SPEşılıst biFOOR MUUving in it kats bilz in hef in VİNtır",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem çatı yalıtımına yapıldığı için yalın fiil ('inspect') değil, V3 ('inspected') kullanılmalıdır."
+        },
+        {
+          en: "It is definitely worth having inspected the roof insulation by a specialist before moving in; it cuts bills in half in winter.",
+          pron: "it iz DEfınıtli vört HEving inSPEKtıd dı ruuf insyuLEYşın bay ı SPEşılıst biFOOR MUUving in it kats bilz in hef in VİNtır",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the roof insulation'), 'having' ile fiilin 3. hâli ('inspected') arasında yer almalıdır."
+        },
+        {
+          en: "It is definitely worth having the roof insulation inspecting by a specialist before moving in; it cuts bills in half in winter.",
+          pron: "it iz DEfınıtli vört HEving dı ruuf insyuLEYşın inSPEKting bay ı SPEşılıst biFOOR MUUving in it kats bilz in hef in VİNtır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Çatı yalıtımı denetlenen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('inspected') kullanılır."
+        }
+      ],
+      expTR: "Bir uzmanlık hizmetini almanın faydalı ve zahmete değer olduğunu ifade etmek için 'be worth having + nesne (the roof insulation) + V3 (inspected)' kalıbı kullanılır.",
+      expEN: "To state that arranging for a specialist inspection is worthwhile, use 'be worth having + object (the roof insulation) + V3 (inspected)'.",
+      expUA: "Щоб сказати, що замовити фахову перевірку справді варто, вживайте 'be worth having + додаток (the roof insulation) + V3 (inspected)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Dolaylı Anlatım (said + Özne + had had + Nesne + V3)",
+      tr: "Yönetici, yeni muhasebe yazılımını önceki hafta dışarıdan bir şirkete kurdurttuğunu söyledi.",
+      ua: "Ме́неджер сказа́в, що мину́лого ти́жня він замо́вив встано́влення ново́ї бухга́лтерської програ́ми у зо́внішньої компа́нії.",
+      uaPron: "MEnejer skaZAV şço mıNUloho TIJnya vin zaMOvıv vstaNOVlennya noVOyi buhHALterskoyi proHRAmı u ZOVnişnyoyi komPAniyi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The manager said that he has had the new accounting software installed by an external company the previous week.",
+          pron: "dı MEnıcır sed det hii hez hed dı nyuu ıKAUNting SOFTveer inSTOOLD bay en iksTÖRnıl KAMpıni dı PRİİviıs viik",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'said' geçmiş zaman olduğu için dolaylı anlatımda 'has had' yerine Past Perfect ('had had') kullanılmalıdır."
+        },
+        {
+          en: "The manager said that he had had the new accounting software install by an external company the previous week.",
+          pron: "dı MEnıcır sed det hii hed hed dı nyuu ıKAUNting SOFTveer inSTOOL bay en iksTÖRnıl KAMpıni dı PRİİviıs viik",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had had + nesne' kalıbında eylem yazılıma yapıldığı için yalın fiil ('install') değil, V3 ('installed') kullanılmalıdır."
+        },
+        {
+          en: "The manager said that he had had installed the new accounting software by an external company the previous week.",
+          pron: "dı MEnıcır sed det hii hed hed inSTOOLD dı nyuu ıKAUNting SOFTveer bay en iksTÖRnıl KAMpıni dı PRİİviıs viik",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the new accounting software'), 'had had' ile fiilin 3. hâli ('installed') arasında yer almalıdır."
+        },
+        {
+          en: "The manager said that he had had the new accounting software installed by an external company the previous week.",
+          pron: "dı MEnıcır sed det hii hed hed dı nyuu ıKAUNting SOFTveer inSTOOLD bay en iksTÖRnıl KAMpıni dı PRİİviıs viik",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "The manager said that he had have the new accounting software installed by an external company the previous week.",
+          pron: "dı MEnıcır sed det hii hed hev dı nyuu ıKAUNting SOFTveer inSTOOLD bay en iksTÖRnıl KAMpıni dı PRİİviıs viik",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Past Perfect yapısında 'had' yardımcı fiilinden sonra gelen ana fiil de V3 ('had') olmalıdır ('had had')."
+        }
+      ],
+      expTR: "Geçmişte söylenen bir sözü aktarırken daha önce yaptırılmış bir hizmeti anlatmak için dolaylı anlatımda 'said that + özne + had had + nesne (the new accounting software) + V3 (installed)' kalıbı kullanılır.",
+      expEN: "In reported speech referring to an earlier arranged service, use 'said that + subject + had had + object (the new accounting software) + V3 (installed)'.",
+      expUA: "У непрямій мові, коли йдеться про послугу, замовлену ще раніше, вживайте 'said that + підмет + had had + додаток (the new accounting software) + V3 (installed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Koşul Cümlesi Tip 3 (If + Past Perfect, would have had + Nesne + V3)",
+      tr: "Yola çıkmadan önce motor yağını değiştirttirseydik araç otoyolda arıza yapmazdı.",
+      ua: "Якби́ ми заміни́ли мото́рну оли́ву пе́ред ви́їздом, маши́на не злама́лася б на тра́сі.",
+      uaPron: "yakBI mı zamiNIlı moTORnu oLIvu PEred VIyizdom maŞIna ne zlaMAlasya b na TRAsi",
+      correctIndex: 0,
+      options: [
+        {
+          en: "If we had had the engine oil changed before setting off, the car would not have broken down on the highway.",
+          pron: "if vii hed hed di ENcın oyl çeyncd biFOOR SEting of dı kaar vud nat hev BROUkın daun an dı HAYvey",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "If we would have had the engine oil changed before setting off, the car would not have broken down on the highway.",
+          pron: "if vii vud hev hed di ENcın oyl çeyncd biFOOR SEting of dı kaar vud nat hev BROUkın daun an dı HAYvey",
+          tag: "Koşul Cümlesi Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tip 3 koşul cümlesinde 'If' yan cümlesinde 'would have' kullanılmaz; Past Perfect ('had had') gereklidir."
+        },
+        {
+          en: "If we had had the engine oil change before setting off, the car would not have broken down on the highway.",
+          pron: "if vii hed hed di ENcın oyl çeync biFOOR SEting of dı kaar vud nat hev BROUkın daun an dı HAYvey",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had had + nesne' kalıbında eylem motor yağına uygulandığı için yalın fiil ('change') değil, V3 ('changed') kullanılmalıdır."
+        },
+        {
+          en: "If we had have the engine oil changed before setting off, the car would not have broken down on the highway.",
+          pron: "if vii hed hev di ENcın oyl çeyncd biFOOR SEting of dı kaar vud nat hev BROUkın daun an dı HAYvey",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Past Perfect yapısında 'had' yardımcı fiilinden sonra gelen ana fiil de V3 ('had') olmalıdır ('had had')."
+        },
+        {
+          en: "If we had had changed the engine oil before setting off, the car would not have broken down on the highway.",
+          pron: "if vii hed hed çeyncd di ENcın oyl biFOOR SEting of dı kaar vud nat hev BROUkın daun an dı HAYvey",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the engine oil'), 'had had' ile fiilin 3. hâli ('changed') arasında yer almalıdır."
+        }
+      ],
+      expTR: "Geçmişte gerçekleşmemiş hayali bir koşulu ve buna bağlı sonucu anlatırken Tip 3 koşul cümlesinde 'If + özne + had had + nesne (the engine oil) + V3 (changed)' kalıbı kullanılır.",
+      expEN: "To express an unreal past condition involving a maintenance service, use the third conditional 'If + subject + had had + object (the engine oil) + V3 (changed)'.",
+      expUA: "Щоб висловити нереальну умову в минулому щодо техобслуговування, вживайте третій тип умовних речень 'If + підмет + had had + додаток (the engine oil) + V3 (changed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Future Perfect (will have had + Nesne + V3)",
+      tr: "Yarın akşama kadar sergi salonundaki tüm tabloları uzmanlara astırtmış olacağız.",
+      ua: "До за́втрашнього ве́чора ми вже розві́симо всі карти́ни у виставко́вій за́лі за допомо́гою фахівці́в.",
+      uaPron: "do ZAVtraşnyoho VEçora mı vje rozVİsımo vsi karTInı u vıstavKOviy ZAli za dopoMOoyu fahivTSİV",
+      correctIndex: 4,
+      options: [
+        {
+          en: "By tomorrow evening, we will have have all the paintings hung in the exhibition hall by specialists.",
+          pron: "bay tuMArou İİVning vii vil hev hev ool dı PEYNtingz hang in di eksıBİşın hool bay SPEşılısts",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Future Perfect yapısında 'will have' yardımcı yapısından sonra ana fiilin 3. hâli ('had') gelmelidir ('will have had')."
+        },
+        {
+          en: "By tomorrow evening, we will have had all the paintings hang in the exhibition hall by specialists.",
+          pron: "bay tuMArou İİVning vii vil hev hed ool dı PEYNtingz heng in di eksıBİşın hool bay SPEşılısts",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had + nesne' kalıbında eylem tablolara uygulandığı için yalın fiil ('hang') değil, V3 ('hung') kullanılmalıdır."
+        },
+        {
+          en: "By tomorrow evening, we will have had hung all the paintings in the exhibition hall by specialists.",
+          pron: "bay tuMArou İİVning vii vil hev hed hang ool dı PEYNtingz in di eksıBİşın hool bay SPEşılısts",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('all the paintings'), 'have had' ile fiilin 3. hâli ('hung') arasında yer almalıdır."
+        },
+        {
+          en: "By tomorrow evening, we will have had all the paintings hanged in the exhibition hall by specialists.",
+          pron: "bay tuMArou İİVning vii vil hev hed ool dı PEYNtingz hengd in di eksıBİşın hool bay SPEşılısts",
+          tag: "Düzensiz Fiil (V3) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir nesneyi duvara asmak anlamındaki 'hang' fiilinin 3. hâli 'hung'dur ('hanged' yalnızca idam anlamında kullanılır)."
+        },
+        {
+          en: "By tomorrow evening, we will have had all the paintings hung in the exhibition hall by specialists.",
+          pron: "bay tuMArou İİVning vii vil hev hed ool dı PEYNtingz hang in di eksıBİşın hool bay SPEşılısts",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Gelecekteki belirli bir zamandan ('By tomorrow evening') önce tamamlanmış olacak bir uzmanlık işini anlatırken Future Perfect yapısıyla 'will have had + nesne (all the paintings) + V3 (hung)' kalıbı kullanılır.",
+      expEN: "To state that an arranged task will be completed before a specific future time, use 'will have had + object (all the paintings) + V3 (hung)'.",
+      expUA: "Щоб сказати, що організована робота буде завершена до певного моменту в майбутньому, вживайте 'will have had + додаток (all the paintings) + V3 (hung)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Tavsiye / Uyarı Kipi (had better get + Nesne + V3)",
+      tr: "Fırtına yaklaşırken bahçedeki çatlak su borusunu bir an önce tesisatçıya tamir ettirsen iyi olur.",
+      ua: "По́ки наближа́ється шторм, тобі́ кра́ще якомо́га швидше полаго́дити трі́снуту водопрові́дну трубу́ в саду́ у санте́хніка.",
+      uaPron: "POkı nablıJAyetsya ştorm toBİ KRAşçe yakoMOha ŞVIDşe poLAhodıtı TRİSnutu vodoproVİDnu truBU v saDU u sanTEHnika",
+      correctIndex: 2,
+      options: [
+        {
+          en: "You had better got the cracked water pipe in the garden repaired by a plumber soon as the storm approaches.",
+          pron: "yuu hed BEtır gat dı krekt VOtır payp in dı GAARdın rıPEERD bay ı PLAmır suun ez dı stoorm ıPROUçız",
+          tag: "Kip Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had better' kalıbından sonra gelen fiil geçmiş zaman ('got') olmaz, yalın ('get') kalır."
+        },
+        {
+          en: "You had better get the cracked water pipe in the garden repair by a plumber soon as the storm approaches.",
+          pron: "yuu hed BEtır get dı krekt VOtır payp in dı GAARdın rıPEER bay ı PLAmır suun ez dı stoorm ıPROUçız",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem su borusuna yapıldığı için yalın fiil ('repair') değil, V3 ('repaired') kullanılmalıdır."
+        },
+        {
+          en: "You had better get the cracked water pipe in the garden repaired by a plumber soon as the storm approaches.",
+          pron: "yuu hed BEtır get dı krekt VOtır payp in dı GAARdın rıPEERD bay ı PLAmır suun ez dı stoorm ıPROUçız",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "You had better to get the cracked water pipe in the garden repaired by a plumber soon as the storm approaches.",
+          pron: "yuu hed BEtır tuu get dı krekt VOtır payp in dı GAARdın rıPEERD bay ı PLAmır suun ez dı stoorm ıPROUçız",
+          tag: "Kip Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had better' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "You had better get repaired the cracked water pipe in the garden by a plumber soon as the storm approaches.",
+          pron: "yuu hed BEtır get rıPEERD dı krekt VOtır payp in dı GAARdın bay ı PLAmır suun ez dı stoorm ıPROUçız",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the cracked water pipe in the garden'), 'get' ile fiilin 3. hâli ('repaired') arasında yer almalıdır."
+        }
+      ],
+      expTR: "Acil veya önemli bir durumda birine bir tamirat işini hemen yaptırmasını güçlü biçimde tavsiye ederken 'had better get + nesne (the cracked water pipe) + V3 (repaired)' kalıbı kullanılır.",
+      expEN: "To give strong advice to arrange for an urgent repair, use 'had better get + object (the cracked water pipe) + V3 (repaired)'.",
+      expUA: "Щоб дати наполегливу пораду терміново замовити ремонт, вживайте 'had better get + додаток (the cracked water pipe) + V3 (repaired)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 7 (31 - 35 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'avoid' Fiili Sonrası İsim-Fiil (avoid having + Nesne + V3)",
+      tr: "Fırtınalı havalarda teknenizin limanda hasar görmesini önlemek için halatları düzenli kontrol ettirmelisiniz.",
+      ua: "Щоб уникнути пошко́дження ва́шого чо́вна в порту́ під час штормово́ї пого́ди, слід регуля́рно перевіря́ти шварто́ви.",
+      uaPron: "şçob unıkNUtı poŞKODjennya VAşoho ÇOVna v porTU pid ças ştormoVOyi poHOdı slid rehuLYARno pereviRYAtı şvarTOvı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "To avoid to have your boat damaged in the harbor during stormy weather, you should get the ropes checked regularly.",
+          pron: "tuu ıVOYD tuu hev yor bout DEmıcd in dı HAARbır DYUring STOORmi VEdır yuu şud get dı roups çekt REGyulırli",
+          tag: "'avoid' Sonrası Mastar Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'avoid' fiilinden sonra 'to + fiil' ('to have') değil, '-ing' takılı isim-fiil ('having') kullanılmalıdır."
+        },
+        {
+          en: "To avoid having your boat damage in the harbor during stormy weather, you should get the ropes checked regularly.",
+          pron: "tuu ıVOYD HEving yor bout DEmıc in dı HAARbır DYUring STOORmi VEdır yuu şud get dı roups çekt REGyulırli",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem tekneye yapıldığı için yalın fiil ('damage') değil, V3 ('damaged') kullanılmalıdır."
+        },
+        {
+          en: "To avoid having damaged your boat in the harbor during stormy weather, you should get the ropes checked regularly.",
+          pron: "tuu ıVOYD HEving DEmıcd yor bout in dı HAARbır DYUring STOORmi VEdır yuu şud get dı roups çekt REGyulırli",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen / istenmeyen durum yapısında nesne ('your boat'), 'having' ile fiilin 3. hâli ('damaged') arasında yer almalıdır."
+        },
+        {
+          en: "To avoid having your boat damaged in the harbor during stormy weather, you should get the ropes checked regularly.",
+          pron: "tuu ıVOYD HEving yor bout DEmıcd in dı HAARbır DYUring STOORmi VEdır yuu şud get dı roups çekt REGyulırli",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "To avoid having your boat damaging in the harbor during stormy weather, you should get the ropes checked regularly.",
+          pron: "tuu ıVOYD HEving yor bout DEmıcing in dı HAARbır DYUring STOORmi VEdır yuu şud get dı roups çekt REGyulırli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tekne hasar gören nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('damaged') kullanılır."
+        }
+      ],
+      expTR: "'Avoid' gibi ardından '-ing' alan fiillerden sonra istenmeyen bir olayın veya hizmetin gerçekleşmesini önlemekten bahsederken 'avoid having + nesne (your boat) + V3 (damaged)' kalıbı kullanılır.",
+      expEN: "After verbs taking a gerund like 'avoid', express preventing unwanted damage using 'avoid having + object (your boat) + V3 (damaged)'.",
+      expUA: "Після дієслів, що вимагають герундій, як-от 'avoid', для опису запобігання шкоді вживайте 'avoid having + додаток (your boat) + V3 (damaged)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmiş Olasılık / Çıkarım (might have had + Nesne + V3)",
+      tr: "Belge klasörde görünmüyor; asistan onu yanlışlıkla hukuk ekibine imha ettirmiş olabilir.",
+      ua: "Докуме́нта не ви́дно в те́ці; асисте́нт, можли́во, випадко́во переда́в його́ юриди́чному ві́дділу на зни́щення.",
+      uaPron: "dokuMENta ne VIDno v TEtsi asısTENT mojLIvo vıpadKOvo pereDAV yoHO yurıDIÇnomu VIDdilu na ZNIşçennya",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The document is missing from the folder; the assistant might have had it shredded by the legal team by mistake.",
+          pron: "dı DAKyumınt iz Mİsing fram dı FOULdır di ıSİStınt mayt hev hed it ŞREdıd bay dı Lİİgıl tiim bay mıSTEYK",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "The document is missing from the folder; the assistant might had it shredded by the legal team by mistake.",
+          pron: "dı DAKyumınt iz Mİsing fram dı FOULdır di ıSİStınt mayt hed it ŞREdıd bay dı Lİİgıl tiim bay mıSTEYK",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'might' yardımcı fiilinden sonra gelen ilk fiil 'had' değil, yalın 'have' olmalıdır ('might have had')."
+        },
+        {
+          en: "The document is missing from the folder; the assistant might have had it shred by the legal team by mistake.",
+          pron: "dı DAKyumınt iz Mİsing fram dı FOULdır di ıSİStınt mayt hev hed it şred bay dı Lİİgıl tiim bay mıSTEYK",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had + nesne' kalıbında eylem belgeye ('it') uygulandığı için yalın fiil ('shred') değil, V3 ('shredded') kullanılmalıdır."
+        },
+        {
+          en: "The document is missing from the folder; the assistant might have shredded it by the legal team by mistake.",
+          pron: "dı DAKyumınt iz Mİsing fram dı FOULdır di ıSİStınt mayt hev ŞREdıd it bay dı Lİİgıl tiim bay mıSTEYK",
+          tag: "Eksik Ettirgen Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İşi hukuk ekibine ('by the legal team') yaptırmış olma anlamı için 'might have' yapısına ettirgen fiil ('had') eklenmelidir."
+        },
+        {
+          en: "The document is missing from the folder; the assistant might have had shredded it by the legal team by mistake.",
+          pron: "dı DAKyumınt iz Mİsing fram dı FOULdır di ıSİStınt mayt hev hed ŞREdıd it bay dı Lİİgıl tiim bay mıSTEYK",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda zamir nesne ('it'), 'have had' ile fiilin 3. hâli ('shredded') arasında yer almalıdır."
+        }
+      ],
+      expTR: "Geçmişte bir işlemin başkasına yaptırılmış olabileceğine dair ihtimal bildirirken 'might have had + nesne (it) + V3 (shredded)' kalıbı kullanılır.",
+      expEN: "To express a past possibility that someone arranged for an action to be carried out, use 'might have had + object (it) + V3 (shredded)'.",
+      expUA: "Щоб висловити припущення про можливе замовлення дії в минулому, вживайте 'might have had + додаток (it) + V3 (shredded)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Gelecek Zaman (will not have + Nesne + V3)",
+      tr: "Gerekli izinleri alana kadar belediye müteahhidin eski köprüyü yıkmasına izin vermeyecek (yıktırmayacak).",
+      ua: "По́ки не бу́дуть отри́мані всі до́зволи, міська́ ра́да не дозво́лить підря́дникові зноси́ти стари́й міст.",
+      uaPron: "POkı ne BUdut otRİmanı vsi DOZvolı misKA RAda ne dozVOlıt pidRYADnıkovi zNOsıtı staRIY mist",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The municipality will not have the old bridge demolish by the contractor until all permits are approved.",
+          pron: "dı myuunisıPElıti vil nat hev di ould bric dıMAliş bay dı KANtrektır anTİL ool PÖRmıts aar ıPRUUVD",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem köprüye yapıldığı için yalın fiil ('demolish') değil, V3 ('demolished') kullanılmalıdır."
+        },
+        {
+          en: "The municipality will not have demolished the old bridge by the contractor until all permits are approved.",
+          pron: "dı myuunisıPElıti vil nat hev dıMAlişt di ould bric bay dı KANtrektır anTİL ool PÖRmıts aar ıPRUUVD",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the old bridge'), 'have' ile fiilin 3. hâli ('demolished') arasında yer almalıdır."
+        },
+        {
+          en: "The municipality will not to have the old bridge demolished by the contractor until all permits are approved.",
+          pron: "dı myuunisıPElıti vil nat tuu hev di ould bric dıMAlişt bay dı KANtrektır anTİL ool PÖRmıts aar ıPRUUVD",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will not' yardımcı fiilinden sonra gelen 'have' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "The municipality will not has the old bridge demolished by the contractor until all permits are approved.",
+          pron: "dı myuunisıPElıti vil nat hez di ould bric dıMAlişt bay dı KANtrektır anTİL ool PÖRmıts aar ıPRUUVD",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will not' yardımcı fiilinden sonra gelen fiil her zaman yalın ('have') kalır, 'has' olmaz."
+        },
+        {
+          en: "The municipality will not have the old bridge demolished by the contractor until all permits are approved.",
+          pron: "dı myuunisıPElıti vil nat hev di ould bric dıMAlişt bay dı KANtrektır anTİL ool PÖRmıts aar ıPRUUVD",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Gelecekte belirli bir şart sağlanana kadar bir işin yaptırılmayacağını ifade etmek için 'will not have + nesne (the old bridge) + V3 (demolished)' kalıbı kullanılır.",
+      expEN: "To state that a major task will not be carried out until a condition is met, use 'will not have + object (the old bridge) + V3 (demolished)'.",
+      expUA: "Щоб сказати, що роботи не проводитимуться до виконання певної умови, вживайте 'will not have + додаток (the old bridge) + V3 (demolished)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Gereklilik Sorusu (Do/Does + Özne + need to get + Nesne + V3)",
+      tr: "Yurt dışı seyahatinden önce seyahat sigortanı bir acenteye onaylatman gerekiyor mu?",
+      ua: "Чи потрі́бно тобі́ заві́рити туристи́чну страхо́вку в аге́нтстві пе́ред пої́здкою за кордо́н?",
+      uaPron: "çı potRİBno toBİ zaVİrıtı turısTIÇnu straHOVku v aHENTstvi PEred poYİZDkoyu za korDON",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Do you need to get your travel insurance approve by an agency before your trip abroad?",
+          pron: "duu yuu niid tuu get yor TREvıl inŞUUrıns ıPRUUV bay en EYcınsi biFOOR yor trip ıBROOD",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem sigortaya uygulandığı için yalın fiil ('approve') değil, V3 ('approved') kullanılmalıdır."
+        },
+        {
+          en: "Do you need to get your travel insurance approved by an agency before your trip abroad?",
+          pron: "duu yuu niid tuu get yor TREvıl inŞUUrıns ıPRUUVD bay en EYcınsi biFOOR yor trip ıBROOD",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Do you need get your travel insurance approved by an agency before your trip abroad?",
+          pron: "duu yuu niid get yor TREvıl inŞUUrıns ıPRUUVD bay en EYcınsi biFOOR yor trip ıBROOD",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'need' fiilinden sonra gelen ikinci fiilin önüne mutlaka 'to' edatı konmalıdır ('need to get')."
+        },
+        {
+          en: "Do you need to get approved your travel insurance by an agency before your trip abroad?",
+          pron: "duu yuu niid tuu get ıPRUUVD yor TREvıl inŞUUrıns bay en EYcınsi biFOOR yor trip ıBROOD",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your travel insurance'), 'get' ile fiilin 3. hâli ('approved') arasında yer almalıdır."
+        },
+        {
+          en: "Are you need to get your travel insurance approved by an agency before your trip abroad?",
+          pron: "aar yuu niid tuu get yor TREvıl inŞUUrıns ıPRUUVD bay en EYcınsi biFOOR yor trip ıBROOD",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda 'need' fiiliyle soru sorarken 'Are' değil, 'Do' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "Resmi bir belgenin veya işlemin bir kurum tarafından onaylanması gerekip gerekmediğini sorarken 'Do/Does + özne + need to get + nesne (your travel insurance) + V3 (approved)?' kalıbı kullanılır.",
+      expEN: "To ask whether someone needs to arrange for an official document to be approved, use 'Do/Does + subject + need to get + object (your travel insurance) + V3 (approved)?'.",
+      expUA: "Щоб запитати, чи потрібно завірити документ в установі, вживайте 'Do/Does + підмет + need to get + додаток (your travel insurance) + V3 (approved)?'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Geçmiş Çıkarım (can't/couldn't have had + Nesne + V3)",
+      tr: "Fırın bütün hafta sonu kapalıydı; düğün pastasını dün orada yaptırtmış olamazlar.",
+      ua: "Пека́рня була́ зачи́нена всі вихідні́; вони́ не могли́ замо́вити весі́льний торт там учо́ра.",
+      uaPron: "peKARnya buLA zaÇInena vsi vıhidNİ voNI ne mohLI zaMOvıtı veSİLniy tort tam uÇOra",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The bakery was closed all weekend; they can't had their wedding cake made there yesterday.",
+          pron: "dı BEYkıri vaz klouzd ool VİİKend dey kent hed deer VEding keyk meyd deer YESTırdey",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can't' yardımcı fiilinden sonra gelen ilk fiil 'had' değil, yalın 'have' olmalıdır ('can't have had')."
+        },
+        {
+          en: "The bakery was closed all weekend; they can't have had their wedding cake make there yesterday.",
+          pron: "dı BEYkıri vaz klouzd ool VİİKend dey kent hev hed deer VEding keyk meyk deer YESTırdey",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had + nesne' kalıbında eylem pastaya uygulandığı için yalın fiil ('make') değil, V3 ('made') kullanılmalıdır."
+        },
+        {
+          en: "The bakery was closed all weekend; they can't have had their wedding cake made there yesterday.",
+          pron: "dı BEYkıri vaz klouzd ool VİİKend dey kent hev hed deer VEding keyk meyd deer YESTırdey",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "The bakery was closed all weekend; they can't have made their wedding cake there yesterday.",
+          pron: "dı BEYkıri vaz klouzd ool VİİKend dey kent hev meyd deer VEding keyk deer YESTırdey",
+          tag: "Eksik Ettirgen Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Pastayı fırına yaptırmış olma anlamı için 'can't have' yapısına ettirgen fiil ('had') eklenmelidir."
+        },
+        {
+          en: "The bakery was closed all weekend; they can't have had made their wedding cake there yesterday.",
+          pron: "dı BEYkıri vaz klouzd ool VİİKend dey kent hev hed meyd deer VEding keyk deer YESTırdey",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('their wedding cake'), 'have had' ile fiilin 3. hâli ('made') arasında yer almalıdır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir yerde veya zamanda bir hizmetin alınmış olmasının imkânsız olduğunu belirtirken 'can't/couldn't have had + nesne (their wedding cake) + V3 (made)' kalıbı kullanılır.",
+      expEN: "To state that it is impossible someone arranged for a cake to be made at a closed bakery in the past, use 'can't/couldn't have had + object (their wedding cake) + V3 (made)'.",
+      expUA: "Щоб сказати, що замовлення послуги в минулому було неможливим, вживайте 'can't/couldn't have had + додаток (their wedding cake) + V3 (made)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 8 (36 - 40 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'be supposed to' Beklenti Yapısı (be supposed to have + Nesne + V3)",
+      tr: "Yarınki açık hava töreninden önce tüm davetiyeleri matbaaya bastırmış olmamız gerekiyor (bekleniyor).",
+      ua: "Очі́кується, що ми надруку́ємо всі запро́шення в друка́рні пе́ред за́втрашньою церемо́нією просто не́ба.",
+      uaPron: "oÇİkuyetsya şço mı nadruKUyemo vsi zapROşennya v druKARni PEred ZAVtraşnyoyu tsereMOniyeyu PROSto NEba",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We are supposed to had all the invitations printed at the printing house before tomorrow's outdoor ceremony.",
+          pron: "vii aar sıPOUZD tuu hed ool di invıTEYşınz PRİNtıd et dı PRİNting haus biFOOR tuMArouz AUTdoor SErımouni",
+          tag: "Mastar Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'be supposed to' yapısındaki 'to' mastar edatından sonra fiil geçmiş zaman ('had') olmaz, yalın ('have') kalır."
+        },
+        {
+          en: "We are supposed to have all the invitations printed at the printing house before tomorrow's outdoor ceremony.",
+          pron: "vii aar sıPOUZD tuu hev ool di invıTEYşınz PRİNtıd et dı PRİNting haus biFOOR tuMArouz AUTdoor SErımouni",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We are supposed to have all the invitations print at the printing house before tomorrow's outdoor ceremony.",
+          pron: "vii aar sıPOUZD tuu hev ool di invıTEYşınz print et dı PRİNting haus biFOOR tuMArouz AUTdoor SErımouni",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem davetiyelere uygulandığı için yalın fiil ('print') değil, V3 ('printed') kullanılmalıdır."
+        },
+        {
+          en: "We are supposed to have printed all the invitations at the printing house before tomorrow's outdoor ceremony.",
+          pron: "vii aar sıPOUZD tuu hev PRİNtıd ool di invıTEYşınz et dı PRİNting haus biFOOR tuMArouz AUTdoor SErımouni",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('all the invitations'), 'have' ile fiilin 3. hâli ('printed') arasında yer almalıdır."
+        },
+        {
+          en: "We are suppose to have all the invitations printed at the printing house before tomorrow's outdoor ceremony.",
+          pron: "vii aar sıPOUZ tuu hev ool di invıTEYşınz PRİNtıd et dı PRİNting haus biFOOR tuMArouz AUTdoor SErımouni",
+          tag: "Eksik -ed Sıfat Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Beklenti bildiren kalıpta 'suppose' değil, ortaç sıfat biçimi olan 'supposed' ('are supposed to') kullanılır."
+        }
+      ],
+      expTR: "Planlanan takvime göre bizden beklenen bir baskı veya hazırlık hizmetini ifade etmek için 'am/is/are supposed to have + nesne (all the invitations) + V3 (printed)' kalıbı kullanılır.",
+      expEN: "To state that we are expected to arrange for printing before an event, use 'am/is/are supposed to have + object (all the invitations) + V3 (printed)'.",
+      expUA: "Щоб сказати, що від нас очікують організувати друк перед заходом, вживайте 'am/is/are supposed to have + додаток (all the invitations) + V3 (printed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Şimdiki Zaman Olumsuz (am/is/are not getting + Nesne + V3)",
+      tr: "Bu yıl bahçedeki yüzme havuzunu boyatmıyoruz çünkü bütçemizi çatı onarımına ayırdık.",
+      ua: "Цьо́го ро́ку ми не фарбу́ємо басе́йн у саду́ у майстрі́в, оскі́льки виділили бюдже́т на ремо́нт да́ху.",
+      uaPron: "TSYOho ROku mı ne farBUyemo baSEYN u saDU u maystRİV oSKİLkı VIdılılı byudJET na reMONT daHU",
+      correctIndex: 4,
+      options: [
+        {
+          en: "We are not get the swimming pool in the garden painted this year because we allocated our budget to the roof repair.",
+          pron: "vii aar nat get dı SVİming puul in dı GAARdın PEYNtıd dis yiir biKOZ vii Elıkeytıd aur BAcıt tuu dı ruuf rıPEER",
+          tag: "Şimdiki Zaman Eksik -ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'are not' yardımcı fiiliyle Şimdiki Zaman kurarken 'get' fiiline '-ing' eklenmelidir ('are not getting')."
+        },
+        {
+          en: "We are not getting the swimming pool in the garden paint this year because we allocated our budget to the roof repair.",
+          pron: "vii aar nat GEting dı SVİming puul in dı GAARdın peynt dis yiir biKOZ vii Elıkeytıd aur BAcıt tuu dı ruuf rıPEER",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + nesne' kalıbında eylem havuza uygulandığı için yalın fiil ('paint') değil, V3 ('painted') kullanılmalıdır."
+        },
+        {
+          en: "We are not getting painted the swimming pool in the garden this year because we allocated our budget to the roof repair.",
+          pron: "vii aar nat GEting PEYNtıd dı SVİming puul in dı GAARdın dis yiir biKOZ vii Elıkeytıd aur BAcıt tuu dı ruuf rıPEER",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the swimming pool in the garden'), 'getting' ile fiilin 3. hâli ('painted') arasında yer almalıdır."
+        },
+        {
+          en: "We do not getting the swimming pool in the garden painted this year because we allocated our budget to the roof repair.",
+          pron: "vii duu nat GEting dı SVİming puul in dı GAARdın PEYNtıd dis yiir biKOZ vii Elıkeytıd aur BAcıt tuu dı ruuf rıPEER",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki Zaman olumsuz cümlede 'do not' değil, 'are not' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "We are not getting the swimming pool in the garden painted this year because we allocated our budget to the roof repair.",
+          pron: "vii aar nat GEting dı SVİming puul in dı GAARdın PEYNtıd dis yiir biKOZ vii Elıkeytıd aur BAcıt tuu dı ruuf rıPEER",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Mevcut dönemde veya yakın planda bir bakım işini yaptırmayacağımızı anlatırken 'am/is/are not getting + nesne (the swimming pool) + V3 (painted)' kalıbı kullanılır.",
+      expEN: "To state that you are not arranging to have a pool painted this season, use 'am/is/are not getting + object (the swimming pool) + V3 (painted)'.",
+      expUA: "Щоб сказати, що ви не плануєте замовляти фарбування басейну цього року, вживайте 'am/is/are not getting + додаток (the swimming pool) + V3 (painted)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'instead of' Edatı Sonrası İsim-Fiil (instead of having + Nesne + V3)",
+      tr: "Eski deri koltuğu çöpe atmak yerine onu deneyimli bir döşemeciye kaplattırmaya karar verdik.",
+      ua: "За́мість того́ щоб ви́кинути старе́ шкіряне́ крі́сло, ми вирішили перетягну́ти його́ у до́свідченого оббива́льника.",
+      uaPron: "ZAmist TOho şçob VIkınutı staRE şkiryaNE KRİslo mı VIrışılı peretyahNUtı yoHO u dosVİDçenoho obbıVALnıka",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Instead of throwing away the old leather armchair, we decided to have it reupholster by an experienced upholsterer.",
+          pron: "inSTED ov TROUing ıVEY di ould LEdır AARMçeer vii dıSAYdıd tuu hev it riiapHOULstır bay en iksPİriınst apHOULstırır",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem koltuğa ('it') uygulandığı için yalın fiil ('reupholster') değil, V3 ('reupholstered') kullanılmalıdır."
+        },
+        {
+          en: "Instead of throwing away the old leather armchair, we decided having it reupholstered by an experienced upholsterer.",
+          pron: "inSTED ov TROUing ıVEY di ould LEdır AARMçeer vii dıSAYdıd HEving it riiapHOULstırd bay en iksPİriınst apHOULstırır",
+          tag: "'decide' Sonrası '-ing' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'decide' fiilinden sonra '-ing' değil, 'to + yalın fiil' ('decided to have') kullanılır."
+        },
+        {
+          en: "Instead of throwing away the old leather armchair, we decided to have it reupholstered by an experienced upholsterer.",
+          pron: "inSTED ov TROUing ıVEY di ould LEdır AARMçeer vii dıSAYdıd tuu hev it riiapHOULstırd bay en iksPİriınst apHOULstırır",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Instead of throwing away the old leather armchair, we decided to have reupholstered it by an experienced upholsterer.",
+          pron: "inSTED ov TROUing ıVEY di ould LEdır AARMçeer vii dıSAYdıd tuu hev riiapHOULstırd it bay en iksPİriınst apHOULstırır",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda zamir nesne ('it'), 'have' ile fiilin 3. hâli ('reupholstered') arasında yer almalıdır."
+        },
+        {
+          en: "Instead of throwing away the old leather armchair, we decided to had it reupholstered by an experienced upholsterer.",
+          pron: "inSTED ov TROUing ıVEY di ould LEdır AARMçeer vii dıSAYdıd tuu hed it riiapHOULstırd bay en iksPİriınst apHOULstırır",
+          tag: "Mastar Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'decided to' yapısındaki 'to' mastar edatından sonra fiil geçmiş zaman ('had') olmaz, yalın ('have') kalır."
+        }
+      ],
+      expTR: "'Decide' fiilinden sonra bir eşyayı bir ustaya yeniletmeye karar verdiğimizi ifade etmek için 'decided to have + nesne (it) + V3 (reupholstered)' kalıbı kullanılır.",
+      expEN: "To state that you decided to arrange for an upholsterer to restore an armchair, use 'decided to have + object (it) + V3 (reupholstered)'.",
+      expUA: "Щоб сказати, що ви вирішили віддати крісло на перетяжку майстрові, вживайте 'decided to have + додаток (it) + V3 (reupholstered)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz İstenmeyen Deneyim (had + Nesne + V3)",
+      tr: "Yolcular eşyalarını gözetimsiz bıraktıkları için istasyonda bavullarına el konuldu (el koydurttular).",
+      ua: "Оскі́льки пасажи́ри зали́шили свої́ ре́чі без на́гляду, на станції у них конфіскува́ли валі́зи.",
+      uaPron: "oSKİLkı pasaJIrı zaLIşılı svoYİ REçi bez NAHlyadu na STANtsiyi u nıh konfiskuVAly vaLİzı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Because the passengers left their belongings unattended, they had their suitcases confiscated at the station.",
+          pron: "biKOZ dı PEsıncırz left deer bıLONgingz anıTENdıd dey hed deer SUUTkeysız KANfıskeytıd et dı STEYşın",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Because the passengers left their belongings unattended, they had their suitcases confiscate at the station.",
+          pron: "biKOZ dı PEsıncırz left deer bıLONgingz anıTENdıd dey hed deer SUUTkeysız KANfıskeyt et dı STEYşın",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında eylem bavullara uygulandığı için yalın fiil ('confiscate') değil, V3 ('confiscated') kullanılmalıdır."
+        },
+        {
+          en: "Because the passengers left their belongings unattended, they had confiscated their suitcases at the station.",
+          pron: "biKOZ dı PEsıncırz left deer bıLONgingz anıTENdıd dey hed KANfıskeytıd deer SUUTkeysız et dı STEYşın",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had confiscated their suitcases' yolcuların kendi bavullarına el koyduğu anlamına gelir; başlarına gelen durumu anlatmak için nesne araya girmelidir."
+        },
+        {
+          en: "Because the passengers left their belongings unattended, they had their suitcases confiscating at the station.",
+          pron: "biKOZ dı PEsıncırz left deer bıLONgingz anıTENdıd dey hed deer SUUTkeysız KANfıskeyting et dı STEYşın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Bavullar el konulan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('confiscated') kullanılır."
+        },
+        {
+          en: "Because the passengers left their belongings unattended, they were had their suitcases confiscated at the station.",
+          pron: "biKOZ dı PEsıncırz left deer bıLONgingz anıTENdıd dey vör hed deer SUUTkeysız KANfıskeytıd et dı STEYşın",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda 'had' fiiliyle olumlu cümle kurarken önüne 'were' yardımcı fiili getirilmez."
+        }
+      ],
+      expTR: "Kişilerin başına gelen resmi bir el koyma, ceza veya olumsuz olayı ifade etmek için 'had + nesne (their suitcases) + V3 (confiscated)' kalıbı kullanılır.",
+      expEN: "To describe an unpleasant official action happening to people's luggage, use 'had + object (their suitcases) + V3 (confiscated)'.",
+      expUA: "Щоб описати неприємну подію, яка сталася з речами пасажирів, вживайте 'had + додаток (their suitcases) + V3 (confiscated)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Gereklilik Sorusu (Why do + Özne + need to get + Nesne + V3)",
+      tr: "Her yıl sonunda mağazadaki tüm terazileri neden resmi bir denetçiye kalibre ettirmemiz gerekiyor?",
+      ua: "Чому́ наприкінці́ ко́жного ро́ку нам потрі́бно калібрува́ти всі ва́ги в магази́ні в офіці́йного інспе́ктора?",
+      uaPron: "çoMU naprıkınTSİ KOJnoho ROku nam potRİBno kalibruVAtı vsi VAhı v mahaZIni v ofiTSİYnoho inSPEKtora",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Why do we need to get all the scales in the store calibrate by an official inspector at the end of every year?",
+          pron: "vay duu vii niid tuu get ool dı skeylz in dı stoor KElıbreyt bay en ıFİşıl inSPEKtır et di end ov EVri yiir",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem terazilere uygulandığı için yalın fiil ('calibrate') değil, V3 ('calibrated') kullanılmalıdır."
+        },
+        {
+          en: "Why do we need get all the scales in the store calibrated by an official inspector at the end of every year?",
+          pron: "vay duu vii niid get ool dı skeylz in dı stoor KElıbreytıd bay en ıFİşıl inSPEKtır et di end ov EVri yiir",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'need' fiilinden sonra gelen ikinci fiilin önüne mutlaka 'to' edatı konmalıdır ('need to get')."
+        },
+        {
+          en: "Why do we need to get calibrated all the scales in the store by an official inspector at the end of every year?",
+          pron: "vay duu vii niid tuu get KElıbreytıd ool dı skeylz in dı stoor bay en ıFİşıl inSPEKtır et di end ov EVri yiir",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('all the scales in the store'), 'get' ile fiilin 3. hâli ('calibrated') arasında yer almalıdır."
+        },
+        {
+          en: "Why do we need to get all the scales in the store calibrated by an official inspector at the end of every year?",
+          pron: "vay duu vii niid tuu get ool dı skeylz in dı stoor KElıbreytıd bay en ıFİşıl inSPEKtır et di end ov EVri yiir",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Why are we need to get all the scales in the store calibrated by an official inspector at the end of every year?",
+          pron: "vay aar vii niid tuu get ool dı skeylz in dı stoor KElıbreytıd bay en ıFİşıl inSPEKtır et di end ov EVri yiir",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda 'need' fiiliyle soru sorarken 'are' değil, 'do' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "Düzenli bir teknik ayar veya yasal kontrol zorunluluğunun nedenini sorarken 'Why do + özne + need to get + nesne (all the scales) + V3 (calibrated)?' kalıbı kullanılır.",
+      expEN: "To ask why an official calibration is required every year, use 'Why do + subject + need to get + object (all the scales) + V3 (calibrated)?'.",
+      expUA: "Щоб запитати, чому щороку потрібно проводити офіційне калібрування, вживайте 'Why do + підмет + need to get + додаток (all the scales) + V3 (calibrated)?'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 9 (41 - 45 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Geçmiş İstenmeyen Durum / Yanlış Anlaşılma (had + Nesne + V3)",
+      tr: "Yetersiz bakiye nedeniyle bankaya ödeme yapamadığı için şirketin kredi başvurusu reddedildi (reddettirildi).",
+      ua: "Оскі́льки вона́ не змогла́ здійснити платі́ж ба́нку че́рез недоста́тній бала́нс, її́ креди́тну зая́вку відхили́ли.",
+      uaPron: "oSKİLkı voNA ne zmohLA zdiysNItı plaTİJ BANku ÇErez nedosTATniy baLANS yiYİ kreDITnu zaYAVku vidhıLIlı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Because she failed to make the payment to the bank due to insufficient funds, she had her loan application reject.",
+          pron: "biKOZ şii feyld tuu meyk dı PEYmınt tuu dı benk dyuu tuu insıFİşınt fandz şii hed hör loun eplıKEYşın rıCEKT",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında eylem başvuruya uygulandığı için yalın fiil ('reject') değil, V3 ('rejected') kullanılmalıdır."
+        },
+        {
+          en: "Because she failed to make the payment to the bank due to insufficient funds, she had rejected her loan application.",
+          pron: "biKOZ şii feyld tuu meyk dı PEYmınt tuu dı benk dyuu tuu insıFİşınt fandz şii hed rıCEKtıd hör loun eplıKEYşın",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had rejected her loan application' kendi başvurusunu bizzat reddettiği anlamına gelir; başına gelen durumu anlatmak için nesne araya girmelidir."
+        },
+        {
+          en: "Because she failed to make the payment to the bank due to insufficient funds, she had her loan application rejecting.",
+          pron: "biKOZ şii feyld tuu meyk dı PEYmınt tuu dı benk dyuu tuu insıFİşınt fandz şii hed hör loun eplıKEYşın rıCEKting",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kredi başvurusu reddedilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('rejected') kullanılır."
+        },
+        {
+          en: "Because she failed to make the payment to the bank due to insufficient funds, she was had her loan application rejected.",
+          pron: "biKOZ şii feyld tuu meyk dı PEYmınt tuu dı benk dyuu tuu insıFİşınt fandz şii vaz hed hör loun eplıKEYşın rıCEKtıd",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda 'had' fiiliyle olumlu cümle kurarken önüne 'was' yardımcı fiili getirilmez."
+        },
+        {
+          en: "Because she failed to make the payment to the bank due to insufficient funds, she had her loan application rejected.",
+          pron: "biKOZ şii feyld tuu meyk dı PEYmınt tuu dı benk dyuu tuu insıFİşınt fandz şii hed hör loun eplıKEYşın rıCEKtıd",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Kişinin başına gelen reddedilme, iptal veya resmi yaptırım gibi olumsuz bir sonucu anlatırken 'had + nesne (her loan application) + V3 (rejected)' kalıbı kullanılır.",
+      expEN: "To describe an unpleasant official outcome such as having an application turned down, use 'had + object (her loan application) + V3 (rejected)'.",
+      expUA: "Щоб описати неприємний офіційний результат, як-от відхилення заявки, вживайте 'had + додаток (her loan application) + V3 (rejected)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Koşul / Zaman Bağlacı (as soon as + Present Simple, will get + Nesne + V3)",
+      tr: "Yedek parçalar depoya ulaşır ulaşmaz teslimat minibüsünün motorunu bir ustaya tamir ettireceğiz.",
+      ua: "Щойно запа́сні части́ни наді́йдуть на склад, ми віддамо́ двигу́н фурго́на в ремо́нт ма́йстрові.",
+      uaPron: "ŞÇOYno zaPASni çasTInı naDİYdut na sklad mı viddaMO dvıHUN furHOna v reMONT MAYstrovi",
+      correctIndex: 2,
+      options: [
+        {
+          en: "As soon as the spare parts arrive at the warehouse, we will get the delivery van's engine repair by a mechanic.",
+          pron: "ez suun ez dı speer paarts ıRAYV et dı VEERhaus vii vil get dı dıLİvıri venz ENcın rıPEER bay ı mıKEnik",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem motora uygulandığı için yalın fiil ('repair') değil, V3 ('repaired') kullanılmalıdır."
+        },
+        {
+          en: "As soon as the spare parts will arrive at the warehouse, we will get the delivery van's engine repaired by a mechanic.",
+          pron: "ez suun ez dı speer paarts vil ıRAYV et dı VEERhaus vii vil get dı dıLİvıri venz ENcın rıPEERD bay ı mıKEnik",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'As soon as' zaman bağlacından sonra gelecek zaman ('will arrive') kullanılmaz; geniş zaman ('arrive') tercih edilir."
+        },
+        {
+          en: "As soon as the spare parts arrive at the warehouse, we will get the delivery van's engine repaired by a mechanic.",
+          pron: "ez suun ez dı speer paarts ıRAYV et dı VEERhaus vii vil get dı dıLİvıri venz ENcın rıPEERD bay ı mıKEnik",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "As soon as the spare parts arrive at the warehouse, we will get repaired the delivery van's engine by a mechanic.",
+          pron: "ez suun ez dı speer paarts ıRAYV et dı VEERhaus vii vil get rıPEERD dı dıLİvıri venz ENcın bay ı mıKEnik",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the delivery van's engine'), 'get' ile fiilin 3. hâli ('repaired') arasında yer almalıdır."
+        },
+        {
+          en: "As soon as the spare parts arrive at the warehouse, we will to get the delivery van's engine repaired by a mechanic.",
+          pron: "ez suun ez dı speer paarts ıRAYV et dı VEERhaus vii vil tuu get dı dıLİvıri venz ENcın rıPEERD bay ı mıKEnik",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        }
+      ],
+      expTR: "'As soon as' zaman bağlacıyla gelecekte bir olay gerçekleşir gerçekleşmez bir tamirat hizmeti alacağımızı ifade etmek için 'will get + nesne (the delivery van's engine) + V3 (repaired)' kalıbı kullanılır.",
+      expEN: "To state that you will arrange for an engine repair right after a future event, use 'will get + object (the delivery van's engine) + V3 (repaired)'.",
+      expUA: "Щоб сказати, що ви замовите ремонт двигуна одразу після майбутньої події, вживайте 'will get + додаток (the delivery van's engine) + V3 (repaired)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz İstenmeyen Durum / Geçmiş Zaman (had + Nesne + V3)",
+      tr: "Geçen ayki şiddetli fırtına sırasında birçok ev sahibinin çatıları uçtu (uçurttu / hasar gördü).",
+      ua: "Під час си́льного што́рму мину́лого мі́сяця в багатьо́х вла́сників буди́нків зірва́ло дахи́.",
+      uaPron: "pid ças SILnoho ŞTORmu mıNUloho Mİsyatsya v bahatYOH VLASnıkiv buDINkiv zirVAlo daHI",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Many homeowners had their roofs blown off during the severe storm last month.",
+          pron: "MEni HOUMounırz hed deer ruufs bloun of DYUring dı sıVİİR stoorm lest mant",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Many homeowners had their roofs blow off during the severe storm last month.",
+          pron: "MEni HOUMounırz hed deer ruufs blou of DYUring dı sıVİİR stoorm lest mant",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında eylem çatılara uygulandığı için yalın fiil ('blow off') değil, V3 ('blown off') kullanılmalıdır."
+        },
+        {
+          en: "Many homeowners had their roofs blew off during the severe storm last month.",
+          pron: "MEni HOUMounırz hed deer ruufs bluu of DYUring dı sıVİİR stoorm lest mant",
+          tag: "V2 / V3 Karışıklığı Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'blow' fiilinin 2. hâli 'blew', 3. hâli ise 'blown'dur; 'have something done' kalıbında mutlaka V3 ('blown off') kullanılır."
+        },
+        {
+          en: "Many homeowners had blown off their roofs during the severe storm last month.",
+          pron: "MEni HOUMounırz hed bloun of deer ruufs DYUring dı sıVİİR stoorm lest mant",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ev sahiplerinin başına gelen doğal afet hasarını anlatmak için nesne ('their roofs'), 'had' ile V3 ('blown off') arasında olmalıdır."
+        },
+        {
+          en: "Many homeowners had their roofs blowing off during the severe storm last month.",
+          pron: "MEni HOUMounırz hed deer ruufs BLOUing of DYUring dı sıVİİR stoorm lest mant",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Çatılar rüzgârla uçan/hasar gören nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('blown off') kullanılır."
+        }
+      ],
+      expTR: "Doğal afet veya kaza sonucu insanların mülküne zarar gelmesini anlatırken 'had + nesne (their roofs) + V3 (blown off)' kalıbı kullanılır.",
+      expEN: "To describe property damage suffered by homeowners during a storm, use 'had + object (their roofs) + V3 (blown off)'.",
+      expUA: "Щоб описати пошкодження майна, якого зазнали власники будинків під час шторму, вживайте 'had + додаток (their roofs) + V3 (blown off)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Özne Konumunda İsim-Fiil (Having + Nesne + V3 + Tekil Fiil)",
+      tr: "Yıllık su tesisatı borularını profesyonelce temizletmek evdeki ciddi sızıntıları önler.",
+      ua: "Професі́йне прочи́щення водопрові́дних труб щоро́ку запобіга́є серйо́зним протіка́нням у буди́нку.",
+      uaPron: "profeSİYne proÇIşçennya vodoproVİDnıh trub şçoROku zapobiHAye serYOZnım protiKANnyam u buDINku",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Having the water pipes professionally clean every year prevents serious leaks in the house.",
+          pron: "HEving dı VOtır payps prıFEşınıli kliin EVri yiir prıVENTS Sİriıs liiks in dı haus",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Having + nesne' kalıbında eylem borulara uygulandığı için yalın fiil ('clean') değil, V3 ('cleaned') kullanılmalıdır."
+        },
+        {
+          en: "Having the water pipes professionally cleaned every year prevent serious leaks in the house.",
+          pron: "HEving dı VOtır payps prıFEşınıli kliind EVri yiir prıVENT Sİriıs liiks in dı haus",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Cümle öznesi bir isim-fiil öbeği ('Having ... cleaned') olduğunda tekil sayılır ve geniş zamanda fiil '-s' alır ('prevents')."
+        },
+        {
+          en: "Have the water pipes professionally cleaned every year prevents serious leaks in the house.",
+          pron: "hev dı VOtır payps prıFEşınıli kliind EVri yiir prıVENTS Sİriıs liiks in dı haus",
+          tag: "Özne Konumunda Yalın Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir eylemi cümlenin öznesi yaparken yalın fiil ('Have') değil, isim-fiil ('Having') kullanılmalıdır."
+        },
+        {
+          en: "Having the water pipes professionally cleaned every year prevents serious leaks in the house.",
+          pron: "HEving dı VOtır payps prıFEşınıli kliind EVri yiir prıVENTS Sİriıs liiks in dı haus",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Having cleaned the water pipes professionally every year prevents serious leaks in the house.",
+          pron: "HEving kliind dı VOtır payps prıFEşınıli EVri yiir prıVENTS Sİriıs liiks in dı haus",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the water pipes'), 'Having' ile fiilin 3. hâli ('cleaned') arasında yer almalıdır."
+        }
+      ],
+      expTR: "Bir hizmeti yaptırma eylemini cümlenin öznesi olarak kullanırken 'Having + nesne (the water pipes) + V3 (cleaned) + tekil fiil (prevents)' kalıbı kullanılır.",
+      expEN: "When using the act of arranging a professional service as the subject of a sentence, use 'Having + object (the water pipes) + V3 (cleaned) + singular verb (prevents)'.",
+      expUA: "Коли замовлення професійної послуги виступає підметом речення, вживайте 'Having + додаток (the water pipes) + V3 (cleaned) + дієслово в однині (prevents)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz İstenmeyen Durum / Kaza (had + Nesne + V3)",
+      tr: "Fırtına sırasında devrilen ağaç dalı yüzünden komşumuzun bahçe duvarı yıkıldı (yıktırıldı).",
+      ua: "Че́рез гі́лку де́рева, що впа́ла під час што́рму, у на́шого сусі́да зруйнува́лася садо́ва стіна́.",
+      uaPron: "ÇErez HİLku DEreva şço VPAla pid ças ŞTORmu u NAşoho suSİda zruynuVAlasya saDOva stiNA",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our neighbor had his garden wall knock down by a falling tree branch during the storm.",
+          pron: "aur NEYbır hed hiz GAARdın vool nak daun bay ı FOOling trii brenç DYUring dı stoorm",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında eylem bahçe duvarına uygulandığı için yalın fiil ('knock down') değil, V3 ('knocked down') kullanılmalıdır."
+        },
+        {
+          en: "Our neighbor had his garden wall knocked down by a falling tree branch during the storm.",
+          pron: "aur NEYbır hed hiz GAARdın vool nakt daun bay ı FOOling trii brenç DYUring dı stoorm",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Our neighbor had knocked down his garden wall by a falling tree branch during the storm.",
+          pron: "aur NEYbır hed nakt daun hiz GAARdın vool bay ı FOOling trii brenç DYUring dı stoorm",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had knocked down his garden wall' komşunun duvarı kendi yıktığı anlamına gelir; başına gelen hasarı anlatmak için nesne araya girmelidir."
+        },
+        {
+          en: "Our neighbor had his garden wall knocking down by a falling tree branch during the storm.",
+          pron: "aur NEYbır hed hiz GAARdın vool NAking daun bay ı FOOling trii brenç DYUring dı stoorm",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Bahçe duvarı yıkılan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('knocked down') kullanılır."
+        },
+        {
+          en: "Our neighbor was had his garden wall knocked down by a falling tree branch during the storm.",
+          pron: "aur NEYbır vaz hed hiz GAARdın vool nakt daun bay ı FOOling trii brenç DYUring dı stoorm",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda 'had' fiiliyle olumlu cümle kurarken önüne 'was' yardımcı fiili getirilmez."
+        }
+      ],
+      expTR: "Kişinin mülkünün dış bir etken yüzünden zarar görmesini anlatırken 'had + nesne (his garden wall) + V3 (knocked down)' kalıbı kullanılır.",
+      expEN: "To describe someone's garden wall being damaged by a falling branch, use 'had + object (his garden wall) + V3 (knocked down)'.",
+      expUA: "Щоб описати пошкодження садової стіни внаслідок падіння гілки, вживайте 'had + додаток (his garden wall) + V3 (knocked down)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 10 (46 - 50 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmiş Pişmanlık / Tavsiye (ought to have had + Nesne + V3)",
+      tr: "Taşınma kamyonu gelmeden önce tüm kırılgan antikaları profesyonel bir ekibe paketlettirmeliydik.",
+      ua: "Нам слід було́ замо́вити пакува́ння всіх крихки́х антиква́рних рече́й професі́йній кома́нді ще до приї́зду вантажі́вки.",
+      uaPron: "nam slid buLO zaMOvıtı pakuVANnya vsih krıhKIH antıkVARnıh reÇEY profeSİYniy koMANdi şçe do prıYİZdu vanTAJivkı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We ought to had all the fragile antiques packed by a professional crew before the moving truck arrived.",
+          pron: "vii oot tuu hed ool dı FREcıl enTİİKS pekt bay ı prıFEşınıl kruu biFOOR dı MUUving trak ıRAYVD",
+          tag: "Mastar Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'ought to' yapısındaki 'to' mastar edatından sonra fiil geçmiş zaman ('had') olmaz, yalın ('have') kalır."
+        },
+        {
+          en: "We ought to have had all the fragile antiques pack by a professional crew before the moving truck arrived.",
+          pron: "vii oot tuu hev hed ool dı FREcıl enTİİKS pek bay ı prıFEşınıl kruu biFOOR dı MUUving trak ıRAYVD",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had + nesne' kalıbında eylem antikalara uygulandığı için yalın fiil ('pack') değil, V3 ('packed') kullanılmalıdır."
+        },
+        {
+          en: "We ought to have had all the fragile antiques packed by a professional crew before the moving truck arrived.",
+          pron: "vii oot tuu hev hed ool dı FREcıl enTİİKS pekt bay ı prıFEşınıl kruu biFOOR dı MUUving trak ıRAYVD",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We ought to have packed all the fragile antiques by a professional crew before the moving truck arrived.",
+          pron: "vii oot tuu hev pekt ool dı FREcıl enTİİKS bay ı prıFEşınıl kruu biFOOR dı MUUving trak ıRAYVD",
+          tag: "Eksik Ettirgen Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İşi profesyonel bir ekibe ('by a professional crew') yaptırma anlamı için 'ought to have' yapısına ettirgen fiil ('had') eklenmelidir."
+        },
+        {
+          en: "We ought to have had packed all the fragile antiques by a professional crew before the moving truck arrived.",
+          pron: "vii oot tuu hev hed pekt ool dı FREcıl enTİİKS bay ı prıFEşınıl kruu biFOOR dı MUUving trak ıRAYVD",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('all the fragile antiques'), 'have had' ile fiilin 3. hâli ('packed') arasında yer almalıdır."
+        }
+      ],
+      expTR: "Geçmişte yapılması doğru ve gerekli olduğu hâlde ihmal edilen bir profesyonel hizmeti anlatırken 'ought to have had + nesne (all the fragile antiques) + V3 (packed)' kalıbı kullanılır.",
+      expEN: "To express past regret for not arranging a professional service in time, use 'ought to have had + object (all the fragile antiques) + V3 (packed)'.",
+      expUA: "Щоб висловити жаль через те, що професійну послугу не замовили вчасно в минулому, вживайте 'ought to have had + додаток (all the fragile antiques) + V3 (packed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz İstenmeyen Deneyim / Kesinti (had + Nesne + V3)",
+      tr: "Faturayı son ödeme tarihinden sonra ödedikleri için ofislerinin internet bağlantısı kesildi (kestirildi).",
+      ua: "Оскі́льки вони́ оплати́ли раху́нок пі́сля грани́чного те́рміну, в їхньому о́фісі відключили інтерне́т-з'є́днання.",
+      uaPron: "oSKİLkı voNI oplaTIlı raHUnok PİSlya hraNIÇnoho TERminu v YİHnyomu Ofisi vidklyuÇIlı interNET-z'YEDnannya",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Because they paid the bill past the due date, they had their office internet connection cut off.",
+          pron: "biKOZ dey peyd dı bil pest dı dyuu deyt dey hed deer Ofıs İNtörnet kıNEKşın kat of",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Because they paid the bill past the due date, they had cut off their office internet connection.",
+          pron: "biKOZ dey peyd dı bil pest dı dyuu deyt dey hed kat of deer Ofıs İNtörnet kıNEKşın",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had cut off their office internet connection' bağlantıyı kendilerinin kestiği anlamına gelir; başlarına gelen durumu anlatmak için nesne araya girmelidir."
+        },
+        {
+          en: "Because they paid the bill past the due date, they had their office internet connection cutting off.",
+          pron: "biKOZ dey peyd dı bil pest dı dyuu deyt dey hed deer Ofıs İNtörnet kıNEKşın KAting of",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İnternet bağlantısı kesilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('cut off') kullanılır."
+        },
+        {
+          en: "Because they paid the bill past the due date, they were had their office internet connection cut off.",
+          pron: "biKOZ dey peyd dı bil pest dı dyuu deyt dey vör hed deer Ofıs İNtörnet kıNEKşın kat of",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda 'had' fiiliyle olumlu cümle kurarken önüne 'were' yardımcı fiili getirilmez."
+        },
+        {
+          en: "Because they paid the bill past the due date, they had their office internet connection cutted off.",
+          pron: "biKOZ dey peyd dı bil pest dı dyuu deyt dey hed deer Ofıs İNtörnet kıNEKşın KAtıd of",
+          tag: "Düzensiz Fiil (V3) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'cut' düzensiz bir fiildir; 3. hâli '-ed' almaz, yine 'cut' olarak kalır ('cut off')."
+        }
+      ],
+      expTR: "Fatura gecikmesi gibi nedenlerle elektrik, su veya internet hizmetinin kesilmesini anlatırken 'had + nesne (their office internet connection) + V3 (cut off)' kalıbı kullanılır.",
+      expEN: "To describe having a utility or internet service disconnected due to a late payment, use 'had + object (their office internet connection) + V3 (cut off)'.",
+      expUA: "Щоб описати відключення зв'язку чи комунальної послуги через прострочений платіж, вживайте 'had + додаток (their office internet connection) + V3 (cut off)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Present Perfect Olumsuz (have/has not got + Nesne + V3)",
+      tr: "Yedek anahtar henüz gelmediği için yeni kasanın şifresini henüz sıfırlatmadık.",
+      ua: "Оскі́льки запа́сний ключ ще не надійшо́в, ми ще не замовля́ли скида́ння ко́ду ново́го се́йфа.",
+      uaPron: "oSKİLkı zaPASnıy klyuç şçe ne nadiyŞOV mı şçe ne zamovLYAlı skıDANnya KOdu noVOho SEYfa",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Since the spare key has not arrived yet, we have not get the new safe's code reset yet.",
+          pron: "sins dı speer kii hez nat ıRAYVD yet vii hev nat get dı nyuu seyfs koud riiSET yet",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Present Perfect olumsuz cümlede 'have not' yardımcı fiilinden sonra 'get' fiilinin 3. hâli ('got/gotten') gelmelidir."
+        },
+        {
+          en: "Since the spare key has not arrived yet, we have not got reset the new safe's code yet.",
+          pron: "sins dı speer kii hez nat ıRAYVD yet vii hev nat gat riiSET dı nyuu seyfs koud yet",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the new safe's code'), 'got' ile fiilin 3. hâli ('reset') arasında yer almalıdır."
+        },
+        {
+          en: "Since the spare key has not arrived yet, we did not got the new safe's code reset yet.",
+          pron: "sins dı speer kii hez nat ıRAYVD yet vii did nat gat dı nyuu seyfs koud riiSET yet",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'yet' zarfı ve 'Since' bağlacı geçmişten bugüne süren durumu anlattığı için Present Perfect ('have not got') gerekir."
+        },
+        {
+          en: "Since the spare key has not arrived yet, we have not got the new safe's code resetted yet.",
+          pron: "sins dı speer kii hez nat ıRAYVD yet vii hev nat gat dı nyuu seyfs koud riiSEtıd yet",
+          tag: "Düzensiz Fiil (V3) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'reset' düzensiz bir fiildir; 3. hâli '-ed' almaz, yine 'reset' olarak yazılır."
+        },
+        {
+          en: "Since the spare key has not arrived yet, we have not got the new safe's code reset yet.",
+          pron: "sins dı speer kii hez nat ıRAYVD yet vii hev nat gat dı nyuu seyfs koud riiSET yet",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Günlük İngilizcede henüz yaptırılmamış bir teknik sıfırlama veya bakım işini ifade etmek için Present Perfect olumsuz yapısıyla 'have/has not got + nesne (the new safe's code) + V3 (reset)' kalıbı kullanılır.",
+      expEN: "To state in everyday English that a technical reset has not yet been arranged, use 'have/has not got + object (the new safe's code) + V3 (reset)'.",
+      expUA: "Щоб у розмовному стилі сказати, що технічне скидання коду ще не замовляли, вживайте 'have/has not got + додаток (the new safe's code) + V3 (reset)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'look forward to' Sonrası İsim-Fiil (look forward to having + Nesne + V3)",
+      tr: "Yıllardır süren tadilattan sonra tarihi tiyatro binasını gelecek ay halka yeniden açtırmayı dört gözle bekliyoruz.",
+      ua: "Пі́сля багаторі́чної реставра́ції ми з нетерпі́нням чека́ємо на урочи́сте відкриття́ істори́чної будівлі теа́тру насту́пного мі́сяця.",
+      uaPron: "PİSlya bahatoRİÇnoyi restavRAtsiyi mı z neterPİNnyam çeKAyemo na uroÇISte vidkrıtTYA istoRIÇnoyi buDİVli teATru nasTUPnoho Mİsyatsya",
+      correctIndex: 1,
+      options: [
+        {
+          en: "After years of renovation, we look forward to have the historic theater reopened to the public next month.",
+          pron: "EFtır yiirz ov renıVEYşın vii luk FOORvırd tuu hev dı hiSTOrik Tİİtır riiOUpınd tuu dı PABlik nekst mant",
+          tag: "'look forward to' Sonrası Yalın Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'look forward to' kalıbındaki 'to' edat olduğu için ardından yalın fiil ('have') değil, '-ing' takılı isim-fiil ('having') gelir."
+        },
+        {
+          en: "After years of renovation, we look forward to having the historic theater reopened to the public next month.",
+          pron: "EFtır yiirz ov renıVEYşın vii luk FOORvırd tuu HEving dı hiSTOrik Tİİtır riiOUpınd tuu dı PABlik nekst mant",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "After years of renovation, we look forward to having the historic theater reopen to the public next month.",
+          pron: "EFtır yiirz ov renıVEYşın vii luk FOORvırd tuu HEving dı hiSTOrik Tİİtır riiOUpın tuu dı PABlik nekst mant",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem tiyatro binasına uygulandığı için yalın fiil ('reopen') değil, V3 ('reopened') kullanılmalıdır."
+        },
+        {
+          en: "After years of renovation, we look forward to having reopened the historic theater to the public next month.",
+          pron: "EFtır yiirz ov renıVEYşın vii luk FOORvırd tuu HEving riiOUpınd dı hiSTOrik Tİİtır tuu dı PABlik nekst mant",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the historic theater'), 'having' ile fiilin 3. hâli ('reopened') arasında yer almalıdır."
+        },
+        {
+          en: "After years of renovation, we look forward to having the historic theater reopening to the public next month.",
+          pron: "EFtır yiirz ov renıVEYşın vii luk FOORvırd tuu HEving dı hiSTOrik Tİİtır riiOUpıning tuu dı PABlik nekst mant",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tarihi tiyatro yeniden açılan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('reopened') kullanılır."
+        }
+      ],
+      expTR: "'Look forward to' gibi sonunda edat ('to') bulunan kalıplardan sonra bir organizasyon veya açılış yaptırmayı dört gözle beklediğimizi anlatırken 'look forward to having + nesne (the historic theater) + V3 (reopened)' kalıbı kullanılır.",
+      expEN: "After 'look forward to' (where 'to' is a preposition), express excitement about getting a building reopened using 'look forward to having + object (the historic theater) + V3 (reopened)'.",
+      expUA: "Після виразу 'look forward to' (де 'to' є прийменником) для опису очікування відкриття будівлі вживайте 'look forward to having + додаток (the historic theater) + V3 (reopened)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Geçmiş Zaman / Pasif Olmayan Yapı (did not have + Nesne + V3)",
+      tr: "Yazar orijinal hikâyenin ruhunu korumak istediği için romanını yabancı dillere uyarlattırmadı.",
+      ua: "Оскі́льки а́втор хоті́в зберегти́ дух оригіна́льної істо́рії, він не замовля́в адапта́цію свого́ рома́ну інозе́мними мо́вами.",
+      uaPron: "oSKİLkı AVtor hoTİV zberehTI duh orıhıNALnoyi isTOriyi vin ne zamovLYAV adapTAtsiyu svoHO roMAnu inoZEMnımı MOvamı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Because the author wanted to preserve the spirit of the original story, he did not had his novel adapted into foreign languages.",
+          pron: "biKOZ di OOtır VANtıd tuu prıZÖRV dı SPİrıt ov di ıRİcınıl STOOri hii did nat hed hiz NAvıl ıDEPtıd İNtuu FOOrın LENGvıcız",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'did not' yardımcı fiili varken 'had' değil, yalın 'have' kullanılmalıdır."
+        },
+        {
+          en: "Because the author wanted to preserve the spirit of the original story, he did not have his novel adapt into foreign languages.",
+          pron: "biKOZ di OOtır VANtıd tuu prıZÖRV dı SPİrıt ov di ıRİcınıl STOOri hii did nat hev hiz NAvıl ıDEPT İNtuu FOOrın LENGvıcız",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem romana uygulandığı için yalın fiil ('adapt') değil, V3 ('adapted') kullanılmalıdır."
+        },
+        {
+          en: "Because the author wanted to preserve the spirit of the original story, he did not have adapted his novel into foreign languages.",
+          pron: "biKOZ di OOtır VANtıd tuu prıZÖRV dı SPİrıt ov di ıRİcınıl STOOri hii did nat hev ıDEPtıd hiz NAvıl İNtuu FOOrın LENGvıcız",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('his novel'), 'have' ile fiilin 3. hâli ('adapted') arasında yer almalıdır."
+        },
+        {
+          en: "Because the author wanted to preserve the spirit of the original story, he did not have his novel adapted into foreign languages.",
+          pron: "biKOZ di OOtır VANtıd tuu prıZÖRV dı SPİrıt ov di ıRİcınıl STOOri hii did nat hev hiz NAvıl ıDEPtıd İNtuu FOOrın LENGvıcız",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Because the author wanted to preserve the spirit of the original story, he was not have his novel adapted into foreign languages.",
+          pron: "biKOZ di OOtır VANtıd tuu prıZÖRV dı SPİrıt ov di ıRİcınıl STOOri hii vaz nat hev hiz NAvıl ıDEPtıd İNtuu FOOrın LENGvıcız",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda 'have' fiiliyle olumsuz cümle kurarken 'was not' değil, 'did not' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "Geçmişte bir eserin veya ürünün başkaları tarafından uyarlanmasını ya da değiştirilmesini tercih etmediğimizi anlatırken 'did not have + nesne (his novel) + V3 (adapted)' kalıbı kullanılır.",
+      expEN: "To state that an author chose not to arrange for a novel to be adapted in the past, use 'did not have + object (his novel) + V3 (adapted)'.",
+      expUA: "Щоб сказати, що автор не замовляв адаптацію роману в минулому, вживайте 'did not have + додаток (his novel) + V3 (adapted)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 11 (51 - 55 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'would rather' Tercih Yapısı (would rather have + Nesne + V3)",
+      tr: "Yarınki genel kuruldan önce yıllık mali raporu bağımsız bir denetçiye inceletmeyi tercih ederim.",
+      ua: "Я б волі́в, щоб річни́й фіна́нсовий звіт переві́рив незале́жний ауди́тор пе́ред за́втрашніми зага́льними збо́рами.",
+      uaPron: "ya b voLİV şçob riçNIY fiNANsovıy zvit pereVİrıv nezaLEJnıy auDItor PEred ZAVtraşnimı zaHALnımı ZBOramı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "I would rather to have the annual financial report reviewed by an independent auditor before tomorrow's general assembly.",
+          pron: "ay vud RAdır tuu hev di ENyuıl fayNENşıl rıPOORT rıVYUUD bay en indıPENdınt OOdıtır biFOOR tuMArouz CENrıl ıSEMbli",
+          tag: "'would rather' Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'would rather' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; doğrudan yalın fiil ('have') kullanılır."
+        },
+        {
+          en: "I would rather have the annual financial report review by an independent auditor before tomorrow's general assembly.",
+          pron: "ay vud RAdır hev di ENyuıl fayNENşıl rıPOORT rıVYUU bay en indıPENdınt OOdıtır biFOOR tuMArouz CENrıl ıSEMbli",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem rapora uygulandığı için yalın fiil ('review') değil, V3 ('reviewed') kullanılmalıdır."
+        },
+        {
+          en: "I would rather have reviewed the annual financial report by an independent auditor before tomorrow's general assembly.",
+          pron: "ay vud RAdır hev rıVYUUD di ENyuıl fayNENşıl rıPOORT bay en indıPENdınt OOdıtır biFOOR tuMArouz CENrıl ıSEMbli",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the annual financial report'), 'have' ile fiilin 3. hâli ('reviewed') arasında yer almalıdır."
+        },
+        {
+          en: "I would rather having the annual financial report reviewed by an independent auditor before tomorrow's general assembly.",
+          pron: "ay vud RAdır HEving di ENyuıl fayNENşıl rıPOORT rıVYUUD bay en indıPENdınt OOdıtır biFOOR tuMArouz CENrıl ıSEMbli",
+          tag: "'would rather' Sonrası '-ing' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'would rather' yapısından sonra '-ing' değil, yalın fiil ('have') kullanılmalıdır."
+        },
+        {
+          en: "I would rather have the annual financial report reviewed by an independent auditor before tomorrow's general assembly.",
+          pron: "ay vud RAdır hev di ENyuıl fayNENşıl rıPOORT rıVYUUD bay en indıPENdınt OOdıtır biFOOR tuMArouz CENrıl ıSEMbli",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Bir belgeyi veya işi bizzat yapmak yerine bir uzmana yaptırmayı tercih ettiğimizi ifade etmek için 'would rather have + nesne (the annual financial report) + V3 (reviewed)' kalıbı kullanılır.",
+      expEN: "To state a preference for having an expert review a report, use 'would rather have + object (the annual financial report) + V3 (reviewed)'.",
+      expUA: "Щоб висловити бажання віддати звіт на перевірку фахівцеві, вживайте 'would rather have + додаток (the annual financial report) + V3 (reviewed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'without' Edatı Sonrası İsim-Fiil (without having + Nesne + V3)",
+      tr: "Yedek anahtarları çilingire kestirmeden eski kapı kilidini değiştirmemeliyiz.",
+      ua: "Нам не слід міня́ти стари́й дверни́й замо́к, не зроби́вши дубліка́ти ключі́в у слю́саря.",
+      uaPron: "nam ne slid miNYAtı staRIY dverNIY zaMOK ne zroBIVşı dubliKAtı klyuÇİV u SLYUsarya",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We should not replace the old door lock without have spare keys cut by a locksmith.",
+          pron: "vii şud nat rıPLEYS di ould door lak viDAUT hev speer kiiz kat bay ı LAKsmit",
+          tag: "Edat Sonrası Yalın Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'without' edatından hemen sonra gelen fiil yalın ('have') değil, '-ing' takılı isim-fiil ('having') biçiminde olmalıdır."
+        },
+        {
+          en: "We should not replace the old door lock without having spare keys cut by a locksmith.",
+          pron: "vii şud nat rıPLEYS di ould door lak viDAUT HEving speer kiiz kat bay ı LAKsmit",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We should not replace the old door lock without having cut spare keys by a locksmith.",
+          pron: "vii şud nat rıPLEYS di ould door lak viDAUT HEving kat speer kiiz bay ı LAKsmit",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('spare keys'), 'having' ile fiilin 3. hâli ('cut') arasında yer almalıdır."
+        },
+        {
+          en: "We should not replace the old door lock without having spare keys cutted by a locksmith.",
+          pron: "vii şud nat rıPLEYS di ould door lak viDAUT HEving speer kiiz KAtıd bay ı LAKsmit",
+          tag: "Düzensiz Fiil (V3) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'cut' düzensiz bir fiildir; 3. hâli '-ed' almaz, yine 'cut' olarak kalır."
+        },
+        {
+          en: "We should not replace the old door lock without having spare keys cutting by a locksmith.",
+          pron: "vii şud nat rıPLEYS di ould door lak viDAUT HEving speer kiiz KAting bay ı LAKsmit",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Yedek anahtarlar kesilen/çoğaltılan nesne olduğu için '-ing' değil, V3 ('cut') kullanılır."
+        }
+      ],
+      expTR: "'Without' edatından sonra bir hizmet yaptırılmaksızın başka bir adıma geçilmemesi gerektiğini anlatırken 'without having + nesne (spare keys) + V3 (cut)' kalıbı kullanılır.",
+      expEN: "After 'without', express not proceeding without arranging a service first using 'without having + object (spare keys) + V3 (cut)'.",
+      expUA: "Після прийменника 'without' для опису дії без попереднього замовлення послуги вживайте 'without having + додаток (spare keys) + V3 (cut)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz İstenmeyen Durum / Kaza (had + Nesne + V3)",
+      tr: "Fırtına sırasında elektrik dalgalanması yaşandığı için stüdyodaki ana bilgisayarımız yandı (yaktırıldı / hasar gördü).",
+      ua: "Оскі́льки під час грози́ ста́вся стрибо́к напру́ги, у нас у сту́дії згорі́в головни́й комп'ю́тер.",
+      uaPron: "oSKİLkı pid ças hroZI STAVsya strıBOK naPRUhı u nas u STUdiyi zhoRİV holovNIY komp'YUter",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Because there was a power surge during the storm, we had our main computer burn out in the studio.",
+          pron: "biKOZ deer vaz ı PAUır sörc DYUring dı stoorm vii hed aur meyn kımPYUUdır börn aut in dı STYUUdiou",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında eylem bilgisayara uygulandığı için yalın fiil ('burn out') değil, V3 ('burned/burnt out') kullanılmalıdır."
+        },
+        {
+          en: "Because there was a power surge during the storm, we had burned out our main computer in the studio.",
+          pron: "biKOZ deer vaz ı PAUır sörc DYUring dı stoorm vii hed börnd aut aur meyn kımPYUUdır in dı STYUUdiou",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had burned out our main computer' bilgisayarı kendimizin yaktığı anlamına gelir; başımıza gelen arızayı anlatmak için nesne araya girmelidir."
+        },
+        {
+          en: "Because there was a power surge during the storm, we had our main computer burning out in the studio.",
+          pron: "biKOZ deer vaz ı PAUır sörc DYUring dı stoorm vii hed aur meyn kımPYUUdır BÖRning aut in dı STYUUdiou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ana bilgisayar arızalanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('burned out') kullanılır."
+        },
+        {
+          en: "Because there was a power surge during the storm, we had our main computer burned out in the studio.",
+          pron: "biKOZ deer vaz ı PAUır sörc DYUring dı stoorm vii hed aur meyn kımPYUUdır börnd aut in dı STYUUdiou",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Because there was a power surge during the storm, we were had our main computer burned out in the studio.",
+          pron: "biKOZ deer vaz ı PAUır sörc DYUring dı stoorm vii vör hed aur meyn kımPYUUdır börnd aut in dı STYUUdiou",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda 'had' fiiliyle olumlu cümle kurarken önüne 'were' yardımcı fiili getirilmez."
+        }
+      ],
+      expTR: "Elektrik arızası veya doğal olaylar nedeniyle bir cihazın zarar görmesini anlatırken 'had + nesne (our main computer) + V3 (burned out)' kalıbı kullanılır.",
+      expEN: "To describe equipment getting damaged due to a power surge, use 'had + object (our main computer) + V3 (burned out)'.",
+      expUA: "Щоб описати пошкодження техніки внаслідок стрибка напруги, вживайте 'had + додаток (our main computer) + V3 (burned out)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Gelecek Zaman Sorusu (Will + Özne + get + Nesne + V3)",
+      tr: "Yaz tatiline çıkmadan önce pasaport ve vize belgelerini tercüme bürosuna onaylattıracak mısın?",
+      ua: "Чи заві́риш ти па́спортні та ві́зові докуме́нти в бюро́ пере́кладів пе́ред лі́тньою відпу́сткою?",
+      uaPron: "çı zaVİrış tı PASportni ta Vİzovi dokuMENtı v byuRO peREkladiv PEred LİTnyoyu vidPUstkoyu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Will you get your passport and visa documents certified at the translation agency before leaving for summer vacation?",
+          pron: "vil yuu get yor PESpoort end Vİİzı DAKyumınts SÖRtıfayd et dı trenzLEYşın EYcınsi biFOOR Lİİving foor SAmır veyKEYşın",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Will you get your passport and visa documents certify at the translation agency before leaving for summer vacation?",
+          pron: "vil yuu get yor PESpoort end Vİİzı DAKyumınts SÖRtıfay et dı trenzLEYşın EYcınsi biFOOR Lİİving foor SAmır veyKEYşın",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem belgelere uygulandığı için yalın fiil ('certify') değil, V3 ('certified') kullanılmalıdır."
+        },
+        {
+          en: "Will you get certified your passport and visa documents at the translation agency before leaving for summer vacation?",
+          pron: "vil yuu get SÖRtıfayd yor PESpoort end Vİİzı DAKyumınts et dı trenzLEYşın EYcınsi biFOOR Lİİving foor SAmır veyKEYşın",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your passport and visa documents'), 'get' ile fiilin 3. hâli ('certified') arasında yer almalıdır."
+        },
+        {
+          en: "Will you got your passport and visa documents certified at the translation agency before leaving for summer vacation?",
+          pron: "vil yuu gat yor PESpoort end Vİİzı DAKyumınts SÖRtıfayd et dı trenzLEYşın EYcınsi biFOOR Lİİving foor SAmır veyKEYşın",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Will' yardımcı fiilinden sonra gelen fiil geçmiş zaman ('got') olmaz, yalın ('get') kalır."
+        },
+        {
+          en: "Will you get your passport and visa documents certifying at the translation agency before leaving for summer vacation?",
+          pron: "vil yuu get yor PESpoort end Vİİzı DAKyumınts SÖRtıfaying et dı trenzLEYşın EYcınsi biFOOR Lİİving foor SAmır veyKEYşın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Belgeler onaylanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('certified') kullanılır."
+        }
+      ],
+      expTR: "Gelecekte resmi belgelerin bir kurum veya büro tarafından onaylatılıp onaylatılmayacağını sorarken 'Will + özne + get + nesne (your passport and visa documents) + V3 (certified)?' kalıbı kullanılır.",
+      expEN: "To ask whether someone will arrange for official documents to be certified in the future, use 'Will + subject + get + object (your passport and visa documents) + V3 (certified)?'.",
+      expUA: "Щоб запитати, чи завірить хтось офіційні документи в майбутньому, вживайте 'Will + підмет + get + додаток (your passport and visa documents) + V3 (certified)?'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Present Perfect Continuous (have/has been having + Nesne + V3)",
+      tr: "Son üç aydır şehir müzesindeki tarihi mozaikleri uzman restoratörlere onartıyoruz.",
+      ua: "Про́тягом оста́нніх трьох мі́сяців ми замовля́ємо реставра́цію істори́чних моза́їк у місько́му музе́ї у фахо́вих реставра́торів.",
+      uaPron: "PROtyahom osTANnih tryoh Mİsyatsiv mı zamovLYAyemo restavRAtsiyu istoRIÇnıh moZAyik u misKOmu muZEyi u faHOvıh restavRAtoriv",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We have been have the historic mosaics in the city museum restored by expert restorers for the last three months.",
+          pron: "vii hev biin hev dı hiSTOrik mouZEYıks in dı Sİti myuuZİım rıSTOORD bay EKspört rıSTOOrırz foor dı lest trii mants",
+          tag: "Süreklilik Eksik -ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Present Perfect Continuous yapısında 'have been' sonrasında ana fiile '-ing' eklenmelidir ('have been having')."
+        },
+        {
+          en: "We have been having the historic mosaics in the city museum restore by expert restorers for the last three months.",
+          pron: "vii hev biin HEving dı hiSTOrik mouZEYıks in dı Sİti myuuZİım rıSTOOR bay EKspört rıSTOOrırz foor dı lest trii mants",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem mozaiklere uygulandığı için yalın fiil ('restore') değil, V3 ('restored') kullanılmalıdır."
+        },
+        {
+          en: "We have been having the historic mosaics in the city museum restored by expert restorers for the last three months.",
+          pron: "vii hev biin HEving dı hiSTOrik mouZEYıks in dı Sİti myuuZİım rıSTOORD bay EKspört rıSTOOrırz foor dı lest trii mants",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We have been having restored the historic mosaics in the city museum by expert restorers for the last three months.",
+          pron: "vii hev biin HEving rıSTOORD dı hiSTOrik mouZEYıks in dı Sİti myuuZİım bay EKspört rıSTOOrırz foor dı lest trii mants",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the historic mosaics in the city museum'), 'having' ile fiilin 3. hâli ('restored') arasında yer almalıdır."
+        },
+        {
+          en: "We are having the historic mosaics in the city museum restored by expert restorers for the last three months.",
+          pron: "vii aar HEving dı hiSTOrik mouZEYıks in dı Sİti myuuZİım rıSTOORD bay EKspört rıSTOOrırz foor dı lest trii mants",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'for the last three months' (son üç aydır) geçmişten bugüne süren bir süreci belirttiği için Present Perfect Continuous ('have been having') gerekir."
+        }
+      ],
+      expTR: "Geçmişte başlayıp konuşma anında da devam eden uzun soluklu bir restorasyon veya uzmanlık hizmetini anlatırken Present Perfect Continuous yapısıyla 'have/has been having + nesne (the historic mosaics) + V3 (restored)' kalıbı kullanılır.",
+      expEN: "To describe an ongoing restoration service that started in the past and continues now, use 'have/has been having + object (the historic mosaics) + V3 (restored)'.",
+      expUA: "Щоб описати реставраційні роботи, які почалися в минулому й тривають досі, вживайте 'have/has been having + додаток (the historic mosaics) + V3 (restored)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 12 (56 - 60 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Zorunluluk Kipi (must have + Nesne + V3)",
+      tr: "Müfettişler gelmeden önce fabrikadaki tüm yangın söndürücüleri yetkili bir firmaya yeniden doldurtmalıyız.",
+      ua: "Пе́ред приї́здом інспе́кторів ми повинні перезаряди́ти всі вогнега́сники на фа́бриці в уповнова́женої компа́нії.",
+      uaPron: "PEred prıYİZdom inSPEktoriv mı poVINni perezarYAditı vsi vohneHASnıkı na FABrıtsi v upovnovAjenoyi komPAniyi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We must have all the fire extinguishers in the factory refill by an authorized company before the inspectors arrive.",
+          pron: "vii mast hev ool dı fayr iksTİNgvişırz in dı FEktıri riiFİL bay en OOtırayzd KAMpıni biFOOR di inSPEktırz ıRAYV",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem yangın söndürücülere uygulandığı için yalın fiil ('refill') değil, V3 ('refilled') kullanılmalıdır."
+        },
+        {
+          en: "We must have all the fire extinguishers in the factory refilled by an authorized company before the inspectors arrive.",
+          pron: "vii mast hev ool dı fayr iksTİNgvişırz in dı FEktıri riiFİLD bay en OOtırayzd KAMpıni biFOOR di inSPEktırz ıRAYV",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We must have refilled all the fire extinguishers in the factory by an authorized company before the inspectors arrive.",
+          pron: "vii mast hev riiFİLD ool dı fayr iksTİNgvişırz in dı FEktıri bay en OOtırayzd KAMpıni biFOOR di inSPEktırz ıRAYV",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('all the fire extinguishers in the factory'), 'have' ile fiilin 3. hâli ('refilled') arasında yer almalıdır."
+        },
+        {
+          en: "We must to have all the fire extinguishers in the factory refilled by an authorized company before the inspectors arrive.",
+          pron: "vii mast tuu hev ool dı fayr iksTİNgvişırz in dı FEktıri riiFİLD bay en OOtırayzd KAMpıni biFOOR di inSPEktırz ıRAYV",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'must' yardımcı fiilinden sonra gelen 'have' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "We must has all the fire extinguishers in the factory refilled by an authorized company before the inspectors arrive.",
+          pron: "vii mast hez ool dı fayr iksTİNgvişırz in dı FEktıri riiFİLD bay en OOtırayzd KAMpıni biFOOR di inSPEktırz ıRAYV",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'must' yardımcı fiilinden sonra gelen fiil her zaman yalın ('have') kalır, 'has' olmaz."
+        }
+      ],
+      expTR: "Yasal denetim veya güvenlik gereği bir bakım işleminin mutlaka yaptırılması gerektiğini ifade etmek için 'must have + nesne (all the fire extinguishers) + V3 (refilled)' kalıbı kullanılır.",
+      expEN: "To express a strict obligation to arrange for safety equipment to be refilled, use 'must have + object (all the fire extinguishers) + V3 (refilled)'.",
+      expUA: "Щоб висловити сувору необхідність перезарядити засоби безпеки через фахівців, вживайте 'must have + додаток (all the fire extinguishers) + V3 (refilled)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Geçmiş Zaman Sorusu (Did + Özne + get + Nesne + V3)",
+      tr: "Dün öğleden sonra yeni evin salonundaki şömineyi bir uzmana temizlettirdin mi?",
+      ua: "Чи почи́стив ти вчо́ра вде́нь камі́н у віта́льні ново́го буди́нку за допомо́гою фахівця́?",
+      uaPron: "çı poÇIStıv tı VÇOra vden kaMİN u viTALni noVOho buDINku za dopoMOoyu fahivTSYA",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Did you got the fireplace in the living room of the new house cleaned by a specialist yesterday afternoon?",
+          pron: "did yuu gat dı FAYRpleys in dı Lİving ruum ov dı nyuu haus kliind bay ı SPEşılıst YESTırdey EFtırnuun",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'Did' yardımcı fiili varken 'got' değil, yalın 'get' kullanılmalıdır."
+        },
+        {
+          en: "Did you get the fireplace in the living room of the new house clean by a specialist yesterday afternoon?",
+          pron: "did yuu get dı FAYRpleys in dı Lİving ruum ov dı nyuu haus kliin bay ı SPEşılıst YESTırdey EFtırnuun",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem şömineye uygulandığı için yalın fiil ('clean') değil, V3 ('cleaned') kullanılmalıdır."
+        },
+        {
+          en: "Did you get cleaned the fireplace in the living room of the new house by a specialist yesterday afternoon?",
+          pron: "did yuu get kliind dı FAYRpleys in dı Lİving ruum ov dı nyuu haus bay ı SPEşılıst YESTırdey EFtırnuun",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the fireplace in the living room of the new house'), 'get' ile fiilin 3. hâli ('cleaned') arasında yer almalıdır."
+        },
+        {
+          en: "Did you get the fireplace in the living room of the new house cleaned by a specialist yesterday afternoon?",
+          pron: "did yuu get dı FAYRpleys in dı Lİving ruum ov dı nyuu haus kliind bay ı SPEşılıst YESTırdey EFtırnuun",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Were you get the fireplace in the living room of the new house cleaned by a specialist yesterday afternoon?",
+          pron: "vör yuu get dı FAYRpleys in dı Lİving ruum ov dı nyuu haus kliind bay ı SPEşılıst YESTırdey EFtırnuun",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda 'get' fiiliyle soru sorarken 'Were' değil, 'Did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "Geçmişte bir temizlik veya bakım hizmetinin yaptırılıp yaptırılmadığını günlük dilde sorarken 'Did + özne + get + nesne (the fireplace) + V3 (cleaned)?' kalıbı kullanılır.",
+      expEN: "To ask in everyday English whether someone arranged for a fireplace to be cleaned in the past, use 'Did + subject + get + object (the fireplace) + V3 (cleaned)?'.",
+      expUA: "Щоб у розмовному стилі запитати, чи замовляв хтось чищення каміна в минулому, вживайте 'Did + підмет + get + додаток (the fireplace) + V3 (cleaned)?'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Present Perfect Olumsuz Deneyim (have/has had + Nesne + V3)",
+      tr: "Bu yıl bölgedeki birkaç mağazanın vitrin camları gece vakti kırıldı (camlarını kırdırttılar / saldırıya uğradı).",
+      ua: "Цьо́го ро́ку в кілько́х магази́нах райо́ну вночі́ розби́ли вітри́ни.",
+      uaPron: "TSYOho ROku v kilKOH mahaZInah raYOnu vnoÇİ rozBIlı vitRInı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Several stores in the district have had their shop windows smashed at night this year.",
+          pron: "SEvrıl stoorz in dı DİStrikt hev hed deer şap VİNdouz smeşt et nayt dis yiir",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Several stores in the district have had their shop windows smash at night this year.",
+          pron: "SEvrıl stoorz in dı DİStrikt hev hed deer şap VİNdouz smeş et nayt dis yiir",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had + nesne' kalıbında eylem vitrin camlarına uygulandığı için yalın fiil ('smash') değil, V3 ('smashed') kullanılmalıdır."
+        },
+        {
+          en: "Several stores in the district have had smashed their shop windows at night this year.",
+          pron: "SEvrıl stoorz in dı DİStrikt hev hed smeşt deer şap VİNdouz et nayt dis yiir",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had smashed their shop windows' mağazaların kendi camlarını kırdığı anlamına gelir; başlarına gelen saldırıyı anlatmak için nesne araya girmelidir."
+        },
+        {
+          en: "Several stores in the district has had their shop windows smashed at night this year.",
+          pron: "SEvrıl stoorz in dı DİStrikt hez hed deer şap VİNdouz smeşt et nayt dis yiir",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Several stores' çoğul özne ('they') olduğu için Present Perfect yapısında 'has had' değil, 'have had' kullanılmalıdır."
+        },
+        {
+          en: "Several stores in the district have had their shop windows smashing at night this year.",
+          pron: "SEvrıl stoorz in dı DİStrikt hev hed deer şap VİNdouz SMEşing et nayt dis yiir",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Vitrin camları kırılan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('smashed') kullanılır."
+        }
+      ],
+      expTR: "İçinde bulunduğumuz dönem ('this year') boyunca işletmelerin veya kişilerin başına gelen vandalizm ya da hasar olaylarını anlatırken Present Perfect yapısıyla 'have/has had + nesne (their shop windows) + V3 (smashed)' kalıbı kullanılır.",
+      expEN: "To describe vandalism or damage suffered by stores during an unfinished period like 'this year', use 'have/has had + object (their shop windows) + V3 (smashed)'.",
+      expUA: "Щоб описати пошкодження чи вандалізм, яких зазнали магазини протягом незавершеного періоду ('this year'), вживайте 'have/has had + додаток (their shop windows) + V3 (smashed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - İlgi Cümleciği İçinde Ettirgen (who had + Nesne + V3)",
+      tr: "Gelinliğini ünlü bir modacıya özel olarak diktirten gelin törende büyüleyici görünüyordu.",
+      ua: "Нарече́на, яка́ поши́ла весі́льну су́кню на замо́влення у відо́мого модельє́ра, ви́глядала чарі́вно на церемо́нії.",
+      uaPron: "nareÇEna yaKA poŞIla veSİLnu SUKnyu na zaMOVlennya u viDOmoho modelYEra VIHlyadala çaRİVno na tsereMOniyi",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The bride who had her wedding dress custom-make by a famous fashion designer looked stunning at the ceremony.",
+          pron: "dı brayd huu hed hör VEding dres KAstım meyk bay ı FEYmıs FEşın dıZAYnır lukt STAning et dı SErımouni",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında eylem gelinliğe uygulandığı için yalın fiil ('custom-make') değil, V3 ('custom-made') kullanılmalıdır."
+        },
+        {
+          en: "The bride who had custom-made her wedding dress by a famous fashion designer looked stunning at the ceremony.",
+          pron: "dı brayd huu hed KAstım meyd hör VEding dres bay ı FEYmıs FEşın dıZAYnır lukt STAning et dı SErımouni",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('her wedding dress'), 'had' ile fiilin 3. hâli ('custom-made') arasında yer almalıdır."
+        },
+        {
+          en: "The bride which had her wedding dress custom-made by a famous fashion designer looked stunning at the ceremony.",
+          pron: "dı brayd viç hed hör VEding dres KAstım meyd bay ı FEYmıs FEşın dıZAYnır lukt STAning et dı SErımouni",
+          tag: "İlgi Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'The bride' insan olduğu için ilgi zamiri olarak 'which' değil, 'who' kullanılmalıdır."
+        },
+        {
+          en: "The bride who had her wedding dress custom-making by a famous fashion designer looked stunning at the ceremony.",
+          pron: "dı brayd huu hed hör VEding dres KAstım MEYking bay ı FEYmıs FEşın dıZAYnır lukt STAning et dı SErımouni",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Gelinlik özel olarak dikilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('custom-made') kullanılır."
+        },
+        {
+          en: "The bride who had her wedding dress custom-made by a famous fashion designer looked stunning at the ceremony.",
+          pron: "dı brayd huu hed hör VEding dres KAstım meyd bay ı FEYmıs FEşın dıZAYnır lukt STAning et dı SErımouni",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Bir kişiyi aldığı özel tasarım veya terzilik hizmetiyle tanımlarken ilgi cümleciği içinde 'who had + nesne (her wedding dress) + V3 (custom-made)' kalıbı kullanılır.",
+      expEN: "To define someone through a custom service they arranged in a relative clause, use 'who had + object (her wedding dress) + V3 (custom-made)'.",
+      expUA: "Щоб охарактеризувати людину через замовлену нею індивідуальну послугу у підрядному означальному реченні, вживайте 'who had + додаток (her wedding dress) + V3 (custom-made)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'manage to' Başarı Yapısı (managed to get + Nesne + V3)",
+      tr: "Yoğun trafiğe rağmen kurye bozulan soğutucu kamyoneti yol kenarında bir ustaya tamir ettirmeyi başardı.",
+      ua: "По́при щі́льний тра́фік, кур'є́рові вдало́ся відремонтува́ти злама́ний рефрижера́торний фурго́н у ма́йстра на узбі́ччі.",
+      uaPron: "POprı ŞÇİLniy TRAfik kur'YErovi vdaLOsya vidremontuVAtı ZLAmanıy refrıjeRAtornıy furHON u MAYstra na uzBİÇçi",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Despite the heavy traffic, the courier managed to get the broken refrigerated van repair by a mechanic on the roadside.",
+          pron: "dıSPAYT dı HEvi TREfik dı KUriır MEnıcd tuu get dı BROUkın rıFRİcıreytıd ven rıPEER bay ı mıKEnik an dı ROUDsayd",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem kamyonete uygulandığı için yalın fiil ('repair') değil, V3 ('repaired') kullanılmalıdır."
+        },
+        {
+          en: "Despite the heavy traffic, the courier managed getting the broken refrigerated van repaired by a mechanic on the roadside.",
+          pron: "dıSPAYT dı HEvi TREfik dı KUriır MEnıcd GEting dı BROUkın rıFRİcıreytıd ven rıPEERD bay ı mıKEnik an dı ROUDsayd",
+          tag: "'manage' Sonrası '-ing' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'manage' fiilinden sonra '-ing' değil, 'to + yalın fiil' ('managed to get') kullanılır."
+        },
+        {
+          en: "Despite the heavy traffic, the courier managed to get the broken refrigerated van repaired by a mechanic on the roadside.",
+          pron: "dıSPAYT dı HEvi TREfik dı KUriır MEnıcd tuu get dı BROUkın rıFRİcıreytıd ven rıPEERD bay ı mıKEnik an dı ROUDsayd",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Despite the heavy traffic, the courier managed to get repaired the broken refrigerated van by a mechanic on the roadside.",
+          pron: "dıSPAYT dı HEvi TREfik dı KUriır MEnıcd tuu get rıPEERD dı BROUkın rıFRİcıreytıd ven bay ı mıKEnik an dı ROUDsayd",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the broken refrigerated van'), 'get' ile fiilin 3. hâli ('repaired') arasında yer almalıdır."
+        },
+        {
+          en: "Despite the heavy traffic, the courier managed to got the broken refrigerated van repaired by a mechanic on the roadside.",
+          pron: "dıSPAYT dı HEvi TREfik dı KUriır MEnıcd tuu gat dı BROUkın rıFRİcıreytıd ven rıPEERD bay ı mıKEnik an dı ROUDsayd",
+          tag: "Mastar Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'managed to' yapısındaki 'to' mastar edatından sonra fiil geçmiş zaman ('got') olmaz, yalın ('get') kalır."
+        }
+      ],
+      expTR: "Zorlu koşullar altında bir tamir veya teknik hizmeti ayarlamayı başardığımızı vurgularken 'managed to get + nesne (the broken refrigerated van) + V3 (repaired)' kalıbı kullanılır.",
+      expEN: "To emphasize succeeding in arranging an urgent repair under difficult conditions, use 'managed to get + object (the broken refrigerated van) + V3 (repaired)'.",
+      expUA: "Щоб підкреслити, що вдалося організувати терміновий ремонт за складних умов, вживайте 'managed to get + додаток (the broken refrigerated van) + V3 (repaired)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 13 (61 - 65 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Yetenek / İmkân Kipi (can have + Nesne + V3)",
+      tr: "Bu antika cep saatini şehir merkezindeki usta bir saatçiye orijinal parçalarıyla restore ettirebilirsin.",
+      ua: "Ти мо́жеш відреставрува́ти цей антиква́рний кишенько́вий годи́нник з оригіна́льними дета́лями у ма́йстра в це́нтрі мі́ста.",
+      uaPron: "tı MOjeş vidrestavruVAtı tsey antıkVARnıy kışenKOvıy hoDINnık z orıhıNALnımı deTAlyamı u MAYstra v TSENtri MİSta",
+      correctIndex: 4,
+      options: [
+        {
+          en: "You can have this antique pocket watch restore with original parts by a master watchmaker downtown.",
+          pron: "yuu ken hev dis enTİİK PAkıt vaç rıSTOOR vit ıRİcınıl paarts bay ı MEStır VAÇmeykır DAUNtaun",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem cep saatine uygulandığı için yalın fiil ('restore') değil, V3 ('restored') kullanılmalıdır."
+        },
+        {
+          en: "You can have restored this antique pocket watch with original parts by a master watchmaker downtown.",
+          pron: "yuu ken hev rıSTOORD dis enTİİK PAkıt vaç vit ıRİcınıl paarts bay ı MEStır VAÇmeykır DAUNtaun",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('this antique pocket watch'), 'have' ile fiilin 3. hâli ('restored') arasında yer almalıdır."
+        },
+        {
+          en: "You can to have this antique pocket watch restored with original parts by a master watchmaker downtown.",
+          pron: "yuu ken tuu hev dis enTİİK PAkıt vaç rıSTOORD vit ıRİcınıl paarts bay ı MEStır VAÇmeykır DAUNtaun",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can' yardımcı fiilinden sonra gelen 'have' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "You can has this antique pocket watch restored with original parts by a master watchmaker downtown.",
+          pron: "yuu ken hez dis enTİİK PAkıt vaç rıSTOORD vit ıRİcınıl paarts bay ı MEStır VAÇmeykır DAUNtaun",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can' yardımcı fiilinden sonra gelen fiil her zaman yalın ('have') kalır, 'has' olmaz."
+        },
+        {
+          en: "You can have this antique pocket watch restored with original parts by a master watchmaker downtown.",
+          pron: "yuu ken hev dis enTİİK PAkıt vaç rıSTOORD vit ıRİcınıl paarts bay ı MEStır VAÇmeykır DAUNtaun",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Bir uzmana özel bir restorasyon veya tamir yaptırma imkânı olduğunu ifade etmek için 'can have + nesne (this antique pocket watch) + V3 (restored)' kalıbı kullanılır.",
+      expEN: "To state that it is possible to arrange for a master watchmaker to restore an item, use 'can have + object (this antique pocket watch) + V3 (restored)'.",
+      expUA: "Щоб сказати, що річ можна віддати на реставрацію майстрові, вживайте 'can have + додаток (this antique pocket watch) + V3 (restored)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Geçmişte Süreklilik (was/were getting + Nesne + V3)",
+      tr: "Dün tüm çalışanlar evden çalışırken şirket ofisteki halıları buharla temizletiyordu.",
+      ua: "По́ки всі працівники́ вчо́ра працюва́ли з до́му, компа́нія замо́вила парове́ чи́щення килимі́в в о́фісі.",
+      uaPron: "POkı vsi pratsivnıKI VÇOra pratsyuVAlı z DOmu komPAniya zaMOvıla paroVE ÇIşçennya kılıMİV v Ofisi",
+      correctIndex: 2,
+      options: [
+        {
+          en: "While all employees were working from home yesterday, the company was getting the office carpets steam-clean.",
+          pron: "vayl ool imploYİİZ vör VÖRking fram houm YESTırdey dı KAMpıni vaz GEting di Ofıs KAARpıts stiim kliin",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + nesne' kalıbında eylem halılara uygulandığı için yalın fiil ('steam-clean') değil, V3 ('steam-cleaned') kullanılmalıdır."
+        },
+        {
+          en: "While all employees were working from home yesterday, the company was getting steam-cleaned the office carpets.",
+          pron: "vayl ool imploYİİZ vör VÖRking fram houm YESTırdey dı KAMpıni vaz GEting stiim KLIİND di Ofıs KAARpıts",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the office carpets'), 'getting' ile fiilin 3. hâli ('steam-cleaned') arasında yer almalıdır."
+        },
+        {
+          en: "While all employees were working from home yesterday, the company was getting the office carpets steam-cleaned.",
+          pron: "vayl ool imploYİİZ vör VÖRking fram houm YESTırdey dı KAMpıni vaz GEting di Ofıs KAARpıts stiim KLIİND",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "While all employees were working from home yesterday, the company was get the office carpets steam-cleaned.",
+          pron: "vayl ool imploYİİZ vör VÖRking fram houm YESTırdey dı KAMpıni vaz get di Ofıs KAARpıts stiim KLIİND",
+          tag: "Geçmiş Süreklilik Eksik -ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'was' yardımcı fiiliyle Past Continuous kurarken 'get' fiiline '-ing' eklenmelidir ('was getting')."
+        },
+        {
+          en: "While all employees were working from home yesterday, the company were getting the office carpets steam-cleaned.",
+          pron: "vayl ool imploYİİZ vör VÖRking fram houm YESTırdey dı KAMpıni vör GEting di Ofıs KAARpıts stiim KLIİND",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'the company' tekil özne ('it') olduğu için Past Continuous yapısında 'were' değil, 'was' kullanılır."
+        }
+      ],
+      expTR: "Geçmişte belirli bir süreç boyunca devam eden bir temizlik veya bakım hizmetini günlük dilde anlatırken 'was/were getting + nesne (the office carpets) + V3 (steam-cleaned)' kalıbı kullanılır.",
+      expEN: "To describe an ongoing cleaning service in progress in the past, use 'was/were getting + object (the office carpets) + V3 (steam-cleaned)'.",
+      expUA: "Щоб описати прибирання чи послугу, яка тривала в певний період у минулому, вживайте 'was/were getting + додаток (the office carpets) + V3 (steam-cleaned)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'regret' Fiili Sonrası İsim-Fiil (regret having + Nesne + V3)",
+      tr: "Yazın bahçeye hiç gölge kalmadığı için arka bahçedeki yaşlı meşe ağacını kestirdiğine pişman oluyor.",
+      ua: "Він шкоду́є, що наказа́в зруба́ти старе́ дубо́ве де́рево на за́дньому дво́рі, бо влі́тку в саду́ зо́всім нема́є ті́ні.",
+      uaPron: "vin şkoDUye şço nakaZAV zruBAtı staRE duBOve DErevo na ZADnyomu DVOri bo VLİTku v saDU ZOVsim neMAye Tİni",
+      correctIndex: 0,
+      options: [
+        {
+          en: "He regrets having the old oak tree in the backyard cut down because there is no shade in the garden in summer.",
+          pron: "hii rıGRETS HEving di ould ouk trii in dı BEKyaard kat daun biKOZ deer iz nou şeyd in dı GAARdın in SAmır",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "He regrets to have the old oak tree in the backyard cut down because there is no shade in the garden in summer.",
+          pron: "hii rıGRETS tuu hev di ould ouk trii in dı BEKyaard kat daun biKOZ deer iz nou şeyd in dı GAARdın in SAmır",
+          tag: "'regret' Sonrası Mastar Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmişte yapılmış bir eylemden duyulan pişmanlığı anlatırken 'regret' fiilinden sonra 'to have' değil, '-ing' ('having') kullanılır."
+        },
+        {
+          en: "He regrets having cut down the old oak tree in the backyard because there is no shade in the garden in summer.",
+          pron: "hii rıGRETS HEving kat daun di ould ouk trii in dı BEKyaard biKOZ deer iz nou şeyd in dı GAARdın in SAmır",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ağacı başkalarına kestirmiş olma anlamı için nesne ('the old oak tree in the backyard'), 'having' ile V3 ('cut down') arasında olmalıdır."
+        },
+        {
+          en: "He regrets having the old oak tree in the backyard cutted down because there is no shade in the garden in summer.",
+          pron: "hii rıGRETS HEving di ould ouk trii in dı BEKyaard KAtıd daun biKOZ deer iz nou şeyd in dı GAARdın in SAmır",
+          tag: "Düzensiz Fiil (V3) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'cut' düzensiz bir fiildir; 3. hâli '-ed' almaz, yine 'cut' olarak kalır ('cut down')."
+        },
+        {
+          en: "He regrets having the old oak tree in the backyard cutting down because there is no shade in the garden in summer.",
+          pron: "hii rıGRETS HEving di ould ouk trii in dı BEKyaard KAting daun biKOZ deer iz nou şeyd in dı GAARdın in SAmır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Meşe ağacı kesilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('cut down') kullanılır."
+        }
+      ],
+      expTR: "Geçmişte başkasına yaptırdığımız bir işlemden dolayı duyulan pişmanlığı ifade etmek için 'regret having + nesne (the old oak tree) + V3 (cut down)' kalıbı kullanılır.",
+      expEN: "To express regret about a past action someone arranged to have done, use 'regret having + object (the old oak tree) + V3 (cut down)'.",
+      expUA: "Щоб висловити жаль через замовлену в минулому дію, вживайте 'regret having + додаток (the old oak tree) + V3 (cut down)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Present Perfect Olumsuz Deneyim (have/has had + Nesne + V3)",
+      tr: "Son zamanlarda tren istasyonunun yakınında birkaç bisikletçinin bisikletleri çalındı (çaldırttılar).",
+      ua: "Останнім ча́сом бі́ля залізни́чної ста́нції в кілько́х велосипеди́стів вкра́ли велосипе́ди.",
+      uaPron: "osTANnim ÇAsom Bİlya zalizNIÇnoyi STANtsiyi v kilKOH velosıpeDIStiv VKRAly velosıPEdı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Several cyclists have had their bicycles steal near the train station recently.",
+          pron: "SEvrıl SAYklısts hev hed deer BAYsıkılz stiil niir dı treyn STEYşın Rİİsıntli",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had + nesne' kalıbında eylem bisikletlere uygulandığı için yalın fiil ('steal') değil, V3 ('stolen') kullanılmalıdır."
+        },
+        {
+          en: "Several cyclists have had their bicycles stole near the train station recently.",
+          pron: "SEvrıl SAYklısts hev hed deer BAYsıkılz stoul niir dı treyn STEYşın Rİİsıntli",
+          tag: "V2 / V3 Karışıklığı Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'steal' fiilinin 2. hâli 'stole', 3. hâli ise 'stolen'dır; 'have something done' kalıbında mutlaka V3 ('stolen') kullanılır."
+        },
+        {
+          en: "Several cyclists have had stolen their bicycles near the train station recently.",
+          pron: "SEvrıl SAYklısts hev hed STOUlın deer BAYsıkılz niir dı treyn STEYşın Rİİsıntli",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had stolen their bicycles' bisikletçilerin kendi bisikletlerini çaldığı anlamına gelir; başlarına gelen hırsızlığı anlatmak için nesne araya girmelidir."
+        },
+        {
+          en: "Several cyclists have had their bicycles stolen near the train station recently.",
+          pron: "SEvrıl SAYklısts hev hed deer BAYsıkılz STOUlın niir dı treyn STEYşın Rİİsıntli",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Several cyclists has had their bicycles stolen near the train station recently.",
+          pron: "SEvrıl SAYklısts hez hed deer BAYsıkılz STOUlın niir dı treyn STEYşın Rİİsıntli",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Several cyclists' çoğul özne ('they') olduğu için Present Perfect yapısında 'has had' değil, 'have had' kullanılmalıdır."
+        }
+      ],
+      expTR: "Yakın geçmişte ('recently') kişilerin başına gelen hırsızlık olaylarını anlatırken Present Perfect yapısıyla 'have/has had + nesne (their bicycles) + V3 (stolen)' kalıbı kullanılır.",
+      expEN: "To describe thefts suffered by cyclists recently, use the Present Perfect causative 'have/has had + object (their bicycles) + V3 (stolen)'.",
+      expUA: "Щоб описати крадіжки, яких нещодавно зазнали велосипедисти, вживайте Present Perfect у каузативній формі 'have/has had + додаток (their bicycles) + V3 (stolen)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile 'Wh-' Geniş Zaman Sorusu (How often does + Tekil Özne + get + Nesne + V3)",
+      tr: "Araştırma laboratuvarı hassas ölçüm cihazlarını ne sıklıkla dışarıdan bir uzmana kalibre ettiriyor?",
+      ua: "Як ча́сто дослідни́цька лаборато́рія замовля́є калібрува́ння своїх то́чних вимі́рювальних при́ладів у зо́внішнього фахівця́?",
+      uaPron: "yak ÇASto doslidNITSka laboraTOriya zamovLYAye kalibruVANnya svoYİH TOÇnıh vıMİryuvalnıh PRIladiv u ZOVnişnyoho fahivTSYA",
+      correctIndex: 1,
+      options: [
+        {
+          en: "How often do the research laboratory get its precision instruments calibrated by an external specialist?",
+          pron: "hau Ofın duu dı rıSÖRÇ LEbrıtoori get its prıSİjın İNstrımınts KElıbreytıd bay en iksTÖRnıl SPEşılıst",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'the research laboratory' tekil özne ('it') olduğu için Geniş Zaman sorusunda 'do' değil, 'does' kullanılmalıdır."
+        },
+        {
+          en: "How often does the research laboratory get its precision instruments calibrated by an external specialist?",
+          pron: "hau Ofın daz dı rıSÖRÇ LEbrıtoori get its prıSİjın İNstrımınts KElıbreytıd bay en iksTÖRnıl SPEşılıst",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "How often does the research laboratory get its precision instruments calibrate by an external specialist?",
+          pron: "hau Ofın daz dı rıSÖRÇ LEbrıtoori get its prıSİjın İNstrımınts KElıbreyt bay en iksTÖRnıl SPEşılıst",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem cihazlara uygulandığı için yalın fiil ('calibrate') değil, V3 ('calibrated') kullanılmalıdır."
+        },
+        {
+          en: "How often does the research laboratory gets its precision instruments calibrated by an external specialist?",
+          pron: "hau Ofın daz dı rıSÖRÇ LEbrıtoori gets its prıSİjın İNstrımınts KElıbreytıd bay en iksTÖRnıl SPEşılıst",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken 'get' fiiline '-s' takısı eklenmez, yalın kalır."
+        },
+        {
+          en: "How often does the research laboratory get calibrated its precision instruments by an external specialist?",
+          pron: "hau Ofın daz dı rıSÖRÇ LEbrıtoori get KElıbreytıd its prıSİjın İNstrımınts bay en iksTÖRnıl SPEşılıst",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('its precision instruments'), 'get' ile fiilin 3. hâli ('calibrated') arasında yer almalıdır."
+        }
+      ],
+      expTR: "Bir kurumun düzenli teknik bakım veya kalibrasyon hizmetini ne sıklıkla yaptırdığını sorarken 'How often does + tekil özne + get + nesne (its precision instruments) + V3 (calibrated)?' kalıbı kullanılır.",
+      expEN: "To ask how frequently a laboratory arranges for precision instruments to be calibrated, use 'How often does + singular subject + get + object (its precision instruments) + V3 (calibrated)?'.",
+      expUA: "Щоб запитати, як часто лабораторія замовляє калібрування приладів, вживайте 'How often does + підмет в однині + get + додаток (its precision instruments) + V3 (calibrated)?'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 14 (66 - 70 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Geçmiş Alışkanlık (used to get + Nesne + V3)",
+      tr: "Büyükannem eskiden her bahar yün battaniyelerini mahalledeki bir çamaşırhanede elde yıkatırdı.",
+      ua: "Рані́ше моя́ бабу́ся щовесни́ віддава́ла свої́ вовняні́ ко́вдри на ручне́ прання́ до місце́вої пра́льні.",
+      uaPron: "raNİşe moYA baBUsya şçovesNI viddaVAla svoYİ vovnyaNİ KOVdrı na ruçNE pranNYA do misTSEvoyi PRALni",
+      correctIndex: 0,
+      options: [
+        {
+          en: "My grandmother used to get her wool blankets washed by hand at a local laundry every spring.",
+          pron: "may GRENDmadır yuust tuu get hör vul BLENkıts vaşt bay hend et ı LOUkıl LOONdri EVri spring",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "My grandmother used to got her wool blankets washed by hand at a local laundry every spring.",
+          pron: "may GRENDmadır yuust tuu gat hör vul BLENkıts vaşt bay hend et ı LOUkıl LOONdri EVri spring",
+          tag: "Mastar Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'used to' yapısındaki 'to' mastar edatından sonra fiil geçmiş zaman ('got') olmaz, yalın ('get') kalır."
+        },
+        {
+          en: "My grandmother used to get her wool blankets wash by hand at a local laundry every spring.",
+          pron: "may GRENDmadır yuust tuu get hör vul BLENkıts vaş bay hend et ı LOUkıl LOONdri EVri spring",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem battaniyelere uygulandığı için yalın fiil ('wash') değil, V3 ('washed') kullanılmalıdır."
+        },
+        {
+          en: "My grandmother used to get washed her wool blankets by hand at a local laundry every spring.",
+          pron: "may GRENDmadır yuust tuu get vaşt hör vul BLENkıts bay hend et ı LOUkıl LOONdri EVri spring",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('her wool blankets'), 'get' ile fiilin 3. hâli ('washed') arasında yer almalıdır."
+        },
+        {
+          en: "My grandmother used to getting her wool blankets washed by hand at a local laundry every spring.",
+          pron: "may GRENDmadır yuust tuu GEting hör vul BLENkıts vaşt bay hend et ı LOUkıl LOONdri EVri spring",
+          tag: "Mastar Sonrası '-ing' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş alışkanlık bildiren 'used to' yapısından sonra '-ing' değil, yalın fiil ('get') kullanılır."
+        }
+      ],
+      expTR: "Geçmişte düzenli olarak alınan ancak artık sürdürülmeyen bir temizlik hizmetini günlük dilde anlatırken 'used to get + nesne (her wool blankets) + V3 (washed)' kalıbı kullanılır.",
+      expEN: "To describe a regular laundry service someone used to arrange in the past, use 'used to get + object (her wool blankets) + V3 (washed)'.",
+      expUA: "Щоб описати регулярну послугу пральні, якою користувалися в минулому, вживайте 'used to get + додаток (her wool blankets) + V3 (washed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmişte Kaçırılan İmkân (could have had + Nesne + V3)",
+      tr: "Soğuk hava dalgası gelmeden önce arızalı ısıtma sistemini tamir ettirebilirdik ama kimse teknisyeni aramadı.",
+      ua: "Ми могли́ б відремонтува́ти неспра́вну систе́му опа́лення ще до прихо́ду холоді́в, але ніхто́ не зателефонува́в те́хніку.",
+      uaPron: "mı mohLI b vidremontuVAtı nesPRAVnu sısTEmu oPAlennya şçe do prıHOdu holoDİV aLE nihTO ne zatelefonuVAV TEHniku",
+      correctIndex: 3,
+      options: [
+        {
+          en: "We could had the faulty heating system fixed before the cold front arrived, but nobody called the technician.",
+          pron: "vii kud hed dı FOOLti Hİİting SİStım fikst biFOOR dı kould frant ıRAYVD bat NOUbadi koold dı tekNİşın",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'could' yardımcı fiilinden sonra gelen ilk fiil 'had' değil, yalın 'have' olmalıdır ('could have had')."
+        },
+        {
+          en: "We could have had the faulty heating system fix before the cold front arrived, but nobody called the technician.",
+          pron: "vii kud hev hed dı FOOLti Hİİting SİStım fiks biFOOR dı kould frant ıRAYVD bat NOUbadi koold dı tekNİşın",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had + nesne' kalıbında eylem ısıtma sistemine uygulandığı için yalın fiil ('fix') değil, V3 ('fixed') kullanılmalıdır."
+        },
+        {
+          en: "We could have fixed the faulty heating system before the cold front arrived, but nobody called the technician.",
+          pron: "vii kud hev fikst dı FOOLti Hİİting SİStım biFOOR dı kould frant ıRAYVD bat NOUbadi koold dı tekNİşın",
+          tag: "Eksik Ettirgen Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "İşi bir teknisyene yaptırma imkânını vurgulamak için 'could have' yapısına ettirgen fiil ('had') eklenmelidir."
+        },
+        {
+          en: "We could have had the faulty heating system fixed before the cold front arrived, but nobody called the technician.",
+          pron: "vii kud hev hed dı FOOLti Hİİting SİStım fikst biFOOR dı kould frant ıRAYVD bat NOUbadi koold dı tekNİşın",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We could have had fixed the faulty heating system before the cold front arrived, but nobody called the technician.",
+          pron: "vii kud hev hed fikst dı FOOLti Hİİting SİStım biFOOR dı kould frant ıRAYVD bat NOUbadi koold dı tekNİşın",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the faulty heating system'), 'have had' ile fiilin 3. hâli ('fixed') arasında yer almalıdır."
+        }
+      ],
+      expTR: "Geçmişte bir uzmana tamirat yaptırma imkânı varken bunun değerlendirilmediğini ifade etmek için 'could have had + nesne (the faulty heating system) + V3 (fixed)' kalıbı kullanılır.",
+      expEN: "To state that it was possible to arrange for a technician to fix a system in the past, use 'could have had + object (the faulty heating system) + V3 (fixed)'.",
+      expUA: "Щоб сказати, що в минулому була можливість викликати техніка для ремонту, вживайте 'could have had + додаток (the faulty heating system) + V3 (fixed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'consider' Fiili Sonrası İsim-Fiil (consider having + Nesne + V3)",
+      tr: "Elektrik faturaları hızla arttığı için birçok ev sahibi çatılarına güneş enerjili su ısıtıcıları kurdurmayı düşünüyor.",
+      ua: "Оскі́льки раху́нки за електроене́ргію рі́зко зросли́, бага́то вла́сників буди́нків розгляда́ють встано́влення со́нячних водонагрівачі́в на даха́х.",
+      uaPron: "oSKİLkı raHUNkı za elektroenERhiyu RİZko zrosLI baHAto VLASnıkiv buDINkiv rozhlyaDAyut vstaNOVlennya SOnyaçnıh vodonahrivaÇİV na daHAH",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Because electricity bills have risen sharply, many homeowners are considering to have solar water heaters installed on their roofs.",
+          pron: "biKOZ ilekTRİsıti bilz hev Rİzın ŞAARPli MEni HOUMounırz aar kınSİdıring tuu hev SOUlır VOtır Hİİtırz inSTOOLD an deer ruufs",
+          tag: "'consider' Sonrası Mastar Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'consider' fiilinden sonra 'to + fiil' ('to have') değil, '-ing' takılı isim-fiil ('having') kullanılmalıdır."
+        },
+        {
+          en: "Because electricity bills have risen sharply, many homeowners are considering having solar water heaters installed on their roofs.",
+          pron: "biKOZ ilekTRİsıti bilz hev Rİzın ŞAARPli MEni HOUMounırz aar kınSİdıring HEving SOUlır VOtır Hİİtırz inSTOOLD an deer ruufs",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Because electricity bills have risen sharply, many homeowners are considering having solar water heaters install on their roofs.",
+          pron: "biKOZ ilekTRİsıti bilz hev Rİzın ŞAARPli MEni HOUMounırz aar kınSİdıring HEving SOUlır VOtır Hİİtırz inSTOOL an deer ruufs",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem su ısıtıcılarına uygulandığı için yalın fiil ('install') değil, V3 ('installed') kullanılmalıdır."
+        },
+        {
+          en: "Because electricity bills have risen sharply, many homeowners are considering having installed solar water heaters on their roofs.",
+          pron: "biKOZ ilekTRİsıti bilz hev Rİzın ŞAARPli MEni HOUMounırz aar kınSİdıring HEving inSTOOLD SOUlır VOtır Hİİtırz an deer ruufs",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('solar water heaters'), 'having' ile fiilin 3. hâli ('installed') arasında yer almalıdır."
+        },
+        {
+          en: "Because electricity bills have risen sharply, many homeowners are considering having solar water heaters installing on their roofs.",
+          pron: "biKOZ ilekTRİsıti bilz hev Rİzın ŞAARPli MEni HOUMounırz aar kınSİdıring HEving SOUlır VOtır Hİİtırz inSTOOling an deer ruufs",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Güneş enerjili su ısıtıcıları kurulan nesne olduğu için '-ing' değil, V3 ('installed') kullanılır."
+        }
+      ],
+      expTR: "'Consider' gibi ardından '-ing' alan fiillerden sonra bir kurulum veya uzmanlık hizmetini yaptırmayı planladığımızı anlatırken 'consider having + nesne (solar water heaters) + V3 (installed)' kalıbı kullanılır.",
+      expEN: "After verbs followed by a gerund like 'consider', express thinking about arranging an installation using 'consider having + object (solar water heaters) + V3 (installed)'.",
+      expUA: "Після дієслів, що вимагають герундій, як-от 'consider', для опису планів замовити монтаж вживайте 'consider having + додаток (solar water heaters) + V3 (installed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Present Perfect Olumlu (have/has got + Nesne + V3)",
+      tr: "Yayınevi kapak çizimlerini tanınmış bir grafik sanatçısına şimdiden tasarlattı.",
+      ua: "Видавни́цтво вже замо́вило ди́зайн обкла́динки у відо́мого графі́чного худо́жника.",
+      uaPron: "vıdavNITStvo vje zaMOvılo dıZAYN obKLAdınkı u viDOmoho hraFİÇnoho huDOJnıka",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The publishing house has already get the cover illustrations designed by a well-known graphic artist.",
+          pron: "dı PABlişing haus hez oolREdi get dı KAvır ilıSTREYşınz dıZAYND bay ı vel noun GREfik AARtıst",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Present Perfect cümlesinde 'has' yardımcı fiilinden sonra 'get' fiilinin 3. hâli ('got/gotten') kullanılmalıdır."
+        },
+        {
+          en: "The publishing house has already got the cover illustrations design by a well-known graphic artist.",
+          pron: "dı PABlişing haus hez oolREdi gat dı KAvır ilıSTREYşınz dıZAYN bay ı vel noun GREfik AARtıst",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + nesne' kalıbında eylem kapak çizimlerine uygulandığı için yalın fiil ('design') değil, V3 ('designed') kullanılmalıdır."
+        },
+        {
+          en: "The publishing house has already got designed the cover illustrations by a well-known graphic artist.",
+          pron: "dı PABlişing haus hez oolREdi gat dıZAYND dı KAvır ilıSTREYşınz bay ı vel noun GREfik AARtıst",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the cover illustrations'), 'got' ile fiilin 3. hâli ('designed') arasında yer almalıdır."
+        },
+        {
+          en: "The publishing house have already got the cover illustrations designed by a well-known graphic artist.",
+          pron: "dı PABlişing haus hev oolREdi gat dı KAvır ilıSTREYşınz dıZAYND bay ı vel noun GREfik AARtıst",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'The publishing house' tekil özne ('it') olduğu için Present Perfect yapısında 'have' değil, 'has' kullanılmalıdır."
+        },
+        {
+          en: "The publishing house has already got the cover illustrations designed by a well-known graphic artist.",
+          pron: "dı PABlişing haus hez oolREdi gat dı KAvır ilıSTREYşınz dıZAYND bay ı vel noun GREfik AARtıst",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Yakın zamanda tamamlanmış bir tasarım veya üretim hizmetini günlük İngilizcede ifade etmek için Present Perfect yapısıyla 'have/has got + nesne (the cover illustrations) + V3 (designed)' kalıbı kullanılır.",
+      expEN: "To state in everyday English that a design service has already been completed, use 'have/has got + object (the cover illustrations) + V3 (designed)'.",
+      expUA: "Щоб у розмовному стилі сказати, що дизайн уже виконали на замовлення, вживайте 'have/has got + додаток (the cover illustrations) + V3 (designed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Emir / Uyarı Cümlesi (Don't have + Nesne + V3)",
+      tr: "Deri ceketini sert kimyasallarla temizletme, yoksa rengi kalıcı olarak solar.",
+      ua: "Не віддава́й свою́ шкіряну́ ку́ртку на чи́щення агреси́вними хіміка́тами, іна́кше ко́лір наза́вжди потьмяні́є.",
+      uaPron: "ne viddaVAY svoYU şkiryaNU KURTku na ÇIşçennya ahreSIVnımı himiKAtamı iNAKşe KOlir naZAVJdı potmyaNİye",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Don't have your leather jacket clean with harsh chemicals, or the color will fade permanently.",
+          pron: "dount hev yor LEdır CEkıt kliin vit haarş KEmıkılz oor dı KAlır vil feyd PÖRmınıntli",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem deri cekete uygulandığı için yalın fiil ('clean') değil, V3 ('cleaned') kullanılmalıdır."
+        },
+        {
+          en: "Don't have cleaned your leather jacket with harsh chemicals, or the color will fade permanently.",
+          pron: "dount hev kliind yor LEdır CEkıt vit haarş KEmıkılz oor dı KAlır vil feyd PÖRmınıntli",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your leather jacket'), 'have' ile fiilin 3. hâli ('cleaned') arasında yer almalıdır."
+        },
+        {
+          en: "Don't have your leather jacket cleaned with harsh chemicals, or the color will fade permanently.",
+          pron: "dount hev yor LEdır CEkıt kliind vit haarş KEmıkılz oor dı KAlır vil feyd PÖRmınıntli",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Don't having your leather jacket cleaned with harsh chemicals, or the color will fade permanently.",
+          pron: "dount HEving yor LEdır CEkıt kliind vit haarş KEmıkılz oor dı KAlır vil feyd PÖRmınıntli",
+          tag: "Emir Kipinde '-ing' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz emir cümlelerinde 'Don't' yardımcı fiilinden sonra '-ing' değil, yalın fiil ('have') kullanılır."
+        },
+        {
+          en: "Don't have your leather jacket cleaning with harsh chemicals, or the color will fade permanently.",
+          pron: "dount hev yor LEdır CEkıt KLİİning vit haarş KEmıkılz oor dı KAlır vil feyd PÖRmınıntli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Deri ceket temizlenen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('cleaned') kullanılır."
+        }
+      ],
+      expTR: "Birine bir eşyası için zararlı olabilecek bir işlemi yaptırmaması yönünde doğrudan uyarı verirken olumsuz emir kipiyle 'Don't have + nesne (your leather jacket) + V3 (cleaned)' kalıbı kullanılır.",
+      expEN: "To warn someone directly against having an item cleaned improperly, use the negative imperative 'Don't have + object (your leather jacket) + V3 (cleaned)'.",
+      expUA: "Щоб прямо застерегти когось від неналежного чищення речі, вживайте наказову заперечну форму 'Don't have + додаток (your leather jacket) + V3 (cleaned)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 15 (71 - 75 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'should get' ile Tavsiye ve Zaman Bağlacı (should get + Nesne + V3)",
+      tr: "Hafta sonu turnuvası başlamadan önce takım formalarımızı yerel dükkânda bastırmalıyız.",
+      ua: "Нам ва́рто надрукува́ти на́шу кома́ндну фо́рму в місце́вій майсте́рні пе́ред поча́тком турні́ру на вихідни́х.",
+      uaPron: "nam VARto nadrukuVAtı NAşu koMANDnu FORmu v misTSEviy maySTERni PEred poÇATkom turNİru na vıhidNIH",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We should get our team jerseys print at the local shop before the weekend tournament starts.",
+          pron: "vii şud get aur tiim CÖRziiz print et dı LOUkıl şap biFOOR dı VİİKend TÖRnımınt staarts",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem formalara uygulandığı için yalın fiil ('print') değil, V3 ('printed') kullanılmalıdır."
+        },
+        {
+          en: "We should get our team jerseys printed at the local shop before the weekend tournament starts.",
+          pron: "vii şud get aur tiim CÖRziiz PRİNtıd et dı LOUkıl şap biFOOR dı VİİKend TÖRnımınt staarts",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We should get printed our team jerseys at the local shop before the weekend tournament starts.",
+          pron: "vii şud get PRİNtıd aur tiim CÖRziiz et dı LOUkıl şap biFOOR dı VİİKend TÖRnımınt staarts",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our team jerseys'), 'get' ile fiilin 3. hâli ('printed') arasında yer almalıdır."
+        },
+        {
+          en: "We should get our team jerseys printing at the local shop before the weekend tournament starts.",
+          pron: "vii şud get aur tiim CÖRziiz PRİNting et dı LOUkıl şap biFOOR dı VİİKend TÖRnımınt staarts",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Takım formaları bastırılan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('printed') kullanılır."
+        },
+        {
+          en: "We should got our team jerseys printed at the local shop before the weekend tournament starts.",
+          pron: "vii şud gat aur tiim CÖRziiz PRİNtıd et dı LOUkıl şap biFOOR dı VİİKend TÖRnımınt staarts",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'should' yardımcı fiilinden sonra gelen ana fiil geçmiş zaman ('got') olmaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla kurulan cümlede bir etkinlik öncesi hazırlık tavsiyesi verirken 'should get + nesne (our team jerseys) + V3 (printed)' kalıbı kullanılır.",
+      expEN: "Use 'should get + object (our team jerseys) + V3 (printed)' to give advice about arranging printing before an event.",
+      expUA: "Вживайте 'should get + додаток (our team jerseys) + V3 (printed)', щоб порадити замовити друк форми перед турніром."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Şimdiki Zaman ve Sebep Bağlacı (is having + Nesne + V3)",
+      tr: "Küçük kız kardeşim gevşek hissettirdiği için bisikletinin frenlerini tamir dükkânında ayarlatıyor.",
+      ua: "Моя́ моло́дша сестра́ регулю́є га́льма свого́ велосипе́да в ремо́нтній майсте́рні, тому́ що вони́ осла́бли.",
+      uaPron: "moYA moLODşa sestRA rehuLYUye HALma svoHO velosıPEda v reMONTniy maySTERni, toMU şço voNI oSLABlı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "My younger sister is having her bicycle brakes adjust at the repair shop because they feel loose.",
+          pron: "may YANGır SİStır iz HEving hör BAYsıkıl breyks ıCAST et dı rıPEER şap biKOZ dey fiil luus",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem frenlere uygulandığı için yalın fiil ('adjust') değil, V3 ('adjusted') kullanılmalıdır."
+        },
+        {
+          en: "My younger sister is having adjusted her bicycle brakes at the repair shop because they feel loose.",
+          pron: "may YANGır SİStır iz HEving ıCAStıd hör BAYsıkıl breyks et dı rıPEER şap biKOZ dey fiil luus",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('her bicycle brakes'), 'having' ile fiilin 3. hâli ('adjusted') arasında yer almalıdır."
+        },
+        {
+          en: "My younger sister having her bicycle brakes adjusted at the repair shop because they feel loose.",
+          pron: "may YANGır SİStır HEving hör BAYsıkıl breyks ıCAStıd et dı rıPEER şap biKOZ dey fiil luus",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('My younger sister') ile 'having' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "My younger sister is having her bicycle brakes adjusting at the repair shop because they feel loose.",
+          pron: "may YANGır SİStır iz HEving hör BAYsıkıl breyks ıCASting et dı rıPEER şap biKOZ dey fiil luus",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Bisiklet frenleri ayarlanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('adjusted') kullanılır."
+        },
+        {
+          en: "My younger sister is having her bicycle brakes adjusted at the repair shop because they feel loose.",
+          pron: "may YANGır SİStır iz HEving hör BAYsıkıl breyks ıCAStıd et dı rıPEER şap biKOZ dey fiil luus",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla açıklanan ve şu anda tamirciye yaptırılan bir bakım işlemini anlatmak için 'is having + nesne (her bicycle brakes) + V3 (adjusted)' kalıbı kullanılır.",
+      expEN: "Use 'is having + object (her bicycle brakes) + V3 (adjusted)' to describe an ongoing repair service explained with 'because'.",
+      expUA: "Вживайте 'is having + додаток (her bicycle brakes) + V3 (adjusted)', щоб описати поточний ремонт у майстерні зі сполучником 'because'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmiş Zaman Soru Yapısı (Did + Özne + have + Nesne + V3)",
+      tr: "Dün ana fermuarı bozulduğunda seyahat sırt çantanı alışveriş merkezinde tamir ettirdin mi?",
+      ua: "Ти полаго́див свій туристи́чний рюкза́к у торго́вому це́нтрі, коли́ вчо́ра злама́лася головна́ бли́скавка?",
+      uaPron: "tı polaHOdıv sviy turısTIÇnıy ryukZAK u torHOvomu TSENtri, koLI VÇOra zlaMAlasya holovNA BLISkavka",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Did you have your travel backpack repaired at the mall when the main zipper broke yesterday?",
+          pron: "did yuu hev yoor TREvıl BEKpek rıPEERD et dı mool ven dı meyn Zİpır brouk YEStırdey",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Did you had your travel backpack repaired at the mall when the main zipper broke yesterday?",
+          pron: "did yuu hed yoor TREvıl BEKpek rıPEERD et dı mool ven dı meyn Zİpır brouk YEStırdey",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'Did' yardımcı fiili kullanıldığında ana fiil 'had' olmaz, yalın ('have') kalır."
+        },
+        {
+          en: "Did you have your travel backpack repair at the mall when the main zipper broke yesterday?",
+          pron: "did yuu hev yoor TREvıl BEKpek rıPEER et dı mool ven dı meyn Zİpır brouk YEStırdey",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem çantaya uygulandığı için yalın fiil ('repair') değil, V3 ('repaired') kullanılmalıdır."
+        },
+        {
+          en: "Did you have repaired your travel backpack at the mall when the main zipper broke yesterday?",
+          pron: "did yuu hev rıPEERD yoor TREvıl BEKpek et dı mool ven dı meyn Zİpır brouk YEStırdey",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your travel backpack'), 'have' ile fiilin 3. hâli ('repaired') arasında yer almalıdır."
+        },
+        {
+          en: "Were you have your travel backpack repaired at the mall when the main zipper broke yesterday?",
+          pron: "vör yuu hev yoor TREvıl BEKpek rıPEERD et dı mool ven dı meyn Zİpır brouk YEStırdey",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'Were' değil, 'Did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte ustaya yaptırılan bir onarımı sorarken 'Did + özne + have + nesne (your travel backpack) + V3 (repaired)' kalıbı kullanılır.",
+      expEN: "Use 'Did + subject + have + object (your travel backpack) + V3 (repaired)' to ask about a past repair arranged at a shop.",
+      expUA: "Вживайте 'Did + підмет + have + додаток (your travel backpack) + V3 (repaired)', щоб запитати про ремонт у минулому."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'need to get' Gereklilik Yapısı ve İlgi Zamiri (need to get + Nesne + V3)",
+      tr: "Hafta içi sabahları erken açılan stüdyoda pasaport fotoğrafımı çektirmem gerekiyor.",
+      ua: "Мені́ потрі́бно зроби́ти фо́то на па́спорт у сту́дії, яка́ відчиня́ється ра́но в бу́дні.",
+      uaPron: "meNİ potRİBno zroBItı FOto na PASport u STUdiyi, yaKA vidçıNYAyetsya RAno v BUDni",
+      correctIndex: 2,
+      options: [
+        {
+          en: "I need to get my passport photo take at the studio, which opens early on weekday mornings.",
+          pron: "ay niid tuu get may PESpoort FOUtou teyk et dı STYUUdiou viç OUpınz ÖRli on VİİKdey MOORningz",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem fotoğrafa uygulandığı için yalın fiil ('take') değil, V3 ('taken') kullanılmalıdır."
+        },
+        {
+          en: "I need get my passport photo taken at the studio, which opens early on weekday mornings.",
+          pron: "ay niid get may PESpoort FOUtou TEYkın et dı STYUUdiou viç OUpınz ÖRli on VİİKdey MOORningz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'need' fiilinden sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı konmalıdır ('need to get')."
+        },
+        {
+          en: "I need to get my passport photo taken at the studio, which opens early on weekday mornings.",
+          pron: "ay niid tuu get may PESpoort FOUtou TEYkın et dı STYUUdiou viç OUpınz ÖRli on VİİKdey MOORningz",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "I need to get taken my passport photo at the studio, which opens early on weekday mornings.",
+          pron: "ay niid tuu get TEYkın may PESpoort FOUtou et dı STYUUdiou viç OUpınz ÖRli on VİİKdey MOORningz",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('my passport photo'), 'get' ile fiilin 3. hâli ('taken') arasında yer almalıdır."
+        },
+        {
+          en: "I need to get my passport photo took at the studio, which opens early on weekday mornings.",
+          pron: "ay niid tuu get may PESpoort FOUtou tuk et dı STYUUdiou viç OUpınz ÖRli on VİİKdey MOORningz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'take' fiilinin 2. hâli ('took') değil, 3. hâli ('taken') kullanılmalıdır."
+        }
+      ],
+      expTR: "'Which' ilgi zamiriyle ek bilgi verilen bir stüdyoda yaptırılması gereken fotoğraf çekimini ifade ederken 'need to get + nesne (my passport photo) + V3 (taken)' kalıbı kullanılır.",
+      expEN: "Use 'need to get + object (my passport photo) + V3 (taken)' to express the necessity of arranging a studio photo.",
+      expUA: "Вживайте 'need to get + додаток (my passport photo) + V3 (taken)', щоб висловити потребу зробити фото в студії."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'be going to have' Planlı Gelecek ve Sebep Bağlacı (are going to have + Nesne + V3)",
+      tr: "Komşularımız misafir ağırlayacakları için gelecek cumartesi ön verandalarını boyatacaklar.",
+      ua: "На́ші сусі́ди збира́ються пофарбува́ти пере́дній ґа́нок насту́пної субо́ти, оскі́льки прийма́тимуть госте́й.",
+      uaPron: "NAşi suSİdı zbıRAyutsya pofarbuVAtı peREDniy GAnok naSTUPnoyi suBOtı, osKİLkı prıyMAtımut hosTEY",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our neighbors are going to have their front porch paint next Saturday because they are hosting guests.",
+          pron: "aur NEYbırz aar GOUing tuu hev deer frant poorç peynt nekst SEtırdey biKOZ dey aar HOUSting gests",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem verandaya uygulandığı için yalın fiil ('paint') değil, V3 ('painted') kullanılmalıdır."
+        },
+        {
+          en: "Our neighbors are going to have painted their front porch next Saturday because they are hosting guests.",
+          pron: "aur NEYbırz aar GOUing tuu hev PEYNtıd deer frant poorç nekst SEtırdey biKOZ dey aar HOUSting gests",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('their front porch'), 'have' ile fiilin 3. hâli ('painted') arasında yer almalıdır."
+        },
+        {
+          en: "Our neighbors is going to have their front porch painted next Saturday because they are hosting guests.",
+          pron: "aur NEYbırz iz GOUing tuu hev deer frant poorç PEYNtıd nekst SEtırdey biKOZ dey aar HOUSting gests",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our neighbors' çoğul özne olduğu için 'is going to' yerine 'are going to' kullanılmalıdır."
+        },
+        {
+          en: "Our neighbors are going to have their front porch painted next Saturday because they are hosting guests.",
+          pron: "aur NEYbırz aar GOUing tuu hev deer frant poorç PEYNtıd nekst SEtırdey biKOZ dey aar HOUSting gests",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Our neighbors are going to having their front porch painted next Saturday because they are hosting guests.",
+          pron: "aur NEYbırz aar GOUing tuu HEving deer frant poorç PEYNtıd nekst SEtırdey biKOZ dey aar HOUSting gests",
+          tag: "Mastar Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'are going to' yapısındaki 'to' mastar edatından sonra fiil '-ing' almaz, yalın ('have') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla desteklenen ve önceden planlanmış bir boya işini ifade etmek için 'are going to have + nesne (their front porch) + V3 (painted)' kalıbı kullanılır.",
+      expEN: "Use 'are going to have + object (their front porch) + V3 (painted)' to express a planned painting service explained with 'because'.",
+      expUA: "Вживайте 'are going to have + додаток (their front porch) + V3 (painted)', щоб описати заплановане фарбування ґанку зі сполучником 'because'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 16 (76 - 80 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Zaman Bağlacı İçinde Present Perfect (until + Özne + have had + Nesne + V3)",
+      tr: "Stüdyo, tüm alt yazıları ana dili o dil olan kişilere kontrol ettirene kadar belgeseli yayımlamayacak.",
+      ua: "Сту́дія не ви́пустить документа́льний фільм, по́ки не переві́рить усі́ субти́три у носії́в мо́ви.",
+      uaPron: "STUdiya ne VIpustıt dokumenTALnıy film POkı ne pereVİrıt uSİ subTItrı u nosiYİV MOvı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The studio will not release the documentary until they will have had all the subtitles checked by native speakers.",
+          pron: "dı STYUUdiou vil nat rıLİİS dı dakyuMENtri anTİL dey vil hev hed ool dı SABtaytılz çekt bay NEYtiv SPİİkırz",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'until' zaman bağlacından sonra gelecek zaman ('will have had') kullanılmaz; tamamlama vurgusu için Present Perfect ('have had') tercih edilir."
+        },
+        {
+          en: "The studio will not release the documentary until they have had all the subtitles check by native speakers.",
+          pron: "dı STYUUdiou vil nat rıLİİS dı dakyuMENtri anTİL dey hev hed ool dı SABtaytılz çek bay NEYtiv SPİİkırz",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had + nesne' kalıbında eylem alt yazılara uygulandığı için yalın fiil ('check') değil, V3 ('checked') kullanılmalıdır."
+        },
+        {
+          en: "The studio will not release the documentary until they have had all the subtitles checked by native speakers.",
+          pron: "dı STYUUdiou vil nat rıLİİS dı dakyuMENtri anTİL dey hev hed ool dı SABtaytılz çekt bay NEYtiv SPİİkırz",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "The studio will not release the documentary until they have had checked all the subtitles by native speakers.",
+          pron: "dı STYUUdiou vil nat rıLİİS dı dakyuMENtri anTİL dey hev hed çekt ool dı SABtaytılz bay NEYtiv SPİİkırz",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('all the subtitles'), 'have had' ile fiilin 3. hâli ('checked') arasında yer almalıdır."
+        },
+        {
+          en: "The studio will not release the documentary until they have have all the subtitles checked by native speakers.",
+          pron: "dı STYUUdiou vil nat rıLİİS dı dakyuMENtri anTİL dey hev hev ool dı SABtaytılz çekt bay NEYtiv SPİİkırz",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Present Perfect yapısında 'have' yardımcı fiilinden sonra ana fiilin 3. hâli ('had') gelmelidir ('have had')."
+        }
+      ],
+      expTR: "'Until' zaman bağlacıyla gelecekte bir kontrol veya onay işlemi tamamlanmadan diğer adıma geçilmeyeceğini vurgularken 'until + özne + have had + nesne (all the subtitles) + V3 (checked)' kalıbı kullanılır.",
+      expEN: "Use 'until + subject + have had + object (all the subtitles) + V3 (checked)' to emphasize completing a professional check before releasing something.",
+      expUA: "Вживайте 'until + підмет + have had + додаток (all the subtitles) + V3 (checked)', щоб підкреслити завершення фахової перевірки перед релізом."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Öneri Yapısı (might want to get + Nesne + V3)",
+      tr: "Akşamki resital başlamadan önce kuyruklu piyanoyu deneyimli bir teknisyene akort ettirmek isteyebilirsin.",
+      ua: "Пе́ред поча́тком вечі́рнього ресита́лю тобі́, ма́буть, ва́рто налаштува́ти роя́ль у до́свідченого те́хніка.",
+      uaPron: "PEred poÇATkom veÇİRnyoho resıTAlyu toBİ MAbut VARto nalaştuVAtı roYAL u dosVİDçenoho TEHnika",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Before the evening recital begins, you might want to get the grand piano tuned by an experienced technician.",
+          pron: "biFOOR di İİVning rıSAYtıl biGİNZ yuu mayt vant tuu get dı grend piEnou tyuund bay en iksPİriınst tekNİşın",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Before the evening recital begins, you might want to get the grand piano tune by an experienced technician.",
+          pron: "biFOOR di İİVning rıSAYtıl biGİNZ yuu mayt vant tuu get dı grend piEnou tyuun bay en iksPİriınst tekNİşın",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem piyanoya uygulandığı için yalın fiil ('tune') değil, V3 ('tuned') kullanılmalıdır."
+        },
+        {
+          en: "Before the evening recital begins, you might want get the grand piano tuned by an experienced technician.",
+          pron: "biFOOR di İİVning rıSAYtıl biGİNZ yuu mayt vant get dı grend piEnou tyuund bay en iksPİriınst tekNİşın",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'want' fiilinden sonra gelen ikinci fiilin önüne mutlaka 'to' edatı konmalıdır ('want to get')."
+        },
+        {
+          en: "Before the evening recital begins, you might want to get tuned the grand piano by an experienced technician.",
+          pron: "biFOOR di İİVning rıSAYtıl biGİNZ yuu mayt vant tuu get tyuund dı grend piEnou bay en iksPİriınst tekNİşın",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the grand piano'), 'get' ile fiilin 3. hâli ('tuned') arasında yer almalıdır."
+        },
+        {
+          en: "Before the evening recital begins, you might want to got the grand piano tuned by an experienced technician.",
+          pron: "biFOOR di İİVning rıSAYtıl biGİNZ yuu mayt vant tuu gat dı grend piEnou tyuund bay en iksPİriınst tekNİşın",
+          tag: "Mastar Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'want to' yapısındaki 'to' mastar edatından sonra fiil geçmiş zaman ('got') olmaz, yalın ('get') kalır."
+        }
+      ],
+      expTR: "Kibar bir öneri veya hazırlık tavsiyesi sunarken 'might want to get + nesne (the grand piano) + V3 (tuned)' kalıbı doğal bir şekilde kullanılır.",
+      expEN: "To offer a polite suggestion for arranging a technical service, use 'might want to get + object (the grand piano) + V3 (tuned)'.",
+      expUA: "Щоб ввічливо порадити замовити технічне налаштування, вживайте 'might want to get + додаток (the grand piano) + V3 (tuned)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - İstenmeyen Seyahat Aksiliği (had + Nesne + V3)",
+      tr: "Ani hava trafiği grevi yüzünden diplomatın aktarmalı uçuşu son dakikada iptal edildi (iptal ettirildi).",
+      ua: "Че́рез рапто́вий страйк авіадиспе́тчерів у диплома́та в оста́нню хвили́ну скасува́ли стикува́льний рейс.",
+      uaPron: "ÇErez rapTOvıy strayk aviadısPETçeriv u dıpLOmata v osTANnyu hvıLInu skasuVAly stıkuVALnıy reys",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Because of the sudden air traffic strike, the diplomat had his connecting flight cancel at the last minute.",
+          pron: "biKOZ ov dı SAdın eer TREfik strayk dı Dİplımet hed hiz kıNEKting flayt KENsıl et dı lest Mİnıt",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında eylem uçuşa uygulandığı için yalın fiil ('cancel') değil, V3 ('canceled') kullanılmalıdır."
+        },
+        {
+          en: "Because of the sudden air traffic strike, the diplomat had canceled his connecting flight at the last minute.",
+          pron: "biKOZ ov dı SAdın eer TREfik strayk dı Dİplımet hed KENsıld hiz kıNEKting flayt et dı lest Mİnıt",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had canceled his connecting flight' diplomatın uçuşu kendi iptal ettiği anlamına gelir; başına gelen aksiliği anlatmak için nesne araya girmelidir."
+        },
+        {
+          en: "Because of the sudden air traffic strike, the diplomat had his connecting flight canceling at the last minute.",
+          pron: "biKOZ ov dı SAdın eer TREfik strayk dı Dİplımet hed hiz kıNEKting flayt KENsıling et dı lest Mİnıt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Aktarmalı uçuş iptal edilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('canceled') kullanılır."
+        },
+        {
+          en: "Because of the sudden air traffic strike, the diplomat was had his connecting flight canceled at the last minute.",
+          pron: "biKOZ ov dı SAdın eer TREfik strayk dı Dİplımet vaz hed hiz kıNEKting flayt KENsıld et dı lest Mİnıt",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda 'had' fiiliyle olumlu cümle kurarken önüne 'was' yardımcı fiili getirilmez."
+        },
+        {
+          en: "Because of the sudden air traffic strike, the diplomat had his connecting flight canceled at the last minute.",
+          pron: "biKOZ ov dı SAdın eer TREfik strayk dı Dİplımet hed hiz kıNEKting flayt KENsıld et dı lest Mİnıt",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Seyahat veya günlük yaşamda kişinin kontrolü dışında gelişen iptal, gecikme gibi olumsuz durumları anlatırken 'had + nesne (his connecting flight) + V3 (canceled)' kalıbı kullanılır.",
+      expEN: "To describe an unexpected travel disruption beyond someone's control, use 'had + object (his connecting flight) + V3 (canceled)'.",
+      expUA: "Щоб описати несподіване скасування рейсу поза контролем людини, вживайте 'had + додаток (his connecting flight) + V3 (canceled)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'by' Edatı ile Yöntem Bildirme (by having + Nesne + V3)",
+      tr: "Mimarlık firması, duvarlar boyunca ses yalıtımlı paneller kurdurtarak ofis akustiğini büyük ölçüde iyileştirdi.",
+      ua: "Архітекту́рна фі́рма зна́чно покра́щила аку́стику о́фісу, встанови́вши звукоізоляці́йні пане́лі вздовж стін.",
+      uaPron: "arhitekTURna FİRma ZNAÇno poKRAşçıla aKUStıku Ofisu vstanoVIVşı zvukoizolyaTSİYni paNEli vzdovj stin",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The architecture firm dramatically improved office acoustics by have soundproof panels installed along the walls.",
+          pron: "di AARkıtekçır förm drıMEtıkli imPRUUVD Ofıs ıKUUstiks bay hev SAUNDpruuf PEnılz inSTOOLD ıLON dı voolz",
+          tag: "Edat Sonrası Yalın Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Yöntem bildiren 'by' edatından hemen sonra gelen fiil yalın ('have') değil, '-ing' takılı isim-fiil ('having') olmalıdır."
+        },
+        {
+          en: "The architecture firm dramatically improved office acoustics by having soundproof panels installed along the walls.",
+          pron: "di AARkıtekçır förm drıMEtıkli imPRUUVD Ofıs ıKUUstiks bay HEving SAUNDpruuf PEnılz inSTOOLD ıLON dı voolz",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "The architecture firm dramatically improved office acoustics by having soundproof panels install along the walls.",
+          pron: "di AARkıtekçır förm drıMEtıkli imPRUUVD Ofıs ıKUUstiks bay HEving SAUNDpruuf PEnılz inSTOOL ıLON dı voolz",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem panellere uygulandığı için yalın fiil ('install') değil, V3 ('installed') kullanılmalıdır."
+        },
+        {
+          en: "The architecture firm dramatically improved office acoustics by having installed soundproof panels along the walls.",
+          pron: "di AARkıtekçır förm drıMEtıkli imPRUUVD Ofıs ıKUUstiks bay HEving inSTOOLD SAUNDpruuf PEnılz ıLON dı voolz",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('soundproof panels'), 'having' ile fiilin 3. hâli ('installed') arasında yer almalıdır."
+        },
+        {
+          en: "The architecture firm dramatically improved office acoustics by having soundproof panels installing along the walls.",
+          pron: "di AARkıtekçır förm drıMEtıkli imPRUUVD Ofıs ıKUUstiks bay HEving SAUNDpruuf PEnılz inSTOOling ıLON dı voolz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ses yalıtımlı paneller kurulan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('installed') kullanılır."
+        }
+      ],
+      expTR: "Bir sonucun hangi profesyonel hizmet yaptırılarak elde edildiğini açıklarken 'by having + nesne (soundproof panels) + V3 (installed)' kalıbı kullanılır.",
+      expEN: "To explain how a result was achieved by arranging a professional installation, use 'by having + object (soundproof panels) + V3 (installed)'.",
+      expUA: "Щоб пояснити, як саме було досягнуто результату завдяки замовленому монтажу, вживайте 'by having + додаток (soundproof panels) + V3 (installed)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Past Perfect (had already got + Nesne + V3)",
+      tr: "Uluslararası yemek eleştirmenleri gelmeden önce baş aşçı tadım menüsünü üç dile çoktan çevirtmişti.",
+      ua: "Ще до приї́зду міжнаро́дних гастрономі́чних кри́тиків шеф-ку́хар уже́ перекла́в дегустаці́йне меню́ трьома́ мо́вами.",
+      uaPron: "şçe do prıYİZdu mijnarODnıh hastronoMİÇnıh KRItıkiv şef-KUhar uJE perekLAV dehustaTSİYne meNYU tryoMA MOvamı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Before the international food critics arrived, the head chef has already got the tasting menu translated into three languages.",
+          pron: "biFOOR di intırNEşınıl fuud KRİtiks ıRAYVD dı hed şef hez oolREdi gat dı TEYSting MENyuu trenzLEYtıd İNtuu trii LENGvıcız",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'arrived' geçmiş zaman olduğu için daha önce tamamlanan eylemde 'has already got' değil, Past Perfect ('had already got') kullanılmalıdır."
+        },
+        {
+          en: "Before the international food critics arrived, the head chef had already get the tasting menu translated into three languages.",
+          pron: "biFOOR di intırNEşınıl fuud KRİtiks ıRAYVD dı hed şef hed oolREdi get dı TEYSting MENyuu trenzLEYtıd İNtuu trii LENGvıcız",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Past Perfect yapısında 'had' yardımcı fiilinden sonra 'get' fiilinin 3. hâli ('got/gotten') kullanılmalıdır."
+        },
+        {
+          en: "Before the international food critics arrived, the head chef had already got translated the tasting menu into three languages.",
+          pron: "biFOOR di intırNEşınıl fuud KRİtiks ıRAYVD dı hed şef hed oolREdi gat trenzLEYtıd dı TEYSting MENyuu İNtuu trii LENGvıcız",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the tasting menu'), 'got' ile fiilin 3. hâli ('translated') arasında yer almalıdır."
+        },
+        {
+          en: "Before the international food critics arrived, the head chef had already got the tasting menu translated into three languages.",
+          pron: "biFOOR di intırNEşınıl fuud KRİtiks ıRAYVD dı hed şef hed oolREdi gat dı TEYSting MENyuu trenzLEYtıd İNtuu trii LENGvıcız",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Before the international food critics arrived, the head chef had already got the tasting menu translate into three languages.",
+          pron: "biFOOR di intırNEşınıl fuud KRİtiks ıRAYVD dı hed şef hed oolREdi gat dı TEYSting MENyuu trenzLEYT İNtuu trii LENGvıcız",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + nesne' kalıbında eylem menüye uygulandığı için yalın fiil ('translate') değil, V3 ('translated') kullanılmalıdır."
+        }
+      ],
+      expTR: "Geçmişteki bir olaydan ('arrived') daha önce tamamlanmış bir çeviri veya hazırlık hizmetini ifade etmek için Past Perfect yapısıyla 'had already got + nesne (the tasting menu) + V3 (translated)' kalıbı kullanılır.",
+      expEN: "To state that a translation service had already been arranged before a past event, use 'had already got + object (the tasting menu) + V3 (translated)'.",
+      expUA: "Щоб сказати, що переклад уже було виконано до певної події в минулому, вживайте 'had already got + додаток (the tasting menu) + V3 (translated)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 17 (81 - 85 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Zıtlık Bağlacı ve Present Perfect (Although + Özne + have had + Nesne + V3)",
+      tr: "Bu ay mutfak musluğumuzu iki kez tamir ettirmemize rağmen, geceleri hâlâ yavaşça damlatıyor.",
+      ua: "Хоча́ цьо́го мі́сяця ми вже дві́чі ремонтува́ли кухо́нний кран у майстра́, він до́сі потро́ху ка́пає вночі́.",
+      uaPron: "hoÇA TSYOho Mİsyatsya mı vje DVİçi remontuVAlı kuHONnıy kran u MAYstra, vin DOsi potROhu KApaye vnoÇİ",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Although we have had our kitchen faucet fix twice this month, it still drips slowly at night.",
+          pron: "oolDOU vii hev hed aur Kİçın FOOset fiks tvays dis manθ, it stil drips SLOUli et nayt",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have had + nesne' kalıbında eylem musluğa uygulandığı için yalın fiil ('fix') değil, V3 ('fixed') kullanılmalıdır."
+        },
+        {
+          en: "Although we have had fixed our kitchen faucet twice this month, it still drips slowly at night.",
+          pron: "oolDOU vii hev hed fikst aur Kİçın FOOset tvays dis manθ, it stil drips SLOUli et nayt",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our kitchen faucet'), 'have had' ile fiilin 3. hâli ('fixed') arasında yer almalıdır."
+        },
+        {
+          en: "Although we have have our kitchen faucet fixed twice this month, it still drips slowly at night.",
+          pron: "oolDOU vii hev hev aur Kİçın FOOset fikst tvays dis manθ, it stil drips SLOUli et nayt",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Present Perfect yapısında 'have' yardımcı fiilinden sonra ana fiilin 3. hâli ('had') gelmelidir ('have had')."
+        },
+        {
+          en: "Although we have had our kitchen faucet fixed twice this month, it still drips slowly at night.",
+          pron: "oolDOU vii hev hed aur Kİçın FOOset fikst tvays dis manθ, it stil drips SLOUli et nayt",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Although we have had our kitchen faucet fixing twice this month, it still drips slowly at night.",
+          pron: "oolDOU vii hev hed aur Kİçın FOOset FİKsing tvays dis manθ, it stil drips SLOUli et nayt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Mutfak musluğu tamir edilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('fixed') kullanılır."
+        }
+      ],
+      expTR: "'Although' zıtlık bağlacıyla yakın zamanda ustaya yaptırılan ancak sorunu devam eden bir onarımı anlatırken 'have had + nesne (our kitchen faucet) + V3 (fixed)' kalıbı kullanılır.",
+      expEN: "Use 'have had + object (our kitchen faucet) + V3 (fixed)' with 'Although' to describe a recent repair that still has an issue.",
+      expUA: "Вживайте 'have had + додаток (our kitchen faucet) + V3 (fixed)' зі сполучником 'Although', щоб описати нещодавній ремонт із залишковою проблемою."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 1. Tip Koşul Cümlesi ve Gelecek Planı (If + Present Simple, will get + Nesne + V3)",
+      tr: "Sabah otobüsü zamanında gelirse, ofisin yakınında ayakkabılarımı boyatacağım.",
+      ua: "Якщо́ ра́нковий авто́бус прибу́де вча́сно, я почи́щу взуття́ бі́ля о́фісу.",
+      uaPron: "yakŞÇO RANkovıy avTObus prıBUde VÇASno, ya poÇIşçu vzutTYA Bİlya Ofisu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "If the morning bus arrives on time, I will get my shoes polished near the office.",
+          pron: "if dı MOORning bas ıRAYVZ on taym, ay vil get may şuuz PAlişt niır di Ofıs",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "If the morning bus arrives on time, I will get my shoes polish near the office.",
+          pron: "if dı MOORning bas ıRAYVZ on taym, ay vil get may şuuz PAliş niır di Ofıs",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem ayakkabılara uygulandığı için yalın fiil ('polish') değil, V3 ('polished') kullanılmalıdır."
+        },
+        {
+          en: "If the morning bus arrives on time, I will get polished my shoes near the office.",
+          pron: "if dı MOORning bas ıRAYVZ on taym, ay vil get PAlişt may şuuz niır di Ofıs",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('my shoes'), 'get' ile fiilin 3. hâli ('polished') arasında yer almalıdır."
+        },
+        {
+          en: "If the morning bus will arrive on time, I will get my shoes polished near the office.",
+          pron: "if dı MOORning bas vil ıRAYV on taym, ay vil get may şuuz PAlişt niır di Ofıs",
+          tag: "Koşul Cümlesi Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'If' koşul cümleciğinde gelecek zaman ('will arrive') kullanılmaz; Geniş Zaman ('arrives') gerekir."
+        },
+        {
+          en: "If the morning bus arrives on time, I will got my shoes polished near the office.",
+          pron: "if dı MOORning bas ıRAYVZ on taym, ay vil gat may şuuz PAlişt niır di Ofıs",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen fiil geçmiş zaman ('got') olmaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'If' koşul cümleciğiyle bir şart gerçekleştiğinde yaptırılacak kişisel bakım hizmetini ifade etmek için 'will get + nesne (my shoes) + V3 (polished)' kalıbı kullanılır.",
+      expEN: "Use 'will get + object (my shoes) + V3 (polished)' in the main clause of a first conditional to describe a planned service.",
+      expUA: "Вживайте 'will get + додаток (my shoes) + V3 (polished)' у головній частині умовного речення першого типу для запланованої послуги."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Sebep Bağlacı ile İstenmeyen Geçmiş Olay (Since + Past Simple, had + Nesne + V3)",
+      tr: "Soyunma odasının kapısı kilitli olmadığı için, antrenman sırasında iki koşucunun spor çantası çalındı.",
+      ua: "Оскі́льки две́рі роздяга́льні бу́ли незамкнені, під час тренува́ння у двох бігуні́в вкра́ли спорти́вні су́мки.",
+      uaPron: "osKİLkı DVEri rozdyaHALni BUlı neZAMkneni, pid ças trenuVANnya u dvoh bihunİV VKRAli sporTIVni SUMkı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Since the locker room door was unlocked, two runners had their gym bags steal during practice.",
+          pron: "sins dı LAkır ruum door vaz anLAKT, tuu RAnırz hed deer cim begz stiil DYUUring PREktıs",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında eylem spor çantalarına uygulandığı için yalın fiil ('steal') değil, düzensiz V3 ('stolen') kullanılmalıdır."
+        },
+        {
+          en: "Since the locker room door was unlocked, two runners had their gym bags stole during practice.",
+          pron: "sins dı LAkır ruum door vaz anLAKT, tuu RAnırz hed deer cim begz stoul DYUUring PREktıs",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'steal' fiilinin 2. hâli ('stole') değil, 3. hâli ('stolen') kullanılmalıdır."
+        },
+        {
+          en: "Since the locker room door was unlocked, two runners had stolen their gym bags during practice.",
+          pron: "sins dı LAkır ruum door vaz anLAKT, tuu RAnırz hed STOUlın deer cim begz DYUUring PREktıs",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had stolen their gym bags' koşucuların kendi çantalarını çaldığı anlamına gelir; başlarına gelen olayı anlatmak için nesne araya girmelidir."
+        },
+        {
+          en: "Since the locker room door was unlocked, two runners had their gym bags stealing during practice.",
+          pron: "sins dı LAkır ruum door vaz anLAKT, tuu RAnırz hed deer cim begz STİİling DYUUring PREktıs",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Spor çantaları çalınan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('stolen') kullanılır."
+        },
+        {
+          en: "Since the locker room door was unlocked, two runners had their gym bags stolen during practice.",
+          pron: "sins dı LAkır ruum door vaz anLAKT, tuu RAnırz hed deer cim begz STOUlın DYUUring PREktıs",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Since' sebep bağlacıyla açıklanan ve kişilerin kontrolü dışında başlarına gelen hırsızlık gibi olumsuz durumları anlatırken 'had + nesne (their gym bags) + V3 (stolen)' kalıbı kullanılır.",
+      expEN: "Use 'had + object (their gym bags) + V3 (stolen)' to describe an unfortunate incident beyond the owners' control.",
+      expUA: "Вживайте 'had + додаток (their gym bags) + V3 (stolen)', щоб описати неприємний випадок крадіжки, що стався з речами людей."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'How soon can' Soru Yapısı ve Zaman Bağlacı (How soon can + Özne + have + Nesne + V3)",
+      tr: "Spor kulübü yarın yeniden açıldığında bu yırtık futbol ağını ne kadar çabuk onartabilirsin?",
+      ua: "Як шви́дко ти змо́жеш полаго́дити цю порва́ну футбо́льну сі́тку, коли́ за́втра зно́ву відкри́ється спорти́вний клуб?",
+      uaPron: "yak ŞVIDko tı ZMOjeş poLAhodıtı tsyu porVAnu futBOLnu SİTku, koLI ZAVtra ZNOvu vidKRIyetsya sporTIVnıy klub",
+      correctIndex: 1,
+      options: [
+        {
+          en: "How soon can you have this torn soccer net mend when the sports club reopens tomorrow?",
+          pron: "hau suun ken yuu hev dis toorn SAkır net mend ven dı spoorts klab riiOUpınz tıMArou",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem futbol ağına uygulandığı için yalın fiil ('mend') değil, V3 ('mended') kullanılmalıdır."
+        },
+        {
+          en: "How soon can you have this torn soccer net mended when the sports club reopens tomorrow?",
+          pron: "hau suun ken yuu hev dis toorn SAkır net MENdıd ven dı spoorts klab riiOUpınz tıMArou",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "How soon can you have mended this torn soccer net when the sports club reopens tomorrow?",
+          pron: "hau suun ken yuu hev MENdıd dis toorn SAkır net ven dı spoorts klab riiOUpınz tıMArou",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('this torn soccer net'), 'have' ile fiilin 3. hâli ('mended') arasında yer almalıdır."
+        },
+        {
+          en: "How soon can you had this torn soccer net mended when the sports club reopens tomorrow?",
+          pron: "hau suun ken yuu hed dis toorn SAkır net MENdıd ven dı spoorts klab riiOUpınz tıMArou",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can' yardımcı fiilinden sonra gelen ana fiil geçmiş zaman ('had') olmaz, yalın ('have') kalmalıdır."
+        },
+        {
+          en: "How soon you can have this torn soccer net mended when the sports club reopens tomorrow?",
+          pron: "hau suun yuu ken hev dis toorn SAkır net MENdıd ven dı spoorts klab riiOUpınz tıMArou",
+          tag: "Soru Sözcük Sırası Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'can' yardımcı fiili öznenin ('you') önünde yer almalıdır ('can you have')."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla bir onarım hizmetinin ne kadar sürede yaptırılabileceğini sorarken 'How soon can + özne + have + nesne (this torn soccer net) + V3 (mended)?' kalıbı kullanılır.",
+      expEN: "Use 'How soon can + subject + have + object (this torn soccer net) + V3 (mended)?' to ask how quickly a repair can be arranged.",
+      expUA: "Вживайте 'How soon can + підмет + have + додаток (this torn soccer net) + V3 (mended)?', щоб запитати, як швидко можна організувати ремонт."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'Unless' Olumsuz Koşul Bağlacı (Unless + Özne + get + Nesne + V3)",
+      tr: "Arabanın farlarını yakında ayarlattırmazsan, karanlık köy yollarında araba sürmek güvensiz hissettirecek.",
+      ua: "Якщо́ ти найбли́жчим ча́сом не відрегулю́єш фа́ри автомобі́ля, ї́здити те́мними заміськи́ми доро́гами бу́де небезпе́чно.",
+      uaPron: "yakŞÇO tı nayBLIJçım ÇAsom ne vidrehulyUyeş FArı avtomoBİlya, YİZdıtı TEMnımı zamisKImı doROhamı BUde nezBEÇno",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Unless you get your car headlights align soon, driving on dark country roads will feel unsafe.",
+          pron: "anLES yuu get yoor kaar HEDlayts ıLAYN suun, DRAYving on daark KANtri roudz vil fiil anSEYF",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem araba farlarına uygulandığı için yalın fiil ('align') değil, V3 ('aligned') kullanılmalıdır."
+        },
+        {
+          en: "Unless you get aligned your car headlights soon, driving on dark country roads will feel unsafe.",
+          pron: "anLES yuu get ıLAYND yoor kaar HEDlayts suun, DRAYving on daark KANtri roudz vil fiil anSEYF",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your car headlights'), 'get' ile fiilin 3. hâli ('aligned') arasında yer almalıdır."
+        },
+        {
+          en: "Unless you get your car headlights aligned soon, driving on dark country roads will feel unsafe.",
+          pron: "anLES yuu get yoor kaar HEDlayts ıLAYND suun, DRAYving on daark KANtri roudz vil fiil anSEYF",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Unless you don't get your car headlights aligned soon, driving on dark country roads will feel unsafe.",
+          pron: "anLES yuu dount get yoor kaar HEDlayts ıLAYND suun, DRAYving on daark KANtri roudz vil fiil anSEYF",
+          tag: "Çift Olumsuzluk Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Unless' zaten '-mezse / -mazsa' anlamında olumsuz bir bağlaç olduğu için aynı yan cümlede tekrar 'don't' kullanılmaz."
+        },
+        {
+          en: "Unless you get your car headlights aligning soon, driving on dark country roads will feel unsafe.",
+          pron: "anLES yuu get yoor kaar HEDlayts ıLAYning suun, DRAYving on daark KANtri roudz vil fiil anSEYF",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Araba farları ayarlanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('aligned') kullanılır."
+        }
+      ],
+      expTR: "'Unless' (-mezse / -mazsa) koşul bağlacıyla gerekli bir araç ayarı yaptırılmadığında ortaya çıkacak sonucu belirtirken 'Unless + özne + get + nesne (your car headlights) + V3 (aligned)' kalıbı kullanılır.",
+      expEN: "Use 'Unless + subject + get + object (your car headlights) + V3 (aligned)' to warn about the consequence of not arranging an adjustment.",
+      expUA: "Вживайте 'Unless + підмет + get + додаток (your car headlights) + V3 (aligned)', щоб попередити про наслідок невчасного регулювання."
+    },
 
 
 
