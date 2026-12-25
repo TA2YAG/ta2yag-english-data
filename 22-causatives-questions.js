@@ -35660,7 +35660,9231 @@
       expEN: "Use 'Unless + subject + get + object (your car headlights) + V3 (aligned)' to warn about the consequence of not arranging an adjustment.",
       expUA: "Вживайте 'Unless + підмет + get + додаток (your car headlights) + V3 (aligned)', щоб попередити про наслідок невчасного регулювання."
     },
-
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 18 (86 - 90 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Şimdiki Zaman ve 'while' Zaman Bağlacı (are having + Nesne + V3)",
+      tr: "Komşularımız, hava kuru ve güneşli kalırken arka bahçelerindeki ahşap verandayı cilalatıyorlar.",
+      ua: "На́ші сусі́ди лаку́ють дерев'я́ну тера́су на за́дньому дво́рі у майстрі́в, по́ки пого́да залиша́ється сухо́ю та со́нячною.",
+      uaPron: "NAşi suSİdı laKUyut derevYAnu teRAsu na ZADnyomu dvoRİ u maystRİV, POkı poHOda zalıŞAyetsya suHOyu ta SOnyaçnoyu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our neighbors are having their backyard deck stain while the weather stays dry and sunny.",
+          pron: "aur NEYbırz aar HEving deer BEKyaard dek steyn vayl dı VEdır steyz dray end SAni",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem ahşap verandaya uygulandığı için yalın fiil ('stain') değil, V3 ('stained') kullanılmalıdır."
+        },
+        {
+          en: "Our neighbors are having stained their backyard deck while the weather stays dry and sunny.",
+          pron: "aur NEYbırz aar HEving steynd deer BEKyaard dek vayl dı VEdır steyz dray end SAni",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('their backyard deck'), 'having' ile fiilin 3. hâli ('stained') arasında yer almalıdır."
+        },
+        {
+          en: "Our neighbors are having their backyard deck stained while the weather stays dry and sunny.",
+          pron: "aur NEYbırz aar HEving deer BEKyaard dek steynd vayl dı VEdır steyz dray end SAni",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Our neighbors are having their backyard deck staining while the weather stays dry and sunny.",
+          pron: "aur NEYbırz aar HEving deer BEKyaard dek STEYning vayl dı VEdır steyz dray end SAni",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ahşap veranda cilalanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('stained') kullanılır."
+        },
+        {
+          en: "Our neighbors having their backyard deck stained while the weather stays dry and sunny.",
+          pron: "aur NEYbırz HEving deer BEKyaard dek steynd vayl dı VEdır steyz dray end SAni",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda çoğul özne ('Our neighbors') ile 'having' önüne 'are' yardımcı fiili getirilmelidir."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla eşzamanlı süren bir bakım hizmetini anlatırken Şimdiki Zamanda 'are having + nesne (their backyard deck) + V3 (stained)' kalıbı kullanılır.",
+      expEN: "Use 'are having + object (their backyard deck) + V3 (stained)' with 'while' to describe an ongoing maintenance service.",
+      expUA: "Вживайте 'are having + додаток (their backyard deck) + V3 (stained)' зі сполучником 'while', щоб описати поточні роботи з догляду."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmiş Zaman ve 'so that' Amaç Bağlacı (had + Nesne + V3)",
+      tr: "Bisiklet kulübü, herkesin güvenle seyahat edebilmesi için takım minibüsünün lastiklerini değiştirdi (değiştirtti).",
+      ua: "Велоклу́б заміни́в ши́ни кома́ндного мікроавто́буса в автосе́рвісі, щоб усі́ могли́ безпе́чно подорожува́ти.",
+      uaPron: "veloKLUB zamıNIV ŞInı koMANDnoho mikroavTObusa v avtoSERvisi, şçob uSİ mohLI bezPEÇno podorojuVAtı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The cycling club had the team van's tires replaced so that everyone could travel safely.",
+          pron: "dı SAYkling klab hed dı tiim venz TAYırz rıPLEYST sou det EVrivan kud TREvıl SEYFli",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "The cycling club had the team van's tires replace so that everyone could travel safely.",
+          pron: "dı SAYkling klab hed dı tiim venz TAYırz rıPLEYS sou det EVrivan kud TREvıl SEYFli",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında eylem lastiklere uygulandığı için yalın fiil ('replace') değil, V3 ('replaced') kullanılmalıdır."
+        },
+        {
+          en: "The cycling club had replaced the team van's tires so that everyone could travel safely.",
+          pron: "dı SAYkling klab hed rıPLEYST dı tiim venz TAYırz sou det EVrivan kud TREvıl SEYFli",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the team van's tires'), 'had' ile fiilin 3. hâli ('replaced') arasında yer almalıdır."
+        },
+        {
+          en: "The cycling club had the team van's tires replacing so that everyone could travel safely.",
+          pron: "dı SAYkling klab hed dı tiim venz TAYırz rıPLEYSing sou det EVrivan kud TREvıl SEYFli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Lastikler değiştirilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('replaced') kullanılır."
+        },
+        {
+          en: "The cycling club has the team van's tires replaced so that everyone could travel safely.",
+          pron: "dı SAYkling klab hez dı tiim venz TAYırz rıPLEYST sou det EVrivan kud TREvıl SEYFli",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Yan cümlede geçmiş zaman ('could travel') yer aldığı için ana cümlede 'has' yerine geçmiş zaman ('had') kullanılmalıdır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla geçmişte servise yaptırılan bir araç bakımını ifade etmek için 'had + nesne (the team van's tires) + V3 (replaced)' kalıbı kullanılır.",
+      expEN: "Use 'had + object (the team van's tires) + V3 (replaced)' with 'so that' to state the purpose of a past vehicle service.",
+      expUA: "Вживайте 'had + додаток (the team van's tires) + V3 (replaced)' зі сполучником 'so that', щоб вказати мету минулого техобслуговування."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'would like to get' İstek Yapısı ve İlgi Zamiri (would like to get + Nesne + V3)",
+      tr: "Bu aile portresini kütüphanenin yakınındaki galeride çerçeveletmek istiyorum.",
+      ua: "Я хоті́в би вста́вити цей сіме́йний портре́т у ра́мку в галере́ї, яка́ розташо́вана бі́ля бібліоте́ки.",
+      uaPron: "ya hoTİV bı VStavıtı tsey siMEYnıy portRET u RAMku v haleREyi, yaKA roztaŞOvana Bİlya biblioTEkı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "I would like to get this family portrait frame at the gallery which is near the library.",
+          pron: "ay vud layk tuu get dis FEmıli POORtrıt freym et dı GElıri viç iz niır dı LAYbreri",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem portreye uygulandığı için yalın fiil ('frame') değil, V3 ('framed') kullanılmalıdır."
+        },
+        {
+          en: "I would like get this family portrait framed at the gallery which is near the library.",
+          pron: "ay vud layk get dis FEmıli POORtrıt freymd et dı GElıri viç iz niır dı LAYbreri",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'would like' kalıbından sonra gelen fiilin önüne mutlaka 'to' mastar edatı konmalıdır ('would like to get')."
+        },
+        {
+          en: "I would like to get framed this family portrait at the gallery which is near the library.",
+          pron: "ay vud layk tuu get freymd dis FEmıli POORtrıt et dı GElıri viç iz niır dı LAYbreri",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('this family portrait'), 'get' ile fiilin 3. hâli ('framed') arasında yer almalıdır."
+        },
+        {
+          en: "I would like to get this family portrait framing at the gallery which is near the library.",
+          pron: "ay vud layk tuu get dis FEmıli POORtrıt FREYming et dı GElıri viç iz niır dı LAYbreri",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Aile portresi çerçevelenen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('framed') kullanılır."
+        },
+        {
+          en: "I would like to get this family portrait framed at the gallery which is near the library.",
+          pron: "ay vud layk tuu get dis FEmıli POORtrıt freymd et dı GElıri viç iz niır dı LAYbreri",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Which' ilgi zamiriyle yeri tanımlanan bir dükkânda yaptırmak istediğimiz işlemi nazikçe belirtirken 'would like to get + nesne (this family portrait) + V3 (framed)' kalıbı kullanılır.",
+      expEN: "Use 'would like to get + object (this family portrait) + V3 (framed)' to politely express a service you want arranged.",
+      expUA: "Вживайте 'would like to get + додаток (this family portrait) + V3 (framed)', щоб ввічливо висловити бажання замовити послугу."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Present Perfect ve Sebep Bağlacı (haven't had + Nesne + V3)",
+      tr: "Teknisyen hâlâ yedek parça beklediği için mutfak fırınımızı henüz tamir ettirmedik.",
+      ua: "Ми ще не відремонтува́ли на́шу кухо́нну духо́вку у ма́йстра, тому́ що те́хнік до́сі чека́є на дета́лі.",
+      uaPron: "mı şçe ne vidremontuVAlı NAşu kuHONnu duHOVku u MAYstra, toMU şço TEHnik DOsi çeKAye na deTAli",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We haven't had our kitchen oven repair yet because the technician is still waiting for parts.",
+          pron: "vii HEvınt hed aur Kİçın Avın rıPEER yet biKOZ dı tekNİşın iz stil VEYting foor paarts",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'haven't had + nesne' kalıbında eylem fırına uygulandığı için yalın fiil ('repair') değil, V3 ('repaired') kullanılmalıdır."
+        },
+        {
+          en: "We haven't had our kitchen oven repaired yet because the technician is still waiting for parts.",
+          pron: "vii HEvınt hed aur Kİçın Avın rıPEERD yet biKOZ dı tekNİşın iz stil VEYting foor paarts",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We haven't had repaired our kitchen oven yet because the technician is still waiting for parts.",
+          pron: "vii HEvınt hed rıPEERD aur Kİçın Avın yet biKOZ dı tekNİşın iz stil VEYting foor paarts",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our kitchen oven'), 'had' ile fiilin 3. hâli ('repaired') arasında yer almalıdır."
+        },
+        {
+          en: "We haven't have our kitchen oven repaired yet because the technician is still waiting for parts.",
+          pron: "vii HEvınt hev aur Kİçın Avın rıPEERD yet biKOZ dı tekNİşın iz stil VEYting foor paarts",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Present Perfect olumsuz yapısında 'haven't' yardımcı fiilinden sonra ana fiilin 3. hâli ('had') gelmelidir ('haven't had')."
+        },
+        {
+          en: "We didn't had our kitchen oven repaired yet because the technician is still waiting for parts.",
+          pron: "vii Dİdınt hed aur Kİçın Avın rıPEERD yet biKOZ dı tekNİşın iz stil VEYting foor paarts",
+          tag: "Yardımcı Fiil / Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'yet' zarfıyla tamamlanmamış süreci anlatırken 'didn't had' yerine Present Perfect ('haven't had') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla açıklanan ve henüz tamamlanmamış bir tamir sürecini ifade etmek için olumsuz Present Perfect yapısıyla 'haven't had + nesne (our kitchen oven) + V3 (repaired)' kalıbı kullanılır.",
+      expEN: "Use 'haven't had + object (our kitchen oven) + V3 (repaired)' with 'yet' and 'because' for a pending repair.",
+      expUA: "Вживайте 'haven't had + додаток (our kitchen oven) + V3 (repaired)' зі словом 'yet' та сполучником 'because' для незавершеного ремонту."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'Whenever' Zaman Bağlacı ve Geniş Zaman Alışkanlığı (gets + Nesne + V3)",
+      tr: "Ne zaman yaz başlasa, teyzem golden retriever cinsi köpeğinin bakımını mahalledeki samimi bir dükkânda yaptırır.",
+      ua: "Щора́зу, коли́ почина́ється лі́то, моя́ ті́тка во́дить свого́ золоти́стого ретри́вера на гру́мінг у приві́тний сусі́дній зоомагази́н.",
+      uaPron: "şçoRAzu, koLI poçıNAyetsya Lİto, moYA TİTka VOdıt svoHO zoloTIstoho retRIvera na HRUminh u prıVİTniy suSİDniy zoomahaZIN",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Whenever summer begins, my aunt gets her golden retriever groom at a friendly neighborhood pet shop.",
+          pron: "venEvır SAmır biGİNZ, may ent gets hör GOULdın rıTRİİvır gruum et ı FRENDli NEYbırhud pet şap",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'gets + nesne' kalıbında bakım hizmeti köpeğe uygulandığı için yalın fiil ('groom') değil, V3 ('groomed') kullanılmalıdır."
+        },
+        {
+          en: "Whenever summer begins, my aunt gets groomed her golden retriever at a friendly neighborhood pet shop.",
+          pron: "venEvır SAmır biGİNZ, may ent gets gruumd hör GOULdın rıTRİİvır et ı FRENDli NEYbırhud pet şap",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('her golden retriever'), 'gets' ile fiilin 3. hâli ('groomed') arasında yer almalıdır."
+        },
+        {
+          en: "Whenever summer begins, my aunt get her golden retriever groomed at a friendly neighborhood pet shop.",
+          pron: "venEvır SAmır biGİNZ, may ent get hör GOULdın rıTRİİvır gruumd et ı FRENDli NEYbırhud pet şap",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'My aunt' tekil özne ('she') olduğu için Geniş Zamanda 'get' fiiline '-s' takısı eklenmelidir ('gets')."
+        },
+        {
+          en: "Whenever summer begins, my aunt gets her golden retriever groomed at a friendly neighborhood pet shop.",
+          pron: "venEvır SAmır biGİNZ, may ent gets hör GOULdın rıTRİİvır gruumd et ı FRENDli NEYbırhud pet şap",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Whenever summer begins, my aunt gets her golden retriever grooming at a friendly neighborhood pet shop.",
+          pron: "venEvır SAmır biGİNZ, may ent gets hör GOULdın rıTRİİvır GRUUming et ı FRENDli NEYbırhud pet şap",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Köpek bakım hizmeti alan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('groomed') kullanılır."
+        }
+      ],
+      expTR: "'Whenever' (ne zaman ...-sa) zaman bağlacıyla mevsimsel olarak tekrarlanan bir bakım hizmetini anlatırken 'gets + nesne (her golden retriever) + V3 (groomed)' kalıbı kullanılır.",
+      expEN: "Use 'gets + object (her golden retriever) + V3 (groomed)' with 'Whenever' to describe a recurring seasonal service.",
+      expUA: "Вживайте 'gets + додаток (her golden retriever) + V3 (groomed)' зі сполучником 'Whenever', щоб описати регулярний сезонний догляд."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 19 (91 - 95 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmiş Zaman ve 'before' Zaman Bağlacı (got + Nesne + V3)",
+      tr: "Uzun yaz yolculuğumuza başlamadan önce mahalledeki tamircide arabamızın klimasını kontrol ettirdik.",
+      ua: "Пе́ред тим як виру́шити в до́вгу лі́тню по́дорож, ми переві́рили кондиціоне́р на́шого автомобі́ля в сусі́дній майсте́рні.",
+      uaPron: "PEred tım yak vıRUşıtı v DOVhu LİTnyu POdoroj, mı pereVİrılı kondıtsioNER NAşoho avtomoBİlya v suSİDniy maySTERni",
+      correctIndex: 4,
+      options: [
+        {
+          en: "We got our car's air conditioning check at the neighborhood garage before we started our long summer trip.",
+          pron: "vii gat aur kaarz eer kınDİşınıng çek et dı NEYbırhud gıRAAJ biFOOR vii STAARtıd aur long SAmır trip",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + nesne' kalıbında eylem klimaya uygulandığı için yalın fiil ('check') değil, V3 ('checked') kullanılmalıdır."
+        },
+        {
+          en: "We got checked our car's air conditioning at the neighborhood garage before we started our long summer trip.",
+          pron: "vii gat çekt aur kaarz eer kınDİşınıng et dı NEYbırhud gıRAAJ biFOOR vii STAARtıd aur long SAmır trip",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our car's air conditioning'), 'got' ile fiilin 3. hâli ('checked') arasında yer almalıdır."
+        },
+        {
+          en: "We got our car's air conditioning checking at the neighborhood garage before we started our long summer trip.",
+          pron: "vii gat aur kaarz eer kınDİşınıng ÇEking et dı NEYbırhud gıRAAJ biFOOR vii STAARtıd aur long SAmır trip",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Arabanın kliması kontrol edilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('checked') kullanılır."
+        },
+        {
+          en: "We getted our car's air conditioning checked at the neighborhood garage before we started our long summer trip.",
+          pron: "vii GEtıd aur kaarz eer kınDİşınıng çekt et dı NEYbırhud gıRAAJ biFOOR vii STAARtıd aur long SAmır trip",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'got' olur."
+        },
+        {
+          en: "We got our car's air conditioning checked at the neighborhood garage before we started our long summer trip.",
+          pron: "vii gat aur kaarz eer kınDİşınıng çekt et dı NEYbırhud gıRAAJ biFOOR vii STAARtıd aur long SAmır trip",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla geçmişte bir seyahat öncesinde tamirciye yaptırılan araç kontrolünü anlatırken 'got + nesne (our car's air conditioning) + V3 (checked)' kalıbı kullanılır.",
+      expEN: "Use 'got + object (our car's air conditioning) + V3 (checked)' with 'before' to describe a past pre-trip vehicle check.",
+      expUA: "Вживайте 'got + додаток (our car's air conditioning) + V3 (checked)' зі сполучником 'before', щоб описати перевірку авто перед поїздкою."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'Even though' Zıtlık Bağlacı ve Geniş Zaman (has + Nesne + V3)",
+      tr: "İş arkadaşım şehir merkezinden uzakta yaşamasına rağmen, resmi takım elbiselerini her zaman orada diktirir (ayarlatır).",
+      ua: "Хоча́ моя́ коле́га живе́ дале́ко від це́нтру мі́ста, вона́ завжди́ ши́є ділові́ костю́ми на замо́влення са́ме там.",
+      uaPron: "hoÇA moYA koLEha jıVE daLEko vid TSENtru MİSta, voNA zavjDI ŞIye diloVİ kosTYUmı na zaMOVlennya SAme tam",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Even though my coworker lives far from downtown, she always has her formal suits tailor there.",
+          pron: "İİvın dou may KOUvörkır livz faar fram DAUNtaun, şii OOLveyz hez hör FOORmıl suuts TEYlır deer",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'has + nesne' kalıbında eylem takım elbiselere uygulandığı için yalın fiil ('tailor') değil, V3 ('tailored') kullanılmalıdır."
+        },
+        {
+          en: "Even though my coworker lives far from downtown, she always has her formal suits tailored there.",
+          pron: "İİvın dou may KOUvörkır livz faar fram DAUNtaun, şii OOLveyz hez hör FOORmıl suuts TEYlırd deer",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Even though my coworker lives far from downtown, she always has tailored her formal suits there.",
+          pron: "İİvın dou may KOUvörkır livz faar fram DAUNtaun, şii OOLveyz hez TEYlırd hör FOORmıl suuts deer",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('her formal suits'), 'has' ile fiilin 3. hâli ('tailored') arasında yer almalıdır."
+        },
+        {
+          en: "Even though my coworker lives far from downtown, she always have her formal suits tailored there.",
+          pron: "İİvın dou may KOUvörkır livz faar fram DAUNtaun, şii OOLveyz hev hör FOORmıl suuts TEYlırd deer",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'she' tekil özne olduğu için Geniş Zamanda 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Even though my coworker lives far from downtown, she always has her formal suits tailoring there.",
+          pron: "İİvın dou may KOUvörkır livz faar fram DAUNtaun, şii OOLveyz hez hör FOORmıl suuts TEYlıring deer",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Takım elbiseler terziye yaptırılan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('tailored') kullanılır."
+        }
+      ],
+      expTR: "'Even though' (-e rağmen) zıtlık bağlacıyla düzenli bir terzi hizmetini ifade ederken tekil öznelerde 'has + nesne (her formal suits) + V3 (tailored)' kalıbı kullanılır.",
+      expEN: "Use 'has + object (her formal suits) + V3 (tailored)' with 'Even though' to describe a regular tailoring service.",
+      expUA: "Вживайте 'has + додаток (her formal suits) + V3 (tailored)' зі сполучником 'Even though', щоб описати регулярні послуги кравця."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'Where can' Yer Sorusu ve 'who' İlgi Zamiri (Where can + Özne + get + Nesne + V3)",
+      tr: "Büyükbabamın eski saatini klasik saatlerden anlayan birine nerede tamir ettirebilirim?",
+      ua: "Де я мо́жу відремонтува́ти ста́рий годи́нник мого́ дідуся́ у майстра́, яки́й розумі́ється на вінта́жних годи́нниках?",
+      uaPron: "de ya MOju vidremontuVAtı staRIy hoDINnık moHO diduSYA u MAYstra, yaKIY rozuMİyetsya na vinTAJnıh hoDINnıkah",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Where can I get my grandfather's old watch repair by someone who understands vintage clocks?",
+          pron: "veer ken ay get may GRENDfaadırz ould vaç rıPEER bay SAMvan huu andırSTENDZ VİNtıc klaks",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem saate uygulandığı için yalın fiil ('repair') değil, V3 ('repaired') kullanılmalıdır."
+        },
+        {
+          en: "Where can I get repaired my grandfather's old watch by someone who understands vintage clocks?",
+          pron: "veer ken ay get rıPEERD may GRENDfaadırz ould vaç bay SAMvan huu andırSTENDZ VİNtıc klaks",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('my grandfather's old watch'), 'get' ile fiilin 3. hâli ('repaired') arasında yer almalıdır."
+        },
+        {
+          en: "Where I can get my grandfather's old watch repaired by someone who understands vintage clocks?",
+          pron: "veer ay ken get may GRENDfaadırz ould vaç rıPEERD bay SAMvan huu andırSTENDZ VİNtıc klaks",
+          tag: "Soru Sözcük Sırası Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'can' yardımcı fiili öznenin ('I') önünde yer almalıdır ('Where can I get')."
+        },
+        {
+          en: "Where can I get my grandfather's old watch repaired by someone who understands vintage clocks?",
+          pron: "veer ken ay get may GRENDfaadırz ould vaç rıPEERD bay SAMvan huu andırSTENDZ VİNtıc klaks",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Where can I get my grandfather's old watch repairing by someone who understands vintage clocks?",
+          pron: "veer ken ay get may GRENDfaadırz ould vaç rıPEEring bay SAMvan huu andırSTENDZ VİNtıc klaks",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Eski saat tamir edilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('repaired') kullanılır."
+        }
+      ],
+      expTR: "'Who' ilgi zamiriyle tanımlanan bir uzmana nerede tamirat yaptırılabileceğini sorarken 'Where can + özne + get + nesne (my grandfather's old watch) + V3 (repaired)?' kalıbı kullanılır.",
+      expEN: "Use 'Where can + subject + get + object (my grandfather's old watch) + V3 (repaired)?' to ask where to arrange a specialized repair.",
+      expUA: "Вживайте 'Where can + підмет + get + додаток (my grandfather's old watch) + V3 (repaired)?', щоб запитати, де можна відремонтувати річ у фахівця."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'As soon as' Zaman Bağlacı ve Gelecek Zaman (will have + Nesne + V3)",
+      tr: "Yeni kitaplık yarın gelir gelmez, onu çalışma odasında monte ettireceğiz.",
+      ua: "Щойно за́втра прибу́де нова́ книжко́ва ша́фа, ми збере́мо її́ в кабіне́ті за допомо́гою майстра́.",
+      uaPron: "ŞÇOYno ZAVtra prıBUde noVA knıjKOva ŞAfa, mı zbeREmo yiYİ v kabiNEti za dopoMOHOyu MAYstra",
+      correctIndex: 0,
+      options: [
+        {
+          en: "As soon as the new bookshelf arrives tomorrow, we will have it assembled in the study room.",
+          pron: "ez suun ez dı nyuu BUKşelf ıRAYVZ tıMArou, vii vil hev it ıSEMbıld in dı STAdi ruum",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "As soon as the new bookshelf arrives tomorrow, we will have it assemble in the study room.",
+          pron: "ez suun ez dı nyuu BUKşelf ıRAYVZ tıMArou, vii vil hev it ıSEMbıl in dı STAdi ruum",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem kitaplığa ('it') uygulandığı için yalın fiil ('assemble') değil, V3 ('assembled') kullanılmalıdır."
+        },
+        {
+          en: "As soon as the new bookshelf arrives tomorrow, we will have assembled it in the study room.",
+          pron: "ez suun ez dı nyuu BUKşelf ıRAYVZ tıMArou, vii vil hev ıSEMbıld it in dı STAdi ruum",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne zamiri ('it'), 'have' ile fiilin 3. hâli ('assembled') arasında yer almalıdır."
+        },
+        {
+          en: "As soon as the new bookshelf will arrive tomorrow, we will have it assembled in the study room.",
+          pron: "ez suun ez dı nyuu BUKşelf vil ıRAYV tıMArou, vii vil hev it ıSEMbıld in dı STAdi ruum",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'As soon as' zaman bağlacından sonra gelecek zaman ('will arrive') kullanılmaz; Geniş Zaman ('arrives') gerekir."
+        },
+        {
+          en: "As soon as the new bookshelf arrives tomorrow, we will have it assembling in the study room.",
+          pron: "ez suun ez dı nyuu BUKşelf ıRAYVZ tıMArou, vii vil hev it ıSEMbling in dı STAdi ruum",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kitaplık monte edilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('assembled') kullanılır."
+        }
+      ],
+      expTR: "'As soon as' (yapar yapmaz / olur olmaz) zaman bağlacıyla gelecekte yapılacak bir kurulum hizmetini belirtirken 'will have + nesne (it) + V3 (assembled)' kalıbı kullanılır.",
+      expEN: "Use 'will have + object (it) + V3 (assembled)' with 'As soon as' to state a future assembly service.",
+      expUA: "Вживайте 'will have + додаток (it) + V3 (assembled)' зі сполучником 'As soon as', щоб вказати на майбутню збірку меблів."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Tekil Özneli Gereklilik ve Sebep Bağlacı (needs to have + Nesne + V3)",
+      tr: "Antrenman sırasında telleri gevşek hissettirdiği için Daniel'in bugün tenis raketinin tellerini yeniletmesi gerekiyor.",
+      ua: "Деніелу потрі́бно сього́дні перетягну́ти стру́ни те́нісної раке́тки у майстра́, тому́ що під час тренува́ння вони́ осла́бли.",
+      uaPron: "DEnielu potRİBno syoHODni peretyahNUtı STRUnı TEnisnoyi raKETkı u MAYstra, toMU şço pid ças trenuVANnya voNI oSLABlı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Daniel needs to have his tennis racket restring today because the strings feel loose during practice.",
+          pron: "DENyıl niidz tuu hev hiz TEnıs REkıt riiSTRİNG tıDEY biKOZ dı stringz fiil luus DYUUring PREktıs",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem rakete uygulandığı için yalın fiil ('restring') değil, düzensiz V3 ('restrung') kullanılmalıdır."
+        },
+        {
+          en: "Daniel needs to have restrung his tennis racket today because the strings feel loose during practice.",
+          pron: "DENyıl niidz tuu hev riiSTRANG hiz TEnıs REkıt tıDEY biKOZ dı stringz fiil luus DYUUring PREktıs",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('his tennis racket'), 'have' ile fiilin 3. hâli ('restrung') arasında yer almalıdır."
+        },
+        {
+          en: "Daniel needs to have his tennis racket restrung today because the strings feel loose during practice.",
+          pron: "DENyıl niidz tuu hev hiz TEnıs REkıt riiSTRANG tıDEY biKOZ dı stringz fiil luus DYUUring PREktıs",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Daniel need to have his tennis racket restrung today because the strings feel loose during practice.",
+          pron: "DENyıl niid tuu hev hiz TEnıs REkıt riiSTRANG tıDEY biKOZ dı stringz fiil luus DYUUring PREktıs",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Daniel' tekil özne ('he') olduğu için Geniş Zamanda 'need' fiiline '-s' takısı eklenmelidir ('needs')."
+        },
+        {
+          en: "Daniel needs to have his tennis racket restringing today because the strings feel loose during practice.",
+          pron: "DENyıl niidz tuu hev hiz TEnıs REkıt riiSTRİNGing tıDEY biKOZ dı stringz fiil luus DYUUring PREktıs",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Tenis raketi telleri yenilenen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('restrung') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla açıklanan ve tekil bir öznenin yaptırması gereken spor ekipmanı bakımını ifade ederken 'needs to have + nesne (his tennis racket) + V3 (restrung)' kalıbı kullanılır.",
+      expEN: "Use 'needs to have + object (his tennis racket) + V3 (restrung)' with 'because' to express a required sports equipment service.",
+      expUA: "Вживайте 'needs to have + додаток (his tennis racket) + V3 (restrung)' зі сполучником 'because', щоб описати потребу в обслуговуванні спорядження."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 20 (96 - 100 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'could get' Olasılık Yapısı ve 2. Tip Koşul (could get + Nesne + V3)",
+      tr: "Tren istasyonuna erken varsaydık, binişten önce ağır valizlerimizi sardırabilirdik.",
+      ua: "Якби́ ми прибу́ли на залізни́чний вокза́л рані́ше, ми могли́ б обгорну́ти на́ші важкі́ валі́зи плі́вкою пе́ред поса́дкою.",
+      uaPron: "yakBI mı prıBUlı na zalizNIÇnıy vokZAL raNİşe, mı mohLI b obhorNUtı NAşi vajKİ vaLİzı PLİVkoyu PEred poSADkoyu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "If we arrived at the train station early, we could get our heavy luggage wrap before boarding.",
+          pron: "if vii ıRAYVD et dı treyn STEYşın ÖRli, vii kud get aur HEvi LAgıc rep biFOOR BOORding",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem valizlere uygulandığı için yalın fiil ('wrap') değil, V3 ('wrapped') kullanılmalıdır."
+        },
+        {
+          en: "If we arrived at the train station early, we could get our heavy luggage wrapped before boarding.",
+          pron: "if vii ıRAYVD et dı treyn STEYşın ÖRli, vii kud get aur HEvi LAgıc rept biFOOR BOORding",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "If we arrived at the train station early, we could get wrapped our heavy luggage before boarding.",
+          pron: "if vii ıRAYVD et dı treyn STEYşın ÖRli, vii kud get rept aur HEvi LAgıc biFOOR BOORding",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our heavy luggage'), 'get' ile fiilin 3. hâli ('wrapped') arasında yer almalıdır."
+        },
+        {
+          en: "If we arrived at the train station early, we could get our heavy luggage wrapping before boarding.",
+          pron: "if vii ıRAYVD et dı treyn STEYşın ÖRli, vii kud get aur HEvi LAgıc REping biFOOR BOORding",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ağır valizler sardırılan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('wrapped') kullanılır."
+        },
+        {
+          en: "If we arrived at the train station early, we could got our heavy luggage wrapped before boarding.",
+          pron: "if vii ıRAYVD et dı treyn STEYşın ÖRli, vii kud gat aur HEvi LAgıc rept biFOOR BOORding",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'could' yardımcı fiilinden sonra gelen ana fiil geçmiş zaman ('got') olmaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'If' koşul cümlesinde bir hizmetten yararlanma imkânını ifade ederken 'could get + nesne (our heavy luggage) + V3 (wrapped)' kalıbı kullanılır.",
+      expEN: "Use 'could get + object (our heavy luggage) + V3 (wrapped)' in a conditional sentence to express a possible service.",
+      expUA: "Вживайте 'could get + додаток (our heavy luggage) + V3 (wrapped)' в умовному реченні, щоб висловити можливість замовити послугу."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Present Perfect Continuous ve 'since' Bağlacı (has been having + Nesne + V3)",
+      tr: "Kız kardeşim nisan ayından beri klasik yol bisikletini mahalledeki bir atölyede restore ettiriyor.",
+      ua: "Моя́ сестра́ з кві́тня реставру́є свій класи́чний шосе́йний велосипе́д у сусі́дній майсте́рні.",
+      uaPron: "moYA sestRA z KVİTnya restavRUye sviy klaSIÇnıy şoSEYnıy velosıPED u suSİDniy maySTERni",
+      correctIndex: 3,
+      options: [
+        {
+          en: "My sister has been having her classic road bike restore at a neighborhood workshop since April.",
+          pron: "may SİStır hez biin HEving hör KLEsik roud bayk rıSTOOR et ı NEYbırhud VÖRKşap sins EYprıl",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem bisiklete uygulandığı için yalın fiil ('restore') değil, V3 ('restored') kullanılmalıdır."
+        },
+        {
+          en: "My sister has been having restored her classic road bike at a neighborhood workshop since April.",
+          pron: "may SİStır hez biin HEving rıSTOORD hör KLEsik roud bayk et ı NEYbırhud VÖRKşap sins EYprıl",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('her classic road bike'), 'having' ile fiilin 3. hâli ('restored') arasında yer almalıdır."
+        },
+        {
+          en: "My sister have been having her classic road bike restored at a neighborhood workshop since April.",
+          pron: "may SİStır hev biin HEving hör KLEsik roud bayk rıSTOORD et ı NEYbırhud VÖRKşap sins EYprıl",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'My sister' tekil özne ('she') olduğu için 'have been' yerine 'has been' kullanılmalıdır."
+        },
+        {
+          en: "My sister has been having her classic road bike restored at a neighborhood workshop since April.",
+          pron: "may SİStır hez biin HEving hör KLEsik roud bayk rıSTOORD et ı NEYbırhud VÖRKşap sins EYprıl",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "My sister has been having her classic road bike restoring at a neighborhood workshop since April.",
+          pron: "may SİStır hez biin HEving hör KLEsik roud bayk rıSTOOring et ı NEYbırhud VÖRKşap sins EYprıl",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Klasik yol bisikleti restore edilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('restored') kullanılır."
+        }
+      ],
+      expTR: "'Since' ile geçmişte başlayıp hâlâ süren bir yenileme sürecini anlatırken Present Perfect Continuous yapısıyla 'has been having + nesne (her classic road bike) + V3 (restored)' kalıbı kullanılır.",
+      expEN: "Use 'has been having + object (her classic road bike) + V3 (restored)' with 'since' for an ongoing restoration service.",
+      expUA: "Вживайте 'has been having + додаток (her classic road bike) + V3 (restored)' зі словом 'since' для реставрації, що триває досі."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Tavsiye Kipi ve Sebep Bağlacı (shouldn't have + Nesne + V3)",
+      tr: "Yumuşak deriye zarar verdiği için kışlık botlarını sert sabunla temizletmemelisin.",
+      ua: "Тобі́ не ва́рто чи́стити зимо́ві череви́ки агреси́вним ми́лом у майсте́рні, тому́ що воно́ псує́ м'яку́ шкі́ру.",
+      uaPron: "toBİ ne VARto ÇIStıtı zıMOvi çereVIkı ahreSIVnım MIlom u maySTERni, toMU şço voNO psuYE m'yaKU ŞKİru",
+      correctIndex: 0,
+      options: [
+        {
+          en: "You shouldn't have your winter boots cleaned with strong soap because it damages the soft leather.",
+          pron: "yuu ŞUdınt hev yoor VİNtır buuts kliind vit strong soup biKOZ it DEmıcız dı soft LEdır",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "You shouldn't have your winter boots clean with strong soap because it damages the soft leather.",
+          pron: "yuu ŞUdınt hev yoor VİNtır buuts kliin vit strong soup biKOZ it DEmıcız dı soft LEdır",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem botlara uygulandığı için yalın fiil ('clean') değil, V3 ('cleaned') kullanılmalıdır."
+        },
+        {
+          en: "You shouldn't have cleaned your winter boots with strong soap because it damages the soft leather.",
+          pron: "yuu ŞUdınt hev kliind yoor VİNtır buuts vit strong soup biKOZ it DEmıcız dı soft LEdır",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your winter boots'), 'have' ile fiilin 3. hâli ('cleaned') arasında yer almalıdır."
+        },
+        {
+          en: "You shouldn't having your winter boots cleaned with strong soap because it damages the soft leather.",
+          pron: "yuu ŞUdınt HEving yoor VİNtır buuts kliind vit strong soup biKOZ it DEmıcız dı soft LEdır",
+          tag: "Modal Sonrası '-ing' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'shouldn't' yardımcı fiilinden sonra gelen ana fiil '-ing' almaz, yalın ('have') kalmalıdır."
+        },
+        {
+          en: "You shouldn't have your winter boots cleaning with strong soap because it damages the soft leather.",
+          pron: "yuu ŞUdınt hev yoor VİNtır buuts KLİİning vit strong soup biKOZ it DEmıcız dı soft LEdır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kışlık botlar temizlenen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('cleaned') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla bir eşyaya zarar verecek işlemden kaçınılmasını önerirken 'shouldn't have + nesne (your winter boots) + V3 (cleaned)' kalıbı kullanılır.",
+      expEN: "Use 'shouldn't have + object (your winter boots) + V3 (cleaned)' with 'because' to advise against a damaging cleaning method.",
+      expUA: "Вживайте 'shouldn't have + додаток (your winter boots) + V3 (cleaned)' зі сполучником 'because', щоб застерегти від шкідливого чищення."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'Who' Özne Sorusu ve Zaman Bağlacı (Who usually gets + Nesne + V3)",
+      tr: "Bahar havası nihayet geri döndüğünde topluluk bahçesinin ahşap banklarını genellikle kim yeniden boyatır?",
+      ua: "Хто зазвича́й замовля́є фарбува́ння дерев'я́них ла́вок у грома́дському саду́, коли́ наре́шті поверта́ється весня́на пого́да?",
+      uaPron: "hto zazvıÇAY zamovLYAye farbuVANnya derevYAnıh LAvok u hroMADskomu saDU, koLI naREŞti poverTAyetsya vesNYAna poHOda",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Who usually gets the community garden's wooden benches repaint when spring weather finally returns?",
+          pron: "huu YUUjuıli gets dı kıMYUUnıti GAARdınz VUdın BENçız riiPEYNT ven spring VEdır FAYnıli rıTÖRNZ",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'gets + nesne' kalıbında eylem banklara uygulandığı için yalın fiil ('repaint') değil, V3 ('repainted') kullanılmalıdır."
+        },
+        {
+          en: "Who usually gets repainted the community garden's wooden benches when spring weather finally returns?",
+          pron: "huu YUUjuıli gets riiPEYNtıd dı kıMYUUnıti GAARdınz VUdın BENçız ven spring VEdır FAYnıli rıTÖRNZ",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the community garden's wooden benches'), 'gets' ile fiilin 3. hâli ('repainted') arasında yer almalıdır."
+        },
+        {
+          en: "Who usually get the community garden's wooden benches repainted when spring weather finally returns?",
+          pron: "huu YUUjuıli get dı kıMYUUnıti GAARdınz VUdın BENçız riiPEYNtıd ven spring VEdır FAYnıli rıTÖRNZ",
+          tag: "Özne Sorusu Tekil Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Özne konumundaki 'Who' soruları Geniş Zamanda tekil kabul edilir ve fiil '-s' takısı alır ('gets')."
+        },
+        {
+          en: "Who usually gets the community garden's wooden benches repainting when spring weather finally returns?",
+          pron: "huu YUUjuıli gets dı kıMYUUnıti GAARdınz VUdın BENçız riiPEYNting ven spring VEdır FAYnıli rıTÖRNZ",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ahşap banklar boyanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('repainted') kullanılır."
+        },
+        {
+          en: "Who usually gets the community garden's wooden benches repainted when spring weather finally returns?",
+          pron: "huu YUUjuıli gets dı kıMYUUnıti GAARdınz VUdın BENçız riiPEYNtıd ven spring VEdır FAYnıli rıTÖRNZ",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla bir bakım işini kimin organize ettiğini sorarken özne sorusu kalıbı olarak 'Who usually gets + nesne (the community garden's wooden benches) + V3 (repainted)?' kullanılır.",
+      expEN: "Use 'Who usually gets + object (the community garden's wooden benches) + V3 (repainted)?' to ask who arranges recurring maintenance.",
+      expUA: "Вживайте 'Who usually gets + додаток (the community garden's wooden benches) + V3 (repainted)?', щоб запитати, хто організовує сезонний догляд."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Past Continuous ve 'while' Bağlacı (was having + Nesne + V3)",
+      tr: "Emma yakınlarda kahvesini içerken servis masasında akıllı telefonunun pilini değiştirtiyordu.",
+      ua: "Е́мма міня́ла батаре́ю свого́ смартфо́на на се́рвісній сті́йці, по́ки пила́ ка́ву неподалі́к.",
+      uaPron: "Ema miNYAla bataREyu svoHO smartFOna na SERvisniy STİYtsi, POkı pıLA KAvu nepodaLİK",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Emma was having her smartphone battery replace at the service desk while she drank coffee nearby.",
+          pron: "Emı vaz HEving hör SMAARTfoun BEtıri rıPLEYS et dı SÖRvıs desk vayl şii drenk KAfi niırBAY",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem pile uygulandığı için yalın fiil ('replace') değil, V3 ('replaced') kullanılmalıdır."
+        },
+        {
+          en: "Emma was having replaced her smartphone battery at the service desk while she drank coffee nearby.",
+          pron: "Emı vaz HEving rıPLEYST hör SMAARTfoun BEtıri et dı SÖRvıs desk vayl şii drenk KAfi niırBAY",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('her smartphone battery'), 'having' ile fiilin 3. hâli ('replaced') arasında yer almalıdır."
+        },
+        {
+          en: "Emma was having her smartphone battery replaced at the service desk while she drank coffee nearby.",
+          pron: "Emı vaz HEving hör SMAARTfoun BEtıri rıPLEYST et dı SÖRvıs desk vayl şii drenk KAfi niırBAY",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Emma were having her smartphone battery replaced at the service desk while she drank coffee nearby.",
+          pron: "Emı vör HEving hör SMAARTfoun BEtıri rıPLEYST et dı SÖRvıs desk vayl şii drenk KAfi niırBAY",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Emma' tekil özne ('she') olduğu için geçmiş zamanda 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Emma was having her smartphone battery replacing at the service desk while she drank coffee nearby.",
+          pron: "Emı vaz HEving hör SMAARTfoun BEtıri rıPLEYSing et dı SÖRvıs desk vayl şii drenk KAfi niırBAY",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Telefon pili değiştirilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('replaced') kullanılır."
+        }
+      ],
+      expTR: "'While' bağlacıyla geçmişte eşzamanlı devam eden bir teknik servis işlemini anlatırken Past Continuous yapısıyla 'was having + nesne (her smartphone battery) + V3 (replaced)' kalıbı kullanılır.",
+      expEN: "Use 'was having + object (her smartphone battery) + V3 (replaced)' with 'while' to describe an ongoing past repair service.",
+      expUA: "Вживайте 'was having + додаток (her smartphone battery) + V3 (replaced)' зі сполучником 'while', щоб описати сервісну послугу, що тривала в минулому."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 21 (101 - 105 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'be planning to get' Planlı Gelecek ve Amaç Yapısı (is planning to get + Nesne + V3)",
+      tr: "Erkek kardeşim gelecek ay yaz tatili için evden çalışırken pasaportunu yeniletmeyi planlıyor.",
+      ua: "Мій брат плану́є понови́ти свій па́спорт насту́пного мі́сяця для лі́тньої відпу́стки, по́ки працю́є з до́му.",
+      uaPron: "miy brat plaNUye ponoVItı sviy PASport naSTUPnoho Mİsyatsya dlya LİTnyoyi vidPUstkı, POkı praTSYUye z DOmu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "My brother is planning to get his passport renew next month for his summer trip while working from home.",
+          pron: "may BRAdır iz PLEning tuu get hiz PESpoort rıNYUU nekst manθ foor hiz SAmır trip vayl VÖRking fram houm",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem pasaporta uygulandığı için yalın fiil ('renew') değil, V3 ('renewed') kullanılmalıdır."
+        },
+        {
+          en: "My brother is planning to get renewed his passport next month for his summer trip while working from home.",
+          pron: "may BRAdır iz PLEning tuu get rıNYUUD hiz PESpoort nekst manθ foor hiz SAmır trip vayl VÖRking fram houm",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('his passport'), 'get' ile fiilin 3. hâli ('renewed') arasında yer almalıdır."
+        },
+        {
+          en: "My brother is planning get his passport renewed next month for his summer trip while working from home.",
+          pron: "may BRAdır iz PLEning get hiz PESpoort rıNYUUD nekst manθ foor hiz SAmır trip vayl VÖRking fram houm",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'planning' fiilinden sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı konmalıdır ('planning to get')."
+        },
+        {
+          en: "My brother is planning to get his passport renewed next month for his summer trip while working from home.",
+          pron: "may BRAdır iz PLEning tuu get hiz PESpoort rıNYUUD nekst manθ foor hiz SAmır trip vayl VÖRking fram houm",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "My brother is planning to get his passport renewing next month for his summer trip while working from home.",
+          pron: "may BRAdır iz PLEning tuu get hiz PESpoort rıNYUUing nekst manθ foor hiz SAmır trip vayl VÖRking fram houm",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Pasaport yenilenen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('renewed') kullanılır."
+        }
+      ],
+      expTR: "Yakın gelecekte resmi bir kurum aracılığıyla yaptırılması planlanan belge yenileme işlemini ifade ederken 'is planning to get + nesne (his passport) + V3 (renewed)' kalıbı kullanılır.",
+      expEN: "Use 'is planning to get + object (his passport) + V3 (renewed)' to express a planned official document renewal.",
+      expUA: "Вживайте 'is planning to get + додаток (his passport) + V3 (renewed)', щоб висловити заплановане поновлення документа."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't have + Nesne + V3)",
+      tr: "Yeterli boş zamanımız olmadığı için taşınmadan önce kırık yatak odası penceresini tamir ettirmedik.",
+      ua: "Ми не відремонтува́ли розби́те вікно́ спа́льні пе́ред переї́здом, оскі́льки в нас не було́ доста́тньо ві́льного ча́су.",
+      uaPron: "mı ne vidremontuVAlı rozBIte vikNO SPALni PEred pereYİZdom, osKİLkı v nas ne buLO doSTATnyo VİLnoho ÇAsu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We didn't had the broken bedroom window fixed before moving because we lacked enough free time.",
+          pron: "vii Dİdınt hed dı BROUkın BEDruum VİNdou fikst biFOOR MUUving biKOZ vii lekt ıNAF frii taym",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiilinden sonra ana fiil 'had' olmaz, yalın ('have') kalmalıdır."
+        },
+        {
+          en: "We didn't have the broken bedroom window fixed before moving because we lacked enough free time.",
+          pron: "vii Dİdınt hev dı BROUkın BEDruum VİNdou fikst biFOOR MUUving biKOZ vii lekt ıNAF frii taym",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We didn't have the broken bedroom window fix before moving because we lacked enough free time.",
+          pron: "vii Dİdınt hev dı BROUkın BEDruum VİNdou fiks biFOOR MUUving biKOZ vii lekt ıNAF frii taym",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem pencereye uygulandığı için yalın fiil ('fix') değil, V3 ('fixed') kullanılmalıdır."
+        },
+        {
+          en: "We didn't have fixed the broken bedroom window before moving because we lacked enough free time.",
+          pron: "vii Dİdınt hev fikst dı BROUkın BEDruum VİNdou biFOOR MUUving biKOZ vii lekt ıNAF frii taym",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the broken bedroom window'), 'have' ile fiilin 3. hâli ('fixed') arasında yer almalıdır."
+        },
+        {
+          en: "We weren't have the broken bedroom window fixed before moving because we lacked enough free time.",
+          pron: "vii VÖRınt hev dı BROUkın BEDruum VİNdou fikst biFOOR MUUving biKOZ vii lekt ıNAF frii taym",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümlelerini olumsuz yaparken 'weren't' değil, 'didn't' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte yaptırılamayan bir onarımı anlatırken olumsuz geçmiş zaman kalıbı olan 'didn't have + nesne (the broken bedroom window) + V3 (fixed)' kullanılır.",
+      expEN: "Use 'didn't have + object (the broken bedroom window) + V3 (fixed)' with 'because' to explain an unarranged past repair.",
+      expUA: "Вживайте 'didn't have + додаток (the broken bedroom window) + V3 (fixed)' зі сполучником 'because', щоб пояснити незроблений у минулому ремонт."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'How much does it cost to get' Maliyet Sorusu (to get + Nesne + V3)",
+      tr: "Yolcu otobüsü terminalinin yakınındaki kuru temizlemecide kışlık yün paltonuzu temizletmek ne kadara mal olur?",
+      ua: "Скі́льки ко́штує почи́стити зимо́ве вовняне́ пальто́ в хімчи́стці бі́ля автовокза́лу?",
+      uaPron: "SKİLkı KOŞtuye poÇIStıtı zıMOve vovnyaNE palTO v himÇISTtsi Bİlya avtovokZAlu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How much does it cost to get your winter wool coat clean at the dry cleaner's near the bus terminal?",
+          pron: "hau maç daz it kost tuu get yoor VİNtır vul kout kliin et dı dray KLİİnırz niır dı bas TÖRmınıl",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem paltoya uygulandığı için yalın fiil ('clean') değil, V3 ('cleaned') kullanılmalıdır."
+        },
+        {
+          en: "How much does it cost to get cleaned your winter wool coat at the dry cleaner's near the bus terminal?",
+          pron: "hau maç daz it kost tuu get kliind yoor VİNtır vul kout et dı dray KLİİnırz niır dı bas TÖRmınıl",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your winter wool coat'), 'get' ile fiilin 3. hâli ('cleaned') arasında yer almalıdır."
+        },
+        {
+          en: "How much does it cost get your winter wool coat cleaned at the dry cleaner's near the bus terminal?",
+          pron: "hau maç daz it kost get yoor VİNtır vul kout kliind et dı dray KLİİnırz niır dı bas TÖRmınıl",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'How much does it cost' kalıbından sonra gelen fiilin önüne mutlaka 'to' mastar edatı konmalıdır ('to get')."
+        },
+        {
+          en: "How much does it cost to get your winter wool coat cleaning at the dry cleaner's near the bus terminal?",
+          pron: "hau maç daz it kost tuu get yoor VİNtır vul kout KLİİning et dı dray KLİİnırz niır dı bas TÖRmınıl",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kışlık yün palto temizlenen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('cleaned') kullanılır."
+        },
+        {
+          en: "How much does it cost to get your winter wool coat cleaned at the dry cleaner's near the bus terminal?",
+          pron: "hau maç daz it kost tuu get yoor VİNtır vul kout kliind et dı dray KLİİnırz niır dı bas TÖRmınıl",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Bir hizmetin ücretini sorarken 'How much does it cost to get + nesne (your winter wool coat) + V3 (cleaned)?' kalıbı doğal bir şekilde kullanılır.",
+      expEN: "Use 'How much does it cost to get + object (your winter wool coat) + V3 (cleaned)?' to ask about the price of a service.",
+      expUA: "Вживайте 'How much does it cost to get + додаток (your winter wool coat) + V3 (cleaned)?', щоб запитати про вартість послуги."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumlu Emir Kipi ve 'before' Zaman Bağlacı (Have + Nesne + V3)",
+      tr: "Yarın öğleden sonra otoyola çıkmadan önce mutlaka arabanızın motor yağını değiştirtin.",
+      ua: "Обов'язко́во заміні́ть мото́рну оли́ву в автомобі́лі на се́рвісі пе́ред тим, як за́втра пообі́ді виїжджа́ти на шосе́.",
+      uaPron: "obov'yazKOvo zamıNİT moTORnu oLIvu v avtomoBİli na SERvisi PEred tım, yak ZAVtra pooBİdi vıyijDJAtı na şoSE",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Make sure to have your car's engine oil changed before you drive onto the highway tomorrow afternoon.",
+          pron: "meyk şuur tuu hev yoor kaarz ENcın oyl çeynct biFOOR yuu drayv ANtuu dı HAYvey tıMArou eftırNUUN",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Make sure to have your car's engine oil change before you drive onto the highway tomorrow afternoon.",
+          pron: "meyk şuur tuu hev yoor kaarz ENcın oyl çeync biFOOR yuu drayv ANtuu dı HAYvey tıMArou eftırNUUN",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem motor yağına uygulandığı için yalın fiil ('change') değil, V3 ('changed') kullanılmalıdır."
+        },
+        {
+          en: "Make sure to have changed your car's engine oil before you drive onto the highway tomorrow afternoon.",
+          pron: "meyk şuur tuu hev çeynct yoor kaarz ENcın oyl biFOOR yuu drayv ANtuu dı HAYvey tıMArou eftırNUUN",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your car's engine oil'), 'have' ile fiilin 3. hâli ('changed') arasında yer almalıdır."
+        },
+        {
+          en: "Make sure to had your car's engine oil changed before you drive onto the highway tomorrow afternoon.",
+          pron: "meyk şuur tuu hed yoor kaarz ENcın oyl çeynct biFOOR yuu drayv ANtuu dı HAYvey tıMArou eftırNUUN",
+          tag: "Mastar Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Make sure to' yapısındaki 'to' mastar edatından sonra fiil geçmiş zaman ('had') olmaz, yalın ('have') kalır."
+        },
+        {
+          en: "Make sure to have your car's engine oil changing before you drive onto the highway tomorrow afternoon.",
+          pron: "meyk şuur tuu hev yoor kaarz ENcın oyl ÇEYNcıng biFOOR yuu drayv ANtuu dı HAYvey tıMArou eftırNUUN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Motor yağı değiştirilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('changed') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla önemli bir yolculuk öncesi yapılması gereken araç bakımını hatırlatırken 'Make sure to have + nesne (your car's engine oil) + V3 (changed)' kalıbı kullanılır.",
+      expEN: "Use 'Make sure to have + object (your car's engine oil) + V3 (changed)' with 'before' to remind someone of key maintenance.",
+      expUA: "Вживайте 'Make sure to have + додаток (your car's engine oil) + V3 (changed)' зі сполучником 'before', щоб нагадати про важливе техобслуговування."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'look forward to' Kalıbı ve İsim-Fiil (looking forward to having + Nesne + V3)",
+      tr: "Yıllardır soluk göründüğü için bu hafta sonu güneşli oturma odamızı yeniden boyatmayı dört gözle bekliyoruz.",
+      ua: "Ми з нетерпі́нням чека́ємо на фарбува́ння на́шої со́нячної віта́льні ци́ми вихідни́ми, бо вона́ рока́ми вигляда́ла тьмя́ною.",
+      uaPron: "mı z neterPİNnyam çeKAyemo na farbuVANnya NAşoyi SOnyaçnoyi viTALni TSImı vıhidNImı, bo voNA roKAmı vıhlyaDAla TMYAnoyu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We are looking forward to have our sunny living room repainted this weekend because it looked faded for years.",
+          pron: "vii aar LUking FOORvırd tuu hev aur SAni Lİving ruum riiPEYNtıd dis VİİKend biKOZ it lukt FEYdıd foor yiirz",
+          tag: "'look forward to' Mastar Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'look forward to' kalıbındaki 'to' edat olduğu için arkasından yalın fiil ('have') değil, '-ing' takılı isim-fiil ('having') gelmelidir."
+        },
+        {
+          en: "We are looking forward to having our sunny living room repaint this weekend because it looked faded for years.",
+          pron: "vii aar LUking FOORvırd tuu HEving aur SAni Lİving ruum riiPEYNT dis VİİKend biKOZ it lukt FEYdıd foor yiirz",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'having + nesne' kalıbında eylem oturma odasına uygulandığı için yalın fiil ('repaint') değil, V3 ('repainted') kullanılmalıdır."
+        },
+        {
+          en: "We are looking forward to having our sunny living room repainted this weekend because it looked faded for years.",
+          pron: "vii aar LUking FOORvırd tuu HEving aur SAni Lİving ruum riiPEYNtıd dis VİİKend biKOZ it lukt FEYdıd foor yiirz",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We are looking forward to having repainted our sunny living room this weekend because it looked faded for years.",
+          pron: "vii aar LUking FOORvırd tuu HEving riiPEYNtıd aur SAni Lİving ruum dis VİİKend biKOZ it lukt FEYdıd foor yiirz",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our sunny living room'), 'having' ile fiilin 3. hâli ('repainted') arasında yer almalıdır."
+        },
+        {
+          en: "We are looking forward to having our sunny living room repainting this weekend because it looked faded for years.",
+          pron: "vii aar LUking FOORvırd tuu HEving aur SAni Lİving ruum riiPEYNting dis VİİKend biKOZ it lukt FEYdıd foor yiirz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Oturma odası boyanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('repainted') kullanılır."
+        }
+      ],
+      expTR: "'Look forward to' (dört gözle beklemek) kalıbındaki 'to' edatından sonra fiil '-ing' aldığı için ettirgen yapı 'looking forward to having + nesne (our sunny living room) + V3 (repainted)' biçiminde kurulur.",
+      expEN: "Since 'to' in 'look forward to' is a preposition, use the gerund form 'looking forward to having + object (our sunny living room) + V3 (repainted)'.",
+      expUA: "Оскільки 'to' у виразі 'look forward to' є прийменником, вживайте герундій 'looking forward to having + додаток (our sunny living room) + V3 (repainted)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 22 (106 - 110 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmiş Alışkanlık ve 'When' Zaman Bağlacı (used to have + Nesne + V3)",
+      tr: "Limanın yakınında yaşarken, her sonbahar ahşap yelkenlimizi temizletirdik.",
+      ua: "Коли́ ми жи́ли бі́ля га́вані, ми щоо́сені чи́стили наш дерев'я́ний вітри́льник у майстрі́в.",
+      uaPron: "koLI mı JIlı Bİlya HAvani, mı şçoOseni ÇIStılı naş derevYAnıy vitRILnık u maystRİV",
+      correctIndex: 2,
+      options: [
+        {
+          en: "When we lived near the harbor, we used to have our wooden sailboat clean every autumn.",
+          pron: "ven vii livd niır dı HAARbır, vii yuust tuu hev aur VUdın SEYLbout kliin EVri OOtım",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem yelkenliye uygulandığı için yalın fiil ('clean') değil, V3 ('cleaned') kullanılmalıdır."
+        },
+        {
+          en: "When we lived near the harbor, we used to have cleaned our wooden sailboat every autumn.",
+          pron: "ven vii livd niır dı HAARbır, vii yuust tuu hev kliind aur VUdın SEYLbout EVri OOtım",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our wooden sailboat'), 'have' ile fiilin 3. hâli ('cleaned') arasında yer almalıdır."
+        },
+        {
+          en: "When we lived near the harbor, we used to have our wooden sailboat cleaned every autumn.",
+          pron: "ven vii livd niır dı HAARbır, vii yuust tuu hev aur VUdın SEYLbout kliind EVri OOtım",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "When we lived near the harbor, we used to had our wooden sailboat cleaned every autumn.",
+          pron: "ven vii livd niır dı HAARbır, vii yuust tuu hed aur VUdın SEYLbout kliind EVri OOtım",
+          tag: "Mastar Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'used to' yapısındaki 'to' mastar edatından sonra fiil geçmiş zaman ('had') olmaz, yalın ('have') kalmalıdır."
+        },
+        {
+          en: "When we lived near the harbor, we used to have our wooden sailboat cleaning every autumn.",
+          pron: "ven vii livd niır dı HAARbır, vii yuust tuu hev aur VUdın SEYLbout KLİİning EVri OOtım",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ahşap yelkenli temizlenen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('cleaned') kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte düzenli olarak yaptırılan bir bakım alışkanlığını anlatırken 'used to have + nesne (our wooden sailboat) + V3 (cleaned)' kalıbı kullanılır.",
+      expEN: "Use 'used to have + object (our wooden sailboat) + V3 (cleaned)' with 'When' to describe a recurring past maintenance habit.",
+      expUA: "Вживайте 'used to have + додаток (our wooden sailboat) + V3 (cleaned)' зі сполучником 'When', щоб описати регулярну минулу звичку догляду."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'might get' İhtimal Kipi ve 1. Tip Koşul (might get + Nesne + V3)",
+      tr: "Yerel dükkân geç saate kadar açık kalırsa, arkadaşım yarın dağ bisikletinin viteslerini ayarlattırabilir.",
+      ua: "Мій друг, можли́во, відрегулю́є переда́чі свого́ гірсько́го велосипе́да за́втра, якщо́ місце́ва майсте́рня працюва́тиме допі́зна.",
+      uaPron: "miy druh, mojLIvo, vidrehulyUye pereDAçi svoHO hirsKOho velosıPEda ZAVtra, yakŞÇO misTSEva maySTERnya pratsyuVAtıme doPİZna",
+      correctIndex: 4,
+      options: [
+        {
+          en: "My friend might get his mountain bike's gears adjust tomorrow if the local shop stays open late.",
+          pron: "may frend mayt get hiz MAUNtın bayks giırz ıCAST tıMArou if dı LOUkıl şap steyz OUpın leyt",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem viteslere uygulandığı için yalın fiil ('adjust') değil, V3 ('adjusted') kullanılmalıdır."
+        },
+        {
+          en: "My friend might get adjusted his mountain bike's gears tomorrow if the local shop stays open late.",
+          pron: "may frend mayt get ıCAStıd hiz MAUNtın bayks giırz tıMArou if dı LOUkıl şap steyz OUpın leyt",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('his mountain bike's gears'), 'get' ile fiilin 3. hâli ('adjusted') arasında yer almalıdır."
+        },
+        {
+          en: "My friend might got his mountain bike's gears adjusted tomorrow if the local shop stays open late.",
+          pron: "may frend mayt gat hiz MAUNtın bayks giırz ıCAStıd tıMArou if dı LOUkıl şap steyz OUpın leyt",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'might' yardımcı fiilinden sonra gelen ana fiil geçmiş zaman ('got') olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "My friend might get his mountain bike's gears adjusting tomorrow if the local shop stays open late.",
+          pron: "may frend mayt get hiz MAUNtın bayks giırz ıCASting tıMArou if dı LOUkıl şap steyz OUpın leyt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Bisiklet vitesleri ayarlanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('adjusted') kullanılır."
+        },
+        {
+          en: "My friend might get his mountain bike's gears adjusted tomorrow if the local shop stays open late.",
+          pron: "may frend mayt get hiz MAUNtın bayks giırz ıCAStıd tıMArou if dı LOUkıl şap steyz OUpın leyt",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'If' koşul cümlesiyle birlikte gelecekteki bir olasılığı ifade ederken 'might get + nesne (his mountain bike's gears) + V3 (adjusted)' kalıbı kullanılır.",
+      expEN: "Use 'might get + object (his mountain bike's gears) + V3 (adjusted)' with 'if' to express a possible future service.",
+      expUA: "Вживайте 'might get + додаток (his mountain bike's gears) + V3 (adjusted)' зі сполучником 'if', щоб висловити ймовірне обслуговування."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Present Perfect Deneyim Sorusu ve Sebep Bağlacı (Have + Özne + ever had + Nesne + V3)",
+      tr: "Giymeyi çok sevdiğin için en sevdiğin doğa yürüyüşü ceketini hiç terzide tamir ettirdin mi?",
+      ua: "Ти коли́-небудь ремонтува́в свою́ улю́блену ку́ртку для по́ходів у кравця́, тому́ що ду́же люби́в її́ носи́ти?",
+      uaPron: "tı koLI-nebud remontuVAV svoYU uLYUBlenu KURtku dlya POhodiv u kravTSYA, toMU şço DUje lyuBIV yiYİ noSItı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Have you ever had your favorite hiking jacket repair at a tailor because you loved wearing it?",
+          pron: "hev yuu Evır hed yoor FEYvrıt HAYking CEkıt rıPEER et ı TEYlır biKOZ yuu lavd VEEring it",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında eylem cekete uygulandığı için yalın fiil ('repair') değil, V3 ('repaired') kullanılmalıdır."
+        },
+        {
+          en: "Have you ever had your favorite hiking jacket repaired at a tailor because you loved wearing it?",
+          pron: "hev yuu Evır hed yoor FEYvrıt HAYking CEkıt rıPEERD et ı TEYlır biKOZ yuu lavd VEEring it",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Have you ever had repaired your favorite hiking jacket at a tailor because you loved wearing it?",
+          pron: "hev yuu Evır hed rıPEERD yoor FEYvrıt HAYking CEkıt et ı TEYlır biKOZ yuu lavd VEEring it",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your favorite hiking jacket'), 'had' ile fiilin 3. hâli ('repaired') arasında yer almalıdır."
+        },
+        {
+          en: "Have you ever have your favorite hiking jacket repaired at a tailor because you loved wearing it?",
+          pron: "hev yuu Evır hev yoor FEYvrıt HAYking CEkıt rıPEERD et ı TEYlır biKOZ yuu lavd VEEring it",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Present Perfect deneyim sorusunda 'Have' yardımcı fiilinden sonra ana fiilin 3. hâli ('had') gelmelidir ('Have you ever had')."
+        },
+        {
+          en: "Did you ever had your favorite hiking jacket repaired at a tailor because you loved wearing it?",
+          pron: "did yuu Evır hed yoor FEYvrıt HAYking CEkıt rıPEERD et ı TEYlır biKOZ yuu lavd VEEring it",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Did' yardımcı fiiliyle soru sorulurken fiil 'had' olmaz, yalın ('have') kalır; yaşam boyu deneyim için 'Have you ever had' tercih edilir."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla birinin geçmişte böyle bir hizmet alıp almadığını sorarken Present Perfect deneyim sorusu kalıbı olan 'Have + özne + ever had + nesne (your favorite hiking jacket) + V3 (repaired)?' kullanılır.",
+      expEN: "Use 'Have + subject + ever had + object (your favorite hiking jacket) + V3 (repaired)?' to ask about past service experiences.",
+      expUA: "Вживайте 'Have + підмет + ever had + додаток (your favorite hiking jacket) + V3 (repaired)?', щоб запитати про минулий досвід користування послугою."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'must get' Zorunluluk Kipi ve 'before' Zaman Bağlacı (must get + Nesne + V3)",
+      tr: "Tüm koşucular şehir maratonuna katılmadan önce sağlık formlarını bir doktora imzalatmalıdır.",
+      ua: "Усі́ бігуни́ повинні підписа́ти свої́ меди́чні фо́рми в лі́каря пе́ред тим, як приєдна́тися до місько́го марафо́ну.",
+      uaPron: "uSİ bihuNI poVINni pidpıSAtı svoYİ meDIÇni FORmı v Lİkarya PEred tım, yak prıyedNAtısya do misKOho maraFOnu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "All runners must get their medical forms sign by a doctor before they join the city marathon.",
+          pron: "ool RAnırz mast get deer MEdıkıl foormz sayn bay ı DAKtır biFOOR dey coyn dı Sİti MErıθan",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem formlara uygulandığı için yalın fiil ('sign') değil, V3 ('signed') kullanılmalıdır."
+        },
+        {
+          en: "All runners must get signed their medical forms by a doctor before they join the city marathon.",
+          pron: "ool RAnırz mast get saynd deer MEdıkıl foormz bay ı DAKtır biFOOR dey coyn dı Sİti MErıθan",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('their medical forms'), 'get' ile fiilin 3. hâli ('signed') arasında yer almalıdır."
+        },
+        {
+          en: "All runners must to get their medical forms signed by a doctor before they join the city marathon.",
+          pron: "ool RAnırz mast tuu get deer MEdıkıl foormz saynd bay ı DAKtır biFOOR dey coyn dı Sİti MErıθan",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'must' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "All runners must get their medical forms signed by a doctor before they join the city marathon.",
+          pron: "ool RAnırz mast get deer MEdıkıl foormz saynd bay ı DAKtır biFOOR dey coyn dı Sİti MErıθan",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "All runners must get their medical forms signing by a doctor before they join the city marathon.",
+          pron: "ool RAnırz mast get deer MEdıkıl foormz SAYning bay ı DAKtır biFOOR dey coyn dı Sİti MErıθan",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Sağlık formları imzalanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('signed') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla bir etkinliğe katılım için zorunlu olan belge onayını belirtirken 'must get + nesne (their medical forms) + V3 (signed)' kalıbı kullanılır.",
+      expEN: "Use 'must get + object (their medical forms) + V3 (signed)' with 'before' to state a mandatory document requirement.",
+      expUA: "Вживайте 'must get + додаток (their medical forms) + V3 (signed)' зі сполучником 'before', щоб вказати на обов'язкове завірення документів."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmiş Zaman Teslimat ve 'after' Zaman Bağlacı (got + Nesne + V3)",
+      tr: "Antrenörümüz sabah dersi bittikten sonra ağır antrenman minderlerini spor salonuna teslim ettirdi.",
+      ua: "Наш тре́нер організува́в доста́вку важки́х тренува́льних ма́тів до спортза́лу пі́сля закінчення ра́нкового заня́ття.",
+      uaPron: "naş TREner orhanizuVAV dosTAVku vajKIH trenuVALnıh MAtiv do sportZAlu PİSlya zaKİNçennya RANkovoho zaNYATtya",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our coach got the heavy training mats delivered to the gym after the morning class ended.",
+          pron: "aur kouç gat dı HEvi TREYning mets dıLİvırd tuu dı cim EFtır dı MOORning kles ENdıd",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Our coach got the heavy training mats deliver to the gym after the morning class ended.",
+          pron: "aur kouç gat dı HEvi TREYning mets dıLİvır tuu dı cim EFtır dı MOORning kles ENdıd",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + nesne' kalıbında eylem minderlere uygulandığı için yalın fiil ('deliver') değil, V3 ('delivered') kullanılmalıdır."
+        },
+        {
+          en: "Our coach got delivered the heavy training mats to the gym after the morning class ended.",
+          pron: "aur kouç gat dıLİvırd dı HEvi TREYning mets tuu dı cim EFtır dı MOORning kles ENdıd",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('the heavy training mats'), 'got' ile fiilin 3. hâli ('delivered') arasında yer almalıdır."
+        },
+        {
+          en: "Our coach got the heavy training mats delivering to the gym after the morning class ended.",
+          pron: "aur kouç gat dı HEvi TREYning mets dıLİvıring tuu dı cim EFtır dı MOORning kles ENdıd",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Antrenman minderleri teslim edilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('delivered') kullanılır."
+        },
+        {
+          en: "Our coach getted the heavy training mats delivered to the gym after the morning class ended.",
+          pron: "aur kouç GEtıd dı HEvi TREYning mets dıLİvırd tuu dı cim EFtır dı MOORning kles ENdıd",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'got' olur."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla geçmişte yaptırılan bir teslimat hizmetini anlatırken 'got + nesne (the heavy training mats) + V3 (delivered)' kalıbı kullanılır.",
+      expEN: "Use 'got + object (the heavy training mats) + V3 (delivered)' with 'after' to describe a past delivery service.",
+      expUA: "Вживайте 'got + додаток (the heavy training mats) + V3 (delivered)' зі сполучником 'after', щоб описати минулу доставку обладнання."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 24 (116 - 120 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz İmkân Kipi ve Sebep Bağlacı (can't get + Nesne + V3)",
+      tr: "Liman yakınındaki ana yol onarım nedeniyle kapalı olduğu için bugün yeni mobilyalarımızı teslim ettiremiyoruz.",
+      ua: "Оскі́льки головна́ доро́га бі́ля га́вані закри́та на ремо́нт, ми не мо́жемо замо́вити доста́вку на́ших нови́х ме́блів сього́дні.",
+      uaPron: "osKİLkı holovNA doROha Bİlya HAvani zaKRIta na reMONT, mı ne MOjemo zaMOvıtı dosTAVku NAşıh noVIH MEBliv syoHODni",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Because the main road near the harbor is closed for repairs, we can't get our new furniture deliver today.",
+          pron: "biKOZ dı meyn roud niır dı HAARbır iz klouzd foor rıPEERZ, vii kent get aur nyuu FÖRnıçır dıLİvır tıDEY",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem mobilyalara uygulandığı için yalın fiil ('deliver') değil, V3 ('delivered') kullanılmalıdır."
+        },
+        {
+          en: "Because the main road near the harbor is closed for repairs, we can't get our new furniture delivered today.",
+          pron: "biKOZ dı meyn roud niır dı HAARbır iz klouzd foor rıPEERZ, vii kent get aur nyuu FÖRnıçır dıLİvırd tıDEY",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Because the main road near the harbor is closed for repairs, we can't get delivered our new furniture today.",
+          pron: "biKOZ dı meyn roud niır dı HAARbır iz klouzd foor rıPEERZ, vii kent get dıLİvırd aur nyuu FÖRnıçır tıDEY",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our new furniture'), 'get' ile fiilin 3. hâli ('delivered') arasında yer almalıdır."
+        },
+        {
+          en: "Because the main road near the harbor is closed for repairs, we can't get our new furniture delivering today.",
+          pron: "biKOZ dı meyn roud niır dı HAARbır iz klouzd foor rıPEERZ, vii kent get aur nyuu FÖRnıçır dıLİvıring tıDEY",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Yeni mobilyalar teslim edilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('delivered') kullanılır."
+        },
+        {
+          en: "Because the main road near the harbor is closed for repairs, we can't got our new furniture delivered today.",
+          pron: "biKOZ dı meyn roud niır dı HAARbır iz klouzd foor rıPEERZ, vii kent gat aur nyuu FÖRnıçır dıLİvırd tıDEY",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can't' yardımcı fiilinden sonra gelen ana fiil geçmiş zaman ('got') olmaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla bir teslimat hizmetinin mevcut koşullar nedeniyle gerçekleştirilemediğini ifade ederken 'can't get + nesne (our new furniture) + V3 (delivered)' kalıbı kullanılır.",
+      expEN: "Use 'can't get + object (our new furniture) + V3 (delivered)' with 'Because' to explain why a delivery cannot be arranged.",
+      expUA: "Вживайте 'can't get + додаток (our new furniture) + V3 (delivered)' зі сполучником 'Because', щоб пояснити неможливість доставки."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'How long did it take to have' Süre Sorusu ve 'when' Bağlacı (to have + Nesne + V3)",
+      tr: "Şehir merkezindeki dükkâna gittiğinde çatlamış telefon ekranını değiştirtmek ne kadar sürdü?",
+      ua: "Скі́льки ча́су зайняла́ заміна трі́снутого екра́на телефо́на в майсте́рні в це́нтрі мі́ста, коли́ ти туди́ заходи́в?",
+      uaPron: "SKİLkı ÇAsu zaynyaLA zaMİna TRİSnutoho ekRAna teleFOna v maySTERni v TSENtri MİSta, koLI tı tuDI zaHOdıv",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How long did it take to have your cracked phone screen replace when you visited the downtown shop?",
+          pron: "hau long did it teyk tuu hev yoor krekt foun skriin rıPLEYS ven yuu Vİzıtıd dı DAUNtaun şap",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem telefon ekranına uygulandığı için yalın fiil ('replace') değil, V3 ('replaced') kullanılmalıdır."
+        },
+        {
+          en: "How long did it take to have replaced your cracked phone screen when you visited the downtown shop?",
+          pron: "hau long did it teyk tuu hev rıPLEYST yoor krekt foun skriin ven yuu Vİzıtıd dı DAUNtaun şap",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your cracked phone screen'), 'have' ile fiilin 3. hâli ('replaced') arasında yer almalıdır."
+        },
+        {
+          en: "How long did it take have your cracked phone screen replaced when you visited the downtown shop?",
+          pron: "hau long did it teyk hev yoor krekt foun skriin rıPLEYST ven yuu Vİzıtıd dı DAUNtaun şap",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'How long did it take' kalıbından sonra gelen fiilin önüne mutlaka 'to' mastar edatı konmalıdır ('to have')."
+        },
+        {
+          en: "How long did it take to have your cracked phone screen replacing when you visited the downtown shop?",
+          pron: "hau long did it teyk tuu hev yoor krekt foun skriin rıPLEYSing ven yuu Vİzıtıd dı DAUNtaun şap",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Çatlamış telefon ekranı değiştirilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('replaced') kullanılır."
+        },
+        {
+          en: "How long did it take to have your cracked phone screen replaced when you visited the downtown shop?",
+          pron: "hau long did it teyk tuu hev yoor krekt foun skriin rıPLEYST ven yuu Vİzıtıd dı DAUNtaun şap",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte yaptırılan bir onarımın ne kadar sürdüğünü sorarken 'How long did it take to have + nesne (your cracked phone screen) + V3 (replaced)?' kalıbı kullanılır.",
+      expEN: "Use 'How long did it take to have + object (your cracked phone screen) + V3 (replaced)?' to ask about the duration of a past repair.",
+      expUA: "Вживайте 'How long did it take to have + додаток (your cracked phone screen) + V3 (replaced)?', щоб запитати про тривалість ремонту."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Çoğul Özneli Planlı Gelecek ve 'before' Bağlacı (are planning to have + Nesne + V3)",
+      tr: "Komşularımız sonbahar rüzgârları çok güçlenmeden önce aşırı büyümüş elma ağaçlarını budatmayı planlıyorlar.",
+      ua: "На́ші сусі́ди плану́ють обрі́зати свої́ розро́слі яблу́ні пе́ред тим, як осі́нні вітри́ ста́нуть зана́дто си́льними.",
+      uaPron: "NAşi suSİdı plaNUyut obRİzatı svoYİ rozROsli YABluni PEred tım, yak oSİNni vitRI STAnut zaNADto SILnımı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our neighbors are planning to have their overgrown apple trees trimmed before the autumn winds become too strong.",
+          pron: "aur NEYbırz aar PLEning tuu hev deer OUvırgroun Epıl triiz trimd biFOOR di OOtım vindz biKAM tuu strong",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Our neighbors are planning to have their overgrown apple trees trim before the autumn winds become too strong.",
+          pron: "aur NEYbırz aar PLEning tuu hev deer OUvırgroun Epıl triiz trim biFOOR di OOtım vindz biKAM tuu strong",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem elma ağaçlarına uygulandığı için yalın fiil ('trim') değil, V3 ('trimmed') kullanılmalıdır."
+        },
+        {
+          en: "Our neighbors are planning to have trimmed their overgrown apple trees before the autumn winds become too strong.",
+          pron: "aur NEYbırz aar PLEning tuu hev trimd deer OUvırgroun Epıl triiz biFOOR di OOtım vindz biKAM tuu strong",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('their overgrown apple trees'), 'have' ile fiilin 3. hâli ('trimmed') arasında yer almalıdır."
+        },
+        {
+          en: "Our neighbors are planning have their overgrown apple trees trimmed before the autumn winds become too strong.",
+          pron: "aur NEYbırz aar PLEning hev deer OUvırgroun Epıl triiz trimd biFOOR di OOtım vindz biKAM tuu strong",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'are planning' fiilinden sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı konmalıdır ('planning to have')."
+        },
+        {
+          en: "Our neighbors are planning to have their overgrown apple trees trimming before the autumn winds become too strong.",
+          pron: "aur NEYbırz aar PLEning tuu hev deer OUvırgroun Epıl triiz TRİming biFOOR di OOtım vindz biKAM tuu strong",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Elma ağaçları budanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('trimmed') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla mevsim geçişi öncesinde planlanan bir bahçe bakımını ifade ederken 'are planning to have + nesne (their overgrown apple trees) + V3 (trimmed)' kalıbı kullanılır.",
+      expEN: "Use 'are planning to have + object (their overgrown apple trees) + V3 (trimmed)' with 'before' to describe planned yard maintenance.",
+      expUA: "Вживайте 'are planning to have + додаток (their overgrown apple trees) + V3 (trimmed)' зі сполучником 'before', щоб описати заплановану обрізку дерев."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'should have' Tavsiye Yapısı ve İlgi Zamiri (should have + Nesne + V3)",
+      tr: "Kışlık montunun kırık fermuarını istasyonun karşısında yer alan terzi dükkânında tamir ettirmelisin.",
+      ua: "Тобі́ слід полаго́дити злама́ну бли́скавку зимо́вої ку́ртки в ательє́, яке́ розташо́ване навпро́ти ста́нції.",
+      uaPron: "toBİ slid poLAhodıtı zlaMAnu BLISkavku zıMOvoyi KURtkı v atelYE, yaKE roztaŞOvane navPROtı STANtsiyi",
+      correctIndex: 2,
+      options: [
+        {
+          en: "You should have your winter coat's broken zipper fix at the tailor shop which sits across from the station.",
+          pron: "yuu şud hev yoor VİNtır kouts BROUkın Zİpır fiks et dı TEYlır şap viç sits ıKROS fram dı STEYşın",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem fermuara uygulandığı için yalın fiil ('fix') değil, V3 ('fixed') kullanılmalıdır."
+        },
+        {
+          en: "You should have fixed your winter coat's broken zipper at the tailor shop which sits across from the station.",
+          pron: "yuu şud hev fikst yoor VİNtır kouts BROUkın Zİpır et dı TEYlır şap viç sits ıKROS fram dı STEYşın",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your winter coat's broken zipper'), 'have' ile fiilin 3. hâli ('fixed') arasında yer almalıdır."
+        },
+        {
+          en: "You should have your winter coat's broken zipper fixed at the tailor shop which sits across from the station.",
+          pron: "yuu şud hev yoor VİNtır kouts BROUkın Zİpır fikst et dı TEYlır şap viç sits ıKROS fram dı STEYşın",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "You should had your winter coat's broken zipper fixed at the tailor shop which sits across from the station.",
+          pron: "yuu şud hed yoor VİNtır kouts BROUkın Zİpır fikst et dı TEYlır şap viç sits ıKROS fram dı STEYşın",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'should' yardımcı fiilinden sonra gelen ana fiil geçmiş zaman ('had') olmaz, yalın ('have') kalmalıdır."
+        },
+        {
+          en: "You should have your winter coat's broken zipper fixing at the tailor shop which sits across from the station.",
+          pron: "yuu şud hev yoor VİNtır kouts BROUkın Zİpır FİKsing et dı TEYlır şap viç sits ıKROS fram dı STEYşın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kırık fermuar tamir edilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('fixed') kullanılır."
+        }
+      ],
+      expTR: "'Which' ilgi zamiriyle konumu tarif edilen bir terzide yaptırılması önerilen onarımı ifade etmek için 'should have + nesne (your winter coat's broken zipper) + V3 (fixed)' kalıbı kullanılır.",
+      expEN: "Use 'should have + object (your winter coat's broken zipper) + V3 (fixed)' with 'which' to recommend a tailoring repair.",
+      expUA: "Вживайте 'should have + додаток (your winter coat's broken zipper) + V3 (fixed)' зі словом 'which', щоб порадити ремонт у кравця."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Geçmiş Zaman ve 'until' Zaman Bağlacı (didn't get + Nesne + V3)",
+      tr: "Babamız onu arabayla yerel atölyeye götürene kadar küçük erkek kardeşim patlak bisiklet lastiğini yamatmadı.",
+      ua: "Мій моло́дший брат не закле́їв проби́ту ши́ну велосипе́да в місце́вій майсте́рні, по́ки та́то не відві́з його́ туди́ маши́ною.",
+      uaPron: "miy moLODşıy brat ne zakLEyiv proBItu ŞInu velosıPEda v misTSEviy maySTERni, POkı TAto ne vidVİZ yoHO tuDI maŞInoyu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "My younger brother didn't got his flat bicycle tire patched until our father drove him to the local workshop.",
+          pron: "may YANGır BRAdır Dİdınt gat hiz flet BAYsıkıl TAYır peçt anTİL aur FAAdır drouv him tuu dı LOUkıl VÖRKşap",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiilinden sonra ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "My younger brother didn't get his flat bicycle tire patch until our father drove him to the local workshop.",
+          pron: "may YANGır BRAdır Dİdınt get hiz flet BAYsıkıl TAYır peç anTİL aur FAAdır drouv him tuu dı LOUkıl VÖRKşap",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem lastiğe uygulandığı için yalın fiil ('patch') değil, V3 ('patched') kullanılmalıdır."
+        },
+        {
+          en: "My younger brother didn't get patched his flat bicycle tire until our father drove him to the local workshop.",
+          pron: "may YANGır BRAdır Dİdınt get peçt hiz flet BAYsıkıl TAYır anTİL aur FAAdır drouv him tuu dı LOUkıl VÖRKşap",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('his flat bicycle tire'), 'get' ile fiilin 3. hâli ('patched') arasında yer almalıdır."
+        },
+        {
+          en: "My younger brother didn't get his flat bicycle tire patched until our father drove him to the local workshop.",
+          pron: "may YANGır BRAdır Dİdınt get hiz flet BAYsıkıl TAYır peçt anTİL aur FAAdır drouv him tuu dı LOUkıl VÖRKşap",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "My younger brother didn't get his flat bicycle tire patching until our father drove him to the local workshop.",
+          pron: "may YANGır BRAdır Dİdınt get hiz flet BAYsıkıl TAYır PEçing anTİL aur FAAdır drouv him tuu dı LOUkıl VÖRKşap",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Patlak bisiklet lastiği yamanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('patched') kullanılır."
+        }
+      ],
+      expTR: "'Until' (-e kadar) zaman bağlacıyla geçmişte belirli bir ana kadar yaptırılmayan bir tamir işlemini anlatırken 'didn't get + nesne (his flat bicycle tire) + V3 (patched)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + object (his flat bicycle tire) + V3 (patched)' with 'until' to state when a repair finally happened.",
+      expUA: "Вживайте 'didn't get + додаток (his flat bicycle tire) + V3 (patched)' зі сполучником 'until', щоб вказати, коли саме відбувся ремонт."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 25 (121 - 125 / 130)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Planlı Gelecek ve 'before' Zaman Bağlacı (are going to get + Nesne + V3)",
+      tr: "Dağ geçidinden arabayla geçmeden önce aile minibüsümüzün frenlerini kontrol ettireceğiz.",
+      ua: "Ми збира́ємося переві́рити га́льма на́шого сіме́йного мікроавто́буса на се́рвісі пе́ред тим, як ї́хати гірськи́м перева́лом.",
+      uaPron: "mı zbıRAyemosya pereVİrıtı HALma NAşoho siMEYnoho mikroavTObusa na SERvisi PEred tım, yak Yİhatı hirsKIM pereVAlom",
+      correctIndex: 4,
+      options: [
+        {
+          en: "We are going to get our family van's brakes inspect before we drive through the mountain pass.",
+          pron: "vii aar GOUing tuu get aur FEmıli venz breyks inSPEKT biFOOR vii drayv θruu dı MAUNtın pes",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem frenlere uygulandığı için yalın fiil ('inspect') değil, V3 ('inspected') kullanılmalıdır."
+        },
+        {
+          en: "We are going to get inspected our family van's brakes before we drive through the mountain pass.",
+          pron: "vii aar GOUing tuu get inSPEKtıd aur FEmıli venz breyks biFOOR vii drayv θruu dı MAUNtın pes",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our family van's brakes'), 'get' ile fiilin 3. hâli ('inspected') arasında yer almalıdır."
+        },
+        {
+          en: "We are going to got our family van's brakes inspected before we drive through the mountain pass.",
+          pron: "vii aar GOUing tuu gat aur FEmıli venz breyks inSPEKtıd biFOOR vii drayv θruu dı MAUNtın pes",
+          tag: "Mastar Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'are going to' yapısındaki 'to' mastar edatından sonra fiil geçmiş zaman ('got') olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "We are going to get our family van's brakes inspecting before we drive through the mountain pass.",
+          pron: "vii aar GOUing tuu get aur FEmıli venz breyks inSPEKting biFOOR vii drayv θruu dı MAUNtın pes",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Minibüsün frenleri kontrol edilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('inspected') kullanılır."
+        },
+        {
+          en: "We are going to get our family van's brakes inspected before we drive through the mountain pass.",
+          pron: "vii aar GOUing tuu get aur FEmıli venz breyks inSPEKtıd biFOOR vii drayv θruu dı MAUNtın pes",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla zorlu bir yolculuk öncesinde planlanan araç kontrolünü ifade etmek için 'are going to get + nesne (our family van's brakes) + V3 (inspected)' kalıbı kullanılır.",
+      expEN: "Use 'are going to get + object (our family van's brakes) + V3 (inspected)' with 'before' to state a planned pre-trip inspection.",
+      expUA: "Вживайте 'are going to get + додаток (our family van's brakes) + V3 (inspected)' зі сполучником 'before', щоб вказати на запланований техогляд."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmiş Alışkanlık ve 'Whenever' Bağlacı (used to get + Nesne + V3)",
+      tr: "Kış ne zaman erken gelse, amcam şömine bacasını yerel bir uzmana temizletirdi.",
+      ua: "Щора́зу, коли́ зима́ прихо́дила ра́но, мій дя́дько чи́стив дима́р камі́на у місце́вого фахівця́.",
+      uaPron: "şçoRAzu, koLI zıMA prıHOdıla RAno, miy DYADko ÇIStıv dıMAR kaMİna u misTSEvoho fahivTSYA",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Whenever winter arrived early, my uncle used to get his fireplace chimney cleaned by a local specialist.",
+          pron: "venEvır VİNtır ıRAYVD ÖRli, may ANkıl yuust tuu get hiz FAYırpleys ÇİMni kliind bay ı LOUkıl SPEşılıst",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Whenever winter arrived early, my uncle used to get his fireplace chimney clean by a local specialist.",
+          pron: "venEvır VİNtır ıRAYVD ÖRli, may ANkıl yuust tuu get hiz FAYırpleys ÇİMni kliin bay ı LOUkıl SPEşılıst",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' kalıbında eylem bacaya uygulandığı için yalın fiil ('clean') değil, V3 ('cleaned') kullanılmalıdır."
+        },
+        {
+          en: "Whenever winter arrived early, my uncle used to get cleaned his fireplace chimney by a local specialist.",
+          pron: "venEvır VİNtır ıRAYVD ÖRli, may ANkıl yuust tuu get kliind hiz FAYırpleys ÇİMni bay ı LOUkıl SPEşılıst",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('his fireplace chimney'), 'get' ile fiilin 3. hâli ('cleaned') arasında yer almalıdır."
+        },
+        {
+          en: "Whenever winter arrived early, my uncle used to got his fireplace chimney cleaned by a local specialist.",
+          pron: "venEvır VİNtır ıRAYVD ÖRli, may ANkıl yuust tuu gat hiz FAYırpleys ÇİMni kliind bay ı LOUkıl SPEşılıst",
+          tag: "Mastar Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'used to' yapısındaki 'to' mastar edatından sonra fiil geçmiş zaman ('got') olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Whenever winter arrived early, my uncle used to get his fireplace chimney cleaning by a local specialist.",
+          pron: "venEvır VİNtır ıRAYVD ÖRli, may ANkıl yuust tuu get hiz FAYırpleys ÇİMni KLİİning bay ı LOUkıl SPEşılıst",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şömine bacası temizlenen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('cleaned') kullanılır."
+        }
+      ],
+      expTR: "'Whenever' (ne zaman ...-sa) zaman bağlacıyla geçmişteki düzenli bir bakım alışkanlığını anlatırken 'used to get + nesne (his fireplace chimney) + V3 (cleaned)' kalıbı kullanılır.",
+      expEN: "Use 'used to get + object (his fireplace chimney) + V3 (cleaned)' with 'Whenever' to describe a recurring past maintenance habit.",
+      expUA: "Вживайте 'used to get + додаток (his fireplace chimney) + V3 (cleaned)' зі сполучником 'Whenever', щоб описати регулярну минулу звичку догляду."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'Should' Tavsiye Sorusu ve Sebep Bağlacı (Should + Özne + have + Nesne + V3)",
+      tr: "İki ayağı gevşek hissettirdiği için ahşap yemek sandalyelerimizi mahalledeki atölyede tamir ettirmeli miyiz?",
+      ua: "Чи ва́рто нам полаго́дити на́ші дерев'я́ні обі́дні стільці́ в сусі́дній майсте́рні, оскі́льки дві ні́жки розхита́лися?",
+      uaPron: "çı VARto nam poLAhodıtı NAşi derevYAni oBİDni stilTSİ v suSİDniy maySTERni, osKİLkı dvi NİJkı rozhıTAlısya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Should we have our wooden dining chairs repair at the neighborhood workshop since two legs feel loose?",
+          pron: "şud vii hev aur VUdın DAYning çeerz rıPEER et dı NEYbırhud VÖRKşap sins tuu legz fiil luus",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem sandalyelere uygulandığı için yalın fiil ('repair') değil, V3 ('repaired') kullanılmalıdır."
+        },
+        {
+          en: "Should we have repaired our wooden dining chairs at the neighborhood workshop since two legs feel loose?",
+          pron: "şud vii hev rıPEERD aur VUdın DAYning çeerz et dı NEYbırhud VÖRKşap sins tuu legz fiil luus",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our wooden dining chairs'), 'have' ile fiilin 3. hâli ('repaired') arasında yer almalıdır."
+        },
+        {
+          en: "Should we have our wooden dining chairs repaired at the neighborhood workshop since two legs feel loose?",
+          pron: "şud vii hev aur VUdın DAYning çeerz rıPEERD et dı NEYbırhud VÖRKşap sins tuu legz fiil luus",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Should we had our wooden dining chairs repaired at the neighborhood workshop since two legs feel loose?",
+          pron: "şud vii hed aur VUdın DAYning çeerz rıPEERD et dı NEYbırhud VÖRKşap sins tuu legz fiil luus",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Should' yardımcı fiilinden sonra gelen ana fiil geçmiş zaman ('had') olmaz, yalın ('have') kalmalıdır."
+        },
+        {
+          en: "Should we have our wooden dining chairs repairing at the neighborhood workshop since two legs feel loose?",
+          pron: "şud vii hev aur VUdın DAYning çeerz rıPEEring et dı NEYbırhud VÖRKşap sins tuu legz fiil luus",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Yemek sandalyeleri tamir edilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('repaired') kullanılır."
+        }
+      ],
+      expTR: "'Since' (-diği için) sebep bağlacıyla bir onarım hizmeti alma konusunda fikir sorarken 'Should + özne + have + nesne (our wooden dining chairs) + V3 (repaired)?' kalıbı kullanılır.",
+      expEN: "Use 'Should + subject + have + object (our wooden dining chairs) + V3 (repaired)?' with 'since' to ask for advice on a repair.",
+      expUA: "Вживайте 'Should + підмет + have + додаток (our wooden dining chairs) + V3 (repaired)?' зі сполучником 'since', щоб порадитися щодо ремонту."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - İstenmeyen Kaza ve 'while' Zaman Bağlacı (had + Nesne + V3)",
+      tr: "Genç bir bisikletçi şehir merkezinde derin bir çukurun üzerinden geçerken ön tekerleği eğildi.",
+      ua: "У молодо́го велосипеди́ста погну́лося пере́днє ко́лесо, коли́ він ї́хав че́рез глибо́ку я́му в це́нтрі мі́ста.",
+      uaPron: "u moloDOho velosıpeDIsta pohNUlosya peREDnye KOleso, koLI vin Yİhav ÇErez hlıBOku YAmu v TSENtri MİSta",
+      correctIndex: 1,
+      options: [
+        {
+          en: "A young cyclist had his front wheel bend while he was riding over a deep pothole downtown.",
+          pron: "ı yang SAYklıst hed hiz frant viil bend vayl hii vaz RAYding OUvır ı diip PAThoul DAUNtaun",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had + nesne' kalıbında eylem ön tekerleğe uygulandığı için yalın fiil ('bend') değil, düzensiz V3 ('bent') kullanılmalıdır."
+        },
+        {
+          en: "A young cyclist had his front wheel bent while he was riding over a deep pothole downtown.",
+          pron: "ı yang SAYklıst hed hiz frant viil bent vayl hii vaz RAYding OUvır ı diip PAThoul DAUNtaun",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "A young cyclist had bent his front wheel while he was riding over a deep pothole downtown.",
+          pron: "ı yang SAYklıst hed bent hiz frant viil vayl hii vaz RAYding OUvır ı diip PAThoul DAUNtaun",
+          tag: "Etken Yapı / Dizilim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had bent his front wheel' bisikletçinin tekerleği bilerek eğdiği anlamına gelir; başına gelen kazayı anlatmak için nesne araya girmelidir."
+        },
+        {
+          en: "A young cyclist was had his front wheel bent while he was riding over a deep pothole downtown.",
+          pron: "ı yang SAYklıst vaz hed hiz frant viil bent vayl hii vaz RAYding OUvır ı diip PAThoul DAUNtaun",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda 'had' fiiliyle olumlu cümle kurarken önüne 'was' yardımcı fiili getirilmez."
+        },
+        {
+          en: "A young cyclist had his front wheel bending while he was riding over a deep pothole downtown.",
+          pron: "ı yang SAYklıst hed hiz frant viil BENding vayl hii vaz RAYding OUvır ı diip PAThoul DAUNtaun",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ön tekerlek eğilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('bent') kullanılır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla sürüş sırasında kişinin istemi dışında eşyasına gelen hasarı anlatırken 'had + nesne (his front wheel) + V3 (bent)' kalıbı kullanılır.",
+      expEN: "Use 'had + object (his front wheel) + V3 (bent)' with 'while' to describe accidental damage to someone's bike.",
+      expUA: "Вживайте 'had + додаток (his front wheel) + V3 (bent)' зі сполучником 'while', щоб описати випадкове пошкодження велосипеда."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'get' ile Olumsuz Present Perfect ve Sebep Bağlacı (haven't got + Nesne + V3)",
+      tr: "Mahalledeki tamir dükkânı kapalı olduğu için yırtık deri cüzdanımı henüz diktirmedim.",
+      ua: "Я ще не заши́в свій порва́ний шкіряни́й гамане́ць у майсте́рні, тому́ що сусі́дня майсте́рня була́ зачи́нена.",
+      uaPron: "ya şçe ne zaŞIV sviy porVAnıy şkiryaNIY hamaNETS u maySTERni, toMU şço suSİDnya maySTERnya buLA zaÇInena",
+      correctIndex: 3,
+      options: [
+        {
+          en: "I haven't got my torn leather wallet stitch yet because the neighborhood repair shop has been closed.",
+          pron: "ay HEvınt gat may toorn LEdır VAlıt stiç yet biKOZ dı NEYbırhud rıPEER şap hez biin klouzd",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'haven't got + nesne' kalıbında eylem cüzdana uygulandığı için yalın fiil ('stitch') değil, V3 ('stitched') kullanılmalıdır."
+        },
+        {
+          en: "I haven't got stitched my torn leather wallet yet because the neighborhood repair shop has been closed.",
+          pron: "ay HEvınt gat stiçt may toorn LEdır VAlıt yet biKOZ dı NEYbırhud rıPEER şap hez biin klouzd",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('my torn leather wallet'), 'got' ile fiilin 3. hâli ('stitched') arasında yer almalıdır."
+        },
+        {
+          en: "I didn't got my torn leather wallet stitched yet because the neighborhood repair shop has been closed.",
+          pron: "ay Dİdınt gat may toorn LEdır VAlıt stiçt yet biKOZ dı NEYbırhud rıPEER şap hez biin klouzd",
+          tag: "Yardımcı Fiil / Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'yet' zarfıyla tamamlanmamış süreci anlatırken 'didn't got' yerine Present Perfect ('haven't got') kullanılır."
+        },
+        {
+          en: "I haven't got my torn leather wallet stitched yet because the neighborhood repair shop has been closed.",
+          pron: "ay HEvınt gat may toorn LEdır VAlıt stiçt yet biKOZ dı NEYbırhud rıPEER şap hez biin klouzd",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "I haven't got my torn leather wallet stitching yet because the neighborhood repair shop has been closed.",
+          pron: "ay HEvınt gat may toorn LEdır VAlıt STİçing yet biKOZ dı NEYbırhud rıPEER şap hez biin klouzd",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Deri cüzdan dikilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('stitched') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla henüz tamamlanmamış bir tamir işlemini anlatırken olumsuz Present Perfect yapısıyla 'haven't got + nesne (my torn leather wallet) + V3 (stitched)' kalıbı kullanılır.",
+      expEN: "Use 'haven't got + object (my torn leather wallet) + V3 (stitched)' with 'yet' and 'because' for a pending repair.",
+      expUA: "Вживайте 'haven't got + додаток (my torn leather wallet) + V3 (stitched)' зі словом 'yet' та сполучником 'because' для незавершеного ремонту."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "DONE" (HAVE SOMETHING DONE) — PAKET 26 (126 - 130 / 130 — TAMAMLANDI!)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Gelecek Zaman ve 'after' Zaman Bağlacı (will have + Nesne + V3)",
+      tr: "Yan taraftaki bahar inşaatı bittikten sonra veranda karolarımızı basınçlı suyla yıkatacağız.",
+      ua: "Пі́сля того́ як по сусі́дству закі́нчиться весня́не будівни́цтво, ми поми́ємо пли́тку на вера́нді ми́йкою висо́кого ти́ску у майстрі́в.",
+      uaPron: "PİSlya TOho yak po suSİDstvu zaKİNçıtsya vesNYAne budivNİTStvo, mı poMIyemo PLITku na veRANdi MIYkoyu vıSOkoho TIsku u maystRİV",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We will have our patio tiles pressure-wash after the spring construction finishes next door.",
+          pron: "vii vil hev aur PEtiou taylz PREşır-vaş EFtır dı spring kınSTRAKşın Fİnışız nekst door",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem veranda karolarına uygulandığı için yalın fiil ('pressure-wash') değil, V3 ('pressure-washed') kullanılmalıdır."
+        },
+        {
+          en: "We will have pressure-washed our patio tiles after the spring construction finishes next door.",
+          pron: "vii vil hev PREşır-vaşt aur PEtiou taylz EFtır dı spring kınSTRAKşın Fİnışız nekst door",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our patio tiles'), 'have' ile fiilin 3. hâli ('pressure-washed') arasında yer almalıdır."
+        },
+        {
+          en: "We will have our patio tiles pressure-washed after the spring construction finishes next door.",
+          pron: "vii vil hev aur PEtiou taylz PREşır-vaşt EFtır dı spring kınSTRAKşın Fİnışız nekst door",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We will had our patio tiles pressure-washed after the spring construction finishes next door.",
+          pron: "vii vil hed aur PEtiou taylz PREşır-vaşt EFtır dı spring kınSTRAKşın Fİnışız nekst door",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen ana fiil geçmiş zaman ('had') olmaz, yalın ('have') kalmalıdır."
+        },
+        {
+          en: "We will have our patio tiles pressure-washing after the spring construction finishes next door.",
+          pron: "vii vil hev aur PEtiou taylz PREşır-VAşing EFtır dı spring kınSTRAKşın Fİnışız nekst door",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Veranda karoları yıkanan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('pressure-washed') kullanılır."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla gelecekte bir sürecin tamamlanmasının ardından yaptırılacak temizlik hizmetini ifade etmek için 'will have + nesne (our patio tiles) + V3 (pressure-washed)' kalıbı kullanılır.",
+      expEN: "Use 'will have + object (our patio tiles) + V3 (pressure-washed)' with 'after' to describe a future cleaning service.",
+      expUA: "Вживайте 'will have + додаток (our patio tiles) + V3 (pressure-washed)' зі сполучником 'after', щоб описати майбутню послугу миття."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Geçmiş Zaman ve 'because' Sebep Bağlacı (got + Nesne + V3)",
+      tr: "Kuzenim görüşünü engellediği için çizilmiş güneş gözlüğü camlarını optik mağazasında değiştirtti.",
+      ua: "Мій двою́рідний брат заміни́в подря́пані лі́нзи сонцезахисни́х окуля́рів в о́птиці, тому́ що вони́ заважа́ли йо́му ба́чити.",
+      uaPron: "miy dvoYUrıdnıy brat zamıNIV podRYApani LİNzı sontsezahısNIH okuLYAriv v OPtıtsi, toMU şço voNI zavaJAli yoMU BAçıtı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "My cousin got his scratched sunglasses lenses replaced at the optical store because they blocked his view.",
+          pron: "may KAzın gat hiz skreçt SANglesız LENzız rıPLEYST et di APtıkıl stoor biKOZ dey blakt hiz vyuu",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "My cousin got his scratched sunglasses lenses replace at the optical store because they blocked his view.",
+          pron: "may KAzın gat hiz skreçt SANglesız LENzız rıPLEYS et di APtıkıl stoor biKOZ dey blakt hiz vyuu",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + nesne' kalıbında eylem gözlük camlarına uygulandığı için yalın fiil ('replace') değil, V3 ('replaced') kullanılmalıdır."
+        },
+        {
+          en: "My cousin got replaced his scratched sunglasses lenses at the optical store because they blocked his view.",
+          pron: "may KAzın gat rıPLEYST hiz skreçt SANglesız LENzız et di APtıkıl stoor biKOZ dey blakt hiz vyuu",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('his scratched sunglasses lenses'), 'got' ile fiilin 3. hâli ('replaced') arasında yer almalıdır."
+        },
+        {
+          en: "My cousin got his scratched sunglasses lenses replacing at the optical store because they blocked his view.",
+          pron: "may KAzın gat hiz skreçt SANglesız LENzız rıPLEYSing et di APtıkıl stoor biKOZ dey blakt hiz vyuu",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Güneş gözlüğü camları değiştirilen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('replaced') kullanılır."
+        },
+        {
+          en: "My cousin getted his scratched sunglasses lenses replaced at the optical store because they blocked his view.",
+          pron: "may KAzın GEtıd hiz skreçt SANglesız LENzız rıPLEYST et di APtıkıl stoor biKOZ dey blakt hiz vyuu",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'got' olur."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte optikçide yaptırılan parça değişimini anlatırken 'got + nesne (his scratched sunglasses lenses) + V3 (replaced)' kalıbı kullanılır.",
+      expEN: "Use 'got + object (his scratched sunglasses lenses) + V3 (replaced)' with 'because' to describe a past replacement service.",
+      expUA: "Вживайте 'got + додаток (his scratched sunglasses lenses) + V3 (replaced)' зі сполучником 'because', щоб описати минулу заміну лінз."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - 'How often do' Sıklık Sorusu ve 'when' Bağlacı (How often do + Özne + have + Nesne + V3)",
+      tr: "Uzun yarışlar için antrenman yaptığında koşu ayakkabılarının tabanını ne sıklıkla yeniletirsin?",
+      ua: "Як ча́сто ти міня́єш підо́шву свої́х бігови́х кросі́вок у майстра́, коли́ трену́єшся до до́вгих забі́гів?",
+      uaPron: "yak ÇASto tı miNYAyeş piDOŞvu svoYİH bihoVIH kroSİvok u MAYstra, koLI treNUyeşsya do DOVhıh zaBİhiv",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How often do you have your running shoes resole when you train for long races?",
+          pron: "hau Ofın duu yuu hev yoor RAning şuuz riiSOUL ven yuu treyn foor long REYsız",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem koşu ayakkabılarına uygulandığı için yalın fiil ('resole') değil, V3 ('resoled') kullanılmalıdır."
+        },
+        {
+          en: "How often do you have resoled your running shoes when you train for long races?",
+          pron: "hau Ofın duu yuu hev riiSOULD yoor RAning şuuz ven yuu treyn foor long REYsız",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('your running shoes'), 'have' ile fiilin 3. hâli ('resoled') arasında yer almalıdır."
+        },
+        {
+          en: "How often are you have your running shoes resoled when you train for long races?",
+          pron: "hau Ofın aar yuu hev yoor RAning şuuz riiSOULD ven yuu treyn foor long REYsız",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda alışkanlık sıklığı sorulurken 'are' değil, 'do' yardımcı fiili kullanılır."
+        },
+        {
+          en: "How often do you have your running shoes resoling when you train for long races?",
+          pron: "hau Ofın duu yuu hev yoor RAning şuuz riiSOUling ven yuu treyn foor long REYsız",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Koşu ayakkabıları tabanı yenilenen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('resoled') kullanılır."
+        },
+        {
+          en: "How often do you have your running shoes resoled when you train for long races?",
+          pron: "hau Ofın duu yuu hev yoor RAning şuuz riiSOULD ven yuu treyn foor long REYsız",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla düzenli bir bakım veya onarım hizmetinin ne sıklıkla yaptırıldığını sorarken 'How often do + özne + have + nesne (your running shoes) + V3 (resoled)?' kalıbı kullanılır.",
+      expEN: "Use 'How often do + subject + have + object (your running shoes) + V3 (resoled)?' with 'when' to ask about recurring maintenance frequency.",
+      expUA: "Вживайте 'How often do + підмет + have + додаток (your running shoes) + V3 (resoled)?' зі сполучником 'when', щоб запитати про регулярність ремонту."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Şimdiki Zaman ve 'so that' Amaç Bağlacı (is getting + Nesne + V3)",
+      tr: "Komşumuz oyuncu yavru köpeğinin içeride güvenle kalabilmesi için yeni bir bahçe kapısı yaptırıyor.",
+      ua: "На́ша сусі́дка замо́вила встано́влення нови́х садо́вих ворі́т, щоб її́ грайли́ве цуценя́ безпе́чно залиша́лося всере́дині.",
+      uaPron: "NAşa suSİDka zaMOvıla vstaNOVlennya noVIH saDOvıh voRİT, şçob yiYİ hrayLIve tsutseNYA bezPEÇno zalıŞAlosya vseREdıni",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our neighbor is getting a new garden gate build so that her playful puppy stays safely inside.",
+          pron: "aur NEYbır iz GEting ı nyuu GAARdın geyt bild sou det hör PLEYfıl PApi steyz SEYFli inSAYD",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + nesne' kalıbında eylem bahçe kapısına uygulandığı için yalın fiil ('build') değil, düzensiz V3 ('built') kullanılmalıdır."
+        },
+        {
+          en: "Our neighbor is getting a new garden gate built so that her playful puppy stays safely inside.",
+          pron: "aur NEYbır iz GEting ı nyuu GAARdın geyt bilt sou det hör PLEYfıl PApi steyz SEYFli inSAYD",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "Our neighbor is getting built a new garden gate so that her playful puppy stays safely inside.",
+          pron: "aur NEYbır iz GEting bilt ı nyuu GAARdın geyt sou det hör PLEYfıl PApi steyz SEYFli inSAYD",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('a new garden gate'), 'getting' ile fiilin 3. hâli ('built') arasında yer almalıdır."
+        },
+        {
+          en: "Our neighbor getting a new garden gate built so that her playful puppy stays safely inside.",
+          pron: "aur NEYbır GEting ı nyuu GAARdın geyt bilt sou det hör PLEYfıl PApi steyz SEYFli inSAYD",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('Our neighbor') ile 'getting' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "Our neighbor is getting a new garden gate building so that her playful puppy stays safely inside.",
+          pron: "aur NEYbır iz GEting ı nyuu GAARdın geyt BİLding sou det hör PLEYfıl PApi steyz SEYFli inSAYD",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Yeni bahçe kapısı yaptırılan nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('built') kullanılır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla şu sıralar ustaya yaptırılmakta olan bir yapım işini anlatırken Şimdiki Zamanda 'is getting + nesne (a new garden gate) + V3 (built)' kalıbı kullanılır.",
+      expEN: "Use 'is getting + object (a new garden gate) + V3 (built)' with 'so that' to describe an ongoing construction service.",
+      expUA: "Вживайте 'is getting + додаток (a new garden gate) + V3 (built)' зі сполучником 'so that', щоб описати поточне встановлення конструкції."
+    },
+    {
+      level: "B1",
+      sentenceType: "DONE",
+      category: "Have Something Done - Olumsuz Geçmiş Yetersizlik ve Sebep Bağlacı (couldn't have + Nesne + V3)",
+      tr: "Yerel matbaa tatil nedeniyle erken kapandığı için dün düğün davetiyelerimizi kazıtarak yazdıramadık (işletemedik).",
+      ua: "Ми не змогли́ замо́вити гравіюва́ння весі́льних запро́шень учо́ра, тому́ що місце́ва друка́рня зачини́лася ра́но че́рез свя́то.",
+      uaPron: "mı ne zmohLI zaMOvıtı hraviyuVANnya veSİLnih zaPROşen uÇOra, toMU şço misTSEva druKARnya zaçıNIlasya RAno ÇErez SVYAto",
+      correctIndex: 3,
+      options: [
+        {
+          en: "We couldn't have our wedding invitations engrave yesterday because the local print shop closed early for a holiday.",
+          pron: "vii KUdınt hev aur VEdıng invıTEYşınz inGREYV YEStırdey biKOZ dı LOUkıl print şap klouzd ÖRli foor ı HAlıdey",
+          tag: "Yalın Fiil (V1) Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have + nesne' kalıbında eylem davetiyelere uygulandığı için yalın fiil ('engrave') değil, V3 ('engraved') kullanılmalıdır."
+        },
+        {
+          en: "We couldn't have engraved our wedding invitations yesterday because the local print shop closed early for a holiday.",
+          pron: "vii KUdınt hev inGREYVD aur VEdıng invıTEYşınz YEStırdey biKOZ dı LOUkıl print şap klouzd ÖRli foor ı HAlıdey",
+          tag: "Sözcük Dizilimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ettirgen yapıda nesne ('our wedding invitations'), 'have' ile fiilin 3. hâli ('engraved') arasında yer almalıdır."
+        },
+        {
+          en: "We couldn't had our wedding invitations engraved yesterday because the local print shop closed early for a holiday.",
+          pron: "vii KUdınt hed aur VEdıng invıTEYşınz inGREYVD YEStırdey biKOZ dı LOUkıl print şap klouzd ÖRli foor ı HAlıdey",
+          tag: "Modal Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'couldn't' yardımcı fiilinden sonra gelen ana fiil geçmiş zaman ('had') olmaz, yalın ('have') kalmalıdır."
+        },
+        {
+          en: "We couldn't have our wedding invitations engraved yesterday because the local print shop closed early for a holiday.",
+          pron: "vii KUdınt hev aur VEdıng invıTEYşınz inGREYVD YEStırdey biKOZ dı LOUkıl print şap klouzd ÖRli foor ı HAlıdey",
+          tag: "Have Something Done",
+          tagClass: "kt-have",
+          whyNotTR: ""
+        },
+        {
+          en: "We couldn't have our wedding invitations engraving yesterday because the local print shop closed early for a holiday.",
+          pron: "vii KUdınt hev aur VEdıng invıTEYşınz inGREYving YEStırdey biKOZ dı LOUkıl print şap klouzd ÖRli foor ı HAlıdey",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Düğün davetiyeleri işlenen nesne olduğu için '-ing' değil, edilgen anlam veren V3 ('engraved') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte dış koşullar nedeniyle yaptırılamayan bir baskı işlemini anlatırken 'couldn't have + nesne (our wedding invitations) + V3 (engraved)' kalıbı kullanılır.",
+      expEN: "Use 'couldn't have + object (our wedding invitations) + V3 (engraved)' with 'because' to explain why a printing service wasn't possible.",
+      expUA: "Вживайте 'couldn't have + додаток (our wedding invitations) + V3 (engraved)' зі сполучником 'because', щоб пояснити неможливість друку вчора."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 1 (1 - 5 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Geçmiş Zaman Zorunluluk ve Zaman Bağlacı (made + Kişi + V1)",
+      tr: "Yolculuk güvenliği için otobüs şoförü tüm yolculara otobüs hareket etmeden önce emniyet kemerlerini taktırdı.",
+      ua: "Зара́ди безпе́ки по́дорожі воді́й авто́буса зму́сив усіх пасажи́рів пристебну́ти ре́мені безпе́ки пе́ред тим, як авто́бус ру́шив.",
+      uaPron: "zaRAdı bezPEkı POdoroji voDİY avTObusa ZMUsıv uSİH pasaJIriv prıstebNUtı REmeni bezPEkı PEred tım, yak avTObus RUşıv",
+      correctIndex: 1,
+      options: [
+        {
+          en: "For trip safety, the bus driver made all passengers to fasten their seatbelts before the bus departed.",
+          pron: "foor trip SEYFti, dı bas DRAYvır meyd ool PEsıncırz tuu FEsın deer SİİTbelts biFOOR dı bas dıPAARtıd",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('fasten') kullanılmalıdır."
+        },
+        {
+          en: "For trip safety, the bus driver made all passengers fasten their seatbelts before the bus departed.",
+          pron: "foor trip SEYFti, dı bas DRAYvır meyd ool PEsıncırz FEsın deer SİİTbelts biFOOR dı bas dıPAARtıd",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "For trip safety, the bus driver made all passengers fastening their seatbelts before the bus departed.",
+          pron: "foor trip SEYFti, dı bas DRAYvır meyd ool PEsıncırz FEsıning deer SİİTbelts biFOOR dı bas dıPAARtıd",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('fasten') gerekir."
+        },
+        {
+          en: "For trip safety, the bus driver made all passengers fastened their seatbelts before the bus departed.",
+          pron: "foor trip SEYFti, dı bas DRAYvır meyd ool PEsıncırz FEsınd deer SİİTbelts biFOOR dı bas dıPAARtıd",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ana fiil ('made') geçmiş zamanda olduğu için kişiden sonraki fiil geçmiş zaman ('fastened') olmaz, yalın ('fasten') kalır."
+        },
+        {
+          en: "For trip safety, the bus driver maked all passengers fasten their seatbelts before the bus departed.",
+          pron: "foor trip SEYFti, dı bas DRAYvır meykt ool PEsıncırz FEsın deer SİİTbelts biFOOR dı bas dıPAARtıd",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'made' olarak çekimlenir."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla güvenlik kuralı gereği birilerine bir eylem yaptırıldığını anlatırken 'made + kişi (all passengers) + yalın fiil (fasten)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'made + person (all passengers) + base verb (fasten)' without 'to' when someone requires others to follow a safety rule.",
+      expUA: "Вживайте 'made + особа (all passengers) + початкове дієслово (fasten)' без частки 'to', коли хтось вимагає дотримання правил безпеки."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'always lets' Geniş Zaman İzin Verme ve Zaman Bağlacı (lets + Kişi + V1)",
+      tr: "Destekleyici bir takım kaptanı, genç oyuncular önemli bir maçtan önce gergin hissettiklerinde onların fikirlerini paylaşmalarına her zaman izin verir.",
+      ua: "Підтри́муючий капіта́н кома́нди завжди́ дозволя́є молоди́м гравця́м діли́тися думка́ми, коли́ вони́ хвилю́ються пе́ред важли́вим ма́тчем.",
+      uaPron: "pidTRImuyuçıy kapiTAN koMANdı zavjDI dozvoLYAye moloDIM hravTSYAM diLItısya dumKAmı, koLI voNI hvıLYUyutsya PEred vajLIvım MATçem",
+      correctIndex: 4,
+      options: [
+        {
+          en: "A supportive team captain always lets young players to share ideas when they feel nervous before a big match.",
+          pron: "ı sıPOORtıv tiim KEptın OOLveyz lets yang PLEYırz tuu şeer ayDİİız ven dey fiil NÖRvıs biFOOR ı big meç",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'lets + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('share') kullanılmalıdır."
+        },
+        {
+          en: "A supportive team captain always let young players share ideas when they feel nervous before a big match.",
+          pron: "ı sıPOORtıv tiim KEptın OOLveyz let yang PLEYırz şeer ayDİİız ven dey fiil NÖRvıs biFOOR ı big meç",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'A supportive team captain' tekil özne olduğu için Geniş Zamanda 'let' fiili '-s' takısı almalıdır ('lets')."
+        },
+        {
+          en: "A supportive team captain always lets young players sharing ideas when they feel nervous before a big match.",
+          pron: "ı sıPOORtıv tiim KEptın OOLveyz lets yang PLEYırz ŞEEring ayDİİız ven dey fiil NÖRvıs biFOOR ı big meç",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'lets + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('share') gerekir."
+        },
+        {
+          en: "A supportive team captain always lets young players shared ideas when they feel nervous before a big match.",
+          pron: "ı sıPOORtıv tiim KEptın OOLveyz lets yang PLEYırz şeerd ayDİİız ven dey fiil NÖRvıs biFOOR ı big meç",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'lets + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('shared') olmaz, yalın ('share') kalır."
+        },
+        {
+          en: "A supportive team captain always lets young players share ideas when they feel nervous before a big match.",
+          pron: "ı sıPOORtıv tiim KEptın OOLveyz lets yang PLEYırz şeer ayDİİız ven dey fiil NÖRvıs biFOOR ı big meç",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla pozitif iletişim ortamında birilerine alan tanındığını ve izin verildiğini anlatırken 'lets + kişi (young players) + yalın fiil (share)' kalıbı kullanılır.",
+      expEN: "Use 'lets + person (young players) + base verb (share)' with 'when' to describe encouraging open communication.",
+      expUA: "Вживайте 'lets + особа (young players) + початкове дієслово (share)' зі сполучником 'when', щоб описати дозвіл вільно висловлювати думки."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Gelecek Zaman ve Sebep Bağlacı (won't make + Kişi + V1)",
+      tr: "Yarın öğleden sonra şiddetli yağmur yağarsa, koşu antrenörümüz açık pistte antrenman yapmamızı zorunlu tutmayacak.",
+      ua: "Якщо́ за́втра пообі́ді піде́ си́льний дощ, наш тре́нер із бі́гу не зму́сить нас тренува́тися на відкри́тій дорі́жці.",
+      uaPron: "yakŞÇO ZAVtra pooBİdi piDE SILnıy doşç, naş TREner iz Bİhu ne ZMUsıt nas trenuVAtısya na vidKRİtiy doRİJtsi",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our running coach won't make us train on the outdoor track if heavy rain falls tomorrow afternoon.",
+          pron: "aur RAning kouç vount meyk as treyn on di AUTdoor trek if HEvi reyn foolz tıMArou eftırNUUN",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our running coach won't make us to train on the outdoor track if heavy rain falls tomorrow afternoon.",
+          pron: "aur RAning kouç vount meyk as tuu treyn on di AUTdoor trek if HEvi reyn foolz tıMArou eftırNUUN",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('train') kullanılmalıdır."
+        },
+        {
+          en: "Our running coach won't make we train on the outdoor track if heavy rain falls tomorrow afternoon.",
+          pron: "aur RAning kouç vount meyk vii treyn on di AUTdoor trek if HEvi reyn foolz tıMArou eftırNUUN",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        },
+        {
+          en: "Our running coach won't make us training on the outdoor track if heavy rain falls tomorrow afternoon.",
+          pron: "aur RAning kouç vount meyk as TREYning on di AUTdoor trek if HEvi reyn foolz tıMArou eftırNUUN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('train') gerekir."
+        },
+        {
+          en: "Our running coach won't makes us train on the outdoor track if heavy rain falls tomorrow afternoon.",
+          pron: "aur RAning kouç vount meyks as treyn on di AUTdoor trek if HEvi reyn foolz tıMArou eftırNUUN",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiilinden sonra gelen ana fiil '-s' takısı almaz, yalın ('make') kalmalıdır."
+        }
+      ],
+      expTR: "'If' koşul cümlesiyle gelecekte bir zorunluluk uygulanmayacağını ifade etmek için olumsuz gelecek zaman yapısıyla 'won't make + nesne zamiri (us) + yalın fiil (train)' kalıbı kullanılır.",
+      expEN: "Use 'won't make + object pronoun (us) + base verb (train)' with 'if' to state that an outdoor activity won't be required.",
+      expUA: "Вживайте 'won't make + об'єктний займенник (us) + початкове дієслово (train)' зі сполучником 'if', щоб сказати про відсутність примусу."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Should' İzin Sorusu ve Zıtlık Bağlacı (Should + Özne + let + Kişi + V1)",
+      tr: "Hava biraz bulutlu görünmesine rağmen, küçük kız kardeşimin bahçede bisikletini sürmesine izin vermeli miyim?",
+      ua: "Чи ва́рто мені́ дозво́лити моло́дшій сестрі́ поката́тися на велосипе́ді у дво́рі, хоча́ пого́да вигляда́є тро́хи хма́рною?",
+      uaPron: "çı VARto meNİ dozVOlıtı moLODşiy sestRİ pokaTAtısya na velosıPEdi u dvoRİ, hoÇA poHOda vıhlyaDAye TROhı HMARnoyu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Should I let my younger sister to ride her bicycle in the yard even though the weather looks cloudy?",
+          pron: "şud ay let may YANGır SİStır tuu rayd hör BAYsıkıl in dı yaard İİvın dou dı VEdır luks KLAUdi",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('ride') kullanılmalıdır."
+        },
+        {
+          en: "Should I let my younger sister riding her bicycle in the yard even though the weather looks cloudy?",
+          pron: "şud ay let may YANGır SİStır RAYding hör BAYsıkıl in dı yaard İİvın dou dı VEdır luks KLAUdi",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('ride') gerekir."
+        },
+        {
+          en: "Should I to let my younger sister ride her bicycle in the yard even though the weather looks cloudy?",
+          pron: "şud ay tuu let may YANGır SİStır rayd hör BAYsıkıl in dı yaard İİvın dou dı VEdır luks KLAUdi",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Should' yardımcı fiilinden sonra gelen 'let' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "Should I let my younger sister ride her bicycle in the yard even though the weather looks cloudy?",
+          pron: "şud ay let may YANGır SİStır rayd hör BAYsıkıl in dı yaard İİvın dou dı VEdır luks KLAUdi",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Should I let my younger sister rides her bicycle in the yard even though the weather looks cloudy?",
+          pron: "şud ay let may YANGır SİStır raydz hör BAYsıkıl in dı yaard İİvın dou dı VEdır luks KLAUdi",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('ride') kalır."
+        }
+      ],
+      expTR: "'Even though' zıtlık bağlacıyla birine izin verme konusunda tavsiye sorarken 'Should + özne + let + kişi (my younger sister) + yalın fiil (ride)?' kalıbı kullanılır.",
+      expEN: "Use 'Should + subject + let + person (my younger sister) + base verb (ride)?' with 'even though' to ask for advice on granting permission.",
+      expUA: "Вживайте 'Should + підмет + let + особа (my younger sister) + початкове дієслово (ride)?' зі сполучником 'even though', щоб порадитися щодо дозволу."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Şimdiki Zaman ve Sebep Bağlacı (is making + Kişi + V1)",
+      tr: "Yolcuların vagonlara güvenle binebilmesi için istasyon görevlisi şimdi kalabalığın sarı çizginin gerisinde beklemesini sağlıyor.",
+      ua: "Працівни́к ста́нції за́раз про́сить на́товп зачека́ти за жо́втою лі́нією, щоб пасажи́ри могли́ безпе́чно сі́сти у ваго́ни.",
+      uaPron: "pratsivNIK STANtsiyi ZAraz PROsıt NAtovp zaçeKAtı za JOVtoyu Lİniyeyu, şçob pasaJIrı mohLI bezPEÇno SİStı u vaHOnı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The station worker is making the crowd to wait behind the yellow line now so passengers can board safely.",
+          pron: "dı STEYşın VÖRkır iz MEYking dı kraud tuu veyt biHAYND dı YElou layn nau sou PEsıncırz ken boord SEYFli",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi/grup' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('wait') kullanılmalıdır."
+        },
+        {
+          en: "The station worker making the crowd wait behind the yellow line now so passengers can board safely.",
+          pron: "dı STEYşın VÖRkır MEYking dı kraud veyt biHAYND dı YElou layn nau sou PEsıncırz ken boord SEYFli",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('The station worker') ile 'making' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "The station worker is making the crowd wait behind the yellow line now so passengers can board safely.",
+          pron: "dı STEYşın VÖRkır iz MEYking dı kraud veyt biHAYND dı YElou layn nau sou PEsıncırz ken boord SEYFli",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The station worker is making the crowd waiting behind the yellow line now so passengers can board safely.",
+          pron: "dı STEYşın VÖRkır iz MEYking dı kraud VEYting biHAYND dı YElou layn nau sou PEsıncırz ken boord SEYFli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi/grup' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('wait') gerekir."
+        },
+        {
+          en: "The station worker is making the crowd waited behind the yellow line now so passengers can board safely.",
+          pron: "dı STEYşın VÖRkır iz MEYking dı kraud VEYtıd biHAYND dı YElou layn nau sou PEsıncırz ken boord SEYFli",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi/grup' kalıbından sonra gelen ikinci fiil geçmiş zaman ('waited') olmaz, yalın ('wait') kalır."
+        }
+      ],
+      expTR: "'So' amaç bağlacıyla şu anda ulaşım düzeni için insanların bir kurala uymasının sağlandığını anlatırken Şimdiki Zamanda 'is making + kişi/grup (the crowd) + yalın fiil (wait)' kalıbı kullanılır.",
+      expEN: "Use 'is making + person/group (the crowd) + base verb (wait)' with 'so' to describe an ongoing crowd-safety direction.",
+      expUA: "Вживайте 'is making + особа/група (the crowd) + початкове дієслово (wait)' зі сполучником 'so', щоб описати поточну вимогу безпеки."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 2 (6 - 10 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Geçmiş Zaman İzin Vermeme ve Sebep Bağlacı (didn't let + Kişi + V1)",
+      tr: "Fırtınalı rüzgârlar şiddetli yağmur getirdiği için park görevlisi ziyaretçilerin eski ahşap köprüden geçmesine izin vermedi.",
+      ua: "Оскі́льки штормови́й ві́тер прині́с си́льний дощ, нагляда́ч па́рку не дозво́лив відві́дувачам перехо́дити ста́рий дерев'я́ний міст.",
+      uaPron: "osKİLkı ştormoVIY Vİter prıNİS SILnıy doşç, nahlyaDAÇ PARku ne dozVOlıv vidVIduvaçam pereHOdıtı staRIy derevYAnıy mist",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The park ranger didn't let visitors to cross the old wooden bridge because stormy winds brought heavy rain.",
+          pron: "dı paark REYNcır Dİdınt let Vİzıtırz tuu kros di ould VUdın bric biKOZ STOORmi vindz broot HEvi reyn",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('cross') kullanılmalıdır."
+        },
+        {
+          en: "The park ranger didn't let visitors crossing the old wooden bridge because stormy winds brought heavy rain.",
+          pron: "dı paark REYNcır Dİdınt let Vİzıtırz KROsing di ould VUdın bric biKOZ STOORmi vindz broot HEvi reyn",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('cross') gerekir."
+        },
+        {
+          en: "The park ranger didn't let visitors cross the old wooden bridge because stormy winds brought heavy rain.",
+          pron: "dı paark REYNcır Dİdınt let Vİzıtırz kros di ould VUdın bric biKOZ STOORmi vindz broot HEvi reyn",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The park ranger didn't let visitors crossed the old wooden bridge because stormy winds brought heavy rain.",
+          pron: "dı paark REYNcır Dİdınt let Vİzıtırz krost di ould VUdın bric biKOZ STOORmi vindz broot HEvi reyn",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't let' yapısından sonra gelen ikinci fiil geçmiş zaman ('crossed') olmaz, yalın ('cross') kalır."
+        },
+        {
+          en: "The park ranger wasn't let visitors cross the old wooden bridge because stormy winds brought heavy rain.",
+          pron: "dı paark REYNcır VAzınt let Vİzıtırz kros di ould VUdın bric biKOZ STOORmi vindz broot HEvi reyn",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümlelerini olumsuz yaparken 'wasn't' değil, 'didn't' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla güvenlik gerekçesiyle birine izin verilmediğini anlatırken 'didn't let + kişi (visitors) + yalın fiil (cross)' kalıbı kullanılır.",
+      expEN: "Use 'didn't let + person (visitors) + base verb (cross)' with 'because' to explain why permission was denied.",
+      expUA: "Вживайте 'didn't let + особа (visitors) + початкове дієслово (cross)' зі сполучником 'because', щоб пояснити заборону з міркувань безпеки."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'have to make' Gereklilik Yapısı ve Zaman Bağlacı (have to make + Kişi + V1)",
+      tr: "Yarın şehir merkezi tren istasyonuna gitmeden önce oda arkadaşımın dağınık masasını toparlamasını sağlamak zorundayım.",
+      ua: "Я по́винен зму́сити свого́ сусі́да по кімна́ті прибра́ти захара́щений стіл пе́ред тим, як за́втра піти́ на центра́льний вокза́л.",
+      uaPron: "ya POvınen ZMUsıtı svoHO suSİda po kimNAti prıbRAtı zahaRAşçenıy stil PEred tım, yak ZAVtra piTI na tsenTRALnıy vokZAL",
+      correctIndex: 0,
+      options: [
+        {
+          en: "I have to make my roommate tidy his messy desk before I leave for the downtown train station tomorrow.",
+          pron: "ay hev tuu meyk may RUUMmeyt TAYdi hiz MEsi desk biFOOR ay liiv foor dı DAUNtaun treyn STEYşın tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "I have to make my roommate to tidy his messy desk before I leave for the downtown train station tomorrow.",
+          pron: "ay hev tuu meyk may RUUMmeyt tuu TAYdi hiz MEsi desk biFOOR ay liiv foor dı DAUNtaun treyn STEYşın tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('tidy') kullanılmalıdır."
+        },
+        {
+          en: "I have to make my roommate tidying his messy desk before I leave for the downtown train station tomorrow.",
+          pron: "ay hev tuu meyk may RUUMmeyt TAYdiing hiz MEsi desk biFOOR ay liiv foor dı DAUNtaun treyn STEYşın tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('tidy') gerekir."
+        },
+        {
+          en: "I have make my roommate tidy his messy desk before I leave for the downtown train station tomorrow.",
+          pron: "ay hev meyk may RUUMmeyt TAYdi hiz MEsi desk biFOOR ay liiv foor dı DAUNtaun treyn STEYşın tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zorunluluk bildiren 'have to' kalıbında 'have' fiilinden sonra 'to' mastar edatı mutlaka kullanılmalıdır."
+        },
+        {
+          en: "I have to make my roommate tidied his messy desk before I leave for the downtown train station tomorrow.",
+          pron: "ay hev tuu meyk may RUUMmeyt TAYdiid hiz MEsi desk biFOOR ay liiv foor dı DAUNtaun treyn STEYşın tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('tidied') olmaz, yalın ('tidy') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla birine bir işi yaptırma zorunluluğumuzu anlatırken 'have to make + kişi (my roommate) + yalın fiil (tidy)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'have to make + person (my roommate) + base verb (tidy)' without 'to' when you need someone to complete a chore.",
+      expUA: "Вживайте 'have to make + особа (my roommate) + початкове дієслово (tidy)' без частки 'to', коли потрібно, щоб хтось виконав роботу."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Will' Gelecek Zaman İzin Sorusu ve Zaman Bağlacı (Will + Özne + let + Kişi + V1)",
+      tr: "Akşam yemeğinden sonra ödevlerini bitirdiklerinde çocuklarının mahalle parkında oynamasına izin verecek misin?",
+      ua: "Чи дозво́лиш ти свої́м ді́тям погра́тися в сусі́дньому па́рку, коли́ вони́ закі́нчать дома́шнє завда́ння пі́сля вече́рі?",
+      uaPron: "çı dozVOlış tı svoYİM Dİtyam pohRAtısya v suSİDnyomu PARku, koLI voNI zaKİNçat doMAŞnye zavDANnya PİSlya veÇEri",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Will you let your children to play in the neighborhood park when they finish their homework after dinner?",
+          pron: "vil yuu let yoor ÇİLdrın tuu pley in dı NEYbırhud paark ven dey Fİnış deer HOUMvörk EFtır Dİnır",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('play') kullanılmalıdır."
+        },
+        {
+          en: "Will you let your children playing in the neighborhood park when they finish their homework after dinner?",
+          pron: "vil yuu let yoor ÇİLdrın PLEYing in dı NEYbırhud paark ven dey Fİnış deer HOUMvörk EFtır Dİnır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('play') gerekir."
+        },
+        {
+          en: "Will you lets your children play in the neighborhood park when they finish their homework after dinner?",
+          pron: "vil yuu lets yoor ÇİLdrın pley in dı NEYbırhud paark ven dey Fİnış deer HOUMvörk EFtır Dİnır",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Will' yardımcı fiiliyle soru sorulurken 'let' fiili '-s' takısı almaz, yalın kalır."
+        },
+        {
+          en: "Will you let your children played in the neighborhood park when they finish their homework after dinner?",
+          pron: "vil yuu let yoor ÇİLdrın pleyd in dı NEYbırhud paark ven dey Fİnış deer HOUMvörk EFtır Dİnır",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('played') olmaz, yalın ('play') kalır."
+        },
+        {
+          en: "Will you let your children play in the neighborhood park when they finish their homework after dinner?",
+          pron: "vil yuu let yoor ÇİLdrın pley in dı NEYbırhud paark ven dey Fİnış deer HOUMvörk EFtır Dİnır",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla gelecekte bir şart yerine getirildiğinde izin verilip verilmeyeceğini sorarken 'Will + özne + let + kişi (your children) + yalın fiil (play)?' kalıbı kullanılır.",
+      expEN: "Use 'Will + subject + let + person (your children) + base verb (play)?' with 'when' to ask about future permission.",
+      expUA: "Вживайте 'Will + підмет + let + особа (your children) + початкове дієслово (play)?' зі сполучником 'when', щоб запитати про дозвіл у майбутньому."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'makes' Geniş Zaman Alışkanlık ve Zaman Bağlacı (makes + Kişi + V1)",
+      tr: "Fizyoterapistimiz her sabah herhangi bir antrenmana başlamadan önce tüm sporculara on dakika boyunca kollarını esnettirir.",
+      ua: "Щора́нку наш фізіотерапе́вт зму́шує всіх спортсме́нів розтя́гувати ру́ки де́сять хвили́н пе́ред поча́тком будь-яко́го тренува́ння.",
+      uaPron: "şçoRANku naş fizioteraPEVT ZMUsuye vsih sportsMEniv rozTYAhuvatı RUkı DEsyat hvıLIN PEred poÇATkom bud-yaKOho trenuVANnya",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our physical therapist makes all athletes to stretch their arms for ten minutes before they start any practice.",
+          pron: "aur Fİzıkıl θErıpıst meyks ool Eθliits tuu streç deer aarmz foor ten Mİnıts biFOOR dey staart Eni PREktıs",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('stretch') kullanılmalıdır."
+        },
+        {
+          en: "Our physical therapist makes all athletes stretch their arms for ten minutes before they start any practice.",
+          pron: "aur Fİzıkıl θErıpıst meyks ool Eθliits streç deer aarmz foor ten Mİnıts biFOOR dey staart Eni PREktıs",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our physical therapist make all athletes stretch their arms for ten minutes before they start any practice.",
+          pron: "aur Fİzıkıl θErıpıst meyk ool Eθliits streç deer aarmz foor ten Mİnıts biFOOR dey staart Eni PREktıs",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our physical therapist' tekil özne olduğu için Geniş Zamanda 'make' fiiline '-s' takısı eklenmelidir ('makes')."
+        },
+        {
+          en: "Our physical therapist makes all athletes stretching their arms for ten minutes before they start any practice.",
+          pron: "aur Fİzıkıl θErıpıst meyks ool Eθliits STREçing deer aarmz foor ten Mİnıts biFOOR dey staart Eni PREktıs",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('stretch') gerekir."
+        },
+        {
+          en: "Our physical therapist makes all athletes stretches their arms for ten minutes before they start any practice.",
+          pron: "aur Fİzıkıl θErıpıst meyks ool Eθliits STREçız deer aarmz foor ten Mİnıts biFOOR dey staart Eni PREktıs",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' kalıbından sonra gelen ikinci fiil '-es' takısı almaz, yalın ('stretch') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla düzenli bir antrenman rutinini anlatırken tekil öznelerle 'makes + kişi (all athletes) + yalın fiil (stretch)' kalıbı kullanılır.",
+      expEN: "Use 'makes + person (all athletes) + base verb (stretch)' with 'before' to describe a regular warm-up routine.",
+      expUA: "Вживайте 'makes + особа (all athletes) + початкове дієслово (stretch)' зі сполучником 'before', щоб описати регулярну розминку."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'can let' Yetenek/İmkân Kipi ve Koşul Bağlacı (can let + Kişi + V1)",
+      tr: "Yarın iş arkadaşımla buluşmam gerekirse, kuzenimin öğleden sonraya kadar dizüstü bilgisayarımı ödünç almasına izin verebilirim.",
+      ua: "Я мо́жу дозво́лити своє́му кузе́нові пози́чити мій ноутбу́к до пообі́дньої пори́, якщо́ мені́ за́втра потрі́бно бу́де зу́стрітися з коле́гою.",
+      uaPron: "ya MOju dozVOlıtı svoYEmu kuZEnovi poZIçıtı miy noutBUk do pooBİDnyoyi poRI, yakŞÇO meNİ ZAVtra potRİBno BUde ZUstritısya z koLEhoyu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "I can let my cousin to borrow my laptop until afternoon if I need to meet my coworker tomorrow.",
+          pron: "ay ken let may KAzın tuu BArou may LEPtap anTİL eftırNUUN if ay niid tuu miit may KOUvörkır tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('borrow') kullanılmalıdır."
+        },
+        {
+          en: "I can let my cousin borrowing my laptop until afternoon if I need to meet my coworker tomorrow.",
+          pron: "ay ken let may KAzın BArouing may LEPtap anTİL eftırNUUN if ay niid tuu miit may KOUvörkır tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('borrow') gerekir."
+        },
+        {
+          en: "I can to let my cousin borrow my laptop until afternoon if I need to meet my coworker tomorrow.",
+          pron: "ay ken tuu let may KAzın BArou may LEPtap anTİL eftırNUUN if ay niid tuu miit may KOUvörkır tıMArou",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can' yardımcı fiilinden sonra gelen 'let' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "I can let my cousin borrow my laptop until afternoon if I need to meet my coworker tomorrow.",
+          pron: "ay ken let may KAzın BArou may LEPtap anTİL eftırNUUN if ay niid tuu miit may KOUvörkır tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "I can let my cousin borrows my laptop until afternoon if I need to meet my coworker tomorrow.",
+          pron: "ay ken let may KAzın BArouz may LEPtap anTİL eftırNUUN if ay niid tuu miit may KOUvörkır tıMArou",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('borrow') kalır."
+        }
+      ],
+      expTR: "'If' koşul cümlesiyle birine eşyamızı ödünç alma izni verebileceğimizi ifade ederken 'can let + kişi (my cousin) + yalın fiil (borrow)' kalıbı kullanılır.",
+      expEN: "Use 'can let + person (my cousin) + base verb (borrow)' with 'if' to offer permission to borrow an item.",
+      expUA: "Вживайте 'can let + особа (my cousin) + початкове дієслово (borrow)' зі сполучником 'if', щоб запропонувати дозвіл позичити річ."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 3 (11 - 15 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Geçmiş Alışkanlık ve Zaman Bağlacı (used to let + Kişi + V1)",
+      tr: "Her yaz trenle seyahat ettiğimizde, ebeveynlerimiz kendi pencere kenarı koltuklarımızı seçmemize izin verirdi.",
+      ua: "Коли́ ми щолі́та подорожува́ли по́тягом, батьки́ дозволя́ли нам са́мим обира́ти місця́ бі́ля вікна́.",
+      uaPron: "koLI mı şçoLİta podorojuVAlı POtyahom, batKI dozvoLYAlı nam SAmım obıRAtı misTSYA Bİlya vikNA",
+      correctIndex: 4,
+      options: [
+        {
+          en: "When we traveled by train every summer, our parents used to let us to choose our own window seats.",
+          pron: "ven vii TREvıld bay treyn EVri SAmır, aur PErınts yuust tuu let as tuu çuuz aur oun VİNdou siits",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('choose') kullanılmalıdır."
+        },
+        {
+          en: "When we traveled by train every summer, our parents used to let us choosing our own window seats.",
+          pron: "ven vii TREvıld bay treyn EVri SAmır, aur PErınts yuust tuu let as ÇUUzing aur oun VİNdou siits",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('choose') gerekir."
+        },
+        {
+          en: "When we traveled by train every summer, our parents used to let we choose our own window seats.",
+          pron: "ven vii TREvıld bay treyn EVri SAmır, aur PErınts yuust tuu let vii çuuz aur oun VİNdou siits",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        },
+        {
+          en: "When we traveled by train every summer, our parents used to let us chose our own window seats.",
+          pron: "ven vii TREvıld bay treyn EVri SAmır, aur PErınts yuust tuu let as çouz aur oun VİNdou siits",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra fiilin geçmiş zaman hâli ('chose') değil, yalın hâli ('choose') kullanılır."
+        },
+        {
+          en: "When we traveled by train every summer, our parents used to let us choose our own window seats.",
+          pron: "ven vii TREvıld bay treyn EVri SAmır, aur PErınts yuust tuu let as çuuz aur oun VİNdou siits",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişteki bir alışkanlık kapsamında verilen izni anlatırken 'used to let + nesne zamiri (us) + yalın fiil (choose)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'used to let + object pronoun (us) + base verb (choose)' without 'to' to describe recurring past permission.",
+      expUA: "Вживайте 'used to let + об'єктний займенник (us) + початкове дієслово (choose)' без частки 'to', щоб описати регулярний дозвіл у минулому."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Geniş Zaman ve Sebep Bağlacı (doesn't make + Kişi + V1)",
+      tr: "Yüzme eğitmenimiz önce daha fazla özgüvene ihtiyaç duydukları için yeni başlayanları derin havuza atlamaya zorlamaz.",
+      ua: "Наш інсту́ктор із пла́вання не зму́шує початкі́вців стриба́ти в глибо́кий басе́йн, тому́ що споча́тку їм потрі́бно бі́льше впе́вненості.",
+      uaPron: "naş inSTRUKtor iz PLAvannya ne ZMUşuye poçatKIVtsiv strıBAtı v hlıBOkıy baSEYN, toMU şço spoÇATku yim potRİBno BİLşe VPEvnenosti",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our swimming instructor doesn't make beginners to dive into the deep pool because they need more confidence first.",
+          pron: "aur SVİming inSTRAktır DAzınt meyk biGİnırz tuu dayv İNtuu dı diip puul biKOZ dey niid moor KANfıdıns först",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('dive') kullanılmalıdır."
+        },
+        {
+          en: "Our swimming instructor doesn't make beginners dive into the deep pool because they need more confidence first.",
+          pron: "aur SVİming inSTRAktır DAzınt meyk biGİnırz dayv İNtuu dı diip puul biKOZ dey niid moor KANfıdıns först",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our swimming instructor doesn't makes beginners dive into the deep pool because they need more confidence first.",
+          pron: "aur SVİming inSTRAktır DAzınt meyks biGİnırz dayv İNtuu dı diip puul biKOZ dey niid moor KANfıdıns först",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'doesn't' yardımcı fiili varken 'make' fiili '-s' takısı almaz, yalın ('make') kalmalıdır."
+        },
+        {
+          en: "Our swimming instructor doesn't make beginners diving into the deep pool because they need more confidence first.",
+          pron: "aur SVİming inSTRAktır DAzınt meyk biGİnırz DAYving İNtuu dı diip puul biKOZ dey niid moor KANfıdıns först",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('dive') gerekir."
+        },
+        {
+          en: "Our swimming instructor don't make beginners dive into the deep pool because they need more confidence first.",
+          pron: "aur SVİming inSTRAktır dount meyk biGİnırz dayv İNtuu dı diip puul biKOZ dey niid moor KANfıdıns först",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our swimming instructor' tekil özne olduğu için olumsuz geniş zamanda 'don't' değil, 'doesn't' kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla bir eğitmen veya liderin insanları zorlamadığını ifade ederken tekil öznelerle 'doesn't make + kişi (beginners) + yalın fiil (dive)' kalıbı kullanılır.",
+      expEN: "Use 'doesn't make + person (beginners) + base verb (dive)' with 'because' to state that someone avoids forcing others.",
+      expUA: "Вживайте 'doesn't make + особа (beginners) + початкове дієслово (dive)' зі сполучником 'because', щоб сказати про відсутність примусу."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Cansız Özneli Etki ve Zaman Bağlacı (made + Kişi + V1)",
+      tr: "Dik dağ patikası, üç saat yürüdükten sonra doğa yürüyüşçülerinin berrak nehrin yakınında dinlenmesine neden oldu.",
+      ua: "Крута́ гірська́ сте́жка зму́сила ту́ристів відпочи́ти бі́ля прозо́рої рі́чки пі́сля того́, як вони́ йшли́ три годи́ни.",
+      uaPron: "kruTA hirsKA STEJka ZMUşıla TUristiv vidpoÇItı Bİlya proZOroyi RİÇkı PİSlya TOho, yak voNI yşLI trı hoDInı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The steep mountain trail made the hikers to rest near the clear river after they walked for three hours.",
+          pron: "dı stiip MAUNtın treyl meyd dı HAYkırz tuu rest niır dı kliır Rİvır EFtır dey vookt foor θrii AUırz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('rest') kullanılmalıdır."
+        },
+        {
+          en: "The steep mountain trail made the hikers resting near the clear river after they walked for three hours.",
+          pron: "dı stiip MAUNtın treyl meyd dı HAYkırz RESting niır dı kliır Rİvır EFtır dey vookt foor θrii AUırz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('rest') gerekir."
+        },
+        {
+          en: "The steep mountain trail made the hikers rested near the clear river after they walked for three hours.",
+          pron: "dı stiip MAUNtın treyl meyd dı HAYkırz REStıd niır dı kliır Rİvır EFtır dey vookt foor θrii AUırz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ana fiil ('made') geçmiş zamanda olduğu için kişiden sonraki fiil geçmiş zaman ('rested') olmaz, yalın ('rest') kalır."
+        },
+        {
+          en: "The steep mountain trail made the hikers rest near the clear river after they walked for three hours.",
+          pron: "dı stiip MAUNtın treyl meyd dı HAYkırz rest niır dı kliır Rİvır EFtır dey vookt foor θrii AUırz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The steep mountain trail maked the hikers rest near the clear river after they walked for three hours.",
+          pron: "dı stiip MAUNtın treyl meykt dı HAYkırz rest niır dı kliır Rİvır EFtır dey vookt foor θrii AUırz",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'made' olarak çekimlenir."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla fiziksel bir koşulun insanları bir davranışa yönlendirdiğini anlatırken 'made + kişi (the hikers) + yalın fiil (rest)' kalıbı kullanılır.",
+      expEN: "Use 'made + person (the hikers) + base verb (rest)' with 'after' when a physical condition causes people to take a break.",
+      expUA: "Вживайте 'made + особа (the hikers) + початкове дієслово (rest)' зі сполучником 'after', коли умови змушують людей зупинитися на відпочинок."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'might let' İhtimal Kipi ve 1. Tip Koşul (might let + Kişi + V1)",
+      tr: "Yağmur şiddetlenirse, güler yüzlü dükkân sahibi bisikletçilerin bisikletlerini avlunun içine park etmesine izin verebilir.",
+      ua: "Приві́тний вла́сник крамни́ці, можли́во, дозво́лить велосипеди́стам припаркува́ти велосипе́ди у дво́рі, якщо́ дощ посили́ться.",
+      uaPron: "prıVİTniy VLASnık kramNItsi, mojLIvo, dozVOlıt velosıpeDIstam prıparkuVAtı velosıPEdı u dvoRİ, yakŞÇO doşç poSIlıtsya",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The friendly shop owner might let cyclists park their bikes inside the courtyard if the rain gets heavier.",
+          pron: "dı FRENDli şap OUnır mayt let SAYklısts paark deer bayks inSAYD dı KOORTyaard if dı reyn gets HEviır",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The friendly shop owner might let cyclists to park their bikes inside the courtyard if the rain gets heavier.",
+          pron: "dı FRENDli şap OUnır mayt let SAYklısts tuu paark deer bayks inSAYD dı KOORTyaard if dı reyn gets HEviır",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('park') kullanılmalıdır."
+        },
+        {
+          en: "The friendly shop owner might let cyclists parking their bikes inside the courtyard if the rain gets heavier.",
+          pron: "dı FRENDli şap OUnır mayt let SAYklısts PAARking deer bayks inSAYD dı KOORTyaard if dı reyn gets HEviır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('park') gerekir."
+        },
+        {
+          en: "The friendly shop owner might lets cyclists park their bikes inside the courtyard if the rain gets heavier.",
+          pron: "dı FRENDli şap OUnır mayt lets SAYklısts paark deer bayks inSAYD dı KOORTyaard if dı reyn gets HEviır",
+          tag: "Modal Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'might' yardımcı fiilinden sonra gelen 'let' fiili '-s' takısı almaz, yalın kalmalıdır."
+        },
+        {
+          en: "The friendly shop owner might let cyclists parked their bikes inside the courtyard if the rain gets heavier.",
+          pron: "dı FRENDli şap OUnır mayt let SAYklısts paarkt deer bayks inSAYD dı KOORTyaard if dı reyn gets HEviır",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('parked') olmaz, yalın ('park') kalır."
+        }
+      ],
+      expTR: "'If' koşul cümlesiyle birlikte gelecekteki bir izin olasılığını ifade ederken 'might let + kişi (cyclists) + yalın fiil (park)' kalıbı kullanılır.",
+      expEN: "Use 'might let + person (cyclists) + base verb (park)' with 'if' to express a possible permission in bad weather.",
+      expUA: "Вживайте 'might let + особа (cyclists) + початкове дієслово (park)' зі сполучником 'if', щоб висловити ймовірний дозвіл у негоду."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Why did' Geçmiş Zaman Sorusu ve Zaman Bağlacı (Why did + Özne + make + Kişi + V1)",
+      tr: "Havalimanı personeli ana güvenlik kapısına girmeden önce yolculara neden su şişelerini boşalttırdı?",
+      ua: "Чому́ працівники́ аеропо́рту зму́сили пасажи́рів спорожни́ти пляшки́ з водо́ю пе́ред вхо́дом до головно́го пункту о́гляду?",
+      uaPron: "çoMU pratsivnıKI aeroPORtu ZMUsılı pasaJIriv sporojNItı plyaşKI z voDOyu PEred VHOdom do holovNOho PUNktu OHlyadu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Why did the airport staff made travelers empty their water bottles before they entered the main security gate?",
+          pron: "vay did di EERpoort stef meyd TREvılırz EMPti deer VOtır BAtılz biFOOR dey ENtırd dı meyn sıKYUUrıti geyt",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'made' olmaz, yalın ('make') kalmalıdır."
+        },
+        {
+          en: "Why did the airport staff make travelers to empty their water bottles before they entered the main security gate?",
+          pron: "vay did di EERpoort stef meyk TREvılırz tuu EMPti deer VOtır BAtılz biFOOR dey ENtırd dı meyn sıKYUUrıti geyt",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('empty') kullanılmalıdır."
+        },
+        {
+          en: "Why did the airport staff make travelers empty their water bottles before they entered the main security gate?",
+          pron: "vay did di EERpoort stef meyk TREvılırz EMPti deer VOtır BAtılz biFOOR dey ENtırd dı meyn sıKYUUrıti geyt",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Why did the airport staff make travelers emptying their water bottles before they entered the main security gate?",
+          pron: "vay did di EERpoort stef meyk TREvılırz EMPtiing deer VOtır BAtılz biFOOR dey ENtırd dı meyn sıKYUUrıti geyt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('empty') gerekir."
+        },
+        {
+          en: "Why were the airport staff make travelers empty their water bottles before they entered the main security gate?",
+          pron: "vay vör di EERpoort stef meyk TREvılırz EMPti deer VOtır BAtılz biFOOR dey ENtırd dı meyn sıKYUUrıti geyt",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'were' değil, 'did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla geçmişte bir güvenlik kuralının neden uygulatıldığını sorarken 'Why did + özne + make + kişi (travelers) + yalın fiil (empty)?' kalıbı kullanılır.",
+      expEN: "Use 'Why did + subject + make + person (travelers) + base verb (empty)?' with 'before' to ask about a past security requirement.",
+      expUA: "Вживайте 'Why did + підмет + make + особа (travelers) + початкове дієслово (empty)?' зі сполучником 'before', щоб запитати про минулу вимогу безпеки."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 4 (16 - 20 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'had better let' Tavsiye Yapısı ve 'while' Zaman Bağlacı (had better let + Kişi + V1)",
+      tr: "Antrenör bir sonraki alıştırmayı açıklarken takım arkadaşlarının kısaca dinlenmesine izin versen iyi olur.",
+      ua: "Тобі́ кра́ще дозво́лити това́ришам по кома́нді тро́хи відпочи́ти, по́ки тре́нер поясню́є насту́пну впра́ву.",
+      uaPron: "toBİ KRAşçe dozVOlıtı toVArişam po koMANdi TROhı vidpoÇItı, POkı TREner poYASnyuye naSTUPnu VPRAvu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "You had better let your teammates to rest briefly while the coach explains the next drill.",
+          pron: "yuu hed BEtır let yoor TİİMmeyts tuu rest BRİİfli vayl dı kouç iksPLEYNZ dı nekst dril",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('rest') kullanılmalıdır."
+        },
+        {
+          en: "You had better let your teammates resting briefly while the coach explains the next drill.",
+          pron: "yuu hed BEtır let yoor TİİMmeyts RESting BRİİfli vayl dı kouç iksPLEYNZ dı nekst dril",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('rest') gerekir."
+        },
+        {
+          en: "You had better let your teammates rest briefly while the coach explains the next drill.",
+          pron: "yuu hed BEtır let yoor TİİMmeyts rest BRİİfli vayl dı kouç iksPLEYNZ dı nekst dril",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "You had better to let your teammates rest briefly while the coach explains the next drill.",
+          pron: "yuu hed BEtır tuu let yoor TİİMmeyts rest BRİİfli vayl dı kouç iksPLEYNZ dı nekst dril",
+          tag: "Kip Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had better' kalıbından sonra gelen 'let' fiilinin önüne 'to' mastar edatı getirilmez."
+        },
+        {
+          en: "You had better let your teammates rested briefly while the coach explains the next drill.",
+          pron: "yuu hed BEtır let yoor TİİMmeyts REStıd BRİİfli vayl dı kouç iksPLEYNZ dı nekst dril",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('rested') olmaz, yalın ('rest') kalır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla antrenman sırasında takım arkadaşlarına dinlenme izni verilmesini önerirken 'had better let + kişi (your teammates) + yalın fiil (rest)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'had better let + person (your teammates) + base verb (rest)' without 'to' to advise giving teammates a short break.",
+      expUA: "Вживайте 'had better let + особа (your teammates) + початкове дієслово (rest)' без частки 'to', щоб порадити дати команді перепочити."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Şimdiki Zaman İzin Verme ve Sebep Bağlacı (is letting + Kişi + V1)",
+      tr: "Hava sıcak olduğu için komşumuz yeğeninin arka bahçede gitar çalışmasına izin veriyor.",
+      ua: "Оскі́льки пого́да те́пла, на́ша сусі́дка дозволя́є своє́му племі́нникові погра́ти на гіта́рі на за́дньому дво́рі.",
+      uaPron: "osKİLkı poHOda TEPla, NAşa suSİDka dozvoLYAye svoYEmu pleMİNnıkovi pohRAtı na hiTAri na ZADnyomu dvoRİ",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our neighbor is letting her nephew practice the guitar in the backyard because the weather is warm.",
+          pron: "aur NEYbır iz LEting hör NEFyuu PREktıs dı gıTAAR in dı BEKyaard biKOZ dı VEdır iz voorm",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our neighbor is letting her nephew to practice the guitar in the backyard because the weather is warm.",
+          pron: "aur NEYbır iz LEting hör NEFyuu tuu PREktıs dı gıTAAR in dı BEKyaard biKOZ dı VEdır iz voorm",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('practice') kullanılmalıdır."
+        },
+        {
+          en: "Our neighbor letting her nephew practice the guitar in the backyard because the weather is warm.",
+          pron: "aur NEYbır LEting hör NEFyuu PREktıs dı gıTAAR in dı BEKyaard biKOZ dı VEdır iz voorm",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('Our neighbor') ile 'letting' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "Our neighbor is letting her nephew practicing the guitar in the backyard because the weather is warm.",
+          pron: "aur NEYbır iz LEting hör NEFyuu PREktısing dı gıTAAR in dı BEKyaard biKOZ dı VEdır iz voorm",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('practice') gerekir."
+        },
+        {
+          en: "Our neighbor is letting her nephew practices the guitar in the backyard because the weather is warm.",
+          pron: "aur NEYbır iz LEting hör NEFyuu PREktısız dı gıTAAR in dı BEKyaard biKOZ dı VEdır iz voorm",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('practice') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla şu anda birine izin verildiğini anlatırken Şimdiki Zamanda 'is letting + kişi (her nephew) + yalın fiil (practice)' kalıbı kullanılır.",
+      expEN: "Use 'is letting + person (her nephew) + base verb (practice)' with 'because' to describe ongoing permission.",
+      expUA: "Вживайте 'is letting + особа (her nephew) + початкове дієслово (practice)' зі сполучником 'because', щоб описати поточний дозвіл."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Geniş Zaman ve 'unless' Koşul Bağlacı (don't make + Kişi + V1)",
+      tr: "Acil bir durum aniden ortaya çıkmadıkça, iyi arkadaşlar hafta sonu planlarını değiştirmeni zorunlu tutmaz.",
+      ua: "До́брі дру́зі не зму́шують тебе́ змі́нювати пла́ни на вихідні́, якщо́ ра́птом не ви́никне терміно́ва ситуа́ція.",
+      uaPron: "DObri DRUzi ne ZMUşuyut teBE ZMİnyuvatı PLAnı na vıhidNİ, yakŞÇO RAPtom ne VInıkne termiNOva sıtuAtsiya",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Good friends don't make you to change your weekend plans unless an urgent situation suddenly happens.",
+          pron: "gud frendz dount meyk yuu tuu çeync yoor VİİKend plenz anLES en ÖRcınt sıçuEYşın SAdınli HEpınz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('change') kullanılmalıdır."
+        },
+        {
+          en: "Good friends don't make you changing your weekend plans unless an urgent situation suddenly happens.",
+          pron: "gud frendz dount meyk yuu ÇEYNcıng yoor VİİKend plenz anLES en ÖRcınt sıçuEYşın SAdınli HEpınz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('change') gerekir."
+        },
+        {
+          en: "Good friends doesn't make you change your weekend plans unless an urgent situation suddenly happens.",
+          pron: "gud frendz DAzınt meyk yuu çeync yoor VİİKend plenz anLES en ÖRcınt sıçuEYşın SAdınli HEpınz",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Good friends' çoğul özne olduğu için olumsuz geniş zamanda 'doesn't' değil, 'don't' kullanılır."
+        },
+        {
+          en: "Good friends don't make you changed your weekend plans unless an urgent situation suddenly happens.",
+          pron: "gud frendz dount meyk yuu çeynct yoor VİİKend plenz anLES en ÖRcınt sıçuEYşın SAdınli HEpınz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('changed') olmaz, yalın ('change') kalır."
+        },
+        {
+          en: "Good friends don't make you change your weekend plans unless an urgent situation suddenly happens.",
+          pron: "gud frendz dount meyk yuu çeync yoor VİİKend plenz anLES en ÖRcınt sıçuEYşın SAdınli HEpınz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Unless' (-medikçe / -madıkça) koşul bağlacıyla dostluk ilişkilerinde baskı kurulmadığını ifade ederken 'don't make + kişi (you) + yalın fiil (change)' kalıbı kullanılır.",
+      expEN: "Use 'don't make + person (you) + base verb (change)' with 'unless' to describe healthy boundaries in friendships.",
+      expUA: "Вживайте 'don't make + особа (you) + початкове дієслово (change)' зі сполучником 'unless', щоб описати відсутність тиску у дружбі."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Can you make' Rica Sorusu ve Zaman Bağlacı (Can + Özne + make + Kişi + V1)",
+      tr: "Dağ kampına doğru yola çıkmadan önce şoförün lastik basıncını kontrol etmesini sağlayabilir misin?",
+      ua: "Чи мо́жеш ти попроси́ти воді́я переві́рити тиск у ши́нах пе́ред тим, як ми виру́шимо в гірськи́й та́бір?",
+      uaPron: "çı MOjeş tı poproSItı voDİya pereVİrıtı tisk u ŞInah PEred tım, yak mı vıRUşımo v hirsKIY TAbir",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Can you make the driver to check the tire pressure before we leave for the mountain camp?",
+          pron: "ken yuu meyk dı DRAYvır tuu çek dı TAYır PREşır biFOOR vii liiv foor dı MAUNtın kemp",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('check') kullanılmalıdır."
+        },
+        {
+          en: "Can you make the driver check the tire pressure before we leave for the mountain camp?",
+          pron: "ken yuu meyk dı DRAYvır çek dı TAYır PREşır biFOOR vii liiv foor dı MAUNtın kemp",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Can you make the driver checking the tire pressure before we leave for the mountain camp?",
+          pron: "ken yuu meyk dı DRAYvır ÇEking dı TAYır PREşır biFOOR vii liiv foor dı MAUNtın kemp",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('check') gerekir."
+        },
+        {
+          en: "Can you to make the driver check the tire pressure before we leave for the mountain camp?",
+          pron: "ken yuu tuu meyk dı DRAYvır çek dı TAYır PREşır biFOOR vii liiv foor dı MAUNtın kemp",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Can' yardımcı fiilinden sonra gelen 'make' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "Can you make the driver checks the tire pressure before we leave for the mountain camp?",
+          pron: "ken yuu meyk dı DRAYvır çeks dı TAYır PREşır biFOOR vii liiv foor dı MAUNtın kemp",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('check') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla bir yolculuk öncesinde sorumlunun gerekli kontrolü yapmasını rica ederken 'Can + özne + make + kişi (the driver) + yalın fiil (check)?' kalıbı kullanılır.",
+      expEN: "Use 'Can + subject + make + person (the driver) + base verb (check)?' with 'before' to request a pre-trip safety check.",
+      expUA: "Вживайте 'Can + підмет + make + особа (the driver) + початкове дієслово (check)?' зі сполучником 'before', щоб попросити про перевірку перед поїздкою."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Although' Zıtlık Bağlacı ve Durum Etkisi (made + Kişi + V1)",
+      tr: "Sabah trafiği daha hızlı yürümemize neden olmasına rağmen, feribot terminaline yine de zamanında ulaştık.",
+      ua: "Хоча́ ра́нковий за́тор зму́сив нас іти́ шви́дше, ми все одно́ діста́лися поромно́го терміна́лу вча́сно.",
+      uaPron: "hoÇA RANkovıy ZAtor ZMUsıv nas iTI ŞVIDşe, mı vse odNO disTAlısya poromNOho termiNAlu VÇASno",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Although the morning traffic made us to walk faster, we still reached the ferry terminal on time.",
+          pron: "oolDOU dı MOORning TREfik meyd as tuu vook FEStır, vii stil riiçt dı FEri TÖRmınıl on taym",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('walk') kullanılmalıdır."
+        },
+        {
+          en: "Although the morning traffic made us walking faster, we still reached the ferry terminal on time.",
+          pron: "oolDOU dı MOORning TREfik meyd as VOOking FEStır, vii stil riiçt dı FEri TÖRmınıl on taym",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('walk') gerekir."
+        },
+        {
+          en: "Although the morning traffic made we walk faster, we still reached the ferry terminal on time.",
+          pron: "oolDOU dı MOORning TREfik meyd vii vook FEStır, vii stil riiçt dı FEri TÖRmınıl on taym",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        },
+        {
+          en: "Although the morning traffic made us walk faster, we still reached the ferry terminal on time.",
+          pron: "oolDOU dı MOORning TREfik meyd as vook FEStır, vii stil riiçt dı FEri TÖRmınıl on taym",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Although the morning traffic made us walked faster, we still reached the ferry terminal on time.",
+          pron: "oolDOU dı MOORning TREfik meyd as vookt FEStır, vii stil riiçt dı FEri TÖRmınıl on taym",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ana fiil ('made') geçmiş zamanda olduğu için kişiden sonraki fiil geçmiş zaman ('walked') olmaz, yalın ('walk') kalır."
+        }
+      ],
+      expTR: "'Although' (-e rağmen) zıtlık bağlacıyla bir durumun insanları belirli bir davranışa mecbur bıraktığını anlatırken 'made + nesne zamiri (us) + yalın fiil (walk)' kalıbı kullanılır.",
+      expEN: "Use 'made + object pronoun (us) + base verb (walk)' with 'Although' when traffic conditions force people to hurry.",
+      expUA: "Вживайте 'made + об'єктний займенник (us) + початкове дієслово (walk)' зі сполучником 'Although', коли обставини змушують поквапитися."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 5 (21 - 25 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Geçmiş Zorunluluk ve Sebep Bağlacı (had to make + Kişi + V1)",
+      tr: "Feribot on dakika içinde kalkacağı için tur rehberi herkesin iskeleye doğru hızlıca yürümesini sağlamak zorunda kaldı.",
+      ua: "Оскі́льки поро́м відправля́вся че́рез де́сять хвили́н, екскурсово́д му́сив зму́сити всіх шви́дко йти до прича́лу.",
+      uaPron: "osKİLkı poROM vidpravLYAVsya ÇErez DEsyat hvıLIN, ekskursoVOD MUsıv ZMUsıtı vsih ŞVIDko ytı do prıÇAlu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Because the ferry was leaving in ten minutes, the tour guide had to make everyone walk quickly toward the dock.",
+          pron: "biKOZ dı FEri vaz Lİİving in ten Mİnıts, dı tuur gayd hed tuu meyk EVrivan vook KVİKli toord dı dak",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Because the ferry was leaving in ten minutes, the tour guide had to make everyone to walk quickly toward the dock.",
+          pron: "biKOZ dı FEri vaz Lİİving in ten Mİnıts, dı tuur gayd hed tuu meyk EVrivan tuu vook KVİKli toord dı dak",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('walk') kullanılmalıdır."
+        },
+        {
+          en: "Because the ferry was leaving in ten minutes, the tour guide had to make everyone walking quickly toward the dock.",
+          pron: "biKOZ dı FEri vaz Lİİving in ten Mİnıts, dı tuur gayd hed tuu meyk EVrivan VOOking KVİKli toord dı dak",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('walk') gerekir."
+        },
+        {
+          en: "Because the ferry was leaving in ten minutes, the tour guide had make everyone walk quickly toward the dock.",
+          pron: "biKOZ dı FEri vaz Lİİving in ten Mİnıts, dı tuur gayd hed meyk EVrivan vook KVİKli toord dı dak",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zorunluluk bildiren 'had to' kalıbında 'had' fiilinden sonra 'to' mastar edatı mutlaka kullanılmalıdır."
+        },
+        {
+          en: "Because the ferry was leaving in ten minutes, the tour guide had to make everyone walked quickly toward the dock.",
+          pron: "biKOZ dı FEri vaz Lİİving in ten Mİnıts, dı tuur gayd hed tuu meyk EVrivan vookt KVİKli toord dı dak",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('walked') olmaz, yalın ('walk') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte bir grubu hızlı hareket etmeye yönlendirme zorunluluğunu anlatırken 'had to make + kişi (everyone) + yalın fiil (walk)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'had to make + person (everyone) + base verb (walk)' without 'to' when a tight schedule forces a group to hurry.",
+      expUA: "Вживайте 'had to make + особа (everyone) + початкове дієслово (walk)' без частки 'to', коли брак часу змушує групу поквапитися."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'never lets' Geniş Zaman Kuralı ve 'until' Bağlacı (never lets + Kişi + V1)",
+      tr: "Dikkatli sürüş eğitmenimiz, temel park etmeyi öğrenene kadar yeni öğrencilerin işlek otoyolda araba kullanmasına asla izin vermez.",
+      ua: "Наш ува́жний інсту́ктор із воді́ння ніко́ли не дозволя́є нови́м у́чням ї́здити жва́вим шосе́, по́ки вони́ не опану́ють ба́зове паркува́ння.",
+      uaPron: "naş uVAJnıy inSTRUKtor iz voDİNnya niKOlı ne dozvoLYAye noVIM UÇnyam YİZdıtı JVAvım şoSE, POkı voNI ne opaNUyut BAzove parkuVANnya",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our careful driving instructor never lets new students to drive on the busy highway until they master basic parking.",
+          pron: "aur KEERfıl DRAYving inSTRAktır NEvır lets nyuu STYUUdınts tuu drayv on dı Bİzi HAYvey anTİL dey MEStır BEYsik PAARking",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'lets + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('drive') kullanılmalıdır."
+        },
+        {
+          en: "Our careful driving instructor never let new students drive on the busy highway until they master basic parking.",
+          pron: "aur KEERfıl DRAYving inSTRAktır NEvır let nyuu STYUUdınts drayv on dı Bİzi HAYvey anTİL dey MEStır BEYsik PAARking",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our careful driving instructor' tekil özne olduğu için Geniş Zamanda 'let' fiili '-s' takısı almalıdır ('lets')."
+        },
+        {
+          en: "Our careful driving instructor never lets new students driving on the busy highway until they master basic parking.",
+          pron: "aur KEERfıl DRAYving inSTRAktır NEvır lets nyuu STYUUdınts DRAYving on dı Bİzi HAYvey anTİL dey MEStır BEYsik PAARking",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'lets + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('drive') gerekir."
+        },
+        {
+          en: "Our careful driving instructor never lets new students drive on the busy highway until they master basic parking.",
+          pron: "aur KEERfıl DRAYving inSTRAktır NEvır lets nyuu STYUUdınts drayv on dı Bİzi HAYvey anTİL dey MEStır BEYsik PAARking",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our careful driving instructor doesn't never let new students drive on the busy highway until they master basic parking.",
+          pron: "aur KEERfıl DRAYving inSTRAktır DAzınt NEvır let nyuu STYUUdınts drayv on dı Bİzi HAYvey anTİL dey MEStır BEYsik PAARking",
+          tag: "Çift Olumsuzluk Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'never' zaten olumsuz anlam taşıdığı için aynı cümlede tekrar 'doesn't' yardımcı fiili kullanılmaz."
+        }
+      ],
+      expTR: "'Until' (-e kadar) zaman bağlacıyla güvenlik aşamaları tamamlanmadan izin verilmediğini anlatırken 'never lets + kişi (new students) + yalın fiil (drive)' kalıbı kullanılır.",
+      expEN: "Use 'never lets + person (new students) + base verb (drive)' with 'until' to state a safety rule for new drivers.",
+      expUA: "Вживайте 'never lets + особа (new students) + початкове дієслово (drive)' зі сполучником 'until', щоб описати правило безпеки під час навчання."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Geniş Zaman Sorusu ve 'when' Bağlacı (Does + Özne + make + Kişi + V1)",
+      tr: "Biri sabah antrenmanına geç kaldığında basketbol antrenörünüz tüm takıma fazladan tur koşturur mu?",
+      ua: "Чи зму́шує ваш баскетбо́льний тре́нер усю́ кома́нду бі́гти додатко́ві ко́ла, коли́ хтось запі́знюється на ра́нкове тренува́ння?",
+      uaPron: "çı ZMUşuye vaş basketBOLnıy TREner uSYU koMANdu BİHtı dodatKOvi KOla, koLI htos zaPİZnyuyetsya na RANkove trenuVANnya",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Does your basketball coach make the whole team to run extra laps when someone arrives late for morning practice?",
+          pron: "daz yoor BESkıtbool kouç meyk dı houl tiim tuu ran EKstrı leps ven SAMvan ıRAYVZ leyt foor MOORning PREktıs",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi/grup' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('run') kullanılmalıdır."
+        },
+        {
+          en: "Does your basketball coach make the whole team run extra laps when someone arrives late for morning practice?",
+          pron: "daz yoor BESkıtbool kouç meyk dı houl tiim ran EKstrı leps ven SAMvan ıRAYVZ leyt foor MOORning PREktıs",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Does your basketball coach makes the whole team run extra laps when someone arrives late for morning practice?",
+          pron: "daz yoor BESkıtbool kouç meyks dı houl tiim ran EKstrı leps ven SAMvan ıRAYVZ leyt foor MOORning PREktıs",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'Does' yardımcı fiili varken 'make' fiili '-s' takısı almaz, yalın ('make') kalır."
+        },
+        {
+          en: "Does your basketball coach make the whole team running extra laps when someone arrives late for morning practice?",
+          pron: "daz yoor BESkıtbool kouç meyk dı houl tiim RAning EKstrı leps ven SAMvan ıRAYVZ leyt foor MOORning PREktıs",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi/grup' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('run') gerekir."
+        },
+        {
+          en: "Is your basketball coach make the whole team run extra laps when someone arrives late for morning practice?",
+          pron: "iz yoor BESkıtbool kouç meyk dı houl tiim ran EKstrı leps ven SAMvan ıRAYVZ leyt foor MOORning PREktıs",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda fiil cümleleriyle soru sorarken 'Is' değil, 'Does' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla bir takım kuralını sorgularken 'Does + tekil özne + make + kişi/grup (the whole team) + yalın fiil (run)?' kalıbı kullanılır.",
+      expEN: "Use 'Does + singular subject + make + group (the whole team) + base verb (run)?' with 'when' to ask about a team rule.",
+      expUA: "Вживайте 'Does + підмет в однині + make + група (the whole team) + початкове дієслово (run)?' зі сполучником 'when', щоб запитати про командне правило."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 2. Tip Koşul ve 'would let' Yapısı (If + Past Simple, would let + Kişi + V1)",
+      tr: "Sonrasında mutfağı temizlemeye söz verseydik, ağabeyim okul gezisi için kurabiye pişirmemize izin verirdi.",
+      ua: "Якби́ ми пообіця́ли прибра́ти ку́хню пі́сля цьо́го, мій ста́рший брат дозво́лив би нам спекти́ пе́чиво для шкільно́ї пої́здки.",
+      uaPron: "yakBI mı poobiTSYAlı prıbRAtı KUHnyu PİSlya TSYOho, miy STARşıy brat dozVOlıv bı nam spekTI PEçıvo dlya şkilNOyi poYİZDkı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "If we promised to clean the kitchen afterward, my older brother would let us to bake cookies for the school trip.",
+          pron: "if vii PRAmıst tuu kliin dı Kİçın EFtırvırd, may OULdır BRAdır vud let as tuu beyk KUkiz foor dı skuul trip",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('bake') kullanılmalıdır."
+        },
+        {
+          en: "If we promised to clean the kitchen afterward, my older brother would let us baking cookies for the school trip.",
+          pron: "if vii PRAmıst tuu kliin dı Kİçın EFtırvırd, may OULdır BRAdır vud let as BEYking KUkiz foor dı skuul trip",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('bake') gerekir."
+        },
+        {
+          en: "If we promised to clean the kitchen afterward, my older brother would let we bake cookies for the school trip.",
+          pron: "if vii PRAmıst tuu kliin dı Kİçın EFtırvırd, may OULdır BRAdır vud let vii beyk KUkiz foor dı skuul trip",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        },
+        {
+          en: "If we promised to clean the kitchen afterward, my older brother would let us baked cookies for the school trip.",
+          pron: "if vii PRAmıst tuu kliin dı Kİçın EFtırvırd, may OULdır BRAdır vud let as beykt KUkiz foor dı skuul trip",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('baked') olmaz, yalın ('bake') kalır."
+        },
+        {
+          en: "If we promised to clean the kitchen afterward, my older brother would let us bake cookies for the school trip.",
+          pron: "if vii PRAmıst tuu kliin dı Kİçın EFtırvırd, may OULdır BRAdır vud let as beyk KUkiz foor dı skuul trip",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'If' koşul cümlesiyle varsayımsal bir durumda izin verileceğini anlatırken 'would let + nesne zamiri (us) + yalın fiil (bake)' kalıbı kullanılır.",
+      expEN: "Use 'would let + object pronoun (us) + base verb (bake)' in the main clause of a second conditional to express hypothetical permission.",
+      expUA: "Вживайте 'would let + об'єктний займенник (us) + початкове дієслово (bake)' в умовному реченні другого типу для уявного дозволу."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Planlı Gelecek ve 'so that' Amaç Bağlacı (are going to make + Kişi + V1)",
+      tr: "Etkinlik düzenleyicileri, ziyaretçilerin onları kolayca fark edebilmesi için tüm gönüllülere parlak yelekler giydirecek.",
+      ua: "Організа́тори за́ходу збира́ються зобов'яза́ти всіх волонте́рів одягну́ти яскра́ві жиле́ти, щоб відві́дувачі могли́ легко́ їх помі́тити.",
+      uaPron: "orhaniZAtorı ZAhodu zbıRAyutsya zobov'yaZAtı vsih volonTEriv odyahNUtı yaskRAvi jıLEtı, şçob vidVIduvaçı mohLI LEHko yih poMİtıtı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The event organizers are going to make all volunteers to wear bright vests so that visitors can spot them easily.",
+          pron: "di iVENT OORgınayzırz aar GOUing tuu meyk ool vaalınTİİRZ tuu veer brayt vests sou det Vİzıtırz ken spat dem İİzıli",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('wear') kullanılmalıdır."
+        },
+        {
+          en: "The event organizers are going to make all volunteers wearing bright vests so that visitors can spot them easily.",
+          pron: "di iVENT OORgınayzırz aar GOUing tuu meyk ool vaalınTİİRZ VEEring brayt vests sou det Vİzıtırz ken spat dem İİzıli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('wear') gerekir."
+        },
+        {
+          en: "The event organizers are going to make all volunteers wear bright vests so that visitors can spot them easily.",
+          pron: "di iVENT OORgınayzırz aar GOUing tuu meyk ool vaalınTİİRZ veer brayt vests sou det Vİzıtırz ken spat dem İİzıli",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The event organizers are going make all volunteers wear bright vests so that visitors can spot them easily.",
+          pron: "di iVENT OORgınayzırz aar GOUing meyk ool vaalınTİİRZ veer brayt vests sou det Vİzıtırz ken spat dem İİzıli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'are going to' planlı gelecek zaman yapısında 'going' kelimesinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "The event organizers are going to make all volunteers wore bright vests so that visitors can spot them easily.",
+          pron: "di iVENT OORgınayzırz aar GOUing tuu meyk ool vaalınTİİRZ voor brayt vests sou det Vİzıtırz ken spat dem İİzıli",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('wore') olmaz, yalın ('wear') kalır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla planlanan bir etkinlikte gönüllülerden bir kurala uymalarının isteneceğini belirtirken 'are going to make + kişi (all volunteers) + yalın fiil (wear)' kalıbı kullanılır.",
+      expEN: "Use 'are going to make + person (all volunteers) + base verb (wear)' with 'so that' to state a planned volunteer dress requirement.",
+      expUA: "Вживайте 'are going to make + особа (all volunteers) + початкове дієслово (wear)' зі сполучником 'so that', щоб описати заплановану вимогу до волонтерів."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 6 (26 - 30 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Present Perfect Deneyim ve Sebep Bağlacı (has always let + Kişi + V1)",
+      tr: "Sabırlı antrenörümüz, takım ruhu oluşturmamıza yardımcı olduğu için her antrenmandan sonra yeni oyun fikirleri önermemize her zaman izin vermiştir.",
+      ua: "Наш терпля́чий тре́нер завжди́ дозволя́в нам пропонува́ти нови́ і́деї гри пі́сля ко́жного тренува́ння, бо це допомага́є змі́цнити кома́ндний дух.",
+      uaPron: "naş terPLYAçıy TREner zavjDI dozvoLYAV nam proponuVAtı noVİ iDEyi hrı PİSlya KOJnoho trenuVANnya, bo tse dopomaHAye ZMİTSnıtı koMANDnıy duh",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our patient coach has always let us to suggest new game ideas after every practice because it builds team spirit.",
+          pron: "aur PEYşınt kouç hez OOLveyz let as tuu sıCESt nyuu geym ayDİİız EFtır EVri PREktıs biKOZ it bildz tiim SPİrıt",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('suggest') kullanılmalıdır."
+        },
+        {
+          en: "Our patient coach has always let us suggesting new game ideas after every practice because it builds team spirit.",
+          pron: "aur PEYşınt kouç hez OOLveyz let as sıCESting nyuu geym ayDİİız EFtır EVri PREktıs biKOZ it bildz tiim SPİrıt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('suggest') gerekir."
+        },
+        {
+          en: "Our patient coach have always let us suggest new game ideas after every practice because it builds team spirit.",
+          pron: "aur PEYşınt kouç hev OOLveyz let as sıCESt nyuu geym ayDİİız EFtır EVri PREktıs biKOZ it bildz tiim SPİrıt",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our patient coach' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our patient coach has always let us suggest new game ideas after every practice because it builds team spirit.",
+          pron: "aur PEYşınt kouç hez OOLveyz let as sıCESt nyuu geym ayDİİız EFtır EVri PREktıs biKOZ it bildz tiim SPİrıt",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our patient coach has always let we suggest new game ideas after every practice because it builds team spirit.",
+          pron: "aur PEYşınt kouç hez OOLveyz let vii sıCESt nyuu geym ayDİİız EFtır EVri PREktıs biKOZ it bildz tiim SPİrıt",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişten bugüne süren destekleyici bir tutumu anlatırken Present Perfect yapısıyla 'has always let + nesne zamiri (us) + yalın fiil (suggest)' kalıbı kullanılır.",
+      expEN: "Use 'has always let + object pronoun (us) + base verb (suggest)' with 'because' to describe ongoing encouragement.",
+      expUA: "Вживайте 'has always let + об'єктний займенник (us) + початкове дієслово (suggest)' зі сполучником 'because', щоб описати постійну підтримку."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'shouldn't make' Olumsuz Tavsiye ve Zaman Bağlacı (shouldn't make + Kişi + V1)",
+      tr: "Yarışmacılar kendilerini iyi hissetmediklerini açıkça söylediklerinde onların dik patikada koşmasını zorlamamalısınız.",
+      ua: "Ви не повинні зму́шувати учасникі́в бі́гти круто́ю сте́жкою, коли́ вони́ відве́рто ка́жуть, що почува́ються недо́бре.",
+      uaPron: "vı ne poVİNni ZMUşuvatı uçasnıKİV BİHtı kruTOyu STEJkoyu, koLI voNI vidVERto KAjut, şço poçuVAyutsya neDObre",
+      correctIndex: 1,
+      options: [
+        {
+          en: "You shouldn't make runners to sprint up the steep trail when they clearly say they feel unwell.",
+          pron: "yuu ŞUdınt meyk RAnırz tuu sprint ap dı stiip treyl ven dey KLİİRli sey dey fiil anVEL",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('sprint') kullanılmalıdır."
+        },
+        {
+          en: "You shouldn't make runners sprint up the steep trail when they clearly say they feel unwell.",
+          pron: "yuu ŞUdınt meyk RAnırz sprint ap dı stiip treyl ven dey KLİİRli sey dey fiil anVEL",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "You shouldn't make runners sprinting up the steep trail when they clearly say they feel unwell.",
+          pron: "yuu ŞUdınt meyk RAnırz SPRİNting ap dı stiip treyl ven dey KLİİRli sey dey fiil anVEL",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('sprint') gerekir."
+        },
+        {
+          en: "You shouldn't to make runners sprint up the steep trail when they clearly say they feel unwell.",
+          pron: "yuu ŞUdınt tuu meyk RAnırz sprint ap dı stiip treyl ven dey KLİİRli sey dey fiil anVEL",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'shouldn't' yardımcı fiilinden sonra gelen 'make' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "You shouldn't make runners sprints up the steep trail when they clearly say they feel unwell.",
+          pron: "yuu ŞUdınt meyk RAnırz sprints ap dı stiip treyl ven dey KLİİRli sey dey fiil anVEL",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('sprint') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla sağlık ve güvenlik açısından birilerini zorlamamak gerektiğini vurgularken 'shouldn't make + kişi (runners) + yalın fiil (sprint)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'shouldn't make + person (runners) + base verb (sprint)' without 'to' to advise against pushing unwell athletes.",
+      expUA: "Вживайте 'shouldn't make + особа (runners) + початкове дієслово (sprint)' без частки 'to', щоб застерегти від примусу під час поганого самопочуття."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Did ... let' Geçmiş Zaman Sorusu ve Zaman Bağlacı (Did + Özne + let + Kişi + V1)",
+      tr: "Otobüs şoförü dün akşam sen otobüs durağına geç ulaştığında araca binmene izin verdi mi?",
+      ua: "Чи дозво́лив воді́й авто́буса тобі́ сі́сти в сало́н учо́ра вве́чері, коли́ ти прибі́г на зупи́нку із запі́зненням?",
+      uaPron: "çı dozVOlıv voDİY avTObusa toBİ SİStı v saLON uÇOra VVEçeri, koLI tı prıBİH na zuPINku iz zaPİZnennyam",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Did the bus driver let you to board the vehicle when you reached the bus stop late last night?",
+          pron: "did dı bas DRAYvır let yuu tuu boord dı Vİİıkıl ven yuu riiçt dı bas stap leyt lest nayt",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('board') kullanılmalıdır."
+        },
+        {
+          en: "Did the bus driver let you boarding the vehicle when you reached the bus stop late last night?",
+          pron: "did dı bas DRAYvır let yuu BOORding dı Vİİıkıl ven yuu riiçt dı bas stap leyt lest nayt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('board') gerekir."
+        },
+        {
+          en: "Was the bus driver let you board the vehicle when you reached the bus stop late last night?",
+          pron: "vaz dı bas DRAYvır let yuu boord dı Vİİıkıl ven yuu riiçt dı bas stap leyt lest nayt",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'Was' değil, 'Did' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Did the bus driver let you boarded the vehicle when you reached the bus stop late last night?",
+          pron: "did dı bas DRAYvır let yuu BOORdıd dı Vİİıkıl ven yuu riiçt dı bas stap leyt lest nayt",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('boarded') olmaz, yalın ('board') kalır."
+        },
+        {
+          en: "Did the bus driver let you board the vehicle when you reached the bus stop late last night?",
+          pron: "did dı bas DRAYvır let yuu boord dı Vİİıkıl ven yuu riiçt dı bas stap leyt lest nayt",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte birine izin verilip verilmediğini sorarken 'Did + özne + let + kişi (you) + yalın fiil (board)?' kalıbı kullanılır.",
+      expEN: "Use 'Did + subject + let + person (you) + base verb (board)?' with 'when' to ask about past permission.",
+      expUA: "Вживайте 'Did + підмет + let + особа (you) + початкове дієслово (board)?' зі сполучником 'when', щоб запитати про дозвіл у минулому."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Duygusal Tepki ve 'while' Zaman Bağlacı (made + Kişi + V1)",
+      tr: "Yetenekli sokak müzisyeni istasyon meydanında neşeli şarkılar çalarken tüm yolcuları gülümsetti.",
+      ua: "Таланови́тий ву́личний музика́нт зму́сив усіх пасажи́рів усміхну́тися, по́ки грав весе́лі пісні́ на пло́щі бі́ля вокза́лу.",
+      uaPron: "talanoVItıy VUlıçnıy muzıKANT ZMUsıv uSİH pasaJIriv usmihNUtısya, POkı hrav veSEli pisNİ na PLOşçi Bİlya vokZAlu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The talented street musician made all commuters smile while he played cheerful songs in the station square.",
+          pron: "dı TElıntıd striit myuuZİşın meyd ool kıMYUUtırz smayl vayl hii pleyd ÇİİRfıl songz in dı STEYşın skveer",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The talented street musician made all commuters to smile while he played cheerful songs in the station square.",
+          pron: "dı TElıntıd striit myuuZİşın meyd ool kıMYUUtırz tuu smayl vayl hii pleyd ÇİİRfıl songz in dı STEYşın skveer",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('smile') kullanılmalıdır."
+        },
+        {
+          en: "The talented street musician made all commuters smiling while he played cheerful songs in the station square.",
+          pron: "dı TElıntıd striit myuuZİşın meyd ool kıMYUUtırz SMAYling vayl hii pleyd ÇİİRfıl songz in dı STEYşın skveer",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('smile') gerekir."
+        },
+        {
+          en: "The talented street musician made all commuters smiled while he played cheerful songs in the station square.",
+          pron: "dı TElıntıd striit myuuZİşın meyd ool kıMYUUtırz smayld vayl hii pleyd ÇİİRfıl songz in dı STEYşın skveer",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ana fiil ('made') geçmiş zamanda olduğu için kişiden sonraki fiil geçmiş zaman ('smiled') olmaz, yalın ('smile') kalır."
+        },
+        {
+          en: "The talented street musician maked all commuters smile while he played cheerful songs in the station square.",
+          pron: "dı TElıntıd striit myuuZİşın meykt ool kıMYUUtırz smayl vayl hii pleyd ÇİİRfıl songz in dı STEYşın skveer",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'made' olarak çekimlenir."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla birinin pozitif bir duygu veya tepki uyandırmasını anlatırken 'made + kişi (all commuters) + yalın fiil (smile)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'made + person (all commuters) + base verb (smile)' without 'to' when someone causes others to react happily.",
+      expUA: "Вживайте 'made + особа (all commuters) + початкове дієслово (smile)' без частки 'to', коли хтось викликає усмішку в людей."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Would you mind letting' Kibar Rica Yapısı ve Zaman Bağlacı (letting + Kişi + V1)",
+      tr: "Yarın öğleden sonra bisiklet atölyesi kapanmadan önce erkek kardeşimin hava pompanı kullanmasına izin vermende bir sakınca var mı?",
+      ua: "Ти не бу́деш про́ти дозво́лити моє́му бра́тові скориста́тися твої́м насо́сом пе́ред тим, як за́втра пообі́ді зачи́ниться веломайсте́рня?",
+      uaPron: "tı ne BUdeş PROtı dozVOlıtı moYEmu BRAtovi skorısTAtısya tvoYİM naSOsom PEred tım, yak ZAVtra pooBİdi zaÇInıtsya velomaySTERnya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Would you mind letting my brother to use your air pump before the bike shop closes tomorrow afternoon?",
+          pron: "vud yuu maynd LEting may BRAdır tuu yuuz yoor eer pamp biFOOR dı bayk şap KLOUzız tıMArou eftırNUUN",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('use') kullanılmalıdır."
+        },
+        {
+          en: "Would you mind to let my brother use your air pump before the bike shop closes tomorrow afternoon?",
+          pron: "vud yuu maynd tuu let may BRAdır yuuz yoor eer pamp biFOOR dı bayk şap KLOUzız tıMArou eftırNUUN",
+          tag: "'Would you mind' Mastar Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Would you mind' kibar rica kalıbından sonra gelen fiil 'to' mastarıyla değil, '-ing' ekiyle ('letting') kullanılır."
+        },
+        {
+          en: "Would you mind letting my brother use your air pump before the bike shop closes tomorrow afternoon?",
+          pron: "vud yuu maynd LEting may BRAdır yuuz yoor eer pamp biFOOR dı bayk şap KLOUzız tıMArou eftırNUUN",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Would you mind letting my brother using your air pump before the bike shop closes tomorrow afternoon?",
+          pron: "vud yuu maynd LEting may BRAdır YUUzing yoor eer pamp biFOOR dı bayk şap KLOUzız tıMArou eftırNUUN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('use') gerekir."
+        },
+        {
+          en: "Would you mind letting my brother uses your air pump before the bike shop closes tomorrow afternoon?",
+          pron: "vud yuu maynd LEting may BRAdır YUUzız yoor eer pamp biFOOR dı bayk şap KLOUzız tıMArou eftırNUUN",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('use') kalır."
+        }
+      ],
+      expTR: "'Would you mind + V-ing' kibar rica kalıbıyla bir başkası için izin isterken 'Would you mind letting + kişi (my brother) + yalın fiil (use)?' yapısı 'to' olmadan kurulur.",
+      expEN: "Use 'Would you mind letting + person (my brother) + base verb (use)?' without 'to' to politely ask permission for someone.",
+      expUA: "Вживайте 'Would you mind letting + особа (my brother) + початкове дієслово (use)?' без частки 'to' для ввічливого прохання про дозвіл."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 7 (31 - 35 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Who' Özne Sorusu ve Zaman Bağlacı (Who makes + Kişi + V1)",
+      tr: "İşlek şehir yoluna çıkmadan önce genç bisikletçilere parlak kaskları kim taktırıyor?",
+      ua: "Хто зму́шує молоди́х велосипеди́стів одяга́ти яскра́ві шоло́ми пе́ред тим, як вони́ виїжджа́ють на жва́ву міську́ доро́гу?",
+      uaPron: "hto ZMUşuye moloDIH velosıpeDIstiv odyaHAtı yaskRAvi şoLOmı PEred tım, yak voNI vıyijDJayut na JVAvu misKU doROhu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Who makes the young cyclists to wear bright helmets before they ride onto the busy city road?",
+          pron: "huu meyks dı yang SAYklısts tuu veer brayt HELmıts biFOOR dey rayd ANtuu dı Bİzi Sİti roud",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('wear') kullanılmalıdır."
+        },
+        {
+          en: "Who makes the young cyclists wearing bright helmets before they ride onto the busy city road?",
+          pron: "huu meyks dı yang SAYklısts VEEring brayt HELmıts biFOOR dey rayd ANtuu dı Bİzi Sİti roud",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('wear') gerekir."
+        },
+        {
+          en: "Who make the young cyclists wear bright helmets before they ride onto the busy city road?",
+          pron: "huu meyk dı yang SAYklısts veer brayt HELmıts biFOOR dey rayd ANtuu dı Bİzi Sİti roud",
+          tag: "Özne Sorusu Tekil Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Özne konumundaki 'Who' soruları Geniş Zamanda tekil kabul edilir ve fiil '-s' takısı alır ('makes')."
+        },
+        {
+          en: "Who makes the young cyclists wears bright helmets before they ride onto the busy city road?",
+          pron: "huu meyks dı yang SAYklısts veerz brayt HELmıts biFOOR dey rayd ANtuu dı Bİzi Sİti roud",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('wear') kalır."
+        },
+        {
+          en: "Who makes the young cyclists wear bright helmets before they ride onto the busy city road?",
+          pron: "huu meyks dı yang SAYklısts veer brayt HELmıts biFOOR dey rayd ANtuu dı Bİzi Sİti roud",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla güvenlik kurallarını kimin uygulattığını sorarken özne sorusu kalıbı olarak 'Who makes + kişi (the young cyclists) + yalın fiil (wear)?' kullanılır.",
+      expEN: "Use 'Who makes + person (the young cyclists) + base verb (wear)?' with 'before' to ask who enforces a safety rule.",
+      expUA: "Вживайте 'Who makes + особа (the young cyclists) + початкове дієслово (wear)?' зі сполучником 'before', щоб запитати, хто стежить за безпекою."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Emir Kipi ve 'while' Zaman Bağlacı (Don't let + Kişi + V1)",
+      tr: "Küçük yeğenin ahşap merdivenlerden aşağı inerken o ağır alet çantasını taşımasına izin verme.",
+      ua: "Не дозволя́й своє́му мале́нькому племі́нникові нести́ той важки́й я́щик з інструме́нтами, по́ки він спуска́ється дерев'я́ними схо́дами.",
+      uaPron: "ne dozvoLYAy svoYEmu maLENkomu pleMİNnıkovi nesTI toy vajKIY YAşçık z instruMENtamı, POkı vin spusKAyetsya derevYAnımı SHOdamı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Don't let your little nephew carry that heavy toolbox while he walks down the wooden stairs.",
+          pron: "dount let yoor Lİtıl NEFyuu KEri det HEvi TUULbaks vayl hii vooks daun dı VUdın steerz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Don't let your little nephew to carry that heavy toolbox while he walks down the wooden stairs.",
+          pron: "dount let yoor Lİtıl NEFyuu tuu KEri det HEvi TUULbaks vayl hii vooks daun dı VUdın steerz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('carry') kullanılmalıdır."
+        },
+        {
+          en: "Don't let your little nephew carrying that heavy toolbox while he walks down the wooden stairs.",
+          pron: "dount let yoor Lİtıl NEFyuu KEriing det HEvi TUULbaks vayl hii vooks daun dı VUdın steerz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('carry') gerekir."
+        },
+        {
+          en: "Don't letting your little nephew carry that heavy toolbox while he walks down the wooden stairs.",
+          pron: "dount LEting yoor Lİtıl NEFyuu KEri det HEvi TUULbaks vayl hii vooks daun dı VUdın steerz",
+          tag: "Emir Kipinde '-ing' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz emir cümlelerinde 'Don't' yardımcı fiilinden sonra '-ing' değil, yalın fiil ('let') kullanılır."
+        },
+        {
+          en: "Don't let your little nephew carries that heavy toolbox while he walks down the wooden stairs.",
+          pron: "dount let yoor Lİtıl NEFyuu KEriiz det HEvi TUULbaks vayl hii vooks daun dı VUdın steerz",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-es' takısı almaz, yalın ('carry') kalır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla birinin tehlikeli bir şey yapmasına izin verilmemesi gerektiğini doğrudan söylerken olumsuz emir kipiyle 'Don't let + kişi (your little nephew) + yalın fiil (carry)' kalıbı kullanılır.",
+      expEN: "Use 'Don't let + person (your little nephew) + base verb (carry)' with 'while' to warn against an unsafe action.",
+      expUA: "Вживайте 'Don't let + особа (your little nephew) + початкове дієслово (carry)' зі сполучником 'while', щоб застерегти від небезпечної дії."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Past Continuous ve 'when' Zaman Bağlacı (was making + Kişi + V1)",
+      tr: "Okul zili çaldığında müzik öğretmenimiz koroya son nakaratı çalıştırıyordu.",
+      ua: "Наш учи́тель му́зики зму́шував хор репети́рувати фіна́льний приспі́в, коли́ продзвені́в шкільни́й дзвіно́к.",
+      uaPron: "naş uÇItel MUzıkı ZMUşuvav hor repeTIruvatı fiNALnıy prısPİV, koLI prodzveNİV şkilNIY dzviNOK",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our music teacher was making the choir to practice the final chorus when the school bell rang.",
+          pron: "aur MYUUzik Tİİçır vaz MEYking dı KVAYır tuu PREktıs dı FAYnıl KOOrıs ven dı skuul bel reng",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi/grup' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('practice') kullanılmalıdır."
+        },
+        {
+          en: "Our music teacher was making the choir practicing the final chorus when the school bell rang.",
+          pron: "aur MYUUzik Tİİçır vaz MEYking dı KVAYır PREktısing dı FAYnıl KOOrıs ven dı skuul bel reng",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi/grup' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('practice') gerekir."
+        },
+        {
+          en: "Our music teacher was making the choir practice the final chorus when the school bell rang.",
+          pron: "aur MYUUzik Tİİçır vaz MEYking dı KVAYır PREktıs dı FAYnıl KOOrıs ven dı skuul bel reng",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our music teacher were making the choir practice the final chorus when the school bell rang.",
+          pron: "aur MYUUzik Tİİçır vör MEYking dı KVAYır PREktıs dı FAYnıl KOOrıs ven dı skuul bel reng",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our music teacher' tekil özne olduğu için geçmiş zamanda 'were' yerine 'was' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "Our music teacher was making the choir practiced the final chorus when the school bell rang.",
+          pron: "aur MYUUzik Tİİçır vaz MEYking dı KVAYır PREktıst dı FAYnıl KOOrıs ven dı skuul bel reng",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi/grup' kalıbından sonra gelen ikinci fiil geçmiş zaman ('practiced') olmaz, yalın ('practice') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte belirli bir anda devam eden bir çalışma yönlendirmesini anlatırken Past Continuous yapısıyla 'was making + kişi/grup (the choir) + yalın fiil (practice)' kalıbı kullanılır.",
+      expEN: "Use 'was making + group (the choir) + base verb (practice)' with 'when' to describe an ongoing past rehearsal activity.",
+      expUA: "Вживайте 'was making + група (the choir) + початкове дієслово (practice)' зі сполучником 'when', щоб описати репетицію, що тривала в минулому."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Present Perfect ve 'since' Bağlacı (haven't let + Kişi + V1)",
+      tr: "Dün dizini incittiğinden beri küçük kuzenimizin yeni skuterı sürmesine izin vermedik.",
+      ua: "Ми не дозволя́ли на́шому моло́дшому кузе́нові ката́тися на ново́му самока́ті з того́ ча́су, як він учо́ра заби́в колі́но.",
+      uaPron: "mı ne dozvoLYAlı NAşomu moLODşomu kuZEnovi kaTAtısya na noVOmu samoKAti z TOho ÇAsu, yak vin uÇOra zaBIV koLİno",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We haven't let our younger cousin to ride the new scooter since he hurt his knee yesterday.",
+          pron: "vii HEvınt let aur YANGır KAzın tuu rayd dı nyuu SKUUtır sins hii hört hiz nii YEStırdey",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('ride') kullanılmalıdır."
+        },
+        {
+          en: "We haven't let our younger cousin ride the new scooter since he hurt his knee yesterday.",
+          pron: "vii HEvınt let aur YANGır KAzın rayd dı nyuu SKUUtır sins hii hört hiz nii YEStırdey",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "We haven't let our younger cousin riding the new scooter since he hurt his knee yesterday.",
+          pron: "vii HEvınt let aur YANGır KAzın RAYding dı nyuu SKUUtır sins hii hört hiz nii YEStırdey",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('ride') gerekir."
+        },
+        {
+          en: "We didn't let our younger cousin ride the new scooter since he hurt his knee yesterday.",
+          pron: "vii Dİdınt let aur YANGır KAzın rayd dı nyuu SKUUtır sins hii hört hiz nii YEStırdey",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' (-den beri) bağlacıyla geçmişten bugüne süren durumu anlatırken 'didn't let' yerine Present Perfect ('haven't let') kullanılır."
+        },
+        {
+          en: "We haven't let our younger cousin rode the new scooter since he hurt his knee yesterday.",
+          pron: "vii HEvınt let aur YANGır KAzın roud dı nyuu SKUUtır sins hii hört hiz nii YEStırdey",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('rode') olmaz, yalın ('ride') kalır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla belirli bir olaydan bugüne kadar birine izin verilmediğini anlatırken Present Perfect yapısıyla 'haven't let + kişi (our younger cousin) + yalın fiil (ride)' kalıbı kullanılır.",
+      expEN: "Use 'haven't let + person (our younger cousin) + base verb (ride)' with 'since' to describe continuing restriction after an injury.",
+      expUA: "Вживайте 'haven't let + особа (our younger cousin) + початкове дієслово (ride)' зі сполучником 'since', щоб описати заборону після травми."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'could make' Öneri Yapısı ve 'so that' Amaç Bağlacı (could make + Kişi + V1)",
+      tr: "Kuru kalmaları için kargo görevlisinin kutuları koridorun içine bırakmasını sağlayabilirsin.",
+      ua: "Ти міг би попроси́ти кур'є́ра зали́шити коро́бки всере́дині коридо́ру, щоб вони́ залиша́лися сухи́ми.",
+      uaPron: "tı mih bı poproSItı kur'YEra zaLIşıtı koROBkı vseREdıni korıDOru, şçob voNI zalıŞAlısya suHImı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "You could make the delivery driver to leave the boxes inside the hallway so that they stay dry.",
+          pron: "yuu kud meyk dı dıLİvıri DRAYvır tuu liiv dı BAKsız inSAYD dı HOOLvey sou det dey stey dray",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('leave') kullanılmalıdır."
+        },
+        {
+          en: "You could make the delivery driver leaving the boxes inside the hallway so that they stay dry.",
+          pron: "yuu kud meyk dı dıLİvıri DRAYvır Lİİving dı BAKsız inSAYD dı HOOLvey sou det dey stey dray",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('leave') gerekir."
+        },
+        {
+          en: "You could to make the delivery driver leave the boxes inside the hallway so that they stay dry.",
+          pron: "yuu kud tuu meyk dı dıLİvıri DRAYvır liiv dı BAKsız inSAYD dı HOOLvey sou det dey stey dray",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'could' yardımcı fiilinden sonra gelen 'make' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "You could make the delivery driver leave the boxes inside the hallway so that they stay dry.",
+          pron: "yuu kud meyk dı dıLİvıri DRAYvır liiv dı BAKsız inSAYD dı HOOLvey sou det dey stey dray",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "You could make the delivery driver left the boxes inside the hallway so that they stay dry.",
+          pron: "yuu kud meyk dı dıLİvıri DRAYvır left dı BAKsız inSAYD dı HOOLvey sou det dey stey dray",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('left') olmaz, yalın ('leave') kalır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla pratik bir çözüm önerisi sunarken 'could make + kişi (the delivery driver) + yalın fiil (leave)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'could make + person (the delivery driver) + base verb (leave)' with 'so that' to suggest a practical delivery solution.",
+      expUA: "Вживайте 'could make + особа (the delivery driver) + початкове дієслово (leave)' зі сполучником 'so that', щоб запропонувати зручне рішення щодо доставки."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 8 (36 - 40 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Gelecek Zaman ve 'until' Zaman Bağlacı (won't let + Kişi + V1)",
+      tr: "Cankurtaran, güçlü dalgalar sakinleşene kadar yüzücülerin okyanusa girmesine izin vermeyecek.",
+      ua: "Рятува́льник не дозво́лить плавця́м захо́дити в океа́н, по́ки си́льні хви́лі не вщу́хнуть.",
+      uaPron: "ryatuVALnık ne dozVOlıt plavTSYAM zaHOdıtı v okeAN, POkı SILni HVİli ne VŞÇUHnut",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The lifeguard won't let swimmers to enter the ocean until the strong waves calm down.",
+          pron: "dı LAYFgaard vount let SVİmırz tuu ENtır di OUşın anTİL dı strong veyvz kaam daun",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('enter') kullanılmalıdır."
+        },
+        {
+          en: "The lifeguard won't let swimmers enter the ocean until the strong waves calm down.",
+          pron: "dı LAYFgaard vount let SVİmırz ENtır di OUşın anTİL dı strong veyvz kaam daun",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The lifeguard won't let swimmers entering the ocean until the strong waves calm down.",
+          pron: "dı LAYFgaard vount let SVİmırz ENtıring di OUşın anTİL dı strong veyvz kaam daun",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('enter') gerekir."
+        },
+        {
+          en: "The lifeguard won't let swimmers entered the ocean until the strong waves calm down.",
+          pron: "dı LAYFgaard vount let SVİmırz ENtırd di OUşın anTİL dı strong veyvz kaam daun",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('entered') olmaz, yalın ('enter') kalır."
+        },
+        {
+          en: "The lifeguard won't lets swimmers enter the ocean until the strong waves calm down.",
+          pron: "dı LAYFgaard vount lets SVİmırz ENtır di OUşın anTİL dı strong veyvz kaam daun",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiilinden sonra gelen 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        }
+      ],
+      expTR: "'Until' (-e kadar) zaman bağlacıyla güvenlik şartları oluşmadan izin verilmeyeceğini ifade ederken 'won't let + kişi (swimmers) + yalın fiil (enter)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'won't let + person (swimmers) + base verb (enter)' without 'to' when safety conditions delay permission.",
+      expUA: "Вживайте 'won't let + особа (swimmers) + початкове дієслово (enter)' без частки 'to', коли умови безпеки не дозволяють зайти у воду."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Geniş Zaman İş Birliği ve 'before' Zaman Bağlacı (let + Kişi + V1)",
+      tr: "Haftalık ekip toplantısına katılmadan önce iş arkadaşımın sunum slaytlarımı kontrol etmesine her zaman izin veririm.",
+      ua: "Я завжди́ дозволя́ю своє́му коле́зі переві́рити мої́ сла́йди презента́ції пе́ред тим, як ми приєдна́ємося до щотижне́вої зу́стрічі кома́нди.",
+      uaPron: "ya zavjDI dozvoLYAyu svoYEmu koLEzi pereVİrıtı moYİ SLAYdı prezenTAtsiyi PEred tım, yak mı prıyedNAyemosya do şçotıjNEvoyi ZUstriçi koMANdı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "I always let my coworker to check my presentation slides before we join the weekly team meeting.",
+          pron: "ay OOLveyz let may KOUvörkır tuu çek may prezınTEYşın slaydz biFOOR vii coyn dı VİİKli tiim Mİİting",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('check') kullanılmalıdır."
+        },
+        {
+          en: "I always let my coworker checking my presentation slides before we join the weekly team meeting.",
+          pron: "ay OOLveyz let may KOUvörkır ÇEking may prezınTEYşın slaydz biFOOR vii coyn dı VİİKli tiim Mİİting",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('check') gerekir."
+        },
+        {
+          en: "I always let my coworker checks my presentation slides before we join the weekly team meeting.",
+          pron: "ay OOLveyz let may KOUvörkır çeks may prezınTEYşın slaydz biFOOR vii coyn dı VİİKli tiim Mİİting",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('check') kalır."
+        },
+        {
+          en: "I always let my coworker checked my presentation slides before we join the weekly team meeting.",
+          pron: "ay OOLveyz let may KOUvörkır çekt may prezınTEYşın slaydz biFOOR vii coyn dı VİİKli tiim Mİİting",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, yalın ('check') kalır."
+        },
+        {
+          en: "I always let my coworker check my presentation slides before we join the weekly team meeting.",
+          pron: "ay OOLveyz let may KOUvörkır çek may prezınTEYşın slaydz biFOOR vii coyn dı VİİKli tiim Mİİting",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla iş birliği içinde birinin çalışmamızı incelemesine izin verdiğimizi anlatırken 'let + kişi (my coworker) + yalın fiil (check)' kalıbı kullanılır.",
+      expEN: "Use 'let + person (my coworker) + base verb (check)' with 'before' to describe collaborative feedback before a meeting.",
+      expUA: "Вживайте 'let + особа (my coworker) + початкове дієслово (check)' зі сполучником 'before', щоб описати дозвіл перевірити роботу перед зустріччю."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Geçmiş Zaman ve Sebep Bağlacı (didn't make + Kişi + V1)",
+      tr: "Öğleden sonra sıcaklık hızla yükseldiği için futbol antrenörümüz sıcakta koşmamızı zorunlu tutmadı.",
+      ua: "Наш футбо́льний тре́нер не зму́сив нас бі́гати на спе́ці, тому́ що пообі́дня температу́ра стрі́мко зросла́.",
+      uaPron: "naş futBOLnıy TREner ne ZMUsıv nas Bİhatı na SPEtsi, toMU şço pooBİDnya temperaTUra STRİMko zrosLA",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our soccer coach didn't make us run in the heat because the afternoon temperature rose rapidly.",
+          pron: "aur SAkır kouç Dİdınt meyk as ran in dı hiit biKOZ di eftırNUUN TEMprıçır rouz REpıdli",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our soccer coach didn't make us to run in the heat because the afternoon temperature rose rapidly.",
+          pron: "aur SAkır kouç Dİdınt meyk as tuu ran in dı hiit biKOZ di eftırNUUN TEMprıçır rouz REpıdli",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('run') kullanılmalıdır."
+        },
+        {
+          en: "Our soccer coach didn't make us running in the heat because the afternoon temperature rose rapidly.",
+          pron: "aur SAkır kouç Dİdınt meyk as RAning in dı hiit biKOZ di eftırNUUN TEMprıçır rouz REpıdli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('run') gerekir."
+        },
+        {
+          en: "Our soccer coach didn't made us run in the heat because the afternoon temperature rose rapidly.",
+          pron: "aur SAkır kouç Dİdınt meyd as ran in dı hiit biKOZ di eftırNUUN TEMprıçır rouz REpıdli",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiilinden sonra ana fiil 'made' olmaz, yalın ('make') kalmalıdır."
+        },
+        {
+          en: "Our soccer coach didn't make we run in the heat because the afternoon temperature rose rapidly.",
+          pron: "aur SAkır kouç Dİdınt meyk vii ran in dı hiit biKOZ di eftırNUUN TEMprıçır rouz REpıdli",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte hava şartları nedeniyle zorlayıcı bir antrenman yaptırılmadığını anlatırken 'didn't make + nesne zamiri (us) + yalın fiil (run)' kalıbı kullanılır.",
+      expEN: "Use 'didn't make + object pronoun (us) + base verb (run)' with 'because' to explain why intense training was avoided.",
+      expUA: "Вживайте 'didn't make + об'єктний займенник (us) + початкове дієслово (run)' зі сполучником 'because', щоб пояснити відмову від бігу у спеку."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Yasaklama Kipi ve 'while' Zaman Bağlacı (mustn't let + Kişi/Canlı + V1)",
+      tr: "Şehir gölünün etrafında yürürken köpeğinin yaban ördeklerini kovalamasına izin vermemelisin.",
+      ua: "Ти не пови́нен дозволя́ти своє́му соба́ці ганя́тися за ди́кими ка́чками, по́ки ми гуля́ємо навко́ло місько́го о́зера.",
+      uaPron: "tı ne poVInen dozvoLYAtı svoYEmu soBAtsi haNYAtısya za DIkımı KAÇkamı, POkı mı huLYAyemo navKOlo misKOho Ozera",
+      correctIndex: 3,
+      options: [
+        {
+          en: "You mustn't let your dog to chase the wild ducks while we walk around the city lake.",
+          pron: "yuu MAsınt let yoor dag tuu çeys dı vayld daks vayl vii vook ıRAUND dı Sİti leyk",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + nesne/canlı' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('chase') kullanılmalıdır."
+        },
+        {
+          en: "You mustn't let your dog chasing the wild ducks while we walk around the city lake.",
+          pron: "yuu MAsınt let yoor dag ÇEYsing dı vayld daks vayl vii vook ıRAUND dı Sİti leyk",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + nesne/canlı' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('chase') gerekir."
+        },
+        {
+          en: "You mustn't to let your dog chase the wild ducks while we walk around the city lake.",
+          pron: "yuu MAsınt tuu let yoor dag çeys dı vayld daks vayl vii vook ıRAUND dı Sİti leyk",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'mustn't' yardımcı fiilinden sonra gelen 'let' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "You mustn't let your dog chase the wild ducks while we walk around the city lake.",
+          pron: "yuu MAsınt let yoor dag çeys dı vayld daks vayl vii vook ıRAUND dı Sİti leyk",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "You mustn't let your dog chases the wild ducks while we walk around the city lake.",
+          pron: "yuu MAsınt let yoor dag ÇEYsız dı vayld daks vayl vii vook ıRAUND dı Sİti leyk",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + nesne/canlı' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('chase') kalır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla kamusal alanda uyulması gereken bir kuralı hatırlatırken 'mustn't let + canlı/kişi (your dog) + yalın fiil (chase)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'mustn't let + subject (your dog) + base verb (chase)' without 'to' to state a park rule during a walk.",
+      expUA: "Вживайте 'mustn't let + об'єкт (your dog) + початкове дієслово (chase)' без частки 'to', щоб нагадати про правило поведінки в парку."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'What made' Özne Sorusu ve 'when' Bağlacı (What made + Kişi + V1)",
+      tr: "Dağ kulübesinden arabayla dönerken arkadaşının seyahat rotasını değiştirmesine ne sebep oldu?",
+      ua: "Що зму́сило твого́ дру́га змі́нити маршру́т по́дорожі, коли́ він поверта́вся маши́ною з гірсько́го буди́ночка?",
+      uaPron: "şço ZMUsılo tvoHO DRUha ZMİnıtı marŞRUT POdoroji, koLI vin poverTAVsya maŞInoyu z hirsKOho buDInoçka",
+      correctIndex: 2,
+      options: [
+        {
+          en: "What made your friend to change his travel route when he drove back from the mountain cabin?",
+          pron: "vat meyd yoor frend tuu çeync hiz TREvıl ruut ven hii drouv bek fram dı MAUNtın KEbın",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('change') kullanılmalıdır."
+        },
+        {
+          en: "What made your friend changing his travel route when he drove back from the mountain cabin?",
+          pron: "vat meyd yoor frend ÇEYNcıng hiz TREvıl ruut ven hii drouv bek fram dı MAUNtın KEbın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('change') gerekir."
+        },
+        {
+          en: "What made your friend change his travel route when he drove back from the mountain cabin?",
+          pron: "vat meyd yoor frend çeync hiz TREvıl ruut ven hii drouv bek fram dı MAUNtın KEbın",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "What made your friend changed his travel route when he drove back from the mountain cabin?",
+          pron: "vat meyd yoor frend çeynct hiz TREvıl ruut ven hii drouv bek fram dı MAUNtın KEbın",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ana fiil ('made') geçmiş zamanda olduğu için kişiden sonraki fiil geçmiş zaman ('changed') olmaz, yalın ('change') kalır."
+        },
+        {
+          en: "What maked your friend change his travel route when he drove back from the mountain cabin?",
+          pron: "vat meykt yoor frend çeync hiz TREvıl ruut ven hii drouv bek fram dı MAUNtın KEbın",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'made' olarak çekimlenir."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte bir kişinin karar değiştirmesine yol açan nedeni sorarken özne sorusu kalıbı olarak 'What made + kişi (your friend) + yalın fiil (change)?' kullanılır.",
+      expEN: "Use 'What made + person (your friend) + base verb (change)?' with 'when' to ask what caused a change of plans.",
+      expUA: "Вживайте 'What made + особа (your friend) + початкове дієслово (change)?' зі сполучником 'when', щоб запитати про причину зміни маршруту."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 9 (41 - 45 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Whenever' Zaman Bağlacı ve Geniş Zaman Alışkanlığı (makes + Kişi + V1)",
+      tr: "Yolculuk sırasında kar yağmaya başladığında, dikkatli şoförümüz her zaman tüm yolculara ekstra battaniye giydirir (kullandırır).",
+      ua: "Щора́зу, коли́ під час пої́здки почина́є па́дати сніг, наш ува́жний воді́й завжди́ зму́шує всіх пасажи́рів вкрива́тися додатко́вими ко́вдрами.",
+      uaPron: "şçoRAzu, koLI pid ças poYİZDkı poçıNAye PAdatı snih, naş uVAJnıy voDİY zavjDI ZMUşuye vsih pasaJIriv vkrıVAtısya dodatKOvımı KOVdramı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Whenever snow starts falling during a trip, our careful driver always makes all passengers to wear extra blankets.",
+          pron: "venEvır snou staarts FOOLing DYUUring ı trip, aur KEERfıl DRAYvır OOLveyz meyks ool PEsıncırz tuu veer EKstrı BLENkıts",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('wear') kullanılmalıdır."
+        },
+        {
+          en: "Whenever snow starts falling during a trip, our careful driver always makes all passengers wearing extra blankets.",
+          pron: "venEvır snou staarts FOOLing DYUUring ı trip, aur KEERfıl DRAYvır OOLveyz meyks ool PEsıncırz VEEring EKstrı BLENkıts",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('wear') gerekir."
+        },
+        {
+          en: "Whenever snow starts falling during a trip, our careful driver always make all passengers wear extra blankets.",
+          pron: "venEvır snou staarts FOOLing DYUUring ı trip, aur KEERfıl DRAYvır OOLveyz meyk ool PEsıncırz veer EKstrı BLENkıts",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'our careful driver' tekil özne olduğu için Geniş Zamanda 'make' fiili '-s' takısı almalıdır ('makes')."
+        },
+        {
+          en: "Whenever snow starts falling during a trip, our careful driver always makes all passengers wears extra blankets.",
+          pron: "venEvır snou staarts FOOLing DYUUring ı trip, aur KEERfıl DRAYvır OOLveyz meyks ool PEsıncırz veerz EKstrı BLENkıts",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('wear') kalır."
+        },
+        {
+          en: "Whenever snow starts falling during a trip, our careful driver always makes all passengers wear extra blankets.",
+          pron: "venEvır snou staarts FOOLing DYUUring ı trip, aur KEERfıl DRAYvır OOLveyz meyks ool PEsıncırz veer EKstrı BLENkıts",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Whenever' (ne zaman ...-sa) zaman bağlacıyla soğuk havalarda yolcuların güvenliği için alınan düzenli bir önlemi anlatırken 'makes + kişi (all passengers) + yalın fiil (wear)' kalıbı kullanılır.",
+      expEN: "Use 'makes + person (all passengers) + base verb (wear)' with 'Whenever' to describe a recurring cold-weather precaution.",
+      expUA: "Вживайте 'makes + особа (all passengers) + початкове дієслово (wear)' зі сполучником 'Whenever', щоб описати регулярний захід безпеки взимку."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Why don't you let' Öneri Sorusu ve Zaman Bağlacı (Why don't you let + Kişi + V1)",
+      tr: "Akşam yemeğinden sonra yeni masa oyununu kurarken kuzeninin takımları seçmesine neden izin vermiyorsun?",
+      ua: "Чому́ б тобі́ не дозво́лити своє́му кузе́нові обра́ти кома́нди, по́ки ми готу́ємо нову́ насті́льну гру пі́сля вече́рі?",
+      uaPron: "çoMU b toBİ ne dozVOlıtı svoYEmu kuZEnovi obRAtı koMANdı, POkı mı hoTUyemo noVU naSTİLnu hru PİSlya veÇEri",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Why don't you let your cousin to pick the teams while we set up the new board game after dinner?",
+          pron: "vay dount yuu let yoor KAzın tuu pik dı tiimz vayl vii set ap dı nyuu boord geym EFtır Dİnır",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('pick') kullanılmalıdır."
+        },
+        {
+          en: "Why don't you let your cousin pick the teams while we set up the new board game after dinner?",
+          pron: "vay dount yuu let yoor KAzın pik dı tiimz vayl vii set ap dı nyuu boord geym EFtır Dİnır",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Why don't you let your cousin picking the teams while we set up the new board game after dinner?",
+          pron: "vay dount yuu let yoor KAzın Pİking dı tiimz vayl vii set ap dı nyuu boord geym EFtır Dİnır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('pick') gerekir."
+        },
+        {
+          en: "Why aren't you let your cousin pick the teams while we set up the new board game after dinner?",
+          pron: "vay aarnt yuu let yoor KAzın pik dı tiimz vayl vii set ap dı nyuu boord geym EFtır Dİnır",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Öneri sunan 'Why don't you...' kalıbında 'aren't' değil, 'don't' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Why don't you let your cousin picks the teams while we set up the new board game after dinner?",
+          pron: "vay dount yuu let yoor KAzın piks dı tiimz vayl vii set ap dı nyuu boord geym EFtır Dİnır",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('pick') kalır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla sosyal bir ortamda birine seçim hakkı tanınmasını önerirken 'Why don't you let + kişi (your cousin) + yalın fiil (pick)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Why don't you let + person (your cousin) + base verb (pick)?' without 'to' to suggest letting someone choose.",
+      expUA: "Вживайте 'Why don't you let + особа (your cousin) + початкове дієслово (pick)?' без частки 'to', щоб запропонувати дати комусь право вибору."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Present Perfect ve Sebep Bağlacı (has made + Kişi + V1)",
+      tr: "Yetenekli antrenörümüz net bir plan sunduğu için bu sezon tüm takım arkadaşlarımızın daha çok çalışmasını sağladı.",
+      ua: "Наш таланови́тий тре́нер зму́сив усіх на́ших това́ришів по кома́нді працюва́ти наполе́гливіше цьо́го сезо́ну, бо запропонува́в чітки́й план.",
+      uaPron: "naş talanoVItıy TREner ZMUsıv uSİH NAşıh toVArişiv po koMANdi pratsyuVAtı napoLEHlıvişe TSYOho seZOnu, bo zaproponuVAV çitKIY plan",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our talented coach has made all our teammates to work harder this season because she shared a clear plan.",
+          pron: "aur TElıntıd kouç hez meyd ool aur TİİMmeyts tuu vörk HAARdır dis Sİİzın biKOZ şii şeerd ı kliır plen",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'has made + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('work') kullanılmalıdır."
+        },
+        {
+          en: "Our talented coach has made all our teammates working harder this season because she shared a clear plan.",
+          pron: "aur TElıntıd kouç hez meyd ool aur TİİMmeyts VÖRking HAARdır dis Sİİzın biKOZ şii şeerd ı kliır plen",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('work') gerekir."
+        },
+        {
+          en: "Our talented coach have made all our teammates work harder this season because she shared a clear plan.",
+          pron: "aur TElıntıd kouç hev meyd ool aur TİİMmeyts vörk HAARdır dis Sİİzın biKOZ şii şeerd ı kliır plen",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our talented coach' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our talented coach has made all our teammates work harder this season because she shared a clear plan.",
+          pron: "aur TElıntıd kouç hez meyd ool aur TİİMmeyts vörk HAARdır dis Sİİzın biKOZ şii şeerd ı kliır plen",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our talented coach has made all our teammates worked harder this season because she shared a clear plan.",
+          pron: "aur TElıntıd kouç hez meyd ool aur TİİMmeyts vörkt HAARdır dis Sİİzın biKOZ şii şeerd ı kliır plen",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'has made + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('worked') olmaz, yalın ('work') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla bir liderin takımı olumlu yönde motive edip daha fazla çaba göstermesini sağladığını anlatırken 'has made + kişi (all our teammates) + yalın fiil (work)' kalıbı kullanılır.",
+      expEN: "Use 'has made + person (all our teammates) + base verb (work)' with 'because' to describe positive motivation this season.",
+      expUA: "Вживайте 'has made + особа (all our teammates) + початкове дієслово (work)' зі сполучником 'because', щоб описати мотивацію команди цього сезону."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'are supposed to let' Beklenti Yapısı ve Zaman Bağlacı (are supposed to let + Kişi + V1)",
+      tr: "Yolcular istasyona vardığında bilet görevlilerinin herkesin eski kağıt geçiş kartını göstermesine izin vermesi gerekiyor.",
+      ua: "Очі́кується, що біле́тні контроле́ри дозво́лять усі́м пред'яви́ти ста́рий паперо́вий проїзни́й, коли́ пасажи́ри прибу́дуть на ста́нцію.",
+      uaPron: "oÇİkuyetsya, şço biLETni kontroLErı dozVOlyat uSİM pred'yaVItı staRIy papeROvıy proyızNIY, koLI pasaJIrı prıBUdut na STANtsiyu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Ticket agents are supposed to let everyone show their old paper pass when travelers arrive at the station.",
+          pron: "Tİkıt EYcınts aar sıPOUZD tuu let EVrivan şou deer ould PEYpır pes ven TREvılırz ıRAYV et dı STEYşın",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Ticket agents are supposed to let everyone to show their old paper pass when travelers arrive at the station.",
+          pron: "Tİkıt EYcınts aar sıPOUZD tuu let EVrivan tuu şou deer ould PEYpır pes ven TREvılırz ıRAYV et dı STEYşın",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('show') kullanılmalıdır."
+        },
+        {
+          en: "Ticket agents are supposed to let everyone showing their old paper pass when travelers arrive at the station.",
+          pron: "Tİkıt EYcınts aar sıPOUZD tuu let EVrivan ŞOUing deer ould PEYpır pes ven TREvılırz ıRAYV et dı STEYşın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('show') gerekir."
+        },
+        {
+          en: "Ticket agents are suppose to let everyone show their old paper pass when travelers arrive at the station.",
+          pron: "Tİkıt EYcınts aar sıPOUZ tuu let EVrivan şou deer ould PEYpır pes ven TREvılırz ıRAYV et dı STEYşın",
+          tag: "Eksik -ed Sıfat Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Kural veya beklenti bildiren yapıda 'suppose' değil, ortaç sıfat biçimi olan 'supposed' ('are supposed to') kullanılır."
+        },
+        {
+          en: "Ticket agents are supposed to let everyone shows their old paper pass when travelers arrive at the station.",
+          pron: "Tİkıt EYcınts aar sıPOUZD tuu let EVrivan şouz deer ould PEYpır pes ven TREvılırz ıRAYV et dı STEYşın",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('show') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla görevlilerden beklenen uygulamayı ifade ederken 'are supposed to let + kişi (everyone) + yalın fiil (show)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'are supposed to let + person (everyone) + base verb (show)' without 'to' to express expected station procedure.",
+      expUA: "Вживайте 'are supposed to let + особа (everyone) + початкове дієслово (show)' без частки 'to', щоб описати очікуваний порядок перевірки."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'As soon as' Zaman Bağlacı ve Gelecek Zaman (will make + Kişi + V1)",
+      tr: "Yarış tekneleri bitiş çizgisini geçer geçmez, göl devriyesi güvenle durmaları için tüm sürücülerin motorlarını yavaşlatmasını sağlayacak.",
+      ua: "Щойно го́ночні чо́вни перетну́ть фі́нішну лі́нію, озе́рний патру́ль зму́сить усіх воді́їв спові́льнити двигуни́ для безпе́чної зупи́нки.",
+      uaPron: "ŞÇOYno HOnoçni ÇOVnı peretNUT Fİnişnu Lİniyu, oZERnıy patRUL ZMUsıt uSİH voDİyiv spoVİLnıtı dvıhuNI dlya bezPEÇnoyi zuPINkı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "As soon as the race boats cross the finish line, the lake patrol will make all drivers to slow their engines.",
+          pron: "ez suun ez dı reys bouts kros dı Fİnış layn, dı leyk pıTROUL vil meyk ool DRAYvırz tuu slou deer ENcınz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('slow') kullanılmalıdır."
+        },
+        {
+          en: "As soon as the race boats cross the finish line, the lake patrol will make all drivers slowing their engines.",
+          pron: "ez suun ez dı reys bouts kros dı Fİnış layn, dı leyk pıTROUL vil meyk ool DRAYvırz SLOUing deer ENcınz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('slow') gerekir."
+        },
+        {
+          en: "As soon as the race boats cross the finish line, the lake patrol will make all drivers slow their engines.",
+          pron: "ez suun ez dı reys bouts kros dı Fİnış layn, dı leyk pıTROUL vil meyk ool DRAYvırz slou deer ENcınz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "As soon as the race boats will cross the finish line, the lake patrol will make all drivers slow their engines.",
+          pron: "ez suun ez dı reys bouts vil kros dı Fİnış layn, dı leyk pıTROUL vil meyk ool DRAYvırz slou deer ENcınz",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'As soon as' zaman bağlacından sonra gelecek zaman ('will cross') kullanılmaz; Geniş Zaman ('cross') gerekir."
+        },
+        {
+          en: "As soon as the race boats cross the finish line, the lake patrol will makes all drivers slow their engines.",
+          pron: "ez suun ez dı reys bouts kros dı Fİnış layn, dı leyk pıTROUL vil meyks ool DRAYvırz slou deer ENcınz",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'make' fiili '-s' takısı almaz, yalın ('make') kalmalıdır."
+        }
+      ],
+      expTR: "'As soon as' (yapar yapmaz / geçer geçmez) zaman bağlacıyla gelecekte uygulanacak güvenlik talimatını ifade ederken 'will make + kişi (all drivers) + yalın fiil (slow)' kalıbı kullanılır.",
+      expEN: "Use 'will make + person (all drivers) + base verb (slow)' with 'As soon as' to state an immediate post-race safety rule.",
+      expUA: "Вживайте 'will make + особа (all drivers) + початкове дієслово (slow)' зі сполучником 'As soon as', щоб описати правило безпеки після фінішу."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 10 (46 - 50 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'after' Zaman Bağlacı ve İzin Verme (let + Kişi + V1)",
+      tr: "Yüzme dersi bittikten sonra cankurtaran öğrencilerin sığ suyun yakınında havuz toplarıyla oynamasına izin verdi.",
+      ua: "Пі́сля того́ як закі́нчився уро́к пла́вання, рятува́льник дозво́лив у́чням погра́тися м'яча́ми для басе́йну бі́ля мілково́ддя.",
+      uaPron: "PİSlya TOho yak zaKİNçıvsya uROK PLAvannya, ryatuVALnık dozVOlıv UÇnyam pohRAtısya m'yaÇAmi dlya baSEYnu Bİlya milkoVODdya",
+      correctIndex: 1,
+      options: [
+        {
+          en: "After the swimming lesson ended, the lifeguard let students to play with pool balls near the shallow water.",
+          pron: "EFtır dı SVİming LEsın ENdıd, dı LAYFgaard let STYUUdınts tuu pley vit puul boolz niır dı ŞElou VOtır",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('play') kullanılmalıdır."
+        },
+        {
+          en: "After the swimming lesson ended, the lifeguard let students play with pool balls near the shallow water.",
+          pron: "EFtır dı SVİming LEsın ENdıd, dı LAYFgaard let STYUUdınts pley vit puul boolz niır dı ŞElou VOtır",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "After the swimming lesson ended, the lifeguard let students playing with pool balls near the shallow water.",
+          pron: "EFtır dı SVİming LEsın ENdıd, dı LAYFgaard let STYUUdınts PLEYing vit puul boolz niır dı ŞElou VOtır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('play') gerekir."
+        },
+        {
+          en: "After the swimming lesson ended, the lifeguard letted students play with pool balls near the shallow water.",
+          pron: "EFtır dı SVİming LEsın ENdıd, dı LAYFgaard LEtıd STYUUdınts pley vit puul boolz niır dı ŞElou VOtır",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, yine 'let' olarak kalır."
+        },
+        {
+          en: "After the swimming lesson ended, the lifeguard let students played with pool balls near the shallow water.",
+          pron: "EFtır dı SVİming LEsın ENdıd, dı LAYFgaard let STYUUdınts pleyd vit puul boolz niır dı ŞElou VOtır",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('played') olmaz, yalın ('play') kalır."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla geçmişte ders sonrasında bir eğlenceye izin verildiğini anlatırken 'let + kişi (students) + yalın fiil (play)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'let + person (students) + base verb (play)' without 'to' to describe permission given after a lesson.",
+      expUA: "Вживайте 'let + особа (students) + початкове дієслово (play)' без частки 'to', щоб описати дозвіл після уроку."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'need to make' Gereklilik Yapısı ve Sebep Bağlacı (need to make + Kişi + V1)",
+      tr: "Yarın şehir merkezi trenini yakalamamız gerektiği için arkadaşımın çalar saatini erken kurmasını sağlamalıyım.",
+      ua: "Мені́ потрі́бно зму́сити мого́ дру́га поста́вити буди́льник на ра́нній час, оскі́льки за́втра нам тре́ба всти́гнути на по́тяг до це́нтру.",
+      uaPron: "meNİ potRİBno ZMUsıtı moHO DRUha poSTAvıtı buDILnık na RANniy ças, osKİLkı ZAVtra nam TREba VSTIHnutı na POtyah do TSENtru",
+      correctIndex: 3,
+      options: [
+        {
+          en: "I need to make my friend to set his alarm early because we must catch the downtown train tomorrow.",
+          pron: "ay niid tuu meyk may frend tuu set hiz ıLAARM ÖRli biKOZ vii mast keç dı DAUNtaun treyn tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('set') kullanılmalıdır."
+        },
+        {
+          en: "I need make my friend set his alarm early because we must catch the downtown train tomorrow.",
+          pron: "ay niid meyk may frend set hiz ıLAARM ÖRli biKOZ vii mast keç dı DAUNtaun treyn tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'need' fiilinden sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı konmalıdır ('need to make')."
+        },
+        {
+          en: "I need to make my friend setting his alarm early because we must catch the downtown train tomorrow.",
+          pron: "ay niid tuu meyk may frend SEting hiz ıLAARM ÖRli biKOZ vii mast keç dı DAUNtaun treyn tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('set') gerekir."
+        },
+        {
+          en: "I need to make my friend set his alarm early because we must catch the downtown train tomorrow.",
+          pron: "ay niid tuu meyk may frend set hiz ıLAARM ÖRli biKOZ vii mast keç dı DAUNtaun treyn tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "I need to make my friend sets his alarm early because we must catch the downtown train tomorrow.",
+          pron: "ay niid tuu meyk may frend sets hiz ıLAARM ÖRli biKOZ vii mast keç dı DAUNtaun treyn tıMArou",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('set') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla bir arkadaşımızın önemli bir hazırlığı yapmasını sağlamamız gerektiğini belirtirken 'need to make + kişi (my friend) + yalın fiil (set)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'need to make + person (my friend) + base verb (set)' without 'to' when ensuring a friend prepares for an early trip.",
+      expUA: "Вживайте 'need to make + особа (my friend) + початкове дієслово (set)' без частки 'to', коли потрібно подбати про ранній підйом друга."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Does ... let' Geniş Zaman Sorusu ve Zaman Bağlacı (Does + Özne + let + Kişi + V1)",
+      tr: "Güneş batmadan önce antrenman bittiğinde kulüp yöneticiniz yerel çocukların tenis kortlarını kullanmasına izin verir mi?",
+      ua: "Чи дозволя́є керівни́к ва́шого клу́бу місце́вим ді́тям кори́стуватися те́нісними ко́ртами, коли́ тренува́ння закі́нчується до захо́ду со́нця?",
+      uaPron: "çı dozvoLYAye kerivNIK VAşoho KLUbu misTSEvım Dİtyam korıstuVAtısya TEnisnımı KORtamı, koLI trenuVANnya zaKİNçuyetsya do ZAhodu SONtsya",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Does your club manager let local kids use the tennis courts when practice finishes before sunset?",
+          pron: "daz yoor klab MEnıcır let LOUkıl kidz yuuz dı TEnıs koorts ven PREktıs Fİnışız biFOOR SANset",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Does your club manager let local kids to use the tennis courts when practice finishes before sunset?",
+          pron: "daz yoor klab MEnıcır let LOUkıl kidz tuu yuuz dı TEnıs koorts ven PREktıs Fİnışız biFOOR SANset",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('use') kullanılmalıdır."
+        },
+        {
+          en: "Does your club manager lets local kids use the tennis courts when practice finishes before sunset?",
+          pron: "daz yoor klab MEnıcır lets LOUkıl kidz yuuz dı TEnıs koorts ven PREktıs Fİnışız biFOOR SANset",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'Does' yardımcı fiili varken 'let' fiili '-s' takısı almaz, yalın ('let') kalır."
+        },
+        {
+          en: "Does your club manager let local kids using the tennis courts when practice finishes before sunset?",
+          pron: "daz yoor klab MEnıcır let LOUkıl kidz YUUzing dı TEnıs koorts ven PREktıs Fİnışız biFOOR SANset",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('use') gerekir."
+        },
+        {
+          en: "Is your club manager let local kids use the tennis courts when practice finishes before sunset?",
+          pron: "iz yoor klab MEnıcır let LOUkıl kidz yuuz dı TEnıs koorts ven PREktıs Fİnışız biFOOR SANset",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda fiil cümleleriyle soru sorarken 'Is' değil, 'Does' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla düzenli izin uygulamalarını sorarken 'Does + tekil özne + let + kişi (local kids) + yalın fiil (use)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Does + singular subject + let + person (local kids) + base verb (use)?' without 'to' to ask about regular facility permission.",
+      expUA: "Вживайте 'Does + підмет в однині + let + особа (local kids) + початкове дієслово (use)?' без частки 'to', щоб запитати про регулярний дозвіл."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Şimdiki Zaman Olumsuz ve Sebep Bağlacı (isn't letting + Kişi + V1)",
+      tr: "Sabah sağanağından sonra patikalar çamurlu kaldığı için rehber yürüyüşçülerin orman yolunu geçmesine izin vermiyor.",
+      ua: "Оскі́льки стежки́ залиша́ються багни́стими пі́сля ра́нкової зли́ви, гід не дозволя́є ту́ристам перехо́дити лісову́ доро́гу.",
+      uaPron: "osKİLkı stejKI zalıŞAyutsya bahNIstımı PİSlya RANkovoyi ZLIvı, hid ne dozvoLYAye TUristam pereHOdıtı lisoVU doROhu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The guide isn't letting hikers to cross the forest path because the trails remain muddy after the morning shower.",
+          pron: "dı gayd İzınt LEting HAYkırz tuu kros dı FOOrıst peθ biKOZ dı treylz rıMEYN MAdi EFtır dı MOORning ŞAUır",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('cross') kullanılmalıdır."
+        },
+        {
+          en: "The guide isn't letting hikers crossing the forest path because the trails remain muddy after the morning shower.",
+          pron: "dı gayd İzınt LEting HAYkırz KROsing dı FOOrıst peθ biKOZ dı treylz rıMEYN MAdi EFtır dı MOORning ŞAUır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('cross') gerekir."
+        },
+        {
+          en: "The guide not letting hikers cross the forest path because the trails remain muddy after the morning shower.",
+          pron: "dı gayd nat LEting HAYkırz kros dı FOOrıst peθ biKOZ dı treylz rıMEYN MAdi EFtır dı MOORning ŞAUır",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda olumsuz cümle kurarken tekil özne ('The guide') ile 'isn't' yardımcı fiili mutlaka kullanılmalıdır."
+        },
+        {
+          en: "The guide isn't letting hikers crossed the forest path because the trails remain muddy after the morning shower.",
+          pron: "dı gayd İzınt LEting HAYkırz krost dı FOOrıst peθ biKOZ dı treylz rıMEYN MAdi EFtır dı MOORning ŞAUır",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('crossed') olmaz, yalın ('cross') kalır."
+        },
+        {
+          en: "The guide isn't letting hikers cross the forest path because the trails remain muddy after the morning shower.",
+          pron: "dı gayd İzınt LEting HAYkırz kros dı FOOrıst peθ biKOZ dı treylz rıMEYN MAdi EFtır dı MOORning ŞAUır",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla şu anda güvenlik nedeniyle izin verilmediğini anlatırken Şimdiki Zamanda 'isn't letting + kişi (hikers) + yalın fiil (cross)' kalıbı kullanılır.",
+      expEN: "Use 'isn't letting + person (hikers) + base verb (cross)' with 'because' to describe an ongoing safety restriction.",
+      expUA: "Вживайте 'isn't letting + особа (hikers) + початкове дієслово (cross)' зі сполучником 'because', щоб описати поточну заборону з міркувань безпеки."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'ought to make' Tavsiye Kipi ve 'before' Zaman Bağlacı (ought to make + Kişi + V1)",
+      tr: "Yarın uzun geziye başlamadan önce her bisikletçinin frenlerini kontrol etmesini sağlamalıyız.",
+      ua: "Нам ва́рто зму́сити ко́жного велосипеди́ста переві́рити га́льма пе́ред тим, як за́втра розпоча́ти до́вгу пої́здку.",
+      uaPron: "nam VARto ZMUsıtı KOJnoho velosıpeDIsta pereVİrıtı HALma PEred tım, yak ZAVtra rozpoÇAtı DOVhu poYİZDku",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We ought to make every cyclist to check their brakes before we start the long ride tomorrow.",
+          pron: "vii oot tuu meyk EVri SAYklıst tuu çek deer breyks biFOOR vii staart dı long rayd tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('check') kullanılmalıdır."
+        },
+        {
+          en: "We ought to make every cyclist checking their brakes before we start the long ride tomorrow.",
+          pron: "vii oot tuu meyk EVri SAYklıst ÇEking deer breyks biFOOR vii staart dı long rayd tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('check') gerekir."
+        },
+        {
+          en: "We ought to make every cyclist check their brakes before we start the long ride tomorrow.",
+          pron: "vii oot tuu meyk EVri SAYklıst çek deer breyks biFOOR vii staart dı long rayd tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "We ought make every cyclist check their brakes before we start the long ride tomorrow.",
+          pron: "vii oot meyk EVri SAYklıst çek deer breyks biFOOR vii staart dı long rayd tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'ought' kipinden sonra gelen fiilin önüne mutlaka 'to' mastar edatı konmalıdır ('ought to make')."
+        },
+        {
+          en: "We ought to make every cyclist checks their brakes before we start the long ride tomorrow.",
+          pron: "vii oot tuu meyk EVri SAYklıst çeks deer breyks biFOOR vii staart dı long rayd tıMArou",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('check') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla grup güvenliği için önerilen bir zorunluluğu ifade ederken 'ought to make + kişi (every cyclist) + yalın fiil (check)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'ought to make + person (every cyclist) + base verb (check)' without 'to' to recommend a group safety check.",
+      expUA: "Вживайте 'ought to make + особа (every cyclist) + початкове дієслово (check)' без частки 'to', щоб порадити перевірити безпеку перед поїздкою."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 11 (51 - 55 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Doğa Olayı Etkisi ve 'when' Zaman Bağlacı (made + Kişi + V1)",
+      tr: "Kara bulutlar geldiğinde ani yaz yağmuru tüm piknik misafirlerinin büyük ahşap barınağın altında toplanmasına neden oldu.",
+      ua: "Рапто́вий лі́тній дощ зму́сив усіх госте́й пікніка́ зібра́тися під вели́ким дерев'я́ним наві́сом, коли́ насу́нули те́мні хма́ри.",
+      uaPron: "rapTOvıy LİTniy doşç ZMUsıv uSİH hosTEY pikniKA zibRAtısya pid veLIkım derevYAnım naVİsom, koLI naSUnulı TEMni HMAri",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The sudden summer rain made all the picnic guests to gather under the large wooden shelter when dark clouds arrived.",
+          pron: "dı SAdın SAmır reyn meyd ool dı PİKnik gests tuu GEdır ANdır dı laarc VUdın ŞELtır ven daark klaudz ıRAYVD",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('gather') kullanılmalıdır."
+        },
+        {
+          en: "The sudden summer rain made all the picnic guests gathering under the large wooden shelter when dark clouds arrived.",
+          pron: "dı SAdın SAmır reyn meyd ool dı PİKnik gests GEdıring ANdır dı laarc VUdın ŞELtır ven daark klaudz ıRAYVD",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('gather') gerekir."
+        },
+        {
+          en: "The sudden summer rain made all the picnic guests gathered under the large wooden shelter when dark clouds arrived.",
+          pron: "dı SAdın SAmır reyn meyd ool dı PİKnik gests GEdırd ANdır dı laarc VUdın ŞELtır ven daark klaudz ıRAYVD",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ana fiil ('made') geçmiş zamanda olduğu için kişiden sonraki fiil geçmiş zaman ('gathered') olmaz, yalın ('gather') kalır."
+        },
+        {
+          en: "The sudden summer rain maked all the picnic guests gather under the large wooden shelter when dark clouds arrived.",
+          pron: "dı SAdın SAmır reyn meykt ool dı PİKnik gests GEdır ANdır dı laarc VUdın ŞELtır ven daark klaudz ıRAYVD",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'made' olarak çekimlenir."
+        },
+        {
+          en: "The sudden summer rain made all the picnic guests gather under the large wooden shelter when dark clouds arrived.",
+          pron: "dı SAdın SAmır reyn meyd ool dı PİKnik gests GEdır ANdır dı laarc VUdın ŞELtır ven daark klaudz ıRAYVD",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla beklenmedik hava koşullarının insanları bir davranışa yönlendirdiğini anlatırken 'made + kişi (all the picnic guests) + yalın fiil (gather)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'made + person (all the picnic guests) + base verb (gather)' without 'to' when sudden weather causes people to seek shelter.",
+      expUA: "Вживайте 'made + особа (all the picnic guests) + початкове дієслово (gather)' без частки 'to', коли раптова злива змушує людей сховатися."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'would rather let' Tercih Yapısı ve Sebep Bağlacı (would rather let + Kişi + V1)",
+      tr: "Bütün hafta okulda çok çalıştığı için akşam filmini kız kardeşimin seçmesine izin vermeyi tercih ederim.",
+      ua: "Я волі́в би дозво́лити сестрі́ обра́ти вечі́рній фільм, тому́ що вона́ ці́лий ти́ждень наполе́гливо вчи́лася в шко́лі.",
+      uaPron: "ya voLİV bı dozVOlıtı sestRİ obRAtı veÇİRniy film, toMU şço voNA TSİlıy TIJden napoLEHlıvo VÇIlasya v ŞKOli",
+      correctIndex: 2,
+      options: [
+        {
+          en: "I would rather let my sister to choose the evening movie because she worked hard at school all week.",
+          pron: "ay vud RAdır let may SİStır tuu çuuz di İİVning MUUvi biKOZ şii vörkt haard et skuul ool viik",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('choose') kullanılmalıdır."
+        },
+        {
+          en: "I would rather to let my sister choose the evening movie because she worked hard at school all week.",
+          pron: "ay vud RAdır tuu let may SİStır çuuz di İİVning MUUvi biKOZ şii vörkt haard et skuul ool viik",
+          tag: "Kip Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'would rather' kalıbından sonra gelen 'let' fiilinin önüne 'to' mastar edatı getirilmez."
+        },
+        {
+          en: "I would rather let my sister choose the evening movie because she worked hard at school all week.",
+          pron: "ay vud RAdır let may SİStır çuuz di İİVning MUUvi biKOZ şii vörkt haard et skuul ool viik",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "I would rather let my sister choosing the evening movie because she worked hard at school all week.",
+          pron: "ay vud RAdır let may SİStır ÇUUzing di İİVning MUUvi biKOZ şii vörkt haard et skuul ool viik",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('choose') gerekir."
+        },
+        {
+          en: "I would rather let my sister chooses the evening movie because she worked hard at school all week.",
+          pron: "ay vud RAdır let may SİStır ÇUUzız di İİVning MUUvi biKOZ şii vörkt haard et skuul ool viik",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-es' takısı almaz, yalın ('choose') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla bir aile bireyine öncelik ve izin verme tercihimizi ifade ederken 'would rather let + kişi (my sister) + yalın fiil (choose)' kalıbı kullanılır.",
+      expEN: "Use 'would rather let + person (my sister) + base verb (choose)' with 'because' to express a kind preference.",
+      expUA: "Вживайте 'would rather let + особа (my sister) + початкове дієслово (choose)' зі сполучником 'because', щоб висловити бажання поступитися вибором."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Çoğul Özneli Present Perfect ve 'when' Bağlacı (have made + Kişi + V1)",
+      tr: "Yeni dijital haritalarımız, vadiyi keşfederken ziyarete gelen bisikletçilerin dağ bisikleti parkurlarını kolayca bulmasını sağladı.",
+      ua: "На́ші нові́ цифрові́ ка́рти допомогли́ приї́жджим велосипеди́стам легко́ знахо́дити гірські́ велотра́си, коли́ вони́ досліджують доли́ну.",
+      uaPron: "NAşi noVİ tsıfroVİ KARtı dopomohLI prıYİJdjım velosıpeDIstam LEHko znaHOdıtı hirsKİ veloTRAsı, koLI voNI dosLİDjuyut doLInu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our new digital maps have made visiting cyclists find the mountain bike trails easily when they explore the valley.",
+          pron: "aur nyuu Dİcıtıl meps hev meyd Vİzıting SAYklısts faynd dı MAUNtın bayk treylz İİzıli ven dey iksPLOOR dı VEli",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our new digital maps have made visiting cyclists to find the mountain bike trails easily when they explore the valley.",
+          pron: "aur nyuu Dİcıtıl meps hev meyd Vİzıting SAYklısts tuu faynd dı MAUNtın bayk treylz İİzıli ven dey iksPLOOR dı VEli",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have made + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('find') kullanılmalıdır."
+        },
+        {
+          en: "Our new digital maps have made visiting cyclists finding the mountain bike trails easily when they explore the valley.",
+          pron: "aur nyuu Dİcıtıl meps hev meyd Vİzıting SAYklısts FAYNding dı MAUNtın bayk treylz İİzıli ven dey iksPLOOR dı VEli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('find') gerekir."
+        },
+        {
+          en: "Our new digital maps has made visiting cyclists find the mountain bike trails easily when they explore the valley.",
+          pron: "aur nyuu Dİcıtıl meps hez meyd Vİzıting SAYklısts faynd dı MAUNtın bayk treylz İİzıli ven dey iksPLOOR dı VEli",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our new digital maps' çoğul özne olduğu için Present Perfect yapısında 'has' yerine 'have' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our new digital maps have made visiting cyclists found the mountain bike trails easily when they explore the valley.",
+          pron: "aur nyuu Dİcıtıl meps hev meyd Vİzıting SAYklısts faund dı MAUNtın bayk treylz İİzıli ven dey iksPLOOR dı VEli",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have made + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('found') olmaz, yalın ('find') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla faydalı bir aracın kullanıcıların işini kolaylaştırdığını anlatırken çoğul öznelerle 'have made + kişi (visiting cyclists) + yalın fiil (find)' kalıbı kullanılır.",
+      expEN: "Use 'have made + person (visiting cyclists) + base verb (find)' with 'when' to describe a helpful improvement.",
+      expUA: "Вживайте 'have made + особа (visiting cyclists) + початкове дієслово (find)' зі сполучником 'when', щоб описати корисне покращення навігації."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz İmkân Kipi ve 'until' Zaman Bağlacı (can't let + Kişi + V1)",
+      tr: "Resim öğretmeni, boya gece boyunca tamamen kuruyana kadar öğrencilerin kil kaselerini eve götürmesine izin veremiyor.",
+      ua: "Вчи́тель малювання не мо́же дозво́лити у́чням забра́ти гли́няні ми́ски додо́му, по́ки фа́рба по́вністю не висо́хне за ніч.",
+      uaPron: "VÇItel malyuVANnya ne MOje dozVOlıtı UÇnyam zabRAtı HLInyani MISkı doDOmu, POkı FARba POVnistyu ne VIsohne za niç",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The art teacher can't let students to take their clay bowls home until the paint dries completely overnight.",
+          pron: "di aart Tİİçır kent let STYUUdınts tuu teyk deer kley boulz houm anTİL dı peynt drayz kımPLİİTli OUvırnayt",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can't let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('take') kullanılmalıdır."
+        },
+        {
+          en: "The art teacher can't let students taking their clay bowls home until the paint dries completely overnight.",
+          pron: "di aart Tİİçır kent let STYUUdınts TEYking deer kley boulz houm anTİL dı peynt drayz kımPLİİTli OUvırnayt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('take') gerekir."
+        },
+        {
+          en: "The art teacher can't lets students take their clay bowls home until the paint dries completely overnight.",
+          pron: "di aart Tİİçır kent lets STYUUdınts teyk deer kley boulz houm anTİL dı peynt drayz kımPLİİTli OUvırnayt",
+          tag: "Modal Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can't' yardımcı fiilinden sonra gelen 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        },
+        {
+          en: "The art teacher can't let students take their clay bowls home until the paint dries completely overnight.",
+          pron: "di aart Tİİçır kent let STYUUdınts teyk deer kley boulz houm anTİL dı peynt drayz kımPLİİTli OUvırnayt",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The art teacher can't let students took their clay bowls home until the paint dries completely overnight.",
+          pron: "di aart Tİİçır kent let STYUUdınts tuk deer kley boulz houm anTİL dı peynt drayz kımPLİİTli OUvırnayt",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('took') olmaz, yalın ('take') kalır."
+        }
+      ],
+      expTR: "'Until' (-e kadar) zaman bağlacıyla belirli bir süreç tamamlanmadan izin verilemeyeceğini ifade ederken 'can't let + kişi (students) + yalın fiil (take)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'can't let + person (students) + base verb (take)' without 'to' when an item needs time before being moved.",
+      expUA: "Вживайте 'can't let + особа (students) + початкове дієслово (take)' без частки 'to', коли виріб має висохнути перед тим, як його заберуть."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'How often does' Sıklık Sorusu ve 'when' Bağlacı (How often does + Özne + let + Kişi + V1)",
+      tr: "Ana havuz sakin olduğunda yüzme antrenörünüz genç takımın bayrak yarışı çıkışları çalışmasına ne sıklıkla izin verir?",
+      ua: "Як ча́сто ваш тре́нер із пла́вання дозволя́є юна́цькій кома́нді відпрацьо́вувати естафе́тні ста́рти, коли́ в головно́му басе́йні ти́хо?",
+      uaPron: "yak ÇASto vaş TREner iz PLAvannya dozvoLYAye yuNATskiy koMANdi vidpratsyoVUvati estaFETni STARtı, koLI v holovNOmu baSEYni TIho",
+      correctIndex: 1,
+      options: [
+        {
+          en: "How often does your swimming coach let the junior team to practice relay starts when the main pool is quiet?",
+          pron: "hau Ofın daz yoor SVİming kouç let dı CUUNyır tiim tuu PREktıs Rİİley staarts ven dı meyn puul iz KVAYıt",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi/grup' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('practice') kullanılmalıdır."
+        },
+        {
+          en: "How often does your swimming coach let the junior team practice relay starts when the main pool is quiet?",
+          pron: "hau Ofın daz yoor SVİming kouç let dı CUUNyır tiim PREktıs Rİİley staarts ven dı meyn puul iz KVAYıt",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "How often does your swimming coach lets the junior team practice relay starts when the main pool is quiet?",
+          pron: "hau Ofın daz yoor SVİming kouç lets dı CUUNyır tiim PREktıs Rİİley staarts ven dı meyn puul iz KVAYıt",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken 'let' fiili '-s' takısı almaz, yalın ('let') kalır."
+        },
+        {
+          en: "How often does your swimming coach let the junior team practicing relay starts when the main pool is quiet?",
+          pron: "hau Ofın daz yoor SVİming kouç let dı CUUNyır tiim PREktısing Rİİley staarts ven dı meyn puul iz KVAYıt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi/grup' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('practice') gerekir."
+        },
+        {
+          en: "How often is your swimming coach let the junior team practice relay starts when the main pool is quiet?",
+          pron: "hau Ofın iz yoor SVİming kouç let dı CUUNyır tiim PREktıs Rİİley staarts ven dı meyn puul iz KVAYıt",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda sıklık sorusu sorulurken 'is' değil, 'does' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla bir takımın özel antrenman yapmasına ne sıklıkla izin verildiğini sorarken 'How often does + tekil özne + let + kişi/grup (the junior team) + yalın fiil (practice)?' kalıbı kullanılır.",
+      expEN: "Use 'How often does + singular subject + let + group (the junior team) + base verb (practice)?' with 'when' to ask about permission frequency.",
+      expUA: "Вживайте 'How often does + підмет в однині + let + група (the junior team) + початкове дієслово (practice)?' зі сполучником 'when', щоб запитати про регулярність дозволу."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 12 (56 - 60 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'had better make' Güçlü Tavsiye ve 'before' Zaman Bağlacı (had better make + Kişi + V1)",
+      tr: "Yarın şehir dışına çıkmadan önce küçük erkek kardeşinin tüm kırılgan hediyeleri dikkatlice paketlemesini sağlasan iyi olur.",
+      ua: "Тобі́ кра́ще зму́сити моло́дшого бра́та обере́жно запакува́ти всі крихкі́ подару́нки пе́ред тим, як за́втра виї́хати з мі́ста.",
+      uaPron: "toBİ KRAşçe ZMUsıtı moLODşoho BRAta obeREjno zapakuVAtı vsi krıhKİ podaRUNkı PEred tım, yak ZAVtra VIyıhatı z MİSta",
+      correctIndex: 0,
+      options: [
+        {
+          en: "You had better make your younger brother pack all the fragile gifts carefully before you leave town tomorrow.",
+          pron: "yuu hed BEtır meyk yoor YANGır BRAdır pek ool dı FREcıl gifts KEERfıli biFOOR yuu liiv taun tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "You had better make your younger brother to pack all the fragile gifts carefully before you leave town tomorrow.",
+          pron: "yuu hed BEtır meyk yoor YANGır BRAdır tuu pek ool dı FREcıl gifts KEERfıli biFOOR yuu liiv taun tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('pack') kullanılmalıdır."
+        },
+        {
+          en: "You had better make your younger brother packing all the fragile gifts carefully before you leave town tomorrow.",
+          pron: "yuu hed BEtır meyk yoor YANGır BRAdır PEking ool dı FREcıl gifts KEERfıli biFOOR yuu liiv taun tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('pack') gerekir."
+        },
+        {
+          en: "You had better to make your younger brother pack all the fragile gifts carefully before you leave town tomorrow.",
+          pron: "yuu hed BEtır tuu meyk yoor YANGır BRAdır pek ool dı FREcıl gifts KEERfıli biFOOR yuu liiv taun tıMArou",
+          tag: "Kip Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had better' kalıbından sonra gelen 'make' fiilinin önüne 'to' mastar edatı getirilmez."
+        },
+        {
+          en: "You had better make your younger brother packed all the fragile gifts carefully before you leave town tomorrow.",
+          pron: "yuu hed BEtır meyk yoor YANGır BRAdır pekt ool dı FREcıl gifts KEERfıli biFOOR yuu liiv taun tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('packed') olmaz, yalın ('pack') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla bir yolculuk öncesinde önemli bir hazırlığı yaptırmayı güçlü biçimde önerirken 'had better make + kişi (your younger brother) + yalın fiil (pack)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'had better make + person (your younger brother) + base verb (pack)' without 'to' to strongly advise a pre-trip preparation.",
+      expUA: "Вживайте 'had better make + особа (your younger brother) + початкове дієслово (pack)' без частки 'to', щоб наполегливо порадити подбати про пакування."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Even though' Zıtlık Bağlacı ve İzin Verme (let + Kişi + V1)",
+      tr: "Akşam serin esintili olmasına rağmen, terasta otururken komşularımızın yan tarafta akustik gitar çalmasına izin verdik.",
+      ua: "Хоча́ ве́чір був прохоло́дним і вітряни́м, ми дозво́лили сусі́дам гра́ти на акусти́чній гіта́рі по́руч, по́ки сиді́ли на тера́сі.",
+      uaPron: "hoÇA VEçir buv prohoLODnım i vitryaNIm, mı dozVOlılı suSİdam HRAtı na akusTİÇniy hiTAri POruç, POkı sıDİlı na teRAsi",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Even though the evening was breezy, we let our neighbors to play acoustic guitar next door while sitting outside.",
+          pron: "İİvın dou di İİVning vaz BRİİzi, vii let aur NEYbırz tuu pley ıKUUstik gıTAAR nekst door vayl Sİting autSAYD",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('play') kullanılmalıdır."
+        },
+        {
+          en: "Even though the evening was breezy, we let our neighbors playing acoustic guitar next door while sitting outside.",
+          pron: "İİvın dou di İİVning vaz BRİİzi, vii let aur NEYbırz PLEYing ıKUUstik gıTAAR nekst door vayl Sİting autSAYD",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('play') gerekir."
+        },
+        {
+          en: "Even though the evening was breezy, we let our neighbors play acoustic guitar next door while sitting outside.",
+          pron: "İİvın dou di İİVning vaz BRİİzi, vii let aur NEYbırz pley ıKUUstik gıTAAR nekst door vayl Sİting autSAYD",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Even though the evening was breezy, we letted our neighbors play acoustic guitar next door while sitting outside.",
+          pron: "İİvın dou di İİVning vaz BRİİzi, vii LEtıd aur NEYbırz pley ıKUUstik gıTAAR nekst door vayl Sİting autSAYD",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, yine 'let' olarak kalır."
+        },
+        {
+          en: "Even though the evening was breezy, we let our neighbors played acoustic guitar next door while sitting outside.",
+          pron: "İİvın dou di İİVning vaz BRİİzi, vii let aur NEYbırz pleyd ıKUUstik gıTAAR nekst door vayl Sİting autSAYD",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('played') olmaz, yalın ('play') kalır."
+        }
+      ],
+      expTR: "'Even though' zıtlık bağlacıyla geçmişte komşulara anlayış gösterip izin verildiğini anlatırken 'let + kişi (our neighbors) + yalın fiil (play)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'let + person (our neighbors) + base verb (play)' without 'to' with 'Even though' to describe friendly neighborhood permission.",
+      expUA: "Вживайте 'let + особа (our neighbors) + початкове дієслово (play)' без частки 'to' зі сполучником 'Even though', щоб описати добросусідський дозвіл."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Why does' Geniş Zaman Sorusu ve Zaman Bağlacı (Why does + Özne + make + Kişi + V1)",
+      tr: "Mağaza çalışanları öğleden sonra kargo kamyonunu boşaltırken müdürünüz neden tüm müşterileri dışarıda bekletiyor?",
+      ua: "Чому́ ваш ме́неджер зму́шує всіх покупці́в чека́ти на́зовні, по́ки працівники́ магази́ну розванта́жують вантажі́вку вде́нь?",
+      uaPron: "çoMU vaş MEnejer ZMUşuye vsih pokupTSİV çeKAtı NAzovni, POkı pratsivnıKI mahaZInu rozvanTAjuyut vantaJİVku vden",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Why does your manager make all customers to wait outside while store workers unload the delivery truck this afternoon?",
+          pron: "vay daz yoor MEnıcır meyk ool KAStımırz tuu veyt autSAYD vayl stoor VÖRkırz anLOUD dı dıLİvıri trak dis eftırNUUN",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('wait') kullanılmalıdır."
+        },
+        {
+          en: "Why does your manager makes all customers wait outside while store workers unload the delivery truck this afternoon?",
+          pron: "vay daz yoor MEnıcır meyks ool KAStımırz veyt autSAYD vayl stoor VÖRkırz anLOUD dı dıLİvıri trak dis eftırNUUN",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken 'make' fiili '-s' takısı almaz, yalın ('make') kalır."
+        },
+        {
+          en: "Why does your manager make all customers waiting outside while store workers unload the delivery truck this afternoon?",
+          pron: "vay daz yoor MEnıcır meyk ool KAStımırz VEYting autSAYD vayl stoor VÖRkırz anLOUD dı dıLİvıri trak dis eftırNUUN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('wait') gerekir."
+        },
+        {
+          en: "Why is your manager make all customers wait outside while store workers unload the delivery truck this afternoon?",
+          pron: "vay iz yoor MEnıcır meyk ool KAStımırz veyt autSAYD vayl stoor VÖRkırz anLOUD dı dıLİvıri trak dis eftırNUUN",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda fiil cümleleriyle soru sorarken 'is' değil, 'does' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Why does your manager make all customers wait outside while store workers unload the delivery truck this afternoon?",
+          pron: "vay daz yoor MEnıcır meyk ool KAStımırz veyt autSAYD vayl stoor VÖRkırz anLOUD dı dıLİvıri trak dis eftırNUUN",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla bir uygulamanın sebebini sorarken 'Why does + tekil özne + make + kişi (all customers) + yalın fiil (wait)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Why does + singular subject + make + person (all customers) + base verb (wait)?' with 'while' to ask about a temporary rule.",
+      expUA: "Вживайте 'Why does + підмет в однині + make + особа (all customers) + початкове дієслово (wait)?' зі сполучником 'while', щоб запитати про причину очікування."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'look forward to letting' Kalıbı ve Zaman Bağlacı (looking forward to letting + Kişi + V1)",
+      tr: "Yarın sabahtan itibaren yeni kulüp üyelerinin modern kürek makinelerini denemesine izin vermeyi dört gözle bekliyoruz.",
+      ua: "Ми з нетерпі́нням чека́ємо, коли́ з за́втрашнього ра́нку дозво́лимо нови́м чле́нам клу́бу ви́пробувати суча́сні веслува́льні тренаже́ри.",
+      uaPron: "mı z neterPİNnyam çeKAyemo, koLI z ZAVtraşnyoho RANku dozVOlımo noVIM ÇLEnam KLUbu VIprobuvatı suÇASni vesluVALni trenaJErı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We are looking forward to let new club members try the modern rowing machines starting tomorrow morning.",
+          pron: "vii aar LUking FOORvırd tuu let nyuu klab MEMbırz tray dı MAAdırn ROUing mıŞİİNZ STAARting tıMArou MOORning",
+          tag: "'look forward to' Mastar Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'look forward to' kalıbındaki 'to' edat olduğu için arkasından yalın fiil ('let') değil, '-ing' takılı isim-fiil ('letting') gelmelidir."
+        },
+        {
+          en: "We are looking forward to letting new club members try the modern rowing machines starting tomorrow morning.",
+          pron: "vii aar LUking FOORvırd tuu LEting nyuu klab MEMbırz tray dı MAAdırn ROUing mıŞİİNZ STAARting tıMArou MOORning",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "We are looking forward to letting new club members to try the modern rowing machines starting tomorrow morning.",
+          pron: "vii aar LUking FOORvırd tuu LEting nyuu klab MEMbırz tuu tray dı MAAdırn ROUing mıŞİİNZ STAARting tıMArou MOORning",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' kalıbından sonra gelen ikinci fiilin önüne 'to' edatı getirilmez; fiil yalın ('try') kullanılmalıdır."
+        },
+        {
+          en: "We are looking forward to letting new club members trying the modern rowing machines starting tomorrow morning.",
+          pron: "vii aar LUking FOORvırd tuu LEting nyuu klab MEMbırz TRAYing dı MAAdırn ROUing mıŞİİNZ STAARting tıMArou MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('try') gerekir."
+        },
+        {
+          en: "We looking forward to letting new club members try the modern rowing machines starting tomorrow morning.",
+          pron: "vii LUking FOORvırd tuu LEting nyuu klab MEMbırz tray dı MAAdırn ROUing mıŞİİNZ STAARting tıMArou MOORning",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda 'We' öznesiyle 'looking' önüne 'are' yardımcı fiili getirilmelidir."
+        }
+      ],
+      expTR: "'Look forward to' kalıbındaki 'to' edatından sonra fiil '-ing' aldığı için yapı 'looking forward to letting + kişi (new club members) + yalın fiil (try)' biçiminde kurulur.",
+      expEN: "Since 'to' in 'look forward to' is a preposition, use 'looking forward to letting + person (new club members) + base verb (try)'.",
+      expUA: "Оскільки 'to' у виразі 'look forward to' є прийменником, вживайте 'looking forward to letting + особа (new club members) + початкове дієслово (try)'."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'used to make' Geçmiş Alışkanlık ve Zaman Bağlacı (used to make + Kişi + V1)",
+      tr: "Yıllar önce okul takımında koşarken, eski antrenörümüz her antrenmandan sonra bizi soğuk su içirirdi (içmemizi sağlardı).",
+      ua: "Коли́ ми ро́ки тому́ бі́гали за шкільну́ кома́нду, наш коли́шній тре́нер зму́шував нас пи́ти прохоло́дну во́ду пі́сля ко́жного тренува́ння.",
+      uaPron: "koLI mı ROkı toMU Bİhalı za şkilNU koMANdu, naş koLIŞniy TREner ZMUşuvav nas PItı prohoLODnu VOdu PİSlya KOJnoho trenuVANnya",
+      correctIndex: 3,
+      options: [
+        {
+          en: "When we ran on the school team years ago, our former coach used to make us to drink cool water.",
+          pron: "ven vii ren on dı skuul tiim yiirz ıGOU, aur FOORmır kouç yuust tuu meyk as tuu drink kuul VOtır",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('drink') kullanılmalıdır."
+        },
+        {
+          en: "When we ran on the school team years ago, our former coach used to make us drinking cool water.",
+          pron: "ven vii ren on dı skuul tiim yiirz ıGOU, aur FOORmır kouç yuust tuu meyk as DRİNking kuul VOtır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('drink') gerekir."
+        },
+        {
+          en: "When we ran on the school team years ago, our former coach used to make we drink cool water.",
+          pron: "ven vii ren on dı skuul tiim yiirz ıGOU, aur FOORmır kouç yuust tuu meyk vii drink kuul VOtır",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        },
+        {
+          en: "When we ran on the school team years ago, our former coach used to make us drink cool water.",
+          pron: "ven vii ren on dı skuul tiim yiirz ıGOU, aur FOORmır kouç yuust tuu meyk as drink kuul VOtır",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "When we ran on the school team years ago, our former coach used to make us drank cool water.",
+          pron: "ven vii ren on dı skuul tiim yiirz ıGOU, aur FOORmır kouç yuust tuu meyk as drenk kuul VOtır",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('drank') olmaz, yalın ('drink') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişteki düzenli bir antrenman alışkanlığını anlatırken 'used to make + nesne zamiri (us) + yalın fiil (drink)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'used to make + object pronoun (us) + base verb (drink)' without 'to' to describe a past hydration habit.",
+      expUA: "Вживайте 'used to make + об'єктний займенник (us) + початкове дієслово (drink)' без частки 'to', щоб описати минулу звичку після тренувань."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 13 (61 - 65 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'may let' İzin Olasılığı ve 1. Tip Koşul (may let + Kişi + V1)",
+      tr: "Ziyaretçiler flaşlarını kapatırsa, müze rehberi onların tarihi salonda fotoğraf çekmesine izin verebilir.",
+      ua: "Екскурсово́д музе́ю, можли́во, дозво́лить відві́дувачам фотографува́ти в істори́чній за́лі, якщо́ вони́ ви́мкнуть спа́лах.",
+      uaPron: "ekskursoVOD muZEyu, mojLIvo, dozVOlıt vidVIduvaçam fotohrafuVAtı v istoRIÇniy ZAli, yakŞÇO voNI VIMknut SPAlah",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The museum guide may let visitors to take photos inside the historic hall if they turn off their flash.",
+          pron: "dı myuuZİİım gayd mey let Vİzıtırz tuu teyk FOUtouz inSAYD dı hiSTOrik hool if dey törn oof deer fleş",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'may let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('take') kullanılmalıdır."
+        },
+        {
+          en: "The museum guide may let visitors take photos inside the historic hall if they turn off their flash.",
+          pron: "dı myuuZİİım gayd mey let Vİzıtırz teyk FOUtouz inSAYD dı hiSTOrik hool if dey törn oof deer fleş",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The museum guide may let visitors taking photos inside the historic hall if they turn off their flash.",
+          pron: "dı myuuZİİım gayd mey let Vİzıtırz TEYking FOUtouz inSAYD dı hiSTOrik hool if dey törn oof deer fleş",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('take') gerekir."
+        },
+        {
+          en: "The museum guide may lets visitors take photos inside the historic hall if they turn off their flash.",
+          pron: "dı myuuZİİım gayd mey lets Vİzıtırz teyk FOUtouz inSAYD dı hiSTOrik hool if dey törn oof deer fleş",
+          tag: "Modal Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'may' yardımcı fiilinden sonra gelen 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        },
+        {
+          en: "The museum guide may let visitors took photos inside the historic hall if they turn off their flash.",
+          pron: "dı myuuZİİım gayd mey let Vİzıtırz tuk FOUtouz inSAYD dı hiSTOrik hool if dey törn oof deer fleş",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('took') olmaz, yalın ('take') kalır."
+        }
+      ],
+      expTR: "'If' koşul cümlesiyle belirli bir şart sağlandığında izin verilebileceğini ifade etmek için 'may let + kişi (visitors) + yalın fiil (take)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'may let + person (visitors) + base verb (take)' without 'to' with 'if' to express conditional permission.",
+      expUA: "Вживайте 'may let + особа (visitors) + початкове дієслово (take)' без частки 'to' зі сполучником 'if', щоб висловити ймовірний дозвіл за певної умови."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Geçmiş Zaman ve 'since' Sebep Bağlacı (didn't make + Kişi + V1)",
+      tr: "Kısa sınav sırasında laboratuvar notlarımıza bakabildiğimiz için kimya öğretmenimiz uzun tabloyu ezberlememizi zorunlu tutmadı.",
+      ua: "Наш учи́тель хі́мії не зму́сив нас завча́ти до́вгу табли́цю напа́м'ять, оскі́льки під час те́сту ми могли́ диви́тися в нота́тки.",
+      uaPron: "naş uÇItel Hİmiyi ne ZMUsıv nas zavÇAtı DOVhu tabLItsyu naPAM'yat, osKİLkı pid ças TEStu mı mohLI dıVItısya v noTATkı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our chemistry teacher didn't make us to memorize the long chart since we could check our notes during the quiz.",
+          pron: "aur KEmıstri Tİİçır Dİdınt meyk as tuu MEmırayz dı long çaart sins vii kud çek aur nouts DYUUring dı kviz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('memorize') kullanılmalıdır."
+        },
+        {
+          en: "Our chemistry teacher didn't make us memorizing the long chart since we could check our notes during the quiz.",
+          pron: "aur KEmıstri Tİİçır Dİdınt meyk as MEmırayzing dı long çaart sins vii kud çek aur nouts DYUUring dı kviz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('memorize') gerekir."
+        },
+        {
+          en: "Our chemistry teacher didn't made us memorize the long chart since we could check our notes during the quiz.",
+          pron: "aur KEmıstri Tİİçır Dİdınt meyd as MEmırayz dı long çaart sins vii kud çek aur nouts DYUUring dı kviz",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiilinden sonra ana fiil 'made' olmaz, yalın ('make') kalmalıdır."
+        },
+        {
+          en: "Our chemistry teacher didn't make us memorize the long chart since we could check our notes during the quiz.",
+          pron: "aur KEmıstri Tİİçır Dİdınt meyk as MEmırayz dı long çaart sins vii kud çek aur nouts DYUUring dı kviz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our chemistry teacher didn't make we memorize the long chart since we could check our notes during the quiz.",
+          pron: "aur KEmıstri Tİİçır Dİdınt meyk vii MEmırayz dı long çaart sins vii kud çek aur nouts DYUUring dı kviz",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        }
+      ],
+      expTR: "'Since' (-diği için) sebep bağlacıyla geçmişte öğrencilere bir zorunluluk getirilmediğini anlatırken 'didn't make + nesne zamiri (us) + yalın fiil (memorize)' kalıbı kullanılır.",
+      expEN: "Use 'didn't make + object pronoun (us) + base verb (memorize)' with 'since' to explain why memorization wasn't required.",
+      expUA: "Вживайте 'didn't make + об'єктний займенник (us) + початкове дієслово (memorize)' зі сполучником 'since', щоб пояснити відсутність вимоги заучувати таблицю."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Şimdiki Zaman ve 'so that' Amaç Bağlacı (is making + Kişi + V1)",
+      tr: "Her tabağın düzenli görünmesi için baş aşçı yeni mutfak yardımcılarına taze sebzeleri dikkatlice doğratıyor.",
+      ua: "Шеф-ку́хар за́раз зму́шує нови́х помічникі́в на ку́хні обере́жно наріза́ти сві́жі о́вочі, щоб ко́жна стра́ва вигляда́ла оха́йно.",
+      uaPron: "şef-KUhar ZAraz ZMUşuye noVIH pomičnıKIV na KUHni obeREjno nariZAtı SVİji Ovoçi, şçob KOJna STRAva vıhlyaDAla oHAYno",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The head chef is making the new kitchen helpers chop fresh vegetables carefully so that every dish looks neat.",
+          pron: "dı hed şef iz MEYking dı nyuu Kİçın HELpırz çap freş VECtıbılz KEERfıli sou det EVri diş luks niit",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The head chef is making the new kitchen helpers to chop fresh vegetables carefully so that every dish looks neat.",
+          pron: "dı hed şef iz MEYking dı nyuu Kİçın HELpırz tuu çap freş VECtıbılz KEERfıli sou det EVri diş luks niit",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('chop') kullanılmalıdır."
+        },
+        {
+          en: "The head chef is making the new kitchen helpers chopping fresh vegetables carefully so that every dish looks neat.",
+          pron: "dı hed şef iz MEYking dı nyuu Kİçın HELpırz ÇAping freş VECtıbılz KEERfıli sou det EVri diş luks niit",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('chop') gerekir."
+        },
+        {
+          en: "The head chef making the new kitchen helpers chop fresh vegetables carefully so that every dish looks neat.",
+          pron: "dı hed şef MEYking dı nyuu Kİçın HELpırz çap freş VECtıbılz KEERfıli sou det EVri diş luks niit",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('The head chef') ile 'making' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "The head chef is making the new kitchen helpers chopped fresh vegetables carefully so that every dish looks neat.",
+          pron: "dı hed şef iz MEYking dı nyuu Kİçın HELpırz çapt freş VECtıbılz KEERfıli sou det EVri diş luks niit",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('chopped') olmaz, yalın ('chop') kalır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla şu anda mutfakta çalışanlara özenli bir görev yaptırıldığını anlatırken Şimdiki Zamanda 'is making + kişi (the new kitchen helpers) + yalın fiil (chop)' kalıbı kullanılır.",
+      expEN: "Use 'is making + person (the new kitchen helpers) + base verb (chop)' with 'so that' to describe ongoing kitchen supervision.",
+      expUA: "Вживайте 'is making + особа (the new kitchen helpers) + початкове дієслово (chop)' зі сполучником 'so that', щоб описати поточну роботу на кухні."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Will ... make' Gelecek Zaman Sorusu ve Zaman Bağlacı (Will + Özne + make + Kişi + V1)",
+      tr: "Uçak havalimanına inmeden önce kabin memuru tüm yolculara dizüstü bilgisayarlarını kapattıracak mı?",
+      ua: "Чи зму́сить бортпровідни́к усіх пасажи́рів ви́мкнути ноутбу́ки пе́ред тим, як літа́к призе́млиться в аеропо́рту?",
+      uaPron: "çı ZMUsıt bortprovidNIK uSİH pasaJIriv VIMknutı noutBUkı PEred tım, yak liTAK prıZEMlıtsya v aeroPORtu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Will the flight attendant make all passengers to turn off their laptops before the plane lands at the airport?",
+          pron: "vil dı flayt ıTENdınt meyk ool PEsıncırz tuu törn oof deer LEPtaps biFOOR dı pleyn lendz et di EERpoort",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('turn off') kullanılmalıdır."
+        },
+        {
+          en: "Will the flight attendant make all passengers turning off their laptops before the plane lands at the airport?",
+          pron: "vil dı flayt ıTENdınt meyk ool PEsıncırz TÖRning oof deer LEPtaps biFOOR dı pleyn lendz et di EERpoort",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('turn off') gerekir."
+        },
+        {
+          en: "Will the flight attendant makes all passengers turn off their laptops before the plane lands at the airport?",
+          pron: "vil dı flayt ıTENdınt meyks ool PEsıncırz törn oof deer LEPtaps biFOOR dı pleyn lendz et di EERpoort",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Will' yardımcı fiiliyle soru sorulurken 'make' fiili '-s' takısı almaz, yalın kalır."
+        },
+        {
+          en: "Will the flight attendant make all passengers turned off their laptops before the plane lands at the airport?",
+          pron: "vil dı flayt ıTENdınt meyk ool PEsıncırz törnd oof deer LEPtaps biFOOR dı pleyn lendz et di EERpoort",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('turned off') olmaz, yalın ('turn off') kalır."
+        },
+        {
+          en: "Will the flight attendant make all passengers turn off their laptops before the plane lands at the airport?",
+          pron: "vil dı flayt ıTENdınt meyk ool PEsıncırz törn oof deer LEPtaps biFOOR dı pleyn lendz et di EERpoort",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla iniş öncesinde uygulanacak uçuş prosedürünü sorarken 'Will + özne + make + kişi (all passengers) + yalın fiil (turn off)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Will + subject + make + person (all passengers) + base verb (turn off)?' without 'to' to ask about a pre-landing procedure.",
+      expUA: "Вживайте 'Will + підмет + make + особа (all passengers) + початкове дієслово (turn off)?' без частки 'to', щоб запитати про вимогу перед посадкою."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'could let' Öneri Yapısı ve 'while' Zaman Bağlacı (could let + Kişi + V1)",
+      tr: "Sen mutfakta kahvaltı hazırlarken küçük kuzeninin balkon bitkilerini sulamasına izin verebilirsin.",
+      ua: "Ти міг би дозво́лити своє́му моло́дшому кузе́нові полити́ балко́нні росли́ни, по́ки ти готу́єш сніда́нок на ку́хні.",
+      uaPron: "tı mih bı dozVOlıtı svoYEmu moLODşomu kuZEnovi poLItı balKONni rosLInı, POkı tı hoTUyeş sniDAnok na KUHni",
+      correctIndex: 2,
+      options: [
+        {
+          en: "You could let your younger cousin to water the balcony plants while you prepare breakfast in the kitchen.",
+          pron: "yuu kud let yoor YANGır KAzın tuu VOtır dı BELkıni plents vayl yuu prıPEER BREKfıst in dı Kİçın",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('water') kullanılmalıdır."
+        },
+        {
+          en: "You could let your younger cousin watering the balcony plants while you prepare breakfast in the kitchen.",
+          pron: "yuu kud let yoor YANGır KAzın VOtıring dı BELkıni plents vayl yuu prıPEER BREKfıst in dı Kİçın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('water') gerekir."
+        },
+        {
+          en: "You could let your younger cousin water the balcony plants while you prepare breakfast in the kitchen.",
+          pron: "yuu kud let yoor YANGır KAzın VOtır dı BELkıni plents vayl yuu prıPEER BREKfıst in dı Kİçın",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "You could to let your younger cousin water the balcony plants while you prepare breakfast in the kitchen.",
+          pron: "yuu kud tuu let yoor YANGır KAzın VOtır dı BELkıni plents vayl yuu prıPEER BREKfıst in dı Kİçın",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'could' yardımcı fiilinden sonra gelen 'let' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "You could let your younger cousin waters the balcony plants while you prepare breakfast in the kitchen.",
+          pron: "yuu kud let yoor YANGır KAzın VOtırz dı BELkıni plents vayl yuu prıPEER BREKfıst in dı Kİçın",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('water') kalır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla bir çocuğun veya gencin basit bir ev işine katılmasına izin verilmesini önerirken 'could let + kişi (your younger cousin) + yalın fiil (water)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'could let + person (your younger cousin) + base verb (water)' without 'to' to suggest involving a younger relative.",
+      expUA: "Вживайте 'could let + особа (your younger cousin) + початкове дієслово (water)' без частки 'to', щоб запропонувати залучити молодшого родича до простої справи."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 14 (66 - 70 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'used to let' Geçmiş Alışkanlık ve Zaman Bağlacı (used to let + Kişi + V1)",
+      tr: "Hafta sonları büyükannemizi ziyaret ettiğimizde, bahçeden taze çilek toplamamıza her zaman izin verirdi.",
+      ua: "Коли́ ми на вихідни́х прові́дували ба́бусю, вона́ завжди́ дозволя́ла нам збира́ти сві́жу полуни́цю в саду́.",
+      uaPron: "koLI mı na vıhidNIH proVİduvalı baBUsyu, voNA zavjDI dozvoLYAla nam zbıRAtı SVİju poluNItsyu v saDU",
+      correctIndex: 3,
+      options: [
+        {
+          en: "When we visited our grandmother on weekends, she always used to let us to pick fresh strawberries in the garden.",
+          pron: "ven vii Vİzıtıd aur GRENDmadıır on VİİKendz, şii OOLveyz yuust tuu let as tuu pik freş STROOberiz in dı GAARdın",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('pick') kullanılmalıdır."
+        },
+        {
+          en: "When we visited our grandmother on weekends, she always used to let us picking fresh strawberries in the garden.",
+          pron: "ven vii Vİzıtıd aur GRENDmadıır on VİİKendz, şii OOLveyz yuust tuu let as Pİking freş STROOberiz in dı GAARdın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('pick') gerekir."
+        },
+        {
+          en: "When we visited our grandmother on weekends, she always used to let we pick fresh strawberries in the garden.",
+          pron: "ven vii Vİzıtıd aur GRENDmadıır on VİİKendz, şii OOLveyz yuust tuu let vii pik freş STROOberiz in dı GAARdın",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        },
+        {
+          en: "When we visited our grandmother on weekends, she always used to let us pick fresh strawberries in the garden.",
+          pron: "ven vii Vİzıtıd aur GRENDmadıır on VİİKendz, şii OOLveyz yuust tuu let as pik freş STROOberiz in dı GAARdın",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "When we visited our grandmother on weekends, she always used to let us picked fresh strawberries in the garden.",
+          pron: "ven vii Vİzıtıd aur GRENDmadıır on VİİKendz, şii OOLveyz yuust tuu let as pikt freş STROOberiz in dı GAARdın",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('picked') olmaz, yalın ('pick') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte düzenli olarak verilen sıcak bir izni anlatırken 'used to let + nesne zamiri (us) + yalın fiil (pick)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'used to let + object pronoun (us) + base verb (pick)' without 'to' to describe recurring past permission.",
+      expUA: "Вживайте 'used to let + об'єктний займенник (us) + початкове дієслово (pick)' без частки 'to', щоб описати регулярний дозвіл у минулому."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'have to make' Zorunluluk Yapısı ve 'before' Bağlacı (have to make + Kişi + V1)",
+      tr: "Akşam yemeği misafirleri gelmeden önce iki erkek kardeşimin salonun yerini süpürmesini sağlamak zorundayım.",
+      ua: "Я по́винен зму́сити двох свої́х браті́в підмести́ підло́гу у віта́льні пе́ред тим, як при́йдуть го́сті на вече́рю.",
+      uaPron: "ya POvınen ZMUsıtı dvoh svoYİH braTİV pidmesTI pidLOhu u viTALni PEred tım, yak PRIYdut HOSti na veÇEryu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "I have to make my two brothers sweep the living room floor before the dinner guests arrive.",
+          pron: "ay hev tuu meyk may tuu BRAdırz sviip dı Lİving ruum floor biFOOR dı Dİnır gests ıRAYV",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "I have to make my two brothers to sweep the living room floor before the dinner guests arrive.",
+          pron: "ay hev tuu meyk may tuu BRAdırz tuu sviip dı Lİving ruum floor biFOOR dı Dİnır gests ıRAYV",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('sweep') kullanılmalıdır."
+        },
+        {
+          en: "I have to make my two brothers sweeping the living room floor before the dinner guests arrive.",
+          pron: "ay hev tuu meyk may tuu BRAdırz SVİİping dı Lİving ruum floor biFOOR dı Dİnır gests ıRAYV",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('sweep') gerekir."
+        },
+        {
+          en: "I have make my two brothers sweep the living room floor before the dinner guests arrive.",
+          pron: "ay hev meyk may tuu BRAdırz sviip dı Lİving ruum floor biFOOR dı Dİnır gests ıRAYV",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zorunluluk bildiren 'have to' kalıbında 'have' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "I have to make my two brothers swept the living room floor before the dinner guests arrive.",
+          pron: "ay hev tuu meyk may tuu BRAdırz svept dı Lİving ruum floor biFOOR dı Dİnır gests ıRAYV",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('swept') olmaz, yalın ('sweep') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla misafirler gelmeden önce ev işi yaptırma gerekliliğini ifade etmek için 'have to make + kişi (my two brothers) + yalın fiil (sweep)' kalıbı kullanılır.",
+      expEN: "Use 'have to make + person (my two brothers) + base verb (sweep)' without 'to' to express a pre-visit household duty.",
+      expUA: "Вживайте 'have to make + особа (my two brothers) + початкове дієслово (sweep)' без частки 'to', щоб висловити необхідність прибирання перед гостями."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Why didn't ... let' Olumsuz Geçmiş Soru ve Sebep Bağlacı (Why didn't + Özne + let + Kişi + V1)",
+      tr: "Hava güneşli ve sakin görünmesine rağmen istasyon görevlisi dün neden turistlerin göle açılmasına izin vermedi?",
+      ua: "Чому́ працівни́к ста́нції вчо́ра не дозво́лив ту́ристам ви́йти на о́зеро, хоча́ пого́да вигляда́ла со́нячною та спокі́йною?",
+      uaPron: "çoMU pratsivNIK STANtsiyi VÇOra ne dozVOlıv TUristam VIYtı na Ozero, hoÇA poHOda vıhlyaDAla SOnyaçnoyu ta spoKİYnoyu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Why didn't the station worker let tourists to go out on the lake even though the weather looked sunny and calm?",
+          pron: "vay Dİdınt dı STEYşın VÖRkır let TUUrısts tuu gou aut on dı leyk İİvın dou dı VEdır lukt SAni end kaam",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('go out') kullanılmalıdır."
+        },
+        {
+          en: "Why didn't the station worker let tourists going out on the lake even though the weather looked sunny and calm?",
+          pron: "vay Dİdınt dı STEYşın VÖRkır let TUUrısts GOUing aut on dı leyk İİvın dou dı VEdır lukt SAni end kaam",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('go out') gerekir."
+        },
+        {
+          en: "Why wasn't the station worker let tourists go out on the lake even though the weather looked sunny and calm?",
+          pron: "vay VAzınt dı STEYşın VÖRkır let TUUrısts gou aut on dı leyk İİvın dou dı VEdır lukt SAni end kaam",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zaman fiil sorusunda 'wasn't' değil, 'didn't' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Why didn't the station worker let tourists went out on the lake even though the weather looked sunny and calm?",
+          pron: "vay Dİdınt dı STEYşın VÖRkır let TUUrısts vent aut on dı leyk İİvın dou dı VEdır lukt SAni end kaam",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('went out') olmaz, yalın ('go out') kalır."
+        },
+        {
+          en: "Why didn't the station worker let tourists go out on the lake even though the weather looked sunny and calm?",
+          pron: "vay Dİdınt dı STEYşın VÖRkır let TUUrısts gou aut on dı leyk İİvın dou dı VEdır lukt SAni end kaam",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Even though' zıtlık bağlacıyla geçmişte neden izin verilmediğini sorarken 'Why didn't + özne + let + kişi (tourists) + yalın fiil (go out)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Why didn't + subject + let + person (tourists) + base verb (go out)?' with 'even though' to ask about a past refusal.",
+      expUA: "Вживайте 'Why didn't + підмет + let + особа (tourists) + початкове дієслово (go out)?' зі сполучником 'even though', щоб запитати про причину заборони."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Cansız Özneli Etki ve Sebep Bağlacı (makes + Kişi + V1)",
+      tr: "Uzun sabah trafiği, işe geç kalmak istemediği için komşumuzun evden yarım saat erken çıkmasına neden oluyor.",
+      ua: "Трива́лий ра́нковий за́тор зму́шує на́шого сусі́да вихо́дити з до́му на півгоди́ни рані́ше, бо він не хо́че запі́знюватися на робо́ту.",
+      uaPron: "trıVAlıy RANkovıy ZAtor ZMUşuye NAşoho suSİda vıHOdıtı z DOmu na pivhoDInı raNİşe, bo vin ne HOçe zaPİZnyuvatısya na roBOtu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The long morning traffic makes our neighbor to leave home half an hour early because he hates arriving late.",
+          pron: "dı long MOORning TREfik meyks aur NEYbır tuu liiv houm haaf en AUır ÖRli biKOZ hii heyts ıRAYving leyt",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('leave') kullanılmalıdır."
+        },
+        {
+          en: "The long morning traffic makes our neighbor leave home half an hour early because he hates arriving late.",
+          pron: "dı long MOORning TREfik meyks aur NEYbır liiv houm haaf en AUır ÖRli biKOZ hii heyts ıRAYving leyt",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The long morning traffic make our neighbor leave home half an hour early because he hates arriving late.",
+          pron: "dı long MOORning TREfik meyk aur NEYbır liiv houm haaf en AUır ÖRli biKOZ hii heyts ıRAYving leyt",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'The long morning traffic' tekil özne sayıldığı için Geniş Zamanda 'make' fiili '-s' takısı almalıdır ('makes')."
+        },
+        {
+          en: "The long morning traffic makes our neighbor leaving home half an hour early because he hates arriving late.",
+          pron: "dı long MOORning TREfik meyks aur NEYbır Lİİving houm haaf en AUır ÖRli biKOZ hii heyts ıRAYving leyt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('leave') gerekir."
+        },
+        {
+          en: "The long morning traffic makes our neighbor leaves home half an hour early because he hates arriving late.",
+          pron: "dı long MOORning TREfik meyks aur NEYbır liivz houm haaf en AUır ÖRli biKOZ hii heyts ıRAYving leyt",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('leave') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla günlük bir dış etkenin bir kişiyi erken davranmaya mecbur bıraktığını anlatırken 'makes + kişi (our neighbor) + yalın fiil (leave)' kalıbı kullanılır.",
+      expEN: "Use 'makes + person (our neighbor) + base verb (leave)' with 'because' when daily traffic forces someone to depart earlier.",
+      expUA: "Вживайте 'makes + особа (our neighbor) + початкове дієслово (leave)' зі сполучником 'because', коли затори змушують виїжджати раніше."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'will let' Gelecek Zaman ve 'after' Zaman Bağlacı (will let + Kişi + V1)",
+      tr: "Hafta sonu maçından sonra spor çantalarını temizlediklerinde antrenörümüz genç oyuncuların birlikte kutlama yapmasına izin verecek.",
+      ua: "Наш тре́нер дозво́лить молоди́м гравця́м відсвяткува́ти ра́зом пі́сля того́, як вони́ почи́стять свої́ спорти́вні су́мки пі́сля ма́тчу.",
+      uaPron: "naş TREner dozVOlıt moloDIM hravTSYAM vidsvyatkuVAtı RAzom PİSlya TOho, yak voNI poÇIStyat svoYİ sporTIVni SUMkı PİSlya MATçu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our coach will let the young players to celebrate together after they clean their sports bags after the match.",
+          pron: "aur kouç vil let dı yang PLEYırz tuu SElıbreyt tıGEdır EFtır dey kliin deer spoorts begz EFtır dı meç",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('celebrate') kullanılmalıdır."
+        },
+        {
+          en: "Our coach will let the young players celebrating together after they clean their sports bags after the match.",
+          pron: "aur kouç vil let dı yang PLEYırz SElıbreyting tıGEdır EFtır dey kliin deer spoorts begz EFtır dı meç",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('celebrate') gerekir."
+        },
+        {
+          en: "Our coach will let the young players celebrate together after they clean their sports bags after the match.",
+          pron: "aur kouç vil let dı yang PLEYırz SElıbreyt tıGEdır EFtır dey kliin deer spoorts begz EFtır dı meç",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our coach will lets the young players celebrate together after they clean their sports bags after the match.",
+          pron: "aur kouç vil lets dı yang PLEYırz SElıbreyt tıGEdır EFtır dey kliin deer spoorts begz EFtır dı meç",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        },
+        {
+          en: "Our coach will let the young players celebrated together after they clean their sports bags after the match.",
+          pron: "aur kouç vil let dı yang PLEYırz SElıbreytıd tıGEdır EFtır dey kliin deer spoorts begz EFtır dı meç",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('celebrated') olmaz, yalın ('celebrate') kalır."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla gelecekte bir sorumluluk yerine getirildikten sonra izin verileceğini anlatırken 'will let + kişi (the young players) + yalın fiil (celebrate)' kalıbı kullanılır.",
+      expEN: "Use 'will let + person (the young players) + base verb (celebrate)' with 'after' to grant permission once equipment is cleaned.",
+      expUA: "Вживайте 'will let + особа (the young players) + початкове дієслово (celebrate)' зі сполучником 'after', щоб дозволити святкування після прибирання."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 12 (56 - 60 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Geçmiş Zaman Zorunluluk ve Sebep Bağlacı (made + Kişi + V1)",
+      tr: "Beklenmedik bir denetim başladığı için fabrika müdürü tüm mühendislere güvenlik ekipmanlarını dikkatlice kontrol ettirdi.",
+      ua: "Дире́ктор заво́ду зму́сив усіх інжене́рів рете́льно переві́рити захисне́ обла́днання, тому́ що розпочала́ся несподі́вана переві́рка.",
+      uaPron: "dıREKtor zaVOdu ZMUsıv uSİH injeNEriv reTELno pereVİrıtı zahısNE obLADnannya, toMU şço rozpoçaLAsya nespoDİvana pereVİRka",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The factory manager made all engineers to check their safety equipment carefully because an unexpected inspection started.",
+          pron: "dı FEktıri MEnıcır meyd ool encıNİİRZ tuu çek deer SEYFti iKVİPmint KEERfıli biKOZ en aniksPEktıd inSPEKşın STAARtıd",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('check') kullanılmalıdır."
+        },
+        {
+          en: "The factory manager made all engineers checking their safety equipment carefully because an unexpected inspection started.",
+          pron: "dı FEktıri MEnıcır meyd ool encıNİİRZ ÇEking deer SEYFti iKVİPmint KEERfıli biKOZ en aniksPEktıd inSPEKşın STAARtıd",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('check') gerekir."
+        },
+        {
+          en: "The factory manager made all engineers checked their safety equipment carefully because an unexpected inspection started.",
+          pron: "dı FEktıri MEnıcır meyd ool encıNİİRZ çekt deer SEYFti iKVİPmint KEERfıli biKOZ en aniksPEktıd inSPEKşın STAARtıd",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ana fiil ('made') geçmiş zamanda olduğu için kişiden sonraki fiil geçmiş zaman ('checked') olmaz, yalın ('check') kalır."
+        },
+        {
+          en: "The factory manager made all engineers check their safety equipment carefully because an unexpected inspection started.",
+          pron: "dı FEktıri MEnıcır meyd ool encıNİİRZ çek deer SEYFti iKVİPmint KEERfıli biKOZ en aniksPEktıd inSPEKşın STAARtıd",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The factory manager maked all engineers check their safety equipment carefully because an unexpected inspection started.",
+          pron: "dı FEktıri MEnıcır meykt ool encıNİİRZ çek deer SEYFti iKVİPmint KEERfıli biKOZ en aniksPEktıd inSPEKşın STAARtıd",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'made' olarak çekimlenir."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla iş yerinde zorunlu bir kontrol yaptırıldığını anlatırken 'made + kişi (all engineers) + yalın fiil (check)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'made + person (all engineers) + base verb (check)' without 'to' when a manager requires a safety check.",
+      expUA: "Вживайте 'made + особа (all engineers) + початкове дієслово (check)' без частки 'to', коли керівник зобов'язує провести перевірку безпеки."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Geniş Zaman İzin Vermeme ve 'while' Bağlacı (doesn't let + Kişi + V1)",
+      tr: "Üniversite kütüphanecisi, diğerleri final sınavlarına çalışırken öğrencilerin yüksek ses çıkarmasına izin vermez.",
+      ua: "Університе́тський бібліоте́кар не дозволя́є студе́нтам голосно шумі́ти, по́ки і́нші готу́ються до фіна́льних і́спитів.",
+      uaPron: "universıTETskıy biblioTEkar ne dozvoLYAye stuDENtam HOlosno şuMİtı, POkı İNşi hoTUyutsya do fiNALnıh İSpıtiv",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The university librarian doesn't let students make loud noise while others are studying for final exams.",
+          pron: "dı yuunıVÖRsıti layBREriın DAzınt let STYUUdınts meyk laud noyz vayl Adırz aar STAdiing foor FAYnıl igZEMZ",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The university librarian doesn't let students to make loud noise while others are studying for final exams.",
+          pron: "dı yuunıVÖRsıti layBREriın DAzınt let STYUUdınts tuu meyk laud noyz vayl Adırz aar STAdiing foor FAYnıl igZEMZ",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'doesn't let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('make') kullanılmalıdır."
+        },
+        {
+          en: "The university librarian doesn't let students making loud noise while others are studying for final exams.",
+          pron: "dı yuunıVÖRsıti layBREriın DAzınt let STYUUdınts MEYking laud noyz vayl Adırz aar STAdiing foor FAYnıl igZEMZ",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('make') gerekir."
+        },
+        {
+          en: "The university librarian don't let students make loud noise while others are studying for final exams.",
+          pron: "dı yuunıVÖRsıti layBREriın dount let STYUUdınts meyk laud noyz vayl Adırz aar STAdiing foor FAYnıl igZEMZ",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'The university librarian' tekil özne olduğu için olumsuz geniş zamanda 'don't' değil, 'doesn't' kullanılır."
+        },
+        {
+          en: "The university librarian doesn't lets students make loud noise while others are studying for final exams.",
+          pron: "dı yuunıVÖRsıti layBREriın DAzınt lets STYUUdınts meyk laud noyz vayl Adırz aar STAdiing foor FAYnıl igZEMZ",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'doesn't' yardımcı fiili varken 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla kütüphane kuralları gereği izin verilmeyen bir davranışı ifade ederken 'doesn't let + kişi (students) + yalın fiil (make)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'doesn't let + person (students) + base verb (make)' without 'to' with 'while' to state a library rule.",
+      expUA: "Вживайте 'doesn't let + особа (students) + початкове дієслово (make)' без частки 'to' зі сполучником 'while', щоб описати правило бібліотеки."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Geçmiş Zaman İzin Sorusu ve 'after' Zaman Bağlacı (Did + Özne + let + Kişi + V1)",
+      tr: "Antrenman bittikten sonra atletizm antrenörü sakatlanan koşucunun koşu pistinden erken ayrılmasına izin verdi mi?",
+      ua: "Чи дозво́лив тре́нер із ле́гкої атле́тики травмо́ваному бігуну́ ра́ніше залиши́ти бігову́ дорі́жку пі́сля заверше́ння тренува́ння?",
+      uaPron: "çı dozVOlıv TREner iz LEHkoyi atLEtıkı travMOvanomu bihuNU raNİşe zalıŞItı bihoVU doRİJku PİSlya zaVERşennya trenuVANnya",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Did the athletics coach let the injured runner to leave the running track early after the practice ended?",
+          pron: "did di eθLEtiks kouç let di İNcırd RAnır tuu liiv dı RAning trek ÖRli EFtır dı PREktıs ENdıd",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('leave') kullanılmalıdır."
+        },
+        {
+          en: "Did the athletics coach let the injured runner leaving the running track early after the practice ended?",
+          pron: "did di eθLEtiks kouç let di İNcırd RAnır Lİİving dı RAning trek ÖRli EFtır dı PREktıs ENdıd",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('leave') gerekir."
+        },
+        {
+          en: "Was the athletics coach let the injured runner leave the running track early after the practice ended?",
+          pron: "vaz di eθLEtiks kouç let di İNcırd RAnır liiv dı RAning trek ÖRli EFtır dı PREktıs ENdıd",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman fiil sorularında 'Was' değil, 'Did' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Did the athletics coach let the injured runner left the running track early after the practice ended?",
+          pron: "did di eθLEtiks kouç let di İNcırd RAnır left dı RAning trek ÖRli EFtır dı PREktıs ENdıd",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('left') olmaz, yalın ('leave') kalır."
+        },
+        {
+          en: "Did the athletics coach let the injured runner leave the running track early after the practice ended?",
+          pron: "did di eθLEtiks kouç let di İNcırd RAnır liiv dı RAning trek ÖRli EFtır dı PREktıs ENdıd",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla geçmişte sporcuya izin verilip verilmediğini sorarken 'Did + özne + let + kişi (the injured runner) + yalın fiil (leave)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Did + subject + let + person (the injured runner) + base verb (leave)?' with 'after' to ask about past permission.",
+      expUA: "Вживайте 'Did + підмет + let + особа (the injured runner) + початкове дієслово (leave)?' зі сполучником 'after', щоб запитати про дозвіл у минулому."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Yasaklama Kipi ve 'before' Zaman Bağlacı (mustn't let + Nesne + V1)",
+      tr: "Son proje raporunu kaydetmeden önce dizüstü bilgisayarının pilinin tamamen bitmesine izin vermemelisin.",
+      ua: "Ти не пови́нен дозволя́ти батаре́ї ноутбу́ка по́вністю розряди́тися пе́ред тим, як зберегти́ фіна́льний звіт проє́кту.",
+      uaPron: "tı ne poVInen dozvoLYAtı bataREyi noutBUka POVnistyu rozryaDItısya PEred tım, yak zberehTI fiNALnıy zvit proYEktu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "You mustn't let your laptop battery to run out completely before you save the final project report.",
+          pron: "yuu MAsınt let yoor LEPtap BEtıri tuu ran aut kımPLİİTli biFOOR yuu seyv dı FAYnıl PRAcekt rıPOORT",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + nesne' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('run out') kullanılmalıdır."
+        },
+        {
+          en: "You mustn't let your laptop battery run out completely before you save the final project report.",
+          pron: "yuu MAsınt let yoor LEPtap BEtıri ran aut kımPLİİTli biFOOR yuu seyv dı FAYnıl PRAcekt rıPOORT",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "You mustn't let your laptop battery running out completely before you save the final project report.",
+          pron: "yuu MAsınt let yoor LEPtap BEtıri RAning aut kımPLİİTli biFOOR yuu seyv dı FAYnıl PRAcekt rıPOORT",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + nesne' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('run out') gerekir."
+        },
+        {
+          en: "You mustn't to let your laptop battery run out completely before you save the final project report.",
+          pron: "yuu MAsınt tuu let yoor LEPtap BEtıri ran aut kımPLİİTli biFOOR yuu seyv dı FAYnıl PRAcekt rıPOORT",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'mustn't' yardımcı fiilinden sonra gelen 'let' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "You mustn't let your laptop battery runs out completely before you save the final project report.",
+          pron: "yuu MAsınt let yoor LEPtap BEtıri ranz aut kımPLİİTli biFOOR yuu seyv dı FAYnıl PRAcekt rıPOORT",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + nesne' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('run out') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla istenmeyen bir teknik durumun gerçekleşmesine izin verilmemesi gerektiğini belirtirken 'mustn't let + nesne (your laptop battery) + yalın fiil (run out)' kalıbı kullanılır.",
+      expEN: "Use 'mustn't let + object (your laptop battery) + base verb (run out)' with 'before' to warn against losing unsaved work.",
+      expUA: "Вживайте 'mustn't let + додаток (your laptop battery) + початкове дієслово (run out)' зі сполучником 'before', щоб застерегти від розрядження батареї."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Şimdiki Zaman ve 'so that' Amaç Bağlacı (is making + Kişi + V1)",
+      tr: "Şirketin harcamaları kontrol edebilmesi için takım liderimiz şu anda herkese her seyahat fişini saklatıyor.",
+      ua: "Керівни́к на́шої кома́нди за́раз зму́шує всіх зберіга́ти ко́жен чек за пої́здку, щоб компа́нія могла́ переві́рити ви́трати.",
+      uaPron: "kerivNIK NAşoyi koMANdı ZAraz ZMUşuye vsih zberiHAtı KOjen çek za poYİZDku, şçob komPAniya mohLA pereVİrıtı VItratı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our team leader is making everyone to keep every travel receipt now so that the company can check expenses.",
+          pron: "aur tiim Lİİdır iz MEYking EVrivan tuu kiip EVri TREvıl rıSİİT nau sou det dı KAMpıni ken çek iksPENsız",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('keep') kullanılmalıdır."
+        },
+        {
+          en: "Our team leader is making everyone keeping every travel receipt now so that the company can check expenses.",
+          pron: "aur tiim Lİİdır iz MEYking EVrivan Kİİping EVri TREvıl rıSİİT nau sou det dı KAMpıni ken çek iksPENsız",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('keep') gerekir."
+        },
+        {
+          en: "Our team leader is making everyone keep every travel receipt now so that the company can check expenses.",
+          pron: "aur tiim Lİİdır iz MEYking EVrivan kiip EVri TREvıl rıSİİT nau sou det dı KAMpıni ken çek iksPENsız",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our team leader making everyone keep every travel receipt now so that the company can check expenses.",
+          pron: "aur tiim Lİİdır MEYking EVrivan kiip EVri TREvıl rıSİİT nau sou det dı KAMpıni ken çek iksPENsız",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('Our team leader') ile 'making' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "Our team leader is making everyone kept every travel receipt now so that the company can check expenses.",
+          pron: "aur tiim Lİİdır iz MEYking EVrivan kept EVri TREvıl rıSİİT nau sou det dı KAMpıni ken çek iksPENsız",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('kept') olmaz, yalın ('keep') kalır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla şu sıralar iş yerinde çalışanlara belge saklatıldığını anlatırken Şimdiki Zamanda 'is making + kişi (everyone) + yalın fiil (keep)' kalıbı kullanılır.",
+      expEN: "Use 'is making + person (everyone) + base verb (keep)' with 'so that' to describe an active expense-tracking rule.",
+      expUA: "Вживайте 'is making + особа (everyone) + початкове дієслово (keep)' зі сполучником 'so that', щоб описати поточну вимогу щодо чеків."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 12 (56 - 60 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Geçmiş Zaman İzin Verme ve 'because' Sebep Bağlacı (let + Kişi + V1)",
+      tr: "Hava rüzgârsız ve sakin olduğu için müze küratörü öğrencilerin cam vitrinlerin yakından fotoğraflarını çekmesine izin verdi.",
+      ua: "Оскі́льки пого́да була́ безвітряною та спокі́йною, кура́тор музе́ю дозво́лив студе́нтам сфотографува́ти скляні́ вітри́ни збли́зька.",
+      uaPron: "osKİLkı poHOda buLA bezVİTryanoyu ta spoKİYnoyu, kuRAtor muZEyu dozVOlıv stuDENtam sfotohrafuVAtı sklyaNİ vitRInı ZBLIZka",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Because the weather was calm, the museum curator let students to photograph the glass display cases up close.",
+          pron: "biKOZ dı VEdır vaz kaam, dı myuuZİİım KYUUreytır let STYUUdınts tuu FOUtıgref dı gles diSPLEY keysız ap klous",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('photograph') kullanılmalıdır."
+        },
+        {
+          en: "Because the weather was calm, the museum curator let students photographing the glass display cases up close.",
+          pron: "biKOZ dı VEdır vaz kaam, dı myuuZİİım KYUUreytır let STYUUdınts FOUtıgrefing dı gles diSPLEY keysız ap klous",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('photograph') gerekir."
+        },
+        {
+          en: "Because the weather was calm, the museum curator letted students photograph the glass display cases up close.",
+          pron: "biKOZ dı VEdır vaz kaam, dı myuuZİİım KYUUreytır LEtıd STYUUdınts FOUtıgref dı gles diSPLEY keysız ap klous",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, yine 'let' olarak kalır."
+        },
+        {
+          en: "Because the weather was calm, the museum curator let students photographed the glass display cases up close.",
+          pron: "biKOZ dı VEdır vaz kaam, dı myuuZİİım KYUUreytır let STYUUdınts FOUtıgreft dı gles diSPLEY keysız ap klous",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('photographed') olmaz, yalın ('photograph') kalır."
+        },
+        {
+          en: "Because the weather was calm, the museum curator let students photograph the glass display cases up close.",
+          pron: "biKOZ dı VEdır vaz kaam, dı myuuZİİım KYUUreytır let STYUUdınts FOUtıgref dı gles diSPLEY keysız ap klous",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte bir yetkili tarafından izin verildiğini anlatırken 'let + kişi (students) + yalın fiil (photograph)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'let + person (students) + base verb (photograph)' without 'to' with 'Because' to describe past permission.",
+      expUA: "Вживайте 'let + особа (students) + початкове дієслово (photograph)' без частки 'to' зі сполучником 'Because', щоб описати дозвіл у минулому."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'had better make' Tavsiye Yapısı ve 'before' Bağlacı (had better make + Kişi + V1)",
+      tr: "Yarın öğleden sonra mahalle festivali başlamadan önce gönüllülerin tüm sandalyeleri sahnenin etrafına yerleştirmesini sağlasan iyi olur.",
+      ua: "Тобі́ кра́ще зму́сити волонте́рів розста́вити всі стільці́ навко́ло сце́ни пе́ред тим, як за́втра пообі́ді почне́ться райо́нний фестива́ль.",
+      uaPron: "toBİ KRAşçe ZMUsıtı volonTEriv rozSTAvıtı vsi stilTSİ navKOlo STSEnı PEred tım, yak ZAVtra pooBİdi počNETsya raYONnıy festıVAL",
+      correctIndex: 1,
+      options: [
+        {
+          en: "You had better make the volunteers to arrange all the chairs around the stage before the festival starts tomorrow.",
+          pron: "yuu hed BEtır meyk dı vaalınTİİRZ tuu ıREYNC ool dı çeerz ıRAUND dı steyc biFOOR dı FEStıvıl staarts tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('arrange') kullanılmalıdır."
+        },
+        {
+          en: "You had better make the volunteers arrange all the chairs around the stage before the festival starts tomorrow.",
+          pron: "yuu hed BEtır meyk dı vaalınTİİRZ ıREYNC ool dı çeerz ıRAUND dı steyc biFOOR dı FEStıvıl staarts tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "You had better make the volunteers arranging all the chairs around the stage before the festival starts tomorrow.",
+          pron: "yuu hed BEtır meyk dı vaalınTİİRZ ıREYNcıng ool dı çeerz ıRAUND dı steyc biFOOR dı FEStıvıl staarts tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('arrange') gerekir."
+        },
+        {
+          en: "You had better to make the volunteers arrange all the chairs around the stage before the festival starts tomorrow.",
+          pron: "yuu hed BEtır tuu meyk dı vaalınTİİRZ ıREYNC ool dı çeerz ıRAUND dı steyc biFOOR dı FEStıvıl staarts tıMArou",
+          tag: "Kip Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had better' kalıbından sonra gelen 'make' fiilinin önüne 'to' mastar edatı getirilmez."
+        },
+        {
+          en: "You had better make the volunteers arranged all the chairs around the stage before the festival starts tomorrow.",
+          pron: "yuu hed BEtır meyk dı vaalınTİİRZ ıREYNCD ool dı çeerz ıRAUND dı steyc biFOOR dı FEStıvıl staarts tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('arranged') olmaz, yalın ('arrange') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla bir etkinlik öncesinde hazırlıkların tamamlanmasını önerirken 'had better make + kişi (the volunteers) + yalın fiil (arrange)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'had better make + person (the volunteers) + base verb (arrange)' without 'to' to advise completing event setup on time.",
+      expUA: "Вживайте 'had better make + особа (the volunteers) + початкове дієслово (arrange)' без частки 'to', щоб порадити вчасно підготувати місця."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Why does' Geniş Zaman Sorusu ve 'while' Bağlacı (Why does + Özne + make + Kişi + V1)",
+      tr: "Yolcular istasyon peronunda beklerken görevli mühendis neden ekibine elektrik panellerini yeniden kontrol ettiriyor?",
+      ua: "Чому́ черго́вий інжене́р зму́шує свою́ бри́гаду повторно перевіря́ти електри́чні пане́лі, по́ки пасажи́ри чека́ють на платфо́рмі?",
+      uaPron: "çoMU çerHOvıy injeNER ZMUşuye svoYU brıHAdu povTORno pereviRYAtı elekTRIÇni paNEli, POkı pasaJIrı çeKAyut na platFORmi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Why does the duty engineer make his crew to recheck the electrical panels while passengers wait on the platform?",
+          pron: "vay daz dı DYUUti encıNİİR meyk hiz kruu tuu riiÇEK di iLEktrıkıl PEnılz vayl PEsıncırz veyt on dı PLETfoorm",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi/ekip' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('recheck') kullanılmalıdır."
+        },
+        {
+          en: "Why does the duty engineer makes his crew recheck the electrical panels while passengers wait on the platform?",
+          pron: "vay daz dı DYUUti encıNİİR meyks hiz kruu riiÇEK di iLEktrıkıl PEnılz vayl PEsıncırz veyt on dı PLETfoorm",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken 'make' fiili '-s' takısı almaz, yalın ('make') kalır."
+        },
+        {
+          en: "Why does the duty engineer make his crew rechecking the electrical panels while passengers wait on the platform?",
+          pron: "vay daz dı DYUUti encıNİİR meyk hiz kruu riiÇEking di iLEktrıkıl PEnılz vayl PEsıncırz veyt on dı PLETfoorm",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi/ekip' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('recheck') gerekir."
+        },
+        {
+          en: "Why does the duty engineer make his crew recheck the electrical panels while passengers wait on the platform?",
+          pron: "vay daz dı DYUUti encıNİİR meyk hiz kruu riiÇEK di iLEktrıkıl PEnılz vayl PEsıncırz veyt on dı PLETfoorm",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Why is the duty engineer make his crew recheck the electrical panels while passengers wait on the platform?",
+          pron: "vay iz dı DYUUti encıNİİR meyk hiz kruu riiÇEK di iLEktrıkıl PEnılz vayl PEsıncırz veyt on dı PLETfoorm",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda fiil cümleleriyle soru sorarken 'is' değil, 'does' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla teknik bir kontrolün neden yaptırıldığını sorarken 'Why does + tekil özne + make + kişi/grup (his crew) + yalın fiil (recheck)?' kalıbı kullanılır.",
+      expEN: "Use 'Why does + singular subject + make + group (his crew) + base verb (recheck)?' with 'while' to ask about a routine inspection.",
+      expUA: "Вживайте 'Why does + підмет в однині + make + група (his crew) + початкове дієслово (recheck)?' зі сполучником 'while', щоб запитати про причину перевірки."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Geniş Zaman İzin Vermeme ve 'unless' Bağlacı (doesn't let + Kişi + V1)",
+      tr: "Yönetici imzalı güvenlik formlarını göstermedikçe, stüdyo yöneticimiz ziyaretçilerin kayıt odasına girmesine izin vermez.",
+      ua: "Наш ме́неджер сту́дії не дозволя́є відві́дувачам захо́дити до кімна́ти звукоза́пису, якщо́ вони́ не пока́жуть підпи́сані фо́рми безпе́ки.",
+      uaPron: "naş MEnejer STUdiyi ne dozvoLYAye vidVIduvaçam zaHOdıtı do kimNAtı zvukoZApısu, yakŞÇO voNI ne poKAjut pidPIsani FORmı bezPEkı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our studio manager doesn't let visitors enter the recording room unless they show signed safety forms.",
+          pron: "aur STYUUdiou MEnıcır DAzınt let Vİzıtırz ENtır dı riKOORding ruum anLES dey şou saynd SEYFti foormz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our studio manager doesn't let visitors to enter the recording room unless they show signed safety forms.",
+          pron: "aur STYUUdiou MEnıcır DAzınt let Vİzıtırz tuu ENtır dı riKOORding ruum anLES dey şou saynd SEYFti foormz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'doesn't let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('enter') kullanılmalıdır."
+        },
+        {
+          en: "Our studio manager doesn't let visitors entering the recording room unless they show signed safety forms.",
+          pron: "aur STYUUdiou MEnıcır DAzınt let Vİzıtırz ENtıring dı riKOORding ruum anLES dey şou saynd SEYFti foormz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('enter') gerekir."
+        },
+        {
+          en: "Our studio manager don't let visitors enter the recording room unless they show signed safety forms.",
+          pron: "aur STYUUdiou MEnıcır dount let Vİzıtırz ENtır dı riKOORding ruum anLES dey şou saynd SEYFti foormz",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our studio manager' tekil özne olduğu için olumsuz geniş zamanda 'don't' değil, 'doesn't' kullanılır."
+        },
+        {
+          en: "Our studio manager doesn't lets visitors enter the recording room unless they show signed safety forms.",
+          pron: "aur STYUUdiou MEnıcır DAzınt lets Vİzıtırz ENtır dı riKOORding ruum anLES dey şou saynd SEYFti foormz",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'doesn't' yardımcı fiili varken 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        }
+      ],
+      expTR: "'Unless' (-medikçe / -madıkça) koşul bağlacıyla erişim kuralları gereği izin verilmediğini anlatırken 'doesn't let + kişi (visitors) + yalın fiil (enter)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'doesn't let + person (visitors) + base verb (enter)' without 'to' with 'unless' to state a studio access rule.",
+      expUA: "Вживайте 'doesn't let + особа (visitors) + початкове дієслово (enter)' без частки 'to' зі сполучником 'unless', щоб описати правило доступу до студії."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'look forward to letting' Kalıbı ve Zaman Bağlacı (looking forward to letting + Kişi + V1)",
+      tr: "Yarın sabahtan itibaren tüm mahalle sakinlerinin yeni yenilenen halk bahçesini keşfetmesine izin vermeyi dört gözle bekliyoruz.",
+      ua: "Ми з нетерпі́нням чека́ємо, коли́ з за́втрашнього ра́нку дозво́лимо всім ме́шканцям райо́ну огля́нути що́йно оно́влений громадський сад.",
+      uaPron: "mı z neterPİNnyam çeKAyemo, koLI z ZAVtraşnyoho RANku dozVOlımo vsim MEŞkantsyam raYOnu ohLYAnutı ŞÇOYno oNOVlenıy hroMADskıy sad",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We are looking forward to let all neighborhood residents explore the newly renovated public garden tomorrow morning.",
+          pron: "vii aar LUking FOORvırd tuu let ool NEYbırhud REzıdınts iksPLOOR dı NYUUli REnıveytıd PAblik GAARdın tıMArou MOORning",
+          tag: "'look forward to' Mastar Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'look forward to' kalıbındaki 'to' edat olduğu için arkasından yalın fiil ('let') değil, '-ing' takılı isim-fiil ('letting') gelmelidir."
+        },
+        {
+          en: "We are looking forward to letting all neighborhood residents to explore the newly renovated public garden tomorrow morning.",
+          pron: "vii aar LUking FOORvırd tuu LEting ool NEYbırhud REzıdınts tuu iksPLOOR dı NYUUli REnıveytıd PAblik GAARdın tıMArou MOORning",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' kalıbından sonra gelen ikinci fiilin önüne 'to' edatı getirilmez; fiil yalın ('explore') kullanılmalıdır."
+        },
+        {
+          en: "We are looking forward to letting all neighborhood residents explore the newly renovated public garden tomorrow morning.",
+          pron: "vii aar LUking FOORvırd tuu LEting ool NEYbırhud REzıdınts iksPLOOR dı NYUUli REnıveytıd PAblik GAARdın tıMArou MOORning",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "We are looking forward to letting all neighborhood residents exploring the newly renovated public garden tomorrow morning.",
+          pron: "vii aar LUking FOORvırd tuu LEting ool NEYbırhud REzıdınts iksPLOOring dı NYUUli REnıveytıd PAblik GAARdın tıMArou MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('explore') gerekir."
+        },
+        {
+          en: "We looking forward to letting all neighborhood residents explore the newly renovated public garden tomorrow morning.",
+          pron: "vii LUking FOORvırd tuu LEting ool NEYbırhud REzıdınts iksPLOOR dı NYUUli REnıveytıd PAblik GAARdın tıMArou MOORning",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda 'We' öznesiyle 'looking' önüne 'are' yardımcı fiili getirilmelidir."
+        }
+      ],
+      expTR: "'Look forward to' kalıbındaki 'to' edatından sonra fiil '-ing' aldığı için yapı 'looking forward to letting + kişi (all neighborhood residents) + yalın fiil (explore)' biçiminde kurulur.",
+      expEN: "Since 'to' in 'look forward to' is a preposition, use 'looking forward to letting + person (all neighborhood residents) + base verb (explore)'.",
+      expUA: "Оскільки 'to' у виразі 'look forward to' є прийменником, вживайте 'looking forward to letting + особа (all neighborhood residents) + початкове дієслово (explore)'."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 12 (56 - 60 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'should let' Tavsiye Kipi ve 'before' Zaman Bağlacı (should let + Kişi + V1)",
+      tr: "Bölge turnuvası başlamadan önce takım kaptanı yeni oyuncuların kapalı sahada ısınmasına izin vermelidir.",
+      ua: "Капіта́н кома́нди пови́нен дозво́лити нови́м гравця́м розім'я́тися на кри́тому майда́нчику пе́ред тим, як почне́ться регіона́льний турні́р.",
+      uaPron: "kapiTAN koMANdı poVInen dozVOlıtı noVIM hravTSYAM rozim'YAtısya na KRItomu mayDANçıku PEred tım, yak počNETsya rehioNALnıy turNİR",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The team captain should let the new players to warm up on the indoor court before the regional tournament starts.",
+          pron: "dı tiim KEptın şud let dı nyuu PLEYırz tuu voorm ap on di İNdoor koort biFOOR dı Rİİcınıl TOORnımınt staarts",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('warm up') kullanılmalıdır."
+        },
+        {
+          en: "The team captain should let the new players warming up on the indoor court before the regional tournament starts.",
+          pron: "dı tiim KEptın şud let dı nyuu PLEYırz VOORming ap on di İNdoor koort biFOOR dı Rİİcınıl TOORnımınt staarts",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('warm up') gerekir."
+        },
+        {
+          en: "The team captain should let the new players warmed up on the indoor court before the regional tournament starts.",
+          pron: "dı tiim KEptın şud let dı nyuu PLEYırz voormd ap on di İNdoor koort biFOOR dı Rİİcınıl TOORnımınt staarts",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('warmed up') olmaz, yalın ('warm up') kalır."
+        },
+        {
+          en: "The team captain should let the new players warm up on the indoor court before the regional tournament starts.",
+          pron: "dı tiim KEptın şud let dı nyuu PLEYırz voorm ap on di İNdoor koort biFOOR dı Rİİcınıl TOORnımınt staarts",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The team captain should let the new players warms up on the indoor court before the regional tournament starts.",
+          pron: "dı tiim KEptın şud let dı nyuu PLEYırz voormz ap on di İNdoor koort biFOOR dı Rİİcınıl TOORnımınt staarts",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('warm up') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla maç öncesinde sporculara izin verilmesini önerirken 'should let + kişi (the new players) + yalın fiil (warm up)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'should let + person (the new players) + base verb (warm up)' without 'to' with 'before' to recommend pre-game preparation.",
+      expUA: "Вживайте 'should let + особа (the new players) + початкове дієслово (warm up)' без частки 'to' зі сполучником 'before', щоб порадити дати гравцям розім'ятися."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't make + Kişi + V1)",
+      tr: "Laboratuvar notları zaten doğru olduğu için fen öğretmenimiz öğrencilere deneyi tekrarlattırmadı.",
+      ua: "Наш учи́тель природозна́вства не зму́сив у́чнів повто́рювати експериме́нт, тому́ що їхні лаборато́рні нота́тки вже були́ то́чними.",
+      uaPron: "naş uÇItel prırodoZNAVstva ne ZMUsıv UÇniv povTOryuvatı eksperıMENT, toMU şço YİHni laboraTORni noTATkı vje buLI TOÇnımı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our science teacher didn't make the students to repeat the experiment because their lab notes were already accurate.",
+          pron: "aur SAYıns Tİİçır Dİdınt meyk dı STYUUdınts tuu rıPİİT di ikSPErımınt biKOZ deer leb nouts vör oolREdi Ekyırıt",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('repeat') kullanılmalıdır."
+        },
+        {
+          en: "Our science teacher didn't make the students repeat the experiment because their lab notes were already accurate.",
+          pron: "aur SAYıns Tİİçır Dİdınt meyk dı STYUUdınts rıPİİT di ikSPErımınt biKOZ deer leb nouts vör oolREdi Ekyırıt",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our science teacher didn't make the students repeating the experiment because their lab notes were already accurate.",
+          pron: "aur SAYıns Tİİçır Dİdınt meyk dı STYUUdınts rıPİİting di ikSPErımınt biKOZ deer leb nouts vör oolREdi Ekyırıt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('repeat') gerekir."
+        },
+        {
+          en: "Our science teacher didn't made the students repeat the experiment because their lab notes were already accurate.",
+          pron: "aur SAYıns Tİİçır Dİdınt meyd dı STYUUdınts rıPİİT di ikSPErımınt biKOZ deer leb nouts vör oolREdi Ekyırıt",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiilinden sonra ana fiil 'made' olmaz, yalın ('make') kalmalıdır."
+        },
+        {
+          en: "Our science teacher didn't make the students repeated the experiment because their lab notes were already accurate.",
+          pron: "aur SAYıns Tİİçır Dİdınt meyk dı STYUUdınts rıPİİtıd di ikSPErımınt biKOZ deer leb nouts vör oolREdi Ekyırıt",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('repeated') olmaz, yalın ('repeat') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte öğrencilere ek bir görev zorunlu tutulmadığını anlatırken 'didn't make + kişi (the students) + yalın fiil (repeat)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'didn't make + person (the students) + base verb (repeat)' without 'to' with 'because' to explain why repeating a task wasn't required.",
+      expUA: "Вживайте 'didn't make + особа (the students) + початкове дієслово (repeat)' без частки 'to' зі сполучником 'because', щоб пояснити відсутність вимоги повторювати дослід."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'How can' Soru Kalıbı ve Edat + V-ing (How can + Özne + make + Kişi + V1)",
+      tr: "Genç ziyaretçilerin kendilerini rahatsız hissetmeden galeri kurallarına uymalarını nasıl sağlayabiliriz?",
+      ua: "Як ми мо́жемо спонука́ти молоди́х відві́дувачів дотри́муватися пра́вил галере́ї, щоб вони́ не почува́лися нія́ково?",
+      uaPron: "yak mı MOjemo sponuKAtı moloDIH vidVIduvaçiv dotRImuvatısyа PRAvıl haleREyi, şçob voNI ne poçuVAlısya niYAkovo",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How can we make young visitors to follow the gallery rules without feeling uncomfortable?",
+          pron: "hau ken vii meyk yang Vİzıtırz tuu FAlou dı GElıri ruulz vidAUT Fİİling anKAMftıbıl",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('follow') kullanılmalıdır."
+        },
+        {
+          en: "How can we make young visitors following the gallery rules without feeling uncomfortable?",
+          pron: "hau ken vii meyk yang Vİzıtırz FAlouing dı GElıri ruulz vidAUT Fİİling anKAMftıbıl",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('follow') gerekir."
+        },
+        {
+          en: "How can we make young visitors follows the gallery rules without feeling uncomfortable?",
+          pron: "hau ken vii meyk yang Vİzıtırz FAlouz dı GElıri ruulz vidAUT Fİİling anKAMftıbıl",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('follow') kalır."
+        },
+        {
+          en: "How can we make young visitors followed the gallery rules without feeling uncomfortable?",
+          pron: "hau ken vii meyk yang Vİzıtırz FAloud dı GElıri ruulz vidAUT Fİİling anKAMftıbıl",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('followed') olmaz, yalın ('follow') kalır."
+        },
+        {
+          en: "How can we make young visitors follow the gallery rules without feeling uncomfortable?",
+          pron: "hau ken vii meyk yang Vİzıtırz FAlou dı GElıri ruulz vidAUT Fİİling anKAMftıbıl",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Bir konuda çözüm ararken soru cümlesinde 'How can + özne + make + kişi (young visitors) + yalın fiil (follow)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'How can + subject + make + person (young visitors) + base verb (follow)?' without 'to' to ask for a constructive approach.",
+      expUA: "Вживайте 'How can + підмет + make + особа (young visitors) + початкове дієслово (follow)?' без частки 'to', щоб запитати про спосіб заохочення до правил."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'used to let' Geçmiş Alışkanlık ve 'whenever' Bağlacı (used to let + Kişi + V1)",
+      tr: "Göl sakin olduğunda büyükbabam küçük ahşap tekneyi yönlendirmemize her zaman izin verirdi.",
+      ua: "Мій діду́сь завжди́ дозволя́в нам керува́ти мале́ньким дерев'я́ним човно́м щора́зу, коли́ о́зеро було́ спокі́йним.",
+      uaPron: "miy diDUS zavjDI dozvoLYAV nam keruVAtı maLENkım derevYAnım çovNOM şçoRAzu, koLI Ozero buLO spoKİYnım",
+      correctIndex: 0,
+      options: [
+        {
+          en: "My grandfather always used to let us steer the small wooden boat whenever the lake was calm.",
+          pron: "may GRENDfaadır OOLveyz yuust tuu let as stiır dı smool VUdın bout venEvır dı leyk vaz kaam",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "My grandfather always used to let us to steer the small wooden boat whenever the lake was calm.",
+          pron: "may GRENDfaadır OOLveyz yuust tuu let as tuu stiır dı smool VUdın bout venEvır dı leyk vaz kaam",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('steer') kullanılmalıdır."
+        },
+        {
+          en: "My grandfather always used to let us steering the small wooden boat whenever the lake was calm.",
+          pron: "may GRENDfaadır OOLveyz yuust tuu let as STİİring dı smool VUdın bout venEvır dı leyk vaz kaam",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('steer') gerekir."
+        },
+        {
+          en: "My grandfather always used to let we steer the small wooden boat whenever the lake was calm.",
+          pron: "may GRENDfaadır OOLveyz yuust tuu let vii stiır dı smool VUdın bout venEvır dı leyk vaz kaam",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        },
+        {
+          en: "My grandfather always used to let us steered the small wooden boat whenever the lake was calm.",
+          pron: "may GRENDfaadır OOLveyz yuust tuu let as stiırd dı smool VUdın bout venEvır dı leyk vaz kaam",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('steered') olmaz, yalın ('steer') kalır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla geçmişteki güzel bir deneyimde tanınan izni anlatırken 'used to let + nesne zamiri (us) + yalın fiil (steer)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'used to let + object pronoun (us) + base verb (steer)' without 'to' with 'whenever' to describe a recurring childhood memory.",
+      expUA: "Вживайте 'used to let + об'єктний займенник (us) + початкове дієслово (steer)' без частки 'to' зі сполучником 'whenever', щоб описати спогад із дитинства."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Şimdiki Zaman ve 'so that' Amaç Bağlacı (is making + Kişi + V1)",
+      tr: "Zamanlamanın doğal hissettirmesi için tiyatro yönetmeni şu anda oyunculara son sahneyi tekrar prova ettiriyor.",
+      ua: "Театра́льний режисе́р за́раз зму́шує акто́рів зно́ву репети́рувати фіна́льну сце́ну, щоб таймі́нг вигляда́в приро́дно.",
+      uaPron: "teatRALnıy rejıSER ZAraz ZMUşuye akTOriv ZNOvu repeTIruvatı fiNALnu STSEnu, şçob tayMİNH vıhlyaDAV prıRODno",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The theater director is making the actors to rehearse the final scene again so that the timing feels natural.",
+          pron: "dı THİİıtır dıREktır iz MEYking di Ektırz tuu rıHÖRS dı FAYnıl siin ıGEN sou det dı TAYming fiilz NEçırıl",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('rehearse') kullanılmalıdır."
+        },
+        {
+          en: "The theater director is making the actors rehearsing the final scene again so that the timing feels natural.",
+          pron: "dı THİİıtır dıREktır iz MEYking di Ektırz rıHÖRsing dı FAYnıl siin ıGEN sou det dı TAYming fiilz NEçırıl",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('rehearse') gerekir."
+        },
+        {
+          en: "The theater director is making the actors rehearse the final scene again so that the timing feels natural.",
+          pron: "dı THİİıtır dıREktır iz MEYking di Ektırz rıHÖRS dı FAYnıl siin ıGEN sou det dı TAYming fiilz NEçırıl",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The theater director making the actors rehearse the final scene again so that the timing feels natural.",
+          pron: "dı THİİıtır dıREktır MEYking di Ektırz rıHÖRS dı FAYnıl siin ıGEN sou det dı TAYming fiilz NEçırıl",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('The theater director') ile 'making' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "The theater director is making the actors rehearsed the final scene again so that the timing feels natural.",
+          pron: "dı THİİıtır dıREktır iz MEYking di Ektırz rıHÖRST dı FAYnıl siin ıGEN sou det dı TAYming fiilz NEçırıl",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('rehearsed') olmaz, yalın ('rehearse') kalır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla şu anda sahnede devam eden bir yönlendirmeyi anlatırken Şimdiki Zamanda 'is making + kişi (the actors) + yalın fiil (rehearse)' kalıbı kullanılır.",
+      expEN: "Use 'is making + person (the actors) + base verb (rehearse)' with 'so that' to describe an ongoing stage rehearsal.",
+      expUA: "Вживайте 'is making + особа (the actors) + початкове дієслово (rehearse)' зі сполучником 'so that', щоб описати поточну репетицію на сцені."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 18 (86 - 90 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Gelecek Zaman ve 'until' Bağlacı (won't let + Kişi + V1)",
+      tr: "Gürültü seviyesi tüm gece boyunca düşük kaldığı sürece apartman yöneticisi komşuların şikâyet etmesine izin vermeyecek.",
+      ua: "Керу́ючий буди́нком не дозво́лить сусі́дам ска́ржитися, по́ки рі́вень шу́му залиша́тиметься низьки́м упродо́вж усьо́го ве́чора.",
+      uaPron: "keRUyuçıy buDINkom ne dozVOlıt suSİdam SKARjıtısya, POkı Rİven ŞUmu zalıŞAtımetsya nızKIm uproDOVJ uSYOho VEçora",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The building manager won't let neighbors to complain as long as the noise level stays low all evening.",
+          pron: "dı BİLding MEnıcır vount let NEYbırz tuu kımPLEYN ez long ez dı noyz LEvıl steyz lou ool İİVning",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('complain') kullanılmalıdır."
+        },
+        {
+          en: "The building manager won't let neighbors complain as long as the noise level stays low all evening.",
+          pron: "dı BİLding MEnıcır vount let NEYbırz kımPLEYN ez long ez dı noyz LEvıl steyz lou ool İİVning",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The building manager won't let neighbors complaining as long as the noise level stays low all evening.",
+          pron: "dı BİLding MEnıcır vount let NEYbırz kımPLEYning ez long ez dı noyz LEvıl steyz lou ool İİVning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('complain') gerekir."
+        },
+        {
+          en: "The building manager won't lets neighbors complain as long as the noise level stays low all evening.",
+          pron: "dı BİLding MEnıcır vount lets NEYbırz kımPLEYN ez long ez dı noyz LEvıl steyz lou ool İİVning",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiilinden sonra gelen 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        },
+        {
+          en: "The building manager won't let neighbors complained as long as the noise level stays low all evening.",
+          pron: "dı BİLding MEnıcır vount let NEYbırz kımPLEYND ez long ez dı noyz LEvıl steyz lou ool İİVning",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('complained') olmaz, yalın ('complain') kalır."
+        }
+      ],
+      expTR: "'As long as' (-dığı sürece) koşul bağlacıyla gelecekte kurallara uyulduğu takdirde bir duruma izin verilmeyeceğini belirtirken 'won't let + kişi (neighbors) + yalın fiil (complain)' kalıbı kullanılır.",
+      expEN: "Use 'won't let + person (neighbors) + base verb (complain)' without 'to' with 'as long as' to state a conditional reassurance.",
+      expUA: "Вживайте 'won't let + особа (neighbors) + початкове дієслово (complain)' без частки 'to' зі сполучником 'as long as' для вираження умови."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'had to make' Geçmiş Zorunluluk ve Sebep Bağlacı (had to make + Kişi + V1)",
+      tr: "İnternet bağlantısı aniden koptuğu için proje yöneticimiz herkesin sunum dosyalarını çevrimdışı olarak kaydetmesini sağlamak zorunda kaldı.",
+      ua: "Наш керівни́к проє́кту му́сив зму́сити всіх зберегти́ фа́йли презента́ції офла́йн, тому́ що інтерне́т-з'єдна́ння ра́птом зникло.",
+      uaPron: "naş kerivNIK proYEktu MUsıv ZMUsıtı vsih zberehTI FAYlı prezenTAtsiyi ofLAYN, toMU şço interNET-z'yedNANnya RAPtom ZNIKlo",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our project manager had to make everyone to save their presentation files offline because the internet connection suddenly dropped.",
+          pron: "aur PRAcekt MEnıcır hed tuu meyk EVrivan tuu seyv deer prezınTEYşın faylz oofLAYN biKOZ di İNtırnet kıNEKşın SAdınli drapt",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('save') kullanılmalıdır."
+        },
+        {
+          en: "Our project manager had to make everyone saving their presentation files offline because the internet connection suddenly dropped.",
+          pron: "aur PRAcekt MEnıcır hed tuu meyk EVrivan SEYving deer prezınTEYşın faylz oofLAYN biKOZ di İNtırnet kıNEKşın SAdınli drapt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('save') gerekir."
+        },
+        {
+          en: "Our project manager had make everyone save their presentation files offline because the internet connection suddenly dropped.",
+          pron: "aur PRAcekt MEnıcır hed meyk EVrivan seyv deer prezınTEYşın faylz oofLAYN biKOZ di İNtırnet kıNEKşın SAdınli drapt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zorunluluk bildiren 'had to' kalıbında 'had' fiilinden sonra 'to' mastar edatı mutlaka kullanılmalıdır."
+        },
+        {
+          en: "Our project manager had to make everyone saved their presentation files offline because the internet connection suddenly dropped.",
+          pron: "aur PRAcekt MEnıcır hed tuu meyk EVrivan seyvd deer prezınTEYşın faylz oofLAYN biKOZ di İNtırnet kıNEKşın SAdınli drapt",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('saved') olmaz, yalın ('save') kalır."
+        },
+        {
+          en: "Our project manager had to make everyone save their presentation files offline because the internet connection suddenly dropped.",
+          pron: "aur PRAcekt MEnıcır hed tuu meyk EVrivan seyv deer prezınTEYşın faylz oofLAYN biKOZ di İNtırnet kıNEKşın SAdınli drapt",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla teknik bir aksaklık nedeniyle geçmişte zorunlu bir önlem aldırıldığını anlatırken 'had to make + kişi (everyone) + yalın fiil (save)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'had to make + person (everyone) + base verb (save)' without 'to' with 'because' for an urgent past action.",
+      expUA: "Вживайте 'had to make + особа (everyone) + початкове дієслово (save)' без частки 'to' зі сполучником 'because' для термінової дії в минулому."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Can we let' İzin Sorusu ve 'while' Zaman Bağlacı (Can + Özne + let + Kişi + V1)",
+      tr: "Biz kantinde öğle yemeği yerken sınıf arkadaşlarımızın ortak dizüstü bilgisayarı kullanmasına izin verebilir miyiz?",
+      ua: "Чи мо́жемо ми дозво́лити однокла́сникам кори́стуватися спі́льним ноутбу́ком, по́ки ми обі́даємо в їда́льні?",
+      uaPron: "çı MOjemo mı dozVOlıtı odnoKLASnıkam korıstuVAtısya SPİLnim noutBUkom, POkı mı oBİdayemo v yiDALni",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Can we let our classmates use the shared laptop while we eat lunch in the cafeteria?",
+          pron: "ken vii let aur KLESmeyts yuuz dı şeerd LEPtap vayl vii iit lanç in dı kefıTİİriı",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Can we let our classmates to use the shared laptop while we eat lunch in the cafeteria?",
+          pron: "ken vii let aur KLESmeyts tuu yuuz dı şeerd LEPtap vayl vii iit lanç in dı kefıTİİriı",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('use') kullanılmalıdır."
+        },
+        {
+          en: "Can we let our classmates using the shared laptop while we eat lunch in the cafeteria?",
+          pron: "ken vii let aur KLESmeyts YUUzing dı şeerd LEPtap vayl vii iit lanç in dı kefıTİİriı",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('use') gerekir."
+        },
+        {
+          en: "Can we to let our classmates use the shared laptop while we eat lunch in the cafeteria?",
+          pron: "ken vii tuu let aur KLESmeyts yuuz dı şeerd LEPtap vayl vii iit lanç in dı kefıTİİriı",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Can' yardımcı fiilinden sonra gelen 'let' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "Can we let our classmates uses the shared laptop while we eat lunch in the cafeteria?",
+          pron: "ken vii let aur KLESmeyts YUUzız dı şeerd LEPtap vayl vii iit lanç in dı kefıTİİriı",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('use') kalır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla bir eşyayı paylaşmak için izin isterken 'Can + özne + let + kişi (our classmates) + yalın fiil (use)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Can + subject + let + person (our classmates) + base verb (use)?' without 'to' with 'while' to ask about sharing equipment.",
+      expUA: "Вживайте 'Can + підмет + let + особа (our classmates) + початкове дієслово (use)?' без частки 'to' зі сполучником 'while' для прохання про дозвіл."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'keeps making' Süreklilik Yapısı ve 'when' Bağlacı (keeps making + Kişi + V1)",
+      tr: "Ziyaretçiler yanlarından yürürken eski metal kapı her seferinde gıcırtılı bir ses çıkarıp küçük köpeğimizin havlamasına neden oluyor.",
+      ua: "Старі́ метале́ві воро́та пості́йно зму́шують на́шого мале́нького соба́ку га́вкати щора́зу, коли́ повз них прохо́дять відві́дувачі.",
+      uaPron: "staRİ metaLEvi voROta posTİYno ZMUşuyut NAşoho maLENkoho soBAku HAVkatı şçoRAzu, koLI povz nıh proHOdyat vidVIduvaçı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The old metal gate keeps making our small dog to bark whenever visitors walk past.",
+          pron: "di ould MEtıl geyt kiips MEYking aur smool dag tuu baark venEvır Vİzıtırz vook pest",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + canlı/kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('bark') kullanılmalıdır."
+        },
+        {
+          en: "The old metal gate keeps making our small dog barking whenever visitors walk past.",
+          pron: "di ould MEtıl geyt kiips MEYking aur smool dag BAARking venEvır Vİzıtırz vook pest",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + canlı/kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('bark') gerekir."
+        },
+        {
+          en: "The old metal gate keeps making our small dog bark whenever visitors walk past.",
+          pron: "di ould MEtıl geyt kiips MEYking aur smool dag baark venEvır Vİzıtırz vook pest",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The old metal gate keeps make our small dog bark whenever visitors walk past.",
+          pron: "di ould MEtıl geyt kiips meyk aur smool dag baark venEvır Vİzıtırz vook pest",
+          tag: "'keep' Sonrası Mastar Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir eylemin sürekli tekrarlandığını anlatan 'keeps' fiilinden sonra gelen fiil '-ing' almalıdır ('keeps making')."
+        },
+        {
+          en: "The old metal gate keeps making our small dog barks whenever visitors walk past.",
+          pron: "di ould MEtıl geyt kiips MEYking aur smool dag baarks venEvır Vİzıtırz vook pest",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + canlı/kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('bark') kalır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla tekrarlayan bir dış uyaranın tepkiye yol açtığını ifade ederken 'keeps making + canlı/kişi (our small dog) + yalın fiil (bark)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'keeps making + subject (our small dog) + base verb (bark)' without 'to' with 'whenever' for a repeated trigger.",
+      expUA: "Вживайте 'keeps making + об'єкт (our small dog) + початкове дієслово (bark)' без частки 'to' зі сполучником 'whenever' для повторюваної реакції."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Although' Zıtlık Bağlacı ve İzin Verme (let + Kişi + V1)",
+      tr: "Hava erken kararmaya başlamasına rağmen, rehber grubun manzarayı tepeden on dakika daha izlemesine izin verdi.",
+      ua: "Хоча́ почало́ ра́но темні́ти, гід дозво́лив гру́пі помилува́тися краєви́дом із па́горба ще де́сять хвили́н.",
+      uaPron: "hoÇA počaLO RAno temNİtı, hid dozVOlıv HRUpi pomıluVAtısya krayeVIdom iz PAhorba şçe DEsyat hvıLIN",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Although it started getting dark early, the guide let the group to enjoy the view from the hill for ten more minutes.",
+          pron: "oolDOU it STAARtıd GEting daark ÖRli, dı gayd let dı gruup tuu inCOY dı vyuu fram dı hil foor ten moor Mİnıts",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi/grup' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('enjoy') kullanılmalıdır."
+        },
+        {
+          en: "Although it started getting dark early, the guide let the group enjoying the view from the hill for ten more minutes.",
+          pron: "oolDOU it STAARtıd GEting daark ÖRli, dı gayd let dı gruup inCOYing dı vyuu fram dı hil foor ten moor Mİnıts",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi/grup' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('enjoy') gerekir."
+        },
+        {
+          en: "Although it started getting dark early, the guide letted the group enjoy the view from the hill for ten more minutes.",
+          pron: "oolDOU it STAARtıd GEting daark ÖRli, dı gayd LEtıd dı gruup inCOY dı vyuu fram dı hil foor ten moor Mİnıts",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, yine 'let' olarak kalır."
+        },
+        {
+          en: "Although it started getting dark early, the guide let the group enjoy the view from the hill for ten more minutes.",
+          pron: "oolDOU it STAARtıd GEting daark ÖRli, dı gayd let dı gruup inCOY dı vyuu fram dı hil foor ten moor Mİnıts",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Although it started getting dark early, the guide let the group enjoyed the view from the hill for ten more minutes.",
+          pron: "oolDOU it STAARtıd GEting daark ÖRli, dı gayd let dı gruup inCOYD dı vyuu fram dı hil foor ten moor Mİnıts",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi/grup' kalıbından sonra gelen ikinci fiil geçmiş zaman ('enjoyed') olmaz, yalın ('enjoy') kalır."
+        }
+      ],
+      expTR: "'Although' (-e rağmen) zıtlık bağlacıyla geçmişte gezi grubuna ek süre tanındığını anlatırken 'let + kişi/grup (the group) + yalın fiil (enjoy)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'let + group (the group) + base verb (enjoy)' without 'to' with 'Although' to describe past permission during a hike.",
+      expUA: "Вживайте 'let + група (the group) + початкове дієслово (enjoy)' без частки 'to' зі сполучником 'Although', щоб описати дозвіл під час прогулянки."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 19 (91 - 95 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'used to make' Geçmiş Alışkanlık ve Zaman Bağlacı (used to make + Kişi + V1)",
+      tr: "Eski kulübümüzde antrenman yaparken, baş antrenörümüz her maçtan sonra bize kendi kişisel istatistiklerimizi gözden geçirtirdi.",
+      ua: "Коли́ ми тренува́лися в на́шому старо́му клу́бі, головни́й тре́нер зму́шував нас перегляда́ти вла́сну особи́сту стати́стику пі́сля ко́жного ма́тчу.",
+      uaPron: "koLI mı trenuVAlısya v NAşomu staROmu KLUbi, holovNIY TREner ZMUşuvav nas perehlyaDAtı VLASnu osoBIstu staTIstıku PİSlya KOJnoho MATçu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "When we trained at our old club, our head coach used to make us to review our own personal statistics after every match.",
+          pron: "ven vii treynd et aur ould klab, aur hed kouç yuust tuu meyk as tuu riVYUU aur oun PÖRsınıl stıTİStiks EFtır EVri meç",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('review') kullanılmalıdır."
+        },
+        {
+          en: "When we trained at our old club, our head coach used to make us reviewing our own personal statistics after every match.",
+          pron: "ven vii treynd et aur ould klab, aur hed kouç yuust tuu meyk as riVYUUing aur oun PÖRsınıl stıTİStiks EFtır EVri meç",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('review') gerekir."
+        },
+        {
+          en: "When we trained at our old club, our head coach used to make us review our own personal statistics after every match.",
+          pron: "ven vii treynd et aur ould klab, aur hed kouç yuust tuu meyk as riVYUU aur oun PÖRsınıl stıTİStiks EFtır EVri meç",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "When we trained at our old club, our head coach used to make we review our own personal statistics after every match.",
+          pron: "ven vii treynd et aur ould klab, aur hed kouç yuust tuu meyk vii riVYUU aur oun PÖRsınıl stıTİStiks EFtır EVri meç",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        },
+        {
+          en: "When we trained at our old club, our head coach used to make us reviewed our own personal statistics after every match.",
+          pron: "ven vii treynd et aur ould klab, aur hed kouç yuust tuu meyk as riVYUUD aur oun PÖRsınıl stıTİStiks EFtır EVri meç",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('reviewed') olmaz, yalın ('review') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişteki düzenli bir değerlendirme alışkanlığını anlatırken 'used to make + nesne zamiri (us) + yalın fiil (review)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'used to make + object pronoun (us) + base verb (review)' without 'to' with 'When' to describe a past post-match routine.",
+      expUA: "Вживайте 'used to make + об'єктний займенник (us) + початкове дієслово (review)' без частки 'to' зі сполучником 'When', щоб описати минулу звичку після ігор."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'won't let' Olumsuz Gelecek Zaman ve 'until' Bağlacı (won't let + Kişi + V1)",
+      tr: "Yasal ekipman şartlarını doğrulayana kadar yarış görevlileri katılımcıların yeni bir bisiklet kullanmasına izin vermeyecek.",
+      ua: "Організа́тори змага́нь не дозво́лять уча́сникам кори́стуватися нови́м велосипе́дом, по́ки не переві́рять усі́ ви́моги безпе́ки споря́дження.",
+      uaPron: "orhaniZAtorı zmaHAN ne dozVOlyat uÇASnıkam korıstuVAtısya noVIm velosıPEdom, POkı ne pereVİryat uSİ VI mohı bezPEkı spoRYADjennya",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Race officials won't let participants ride a new bicycle until they verify all legal equipment requirements.",
+          pron: "reys ıFİşılz vount let paarTİsıpınts rayd ı nyuu BAYsıkıl anTİL dey VErıfay ool Lİİgıl iKVİPmint rıKVAYırmınts",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Race officials won't let participants to ride a new bicycle until they verify all legal equipment requirements.",
+          pron: "reys ıFİşılz vount let paarTİsıpınts tuu rayd ı nyuu BAYsıkıl anTİL dey VErıfay ool Lİİgıl iKVİPmint rıKVAYırmınts",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('ride') kullanılmalıdır."
+        },
+        {
+          en: "Race officials won't let participants riding a new bicycle until they verify all legal equipment requirements.",
+          pron: "reys ıFİşılz vount let paarTİsıpınts RAYding ı nyuu BAYsıkıl anTİL dey VErıfay ool Lİİgıl iKVİPmint rıKVAYırmınts",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('ride') gerekir."
+        },
+        {
+          en: "Race officials won't lets participants ride a new bicycle until they verify all legal equipment requirements.",
+          pron: "reys ıFİşılz vount lets paarTİsıpınts rayd ı nyuu BAYsıkıl anTİL dey VErıfay ool Lİİgıl iKVİPmint rıKVAYırmınts",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiilinden sonra gelen 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        },
+        {
+          en: "Race officials won't let participants rode a new bicycle until they verify all legal equipment requirements.",
+          pron: "reys ıFİşılz vount let paarTİsıpınts roud ı nyuu BAYsıkıl anTİL dey VErıfay ool Lİİgıl iKVİPmint rıKVAYırmınts",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('rode') olmaz, yalın ('ride') kalır."
+        }
+      ],
+      expTR: "'Until' (-e kadar) zaman bağlacıyla resmi onay tamamlanmadan izin verilmeyeceğini belirtirken 'won't let + kişi (participants) + yalın fiil (ride)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'won't let + person (participants) + base verb (ride)' without 'to' with 'until' to state an equipment inspection rule.",
+      expUA: "Вживайте 'won't let + особа (participants) + початкове дієслово (ride)' без частки 'to' зі сполучником 'until', щоб описати правило перевірки спорядження."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Should ... make' Tavsiye Sorusu ve 'before' Bağlacı (Should + Özne + make + Kişi + V1)",
+      tr: "Yarın iş sözleşmesini imzalamadan önce genç stajyerlere tüm sayfaları dikkatlice okutturmalı mıyız?",
+      ua: "Чи ва́рто нам зму́сити молоди́х стаже́рів ува́жно прочита́ти всі сторінки́ пе́ред тим, як за́втра підпи́сувати трудови́й до́говір?",
+      uaPron: "çı VARto nam ZMUsıtı moloDIH stajeRİV uVAJno proçıTAtı vsi storinKI PEred tım, yak ZAVtra pidPIsuvatı trudoVIY DOhovir",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Should we make the young interns to read every page carefully before they sign the job contract tomorrow?",
+          pron: "şud vii meyk dı yang İNtörnz tuu riid EVri peyc KEERfıli biFOOR dey sayn dı cab KANtrekt tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('read') kullanılmalıdır."
+        },
+        {
+          en: "Should we make the young interns reading every page carefully before they sign the job contract tomorrow?",
+          pron: "şud vii meyk dı yang İNtörnz Rİİding EVri peyc KEERfıli biFOOR dey sayn dı cab KANtrekt tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('read') gerekir."
+        },
+        {
+          en: "Should we to make the young interns read every page carefully before they sign the job contract tomorrow?",
+          pron: "şud vii tuu meyk dı yang İNtörnz riid EVri peyc KEERfıli biFOOR dey sayn dı cab KANtrekt tıMArou",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Should' yardımcı fiilinden sonra gelen 'make' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "Should we make the young interns reads every page carefully before they sign the job contract tomorrow?",
+          pron: "şud vii meyk dı yang İNtörnz riidz EVri peyc KEERfıli biFOOR dey sayn dı cab KANtrekt tıMArou",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('read') kalır."
+        },
+        {
+          en: "Should we make the young interns read every page carefully before they sign the job contract tomorrow?",
+          pron: "şud vii meyk dı yang İNtörnz riid EVri peyc KEERfıli biFOOR dey sayn dı cab KANtrekt tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla resmi bir belge imzalanmadan önce alınacak tedbir hakkında görüş sorarken 'Should + özne + make + kişi (the young interns) + yalın fiil (read)?' kalıbı kullanılır.",
+      expEN: "Use 'Should + subject + make + person (the young interns) + base verb (read)?' with 'before' to ask about a careful contract review.",
+      expUA: "Вживайте 'Should + підмет + make + особа (the young interns) + початкове дієслово (read)?' зі сполучником 'before', щоб порадитися щодо перевірки договору."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'have let' Present Perfect ve 'since' Zaman Bağlacı (have let + Kişi + V1)",
+      tr: "Hafta sonu yedek bir anahtar verdiğimizden beri kuzenimizin çalışma ofisimize girmesine izin verdik.",
+      ua: "Ми дозволя́ємо на́шому кузе́нові захо́дити до на́шого робо́чого о́фісу з того́ ча́су, як на вихідни́х да́ли йо́му запа́сний ключ.",
+      uaPron: "mı dozvoLYAyemo NAşomu kuZEnovi zaHOdıtı do NAşoho roBOçoho Ofisu z TOho ÇAsu, yak na vıhidNIH DAli yoMU zaPASnıy klyuç",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We have let our cousin to enter our study office since we gave him a spare key on the weekend.",
+          pron: "vii hev let aur KAzın tuu ENtır aur STAdi Ofıs sins vii geyv him ı speer kii on dı VİİKend",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('enter') kullanılmalıdır."
+        },
+        {
+          en: "We have let our cousin enter our study office since we gave him a spare key on the weekend.",
+          pron: "vii hev let aur KAzın ENtır aur STAdi Ofıs sins vii geyv him ı speer kii on dı VİİKend",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "We have let our cousin entering our study office since we gave him a spare key on the weekend.",
+          pron: "vii hev let aur KAzın ENtıring aur STAdi Ofıs sins vii geyv him ı speer kii on dı VİİKend",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('enter') gerekir."
+        },
+        {
+          en: "We has let our cousin enter our study office since we gave him a spare key on the weekend.",
+          pron: "vii hez let aur KAzın ENtır aur STAdi Ofıs sins vii geyv him ı speer kii on dı VİİKend",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'We' çoğul özne olduğu için Present Perfect yapısında 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        },
+        {
+          en: "We have let our cousin entered our study office since we gave him a spare key on the weekend.",
+          pron: "vii hev let aur KAzın ENtırd aur STAdi Ofıs sins vii geyv him ı speer kii on dı VİİKend",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('entered') olmaz, yalın ('enter') kalır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla geçmişteki bir olaydan bugüne kadar tanınan izni ifade ederken Present Perfect yapısıyla 'have let + kişi (our cousin) + yalın fiil (enter)' kalıbı kullanılır.",
+      expEN: "Use 'have let + person (our cousin) + base verb (enter)' with 'since' to describe ongoing access granted over the weekend.",
+      expUA: "Вживайте 'have let + особа (our cousin) + початкове дієслово (enter)' зі сполучником 'since', щоб описати дозвіл заходити до кабінету."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Şimdiki Zaman ve 'because' Sebep Bağlacı (is making + Kişi + V1)",
+      tr: "Yarın şehir merkezinde önemli bir fuar başlayacağı için şirket yöneticimiz şu anda tüm çalışanlara proje programını kontrol ettiriyor.",
+      ua: "Ме́неджер на́шої компа́нії за́раз зму́шує всіх працівникі́в перевіря́ти гра́фік проє́кту, тому́ що за́втра в це́нтрі мі́ста почина́ється важли́ва ви́ставка.",
+      uaPron: "MEnejer NAşoyi komPAniyi ZAraz ZMUşuye vsih pratsivnıKIV pereviRYAtı HRAfik proYEktu, toMU şço ZAVtra v TSENtri MİSta poçıNAyetsya vajLIva VIstavka",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our company manager is making all employees to check the project schedule now because an important fair starts downtown tomorrow.",
+          pron: "aur KAMpıni MEnıcır iz MEYking ool imploYİİZ tuu çek dı PRAcekt SKEcuul nau biKOZ en imPOORtınt feer staarts DAUNtaun tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('check') kullanılmalıdır."
+        },
+        {
+          en: "Our company manager is making all employees checking the project schedule now because an important fair starts downtown tomorrow.",
+          pron: "aur KAMpıni MEnıcır iz MEYking ool imploYİİZ ÇEking dı PRAcekt SKEcuul nau biKOZ en imPOORtınt feer staarts DAUNtaun tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('check') gerekir."
+        },
+        {
+          en: "Our company manager making all employees check the project schedule now because an important fair starts downtown tomorrow.",
+          pron: "aur KAMpıni MEnıcır MEYking ool imploYİİZ çek dı PRAcekt SKEcuul nau biKOZ en imPOORtınt feer staarts DAUNtaun tıMArou",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('Our company manager') ile 'making' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "Our company manager is making all employees check the project schedule now because an important fair starts downtown tomorrow.",
+          pron: "aur KAMpıni MEnıcır iz MEYking ool imploYİİZ çek dı PRAcekt SKEcuul nau biKOZ en imPOORtınt feer staarts DAUNtaun tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our company manager is making all employees checked the project schedule now because an important fair starts downtown tomorrow.",
+          pron: "aur KAMpıni MEnıcır iz MEYking ool imploYİİZ çekt dı PRAcekt SKEcuul nau biKOZ en imPOORtınt feer staarts DAUNtaun tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, yalın ('check') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla şu anda iş yerinde yapılan hazırlık kontrolünü anlatırken Şimdiki Zamanda 'is making + kişi (all employees) + yalın fiil (check)' kalıbı kullanılır.",
+      expEN: "Use 'is making + person (all employees) + base verb (check)' with 'because' to describe an active pre-event schedule review.",
+      expUA: "Вживайте 'is making + особа (all employees) + початкове дієслово (check)' зі сполучником 'because', щоб описати поточну перевірку графіка перед виставкою."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 20 (96 - 100 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'had better let' Tavsiye Yapısı ve 'before' Zaman Bağlacı (had better let + Kişi + V1)",
+      tr: "Akşam yemeği için misafirler gelmeden önce kız kardeşinin bahçedeki fenerleri seçmesine izin versen iyi olur.",
+      ua: "Тобі́ кра́ще дозво́лити сестрі́ обра́ти садо́ві ліхта́рики пе́ред тим, як при́йдуть го́сті на вече́рю.",
+      uaPron: "toBİ KRAşçe dozVOlıtı sestRİ obRAtı saDOvi lihTArıkı PEred tım, yak PRIYdut HOSti na veÇEryu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "You had better let your sister to choose the garden lanterns before the dinner guests arrive.",
+          pron: "yuu hed BEtır let yoor SİStır tuu çuuz dı GAARdın LENtırnz biFOOR dı Dİnır gests ıRAYV",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('choose') kullanılmalıdır."
+        },
+        {
+          en: "You had better let your sister choosing the garden lanterns before the dinner guests arrive.",
+          pron: "yuu hed BEtır let yoor SİStır ÇUUzing dı GAARdın LENtırnz biFOOR dı Dİnır gests ıRAYV",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('choose') gerekir."
+        },
+        {
+          en: "You had better to let your sister choose the garden lanterns before the dinner guests arrive.",
+          pron: "yuu hed BEtır tuu let yoor SİStır çuuz dı GAARdın LENtırnz biFOOR dı Dİnır gests ıRAYV",
+          tag: "Kip Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had better' kalıbından sonra gelen 'let' fiilinin önüne 'to' mastar edatı getirilmez."
+        },
+        {
+          en: "You had better let your sister chooses the garden lanterns before the dinner guests arrive.",
+          pron: "yuu hed BEtır let yoor SİStır ÇUUzız dı GAARdın LENtırnz biFOOR dı Dİnır gests ıRAYV",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('choose') kalır."
+        },
+        {
+          en: "You had better let your sister choose the garden lanterns before the dinner guests arrive.",
+          pron: "yuu hed BEtır let yoor SİStır çuuz dı GAARdın LENtırnz biFOOR dı Dİnır gests ıRAYV",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla bir hazırlık sürecinde başkasına karar hakkı tanınmasını önerirken 'had better let + kişi (your sister) + yalın fiil (choose)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'had better let + person (your sister) + base verb (choose)' without 'to' with 'before' to suggest letting someone decorate.",
+      expUA: "Вживайте 'had better let + особа (your sister) + початкове дієслово (choose)' без частки 'to' зі сполучником 'before', щоб порадити дати сестрі право вибору."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't make + Kişi + V1)",
+      tr: "Yolcular çevrimiçi kayıt işlemlerini zaten tamamladığı için havayolu personeli kimseyi kontuarda bekletmedi.",
+      ua: "Працівники́ авіакомпа́нії ніко́го не зму́сили чека́ти бі́ля сті́йки реєстра́ції, тому́ що пасажи́ри вже зареєструва́лися онла́йн.",
+      uaPron: "pratsivnıKI aviakomPAniyi niKOho ne ZMUsılı çeKAtı Bİlya STİYkı reyestRAtsiyi, toMU şço pasaJIrı vje zareyestruVAlısya onLAYN",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The airline staff didn't make anyone to wait at the check-in desk because passengers had already registered online.",
+          pron: "di EERlayn stef Dİdınt meyk Enivan tuu veyt et dı ÇEK-in desk biKOZ PEsıncırz hed oolREdi REcıstırd onLAYN",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('wait') kullanılmalıdır."
+        },
+        {
+          en: "The airline staff didn't make anyone wait at the check-in desk because passengers had already registered online.",
+          pron: "di EERlayn stef Dİdınt meyk Enivan veyt et dı ÇEK-in desk biKOZ PEsıncırz hed oolREdi REcıstırd onLAYN",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The airline staff didn't make anyone waiting at the check-in desk because passengers had already registered online.",
+          pron: "di EERlayn stef Dİdınt meyk Enivan VEYting et dı ÇEK-in desk biKOZ PEsıncırz hed oolREdi REcıstırd onLAYN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('wait') gerekir."
+        },
+        {
+          en: "The airline staff didn't made anyone wait at the check-in desk because passengers had already registered online.",
+          pron: "di EERlayn stef Dİdınt meyd Enivan veyt et dı ÇEK-in desk biKOZ PEsıncırz hed oolREdi REcıstırd onLAYN",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiilinden sonra ana fiil 'made' olmaz, yalın ('make') kalmalıdır."
+        },
+        {
+          en: "The airline staff didn't make anyone waited at the check-in desk because passengers had already registered online.",
+          pron: "di EERlayn stef Dİdınt meyk Enivan VEYtıd et dı ÇEK-in desk biKOZ PEsıncırz hed oolREdi REcıstırd onLAYN",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('waited') olmaz, yalın ('wait') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte kimsenin gereksiz yere bekletilmediğini ifade ederken 'didn't make + kişi (anyone) + yalın fiil (wait)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'didn't make + person (anyone) + base verb (wait)' without 'to' with 'because' to describe smooth airport service.",
+      expUA: "Вживайте 'didn't make + особа (anyone) + початкове дієслово (wait)' без частки 'to' зі сполучником 'because', щоб описати швидке обслуговування."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Why did ... let' Geçmiş Zaman Sorusu ve Zaman Bağlacı (Why did + Özne + let + Kişi + V1)",
+      tr: "Yazar tüm sorularımızı yanıtlamayı bitirdikten sonra etkinlik görevlisi izleyicilerin neden sahneye yaklaşmasına izin verdi?",
+      ua: "Чому́ працівни́к за́ходу дозво́лив глядача́м підійти́ бли́жче до сце́ни пі́сля того́, як а́втор закі́нчив відповіда́ти на всі на́ші запита́ння?",
+      uaPron: "çoMU pratsivNIK ZAhodu dozVOlıv hlyadaÇAM pidiyTI BLIJçe do STSEnı PİSlya TOho, yak AVtor zaKİNçıv vidpoviDAtı na vsi NAşi zapıTANnya",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Why did the event worker let the audience to approach the stage after the author finished answering our questions?",
+          pron: "vay did di iVENT VÖRkır let di OOdııns tuu ıPROUç dı steyc EFtır di OOθır Fİnışt ENsıring aur KVESçınz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi/grup' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('approach') kullanılmalıdır."
+        },
+        {
+          en: "Why did the event worker let the audience approaching the stage after the author finished answering our questions?",
+          pron: "vay did di iVENT VÖRkır let di OOdııns ıPROUçıng dı steyc EFtır di OOθır Fİnışt ENsıring aur KVESçınz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi/grup' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('approach') gerekir."
+        },
+        {
+          en: "Why was the event worker let the audience approach the stage after the author finished answering our questions?",
+          pron: "vay vaz di iVENT VÖRkır let di OOdııns ıPROUç dı steyc EFtır di OOθır Fİnışt ENsıring aur KVESçınz",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'was' değil, 'did' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Why did the event worker let the audience approach the stage after the author finished answering our questions?",
+          pron: "vay did di iVENT VÖRkır let di OOdııns ıPROUç dı steyc EFtır di OOθır Fİnışt ENsıring aur KVESçınz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Why did the event worker let the audience approached the stage after the author finished answering our questions?",
+          pron: "vay did di iVENT VÖRkır let di OOdııns ıPROUÇT dı steyc EFtır di OOθır Fİnışt ENsıring aur KVESçınz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi/grup' kalıbından sonra gelen ikinci fiil geçmiş zaman ('approached') olmaz, yalın ('approach') kalır."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla geçmişte bir iznin neden verildiğini sorarken 'Why did + özne + let + kişi/grup (the audience) + yalın fiil (approach)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Why did + subject + let + group (the audience) + base verb (approach)?' without 'to' with 'after' to ask about a past permission.",
+      expUA: "Вживайте 'Why did + підмет + let + група (the audience) + початкове дієслово (approach)?' без частки 'to' зі сполучником 'after', щоб запитати про дозвіл після події."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'makes' Geniş Zaman ve 'whenever' Zaman Bağlacı (makes + Kişi + V1)",
+      tr: "Uzun bir yolculuktan döndüğümüzde aile doktorumuz her zaman hepimize bolca temiz su içirir (içmemizi sağlar).",
+      ua: "Наш сіме́йний лі́кар завжди́ зму́шує всіх нас пи́ти бага́то чи́стої води́ щора́зу, коли́ ми поверта́ємося з до́вгої по́дорожі.",
+      uaPron: "naş siMEYnıy Lİkar zavjDI ZMUşuye vsih nas PItı baHAto ÇIstoyi voDI şçoRAzu, koLI mı poverTAyemosya z DOVhoyi POdoroji",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our family doctor always makes all of us drink plenty of clean water whenever we return from a long trip.",
+          pron: "aur FEmıli DAKtır OOLveyz meyks ool av as drink PLENti av kliin VOtır venEvır vii riTÖRN fram ı long trip",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our family doctor always makes all of us to drink plenty of clean water whenever we return from a long trip.",
+          pron: "aur FEmıli DAKtır OOLveyz meyks ool av as tuu drink PLENti av kliin VOtır venEvır vii riTÖRN fram ı long trip",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('drink') kullanılmalıdır."
+        },
+        {
+          en: "Our family doctor always make all of us drink plenty of clean water whenever we return from a long trip.",
+          pron: "aur FEmıli DAKtır OOLveyz meyk ool av as drink PLENti av kliin VOtır venEvır vii riTÖRN fram ı long trip",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our family doctor' tekil özne olduğu için Geniş Zamanda 'make' fiili '-s' takısı almalıdır ('makes')."
+        },
+        {
+          en: "Our family doctor always makes all of us drinking plenty of clean water whenever we return from a long trip.",
+          pron: "aur FEmıli DAKtır OOLveyz meyks ool av as DRİNking PLENti av kliin VOtır venEvır vii riTÖRN fram ı long trip",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('drink') gerekir."
+        },
+        {
+          en: "Our family doctor always makes all of we drink plenty of clean water whenever we return from a long trip.",
+          pron: "aur FEmıli DAKtır OOLveyz meyks ool av vii drink PLENti av kliin VOtır venEvır vii riTÖRN fram ı long trip",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'of' edatından sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır ('all of us')."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla sağlık tavsiyesi gereği düzenli yaptırılan bir davranışı anlatırken 'makes + kişi/zamir (all of us) + yalın fiil (drink)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'makes + object pronoun (all of us) + base verb (drink)' without 'to' with 'whenever' to describe a recurring health habit.",
+      expUA: "Вживайте 'makes + об'єктний займенник (all of us) + початкове дієслово (drink)' без частки 'to' зі сполучником 'whenever' для регулярної звички."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'will let' Gelecek Zaman ve 'as soon as' Bağlacı (will let + Kişi + V1)",
+      tr: "Fırtına yarın öğleden sonra geçer geçmez, park korucusu doğa yürüyüşçülerinin gözlem kulesine tırmanmasına izin verecek.",
+      ua: "Щойно шторм мине́ за́втра пообі́ді, нагляда́ч па́рку дозво́лить ту́ристам підня́тися на оглядо́ву ве́жу.",
+      uaPron: "ŞÇOYno ştorm mıNE ZAVtra pooBİdi, nahlyaDAÇ PARku dozVOlıt TUristam pidNYAtısya na ohlyaDOvu VEju",
+      correctIndex: 2,
+      options: [
+        {
+          en: "As soon as the storm passes tomorrow afternoon, the park ranger will let hikers to climb the observation tower.",
+          pron: "ez suun ez dı stoorm PEsız tıMArou eftırNUUN, dı paark REYNcır vil let HAYkırz tuu klaym di abzırVEYşın TAUır",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('climb') kullanılmalıdır."
+        },
+        {
+          en: "As soon as the storm passes tomorrow afternoon, the park ranger will let hikers climbing the observation tower.",
+          pron: "ez suun ez dı stoorm PEsız tıMArou eftırNUUN, dı paark REYNcır vil let HAYkırz KLAYming di abzırVEYşın TAUır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('climb') gerekir."
+        },
+        {
+          en: "As soon as the storm passes tomorrow afternoon, the park ranger will let hikers climb the observation tower.",
+          pron: "ez suun ez dı stoorm PEsız tıMArou eftırNUUN, dı paark REYNcır vil let HAYkırz klaym di abzırVEYşın TAUır",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "As soon as the storm will pass tomorrow afternoon, the park ranger will let hikers climb the observation tower.",
+          pron: "ez suun ez dı stoorm vil pes tıMArou eftırNUUN, dı paark REYNcır vil let HAYkırz klaym di abzırVEYşın TAUır",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'As soon as' zaman bağlacından sonra gelecek zaman ('will pass') kullanılmaz; Geniş Zaman ('passes') gerekir."
+        },
+        {
+          en: "As soon as the storm passes tomorrow afternoon, the park ranger will lets hikers climb the observation tower.",
+          pron: "ez suun ez dı stoorm PEsız tıMArou eftırNUUN, dı paark REYNcır vil lets HAYkırz klaym di abzırVEYşın TAUır",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        }
+      ],
+      expTR: "'As soon as' (yapar yapmaz / geçer geçmez) zaman bağlacıyla hava düzeldiğinde izin verileceğini ifade ederken 'will let + kişi (hikers) + yalın fiil (climb)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'will let + person (hikers) + base verb (climb)' without 'to' with 'As soon as' to grant future permission once weather clears.",
+      expUA: "Вживайте 'will let + особа (hikers) + початкове дієслово (climb)' без частки 'to' зі сполучником 'As soon as', щоб дозволити підйом після негоди."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 21 (101 - 105 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'might make' İhtimal Kipi ve 'unless' Koşul Bağlacı (might make + Kişi + V1)",
+      tr: "Ekip bu ayın son teslim tarihine yetişmezse, şirket direktörü yeni proje liderlerine fazla mesai yaptırabilir.",
+      ua: "Дире́ктор компа́нії, можли́во, зму́сить керівникі́в ново́го проє́кту працюва́ти понаднормо́во, якщо́ кома́нда не всти́гне до дедла́йну цьо́го мі́сяця.",
+      uaPron: "dıREKtor komPAniyi, mojLIvo, ZMUsıt kerivnıKIV noVOho proYEktu pratsyuVAtı ponadnorMOvo, yakŞÇO koMANda ne VSTIHne do dedLAYnu TSYOho Mİsyatsya",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The company director might make the new project leaders to work overtime unless the team meets this month's deadline.",
+          pron: "dı KAMpıni dıREktır mayt meyk dı nyuu PRAcekt Lİİdırz tuu vörk OUvırtaym anLES dı tiim miits dis manθs DEDlayn",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'might make + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('work') kullanılmalıdır."
+        },
+        {
+          en: "The company director might make the new project leaders work overtime unless the team meets this month's deadline.",
+          pron: "dı KAMpıni dıREktır mayt meyk dı nyuu PRAcekt Lİİdırz vörk OUvırtaym anLES dı tiim miits dis manθs DEDlayn",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The company director might make the new project leaders working overtime unless the team meets this month's deadline.",
+          pron: "dı KAMpıni dıREktır mayt meyk dı nyuu PRAcekt Lİİdırz VÖRking OUvırtaym anLES dı tiim miits dis manθs DEDlayn",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('work') gerekir."
+        },
+        {
+          en: "The company director might makes the new project leaders work overtime unless the team meets this month's deadline.",
+          pron: "dı KAMpıni dıREktır mayt meyks dı nyuu PRAcekt Lİİdırz vörk OUvırtaym anLES dı tiim miits dis manθs DEDlayn",
+          tag: "Modal Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'might' yardımcı fiilinden sonra gelen 'make' fiili '-s' takısı almaz, yalın ('make') kalmalıdır."
+        },
+        {
+          en: "The company director might make the new project leaders worked overtime unless the team meets this month's deadline.",
+          pron: "dı KAMpıni dıREktır mayt meyk dı nyuu PRAcekt Lİİdırz vörkt OUvırtaym anLES dı tiim miits dis manθs DEDlayn",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('worked') olmaz, yalın ('work') kalır."
+        }
+      ],
+      expTR: "'Unless' (-medikçe / -madıkça) koşul bağlacıyla iş yerinde olası bir zorunluluğu ifade etmek için 'might make + kişi (the new project leaders) + yalın fiil (work)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'might make + person (the new project leaders) + base verb (work)' without 'to' with 'unless' to express a conditional workplace requirement.",
+      expUA: "Вживайте 'might make + особа (the new project leaders) + початкове дієслово (work)' без частки 'to' зі сполучником 'unless' для вираження можливої вимоги на роботі."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'shouldn't let' Olumsuz Tavsiye ve 'while' Zaman Bağlacı (shouldn't let + Kişi + V1)",
+      tr: "Güvenli bir alışkanlık oluşturmak için diğer yolcular kalabalık merdivenlerden inerken genç ziyaretçilerin kuyrukta itişmesine izin vermemeliyiz.",
+      ua: "Щоб сформува́ти безпе́чну зви́чку, ми не повинні дозволя́ти молоди́м відві́дувачам штовха́тися в че́рзі, по́ки і́нші пасажи́ри спуска́ються лю́дними схо́дами.",
+      uaPron: "şçob sformuVAtı bezPEÇnu ZVIÇku, mı ne poVİNni dozvoLYAtı moloDIM vidVIduvaçam ştovHAtısya v ÇERzi, POkı İNşi pasaJIrı spusKAyutsya LYUDnımı SHOdamı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "To build a safe habit, we shouldn't let young visitors to push in the queue while other passengers walk down the crowded stairs.",
+          pron: "tuu bild ı seyf HEbıt, vii ŞUdınt let yang Vİzıtırz tuu puş in dı kyuu vayl Adır PEsıncırz vook daun dı KRAUdıd steerz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('push') kullanılmalıdır."
+        },
+        {
+          en: "To build a safe habit, we shouldn't let young visitors pushing in the queue while other passengers walk down the crowded stairs.",
+          pron: "tuu bild ı seyf HEbıt, vii ŞUdınt let yang Vİzıtırz PUşing in dı kyuu vayl Adır PEsıncırz vook daun dı KRAUdıd steerz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('push') gerekir."
+        },
+        {
+          en: "To build a safe habit, we shouldn't to let young visitors push in the queue while other passengers walk down the crowded stairs.",
+          pron: "tuu bild ı seyf HEbıt, vii ŞUdınt tuu let yang Vİzıtırz puş in dı kyuu vayl Adır PEsıncırz vook daun dı KRAUdıd steerz",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'shouldn't' yardımcı fiilinden sonra gelen 'let' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "To build a safe habit, we shouldn't let young visitors push in the queue while other passengers walk down the crowded stairs.",
+          pron: "tuu bild ı seyf HEbıt, vii ŞUdınt let yang Vİzıtırz puş in dı kyuu vayl Adır PEsıncırz vook daun dı KRAUdıd steerz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "To build a safe habit, we shouldn't let young visitors pushes in the queue while other passengers walk down the crowded stairs.",
+          pron: "tuu bild ı seyf HEbıt, vii ŞUdınt let yang Vİzıtırz PUşız in dı kyuu vayl Adır PEsıncırz vook daun dı KRAUdıd steerz",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-es' takısı almaz, yalın ('push') kalır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla kamusal düzeni korumak adına izin verilmemesi gereken bir davranışı belirtirken 'shouldn't let + kişi (young visitors) + yalın fiil (push)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'shouldn't let + person (young visitors) + base verb (push)' without 'to' with 'while' to advise maintaining order in public.",
+      expUA: "Вживайте 'shouldn't let + особа (young visitors) + початкове дієслово (push)' без частки 'to' зі сполучником 'while', щоб застерегти від штовханини в черзі."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'How did' Geçmiş Zaman Sorusu ve 'when' Bağlacı (How did + Özne + make + Kişi + V1)",
+      tr: "Dünkü şiddetli yağmurdan sonra elektrik kesintisi meydana geldiğinde fabrika yöneticisi ekibinin sakin kalmasını nasıl sağladı?",
+      ua: "Як ме́неджер фа́брики допомі́г свої́й кома́нді зберіга́ти спо́кій, коли́ пі́сля вчора́шньої зли́ви ви́мкнули електри́ку?",
+      uaPron: "yak MEnejer FABrıkı dopoMİH svoYİY koMANdi zberiHAtı SPOkiy, koLI PİSlya vçoRAŞnyoyi ZLIvı VIMknulı elekTRIku",
+      correctIndex: 0,
+      options: [
+        {
+          en: "How did the factory manager make his team stay calm when the power cut happened after yesterday's heavy rain?",
+          pron: "hau did dı FEktıri MEnıcır meyk hiz tiim stey kaam ven dı PAUır kat HEpınd EFtır YEStırdeyz HEvi reyn",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "How did the factory manager make his team to stay calm when the power cut happened after yesterday's heavy rain?",
+          pron: "hau did dı FEktıri MEnıcır meyk hiz tiim tuu stey kaam ven dı PAUır kat HEpınd EFtır YEStırdeyz HEvi reyn",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi/ekip' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('stay') kullanılmalıdır."
+        },
+        {
+          en: "How did the factory manager made his team stay calm when the power cut happened after yesterday's heavy rain?",
+          pron: "hau did dı FEktıri MEnıcır meyd hiz tiim stey kaam ven dı PAUır kat HEpınd EFtır YEStırdeyz HEvi reyn",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'made' olmaz, yalın ('make') kalmalıdır."
+        },
+        {
+          en: "How did the factory manager make his team staying calm when the power cut happened after yesterday's heavy rain?",
+          pron: "hau did dı FEktıri MEnıcır meyk hiz tiim STEYing kaam ven dı PAUır kat HEpınd EFtır YEStırdeyz HEvi reyn",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi/ekip' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('stay') gerekir."
+        },
+        {
+          en: "How was the factory manager make his team stay calm when the power cut happened after yesterday's heavy rain?",
+          pron: "hau vaz dı FEktıri MEnıcır meyk hiz tiim stey kaam ven dı PAUır kat HEpınd EFtır YEStırdeyz HEvi reyn",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'was' değil, 'did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte beklenmedik bir durumda bir liderin ekibini nasıl yönlendirdiğini sorarken 'How did + özne + make + kişi/grup (his team) + yalın fiil (stay)?' kalıbı kullanılır.",
+      expEN: "Use 'How did + subject + make + group (his team) + base verb (stay)?' without 'to' with 'when' to ask how someone handled a crisis.",
+      expUA: "Вживайте 'How did + підмет + make + група (his team) + початкове дієслово (stay)?' без частки 'to' зі сполучником 'when', щоб запитати про дії під час кризової ситуації."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Present Perfect ve 'since' Bağlacı (hasn't let + Kişi + V1)",
+      tr: "Geçen ayki kazadan sonra küçük bir diz ağrısı hissettiğinden beri antrenörümüz ablamın uzun pistte koşmasına izin vermedi.",
+      ua: "Наш тре́нер не дозволя́в мої́й ста́ршій сестрі́ бі́гати по до́вгій дорі́жці з того́ ча́су, як вона́ відчу́ла ле́гкий біль у колі́ні пі́сля минуломі́сячної ава́рії.",
+      uaPron: "naş TREner ne dozvoLYAV moYİY STARşiy sestRİ Bİhatı po DOVhiy doRİJtsi z TOho ÇAsu, yak voNA vidÇUla LEHkıy bil u koLİni PİSlya mınuloMİsyaçnoyi aVAriyi",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our coach hasn't let my older sister to run on the long track since she felt a slight knee pain after last month's accident.",
+          pron: "aur kouç HEzınt let may OULdır SİStır tuu ran on dı long trek sins şii felt ı slayt nii peyn EFtır lest manθs EKsıdınt",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('run') kullanılmalıdır."
+        },
+        {
+          en: "Our coach hasn't let my older sister running on the long track since she felt a slight knee pain after last month's accident.",
+          pron: "aur kouç HEzınt let may OULdır SİStır RAning on dı long trek sins şii felt ı slayt nii peyn EFtır lest manθs EKsıdınt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('run') gerekir."
+        },
+        {
+          en: "Our coach didn't let my older sister run on the long track since she felt a slight knee pain after last month's accident.",
+          pron: "aur kouç Dİdınt let may OULdır SİStır ran on dı long trek sins şii felt ı slayt nii peyn EFtır lest manθs EKsıdınt",
+          tag: "Zaman Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'since' (-den beri) zaman bağlacıyla geçmişten bugüne süren durumu anlatırken 'didn't let' yerine Present Perfect ('hasn't let') kullanılır."
+        },
+        {
+          en: "Our coach hasn't let my older sister ran on the long track since she felt a slight knee pain after last month's accident.",
+          pron: "aur kouç HEzınt let may OULdır SİStır ren on dı long trek sins şii felt ı slayt nii peyn EFtır lest manθs EKsıdınt",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('ran') olmaz, yalın ('run') kalır."
+        },
+        {
+          en: "Our coach hasn't let my older sister run on the long track since she felt a slight knee pain after last month's accident.",
+          pron: "aur kouç HEzınt let may OULdır SİStır ran on dı long trek sins şii felt ı slayt nii peyn EFtır lest manθs EKsıdınt",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla bir sakatlık veya ağrıdan bugüne kadar izin verilmediğini anlatırken Present Perfect yapısıyla 'hasn't let + kişi (my older sister) + yalın fiil (run)' kalıbı kullanılır.",
+      expEN: "Use 'hasn't let + person (my older sister) + base verb (run)' without 'to' with 'since' to describe ongoing medical caution.",
+      expUA: "Вживайте 'hasn't let + особа (my older sister) + початкове дієслово (run)' без частки 'to' зі сполучником 'since', щоб описати тривалу обережність після травми."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Planlı Gelecek ve 'so that' Amaç Bağlacı (are going to make + Kişi + V1)",
+      tr: "Her birinin finansal hedeflerine ulaşabilmesi için üniversite danışmanları gelecek dönem tüm öğrencilere aylık bütçe hazırlatacak.",
+      ua: "Університе́тські пора́дники збира́ються зобов'яза́ти всіх студе́нтів скла́сти місячни́й бюдже́т насту́пного семе́стру, щоб ко́жен міг досягти́ своїх фіна́нсових ці́лей.",
+      uaPron: "universıTETski poRADnıkı zbıRAyutsya zobov'yaZAtı vsih stuDENtiv SKLAstı Mİsyaçnıy byudJET naSTUPnoho seMEstru, şçob KOjen mih dosyahTI svoYİH fiNANsovıh TSİley",
+      correctIndex: 2,
+      options: [
+        {
+          en: "University advisors are going to make all students to prepare a monthly budget next term so that each can reach their financial goals.",
+          pron: "yuunıVÖRsıti edVAYzırz aar GOUing tuu meyk ool STYUUdınts tuu prıPEER ı MANθli BAcıt nekst törm sou det iiç ken riiç deer fayNENşıl goulz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('prepare') kullanılmalıdır."
+        },
+        {
+          en: "University advisors are going to make all students preparing a monthly budget next term so that each can reach their financial goals.",
+          pron: "yuunıVÖRsıti edVAYzırz aar GOUing tuu meyk ool STYUUdınts prıPEEring ı MANθli BAcıt nekst törm sou det iiç ken riiç deer fayNENşıl goulz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('prepare') gerekir."
+        },
+        {
+          en: "University advisors are going to make all students prepare a monthly budget next term so that each can reach their financial goals.",
+          pron: "yuunıVÖRsıti edVAYzırz aar GOUing tuu meyk ool STYUUdınts prıPEER ı MANθli BAcıt nekst törm sou det iiç ken riiç deer fayNENşıl goulz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "University advisors are going make all students prepare a monthly budget next term so that each can reach their financial goals.",
+          pron: "yuunıVÖRsıti edVAYzırz aar GOUing meyk ool STYUUdınts prıPEER ı MANθli BAcıt nekst törm sou det iiç ken riiç deer fayNENşıl goulz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'are going to' planlı gelecek zaman yapısında 'going' kelimesinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "University advisors are going to make all students prepared a monthly budget next term so that each can reach their financial goals.",
+          pron: "yuunıVÖRsıti edVAYzırz aar GOUing tuu meyk ool STYUUdınts prıPEERD ı MANθli BAcıt nekst törm sou det iiç ken riiç deer fayNENşıl goulz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('prepared') olmaz, yalın ('prepare') kalır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla gelecek dönem planlanan bir eğitici uygulamayı ifade ederken 'are going to make + kişi (all students) + yalın fiil (prepare)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'are going to make + person (all students) + base verb (prepare)' without 'to' with 'so that' to state a planned academic task.",
+      expUA: "Вживайте 'are going to make + особа (all students) + початкове дієслово (prepare)' без частки 'to' зі сполучником 'so that', щоб описати заплановане завдання."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 22 (106 - 110 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Gelecek Zaman ve 'unless' Koşul Bağlacı (won't make + Kişi + V1)",
+      tr: "Ekip tüm labirent kapılarını zamanında açmadıkça, oyun sunucusu oyuncuların görevi tekrarlamasını zorunlu tutmayacak.",
+      ua: "Веду́чий гри не зму́сить гравці́в повто́рювати мі́сію, якщо́ кома́нда не відчи́нить усі́ две́рі лабіри́нту вча́сно.",
+      uaPron: "veDUçıy hrı ne ZMUsıt hravTSİV povTOryuvatı Mİsiyu, yakŞÇO koMANda ne vidÇInıt uSİ DV Eri labiRINtu VÇASno",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The game host won't make players to repeat the mission unless the team unlocks all maze doors on time.",
+          pron: "dı geym houst vount meyk PLEYırz tuu rıPİİT dı Mİşın anLES dı tiim anLAKS ool meyz doorz on taym",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't make + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('repeat') kullanılmalıdır."
+        },
+        {
+          en: "The game host won't make players repeating the mission unless the team unlocks all maze doors on time.",
+          pron: "dı geym houst vount meyk PLEYırz rıPİİting dı Mİşın anLES dı tiim anLAKS ool meyz doorz on taym",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('repeat') gerekir."
+        },
+        {
+          en: "The game host won't makes players repeat the mission unless the team unlocks all maze doors on time.",
+          pron: "dı geym houst vount meyks PLEYırz rıPİİT dı Mİşın anLES dı tiim anLAKS ool meyz doorz on taym",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiilinden sonra gelen 'make' fiili '-s' takısı almaz, yalın ('make') kalmalıdır."
+        },
+        {
+          en: "The game host won't make players repeat the mission unless the team unlocks all maze doors on time.",
+          pron: "dı geym houst vount meyk PLEYırz rıPİİT dı Mİşın anLES dı tiim anLAKS ool meyz doorz on taym",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The game host won't make players repeated the mission unless the team unlocks all maze doors on time.",
+          pron: "dı geym houst vount meyk PLEYırz rıPİİtıd dı Mİşın anLES dı tiim anLAKS ool meyz doorz on taym",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('repeated') olmaz, yalın ('repeat') kalır."
+        }
+      ],
+      expTR: "'Unless' (-medikçe / -madıkça) koşul bağlacıyla gelecekte bir zorunluluğun uygulanmayacağını anlatırken 'won't make + kişi (players) + yalın fiil (repeat)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'won't make + person (players) + base verb (repeat)' without 'to' with 'unless' to state a conditional game rule.",
+      expUA: "Вживайте 'won't make + особа (players) + початкове дієслово (repeat)' без частки 'to' зі сполучником 'unless' для опису умови гри."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Şimdiki Zaman İzin Verme ve 'while' Zaman Bağlacı (is letting + Kişi + V1)",
+      tr: "Yağmur şimdilik durduğu için bahçıvan çocukların ağaçların etrafına küçük çiçekler dikmesine izin veriyor.",
+      ua: "Саді́вник дозволя́є ді́тям саджа́ти мале́нькі кві́ти навко́ло дере́в, по́ки дощ тимчасо́во припини́вся.",
+      uaPron: "saDİVnık dozvoLYAye Dİtyam sadJAtı maLENki KVİtı navKOlo deREV, POkı doşç tımçaSOvo prıpıNIVsya",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The gardener is letting the children plant small flowers around the trees while the rain stops for now.",
+          pron: "dı GAARdınr iz LEting dı ÇİLdrın plent smool FLAUırz ıRAUND dı triiz vayl dı reyn staps foor nau",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The gardener is letting the children to plant small flowers around the trees while the rain stops for now.",
+          pron: "dı GAARdınr iz LEting dı ÇİLdrın tuu plent smool FLAUırz ıRAUND dı triiz vayl dı reyn staps foor nau",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('plant') kullanılmalıdır."
+        },
+        {
+          en: "The gardener letting the children plant small flowers around the trees while the rain stops for now.",
+          pron: "dı GAARdınr LEting dı ÇİLdrın plent smool FLAUırz ıRAUND dı triiz vayl dı reyn staps foor nau",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('The gardener') ile 'letting' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "The gardener is letting the children planting small flowers around the trees while the rain stops for now.",
+          pron: "dı GAARdınr iz LEting dı ÇİLdrın PLENting smool FLAUırz ıRAUND dı triiz vayl dı reyn staps foor nau",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('plant') gerekir."
+        },
+        {
+          en: "The gardener is letting the children planted small flowers around the trees while the rain stops for now.",
+          pron: "dı GAARdınr iz LEting dı ÇİLdrın PLENtıd smool FLAUırz ıRAUND dı triiz vayl dı reyn staps foor nau",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'letting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('planted') olmaz, yalın ('plant') kalır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla şu anda açık havada bir etkinliğe izin verildiğini anlatırken Şimdiki Zamanda 'is letting + kişi (the children) + yalın fiil (plant)' kalıbı kullanılır.",
+      expEN: "Use 'is letting + person (the children) + base verb (plant)' without 'to' with 'while' to describe ongoing outdoor permission.",
+      expUA: "Вживайте 'is letting + особа (the children) + початкове дієслово (plant)' без частки 'to' зі сполучником 'while', щоб описати поточний дозвіл у саду."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Why did' Geçmiş Zaman Sorusu ve 'before' Bağlacı (Why did + Özne + make + Kişi + V1)",
+      tr: "Denize açılmadan önce yelken eğitmeni tüm acemi denizcilere can yeleklerini neden bağlattı?",
+      ua: "Чому́ інсту́ктор із вітри́льного спо́рту зму́сив усіх морякі́в-початкі́вців застебну́ти рятува́льні жиле́ти пе́ред ви́ходом у мо́ре?",
+      uaPron: "çoMU inSTRUKtor iz vitRILnoho SPORtu ZMUsıv uSİH moryaKIV-poçatKIVtsiv zastebNUtı ryatuVALni jıLEtı PEred VIhodom u MOre",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Why did the sailing instructor made all beginner sailors fasten their life jackets before they sailed out?",
+          pron: "vay did dı SEYling inSTRAktır meyd ool biGİnır SEYlırz FEsın deer layf CEkıts biFOOR dey seyld aut",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'made' olmaz, yalın ('make') kalmalıdır."
+        },
+        {
+          en: "Why did the sailing instructor make all beginner sailors to fasten their life jackets before they sailed out?",
+          pron: "vay did dı SEYling inSTRAktır meyk ool biGİnır SEYlırz tuu FEsın deer layf CEkıts biFOOR dey seyld aut",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('fasten') kullanılmalıdır."
+        },
+        {
+          en: "Why did the sailing instructor make all beginner sailors fastening their life jackets before they sailed out?",
+          pron: "vay did dı SEYling inSTRAktır meyk ool biGİnır SEYlırz FEsıning deer layf CEkıts biFOOR dey seyld aut",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('fasten') gerekir."
+        },
+        {
+          en: "Why was the sailing instructor make all beginner sailors fasten their life jackets before they sailed out?",
+          pron: "vay vaz dı SEYling inSTRAktır meyk ool biGİnır SEYlırz FEsın deer layf CEkıts biFOOR dey seyld aut",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'was' değil, 'did' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Why did the sailing instructor make all beginner sailors fasten their life jackets before they sailed out?",
+          pron: "vay did dı SEYling inSTRAktır meyk ool biGİnır SEYlırz FEsın deer layf CEkıts biFOOR dey seyld aut",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla deniz güvenliği kuralının neden uygulatıldığını sorarken 'Why did + özne + make + kişi (all beginner sailors) + yalın fiil (fasten)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Why did + subject + make + person (all beginner sailors) + base verb (fasten)?' without 'to' with 'before' to ask about a safety step.",
+      expUA: "Вживайте 'Why did + підмет + make + особа (all beginner sailors) + початкове дієслово (fasten)?' без частки 'to' зі сполучником 'before', щоб запитати про захід безпеки."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'could let' Öneri Yapısı ve 'after' Bağlacı (could let + Kişi + V1)",
+      tr: "Mutfaktaki bulaşıkları yıkadıktan sonra misafirlerinin müzik odasında plak dinlemesine izin verebilirsin.",
+      ua: "Ти міг би дозво́лити свої́м гостя́м послу́хати віні́лові платі́вки в музи́чній кімна́ті пі́сля того́, як поми́єш по́суд на ку́хні.",
+      uaPron: "tı mih bı dozVOlıtı svoYİM hosTYAM poSLUhatı viNİlovi plaTİVkı v muZIÇniy kimNAti PİSlya TOho, yak poMIyeş POsud na KUHni",
+      correctIndex: 2,
+      options: [
+        {
+          en: "You could let your guests to listen to vinyl records in the music room after you wash the kitchen dishes.",
+          pron: "yuu kud let yoor gests tuu Lİsın tuu VAYnıl REkırdz in dı MYUUzik ruum EFtır yuu vaş dı Kİçın Dİşız",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('listen') kullanılmalıdır."
+        },
+        {
+          en: "You could let your guests listening to vinyl records in the music room after you wash the kitchen dishes.",
+          pron: "yuu kud let yoor gests Lİsıning tuu VAYnıl REkırdz in dı MYUUzik ruum EFtır yuu vaş dı Kİçın Dİşız",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('listen') gerekir."
+        },
+        {
+          en: "You could let your guests listen to vinyl records in the music room after you wash the kitchen dishes.",
+          pron: "yuu kud let yoor gests Lİsın tuu VAYnıl REkırdz in dı MYUUzik ruum EFtır yuu vaş dı Kİçın Dİşız",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "You could to let your guests listen to vinyl records in the music room after you wash the kitchen dishes.",
+          pron: "yuu kud tuu let yoor gests Lİsın tuu VAYnıl REkırdz in dı MYUUzik ruum EFtır yuu vaş dı Kİçın Dİşız",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'could' yardımcı fiilinden sonra gelen 'let' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "You could let your guests listens to vinyl records in the music room after you wash the kitchen dishes.",
+          pron: "yuu kud let yoor gests Lİsınz tuu VAYnıl REkırdz in dı MYUUzik ruum EFtır yuu vaş dı Kİçın Dİşız",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('listen') kalır."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla evdeki işler bittikten sonra misafirlere hoş bir etkinlik sunmayı önerirken 'could let + kişi (your guests) + yalın fiil (listen)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'could let + person (your guests) + base verb (listen)' without 'to' with 'after' to suggest hosting guests comfortably.",
+      expUA: "Вживайте 'could let + особа (your guests) + початкове дієслово (listen)' без частки 'to' зі сполучником 'after', щоб запропонувати приємне дозвілля для гостей."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Cansız Özneli Etki ve 'when' Zaman Bağlacı (made + Kişi + V1)",
+      tr: "Dik orman patikası, zirveye ulaştığımızda hepimizin soğuk su şişelerimizi hızlıca bitirmesine neden oldu.",
+      ua: "Крута́ лісова́ сте́жка зму́сила всіх нас шви́дко допи́ти пляшки́ з холо́дною водо́ю, коли́ ми діста́лися верши́ни.",
+      uaPron: "kruTA lisoVA STEJka ZMUsıla vsih nas ŞVIDko doPItı plyaşKI z hoLODnoyu voDOyu, koLI mı disTAlısya verŞInı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The steep forest trail made all of us to finish our cold water bottles quickly when we reached the summit.",
+          pron: "dı stiip FOOrıst treyl meyd ool av as tuu Fİnış aur kould VOtır BAtılz KVİKli ven vii riiçt dı SAmıt",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('finish') kullanılmalıdır."
+        },
+        {
+          en: "The steep forest trail made all of us finish our cold water bottles quickly when we reached the summit.",
+          pron: "dı stiip FOOrıst treyl meyd ool av as Fİnış aur kould VOtır BAtılz KVİKli ven vii riiçt dı SAmıt",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The steep forest trail made all of us finishing our cold water bottles quickly when we reached the summit.",
+          pron: "dı stiip FOOrıst treyl meyd ool av as Fİnışing aur kould VOtır BAtılz KVİKli ven vii riiçt dı SAmıt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('finish') gerekir."
+        },
+        {
+          en: "The steep forest trail made all of we finish our cold water bottles quickly when we reached the summit.",
+          pron: "dı stiip FOOrıst treyl meyd ool av vii Fİnış aur kould VOtır BAtılz KVİKli ven vii riiçt dı SAmıt",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'of' edatından sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır ('all of us')."
+        },
+        {
+          en: "The steep forest trail made all of us finished our cold water bottles quickly when we reached the summit.",
+          pron: "dı stiip FOOrıst treyl meyd ool av as Fİnışt aur kould VOtır BAtılz KVİKli ven vii riiçt dı SAmıt",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Ana fiil ('made') geçmiş zamanda olduğu için kişiden sonraki fiil geçmiş zaman ('finished') olmaz, yalın ('finish') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla zorlu bir tırmanışın doğal sonucunu ifade ederken 'made + nesne zamiri (all of us) + yalın fiil (finish)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'made + object pronoun (all of us) + base verb (finish)' without 'to' with 'when' when a tough hike causes thirst.",
+      expUA: "Вживайте 'made + об'єктний займенник (all of us) + початкове дієслово (finish)' без частки 'to' зі сполучником 'when', коли крутий підйом викликає спрагу."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 23 (111 - 115 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'used to let' Geçmiş Alışkanlık ve 'when' Bağlacı (used to let + Kişi + V1)",
+      tr: "Küçük sahil kasabasında yaşarken, ebeveynlerimiz güneşli hafta sonlarında limana yalnız yürümemize izin verirdi.",
+      ua: "Коли́ ми жи́ли в мале́нькому прибере́жному місте́чку, батьки́ дозволя́ли нам са́мим ходи́ти до га́вані со́нячними вихідни́ми.",
+      uaPron: "koLI mı JIlı v maLENkomu prıbeREJnomu misTEÇku, batKI dozvoLYAlı nam SAmım hoDItı do HAvani SOnyaçnımı vıhidNImı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "When we lived in the small coastal town, our parents used to let us to walk to the harbor alone on sunny weekends.",
+          pron: "ven vii livd in dı smool KOUstıl taun, aur PErınts yuust tuu let as tuu vook tuu dı HAARbır ıLOUN on SAni VİİKendz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('walk') kullanılmalıdır."
+        },
+        {
+          en: "When we lived in the small coastal town, our parents used to let us walking to the harbor alone on sunny weekends.",
+          pron: "ven vii livd in dı smool KOUstıl taun, aur PErınts yuust tuu let as VOOking tuu dı HAARbır ıLOUN on SAni VİİKendz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('walk') gerekir."
+        },
+        {
+          en: "When we lived in the small coastal town, our parents used to let we walk to the harbor alone on sunny weekends.",
+          pron: "ven vii livd in dı smool KOUstıl taun, aur PErınts yuust tuu let vii vook tuu dı HAARbır ıLOUN on SAni VİİKendz",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        },
+        {
+          en: "When we lived in the small coastal town, our parents used to let us walked to the harbor alone on sunny weekends.",
+          pron: "ven vii livd in dı smool KOUstıl taun, aur PErınts yuust tuu let as vookt tuu dı HAARbır ıLOUN on SAni VİİKendz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('walked') olmaz, yalın ('walk') kalır."
+        },
+        {
+          en: "When we lived in the small coastal town, our parents used to let us walk to the harbor alone on sunny weekends.",
+          pron: "ven vii livd in dı smool KOUstıl taun, aur PErınts yuust tuu let as vook tuu dı HAARbır ıLOUN on SAni VİİKendz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişteki bir alışkanlık kapsamında tanınan özgürlüğü anlatırken 'used to let + nesne zamiri (us) + yalın fiil (walk)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'used to let + object pronoun (us) + base verb (walk)' without 'to' with 'When' to describe past childhood independence.",
+      expUA: "Вживайте 'used to let + об'єктний займенник (us) + початкове дієслово (walk)' без частки 'to' зі сполучником 'When', щоб описати минулу самостійність."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'have to make' Zorunluluk Yapısı ve 'before' Bağlacı (have to make + Kişi + V1)",
+      tr: "Yarın uzun geziye başlamadan önce her bisikletçinin yeni kask kayışını kontrol etmesini sağlamak zorundayız.",
+      ua: "Нам доведе́ться зму́сити ко́жного велосипеди́ста переві́рити реміне́ць нового́ шоло́ма пе́ред тим, як за́втра розпоча́ти до́вгу пої́здку.",
+      uaPron: "nam doveDETsya ZMUsıtı KOJnoho velosıpeDIsta pereVİrıtı remiNETS noVOho şoLOma PEred tım, yak ZAVtra rozpoÇAtı DOVhu poYİZDku",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We have to make every cyclist to check their new helmet strap before we begin the long ride tomorrow.",
+          pron: "vii hev tuu meyk EVri SAYklıst tuu çek deer nyuu HELmıt strep biFOOR vii biGİN dı long rayd tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('check') kullanılmalıdır."
+        },
+        {
+          en: "We have to make every cyclist checking their new helmet strap before we begin the long ride tomorrow.",
+          pron: "vii hev tuu meyk EVri SAYklıst ÇEking deer nyuu HELmıt strep biFOOR vii biGİN dı long rayd tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('check') gerekir."
+        },
+        {
+          en: "We have to make every cyclist check their new helmet strap before we begin the long ride tomorrow.",
+          pron: "vii hev tuu meyk EVri SAYklıst çek deer nyuu HELmıt strep biFOOR vii biGİN dı long rayd tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "We have make every cyclist check their new helmet strap before we begin the long ride tomorrow.",
+          pron: "vii hev meyk EVri SAYklıst çek deer nyuu HELmıt strep biFOOR vii biGİN dı long rayd tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zorunluluk bildiren 'have to' kalıbında 'have' fiilinden sonra 'to' mastar edatı mutlaka kullanılmalıdır."
+        },
+        {
+          en: "We have to make every cyclist checks their new helmet strap before we begin the long ride tomorrow.",
+          pron: "vii hev tuu meyk EVri SAYklıst çeks deer nyuu HELmıt strep biFOOR vii biGİN dı long rayd tıMArou",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('check') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla sürüş öncesi güvenlik kontrolünü zorunlu kılarken 'have to make + kişi (every cyclist) + yalın fiil (check)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'have to make + person (every cyclist) + base verb (check)' without 'to' with 'before' to require a pre-ride safety check.",
+      expUA: "Вживайте 'have to make + особа (every cyclist) + початкове дієслово (check)' без частки 'to' зі сполучником 'before', щоб забезпечити перевірку безпеки."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Why doesn't ... let' Olumsuz Geniş Zaman Sorusu ve 'when' Bağlacı (Why doesn't + Özne + let + Kişi + V1)",
+      tr: "Yazar kitap tanıtımını bitirdiğinde yerel kitapçı müşterilerin neden imzalı kitaplarla fotoğraf çekmesine izin vermiyor?",
+      ua: "Чому́ місце́ва книга́рня не дозволя́є покупця́м фотографува́тися з підпи́саними книжка́ми, коли́ а́втор закі́нчує презента́цію?",
+      uaPron: "çoMU misTSEva knıHARnya ne dozvoLYAye pokupTSYAM fotohrafuVAtısya z pidPIsanımı knıjKAmı, koLI AVtor zaKİNçuye prezenTAtsiyu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Why doesn't the local bookshop let customers take photos with signed books when the author finishes the talk?",
+          pron: "vay DAzınt dı LOUkıl BUKşap let KAStımırz teyk FOUtouz vit saynd buks ven di OOθır Fİnışız dı took",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Why doesn't the local bookshop let customers to take photos with signed books when the author finishes the talk?",
+          pron: "vay DAzınt dı LOUkıl BUKşap let KAStımırz tuu teyk FOUtouz vit saynd buks ven di OOθır Fİnışız dı took",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('take') kullanılmalıdır."
+        },
+        {
+          en: "Why doesn't the local bookshop let customers taking photos with signed books when the author finishes the talk?",
+          pron: "vay DAzınt dı LOUkıl BUKşap let KAStımırz TEYking FOUtouz vit saynd buks ven di OOθır Fİnışız dı took",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('take') gerekir."
+        },
+        {
+          en: "Why don't the local bookshop let customers take photos with signed books when the author finishes the talk?",
+          pron: "vay dount dı LOUkıl BUKşap let KAStımırz teyk FOUtouz vit saynd buks ven di OOθır Fİnışız dı took",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'the local bookshop' tekil özne olduğu için olumsuz geniş zaman sorusunda 'don't' değil, 'doesn't' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Why doesn't the local bookshop lets customers take photos with signed books when the author finishes the talk?",
+          pron: "vay DAzınt dı LOUkıl BUKşap lets KAStımırz teyk FOUtouz vit saynd buks ven di OOθır Fİnışız dı took",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'doesn't' yardımcı fiili varken 'let' fiili '-s' takısı almaz, yalın ('let') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla bir kısıtlamanın sebebini sorarken 'Why doesn't + tekil özne + let + kişi (customers) + yalın fiil (take)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Why doesn't + singular subject + let + person (customers) + base verb (take)?' without 'to' with 'when' to ask about a store restriction.",
+      expUA: "Вживайте 'Why doesn't + підмет в однині + let + особа (customers) + початкове дієслово (take)?' без частки 'to' зі сполучником 'when', щоб запитати про заборону в книгарні."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'has always made' Present Perfect ve 'because' Bağlacı (has always made + Kişi + V1)",
+      tr: "Yaratıcı öğretmenimiz her derste kısa doğaçlama oyunları kullandığı için utangaç öğrencilerin kendilerini güvenle ifade etmelerini her zaman sağlamıştır.",
+      ua: "Наш креати́вний учи́тель завжди́ допомага́в сором'язли́вим у́чням упе́внено висло́влюватися, тому́ що використовував коро́ткі і́гри-імпровіза́ції на ко́жному уро́ці.",
+      uaPron: "naş kreaTIVnıy uÇItel zavjDI dopomaHAV sorom'yazLIvım UÇnyam uPEVneno vısLOVlyuvatısya, toMU şço vıkorısTOvuvav koROTki İHrı-improviZAtsiyi na KOJnomu uROtsi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our creative teacher has always made shy students to express themselves confidently because he uses short improv games.",
+          pron: "aur kriEYtiv Tİİçır hez OOLveyz meyd şay STYUUdınts tuu iksPRES demSELVZ KANfıdıntli biKOZ hii YUUzız şoort İMprav geymz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('express') kullanılmalıdır."
+        },
+        {
+          en: "Our creative teacher has always made shy students expressing themselves confidently because he uses short improv games.",
+          pron: "aur kriEYtiv Tİİçır hez OOLveyz meyd şay STYUUdınts iksPREsing demSELVZ KANfıdıntli biKOZ hii YUUzız şoort İMprav geymz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('express') gerekir."
+        },
+        {
+          en: "Our creative teacher have always made shy students express themselves confidently because he uses short improv games.",
+          pron: "aur kriEYtiv Tİİçır hev OOLveyz meyd şay STYUUdınts iksPRES demSELVZ KANfıdıntli biKOZ hii YUUzız şoort İMprav geymz",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our creative teacher' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our creative teacher has always made shy students express themselves confidently because he uses short improv games.",
+          pron: "aur kriEYtiv Tİİçır hez OOLveyz meyd şay STYUUdınts iksPRES demSELVZ KANfıdıntli biKOZ hii YUUzız şoort İMprav geymz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our creative teacher has always made shy students expressed themselves confidently because he uses short improv games.",
+          pron: "aur kriEYtiv Tİİçır hez OOLveyz meyd şay STYUUdınts iksPREST demSELVZ KANfıdıntli biKOZ hii YUUzız şoort İMprav geymz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('expressed') olmaz, yalın ('express') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla bir öğretmenin öğrencileri olumlu yönde teşvik edip başarmalarını sağladığını anlatırken Present Perfect yapısıyla 'has always made + kişi (shy students) + yalın fiil (express)' kalıbı kullanılır.",
+      expEN: "Use 'has always made + person (shy students) + base verb (express)' without 'to' with 'because' to describe positive teaching impact.",
+      expUA: "Вживайте 'has always made + особа (shy students) + початкове дієслово (express)' без частки 'to' зі сполучником 'because', щоб описати позитивний вплив учителя."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'will let' Gelecek Zaman ve 'if' 1. Tip Koşul (will let + Kişi + V1)",
+      tr: "Yarın öğleden sonra havuz suyunu ısıtmayı bitirirlerse, kulüp yöneticisi üyelerin daha geç yüzmesine izin verecek.",
+      ua: "Ме́неджер клу́бу дозво́лить уча́сникам пла́вати пізні́ше, якщо́ за́втра пообі́ді закі́нчать підігріва́ти во́ду в басе́йні.",
+      uaPron: "MEnejer KLUbu dozVOlıt uÇASnıkam PLAvatı pizNİşe, yakŞÇO ZAVtra pooBİdi zaKİNçat pidihriVAtı VOdu v baSEYni",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The club manager will let members to swim later if they finish heating the pool water tomorrow afternoon.",
+          pron: "dı klab MEnıcır vil let MEMbırz tuu svim LEYtır if dey Fİnış Hİİting dı puul VOtır tıMArou eftırNUUN",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('swim') kullanılmalıdır."
+        },
+        {
+          en: "The club manager will let members swim later if they finish heating the pool water tomorrow afternoon.",
+          pron: "dı klab MEnıcır vil let MEMbırz svim LEYtır if dey Fİnış Hİİting dı puul VOtır tıMArou eftırNUUN",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The club manager will let members swimming later if they finish heating the pool water tomorrow afternoon.",
+          pron: "dı klab MEnıcır vil let MEMbırz SVİming LEYtır if dey Fİnış Hİİting dı puul VOtır tıMArou eftırNUUN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('swim') gerekir."
+        },
+        {
+          en: "The club manager will lets members swim later if they finish heating the pool water tomorrow afternoon.",
+          pron: "dı klab MEnıcır vil lets MEMbırz svim LEYtır if dey Fİnış Hİİting dı puul VOtır tıMArou eftırNUUN",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        },
+        {
+          en: "The club manager will let members swam later if they finish heating the pool water tomorrow afternoon.",
+          pron: "dı klab MEnıcır vil let MEMbırz svem LEYtır if dey Fİnış Hİİting dı puul VOtır tıMArou eftırNUUN",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('swam') olmaz, yalın ('swim') kalır."
+        }
+      ],
+      expTR: "'If' koşul cümlesiyle belirli bir koşul gerçekleştiğinde izin verileceğini anlatırken 'will let + kişi (members) + yalın fiil (swim)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'will let + person (members) + base verb (swim)' without 'to' with 'if' to grant conditional pool access.",
+      expUA: "Вживайте 'will let + особа (members) + початкове дієслово (swim)' без частки 'to' зі сполучником 'if', щоб описати дозвіл за певної умови."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 24 (116 - 120 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'had to make' Geçmiş Zorunluluk ve 'because' Sebep Bağlacı (had to make + Kişi + V1)",
+      tr: "Sabah feribotunu vaktinde yakalamaları gerektiği için tur lideri tüm gezginlerin bavullarını erken toplamasını sağlamak zorunda kaldı.",
+      ua: "Керівни́к ту́ру му́сив зму́сити всіх мандрівникі́в ра́но зібра́ти валі́зи, тому́ що їм тре́ба бу́ло вча́сно всти́гнути на ра́нковий поро́м.",
+      uaPron: "kerivNIK TUru MUsıv ZMUsıtı vsih mandrivnıKIV RAno zibRAtı vaLİzı, toMU şço yim TREba BUlo VÇASno VSTIHnutı na RANkovıy poROM",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The tour leader had to make all travelers pack their suitcases early because they needed to catch the morning ferry on time.",
+          pron: "dı tuur Lİİdır hed tuu meyk ool TREvılırz pek deer SUUTkeysız ÖRli biKOZ dey Nİİdıd tuu keç dı MOORning FEri on taym",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The tour leader had to make all travelers to pack their suitcases early because they needed to catch the morning ferry on time.",
+          pron: "dı tuur Lİİdır hed tuu meyk ool TREvılırz tuu pek deer SUUTkeysız ÖRli biKOZ dey Nİİdıd tuu keç dı MOORning FEri on taym",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('pack') kullanılmalıdır."
+        },
+        {
+          en: "The tour leader had to make all travelers packing their suitcases early because they needed to catch the morning ferry on time.",
+          pron: "dı tuur Lİİdır hed tuu meyk ool TREvılırz PEking deer SUUTkeysız ÖRli biKOZ dey Nİİdıd tuu keç dı MOORning FEri on taym",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('pack') gerekir."
+        },
+        {
+          en: "The tour leader had make all travelers pack their suitcases early because they needed to catch the morning ferry on time.",
+          pron: "dı tuur Lİİdır hed meyk ool TREvılırz pek deer SUUTkeysız ÖRli biKOZ dey Nİİdıd tuu keç dı MOORning FEri on taym",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zorunluluk bildiren 'had to' kalıbında 'had' fiilinden sonra 'to' mastar edatı mutlaka kullanılmalıdır."
+        },
+        {
+          en: "The tour leader had to make all travelers packed their suitcases early because they needed to catch the morning ferry on time.",
+          pron: "dı tuur Lİİdır hed tuu meyk ool TREvılırz pekt deer SUUTkeysız ÖRli biKOZ dey Nİİdıd tuu keç dı MOORning FEri on taym",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('packed') olmaz, yalın ('pack') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte bir grubu hazırlık yapmaya yönlendirme zorunluluğunu anlatırken 'had to make + kişi (all travelers) + yalın fiil (pack)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'had to make + person (all travelers) + base verb (pack)' without 'to' with 'because' to express a past travel requirement.",
+      expUA: "Вживайте 'had to make + особа (all travelers) + початкове дієслово (pack)' без частки 'to' зі сполучником 'because' для вираження вимоги в поїздці."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'never lets' Geniş Zaman Kuralı ve 'while' Bağlacı (never lets + Kişi + V1)",
+      tr: "Yemekler sıcak fırında pişerken dikkatli fırıncımız stajyerlerin fırın kapaklarını açmasına asla izin vermez.",
+      ua: "Наш ува́жний пе́кар ніко́ли не дозволя́є стаже́рам відчиня́ти две́рцята духо́вки, по́ки ви́пічка готу́ється всере́дині.",
+      uaPron: "naş uVAJnıy PEkar niKOlı ne dozvoLYAye stajeRAM vidçıNYAtı DVERtsyata duHOVkı, POkı VIpiçka hoTUyetsya vseREdıni",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our careful baker never lets trainees to open the oven doors while pastries are baking inside.",
+          pron: "aur KEERfıl BEYkır NEvır lets treyNİİZ tuu OUpın di Avın doorz vayl PEYstriz aar BEYking inSAYD",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'lets + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('open') kullanılmalıdır."
+        },
+        {
+          en: "Our careful baker never let trainees open the oven doors while pastries are baking inside.",
+          pron: "aur KEERfıl BEYkır NEvır let treyNİİZ OUpın di Avın doorz vayl PEYstriz aar BEYking inSAYD",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our careful baker' tekil özne olduğu için Geniş Zamanda 'let' fiili '-s' takısı almalıdır ('lets')."
+        },
+        {
+          en: "Our careful baker never lets trainees opening the oven doors while pastries are baking inside.",
+          pron: "aur KEERfıl BEYkır NEvır lets treyNİİZ OUpıning di Avın doorz vayl PEYstriz aar BEYking inSAYD",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'lets + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('open') gerekir."
+        },
+        {
+          en: "Our careful baker never lets trainees open the oven doors while pastries are baking inside.",
+          pron: "aur KEERfıl BEYkır NEvır lets treyNİİZ OUpın di Avın doorz vayl PEYstriz aar BEYking inSAYD",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our careful baker doesn't never let trainees open the oven doors while pastries are baking inside.",
+          pron: "aur KEERfıl BEYkır DAzınt NEvır let treyNİİZ OUpın di Avın doorz vayl PEYstriz aar BEYking inSAYD",
+          tag: "Çift Olumsuzluk Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'never' zaten olumsuz anlam taşıdığı için aynı cümlede tekrar 'doesn't' yardımcı fiili kullanılmaz."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla mutfak disiplinini ve katı bir kuralı anlatırken 'never lets + kişi (trainees) + yalın fiil (open)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'never lets + person (trainees) + base verb (open)' without 'to' with 'while' to state a strict kitchen rule.",
+      expUA: "Вживайте 'never lets + особа (trainees) + початкове дієслово (open)' без частки 'to' зі сполучником 'while' для опису суворого правила на кухні."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Did ... make' Geçmiş Zaman Sorusu ve 'after' Bağlacı (Did + Özne + make + Kişi + V1)",
+      tr: "Yazar tüm katılımcıların kitaplarını imzalamayı bitirdikten sonra etkinliğin sunucusu herkesin salondan sırayla çıkmasını sağladı mı?",
+      ua: "Чи зму́сив веду́чий за́ходу всіх ви́йти із за́ли по че́рзі пі́сля того́, як а́втор закі́нчив підпи́сувати книжки́ всіх уча́сників?",
+      uaPron: "çı ZMUsıv veDUçıy ZAhodu vsih VIYtı iz ZAlı po ÇERzi PİSlya TOho, yak AVtor zaKİNçıv pidPIsuvatı knıjKI vsih uÇASnıkiv",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did the event host make everyone to exit the hall in order after the author finished signing all guests' books?",
+          pron: "did di iVENT houst meyk EVrivan tuu EGzıt dı hool in OORdır EFtır di OOθır Fİnışt SAYning ool gests buks",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('exit') kullanılmalıdır."
+        },
+        {
+          en: "Did the event host make everyone exit the hall in order after the author finished signing all guests' books?",
+          pron: "did di iVENT houst meyk EVrivan EGzıt dı hool in OORdır EFtır di OOθır Fİnışt SAYning ool gests buks",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Did the event host made everyone exit the hall in order after the author finished signing all guests' books?",
+          pron: "did di iVENT houst meyd EVrivan EGzıt dı hool in OORdır EFtır di OOθır Fİnışt SAYning ool gests buks",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'Did' yardımcı fiili varken ana fiil 'made' olmaz, yalın ('make') kalmalıdır."
+        },
+        {
+          en: "Did the event host make everyone exiting the hall in order after the author finished signing all guests' books?",
+          pron: "did di iVENT houst meyk EVrivan EGzıting dı hool in OORdır EFtır di OOθır Fİnışt SAYning ool gests buks",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('exit') gerekir."
+        },
+        {
+          en: "Was the event host make everyone exit the hall in order after the author finished signing all guests' books?",
+          pron: "vaz di iVENT houst meyk EVrivan EGzıt dı hool in OORdır EFtır di OOθır Fİnışt SAYning ool gests buks",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'Was' değil, 'Did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla geçmişte kalabalık yönlendirmesinin yapılıp yapılmadığını sorarken 'Did + özne + make + kişi (everyone) + yalın fiil (exit)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Did + subject + make + person (everyone) + base verb (exit)?' without 'to' with 'after' to ask about past crowd management.",
+      expUA: "Вживайте 'Did + підмет + make + особа (everyone) + початкове дієслово (exit)?' без частки 'to' зі сполучником 'after', щоб запитати про організацію виходу."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 2. Tip Koşul ve 'would let' Yapısı (If + Past Simple, would let + Kişi + V1)",
+      tr: "Yarışmacılar tüm güvenlik talimatlarını dikkatlice okusaydı, eğitmen onların kapalı kaya duvarına tırmanmasına izin verirdi.",
+      ua: "Якби́ уча́сники ува́жно прочита́ли всі інструктажі́ з безпе́ки, інсту́ктор дозво́лив би їм підійма́тися на кри́тий скеледро́м.",
+      uaPron: "yakBI uÇASnıkı uVAJno proçıTAlı vsi instruktaJİ z bezPEkı, inSTRUKtor dozVOlıv bı yim pidiyMAtısya na KRItıy skeleDROM",
+      correctIndex: 4,
+      options: [
+        {
+          en: "If the participants read all safety instructions carefully, the instructor would let them to climb the indoor rock wall.",
+          pron: "if dı paarTİsıpınts red ool SEYFti inSTRAKşınz KEERfıli, di inSTRAktır vud let dem tuu klaym di İNdoor rak vool",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('climb') kullanılmalıdır."
+        },
+        {
+          en: "If the participants read all safety instructions carefully, the instructor would let them climbing the indoor rock wall.",
+          pron: "if dı paarTİsıpınts red ool SEYFti inSTRAKşınz KEERfıli, di inSTRAktır vud let dem KLAYming di İNdoor rak vool",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('climb') gerekir."
+        },
+        {
+          en: "If the participants read all safety instructions carefully, the instructor would let they climb the indoor rock wall.",
+          pron: "if dı paarTİsıpınts red ool SEYFti inSTRAKşınz KEERfıli, di inSTRAktır vud let dey klaym di İNdoor rak vool",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' fiilinden sonra özne zamiri ('they') değil, nesne zamiri ('them') kullanılmalıdır."
+        },
+        {
+          en: "If the participants read all safety instructions carefully, the instructor would let them climbed the indoor rock wall.",
+          pron: "if dı paarTİsıpınts red ool SEYFti inSTRAKşınz KEERfıli, di inSTRAktır vud let dem klaymd di İNdoor rak vool",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('climbed') olmaz, yalın ('climb') kalır."
+        },
+        {
+          en: "If the participants read all safety instructions carefully, the instructor would let them climb the indoor rock wall.",
+          pron: "if dı paarTİsıpınts red ool SEYFti inSTRAKşınz KEERfıli, di inSTRAktır vud let dem klaym di İNdoor rak vool",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'If' 2. tip koşul cümlesiyle varsayımsal bir durumda izin verileceğini anlatırken 'would let + nesne zamiri (them) + yalın fiil (climb)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'would let + object pronoun (them) + base verb (climb)' without 'to' in a second conditional to express hypothetical permission.",
+      expUA: "Вживайте 'would let + об'єктний займенник (them) + початкове дієслово (climb)' без частки 'to' в умовному реченні другого типу для уявного дозволу."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'keeps making' Süreklilik Yapısı ve 'whenever' Bağlacı (keeps making + Kişi + V1)",
+      tr: "Yazar yeni hikâye fikirleri tasarlarken heyecan verici polisiye romanı okuyucuların sayfaları hızlıca çevirmesini sağlamaya devam ediyor.",
+      ua: "Захо́пливий детекти́вний рома́н а́втора зно́ву й зно́ву зму́шує читачі́в шви́дко перегорта́ти сторінки́, коли́ він проду́мує нові́ сюже́тні хо́ди.",
+      uaPron: "zaHOPlıvıy detekTIVnıy roMAN AVtora ZNOvu y ZNOvu ZMUşuye çıtaÇİV ŞVIDko perehorTAtı storinKI, koLI vin proDUmuye noVİ syuJETni HOdı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The author's exciting mystery novel keeps making readers to turn the pages quickly whenever he crafts new plot twists.",
+          pron: "di OOθırz ikSAYting MİStıri NAvıl kiips MEYking Rİİdırz tuu törn dı PEYcız KVİKli venEvır hii krefts nyuu plat tvists",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('turn') kullanılmalıdır."
+        },
+        {
+          en: "The author's exciting mystery novel keeps making readers turning the pages quickly whenever he crafts new plot twists.",
+          pron: "di OOθırz ikSAYting MİStıri NAvıl kiips MEYking Rİİdırz TÖRning dı PEYcız KVİKli venEvır hii krefts nyuu plat tvists",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; yalın fiil ('turn') gerekir."
+        },
+        {
+          en: "The author's exciting mystery novel keeps making readers turn the pages quickly whenever he crafts new plot twists.",
+          pron: "di OOθırz ikSAYting MİStıri NAvıl kiips MEYking Rİİdırz törn dı PEYcız KVİKli venEvır hii krefts nyuu plat tvists",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The author's exciting mystery novel keeps make readers turn the pages quickly whenever he crafts new plot twists.",
+          pron: "di OOθırz ikSAYting MİStıri NAvıl kiips meyk Rİİdırz törn dı PEYcız KVİKli venEvır hii krefts nyuu plat tvists",
+          tag: "'keep' Sonrası Mastar Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Bir etkinin sürekli devam ettiğini anlatan 'keeps' fiilinden sonra gelen fiil '-ing' almalıdır ('keeps making')."
+        },
+        {
+          en: "The author's exciting mystery novel keeps making readers turns the pages quickly whenever he crafts new plot twists.",
+          pron: "di OOθırz ikSAYting MİStıri NAvıl kiips MEYking Rİİdırz törnz dı PEYcız KVİKli venEvır hii krefts nyuu plat tvists",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'making + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('turn') kalır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla sürükleyici bir eserin okuyucular üzerindeki sürekli etkisini anlatırken 'keeps making + kişi (readers) + yalın fiil (turn)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'keeps making + person (readers) + base verb (turn)' without 'to' with 'whenever' to describe an engaging story's ongoing effect.",
+      expUA: "Вживайте 'keeps making + особа (readers) + початкове дієслово (turn)' без частки 'to' зі сполучником 'whenever', щоб описати захопливий сюжет."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 25 (121 - 125 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'should make' Tavsiye Kipi ve 'before' Zaman Bağlacı (should make + Kişi + V1)",
+      tr: "Yarın elektrik kesintisi başlamadan önce teknik ekip tüm ofis çalışanlarının dosyalarını yedeklemesini sağlamalıdır.",
+      ua: "Техні́чна кома́нда повинна зму́сити всіх офі́сних працівникі́в зроби́ти резервну́ ко́пію фа́йлів пе́ред тим, як за́втра ви́мкнуть електри́ку.",
+      uaPron: "tehNİÇna koMANda poVİNna ZMUsıtı vsih Ofisnıh pratsivnıKIV zroBItı reZERVnu KOpiyu FAYliv PEred tım, yak ZAVtra VIMknut elekTRIku",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The technical team should make all office employees to back up their files before the power cut starts tomorrow.",
+          pron: "dı TEKnıkıl tiim şud meyk ool Ofıs imploYİİZ tuu bek ap deer faylz biFOOR dı PAUır kat staarts tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('back up') kullanılmalıdır."
+        },
+        {
+          en: "The technical team should make all office employees back up their files before the power cut starts tomorrow.",
+          pron: "dı TEKnıkıl tiim şud meyk ool Ofıs imploYİİZ bek ap deer faylz biFOOR dı PAUır kat staarts tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The technical team should make all office employees backing up their files before the power cut starts tomorrow.",
+          pron: "dı TEKnıkıl tiim şud meyk ool Ofıs imploYİİZ BEking ap deer faylz biFOOR dı PAUır kat staarts tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('back up') gerekir."
+        },
+        {
+          en: "The technical team should to make all office employees back up their files before the power cut starts tomorrow.",
+          pron: "dı TEKnıkıl tiim şud tuu meyk ool Ofıs imploYİİZ bek ap deer faylz biFOOR dı PAUır kat staarts tıMArou",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'should' yardımcı fiilinden sonra gelen 'make' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "The technical team should make all office employees backed up their files before the power cut starts tomorrow.",
+          pron: "dı TEKnıkıl tiim şud meyk ool Ofıs imploYİİZ bekt ap deer faylz biFOOR dı PAUır kat staarts tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('backed up') olmaz, yalın ('back up') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla veri kaybını önlemek için önerilen bir önlemi anlatırken 'should make + kişi (all office employees) + yalın fiil (back up)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'should make + person (all office employees) + base verb (back up)' without 'to' with 'before' to advise a pre-outage precaution.",
+      expUA: "Вживайте 'should make + особа (all office employees) + початкове дієслово (back up)' без частки 'to' зі сполучником 'before', щоб порадити зберегти дані."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - Olumsuz Geniş Zaman İzin Vermeme ve 'while' Bağlacı (doesn't let + Kişi + V1)",
+      tr: "Diğerleri bilgisayar ekranlarında çalışırken üniversite laboratuvar görevlisi ziyaretçilerin cihazları kapatmasına izin vermez.",
+      ua: "Працівни́к університе́тської лаборато́рії не дозволя́є відві́дувачам вимика́ти при́строї, по́ки і́нші працю́ють за екра́нами комп'ю́терів.",
+      uaPron: "pratsivNIK universıTETskoyi laboraTOriyi ne dozvoLYAye vidVIduvaçam vımıKAtı PRIStroyi, POkı İNşi praTSYUyut za ekRAnamı komp'YUteriv",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The university lab assistant doesn't let visitors to switch off devices while others are working on computer screens.",
+          pron: "dı yuunıVÖRsıti leb ıSİStınt DAzınt let Vİzıtırz tuu sviç oof dıVAYsız vayl Adırz aar VÖRking on kımPYUUtır skriinz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'doesn't let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('switch off') kullanılmalıdır."
+        },
+        {
+          en: "The university lab assistant doesn't let visitors switching off devices while others are working on computer screens.",
+          pron: "dı yuunıVÖRsıti leb ıSİStınt DAzınt let Vİzıtırz SVİçıng oof dıVAYsız vayl Adırz aar VÖRking on kımPYUUtır skriinz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('switch off') gerekir."
+        },
+        {
+          en: "The university lab assistant don't let visitors switch off devices while others are working on computer screens.",
+          pron: "dı yuunıVÖRsıti leb ıSİStınt dount let Vİzıtırz sviç oof dıVAYsız vayl Adırz aar VÖRking on kımPYUUtır skriinz",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'The university lab assistant' tekil özne olduğu için olumsuz geniş zamanda 'don't' değil, 'doesn't' kullanılır."
+        },
+        {
+          en: "The university lab assistant doesn't let visitors switch off devices while others are working on computer screens.",
+          pron: "dı yuunıVÖRsıti leb ıSİStınt DAzınt let Vİzıtırz sviç oof dıVAYsız vayl Adırz aar VÖRking on kımPYUUtır skriinz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "The university lab assistant doesn't lets visitors switch off devices while others are working on computer screens.",
+          pron: "dı yuunıVÖRsıti leb ıSİStınt DAzınt lets Vİzıtırz sviç oof dıVAYsız vayl Adırz aar VÖRking on kımPYUUtır skriinz",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'doesn't' yardımcı fiili varken 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla çalışma ortamındaki bir yasağı belirtirken 'doesn't let + kişi (visitors) + yalın fiil (switch off)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'doesn't let + person (visitors) + base verb (switch off)' without 'to' with 'while' to state a computer lab rule.",
+      expUA: "Вживайте 'doesn't let + особа (visitors) + початкове дієслово (switch off)' без частки 'to' зі сполучником 'while' для опису правила в лабораторії."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Did ... let' Geçmiş Zaman Sorusu ve 'when' Bağlacı (Did + Özne + let + Kişi + V1)",
+      tr: "Dün gece cüzdanını evde unuttuğunu fark ettiğinde banka memuru kimlik kartını göstermene izin verdi mi?",
+      ua: "Чи дозво́лив працівни́к ба́нку тобі́ показа́ти посві́дчення осо́би вчо́ра вве́чері, коли́ ти зрозумі́в, що забу́в гамане́ць удо́ма?",
+      uaPron: "çı dozVOlıv pratsivNIK BANku toBİ pokaZAtı posVİDçennya oSObı VÇOra VVEçeri, koLI tı zrozuMİV, şço zaBUV hamaNETS uDOma",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Did the bank clerk let you show your ID card last night when you realized you forgot your wallet at home?",
+          pron: "did dı benk klörk let yuu şou yoor ay-Dİİ kaard lest nayt ven yuu Rİİılayzd yuu fırGAT yoor VAAlıt et houm",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Did the bank clerk let you to show your ID card last night when you realized you forgot your wallet at home?",
+          pron: "did dı benk klörk let yuu tuu şou yoor ay-Dİİ kaard lest nayt ven yuu Rİİılayzd yuu fırGAT yoor VAAlıt et houm",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('show') kullanılmalıdır."
+        },
+        {
+          en: "Did the bank clerk let you showing your ID card last night when you realized you forgot your wallet at home?",
+          pron: "did dı benk klörk let yuu ŞOUing yoor ay-Dİİ kaard lest nayt ven yuu Rİİılayzd yuu fırGAT yoor VAAlıt et houm",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('show') gerekir."
+        },
+        {
+          en: "Was the bank clerk let you show your ID card last night when you realized you forgot your wallet at home?",
+          pron: "vaz dı benk klörk let yuu şou yoor ay-Dİİ kaard lest nayt ven yuu Rİİılayzd yuu fırGAT yoor VAAlıt et houm",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman fiil sorusunda 'Was' değil, 'Did' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Did the bank clerk let you showed your ID card last night when you realized you forgot your wallet at home?",
+          pron: "did dı benk klörk let yuu şoud yoor ay-Dİİ kaard lest nayt ven yuu Rİİılayzd yuu fırGAT yoor VAAlıt et houm",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('showed') olmaz, yalın ('show') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte alternatif bir doğrulama yoluna izin verilip verilmediğini sorarken 'Did + özne + let + kişi (you) + yalın fiil (show)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Did + subject + let + person (you) + base verb (show)?' without 'to' with 'when' to ask about past flexibility.",
+      expUA: "Вживайте 'Did + підмет + let + особа (you) + початкове дієслово (show)?' без частки 'to' зі сполучником 'when', щоб запитати про дозвіл у минулому."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'have made' Present Perfect ve 'because' Bağlacı (have made + Kişi + V1)",
+      tr: "Faydalı tavsiyeleri iyi sonuçlar getirdiği için deneyimimiz ve dostluğumuz ikimizin de hayatlarımızda daha akıllıca seçimler yapmasını sağladı.",
+      ua: "Наш до́свід і дру́жба допомогли́ нам обо́м роби́ти мудрі́ші ви́бори в житті́, тому́ що кори́сні пора́ди прине́сли до́брі результа́ти.",
+      uaPron: "naş DOSvid i DRUJba dopomohLI nam oBOM roBItı mudRİşi VIborı v jıtTİ, toMU şço koRIsni poRAdı prıNEslı DOBri rezulTAtı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our experience and friendship have made both of us to make wiser choices in life because helpful advice brought good results.",
+          pron: "aur ikSPİİriıns end FRENDşip hev meyd bouθ av as tuu meyk VAYzır ÇOYsız in layf biKOZ HELPfıl edVAYS broot gud riZALTS",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have made + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('make') kullanılmalıdır."
+        },
+        {
+          en: "Our experience and friendship have made both of us making wiser choices in life because helpful advice brought good results.",
+          pron: "aur ikSPİİriıns end FRENDşip hev meyd bouθ av as MEYking VAYzır ÇOYsız in layf biKOZ HELPfıl edVAYS broot gud riZALTS",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'made + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('make') gerekir."
+        },
+        {
+          en: "Our experience and friendship has made both of us make wiser choices in life because helpful advice brought good results.",
+          pron: "aur ikSPİİriıns end FRENDşip hez meyd bouθ av as meyk VAYzır ÇOYsız in layf biKOZ HELPfıl edVAYS broot gud riZALTS",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our experience and friendship' çoğul özne grubu olduğu için Present Perfect yapısında 'has' yerine 'have' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our experience and friendship have made both of we make wiser choices in life because helpful advice brought good results.",
+          pron: "aur ikSPİİriıns end FRENDşip hev meyd bouθ av vii meyk VAYzır ÇOYsız in layf biKOZ HELPfıl edVAYS broot gud riZALTS",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'of' edatından sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır ('both of us')."
+        },
+        {
+          en: "Our experience and friendship have made both of us make wiser choices in life because helpful advice brought good results.",
+          pron: "aur ikSPİİriıns end FRENDşip hev meyd bouθ av as meyk VAYzır ÇOYsız in layf biKOZ HELPfıl edVAYS broot gud riZALTS",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla olumlu hayat deneyimlerinin kararlarımız üzerindeki etkisini anlatırken 'have made + nesne zamiri (both of us) + yalın fiil (make)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'have made + object pronoun (both of us) + base verb (make)' without 'to' with 'because' to describe positive personal growth.",
+      expUA: "Вживайте 'have made + об'єктний займенник (both of us) + початкове дієслово (make)' без частки 'to' зі сполучником 'because' для опису життєвого досвіду."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'is going to let' Planlı Gelecek ve 'after' Bağlacı (is going to let + Kişi + V1)",
+      tr: "Yarın öğleden sonra herkesin aylık maaşı bankaya ulaştıktan sonra şirket yöneticimiz çalışanların çalışma programlarını seçmesine izin verecek.",
+      ua: "Ме́неджер на́шої компа́нії збира́ється дозво́лити працівника́м обра́ти гра́фік робо́ти пі́сля того́, як за́втра пообі́ді всім надійде́ міся́чна зарпла́та.",
+      uaPron: "MEnejer NAşoyi komPAniyi zbıRAyetsya dozVOlıtı pratsivnıKAM obRAtı HRAfik roBOtı PİSlya TOho, yak ZAVtra pooBİdi vsim naDİYde Mİsyaçna zarPLAta",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our company manager is going to let employees to choose their work schedule after everyone's monthly salary arrives tomorrow.",
+          pron: "aur KAMpıni MEnıcır iz GOUing tuu let imploYİİZ tuu çuuz deer vörk SKEcuul EFtır EVrivanz MANθli SElıri ıRAYVZ tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('choose') kullanılmalıdır."
+        },
+        {
+          en: "Our company manager is going to let employees choosing their work schedule after everyone's monthly salary arrives tomorrow.",
+          pron: "aur KAMpıni MEnıcır iz GOUing tuu let imploYİİZ ÇUUzing deer vörk SKEcuul EFtır EVrivanz MANθli SElıri ıRAYVZ tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('choose') gerekir."
+        },
+        {
+          en: "Our company manager is going to let employees choose their work schedule after everyone's monthly salary arrives tomorrow.",
+          pron: "aur KAMpıni MEnıcır iz GOUing tuu let imploYİİZ çuuz deer vörk SKEcuul EFtır EVrivanz MANθli SElıri ıRAYVZ tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our company manager is going let employees choose their work schedule after everyone's monthly salary arrives tomorrow.",
+          pron: "aur KAMpıni MEnıcır iz GOUing let imploYİİZ çuuz deer vörk SKEcuul EFtır EVrivanz MANθli SElıri ıRAYVZ tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'is going to' planlı gelecek zaman yapısında 'going' kelimesinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Our company manager is going to let employees chose their work schedule after everyone's monthly salary arrives tomorrow.",
+          pron: "aur KAMpıni MEnıcır iz GOUing tuu let imploYİİZ çouz deer vörk SKEcuul EFtır EVrivanz MANθli SElıri ıRAYVZ tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('chose') olmaz, yalın ('choose') kalır."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla iş yerinde çalışanlara esneklik tanınacağını planlı gelecek zamanla ifade ederken 'is going to let + kişi (employees) + yalın fiil (choose)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'is going to let + person (employees) + base verb (choose)' without 'to' with 'after' to express a planned workplace benefit.",
+      expUA: "Вживайте 'is going to let + особа (employees) + початкове дієслово (choose)' без частки 'to' зі сполучником 'after' для опису запланованої гнучкості в роботі."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "MAKE_LET" (MAKE / LET SOMEONE DO) — PAKET 26 (126 - 131 / 131)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'used to let' Geçmiş Alışkanlık ve 'whenever' Bağlacı (used to let + Kişi + V1)",
+      tr: "Akşam yemeğinden sonra hava sakin olduğunda amcam köy meydanında eski bisikletini sürmemize izin verirdi.",
+      ua: "Коли́ пі́сля вече́рі пого́да була́ спокі́йною, мій дя́дько дозволя́в нам ката́тися на його́ старо́му велосипе́ді на сільські́й пло́щі.",
+      uaPron: "koLI PİSlya veÇEri poHOda buLA spoKİYnoyu, miy DYADko dozvoLYAV nam kaTAtısya na yoHO staROmu velosıPEdi na silSKİY PLOşçi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Whenever the weather was calm after dinner, my uncle used to let us to ride his old bicycle in the village square.",
+          pron: "venEvır dı VEdır vaz kaam EFtır Dİnır, may ANkıl yuust tuu let as tuu rayd hiz ould BAYsıkıl in dı Vİlıc skveer",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' mastar edatı getirilmez; fiil yalın ('ride') kullanılmalıdır."
+        },
+        {
+          en: "Whenever the weather was calm after dinner, my uncle used to let us riding his old bicycle in the village square.",
+          pron: "venEvır dı VEdır vaz kaam EFtır Dİnır, may ANkıl yuust tuu let as RAYding hiz ould BAYsıkıl in dı Vİlıc skveer",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('ride') gerekir."
+        },
+        {
+          en: "Whenever the weather was calm after dinner, my uncle used to let we ride his old bicycle in the village square.",
+          pron: "venEvır dı VEdır vaz kaam EFtır Dİnır, may ANkıl yuust tuu let vii rayd hiz ould BAYsıkıl in dı Vİlıc skveer",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let' fiilinden sonra özne zamiri ('we') değil, nesne zamiri ('us') kullanılmalıdır."
+        },
+        {
+          en: "Whenever the weather was calm after dinner, my uncle used to let us ride his old bicycle in the village square.",
+          pron: "venEvır dı VEdır vaz kaam EFtır Dİnır, may ANkıl yuust tuu let as rayd hiz ould BAYsıkıl in dı Vİlıc skveer",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Whenever the weather was calm after dinner, my uncle used to let us rode his old bicycle in the village square.",
+          pron: "venEvır dı VEdır vaz kaam EFtır Dİnır, may ANkıl yuust tuu let as roud hiz ould BAYsıkıl in dı Vİlıc skveer",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('rode') olmaz, yalın ('ride') kalır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla geçmişte düzenli olarak verilen izni anlatırken 'used to let + nesne zamiri (us) + yalın fiil (ride)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'used to let + object pronoun (us) + base verb (ride)' without 'to' with 'Whenever' to describe recurring past permission.",
+      expUA: "Вживайте 'used to let + об'єктний займенник (us) + початкове дієслово (ride)' без частки 'to' зі сполучником 'Whenever' для опису регулярного дозволу в минулому."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'must make' Zorunluluk Kipi ve 'before' Bağlacı (must make + Kişi + V1)",
+      tr: "Yarın müze kapılarını açmadan önce güvenlik görevlileri tüm ziyaretçilerin büyük çantalarını vestiyere bırakmasını sağlamalıdır.",
+      ua: "Охоро́нці музе́ю повинні зму́сити всіх відві́дувачів зали́шити вели́кі су́мки в гардеро́бі пе́ред тим, як за́втра відчи́няться две́рі.",
+      uaPron: "ohoRONtsi muZEyu poVİNni ZMUsıtı vsih vidVIduvaçiv zaLIşıtı veLIki SUMkı v hardeRObi PEred tım, yak ZAVtra vidÇInyatsya DV Eri",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Museum guards must make all visitors leave their large bags at the cloakroom before the doors open tomorrow.",
+          pron: "myuuZİİım gaardz mast meyk ool Vİzıtırz liiv deer laarc begz et dı KLOUKruum biFOOR dı doorz OUpın tıMArou",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Museum guards must make all visitors to leave their large bags at the cloakroom before the doors open tomorrow.",
+          pron: "myuuZİİım gaardz mast meyk ool Vİzıtırz tuu liiv deer laarc begz et dı KLOUKruum biFOOR dı doorz OUpın tıMArou",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('leave') kullanılmalıdır."
+        },
+        {
+          en: "Museum guards must make all visitors leaving their large bags at the cloakroom before the doors open tomorrow.",
+          pron: "myuuZİİım gaardz mast meyk ool Vİzıtırz Lİİving deer laarc begz et dı KLOUKruum biFOOR dı doorz OUpın tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('leave') gerekir."
+        },
+        {
+          en: "Museum guards must to make all visitors leave their large bags at the cloakroom before the doors open tomorrow.",
+          pron: "myuuZİİım gaardz mast tuu meyk ool Vİzıtırz liiv deer laarc begz et dı KLOUKruum biFOOR dı doorz OUpın tıMArou",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'must' yardımcı fiilinden sonra gelen 'make' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "Museum guards must make all visitors left their large bags at the cloakroom before the doors open tomorrow.",
+          pron: "myuuZİİım gaardz mast meyk ool Vİzıtırz left deer laarc begz et dı KLOUKruum biFOOR dı doorz OUpın tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('left') olmaz, yalın ('leave') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla müze güvenlik kuralı gereği zorunlu bir uygulamayı ifade ederken 'must make + kişi (all visitors) + yalın fiil (leave)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'must make + person (all visitors) + base verb (leave)' without 'to' with 'before' to state a strict museum rule.",
+      expUA: "Вживайте 'must make + особа (all visitors) + початкове дієслово (leave)' без частки 'to' зі сполучником 'before' для опису правила безпеки в музеї."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'Why won't ... let' Gelecek Zaman Sorusu ve 'even though' Bağlacı (Why won't + Özne + let + Kişi + V1)",
+      tr: "Yarın sabahtan itibaren hava açık ve güneşli olacak olmasına rağmen sahil güvenliği neden balıkçıların denize açılmasına izin vermeyecek?",
+      ua: "Чому́ берегова́ охоро́на не дозво́лить риба́лкам ви́йти в мо́ре, хоча́ з за́втрашнього ра́нку пого́да бу́де я́сною та со́нячною?",
+      uaPron: "çoMU berehoVA ohoROna ne dozVOlıt rıBALkam VIYtı v MOre, hoÇA z ZAVtraşnyoho RANku poHOda BUde YASnoyu ta SOnyaçnoyu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Why won't the coast guard let fishermen to sail out even though the weather will be clear and sunny tomorrow morning?",
+          pron: "vay vount dı koust gaard let Fİşırmın tuu seyl aut İİvın dou dı VEdır vil bii kliır end SAni tıMArou MOORning",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('sail out') kullanılmalıdır."
+        },
+        {
+          en: "Why won't the coast guard let fishermen sailing out even though the weather will be clear and sunny tomorrow morning?",
+          pron: "vay vount dı koust gaard let Fİşırmın SEYling aut İİvın dou dı VEdır vil bii kliır end SAni tıMArou MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('sail out') gerekir."
+        },
+        {
+          en: "Why won't the coast guard lets fishermen sail out even though the weather will be clear and sunny tomorrow morning?",
+          pron: "vay vount dı koust gaard lets Fİşırmın seyl aut İİvın dou dı VEdır vil bii kliır end SAni tıMArou MOORning",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiili varken 'let' fiili '-s' takısı almaz, yalın ('let') kalmalıdır."
+        },
+        {
+          en: "Why won't the coast guard let fishermen sailed out even though the weather will be clear and sunny tomorrow morning?",
+          pron: "vay vount dı koust gaard let Fİşırmın seyld aut İİvın dou dı VEdır vil bii kliır end SAni tıMArou MOORning",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('sailed out') olmaz, yalın ('sail out') kalır."
+        },
+        {
+          en: "Why won't the coast guard let fishermen sail out even though the weather will be clear and sunny tomorrow morning?",
+          pron: "vay vount dı koust gaard let Fİşırmın seyl aut İİvın dou dı VEdır vil bii kliır end SAni tıMArou MOORning",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Even though' zıtlık bağlacıyla gelecekte neden izin verilmeyeceğini sorarken 'Why won't + özne + let + kişi (fishermen) + yalın fiil (sail out)?' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'Why won't + subject + let + person (fishermen) + base verb (sail out)?' without 'to' with 'even though' to ask about a future restriction.",
+      expUA: "Вживайте 'Why won't + підмет + let + особа (fishermen) + початкове дієслово (sail out)?' без частки 'to' зі сполучником 'even though', щоб запитати про майбутню заборону."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'makes' Geniş Zaman ve 'when' Zaman Bağlacı (makes + Kişi + V1)",
+      tr: "Yazar her hafta sonu yeni hikâyelerini yüksek sesle okuduğunda komşumuzun sakin sesi tüm çocukların merakla dinlemesini sağlar.",
+      ua: "Спокі́йний го́лос на́шого сусі́да зму́шує всіх діте́й заціка́влено слу́хати щора́зу, коли́ він щовихідни́х чита́є вго́лос свої́ нові́ істо́рії.",
+      uaPron: "spoKİYnıy HOlos NAşoho suSİda ZMUşuye vsih diTEY zatsiKAVleno SLUhatı şçoRAzu, koLI vin şçovıhidNIH çıTAye VHOlos svoYİ noVİ isTOriyi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our neighbor's calm voice makes all the children to listen curiously whenever he reads his new stories aloud on weekends.",
+          pron: "aur NEYbırz kaam voys meyks ool dı ÇİLdrın tuu Lİsın KYUUriısli venEvır hii riidz hiz nyuu STOOriz ıLAUD on VİİKendz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('listen') kullanılmalıdır."
+        },
+        {
+          en: "Our neighbor's calm voice makes all the children listen curiously whenever he reads his new stories aloud on weekends.",
+          pron: "aur NEYbırz kaam voys meyks ool dı ÇİLdrın Lİsın KYUUriısli venEvır hii riidz hiz nyuu STOOriz ıLAUD on VİİKendz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our neighbor's calm voice make all the children listen curiously whenever he reads his new stories aloud on weekends.",
+          pron: "aur NEYbırz kaam voys meyk ool dı ÇİLdrın Lİsın KYUUriısli venEvır hii riidz hiz nyuu STOOriz ıLAUD on VİİKendz",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our neighbor's calm voice' tekil özne olduğu için Geniş Zamanda 'make' fiili '-s' takısı almalıdır ('makes')."
+        },
+        {
+          en: "Our neighbor's calm voice makes all the children listening curiously whenever he reads his new stories aloud on weekends.",
+          pron: "aur NEYbırz kaam voys meyks ool dı ÇİLdrın Lİsıning KYUUriısli venEvır hii riidz hiz nyuu STOOriz ıLAUD on VİİKendz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('listen') gerekir."
+        },
+        {
+          en: "Our neighbor's calm voice makes all the children listens curiously whenever he reads his new stories aloud on weekends.",
+          pron: "aur NEYbırz kaam voys meyks ool dı ÇİLdrın Lİsınz KYUUriısli venEvır hii riidz hiz nyuu STOOriz ıLAUD on VİİKendz",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'makes + kişi' kalıbından sonra gelen ikinci fiil '-s' takısı almaz, yalın ('listen') kalır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla doğal bir anlatım gücünün dinleyiciler üzerindeki etkisini ifade ederken 'makes + kişi (all the children) + yalın fiil (listen)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'makes + person (all the children) + base verb (listen)' without 'to' with 'whenever' to describe an engaging storyteller.",
+      expUA: "Вживайте 'makes + особа (all the children) + початкове дієслово (listen)' без частки 'to' зі сполучником 'whenever' для опису захопливої розповіді."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'have always let' Present Perfect ve 'because' Bağlacı (have always let + Kişi + V1)",
+      tr: "Farklı bakış açılarını duymaya değer verdikleri için üniversite hocalarımız öğrencilerin seminer sırasında kendi araştırma fikirlerini tartışmasına her zaman izin vermiştir.",
+      ua: "На́ші університе́тські викладачі́ завжди́ дозволя́ли студе́нтам обгово́рювати вла́сні дослі́дницькі і́деї під час семіна́ру, бо ціну́ють рі́зні по́гляди.",
+      uaPron: "NAşi universıTETski vıkladaÇİ zavjDI dozvoLYAlı stuDENtam obhoVOryuvatı VLASni dosLİDnıtski iDEyi pid ças semiNAru, bo tsiNUyut RİZni POhlyadı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our university professors have always let students to discuss their own research ideas during the seminar because they value fresh views.",
+          pron: "aur yuunıVÖRsıti prıFEsırz hev OOLveyz let STYUUdınts tuu diSKAS deer oun riSÖRÇ ayDİİız DYUUring dı SEmınaar biKOZ dey VELYuu freş vyuuz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have always let + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('discuss') kullanılmalıdır."
+        },
+        {
+          en: "Our university professors have always let students discussing their own research ideas during the seminar because they value fresh views.",
+          pron: "aur yuunıVÖRsıti prıFEsırz hev OOLveyz let STYUUdınts diSKAsing deer oun riSÖRÇ ayDİİız DYUUring dı SEmınaar biKOZ dey VELYuu freş vyuuz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'let + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('discuss') gerekir."
+        },
+        {
+          en: "Our university professors have always let students discuss their own research ideas during the seminar because they value fresh views.",
+          pron: "aur yuunıVÖRsıti prıFEsırz hev OOLveyz let STYUUdınts diSKAS deer oun riSÖRÇ ayDİİız DYUUring dı SEmınaar biKOZ dey VELYuu freş vyuuz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "Our university professors has always let students discuss their own research ideas during the seminar because they value fresh views.",
+          pron: "aur yuunıVÖRsıti prıFEsırz hez OOLveyz let STYUUdınts diSKAS deer oun riSÖRÇ ayDİİız DYUUring dı SEmınaar biKOZ dey VELYuu freş vyuuz",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our university professors' çoğul özne olduğu için Present Perfect yapısında 'has' yerine 'have' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our university professors have always let students discussed their own research ideas during the seminar because they value fresh views.",
+          pron: "aur yuunıVÖRsıti prıFEsırz hev OOLveyz let STYUUdınts diSKAST deer oun riSÖRÇ ayDİİız DYUUring dı SEmınaar biKOZ dey VELYuu freş vyuuz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'have always let + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('discussed') olmaz, yalın ('discuss') kalır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişten bugüne süren özgür tartışma ortamını ifade ederken Present Perfect yapısıyla 'have always let + kişi (students) + yalın fiil (discuss)' kalıbı kullanılır.",
+      expEN: "Use 'have always let + person (students) + base verb (discuss)' without 'to' with 'because' to describe an open academic tradition.",
+      expUA: "Вживайте 'have always let + особа (students) + початкове дієслово (discuss)' без частки 'to' зі сполучником 'because' для опису відкритої академічної атмосфери."
+    },
+    {
+      level: "B1",
+      sentenceType: "MAKE_LET",
+      category: "Make / Let Someone Do - 'will make' Gelecek Zaman ve 'as soon as' Bağlacı (will make + Kişi + V1)",
+      tr: "Yarın sabahtan itibaren yeni tren istasyonu açılır açılmaz şehir yetkilileri tüm sürücülerin güncellenmiş trafik levhalarına uymasını sağlayacak.",
+      ua: "Щойно за́втра вра́нці відкри́ється нова́ залізни́чна ста́нція, міська́ вла́да зму́сить усіх воді́їв дотри́муватися оно́влених доро́жніх зна́ків.",
+      uaPron: "ŞÇOYno ZAVtra VRANtsi vidKRIyetsya noVA zalizNIÇna STANtsiya, misKA VLAda ZMUsıt uSİH voDİyiv dotRImuvatısyа oNOVlenıh doROJnih ZNAkiv",
+      correctIndex: 0,
+      options: [
+        {
+          en: "As soon as the new train station opens tomorrow morning, city officials will make all drivers follow the updated traffic signs.",
+          pron: "ez suun ez dı nyuu treyn STEYşın OUpınz tıMArou MOORning, Sİti ıFİşılz vil meyk ool DRAYvırz FAlou di apDEYtıd TREfik saynz",
+          tag: "Make / Let Someone Do",
+          tagClass: "kt-make-let",
+          whyNotTR: ""
+        },
+        {
+          en: "As soon as the new train station opens tomorrow morning, city officials will make all drivers to follow the updated traffic signs.",
+          pron: "ez suun ez dı nyuu treyn STEYşın OUpınz tıMArou MOORning, Sİti ıFİşılz vil meyk ool DRAYvırz tuu FAlou di apDEYtıd TREfik saynz",
+          tag: "Gereksiz 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will make + kişi' kalıbından sonra gelen fiilin önüne 'to' edatı getirilmez; fiil yalın ('follow') kullanılmalıdır."
+        },
+        {
+          en: "As soon as the new train station opens tomorrow morning, city officials will make all drivers following the updated traffic signs.",
+          pron: "ez suun ez dı nyuu treyn STEYşın OUpınz tıMArou MOORning, Sİti ıFİşılz vil meyk ool DRAYvırz FAlouing di apDEYtıd TREfik saynz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'make + kişi' yapısından sonra fiile '-ing' eklenmez; yalın fiil ('follow') gerekir."
+        },
+        {
+          en: "As soon as the new train station will open tomorrow morning, city officials will make all drivers follow the updated traffic signs.",
+          pron: "ez suun ez dı nyuu treyn STEYşın vil OUpın tıMArou MOORning, Sİti ıFİşılz vil meyk ool DRAYvırz FAlou di apDEYtıd TREfik saynz",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'As soon as' zaman bağlacından sonra gelecek zaman ('will open') kullanılmaz; Geniş Zaman ('opens') gerekir."
+        },
+        {
+          en: "As soon as the new train station opens tomorrow morning, city officials will makes all drivers follow the updated traffic signs.",
+          pron: "ez suun ez dı nyuu treyn STEYşın OUpınz tıMArou MOORning, Sİti ıFİşılz vil meyks ool DRAYvırz FAlou di apDEYtıd TREfik saynz",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'make' fiili '-s' takısı almaz, yalın ('make') kalmalıdır."
+        }
+      ],
+      expTR: "'As soon as' (açılır açılmaz) zaman bağlacıyla gelecekte uygulanacak trafik düzenini ifade ederken 'will make + kişi (all drivers) + yalın fiil (follow)' kalıbı 'to' olmadan kullanılır.",
+      expEN: "Use 'will make + person (all drivers) + base verb (follow)' without 'to' with 'As soon as' to describe new traffic enforcement.",
+      expUA: "Вживайте 'will make + особа (all drivers) + початкове дієслово (follow)' без частки 'to' зі сполучником 'As soon as' для опису нових правил руху."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 1 (1 - 5 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Geçmiş Zaman İkna Etme ve 'because' Sebep Bağlacı (got + Kişi + to V1)",
+      tr: "Hava tahmini şiddetli fırtına gösterdiği için kamp lideri tüm izcileri çadırları erken toplamaya ikna etti.",
+      ua: "Керівни́к та́бору вмо́вив усіх ска́утів ра́ніше зібра́ти наме́ти, тому́ що прогно́з пого́ди пока́зував си́льну бу́рю.",
+      uaPron: "kerivNIK TAboru vMOvıv uSİH SKAutiv raNİşe zibRAtı naMEtı, toMU şço prohNOZ poHOdı poKAzuvav SILnu BUryu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "The camp leader got all the scouts pack the tents early because the weather forecast showed a heavy storm.",
+          pron: "dı kemp Lİİdır gat ool dı skauts pek dı tents ÖRli biKOZ dı VEdır FOORkest şoud ı HEvi stoorm",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to pack')."
+        },
+        {
+          en: "The camp leader got all the scouts packing the tents early because the weather forecast showed a heavy storm.",
+          pron: "dı kemp Lİİdır gat ool dı skauts PEking dı tents ÖRli biKOZ dı VEdır FOORkest şoud ı HEvi stoorm",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to pack') gerekir."
+        },
+        {
+          en: "The camp leader got all the scouts to pack the tents early because the weather forecast showed a heavy storm.",
+          pron: "dı kemp Lİİdır gat ool dı skauts tuu pek dı tents ÖRli biKOZ dı VEdır FOORkest şoud ı HEvi stoorm",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The camp leader got all the scouts packed the tents early because the weather forecast showed a heavy storm.",
+          pron: "dı kemp Lİİdır gat ool dı skauts pekt dı tents ÖRli biKOZ dı VEdır FOORkest şoud ı HEvi stoorm",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('packed') olmaz, 'to + yalın fiil' ('to pack') kullanılır."
+        },
+        {
+          en: "The camp leader getted all the scouts to pack the tents early because the weather forecast showed a heavy storm.",
+          pron: "dı kemp Lİİdır GEtıd ool dı skauts tuu pek dı tents ÖRli biKOZ dı VEdır FOORkest şoud ı HEvi stoorm",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'got' olarak çekimlenir."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte bir grubu bir eylem yapmaya ikna etmeyi anlatırken 'got + kişi (all the scouts) + to + yalın fiil (to pack)' kalıbı kullanılır.",
+      expEN: "Use 'got + person (all the scouts) + to + base verb (to pack)' with 'because' to describe persuading a group to act early.",
+      expUA: "Вживайте 'got + особа (all the scouts) + to + початкове дієслово (to pack)' зі сполучником 'because', щоб описати переконання групи зібратися раніше."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Geniş Zaman İkna Etme ve 'before' Zaman Bağlacı (gets + Kişi + to V1)",
+      tr: "Yıllık mahalle festivali başlamadan önce gönüllü koordinatörümüz yerel dükkan sahiplerini küçük ödüller bağışlamaya her zaman ikna eder.",
+      ua: "Наш координа́тор волонте́рів завжди́ вмовля́є місце́вих вла́сників крамни́ць пожертвувати неве́личкі призи́ пе́ред початком щорі́чного райо́нного фестива́лю.",
+      uaPron: "naş koordıNAtor volonTEriv zavjDI vmovLYAye misTSEvıh VLASnıkiv kramNITS poJERTvuvatı neVElıçki prıZI PEred poÇATkom şçoRİÇnoho raYONnoho festıVAlyu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our volunteer coordinator always gets local shop owners donate small prizes before the annual neighborhood festival starts.",
+          pron: "aur vaalınTİİR kooOORdıneytır OOLveyz gets LOUkıl şap OUnırz DOUneyt smool PRAYzız biFOOR di ENyuuıl NEYbırhud FEStıvıl staarts",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'gets + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to donate')."
+        },
+        {
+          en: "Our volunteer coordinator always gets local shop owners donating small prizes before the annual neighborhood festival starts.",
+          pron: "aur vaalınTİİR kooOORdıneytır OOLveyz gets LOUkıl şap OUnırz DOUneyting smool PRAYzız biFOOR di ENyuuıl NEYbırhud FEStıvıl staarts",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'gets + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to donate') gerekir."
+        },
+        {
+          en: "Our volunteer coordinator always get local shop owners to donate small prizes before the annual neighborhood festival starts.",
+          pron: "aur vaalınTİİR kooOORdıneytır OOLveyz get LOUkıl şap OUnırz tuu DOUneyt smool PRAYzız biFOOR di ENyuuıl NEYbırhud FEStıvıl staarts",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our volunteer coordinator' tekil özne olduğu için Geniş Zamanda 'get' fiili '-s' takısı almalıdır ('gets')."
+        },
+        {
+          en: "Our volunteer coordinator always gets local shop owners donates small prizes before the annual neighborhood festival starts.",
+          pron: "aur vaalınTİİR kooOORdıneytır OOLveyz gets LOUkıl şap OUnırz DOUneyts smool PRAYzız biFOOR di ENyuuıl NEYbırhud FEStıvıl staarts",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'gets + kişi' kalıbından sonra ikinci fiil çekimlenmez, 'to + yalın fiil' ('to donate') olarak kullanılır."
+        },
+        {
+          en: "Our volunteer coordinator always gets local shop owners to donate small prizes before the annual neighborhood festival starts.",
+          pron: "aur vaalınTİİR kooOORdıneytır OOLveyz gets LOUkıl şap OUnırz tuu DOUneyt smool PRAYzız biFOOR di ENyuuıl NEYbırhud FEStıvıl staarts",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla düzenli bir ikna ve destek sürecini anlatırken Geniş Zamanda 'gets + kişi (local shop owners) + to + yalın fiil (to donate)' kalıbı kullanılır.",
+      expEN: "Use 'gets + person (local shop owners) + to + base verb (to donate)' with 'before' to describe recurring community support.",
+      expUA: "Вживайте 'gets + особа (local shop owners) + to + початкове дієслово (to donate)' зі сполучником 'before', щоб описати регулярну підтримку громади."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Gelecek Zaman İkna Etme ve 'so that' Amaç Bağlacı (will get + Kişi + to V1)",
+      tr: "Yarın şehir merkezindeki fuara rahatça gidebilmemiz için ağabeyim arkadaşını bize daha büyük arabasını ödünç vermeye ikna edecek.",
+      ua: "Мій ста́рший брат умов́ить свого́ дру́га пози́чити нам свою́ бі́льшу маши́ну, щоб ми могли́ з комфортом пої́хати на я́рмарок у це́нтр мі́ста за́втра.",
+      uaPron: "miy STARşıy brat uMOvıt svoHO DRUha poZIçıtı nam svoYU BİLşu maŞInu, şçob mı mohLI z komFORtom poYİhatı na YARmarok u TSENtr MİSta ZAVtra",
+      correctIndex: 1,
+      options: [
+        {
+          en: "My older brother will get his friend lend us his larger car so that we can drive to the downtown fair comfortably tomorrow.",
+          pron: "may OULdır BRAdır vil get hiz frend lend as hiz LAARcır kaar sou det vii ken drayv tuu dı DAUNtaun feer KAMftıbli tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to lend')."
+        },
+        {
+          en: "My older brother will get his friend to lend us his larger car so that we can drive to the downtown fair comfortably tomorrow.",
+          pron: "may OULdır BRAdır vil get hiz frend tuu lend as hiz LAARcır kaar sou det vii ken drayv tuu dı DAUNtaun feer KAMftıbli tıMArou",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "My older brother will get his friend lending us his larger car so that we can drive to the downtown fair comfortably tomorrow.",
+          pron: "may OULdır BRAdır vil get hiz frend LENding as hiz LAARcır kaar sou det vii ken drayv tuu dı DAUNtaun feer KAMftıbli tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to lend') gerekir."
+        },
+        {
+          en: "My older brother will to get his friend lend us his larger car so that we can drive to the downtown fair comfortably tomorrow.",
+          pron: "may OULdır BRAdır vil tuu get hiz frend lend as hiz LAARcır kaar sou det vii ken drayv tuu dı DAUNtaun feer KAMftıbli tıMArou",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "My older brother will gets his friend to lend us his larger car so that we can drive to the downtown fair comfortably tomorrow.",
+          pron: "may OULdır BRAdır vil gets hiz frend tuu lend as hiz LAARcır kaar sou det vii ken drayv tuu dı DAUNtaun feer KAMftıbli tıMArou",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla gelecekte birinden iyilik rica edip ikna etmeyi ifade ederken 'will get + kişi (his friend) + to + yalın fiil (to lend)' kalıbı kullanılır.",
+      expEN: "Use 'will get + person (his friend) + to + base verb (to lend)' with 'so that' to describe arranging a favor for tomorrow.",
+      expUA: "Вживайте 'will get + особа (his friend) + to + початкове дієслово (to lend)' зі сполучником 'so that', щоб домовитися про послугу на завтра."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'How did' Geçmiş Zaman Sorusu ve 'when' Bağlacı (How did + Özne + get + Kişi + to V1)",
+      tr: "Dün öğleden sonra yeni ses sistemi aniden durduğunda konuşmacının beklemesini nasıl sağladın (ikna ettin)?",
+      ua: "Як тобі́ вдало́ся вмо́вити доповідача́ зачека́ти, коли́ вчо́ра пообі́ді ра́птом зупини́лася нова́ звукова́ систе́ма?",
+      uaPron: "yak toBİ vdaLOsya vMOvıtı dopoviDAÇa zaçeKAtı, koLI VÇOra pooBİdi RAPtom zupıNIlasya noVA zvukoVA sısTEma",
+      correctIndex: 3,
+      options: [
+        {
+          en: "How did you get the speaker wait when the new sound system suddenly stopped yesterday afternoon?",
+          pron: "hau did yuu get dı SPİİkır veyt ven dı nyuu saund SİStım SAdınli stapt YEStırdey eftırNUUN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to wait')."
+        },
+        {
+          en: "How did you get the speaker waiting when the new sound system suddenly stopped yesterday afternoon?",
+          pron: "hau did yuu get dı SPİİkır VEYting ven dı nyuu saund SİStım SAdınli stapt YEStırdey eftırNUUN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to wait') gerekir."
+        },
+        {
+          en: "How did you got the speaker to wait when the new sound system suddenly stopped yesterday afternoon?",
+          pron: "hau did yuu gat dı SPİİkır tuu veyt ven dı nyuu saund SİStım SAdınli stapt YEStırdey eftırNUUN",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "How did you get the speaker to wait when the new sound system suddenly stopped yesterday afternoon?",
+          pron: "hau did yuu get dı SPİİkır tuu veyt ven dı nyuu saund SİStım SAdınli stapt YEStırdey eftırNUUN",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "How were you get the speaker to wait when the new sound system suddenly stopped yesterday afternoon?",
+          pron: "hau vör yuu get dı SPİİkır tuu veyt ven dı nyuu saund SİStım SAdınli stapt YEStırdey eftırNUUN",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'were' değil, 'did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte bir sorunu çözerken birini nasıl ikna ettiğimizi sorarken 'How did + özne + get + kişi (the speaker) + to + yalın fiil (to wait)?' kalıbı kullanılır.",
+      expEN: "Use 'How did + subject + get + person (the speaker) + to + base verb (to wait)?' with 'when' to ask how someone was persuaded.",
+      expUA: "Вживайте 'How did + підмет + get + особа (the speaker) + to + початкове дієслово (to wait)?' зі сполучником 'when', щоб запитати, як вдалося переконати людину."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'although' Zıtlık Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Uzun süre birlikte çalışmamıza rağmen, yeni iş arkadaşımızı takım toplantısında sunum yapmaya ikna edemedik.",
+      ua: "Хоча́ ми до́вго працюва́ли ра́зом, нам не вдало́ся вмо́вити на́шого ново́го коле́гу ви́ступити з презента́цією на збо́рах кома́нди.",
+      uaPron: "hoÇA mı DOVho pratsyuVAlı RAzom, nam ne vdaLOsya vMOvıtı NAşoho noVOho koLEhu VIstupıtı z prezenTAtsiyeyu na ZBOrakh koMANdı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Although we worked together for a long time, we didn't get our new coworker to present at the team meeting.",
+          pron: "oolDOU vii vörkt tıGEdır foor ı long taym, vii Dİdınt get aur nyuu KOUvörkır tuu priZENT et dı tiim Mİİting",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Although we worked together for a long time, we didn't get our new coworker present at the team meeting.",
+          pron: "oolDOU vii vörkt tıGEdır foor ı long taym, vii Dİdınt get aur nyuu KOUvörkır priZENT et dı tiim Mİİting",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to present')."
+        },
+        {
+          en: "Although we worked together for a long time, we didn't get our new coworker presenting at the team meeting.",
+          pron: "oolDOU vii vörkt tıGEdır foor ı long taym, vii Dİdınt get aur nyuu KOUvörkır priZENting et dı tiim Mİİting",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to present') gerekir."
+        },
+        {
+          en: "Although we worked together for a long time, we didn't got our new coworker to present at the team meeting.",
+          pron: "oolDOU vii vörkt tıGEdır foor ı long taym, vii Dİdınt gat aur nyuu KOUvörkır tuu priZENT et dı tiim Mİİting",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Although we worked together for a long time, we didn't get our new coworker presented at the team meeting.",
+          pron: "oolDOU vii vörkt tıGEdır foor ı long taym, vii Dİdınt get aur nyuu KOUvörkır priZENtıd et dı tiim Mİİting",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('presented') olmaz, 'to + yalın fiil' ('to present') kullanılır."
+        }
+      ],
+      expTR: "'Although' (-e rağmen) zıtlık bağlacıyla geçmişte birini ikna etmeyi başaramadığımızı ifade ederken 'didn't get + kişi (our new coworker) + to + yalın fiil (to present)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (our new coworker) + to + base verb (to present)' with 'Although' when persuasion did not succeed.",
+      expUA: "Вживайте 'didn't get + особа (our new coworker) + to + початкове дієслово (to present)' зі сполучником 'Although', коли переконати колегу не вдалося."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 2 (6 - 10 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'should get' Tavsiye Kipi ve 'before' Zaman Bağlacı (should get + Kişi + to V1)",
+      tr: "Yeni klimayı kurmadan önce deneyimli bir elektrikçiye eski kabloları kontrol ettirmeliyiz (kontrol etmesini sağlamalıyız).",
+      ua: "Нам ва́рто попроси́ти досві́дченого еле́ктрика переві́рити стару́ прово́дку пе́ред тим, як встановлюва́ти нови́й кондиціоне́р.",
+      uaPron: "nam VARto poproSItı dosVİDçenoho eLEKtrıka pereVİrıtı staRU proVODku PEred tım, yak vstaNOVlyuvatı noVIY kondıtsioNER",
+      correctIndex: 4,
+      options: [
+        {
+          en: "We should get an experienced electrician inspect the old wiring before we install the new air conditioner.",
+          pron: "vii şud get en ikSPİİriınst ilekTRİşın inSPEKT di ould VAYring biFOOR vii inSTOOL dı nyuu eer kınDİşınır",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to inspect')."
+        },
+        {
+          en: "We should get an experienced electrician inspecting the old wiring before we install the new air conditioner.",
+          pron: "vii şud get en ikSPİİriınst ilekTRİşın inSPEKting di ould VAYring biFOOR vii inSTOOL dı nyuu eer kınDİşınır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to inspect') gerekir."
+        },
+        {
+          en: "We should to get an experienced electrician to inspect the old wiring before we install the new air conditioner.",
+          pron: "vii şud tuu get en ikSPİİriınst ilekTRİşın tuu inSPEKT di ould VAYring biFOOR vii inSTOOL dı nyuu eer kınDİşınır",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'should' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "We should get an experienced electrician inspected the old wiring before we install the new air conditioner.",
+          pron: "vii şud get en ikSPİİriınst ilekTRİşın inSPEKtıd di ould VAYring biFOOR vii inSTOOL dı nyuu eer kınDİşınır",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('inspected') olmaz, 'to + yalın fiil' ('to inspect') kullanılır."
+        },
+        {
+          en: "We should get an experienced electrician to inspect the old wiring before we install the new air conditioner.",
+          pron: "vii şud get en ikSPİİriınst ilekTRİşın tuu inSPEKT di ould VAYring biFOOR vii inSTOOL dı nyuu eer kınDİşınır",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla bir uzmandan teknik destek almayı önerirken 'should get + kişi (an experienced electrician) + to + yalın fiil (to inspect)' kalıbı kullanılır.",
+      expEN: "Use 'should get + person (an experienced electrician) + to + base verb (to inspect)' with 'before' to recommend a safety check.",
+      expUA: "Вживайте 'should get + особа (an experienced electrician) + to + початкове дієслово (to inspect)' зі сполучником 'before', щоб порадити перевірити проводку."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Geçmiş Zaman İkna Sorusu ve 'when' Bağlacı (Did + Özne + get + Kişi + to V1)",
+      tr: "Grubumuz erken vardığında tur rehberi müze görevlisini üst balkonu açmaya ikna etti mi?",
+      ua: "Чи вдало́ся екскурсово́дові вмо́вити охоро́нця музе́ю відчини́ти ве́рхній балко́н, коли́ на́ша гру́па прибула́ ра́ніше?",
+      uaPron: "çı vdaLOsya ekskursoVOdovi vMOvıtı ohoRONtsya muZEyu vidçıNItı VERHniy balKON, koLI NAşa HRUpa prıbuLA raNİşe",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Did the tour guide get the museum guard open the upper balcony when our group arrived early?",
+          pron: "did dı tuur gayd get dı myuuZİİım gaard OUpın di Apır BELkıni ven aur gruup ıRAYVD ÖRli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to open')."
+        },
+        {
+          en: "Did the tour guide get the museum guard to open the upper balcony when our group arrived early?",
+          pron: "did dı tuur gayd get dı myuuZİİım gaard tuu OUpın di Apır BELkıni ven aur gruup ıRAYVD ÖRli",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Did the tour guide got the museum guard to open the upper balcony when our group arrived early?",
+          pron: "did dı tuur gayd gat dı myuuZİİım gaard tuu OUpın di Apır BELkıni ven aur gruup ıRAYVD ÖRli",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'Did' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Did the tour guide get the museum guard opening the upper balcony when our group arrived early?",
+          pron: "did dı tuur gayd get dı myuuZİİım gaard OUpıning di Apır BELkıni ven aur gruup ıRAYVD ÖRli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to open') gerekir."
+        },
+        {
+          en: "Was the tour guide get the museum guard to open the upper balcony when our group arrived early?",
+          pron: "vaz dı tuur gayd get dı myuuZİİım gaard tuu OUpın di Apır BELkıni ven aur gruup ıRAYVD ÖRli",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'Was' değil, 'Did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte bir görevlinin ikna edilip edilmediğini sorarken 'Did + özne + get + kişi (the museum guard) + to + yalın fiil (to open)?' kalıbı kullanılır.",
+      expEN: "Use 'Did + subject + get + person (the museum guard) + to + base verb (to open)?' with 'when' to ask about past persuasion.",
+      expUA: "Вживайте 'Did + підмет + get + особа (the museum guard) + to + початкове дієслово (to open)?' зі сполучником 'when', щоб запитати, чи вдалося вмовити охоронця."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Planlı Gelecek ve 'so that' Amaç Bağlacı (is going to get + Kişi + to V1)",
+      tr: "Turnuvada herkesin tek tip görünmesi için takım kaptanımız yerel bir tasarımcıya yeni formalar bastıracak (basmasını sağlayacak).",
+      ua: "Капіта́н на́шої кома́нди збира́ється домо́витися з місце́вим диза́йнером надрукува́ти нову́ фо́рму, щоб усі́ на турні́рі вигляда́ли однако́во.",
+      uaPron: "kapiTAN NAşoyi koMANdı zbıRAyetsya doMOvıtısya z misTSEvım dıZAYnerom nadrukuVAtı noVU FORmu, şçob uSİ na turNİri vıhlyaDAlı odnaKOvo",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our team captain is going to get a local designer print new jerseys so that everyone looks uniform at the tournament.",
+          pron: "aur tiim KEptın iz GOUing tuu get ı LOUkıl dıZAYnır print nyuu CÖRziiz sou det EVrivan luks YUUnıfoorm et dı TOORnımınt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to print')."
+        },
+        {
+          en: "Our team captain is going to get a local designer printing new jerseys so that everyone looks uniform at the tournament.",
+          pron: "aur tiim KEptın iz GOUing tuu get ı LOUkıl dıZAYnır PRİNting nyuu CÖRziiz sou det EVrivan luks YUUnıfoorm et dı TOORnımınt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to print') gerekir."
+        },
+        {
+          en: "Our team captain is going get a local designer to print new jerseys so that everyone looks uniform at the tournament.",
+          pron: "aur tiim KEptın iz GOUing get ı LOUkıl dıZAYnır tuu print nyuu CÖRziiz sou det EVrivan luks YUUnıfoorm et dı TOORnımınt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'is going to' planlı gelecek zaman yapısında 'going' kelimesinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Our team captain is going to get a local designer to print new jerseys so that everyone looks uniform at the tournament.",
+          pron: "aur tiim KEptın iz GOUing tuu get ı LOUkıl dıZAYnır tuu print nyuu CÖRziiz sou det EVrivan luks YUUnıfoorm et dı TOORnımınt",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our team captain is going to get a local designer printed new jerseys so that everyone looks uniform at the tournament.",
+          pron: "aur tiim KEptın iz GOUing tuu get ı LOUkıl dıZAYnır PRİNtıd nyuu CÖRziiz sou det EVrivan luks YUUnıfoorm et dı TOORnımınt",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('printed') olmaz, 'to + yalın fiil' ('to print') kullanılır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla planlanan bir hazırlık işini bir profesyonele yaptırmayı anlatırken 'is going to get + kişi (a local designer) + to + yalın fiil (to print)' kalıbı kullanılır.",
+      expEN: "Use 'is going to get + person (a local designer) + to + base verb (to print)' with 'so that' to describe a planned team order.",
+      expUA: "Вживайте 'is going to get + особа (a local designer) + to + початкове дієслово (to print)' зі сполучником 'so that', щоб описати заплановане замовлення форми."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'can't get' İmkânsızlık Yapısı ve 'even though' Bağlacı (can't get + Kişi + to V1)",
+      tr: "Klasik müzik dinlemekten hoşlanmasına rağmen küçük kuzenimi düzenli olarak piyano çalışmaya ikna edemiyorum.",
+      ua: "Я нія́к не мо́жу вмо́вити свого́ моло́дшого кузе́на регуля́рно гра́ти на піані́но, хоча́ йо́му подо́бається слу́хати класи́чну му́зику.",
+      uaPron: "ya niYAK ne MOju vMOvıtı svoHO moLODşoho kuZEna rehuLYARno HRAtı na piaNİno, hoÇA yoMU poDObayetsya SLUhatı klaSIÇnu MUzıku",
+      correctIndex: 0,
+      options: [
+        {
+          en: "I can't get my younger cousin to practice the piano regularly even though he enjoys listening to classical music.",
+          pron: "ay kent get may YANGır KAzın tuu PREktıs dı piEnou REGyılırli İİvın dou hii inCOYZ Lİsıning tuu KLEsıkıl MYUUzik",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "I can't get my younger cousin practice the piano regularly even though he enjoys listening to classical music.",
+          pron: "ay kent get may YANGır KAzın PREktıs dı piEnou REGyılırli İİvın dou hii inCOYZ Lİsıning tuu KLEsıkıl MYUUzik",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to practice')."
+        },
+        {
+          en: "I can't get my younger cousin practicing the piano regularly even though he enjoys listening to classical music.",
+          pron: "ay kent get may YANGır KAzın PREktısing dı piEnou REGyılırli İİvın dou hii inCOYZ Lİsıning tuu KLEsıkıl MYUUzik",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to practice') gerekir."
+        },
+        {
+          en: "I can't gets my younger cousin to practice the piano regularly even though he enjoys listening to classical music.",
+          pron: "ay kent gets may YANGır KAzın tuu PREktıs dı piEnou REGyılırli İİvın dou hii inCOYZ Lİsıning tuu KLEsıkıl MYUUzik",
+          tag: "Modal Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can't' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "I can't get my younger cousin practiced the piano regularly even though he enjoys listening to classical music.",
+          pron: "ay kent get may YANGır KAzın PREktıst dı piEnou REGyılırli İİvın dou hii inCOYZ Lİsıning tuu KLEsıkıl MYUUzik",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('practiced') olmaz, 'to + yalın fiil' ('to practice') kullanılır."
+        }
+      ],
+      expTR: "'Even though' (-e rağmen) zıtlık bağlacıyla birini ikna etmekte zorlandığımızı anlatırken 'can't get + kişi (my younger cousin) + to + yalın fiil (to practice)' kalıbı kullanılır.",
+      expEN: "Use 'can't get + person (my younger cousin) + to + base verb (to practice)' with 'even though' when persuasion is difficult.",
+      expUA: "Вживайте 'can't get + особа (my younger cousin) + to + початкове дієслово (to practice)' зі сполучником 'even though', коли важко переконати дитину займатися."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Who gets' Özne Sorusu ve 'whenever' Zaman Bağlacı (Who gets + Kişi + to V1)",
+      tr: "Hafta sonu pikniği her bittiğinde mahalledeki çocukları park oyun alanını temizlemeye kim ikna ediyor?",
+      ua: "Хто вмовля́є місце́вих діте́й прибра́ти дитя́чий майда́нчик у па́рку щора́зу, коли́ закі́нчується пікні́к на вихідни́х?",
+      uaPron: "hto vmovLYAye misTSEvıh diTEY prıbRAtı dıTYAçıy mayDANçık u PARku şçoRAzu, koLI zaKİNçuyetsya pikNİK na vıhidNIH",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Who gets the neighborhood kids clean up the park playground whenever the weekend picnic ends?",
+          pron: "huu gets dı NEYbırhud kidz kliin ap dı paark PLEYgraund venEvır dı VİİKend PİKnik endz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'gets + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to clean up')."
+        },
+        {
+          en: "Who gets the neighborhood kids cleaning up the park playground whenever the weekend picnic ends?",
+          pron: "huu gets dı NEYbırhud kidz KLİİning ap dı paark PLEYgraund venEvır dı VİİKend PİKnik endz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'gets + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to clean up') gerekir."
+        },
+        {
+          en: "Who gets the neighborhood kids to clean up the park playground whenever the weekend picnic ends?",
+          pron: "huu gets dı NEYbırhud kidz tuu kliin ap dı paark PLEYgraund venEvır dı VİİKend PİKnik endz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Who get the neighborhood kids to clean up the park playground whenever the weekend picnic ends?",
+          pron: "huu get dı NEYbırhud kidz tuu kliin ap dı paark PLEYgraund venEvır dı VİİKend PİKnik endz",
+          tag: "Özne Sorusu Tekil Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Özne konumundaki 'Who' soruları Geniş Zamanda tekil kabul edilir ve fiil '-s' takısı alır ('gets')."
+        },
+        {
+          en: "Who gets the neighborhood kids cleaned up the park playground whenever the weekend picnic ends?",
+          pron: "huu gets dı NEYbırhud kidz kliind ap dı paark PLEYgraund venEvır dı VİİKend PİKnik endz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'gets + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('cleaned up') olmaz, 'to + yalın fiil' ('to clean up') kullanılır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla bir grubu kimin organize edip ikna ettiğini sorarken özne sorusu kalıbı olarak 'Who gets + kişi (the neighborhood kids) + to + yalın fiil (to clean up)?' kullanılır.",
+      expEN: "Use 'Who gets + person (the neighborhood kids) + to + base verb (to clean up)?' with 'whenever' to ask who organizes cleanup.",
+      expUA: "Вживайте 'Who gets + особа (the neighborhood kids) + to + початкове дієслово (to clean up)?' зі сполучником 'whenever', щоб запитати, хто залучає дітей до прибирання."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 3 (11 - 15 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'have to get' Zorunluluk Yapısı ve 'before' Bağlacı (have to get + Kişi + to V1)",
+      tr: "Yarın anlaşmayı imzalamadan önce şirket avukatına yeni kira sözleşmesini kontrol ettirmek (kontrol etmesini sağlamak) zorundayız.",
+      ua: "Нам доведе́ться попроси́ти юри́ста компа́нії переві́рити нови́й до́говір оре́нди пе́ред тим, як за́втра підпи́сувати уго́ду.",
+      uaPron: "nam doveDETsya poproSItı yuRIsta komPAniyi pereVİrıtı noVIY DOhovir oRENdı PEred tım, yak ZAVtra pidPIsuvatı uHOdu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We have to get the company lawyer check the new rental contract before we sign the agreement tomorrow.",
+          pron: "vii hev tuu get dı KAMpıni LOOyır çek dı nyuu RENtıl KANtrekt biFOOR vii sayn di ıGRİİmınt tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "We have to get the company lawyer to check the new rental contract before we sign the agreement tomorrow.",
+          pron: "vii hev tuu get dı KAMpıni LOOyır tuu çek dı nyuu RENtıl KANtrekt biFOOR vii sayn di ıGRİİmınt tıMArou",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We have to get the company lawyer checking the new rental contract before we sign the agreement tomorrow.",
+          pron: "vii hev tuu get dı KAMpıni LOOyır ÇEking dı nyuu RENtıl KANtrekt biFOOR vii sayn di ıGRİİmınt tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "We have get the company lawyer to check the new rental contract before we sign the agreement tomorrow.",
+          pron: "vii hev get dı KAMpıni LOOyır tuu çek dı nyuu RENtıl KANtrekt biFOOR vii sayn di ıGRİİmınt tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zorunluluk bildiren 'have to' kalıbında 'have' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "We have to get the company lawyer checked the new rental contract before we sign the agreement tomorrow.",
+          pron: "vii hev tuu get dı KAMpıni LOOyır çekt dı nyuu RENtıl KANtrekt biFOOR vii sayn di ıGRİİmınt tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla resmi bir belge imzalanmadan önce bir uzmana inceletme gerekliliğini ifade ederken 'have to get + kişi (the company lawyer) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'have to get + person (the company lawyer) + to + base verb (to check)' with 'before' to arrange a legal review.",
+      expUA: "Вживайте 'have to get + особа (the company lawyer) + to + початкове дієслово (to check)' зі сполучником 'before', щоб замовити юридичну перевірку."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman İkna Çabası ve 'because' Sebep Bağlacı (is trying to get + Kişi + to V1)",
+      tr: "Proje programı bu hafta sıkışık olduğu için takım liderimiz şu anda kıdemli geliştiriciyi yazılım hatasını düzeltmeye ikna etmeye çalışıyor.",
+      ua: "Керівни́к на́шої кома́нди за́раз намага́ється вмо́вити ста́ршого розро́бника ви́правити поми́лку в програ́мі, бо гра́фік проє́кту цьо́го ти́жня щі́льний.",
+      uaPron: "kerivNIK NAşoyi koMANdı ZAraz namaHAyetsya vMOvıtı STARşoho rozROBnika VIpravıtı poMILku v proHRAmi, bo HRAfik proYEktu TSYOho TIJnya ŞÇİLniy",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our team leader is trying to get the senior developer fix the software bug right now because the project schedule is tight this week.",
+          pron: "aur tiim Lİİdır iz TRAYing tuu get dı Sİİnyır dıVElıpır fiks dı SOOFTveer bag rayt nau biKOZ dı PRAcekt SKEcuul iz tayt dis viik",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to fix')."
+        },
+        {
+          en: "Our team leader is trying to get the senior developer fixing the software bug right now because the project schedule is tight this week.",
+          pron: "aur tiim Lİİdır iz TRAYing tuu get dı Sİİnyır dıVElıpır FİKsing dı SOOFTveer bag rayt nau biKOZ dı PRAcekt SKEcuul iz tayt dis viik",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to fix') gerekir."
+        },
+        {
+          en: "Our team leader is trying get the senior developer to fix the software bug right now because the project schedule is tight this week.",
+          pron: "aur tiim Lİİdır iz TRAYing get dı Sİİnyır dıVElıpır tuu fiks dı SOOFTveer bag rayt nau biKOZ dı PRAcekt SKEcuul iz tayt dis viik",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'trying' fiilinden sonra çaba göstermek anlamında 'to' mastar edatı kullanılmalıdır ('trying to get')."
+        },
+        {
+          en: "Our team leader is trying to get the senior developer to fix the software bug right now because the project schedule is tight this week.",
+          pron: "aur tiim Lİİdır iz TRAYing tuu get dı Sİİnyır dıVElıpır tuu fiks dı SOOFTveer bag rayt nau biKOZ dı PRAcekt SKEcuul iz tayt dis viik",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our team leader is trying to get the senior developer fixed the software bug right now because the project schedule is tight this week.",
+          pron: "aur tiim Lİİdır iz TRAYing tuu get dı Sİİnyır dıVElıpır fikst dı SOOFTveer bag rayt nau biKOZ dı PRAcekt SKEcuul iz tayt dis viik",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('fixed') olmaz, 'to + yalın fiil' ('to fix') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla şu anda acil bir teknik destek için birini ikna etme çabasını anlatırken 'is trying to get + kişi (the senior developer) + to + yalın fiil (to fix)' kalıbı kullanılır.",
+      expEN: "Use 'is trying to get + person (the senior developer) + to + base verb (to fix)' with 'because' to describe an ongoing persuasion effort.",
+      expUA: "Вживайте 'is trying to get + особа (the senior developer) + to + початкове дієслово (to fix)' зі сполучником 'because', щоб описати спробу вмовити фахівця."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why didn't ... get' Olumsuz Geçmiş Soru ve 'when' Bağlacı (Why didn't + Özne + get + Kişi + to V1)",
+      tr: "Dün sabah elektrik kesintisi meydana geldiğinde fabrika yöneticisi neden bakım ekibine yedek jeneratörü çalıştırtmadı (çalıştırmasını sağlamadı)?",
+      ua: "Чому́ ме́неджер фа́брики не попроси́в ремо́нтну бри́гаду запусти́ти резервний генера́тор, коли́ вчо́ра вра́нці ви́мкнули електри́ку?",
+      uaPron: "çoMU MEnejer FABrıkı ne poproSIV reMONTnu brıHAdu zapusTItı reZERVnıy heneRAtor, koLI VÇOra VRANtsi VIMknulı elekTRIku",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Why didn't the factory manager get the maintenance crew to start the backup generator when the power cut happened yesterday morning?",
+          pron: "vay Dİdınt dı FEktıri MEnıcır get dı MEYNtınıns kruu tuu staart dı BEKap CENıreytır ven dı PAUır kat HEpınd YEStırdey MOORning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why didn't the factory manager get the maintenance crew start the backup generator when the power cut happened yesterday morning?",
+          pron: "vay Dİdınt dı FEktıri MEnıcır get dı MEYNtınıns kruu staart dı BEKap CENıreytır ven dı PAUır kat HEpınd YEStırdey MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to start')."
+        },
+        {
+          en: "Why didn't the factory manager got the maintenance crew to start the backup generator when the power cut happened yesterday morning?",
+          pron: "vay Dİdınt dı FEktıri MEnıcır gat dı MEYNtınıns kruu tuu staart dı BEKap CENıreytır ven dı PAUır kat HEpınd YEStırdey MOORning",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zaman sorusunda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Why didn't the factory manager get the maintenance crew starting the backup generator when the power cut happened yesterday morning?",
+          pron: "vay Dİdınt dı FEktıri MEnıcır get dı MEYNtınıns kruu STAARting dı BEKap CENıreytır ven dı PAUır kat HEpınd YEStırdey MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to start') gerekir."
+        },
+        {
+          en: "Why wasn't the factory manager get the maintenance crew to start the backup generator when the power cut happened yesterday morning?",
+          pron: "vay VAzınt dı FEktıri MEnıcır get dı MEYNtınıns kruu tuu staart dı BEKap CENıreytır ven dı PAUır kat HEpınd YEStırdey MOORning",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zaman fiil sorusunda 'wasn't' değil, 'didn't' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte neden bir ekibin harekete geçirilmediğini sorarken 'Why didn't + özne + get + kişi/ekip (the maintenance crew) + to + yalın fiil (to start)?' kalıbı kullanılır.",
+      expEN: "Use 'Why didn't + subject + get + group (the maintenance crew) + to + base verb (to start)?' with 'when' to ask about a past oversight.",
+      expUA: "Вживайте 'Why didn't + підмет + get + група (the maintenance crew) + to + початкове дієслово (to start)?' зі сполучником 'when', щоб запитати про дію під час відключення світла."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'could get' Öneri Yapısı ve 'so that' Amaç Bağlacı (could get + Kişi + to V1)",
+      tr: "Yabancı konukların tarihi köprüyü kolayca bulabilmesi için otel resepsiyonistinin basit bir şehir haritası çizmesini sağlayabiliriz.",
+      ua: "Ми могли́ б попроси́ти адміністра́тора готе́лю намалюва́ти просту́ ка́рту мі́ста, щоб інозе́мні го́сті могли́ легко́ знайти́ істори́чний міст.",
+      uaPron: "mı mohLI b poproSItı administRAtora hoTElyu namalyuVAtı prosTU KARtu MİSta, şçob inoZEMni HOSti mohLI LEHko znayTI istoRIÇnıy mist",
+      correctIndex: 4,
+      options: [
+        {
+          en: "We could get the hotel receptionist draw a simple city map so that the foreign guests can find the historic bridge easily.",
+          pron: "vii kud get dı houTEL rıSEPşınıst droo ı SİMpl Sİti mep sou det dı FOOrın gests ken faynd dı hiSTOrik bric İİzıli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to draw')."
+        },
+        {
+          en: "We could get the hotel receptionist drawing a simple city map so that the foreign guests can find the historic bridge easily.",
+          pron: "vii kud get dı houTEL rıSEPşınıst DROOing ı SİMpl Sİti mep sou det dı FOOrın gests ken faynd dı hiSTOrik bric İİzıli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to draw') gerekir."
+        },
+        {
+          en: "We could to get the hotel receptionist to draw a simple city map so that the foreign guests can find the historic bridge easily.",
+          pron: "vii kud tuu get dı houTEL rıSEPşınıst tuu droo ı SİMpl Sİti mep sou det dı FOOrın gests ken faynd dı hiSTOrik bric İİzıli",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'could' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "We could get the hotel receptionist drew a simple city map so that the foreign guests can find the historic bridge easily.",
+          pron: "vii kud get dı houTEL rıSEPşınıst druu ı SİMpl Sİti mep sou det dı FOOrın gests ken faynd dı hiSTOrik bric İİzıli",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('drew') olmaz, 'to + yalın fiil' ('to draw') kullanılır."
+        },
+        {
+          en: "We could get the hotel receptionist to draw a simple city map so that the foreign guests can find the historic bridge easily.",
+          pron: "vii kud get dı houTEL rıSEPşınıst tuu droo ı SİMpl Sİti mep sou det dı FOOrın gests ken faynd dı hiSTOrik bric İİzıli",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla bir görevliden yardım rica etmeyi önerirken 'could get + kişi (the hotel receptionist) + to + yalın fiil (to draw)' kalıbı kullanılır.",
+      expEN: "Use 'could get + person (the hotel receptionist) + to + base verb (to draw)' with 'so that' to suggest a helpful travel solution.",
+      expUA: "Вживайте 'could get + особа (the hotel receptionist) + to + початкове дієслово (to draw)' зі сполучником 'so that', щоб запропонувати допомогу гостям."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Whenever' Zaman Bağlacı ve Geniş Zaman Alışkanlığı (gets + Kişi + to V1)",
+      tr: "Aile bütçemiz hakkında her konuştuğumuzda, dikkatli babam her zaman küçük kız kardeşimin aylık faturalarını ve fişlerini düzenlemesini sağlar.",
+      ua: "Щора́зу, коли́ ми говоримо про наш сіме́йний бюдже́т, мій ува́жний ба́тько завжди́ переко́нує моло́дшу сестру́ впорядкува́ти її місячні́ раху́нки та че́ки.",
+      uaPron: "şçoRAzu, koLI mı hoVOrımo pro naş siMEYnıy byudJET, miy uVAJnıy BATko zavjDI pereKOnuye moLODşu sestRU vporyadkuVAtı yiYİ Mİsyaçni raHUNkı ta ÇEkı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Whenever we talk about our family budget, my careful father always gets my younger sister organize her monthly bills and receipts.",
+          pron: "venEvır vii took ıBAUT aur FEmıli BAcıt, may KEERfıl FAadır OOLveyz gets may YANGır SİStır OORgınayz hör MANθli bilz end rıSİİTS",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'gets + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to organize')."
+        },
+        {
+          en: "Whenever we talk about our family budget, my careful father always gets my younger sister organizing her monthly bills and receipts.",
+          pron: "venEvır vii took ıBAUT aur FEmıli BAcıt, may KEERfıl FAadır OOLveyz gets may YANGır SİStır OORgınayzing hör MANθli bilz end rıSİİTS",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'gets + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to organize') gerekir."
+        },
+        {
+          en: "Whenever we talk about our family budget, my careful father always gets my younger sister to organize her monthly bills and receipts.",
+          pron: "venEvır vii took ıBAUT aur FEmıli BAcıt, may KEERfıl FAadır OOLveyz gets may YANGır SİStır tuu OORgınayz hör MANθli bilz end rıSİİTS",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Whenever we talk about our family budget, my careful father always get my younger sister to organize her monthly bills and receipts.",
+          pron: "venEvır vii took ıBAUT aur FEmıli BAcıt, may KEERfıl FAadır OOLveyz get may YANGır SİStır tuu OORgınayz hör MANθli bilz end rıSİİTS",
+          tag: "Geniş Zaman -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'my careful father' tekil özne olduğu için Geniş Zamanda 'get' fiili '-s' takısı almalıdır ('gets')."
+        },
+        {
+          en: "Whenever we talk about our family budget, my careful father always gets my younger sister organizes her monthly bills and receipts.",
+          pron: "venEvır vii took ıBAUT aur FEmıli BAcıt, may KEERfıl FAadır OOLveyz gets may YANGır SİStır OORgınayzız hör MANθli bilz end rıSİİTS",
+          tag: "Fiil Çekimi Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'gets + kişi' kalıbından sonra ikinci fiil çekimlenmez, 'to + yalın fiil' ('to organize') olarak kullanılır."
+        }
+      ],
+      expTR: "'Whenever' (ne zaman ...-sa) zaman bağlacıyla düzenli bir aile alışkanlığını ve yönlendirmeyi anlatırken 'gets + kişi (my younger sister) + to + yalın fiil (to organize)' kalıbı kullanılır.",
+      expEN: "Use 'gets + person (my younger sister) + to + base verb (to organize)' with 'Whenever' to describe a recurring family habit.",
+      expUA: "Вживайте 'gets + особа (my younger sister) + to + початкове дієслово (to organize)' зі сполучником 'Whenever', щоб описати корисну сімейну звичку."
+    },
 
 
   ];
