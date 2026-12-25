@@ -44885,7 +44885,6157 @@
       expEN: "Use 'gets + person (my younger sister) + to + base verb (to organize)' with 'Whenever' to describe a recurring family habit.",
       expUA: "Вживайте 'gets + особа (my younger sister) + to + початкове дієслово (to organize)' зі сполучником 'Whenever', щоб описати корисну сімейну звичку."
     },
-
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 4 (16 - 20 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'have always got' Present Perfect ve 'because' Bağlacı (have always got + Kişi + to V1)",
+      tr: "Üniversite danışmanımız, net tavsiyeler güçlü bir motivasyon oluşturduğu için öğrencileri gelecekteki kariyer hedeflerini erken planlamaya her zaman ikna etmiştir (planlamalarını sağlamıştır).",
+      ua: "Наш університе́тський пора́дник завжди́ спонука́в студе́нтів ра́но планувати́ свої́ майбу́тні кар'є́рні ці́лі, бо чіткі́ пора́ди фо́рмують си́льну мотива́цію.",
+      uaPron: "naş universıTETskıy poRADnık zavjDI sponuKAV stuDENtiv RAno planuVAtı svoYİ mayBUTni kar'YERni TSİli, bo çitKİ poRAdı forMUyut SILnu motıVAtsiyu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our university advisor has always got students plan their future career goals early because clear advice builds strong motivation.",
+          pron: "aur yuunıVÖRsıti edVAYzır hez OOLveyz gat STYUUdınts plen deer FYUUçır kıRİİR goulz ÖRli biKOZ kliır edVAYS bildz strong moutıVEYşın",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to plan')."
+        },
+        {
+          en: "Our university advisor has always got students planning their future career goals early because clear advice builds strong motivation.",
+          pron: "aur yuunıVÖRsıti edVAYzır hez OOLveyz gat STYUUdınts PLEning deer FYUUçır kıRİİR goulz ÖRli biKOZ kliır edVAYS bildz strong moutıVEYşın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to plan') gerekir."
+        },
+        {
+          en: "Our university advisor have always got students to plan their future career goals early because clear advice builds strong motivation.",
+          pron: "aur yuunıVÖRsıti edVAYzır hev OOLveyz gat STYUUdınts tuu plen deer FYUUçır kıRİİR goulz ÖRli biKOZ kliır edVAYS bildz strong moutıVEYşın",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our university advisor' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our university advisor has always got students to plan their future career goals early because clear advice builds strong motivation.",
+          pron: "aur yuunıVÖRsıti edVAYzır hez OOLveyz gat STYUUdınts tuu plen deer FYUUçır kıRİİR goulz ÖRli biKOZ kliır edVAYS bildz strong moutıVEYşın",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our university advisor has always got students planned their future career goals early because clear advice builds strong motivation.",
+          pron: "aur yuunıVÖRsıti edVAYzır hez OOLveyz gat STYUUdınts plend deer FYUUçır kıRİİR goulz ÖRli biKOZ kliır edVAYS bildz strong moutıVEYşın",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('planned') olmaz, 'to + yalın fiil' ('to plan') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişten bugüne süren teşvik edici rehberliği ifade ederken Present Perfect yapısıyla 'has always got + kişi (students) + to + yalın fiil (to plan)' kalıbı kullanılır.",
+      expEN: "Use 'has always got + person (students) + to + base verb (to plan)' with 'because' to describe ongoing academic mentorship.",
+      expUA: "Вживайте 'has always got + особа (students) + to + початкове дієслово (to plan)' зі сполучником 'because', щоб описати постійну підтримку студентів."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'had better get' Güçlü Tavsiye ve 'before' Bağlacı (had better get + Kişi + to V1)",
+      tr: "Bu gece uluslararası seyahati ayırtmadan önce banka memuruna kredi kartı limitini kontrol ettirsen (kontrol etmesini sağlasan) iyi olur.",
+      ua: "Тобі́ кра́ще попроси́ти працівника́ ба́нку переві́рити лімі́т твоє́ї креди́тної ка́ртки пе́ред тим, як сього́дні вве́чері бронюва́ти міжнаро́дну по́дорож.",
+      uaPron: "toBİ KRAşçe poproSItı pratsivnıKA BANku pereVİrıtı liMİT tvoYEyi kreDITnoyi KARTkı PEred tım, yak syoHODni VVEçeri bronyuVAtı mijnarodNU POdoroj",
+      correctIndex: 0,
+      options: [
+        {
+          en: "You had better get the bank clerk to check your credit card limit before you book the international trip tonight.",
+          pron: "yuu hed BEtır get dı benk klörk tuu çek yoor KREdıt kaard Lİmıt biFOOR yuu buk di intırNEşınıl trip tıNAYT",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "You had better get the bank clerk check your credit card limit before you book the international trip tonight.",
+          pron: "yuu hed BEtır get dı benk klörk çek yoor KREdıt kaard Lİmıt biFOOR yuu buk di intırNEşınıl trip tıNAYT",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "You had better get the bank clerk checking your credit card limit before you book the international trip tonight.",
+          pron: "yuu hed BEtır get dı benk klörk ÇEking yoor KREdıt kaard Lİmıt biFOOR yuu buk di intırNEşınıl trip tıNAYT",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "You had better to get the bank clerk to check your credit card limit before you book the international trip tonight.",
+          pron: "yuu hed BEtır tuu get dı benk klörk tuu çek yoor KREdıt kaard Lİmıt biFOOR yuu buk di intırNEşınıl trip tıNAYT",
+          tag: "Kip Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had better' kalıbından sonra gelen 'get' fiilinin önüne 'to' mastar edatı getirilmez."
+        },
+        {
+          en: "You had better get the bank clerk checked your credit card limit before you book the international trip tonight.",
+          pron: "yuu hed BEtır get dı benk klörk çekt yoor KREdıt kaard Lİmıt biFOOR yuu buk di intırNEşınıl trip tıNAYT",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla ödeme öncesinde bir görevliden kontrol istemeyi güçlü biçimde önerirken 'had better get + kişi (the bank clerk) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'had better get + person (the bank clerk) + to + base verb (to check)' with 'before' to strongly advise a pre-booking check.",
+      expUA: "Вживайте 'had better get + особа (the bank clerk) + to + початкове дієслово (to check)' зі сполучником 'before', щоб наполегливо порадити перевірити ліміт."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Does ... get' Geniş Zaman Sorusu ve 'when' Bağlacı (Does + Özne + get + Kişi + to V1)",
+      tr: "Soğuk su enerjilerini düşürdüğünde yüzme antrenörünüz genç yüzücüleri kaslarını esnetmeye ikna eder mi (esnetmelerini sağlar mı)?",
+      ua: "Чи спонука́є ваш тре́нер із пла́вання ю́них плавці́в розмина́ти м'я́зи, коли́ холо́дна вода́ зни́жує їхню ене́ргію?",
+      uaPron: "çı sponuKAye vaş TREner iz PLAvannya YUnıh plavTSİV rozmıNAtı M'YAzı, koLI hoLODna voDA ZNIjuye YİHnyu eNERhiyu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Does your swimming coach get the junior swimmers stretch their muscles when cold water lowers their energy?",
+          pron: "daz yoor SVİming kouç get dı CUUNyır SVİmırz streç deer MAsılz ven kould VOtır LOUırz deer ENırci",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to stretch')."
+        },
+        {
+          en: "Does your swimming coach get the junior swimmers stretching their muscles when cold water lowers their energy?",
+          pron: "daz yoor SVİming kouç get dı CUUNyır SVİmırz STREçıng deer MAsılz ven kould VOtır LOUırz deer ENırci",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to stretch') gerekir."
+        },
+        {
+          en: "Does your swimming coach gets the junior swimmers to stretch their muscles when cold water lowers their energy?",
+          pron: "daz yoor SVİming kouç gets dı CUUNyır SVİmırz tuu streç deer MAsılz ven kould VOtır LOUırz deer ENırci",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'Does' yardımcı fiili varken 'get' fiili '-s' takısı almaz, yalın ('get') kalır."
+        },
+        {
+          en: "Is your swimming coach get the junior swimmers to stretch their muscles when cold water lowers their energy?",
+          pron: "iz yoor SVİming kouç get dı CUUNyır SVİmırz tuu streç deer MAsılz ven kould VOtır LOUırz deer ENırci",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda fiil cümleleriyle soru sorarken 'Is' değil, 'Does' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Does your swimming coach get the junior swimmers to stretch their muscles when cold water lowers their energy?",
+          pron: "daz yoor SVİming kouç get dı CUUNyır SVİmırz tuu streç deer MAsılz ven kould VOtır LOUırz deer ENırci",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla bir antrenörün sporcuları düzenli olarak teşvik edip etmediğini sorarken 'Does + tekil özne + get + kişi (the junior swimmers) + to + yalın fiil (to stretch)?' kalıbı kullanılır.",
+      expEN: "Use 'Does + singular subject + get + person (the junior swimmers) + to + base verb (to stretch)?' with 'when' to ask about coaching habits.",
+      expUA: "Вживайте 'Does + підмет в однині + get + особа (the junior swimmers) + to + початкове дієслово (to stretch)?' зі сполучником 'when', щоб запитати про звичку тренера."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Gelecek Zaman ve 'unless' Koşul Bağlacı (won't get + Kişi + to V1)",
+      tr: "Arabayı garaja erken götürmedikçe meşgul tamirciyi zayıf aküyü değiştirmeye ikna edemeyeceğiz (değiştirmesini sağlayamayacağız).",
+      ua: "Нам не вда́сться вмо́вити за́йнятого меха́ніка заміни́ти слабки́й акумуля́тор, якщо́ ми не прижене́мо маши́ну в гара́ж ра́но.",
+      uaPron: "nam ne VDASTsya vMOvıtı ZAYnyatoho meHAnika zamiNItı slabKIY akumuLYAtor, yakŞÇO mı ne prıjeNEmo maŞInu v haRAJ RAno",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We won't get the busy mechanic replace the weak battery unless we bring the car to the garage early.",
+          pron: "vii vount get dı Bİzi mıKEnik rıPLEYS dı viik BEtıri anLES vii bring dı kaar tuu dı gıRAAJ ÖRli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to replace')."
+        },
+        {
+          en: "We won't get the busy mechanic to replace the weak battery unless we bring the car to the garage early.",
+          pron: "vii vount get dı Bİzi mıKEnik tuu rıPLEYS dı viik BEtıri anLES vii bring dı kaar tuu dı gıRAAJ ÖRli",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We won't get the busy mechanic replacing the weak battery unless we bring the car to the garage early.",
+          pron: "vii vount get dı Bİzi mıKEnik rıPLEYSing dı viik BEtıri anLES vii bring dı kaar tuu dı gıRAAJ ÖRli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to replace') gerekir."
+        },
+        {
+          en: "We won't gets the busy mechanic to replace the weak battery unless we bring the car to the garage early.",
+          pron: "vii vount gets dı Bİzi mıKEnik tuu rıPLEYS dı viik BEtıri anLES vii bring dı kaar tuu dı gıRAAJ ÖRli",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "We won't get the busy mechanic replaced the weak battery unless we bring the car to the garage early.",
+          pron: "vii vount get dı Bİzi mıKEnik rıPLEYST dı viik BEtıri anLES vii bring dı kaar tuu dı gıRAAJ ÖRli",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('replaced') olmaz, 'to + yalın fiil' ('to replace') kullanılır."
+        }
+      ],
+      expTR: "'Unless' (-medikçe / -madıkça) koşul bağlacıyla gelecekte belirli bir koşul sağlanmazsa birini ikna etmenin mümkün olmayacağını anlatırken 'won't get + kişi (the busy mechanic) + to + yalın fiil (to replace)' kalıbı kullanılır.",
+      expEN: "Use 'won't get + person (the busy mechanic) + to + base verb (to replace)' with 'unless' when early arrival is required for service.",
+      expUA: "Вживайте 'won't get + особа (the busy mechanic) + to + початкове дієслово (to replace)' зі сполучником 'unless', коли для ремонту потрібно приїхати вчасно."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'used to get' Geçmiş Alışkanlık ve 'whenever' Bağlacı (used to get + Kişi + to V1)",
+      tr: "Dışarıda gürültülü kalabalık her toplandığında, kütüphane müdürü güvenlik görevlisinin ağır ön kapıları kapatmasını sağlardı.",
+      ua: "Щора́зу, коли́ на́зовні збира́вся галасли́вий на́товп, дире́ктор бібліоте́ки проси́в охоро́нця зачиня́ти важкі́ вхідні́ две́рі.",
+      uaPron: "şçoRAzu, koLI NAzovni zbıRAVsya halasLIvıy NAtovp, dıREKtor biblioTEkı proSIV ohoRONtsya zaçıNYAtı vajKİ vhidNİ DV Eri",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Whenever the noisy crowd gathered outside, the library manager used to get the security guard close the heavy front doors.",
+          pron: "venEvır dı NOYzi kraud GEdırd autSAYD, dı LAYbreri MEnıcır yuust tuu get dı sıKYUUrıti gaard klouz dı HEvi frant doorz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to close')."
+        },
+        {
+          en: "Whenever the noisy crowd gathered outside, the library manager used to get the security guard closing the heavy front doors.",
+          pron: "venEvır dı NOYzi kraud GEdırd autSAYD, dı LAYbreri MEnıcır yuust tuu get dı sıKYUUrıti gaard KLOUzing dı HEvi frant doorz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to close') gerekir."
+        },
+        {
+          en: "Whenever the noisy crowd gathered outside, the library manager used to get the security guard to close the heavy front doors.",
+          pron: "venEvır dı NOYzi kraud GEdırd autSAYD, dı LAYbreri MEnıcır yuust tuu get dı sıKYUUrıti gaard tuu klouz dı HEvi frant doorz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Whenever the noisy crowd gathered outside, the library manager used get the security guard to close the heavy front doors.",
+          pron: "venEvır dı NOYzi kraud GEdırd autSAYD, dı LAYbreri MEnıcır yuust get dı sıKYUUrıti gaard tuu klouz dı HEvi frant doorz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş alışkanlık bildiren 'used to' yapısında 'used' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Whenever the noisy crowd gathered outside, the library manager used to get the security guard closed the heavy front doors.",
+          pron: "venEvır dı NOYzi kraud GEdırd autSAYD, dı LAYbreri MEnıcır yuust tuu get dı sıKYUUrıti gaard klouzd dı HEvi frant doorz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('closed') olmaz, 'to + yalın fiil' ('to close') kullanılır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla geçmişte sessizliği korumak için düzenli olarak alınan bir önlemi anlatırken 'used to get + kişi (the security guard) + to + yalın fiil (to close)' kalıbı kullanılır.",
+      expEN: "Use 'used to get + person (the security guard) + to + base verb (to close)' with 'Whenever' to describe a past noise-control habit.",
+      expUA: "Вживайте 'used to get + особа (the security guard) + to + початкове дієслово (to close)' зі сполучником 'Whenever', щоб описати минулу звичку підтримувати тишу."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 5 (21 - 25 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Geçmiş Zaman İkna Etme ve 'so that' Amaç Bağlacı (got + Kişi + to V1)",
+      tr: "Ciddi bir hata yapmayalım diye dün iş arkadaşımı proje raporunu kontrol etmeye ikna ettim (kontrol etmesini sağladım).",
+      ua: "Учо́ра я вмо́вив свого́ коле́гу переві́рити звіт проє́кту, щоб ми не зроби́ли серйо́зної по́милки.",
+      uaPron: "uÇOra ya vMOvıv svoHO koLEhu pereVİrıtı zvit proYEktu, şçob mı ne zroBılı serYOznoyi POmılkı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "I got my coworker check the project report yesterday so that we wouldn't make a serious mistake.",
+          pron: "ay gat may KOUvörkır çek dı PRAcekt rıPOORT YEStırdey sou det vii VUdınt meyk ı Sİİriıs mıSTEYK",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "I got my coworker to check the project report yesterday so that we wouldn't make a serious mistake.",
+          pron: "ay gat may KOUvörkır tuu çek dı PRAcekt rıPOORT YEStırdey sou det vii VUdınt meyk ı Sİİriıs mıSTEYK",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "I got my coworker checking the project report yesterday so that we wouldn't make a serious mistake.",
+          pron: "ay gat may KOUvörkır ÇEking dı PRAcekt rıPOORT YEStırdey sou det vii VUdınt meyk ı Sİİriıs mıSTEYK",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "I got my coworker checked the project report yesterday so that we wouldn't make a serious mistake.",
+          pron: "ay gat may KOUvörkır çekt dı PRAcekt rıPOORT YEStırdey sou det vii VUdınt meyk ı Sİİriıs mıSTEYK",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        },
+        {
+          en: "I getted my coworker to check the project report yesterday so that we wouldn't make a serious mistake.",
+          pron: "ay GEtıd may KOUvörkır tuu çek dı PRAcekt rıPOORT YEStırdey sou det vii VUdınt meyk ı Sİİriıs mıSTEYK",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'got' olarak çekimlenir."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla geçmişte bir iş arkadaşından destek almayı sağladığımızı anlatırken 'got + kişi (my coworker) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'got + person (my coworker) + to + base verb (to check)' with 'so that' to describe arranging a careful peer review.",
+      expUA: "Вживайте 'got + особа (my coworker) + to + початкове дієслово (to check)' зі сполучником 'so that', щоб описати перевірку звіту колегою."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman İkna Süreci ve 'after' Bağlacı (is finally getting + Kişi + to V1)",
+      tr: "Diz ağrısı hissettikten sonra antrenörümüz nihayet sakatlanan oyuncuyu daha hafif bir antrenman programına uymaya ikna ediyor.",
+      ua: "Наш тре́нер наре́шті переко́нує травмо́ваного гравця́ дотри́муватися легшого гра́фіка тренува́нь пі́сля того́, як той відчу́в біль у колі́ні.",
+      uaPron: "naş TREner naREŞti pereKOnuye travMOvanoho hravTSYA dotRImuvatısyа LEHşoho HRAfika trenuVAN PİSlya TOho, yak toy vidÇUV bil u koLİni",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our coach is finally getting the injured player follow a lighter training schedule after he felt knee pain.",
+          pron: "aur kouç iz FAYnıli GEting di İNcırd PLEYır FAlou ı LAYtır TREYning SKEcuul EFtır hii felt nii peyn",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to follow')."
+        },
+        {
+          en: "Our coach is finally getting the injured player following a lighter training schedule after he felt knee pain.",
+          pron: "aur kouç iz FAYnıli GEting di İNcırd PLEYır FAlouing ı LAYtır TREYning SKEcuul EFtır hii felt nii peyn",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; 'to + yalın fiil' ('to follow') gerekir."
+        },
+        {
+          en: "Our coach finally getting the injured player to follow a lighter training schedule after he felt knee pain.",
+          pron: "aur kouç FAYnıli GEting di İNcırd PLEYır tuu FAlou ı LAYtır TREYning SKEcuul EFtır hii felt nii peyn",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('Our coach') ile 'getting' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "Our coach is finally getting the injured player followed a lighter training schedule after he felt knee pain.",
+          pron: "aur kouç iz FAYnıli GEting di İNcırd PLEYır FAloud ı LAYtır TREYning SKEcuul EFtır hii felt nii peyn",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('followed') olmaz, 'to + yalın fiil' ('to follow') kullanılır."
+        },
+        {
+          en: "Our coach is finally getting the injured player to follow a lighter training schedule after he felt knee pain.",
+          pron: "aur kouç iz FAYnıli GEting di İNcırd PLEYır tuu FAlou ı LAYtır TREYning SKEcuul EFtır hii felt nii peyn",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla şu sıralar sonuç veren bir ikna sürecini anlatırken Şimdiki Zamanda 'is finally getting + kişi (the injured player) + to + yalın fiil (to follow)' kalıbı kullanılır.",
+      expEN: "Use 'is finally getting + person (the injured player) + to + base verb (to follow)' with 'after' to describe ongoing persuasion.",
+      expUA: "Вживайте 'is finally getting + особа (the injured player) + to + початкове дієслово (to follow)' зі сполучником 'after', щоб описати процес переконання."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why do' Geniş Zaman Sorusu ve 'before' Bağlacı (Why do + Özne + get + Kişi + to V1)",
+      tr: "Köprüden karşıya yürüyüşe çıkmadan önce ağır sırt çantasını neden her zaman eşine taşıtıyorsun (taşımasını sağlıyorsun)?",
+      ua: "Чому́ ти завжди́ вмовля́єш свого́ партне́ра нести́ важки́й рюкза́к пе́ред тим, як ви йде́те пі́шки че́рез міст?",
+      uaPron: "çoMU tı zavjDI vmovLYAyeş svoHO partNEra nesTI vajKIY ryukZAK PEred tım, yak vı yDEte PİŞkı ÇErez mist",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Why do you always get your partner to carry the heavy backpack before you walk across the bridge?",
+          pron: "vay duu yuu OOLveyz get yoor PAARTnır tuu KEri dı HEvi BEKpek biFOOR yuu vook ıKROS dı bric",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why do you always get your partner carry the heavy backpack before you walk across the bridge?",
+          pron: "vay duu yuu OOLveyz get yoor PAARTnır KEri dı HEvi BEKpek biFOOR yuu vook ıKROS dı bric",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to carry')."
+        },
+        {
+          en: "Why do you always get your partner carrying the heavy backpack before you walk across the bridge?",
+          pron: "vay duu yuu OOLveyz get yoor PAARTnır KEriing dı HEvi BEKpek biFOOR yuu vook ıKROS dı bric",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to carry') gerekir."
+        },
+        {
+          en: "Why are you always get your partner to carry the heavy backpack before you walk across the bridge?",
+          pron: "vay aar yuu OOLveyz get yoor PAARTnır tuu KEri dı HEvi BEKpek biFOOR yuu vook ıKROS dı bric",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda fiil cümleleriyle soru sorarken 'are' değil, 'do' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Why do you always gets your partner to carry the heavy backpack before you walk across the bridge?",
+          pron: "vay duu yuu OOLveyz gets yoor PAARTnır tuu KEri dı HEvi BEKpek biFOOR yuu vook ıKROS dı bric",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'you' öznesi ve 'do' yardımcı fiiliyle 'get' fiili '-s' takısı almaz, yalın ('get') kalır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla tekrarlayan bir alışkanlığın nedenini sorarken 'Why do + özne + get + kişi (your partner) + to + yalın fiil (to carry)?' kalıbı kullanılır.",
+      expEN: "Use 'Why do + subject + get + person (your partner) + to + base verb (to carry)?' with 'before' to ask about a recurring habit.",
+      expUA: "Вживайте 'Why do + підмет + get + особа (your partner) + to + початкове дієслово (to carry)?' зі сполучником 'before', щоб запитати про регулярну звичку."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 2. Tip Koşul ve 'would get' Yapısı (If + Past Simple, would get + Kişi + to V1)",
+      tr: "Toplantı sırasında ekran donsaydı, dizüstü bilgisayarı hemen kontrol etmesi için bir mühendis çağırırdık (kontrol etmesini sağlardık).",
+      ua: "Якби́ під час зу́стрічі зави́с екра́н, ми попроси́ли б інжене́ра нега́йно переві́рити ноутбу́к.",
+      uaPron: "yakBI pid ças ZUstriçi zaVIS ekRAN, mı poproSIlı b injeNEra neHAYno pereVİrıtı noutBUK",
+      correctIndex: 3,
+      options: [
+        {
+          en: "If the screen froze during the meeting, we would get an engineer check the laptop right away.",
+          pron: "if dı skriin frouz DYUUring dı Mİİting, vii vud get en encıNİİR çek dı LEPtöp rayt ıVEY",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "If the screen froze during the meeting, we would get an engineer checking the laptop right away.",
+          pron: "if dı skriin frouz DYUUring dı Mİİting, vii vud get en encıNİİR ÇEking dı LEPtöp rayt ıVEY",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "If the screen froze during the meeting, we would to get an engineer to check the laptop right away.",
+          pron: "if dı skriin frouz DYUUring dı Mİİting, vii vud tuu get en encıNİİR tuu çek dı LEPtöp rayt ıVEY",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'would' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' mastar edatı getirilmez."
+        },
+        {
+          en: "If the screen froze during the meeting, we would get an engineer to check the laptop right away.",
+          pron: "if dı skriin frouz DYUUring dı Mİİting, vii vud get en encıNİİR tuu çek dı LEPtöp rayt ıVEY",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "If the screen froze during the meeting, we would get an engineer checked the laptop right away.",
+          pron: "if dı skriin frouz DYUUring dı Mİİting, vii vud get en encıNİİR çekt dı LEPtöp rayt ıVEY",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        }
+      ],
+      expTR: "'If' 2. tip koşul cümlesiyle varsayımsal bir teknik aksaklıkta uzmandan yardım alınacağını anlatırken 'would get + kişi (an engineer) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'would get + person (an engineer) + to + base verb (to check)' in a second conditional to describe hypothetical technical support.",
+      expUA: "Вживайте 'would get + особа (an engineer) + to + початкове дієслово (to check)' в умовному реченні другого типу для уявної технічної допомоги."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'need to get' Gereklilik Yapısı ve 'when' Bağlacı (need to get + Kişi + to V1)",
+      tr: "Teslimat kamyonu dar sokağa geldiğinde komşunun bisikletini kenara çekmesini sağlaman (ikna etmen) gerekiyor.",
+      ua: "Тобі́ тре́ба попроси́ти сусі́да прибра́ти свій велосипе́д, коли́ на вузьку́ ву́лицю приї́де вантажі́вка доставки.",
+      uaPron: "toBİ TREba poproSItı suSİda prıbRAtı sviy velosıPED, koLI na vuzKU VUlıtsyu prıYİde vantaJİVka dosTAvkı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "You need to get your neighbor move his bicycle when the delivery truck arrives in the narrow street.",
+          pron: "yuu niid tuu get yoor NEYbır muuv hiz BAYsıkıl ven dı dıLİvıri trak ıRAYVZ in dı NErou striit",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to move')."
+        },
+        {
+          en: "You need to get your neighbor moving his bicycle when the delivery truck arrives in the narrow street.",
+          pron: "yuu niid tuu get yoor NEYbır MUUving hiz BAYsıkıl ven dı dıLİvıri trak ıRAYVZ in dı NErou striit",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to move') gerekir."
+        },
+        {
+          en: "You need to get your neighbor to move his bicycle when the delivery truck arrives in the narrow street.",
+          pron: "yuu niid tuu get yoor NEYbır tuu muuv hiz BAYsıkıl ven dı dıLİvıri trak ıRAYVZ in dı NErou striit",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "You need get your neighbor to move his bicycle when the delivery truck arrives in the narrow street.",
+          pron: "yuu niid get yoor NEYbır tuu muuv hiz BAYsıkıl ven dı dıLİvıri trak ıRAYVZ in dı NErou striit",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'need' fiilinden sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı konmalıdır ('need to get')."
+        },
+        {
+          en: "You need to get your neighbor moved his bicycle when the delivery truck arrives in the narrow street.",
+          pron: "yuu niid tuu get yoor NEYbır muuvd hiz BAYsıkıl ven dı dıLİvıri trak ıRAYVZ in dı NErou striit",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('moved') olmaz, 'to + yalın fiil' ('to move') kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla komşudan rica ederek bir sorunu çözme gerekliliğini ifade ederken 'need to get + kişi (your neighbor) + to + yalın fiil (to move)' kalıbı kullanılır.",
+      expEN: "Use 'need to get + person (your neighbor) + to + base verb (to move)' with 'when' to express a polite neighborhood request.",
+      expUA: "Вживайте 'need to get + особа (your neighbor) + to + початкове дієслово (to move)' зі сполучником 'when', щоб висловити необхідність попросити сусіда."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 6 (26 - 30 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Geçmiş Zaman İkna Etme ve 'because' Sebep Bağlacı (got + Kişi + to V1)",
+      tr: "Çevrimiçi dersim sırasında ekran sürekli donduğu için ağabeyime internet bağlantısını kontrol ettirdim (kontrol etmesini sağladım).",
+      ua: "Я попроси́в ста́ршого бра́та переві́рити інтерне́т-з'єдна́ння, тому́ що під час мого́ онла́йн-уро́ку екра́н пості́йно зависа́в.",
+      uaPron: "ya poproSIV STARşoho BRAta pereVİrıtı interNET-z'yedNANnya, toMU şço pid ças moHO onLAYN-uROku ekRAN posTİYno zavıSAV",
+      correctIndex: 4,
+      options: [
+        {
+          en: "I got my older brother check the internet connection because the screen kept freezing during my online lesson.",
+          pron: "ay gat may OULdır BRAdır çek di İNtırnet kıNEKşın biKOZ dı skriin kept FRİİzing DYUUring may onLAYN LEsın",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "I got my older brother checking the internet connection because the screen kept freezing during my online lesson.",
+          pron: "ay gat may OULdır BRAdır ÇEking di İNtırnet kıNEKşın biKOZ dı skriin kept FRİİzing DYUUring may onLAYN LEsın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "I got my older brother checked the internet connection because the screen kept freezing during my online lesson.",
+          pron: "ay gat may OULdır BRAdır çekt di İNtırnet kıNEKşın biKOZ dı skriin kept FRİİzing DYUUring may onLAYN LEsın",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        },
+        {
+          en: "I getted my older brother to check the internet connection because the screen kept freezing during my online lesson.",
+          pron: "ay GEtıd may OULdır BRAdır tuu çek di İNtırnet kıNEKşın biKOZ dı skriin kept FRİİzing DYUUring may onLAYN LEsın",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'got' olarak çekimlenir."
+        },
+        {
+          en: "I got my older brother to check the internet connection because the screen kept freezing during my online lesson.",
+          pron: "ay gat may OULdır BRAdır tuu çek di İNtırnet kıNEKşın biKOZ dı skriin kept FRİİzing DYUUring may onLAYN LEsın",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte teknik bir sorunu çözmek için birinden yardım almayı sağladığımızı anlatırken 'got + kişi (my older brother) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'got + person (my older brother) + to + base verb (to check)' with 'because' to describe getting help with an internet issue.",
+      expUA: "Вживайте 'got + особа (my older brother) + to + початкове дієслово (to check)' зі сполучником 'because', щоб описати допомогу з інтернетом."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'can't get' İmkânsızlık Yapısı ve 'even though' Bağlacı (can't get + Kişi + to V1)",
+      tr: "Spor salonu antrenmanından sonra karanlık parkın yanından yürümemize rağmen küçük erkek kardeşimi el feneri taşımaya ikna edemiyorum.",
+      ua: "Я нія́к не мо́жу вмо́вити моло́дшого бра́та носи́ти ліхта́рик, хоча́ пі́сля тренува́ння в спортза́лі ми йде́мо повз те́мний парк.",
+      uaPron: "ya niYAK ne MOju vMOvıtı moLODşoho BRAta noSItı lihTArık, hoÇA PİSlya trenuVANnya v sportZAli mı yDEmo povz TEMnıy park",
+      correctIndex: 2,
+      options: [
+        {
+          en: "I can't get my younger brother carry a flashlight even though we walk past the dark park after gym practice.",
+          pron: "ay kent get may YANGır BRAdır KEri ı FLEŞlayt İİvın dou vii vook pest dı daark paark EFtır cim PREktıs",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to carry')."
+        },
+        {
+          en: "I can't get my younger brother carrying a flashlight even though we walk past the dark park after gym practice.",
+          pron: "ay kent get may YANGır BRAdır KEriing ı FLEŞlayt İİvın dou vii vook pest dı daark paark EFtır cim PREktıs",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to carry') gerekir."
+        },
+        {
+          en: "I can't get my younger brother to carry a flashlight even though we walk past the dark park after gym practice.",
+          pron: "ay kent get may YANGır BRAdır tuu KEri ı FLEŞlayt İİvın dou vii vook pest dı daark paark EFtır cim PREktıs",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "I can't gets my younger brother to carry a flashlight even though we walk past the dark park after gym practice.",
+          pron: "ay kent gets may YANGır BRAdır tuu KEri ı FLEŞlayt İİvın dou vii vook pest dı daark paark EFtır cim PREktıs",
+          tag: "Modal Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can't' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "I can't get my younger brother carried a flashlight even though we walk past the dark park after gym practice.",
+          pron: "ay kent get may YANGır BRAdır KEridd ı FLEŞlayt İİvın dou vii vook pest dı daark paark EFtır cim PREktıs",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('carried') olmaz, 'to + yalın fiil' ('to carry') kullanılır."
+        }
+      ],
+      expTR: "'Even though' (-e rağmen) zıtlık bağlacıyla birini ikna etmekte zorlandığımızı anlatırken 'can't get + kişi (my younger brother) + to + yalın fiil (to carry)' kalıbı kullanılır.",
+      expEN: "Use 'can't get + person (my younger brother) + to + base verb (to carry)' with 'even though' when someone resists a safety habit.",
+      expUA: "Вживайте 'can't get + особа (my younger brother) + to + початкове дієслово (to carry)' зі сполучником 'even though', коли важко переконати взяти ліхтарик."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'How will' Gelecek Zaman Sorusu ve 'when' Bağlacı (How will + Özne + get + Kişi + to V1)",
+      tr: "Stadyum kapıları açıldığında etkinlik organizatörü büyük kalabalığın düzenli bir sıra oluşturmasını nasıl sağlayacak (ikna edecek)?",
+      ua: "Як організа́тор за́ходу вмо́вить вели́кий на́товп утвори́ти рівну́ че́ргу, коли́ відчи́няться воро́та стадіо́ну?",
+      uaPron: "yak orhaniZAtor ZAhodu vMOvıt veLIkıy NAtovp utvoRItı RİVnu ÇERhu, koLI vidÇInyatsya voROta stadiOnu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "How will the event organizer get the large crowd to form a neat line when the stadium gates open?",
+          pron: "hau vil di iVENT OORgınayzır get dı laarc kraud tuu foorm ı niit layn ven dı STEYdiım geyts OUpın",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "How will the event organizer get the large crowd form a neat line when the stadium gates open?",
+          pron: "hau vil di iVENT OORgınayzır get dı laarc kraud foorm ı niit layn ven dı STEYdiım geyts OUpın",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/grup' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to form')."
+        },
+        {
+          en: "How will the event organizer get the large crowd forming a neat line when the stadium gates open?",
+          pron: "hau vil di iVENT OORgınayzır get dı laarc kraud FOORming ı niit layn ven dı STEYdiım geyts OUpın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/grup' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to form') gerekir."
+        },
+        {
+          en: "How will the event organizer gets the large crowd to form a neat line when the stadium gates open?",
+          pron: "hau vil di iVENT OORgınayzır gets dı laarc kraud tuu foorm ı niit layn ven dı STEYdiım geyts OUpın",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'will' yardımcı fiili varken 'get' fiili '-s' takısı almaz, yalın ('get') kalır."
+        },
+        {
+          en: "How will the event organizer get the large crowd to form a neat line when the stadium gates will open?",
+          pron: "hau vil di iVENT OORgınayzır get dı laarc kraud tuu foorm ı niit layn ven dı STEYdiım geyts vil OUpın",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'when' zaman bağlacından sonra gelecek zaman ('will open') kullanılmaz; Geniş Zaman ('open') gerekir."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla kalabalık bir etkinliğin nasıl organize edileceğini sorarken 'How will + özne + get + kişi/grup (the large crowd) + to + yalın fiil (to form)?' kalıbı kullanılır.",
+      expEN: "Use 'How will + subject + get + group (the large crowd) + to + base verb (to form)?' with 'when' to ask about crowd coordination.",
+      expUA: "Вживайте 'How will + підмет + get + група (the large crowd) + to + початкове дієслово (to form)?' зі сполучником 'when', щоб запитати про організацію черги."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'have finally got' Present Perfect ve 'since' Bağlacı (have finally got + Kişi + to V1)",
+      tr: "Yeni bir banka hesabı açtığından beri büyükannemizi nihayet aylık fişlerini bir dosyada saklamaya ikna ettik.",
+      ua: "Ми наре́шті вмо́вили на́шу ба́бусю зберіга́ти її місячні́ че́ки в па́пці з того́ ча́су, як вона́ відкри́ла нови́й ба́нківський раху́нок.",
+      uaPron: "mı naREŞti vMOvılı NAşu baBUsyu zberiHAtı yiYİ Mİsyaçni ÇEkı v PAPtsi z TOho ÇAsu, yak voNA vidKRIla noVIY BANkivskıy raHUnok",
+      correctIndex: 3,
+      options: [
+        {
+          en: "We have finally got our grandmother save her monthly receipts in a folder since she opened a new bank account.",
+          pron: "vii hev FAYnıli gat aur GRENDmadıır seyv hör MANθli rıSİİTS in ı FOULdır sins şii OUpınd ı nyuu benk ıKAUNT",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to save')."
+        },
+        {
+          en: "We have finally got our grandmother saving her monthly receipts in a folder since she opened a new bank account.",
+          pron: "vii hev FAYnıli gat aur GRENDmadıır SEYving hör MANθli rıSİİTS in ı FOULdır sins şii OUpınd ı nyuu benk ıKAUNT",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to save') gerekir."
+        },
+        {
+          en: "We has finally got our grandmother to save her monthly receipts in a folder since she opened a new bank account.",
+          pron: "vii hez FAYnıli gat aur GRENDmadıır tuu seyv hör MANθli rıSİİTS in ı FOULdır sins şii OUpınd ı nyuu benk ıKAUNT",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'We' çoğul özne olduğu için Present Perfect yapısında 'has' yerine 'have' yardımcı fiili kullanılır."
+        },
+        {
+          en: "We have finally got our grandmother to save her monthly receipts in a folder since she opened a new bank account.",
+          pron: "vii hev FAYnıli gat aur GRENDmadıır tuu seyv hör MANθli rıSİİTS in ı FOULdır sins şii OUpınd ı nyuu benk ıKAUNT",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We have finally got our grandmother saved her monthly receipts in a folder since she opened a new bank account.",
+          pron: "vii hev FAYnıli gat aur GRENDmadıır seyvd hör MANθli rıSİİTS in ı FOULdır sins şii OUpınd ı nyuu benk ıKAUNT",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('saved') olmaz, 'to + yalın fiil' ('to save') kullanılır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla uzun uğraşlar sonucu elde edilen olumlu bir ikna sonucunu anlatırken Present Perfect yapısıyla 'have finally got + kişi (our grandmother) + to + yalın fiil (to save)' kalıbı kullanılır.",
+      expEN: "Use 'have finally got + person (our grandmother) + to + base verb (to save)' with 'since' to celebrate a successful persuasion.",
+      expUA: "Вживайте 'have finally got + особа (our grandmother) + to + початкове дієслово (to save)' зі сполучником 'since', щоб описати успішне переконання."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Gelecek Zaman ve 'as soon as' Zaman Bağlacı (will get + Kişi + to V1)",
+      tr: "Otoyoldaki sabah trafiği açılır açılmaz, şoförün bizi üniversite kütüphanesinin yakınına bırakmasını sağlayacağım (ikna edeceğim).",
+      ua: "Щойно ра́нковий за́тор на шосе́ розсмо́кчеться, я попрошу́ водія́ ви́садити нас бі́ля університе́тської бібліоте́ки.",
+      uaPron: "ŞÇOYno RANkovıy ZAtor na şoSE rozSMOKçetsya, ya poproŞU vodiYA VIsadıtı nas Bİlya universıTETskoyi biblioTEkı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "As soon as the morning traffic clears on the highway, I will get the driver drop us off near the university library.",
+          pron: "ez suun ez dı MOORning TREfik kliırz on dı HAYvey, ay vil get dı DRAYvır drap as oof niır dı yuunıVÖRsıti LAYbreri",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to drop')."
+        },
+        {
+          en: "As soon as the morning traffic clears on the highway, I will get the driver to drop us off near the university library.",
+          pron: "ez suun ez dı MOORning TREfik kliırz on dı HAYvey, ay vil get dı DRAYvır tuu drap as oof niır dı yuunıVÖRsıti LAYbreri",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "As soon as the morning traffic clears on the highway, I will get the driver dropping us off near the university library.",
+          pron: "ez suun ez dı MOORning TREfik kliırz on dı HAYvey, ay vil get dı DRAYvır DRAping as oof niır dı yuunıVÖRsıti LAYbreri",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to drop') gerekir."
+        },
+        {
+          en: "As soon as the morning traffic will clear on the highway, I will get the driver to drop us off near the university library.",
+          pron: "ez suun ez dı MOORning TREfik vil kliır on dı HAYvey, ay vil get dı DRAYvır tuu drap as oof niır dı yuunıVÖRsıti LAYbreri",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'As soon as' zaman bağlacından sonra gelecek zaman ('will clear') kullanılmaz; Geniş Zaman ('clears') gerekir."
+        },
+        {
+          en: "As soon as the morning traffic clears on the highway, I will to get the driver to drop us off near the university library.",
+          pron: "ez suun ez dı MOORning TREfik kliırz on dı HAYvey, ay vil tuu get dı DRAYvır tuu drap as oof niır dı yuunıVÖRsıti LAYbreri",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        }
+      ],
+      expTR: "'As soon as' (açılır açılmaz) zaman bağlacıyla trafik rahatladığında şoförden rica etmeyi ifade ederken 'will get + kişi (the driver) + to + yalın fiil (to drop)' kalıbı kullanılır.",
+      expEN: "Use 'will get + person (the driver) + to + base verb (to drop)' with 'As soon as' to describe arranging a drop-off once traffic clears.",
+      expUA: "Вживайте 'will get + особа (the driver) + to + початкове дієслово (to drop)' зі сполучником 'As soon as', щоб домовитися про зупинку біля бібліотеки."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 7 (31 - 35 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'had to get' Geçmiş Zorunluluk ve 'because' Sebep Bağlacı (had to get + Kişi + to V1)",
+      tr: "Fırtına yüzünden ana köprü kapandığı için teslimat şoförümüz yerel bir rehberi alternatif bir köy yolunu göstermeye ikna etmek zorunda kaldı.",
+      ua: "Наш воді́й доста́вки му́сив умо́вити місце́вого провідника́ показа́ти альтернати́вну сільську́ доро́гу, тому́ що головни́й міст закри́ли че́рез бу́рю.",
+      uaPron: "naş voDİY dosTAvkı MUsıv uMOvıtı misTSEvoho providnıKA pokaZAtı alternaTIVnu silSKU doROhu, toMU şço holovNIY mist zaKRIlı ÇErez BUryu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our delivery driver had to get a local guide show an alternative village road because the main bridge closed due to the storm.",
+          pron: "aur dıLİvıri DRAYvır hed tuu get ı LOUkıl gayd şou en oolTÖRnıtıv Vİlıc roud biKOZ dı meyn bric klouzd dyuu tuu dı stoorm",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to show')."
+        },
+        {
+          en: "Our delivery driver had to get a local guide showing an alternative village road because the main bridge closed due to the storm.",
+          pron: "aur dıLİvıri DRAYvır hed tuu get ı LOUkıl gayd ŞOUing en oolTÖRnıtıv Vİlıc roud biKOZ dı meyn bric klouzd dyuu tuu dı stoorm",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to show') gerekir."
+        },
+        {
+          en: "Our delivery driver had to get a local guide to show an alternative village road because the main bridge closed due to the storm.",
+          pron: "aur dıLİvıri DRAYvır hed tuu get ı LOUkıl gayd tuu şou en oolTÖRnıtıv Vİlıc roud biKOZ dı meyn bric klouzd dyuu tuu dı stoorm",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our delivery driver had get a local guide to show an alternative village road because the main bridge closed due to the storm.",
+          pron: "aur dıLİvıri DRAYvır hed get ı LOUkıl gayd tuu şou en oolTÖRnıtıv Vİlıc roud biKOZ dı meyn bric klouzd dyuu tuu dı stoorm",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zorunluluk bildiren 'had to' kalıbında 'had' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Our delivery driver had to get a local guide showed an alternative village road because the main bridge closed due to the storm.",
+          pron: "aur dıLİvıri DRAYvır hed tuu get ı LOUkıl gayd şoud en oolTÖRnıtıv Vİlıc roud biKOZ dı meyn bric klouzd dyuu tuu dı stoorm",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('showed') olmaz, 'to + yalın fiil' ('to show') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla yol kapandığında yerel birinden yardım alma zorunluluğunu anlatırken 'had to get + kişi (a local guide) + to + yalın fiil (to show)' kalıbı kullanılır.",
+      expEN: "Use 'had to get + person (a local guide) + to + base verb (to show)' with 'because' to describe getting local directions during a detour.",
+      expUA: "Вживайте 'had to get + особа (a local guide) + to + початкове дієслово (to show)' зі сполучником 'because', щоб описати пошук об'їзду з місцевим провідником."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geniş Zaman ve 'unless' Koşul Bağlacı (doesn't get + Kişi + to V1)",
+      tr: "Hava sıcaklığı donma noktasının altına düşmedikçe bahçıvanımız yardımcılarına narin balkon bitkilerini içeri taşıtmaz (taşımalarını sağlamaz).",
+      ua: "Наш саді́вник не про́сить свої́х помічникі́в зано́сити тенді́тні балко́нні росли́ни всере́дину, якщо́ температу́ра не опуска́ється ни́жче нуля́.",
+      uaPron: "naş saDİVnık ne PROsıt svoYİH pomičnıKIV zaNOsıtı tenDİTni balKONni rosLInı vseREdınu, yakŞÇO temperaTUra ne opusKAyetsya NIJçe nuLYA",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our gardener doesn't get his helpers to carry the delicate balcony plants inside unless the temperature drops below freezing.",
+          pron: "aur GAARdınr DAzınt get hiz HELpırz tuu KEri dı DElıkıt BELkıni plents inSAYD anLES dı TEMprıçır draps biLOU FRİİzing",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our gardener doesn't get his helpers carry the delicate balcony plants inside unless the temperature drops below freezing.",
+          pron: "aur GAARdınr DAzınt get hiz HELpırz KEri dı DElıkıt BELkıni plents inSAYD anLES dı TEMprıçır draps biLOU FRİİzing",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'doesn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to carry')."
+        },
+        {
+          en: "Our gardener doesn't get his helpers carrying the delicate balcony plants inside unless the temperature drops below freezing.",
+          pron: "aur GAARdınr DAzınt get hiz HELpırz KEriing dı DElıkıt BELkıni plents inSAYD anLES dı TEMprıçır draps biLOU FRİİzing",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to carry') gerekir."
+        },
+        {
+          en: "Our gardener don't get his helpers to carry the delicate balcony plants inside unless the temperature drops below freezing.",
+          pron: "aur GAARdınr dount get hiz HELpırz tuu KEri dı DElıkıt BELkıni plents inSAYD anLES dı TEMprıçır draps biLOU FRİİzing",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our gardener' tekil özne olduğu için olumsuz geniş zamanda 'don't' değil, 'doesn't' kullanılır."
+        },
+        {
+          en: "Our gardener doesn't gets his helpers to carry the delicate balcony plants inside unless the temperature drops below freezing.",
+          pron: "aur GAARdınr DAzınt gets hiz HELpırz tuu KEri dı DElıkıt BELkıni plents inSAYD anLES dı TEMprıçır draps biLOU FRİİzing",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'doesn't' yardımcı fiili varken 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'Unless' (-medikçe / -madıkça) koşul bağlacıyla yalnızca soğuk havalarda harekete geçildiğini anlatırken 'doesn't get + kişi (his helpers) + to + yalın fiil (to carry)' kalıbı kullanılır.",
+      expEN: "Use 'doesn't get + person (his helpers) + to + base verb (to carry)' with 'unless' to describe a cold-weather gardening routine.",
+      expUA: "Вживайте 'doesn't get + особа (his helpers) + to + початкове дієслово (to carry)' зі сполучником 'unless' для опису догляду за рослинами в холод."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'How can' Soru Kalıbı ve Edat + V-ing (How can + Özne + get + Kişi + to V1)",
+      tr: "Kardeşlerimizi tartıştırmadan (tartışmalarına yol açmadan) ortak oyun odasını düzenlemeye nasıl ikna edebiliriz?",
+      ua: "Як ми мо́жемо вмо́вити на́ших браті́в і сесте́р прибра́ти спі́льну ігрову́ кімна́ту, не розпочина́ючи супере́чки?",
+      uaPron: "yak mı MOjemo vMOvıtı NAşıh braTİV i sesTER prıbRAtı SPİLnu ihroVU kimNAtu, ne rozpoçıNAyuçı supeREçkı",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How can we get our siblings organize the shared playroom without starting an argument?",
+          pron: "hau ken vii get aur SİBlingz OORgınayz dı şeerd PLEYruum vidAUT STAARting en AARgyımınt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to organize')."
+        },
+        {
+          en: "How can we get our siblings organizing the shared playroom without starting an argument?",
+          pron: "hau ken vii get aur SİBlingz OORgınayzing dı şeerd PLEYruum vidAUT STAARting en AARgyımınt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to organize') gerekir."
+        },
+        {
+          en: "How can we to get our siblings to organize the shared playroom without starting an argument?",
+          pron: "hau ken vii tuu get aur SİBlingz tuu OORgınayz dı şeerd PLEYruum vidAUT STAARting en AARgyımınt",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'can' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "How can we get our siblings organized the shared playroom without starting an argument?",
+          pron: "hau ken vii get aur SİBlingz OORgınayzd dı şeerd PLEYruum vidAUT STAARting en AARgyımınt",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('organized') olmaz, 'to + yalın fiil' ('to organize') kullanılır."
+        },
+        {
+          en: "How can we get our siblings to organize the shared playroom without starting an argument?",
+          pron: "hau ken vii get aur SİBlingz tuu OORgınayz dı şeerd PLEYruum vidAUT STAARting en AARgyımınt",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "Olumlu bir çözüm yolu ararken soru cümlesinde 'How can + özne + get + kişi (our siblings) + to + yalın fiil (to organize)?' kalıbı kullanılır.",
+      expEN: "Use 'How can + subject + get + person (our siblings) + to + base verb (to organize)?' to ask for a peaceful persuasion strategy.",
+      expUA: "Вживайте 'How can + підмет + get + особа (our siblings) + to + початкове дієслово (to organize)?', щоб запитати про мирний спосіб домовитися."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Planlı Gelecek ve 'before' Zaman Bağlacı (is going to get + Kişi + to V1)",
+      tr: "Yarın öğleden sonra müfettişler fabrikaya varmadan önce üretim müdürümüz teknisyenlere tüm güvenlik vanalarını kontrol ettirecek (kontrol etmelerini sağlayacak).",
+      ua: "Наш ви́робничий ме́неджер збира́ється доручи́ти те́хнікам переві́рити всі запобі́жні кла́пани пе́ред тим, як за́втра пообі́ді на заво́д прибу́дуть інспе́ктори.",
+      uaPron: "naş VIrobnıçıv MEnejer zbıRAyetsya doruÇItı TEHnikam pereVİrıtı vsi zapoBİJni KLApanı PEred tım, yak ZAVtra pooBİdi na zaVOD prıBUdut inSPEktorı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our production manager is going to get technicians check all safety valves before the inspectors arrive at the factory tomorrow afternoon.",
+          pron: "aur prıDAKşın MEnıcır iz GOUing tuu get tekNİşınz çek ool SEYFti velvz biFOOR di inSPEktırz ıRAYV et dı FEktıri tıMArou eftırNUUN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "Our production manager is going to get technicians to check all safety valves before the inspectors arrive at the factory tomorrow afternoon.",
+          pron: "aur prıDAKşın MEnıcır iz GOUing tuu get tekNİşınz tuu çek ool SEYFti velvz biFOOR di inSPEktırz ıRAYV et dı FEktıri tıMArou eftırNUUN",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our production manager is going to get technicians checking all safety valves before the inspectors arrive at the factory tomorrow afternoon.",
+          pron: "aur prıDAKşın MEnıcır iz GOUing tuu get tekNİşınz ÇEking ool SEYFti velvz biFOOR di inSPEktırz ıRAYV et dı FEktıri tıMArou eftırNUUN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "Our production manager is going get technicians to check all safety valves before the inspectors arrive at the factory tomorrow afternoon.",
+          pron: "aur prıDAKşın MEnıcır iz GOUing get tekNİşınz tuu çek ool SEYFti velvz biFOOR di inSPEktırz ıRAYV et dı FEktıri tıMArou eftırNUUN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'is going to' planlı gelecek zaman yapısında 'going' kelimesinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Our production manager is going to get technicians checked all safety valves before the inspectors arrive at the factory tomorrow afternoon.",
+          pron: "aur prıDAKşın MEnıcır iz GOUing tuu get tekNİşınz çekt ool SEYFti velvz biFOOR di inSPEktırz ıRAYV et dı FEktıri tıMArou eftırNUUN",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla denetim öncesinde planlanan bir teknik kontrolü ifade ederken 'is going to get + kişi (technicians) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'is going to get + person (technicians) + to + base verb (to check)' with 'before' to state a planned pre-inspection check.",
+      expUA: "Вживайте 'is going to get + особа (technicians) + to + початкове дієслово (to check)' зі сполучником 'before' для опису запланованої перевірки перед інспекцією."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Present Perfect ve 'since' Bağlacı (hasn't got + Kişi + to V1)",
+      tr: "Geçen ay yeni bir proje yöneticisi şirkete katıldığından beri takım liderimiz henüz kıdemli analisti çalışma programını değiştirmeye ikna edemedi.",
+      ua: "Керівни́к на́шої кома́нди ще не вмо́вив ста́ршого аналі́тика зміни́ти гра́фік робо́ти з того́ ча́су, як мину́лого мі́сяця до компа́нії приєдна́вся нови́й проє́кт-ме́неджер.",
+      uaPron: "kerivNIK NAşoyi koMANdı şçe ne vMOvıv STARşoho anaLİtıka zmıNItı HRAfik roBOtı z TOho ÇAsu, yak mıNUloHo Mİsyatsya do komPAniyi prıyedNAVsya noVIY proYEKT-MEnejer",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our team leader hasn't got the senior analyst change his work schedule yet since a new project manager joined the company last month.",
+          pron: "aur tiim Lİİdır HEzınt gat dı Sİİnyır Enılıst çeync hiz vörk SKEcuul yet sins ı nyuu PRAcekt MEnıcır coynd dı KAMpıni lest manθ",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to change')."
+        },
+        {
+          en: "Our team leader hasn't got the senior analyst changing his work schedule yet since a new project manager joined the company last month.",
+          pron: "aur tiim Lİİdır HEzınt gat dı Sİİnyır Enılıst ÇEYNcıng hiz vörk SKEcuul yet sins ı nyuu PRAcekt MEnıcır coynd dı KAMpıni lest manθ",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to change') gerekir."
+        },
+        {
+          en: "Our team leader haven't got the senior analyst to change his work schedule yet since a new project manager joined the company last month.",
+          pron: "aur tiim Lİİdır HEvınt gat dı Sİİnyır Enılıst tuu çeync hiz vörk SKEcuul yet sins ı nyuu PRAcekt MEnıcır coynd dı KAMpıni lest manθ",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our team leader' tekil özne olduğu için Present Perfect yapısında 'haven't' yerine 'hasn't' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our team leader hasn't got the senior analyst to change his work schedule yet since a new project manager joined the company last month.",
+          pron: "aur tiim Lİİdır HEzınt gat dı Sİİnyır Enılıst tuu çeync hiz vörk SKEcuul yet sins ı nyuu PRAcekt MEnıcır coynd dı KAMpıni lest manθ",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our team leader hasn't got the senior analyst changed his work schedule yet since a new project manager joined the company last month.",
+          pron: "aur tiim Lİİdır HEzınt gat dı Sİİnyır Enılıst çeyncd hiz vörk SKEcuul yet sins ı nyuu PRAcekt MEnıcır coynd dı KAMpıni lest manθ",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('changed') olmaz, 'to + yalın fiil' ('to change') kullanılır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla geçmişteki bir değişiklikten bugüne kadar henüz tamamlanmamış bir ikna sürecini anlatırken Present Perfect yapısıyla 'hasn't got + kişi (the senior analyst) + to + yalın fiil (to change)' kalıbı kullanılır.",
+      expEN: "Use 'hasn't got + person (the senior analyst) + to + base verb (to change)' with 'since' and 'yet' for ongoing negotiation.",
+      expUA: "Вживайте 'hasn't got + особа (the senior analyst) + to + початкове дієслово (to change)' зі сполучником 'since' і 'yet' для тривалих переговорів."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 8 (36 - 40 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'might get' İhtimal Kipi ve 'if' 1. Tip Koşul (might get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren hava açık kalırsa, kulüp başkanımız yerel bir fotoğrafçıyı stadyumda takım fotoğrafları çekmeye ikna edebilir.",
+      ua: "Президент на́шого клу́бу, можли́во, вмо́вить місце́вого фото́графа зроби́ти кома́ндні фо́то на стадіо́ні, якщо́ з за́втрашнього ра́нку пого́да бу́де я́сною.",
+      uaPron: "prezıDENT NAşoho KLUbu, mojLIvo, vMOvıt misTSEvoho foTOhrafa zroBItı koMANDni FOto na stadiOni, yakŞÇO z ZAVtraşnyoho RANku poHOda BUde YASnoyu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our club president might get a local photographer take team photos at the stadium if the weather stays clear tomorrow morning.",
+          pron: "aur klab PREzıdınt mayt get ı LOUkıl fıTAGrıfır teyk tiim FOUtouz et dı STEYdiım if dı VEdır steyz kliır tıMArou MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to take')."
+        },
+        {
+          en: "Our club president might get a local photographer taking team photos at the stadium if the weather stays clear tomorrow morning.",
+          pron: "aur klab PREzıdınt mayt get ı LOUkıl fıTAGrıfır TEYking tiim FOUtouz et dı STEYdiım if dı VEdır steyz kliır tıMArou MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to take') gerekir."
+        },
+        {
+          en: "Our club president might gets a local photographer to take team photos at the stadium if the weather stays clear tomorrow morning.",
+          pron: "aur klab PREzıdınt mayt gets ı LOUkıl fıTAGrıfır tuu teyk tiim FOUtouz et dı STEYdiım if dı VEdır steyz kliır tıMArou MOORning",
+          tag: "Modal Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'might' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Our club president might get a local photographer took team photos at the stadium if the weather stays clear tomorrow morning.",
+          pron: "aur klab PREzıdınt mayt get ı LOUkıl fıTAGrıfır tuk tiim FOUtouz et dı STEYdiım if dı VEdır steyz kliır tıMArou MOORning",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('took') olmaz, 'to + yalın fiil' ('to take') kullanılır."
+        },
+        {
+          en: "Our club president might get a local photographer to take team photos at the stadium if the weather stays clear tomorrow morning.",
+          pron: "aur klab PREzıdınt mayt get ı LOUkıl fıTAGrıfır tuu teyk tiim FOUtouz et dı STEYdiım if dı VEdır steyz kliır tıMArou MOORning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'If' koşul cümlesiyle uygun hava şartları oluştuğunda bir profesyoneli ikna etme olasılığını anlatırken 'might get + kişi (a local photographer) + to + yalın fiil (to take)' kalıbı kullanılır.",
+      expEN: "Use 'might get + person (a local photographer) + to + base verb (to take)' with 'if' to express a conditional plan.",
+      expUA: "Вживайте 'might get + особа (a local photographer) + to + початкове дієслово (to take)' зі сполучником 'if', щоб висловити ймовірну домовленість."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Yazar tüm sorularımızı sabırla yanıtladığı için etkinlik görevlisi konukları salonu erken terk etmeye ikna etmedi (terk etmelerini sağlamadı).",
+      ua: "Працівни́к за́ходу не вмовля́в госте́й ра́но залиша́ти за́лу, тому́ що а́втор терпля́че відповіда́в на всі на́ші запита́ння.",
+      uaPron: "pratsivNIK ZAhodu ne vmovLYAV hosTEY RAno zalıŞAtı ZAlu, toMU şço AVtor terpLYAçe vidpoviDAV na vsi NAşi zapıTANnya",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The event worker didn't get the guests leave the hall early because the author patiently answered all our questions.",
+          pron: "di iVENT VÖRkır Dİdınt get dı gests liiv dı hool ÖRli biKOZ di OOθır PEYşıntli ENsırd ool aur KVESçınz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to leave')."
+        },
+        {
+          en: "The event worker didn't get the guests to leave the hall early because the author patiently answered all our questions.",
+          pron: "di iVENT VÖRkır Dİdınt get dı gests tuu liiv dı hool ÖRli biKOZ di OOθır PEYşıntli ENsırd ool aur KVESçınz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The event worker didn't get the guests leaving the hall early because the author patiently answered all our questions.",
+          pron: "di iVENT VÖRkır Dİdınt get dı gests Lİİving dı hool ÖRli biKOZ di OOθır PEYşıntli ENsırd ool aur KVESçınz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to leave') gerekir."
+        },
+        {
+          en: "The event worker didn't got the guests to leave the hall early because the author patiently answered all our questions.",
+          pron: "di iVENT VÖRkır Dİdınt gat dı gests tuu liiv dı hool ÖRli biKOZ di OOθır PEYşıntli ENsırd ool aur KVESçınz",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "The event worker didn't get the guests left the hall early because the author patiently answered all our questions.",
+          pron: "di iVENT VÖRkır Dİdınt get dı gests left dı hool ÖRli biKOZ di OOθır PEYşıntli ENsırd ool aur KVESçınz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('left') olmaz, 'to + yalın fiil' ('to leave') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte konukların aceleyle çıkarılmadığını anlatırken 'didn't get + kişi (the guests) + to + yalın fiil (to leave)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (the guests) + to + base verb (to leave)' with 'because' to explain why guests stayed longer.",
+      expUA: "Вживайте 'didn't get + особа (the guests) + to + початкове дієслово (to leave)' зі сполучником 'because', щоб пояснити, чому гостей не просили виходити раніше."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why did' Geçmiş Zaman Sorusu ve 'after' Bağlacı (Why did + Özne + get + Kişi + to V1)",
+      tr: "Proje toplantısı bittikten sonra kıdemli mühendis neden tüm ekibe ana sunucuyu yeniden başlatmalarını sağladı (ikna etti)?",
+      ua: "Чому́ ста́рший інжене́р попроси́в усю́ кома́нду перезаванта́жити головни́й се́рвер пі́сля того́, як закі́нчилася зу́стріч щодо проє́кту?",
+      uaPron: "çoMU STARşıy injeNER poproSIV uSYU koMANdu perezavanTAjıtı holovNIY SERver PİSlya TOho, yak zaKİNçılasya ZUstriç şçodo proYEktu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Why did the senior engineer get the whole team restart the main server after the project meeting ended?",
+          pron: "vay did dı Sİİnyır encıNİİR get dı houl tiim riiSTAART dı meyn SÖRvır EFtır dı PRAcekt Mİİting ENdıd",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to restart')."
+        },
+        {
+          en: "Why did the senior engineer got the whole team to restart the main server after the project meeting ended?",
+          pron: "vay did dı Sİİnyır encıNİİR gat dı houl tiim tuu riiSTAART dı meyn SÖRvır EFtır dı PRAcekt Mİİting ENdıd",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Why did the senior engineer get the whole team restarting the main server after the project meeting ended?",
+          pron: "vay did dı Sİİnyır encıNİİR get dı houl tiim riiSTAARting dı meyn SÖRvır EFtır dı PRAcekt Mİİting ENdıd",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to restart') gerekir."
+        },
+        {
+          en: "Why did the senior engineer get the whole team to restart the main server after the project meeting ended?",
+          pron: "vay did dı Sİİnyır encıNİİR get dı houl tiim tuu riiSTAART dı meyn SÖRvır EFtır dı PRAcekt Mİİting ENdıd",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why was the senior engineer get the whole team to restart the main server after the project meeting ended?",
+          pron: "vay vaz dı Sİİnyır encıNİİR get dı houl tiim tuu riiSTAART dı meyn SÖRvır EFtır dı PRAcekt Mİİting ENdıd",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'was' değil, 'did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla geçmişte teknik bir adımın neden yaptırıldığını sorarken 'Why did + özne + get + kişi/grup (the whole team) + to + yalın fiil (to restart)?' kalıbı kullanılır.",
+      expEN: "Use 'Why did + subject + get + group (the whole team) + to + base verb (to restart)?' with 'after' to ask about a technical action.",
+      expUA: "Вживайте 'Why did + підмет + get + група (the whole team) + to + початкове дієслово (to restart)?' зі сполучником 'after', щоб запитати про технічну дію."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman İkna Süreci ve 'while' Zaman Bağlacı (are getting + Kişi + to V1)",
+      tr: "Gürültülü kalabalık dışarıda sessizce beklerken müze çalışanları şu anda genç ziyaretçileri ön sırayı temizlemeye ikna ediyor (temizlemelerini sağlıyor).",
+      ua: "Працівники́ музе́ю за́раз переко́нують молоди́х відві́дувачів звільни́ти пе́рший ряд, по́ки галасли́вий на́товп ти́хо чека́є на́зовні.",
+      uaPron: "pratsivnıKI muZEyu ZAraz pereKOnuyut moloDIH vidVIduvaçiv zvilNItı PERşıy ryad, POkı halasLIvıy NAtovp TIho çeKAye NAzovni",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Museum workers are getting young visitors to clear the front row right now while the noisy crowd waits quietly outside.",
+          pron: "myuuZİİım VÖRkırz aar GEting yang Vİzıtırz tuu kliır dı frant rou rayt nau vayl dı NOYzi kraud veyts KVAYıtli autSAYD",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Museum workers are getting young visitors clear the front row right now while the noisy crowd waits quietly outside.",
+          pron: "myuuZİİım VÖRkırz aar GEting yang Vİzıtırz kliır dı frant rou rayt nau vayl dı NOYzi kraud veyts KVAYıtli autSAYD",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to clear')."
+        },
+        {
+          en: "Museum workers are getting young visitors clearing the front row right now while the noisy crowd waits quietly outside.",
+          pron: "myuuZİİım VÖRkırz aar GEting yang Vİzıtırz KLİİring dı frant rou rayt nau vayl dı NOYzi kraud veyts KVAYıtli autSAYD",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; 'to + yalın fiil' ('to clear') gerekir."
+        },
+        {
+          en: "Museum workers getting young visitors to clear the front row right now while the noisy crowd waits quietly outside.",
+          pron: "myuuZİİım VÖRkırz GEting yang Vİzıtırz tuu kliır dı frant rou rayt nau vayl dı NOYzi kraud veyts KVAYıtli autSAYD",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda çoğul özne ('Museum workers') ile 'getting' önüne 'are' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "Museum workers are getting young visitors cleared the front row right now while the noisy crowd waits quietly outside.",
+          pron: "myuuZİİım VÖRkırz aar GEting yang Vİzıtırz kliırd dı frant rou rayt nau vayl dı NOYzi kraud veyts KVAYıtli autSAYD",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('cleared') olmaz, 'to + yalın fiil' ('to clear') kullanılır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla şu anda kalabalık bir ortamda yürütülen yönlendirmeyi ifade ederken Şimdiki Zamanda 'are getting + kişi (young visitors) + to + yalın fiil (to clear)' kalıbı kullanılır.",
+      expEN: "Use 'are getting + person (young visitors) + to + base verb (to clear)' with 'while' to describe active gallery coordination.",
+      expUA: "Вживайте 'are getting + особа (young visitors) + to + початкове дієслово (to clear)' зі сполучником 'while' для опису координації в залі."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'shouldn't get' Olumsuz Tavsiye ve 'before' Bağlacı (shouldn't get + Kişi + to V1)",
+      tr: "Yönetim bütçeyi onaylamadan önce yeni stajyerlerin hiçbir mali sözleşmeyi imzalamasını sağlamamalıyız (imzalamaya ikna etmemeliyiz).",
+      ua: "Нам не слід залуча́ти нови́х стаже́рів до підписа́ння будь-яки́х фіна́нсових до́говорів пе́ред тим, як керівни́цтво затве́рдить бюдже́т.",
+      uaPron: "nam ne slid zaluÇAtı noVIH stajeRİV do pidpıSANnya bud-yaKIH fiNANsovıh DOhovoriv PEred tım, yak kerivNITStvo zatVERdıt byudJET",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We shouldn't get the new interns sign any financial contracts before management approves the budget.",
+          pron: "vii ŞUdınt get dı nyuu İNtörnz sayn Eni fayNENşıl KANtrekts biFOOR MEnıcmınt ıPRUUVZ dı BAcıt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'shouldn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to sign')."
+        },
+        {
+          en: "We shouldn't get the new interns signing any financial contracts before management approves the budget.",
+          pron: "vii ŞUdınt get dı nyuu İNtörnz SAYning Eni fayNENşıl KANtrekts biFOOR MEnıcmınt ıPRUUVZ dı BAcıt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to sign') gerekir."
+        },
+        {
+          en: "We shouldn't get the new interns to sign any financial contracts before management approves the budget.",
+          pron: "vii ŞUdınt get dı nyuu İNtörnz tuu sayn Eni fayNENşıl KANtrekts biFOOR MEnıcmınt ıPRUUVZ dı BAcıt",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We shouldn't to get the new interns to sign any financial contracts before management approves the budget.",
+          pron: "vii ŞUdınt tuu get dı nyuu İNtörnz tuu sayn Eni fayNENşıl KANtrekts biFOOR MEnıcmınt ıPRUUVZ dı BAcıt",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'shouldn't' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "We shouldn't get the new interns signed any financial contracts before management approves the budget.",
+          pron: "vii ŞUdınt get dı nyuu İNtörnz saynd Eni fayNENşıl KANtrekts biFOOR MEnıcmınt ıPRUUVZ dı BAcıt",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('signed') olmaz, 'to + yalın fiil' ('to sign') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla resmi yetki onayı çıkmadan yapılmaması gereken bir işlemi önerirken 'shouldn't get + kişi (the new interns) + to + yalın fiil (to sign)' kalıbı kullanılır.",
+      expEN: "Use 'shouldn't get + person (the new interns) + to + base verb (to sign)' with 'before' to advise following approval procedures.",
+      expUA: "Вживайте 'shouldn't get + особа (the new interns) + to + початкове дієслово (to sign)' зі сполучником 'before', щоб застерегти від передчасного підписання документів."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 9 (41 - 45 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'used to get' Geçmiş Alışkanlık ve 'before' Zaman Bağlacı (used to get + Kişi + to V1)",
+      tr: "Akşam toplantısı başlamadan önce eski müdürümüz her zaman asistanına proje programını yazdırtırdı (yazdırmasını sağlardı).",
+      ua: "Пе́ред початком вечі́рньої зу́стрічі наш коли́шній ме́неджер завжди́ проси́в свого́ асисте́нта роздрукува́ти гра́фік проє́кту.",
+      uaPron: "PEred poÇATkom veÇİRnyoyi ZUstriçi naş koLIŞniy MEnejer zavjDI proSIV svoHO asısTENta rozdrukuVAtı HRAfik proYEktu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Before the evening meeting started, our former manager always used to get his assistant print the project schedule.",
+          pron: "biFOOR di İİVning Mİİting STAARtıd, aur FOORmır MEnıcır OOLveyz yuust tuu get hiz ıSİStınt print dı PRAcekt SKEcuul",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to print')."
+        },
+        {
+          en: "Before the evening meeting started, our former manager always used to get his assistant to print the project schedule.",
+          pron: "biFOOR di İİVning Mİİting STAARtıd, aur FOORmır MEnıcır OOLveyz yuust tuu get hiz ıSİStınt tuu print dı PRAcekt SKEcuul",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Before the evening meeting started, our former manager always used to get his assistant printing the project schedule.",
+          pron: "biFOOR di İİVning Mİİting STAARtıd, aur FOORmır MEnıcır OOLveyz yuust tuu get hiz ıSİStınt PRİNting dı PRAcekt SKEcuul",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to print') gerekir."
+        },
+        {
+          en: "Before the evening meeting started, our former manager always used get his assistant to print the project schedule.",
+          pron: "biFOOR di İİVning Mİİting STAARtıd, aur FOORmır MEnıcır OOLveyz yuust get hiz ıSİStınt tuu print dı PRAcekt SKEcuul",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş alışkanlık bildiren 'used to' yapısında 'used' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Before the evening meeting started, our former manager always used to get his assistant printed the project schedule.",
+          pron: "biFOOR di İİVning Mİİting STAARtıd, aur FOORmır MEnıcır OOLveyz yuust tuu get hiz ıSİStınt PRİNtıd dı PRAcekt SKEcuul",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('printed') olmaz, 'to + yalın fiil' ('to print') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla geçmişteki düzenli bir iş yeri alışkanlığını anlatırken 'used to get + kişi (his assistant) + to + yalın fiil (to print)' kalıbı kullanılır.",
+      expEN: "Use 'used to get + person (his assistant) + to + base verb (to print)' with 'Before' to describe a past office habit.",
+      expUA: "Вживайте 'used to get + особа (his assistant) + to + початкове дієслово (to print)' зі сполучником 'Before', щоб описати минулу робочу звичку."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Gelecek Zaman Sorusu ve 'if' 1. Tip Koşul (Will + Özne + get + Kişi + to V1)",
+      tr: "Yarın otoyoldan gelen gürültü devam ederse, otel resepsiyonistini odamızı değiştirmeye ikna edecek misin (değiştirmesini sağlayacak mısın)?",
+      ua: "Якщо́ за́втра шум із шосе́ трива́тиме, чи вмо́виш ти адміністра́тора готе́лю зміни́ти наш но́мер?",
+      uaPron: "yakŞÇO ZAVtra şum iz şoSE trıVAtıme, çı vMOvış tı administRAtora hoTElyu zmıNItı naş NOmer",
+      correctIndex: 3,
+      options: [
+        {
+          en: "If the noise from the highway continues tomorrow, will you get the hotel receptionist change our room?",
+          pron: "if dı noyz fram dı HAYvey kınTİnyuuz tıMArou, vil yuu get dı houTEL rıSEPşınıst çeync aur ruum",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to change')."
+        },
+        {
+          en: "If the noise from the highway continues tomorrow, will you get the hotel receptionist changing our room?",
+          pron: "if dı noyz fram dı HAYvey kınTİnyuuz tıMArou, vil yuu get dı houTEL rıSEPşınıst ÇEYNcıng aur ruum",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to change') gerekir."
+        },
+        {
+          en: "If the noise from the highway will continue tomorrow, will you get the hotel receptionist to change our room?",
+          pron: "if dı noyz fram dı HAYvey vil kınTİnyuu tıMArou, vil yuu get dı houTEL rıSEPşınıst tuu çeync aur ruum",
+          tag: "Koşul Cümlesi Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'If' koşul cümleciğinde gelecek zaman ('will continue') kullanılmaz; Geniş Zaman ('continues') gerekir."
+        },
+        {
+          en: "If the noise from the highway continues tomorrow, will you get the hotel receptionist to change our room?",
+          pron: "if dı noyz fram dı HAYvey kınTİnyuuz tıMArou, vil yuu get dı houTEL rıSEPşınıst tuu çeync aur ruum",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "If the noise from the highway continues tomorrow, will you gets the hotel receptionist to change our room?",
+          pron: "if dı noyz fram dı HAYvey kınTİnyuuz tıMArou, vil yuu gets dı houTEL rıSEPşınıst tuu çeync aur ruum",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiili ve 'you' öznesiyle 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'If' 1. tip koşul sorusunda gelecekte bir görevliden ricada bulunulup bulunulmayacağını sorarken 'will + özne + get + kişi (the hotel receptionist) + to + yalın fiil (to change)?' kalıbı kullanılır.",
+      expEN: "Use 'will + subject + get + person (the hotel receptionist) + to + base verb (to change)?' in a first conditional question.",
+      expUA: "Вживайте 'will + підмет + get + особа (the hotel receptionist) + to + початкове дієслово (to change)?' у питальному умовному реченні."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Tamirhane erken kapandığı için dün tamirciye yedek lastiği kontrol ettirmedik (kontrol etmesini sağlamadık).",
+      ua: "Учо́ра ми не попроси́ли меха́ніка переві́рити запа́сне колесо́, тому́ що автомайсте́рня зачини́лася ра́но.",
+      uaPron: "uÇOra mı ne poproSIlı meHAnika pereVİrıtı zaPASne koleSO, toMU şço avtomaySTERnya zaçıNIlasya RAno",
+      correctIndex: 0,
+      options: [
+        {
+          en: "We didn't get the mechanic to check the spare tire yesterday because the garage closed early.",
+          pron: "vii Dİdınt get dı mıKEnik tuu çek dı speer TAYır YEStırdey biKOZ dı gıRAAJ klouzd ÖRli",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We didn't get the mechanic check the spare tire yesterday because the garage closed early.",
+          pron: "vii Dİdınt get dı mıKEnik çek dı speer TAYır YEStırdey biKOZ dı gıRAAJ klouzd ÖRli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "We didn't get the mechanic checking the spare tire yesterday because the garage closed early.",
+          pron: "vii Dİdınt get dı mıKEnik ÇEking dı speer TAYır YEStırdey biKOZ dı gıRAAJ klouzd ÖRli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "We didn't got the mechanic to check the spare tire yesterday because the garage closed early.",
+          pron: "vii Dİdınt gat dı mıKEnik tuu çek dı speer TAYır YEStırdey biKOZ dı gıRAAJ klouzd ÖRli",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "We didn't get the mechanic checked the spare tire yesterday because the garage closed early.",
+          pron: "vii Dİdınt get dı mıKEnik çekt dı speer TAYır YEStırdey biKOZ dı gıRAAJ klouzd ÖRli",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte zaman yetersizliği nedeniyle bir uzmana iş yaptırılamadığını ifade ederken 'didn't get + kişi (the mechanic) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (the mechanic) + to + base verb (to check)' with 'because' when a repair visit couldn't happen.",
+      expUA: "Вживайте 'didn't get + особа (the mechanic) + to + початкове дієслово (to check)' зі сполучником 'because', коли не вдалося встигнути на перевірку."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'must get' Zorunluluk Kipi ve 'so that' Amaç Bağlacı (must get + Kişi + to V1)",
+      tr: "Dağ gezisi sırasında güvende kalması için küçük erkek kardeşinin şemsiyesini ve el fenerini sırt çantasına koymasını sağlamalısın (ikna etmelisin).",
+      ua: "Ти пови́нен перекона́ти моло́дшого бра́та покла́сти парасо́льку та ліхта́рик до рюкзака́, щоб він був у безпе́ці під час гірсько́ї по́дорожі.",
+      uaPron: "tı poVInen perekoNAtı moLODşoho BRAta poKLAstı paraSOLku ta lihTArık do ryukzaKA, şçob vin buv u bezPEtsi pid ças hirSKOyi POdoroji",
+      correctIndex: 4,
+      options: [
+        {
+          en: "You must get your younger brother pack his umbrella and flashlight in his backpack so that he stays safe during the mountain trip.",
+          pron: "yuu mast get yoor YANGır BRAdır pek hiz amBRElı end FLEŞlayt in hiz BEKpek sou det hii steyz seyf DYUUring dı MAUNtın trip",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'must get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to pack')."
+        },
+        {
+          en: "You must get your younger brother packing his umbrella and flashlight in his backpack so that he stays safe during the mountain trip.",
+          pron: "yuu mast get yoor YANGır BRAdır PEking hiz amBRElı end FLEŞlayt in hiz BEKpek sou det hii steyz seyf DYUUring dı MAUNtın trip",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to pack') gerekir."
+        },
+        {
+          en: "You must to get your younger brother to pack his umbrella and flashlight in his backpack so that he stays safe during the mountain trip.",
+          pron: "yuu mast tuu get yoor YANGır BRAdır tuu pek hiz amBRElı end FLEŞlayt in hiz BEKpek sou det hii steyz seyf DYUUring dı MAUNtın trip",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'must' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "You must get your younger brother packed his umbrella and flashlight in his backpack so that he stays safe during the mountain trip.",
+          pron: "yuu mast get yoor YANGır BRAdır pekt hiz amBRElı end FLEŞlayt in hiz BEKpek sou det hii steyz seyf DYUUring dı MAUNtın trip",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('packed') olmaz, 'to + yalın fiil' ('to pack') kullanılır."
+        },
+        {
+          en: "You must get your younger brother to pack his umbrella and flashlight in his backpack so that he stays safe during the mountain trip.",
+          pron: "yuu mast get yoor YANGır BRAdır tuu pek hiz amBRElı end FLEŞlayt in hiz BEKpek sou det hii steyz seyf DYUUring dı MAUNtın trip",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla gezi güvenliği için birini ikna etme zorunluluğunu anlatırken 'must get + kişi (your younger brother) + to + yalın fiil (to pack)' kalıbı kullanılır.",
+      expEN: "Use 'must get + person (your younger brother) + to + base verb (to pack)' with 'so that' to stress safety preparation.",
+      expUA: "Вживайте 'must get + особа (your younger brother) + to + початкове дієслово (to pack)' зі сполучником 'so that', щоб наголосити на безпеці в поході."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Present Perfect ve 'since' Zaman Bağlacı (has got + Kişi + to V1)",
+      tr: "Yeni koşu pistinde antrenman yapmaya başladığımızdan beri fitness antrenörümüz takımdaki her koşucunun enerjisini ve hızını artırmasını sağladı (ikna etti).",
+      ua: "Наш фі́тнес-тре́нер спонука́в ко́жного бігуна́ в кома́нді покра́щити свою́ ене́ргію та шви́дкість з того́ ча́су, як ми почали́ тренува́тися на нові́й бігові́й дорі́жці.",
+      uaPron: "naş FİTnes-TREner sponuKAV KOJnoho bihuNA v koMANdi poKRAşçıtı svoYU eNERhiyu ta ŞVIDkist z TOho ÇAsu, yak mı počaLI trenuVAtısya na noVİY bihoVİY doRİJtsi",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our fitness coach has got every runner on the team improve their energy and speed since we started training on the new running track.",
+          pron: "aur FİTnıs kouç hez gat EVri RAnır on dı tiim imPRUUV deer ENırci end spiid sins vii STAARtıd TREYning on dı nyuu RAning trek",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'has got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to improve')."
+        },
+        {
+          en: "Our fitness coach has got every runner on the team improving their energy and speed since we started training on the new running track.",
+          pron: "aur FİTnıs kouç hez gat EVri RAnır on dı tiim imPRUUVing deer ENırci end spiid sins vii STAARtıd TREYning on dı nyuu RAning trek",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to improve') gerekir."
+        },
+        {
+          en: "Our fitness coach has got every runner on the team to improve their energy and speed since we started training on the new running track.",
+          pron: "aur FİTnıs kouç hez gat EVri RAnır on dı tiim tuu imPRUUV deer ENırci end spiid sins vii STAARtıd TREYning on dı nyuu RAning trek",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our fitness coach have got every runner on the team to improve their energy and speed since we started training on the new running track.",
+          pron: "aur FİTnıs kouç hev gat EVri RAnır on dı tiim tuu imPRUUV deer ENırci end spiid sins vii STAARtıd TREYning on dı nyuu RAning trek",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our fitness coach' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our fitness coach has got every runner on the team improved their energy and speed since we started training on the new running track.",
+          pron: "aur FİTnıs kouç hez gat EVri RAnır on dı tiim imPRUUVD deer ENırci end spiid sins vii STAARtıd TREYning on dı nyuu RAning trek",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('improved') olmaz, 'to + yalın fiil' ('to improve') kullanılır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla geçmişten bugüne elde edilen sportif gelişimi anlatırken Present Perfect yapısıyla 'has got + kişi (every runner on the team) + to + yalın fiil (to improve)' kalıbı kullanılır.",
+      expEN: "Use 'has got + person (every runner on the team) + to + base verb (to improve)' with 'since' to highlight athletic progress.",
+      expUA: "Вживайте 'has got + особа (every runner on the team) + to + початкове дієслово (to improve)' зі сполучником 'since', щоб підкреслити прогрес команди."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 10 (46 - 50 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'should get' Tavsiye Kipi ve 'before' Zaman Bağlacı (should get + Kişi + to V1)",
+      tr: "Kış fırtınaları gelmeden önce yerel bir marangoza kırık ahşap bahçe çitini onartmalıyız (onarmasını sağlamalıyız).",
+      ua: "Нам ва́рто попроси́ти місце́вого те́слю полаго́дити злама́ний дерев'я́ний садо́вий паркан пе́ред тим, як при́йдуть зимо́ві шторми́.",
+      uaPron: "nam VARto poproSItı misTSEvoho TESlyu polaHOdıtı zlaMAnıy derev'YAnıy saDOvıy parKAN PEred tım, yak PRIYdut zıMOvi ştorMI",
+      correctIndex: 0,
+      options: [
+        {
+          en: "We should get a local carpenter to repair the broken wooden garden fence before winter storms arrive.",
+          pron: "vii şud get ı LOUkıl KAARpıntır tuu rıPEER dı BROUkın VUdın GAARdın fens biFOOR VİNtır stoormz ıRAYV",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We should get a local carpenter repair the broken wooden garden fence before winter storms arrive.",
+          pron: "vii şud get ı LOUkıl KAARpıntır rıPEER dı BROUkın VUdın GAARdın fens biFOOR VİNtır stoormz ıRAYV",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to repair')."
+        },
+        {
+          en: "We should get a local carpenter repairing the broken wooden garden fence before winter storms arrive.",
+          pron: "vii şud get ı LOUkıl KAARpıntır rıPEEring dı BROUkın VUdın GAARdın fens biFOOR VİNtır stoormz ıRAYV",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to repair') gerekir."
+        },
+        {
+          en: "We should to get a local carpenter to repair the broken wooden garden fence before winter storms arrive.",
+          pron: "vii şud tuu get ı LOUkıl KAARpıntır tuu rıPEER dı BROUkın VUdın GAARdın fens biFOOR VİNtır stoormz ıRAYV",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'should' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "We should get a local carpenter repaired the broken wooden garden fence before winter storms arrive.",
+          pron: "vii şud get ı LOUkıl KAARpıntır rıPEERD dı BROUkın VUdın GAARdın fens biFOOR VİNtır stoormz ıRAYV",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('repaired') olmaz, 'to + yalın fiil' ('to repair') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla mevsim koşulları kötüleşmeden önce bir ustadan destek almayı önerirken 'should get + kişi (a local carpenter) + to + yalın fiil (to repair)' kalıbı kullanılır.",
+      expEN: "Use 'should get + person (a local carpenter) + to + base verb (to repair)' with 'before' to recommend timely home maintenance.",
+      expUA: "Вживайте 'should get + особа (a local carpenter) + to + початкове дієслово (to repair)' зі сполучником 'before', щоб порадити вчасно полагодити паркан."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why did' Geçmiş Zaman Sorusu ve 'after' Bağlacı (Why did + Özne + get + Kişi + to V1)",
+      tr: "Elektrikler kesildikten sonra müze küratörü neden güvenlik görevlilerine ana sergi salonunu erken kapattırdı (kapatmalarını sağladı)?",
+      ua: "Чому́ кура́тор музе́ю попроси́в охоро́нців ра́ніше зачини́ти головну́ виставко́ву за́лу пі́сля того́, як ви́мкнули електри́ку?",
+      uaPron: "çoMU kuRAtor muZEyu poproSIV ohoRONtsiv raNİşe zaçıNItı holovNU vıstavKOvu ZAlu PİSlya TOho, yak VIMknulı elekTRIku",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Why did the museum curator get the security guards close the main exhibition hall early after the power went out?",
+          pron: "vay did dı myuuZİİım KYUUreytır get dı sıKYUUrıti gaardz klouz dı meyn eksıBİşın hool ÖRli EFtır dı PAUır vent aut",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to close')."
+        },
+        {
+          en: "Why did the museum curator got the security guards to close the main exhibition hall early after the power went out?",
+          pron: "vay did dı myuuZİİım KYUUreytır gat dı sıKYUUrıti gaardz tuu klouz dı meyn eksıBİşın hool ÖRli EFtır dı PAUır vent aut",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Why did the museum curator get the security guards to close the main exhibition hall early after the power went out?",
+          pron: "vay did dı myuuZİİım KYUUreytır get dı sıKYUUrıti gaardz tuu klouz dı meyn eksıBİşın hool ÖRli EFtır dı PAUır vent aut",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why did the museum curator get the security guards closing the main exhibition hall early after the power went out?",
+          pron: "vay did dı myuuZİİım KYUUreytır get dı sıKYUUrıti gaardz KLOUzing dı meyn eksıBİşın hool ÖRli EFtır dı PAUır vent aut",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to close') gerekir."
+        },
+        {
+          en: "Why was the museum curator get the security guards to close the main exhibition hall early after the power went out?",
+          pron: "vay vaz dı myuuZİİım KYUUreytır get dı sıKYUUrıti gaardz tuu klouz dı meyn eksıBİşın hool ÖRli EFtır dı PAUır vent aut",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'was' değil, 'did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla geçmişte alınan bir güvenlik kararının nedenini sorarken 'Why did + özne + get + kişi (the security guards) + to + yalın fiil (to close)?' kalıbı kullanılır.",
+      expEN: "Use 'Why did + subject + get + person (the security guards) + to + base verb (to close)?' with 'after' to ask about a past safety measure.",
+      expUA: "Вживайте 'Why did + підмет + get + особа (the security guards) + to + початкове дієслово (to close)?' зі сполучником 'after', щоб запитати про причину закриття зали."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman İkna ve 'while' Zaman Bağlacı (is getting + Kişi + to V1)",
+      tr: "Komşular bahçe toprağını hazırlarken mahalle liderimiz şu anda genç gönüllüleri parkın etrafına yeni ağaçlar dikmeye ikna ediyor (dikmelerini sağlıyor).",
+      ua: "Лідер на́шої грома́ди за́раз залуча́є молоди́х волонте́рів саджа́ти нові́ дере́ва навко́ло па́рку, по́ки сусі́ди готу́ють садо́вий ґрунт.",
+      uaPron: "Lİder NAşoyi hroMAdı ZAraz zaluÇAye moloDIH volonTEriv sadJAtı noVİ deREva navKOlo PARku, POkı suSİdı hoTUyut saDOvıy hrunt",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our community leader is getting young volunteers plant new trees around the park while neighbors prepare the garden soil.",
+          pron: "aur kıMYUUnıti Lİİdır iz GEting yang vaalınTİİRZ plent nyuu triiz ıRAUND dı paark vayl NEYbırz prıPEER dı GAARdın soyl",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to plant')."
+        },
+        {
+          en: "Our community leader is getting young volunteers planting new trees around the park while neighbors prepare the garden soil.",
+          pron: "aur kıMYUUnıti Lİİdır iz GEting yang vaalınTİİRZ PLENting nyuu triiz ıRAUND dı paark vayl NEYbırz prıPEER dı GAARdın soyl",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; 'to + yalın fiil' ('to plant') gerekir."
+        },
+        {
+          en: "Our community leader getting young volunteers to plant new trees around the park while neighbors prepare the garden soil.",
+          pron: "aur kıMYUUnıti Lİİdır GEting yang vaalınTİİRZ tuu plent nyuu triiz ıRAUND dı paark vayl NEYbırz prıPEER dı GAARdın soyl",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('Our community leader') ile 'getting' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "Our community leader is getting young volunteers planted new trees around the park while neighbors prepare the garden soil.",
+          pron: "aur kıMYUUnıti Lİİdır iz GEting yang vaalınTİİRZ PLENtıd nyuu triiz ıRAUND dı paark vayl NEYbırz prıPEER dı GAARdın soyl",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('planted') olmaz, 'to + yalın fiil' ('to plant') kullanılır."
+        },
+        {
+          en: "Our community leader is getting young volunteers to plant new trees around the park while neighbors prepare the garden soil.",
+          pron: "aur kıMYUUnıti Lİİdır iz GEting yang vaalınTİİRZ tuu plent nyuu triiz ıRAUND dı paark vayl NEYbırz prıPEER dı GAARdın soyl",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla şu anda yürütülen bir çevre etkinliğine gönüllülerin katılımını anlatırken Şimdiki Zamanda 'is getting + kişi (young volunteers) + to + yalın fiil (to plant)' kalıbı kullanılır.",
+      expEN: "Use 'is getting + person (young volunteers) + to + base verb (to plant)' with 'while' to describe active community teamwork.",
+      expUA: "Вживайте 'is getting + особа (young volunteers) + to + початкове дієслово (to plant)' зі сполучником 'while' для опису спільної роботи в парку."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Acil bir hastane onarımı üzerinde çalıştığı için dün meşgul tesisatçıyı sızdıran mutfak borusunu tamir etmeye ikna edemedik (tamir etmesini sağlayamadık).",
+      ua: "Учо́ра нам не вдало́ся вмо́вити за́йнятого санте́хніка полаго́дити протіка́ючу ку́хонну трубу́, бо він працюва́в над терміно́вим ремо́нтом у ліка́рні.",
+      uaPron: "uÇOra nam ne vdaLOsya vMOvıtı ZAYnyatoho sanTEHnika polaHOdıtı protiKAyuçu KUhonnu truBU, bo vin pratsyuVAV nad termiNOvım reMONtom u liKARni",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We didn't get the busy plumber fix the leaking kitchen pipe yesterday because he was working on an urgent hospital repair.",
+          pron: "vii Dİdınt get dı Bİzi PLAmır fiks dı Lİİking Kİçın payp YEStırdey biKOZ hii vaz VÖRking on en ÖRcınt HASpıtıl rıPEER",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to fix')."
+        },
+        {
+          en: "We didn't get the busy plumber to fix the leaking kitchen pipe yesterday because he was working on an urgent hospital repair.",
+          pron: "vii Dİdınt get dı Bİzi PLAmır tuu fiks dı Lİİking Kİçın payp YEStırdey biKOZ hii vaz VÖRking on en ÖRcınt HASpıtıl rıPEER",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We didn't get the busy plumber fixing the leaking kitchen pipe yesterday because he was working on an urgent hospital repair.",
+          pron: "vii Dİdınt get dı Bİzi PLAmır FİKsing dı Lİİking Kİçın payp YEStırdey biKOZ hii vaz VÖRking on en ÖRcınt HASpıtıl rıPEER",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to fix') gerekir."
+        },
+        {
+          en: "We didn't got the busy plumber to fix the leaking kitchen pipe yesterday because he was working on an urgent hospital repair.",
+          pron: "vii Dİdınt gat dı Bİzi PLAmır tuu fiks dı Lİİking Kİçın payp YEStırdey biKOZ hii vaz VÖRking on en ÖRcınt HASpıtıl rıPEER",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "We didn't get the busy plumber fixed the leaking kitchen pipe yesterday because he was working on an urgent hospital repair.",
+          pron: "vii Dİdınt get dı Bİzi PLAmır fikst dı Lİİking Kİçın payp YEStırdey biKOZ hii vaz VÖRking on en ÖRcınt HASpıtıl rıPEER",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('fixed') olmaz, 'to + yalın fiil' ('to fix') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte ustayı çağırmayı başaramadığımızı anlatırken 'didn't get + kişi (the busy plumber) + to + yalın fiil (to fix)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (the busy plumber) + to + base verb (to fix)' with 'because' when a technician was unavailable.",
+      expUA: "Вживайте 'didn't get + особа (the busy plumber) + to + початкове дієслово (to fix)' зі сполучником 'because', коли майстер був зайнятий терміновим викликом."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Gelecek Zaman ve 'as soon as' Zaman Bağlacı (will get + Kişi + to V1)",
+      tr: "Körfez üzerindeki sabah sisi dağılır dağılmaz liman başkanı feribot kaptanının ilk seferi başlatmasını sağlayacak (ikna edecek).",
+      ua: "Щойно ра́нковий тума́н над зато́кою розсі́ється, капіта́н по́рту дасть вказівку капіта́нові поро́ма розпоча́ти пе́рший рейс.",
+      uaPron: "ŞÇOYno RANkovıy tuMAN nad zaTOkoyu rozSİyetsya, kapiTAN PORtu dast vkaziVKU kapiTAnovi poROma rozpoÇAtı PERşıy reys",
+      correctIndex: 3,
+      options: [
+        {
+          en: "As soon as the morning fog clears over the bay, the harbor master will get the ferry captain start the first crossing.",
+          pron: "ez suun ez dı MOORning fag kliırz OUvır dı bey, dı HAARbır MEStır vil get dı FEri KEptın staart dı först KROOsing",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to start')."
+        },
+        {
+          en: "As soon as the morning fog clears over the bay, the harbor master will get the ferry captain starting the first crossing.",
+          pron: "ez suun ez dı MOORning fag kliırz OUvır dı bey, dı HAARbır MEStır vil get dı FEri KEptın STAARting dı först KROOsing",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to start') gerekir."
+        },
+        {
+          en: "As soon as the morning fog will clear over the bay, the harbor master will get the ferry captain to start the first crossing.",
+          pron: "ez suun ez dı MOORning fag vil kliır OUvır dı bey, dı HAARbır MEStır vil get dı FEri KEptın tuu staart dı först KROOsing",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'As soon as' zaman bağlacından sonra gelecek zaman ('will clear') kullanılmaz; Geniş Zaman ('clears') gerekir."
+        },
+        {
+          en: "As soon as the morning fog clears over the bay, the harbor master will get the ferry captain to start the first crossing.",
+          pron: "ez suun ez dı MOORning fag kliırz OUvır dı bey, dı HAARbır MEStır vil get dı FEri KEptın tuu staart dı först KROOsing",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "As soon as the morning fog clears over the bay, the harbor master will gets the ferry captain to start the first crossing.",
+          pron: "ez suun ez dı MOORning fag kliırz OUvır dı bey, dı HAARbır MEStır vil gets dı FEri KEptın tuu staart dı först KROOsing",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'As soon as' (dağılır dağılmaz) zaman bağlacıyla görüş mesafesi düzeldiğinde seferin başlatılmasını anlatırken 'will get + kişi (the ferry captain) + to + yalın fiil (to start)' kalıbı kullanılır.",
+      expEN: "Use 'will get + person (the ferry captain) + to + base verb (to start)' with 'As soon as' to coordinate a ferry departure.",
+      expUA: "Вживайте 'will get + особа (the ferry captain) + to + початкове дієслово (to start)' зі сполучником 'As soon as', щоб узгодити відправлення порома."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 11 (51 - 55 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'used to get' Geçmiş Alışkanlık ve 'before' Zaman Bağlacı (used to get + Kişi + to V1)",
+      tr: "Uzun bir yolculuğa çıkmadan önce büyükbabam her zaman yerel bir tamirciye arabanın frenlerini ve lastiklerini kontrol ettirirdi (kontrol etmesini sağlardı).",
+      ua: "Пе́ред тим, як вируша́ти в далеку́ пої́здку, мій діду́сь завжди́ проси́в місце́вого меха́ніка переві́рити га́льма та ши́ни маши́ни.",
+      uaPron: "PEred tım, yak vıruŞAtı v daLEku poYİZDku, miy diDUS zavjDI proSIV misTSEvoho meHAnika pereVİrıtı HALma ta ŞInı maŞInı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Before going on a long trip, my grandfather always used to get a local mechanic check the car's brakes and tires.",
+          pron: "biFOOR GOUing on ı long trip, may GRENDfaadır OOLveyz yuust tuu get ı LOUkıl mıKEnik çek dı kaarz breyks end TAYırz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "Before going on a long trip, my grandfather always used to get a local mechanic checking the car's brakes and tires.",
+          pron: "biFOOR GOUing on ı long trip, may GRENDfaadır OOLveyz yuust tuu get ı LOUkıl mıKEnik ÇEking dı kaarz breyks end TAYırz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "Before going on a long trip, my grandfather always used to get a local mechanic to check the car's brakes and tires.",
+          pron: "biFOOR GOUing on ı long trip, may GRENDfaadır OOLveyz yuust tuu get ı LOUkıl mıKEnik tuu çek dı kaarz breyks end TAYırz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Before going on a long trip, my grandfather always used get a local mechanic to check the car's brakes and tires.",
+          pron: "biFOOR GOUing on ı long trip, may GRENDfaadır OOLveyz yuust get ı LOUkıl mıKEnik tuu çek dı kaarz breyks end TAYırz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş alışkanlık bildiren 'used to' yapısında 'used' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Before going on a long trip, my grandfather always used to get a local mechanic checked the car's brakes and tires.",
+          pron: "biFOOR GOUing on ı long trip, may GRENDfaadır OOLveyz yuust tuu get ı LOUkıl mıKEnik çekt dı kaarz breyks end TAYırz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla geçmişteki düzenli bir tedbir alışkanlığını anlatırken 'used to get + kişi (a local mechanic) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'used to get + person (a local mechanic) + to + base verb (to check)' with 'Before' to describe a past travel safety habit.",
+      expUA: "Вживайте 'used to get + особа (a local mechanic) + to + початкове дієслово (to check)' зі сполучником 'Before', щоб описати минулу звичку перевіряти авто."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Can you get' Rica Sorusu ve 'before' Zaman Bağlacı (Can + Özne + get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren misafirler gelmeden önce otel görevlilerine konferans salonundaki mikrofonları test ettirebilir misin (test etmelerini sağlayabilir misin)?",
+      ua: "Чи мо́жеш ти попроси́ти працівникі́в готе́лю переві́рити мікрофо́ни в конфере́нц-за́лі пе́ред тим, як за́втра вра́нці прибу́дуть го́сті?",
+      uaPron: "çı MOjeş tı poproSItı pratsivnıKIV hoTElyu pereVİrıtı mikroFOnı v konfeRENTS-ZAli PEred tım, yak ZAVtra VRANtsi prıBUdut HOSti",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Can you get the hotel staff test the microphones in the conference hall before the guests arrive tomorrow morning?",
+          pron: "ken yuu get dı houTEL stef test dı MAYkrıfounz in dı KANfırıns hool biFOOR dı gests ıRAYV tıMArou MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to test')."
+        },
+        {
+          en: "Can you get the hotel staff testing the microphones in the conference hall before the guests arrive tomorrow morning?",
+          pron: "ken yuu get dı houTEL stef TESting dı MAYkrıfounz in dı KANfırıns hool biFOOR dı gests ıRAYV tıMArou MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to test') gerekir."
+        },
+        {
+          en: "Can you to get the hotel staff to test the microphones in the conference hall before the guests arrive tomorrow morning?",
+          pron: "ken yuu tuu get dı houTEL stef tuu test dı MAYkrıfounz in dı KANfırıns hool biFOOR dı gests ıRAYV tıMArou MOORning",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Can' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "Can you get the hotel staff tested the microphones in the conference hall before the guests arrive tomorrow morning?",
+          pron: "ken yuu get dı houTEL stef TEStıd dı MAYkrıfounz in dı KANfırıns hool biFOOR dı gests ıRAYV tıMArou MOORning",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' kalıbından sonra gelen ikinci fiil geçmiş zaman ('tested') olmaz, 'to + yalın fiil' ('to test') kullanılır."
+        },
+        {
+          en: "Can you get the hotel staff to test the microphones in the conference hall before the guests arrive tomorrow morning?",
+          pron: "ken yuu get dı houTEL stef tuu test dı MAYkrıfounz in dı KANfırıns hool biFOOR dı gests ıRAYV tıMArou MOORning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla etkinlik öncesi teknik hazırlık yapılmasını rica ederken 'Can + özne + get + kişi/ekip (the hotel staff) + to + yalın fiil (to test)?' kalıbı kullanılır.",
+      expEN: "Use 'Can + subject + get + group (the hotel staff) + to + base verb (to test)?' with 'before' to request pre-event equipment testing.",
+      expUA: "Вживайте 'Can + підмет + get + група (the hotel staff) + to + початкове дієслово (to test)?' зі сполучником 'before', щоб попросити перевірити мікрофони."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 2. Tip Koşul ve 'would get' Yapısı (If + Past Simple, would get + Kişi + to V1)",
+      tr: "Yarın mahalle parkında daha fazla gönüllümüz olsaydı, topluluk liderimiz onları tüm yürüyüş yollarını süpürmeye ikna ederdi (süpürmelerini sağlardı).",
+      ua: "Якби́ за́втра в райо́нному па́рку бу́ло бі́льше волонте́рів, лі́дер на́шої грома́ди залучи́в би їх підмести́ всі пішохі́дні дорі́жки.",
+      uaPron: "yakBI ZAVtra v raYONnomu PARku BUlo BİLşe volonTEriv, Lİder NAşoyi hroMAdı zaluÇIV bı yih pidmesTI vsi pişoHİDni doRİJkı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "If we had more volunteers at the neighborhood park tomorrow, our community leader would get them to sweep all the walking paths.",
+          pron: "if vii hed moor vaalınTİİRZ et dı NEYbırhud paark tıMArou, aur kıMYUUnıti Lİİdır vud get dem tuu sviip ool dı VOOking peθs",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "If we had more volunteers at the neighborhood park tomorrow, our community leader would get them sweep all the walking paths.",
+          pron: "if vii hed moor vaalınTİİRZ et dı NEYbırhud paark tıMArou, aur kıMYUUnıti Lİİdır vud get dem sviip ool dı VOOking peθs",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to sweep')."
+        },
+        {
+          en: "If we had more volunteers at the neighborhood park tomorrow, our community leader would get them sweeping all the walking paths.",
+          pron: "if vii hed moor vaalınTİİRZ et dı NEYbırhud paark tıMArou, aur kıMYUUnıti Lİİdır vud get dem SVİİping ool dı VOOking peθs",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to sweep') gerekir."
+        },
+        {
+          en: "If we had more volunteers at the neighborhood park tomorrow, our community leader would get they to sweep all the walking paths.",
+          pron: "if vii hed moor vaalınTİİRZ et dı NEYbırhud paark tıMArou, aur kıMYUUnıti Lİİdır vud get dey tuu sviip ool dı VOOking peθs",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' fiilinden sonra özne zamiri ('they') değil, nesne zamiri ('them') kullanılmalıdır."
+        },
+        {
+          en: "If we had more volunteers at the neighborhood park tomorrow, our community leader would get them swept all the walking paths.",
+          pron: "if vii hed moor vaalınTİİRZ et dı NEYbırhud paark tıMArou, aur kıMYUUnıti Lİİdır vud get dem svept ool dı VOOking peθs",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('swept') olmaz, 'to + yalın fiil' ('to sweep') kullanılır."
+        }
+      ],
+      expTR: "'If' 2. tip koşul cümlesiyle varsayımsal bir durumda gönüllülerin organize edileceğini anlatırken 'would get + nesne zamiri (them) + to + yalın fiil (to sweep)' kalıbı kullanılır.",
+      expEN: "Use 'would get + object pronoun (them) + to + base verb (to sweep)' in a second conditional to describe hypothetical park cleanup.",
+      expUA: "Вживайте 'would get + об'єктний займенник (them) + to + початкове дієслово (to sweep)' в умовному реченні другого типу для уявного прибирання парку."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Although' Zıtlık Bağlacı ve Geçmiş Zaman İkna Etme (got + Kişi + to V1)",
+      tr: "Yolcuların çoğu havaalanında zaten yorgun olmasına rağmen, tur rehberimiz herkesi gecikme sırasında bavullarını tek bir yerde toplamaya ikna etti (toplamalarını sağladı).",
+      ua: "Хоча́ більшість пасажи́рів уже́ втоми́лася в аеропо́рту, наш гід умо́вив усіх зібра́ти свої́ валі́зи в одному́ мі́сці під час затри́мки.",
+      uaPron: "hoÇA BİLşist pasaJIriv uJE vtoMIlasya v aeroporTU, naş hid uMOvıv uSİH zibRAtı svoYİ vaLİzı v odNOmu MİStsi pid ças zatRIMkı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Although most passengers were already tired at the airport, our tour guide got everyone gather their suitcases in one spot during the delay.",
+          pron: "oolDOU moust PEsıncırz vör oolREdi TAYırd et di EERpoort, aur tuur gayd gat EVrivan GEdır deer SUUTkeysız in van spat DYUUring dı dıLEY",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to gather')."
+        },
+        {
+          en: "Although most passengers were already tired at the airport, our tour guide got everyone gathering their suitcases in one spot during the delay.",
+          pron: "oolDOU moust PEsıncırz vör oolREdi TAYırd et di EERpoort, aur tuur gayd gat EVrivan GEdıring deer SUUTkeysız in van spat DYUUring dı dıLEY",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to gather') gerekir."
+        },
+        {
+          en: "Although most passengers were already tired at the airport, our tour guide getted everyone to gather their suitcases in one spot during the delay.",
+          pron: "oolDOU moust PEsıncırz vör oolREdi TAYırd et di EERpoort, aur tuur gayd GEtıd EVrivan tuu GEdır deer SUUTkeysız in van spat DYUUring dı dıLEY",
+          tag: "Düzensiz Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' düzensiz bir fiildir; geçmiş zaman hâli '-ed' almaz, 'got' olarak çekimlenir."
+        },
+        {
+          en: "Although most passengers were already tired at the airport, our tour guide got everyone to gather their suitcases in one spot during the delay.",
+          pron: "oolDOU moust PEsıncırz vör oolREdi TAYırd et di EERpoort, aur tuur gayd gat EVrivan tuu GEdır deer SUUTkeysız in van spat DYUUring dı dıLEY",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Although most passengers were already tired at the airport, our tour guide got everyone gathered their suitcases in one spot during the delay.",
+          pron: "oolDOU moust PEsıncırz vör oolREdi TAYırd et di EERpoort, aur tuur gayd gat EVrivan GEdırd deer SUUTkeysız in van spat DYUUring dı dıLEY",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('gathered') olmaz, 'to + yalın fiil' ('to gather') kullanılır."
+        }
+      ],
+      expTR: "'Although' (-e rağmen) zıtlık bağlacıyla geçmişte zor bir durumda grubun iş birliği yapmasını sağladığımızı anlatırken 'got + kişi (everyone) + to + yalın fiil (to gather)' kalıbı kullanılır.",
+      expEN: "Use 'got + person (everyone) + to + base verb (to gather)' with 'Although' to describe successful group coordination during a delay.",
+      expUA: "Вживайте 'got + особа (everyone) + to + початкове дієслово (to gather)' зі сполучником 'Although', щоб описати успішну координацію групи під час затримки."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'have never got' Olumsuz Present Perfect ve 'because' Bağlacı (have never got + Kişi + to V1)",
+      tr: "Ses sistemimiz güçlü ve net olduğu için tiyatro grubumuz izleyicileri hiçbir zaman arka koltuklardan şikâyet etmeye yöneltmedi (şikâyet etmelerine yol açmadı).",
+      ua: "На́ша театра́льна гру́па ніко́ли не дава́ла глядача́м при́воду ска́ржитися на за́дні місця́, тому́ що на́ша звукова́ систе́ма поту́жна та чітка́.",
+      uaPron: "NAşa teatRALna HRUpa niKOlı ne daVAla hlyadaÇAM PRIvodu SKARjıtısya na ZADni misTSYA, toMU şço NAşa zvukoVA sısTEma poTUJna ta çitKA",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our theater group has never got the audience complain about the back seats because our sound system is powerful and clear.",
+          pron: "aur THİİıtır gruup hez NEvır gat di OOdııns kımPLEYN ıBAUT dı bek siits biKOZ aur saund SİStım iz PAUırfıl end kliır",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi/grup' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to complain')."
+        },
+        {
+          en: "Our theater group has never got the audience to complain about the back seats because our sound system is powerful and clear.",
+          pron: "aur THİİıtır gruup hez NEvır gat di OOdııns tuu kımPLEYN ıBAUT dı bek siits biKOZ aur saund SİStım iz PAUırfıl end kliır",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our theater group has never got the audience complaining about the back seats because our sound system is powerful and clear.",
+          pron: "aur THİİıtır gruup hez NEvır gat di OOdııns kımPLEYning ıBAUT dı bek siits biKOZ aur saund SİStım iz PAUırfıl end kliır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi/grup' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to complain') gerekir."
+        },
+        {
+          en: "Our theater group have never got the audience to complain about the back seats because our sound system is powerful and clear.",
+          pron: "aur THİİıtır gruup hev NEvır gat di OOdııns tuu kımPLEYN ıBAUT dı bek siits biKOZ aur saund SİStım iz PAUırfıl end kliır",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our theater group' tekil bir topluluk öznesi olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our theater group has never got the audience complained about the back seats because our sound system is powerful and clear.",
+          pron: "aur THİİıtır gruup hez NEvır gat di OOdııns kımPLEYND ıBAUT dı bek siits biKOZ aur saund SİStım iz PAUırfıl end kliır",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi/grup' kalıbından sonra gelen ikinci fiil geçmiş zaman ('complained') olmaz, 'to + yalın fiil' ('to complain') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla şimdiye dek izleyicilerin memnuniyetsizliğine yol açılmadığını anlatırken Present Perfect yapısıyla 'has never got + kişi/grup (the audience) + to + yalın fiil (to complain)' kalıbı kullanılır.",
+      expEN: "Use 'has never got + group (the audience) + to + base verb (to complain)' with 'because' to highlight consistent audience satisfaction.",
+      expUA: "Вживайте 'has never got + група (the audience) + to + початкове дієслово (to complain)' зі сполучником 'because', щоб підкреслити високу якість звуку в театрі."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 12 (56 - 60 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'had better get' Güçlü Tavsiye ve 'before' Bağlacı (had better get + Kişi + to V1)",
+      tr: "Yarın öğleden sonra şiddetli yağmur başlamadan önce yerel bir çatı ustasına sızdıran çatıyı onartman (onarmasını sağlaman) iyi olur.",
+      ua: "Тобі́ кра́ще попроси́ти місце́вого покріве́льника полаго́дити діря́вий дах пе́ред тим, як за́втра пообі́ді почне́ться си́льний дощ.",
+      uaPron: "toBİ KRAşçe poproSItı misTSEvoho pokriVELnıka polaHOdıtı diRYAvıy dah PEred tım, yak ZAVtra pooBİdi počNETsya SILnıy doşç",
+      correctIndex: 3,
+      options: [
+        {
+          en: "You had better get a local roofer repair the leaking roof before heavy rain starts tomorrow afternoon.",
+          pron: "yuu hed BEtır get ı LOUkıl RUUfır rıPEER dı Lİİking ruuf biFOOR HEvi reyn staarts tıMArou eftırNUUN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to repair')."
+        },
+        {
+          en: "You had better get a local roofer repairing the leaking roof before heavy rain starts tomorrow afternoon.",
+          pron: "yuu hed BEtır get ı LOUkıl RUUfır rıPEEring dı Lİİking ruuf biFOOR HEvi reyn staarts tıMArou eftırNUUN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to repair') gerekir."
+        },
+        {
+          en: "You had better to get a local roofer to repair the leaking roof before heavy rain starts tomorrow afternoon.",
+          pron: "yuu hed BEtır tuu get ı LOUkıl RUUfır tuu rıPEER dı Lİİking ruuf biFOOR HEvi reyn staarts tıMArou eftırNUUN",
+          tag: "Kip Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had better' kalıbından sonra gelen 'get' fiilinin önüne 'to' mastar edatı getirilmez."
+        },
+        {
+          en: "You had better get a local roofer to repair the leaking roof before heavy rain starts tomorrow afternoon.",
+          pron: "yuu hed BEtır get ı LOUkıl RUUfır tuu rıPEER dı Lİİking ruuf biFOOR HEvi reyn staarts tıMArou eftırNUUN",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "You had better get a local roofer repaired the leaking roof before heavy rain starts tomorrow afternoon.",
+          pron: "yuu hed BEtır get ı LOUkıl RUUfır rıPEERD dı Lİİking ruuf biFOOR HEvi reyn staarts tıMArou eftırNUUN",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('repaired') olmaz, 'to + yalın fiil' ('to repair') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla kötü hava koşulları gelmeden önce bir ustaya acil tamirat yaptırmayı önerirken 'had better get + kişi (a local roofer) + to + yalın fiil (to repair)' kalıbı kullanılır.",
+      expEN: "Use 'had better get + person (a local roofer) + to + base verb (to repair)' with 'before' to strongly advise urgent roof maintenance.",
+      expUA: "Вживайте 'had better get + особа (a local roofer) + to + початкове дієслово (to repair)' зі сполучником 'before', щоб наполегливо порадити терміновий ремонт даху."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Yolcular biletlerini çevrimiçi olarak zaten yazdırdığı için istasyon görevlisi kimseyi bilet gişesinde sıraya girmeye yöneltmedi (ikna etmedi).",
+      ua: "Працівни́к ста́нції ніко́го не направля́в ста́ти в че́ргу до ка́си, тому́ що пасажи́ри вже роздрукува́ли свої́ квитки́ онла́йн.",
+      uaPron: "pratsivNIK STANtsiyi niKOho ne napravLYAV STAtı v ÇERhu do KAsı, toMU şço pasaJIrı vje rozdrukuVAlı svoYİ kvıtKI onLAYN",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The station worker didn't get anyone to queue at the ticket window because passengers had already printed their tickets online.",
+          pron: "dı STEYşın VÖRkır Dİdınt get Enivan tuu kyuu et dı Tİkıt VİNdou biKOZ PEsıncırz hed oolREdi PRİNtıd deer Tİkıts onLAYN",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The station worker didn't get anyone queue at the ticket window because passengers had already printed their tickets online.",
+          pron: "dı STEYşın VÖRkır Dİdınt get Enivan kyuu et dı Tİkıt VİNdou biKOZ PEsıncırz hed oolREdi PRİNtıd deer Tİkıts onLAYN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to queue')."
+        },
+        {
+          en: "The station worker didn't get anyone queuing at the ticket window because passengers had already printed their tickets online.",
+          pron: "dı STEYşın VÖRkır Dİdınt get Enivan KYUUing et dı Tİkıt VİNdou biKOZ PEsıncırz hed oolREdi PRİNtıd deer Tİkıts onLAYN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to queue') gerekir."
+        },
+        {
+          en: "The station worker didn't got anyone to queue at the ticket window because passengers had already printed their tickets online.",
+          pron: "dı STEYşın VÖRkır Dİdınt gat Enivan tuu kyuu et dı Tİkıt VİNdou biKOZ PEsıncırz hed oolREdi PRİNtıd deer Tİkıts onLAYN",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "The station worker didn't get anyone queued at the ticket window because passengers had already printed their tickets online.",
+          pron: "dı STEYşın VÖRkır Dİdınt get Enivan kyuud et dı Tİkıt VİNdou biKOZ PEsıncırz hed oolREdi PRİNtıd deer Tİkıts onLAYN",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('queued') olmaz, 'to + yalın fiil' ('to queue') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte kimsenin gereksiz yere kuyruğa girmesinin istenmediğini anlatırken 'didn't get + kişi (anyone) + to + yalın fiil (to queue)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (anyone) + to + base verb (to queue)' with 'because' to describe smooth digital ticketing.",
+      expUA: "Вживайте 'didn't get + особа (anyone) + to + початкове дієслово (to queue)' зі сполучником 'because' для опису зручного онлайн-обслуговування."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why does' Geniş Zaman Sorusu ve 'whenever' Bağlacı (Why does + Özne + get + Kişi + to V1)",
+      tr: "Yazar yeni bölümünü bitirdiğinde editör neden genç yazarları her zaman makalelerini yüksek sesle okumaya ikna ediyor (okumalarını sağlıyor)?",
+      ua: "Чому́ реда́ктор завжди́ спонука́є молоди́х а́вторів чита́ти свої́ статті́ вго́лос щора́зу, коли́ пи́сьменник закі́нчує но́вий ро́зділ?",
+      uaPron: "çoMU reDAKtor zavjDI sponuKAye moloDIH AVtoriv çıTAtı svoYİ statTİ VHOlos şçoRAzu, koLI PISmennık zaKİNçuye NOvıy ROZdil",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Why does the editor always get young writers read their articles aloud whenever the author finishes a new chapter?",
+          pron: "vay daz di Edıtır OOLveyz get yang RAYtırz riid deer AARtıkılz ıLAUD venEvır di OOθır Fİnışız ı nyuu ÇEPtır",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to read')."
+        },
+        {
+          en: "Why does the editor always get young writers reading their articles aloud whenever the author finishes a new chapter?",
+          pron: "vay daz di Edıtır OOLveyz get yang RAYtırz Rİİding deer AARtıkılz ıLAUD venEvır di OOθır Fİnışız ı nyuu ÇEPtır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to read') gerekir."
+        },
+        {
+          en: "Why does the editor always get young writers to read their articles aloud whenever the author finishes a new chapter?",
+          pron: "vay daz di Edıtır OOLveyz get yang RAYtırz tuu riid deer AARtıkılz ıLAUD venEvır di OOθır Fİnışız ı nyuu ÇEPtır",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why does the editor always gets young writers to read their articles aloud whenever the author finishes a new chapter?",
+          pron: "vay daz di Edıtır OOLveyz gets yang RAYtırz tuu riid deer AARtıkılz ıLAUD venEvır di OOθır Fİnışız ı nyuu ÇEPtır",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken 'get' fiili '-s' takısı almaz, yalın ('get') kalır."
+        },
+        {
+          en: "Why is the editor always get young writers to read their articles aloud whenever the author finishes a new chapter?",
+          pron: "vay iz di Edıtır OOLveyz get yang RAYtırz tuu riid deer AARtıkılz ıLAUD venEvır di OOθır Fİnışız ı nyuu ÇEPtır",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda fiil cümleleriyle soru sorarken 'is' değil, 'does' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla bir editörün yazarlara düzenli olarak uygulattığı yöntemin nedenini sorarken 'Why does + tekil özne + get + kişi (young writers) + to + yalın fiil (to read)?' kalıbı kullanılır.",
+      expEN: "Use 'Why does + singular subject + get + person (young writers) + to + base verb (to read)?' with 'whenever' to ask about an editing method.",
+      expUA: "Вживайте 'Why does + підмет в однині + get + особа (young writers) + to + початкове дієслово (to read)?' зі сполучником 'whenever', щоб запитати про метод редагування."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Gelecek Zaman ve 'after' Zaman Bağlacı (will get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren marangoz ahşap rafları takmayı bitirdikten sonra kütüphane müdürü asistanların yeni kitapları dizmesini sağlayacak (ikna edecek).",
+      ua: "Ме́неджер бібліоте́ки попро́сить асисте́нтів розста́вити нові́ книжки́ пі́сля того́, як за́втра вра́нці те́сля закі́нчить встановлювати дерев'я́ні поли́ці.",
+      uaPron: "MEnejer biblioTEkı popROsıt asısTENtiv rozSTAvıtı noVİ knıjKI PİSlya TOho, yak ZAVtra VRANtsi TESlya zaKİNçıt vstaNOVlyuvatı derev'YAni poLItsi",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The library manager will get assistants arrange the new books after the carpenter finishes installing the wooden shelves tomorrow morning.",
+          pron: "dı LAYbreri MEnıcır vil get ıSİStınts ıREYNC dı nyuu buks EFtır dı KAARpıntır Fİnışız inSTOOling dı VUdın şelvz tıMArou MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to arrange')."
+        },
+        {
+          en: "The library manager will get assistants arranging the new books after the carpenter finishes installing the wooden shelves tomorrow morning.",
+          pron: "dı LAYbreri MEnıcır vil get ıSİStınts ıREYNcıng dı nyuu buks EFtır dı KAARpıntır Fİnışız inSTOOling dı VUdın şelvz tıMArou MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to arrange') gerekir."
+        },
+        {
+          en: "The library manager will gets assistants to arrange the new books after the carpenter finishes installing the wooden shelves tomorrow morning.",
+          pron: "dı LAYbreri MEnıcır vil gets ıSİStınts tuu ıREYNC dı nyuu buks EFtır dı KAARpıntır Fİnışız inSTOOling dı VUdın şelvz tıMArou MOORning",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "The library manager will get assistants to arrange the new books after the carpenter will finish installing the wooden shelves tomorrow morning.",
+          pron: "dı LAYbreri MEnıcır vil get ıSİStınts tuu ıREYNC dı nyuu buks EFtır dı KAARpıntır vil Fİnış inSTOOling dı VUdın şelvz tıMArou MOORning",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'after' zaman bağlacından sonra gelecek zaman ('will finish') kullanılmaz; Geniş Zaman ('finishes') gerekir."
+        },
+        {
+          en: "The library manager will get assistants to arrange the new books after the carpenter finishes installing the wooden shelves tomorrow morning.",
+          pron: "dı LAYbreri MEnıcır vil get ıSİStınts tuu ıREYNC dı nyuu buks EFtır dı KAARpıntır Fİnışız inSTOOling dı VUdın şelvz tıMArou MOORning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla gelecekte bir iş tamamlandıktan sonra sıradaki adımın yaptırılmasını ifade ederken 'will get + kişi (assistants) + to + yalın fiil (to arrange)' kalıbı kullanılır.",
+      expEN: "Use 'will get + person (assistants) + to + base verb (to arrange)' with 'after' to coordinate sequential library tasks.",
+      expUA: "Вживайте 'will get + особа (assistants) + to + початкове дієслово (to arrange)' зі сполучником 'after' для узгодження послідовної роботи в бібліотеці."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman İkna Çabası ve 'so that' Amaç Bağlacı (are trying to get + Kişi + to V1)",
+      tr: "Köy halkı baharda taze meyve toplamanın tadını çıkarabilsin diye doğa gönüllüleri şu anda yerel çiftçileri tepenin yakınına meyve ağaçları dikmeye ikna etmeye çalışıyor.",
+      ua: "Ековолонте́ри за́раз намага́ються перекона́ти місце́вих фе́рмерів посади́ти фрукто́ві дере́ва бі́ля па́горба, щоб ме́шканці села́ могли́ навесні́ збира́ти сві́жі фрукти.",
+      uaPron: "ekovolonTErı ZAraz namaHAyutsya perekoNAtı misTSEvıh FERmeriv posaDItı frukTOvi deREva Bİlya PAhorba, şçob MEŞkantsi seLA mohLI navesNİ zbıRAtı SVİji FRUKtı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Nature volunteers are trying to get local farmers plant fruit trees near the hill so that villagers can pick fresh fruit in spring.",
+          pron: "NEYçır vaalınTİİRZ aar TRAYing tuu get LOUkıl FAARmırz plent fruut triiz niır dı hil sou det Vİlıcırz ken pik freş fruut in spring",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to plant')."
+        },
+        {
+          en: "Nature volunteers are trying to get local farmers to plant fruit trees near the hill so that villagers can pick fresh fruit in spring.",
+          pron: "NEYçır vaalınTİİRZ aar TRAYing tuu get LOUkıl FAARmırz tuu plent fruut triiz niır dı hil sou det Vİlıcırz ken pik freş fruut in spring",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Nature volunteers are trying to get local farmers planting fruit trees near the hill so that villagers can pick fresh fruit in spring.",
+          pron: "NEYçır vaalınTİİRZ aar TRAYing tuu get LOUkıl FAARmırz PLENting fruut triiz niır dı hil sou det Vİlıcırz ken pik freş fruut in spring",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to plant') gerekir."
+        },
+        {
+          en: "Nature volunteers are trying get local farmers to plant fruit trees near the hill so that villagers can pick fresh fruit in spring.",
+          pron: "NEYçır vaalınTİİRZ aar TRAYing get LOUkıl FAARmırz tuu plent fruut triiz niır dı hil sou det Vİlıcırz ken pik freş fruut in spring",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'trying' fiilinden sonra çaba bildirmek için 'to' mastar edatı mutlaka kullanılmalıdır ('trying to get')."
+        },
+        {
+          en: "Nature volunteers are trying to get local farmers planted fruit trees near the hill so that villagers can pick fresh fruit in spring.",
+          pron: "NEYçır vaalınTİİRZ aar TRAYing tuu get LOUkıl FAARmırz PLENtıd fruut triiz niır dı hil sou det Vİlıcırz ken pik freş fruut in spring",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('planted') olmaz, 'to + yalın fiil' ('to plant') kullanılır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla şu sıralar sürdürülen bir ikna ve dayanışma girişimini ifade ederken 'are trying to get + kişi (local farmers) + to + yalın fiil (to plant)' kalıbı kullanılır.",
+      expEN: "Use 'are trying to get + person (local farmers) + to + base verb (to plant)' with 'so that' to describe an active community initiative.",
+      expUA: "Вживайте 'are trying to get + особа (local farmers) + to + початкове дієслово (to plant)' зі сполучником 'so that', щоб описати екологічну ініціативу."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 13 (61 - 65 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'have to get' Zorunluluk Yapısı ve 'before' Zaman Bağlacı (have to get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren kurye şirketi paketleri teslim almadan önce depo yöneticisinin tüm nakliye etiketlerini kontrol etmesini sağlamak zorundayız.",
+      ua: "Нам доведе́ться попроси́ти ме́неджера скла́ду переві́рити всі тра́нспортні етике́тки пе́ред тим, як за́втра вра́нці кур'є́рська слу́жба забере́ паку́нки.",
+      uaPron: "nam doveDETsya poproSItı MEnejera SKLAdu pereVİrıtı vsi TRANsportni etıKETkı PEred tım, yak ZAVtra VRANtsi kur'YERska SLUJba zabeRE paKUNkı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We have to get the warehouse manager check all shipping labels before the courier service picks up the packages tomorrow morning.",
+          pron: "vii hev tuu get dı VEERhaus MEnıcır çek ool Şİping LEYbılz biFOOR dı KUUriır SÖRvıs piks ap dı PEkıcız tıMArou MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "We have to get the warehouse manager checking all shipping labels before the courier service picks up the packages tomorrow morning.",
+          pron: "vii hev tuu get dı VEERhaus MEnıcır ÇEking ool Şİping LEYbılz biFOOR dı KUUriır SÖRvıs piks ap dı PEkıcız tıMArou MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "We have to get the warehouse manager to check all shipping labels before the courier service picks up the packages tomorrow morning.",
+          pron: "vii hev tuu get dı VEERhaus MEnıcır tuu çek ool Şİping LEYbılz biFOOR dı KUUriır SÖRvıs piks ap dı PEkıcız tıMArou MOORning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We have get the warehouse manager to check all shipping labels before the courier service picks up the packages tomorrow morning.",
+          pron: "vii hev get dı VEERhaus MEnıcır tuu çek ool Şİping LEYbılz biFOOR dı KUUriır SÖRvıs piks ap dı PEkıcız tıMArou MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zorunluluk bildiren 'have to' kalıbında 'have' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "We have to get the warehouse manager checked all shipping labels before the courier service picks up the packages tomorrow morning.",
+          pron: "vii hev tuu get dı VEERhaus MEnıcır çekt ool Şİping LEYbılz biFOOR dı KUUriır SÖRvıs piks ap dı PEkıcız tıMArou MOORning",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla sevkiyat öncesinde bir sorumludan kontrol isteme gerekliliğini ifade ederken 'have to get + kişi (the warehouse manager) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'have to get + person (the warehouse manager) + to + base verb (to check)' with 'before' to arrange a pre-shipment check.",
+      expUA: "Вживайте 'have to get + особа (the warehouse manager) + to + початкове дієслово (to check)' зі сполучником 'before', щоб забезпечити перевірку перед відправкою."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Yol çok dik ve kaygan olduğu için rehberimiz deneyimsiz doğa yürüyüşçülerini dağ zirvesine tırmanmaya ikna etmedi (tırmanmalarını sağlamadı).",
+      ua: "Наш гід не спонука́в недосві́дчених ту́ристів підійма́тися на гірську́ верши́ну, тому́ що сте́жка була́ ду́же круто́ю та слизько́ю.",
+      uaPron: "naş hid ne sponuKAV nedosVİDçenıh TUristiv pidiyMAtısya na hirSKU verŞInu, toMU şço STEJka buLA DUje kruTOyu ta slızKOyu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our guide didn't get inexperienced hikers climb the mountain peak because the trail was too steep and slippery.",
+          pron: "aur gayd Dİdınt get inikSPİİriınst HAYkırz klaym dı MAUNtın piik biKOZ dı treyl vaz tuu stiip end SLİpıri",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to climb')."
+        },
+        {
+          en: "Our guide didn't get inexperienced hikers climbing the mountain peak because the trail was too steep and slippery.",
+          pron: "aur gayd Dİdınt get inikSPİİriınst HAYkırz KLAYming dı MAUNtın piik biKOZ dı treyl vaz tuu stiip end SLİpıri",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to climb') gerekir."
+        },
+        {
+          en: "Our guide didn't got inexperienced hikers to climb the mountain peak because the trail was too steep and slippery.",
+          pron: "aur gayd Dİdınt gat inikSPİİriınst HAYkırz tuu klaym dı MAUNtın piik biKOZ dı treyl vaz tuu stiip end SLİpıri",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Our guide didn't get inexperienced hikers climbed the mountain peak because the trail was too steep and slippery.",
+          pron: "aur gayd Dİdınt get inikSPİİriınst HAYkırz klaymd dı MAUNtın piik biKOZ dı treyl vaz tuu stiip end SLİpıri",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('climbed') olmaz, 'to + yalın fiil' ('to climb') kullanılır."
+        },
+        {
+          en: "Our guide didn't get inexperienced hikers to climb the mountain peak because the trail was too steep and slippery.",
+          pron: "aur gayd Dİdınt get inikSPİİriınst HAYkırz tuu klaym dı MAUNtın piik biKOZ dı treyl vaz tuu stiip end SLİpıri",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte güvenlik nedeniyle katılımcıların zorlu bir parkura yönlendirilmediğini anlatırken 'didn't get + kişi (inexperienced hikers) + to + yalın fiil (to climb)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (inexperienced hikers) + to + base verb (to climb)' with 'because' to prioritize trail safety.",
+      expUA: "Вживайте 'didn't get + особа (inexperienced hikers) + to + початкове дієслово (to climb)' зі сполучником 'because' заради безпеки на маршруті."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'How did' Geçmiş Zaman Sorusu ve 'when' Bağlacı (How did + Özne + get + Kişi + to V1)",
+      tr: "Fırtına sırasında gemi motoru arızalandığında deneyimli kaptan mürettebatın sakin kalmasını nasıl sağladı (ikna etti)?",
+      ua: "Як досві́дчений капіта́н перекона́в екіпа́ж зберіга́ти спо́кій, коли́ під час што́рму ви́йшов із ла́ду двигу́н судна́?",
+      uaPron: "yak dosVİDçenıy kapiTAN perekoNAV ekiPAJ zberiHAtı SPOkiy, koLI pid ças ŞTORmu VIYşov iz LAdu dvıHUN sudNA",
+      correctIndex: 1,
+      options: [
+        {
+          en: "How did the experienced captain get the crew stay calm when the ship engine failed during the storm?",
+          pron: "hau did di ikSPİİriınst KEptın get dı kruu stey kaam ven dı şip ENcın feyld DYUUring dı stoorm",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to stay')."
+        },
+        {
+          en: "How did the experienced captain get the crew to stay calm when the ship engine failed during the storm?",
+          pron: "hau did di ikSPİİriınst KEptın get dı kruu tuu stey kaam ven dı şip ENcın feyld DYUUring dı stoorm",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "How did the experienced captain got the crew to stay calm when the ship engine failed during the storm?",
+          pron: "hau did di ikSPİİriınst KEptın gat dı kruu tuu stey kaam ven dı şip ENcın feyld DYUUring dı stoorm",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "How did the experienced captain get the crew staying calm when the ship engine failed during the storm?",
+          pron: "hau did di ikSPİİriınst KEptın get dı kruu STEYing kaam ven dı şip ENcın feyld DYUUring dı stoorm",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to stay') gerekir."
+        },
+        {
+          en: "How was the experienced captain get the crew to stay calm when the ship engine failed during the storm?",
+          pron: "hau vaz di ikSPİİriınst KEptın get dı kruu tuu stey kaam ven dı şip ENcın feyld DYUUring dı stoorm",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'was' değil, 'did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte zorlu bir deniz yolculuğunda ekibin nasıl sakinleştirildiğini sorarken 'How did + özne + get + kişi/grup (the crew) + to + yalın fiil (to stay)?' kalıbı kullanılır.",
+      expEN: "Use 'How did + subject + get + group (the crew) + to + base verb (to stay)?' with 'when' to ask how calm was maintained.",
+      expUA: "Вживайте 'How did + підмет + get + група (the crew) + to + початкове дієслово (to stay)?' зі сполучником 'when', щоб запитати, як вдалося заспокоїти екіпаж."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Planlı Gelecek ve 'so that' Amaç Bağlacı (is going to get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren tüm öğrenciler çevrimiçi sınavlara sorunsuz erişebilsin diye okul müdürümüz bilgi işlem teknisyenine sınıf bilgisayarlarını güncelletecek (güncellemesini sağlayacak).",
+      ua: "Дире́ктор на́шої шко́ли збира́ється доручи́ти IT-те́хнікові онови́ти кла́сні комп'ю́тери, щоб за́втра вра́нці всі у́чні могли́ без перешко́д проходи́ти онла́йн-те́сти.",
+      uaPron: "dıREKtor NAşoyi ŞKOlı zbıRAyetsya doruÇItı ay-Tİ-TEHnikovi onoVItı KLASni komp'YUterı, şçob ZAVtra VRANtsi vsi UÇni mohLI bez pereŞKOD proHOdıtı onLAYN-TEStı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our school principal is going to get an IT technician update the classroom computers so that all students can access online exams smoothly tomorrow morning.",
+          pron: "aur skuul PRİNsıpıl iz GOUing tuu get en ay-Tİİ tekNİşın apDEYT dı KLESruum kımPYUUtırz sou det ool STYUUdınts ken EKses onLAYN igZEMZ SMUUDli tıMArou MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to update')."
+        },
+        {
+          en: "Our school principal is going to get an IT technician updating the classroom computers so that all students can access online exams smoothly tomorrow morning.",
+          pron: "aur skuul PRİNsıpıl iz GOUing tuu get en ay-Tİİ tekNİşın apDEYting dı KLESruum kımPYUUtırz sou det ool STYUUdınts ken EKses onLAYN igZEMZ SMUUDli tıMArou MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to update') gerekir."
+        },
+        {
+          en: "Our school principal is going get an IT technician to update the classroom computers so that all students can access online exams smoothly tomorrow morning.",
+          pron: "aur skuul PRİNsıpıl iz GOUing get en ay-Tİİ tekNİşın tuu apDEYT dı KLESruum kımPYUUtırz sou det ool STYUUdınts ken EKses onLAYN igZEMZ SMUUDli tıMArou MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'is going to' planlı gelecek zaman yapısında 'going' kelimesinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Our school principal is going to get an IT technician to update the classroom computers so that all students can access online exams smoothly tomorrow morning.",
+          pron: "aur skuul PRİNsıpıl iz GOUing tuu get en ay-Tİİ tekNİşın tuu apDEYT dı KLESruum kımPYUUtırz sou det ool STYUUdınts ken EKses onLAYN igZEMZ SMUUDli tıMArou MOORning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our school principal is going to get an IT technician updated the classroom computers so that all students can access online exams smoothly tomorrow morning.",
+          pron: "aur skuul PRİNsıpıl iz GOUing tuu get en ay-Tİİ tekNİşın apDEYtıd dı KLESruum kımPYUUtırz sou det ool STYUUdınts ken EKses onLAYN igZEMZ SMUUDli tıMArou MOORning",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('updated') olmaz, 'to + yalın fiil' ('to update') kullanılır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla sınav öncesi planlanan bir teknik güncellemeyi bir uzmana yaptırmayı ifade ederken 'is going to get + kişi (an IT technician) + to + yalın fiil (to update)' kalıbı kullanılır.",
+      expEN: "Use 'is going to get + person (an IT technician) + to + base verb (to update)' with 'so that' to describe a planned IT upgrade.",
+      expUA: "Вживайте 'is going to get + особа (an IT technician) + to + початкове дієслово (to update)' зі сполучником 'so that', щоб описати заплановане оновлення комп'ютерів."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Present Perfect ve 'because' Sebep Bağlacı (has always got + Kişi + to V1)",
+      tr: "Yaratıcı yemek tarifleri mutfakta herkesin özgüvenini geliştirdiği için şef eğitmenimiz genç öğrencileri yeni tatlar denemeye her zaman ikna etmiştir (denemelerini sağlamıştır).",
+      ua: "Наш шеф-інстру́ктор завжди́ надиха́в молоди́х студе́нтів про́бувати нові́ смаки́, тому́ що креати́вні реце́пти змі́цнюють упе́вненість ко́жного на ку́хні.",
+      uaPron: "naş şef-inSTRUKtor zavjDI nadıHAV moloDIH stuDENtiv PRObuvatı noVİ smaKI, toMU şço kreaTIVni reTSEPti ZMİTSnyuyut uPEVnenist KOJnoho na KUHni",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our chef instructor has always got young students to try new flavors because creative recipes build everyone's confidence in the kitchen.",
+          pron: "aur şef inSTRAktır hez OOLveyz gat yang STYUUdınts tuu tray nyuu FLEYvırz biKOZ kriEYtiv REsıpiz bild EVrivanz KANfıdıns in dı Kİçın",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our chef instructor has always got young students try new flavors because creative recipes build everyone's confidence in the kitchen.",
+          pron: "aur şef inSTRAktır hez OOLveyz gat yang STYUUdınts tray nyuu FLEYvırz biKOZ kriEYtiv REsıpiz bild EVrivanz KANfıdıns in dı Kİçın",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to try')."
+        },
+        {
+          en: "Our chef instructor has always got young students trying new flavors because creative recipes build everyone's confidence in the kitchen.",
+          pron: "aur şef inSTRAktır hez OOLveyz gat yang STYUUdınts TRAYing nyuu FLEYvırz biKOZ kriEYtiv REsıpiz bild EVrivanz KANfıdıns in dı Kİçın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to try') gerekir."
+        },
+        {
+          en: "Our chef instructor have always got young students to try new flavors because creative recipes build everyone's confidence in the kitchen.",
+          pron: "aur şef inSTRAktır hev OOLveyz gat yang STYUUdınts tuu tray nyuu FLEYvırz biKOZ kriEYtiv REsıpiz bild EVrivanz KANfıdıns in dı Kİçın",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our chef instructor' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our chef instructor has always got young students tried new flavors because creative recipes build everyone's confidence in the kitchen.",
+          pron: "aur şef inSTRAktır hez OOLveyz gat yang STYUUdınts trayd nyuu FLEYvırz biKOZ kriEYtiv REsıpiz bild EVrivanz KANfıdıns in dı Kİçın",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('tried') olmaz, 'to + yalın fiil' ('to try') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişten bugüne süren teşvik edici eğitimi anlatırken Present Perfect yapısıyla 'has always got + kişi (young students) + to + yalın fiil (to try)' kalıbı kullanılır.",
+      expEN: "Use 'has always got + person (young students) + to + base verb (to try)' with 'because' to describe inspiring culinary teaching.",
+      expUA: "Вживайте 'has always got + особа (young students) + to + початкове дієслово (to try)' зі сполучником 'because', щоб описати творчий підхід до навчання."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 14 (66 - 70 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'might get' İhtimal Kipi ve 'unless' Koşul Bağlacı (might get + Kişi + to V1)",
+      tr: "Öğleden önce yağmur durmadıkça festival organizatörü gönüllüleri sahne ışıklarını kapalı alanda test etmeye ikna edebilir (test etmelerini sağlayabilir).",
+      ua: "Організа́тор фестива́лю, можли́во, попро́сить волонте́рів переві́рити сце́нічне сві́тло в примі́щенні, якщо́ дощ не припи́ниться до обі́ду.",
+      uaPron: "orhaniZAtor festıVAlyu, mojLIvo, popROsıt volonTEriv pereVİrıtı stseNİÇne SVİTlo v prıMİŞçenni, yakŞÇO doşç ne prıPInıtsya do oBİdu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The festival organizer might get volunteers test the stage lights indoors unless the rain stops before noon.",
+          pron: "dı FEStıvıl OORgınayzır mayt get vaalınTİİRZ test dı steyc layts inDOORZ anLES dı reyn staps biFOOR nuun",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to test')."
+        },
+        {
+          en: "The festival organizer might get volunteers testing the stage lights indoors unless the rain stops before noon.",
+          pron: "dı FEStıvıl OORgınayzır mayt get vaalınTİİRZ TESting dı steyc layts inDOORZ anLES dı reyn staps biFOOR nuun",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to test') gerekir."
+        },
+        {
+          en: "The festival organizer might gets volunteers to test the stage lights indoors unless the rain stops before noon.",
+          pron: "dı FEStıvıl OORgınayzır mayt gets vaalınTİİRZ tuu test dı steyc layts inDOORZ anLES dı reyn staps biFOOR nuun",
+          tag: "Modal Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'might' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "The festival organizer might get volunteers tested the stage lights indoors unless the rain stops before noon.",
+          pron: "dı FEStıvıl OORgınayzır mayt get vaalınTİİRZ TEStıd dı steyc layts inDOORZ anLES dı reyn staps biFOOR nuun",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('tested') olmaz, 'to + yalın fiil' ('to test') kullanılır."
+        },
+        {
+          en: "The festival organizer might get volunteers to test the stage lights indoors unless the rain stops before noon.",
+          pron: "dı FEStıvıl OORgınayzır mayt get vaalınTİİRZ tuu test dı steyc layts inDOORZ anLES dı reyn staps biFOOR nuun",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Unless' (-medikçe / -madıkça) koşul bağlacıyla hava şartlarına bağlı olası bir B planını anlatırken 'might get + kişi (volunteers) + to + yalın fiil (to test)' kalıbı kullanılır.",
+      expEN: "Use 'might get + person (volunteers) + to + base verb (to test)' with 'unless' to describe a weather-dependent backup plan.",
+      expUA: "Вживайте 'might get + особа (volunteers) + to + початкове дієслово (to test)' зі сполучником 'unless' для опису запасного плану на випадок дощу."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'used to get' Geçmiş Alışkanlık ve 'whenever' Bağlacı (used to get + Kişi + to V1)",
+      tr: "Okul orkestramız bir konsere her hazırlandığında, müzik öğretmenimiz öğrencilerin enstrümanlarını erken akort etmesini sağlardı (ikna ederdi).",
+      ua: "Щора́зу, коли́ наш шкільни́й орке́стр готува́вся до конце́рту, учи́тель му́зики спонука́в у́чнів заздалегі́дь налаштува́ти свої́ інструме́нти.",
+      uaPron: "şçoRAzu, koLI naş şkilNIY orKESTR hotuVAVsya do konTSErtu, uÇItel MUzıkı sponuKAV UÇniv zazdaleHİD nalaştuVAtı svoYİ instruMENtı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Whenever our school orchestra prepared for a concert, our music teacher used to get students tune their instruments early.",
+          pron: "venEvır aur skuul OORkıstrı prıPEERD foor ı KANsırt, aur MYUUzik Tİİçır yuust tuu get STYUUdınts tyuun deer İNstrımınts ÖRli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to tune')."
+        },
+        {
+          en: "Whenever our school orchestra prepared for a concert, our music teacher used to get students to tune their instruments early.",
+          pron: "venEvır aur skuul OORkıstrı prıPEERD foor ı KANsırt, aur MYUUzik Tİİçır yuust tuu get STYUUdınts tuu tyuun deer İNstrımınts ÖRli",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Whenever our school orchestra prepared for a concert, our music teacher used to get students tuning their instruments early.",
+          pron: "venEvır aur skuul OORkıstrı prıPEERD foor ı KANsırt, aur MYUUzik Tİİçır yuust tuu get STYUUdınts TYUUning deer İNstrımınts ÖRli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to tune') gerekir."
+        },
+        {
+          en: "Whenever our school orchestra prepared for a concert, our music teacher used get students to tune their instruments early.",
+          pron: "venEvır aur skuul OORkıstrı prıPEERD foor ı KANsırt, aur MYUUzik Tİİçır yuust get STYUUdınts tuu tyuun deer İNstrımınts ÖRli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş alışkanlık bildiren 'used to' yapısında 'used' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Whenever our school orchestra prepared for a concert, our music teacher used to get students tuned their instruments early.",
+          pron: "venEvır aur skuul OORkıstrı prıPEERD foor ı KANsırt, aur MYUUzik Tİİçır yuust tuu get STYUUdınts tyuund deer İNstrımınts ÖRli",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('tuned') olmaz, 'to + yalın fiil' ('to tune') kullanılır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla geçmişteki düzenli bir konser hazırlığı alışkanlığını anlatırken 'used to get + kişi (students) + to + yalın fiil (to tune)' kalıbı kullanılır.",
+      expEN: "Use 'used to get + person (students) + to + base verb (to tune)' with 'Whenever' to describe a past rehearsal habit.",
+      expUA: "Вживайте 'used to get + особа (students) + to + початкове дієслово (to tune)' зі сполучником 'Whenever', щоб описати минулу звичку перед концертами."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why won't ... get' Olumsuz Gelecek Sorusu ve 'even though' Bağlacı (Why won't + Özne + get + Kişi + to V1)",
+      tr: "Dün gece fırtına sona ermiş olmasına rağmen komşumuz neden bir bahçıvana devrilen dalı kestirmeyecek (kesmesini sağlamayacak)?",
+      ua: "Чому́ наш сусі́д не попро́сить саді́вника спиля́ти пова́лену гі́лку, хоча́ бу́ря вщу́хла ще вчо́ра вве́чері?",
+      uaPron: "çoMU naş suSİD ne popROsıt saDİVnıka spıLYAtı poVAlenu HİLku, hoÇA BUrya VŞÇUHla şçe VÇOra VVEçeri",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Why won't our neighbor get a gardener cut the fallen branch even though the storm ended last night?",
+          pron: "vay vount aur NEYbır get ı GAARdınr kat dı FOOlın brenç İİvın dou dı stoorm ENdıd lest nayt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to cut')."
+        },
+        {
+          en: "Why won't our neighbor get a gardener cutting the fallen branch even though the storm ended last night?",
+          pron: "vay vount aur NEYbır get ı GAARdınr KAting dı FOOlın brenç İİvın dou dı stoorm ENdıd lest nayt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to cut') gerekir."
+        },
+        {
+          en: "Why won't our neighbor gets a gardener to cut the fallen branch even though the storm ended last night?",
+          pron: "vay vount aur NEYbır gets ı GAARdınr tuu kat dı FOOlın brenç İİvın dou dı stoorm ENdıd lest nayt",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiili varken 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Why won't our neighbor get a gardener to cut the fallen branch even though the storm ended last night?",
+          pron: "vay vount aur NEYbır get ı GAARdınr tuu kat dı FOOlın brenç İİvın dou dı stoorm ENdıd lest nayt",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why isn't our neighbor get a gardener to cut the fallen branch even though the storm ended last night?",
+          pron: "vay İzınt aur NEYbır get ı GAARdınr tuu kat dı FOOlın brenç İİvın dou dı stoorm ENdıd lest nayt",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Gelecek zamanlı fiil sorusunda 'isn't' değil, 'won't' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'Even though' (-e rağmen) zıtlık bağlacıyla gelecekte bir uzmandan neden yardım alınmayacağını sorarken 'Why won't + özne + get + kişi (a gardener) + to + yalın fiil (to cut)?' kalıbı kullanılır.",
+      expEN: "Use 'Why won't + subject + get + person (a gardener) + to + base verb (to cut)?' with 'even though' to question a delayed repair.",
+      expUA: "Вживайте 'Why won't + підмет + get + особа (a gardener) + to + початкове дієслово (to cut)?' зі сполучником 'even though', щоб запитати про затримку з прибиранням."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman ve 'while' Zaman Bağlacı (is getting + Kişi + to V1)",
+      tr: "Dışarıda yağmur devam ederken müze görevlisi şu anda ziyaretçilerin ıslak şemsiyelerini girişte bırakmasını sağlıyor (ikna ediyor).",
+      ua: "Працівни́к музе́ю за́раз про́сить відві́дувачів залиша́ти мо́крі парасо́льки бі́ля вхо́ду, по́ки на́зовні йде дощ.",
+      uaPron: "pratsivNIK muZEyu ZAraz PROsıt vidVIduvaçiv zalıŞAtı MOKri paraSOLkı Bİlya VHOdu, POkı NAzovni yde doşç",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The museum attendant is getting visitors to leave their wet umbrellas at the entrance while the rain continues outside.",
+          pron: "dı myuuZİİım ıTENdınt iz GEting Vİzıtırz tuu liiv deer vet amBRElız et di ENtrıns vayl dı reyn kınTİnyuuz autSAYD",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The museum attendant is getting visitors leave their wet umbrellas at the entrance while the rain continues outside.",
+          pron: "dı myuuZİİım ıTENdınt iz GEting Vİzıtırz liiv deer vet amBRElız et di ENtrıns vayl dı reyn kınTİnyuuz autSAYD",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to leave')."
+        },
+        {
+          en: "The museum attendant is getting visitors leaving their wet umbrellas at the entrance while the rain continues outside.",
+          pron: "dı myuuZİİım ıTENdınt iz GEting Vİzıtırz Lİİving deer vet amBRElız et di ENtrıns vayl dı reyn kınTİnyuuz autSAYD",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; 'to + yalın fiil' ('to leave') gerekir."
+        },
+        {
+          en: "The museum attendant getting visitors to leave their wet umbrellas at the entrance while the rain continues outside.",
+          pron: "dı myuuZİİım ıTENdınt GEting Vİzıtırz tuu liiv deer vet amBRElız et di ENtrıns vayl dı reyn kınTİnyuuz autSAYD",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('The museum attendant') ile 'getting' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "The museum attendant is getting visitors left their wet umbrellas at the entrance while the rain continues outside.",
+          pron: "dı myuuZİİım ıTENdınt iz GEting Vİzıtırz left deer vet amBRElız et di ENtrıns vayl dı reyn kınTİnyuuz autSAYD",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('left') olmaz, 'to + yalın fiil' ('to leave') kullanılır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla şu anda girişte uygulanan düzenlemeyi anlatırken Şimdiki Zamanda 'is getting + kişi (visitors) + to + yalın fiil (to leave)' kalıbı kullanılır.",
+      expEN: "Use 'is getting + person (visitors) + to + base verb (to leave)' with 'while' to describe active museum entrance guidance.",
+      expUA: "Вживайте 'is getting + особа (visitors) + to + початкове дієслово (to leave)' зі сполучником 'while' для опису поточної організації на вході."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Present Perfect ve 'after' Zaman Bağlacı (has finally got + Kişi + to V1)",
+      tr: "Kedi kanepenin altından çıktıktan sonra küçük kız kardeşim nihayet veterinerin utangaç kedimizi muayene etmesini sağladı (ikna etti).",
+      ua: "Моя́ моло́дша сестра́ наре́шті перекона́ла ветерина́ра огля́нути на́шого сором'язли́вого кота́ пі́сля того́, як кіт ви́йшов із-під дива́на.",
+      uaPron: "moYA moLODşa sesTRA naREŞti perekoNAla veterıNAra ohLYAnutı NAşoho sorom'yazLIvoho koTA PİSlya TOho, yak kit VIYşov iz-pid dıVAna",
+      correctIndex: 2,
+      options: [
+        {
+          en: "My younger sister has finally got the vet examine our shy cat after the cat came out from under the sofa.",
+          pron: "may YANGır SİStır hez FAYnıli gat dı vet igZEmın aur şay ket EFtır dı ket keym aut fram Andır dı SOUfı",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to examine')."
+        },
+        {
+          en: "My younger sister has finally got the vet examining our shy cat after the cat came out from under the sofa.",
+          pron: "may YANGır SİStır hez FAYnıli gat dı vet igZEmıning aur şay ket EFtır dı ket keym aut fram Andır dı SOUfı",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to examine') gerekir."
+        },
+        {
+          en: "My younger sister has finally got the vet to examine our shy cat after the cat came out from under the sofa.",
+          pron: "may YANGır SİStır hez FAYnıli gat dı vet tuu igZEmın aur şay ket EFtır dı ket keym aut fram Andır dı SOUfı",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "My younger sister have finally got the vet to examine our shy cat after the cat came out from under the sofa.",
+          pron: "may YANGır SİStır hev FAYnıli gat dı vet tuu igZEmın aur şay ket EFtır dı ket keym aut fram Andır dı SOUfı",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'My younger sister' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "My younger sister has finally got the vet examined our shy cat after the cat came out from under the sofa.",
+          pron: "may YANGır SİStır hez FAYnıli gat dı vet igZEmınd aur şay ket EFtır dı ket keym aut fram Andır dı SOUfı",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('examined') olmaz, 'to + yalın fiil' ('to examine') kullanılır."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla sabırlı bekleyişin ardından sonuçlanan bir muayeneyi anlatırken Present Perfect yapısıyla 'has finally got + kişi (the vet) + to + yalın fiil (to examine)' kalıbı kullanılır.",
+      expEN: "Use 'has finally got + person (the vet) + to + base verb (to examine)' with 'after' to describe a successful vet checkup.",
+      expUA: "Вживайте 'has finally got + особа (the vet) + to + початкове дієслово (to examine)' зі сполучником 'after' для опису успішного огляду у ветеринара."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 15 (71 - 75 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'had to get' Geçmiş Zorunluluk ve 'because' Sebep Bağlacı (had to get + Kişi + to V1)",
+      tr: "Fırtına yüzünden ana tren hattı kapandığı için seyahat acentemiz yolcuları sabah otobüsüne binmeye ikna etmek zorunda kaldı (binmelerini sağladı).",
+      ua: "На́ше тураге́нтство му́сило вмо́вити пасажи́рів сі́сти на ра́нковий авто́бус, тому́ що головну́ залізни́чну лі́нію закри́ли че́рез бу́рю.",
+      uaPron: "NAşe turaHENTstvo MUsılo vMOvıtı pasaJIriv Sİstı na RANkovıy avTObus, toMU şço holovNU zalizNIÇnu Lİniyu zaKRIlı ÇErez BUryu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our travel agency had to get passengers take the morning bus because the main railway line closed due to the storm.",
+          pron: "aur TREvıl EYcınsi hed tuu get PEsıncırz teyk dı MOORning bas biKOZ dı meyn REYLvey layn klouzd dyuu tuu dı stoorm",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to take')."
+        },
+        {
+          en: "Our travel agency had to get passengers to take the morning bus because the main railway line closed due to the storm.",
+          pron: "aur TREvıl EYcınsi hed tuu get PEsıncırz tuu teyk dı MOORning bas biKOZ dı meyn REYLvey layn klouzd dyuu tuu dı stoorm",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our travel agency had to get passengers taking the morning bus because the main railway line closed due to the storm.",
+          pron: "aur TREvıl EYcınsi hed tuu get PEsıncırz TEYking dı MOORning bas biKOZ dı meyn REYLvey layn klouzd dyuu tuu dı stoorm",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to take') gerekir."
+        },
+        {
+          en: "Our travel agency had get passengers to take the morning bus because the main railway line closed due to the storm.",
+          pron: "aur TREvıl EYcınsi hed get PEsıncırz tuu teyk dı MOORning bas biKOZ dı meyn REYLvey layn klouzd dyuu tuu dı stoorm",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zorunluluk bildiren 'had to' kalıbında 'had' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Our travel agency had to get passengers took the morning bus because the main railway line closed due to the storm.",
+          pron: "aur TREvıl EYcınsi hed tuu get PEsıncırz tuk dı MOORning bas biKOZ dı meyn REYLvey layn klouzd dyuu tuu dı stoorm",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('took') olmaz, 'to + yalın fiil' ('to take') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla ulaşım aksaklığı nedeniyle yolcuları alternatif bir araca yönlendirme zorunluluğunu ifade ederken 'had to get + kişi (passengers) + to + yalın fiil (to take)' kalıbı kullanılır.",
+      expEN: "Use 'had to get + person (passengers) + to + base verb (to take)' with 'because' to describe arranging alternative transit.",
+      expUA: "Вживайте 'had to get + особа (passengers) + to + початкове дієслово (to take)' зі сполучником 'because', щоб описати пересадку пасажирів на автобус."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geniş Zaman ve 'unless' Koşul Bağlacı (doesn't get + Kişi + to V1)",
+      tr: "Yazar yeni bir bölüm göndermedikçe dergi editörümüz tasarımcıya sayfa düzenini değiştirtmez (değiştirmesini sağlamaz).",
+      ua: "Наш реда́ктор журна́лу не про́сить диза́йнера змі́нювати маке́т сторі́нки, якщо́ а́втор не наді́шле но́вий ро́зділ.",
+      uaPron: "naş reDAKtor jurNAlu ne PROsıt dıZAYnera ZMİnyuvatı maKET stoRİNkı, yakŞÇO AVtor ne naDİŞle NOvıy ROZdil",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our magazine editor doesn't get the designer change the page layout unless the author sends a new chapter.",
+          pron: "aur MEgıziin Edıtır DAzınt get dı dıZAYnır çeync dı peyc LEYaut anLES di OOθır sendz ı nyuu ÇEPtır",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'doesn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to change')."
+        },
+        {
+          en: "Our magazine editor doesn't get the designer changing the page layout unless the author sends a new chapter.",
+          pron: "aur MEgıziin Edıtır DAzınt get dı dıZAYnır ÇEYNcıng dı peyc LEYaut anLES di OOθır sendz ı nyuu ÇEPtır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to change') gerekir."
+        },
+        {
+          en: "Our magazine editor don't get the designer to change the page layout unless the author sends a new chapter.",
+          pron: "aur MEgıziin Edıtır dount get dı dıZAYnır tuu çeync dı peyc LEYaut anLES di OOθır sendz ı nyuu ÇEPtır",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our magazine editor' tekil özne olduğu için olumsuz geniş zamanda 'don't' değil, 'doesn't' kullanılır."
+        },
+        {
+          en: "Our magazine editor doesn't get the designer to change the page layout unless the author sends a new chapter.",
+          pron: "aur MEgıziin Edıtır DAzınt get dı dıZAYnır tuu çeync dı peyc LEYaut anLES di OOθır sendz ı nyuu ÇEPtır",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our magazine editor doesn't gets the designer to change the page layout unless the author sends a new chapter.",
+          pron: "aur MEgıziin Edıtır DAzınt gets dı dıZAYnır tuu çeync dı peyc LEYaut anLES di OOθır sendz ı nyuu ÇEPtır",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'doesn't' yardımcı fiili varken 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'Unless' (-medikçe / -madıkça) koşul bağlacıyla yeni içerik gelmeden tasarım değişikliği yaptırılmadığını anlatırken 'doesn't get + kişi (the designer) + to + yalın fiil (to change)' kalıbı kullanılır.",
+      expEN: "Use 'doesn't get + person (the designer) + to + base verb (to change)' with 'unless' to describe a publishing workflow.",
+      expUA: "Вживайте 'doesn't get + особа (the designer) + to + початкове дієслово (to change)' зі сполучником 'unless' для опису редакційного процесу."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Geçmiş Zaman Sorusu ve 'when' Bağlacı (Did + Özne + get + Kişi + to V1)",
+      tr: "Dün gece ısıtıcı aniden durduğunda apartman yöneticisi tesisatçıyı sıcak su vanasını onarmaya ikna etti mi (onarmasını sağladı mı)?",
+      ua: "Чи вдало́ся керу́ючому буди́нком попроси́ти санте́хніка полаго́дити кла́пан гаря́чої води́ вчо́ра вве́чері, коли́ ра́птом зупини́вся обігріва́ч?",
+      uaPron: "çı vdaLOsya keRUyuçomu buDINkom poproSItı sanTEHnika polaHOdıtı KLApan haRYAçoyi voDI VÇOra VVEçeri, koLI RAPtom zupıNIVsya obihriVAÇ",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Did the building manager get the plumber to repair the hot water valve last night when the heater suddenly stopped?",
+          pron: "did dı BİLding MEnıcır get dı PLAmır tuu rıPEER dı hat VOtır velv lest nayt ven dı Hİİtır SAdınli stapt",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Did the building manager get the plumber repair the hot water valve last night when the heater suddenly stopped?",
+          pron: "did dı BİLding MEnıcır get dı PLAmır rıPEER dı hat VOtır velv lest nayt ven dı Hİİtır SAdınli stapt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to repair')."
+        },
+        {
+          en: "Did the building manager got the plumber to repair the hot water valve last night when the heater suddenly stopped?",
+          pron: "did dı BİLding MEnıcır gat dı PLAmır tuu rıPEER dı hat VOtır velv lest nayt ven dı Hİİtır SAdınli stapt",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'Did' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Did the building manager get the plumber repairing the hot water valve last night when the heater suddenly stopped?",
+          pron: "did dı BİLding MEnıcır get dı PLAmır rıPEEring dı hat VOtır velv lest nayt ven dı Hİİtır SAdınli stapt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to repair') gerekir."
+        },
+        {
+          en: "Was the building manager get the plumber to repair the hot water valve last night when the heater suddenly stopped?",
+          pron: "vaz dı BİLding MEnıcır get dı PLAmır tuu rıPEER dı hat VOtır velv lest nayt ven dı Hİİtır SAdınli stapt",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman fiil sorusunda 'Was' değil, 'Did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte acil bir tamir için ustanın ikna edilip edilmediğini sorarken 'Did + özne + get + kişi (the plumber) + to + yalın fiil (to repair)?' kalıbı kullanılır.",
+      expEN: "Use 'Did + subject + get + person (the plumber) + to + base verb (to repair)?' with 'when' to ask about an urgent past repair.",
+      expUA: "Вживайте 'Did + підмет + get + особа (the plumber) + to + початкове дієслово (to repair)?' зі сполучником 'when', щоб запитати про вечірній виклик сантехніка."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'could get' Öneri Yapısı ve 'so that' Amaç Bağlacı (could get + Kişi + to V1)",
+      tr: "Yarışmacıların yarışma başlama saatlerini kolayca görebilmesi için stajyerlerin kayıt masasının yanına yön levhaları yerleştirmesini sağlayabiliriz.",
+      ua: "Ми могли́ б попроси́ти стаже́рів поста́вити вказівники́ бі́ля сто́лу реєстра́ції, щоб уча́сники могли́ легко́ поба́чити час ста́рту змага́нь.",
+      uaPron: "mı mohLI b poproSItı stajeRİV posTAvıtı vkazivnıKI Bİlya STOlu reyestRAtsiyi, şçob uÇASnıkı mohLI LEHko poBAçıtı ças STARtu zmaHAN",
+      correctIndex: 4,
+      options: [
+        {
+          en: "We could get the interns place directional signs near the registration desk so that participants can easily see race start times.",
+          pron: "vii kud get di İNtörnz pleys dıREKşınıl saynz niır dı recıSTREYşın desk sou det paarTİsıpınts ken İİzıli sii reys staart taymz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to place')."
+        },
+        {
+          en: "We could get the interns placing directional signs near the registration desk so that participants can easily see race start times.",
+          pron: "vii kud get di İNtörnz PLEYsing dıREKşınıl saynz niır dı recıSTREYşın desk sou det paarTİsıpınts ken İİzıli sii reys staart taymz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to place') gerekir."
+        },
+        {
+          en: "We could to get the interns to place directional signs near the registration desk so that participants can easily see race start times.",
+          pron: "vii kud tuu get di İNtörnz tuu pleys dıREKşınıl saynz niır dı recıSTREYşın desk sou det paarTİsıpınts ken İİzıli sii reys staart taymz",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'could' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "We could get the interns placed directional signs near the registration desk so that participants can easily see race start times.",
+          pron: "vii kud get di İNtörnz pleyst dıREKşınıl saynz niır dı recıSTREYşın desk sou det paarTİsıpınts ken İİzıli sii reys staart taymz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('placed') olmaz, 'to + yalın fiil' ('to place') kullanılır."
+        },
+        {
+          en: "We could get the interns to place directional signs near the registration desk so that participants can easily see race start times.",
+          pron: "vii kud get di İNtörnz tuu pleys dıREKşınıl saynz niır dı recıSTREYşın desk sou det paarTİsıpınts ken İİzıli sii reys staart taymz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla etkinlik organizasyonu için pratik bir görev paylaşımı önerirken 'could get + kişi (the interns) + to + yalın fiil (to place)' kalıbı kullanılır.",
+      expEN: "Use 'could get + person (the interns) + to + base verb (to place)' with 'so that' to suggest a practical event improvement.",
+      expUA: "Вживайте 'could get + особа (the interns) + to + початкове дієслово (to place)' зі сполучником 'so that', щоб запропонувати зручну навігацію для учасників."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Planlı Gelecek ve 'before' Zaman Bağlacı (are going to get + Kişi + to V1)",
+      tr: "Yarın şehir dışındaki müşteriyi ziyaret etmeden önce şirket sürücüsüne kiralık aracın yakıt deposunu doldurtacağız (doldurmasını sağlayacağız).",
+      ua: "Ми збира́ємося попроси́ти водія́ компа́нії запра́вити па́ливний бак орендо́ваної маши́ни пе́ред тим, як за́втра відві́дати кліє́нта за мі́стом.",
+      uaPron: "mı zbıRAyemosya poproSItı vodiYA komPAniyi zaPRAvıtı PAlıvnıy bak orenDOvanoyi maŞInı PEred tım, yak ZAVtra vidVİdatı kliYENta za MİStom",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We are going to get the company driver fill the rental car's fuel tank before we visit the client out of town tomorrow.",
+          pron: "vii aar GOUing tuu get dı KAMpıni DRAYvır fil dı RENtıl kaarz FYUUıl tenk biFOOR vii Vİzıt dı KLAYınt aut av taun tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to fill')."
+        },
+        {
+          en: "We are going to get the company driver filling the rental car's fuel tank before we visit the client out of town tomorrow.",
+          pron: "vii aar GOUing tuu get dı KAMpıni DRAYvır Fİling dı RENtıl kaarz FYUUıl tenk biFOOR vii Vİzıt dı KLAYınt aut av taun tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to fill') gerekir."
+        },
+        {
+          en: "We are going to get the company driver to fill the rental car's fuel tank before we visit the client out of town tomorrow.",
+          pron: "vii aar GOUing tuu get dı KAMpıni DRAYvır tuu fil dı RENtıl kaarz FYUUıl tenk biFOOR vii Vİzıt dı KLAYınt aut av taun tıMArou",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We are going get the company driver to fill the rental car's fuel tank before we visit the client out of town tomorrow.",
+          pron: "vii aar GOUing get dı KAMpıni DRAYvır tuu fil dı RENtıl kaarz FYUUıl tenk biFOOR vii Vİzıt dı KLAYınt aut av taun tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'are going to' planlı gelecek zaman yapısında 'going' kelimesinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "We are going to get the company driver filled the rental car's fuel tank before we visit the client out of town tomorrow.",
+          pron: "vii aar GOUing tuu get dı KAMpıni DRAYvır fild dı RENtıl kaarz FYUUıl tenk biFOOR vii Vİzıt dı KLAYınt aut av taun tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('filled') olmaz, 'to + yalın fiil' ('to fill') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla iş gezisi öncesinde planlanan bir hazırlığı anlatırken 'are going to get + kişi (the company driver) + to + yalın fiil (to fill)' kalıbı kullanılır.",
+      expEN: "Use 'are going to get + person (the company driver) + to + base verb (to fill)' with 'before' to state a planned pre-trip step.",
+      expUA: "Вживайте 'are going to get + особа (the company driver) + to + початкове дієслово (to fill)' зі сполучником 'before' для опису запланованої підготовки до поїздки."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 16 (76 - 80 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'used to get' Geçmiş Alışkanlık ve 'whenever' Bağlacı (used to get + Kişi + to V1)",
+      tr: "Fırtınalı bir geceden sonra yağmur her dindiğinde, büyükbabam mahalledeki çocukların arka bahçedeki ıslak yaprakları süpürmesini sağlardı (ikna ederdi).",
+      ua: "Щора́зу, коли́ пі́сля грозово́ї но́чі вщуха́в дощ, мій діду́сь заохо́чував місце́вих діте́й підміта́ти мо́кре ли́стя на за́дньому дво́рі.",
+      uaPron: "şçoRAzu, koLI PİSlya hrozoVOyi NOçi vşçuHAV doşç, miy diDUS zaoHOçuvav misTSEvıh diTEY pidmiTAtı MOKre LIStya na ZADnyomu DV Ori",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Whenever the rain stopped after a stormy night, my grandfather used to get the neighborhood kids sweep the wet leaves in the backyard.",
+          pron: "venEvır dı reyn stapt EFtır ı STOORmi nayt, may GRENDfaadır yuust tuu get dı NEYbırhud kidz sviip dı vet liivz in dı BEKyaard",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to sweep')."
+        },
+        {
+          en: "Whenever the rain stopped after a stormy night, my grandfather used to get the neighborhood kids sweeping the wet leaves in the backyard.",
+          pron: "venEvır dı reyn stapt EFtır ı STOORmi nayt, may GRENDfaadır yuust tuu get dı NEYbırhud kidz SVİİping dı vet liivz in dı BEKyaard",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to sweep') gerekir."
+        },
+        {
+          en: "Whenever the rain stopped after a stormy night, my grandfather used get the neighborhood kids to sweep the wet leaves in the backyard.",
+          pron: "venEvır dı reyn stapt EFtır ı STOORmi nayt, may GRENDfaadır yuust get dı NEYbırhud kidz tuu sviip dı vet liivz in dı BEKyaard",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş alışkanlık bildiren 'used to' yapısında 'used' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Whenever the rain stopped after a stormy night, my grandfather used to get the neighborhood kids swept the wet leaves in the backyard.",
+          pron: "venEvır dı reyn stapt EFtır ı STOORmi nayt, may GRENDfaadır yuust tuu get dı NEYbırhud kidz svept dı vet liivz in dı BEKyaard",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('swept') olmaz, 'to + yalın fiil' ('to sweep') kullanılır."
+        },
+        {
+          en: "Whenever the rain stopped after a stormy night, my grandfather used to get the neighborhood kids to sweep the wet leaves in the backyard.",
+          pron: "venEvır dı reyn stapt EFtır ı STOORmi nayt, may GRENDfaadır yuust tuu get dı NEYbırhud kidz tuu sviip dı vet liivz in dı BEKyaard",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla geçmişteki düzenli bir bahçe temizliği alışkanlığını anlatırken 'used to get + kişi (the neighborhood kids) + to + yalın fiil (to sweep)' kalıbı kullanılır.",
+      expEN: "Use 'used to get + person (the neighborhood kids) + to + base verb (to sweep)' with 'Whenever' to describe a past backyard habit.",
+      expUA: "Вживайте 'used to get + особа (the neighborhood kids) + to + початкове дієслово (to sweep)' зі сполучником 'Whenever', щоб описати минулу звичку прибирати подвір'я."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why won't ... get' Olumsuz Gelecek Sorusu ve 'even though' Bağlacı (Why won't + Özne + get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren hava açık ve güneşli olacak olmasına rağmen kulüp müdürü neden görevlilerin açık tenis kortlarını kurutmamasını sağlayacak (kurutmaya ikna etmeyecek)?",
+      ua: "Чому́ ме́неджер клу́бу не попро́сить працівникі́в ви́сушити відкри́ті те́нісні ко́рти, хоча́ з за́втрашнього ра́нку пого́да бу́де я́сною та со́нячною?",
+      uaPron: "çoMU MEnejer KLUbu ne popROsıt pratsivnıKIV VIsuşıtı vidKRIti TEnisni KORtı, hoÇA z ZAVtraşnyoho RANku poHOda BUde YASnoyu ta SOnyaçnoyu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Why won't the club manager get the staff dry the outdoor tennis courts even though the weather will be clear and sunny tomorrow morning?",
+          pron: "vay vount dı klab MEnıcır get dı stef dray di AUTdoor TEnıs koorts İİvın dou dı VEdır vil bii kliır end SAni tıMArou MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to dry')."
+        },
+        {
+          en: "Why won't the club manager get the staff to dry the outdoor tennis courts even though the weather will be clear and sunny tomorrow morning?",
+          pron: "vay vount dı klab MEnıcır get dı stef tuu dray di AUTdoor TEnıs koorts İİvın dou dı VEdır vil bii kliır end SAni tıMArou MOORning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why won't the club manager get the staff drying the outdoor tennis courts even though the weather will be clear and sunny tomorrow morning?",
+          pron: "vay vount dı klab MEnıcır get dı stef DRAYing di AUTdoor TEnıs koorts İİvın dou dı VEdır vil bii kliır end SAni tıMArou MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to dry') gerekir."
+        },
+        {
+          en: "Why won't the club manager gets the staff to dry the outdoor tennis courts even though the weather will be clear and sunny tomorrow morning?",
+          pron: "vay vount dı klab MEnıcır gets dı stef tuu dray di AUTdoor TEnıs koorts İİvın dou dı VEdır vil bii kliır end SAni tıMArou MOORning",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiili varken 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Why isn't the club manager get the staff to dry the outdoor tennis courts even though the weather will be clear and sunny tomorrow morning?",
+          pron: "vay İzınt dı klab MEnıcır get dı stef tuu dray di AUTdoor TEnıs koorts İİvın dou dı VEdır vil bii kliır end SAni tıMArou MOORning",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Gelecek zamanlı fiil sorusunda 'isn't' değil, 'won't' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'Even though' (-e rağmen) zıtlık bağlacıyla gelecekte neden bir hazırlığın yaptırılmayacağını sorarken 'Why won't + özne + get + kişi/ekip (the staff) + to + yalın fiil (to dry)?' kalıbı kullanılır.",
+      expEN: "Use 'Why won't + subject + get + group (the staff) + to + base verb (to dry)?' with 'even though' to ask about court preparation.",
+      expUA: "Вживайте 'Why won't + підмет + get + група (the staff) + to + початкове дієслово (to dry)?' зі сполучником 'even though', щоб запитати про підготовку кортів."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman ve 'while' Zaman Bağlacı (is getting + Kişi + to V1)",
+      tr: "Yazar yeni hikâyeler imzalarken kitapçı müdürü şu anda stajyerlerin etkinlik odasına ekstra sandalye yerleştirmesini sağlıyor (ikna ediyor).",
+      ua: "Ме́неджер книга́рні за́раз про́сить стаже́рів поста́вити додатко́ві стільці́ в за́лі за́ходу, по́ки а́втор підпи́сує нові́ оповіда́ння.",
+      uaPron: "MEnejer knıHARni ZAraz PROsıt stajeRİV posTAvıtı dodatKOvi stilTSİ v ZAli ZAhodu, POkı AVtor pidPIsuye noVİ opoviDANnya",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The bookshop manager is getting the interns place extra chairs in the event room while the author signs new stories.",
+          pron: "dı BUKşap MEnıcır iz GEting di İNtörnz pleys EKstrı çeerz in di iVENT ruum vayl di OOθır saynz nyuu STOOriz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to place')."
+        },
+        {
+          en: "The bookshop manager is getting the interns placing extra chairs in the event room while the author signs new stories.",
+          pron: "dı BUKşap MEnıcır iz GEting di İNtörnz PLEYsing EKstrı çeerz in di iVENT ruum vayl di OOθır saynz nyuu STOOriz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; 'to + yalın fiil' ('to place') gerekir."
+        },
+        {
+          en: "The bookshop manager getting the interns to place extra chairs in the event room while the author signs new stories.",
+          pron: "dı BUKşap MEnıcır GEting di İNtörnz tuu pleys EKstrı çeerz in di iVENT ruum vayl di OOθır saynz nyuu STOOriz",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('The bookshop manager') ile 'getting' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "The bookshop manager is getting the interns to place extra chairs in the event room while the author signs new stories.",
+          pron: "dı BUKşap MEnıcır iz GEting di İNtörnz tuu pleys EKstrı çeerz in di iVENT ruum vayl di OOθır saynz nyuu STOOriz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The bookshop manager is getting the interns placed extra chairs in the event room while the author signs new stories.",
+          pron: "dı BUKşap MEnıcır iz GEting di İNtörnz pleyst EKstrı çeerz in di iVENT ruum vayl di OOθır saynz nyuu STOOriz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('placed') olmaz, 'to + yalın fiil' ('to place') kullanılır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla şu anda bir etkinlik sırasında yürütülen hızlı hazırlığı anlatırken Şimdiki Zamanda 'is getting + kişi (the interns) + to + yalın fiil (to place)' kalıbı kullanılır.",
+      expEN: "Use 'is getting + person (the interns) + to + base verb (to place)' with 'while' to describe active event room setup.",
+      expUA: "Вживайте 'is getting + особа (the interns) + to + початкове дієслово (to place)' зі сполучником 'while' для опису підготовки залу під час заходу."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 2. Tip Koşul ve 'would get' Yapısı (If + Past Simple, would get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren kurye daha erken gelseydi, depo sorumlusu yardımcılarına kutuları öğleden önce yükletirdi (yüklemelerini sağlardı).",
+      ua: "Якби́ за́втра вра́нці кур'є́р приї́хав ра́ніше, завідувач скла́ду залучи́в би помічникі́в заванта́жити коро́бки до обі́ду.",
+      uaPron: "yakBI ZAVtra VRANtsi kur'YER prıYİhav raNİşe, zaVİduvaç SKLAdu zaluÇIV bı pomičnıKIV zavanTAjıtı koROBkı do oBİdu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "If the courier arrived earlier tomorrow morning, the warehouse supervisor would get helpers to load the boxes before noon.",
+          pron: "if dı KUUriır ıRAYVD ÖRliır tıMArou MOORning, dı VEERhaus SUUpırvayzır vud get HELpırz tuu loud dı BAKsız biFOOR nuun",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "If the courier arrived earlier tomorrow morning, the warehouse supervisor would get helpers load the boxes before noon.",
+          pron: "if dı KUUriır ıRAYVD ÖRliır tıMArou MOORning, dı VEERhaus SUUpırvayzır vud get HELpırz loud dı BAKsız biFOOR nuun",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to load')."
+        },
+        {
+          en: "If the courier arrived earlier tomorrow morning, the warehouse supervisor would get helpers loading the boxes before noon.",
+          pron: "if dı KUUriır ıRAYVD ÖRliır tıMArou MOORning, dı VEERhaus SUUpırvayzır vud get HELpırz LOUding dı BAKsız biFOOR nuun",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to load') gerekir."
+        },
+        {
+          en: "If the courier arrived earlier tomorrow morning, the warehouse supervisor would to get helpers to load the boxes before noon.",
+          pron: "if dı KUUriır ıRAYVD ÖRliır tıMArou MOORning, dı VEERhaus SUUpırvayzır vud tuu get HELpırz tuu loud dı BAKsız biFOOR nuun",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'would' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "If the courier arrived earlier tomorrow morning, the warehouse supervisor would get helpers loaded the boxes before noon.",
+          pron: "if dı KUUriır ıRAYVD ÖRliır tıMArou MOORning, dı VEERhaus SUUpırvayzır vud get HELpırz LOUdıd dı BAKsız biFOOR nuun",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('loaded') olmaz, 'to + yalın fiil' ('to load') kullanılır."
+        }
+      ],
+      expTR: "'If' 2. tip koşul cümlesiyle varsayımsal bir durumda sevkiyatın hızlandırılacağını anlatırken 'would get + kişi (helpers) + to + yalın fiil (to load)' kalıbı kullanılır.",
+      expEN: "Use 'would get + person (helpers) + to + base verb (to load)' in a second conditional to describe hypothetical loading logistics.",
+      expUA: "Вживайте 'would get + особа (helpers) + to + початкове дієслово (to load)' в умовному реченні другого типу для уявного завантаження коробок."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Present Perfect ve 'since' Zaman Bağlacı (has got + Kişi + to V1)",
+      tr: "Okulda yeni bilim kulübü açıldığından beri kimya öğretmenimiz birçok öğrencinin haftalık deneyler tasarlamasını sağladı (ikna etti).",
+      ua: "Наш учи́тель хі́мії заохо́тив багатьо́х у́чнів розробля́ти щотижне́ві експериме́нти з того́ ча́су, як у шко́лі відкри́вся нови́й науко́вий клуб.",
+      uaPron: "naş uÇItel Hİmiyi zaoHOtiv bahatYOH UÇniv rozrobLYAtı şçotıjNEvi eksperıMENtı z TOho ÇAsu, yak u ŞKOli vidKRIVsya noVIY nauKOvıy klub",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our chemistry teacher has got many students design weekly experiments since the new science club opened at school.",
+          pron: "aur KEmıstri Tİİçır hez gat MEni STYUUdınts dıZAYN VİİKli ikSPErımınts sins dı nyuu SAYıns klab OUpınd et skuul",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'has got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to design')."
+        },
+        {
+          en: "Our chemistry teacher has got many students designing weekly experiments since the new science club opened at school.",
+          pron: "aur KEmıstri Tİİçır hez gat MEni STYUUdınts dıZAYning VİİKli ikSPErımınts sins dı nyuu SAYıns klab OUpınd et skuul",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to design') gerekir."
+        },
+        {
+          en: "Our chemistry teacher has got many students to design weekly experiments since the new science club opened at school.",
+          pron: "aur KEmıstri Tİİçır hez gat MEni STYUUdınts tuu dıZAYN VİİKli ikSPErımınts sins dı nyuu SAYıns klab OUpınd et skuul",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our chemistry teacher have got many students to design weekly experiments since the new science club opened at school.",
+          pron: "aur KEmıstri Tİİçır hev gat MEni STYUUdınts tuu dıZAYN VİİKli ikSPErımınts sins dı nyuu SAYıns klab OUpınd et skuul",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our chemistry teacher' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our chemistry teacher has got many students designed weekly experiments since the new science club opened at school.",
+          pron: "aur KEmıstri Tİİçır hez gat MEni STYUUdınts dıZAYND VİİKli ikSPErımınts sins dı nyuu SAYıns klab OUpınd et skuul",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('designed') olmaz, 'to + yalın fiil' ('to design') kullanılır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla kulüp açıldığından bu yana öğrencilerin teşvik edilmesini anlatırken Present Perfect yapısıyla 'has got + kişi (many students) + to + yalın fiil (to design)' kalıbı kullanılır.",
+      expEN: "Use 'has got + person (many students) + to + base verb (to design)' with 'since' to highlight student science engagement.",
+      expUA: "Вживайте 'has got + особа (many students) + to + початкове дієслово (to design)' зі сполучником 'since', щоб підкреслити активність учнів у науковому клубі."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 17 (81 - 85 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'should get' Tavsiye Kipi ve 'before' Zaman Bağlacı (should get + Kişi + to V1)",
+      tr: "İhracat belgelerini gümrük ofisine göndermeden önce yeminli bir tercümana çeviriyi kontrol ettirmeliyiz (kontrol etmesini sağlamalıyız).",
+      ua: "Нам ва́рто попроси́ти сертифіко́ваного перекладача́ переві́рити пере́клад пе́ред тим, як надсила́ти експо́ртні докуме́нти до ми́тниці.",
+      uaPron: "nam VARto poproSItı sertıfiKOvanoho perekladaÇA pereVİrıtı peREklad PEred tım, yak nadsıLAtı EKsportni dokuMENtı do MITnıtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We should get a certified translator check the translation before we send the export documents to the customs office.",
+          pron: "vii şud get ı SÖRtıfayd TRENZleytır çek dı trenzLEYşın biFOOR vii send di EKspoort DAKyımınts tuu dı KAStımz Ofıs",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "We should get a certified translator to check the translation before we send the export documents to the customs office.",
+          pron: "vii şud get ı SÖRtıfayd TRENZleytır tuu çek dı trenzLEYşın biFOOR vii send di EKspoort DAKyımınts tuu dı KAStımz Ofıs",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We should get a certified translator checking the translation before we send the export documents to the customs office.",
+          pron: "vii şud get ı SÖRtıfayd TRENZleytır ÇEking dı trenzLEYşın biFOOR vii send di EKspoort DAKyımınts tuu dı KAStımz Ofıs",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "We should to get a certified translator to check the translation before we send the export documents to the customs office.",
+          pron: "vii şud tuu get ı SÖRtıfayd TRENZleytır tuu çek dı trenzLEYşın biFOOR vii send di EKspoort DAKyımınts tuu dı KAStımz Ofıs",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'should' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "We should get a certified translator checked the translation before we send the export documents to the customs office.",
+          pron: "vii şud get ı SÖRtıfayd TRENZleytır çekt dı trenzLEYşın biFOOR vii send di EKspoort DAKyımınts tuu dı KAStımz Ofıs",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla resmi evrakları teslim etmeden önce bir uzmana kontrol ettirmeyi önerirken 'should get + kişi (a certified translator) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'should get + person (a certified translator) + to + base verb (to check)' with 'before' to recommend verifying official paperwork.",
+      expUA: "Вживайте 'should get + особа (a certified translator) + to + початкове дієслово (to check)' зі сполучником 'before', щоб порадити перевірити офіційні документи."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Şiddetli yağmur tuğla duvarı ıslattığı için geçen hafta sonu yerel sanatçıya mahalle duvar resmini boyatamadık (boyamasını sağlayamadık).",
+      ua: "Мину́лими вихідни́ми нам не вдало́ся залучи́ти місце́вого худо́жника розмалюва́ти спі́льний мура́л, тому́ що си́льний дощ промочи́в цегляну́ сті́ну.",
+      uaPron: "mıNUlımı vıhidNImı nam ne vdaLOsya zaluÇItı misTSEvoho huDOJnıka rozmalyuVAtı SPİLniy muRAL, toMU şço SILniy doşç promoÇIV tsehlyaNU STİnu",
+      correctIndex: 3,
+      options: [
+        {
+          en: "We didn't get the local artist paint the community mural last weekend because heavy rain soaked the brick wall.",
+          pron: "vii Dİdınt get dı LOUkıl AARtıst peynt dı kıMYUUnıti MYUUrıl lest VİİKend biKOZ HEvi reyn soukt dı brik vool",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to paint')."
+        },
+        {
+          en: "We didn't get the local artist painting the community mural last weekend because heavy rain soaked the brick wall.",
+          pron: "vii Dİdınt get dı LOUkıl AARtıst PEYNting dı kıMYUUnıti MYUUrıl lest VİİKend biKOZ HEvi reyn soukt dı brik vool",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to paint') gerekir."
+        },
+        {
+          en: "We didn't got the local artist to paint the community mural last weekend because heavy rain soaked the brick wall.",
+          pron: "vii Dİdınt gat dı LOUkıl AARtıst tuu peynt dı kıMYUUnıti MYUUrıl lest VİİKend biKOZ HEvi reyn soukt dı brik vool",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "We didn't get the local artist to paint the community mural last weekend because heavy rain soaked the brick wall.",
+          pron: "vii Dİdınt get dı LOUkıl AARtıst tuu peynt dı kıMYUUnıti MYUUrıl lest VİİKend biKOZ HEvi reyn soukt dı brik vool",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We didn't get the local artist painted the community mural last weekend because heavy rain soaked the brick wall.",
+          pron: "vii Dİdınt get dı LOUkıl AARtıst PEYNtıd dı kıMYUUnıti MYUUrıl lest VİİKend biKOZ HEvi reyn soukt dı brik vool",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('painted') olmaz, 'to + yalın fiil' ('to paint') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte hava şartları yüzünden planlanan bir sanat çalışmasının yapılamadığını anlatırken 'didn't get + kişi (the local artist) + to + yalın fiil (to paint)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (the local artist) + to + base verb (to paint)' with 'because' when weather delays an outdoor project.",
+      expUA: "Вживайте 'didn't get + особа (the local artist) + to + початкове дієслово (to paint)' зі сполучником 'because', коли дощ завадив розпису стіни."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'How do' Geniş Zaman Sorusu ve 'when' Bağlacı (How do + Özne + get + Kişi + to V1)",
+      tr: "Bir tasarım fikrinin geliştirilmesi gerektiğinde takım arkadaşlarını dürüst geri bildirim paylaşmaya nasıl ikna ediyorsun (paylaşmalarını sağlıyorsun)?",
+      ua: "Як тобі́ вдається́ перекона́ти коле́г по кома́нді діли́тися че́сними ві́дгуками, коли́ іде́я диза́йну потребу́є покра́щення?",
+      uaPron: "yak toBİ vdaYETsya perekoNAtı koLEH po koMANdi diLItısya ÇESnımı VİDhukamı, koLI iDEya dıZAYnu potreBUye poKRAşçennya",
+      correctIndex: 0,
+      options: [
+        {
+          en: "How do you get your teammates to share honest feedback when a design idea needs improvement?",
+          pron: "hau duu yuu get yoor TİİMmeyts tuu şeer Anıst FİİDbek ven ı dıZAYN ayDİİı niidz imPRUUVmınt",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "How do you get your teammates share honest feedback when a design idea needs improvement?",
+          pron: "hau duu yuu get yoor TİİMmeyts şeer Anıst FİİDbek ven ı dıZAYN ayDİİı niidz imPRUUVmınt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to share')."
+        },
+        {
+          en: "How do you get your teammates sharing honest feedback when a design idea needs improvement?",
+          pron: "hau duu yuu get yoor TİİMmeyts ŞEEring Anıst FİİDbek ven ı dıZAYN ayDİİı niidz imPRUUVmınt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to share') gerekir."
+        },
+        {
+          en: "How are you get your teammates to share honest feedback when a design idea needs improvement?",
+          pron: "hau aar yuu get yoor TİİMmeyts tuu şeer Anıst FİİDbek ven ı dıZAYN ayDİİı niidz imPRUUVmınt",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda fiil cümleleriyle soru sorarken 'are' değil, 'do' yardımcı fiili kullanılır."
+        },
+        {
+          en: "How do you gets your teammates to share honest feedback when a design idea needs improvement?",
+          pron: "hau duu yuu gets yoor TİİMmeyts tuu şeer Anıst FİİDbek ven ı dıZAYN ayDİİı niidz imPRUUVmınt",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'you' öznesi ve 'do' yardımcı fiiliyle 'get' fiili '-s' takısı almaz, yalın ('get') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla ekip içi iletişimi nasıl sağladığımızı sorarken 'How do + özne + get + kişi (your teammates) + to + yalın fiil (to share)?' kalıbı kullanılır.",
+      expEN: "Use 'How do + subject + get + person (your teammates) + to + base verb (to share)?' with 'when' to ask about encouraging open teamwork.",
+      expUA: "Вживайте 'How do + підмет + get + особа (your teammates) + to + початкове дієслово (to share)?' зі сполучником 'when', щоб запитати про відкритий обмін думками."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Planlı Gelecek ve 'so that' Amaç Bağlacı (is going to get + Kişi + to V1)",
+      tr: "Yaz meyveli turtalarımızın tadı daha da güzel olsun diye fırın sahibimiz yerel bir çiftçinin her sabah taze çilek ve böğürtlen getirmesini sağlayacak (ikna edecek).",
+      ua: "Вла́сниця на́шої пека́рні збира́ється домо́витися з місце́вим фе́рмером щора́нку приво́зити сві́жі я́годи, щоб на́ші лі́тні та́рти смакува́ли ще кра́ще.",
+      uaPron: "VLASnıtsya NAşoyi peKARni zbıRAyetsya doMOvıtısya z misTSEvım FERmerom şçoRANku prıVOzıtı SVİji YAhodı, şçob NAşi LİTni TARtı smakuVAlı şçe KRAşçe",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our bakery owner is going to get a local farmer deliver fresh berries every morning so that our summer tarts taste even better.",
+          pron: "aur BEYkıri OUnır iz GOUing tuu get ı LOUkıl FAARmır dıLİvır freş BEriiz EVri MOORning sou det aur SAmır taarts teyst İİvın BEtır",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to deliver')."
+        },
+        {
+          en: "Our bakery owner is going to get a local farmer delivering fresh berries every morning so that our summer tarts taste even better.",
+          pron: "aur BEYkıri OUnır iz GOUing tuu get ı LOUkıl FAARmır dıLİvıring freş BEriiz EVri MOORning sou det aur SAmır taarts teyst İİvın BEtır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to deliver') gerekir."
+        },
+        {
+          en: "Our bakery owner is going get a local farmer to deliver fresh berries every morning so that our summer tarts taste even better.",
+          pron: "aur BEYkıri OUnır iz GOUing get ı LOUkıl FAARmır tuu dıLİvır freş BEriiz EVri MOORning sou det aur SAmır taarts teyst İİvın BEtır",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'is going to' planlı gelecek zaman yapısında 'going' kelimesinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Our bakery owner is going to get a local farmer delivered fresh berries every morning so that our summer tarts taste even better.",
+          pron: "aur BEYkıri OUnır iz GOUing tuu get ı LOUkıl FAARmır dıLİvırd freş BEriiz EVri MOORning sou det aur SAmır taarts teyst İİvın BEtır",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('delivered') olmaz, 'to + yalın fiil' ('to deliver') kullanılır."
+        },
+        {
+          en: "Our bakery owner is going to get a local farmer to deliver fresh berries every morning so that our summer tarts taste even better.",
+          pron: "aur BEYkıri OUnır iz GOUing tuu get ı LOUkıl FAARmır tuu dıLİvır freş BEriiz EVri MOORning sou det aur SAmır taarts teyst İİvın BEtır",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla taze malzeme tedariki için planlanan bir iş birliğini anlatırken 'is going to get + kişi (a local farmer) + to + yalın fiil (to deliver)' kalıbı kullanılır.",
+      expEN: "Use 'is going to get + person (a local farmer) + to + base verb (to deliver)' with 'so that' to describe a planned farm partnership.",
+      expUA: "Вживайте 'is going to get + особа (a local farmer) + to + початкове дієслово (to deliver)' зі сполучником 'so that', щоб описати співпрацю з фермером."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'has rarely got' Present Perfect ve 'since' Bağlacı (has rarely got + Kişi + to V1)",
+      tr: "Çevrimiçi filmler bu kadar popüler olduğundan beri sessiz kütüphanecimiz gençleri hafta sonu kitap kulüplerine katılmaya nadiren ikna edebildi.",
+      ua: "Наш ти́хий бібліоте́кар рі́дко вмовля́в підлі́тків приєднува́тися до вихідни́х книжко́вих клу́бів з того́ ча́су, як онла́йн-фі́льми ста́ли таки́ми популя́рними.",
+      uaPron: "naş TIhıy biblioTEkar RİDko vmovLYAV pidLİTkiv prıYEDnuvatısya do vıhidNIH knıjKOvıh KLUbiv z TOho ÇAsu, yak onLAYN-FİLmi STAlı taKImı popuLYARnımı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our quiet librarian has rarely got teenagers join weekend book clubs since streaming movies became so popular.",
+          pron: "aur KVAYıt layBREERiın hez REERli gat Tİİneycırz coyn VİİKend buk klabz sins STRİİming MUUviiz biKEYM sou PAPyılır",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to join')."
+        },
+        {
+          en: "Our quiet librarian has rarely got teenagers joining weekend book clubs since streaming movies became so popular.",
+          pron: "aur KVAYıt layBREERiın hez REERli gat Tİİneycırz COYning VİİKend buk klabz sins STRİİming MUUviiz biKEYM sou PAPyılır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to join') gerekir."
+        },
+        {
+          en: "Our quiet librarian has rarely got teenagers to join weekend book clubs since streaming movies became so popular.",
+          pron: "aur KVAYıt layBREERiın hez REERli gat Tİİneycırz tuu coyn VİİKend buk klabz sins STRİİming MUUviiz biKEYM sou PAPyılır",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our quiet librarian have rarely got teenagers to join weekend book clubs since streaming movies became so popular.",
+          pron: "aur KVAYıt layBREERiın hev REERli gat Tİİneycırz tuu coyn VİİKend buk klabz sins STRİİming MUUviiz biKEYM sou PAPyılır",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our quiet librarian' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our quiet librarian has rarely got teenagers joined weekend book clubs since streaming movies became so popular.",
+          pron: "aur KVAYıt layBREERiın hez REERli gat Tİİneycırz coynd VİİKend buk klabz sins STRİİming MUUviiz biKEYM sou PAPyılır",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('joined') olmaz, 'to + yalın fiil' ('to join') kullanılır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla geçmişteki bir değişimden bugüne kadar bir grubu ikna etmenin güçleştiğini anlatırken Present Perfect yapısıyla 'has rarely got + kişi (teenagers) + to + yalın fiil (to join)' kalıbı kullanılır.",
+      expEN: "Use 'has rarely got + person (teenagers) + to + base verb (to join)' with 'since' to describe declining book club turnout.",
+      expUA: "Вживайте 'has rarely got + особа (teenagers) + to + початкове дієслово (to join)' зі сполучником 'since', щоб описати спад інтересу до книжкових клубів."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 18 (86 - 90 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'had to get' Geçmiş Zorunluluk ve 'before' Zaman Bağlacı (had to get + Kişi + to V1)",
+      tr: "Akşam yayını başlamadan önce yapım ekibi ses mühendisine stüdyo mikrofonlarını kalibre ettirmek (kalibre etmesini sağlamak) zorunda kaldı.",
+      ua: "Прода́кшн-кома́нда му́сила попроси́ти звукорежисе́ра відкалібрува́ти студі́йні мікрофо́ни пе́ред тим, як розпоча́вся вечі́рній ефі́р.",
+      uaPron: "proDAKŞN-koMANda MUsıla poproSItı zvukorejıSEra vidkalibruVAtı stuDİYni mikroFOnı PEred tım, yak rozpoÇAVsya veÇİRniy eFİR",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The production team had to get the sound engineer to calibrate the studio microphones before the evening broadcast began.",
+          pron: "dı prıDAKşın tiim hed tuu get dı saund encıNİİR tuu KElıbreyt dı STYUUdiou MAYkrıfounz biFOOR di İİVning BROODkest biGEN",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The production team had to get the sound engineer calibrate the studio microphones before the evening broadcast began.",
+          pron: "dı prıDAKşın tiim hed tuu get dı saund encıNİİR KElıbreyt dı STYUUdiou MAYkrıfounz biFOOR di İİVning BROODkest biGEN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to calibrate')."
+        },
+        {
+          en: "The production team had to get the sound engineer calibrating the studio microphones before the evening broadcast began.",
+          pron: "dı prıDAKşın tiim hed tuu get dı saund encıNİİR KElıbreyting dı STYUUdiou MAYkrıfounz biFOOR di İİVning BROODkest biGEN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to calibrate') gerekir."
+        },
+        {
+          en: "The production team had get the sound engineer to calibrate the studio microphones before the evening broadcast began.",
+          pron: "dı prıDAKşın tiim hed get dı saund encıNİİR tuu KElıbreyt dı STYUUdiou MAYkrıfounz biFOOR di İİVning BROODkest biGEN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zorunluluk bildiren 'had to' kalıbında 'had' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "The production team had to get the sound engineer calibrated the studio microphones before the evening broadcast began.",
+          pron: "dı prıDAKşın tiim hed tuu get dı saund encıNİİR KElıbreytıd dı STYUUdiou MAYkrıfounz biFOOR di İİVning BROODkest biGEN",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('calibrated') olmaz, 'to + yalın fiil' ('to calibrate') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla canlı yayın öncesinde bir uzmana teknik ayar yaptırma zorunluluğunu anlatırken 'had to get + kişi (the sound engineer) + to + yalın fiil (to calibrate)' kalıbı kullanılır.",
+      expEN: "Use 'had to get + person (the sound engineer) + to + base verb (to calibrate)' with 'before' to describe pre-broadcast technical prep.",
+      expUA: "Вживайте 'had to get + особа (the sound engineer) + to + початкове дієслово (to calibrate)' зі сполучником 'before', щоб описати технічну підготовку перед ефіром."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why did' Geçmiş Zaman Sorusu ve 'after' Bağlacı (Why did + Özne + get + Kişi + to V1)",
+      tr: "Yarışmacılar ısınmayı bitirdikten sonra başhakem neden gönüllülere başlangıç çizgisini tekrar işaretletti (işaretlemelerini sağladı)?",
+      ua: "Чому́ голо́вний суддя́ попроси́в волонте́рів зно́ву розмі́тити лі́нію ста́рту пі́сля того́, як бігуни́ закі́нчили розми́нку?",
+      uaPron: "çoMU holovNIY sudDYA poproSIV volonTEriv ZNOvu rozMİtıtı Lİniyu STARtu PİSlya TOho, yak bihuNI zaKİNçılı rozMINku",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Why did the head referee get volunteers remark the starting line after the runners finished warming up?",
+          pron: "vay did dı hed refıRİİ get vaalınTİİRZ riiMAARK dı STAARting layn EFtır dı RAnırz Fİnışt VOORming ap",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to remark')."
+        },
+        {
+          en: "Why did the head referee got volunteers to remark the starting line after the runners finished warming up?",
+          pron: "vay did dı hed refıRİİ gat vaalınTİİRZ tuu riiMAARK dı STAARting layn EFtır dı RAnırz Fİnışt VOORming ap",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Why did the head referee get volunteers to remark the starting line after the runners finished warming up?",
+          pron: "vay did dı hed refıRİİ get vaalınTİİRZ tuu riiMAARK dı STAARting layn EFtır dı RAnırz Fİnışt VOORming ap",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why did the head referee get volunteers remarking the starting line after the runners finished warming up?",
+          pron: "vay did dı hed refıRİİ get vaalınTİİRZ riiMAARking dı STAARting layn EFtır dı RAnırz Fİnışt VOORming ap",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to remark') gerekir."
+        },
+        {
+          en: "Why was the head referee get volunteers to remark the starting line after the runners finished warming up?",
+          pron: "vay vaz dı hed refıRİİ get vaalınTİİRZ tuu riiMAARK dı STAARting layn EFtır dı RAnırz Fİnışt VOORming ap",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman fiil sorusunda 'was' değil, 'did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla geçmişte yarış öncesi yapılan bir düzenlemenin nedenini sorarken 'Why did + özne + get + kişi (volunteers) + to + yalın fiil (to remark)?' kalıbı kullanılır.",
+      expEN: "Use 'Why did + subject + get + person (volunteers) + to + base verb (to remark)?' with 'after' to ask about a track adjustment.",
+      expUA: "Вживайте 'Why did + підмет + get + особа (volunteers) + to + початкове дієслово (to remark)?' зі сполучником 'after', щоб запитати про повторну розмітку старту."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman ve 'while' Zaman Bağlacı (are getting + Kişi + to V1)",
+      tr: "Diğerleri kilitli çekmecelerdeki eski dosyaları sıralarken ofis koordinatörleri şu anda yeni asistanların arşiv kutularını etiketlemesini sağlıyor (ikna ediyor).",
+      ua: "Координа́тори о́фісу за́раз про́сять нови́х асисте́нтів промаркува́ти архі́вні коро́бки, по́ки і́нші сорту́ють старі́ фа́йли в замкне́них шухля́дах.",
+      uaPron: "koordıNAtorı Ofisu ZAraz PROsyat noVIH asısTENtiv promarkuVAtı arHİVni koROBkı, POkı İNşi sorTUyut staRİ FAYlı v zamkNEnıh şuhLYAdah",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Office coordinators are getting the new assistants label the archive boxes while others sort old files in locked drawers.",
+          pron: "Ofıs kooOORdıneytırz aar GEting dı nyuu ıSİStınts LEYbıl di AARkayv BAKsız vayl Adırz soorl ould faylz in lakt droorz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to label')."
+        },
+        {
+          en: "Office coordinators are getting the new assistants labeling the archive boxes while others sort old files in locked drawers.",
+          pron: "Ofıs kooOORdıneytırz aar GEting dı nyuu ıSİStınts LEYbıling di AARkayv BAKsız vayl Adırz soorl ould faylz in lakt droorz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; 'to + yalın fiil' ('to label') gerekir."
+        },
+        {
+          en: "Office coordinators getting the new assistants to label the archive boxes while others sort old files in locked drawers.",
+          pron: "Ofıs kooOORdıneytırz GEting dı nyuu ıSİStınts tuu LEYbıl di AARkayv BAKsız vayl Adırz soorl ould faylz in lakt droorz",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda çoğul özne ('Office coordinators') ile 'getting' önüne 'are' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "Office coordinators are getting the new assistants labeled the archive boxes while others sort old files in locked drawers.",
+          pron: "Ofıs kooOORdıneytırz aar GEting dı nyuu ıSİStınts LEYbıld di AARkayv BAKsız vayl Adırz soorl ould faylz in lakt droorz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('labeled') olmaz, 'to + yalın fiil' ('to label') kullanılır."
+        },
+        {
+          en: "Office coordinators are getting the new assistants to label the archive boxes while others sort old files in locked drawers.",
+          pron: "Ofıs kooOORdıneytırz aar GEting dı nyuu ıSİStınts tuu LEYbıl di AARkayv BAKsız vayl Adırz soorl ould faylz in lakt droorz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla şu anda ofis düzenlemesi sırasında yürütülen iş bölümünü anlatırken Şimdiki Zamanda 'are getting + kişi (the new assistants) + to + yalın fiil (to label)' kalıbı kullanılır.",
+      expEN: "Use 'are getting + person (the new assistants) + to + base verb (to label)' with 'while' to describe active office organization.",
+      expUA: "Вживайте 'are getting + особа (the new assistants) + to + початкове дієслово (to label)' зі сполучником 'while' для опису розподілу роботи в офісі."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'won't get' Olumsuz Gelecek Zaman ve 'unless' Koşul Bağlacı (won't get + Kişi + to V1)",
+      tr: "Yönetim kurulu üyelere ek çalışma alanı sağlamadıkça kulüp liderimiz komite üyelerini yaz festivalini düzenlemeye ikna edemeyecek.",
+      ua: "Лі́дер на́шого клу́бу не змо́же вмо́вити чле́нів коміте́ту організува́ти лі́тній фестива́ль, якщо́ правлі́ння не нада́сть учасникам додатко́вого при́міщення.",
+      uaPron: "Lİder NAşoho KLUbu ne ZMOje vMOvıtı ÇLEniv komiTEtu orhanizuVAtı LİTniy festıVAL, yakŞÇO pravLİNnya ne naDAST uÇASnıkam dodatKOvoho prıMİŞçennya",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our club leader won't get committee members organize the summer festival unless the board provides extra workspace for members.",
+          pron: "aur klab Lİİdır vount get kıMİti MEMbırz OORgınayz dı SAmır FEStıvıl anLES dı boord prıVAYDZ EKstrı VÖRKspsys foor MEMbırz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to organize')."
+        },
+        {
+          en: "Our club leader won't get committee members to organize the summer festival unless the board provides extra workspace for members.",
+          pron: "aur klab Lİİdır vount get kıMİti MEMbırz tuu OORgınayz dı SAmır FEStıvıl anLES dı boord prıVAYDZ EKstrı VÖRKspsys foor MEMbırz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our club leader won't get committee members organizing the summer festival unless the board provides extra workspace for members.",
+          pron: "aur klab Lİİdır vount get kıMİti MEMbırz OORgınayzing dı SAmır FEStıvıl anLES dı boord prıVAYDZ EKstrı VÖRKspsys foor MEMbırz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to organize') gerekir."
+        },
+        {
+          en: "Our club leader won't gets committee members to organize the summer festival unless the board provides extra workspace for members.",
+          pron: "aur klab Lİİdır vount gets kıMİti MEMbırz tuu OORgınayz dı SAmır FEStıvıl anLES dı boord prıVAYDZ EKstrı VÖRKspsys foor MEMbırz",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Our club leader won't get committee members organized the summer festival unless the board provides extra workspace for members.",
+          pron: "aur klab Lİİdır vount get kıMİti MEMbırz OORgınayzd dı SAmır FEStıvıl anLES dı boord prıVAYDZ EKstrı VÖRKspsys foor MEMbırz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('organized') olmaz, 'to + yalın fiil' ('to organize') kullanılır."
+        }
+      ],
+      expTR: "'Unless' (-medikçe / -madıkça) koşul bağlacıyla gerekli imkân sağlanmazsa bir ekibin ikna edilemeyeceğini ifade ederken 'won't get + kişi (committee members) + to + yalın fiil (to organize)' kalıbı kullanılır.",
+      expEN: "Use 'won't get + person (committee members) + to + base verb (to organize)' with 'unless' when support is required for planning.",
+      expUA: "Вживайте 'won't get + особа (committee members) + to + початкове дієслово (to organize)' зі сполучником 'unless', коли для організації потрібна підтримка."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'used to get' Geçmiş Alışkanlık ve 'whenever' Bağlacı (used to get + Kişi + to V1)",
+      tr: "Yemekler pişerken mutfak çok ısındığında, eski fırın sahibimiz çırakların her zaman büyük bahçe pencerelerini açmasını sağlardı (ikna ederdi).",
+      ua: "Коли́ на ку́хні ставало ду́же спеко́тно під час випіка́ння, наш коли́шній вла́сник пека́рні завжди́ проси́в учні́в відчиня́ти вели́кі садо́ві ві́кна.",
+      uaPron: "koLI na KUHni staVAlo DUje speKOTno pid ças vıpiKANnya, naş koLIŞniy VLASnık peKARni zavjDI proSIV UÇniv vidçıNYAtı veLIki saDOvi VİKna",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Whenever the kitchen became too warm while baking, our former bakery owner used to get apprentices open the large garden windows.",
+          pron: "venEvır dı Kİçın biKEYM tuu voorm vayl BEYking, aur FOORmır BEYkıri OUnır yuust tuu get ıPRENtısız OUpın dı laarc GAARdın VİNdouz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to open')."
+        },
+        {
+          en: "Whenever the kitchen became too warm while baking, our former bakery owner used to get apprentices opening the large garden windows.",
+          pron: "venEvır dı Kİçın biKEYM tuu voorm vayl BEYking, aur FOORmır BEYkıri OUnır yuust tuu get ıPRENtısız OUpıning dı laarc GAARdın VİNdouz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to open') gerekir."
+        },
+        {
+          en: "Whenever the kitchen became too warm while baking, our former bakery owner used get apprentices to open the large garden windows.",
+          pron: "venEvır dı Kİçın biKEYM tuu voorm vayl BEYking, aur FOORmır BEYkıri OUnır yuust get ıPRENtısız tuu OUpın dı laarc GAARdın VİNdouz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş alışkanlık bildiren 'used to' yapısında 'used' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Whenever the kitchen became too warm while baking, our former bakery owner used to get apprentices to open the large garden windows.",
+          pron: "venEvır dı Kİçın biKEYM tuu voorm vayl BEYking, aur FOORmır BEYkıri OUnır yuust tuu get ıPRENtısız tuu OUpın dı laarc GAARdın VİNdouz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Whenever the kitchen became too warm while baking, our former bakery owner used to get apprentices opened the large garden windows.",
+          pron: "venEvır dı Kİçın biKEYM tuu voorm vayl BEYking, aur FOORmır BEYkıri OUnır yuust tuu get ıPRENtısız OUpınd dı laarc GAARdın VİNdouz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('opened') olmaz, 'to + yalın fiil' ('to open') kullanılır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla geçmişteki düzenli bir mutfak havalandırma alışkanlığını anlatırken 'used to get + kişi (apprentices) + to + yalın fiil (to open)' kalıbı kullanılır.",
+      expEN: "Use 'used to get + person (apprentices) + to + base verb (to open)' with 'Whenever' to describe a past bakery routine.",
+      expUA: "Вживайте 'used to get + особа (apprentices) + to + початкове дієслово (to open)' зі сполучником 'Whenever', щоб описати минулу звичку провітрювати пекарню."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 19 (91 - 95 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'should get' Tavsiye Kipi ve 'before' Zaman Bağlacı (should get + Kişi + to V1)",
+      tr: "Yarın mobil uygulamayı piyasaya sürmeden önce takım lideri beta test kullanıcılarının kalan tüm aksaklıkları bildirmesini sağlamalıdır (ikna etmelidir).",
+      ua: "Керівни́к кома́нди пови́нен спонука́ти бе́та-тестува́льників повідо́мити про всі ви́явлені збо́ї пе́ред тим, як за́втра запуска́ти мобі́льний дода́ток.",
+      uaPron: "kerivNIK koMANdı poVInen sponuKAtı BEta-testuVALnıkiv poviDOmıtı pro vsi VIyavleni ZBOyi PEred tım, yak ZAVtra zapusKAtı moBİLniy doDAtok",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The team lead should get beta testers report any remaining glitches before launching the mobile app tomorrow.",
+          pron: "dı tiim liid şud get BEYtı TEStırz rıPOORT Eni rıMEYning GLİçız biFOOR LOONçıng dı MOUbıl ep tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to report')."
+        },
+        {
+          en: "The team lead should get beta testers to report any remaining glitches before launching the mobile app tomorrow.",
+          pron: "dı tiim liid şud get BEYtı TEStırz tuu rıPOORT Eni rıMEYning GLİçız biFOOR LOONçıng dı MOUbıl ep tıMArou",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The team lead should get beta testers reporting any remaining glitches before launching the mobile app tomorrow.",
+          pron: "dı tiim liid şud get BEYtı TEStırz rıPOORting Eni rıMEYning GLİçız biFOOR LOONçıng dı MOUbıl ep tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to report') gerekir."
+        },
+        {
+          en: "The team lead should to get beta testers to report any remaining glitches before launching the mobile app tomorrow.",
+          pron: "dı tiim liid şud tuu get BEYtı TEStırz tuu rıPOORT Eni rıMEYning GLİçız biFOOR LOONçıng dı MOUbıl ep tıMArou",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'should' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "The team lead should get beta testers reported any remaining glitches before launching the mobile app tomorrow.",
+          pron: "dı tiim liid şud get BEYtı TEStırz rıPOORtıd Eni rıMEYning GLİçız biFOOR LOONçıng dı MOUbıl ep tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('reported') olmaz, 'to + yalın fiil' ('to report') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla yazılım yayını öncesinde kullanıcılardan geri bildirim almayı önerirken 'should get + kişi (beta testers) + to + yalın fiil (to report)' kalıbı kullanılır.",
+      expEN: "Use 'should get + person (beta testers) + to + base verb (to report)' with 'before' to recommend pre-launch quality checks.",
+      expUA: "Вживайте 'should get + особа (beta testers) + to + початкове дієслово (to report)' зі сполучником 'before', щоб порадити перевірку перед запуском."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Sergi salonu temizlik için kilitli olduğu için galeri küratörü dün ışık teknisyenine spot ışıklarını ayarlatmadı (ayarlamasını sağlamadı).",
+      ua: "Кура́тор галере́ї вчо́ра не проси́в те́хніка з осві́тлення налаштува́ти проже́ктори, тому́ що виставко́ва за́ла була́ зачи́нена на прибира́ння.",
+      uaPron: "kuRAtor haleREyi VÇOra ne proSIV TEHnika z osVİTlennya nalaştuVAtı proJEKtorı, toMU şço vıstavKOva ZAla buLA zaÇInena na prıbıRANnya",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The gallery curator didn't get the lighting technician adjust the spotlights yesterday because the exhibition room was locked for cleaning.",
+          pron: "dı GElıri KYUUreytır Dİdınt get dı LAYting tekNİşın ıCAST dı SPATlayts YEStırdey biKOZ di eksıBİşın ruum vaz lakt foor KLİİning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to adjust')."
+        },
+        {
+          en: "The gallery curator didn't get the lighting technician adjusting the spotlights yesterday because the exhibition room was locked for cleaning.",
+          pron: "dı GElıri KYUUreytır Dİdınt get dı LAYting tekNİşın ıCASting dı SPATlayts YEStırdey biKOZ di eksıBİşın ruum vaz lakt foor KLİİning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to adjust') gerekir."
+        },
+        {
+          en: "The gallery curator didn't got the lighting technician to adjust the spotlights yesterday because the exhibition room was locked for cleaning.",
+          pron: "dı GElıri KYUUreytır Dİdınt gat dı LAYting tekNİşın tuu ıCAST dı SPATlayts YEStırdey biKOZ di eksıBİşın ruum vaz lakt foor KLİİning",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "The gallery curator didn't get the lighting technician adjusted the spotlights yesterday because the exhibition room was locked for cleaning.",
+          pron: "dı GElıri KYUUreytır Dİdınt get dı LAYting tekNİşın ıCAStıd dı SPATlayts YEStırdey biKOZ di eksıBİşın ruum vaz lakt foor KLİİning",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('adjusted') olmaz, 'to + yalın fiil' ('to adjust') kullanılır."
+        },
+        {
+          en: "The gallery curator didn't get the lighting technician to adjust the spotlights yesterday because the exhibition room was locked for cleaning.",
+          pron: "dı GElıri KYUUreytır Dİdınt get dı LAYting tekNİşın tuu ıCAST dı SPATlayts YEStırdey biKOZ di eksıBİşın ruum vaz lakt foor KLİİning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte salon müsait olmadığı için bir teknisyene iş yaptırılamadığını anlatırken 'didn't get + kişi (the lighting technician) + to + yalın fiil (to adjust)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (the lighting technician) + to + base verb (to adjust)' with 'because' when room access was blocked.",
+      expUA: "Вживайте 'didn't get + особа (the lighting technician) + to + початкове дієслово (to adjust)' зі сполучником 'because', коли зала була зачинена."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'How do' Geniş Zaman Sorusu ve 'when' Bağlacı (How do + Özne + get + Kişi + to V1)",
+      tr: "Bir aile kutlaması yavaş başladığında isteksiz konukları grup oyunlarına katılmaya nasıl ikna ediyorsun (katılmalarını sağlıyorsun)?",
+      ua: "Як тобі́ вдається́ вмо́вити сором'язли́вих госте́й приєдна́тися до групови́х і́гор, коли́ сіме́йне свя́то почина́ється пові́льно?",
+      uaPron: "yak toBİ vdaYETsya vMOvıtı sorom'yazLIvıh hosTEY prıYEDnatısya do hrupoVIH İHor, koLI siMEYne SVYAto poçıNAyetsya poVİLno",
+      correctIndex: 0,
+      options: [
+        {
+          en: "How do you get reluctant guests to join the group games when a family celebration starts slowly?",
+          pron: "hau duu yuu get rıLAKtınt gests tuu coyn dı gruup geymz ven ı FEmıli selıBREYşın staarts SLOUli",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "How do you get reluctant guests join the group games when a family celebration starts slowly?",
+          pron: "hau duu yuu get rıLAKtınt gests coyn dı gruup geymz ven ı FEmıli selıBREYşın staarts SLOUli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to join')."
+        },
+        {
+          en: "How do you get reluctant guests joining the group games when a family celebration starts slowly?",
+          pron: "hau duu yuu get rıLAKtınt gests COYning dı gruup geymz ven ı FEmıli selıBREYşın staarts SLOUli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to join') gerekir."
+        },
+        {
+          en: "How are you get reluctant guests to join the group games when a family celebration starts slowly?",
+          pron: "hau aar yuu get rıLAKtınt gests tuu coyn dı gruup geymz ven ı FEmıli selıBREYşın staarts SLOUli",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda fiil cümleleriyle soru sorarken 'are' değil, 'do' yardımcı fiili kullanılır."
+        },
+        {
+          en: "How do you gets reluctant guests to join the group games when a family celebration starts slowly?",
+          pron: "hau duu yuu gets rıLAKtınt gests tuu coyn dı gruup geymz ven ı FEmıli selıBREYşın staarts SLOUli",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'you' öznesi ve 'do' yardımcı fiiliyle 'get' fiili '-s' takısı almaz, yalın ('get') kalır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla sosyal ortamlarda insanları nasıl harekete geçirdiğimizi sorarken 'How do + özne + get + kişi (reluctant guests) + to + yalın fiil (to join)?' kalıbı kullanılır.",
+      expEN: "Use 'How do + subject + get + person (reluctant guests) + to + base verb (to join)?' with 'when' to ask about hosting tips.",
+      expUA: "Вживайте 'How do + підмет + get + особа (reluctant guests) + to + початкове дієслово (to join)?' зі сполучником 'when', щоб запитати, як заохотити гостей до ігор."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Planlı Gelecek ve 'so that' Amaç Bağlacı (is going to get + Kişi + to V1)",
+      tr: "Öğrenciler ay tutulmasını net bir şekilde gözlemleyebilsin diye fen öğretmenimiz yarın gece yerel bir astronomun taşınabilir teleskop getirmesini sağlayacak (ikna edecek).",
+      ua: "Наш учи́тель природозна́вства збира́ється запроси́ти місце́вого астроно́ма прине́сти за́втра вве́чері портати́вний телеско́п, щоб у́чні могли́ чі́тко спостеріга́ти мі́сячне зате́мнення.",
+      uaPron: "naş uÇItel prırodoZNAVstva zbıRAyetsya zaproSItı misTSEvoho astroNOma prıNEstı ZAVtra VVEçeri portaTIVnıy teleSKOP, şçob UÇni mohLI ÇİTko sposteriHAtı Mİsyaçne zaTEMnennya",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Our science teacher is going to get a local astronomer bring a portable telescope tomorrow night so that students can observe the lunar eclipse clearly.",
+          pron: "aur SAYıns Tİİçır iz GOUing tuu get ı LOUkıl ıSTRAnımır bring ı POORtıbıl TElıskoup tıMArou nayt sou det STYUUdınts ken ıbZÖRV dı LUUnır iKLİPS KLİİRli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to bring')."
+        },
+        {
+          en: "Our science teacher is going to get a local astronomer bringing a portable telescope tomorrow night so that students can observe the lunar eclipse clearly.",
+          pron: "aur SAYıns Tİİçır iz GOUing tuu get ı LOUkıl ıSTRAnımır BRİNging ı POORtıbıl TElıskoup tıMArou nayt sou det STYUUdınts ken ıbZÖRV dı LUUnır iKLİPS KLİİRli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to bring') gerekir."
+        },
+        {
+          en: "Our science teacher is going get a local astronomer to bring a portable telescope tomorrow night so that students can observe the lunar eclipse clearly.",
+          pron: "aur SAYıns Tİİçır iz GOUing get ı LOUkıl ıSTRAnımır tuu bring ı POORtıbıl TElıskoup tıMArou nayt sou det STYUUdınts ken ıbZÖRV dı LUUnır iKLİPS KLİİRli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'is going to' planlı gelecek zaman yapısında 'going' kelimesinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Our science teacher is going to get a local astronomer to bring a portable telescope tomorrow night so that students can observe the lunar eclipse clearly.",
+          pron: "aur SAYıns Tİİçır iz GOUing tuu get ı LOUkıl ıSTRAnımır tuu bring ı POORtıbıl TElıskoup tıMArou nayt sou det STYUUdınts ken ıbZÖRV dı LUUnır iKLİPS KLİİRli",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our science teacher is going to get a local astronomer brought a portable telescope tomorrow night so that students can observe the lunar eclipse clearly.",
+          pron: "aur SAYıns Tİİçır iz GOUing tuu get ı LOUkıl ıSTRAnımır broot ı POORtıbıl TElıskoup tıMArou nayt sou det STYUUdınts ken ıbZÖRV dı LUUnır iKLİPS KLİİRli",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('brought') olmaz, 'to + yalın fiil' ('to bring') kullanılır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla planlanan bir gözlem etkinliği için bir uzmanı ikna etmeyi anlatırken 'is going to get + kişi (a local astronomer) + to + yalın fiil (to bring)' kalıbı kullanılır.",
+      expEN: "Use 'is going to get + person (a local astronomer) + to + base verb (to bring)' with 'so that' to describe a planned astronomy event.",
+      expUA: "Вживайте 'is going to get + особа (a local astronomer) + to + початкове дієслово (to bring)' зі сполучником 'so that', щоб описати заплановане спостереження."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Present Perfect ve 'since' Zaman Bağlacı (has gradually got + Kişi + to V1)",
+      tr: "Haftalık sağlıklı yaşam hatırlatıcıları başlattığından beri beslenme uzmanımız meşgul ofis çalışanlarını yavaş yavaş daha fazla su içmeye ikna etti (içmelerini sağladı).",
+      ua: "Наш дієто́лог поступо́во привчи́ла за́йнятих офі́сних працівникі́в пи́ти бі́льше води́ з того́ ча́су, як запрова́дила щотижне́ві нага́дування про здоро́в'я.",
+      uaPron: "naş diyeTOloh postuPOvo prıvÇIla ZAYnyatıh Ofisnıh pratsivnıKIV PItı BİLşe voDI z TOho ÇAsu, yak zaproVAdıla şçotıjNEvi naHAduvannya pro zdoROV'ya",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our nutritionist has gradually got busy office workers drink more water since she introduced weekly wellness reminders.",
+          pron: "aur nyuuTRİşınıst hez GREcuıli gat Bİzi Ofıs VÖRkırz drink moor VOtır sins şii intrıDYUUST VİİKli VELnıs rıMAYNdırz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to drink')."
+        },
+        {
+          en: "Our nutritionist has gradually got busy office workers drinking more water since she introduced weekly wellness reminders.",
+          pron: "aur nyuuTRİşınıst hez GREcuıli gat Bİzi Ofıs VÖRkırz DRİNking moor VOtır sins şii intrıDYUUST VİİKli VELnıs rıMAYNdırz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to drink') gerekir."
+        },
+        {
+          en: "Our nutritionist has gradually got busy office workers to drink more water since she introduced weekly wellness reminders.",
+          pron: "aur nyuuTRİşınıst hez GREcuıli gat Bİzi Ofıs VÖRkırz tuu drink moor VOtır sins şii intrıDYUUST VİİKli VELnıs rıMAYNdırz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our nutritionist have gradually got busy office workers to drink more water since she introduced weekly wellness reminders.",
+          pron: "aur nyuuTRİşınıst hev GREcuıli gat Bİzi Ofıs VÖRkırz tuu drink moor VOtır sins şii intrıDYUUST VİİKli VELnıs rıMAYNdırz",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our nutritionist' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our nutritionist has gradually got busy office workers drank more water since she introduced weekly wellness reminders.",
+          pron: "aur nyuuTRİşınıst hez GREcuıli gat Bİzi Ofıs VÖRkırz drenk moor VOtır sins şii intrıDYUUST VİİKli VELnıs rıMAYNdırz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('drank') olmaz, 'to + yalın fiil' ('to drink') kullanılır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla zaman içinde yerleşen sağlıklı bir alışkanlığı anlatırken Present Perfect yapısıyla 'has gradually got + kişi (busy office workers) + to + yalın fiil (to drink)' kalıbı kullanılır.",
+      expEN: "Use 'has gradually got + person (busy office workers) + to + base verb (to drink)' with 'since' to describe positive habit change.",
+      expUA: "Вживайте 'has gradually got + особа (busy office workers) + to + початкове дієслово (to drink)' зі сполучником 'since' для опису формування корисної звички."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 20 (96 - 100 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'had better get' Güçlü Tavsiye ve 'before' Bağlacı (had better get + Kişi + to V1)",
+      tr: "Yarın şehir dışındaki konuklar otele varmadan önce aşçımıza mutfak kilerini taze malzemelerle doldurtsak (doldurmasını sağlasak) iyi olur.",
+      ua: "Нам кра́ще попроси́ти ку́харя запо́внити ку́хонну комо́ру сві́жими проду́ктами пе́ред тим, як за́втра до готе́лю прибу́дуть го́сті з і́ншого мі́ста.",
+      uaPron: "nam KRAşçe poproSItı KUharya zaPOVnıtı KUhonnu koMOru SVİjımı proDUktamı PEred tım, yak ZAVtra do hoTElyu prıBUdut HOSti z İNşoho MİSta",
+      correctIndex: 3,
+      options: [
+        {
+          en: "We had better get our chef stock the kitchen pantry with fresh ingredients before the out-of-town guests arrive at the hotel tomorrow.",
+          pron: "vii hed BEtır get aur şef stak dı Kİçın PENtri vid freş inGRİİdiınts biFOOR di aut-av-taun gests ıRAYV et dı houTEL tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to stock')."
+        },
+        {
+          en: "We had better get our chef stocking the kitchen pantry with fresh ingredients before the out-of-town guests arrive at the hotel tomorrow.",
+          pron: "vii hed BEtır get aur şef STAking dı Kİçın PENtri vid freş inGRİİdiınts biFOOR di aut-av-taun gests ıRAYV et dı houTEL tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to stock') gerekir."
+        },
+        {
+          en: "We had better to get our chef to stock the kitchen pantry with fresh ingredients before the out-of-town guests arrive at the hotel tomorrow.",
+          pron: "vii hed BEtır tuu get aur şef tuu stak dı Kİçın PENtri vid freş inGRİİdiınts biFOOR di aut-av-taun gests ıRAYV et dı houTEL tıMArou",
+          tag: "Kip Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had better' kalıbından sonra gelen 'get' fiilinin önüne 'to' mastar edatı getirilmez."
+        },
+        {
+          en: "We had better get our chef to stock the kitchen pantry with fresh ingredients before the out-of-town guests arrive at the hotel tomorrow.",
+          pron: "vii hed BEtır get aur şef tuu stak dı Kİçın PENtri vid freş inGRİİdiınts biFOOR di aut-av-taun gests ıRAYV et dı houTEL tıMArou",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We had better get our chef stocked the kitchen pantry with fresh ingredients before the out-of-town guests arrive at the hotel tomorrow.",
+          pron: "vii hed BEtır get aur şef stakt dı Kİçın PENtri vid freş inGRİİdiınts biFOOR di aut-av-taun gests ıRAYV et dı houTEL tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('stocked') olmaz, 'to + yalın fiil' ('to stock') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla misafirler gelmeden önce mutfak hazırlığının tamamlanmasını güçlü şekilde önerirken 'had better get + kişi (our chef) + to + yalın fiil (to stock)' kalıbı kullanılır.",
+      expEN: "Use 'had better get + person (our chef) + to + base verb (to stock)' with 'before' to strongly advise kitchen preparation.",
+      expUA: "Вживайте 'had better get + особа (our chef) + to + початкове дієслово (to stock)' зі сполучником 'before', щоб наполегливо порадити підготувати кухню."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Yolcular tren tarifesini zaten çevrimiçi kontrol ettiği için istasyon görevlisi kimseyi eski kâğıt broşürleri almaya yöneltmedi (ikna etmedi).",
+      ua: "Працівни́к ста́нції ніко́го не заохо́чував бра́ти старі́ паперо́ві брошу́ри, тому́ що пасажи́ри вже переві́рили ро́зклад по́тягів онла́йн.",
+      uaPron: "pratsivNIK STANtsiyi niKOho ne zaoHOçuvav BRAtı staRİ papeROvi broŞUrı, toMU şço pasaJIrı vje pereVİrılı ROZklad POtyahiv onLAYN",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The station clerk didn't get anyone to take the old paper brochures because passengers had already checked the train timetable online.",
+          pron: "dı STEYşın klörk Dİdınt get Enivan tuu teyk di ould PEYpır brouŞUURZ biKOZ PEsıncırz hed oolREdi çekt dı treyn TAYMteybıl onLAYN",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The station clerk didn't get anyone take the old paper brochures because passengers had already checked the train timetable online.",
+          pron: "dı STEYşın klörk Dİdınt get Enivan teyk di ould PEYpır brouŞUURZ biKOZ PEsıncırz hed oolREdi çekt dı treyn TAYMteybıl onLAYN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to take')."
+        },
+        {
+          en: "The station clerk didn't get anyone taking the old paper brochures because passengers had already checked the train timetable online.",
+          pron: "dı STEYşın klörk Dİdınt get Enivan TEYking di ould PEYpır brouŞUURZ biKOZ PEsıncırz hed oolREdi çekt dı treyn TAYMteybıl onLAYN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to take') gerekir."
+        },
+        {
+          en: "The station clerk didn't got anyone to take the old paper brochures because passengers had already checked the train timetable online.",
+          pron: "dı STEYşın klörk Dİdınt gat Enivan tuu teyk di ould PEYpır brouŞUURZ biKOZ PEsıncırz hed oolREdi çekt dı treyn TAYMteybıl onLAYN",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "The station clerk didn't get anyone took the old paper brochures because passengers had already checked the train timetable online.",
+          pron: "dı STEYşın klörk Dİdınt get Enivan tuk di ould PEYpır brouŞUURZ biKOZ PEsıncırz hed oolREdi çekt dı treyn TAYMteybıl onLAYN",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('took') olmaz, 'to + yalın fiil' ('to take') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte güncel olmayan broşürlerin dağıtılmadığını ifade ederken 'didn't get + kişi (anyone) + to + yalın fiil (to take)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (anyone) + to + base verb (to take)' with 'because' to explain why printed leaflets weren't needed.",
+      expUA: "Вживайте 'didn't get + особа (anyone) + to + початкове дієслово (to take)' зі сполучником 'because', щоб пояснити, чому паперові брошури не знадобилися."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why did' Geçmiş Zaman Sorusu ve 'when' Bağlacı (Why did + Özne + get + Kişi + to V1)",
+      tr: "Dün öğleden sonra şiddetli sağanak yağmur başladığında kamp danışmanı neden tüm çocukların eşyalarını yemek çadırına taşımasını sağladı (ikna etti)?",
+      ua: "Чому́ вожа́тий та́бору попроси́в усіх діте́й перенести́ свої́ ре́чі до обі́днього наме́ту, коли́ вчо́ра пообі́ді почала́ся си́льна зли́ва?",
+      uaPron: "çoMU voJAtıy TAboru poproSIV uSİH diTEY perenesTI svoYİ REçi do oBİDnyoho naMEtu, koLI VÇOra pooBİdi počaLAsya SILna ZLIva",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Why did the camp counselor get all the children move their belongings into the dining tent when a heavy rainstorm started yesterday afternoon?",
+          pron: "vay did dı kemp KAUNsılır get ool dı ÇİLdrın muuv deer bıLONingz İNtuu dı DAYning tent ven ı HEvi REYNstoorm STAARtıd YEStırdey eftırNUUN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to move')."
+        },
+        {
+          en: "Why did the camp counselor got all the children to move their belongings into the dining tent when a heavy rainstorm started yesterday afternoon?",
+          pron: "vay did dı kemp KAUNsılır gat ool dı ÇİLdrın tuu muuv deer bıLONingz İNtuu dı DAYning tent ven ı HEvi REYNstoorm STAARtıd YEStırdey eftırNUUN",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Why did the camp counselor get all the children moving their belongings into the dining tent when a heavy rainstorm started yesterday afternoon?",
+          pron: "vay did dı kemp KAUNsılır get ool dı ÇİLdrın MUUving deer bıLONingz İNtuu dı DAYning tent ven ı HEvi REYNstoorm STAARtıd YEStırdey eftırNUUN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to move') gerekir."
+        },
+        {
+          en: "Why was the camp counselor get all the children to move their belongings into the dining tent when a heavy rainstorm started yesterday afternoon?",
+          pron: "vay vaz dı kemp KAUNsılır get ool dı ÇİLdrın tuu muuv deer bıLONingz İNtuu dı DAYning tent ven ı HEvi REYNstoorm STAARtıd YEStırdey eftırNUUN",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'was' değil, 'did' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Why did the camp counselor get all the children to move their belongings into the dining tent when a heavy rainstorm started yesterday afternoon?",
+          pron: "vay did dı kemp KAUNsılır get ool dı ÇİLdrın tuu muuv deer bıLONingz İNtuu dı DAYning tent ven ı HEvi REYNstoorm STAARtıd YEStırdey eftırNUUN",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte yağmur başladığında kampçıların neden yönlendirildiğini sorarken 'Why did + özne + get + kişi (all the children) + to + yalın fiil (to move)?' kalıbı kullanılır.",
+      expEN: "Use 'Why did + subject + get + person (all the children) + to + base verb (to move)?' with 'when' to ask about a camp relocation.",
+      expUA: "Вживайте 'Why did + підмет + get + особа (all the children) + to + початкове дієслово (to move)?' зі сполучником 'when', щоб запитати про перенесення речей у таборі."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Gelecek Zaman ve 'as soon as' Zaman Bağlacı (will get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren kargo gemisi limana yanaşır yanaşmaz gümrük memuru müfettişlerin soğutmalı konteynerleri kontrol etmesini sağlayacak (ikna edecek).",
+      ua: "Щойно за́втра вра́нці ванта́жне судно́ пришварту́ється в по́рті, ми́тний офіце́р дору́чить інспе́кторам переві́рити рефрижера́торні конте́йнери.",
+      uaPron: "ŞÇOYno ZAVtra VRANtsi vanTAJne sudNO prışvarTUyetsya v PORti, MITnıy ofiTSER doRUçıt inSPEktoram pereVİrıtı refrıjeRAtorni konTEYnerı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "As soon as the cargo ship docks at the port tomorrow morning, the customs officer will get inspectors check the refrigerated containers.",
+          pron: "ez suun ez dı KAARgou şip daks et dı poort tıMArou MOORning, dı KAStımz Ofısır vil get inSPEktırz çek dı rıFRİcıreytıd kınTEYnırz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "As soon as the cargo ship docks at the port tomorrow morning, the customs officer will get inspectors checking the refrigerated containers.",
+          pron: "ez suun ez dı KAARgou şip daks et dı poort tıMArou MOORning, dı KAStımz Ofısır vil get inSPEktırz ÇEking dı rıFRİcıreytıd kınTEYnırz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "As soon as the cargo ship docks at the port tomorrow morning, the customs officer will get inspectors to check the refrigerated containers.",
+          pron: "ez suun ez dı KAARgou şip daks et dı poort tıMArou MOORning, dı KAStımz Ofısır vil get inSPEktırz tuu çek dı rıFRİcıreytıd kınTEYnırz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "As soon as the cargo ship will dock at the port tomorrow morning, the customs officer will get inspectors to check the refrigerated containers.",
+          pron: "ez suun ez dı KAARgou şip vil dak et dı poort tıMArou MOORning, dı KAStımz Ofısır vil get inSPEktırz tuu çek dı rıFRİcıreytıd kınTEYnırz",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'As soon as' zaman bağlacından sonra gelecek zaman ('will dock') kullanılmaz; Geniş Zaman ('docks') gerekir."
+        },
+        {
+          en: "As soon as the cargo ship docks at the port tomorrow morning, the customs officer will gets inspectors to check the refrigerated containers.",
+          pron: "ez suun ez dı KAARgou şip daks et dı poort tıMArou MOORning, dı KAStımz Ofısır vil gets inSPEktırz tuu çek dı rıFRİcıreytıd kınTEYnırz",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'As soon as' (yanaşır yanaşmaz) zaman bağlacıyla gemi limana ulaştığında denetimin başlatılmasını ifade ederken 'will get + kişi (inspectors) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'will get + person (inspectors) + to + base verb (to check)' with 'As soon as' to coordinate port inspection.",
+      expUA: "Вживайте 'will get + особа (inspectors) + to + початкове дієслово (to check)' зі сполучником 'As soon as', щоб узгодити митну перевірку в порту."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman İkna Çabası ve 'so that' Amaç Bağlacı (is trying to get + Kişi + to V1)",
+      tr: "Konuklar düğün salonuna erken girebilsin diye etkinlik planlayıcısı şu anda çiçekçiyi masa süslemelerini daha hızlı bitirmeye ikna etmeye çalışıyor.",
+      ua: "Організа́торка весі́лля за́раз намага́ється вмо́вити флори́ста швидше закі́нчити квітко́ві компози́ції на стола́х, щоб го́сті могли́ ра́ніше зайти́ до бенке́тної за́ли.",
+      uaPron: "orhaniZAtorka veSİLlya ZAraz namaHAyetsya vMOvıtı floRIsta ŞVIDşe zaKİNçıtı kvitKOvi kompoZItsiyi na stoLAH, şçob HOSti mohLI raNİşe zayTI do benKETnoyi ZAlı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The event planner is trying to get the florist finish the table arrangements faster so that guests can enter the wedding hall early.",
+          pron: "di iVENT PLEnır iz TRAYing tuu get dı FLOORıst Fİnış dı TEYbıl ıREYNCmınts FEStır sou det gests ken ENtır dı VEdıng hool ÖRli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to finish')."
+        },
+        {
+          en: "The event planner is trying to get the florist to finish the table arrangements faster so that guests can enter the wedding hall early.",
+          pron: "di iVENT PLEnır iz TRAYing tuu get dı FLOORıst tuu Fİnış dı TEYbıl ıREYNCmınts FEStır sou det gests ken ENtır dı VEdıng hool ÖRli",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The event planner is trying to get the florist finishing the table arrangements faster so that guests can enter the wedding hall early.",
+          pron: "di iVENT PLEnır iz TRAYing tuu get dı FLOORıst Fİnışıng dı TEYbıl ıREYNCmınts FEStır sou det gests ken ENtır dı VEdıng hool ÖRli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to finish') gerekir."
+        },
+        {
+          en: "The event planner is trying get the florist to finish the table arrangements faster so that guests can enter the wedding hall early.",
+          pron: "di iVENT PLEnır iz TRAYing get dı FLOORıst tuu Fİnış dı TEYbıl ıREYNCmınts FEStır sou det gests ken ENtır dı VEdıng hool ÖRli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'trying' fiilinden sonra çaba bildirmek için 'to' mastar edatı mutlaka kullanılmalıdır ('trying to get')."
+        },
+        {
+          en: "The event planner is trying to get the florist finished the table arrangements faster so that guests can enter the wedding hall early.",
+          pron: "di iVENT PLEnır iz TRAYing tuu get dı FLOORıst Fİnışt dı TEYbıl ıREYNCmınts FEStır sou det gests ken ENtır dı VEdıng hool ÖRli",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('finished') olmaz, 'to + yalın fiil' ('to finish') kullanılır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla şu sıralar süren bir ikna çabasını ifade ederken 'is trying to get + kişi (the florist) + to + yalın fiil (to finish)' kalıbı kullanılır.",
+      expEN: "Use 'is trying to get + person (the florist) + to + base verb (to finish)' with 'so that' to describe urgent event coordination.",
+      expUA: "Вживайте 'is trying to get + особа (the florist) + to + початкове дієслово (to finish)' зі сполучником 'so that', щоб описати прискорення підготовки залу."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 21 (101 - 105 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'used to get' Geçmiş Alışkanlık ve 'before' Zaman Bağlacı (used to get + Kişi + to V1)",
+      tr: "Kış tatili başlamadan önce eski okul müdürümüz her zaman öğrencilerin ödünç aldıkları kütüphane kitaplarını iade etmesini sağlardı (ikna ederdi).",
+      ua: "Пе́ред початком зимо́вих кані́кул наш коли́шній дире́ктор шко́ли завжди́ спонука́в у́чнів поверну́ти пози́чені бібліоте́чні книжки́.",
+      uaPron: "PEred poÇATkom zıMOvıh kaNİkul naş koLIŞniy dıREKtor ŞKOlı zavjDI sponuKAV UÇniv poverNUtı poZIçeni biblioTEÇni knıjKI",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Before the winter break began, our former school principal always used to get students return their borrowed library books.",
+          pron: "biFOOR dı VİNtır breyk biGEN, aur FOORmır skuul PRİNsıpıl OOLveyz yuust tuu get STYUUdınts rıTÖRN deer BAroud LAYbreri buks",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to return')."
+        },
+        {
+          en: "Before the winter break began, our former school principal always used to get students returning their borrowed library books.",
+          pron: "biFOOR dı VİNtır breyk biGEN, aur FOORmır skuul PRİNsıpıl OOLveyz yuust tuu get STYUUdınts rıTÖRning deer BAroud LAYbreri buks",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to return') gerekir."
+        },
+        {
+          en: "Before the winter break began, our former school principal always used get students to return their borrowed library books.",
+          pron: "biFOOR dı VİNtır breyk biGEN, aur FOORmır skuul PRİNsıpıl OOLveyz yuust get STYUUdınts tuu rıTÖRN deer BAroud LAYbreri buks",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş alışkanlık bildiren 'used to' yapısında 'used' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Before the winter break began, our former school principal always used to get students returned their borrowed library books.",
+          pron: "biFOOR dı VİNtır breyk biGEN, aur FOORmır skuul PRİNsıpıl OOLveyz yuust tuu get STYUUdınts rıTÖRND deer BAroud LAYbreri buks",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('returned') olmaz, 'to + yalın fiil' ('to return') kullanılır."
+        },
+        {
+          en: "Before the winter break began, our former school principal always used to get students to return their borrowed library books.",
+          pron: "biFOOR dı VİNtır breyk biGEN, aur FOORmır skuul PRİNsıpıl OOLveyz yuust tuu get STYUUdınts tuu rıTÖRN deer BAroud LAYbreri buks",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla geçmişteki düzenli bir okul kuralını ve yönlendirmeyi anlatırken 'used to get + kişi (students) + to + yalın fiil (to return)' kalıbı kullanılır.",
+      expEN: "Use 'used to get + person (students) + to + base verb (to return)' with 'Before' to describe a past school routine.",
+      expUA: "Вживайте 'used to get + особа (students) + to + початкове дієслово (to return)' зі сполучником 'Before', щоб описати минулу шкільну звичку."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why won't ... get' Olumsuz Gelecek Sorusu ve 'even though' Bağlacı (Why won't + Özne + get + Kişi + to V1)",
+      tr: "Kargo kamyonu bu sabah varmış olmasına rağmen mağaza müdürü neden işçilere yeni mobilyaları boşalttırmayacak (boşaltmalarını sağlamayacak)?",
+      ua: "Чому́ ме́неджер магази́ну не попро́сить робітникі́в розванта́жити но́ві ме́блі, хоча́ вантажі́вка прибула́ ще сього́дні вра́нці?",
+      uaPron: "çoMU MEnejer mahaZInu ne popROsıt robitnıKIV rozvanTAjıtı NOvi MEBli, hoÇA vantaJİVka prıbuLA şçe syoHODni VRANtsi",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Why won't the store manager get the workers unload the new furniture even though the delivery truck arrived this morning?",
+          pron: "vay vount dı stoor MEnıcır get dı VÖRkırz anLOUD dı nyuu FÖRnıçır İİvın dou dı dıLİvıri trak ıRAYVD dis MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to unload')."
+        },
+        {
+          en: "Why won't the store manager get the workers unloading the new furniture even though the delivery truck arrived this morning?",
+          pron: "vay vount dı stoor MEnıcır get dı VÖRkırz anLOUding dı nyuu FÖRnıçır İİvın dou dı dıLİvıri trak ıRAYVD dis MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to unload') gerekir."
+        },
+        {
+          en: "Why won't the store manager get the workers to unload the new furniture even though the delivery truck arrived this morning?",
+          pron: "vay vount dı stoor MEnıcır get dı VÖRkırz tuu anLOUD dı nyuu FÖRnıçır İİvın dou dı dıLİvıri trak ıRAYVD dis MOORning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why won't the store manager gets the workers to unload the new furniture even though the delivery truck arrived this morning?",
+          pron: "vay vount dı stoor MEnıcır gets dı VÖRkırz tuu anLOUD dı nyuu FÖRnıçır İİvın dou dı dıLİvıri trak ıRAYVD dis MOORning",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiili varken 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Why isn't the store manager get the workers to unload the new furniture even though the delivery truck arrived this morning?",
+          pron: "vay İzınt dı stoor MEnıcır get dı VÖRkırz tuu anLOUD dı nyuu FÖRnıçır İİvın dou dı dıLİvıri trak ıRAYVD dis MOORning",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Gelecek zamanlı fiil sorusunda 'isn't' değil, 'won't' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'Even though' (-e rağmen) zıtlık bağlacıyla gelecekte neden bir sevkiyat işleminin yaptırılmayacağını sorarken 'Why won't + özne + get + kişi (the workers) + to + yalın fiil (to unload)?' kalıbı kullanılır.",
+      expEN: "Use 'Why won't + subject + get + person (the workers) + to + base verb (to unload)?' with 'even though' to ask about delayed unloading.",
+      expUA: "Вживайте 'Why won't + підмет + get + особа (the workers) + to + початкове дієслово (to unload)?' зі сполучником 'even though', щоб запитати про затримку розвантаження."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman ve 'while' Zaman Bağlacı (is getting + Kişi + to V1)",
+      tr: "Komşular yeni çiçek tarhlarını sularken bahçe tasarımcısı şu anda çırakların taş patikayı döşemesini sağlıyor (ikna ediyor).",
+      ua: "Ландша́фтний диза́йнер за́раз про́сить учні́в виклада́ти ка́м'яну дорі́жку, по́ки сусі́ди полива́ють нові́ квітко́ві клу́мби.",
+      uaPron: "landŞAFTnıy dıZAYner ZAraz PROsıt UÇniv vıklaDAtı KAM'yanu doRİJku, POkı suSİdı polıVAyut noVİ kvitKOvi KLUMbı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The garden designer is getting apprentices to lay the stone pathway while neighbors water the new flower beds.",
+          pron: "dı GAARdın dıZAYnır iz GEting ıPRENtısız tuu ley dı stoun PEθvey vayl NEYbırz VOtır dı nyuu FLAUır bedz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The garden designer is getting apprentices lay the stone pathway while neighbors water the new flower beds.",
+          pron: "dı GAARdın dıZAYnır iz GEting ıPRENtısız ley dı stoun PEθvey vayl NEYbırz VOtır dı nyuu FLAUır bedz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to lay')."
+        },
+        {
+          en: "The garden designer is getting apprentices laying the stone pathway while neighbors water the new flower beds.",
+          pron: "dı GAARdın dıZAYnır iz GEting ıPRENtısız LEYing dı stoun PEθvey vayl NEYbırz VOtır dı nyuu FLAUır bedz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; 'to + yalın fiil' ('to lay') gerekir."
+        },
+        {
+          en: "The garden designer getting apprentices to lay the stone pathway while neighbors water the new flower beds.",
+          pron: "dı GAARdın dıZAYnır GEting ıPRENtısız tuu ley dı stoun PEθvey vayl NEYbırz VOtır dı nyuu FLAUır bedz",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('The garden designer') ile 'getting' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "The garden designer is getting apprentices laid the stone pathway while neighbors water the new flower beds.",
+          pron: "dı GAARdın dıZAYnır iz GEting ıPRENtısız leyd dı stoun PEθvey vayl NEYbırz VOtır dı nyuu FLAUır bedz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('laid') olmaz, 'to + yalın fiil' ('to lay') kullanılır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla şu anda bahçe düzenlemesinde sürdürülen iş bölümünü anlatırken Şimdiki Zamanda 'is getting + kişi (apprentices) + to + yalın fiil (to lay)' kalıbı kullanılır.",
+      expEN: "Use 'is getting + person (apprentices) + to + base verb (to lay)' with 'while' to describe active landscaping teamwork.",
+      expUA: "Вживайте 'is getting + особа (apprentices) + to + початкове дієслово (to lay)' зі сполучником 'while' для опису спільної роботи в саду."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 2. Tip Koşul ve 'would get' Yapısı (If + Past Simple, would get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren daha fazla tercümanımız olsaydı, konferans koordinatörü onlara tüm açılış konuşmalarını özetletirdi (özetlemelerini sağlardı).",
+      ua: "Якби́ за́втра вра́нці в нас бу́ло бі́льше перекладачі́в, координа́тор конфере́нції попроси́в би їх узага́льнити всі віта́льні промо́ви.",
+      uaPron: "yakBI ZAVtra VRANtsi v nas BUlo BİLşe perekladaÇİV, koordıNAtor konfeRENtsiyi poproSIV bı yih uzaHALnıtı vsi viTALni proMOvı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "If we had more translators tomorrow morning, the conference coordinator would get them summarize all opening speeches.",
+          pron: "if vii hed moor TRENZleytırz tıMArou MOORning, dı KANfırıns kooOORdıneytır vud get dem SAmırayz ool OUpıning SPİİçız",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to summarize')."
+        },
+        {
+          en: "If we had more translators tomorrow morning, the conference coordinator would get them summarizing all opening speeches.",
+          pron: "if vii hed moor TRENZleytırz tıMArou MOORning, dı KANfırıns kooOORdıneytır vud get dem SAmırayzing ool OUpıning SPİİçız",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to summarize') gerekir."
+        },
+        {
+          en: "If we had more translators tomorrow morning, the conference coordinator would get they to summarize all opening speeches.",
+          pron: "if vii hed moor TRENZleytırz tıMArou MOORning, dı KANfırıns kooOORdıneytır vud get dey tuu SAmırayz ool OUpıning SPİİçız",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' fiilinden sonra özne zamiri ('they') değil, nesne zamiri ('them') kullanılmalıdır."
+        },
+        {
+          en: "If we had more translators tomorrow morning, the conference coordinator would get them to summarize all opening speeches.",
+          pron: "if vii hed moor TRENZleytırz tıMArou MOORning, dı KANfırıns kooOORdıneytır vud get dem tuu SAmırayz ool OUpıning SPİİçız",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "If we had more translators tomorrow morning, the conference coordinator would get them summarized all opening speeches.",
+          pron: "if vii hed moor TRENZleytırz tıMArou MOORning, dı KANfırıns kooOORdıneytır vud get dem SAmırayzd ool OUpıning SPİİçız",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('summarized') olmaz, 'to + yalın fiil' ('to summarize') kullanılır."
+        }
+      ],
+      expTR: "'If' 2. tip koşul cümlesiyle varsayımsal bir ekip desteği durumunda yapılacak işi anlatırken 'would get + nesne zamiri (them) + to + yalın fiil (to summarize)' kalıbı kullanılır.",
+      expEN: "Use 'would get + object pronoun (them) + to + base verb (to summarize)' in a second conditional for hypothetical event support.",
+      expUA: "Вживайте 'would get + об'єктний займенник (them) + to + початкове дієслово (to summarize)' в умовному реченні другого типу для уявної підтримки."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Present Perfect ve 'since' Zaman Bağlacı (has got + Kişi + to V1)",
+      tr: "Yerel belediye yeni geri dönüşüm kutuları yerleştirdiğinden beri çevre kulübümüz birçok sakinin plastik şişeleri ayırmasını sağladı (ikna etti).",
+      ua: "Наш екологі́чний клуб заохо́тив багатьо́х ме́шканців сортува́ти пла́стикові пля́шки з того́ ча́су, як місце́ва ра́да встанови́ла нові́ контейнери для переро́бки.",
+      uaPron: "naş ekoloHİÇnıy klub zaoHOtiv bahatYOH MEŞkantsiv sortuVAtı PLAStıkovi PLYAŞkı z TOho ÇAsu, yak misTSEva RAda vstanoVIla noVİ konTEYnery dlya pereROBkı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our environmental club has got many residents sort plastic bottles since the local council placed new recycling bins.",
+          pron: "aur invayrınMENtıl klab hez gat MEni REzıdınts soorl PLEStik BAtılz sins dı LOUkıl KAUNsıl pleyst nyuu riiSAYkling binz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'has got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to sort')."
+        },
+        {
+          en: "Our environmental club has got many residents to sort plastic bottles since the local council placed new recycling bins.",
+          pron: "aur invayrınMENtıl klab hez gat MEni REzıdınts tuu soorl PLEStik BAtılz sins dı LOUkıl KAUNsıl pleyst nyuu riiSAYkling binz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our environmental club has got many residents sorting plastic bottles since the local council placed new recycling bins.",
+          pron: "aur invayrınMENtıl klab hez gat MEni REzıdınts SOORting PLEStik BAtılz sins dı LOUkıl KAUNsıl pleyst nyuu riiSAYkling binz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to sort') gerekir."
+        },
+        {
+          en: "Our environmental club have got many residents to sort plastic bottles since the local council placed new recycling bins.",
+          pron: "aur invayrınMENtıl klab hev gat MEni REzıdınts tuu soorl PLEStik BAtılz sins dı LOUkıl KAUNsıl pleyst nyuu riiSAYkling binz",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our environmental club' tekil bir topluluk öznesi olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our environmental club has got many residents sorted plastic bottles since the local council placed new recycling bins.",
+          pron: "aur invayrınMENtıl klab hez gat MEni REzıdınts SOORtıd PLEStik BAtılz sins dı LOUkıl KAUNsıl pleyst nyuu riiSAYkling binz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('sorted') olmaz, 'to + yalın fiil' ('to sort') kullanılır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla yeni kutular konulduğundan bu yana mahalle sakinlerinin teşvik edilmesini anlatırken Present Perfect yapısıyla 'has got + kişi (many residents) + to + yalın fiil (to sort)' kalıbı kullanılır.",
+      expEN: "Use 'has got + person (many residents) + to + base verb (to sort)' with 'since' to highlight neighborhood recycling progress.",
+      expUA: "Вживайте 'has got + особа (many residents) + to + початкове дієслово (to sort)' зі сполучником 'since', щоб підкреслити успіх сортування відходів."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 22 (106 - 110 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'should get' Tavsiye Kipi ve 'before' Zaman Bağlacı (should get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren tüm konuşmacılar sahneye çıkmadan önce etkinlik teknisyenine kablosuz mikrofonları test ettirmeliyiz (test etmesini sağlamalıyız).",
+      ua: "Нам ва́рто попроси́ти те́хніка за́ходу переві́рити бездротові́ мікрофо́ни пе́ред тим, як за́втра вра́нці всі спі́кери ви́йдуть на сце́ну.",
+      uaPron: "nam VARto poproSItı TEHnika ZAhodu pereVİrıtı bezdrotoVİ mikroFOnı PEred tım, yak ZAVtra VRANtsi vsi SPİkerı VIYdut na STSEnu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "We should get the event technician test the wireless microphones before all speakers step onto the stage tomorrow morning.",
+          pron: "vii şud get di iVENT tekNİşın test dı VAYırlıss MAYkrıfounz biFOOR ool SPİİkırz step ONtuu dı steyc tıMArou MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to test')."
+        },
+        {
+          en: "We should get the event technician testing the wireless microphones before all speakers step onto the stage tomorrow morning.",
+          pron: "vii şud get di iVENT tekNİşın TESting dı VAYırlıss MAYkrıfounz biFOOR ool SPİİkırz step ONtuu dı steyc tıMArou MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to test') gerekir."
+        },
+        {
+          en: "We should get the event technician to test the wireless microphones before all speakers step onto the stage tomorrow morning.",
+          pron: "vii şud get di iVENT tekNİşın tuu test dı VAYırlıss MAYkrıfounz biFOOR ool SPİİkırz step ONtuu dı steyc tıMArou MOORning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We should to get the event technician to test the wireless microphones before all speakers step onto the stage tomorrow morning.",
+          pron: "vii şud tuu get di iVENT tekNİşın tuu test dı VAYırlıss MAYkrıfounz biFOOR ool SPİİkırz step ONtuu dı steyc tıMArou MOORning",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'should' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "We should get the event technician tested the wireless microphones before all speakers step onto the stage tomorrow morning.",
+          pron: "vii şud get di iVENT tekNİşın TEStıd dı VAYırlıss MAYkrıfounz biFOOR ool SPİİkırz step ONtuu dı steyc tıMArou MOORning",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('tested') olmaz, 'to + yalın fiil' ('to test') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla konferans başlamadan önce ses ekipmanlarını kontrol ettirmeyi önerirken 'should get + kişi (the event technician) + to + yalın fiil (to test)' kalıbı kullanılır.",
+      expEN: "Use 'should get + person (the event technician) + to + base verb (to test)' with 'before' to recommend pre-event audio checks.",
+      expUA: "Вживайте 'should get + особа (the event technician) + to + початкове дієслово (to test)' зі сполучником 'before', щоб порадити перевірку звуку перед виступами."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Yolcular feribot biletlerini telefonlarında zaten göstermiş olduğu için iskele görevlisi kimseyi gişeye gitmeye yöneltmedi (ikna etmedi).",
+      ua: "Працівни́к при́стані ніко́го не направля́в іти́ до ка́си, тому́ що пасажи́ри вже показа́ли свої́ квитки́ на поро́м у телефо́нах.",
+      uaPron: "pratsivNIK PRIStani niKOho ne napravLYAV iTI do KAsı, toMU şço pasaJIrı vje pokaZAlı svoYİ kvıtKI na poROM u teleFOnah",
+      correctIndex: 0,
+      options: [
+        {
+          en: "The pier attendant didn't get anyone to go to the ticket booth because passengers had already shown their ferry tickets on their phones.",
+          pron: "dı piır ıTENdınt Dİdınt get Enivan tuu gou tuu dı Tİkıt buuθ biKOZ PEsıncırz hed oolREdi şoun deer FEri Tİkıts on deer founz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The pier attendant didn't get anyone go to the ticket booth because passengers had already shown their ferry tickets on their phones.",
+          pron: "dı piır ıTENdınt Dİdınt get Enivan gou tuu dı Tİkıt buuθ biKOZ PEsıncırz hed oolREdi şoun deer FEri Tİkıts on deer founz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to go')."
+        },
+        {
+          en: "The pier attendant didn't get anyone going to the ticket booth because passengers had already shown their ferry tickets on their phones.",
+          pron: "dı piır ıTENdınt Dİdınt get Enivan GOUing tuu dı Tİkıt buuθ biKOZ PEsıncırz hed oolREdi şoun deer FEri Tİkıts on deer founz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to go') gerekir."
+        },
+        {
+          en: "The pier attendant didn't got anyone to go to the ticket booth because passengers had already shown their ferry tickets on their phones.",
+          pron: "dı piır ıTENdınt Dİdınt gat Enivan tuu gou tuu dı Tİkıt buuθ biKOZ PEsıncırz hed oolREdi şoun deer FEri Tİkıts on deer founz",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "The pier attendant didn't get anyone went to the ticket booth because passengers had already shown their ferry tickets on their phones.",
+          pron: "dı piır ıTENdınt Dİdınt get Enivan vent tuu dı Tİkıt buuθ biKOZ PEsıncırz hed oolREdi şoun deer FEri Tİkıts on deer founz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('went') olmaz, 'to + yalın fiil' ('to go') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte mobil biletler sayesinde yolcuların gişeye yönlendirilmediğini anlatırken 'didn't get + kişi (anyone) + to + yalın fiil (to go)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (anyone) + to + base verb (to go)' with 'because' to describe smooth mobile boarding.",
+      expUA: "Вживайте 'didn't get + особа (anyone) + to + початкове дієслово (to go)' зі сполучником 'because' для опису зручної посадки з електронними квитками."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'How did' Geçmiş Zaman Sorusu ve 'when' Bağlacı (How did + Özne + get + Kişi + to V1)",
+      tr: "Dün gece konser salonunun dışında büyük kalabalık oluştuğunda güvenlik müdürü ziyaretçilerin yan çıkışa yönelmesini nasıl sağladı (ikna etti)?",
+      ua: "Як нача́льник охоро́ни перекона́в відві́дувачів прямува́ти до бічно́го ви́ходу, коли́ вчо́ра вве́чері бі́ля конце́ртної за́ли утвори́вся вели́кий на́товп?",
+      uaPron: "yak naÇALnık ohoROnı perekoNAV vidVIduvaçiv pryamuVAtı do biçNOho VIhodu, koLI VÇOra VVEçeri Bİlya konTSERTnoyi ZAlı utvoRIVsya veLIkıy NAtovp",
+      correctIndex: 3,
+      options: [
+        {
+          en: "How did the security manager get visitors head toward the side exit when a large crowd formed outside the concert hall last night?",
+          pron: "hau did dı sıKYUUrıti MEnıcır get Vİzıtırz hed t'voord dı sayd EKzıt ven ı laarc kraud foormd autSAYD dı KANsırt hool lest nayt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to head')."
+        },
+        {
+          en: "How did the security manager got visitors to head toward the side exit when a large crowd formed outside the concert hall last night?",
+          pron: "hau did dı sıKYUUrıti MEnıcır gat Vİzıtırz tuu hed t'voord dı sayd EKzıt ven ı laarc kraud foormd autSAYD dı KANsırt hool lest nayt",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "How did the security manager get visitors heading toward the side exit when a large crowd formed outside the concert hall last night?",
+          pron: "hau did dı sıKYUUrıti MEnıcır get Vİzıtırz HEding t'voord dı sayd EKzıt ven ı laarc kraud foormd autSAYD dı KANsırt hool lest nayt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to head') gerekir."
+        },
+        {
+          en: "How did the security manager get visitors to head toward the side exit when a large crowd formed outside the concert hall last night?",
+          pron: "hau did dı sıKYUUrıti MEnıcır get Vİzıtırz tuu hed t'voord dı sayd EKzıt ven ı laarc kraud foormd autSAYD dı KANsırt hool lest nayt",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "How was the security manager get visitors to head toward the side exit when a large crowd formed outside the concert hall last night?",
+          pron: "hau vaz dı sıKYUUrıti MEnıcır get Vİzıtırz tuu hed t'voord dı sayd EKzıt ven ı laarc kraud foormd autSAYD dı KANsırt hool lest nayt",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'was' değil, 'did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte kalabalık bir çıkışın nasıl yönetildiğini sorarken 'How did + özne + get + kişi (visitors) + to + yalın fiil (to head)?' kalıbı kullanılır.",
+      expEN: "Use 'How did + subject + get + person (visitors) + to + base verb (to head)?' with 'when' to ask about crowd redirection.",
+      expUA: "Вживайте 'How did + підмет + get + особа (visitors) + to + початкове дієслово (to head)?' зі сполучником 'when', щоб запитати про безпечний вихід відвідувачів."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Planlı Gelecek ve 'so that' Amaç Bağlacı (is going to get + Kişi + to V1)",
+      tr: "Ziyaretçiler açık hava tiyatrosuna rahatça ulaşabilsin diye kültür merkezimiz yerel belediyeye yeni sokak lambaları taktıracak (takmasını sağlayacak).",
+      ua: "Наш культу́рний центр збира́ється домо́витися з місце́вою ра́дою встанови́ти нові́ ву́личні ліхтарі́, щоб відві́дувачі могли́ легко́ діста́тися до теа́тру просто не́ба.",
+      uaPron: "naş kulTURnıy tsentr zbıRAyetsya doMOvıtısya z misTSEvoyu RAdayu vstanoVItı noVİ VUlıçni lihtari, şçob vidVIduvaçı mohLI LEHko diSTAtısya do teATru PROSto NEba",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Our cultural center is going to get the local council install new streetlights so that visitors can reach the open-air theater comfortably.",
+          pron: "aur KALçırıl SENtır iz GOUing tuu get dı LOUkıl KAUNsıl inSTOOL nyuu STRİİTlayts sou det Vİzıtırz ken riiç di OUpın-eer THİİıtır KAMftıbli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/kurum' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to install')."
+        },
+        {
+          en: "Our cultural center is going to get the local council to install new streetlights so that visitors can reach the open-air theater comfortably.",
+          pron: "aur KALçırıl SENtır iz GOUing tuu get dı LOUkıl KAUNsıl tuu inSTOOL nyuu STRİİTlayts sou det Vİzıtırz ken riiç di OUpın-eer THİİıtır KAMftıbli",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our cultural center is going to get the local council installing new streetlights so that visitors can reach the open-air theater comfortably.",
+          pron: "aur KALçırıl SENtır iz GOUing tuu get dı LOUkıl KAUNsıl inSTOOling nyuu STRİİTlayts sou det Vİzıtırz ken riiç di OUpın-eer THİİıtır KAMftıbli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/kurum' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to install') gerekir."
+        },
+        {
+          en: "Our cultural center is going get the local council to install new streetlights so that visitors can reach the open-air theater comfortably.",
+          pron: "aur KALçırıl SENtır iz GOUing get dı LOUkıl KAUNsıl tuu inSTOOL nyuu STRİİTlayts sou det Vİzıtırz ken riiç di OUpın-eer THİİıtır KAMftıbli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'is going to' planlı gelecek zaman yapısında 'going' kelimesinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Our cultural center is going to get the local council installed new streetlights so that visitors can reach the open-air theater comfortably.",
+          pron: "aur KALçırıl SENtır iz GOUing tuu get dı LOUkıl KAUNsıl inSTOOLD nyuu STRİİTlayts sou det Vİzıtırz ken riiç di OUpın-eer THİİıtır KAMftıbli",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/kurum' kalıbından sonra gelen ikinci fiil geçmiş zaman ('installed') olmaz, 'to + yalın fiil' ('to install') kullanılır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla planlanan bir çevre iyileştirmesini anlatırken 'is going to get + kişi/kurum (the local council) + to + yalın fiil (to install)' kalıbı kullanılır.",
+      expEN: "Use 'is going to get + body (the local council) + to + base verb (to install)' with 'so that' to describe a planned lighting improvement.",
+      expUA: "Вживайте 'is going to get + орган (the local council) + to + початкове дієслово (to install)' зі сполучником 'so that', щоб описати заплановане освітлення вулиці."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Present Perfect ve 'because' Sebep Bağlacı (have always got + Kişi + to V1)",
+      tr: "Yaratıcı geri bildirim öğrencilerin daha özgür yazmasına yardımcı olduğu için edebiyat öğretmenimiz öğrencileri her hafta kısa hikâyeler yazmaya her zaman ikna etmiştir (yazmalarını sağlamıştır).",
+      ua: "Наша вчи́телька літерату́ри завжди́ надиха́ла у́чнів писа́ти коро́ткі оповіда́ння щоти́жня, тому́ що креати́вні ві́дгуки допомага́ють їм писа́ти вільні́ше.",
+      uaPron: "NAşa VÇItelka literaTUrı zavjDI nadıHAla UÇniv pıSAtı koROTki opoviDANnya şçoTIJnya, toMU şço kreaTIVni VİDhukı dopomaHAyut yim pıSAtı vilNİşe",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our literature teacher has always got students write short stories every week because creative feedback helps them write more freely.",
+          pron: "aur Lİtırıçır Tİİçır hez OOLveyz gat STYUUdınts rayt şoort STOOriz EVri viik biKOZ kriEYtiv FİİDbek helps dem rayt moor FRİİli",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to write')."
+        },
+        {
+          en: "Our literature teacher has always got students writing short stories every week because creative feedback helps them write more freely.",
+          pron: "aur Lİtırıçır Tİİçır hez OOLveyz gat STYUUdınts RAYting şoort STOOriz EVri viik biKOZ kriEYtiv FİİDbek helps dem rayt moor FRİİli",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to write') gerekir."
+        },
+        {
+          en: "Our literature teacher have always got students to write short stories every week because creative feedback helps them write more freely.",
+          pron: "aur Lİtırıçır Tİİçır hev OOLveyz gat STYUUdınts tuu rayt şoort STOOriz EVri viik biKOZ kriEYtiv FİİDbek helps dem rayt moor FRİİli",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our literature teacher' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our literature teacher has always got students wrote short stories every week because creative feedback helps them write more freely.",
+          pron: "aur Lİtırıçır Tİİçır hez OOLveyz gat STYUUdınts rout şoort STOOriz EVri viik biKOZ kriEYtiv FİİDbek helps dem rayt moor FRİİli",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('wrote') olmaz, 'to + yalın fiil' ('to write') kullanılır."
+        },
+        {
+          en: "Our literature teacher has always got students to write short stories every week because creative feedback helps them write more freely.",
+          pron: "aur Lİtırıçır Tİİçır hez OOLveyz gat STYUUdınts tuu rayt şoort STOOriz EVri viik biKOZ kriEYtiv FİİDbek helps dem rayt moor FRİİli",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişten bugüne süren teşvik edici yaratıcı yazarlık derslerini anlatırken Present Perfect yapısıyla 'has always got + kişi (students) + to + yalın fiil (to write)' kalıbı kullanılır.",
+      expEN: "Use 'has always got + person (students) + to + base verb (to write)' with 'because' to describe encouraging creative writing lessons.",
+      expUA: "Вживайте 'has always got + особа (students) + to + початкове дієслово (to write)' зі сполучником 'because' для опису творчих уроків літератури."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 23 (111 - 115 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'have to get' Zorunluluk Yapısı ve 'before' Zaman Bağlacı (have to get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren kurye şirketi kolileri teslim almadan önce depo sorumlusunun tüm kırılgan etiketleri kontrol etmesini sağlamak zorundayız.",
+      ua: "Нам доведе́ться попроси́ти завідувача скла́ду переві́рити всі крихкі́ етике́тки пе́ред тим, як за́втра вра́нці кур'є́рська слу́жба забере́ коро́бки.",
+      uaPron: "nam doveDETsya poproSItı zaVİduvaça SKLAdu pereVİrıtı vsi krıhKİ etıKETkı PEred tım, yak ZAVtra VRANtsi kur'YERska SLUJba zabeRE koROBkı",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We have to get the warehouse supervisor check all fragile labels before the courier company collects the boxes tomorrow morning.",
+          pron: "vii hev tuu get dı VEERhaus SUUpırvayzır çek ool FREcıl LEYbılz biFOOR dı KUUriır KAMpıni kıLEKTS dı BAKsız tıMArou MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "We have to get the warehouse supervisor to check all fragile labels before the courier company collects the boxes tomorrow morning.",
+          pron: "vii hev tuu get dı VEERhaus SUUpırvayzır tuu çek ool FREcıl LEYbılz biFOOR dı KUUriır KAMpıni kıLEKTS dı BAKsız tıMArou MOORning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We have to get the warehouse supervisor checking all fragile labels before the courier company collects the boxes tomorrow morning.",
+          pron: "vii hev tuu get dı VEERhaus SUUpırvayzır ÇEking ool FREcıl LEYbılz biFOOR dı KUUriır KAMpıni kıLEKTS dı BAKsız tıMArou MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "We have get the warehouse supervisor to check all fragile labels before the courier company collects the boxes tomorrow morning.",
+          pron: "vii hev get dı VEERhaus SUUpırvayzır tuu çek ool FREcıl LEYbılz biFOOR dı KUUriır KAMpıni kıLEKTS dı BAKsız tıMArou MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Zorunluluk bildiren 'have to' kalıbında 'have' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "We have to get the warehouse supervisor checked all fragile labels before the courier company collects the boxes tomorrow morning.",
+          pron: "vii hev tuu get dı VEERhaus SUUpırvayzır çekt ool FREcıl LEYbılz biFOOR dı KUUriır KAMpıni kıLEKTS dı BAKsız tıMArou MOORning",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla kargo teslimatı öncesinde bir sorumludan kontrol isteme gerekliliğini ifade ederken 'have to get + kişi (the warehouse supervisor) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'have to get + person (the warehouse supervisor) + to + base verb (to check)' with 'before' to arrange a pre-pickup inspection.",
+      expUA: "Вживайте 'have to get + особа (the warehouse supervisor) + to + початкове дієслово (to check)' зі сполучником 'before', щоб забезпечити перевірку перед відправкою."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Yazar tüm sorularımızı sabırla yanıtladığı için etkinlik organizatörü dün katılımcıları atölyeyi erken bitirmeye ikna etmedi (bitirmelerini sağlamadı).",
+      ua: "Організа́тор за́ходу вчо́ра не спонука́в уча́сників ра́но закі́нчувати майсте́р-клас, тому́ що а́втор терпля́че відповіда́в на всі на́ші запита́ння.",
+      uaPron: "orhaniZAtor ZAhodu VÇOra ne sponuKAV uÇASnıkiv RAno zaKİNçuvatı maySTER-klas, toMU şço AVtor terpLYAçe vidpoviDAV na vsi NAşi zapıTANnya",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The event organizer didn't get participants finish the workshop early yesterday because the author patiently answered all our questions.",
+          pron: "di iVENT OORgınayzır Dİdınt get paarTİsıpınts Fİnış dı VÖRKşap ÖRli YEStırdey biKOZ di OOθır PEYşıntli ENsırd ool aur KVESçınz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to finish')."
+        },
+        {
+          en: "The event organizer didn't get participants finishing the workshop early yesterday because the author patiently answered all our questions.",
+          pron: "di iVENT OORgınayzır Dİdınt get paarTİsıpınts Fİnışıng dı VÖRKşap ÖRli YEStırdey biKOZ di OOθır PEYşıntli ENsırd ool aur KVESçınz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to finish') gerekir."
+        },
+        {
+          en: "The event organizer didn't got participants to finish the workshop early yesterday because the author patiently answered all our questions.",
+          pron: "di iVENT OORgınayzır Dİdınt gat paarTİsıpınts tuu Fİnış dı VÖRKşap ÖRli YEStırdey biKOZ di OOθır PEYşıntli ENsırd ool aur KVESçınz",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "The event organizer didn't get participants to finish the workshop early yesterday because the author patiently answered all our questions.",
+          pron: "di iVENT OORgınayzır Dİdınt get paarTİsıpınts tuu Fİnış dı VÖRKşap ÖRli YEStırdey biKOZ di OOθır PEYşıntli ENsırd ool aur KVESçınz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The event organizer didn't get participants finished the workshop early yesterday because the author patiently answered all our questions.",
+          pron: "di iVENT OORgınayzır Dİdınt get paarTİsıpınts Fİnışt dı VÖRKşap ÖRli YEStırdey biKOZ di OOθır PEYşıntli ENsırd ool aur KVESçınz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('finished') olmaz, 'to + yalın fiil' ('to finish') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte verimli bir soru-cevap oturumu nedeniyle etkinliğin erken bitirilmediğini anlatırken 'didn't get + kişi (participants) + to + yalın fiil (to finish)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (participants) + to + base verb (to finish)' with 'because' when an engaging Q&A extended a workshop.",
+      expUA: "Вживайте 'didn't get + особа (participants) + to + початкове дієслово (to finish)' зі сполучником 'because', коли цікава розмова продовжила майстер-клас."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why did' Geçmiş Zaman Sorusu ve 'when' Bağlacı (Why did + Özne + get + Kişi + to V1)",
+      tr: "Dün gece mutfak fırını duman çıkarmaya başladığında restoran yöneticisi neden garsonların misafirleri bahçe terasına çıkarmasını sağladı (ikna etti)?",
+      ua: "Чому́ ме́неджер рестора́ну попроси́в офіціа́нтів ви́вести госте́й на садо́ву тера́су, коли́ вчо́ра вве́чері ку́хонна піч почала́ димі́ти?",
+      uaPron: "çoMU MEnejer restoRAnu poproSIV ofitsiANtiv VIvestı hosTEY na saDOvu teRAsu, koLI VÇOra VVEçeri KUhonna piç počaLA dıMİtı",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Why did the restaurant manager get the waiters to lead guests onto the garden terrace when the kitchen oven started smoking last night?",
+          pron: "vay did dı REStırant MEnıcır get dı VEYtırz tuu liid gests ONtuu dı GAARdın TErıs ven dı Kİçın Avın STAARtıd SMOUking lest nayt",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why did the restaurant manager get the waiters lead guests onto the garden terrace when the kitchen oven started smoking last night?",
+          pron: "vay did dı REStırant MEnıcır get dı VEYtırz liid gests ONtuu dı GAARdın TErıs ven dı Kİçın Avın STAARtıd SMOUking lest nayt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to lead')."
+        },
+        {
+          en: "Why did the restaurant manager got the waiters to lead guests onto the garden terrace when the kitchen oven started smoking last night?",
+          pron: "vay did dı REStırant MEnıcır gat dı VEYtırz tuu liid gests ONtuu dı GAARdın TErıs ven dı Kİçın Avın STAARtıd SMOUking lest nayt",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Why did the restaurant manager get the waiters leading guests onto the garden terrace when the kitchen oven started smoking last night?",
+          pron: "vay did dı REStırant MEnıcır get dı VEYtırz Lİİding gests ONtuu dı GAARdın TErıs ven dı Kİçın Avın STAARtıd SMOUking lest nayt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to lead') gerekir."
+        },
+        {
+          en: "Why was the restaurant manager get the waiters to lead guests onto the garden terrace when the kitchen oven started smoking last night?",
+          pron: "vay vaz dı REStırant MEnıcır get dı VEYtırz tuu liid gests ONtuu dı GAARdın TErıs ven dı Kİçın Avın STAARtıd SMOUking lest nayt",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'was' değil, 'did' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte acil bir durumda personelin neden harekete geçirildiğini sorarken 'Why did + özne + get + kişi (the waiters) + to + yalın fiil (to lead)?' kalıbı kullanılır.",
+      expEN: "Use 'Why did + subject + get + person (the waiters) + to + base verb (to lead)?' with 'when' to ask about an urgent relocation.",
+      expUA: "Вживайте 'Why did + підмет + get + особа (the waiters) + to + початкове дієслово (to lead)?' зі сполучником 'when', щоб запитати про виведення гостей на терасу."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman ve 'while' Zaman Bağlacı (is getting + Kişi + to V1)",
+      tr: "Gönüllüler park girişinde sıcak içecek dağıtırken mahalle liderimiz şu anda genç komşuların katlanır masaları kurmasını sağlıyor (ikna ediyor).",
+      ua: "Лі́дер на́шої грома́ди за́раз про́сить молоди́х сусі́дів розкла́сти складані́ столи́, по́ки волонте́ри роздаю́ть гаря́чі напо́ї бі́ля вхо́ду в парк.",
+      uaPron: "Lİder NAşoyi hroMAdı ZAraz PROsıt moloDIH suSİdiv rozKLAstı skladaNİ stoLI, POkı volonTErı rozdaYUT haRYAçi naPOyi Bİlya VHOdu v park",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our neighborhood leader is getting young neighbors set up the folding tables while volunteers serve hot drinks near the park entrance.",
+          pron: "aur NEYbırhud Lİİdır iz GEting yang NEYbırz set ap dı FOULding TEYbılz vayl vaalınTİİRZ sörv hat drinks niır dı paark ENtrıns",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to set up')."
+        },
+        {
+          en: "Our neighborhood leader is getting young neighbors setting up the folding tables while volunteers serve hot drinks near the park entrance.",
+          pron: "aur NEYbırhud Lİİdır iz GEting yang NEYbırz SEting ap dı FOULding TEYbılz vayl vaalınTİİRZ sörv hat drinks niır dı paark ENtrıns",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; 'to + yalın fiil' ('to set up') gerekir."
+        },
+        {
+          en: "Our neighborhood leader getting young neighbors to set up the folding tables while volunteers serve hot drinks near the park entrance.",
+          pron: "aur NEYbırhud Lİİdır GEting yang NEYbırz tuu set ap dı FOULding TEYbılz vayl vaalınTİİRZ sörv hat drinks niır dı paark ENtrıns",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('Our neighborhood leader') ile 'getting' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "Our neighborhood leader is getting young neighbors sat up the folding tables while volunteers serve hot drinks near the park entrance.",
+          pron: "aur NEYbırhud Lİİdır iz GEting yang NEYbırz set ap dı FOULding TEYbılz vayl vaalınTİİRZ sörv hat drinks niır dı paark ENtrıns",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('sat up') olmaz, 'to + yalın fiil' ('to set up') kullanılır."
+        },
+        {
+          en: "Our neighborhood leader is getting young neighbors to set up the folding tables while volunteers serve hot drinks near the park entrance.",
+          pron: "aur NEYbırhud Lİİdır iz GEting yang NEYbırz tuu set ap dı FOULding TEYbılz vayl vaalınTİİRZ sörv hat drinks niır dı paark ENtrıns",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla şu anda açık hava etkinliğinde yapılan hazırlığı anlatırken Şimdiki Zamanda 'is getting + kişi (young neighbors) + to + yalın fiil (to set up)' kalıbı kullanılır.",
+      expEN: "Use 'is getting + person (young neighbors) + to + base verb (to set up)' with 'while' to describe active community setup.",
+      expUA: "Вживайте 'is getting + особа (young neighbors) + to + початкове дієслово (to set up)' зі сполучником 'while' для опису поточної підготовки в парку."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'might get' İhtimal Kipi ve 'if' 1. Tip Koşul (might get + Kişi + to V1)",
+      tr: "Yarın öğleden sonra hava açık ve sakin kalırsa, yelken antrenörümüz yeni üyeleri koyda küçük tekneleri kullanmaya ikna edebilir (kullanmalarını sağlayabilir).",
+      ua: "Наш тре́нер із вітри́льного спо́рту, можли́во, заохо́тить нови́х уча́сників керува́ти мали́ми човна́ми в зато́ці, якщо́ за́втра пообі́ді пого́да бу́де я́сною та ти́хою.",
+      uaPron: "naş TREner iz vitRILnoho SPORtu, mojLIvo, zaoHOtıt noVIH uÇASnıkiv keruVAtı maLImı çovNAmı v zaTOtsi, yakŞÇO ZAVtra pooBİdi poHOda BUde YASnoyu ta TIhoyu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our sailing coach might get new members steer the small boats in the bay if the weather stays clear and calm tomorrow afternoon.",
+          pron: "aur SEYling kouç mayt get nyuu MEMbırz stiır dı smool bouts in dı bey if dı VEdır steyz kliır end kaam tıMArou eftırNUUN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to steer')."
+        },
+        {
+          en: "Our sailing coach might get new members steering the small boats in the bay if the weather stays clear and calm tomorrow afternoon.",
+          pron: "aur SEYling kouç mayt get nyuu MEMbırz STİİring dı smool bouts in dı bey if dı VEdır steyz kliır end kaam tıMArou eftırNUUN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to steer') gerekir."
+        },
+        {
+          en: "Our sailing coach might get new members to steer the small boats in the bay if the weather stays clear and calm tomorrow afternoon.",
+          pron: "aur SEYling kouç mayt get nyuu MEMbırz tuu stiır dı smool bouts in dı bey if dı VEdır steyz kliır end kaam tıMArou eftırNUUN",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our sailing coach might gets new members to steer the small boats in the bay if the weather stays clear and calm tomorrow afternoon.",
+          pron: "aur SEYling kouç mayt gets nyuu MEMbırz tuu stiır dı smool bouts in dı bey if dı VEdır steyz kliır end kaam tıMArou eftırNUUN",
+          tag: "Modal Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'might' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Our sailing coach might get new members steered the small boats in the bay if the weather stays clear and calm tomorrow afternoon.",
+          pron: "aur SEYling kouç mayt get nyuu MEMbırz stiırd dı smool bouts in dı bey if dı VEdır steyz kliır end kaam tıMArou eftırNUUN",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('steered') olmaz, 'to + yalın fiil' ('to steer') kullanılır."
+        }
+      ],
+      expTR: "'If' koşul cümlesiyle uygun hava koşullarında yeni sporculara pratik yaptırılma olasılığını anlatırken 'might get + kişi (new members) + to + yalın fiil (to steer)' kalıbı kullanılır.",
+      expEN: "Use 'might get + person (new members) + to + base verb (to steer)' with 'if' to describe conditional sailing practice.",
+      expUA: "Вживайте 'might get + особа (new members) + to + початкове дієслово (to steer)' зі сполучником 'if' для опису ймовірного тренування на воді."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 24 (116 - 120 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'used to get' Geçmiş Alışkanlık ve 'whenever' Bağlacı (used to get + Kişi + to V1)",
+      tr: "Hafta sonu tiyatro provası her bittiğinde, drama öğretmenimiz genç oyuncuların sahne dekorlarını kulis odasına geri taşımasını sağlardı (ikna ederdi).",
+      ua: "Щора́зу, коли́ закі́нчувалася вихідна́ театра́льна репети́ція, наш учи́тель дра́ми спонука́в ю́них акто́рів відноси́ти сце́нічні декора́ції наза́д до гриме́рної.",
+      uaPron: "şçoRAzu, koLI zaKİNçuvalasya vıhidNA teatRALna repeTItsiya, naş uÇItel DRAmı sponuKAV YUnıh akTOriv vidNOsıtı stseNİÇni dekoRAtsiyi naZAD do hrıMERnoyi",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Whenever the weekend theater rehearsal ended, our drama teacher used to get young actors carry the stage props back to the dressing room.",
+          pron: "venEvır dı VİİKend THİİıtır rıHÖRsıl ENdıd, aur DRAAmı Tİİçır yuust tuu get yang EKtırz KEri dı steyc praps bek tuu dı DREsing ruum",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to carry')."
+        },
+        {
+          en: "Whenever the weekend theater rehearsal ended, our drama teacher used to get young actors carrying the stage props back to the dressing room.",
+          pron: "venEvır dı VİİKend THİİıtır rıHÖRsıl ENdıd, aur DRAAmı Tİİçır yuust tuu get yang EKtırz KEriing dı steyc praps bek tuu dı DREsing ruum",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to carry') gerekir."
+        },
+        {
+          en: "Whenever the weekend theater rehearsal ended, our drama teacher used get young actors to carry the stage props back to the dressing room.",
+          pron: "venEvır dı VİİKend THİİıtır rıHÖRsıl ENdıd, aur DRAAmı Tİİçır yuust get yang EKtırz tuu KEri dı steyc praps bek tuu dı DREsing ruum",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş alışkanlık bildiren 'used to' yapısında 'used' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Whenever the weekend theater rehearsal ended, our drama teacher used to get young actors to carry the stage props back to the dressing room.",
+          pron: "venEvır dı VİİKend THİİıtır rıHÖRsıl ENdıd, aur DRAAmı Tİİçır yuust tuu get yang EKtırz tuu KEri dı steyc praps bek tuu dı DREsing ruum",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Whenever the weekend theater rehearsal ended, our drama teacher used to get young actors carried the stage props back to the dressing room.",
+          pron: "venEvır dı VİİKend THİİıtır rıHÖRsıl ENdıd, aur DRAAmı Tİİçır yuust tuu get yang EKtırz KEridd dı steyc praps bek tuu dı DREsing ruum",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('carried') olmaz, 'to + yalın fiil' ('to carry') kullanılır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla geçmişteki düzenli bir prova sonrası alışkanlığı anlatırken 'used to get + kişi (young actors) + to + yalın fiil (to carry)' kalıbı kullanılır.",
+      expEN: "Use 'used to get + person (young actors) + to + base verb (to carry)' with 'Whenever' to describe a past theater habit.",
+      expUA: "Вживайте 'used to get + особа (young actors) + to + початкове дієслово (to carry)' зі сполучником 'Whenever', щоб описати минулу звичку після репетицій."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why won't ... get' Olumsuz Gelecek Sorusu ve 'even though' Bağlacı (Why won't + Özne + get + Kişi + to V1)",
+      tr: "Fırtına dün gece sona ermiş olmasına rağmen liman başkanı neden işçilere hasarlı ahşap iskeleyi onartmayacak (onarmalarını sağlamayacak)?",
+      ua: "Чому́ капіта́н по́рту не попро́сить робітникі́в полаго́дити пошко́джений дерев'я́ний прича́л, хоча́ шторм ущу́х ще вчо́ра вве́чері?",
+      uaPron: "çoMU kapiTAN PORtu ne popROsıt robitnıKIV polaHOdıtı poŞKODjenıy derev'YAnıy prıÇAL, hoÇA ştorm uŞÇUH şçe VÇOra VVEçeri",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Why won't the harbor master get the workers repair the damaged wooden pier even though the storm ended last night?",
+          pron: "vay vount dı HAARbır MEStır get dı VÖRkırz rıPEER dı DEmıcd VUdın piır İİvın dou dı stoorm ENdıd lest nayt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to repair')."
+        },
+        {
+          en: "Why won't the harbor master get the workers to repair the damaged wooden pier even though the storm ended last night?",
+          pron: "vay vount dı HAARbır MEStır get dı VÖRkırz tuu rıPEER dı DEmıcd VUdın piır İİvın dou dı stoorm ENdıd lest nayt",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why won't the harbor master get the workers repairing the damaged wooden pier even though the storm ended last night?",
+          pron: "vay vount dı HAARbır MEStır get dı VÖRkırz rıPEEring dı DEmıcd VUdın piır İİvın dou dı stoorm ENdıd lest nayt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to repair') gerekir."
+        },
+        {
+          en: "Why won't the harbor master gets the workers to repair the damaged wooden pier even though the storm ended last night?",
+          pron: "vay vount dı HAARbır MEStır gets dı VÖRkırz tuu rıPEER dı DEmıcd VUdın piır İİvın dou dı stoorm ENdıd lest nayt",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiili varken 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Why isn't the harbor master get the workers to repair the damaged wooden pier even though the storm ended last night?",
+          pron: "vay İzınt dı HAARbır MEStır get dı VÖRkırz tuu rıPEER dı DEmıcd VUdın piır İİvın dou dı stoorm ENdıd lest nayt",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Gelecek zamanlı fiil sorusunda 'isn't' değil, 'won't' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'Even though' (-e rağmen) zıtlık bağlacıyla gelecekte neden bir onarımın yaptırılmayacağını sorarken 'Why won't + özne + get + kişi (the workers) + to + yalın fiil (to repair)?' kalıbı kullanılır.",
+      expEN: "Use 'Why won't + subject + get + person (the workers) + to + base verb (to repair)?' with 'even though' to question a delayed repair.",
+      expUA: "Вживайте 'Why won't + підмет + get + особа (the workers) + to + початкове дієслово (to repair)?' зі сполучником 'even though', щоб запитати про затримку ремонту."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman ve 'while' Zaman Bağlacı (are getting + Kişi + to V1)",
+      tr: "Diğerleri kayıt masasının yanındaki posterleri düzenlerken festival organizatörleri şu anda gönüllülerin broşürleri dağıtmasını sağlıyor (ikna ediyor).",
+      ua: "Організа́тори фестива́лю за́раз про́сять волонте́рів роздава́ти брошу́ри, по́ки і́нші впорядко́вують плака́ти бі́ля сто́лу реєстра́ції.",
+      uaPron: "orhaniZAtorı festıVAlyu ZAraz PROsyat volonTEriv rozdaVAtı broŞUrı, POkı İNşi vporyadKOvuyut plaKAtı Bİlya STOlu reyestRAtsiyi",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Festival organizers are getting volunteers hand out brochures while others arrange posters near the registration desk.",
+          pron: "FEStıvıl OORgınayzırz aar GEting vaalınTİİRZ hend aut brouŞUURZ vayl Adırz ıREYNC POUstırz niır dı recıSTREYşın desk",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to hand out')."
+        },
+        {
+          en: "Festival organizers are getting volunteers handing out brochures while others arrange posters near the registration desk.",
+          pron: "FEStıvıl OORgınayzırz aar GEting vaalınTİİRZ HENding aut brouŞUURZ vayl Adırz ıREYNC POUstırz niır dı recıSTREYşın desk",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; 'to + yalın fiil' ('to hand out') gerekir."
+        },
+        {
+          en: "Festival organizers getting volunteers to hand out brochures while others arrange posters near the registration desk.",
+          pron: "FEStıvıl OORgınayzırz GEting vaalınTİİRZ tuu hend aut brouŞUURZ vayl Adırz ıREYNC POUstırz niır dı recıSTREYşın desk",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda çoğul özne ('Festival organizers') ile 'getting' önüne 'are' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "Festival organizers are getting volunteers handed out brochures while others arrange posters near the registration desk.",
+          pron: "FEStıvıl OORgınayzırz aar GEting vaalınTİİRZ HENdıd aut brouŞUURZ vayl Adırz ıREYNC POUstırz niır dı recıSTREYşın desk",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('handed out') olmaz, 'to + yalın fiil' ('to hand out') kullanılır."
+        },
+        {
+          en: "Festival organizers are getting volunteers to hand out brochures while others arrange posters near the registration desk.",
+          pron: "FEStıvıl OORgınayzırz aar GEting vaalınTİİRZ tuu hend aut brouŞUURZ vayl Adırz ıREYNC POUstırz niır dı recıSTREYşın desk",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla şu anda etkinlik alanında sürdürülen eş zamanlı görev dağılımını anlatırken Şimdiki Zamanda 'are getting + kişi (volunteers) + to + yalın fiil (to hand out)' kalıbı kullanılır.",
+      expEN: "Use 'are getting + person (volunteers) + to + base verb (to hand out)' with 'while' to describe active festival coordination.",
+      expUA: "Вживайте 'are getting + особа (volunteers) + to + початкове дієслово (to hand out)' зі сполучником 'while' для опису координації на фестивалі."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 2. Tip Koşul ve 'would get' Yapısı (If + Past Simple, would get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren daha fazla aşçımız olsaydı, baş şefimiz onlara tüm düğün tatlılarını öğleden önce hazırlatırdı (hazırlamalarını sağlardı).",
+      ua: "Якби́ за́втра вра́нці в нас бу́ло бі́льше ку́харів, наш шеф-ку́хар доручи́в би їм приготува́ти всі весі́льні десе́рти до обі́ду.",
+      uaPron: "yakBI ZAVtra VRANtsi v nas BUlo BİLşe KUhariv, naş şef-KUhar doruÇIV bı yim prıhotuVAtı vsi veSİLni deSERtı do oBİdu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "If we had more cooks tomorrow morning, our head chef would get them to prepare all the wedding desserts before noon.",
+          pron: "if vii hed moor kuks tıMArou MOORning, aur hed şef vud get dem tuu prıPEER ool dı VEdıng dıZÖRTS biFOOR nuun",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "If we had more cooks tomorrow morning, our head chef would get them prepare all the wedding desserts before noon.",
+          pron: "if vii hed moor kuks tıMArou MOORning, aur hed şef vud get dem prıPEER ool dı VEdıng dıZÖRTS biFOOR nuun",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to prepare')."
+        },
+        {
+          en: "If we had more cooks tomorrow morning, our head chef would get them preparing all the wedding desserts before noon.",
+          pron: "if vii hed moor kuks tıMArou MOORning, aur hed şef vud get dem prıPEEring ool dı VEdıng dıZÖRTS biFOOR nuun",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to prepare') gerekir."
+        },
+        {
+          en: "If we had more cooks tomorrow morning, our head chef would get they to prepare all the wedding desserts before noon.",
+          pron: "if vii hed moor kuks tıMArou MOORning, aur hed şef vud get dey tuu prıPEER ool dı VEdıng dıZÖRTS biFOOR nuun",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' fiilinden sonra özne zamiri ('they') değil, nesne zamiri ('them') kullanılmalıdır."
+        },
+        {
+          en: "If we had more cooks tomorrow morning, our head chef would get them prepared all the wedding desserts before noon.",
+          pron: "if vii hed moor kuks tıMArou MOORning, aur hed şef vud get dem prıPEERD ool dı VEdıng dıZÖRTS biFOOR nuun",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('prepared') olmaz, 'to + yalın fiil' ('to prepare') kullanılır."
+        }
+      ],
+      expTR: "'If' 2. tip koşul cümlesiyle varsayımsal bir personel desteği durumunda yapılacak işi anlatırken 'would get + nesne zamiri (them) + to + yalın fiil (to prepare)' kalıbı kullanılır.",
+      expEN: "Use 'would get + object pronoun (them) + to + base verb (to prepare)' in a second conditional for hypothetical kitchen staffing.",
+      expUA: "Вживайте 'would get + об'єктний займенник (them) + to + початкове дієслово (to prepare)' в умовному реченні другого типу для уявної роботи на кухні."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Present Perfect ve 'since' Zaman Bağlacı (has got + Kişi + to V1)",
+      tr: "Belediye nehir boyunca yeni bisiklet yolları inşa ettiğinden beri bisiklet kulübümüz birçok komşunun işe bisikletle gitmesini sağladı (ikna etti).",
+      ua: "Наш велоклу́б заохо́тив багатьо́х сусі́дів ї́здити на робо́ту велосипе́дом з того́ ча́су, як мі́сто збудува́ло нові́ велодорі́жки вздовж рі́чки.",
+      uaPron: "naş veloKLUB zaoHOtiv bahatYOH suSİdiv YIZdıtı na roBOtu velosıPEdom z TOho ÇAsu, yak MİSto zbuduVAlo noVİ velodoRİJkı vzdovj RİÇkı",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our cycling club has got many neighbors ride to work since the city built new bike paths along the river.",
+          pron: "aur SAYkling klab hez gat MEni NEYbırz rayd tuu vörk sins dı Sİti bilt nyuu bayk peθs ıLONG dı Rİvır",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'has got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to ride')."
+        },
+        {
+          en: "Our cycling club has got many neighbors riding to work since the city built new bike paths along the river.",
+          pron: "aur SAYkling klab hez gat MEni NEYbırz RAYding tuu vörk sins dı Sİti bilt nyuu bayk peθs ıLONG dı Rİvır",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to ride') gerekir."
+        },
+        {
+          en: "Our cycling club has got many neighbors to ride to work since the city built new bike paths along the river.",
+          pron: "aur SAYkling klab hez gat MEni NEYbırz tuu rayd tuu vörk sins dı Sİti bilt nyuu bayk peθs ıLONG dı Rİvır",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our cycling club have got many neighbors to ride to work since the city built new bike paths along the river.",
+          pron: "aur SAYkling klab hev gat MEni NEYbırz tuu rayd tuu vörk sins dı Sİti bilt nyuu bayk peθs ıLONG dı Rİvır",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our cycling club' tekil bir topluluk öznesi olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our cycling club has got many neighbors rode to work since the city built new bike paths along the river.",
+          pron: "aur SAYkling klab hez gat MEni NEYbırz roud tuu vörk sins dı Sİti bilt nyuu bayk peθs ıLONG dı Rİvır",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('rode') olmaz, 'to + yalın fiil' ('to ride') kullanılır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla yeni bisiklet yolları açıldığından bu yana komşuların teşvik edilmesini anlatırken Present Perfect yapısıyla 'has got + kişi (many neighbors) + to + yalın fiil (to ride)' kalıbı kullanılır.",
+      expEN: "Use 'has got + person (many neighbors) + to + base verb (to ride)' with 'since' to highlight active commuting adoption.",
+      expUA: "Вживайте 'has got + особа (many neighbors) + to + початкове дієслово (to ride)' зі сполучником 'since', щоб підкреслити популяризацію велотранспорту."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 25 (121 - 125 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'should get' Tavsiye Kipi ve 'before' Zaman Bağlacı (should get + Kişi + to V1)",
+      tr: "Yarın şehir dışı yolculuğuna başlamadan önce deneyimli bir tamirciye arabanın fren hidroliğini kontrol ettirmeliyiz (kontrol etmesini sağlamalıyız).",
+      ua: "Нам ва́рто попроси́ти досві́дченого меха́ніка переві́рити гальмівну́ рідину́ маши́ни пе́ред тим, як за́втра вируша́ти в заміську́ пої́здку.",
+      uaPron: "nam VARto poproSItı dosVİDçenoho meHAnika pereVİrıtı halmivNU ridıNU maŞInı PEred tım, yak ZAVtra vıruŞAtı v zamisKU poYİZDku",
+      correctIndex: 3,
+      options: [
+        {
+          en: "We should get an experienced mechanic check the car's brake fluid before we start the out-of-town drive tomorrow.",
+          pron: "vii şud get en ikSPİİriınst mıKEnik çek dı kaarz breyk FLUUıd biFOOR vii staart di aut-av-taun drayv tıMArou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to check')."
+        },
+        {
+          en: "We should get an experienced mechanic checking the car's brake fluid before we start the out-of-town drive tomorrow.",
+          pron: "vii şud get en ikSPİİriınst mıKEnik ÇEking dı kaarz breyk FLUUıd biFOOR vii staart di aut-av-taun drayv tıMArou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to check') gerekir."
+        },
+        {
+          en: "We should to get an experienced mechanic to check the car's brake fluid before we start the out-of-town drive tomorrow.",
+          pron: "vii şud tuu get en ikSPİİriınst mıKEnik tuu çek dı kaarz breyk FLUUıd biFOOR vii staart di aut-av-taun drayv tıMArou",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'should' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "We should get an experienced mechanic to check the car's brake fluid before we start the out-of-town drive tomorrow.",
+          pron: "vii şud get en ikSPİİriınst mıKEnik tuu çek dı kaarz breyk FLUUıd biFOOR vii staart di aut-av-taun drayv tıMArou",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We should get an experienced mechanic checked the car's brake fluid before we start the out-of-town drive tomorrow.",
+          pron: "vii şud get en ikSPİİriınst mıKEnik çekt dı kaarz breyk FLUUıd biFOOR vii staart di aut-av-taun drayv tıMArou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('checked') olmaz, 'to + yalın fiil' ('to check') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla uzun yolculuk öncesinde bir uzmana güvenlik kontrolü yaptırmayı önerirken 'should get + kişi (an experienced mechanic) + to + yalın fiil (to check)' kalıbı kullanılır.",
+      expEN: "Use 'should get + person (an experienced mechanic) + to + base verb (to check)' with 'before' to recommend a pre-trip safety check.",
+      expUA: "Вживайте 'should get + особа (an experienced mechanic) + to + початкове дієслово (to check)' зі сполучником 'before', щоб порадити перевірку авто перед дорогою."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Konuklar kabanlarını girişteki askılığa zaten asmış olduğu için otel görevlisi kimseyi vestiyer odasına gitmeye yöneltmedi (ikna etmedi).",
+      ua: "Працівни́к готе́лю ніко́го не направля́в іти́ до гардеро́бної кімна́ти, тому́ що го́сті вже пові́сили свої́ па́льта на віша́лку бі́ля вхо́ду.",
+      uaPron: "pratsivNIK hoTElyu niKOho ne napravLYAV iTI do hardeROBnoyi kimNAtı, toMU şço HOSti vje poVİsılı svoYİ PALta na viŞALku Bİlya VHOdu",
+      correctIndex: 1,
+      options: [
+        {
+          en: "The hotel attendant didn't get anyone go to the cloakroom because guests had already hung their coats on the rack near the entrance.",
+          pron: "dı houTEL ıTENdınt Dİdınt get Enivan gou tuu dı KLOUKruum biKOZ gests hed oolREdi hang deer kouts on dı rek niır di ENtrıns",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to go')."
+        },
+        {
+          en: "The hotel attendant didn't get anyone to go to the cloakroom because guests had already hung their coats on the rack near the entrance.",
+          pron: "dı houTEL ıTENdınt Dİdınt get Enivan tuu gou tuu dı KLOUKruum biKOZ gests hed oolREdi hang deer kouts on dı rek niır di ENtrıns",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The hotel attendant didn't get anyone going to the cloakroom because guests had already hung their coats on the rack near the entrance.",
+          pron: "dı houTEL ıTENdınt Dİdınt get Enivan GOUing tuu dı KLOUKruum biKOZ gests hed oolREdi hang deer kouts on dı rek niır di ENtrıns",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to go') gerekir."
+        },
+        {
+          en: "The hotel attendant didn't got anyone to go to the cloakroom because guests had already hung their coats on the rack near the entrance.",
+          pron: "dı houTEL ıTENdınt Dİdınt gat Enivan tuu gou tuu dı KLOUKruum biKOZ gests hed oolREdi hang deer kouts on dı rek niır di ENtrıns",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "The hotel attendant didn't get anyone went to the cloakroom because guests had already hung their coats on the rack near the entrance.",
+          pron: "dı houTEL ıTENdınt Dİdınt get Enivan vent tuu dı KLOUKruum biKOZ gests hed oolREdi hang deer kouts on dı rek niır di ENtrıns",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('went') olmaz, 'to + yalın fiil' ('to go') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte kimsenin vestiyere yönlendirilmesine gerek kalmadığını anlatırken 'didn't get + kişi (anyone) + to + yalın fiil (to go)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (anyone) + to + base verb (to go)' with 'because' to explain why the cloakroom wasn't needed.",
+      expUA: "Вживайте 'didn't get + особа (anyone) + to + початкове дієслово (to go)' зі сполучником 'because', щоб пояснити, чому гардероб не знадобився."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'How did' Geçmiş Zaman Sorusu ve 'when' Bağlacı (How did + Özne + get + Kişi + to V1)",
+      tr: "Dün gece kıyı boyunca yoğun sis oluştuğunda sahil güvenlik görevlisi küçük balıkçı teknelerinin limana dönmesini nasıl sağladı (ikna etti)?",
+      ua: "Як офіце́р берегово́ї охоро́ни перекона́в малі́ риба́льські човни́ поверну́тися до га́вані, коли́ вчо́ра вве́чері вздовж узбере́жжя утвори́вся густи́й тума́н?",
+      uaPron: "yak ofiTSER berehoVOyi ohoROnı perekoNAV maLİ rıBALski çovNI poverNUtısya do HAvani, koLI VÇOra VVEçeri vzdovj uzbeREJjya utvoRIVsya husTIY tuMAN",
+      correctIndex: 4,
+      options: [
+        {
+          en: "How did the coast guard officer get the small fishing boats return to the harbor when thick fog formed along the coast last night?",
+          pron: "hau did dı koust gaard Ofısır get dı smool Fİşing bouts rıTÖRN tuu dı HAARbır ven θik fag foormd ıLONG dı koust lest nayt",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + özne/nesne' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to return')."
+        },
+        {
+          en: "How did the coast guard officer got the small fishing boats to return to the harbor when thick fog formed along the coast last night?",
+          pron: "hau did dı koust gaard Ofısır gat dı smool Fİşing bouts tuu rıTÖRN tuu dı HAARbır ven θik fag foormd ıLONG dı koust lest nayt",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zaman sorusunda 'did' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "How did the coast guard officer get the small fishing boats returning to the harbor when thick fog formed along the coast last night?",
+          pron: "hau did dı koust gaard Ofısır get dı smool Fİşing bouts rıTÖRning tuu dı HAARbır ven θik fag foormd ıLONG dı koust lest nayt",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + nesne' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to return') gerekir."
+        },
+        {
+          en: "How was the coast guard officer get the small fishing boats to return to the harbor when thick fog formed along the coast last night?",
+          pron: "hau vaz dı koust gaard Ofısır get dı smool Fİşing bouts tuu rıTÖRN tuu dı HAARbır ven θik fag foormd ıLONG dı koust lest nayt",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş zamanda fiil cümleleriyle soru sorarken 'was' değil, 'did' yardımcı fiili kullanılır."
+        },
+        {
+          en: "How did the coast guard officer get the small fishing boats to return to the harbor when thick fog formed along the coast last night?",
+          pron: "hau did dı koust gaard Ofısır get dı smool Fİşing bouts tuu rıTÖRN tuu dı HAARbır ven θik fag foormd ıLONG dı koust lest nayt",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'When' zaman bağlacıyla geçmişte sisli havada teknelerin güvenli dönüşünün nasıl sağlandığını sorarken 'How did + özne + get + nesne (the small fishing boats) + to + yalın fiil (to return)?' kalıbı kullanılır.",
+      expEN: "Use 'How did + subject + get + object (the small fishing boats) + to + base verb (to return)?' with 'when' to ask about maritime safety.",
+      expUA: "Вживайте 'How did + підмет + get + додаток (the small fishing boats) + to + початкове дієслово (to return)?' зі сполучником 'when', щоб запитати про повернення човнів у туман."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Planlı Gelecek ve 'so that' Amaç Bağlacı (is going to get + Kişi + to V1)",
+      tr: "Yarın öğleden sonra ziyaretçiler müzenin tarihini kolayca dinleyebilsin diye sergi küratörümüz bir ses mühendisine sesli rehberlik sistemini kurduracak (kurmasını sağlayacak).",
+      ua: "Наш кура́тор ви́ставки збира́ється доручи́ти звукоінжене́рові налаштува́ти систе́му аудіогі́дів, щоб за́втра пообі́ді відві́дувачі могли́ легко́ слу́хати істо́рію музе́ю.",
+      uaPron: "naş kuRAtor VIstavkı zbıRAyetsya doruÇItı zvukoınjeNErovi nalaştuVAtı sısTEmu audioHİdiv, şçob ZAVtra pooBİdi vidVIduvaçı mohLI LEHko SLUhatı isTOriyu muZEyu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Our exhibition curator is going to get an audio engineer to set up the audio guide system so that visitors can easily listen to the museum's history tomorrow afternoon.",
+          pron: "aur eksıBİşın KYUUreytır iz GOUing tuu get en OOdıou encıNİİR tuu set ap di OOdıou gayd SİStım sou det Vİzıtırz ken İİzıli Lİsın tuu dı myuuZİİımz HİStıri tıMArou eftırNUUN",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our exhibition curator is going to get an audio engineer set up the audio guide system so that visitors can easily listen to the museum's history tomorrow afternoon.",
+          pron: "aur eksıBİşın KYUUreytır iz GOUing tuu get en OOdıou encıNİİR set ap di OOdıou gayd SİStım sou det Vİzıtırz ken İİzıli Lİsın tuu dı myuuZİİımz HİStıri tıMArou eftırNUUN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to set up')."
+        },
+        {
+          en: "Our exhibition curator is going to get an audio engineer setting up the audio guide system so that visitors can easily listen to the museum's history tomorrow afternoon.",
+          pron: "aur eksıBİşın KYUUreytır iz GOUing tuu get en OOdıou encıNİİR SEting ap di OOdıou gayd SİStım sou det Vİzıtırz ken İİzıli Lİsın tuu dı myuuZİİımz HİStıri tıMArou eftırNUUN",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to set up') gerekir."
+        },
+        {
+          en: "Our exhibition curator is going get an audio engineer to set up the audio guide system so that visitors can easily listen to the museum's history tomorrow afternoon.",
+          pron: "aur eksıBİşın KYUUreytır iz GOUing get en OOdıou encıNİİR tuu set ap di OOdıou gayd SİStım sou det Vİzıtırz ken İİzıli Lİsın tuu dı myuuZİİımz HİStıri tıMArou eftırNUUN",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'is going to' planlı gelecek zaman yapısında 'going' kelimesinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Our exhibition curator is going to get an audio engineer sat up the audio guide system so that visitors can easily listen to the museum's history tomorrow afternoon.",
+          pron: "aur eksıBİşın KYUUreytır iz GOUing tuu get en OOdıou encıNİİR set ap di OOdıou gayd SİStım sou det Vİzıtırz ken İİzıli Lİsın tuu dı myuuZİİımz HİStıri tıMArou eftırNUUN",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('sat up') olmaz, 'to + yalın fiil' ('to set up') kullanılır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla planlanan bir müze hizmetini bir uzmana kurdurmayı anlatırken 'is going to get + kişi (an audio engineer) + to + yalın fiil (to set up)' kalıbı kullanılır.",
+      expEN: "Use 'is going to get + person (an audio engineer) + to + base verb (to set up)' with 'so that' to describe a planned museum upgrade.",
+      expUA: "Вживайте 'is going to get + особа (an audio engineer) + to + початкове дієслово (to set up)' зі сполучником 'so that', щоб описати заплановане встановлення аудіогідів."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Present Perfect ve 'since' Zaman Bağlacı (has got + Kişi + to V1)",
+      tr: "Okulda yeni güneş saati bahçesi açıldığından beri astronomi öğretmenimiz birçok öğrencinin aylık gökyüzü haritaları çizmesini sağladı (ikna etti).",
+      ua: "Наш учи́тель астроно́мії заохо́тив багатьо́х у́чнів малюва́ти щомі́сячні ка́рти зо́ряного не́ба з того́ ча́су, як у шко́лі відкри́вся нови́й сад со́нячних годи́нників.",
+      uaPron: "naş uÇItel astroNOmiyi zaoHOtiv bahatYOH UÇniv malyuVAtı şçoMİsyaçni KARtı ZOryanoho NEba z TOho ÇAsu, yak u ŞKOli vidKRIVsya noVIY sad SOnyaçnıh hoDINnıkiv",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our astronomy teacher has got many students draw monthly sky maps since the new sundial garden opened at school.",
+          pron: "aur ıSTRAnımi Tİİçır hez gat MEni STYUUdınts droo MANθli skay meps sins dı nyuu SANdayıl GAARdın OUpınd et skuul",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'has got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to draw')."
+        },
+        {
+          en: "Our astronomy teacher has got many students drawing monthly sky maps since the new sundial garden opened at school.",
+          pron: "aur ıSTRAnımi Tİİçır hez gat MEni STYUUdınts DROOing MANθli skay meps sins dı nyuu SANdayıl GAARdın OUpınd et skuul",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to draw') gerekir."
+        },
+        {
+          en: "Our astronomy teacher has got many students to draw monthly sky maps since the new sundial garden opened at school.",
+          pron: "aur ıSTRAnımi Tİİçır hez gat MEni STYUUdınts tuu droo MANθli skay meps sins dı nyuu SANdayıl GAARdın OUpınd et skuul",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our astronomy teacher have got many students to draw monthly sky maps since the new sundial garden opened at school.",
+          pron: "aur ıSTRAnımi Tİİçır hev gat MEni STYUUdınts tuu droo MANθli skay meps sins dı nyuu SANdayıl GAARdın OUpınd et skuul",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our astronomy teacher' tekil özne olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our astronomy teacher has got many students drew monthly sky maps since the new sundial garden opened at school.",
+          pron: "aur ıSTRAnımi Tİİçır hez gat MEni STYUUdınts druu MANθli skay meps sins dı nyuu SANdayıl GAARdın OUpınd et skuul",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('drew') olmaz, 'to + yalın fiil' ('to draw') kullanılır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla bahçe açıldığından bu yana öğrencilerin teşvik edilmesini anlatırken Present Perfect yapısıyla 'has got + kişi (many students) + to + yalın fiil (to draw)' kalıbı kullanılır.",
+      expEN: "Use 'has got + person (many students) + to + base verb (to draw)' with 'since' to highlight student astronomy projects.",
+      expUA: "Вживайте 'has got + особа (many students) + to + початкове дієслово (to draw)' зі сполучником 'since', щоб підкреслити зацікавленість учнів астрономією."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 26 (126 - 130 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'had better get' Güçlü Tavsiye ve 'before' Bağlacı (had better get + Kişi + to V1)",
+      tr: "Yarın akşam açık hava konseri başlamadan önce lisanslı bir elektrikçiye sahne kablolarını kontrol ettirsek (kontrol etmesini sağlasak) iyi olur.",
+      ua: "Нам кра́ще попроси́ти ліцензо́ваного еле́ктрика переві́рити сце́нічні ка́белі пе́ред тим, як за́втра вве́чері почне́ться конце́рт просто не́ба.",
+      uaPron: "nam KRAşçe poproSItı litsenZOvanoho eLEKtrıka pereVİrıtı stseNİÇni KAbeli PEred tım, yak ZAVtra VVEçeri počNETsya konTSERT PROSto NEba",
+      correctIndex: 0,
+      options: [
+        {
+          en: "We had better get a licensed electrician to inspect the stage cables before the open-air concert starts tomorrow evening.",
+          pron: "vii hed BEtır get ı LAYsınst ilekTRİşın tuu inSPEKT dı steyc KEYbılz biFOOR di OUpın-eer KANsırt staarts tıMArou İİVning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We had better get a licensed electrician inspect the stage cables before the open-air concert starts tomorrow evening.",
+          pron: "vii hed BEtır get ı LAYsınst ilekTRİşın inSPEKT dı steyc KEYbılz biFOOR di OUpın-eer KANsırt staarts tıMArou İİVning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to inspect')."
+        },
+        {
+          en: "We had better get a licensed electrician inspecting the stage cables before the open-air concert starts tomorrow evening.",
+          pron: "vii hed BEtır get ı LAYsınst ilekTRİşın inSPEKting dı steyc KEYbılz biFOOR di OUpın-eer KANsırt staarts tıMArou İİVning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to inspect') gerekir."
+        },
+        {
+          en: "We had better to get a licensed electrician to inspect the stage cables before the open-air concert starts tomorrow evening.",
+          pron: "vii hed BEtır tuu get ı LAYsınst ilekTRİşın tuu inSPEKT dı steyc KEYbılz biFOOR di OUpın-eer KANsırt staarts tıMArou İİVning",
+          tag: "Kip Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'had better' kalıbından sonra gelen 'get' fiilinin önüne 'to' mastar edatı getirilmez."
+        },
+        {
+          en: "We had better get a licensed electrician inspected the stage cables before the open-air concert starts tomorrow evening.",
+          pron: "vii hed BEtır get ı LAYsınst ilekTRİşın inSPEKtıd dı steyc KEYbılz biFOOR di OUpın-eer KANsırt staarts tıMArou İİVning",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('inspected') olmaz, 'to + yalın fiil' ('to inspect') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla açık hava etkinliği öncesinde güvenli elektrik kontrolünü önerirken 'had better get + kişi (a licensed electrician) + to + yalın fiil (to inspect)' kalıbı kullanılır.",
+      expEN: "Use 'had better get + person (a licensed electrician) + to + base verb (to inspect)' with 'before' to strongly advise pre-concert electrical checks.",
+      expUA: "Вживайте 'had better get + особа (a licensed electrician) + to + початкове дієслово (to inspect)' зі сполучником 'before', щоб порадити перевірити кабелі перед концертом."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Dışarıda şiddetli fırtına devam ettiği için müze görevlisi dün ziyaretçileri binadan ayrılmaya yöneltmedi (ayrılmalarını sağlamadı).",
+      ua: "Працівни́к музе́ю вчо́ра не проси́в відві́дувачів залиши́ти буді́влю, тому́ що на́зовні трива́ла си́льна бу́ря.",
+      uaPron: "pratsivNIK muZEyu VÇOra ne proSIV vidVIduvaçiv zalıŞItı buDİVlyu, toMU şço NAzovni trıVAla SILna BUrya",
+      correctIndex: 4,
+      options: [
+        {
+          en: "The museum attendant didn't get visitors leave the building yesterday because a heavy storm continued outside.",
+          pron: "dı myuuZİİım ıTENdınt Dİdınt get Vİzıtırz liiv dı BİLding YEStırdey biKOZ ı HEvi stoorm kınTİnyuud autSAYD",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to leave')."
+        },
+        {
+          en: "The museum attendant didn't get visitors leaving the building yesterday because a heavy storm continued outside.",
+          pron: "dı myuuZİİım ıTENdınt Dİdınt get Vİzıtırz Lİİving dı BİLding YEStırdey biKOZ ı HEvi stoorm kınTİnyuud autSAYD",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to leave') gerekir."
+        },
+        {
+          en: "The museum attendant didn't got visitors to leave the building yesterday because a heavy storm continued outside.",
+          pron: "dı myuuZİİım ıTENdınt Dİdınt gat Vİzıtırz tuu liiv dı BİLding YEStırdey biKOZ ı HEvi stoorm kınTİnyuud autSAYD",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "The museum attendant didn't get visitors left the building yesterday because a heavy storm continued outside.",
+          pron: "dı myuuZİİım ıTENdınt Dİdınt get Vİzıtırz left dı BİLding YEStırdey biKOZ ı HEvi stoorm kınTİnyuud autSAYD",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('left') olmaz, 'to + yalın fiil' ('to leave') kullanılır."
+        },
+        {
+          en: "The museum attendant didn't get visitors to leave the building yesterday because a heavy storm continued outside.",
+          pron: "dı myuuZİİım ıTENdınt Dİdınt get Vİzıtırz tuu liiv dı BİLding YEStırdey biKOZ ı HEvi stoorm kınTİnyuud autSAYD",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte kötü hava nedeniyle ziyaretçilerin dışarı çıkarılmadığını anlatırken 'didn't get + kişi (visitors) + to + yalın fiil (to leave)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (visitors) + to + base verb (to leave)' with 'because' to explain why guests sheltered indoors.",
+      expUA: "Вживайте 'didn't get + особа (visitors) + to + початкове дієслово (to leave)' зі сполучником 'because', щоб пояснити, чому відвідувачів не випускали в бурю."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why does' Geniş Zaman Sorusu ve 'whenever' Bağlacı (Why does + Özne + get + Kişi + to V1)",
+      tr: "Sporcular yüzme havuzuna her girdiğinde, yüzme antrenörü neden onların her zaman on dakika boyunca omuzlarını esnetmesini sağlıyor (ikna ediyor)?",
+      ua: "Чому́ тре́нер із пла́вання завжди́ спонука́є спортсме́нів розмина́ти пле́чі протяго́м десяти́ хвили́н щора́зу, коли́ вони́ захо́дять у басе́йн?",
+      uaPron: "çoMU TREner iz PLAvannya zavjDI sponuKAye sportsMEniv rozmiNAtı PLEçi PROtyahom desyaTI hvıLIN şçoRAzu, koLI voNI zaHOdyat u baSEYN",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Why does the swimming coach always get athletes stretch their shoulders for ten minutes whenever they enter the pool?",
+          pron: "vay daz dı SVİming kouç OOLveyz get Eθliits streç deer ŞOULdırz foor ten Mİnıts venEvır dey ENtır dı puul",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to stretch')."
+        },
+        {
+          en: "Why does the swimming coach always get athletes stretching their shoulders for ten minutes whenever they enter the pool?",
+          pron: "vay daz dı SVİming kouç OOLveyz get Eθliits STREçıng deer ŞOULdırz foor ten Mİnıts venEvır dey ENtır dı puul",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to stretch') gerekir."
+        },
+        {
+          en: "Why does the swimming coach always get athletes to stretch their shoulders for ten minutes whenever they enter the pool?",
+          pron: "vay daz dı SVİming kouç OOLveyz get Eθliits tuu streç deer ŞOULdırz foor ten Mİnıts venEvır dey ENtır dı puul",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why does the swimming coach always gets athletes to stretch their shoulders for ten minutes whenever they enter the pool?",
+          pron: "vay daz dı SVİming kouç OOLveyz gets Eθliits tuu streç deer ŞOULdırz foor ten Mİnıts venEvır dey ENtır dı puul",
+          tag: "Yardımcı Fiil / -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Soru cümlesinde 'does' yardımcı fiili varken 'get' fiili '-s' takısı almaz, yalın ('get') kalır."
+        },
+        {
+          en: "Why is the swimming coach always get athletes to stretch their shoulders for ten minutes whenever they enter the pool?",
+          pron: "vay iz dı SVİming kouç OOLveyz get Eθliits tuu streç deer ŞOULdırz foor ten Mİnıts venEvır dey ENtır dı puul",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geniş zamanda fiil cümleleriyle soru sorarken 'is' değil, 'does' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla antrenman öncesi uygulanan düzenli bir ısınma kuralının nedenini sorarken 'Why does + tekil özne + get + kişi (athletes) + to + yalın fiil (to stretch)?' kalıbı kullanılır.",
+      expEN: "Use 'Why does + singular subject + get + person (athletes) + to + base verb (to stretch)?' with 'whenever' to ask about a warm-up routine.",
+      expUA: "Вживайте 'Why does + підмет в однині + get + особа (athletes) + to + початкове дієслово (to stretch)?' зі сполучником 'whenever', щоб запитати про правило розминки."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Gelecek Zaman ve 'as soon as' Zaman Bağlacı (will get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren yeni baskı makinesi atölyeye ulaşır ulaşmaz matbaa müdürü teknisyenlerin parçaları monte etmesini sağlayacak (ikna edecek).",
+      ua: "Щойно за́втра вра́нці но́вий друка́рський верста́т прибу́де до майсте́рні, ме́неджер друка́рні дору́чить те́хнікам зібра́ти дета́лі.",
+      uaPron: "ŞÇOYno ZAVtra VRANtsi NOvıy druKARskıy verSTAT prıBUde do maySTERni, MEnejer druKARni doRUçıt TEHnikam zibRAtı deTAli",
+      correctIndex: 1,
+      options: [
+        {
+          en: "As soon as the new printing press arrives at the workshop tomorrow morning, the print shop manager will get technicians assemble the parts.",
+          pron: "ez suun ez dı nyuu PRİNting pres ıRAYVZ et dı VÖRKşap tıMArou MOORning, dı print şap MEnıcır vil get tekNİşınz ıSEMbıl dı paarts",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to assemble')."
+        },
+        {
+          en: "As soon as the new printing press arrives at the workshop tomorrow morning, the print shop manager will get technicians to assemble the parts.",
+          pron: "ez suun ez dı nyuu PRİNting pres ıRAYVZ et dı VÖRKşap tıMArou MOORning, dı print şap MEnıcır vil get tekNİşınz tuu ıSEMbıl dı paarts",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "As soon as the new printing press arrives at the workshop tomorrow morning, the print shop manager will get technicians assembling the parts.",
+          pron: "ez suun ez dı nyuu PRİNting pres ıRAYVZ et dı VÖRKşap tıMArou MOORning, dı print şap MEnıcır vil get tekNİşınz ıSEMbling dı paarts",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to assemble') gerekir."
+        },
+        {
+          en: "As soon as the new printing press will arrive at the workshop tomorrow morning, the print shop manager will get technicians to assemble the parts.",
+          pron: "ez suun ez dı nyuu PRİNting pres vil ıRAYV et dı VÖRKşap tıMArou MOORning, dı print şap MEnıcır vil get tekNİşınz tuu ıSEMbıl dı paarts",
+          tag: "Zaman Bağlacı Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'As soon as' zaman bağlacından sonra gelecek zaman ('will arrive') kullanılmaz; Geniş Zaman ('arrives') gerekir."
+        },
+        {
+          en: "As soon as the new printing press arrives at the workshop tomorrow morning, the print shop manager will gets technicians to assemble the parts.",
+          pron: "ez suun ez dı nyuu PRİNting pres ıRAYVZ et dı VÖRKşap tıMArou MOORning, dı print şap MEnıcır vil gets tekNİşınz tuu ıSEMbıl dı paarts",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'will' yardımcı fiilinden sonra gelen 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'As soon as' (ulaşır ulaşmaz) zaman bağlacıyla yeni ekipman geldiğinde kurulumun başlatılmasını ifade ederken 'will get + kişi (technicians) + to + yalın fiil (to assemble)' kalıbı kullanılır.",
+      expEN: "Use 'will get + person (technicians) + to + base verb (to assemble)' with 'As soon as' to coordinate machine installation.",
+      expUA: "Вживайте 'will get + особа (technicians) + to + початкове дієслово (to assemble)' зі сполучником 'As soon as', щоб узгодити складання верстата."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman İkna Çabası ve 'so that' Amaç Bağlacı (are trying to get + Kişi + to V1)",
+      tr: "Topluluk merkezindeki hayır kahvaltısında bolca taze ekmek olsun diye mahalle organizatörleri şu anda yerel fırıncıları somun ekmek bağışlamaya ikna etmeye çalışıyor.",
+      ua: "Організа́тори грома́ди за́раз намага́ються вмо́вити місце́вих пе́карів пожертвувати хлі́бини, щоб на благоді́йному сніда́нку в гро́мадському це́нтрі бу́ло вдосталь сві́жого хлі́ба.",
+      uaPron: "orhaniZAtorı hroMAdı ZAraz namaHAyutsya vMOvıtı misTSEvıh PEkariv poJERTvuvatı hliBInı, şçob na blahoDİYnomu sniDANku v hroMADskomu TSENtri BUlo VDOStal SVİjoho HLIba",
+      correctIndex: 3,
+      options: [
+        {
+          en: "Community organizers are trying to get local bakers donate loaves so that the charity breakfast at the community center has plenty of fresh bread.",
+          pron: "kıMYUUnıti OORgınayzırz aar TRAYing tuu get LOUkıl BEYkırz DOUneyt louvz sou det dı ÇErıti BREKfıst et dı kıMYUUnıti SENtır hez PLENti av freş bred",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to donate')."
+        },
+        {
+          en: "Community organizers are trying to get local bakers donating loaves so that the charity breakfast at the community center has plenty of fresh bread.",
+          pron: "kıMYUUnıti OORgınayzırz aar TRAYing tuu get LOUkıl BEYkırz DOUneyting louvz sou det dı ÇErıti BREKfıst et dı kıMYUUnıti SENtır hez PLENti av freş bred",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to donate') gerekir."
+        },
+        {
+          en: "Community organizers are trying get local bakers to donate loaves so that the charity breakfast at the community center has plenty of fresh bread.",
+          pron: "kıMYUUnıti OORgınayzırz aar TRAYing get LOUkıl BEYkırz tuu DOUneyt louvz sou det dı ÇErıti BREKfıst et dı kıMYUUnıti SENtır hez PLENti av freş bred",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'trying' fiilinden sonra çaba bildirmek için 'to' mastar edatı mutlaka kullanılmalıdır ('trying to get')."
+        },
+        {
+          en: "Community organizers are trying to get local bakers to donate loaves so that the charity breakfast at the community center has plenty of fresh bread.",
+          pron: "kıMYUUnıti OORgınayzırz aar TRAYing tuu get LOUkıl BEYkırz tuu DOUneyt louvz sou det dı ÇErıti BREKfıst et dı kıMYUUnıti SENtır hez PLENti av freş bred",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Community organizers are trying to get local bakers donated loaves so that the charity breakfast at the community center has plenty of fresh bread.",
+          pron: "kıMYUUnıti OORgınayzırz aar TRAYing tuu get LOUkıl BEYkırz DOUneytıd louvz sou det dı ÇErıti BREKfıst et dı kıMYUUnıti SENtır hez PLENti av freş bred",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('donated') olmaz, 'to + yalın fiil' ('to donate') kullanılır."
+        }
+      ],
+      expTR: "'So that' amaç bağlacıyla şu sıralar yürütülen bir dayanışma çabasını ifade ederken 'are trying to get + kişi (local bakers) + to + yalın fiil (to donate)' kalıbı kullanılır.",
+      expEN: "Use 'are trying to get + person (local bakers) + to + base verb (to donate)' with 'so that' to describe community charity outreach.",
+      expUA: "Вживайте 'are trying to get + особа (local bakers) + to + початкове дієслово (to donate)' зі сполучником 'so that', щоб описати підготовку благодійного сніданку."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — PAKET 27 (131 - 135 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'used to get' Geçmiş Alışkanlık ve 'whenever' Bağlacı (used to get + Kişi + to V1)",
+      tr: "Akşam sanat dersi her bittiğinde, seramik öğretmenimiz öğrencilerin stüdyodan ayrılmadan önce çömlekçi çarklarını temizlemesini sağlardı (ikna ederdi).",
+      ua: "Щора́зу, коли́ закі́нчувався вечі́рній уро́к мисте́цтва, наш учи́тель кера́міки спонука́в у́чнів почи́стити гонча́рні кру́ги пе́ред ви́ходом зі сту́дії.",
+      uaPron: "şçoRAzu, koLI zaKİNçuvavsya veÇİRniy uROK mısTETStva, naş uÇItel keRAmikı sponuKAV UÇniv poÇIStıtı honÇARni KRUhı PEred VIhodom zi STUdiyi",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Whenever the evening art class ended, our ceramics teacher used to get students clean the pottery wheels before leaving the studio.",
+          pron: "venEvır di İİVning aart kles ENdıd, aur sıREmıks Tİİçır yuust tuu get STYUUdınts kliin dı PAtıri viilz biFOOR Lİİving dı STYUUdiou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to clean')."
+        },
+        {
+          en: "Whenever the evening art class ended, our ceramics teacher used to get students cleaning the pottery wheels before leaving the studio.",
+          pron: "venEvır di İİVning aart kles ENdıd, aur sıREmıks Tİİçır yuust tuu get STYUUdınts KLİİning dı PAtıri viilz biFOOR Lİİving dı STYUUdiou",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to clean') gerekir."
+        },
+        {
+          en: "Whenever the evening art class ended, our ceramics teacher used get students to clean the pottery wheels before leaving the studio.",
+          pron: "venEvır di İİVning aart kles ENdıd, aur sıREmıks Tİİçır yuust get STYUUdınts tuu kliin dı PAtıri viilz biFOOR Lİİving dı STYUUdiou",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Geçmiş alışkanlık bildiren 'used to' yapısında 'used' fiilinden sonra 'to' mastar edatı mutlaka bulunmalıdır."
+        },
+        {
+          en: "Whenever the evening art class ended, our ceramics teacher used to get students cleaned the pottery wheels before leaving the studio.",
+          pron: "venEvır di İİVning aart kles ENdıd, aur sıREmıks Tİİçır yuust tuu get STYUUdınts kliind dı PAtıri viilz biFOOR Lİİving dı STYUUdiou",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('cleaned') olmaz, 'to + yalın fiil' ('to clean') kullanılır."
+        },
+        {
+          en: "Whenever the evening art class ended, our ceramics teacher used to get students to clean the pottery wheels before leaving the studio.",
+          pron: "venEvır di İİVning aart kles ENdıd, aur sıREmıks Tİİçır yuust tuu get STYUUdınts tuu kliin dı PAtıri viilz biFOOR Lİİving dı STYUUdiou",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'Whenever' zaman bağlacıyla geçmişteki düzenli bir atölye temizliği alışkanlığını anlatırken 'used to get + kişi (students) + to + yalın fiil (to clean)' kalıbı kullanılır.",
+      expEN: "Use 'used to get + person (students) + to + base verb (to clean)' with 'Whenever' to describe a past studio habit.",
+      expUA: "Вживайте 'used to get + особа (students) + to + початкове дієслово (to clean)' зі сполучником 'Whenever', щоб описати минулу звичку в студії."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'Why won't ... get' Olumsuz Gelecek Sorusu ve 'even though' Bağlacı (Why won't + Özne + get + Kişi + to V1)",
+      tr: "Yaz sıcak hava dalgası bu sabah başlamış olmasına rağmen otel müdürü neden bakım ekibine lobi klimasını onartmayacak (onarmalarını sağlamayacak)?",
+      ua: "Чому́ ме́неджер готе́лю не попро́сить ремо́нтну брига́ду полаго́дити кондиціоне́р у ло́бі, хоча́ лі́тня спе́ка почала́ся ще сього́дні вра́нці?",
+      uaPron: "çoMU MEnejer hoTElyu ne popROsıt reMONTnu brıHAdu polaHOdıtı kondıtsioNER u LObі, hoÇA LİTnya SPEka počaLAsya şçe syoHODni VRANtsi",
+      correctIndex: 1,
+      options: [
+        {
+          en: "Why won't the hotel manager get the maintenance crew fix the lobby air conditioner even though the summer heatwave started this morning?",
+          pron: "vay vount dı houTEL MEnıcır get dı MEYNtınıns kruu fiks dı LAbi eer kınDİşınr İİvın dou dı SAmır HİİTveyv STAARtıd dis MOORning",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to fix')."
+        },
+        {
+          en: "Why won't the hotel manager get the maintenance crew to fix the lobby air conditioner even though the summer heatwave started this morning?",
+          pron: "vay vount dı houTEL MEnıcır get dı MEYNtınıns kruu tuu fiks dı LAbi eer kınDİşınr İİvın dou dı SAmır HİİTveyv STAARtıd dis MOORning",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Why won't the hotel manager get the maintenance crew fixing the lobby air conditioner even though the summer heatwave started this morning?",
+          pron: "vay vount dı houTEL MEnıcır get dı MEYNtınıns kruu FİKsing dı LAbi eer kınDİşınr İİvın dou dı SAmır HİİTveyv STAARtıd dis MOORning",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi/ekip' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to fix') gerekir."
+        },
+        {
+          en: "Why won't the hotel manager gets the maintenance crew to fix the lobby air conditioner even though the summer heatwave started this morning?",
+          pron: "vay vount dı houTEL MEnıcır gets dı MEYNtınıns kruu tuu fiks dı LAbi eer kınDİşınr İİvın dou dı SAmır HİİTveyv STAARtıd dis MOORning",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'won't' yardımcı fiili varken 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "Why isn't the hotel manager get the maintenance crew to fix the lobby air conditioner even though the summer heatwave started this morning?",
+          pron: "vay İzınt dı houTEL MEnıcır get dı MEYNtınıns kruu tuu fiks dı LAbi eer kınDİşınr İİvın dou dı SAmır HİİTveyv STAARtıd dis MOORning",
+          tag: "Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Gelecek zamanlı fiil sorusunda 'isn't' değil, 'won't' yardımcı fiili kullanılır."
+        }
+      ],
+      expTR: "'Even though' (-e rağmen) zıtlık bağlacıyla gelecekte neden bir tamiratın yaptırılmayacağını sorarken 'Why won't + özne + get + kişi/ekip (the maintenance crew) + to + yalın fiil (to fix)?' kalıbı kullanılır.",
+      expEN: "Use 'Why won't + subject + get + group (the maintenance crew) + to + base verb (to fix)?' with 'even though' to question a delayed repair.",
+      expUA: "Вживайте 'Why won't + підмет + get + група (the maintenance crew) + to + початкове дієслово (to fix)?' зі сполучником 'even though', щоб запитати про затримку ремонту."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Şimdiki Zaman ve 'while' Zaman Bağlacı (is getting + Kişi + to V1)",
+      tr: "Bahçıvanlar dışarıdaki çitleri budarken botanik bahçesi küratörü şu anda stajyerlerin nadir orkideleri sulamasını sağlıyor (ikna ediyor).",
+      ua: "Кура́тор ботані́чного са́ду за́раз про́сить стаже́рів полива́ти рі́дкісні орхіде́ї, по́ки саді́вники підстрига́ють живопло́ти на́зовні.",
+      uaPron: "kuRAtor botaNİÇnoho SAdu ZAraz PROsıt stajeRİV polıVAtı RİDkisni orhiDEyi, POkı saDİVnıkı pidstrıHAyut jıvoPLOtı NAzovni",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The botanical garden curator is getting interns water the rare orchids while gardeners trim the outdoor hedges.",
+          pron: "dı bıTEnıkıl GAARdın KYUUreytır iz GEting İNtörnz VOtır dı reer OORkıdz vayl GAARdınrz trim di AUTdoor HEcız",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to water')."
+        },
+        {
+          en: "The botanical garden curator is getting interns watering the rare orchids while gardeners trim the outdoor hedges.",
+          pron: "dı bıTEnıkıl GAARdın KYUUreytır iz GEting İNtörnz VOtıring dı reer OORkıdz vayl GAARdınrz trim di AUTdoor HEcız",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' yapısından sonra gelen ikinci fiile '-ing' eklenmez; 'to + yalın fiil' ('to water') gerekir."
+        },
+        {
+          en: "The botanical garden curator getting interns to water the rare orchids while gardeners trim the outdoor hedges.",
+          pron: "dı bıTEnıkıl GAARdın KYUUreytır GEting İNtörnz tuu VOtır dı reer OORkıdz vayl GAARdınrz trim di AUTdoor HEcız",
+          tag: "Eksik Yardımcı Fiil Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Şimdiki zamanda tekil özne ('The botanical garden curator') ile 'getting' önüne 'is' yardımcı fiili getirilmelidir."
+        },
+        {
+          en: "The botanical garden curator is getting interns to water the rare orchids while gardeners trim the outdoor hedges.",
+          pron: "dı bıTEnıkıl GAARdın KYUUreytır iz GEting İNtörnz tuu VOtır dı reer OORkıdz vayl GAARdınrz trim di AUTdoor HEcız",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The botanical garden curator is getting interns watered the rare orchids while gardeners trim the outdoor hedges.",
+          pron: "dı bıTEnıkıl GAARdın KYUUreytır iz GEting İNtörnz VOtırd dı reer OORkıdz vayl GAARdınrz trim di AUTdoor HEcız",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'getting + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('watered') olmaz, 'to + yalın fiil' ('to water') kullanılır."
+        }
+      ],
+      expTR: "'While' zaman bağlacıyla şu anda serada sürdürülen eş zamanlı bitki bakımını anlatırken Şimdiki Zamanda 'is getting + kişi (interns) + to + yalın fiil (to water)' kalıbı kullanılır.",
+      expEN: "Use 'is getting + person (interns) + to + base verb (to water)' with 'while' to describe active botanical care.",
+      expUA: "Вживайте 'is getting + особа (interns) + to + початкове дієслово (to water)' зі сполучником 'while' для опису поточного догляду за рослинами."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 2. Tip Koşul ve 'would get' Yapısı (If + Past Simple, would get + Kişi + to V1)",
+      tr: "Yarın sabahtan itibaren daha fazla şoförümüz olsaydı, lojistik koordinatörü onlara tüm tıbbi malzemeleri öğleden önce teslim ettirirdi (teslim etmelerini sağlardı).",
+      ua: "Якби́ за́втра вра́нці в нас бу́ло бі́льше водії́в, координа́тор логі́стики доручи́в би їм доста́вити всі меди́чні засо́би до обі́ду.",
+      uaPron: "yakBI ZAVtra VRANtsi v nas BUlo BİLşe vodiYİV, koordıNAtor loHİStıkı doruÇIV bı yim dosTAvıtı vsi meDIÇni ZAsobı do oBİdu",
+      correctIndex: 0,
+      options: [
+        {
+          en: "If we had more drivers tomorrow morning, the logistics coordinator would get them to deliver all the medical supplies before noon.",
+          pron: "if vii hed moor DRAYvırz tıMArou MOORning, dı lıCİStıks kooOORdıneytır vud get dem tuu dıLİvır ool dı MEdıkıl sıPLAYZ biFOOR nuun",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "If we had more drivers tomorrow morning, the logistics coordinator would get them deliver all the medical supplies before noon.",
+          pron: "if vii hed moor DRAYvırz tıMArou MOORning, dı lıCİStıks kooOORdıneytır vud get dem dıLİvır ool dı MEdıkıl sıPLAYZ biFOOR nuun",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to deliver')."
+        },
+        {
+          en: "If we had more drivers tomorrow morning, the logistics coordinator would get them delivering all the medical supplies before noon.",
+          pron: "if vii hed moor DRAYvırz tıMArou MOORning, dı lıCİStıks kooOORdıneytır vud get dem dıLİvıring ool dı MEdıkıl sıPLAYZ biFOOR nuun",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to deliver') gerekir."
+        },
+        {
+          en: "If we had more drivers tomorrow morning, the logistics coordinator would get they to deliver all the medical supplies before noon.",
+          pron: "if vii hed moor DRAYvırz tıMArou MOORning, dı lıCİStıks kooOORdıneytır vud get dey tuu dıLİvır ool dı MEdıkıl sıPLAYZ biFOOR nuun",
+          tag: "Özne Zamiri Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get' fiilinden sonra özne zamiri ('they') değil, nesne zamiri ('them') kullanılmalıdır."
+        },
+        {
+          en: "If we had more drivers tomorrow morning, the logistics coordinator would get them delivered all the medical supplies before noon.",
+          pron: "if vii hed moor DRAYvırz tıMArou MOORning, dı lıCİStıks kooOORdıneytır vud get dem dıLİvırd ool dı MEdıkıl sıPLAYZ biFOOR nuun",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('delivered') olmaz, 'to + yalın fiil' ('to deliver') kullanılır."
+        }
+      ],
+      expTR: "'If' 2. tip koşul cümlesiyle varsayımsal bir araç desteği durumunda yapılacak sevkiyatı anlatırken 'would get + nesne zamiri (them) + to + yalın fiil (to deliver)' kalıbı kullanılır.",
+      expEN: "Use 'would get + object pronoun (them) + to + base verb (to deliver)' in a second conditional for hypothetical delivery capacity.",
+      expUA: "Вживайте 'would get + об'єктний займенник (them) + to + початкове дієслово (to deliver)' в умовному реченні другого типу для уявної доставки."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Present Perfect ve 'since' Zaman Bağlacı (has got + Kişi + to V1)",
+      tr: "Kütüphane sessiz bir oyun odası açtığından beri yerel satranç kulübümüz birçok genç oyuncunun hafta sonu turnuvalarına katılmasını sağladı (ikna etti).",
+      ua: "Наш місце́вий ша́ховий клуб заохо́тив багатьо́х ю́них гравці́в бра́ти у́часть у вихідни́х турні́рах з того́ ча́су, як бібліоте́ка відкри́ла ти́ху ігрову́ кімна́ту.",
+      uaPron: "naş misTSEvıy ŞAhovıy klub zaoHOtiv bahatYOH YUnıh hravTSİV BRAtı UÇast u vıhidNIH turNİrah z TOho ÇAsu, yak biblioTEka vidKRIla TIhu ihroVU kimNAtu",
+      correctIndex: 2,
+      options: [
+        {
+          en: "Our local chess club has got many young players join weekend tournaments since the library opened a quiet game room.",
+          pron: "aur LOUkıl çes klab hez gat MEni yang PLEYırz coyn VİİKend TUURnımınts sins dı LAYbreri OUpınd ı KVAYıt geym ruum",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'has got + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to join')."
+        },
+        {
+          en: "Our local chess club has got many young players joining weekend tournaments since the library opened a quiet game room.",
+          pron: "aur LOUkıl çes klab hez gat MEni yang PLEYırz COYning VİİKend TUURnımınts sins dı LAYbreri OUpınd ı KVAYıt geym ruum",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to join') gerekir."
+        },
+        {
+          en: "Our local chess club has got many young players to join weekend tournaments since the library opened a quiet game room.",
+          pron: "aur LOUkıl çes klab hez gat MEni yang PLEYırz tuu coyn VİİKend TUURnımınts sins dı LAYbreri OUpınd ı KVAYıt geym ruum",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Our local chess club have got many young players to join weekend tournaments since the library opened a quiet game room.",
+          pron: "aur LOUkıl çes klab hev gat MEni yang PLEYırz tuu coyn VİİKend TUURnımınts sins dı LAYbreri OUpınd ı KVAYıt geym ruum",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our local chess club' tekil bir topluluk öznesi olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our local chess club has got many young players joined weekend tournaments since the library opened a quiet game room.",
+          pron: "aur LOUkıl çes klab hez gat MEni yang PLEYırz coynd VİİKend TUURnımınts sins dı LAYbreri OUpınd ı KVAYıt geym ruum",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('joined') olmaz, 'to + yalın fiil' ('to join') kullanılır."
+        }
+      ],
+      expTR: "'Since' (-den beri) zaman bağlacıyla yeni oda açıldığından bu yana genç oyuncuların katılımının sağlanmasını anlatırken Present Perfect yapısıyla 'has got + kişi (many young players) + to + yalın fiil (to join)' kalıbı kullanılır.",
+      expEN: "Use 'has got + person (many young players) + to + base verb (to join)' with 'since' to highlight youth tournament growth.",
+      expUA: "Вживайте 'has got + особа (many young players) + to + початкове дієслово (to join)' зі сполучником 'since', щоб підкреслити зростання інтересу до шахів."
+    },
+// ========================================================================
+    // B1 SEVİYESİ — "GET_TO" (GET SOMEONE TO DO) — FİNAL PAKETİ 28 (136 - 139 / 139)
+    // ========================================================================
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - 'should get' Tavsiye Kipi ve 'before' Zaman Bağlacı (should get + Kişi + to V1)",
+      tr: "Hafta sonu yeni dairemize taşınmadan önce yerel bir çilingire eski ön kapı kilidini değiştirtmeliyiz (değiştirmesini sağlamalıyız).",
+      ua: "Нам ва́рто попроси́ти місце́вого слю́саря заміни́ти ста́рий замо́к на вхідни́х две́рях пе́ред тим, як переї́жджати до на́шої ново́ї кварти́ри на вихідни́х.",
+      uaPron: "nam VARto poproSItı misTSEvoho SLYUsarya zamıNItı STAriy zaMOK na vhidNIH DVEryah PEred tım, yak pereyijDJAty do NAşoyi noVOyi kvarTIrı na vıhidNIH",
+      correctIndex: 1,
+      options: [
+        {
+          en: "We should get a local locksmith replace the old front door lock before we move into our new apartment on the weekend.",
+          pron: "vii şud get ı LOUkıl LAKsmıθ rıPLEYS di ould frant door lak biFOOR vii muuv İNtuu aur nyuu ıPAARTmınt on dı VİİKend",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to replace')."
+        },
+        {
+          en: "We should get a local locksmith to replace the old front door lock before we move into our new apartment on the weekend.",
+          pron: "vii şud get ı LOUkıl LAKsmıθ tuu rıPLEYS di ould frant door lak biFOOR vii muuv İNtuu aur nyuu ıPAARTmınt on dı VİİKend",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "We should get a local locksmith replacing the old front door lock before we move into our new apartment on the weekend.",
+          pron: "vii şud get ı LOUkıl LAKsmıθ rıPLEYsing di ould frant door lak biFOOR vii muuv İNtuu aur nyuu ıPAARTmınt on dı VİİKend",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to replace') gerekir."
+        },
+        {
+          en: "We should to get a local locksmith to replace the old front door lock before we move into our new apartment on the weekend.",
+          pron: "vii şud tuu get ı LOUkıl LAKsmıθ tuu rıPLEYS di ould frant door lak biFOOR vii muuv İNtuu aur nyuu ıPAARTmınt on dı VİİKend",
+          tag: "Modal Sonrası 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'should' yardımcı fiilinden sonra gelen 'get' fiilinin önüne 'to' edatı getirilmez."
+        },
+        {
+          en: "We should get a local locksmith replaced the old front door lock before we move into our new apartment on the weekend.",
+          pron: "vii şud get ı LOUkıl LAKsmıθ rıPLEYST di ould frant door lak biFOOR vii muuv İNtuu aur nyuu ıPAARTmınt on dı VİİKend",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('replaced') olmaz, 'to + yalın fiil' ('to replace') kullanılır."
+        }
+      ],
+      expTR: "'Before' zaman bağlacıyla taşınma öncesinde ev güvenliği için bir ustaya iş yaptırmayı önerirken 'should get + kişi (a local locksmith) + to + yalın fiil (to replace)' kalıbı kullanılır.",
+      expEN: "Use 'should get + person (a local locksmith) + to + base verb (to replace)' with 'before' to recommend pre-move security.",
+      expUA: "Вживайте 'should get + особа (a local locksmith) + to + початкове дієслово (to replace)' зі сполучником 'before', щоб порадити заміну замка перед переїздом."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Olumsuz Geçmiş Zaman ve 'because' Sebep Bağlacı (didn't get + Kişi + to V1)",
+      tr: "Herkes tarihi tabloları ilgiyle incelediği için müze müdürü dün rehberlerin ziyaretçileri galeride acele ettirmesini sağlamadı (acele ettirmeye yöneltmedi).",
+      ua: "Дире́ктор музе́ю вчо́ра не зму́шував гіді́в підганя́ти відві́дувачів у галере́ї, тому́ що всі з ціка́вістю розгляда́ли істори́чні карти́ни.",
+      uaPron: "dıREKtor muZEyu VÇOra ne ZMUşuvav Hİdiv pidhaNYAtı vidVIduvaçiv u haleREyi, toMU şço vsi z tsiKAvistyu rozhlyaDAlı istoRIÇni karTInı",
+      correctIndex: 3,
+      options: [
+        {
+          en: "The museum director didn't get the guides rush visitors through the gallery yesterday because everyone was admiring the historical paintings.",
+          pron: "dı myuuZİİım dıREktır Dİdınt get dı gaydz raş Vİzıtırz θruu dı GElıri YEStırdey biKOZ EVrivan vaz ıdMAYıring dı hiSTOrikıl PEYNtingz",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'didn't get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to rush')."
+        },
+        {
+          en: "The museum director didn't get the guides rushing visitors through the gallery yesterday because everyone was admiring the historical paintings.",
+          pron: "dı myuuZİİım dıREktır Dİdınt get dı gaydz RAşıng Vİzıtırz θruu dı GElıri YEStırdey biKOZ EVrivan vaz ıdMAYıring dı hiSTOrikıl PEYNtingz",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to rush') gerekir."
+        },
+        {
+          en: "The museum director didn't got the guides to rush visitors through the gallery yesterday because everyone was admiring the historical paintings.",
+          pron: "dı myuuZİİım dıREktır Dİdınt gat dı gaydz tuu raş Vİzıtırz θruu dı GElıri YEStırdey biKOZ EVrivan vaz ıdMAYıring dı hiSTOrikıl PEYNtingz",
+          tag: "Yardımcı Fiil Sonrası Çekim Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "Olumsuz geçmiş zamanda 'didn't' yardımcı fiili varken ana fiil 'got' olmaz, yalın ('get') kalmalıdır."
+        },
+        {
+          en: "The museum director didn't get the guides to rush visitors through the gallery yesterday because everyone was admiring the historical paintings.",
+          pron: "dı myuuZİİım dıREktır Dİdınt get dı gaydz tuu raş Vİzıtırz θruu dı GElıri YEStırdey biKOZ EVrivan vaz ıdMAYıring dı hiSTOrikıl PEYNtingz",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "The museum director didn't get the guides rushed visitors through the gallery yesterday because everyone was admiring the historical paintings.",
+          pron: "dı myuuZİİım dıREktır Dİdınt get dı gaydz raşt Vİzıtırz θruu dı GElıri YEStırdey biKOZ EVrivan vaz ıdMAYıring dı hiSTOrikıl PEYNtingz",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiil geçmiş zaman ('rushed') olmaz, 'to + yalın fiil' ('to rush') kullanılır."
+        }
+      ],
+      expTR: "'Because' sebep bağlacıyla geçmişte ziyaretçilerin rahatça gezmesine olanak tanındığını anlatırken 'didn't get + kişi (the guides) + to + yalın fiil (to rush)' kalıbı kullanılır.",
+      expEN: "Use 'didn't get + person (the guides) + to + base verb (to rush)' with 'because' to describe an unhurried gallery tour.",
+      expUA: "Вживайте 'didn't get + особа (the guides) + to + початкове дієслово (to rush)' зі сполучником 'because', щоб описати спокійну екскурсію галереєю."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Gelecek Zaman Sorusu ve 'if' 1. Tip Koşul (Will + Özne + get + Kişi + to V1)",
+      tr: "Paçaları hâlâ çok uzunsa, yarın sabah terziye takım elbise pantolonunu kısalttıracak mısın (kısaltmasını sağlayacak mısın)?",
+      ua: "Чи попро́сиш ти за́втра вра́нці кравця́ вкороти́ти шта́ни від костю́ма, якщо́ вони́ все ще задо́вгі?",
+      uaPron: "çı popROsış tı ZAVtra VRANtsi kravTSYA vkoroTItı ŞTAnı vid kosTYUma, yakŞÇO voNI vse şçe zaDOVhi",
+      correctIndex: 0,
+      options: [
+        {
+          en: "Will you get the tailor to shorten your suit trousers tomorrow morning if they are still too long?",
+          pron: "vil yuu get dı TEYlır tuu ŞOORtın yoor suut TRAUzırz tıMArou MOORning if dey aar stil tuu long",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        },
+        {
+          en: "Will you get the tailor shorten your suit trousers tomorrow morning if they are still too long?",
+          pron: "vil yuu get dı TEYlır ŞOORtın yoor suut TRAUzırz tıMArou MOORning if dey aar stil tuu long",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to shorten')."
+        },
+        {
+          en: "Will you get the tailor shortening your suit trousers tomorrow morning if they are still too long?",
+          pron: "vil yuu get dı TEYlır ŞOORtıning yoor suut TRAUzırz tıMArou MOORning if dey aar stil tuu long",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'get + kişi' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to shorten') gerekir."
+        },
+        {
+          en: "Will you get the tailor to shorten your suit trousers tomorrow morning if they will be still too long?",
+          pron: "vil yuu get dı TEYlır tuu ŞOORtın yoor suut TRAUzırz tıMArou MOORning if dey vil bii stil tuu long",
+          tag: "Koşul Cümlesi Zaman Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'if' koşul cümleciğinde gelecek zaman ('will be') kullanılmaz; Geniş Zaman ('are') gerekir."
+        },
+        {
+          en: "Will you gets the tailor to shorten your suit trousers tomorrow morning if they are still too long?",
+          pron: "vil yuu gets dı TEYlır tuu ŞOORtın yoor suut TRAUzırz tıMArou MOORning if dey aar stil tuu long",
+          tag: "Yardımcı Fiil Sonrası -s Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Will' yardımcı fiili ve 'you' öznesiyle 'get' fiili '-s' takısı almaz, yalın ('get') kalmalıdır."
+        }
+      ],
+      expTR: "'If' 1. tip koşul sorusunda gelecekte bir zanaatkâra tadilat yaptırılıp yaptırılmayacağını sorarken 'Will + özne + get + kişi (the tailor) + to + yalın fiil (to shorten)?' kalıbı kullanılır.",
+      expEN: "Use 'Will + subject + get + person (the tailor) + to + base verb (to shorten)?' in a first conditional question about tailoring.",
+      expUA: "Вживайте 'Will + підмет + get + особа (the tailor) + to + початкове дієслово (to shorten)?' у питальному умовному реченні про підшивання одягу."
+    },
+    {
+      level: "B1",
+      sentenceType: "GET_TO",
+      category: "Get Someone To Do - Present Perfect ve 'after' Zaman Bağlacı (has finally got + Kişi + to V1)",
+      tr: "Yüzlerce mahalle sakini dilekçeyi imzaladıktan sonra mahalle komitemiz nihayet belediye meclisini okulun yanına güvenli bir yaya geçidi inşa etmeye ikna etti (inşa etmesini sağladı).",
+      ua: "Наш райо́нний коміте́т наре́шті перекона́в міську́ ра́ду збудува́ти безпе́чний пішохі́дний перехі́д бі́ля шко́ли пі́сля того́, як со́тні ме́шканців підписа́ли пети́цію.",
+      uaPron: "naş raYONnıy komiTET naREŞti perekoNAV misKU RAdu zbuduVAtı bezPEÇnıy pişoHİDnıy pereHİD Bİlya ŞKOlı PİSlya TOho, yak SOTni MEŞkantsiv pidpıSAlı peTItsiyu",
+      correctIndex: 4,
+      options: [
+        {
+          en: "Our community committee has finally got the city council build a safe pedestrian crossing near the school after hundreds of residents signed the petition.",
+          pron: "aur kıMYUUnıti kıMİti hez FAYnıli gat dı Sİti KAUNsıl bild ı seyf pıDEStriın KROOsing niır dı skuul EFtır HANdrıdz av REzıdınts saynd dı pıTİşın",
+          tag: "Eksik 'to' Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi/kurum' kalıbından sonra gelen ikinci fiilin önüne mutlaka 'to' mastar edatı getirilmelidir ('to build')."
+        },
+        {
+          en: "Our community committee has finally got the city council building a safe pedestrian crossing near the school after hundreds of residents signed the petition.",
+          pron: "aur kıMYUUnıti kıMİti hez FAYnıli gat dı Sİti KAUNsıl BİLding ı seyf pıDEStriın KROOsing niır dı skuul EFtır HANdrıdz av REzıdınts saynd dı pıTİşın",
+          tag: "V-ing Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi/kurum' yapısından sonra fiile '-ing' eklenmez; 'to + yalın fiil' ('to build') gerekir."
+        },
+        {
+          en: "Our community committee have finally got the city council to build a safe pedestrian crossing near the school after hundreds of residents signed the petition.",
+          pron: "aur kıMYUUnıti kıMİti hev FAYnıli gat dı Sİti KAUNsıl tuu bild ı seyf pıDEStriın KROOsing niır dı skuul EFtır HANdrıdz av REzıdınts saynd dı pıTİşın",
+          tag: "Özne-Fiil Uyumu Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'Our community committee' tekil bir topluluk öznesi olduğu için Present Perfect yapısında 'have' yerine 'has' yardımcı fiili kullanılır."
+        },
+        {
+          en: "Our community committee has finally got the city council built a safe pedestrian crossing near the school after hundreds of residents signed the petition.",
+          pron: "aur kıMYUUnıti kıMİti hez FAYnıli gat dı Sİti KAUNsıl bilt ı seyf pıDEStriın KROOsing niır dı skuul EFtır HANdrıdz av REzıdınts saynd dı pıTİşın",
+          tag: "V2 / V3 Hatası",
+          tagClass: "kt-trap",
+          whyNotTR: "'got + kişi/kurum' kalıbından sonra gelen ikinci fiil geçmiş zaman ('built') olmaz, 'to + yalın fiil' ('to build') kullanılır."
+        },
+        {
+          en: "Our community committee has finally got the city council to build a safe pedestrian crossing near the school after hundreds of residents signed the petition.",
+          pron: "aur kıMYUUnıti kıMİti hez FAYnıli gat dı Sİti KAUNsıl tuu bild ı seyf pıDEStriın KROOsing niır dı skuul EFtır HANdrıdz av REzıdınts saynd dı pıTİşın",
+          tag: "Get Someone To Do",
+          tagClass: "kt-get-to",
+          whyNotTR: ""
+        }
+      ],
+      expTR: "'After' zaman bağlacıyla toplumsal bir girişimin sonunda başarıya ulaşıldığını ifade ederken Present Perfect yapısıyla 'has finally got + kişi/kurum (the city council) + to + yalın fiil (to build)' kalıbı kullanılır.",
+      expEN: "Use 'has finally got + body (the city council) + to + base verb (to build)' with 'after' to highlight a successful civic petition.",
+      expUA: "Вживайте 'has finally got + орган (the city council) + to + початкове дієслово (to build)' зі сполучником 'after', щоб підкреслити успіх громадської ініціативи."
+    }
 
   ];
 
