@@ -8329,249 +8329,249 @@ const AQ_QUESTION_BANK = [
     "expEN": "'advice' is an uncountable noun; use 'a little advice' to mean a small amount.",
     "expUA": "Слово 'advice' (порада) є незлічуваним; для позначення невеликої кількості вживається 'a little advice'."
   },
-{
-      level: "A2",
-      sentenceType: "ARTICLE",
-      category: "Articles - Ünlü Ses Öncesi an vs. Belirli Mekan (the)",
-      tr: "Amcam bugün ofise bir elma ve bir kitap getirdi.",
-      ua: "Мій дя́дько прині́с сього́дні в о́фіс я́блуко та кни́гу.",
-      uaPron: "miy DYADko prıNİS syoHODni v Ofis YAbluko ta KNIhu",
-      correctIndex: 2,
-      options: [
-        {
-          en: "My uncle brought a apple and a book to the office today.",
-          pron: "may ANkıl broot ı Epıl end ı buk tu dı Ofıs tıDEY",
-          tag: "Okunuşa Göre a/an",
-          tagClass: "kt-trap",
-          whyNotTR: "'apple' kelimesi ünlü /æ/ sesiyle başladığı için önüne 'a' değil 'an' gelmelidir."
-        },
-        {
-          en: "My uncle brought an apple and an book to the office today.",
-          pron: "may ANkıl broot en Epıl end en buk tu dı Ofıs tıDEY",
-          tag: "Okunuşa Göre a/an",
-          tagClass: "kt-trap",
-          whyNotTR: "'book' kelimesi ünsüz /b/ sesiyle başladığı için önüne 'an' değil 'a' gelmelidir."
-        },
-        {
-          en: "My uncle brought an apple and a book to the office today.",
-          pron: "may ANkıl broot en Epıl end ı buk tu dı Ofıs tıDEY",
-          tag: "Article (an / a / the)",
-          tagClass: "kt-article",
-          whyNotTR: ""
-        },
-        {
-          en: "My uncle brought apple and book to office today.",
-          pron: "may ANkıl broot Epıl end buk tu Ofıs tıDEY",
-          tag: "Belirli vs. Belirsiz",
-          tagClass: "kt-trap",
-          whyNotTR: "Tekil ve sayılabilen 'apple', 'book' ve 'office' isimleri tanımlıksız kullanılamaz."
-        },
-        {
-          en: "My uncle brought an apples and a books to the office today.",
-          pron: "may ANkıl broot en Epılz end ı buks tu dı Ofıs tıDEY",
-          tag: "Hatalı Kalıp",
-          tagClass: "kt-trap",
-          whyNotTR: "'a / an' tanımlıkları yalnızca tekil isimlerle kullanılır; çoğul isimlerle kullanılmaz."
-        }
-      ],
-      expTR: "İlk kez söz edilen tekil isimlerden ünlü sesle başlayanların önüne 'an' ('an apple'), ünsüz sesle başlayanların önüne 'a' ('a book'), bilinen belirli mekanların önüne ise 'the' ('the office') gelir.",
-      expEN: "Use 'an' before singular nouns starting with a vowel sound ('an apple'), 'a' before consonant sounds ('a book'), and 'the' for a known place ('the office').",
-      expUA: "Перед іменниками в однині з голосним звуком вживається 'an' ('an apple'), з приголосним — 'a' ('a book'), а перед відомим місцем — 'the' ('the office')."
-    },
-    {
-      level: "A2",
-      sentenceType: "ARTICLE",
-      category: "Articles - Genel Kavramlarda Zero Article vs. Belirli Oda (the)",
-      tr: "Kuzenim hafta sonları yatak odasında müzik çalışır.",
-      ua: "Мій двою́рідний брат займа́ється му́зикою у спа́льні у вихідні́.",
-      uaPron: "miy dvoYURidnıy brat zayMAyetsya MUzıkoyu u SPALni u vıhidNİ",
-      correctIndex: 4,
-      options: [
-        {
-          en: "My cousin practices the music in the bedroom on weekends.",
-          pron: "may KAzın PREKtısız dı MYUUzik in dı BEDruum on VİİKendz",
-          tag: "Genel Kavramda 'the' Tuzağı",
-          tagClass: "kt-trap",
-          whyNotTR: "Genel olarak müzikten bahsederken 'music' kelimesinin önüne 'the' konulmaz."
-        },
-        {
-          en: "My cousin practices a music in the bedroom on weekends.",
-          pron: "may KAzın PREKtısız ı MYUUzik in dı BEDruum on VİİKendz",
-          tag: "Sayılamayan İsim Tuzağı",
-          tagClass: "kt-trap",
-          whyNotTR: "'music' (müzik) sayılamayan bir isimdir; önüne asla 'a' tanımlığı getirilmez."
-        },
-        {
-          en: "My cousin practices musics in the bedroom on weekends.",
-          pron: "may KAzın PREKtısız MYUUziks in dı BEDruum on VİİKendz",
-          tag: "Sayılamayan İsim Tuzağı",
-          tagClass: "kt-trap",
-          whyNotTR: "'music' sayılamayan bir isim olduğu için sonuna çoğul '-s' takısı ('musics') eklenmez."
-        },
-        {
-          en: "My cousin practices music in bedroom on weekends.",
-          pron: "may KAzın PREKtısız MYUUzik in BEDruum on VİİKendz",
-          tag: "Belirli vs. Belirsiz",
-          tagClass: "kt-trap",
-          whyNotTR: "Evdeki bilinen belirli odadan bahsedildiği için 'bedroom' tanımlıksız bırakılamaz; 'in the bedroom' gerekir."
-        },
-        {
-          en: "My cousin practices music in the bedroom on weekends.",
-          pron: "may KAzın PREKtısız MYUUzik in dı BEDruum on VİİKendz",
-          tag: "Zero Article (Genel)",
-          tagClass: "kt-article",
-          whyNotTR: ""
-        }
-      ],
-      expTR: "Genel anlamda sayılamayan kavramlar ('music') tanımlıksız (Zero Article) kullanılır; evdeki belirli odalardan bahsedilirken ise 'the' ('the bedroom') yer alır.",
-      expEN: "Uncountable nouns used in general ('music') take no article (Zero Article), while specific rooms in a house take 'the' ('the bedroom').",
-      expUA: "Незлічувані іменники у загальному значенні ('music') вживаються без артикля, а конкретна кімната — з 'the' ('the bedroom')."
-    },
-    {
-      level: "A2",
-      sentenceType: "QUANTIFIER",
-      category: "Quantifiers - Wh- Miktar Sorusu (How many + emails)",
-      tr: "Şoför otelden kaç tane e-posta gönderdi?",
-      ua: "Скі́льки електро́нних листі́в воді́й надісла́в із готе́лю?",
-      uaPron: "SKİLkı elekTRONnıh lısTİYV voDİY nadisLAV iz hoTElyu",
-      correctIndex: 0,
-      options: [
-        {
-          en: "How many emails did the driver send from the hotel?",
-          pron: "hau MEni İİmeylz did dı DRAYvır send fram dı houTEL",
-          tag: "Quantifier (How many)",
-          tagClass: "kt-quantifier",
-          whyNotTR: ""
-        },
-        {
-          en: "How much emails did the driver send from the hotel?",
-          pron: "hau maç İİmeylz did dı DRAYvır send fram dı houTEL",
-          tag: "Quantifier Ayrımı",
-          tagClass: "kt-trap",
-          whyNotTR: "'emails' (e-postalar) sayılabilen çoğul bir isimdir; 'How much' değil 'How many' ile sorulmalıdır."
-        },
-        {
-          en: "How many email did the driver send from the hotel?",
-          pron: "hau MEni İİmeyl did dı DRAYvır send fram dı houTEL",
-          tag: "Hatalı Kalıp",
-          tagClass: "kt-trap",
-          whyNotTR: "'How many' kalıbından sonra gelen sayılabilen isim mutlaka çoğul ('emails') olmalıdır."
-        },
-        {
-          en: "How many emails the driver sent from the hotel?",
-          pron: "hau MEni İİmeylz dı DRAYvır sent fram dı houTEL",
-          tag: "Soru Hali",
-          tagClass: "kt-trap",
-          whyNotTR: "Geçmiş zaman soru cümlesinde özneden ('the driver') önce 'did' yardımcı fiili bulunmalıdır."
-        },
-        {
-          en: "How much a emails did the driver send from the hotel?",
-          pron: "hau maç ı İİmeylz did dı DRAYvır send fram dı houTEL",
-          tag: "Hatalı Kalıp",
-          tagClass: "kt-trap",
-          whyNotTR: "Çoğul isimlerle ne 'How much' ne de tekil 'a' tanımlığı kullanılabilir."
-        }
-      ],
-      expTR: "Sayılabilen nesnelerin adedini sorarken 'How many + çoğul isim' ('How many emails') kalıbı kullanılır.",
-      expEN: "Use 'How many + plural countable noun' ('How many emails') to ask about quantity.",
-      expUA: "Щоб запитати про кількість злічуваних предметів, вживається 'How many + іменник у множині' ('How many emails')."
-    },
-    {
-      level: "A2",
-      sentenceType: "QUANTIFIER",
-      category: "Quantifiers - Olumsuz Cümlede any + Çoğul İsimler",
-      tr: "Kız kardeşim mağazada hiç ayakkabı veya ceket seçmedi.",
-      ua: "Моя́ сестра́ не обра́ла жо́дного взуття́ чи ку́ртки в магази́ні.",
-      uaPron: "moYA sesTRA ne obRAla JODnoho vzutTYA çı KURtkı v mahaZİni",
-      correctIndex: 3,
-      options: [
-        {
-          en: "My sister did not choose some shoes or jackets at the store.",
-          pron: "may SİStır did not çuuz sam şuuz or CEkıts et dı stoor",
-          tag: "Quantifier Ayrımı",
-          tagClass: "kt-trap",
-          whyNotTR: "Olumsuz cümlelerde ('did not choose') miktar belirtmek için 'some' değil 'any' kullanılır."
-        },
-        {
-          en: "My sister did not choose much shoes or jackets at the store.",
-          pron: "may SİStır did not çuuz maç şuuz or CEkıts et dı stoor",
-          tag: "Quantifier Ayrımı",
-          tagClass: "kt-trap",
-          whyNotTR: "'shoes' ve 'jackets' sayılabilen çoğul isimlerdir; sayılamayanlarla kullanılan 'much' burada yanlıştır."
-        },
-        {
-          en: "My sister did not choose a shoes or jackets at the store.",
-          pron: "may SİStır did not çuuz ı şuuz or CEkıts et dı stoor",
-          tag: "Hatalı Kalıp",
-          tagClass: "kt-trap",
-          whyNotTR: "'a' tanımlığı tekil isimlerle kullanılır; çoğul isimlerle birlikte kullanılmaz."
-        },
-        {
-          en: "My sister did not choose any shoes or jackets at the store.",
-          pron: "may SİStır did not çuuz Eni şuuz or CEkıts et dı stoor",
-          tag: "Quantifier (any)",
-          tagClass: "kt-quantifier",
-          whyNotTR: ""
-        },
-        {
-          en: "My sister did not choose any shoe or jacket at the store.",
-          pron: "may SİStır did not çuuz Eni şuu or CEkıt et dı stoor",
-          tag: "Hatalı Kalıp",
-          tagClass: "kt-trap",
-          whyNotTR: "Sayılabilen isimler olumsuz cümlede 'any' ile kullanıldığında çoğul ('any shoes or jackets') yapılır."
-        }
-      ],
-      expTR: "Olumsuz cümlelerde sayılabilen çoğul isimlerle 'hiç' anlamı vermek için 'any' kullanılır: 'any shoes or jackets'.",
-      expEN: "Use 'any' with plural countable nouns in negative sentences to mean 'none at all': 'any shoes or jackets'.",
-      expUA: "У заперечних реченнях зі злічуваними іменниками у множині вживається 'any': 'any shoes or jackets'."
-    },
-    {
-      level: "A2",
-      sentenceType: "TRICK",
-      category: "Uncountables & Few/Little - Sayılamayan İsim (homework)",
-      tr: "Öğrenci akşam yemeğinden önce biraz ev ödevi bitirdi.",
-      ua: "У́чень викона́в тро́хи дома́шнього завда́ння пе́ред вече́рею.",
-      uaPron: "Uçen vıkoNAV TROhı doMAŞnyoho zavDANnya PEred veÇEreyu",
-      correctIndex: 1,
-      options: [
-        {
-          en: "The student finished a few homework before dinner.",
-          pron: "dı STUUdınt Fİnişt ı fyuu HOUMvörk biFOOR Dİnır",
-          tag: "Quantifier Ayrımı",
-          tagClass: "kt-trap",
-          whyNotTR: "'homework' (ev ödevi) İngilizcede sayılamayan bir isimdir; 'a few' değil 'a little' almalıdır."
-        },
-        {
-          en: "The student finished a little homework before dinner.",
-          pron: "dı STUUdınt Fİnişt ı Lİtıl HOUMvörk biFOOR Dİnır",
-          tag: "Uncountable (a little homework)",
-          tagClass: "kt-trick",
-          whyNotTR: ""
-        },
-        {
-          en: "The student finished a homeworks before dinner.",
-          pron: "dı STUUdınt Fİnişt ı HOUMvörks biFOOR Dİnır",
-          tag: "Sayılamayan İsim Tuzağı",
-          tagClass: "kt-trap",
-          whyNotTR: "'homework' sayılamaz; ne 'a' tanımlığı ne de çoğul '-s' takısı ('homeworks') alır."
-        },
-        {
-          en: "The student finished many homework before dinner.",
-          pron: "dı STUUdınt Fİnişt MEni HOUMvörk biFOOR Dİnır",
-          tag: "Quantifier Ayrımı",
-          tagClass: "kt-trap",
-          whyNotTR: "'many' sayılabilen çoğullarla kullanılır; sayılamayan 'homework' ile kullanılmaz."
-        },
-        {
-          en: "The student finished a little homeworks before dinner.",
-          pron: "dı STUUdınt Fİnişt ı Lİtıl HOUMvörks biFOOR Dİnır",
-          tag: "Sayılamayan İsim Tuzağı",
-          tagClass: "kt-trap",
-          whyNotTR: "Sayılamayan 'homework' kelimesi genel kullanımda çoğul '-s' takısı almaz."
-        }
-      ],
-      expTR: "'homework' (ev ödevi) sayılamayan bir isimdir; 'biraz, az miktarda' anlamı vermek için 'a little homework' kullanılır.",
-      expEN: "'homework' is an uncountable noun; use 'a little homework' to mean a small amount.",
-      expUA: "Слово 'homework' (домашнє завдання) є незлічуваним; для позначення невеликої кількості вживається 'a little homework'."
-    }
+  {
+    "level": "A2",
+    "sentenceType": "ARTICLE",
+    "category": "Articles - Ünlü Ses Öncesi an vs. Belirli Mekan (the)",
+    "tr": "Amcam bugün ofise bir elma ve bir kitap getirdi.",
+    "ua": "Мій дя́дько прині́с сього́дні в о́фіс я́блуко та кни́гу.",
+    "uaPron": "miy DYADko prıNİS syoHODni v Ofis YAbluko ta KNIhu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My uncle brought a apple and a book to the office today.",
+        "pron": "may ANkıl broot ı Epıl end ı buk tu dı Ofıs tıDEY",
+        "tag": "Okunuşa Göre a/an",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'apple' kelimesi ünlü /æ/ sesiyle başladığı için önüne 'a' değil 'an' gelmelidir."
+      },
+      {
+        "en": "My uncle brought an apple and an book to the office today.",
+        "pron": "may ANkıl broot en Epıl end en buk tu dı Ofıs tıDEY",
+        "tag": "Okunuşa Göre a/an",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'book' kelimesi ünsüz /b/ sesiyle başladığı için önüne 'an' değil 'a' gelmelidir."
+      },
+      {
+        "en": "My uncle brought an apple and a book to the office today.",
+        "pron": "may ANkıl broot en Epıl end ı buk tu dı Ofıs tıDEY",
+        "tag": "Article (an / a / the)",
+        "tagClass": "kt-article",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My uncle brought apple and book to office today.",
+        "pron": "may ANkıl broot Epıl end buk tu Ofıs tıDEY",
+        "tag": "Belirli vs. Belirsiz",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil ve sayılabilen 'apple', 'book' ve 'office' isimleri tanımlıksız kullanılamaz."
+      },
+      {
+        "en": "My uncle brought an apples and a books to the office today.",
+        "pron": "may ANkıl broot en Epılz end ı buks tu dı Ofıs tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'a / an' tanımlıkları yalnızca tekil isimlerle kullanılır; çoğul isimlerle kullanılmaz."
+      }
+    ],
+    "expTR": "İlk kez söz edilen tekil isimlerden ünlü sesle başlayanların önüne 'an' ('an apple'), ünsüz sesle başlayanların önüne 'a' ('a book'), bilinen belirli mekanların önüne ise 'the' ('the office') gelir.",
+    "expEN": "Use 'an' before singular nouns starting with a vowel sound ('an apple'), 'a' before consonant sounds ('a book'), and 'the' for a known place ('the office').",
+    "expUA": "Перед іменниками в однині з голосним звуком вживається 'an' ('an apple'), з приголосним — 'a' ('a book'), а перед відомим місцем — 'the' ('the office')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "ARTICLE",
+    "category": "Articles - Genel Kavramlarda Zero Article vs. Belirli Oda (the)",
+    "tr": "Kuzenim hafta sonları yatak odasında müzik çalışır.",
+    "ua": "Мій двою́рідний брат займа́ється му́зикою у спа́льні у вихідні́.",
+    "uaPron": "miy dvoYURidnıy brat zayMAyetsya MUzıkoyu u SPALni u vıhidNİ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My cousin practices the music in the bedroom on weekends.",
+        "pron": "may KAzın PREKtısız dı MYUUzik in dı BEDruum on VİİKendz",
+        "tag": "Genel Kavramda 'the' Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel olarak müzikten bahsederken 'music' kelimesinin önüne 'the' konulmaz."
+      },
+      {
+        "en": "My cousin practices a music in the bedroom on weekends.",
+        "pron": "may KAzın PREKtısız ı MYUUzik in dı BEDruum on VİİKendz",
+        "tag": "Sayılamayan İsim Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'music' (müzik) sayılamayan bir isimdir; önüne asla 'a' tanımlığı getirilmez."
+      },
+      {
+        "en": "My cousin practices musics in the bedroom on weekends.",
+        "pron": "may KAzın PREKtısız MYUUziks in dı BEDruum on VİİKendz",
+        "tag": "Sayılamayan İsim Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'music' sayılamayan bir isim olduğu için sonuna çoğul '-s' takısı ('musics') eklenmez."
+      },
+      {
+        "en": "My cousin practices music in bedroom on weekends.",
+        "pron": "may KAzın PREKtısız MYUUzik in BEDruum on VİİKendz",
+        "tag": "Belirli vs. Belirsiz",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Evdeki bilinen belirli odadan bahsedildiği için 'bedroom' tanımlıksız bırakılamaz; 'in the bedroom' gerekir."
+      },
+      {
+        "en": "My cousin practices music in the bedroom on weekends.",
+        "pron": "may KAzın PREKtısız MYUUzik in dı BEDruum on VİİKendz",
+        "tag": "Zero Article (Genel)",
+        "tagClass": "kt-article",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Genel anlamda sayılamayan kavramlar ('music') tanımlıksız (Zero Article) kullanılır; evdeki belirli odalardan bahsedilirken ise 'the' ('the bedroom') yer alır.",
+    "expEN": "Uncountable nouns used in general ('music') take no article (Zero Article), while specific rooms in a house take 'the' ('the bedroom').",
+    "expUA": "Незлічувані іменники у загальному значенні ('music') вживаються без артикля, а конкретна кімната — з 'the' ('the bedroom')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "QUANTIFIER",
+    "category": "Quantifiers - Wh- Miktar Sorusu (How many + emails)",
+    "tr": "Şoför otelden kaç tane e-posta gönderdi?",
+    "ua": "Скі́льки електро́нних листі́в воді́й надісла́в із готе́лю?",
+    "uaPron": "SKİLkı elekTRONnıh lısTİYV voDİY nadisLAV iz hoTElyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "How many emails did the driver send from the hotel?",
+        "pron": "hau MEni İİmeylz did dı DRAYvır send fram dı houTEL",
+        "tag": "Quantifier (How many)",
+        "tagClass": "kt-quantifier",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How much emails did the driver send from the hotel?",
+        "pron": "hau maç İİmeylz did dı DRAYvır send fram dı houTEL",
+        "tag": "Quantifier Ayrımı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'emails' (e-postalar) sayılabilen çoğul bir isimdir; 'How much' değil 'How many' ile sorulmalıdır."
+      },
+      {
+        "en": "How many email did the driver send from the hotel?",
+        "pron": "hau MEni İİmeyl did dı DRAYvır send fram dı houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'How many' kalıbından sonra gelen sayılabilen isim mutlaka çoğul ('emails') olmalıdır."
+      },
+      {
+        "en": "How many emails the driver sent from the hotel?",
+        "pron": "hau MEni İİmeylz dı DRAYvır sent fram dı houTEL",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş zaman soru cümlesinde özneden ('the driver') önce 'did' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "How much a emails did the driver send from the hotel?",
+        "pron": "hau maç ı İİmeylz did dı DRAYvır send fram dı houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul isimlerle ne 'How much' ne de tekil 'a' tanımlığı kullanılabilir."
+      }
+    ],
+    "expTR": "Sayılabilen nesnelerin adedini sorarken 'How many + çoğul isim' ('How many emails') kalıbı kullanılır.",
+    "expEN": "Use 'How many + plural countable noun' ('How many emails') to ask about quantity.",
+    "expUA": "Щоб запитати про кількість злічуваних предметів, вживається 'How many + іменник у множині' ('How many emails')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "QUANTIFIER",
+    "category": "Quantifiers - Olumsuz Cümlede any + Çoğul İsimler",
+    "tr": "Kız kardeşim mağazada hiç ayakkabı veya ceket seçmedi.",
+    "ua": "Моя́ сестра́ не обра́ла жо́дного взуття́ чи ку́ртки в магази́ні.",
+    "uaPron": "moYA sesTRA ne obRAla JODnoho vzutTYA çı KURtkı v mahaZİni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My sister did not choose some shoes or jackets at the store.",
+        "pron": "may SİStır did not çuuz sam şuuz or CEkıts et dı stoor",
+        "tag": "Quantifier Ayrımı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlelerde ('did not choose') miktar belirtmek için 'some' değil 'any' kullanılır."
+      },
+      {
+        "en": "My sister did not choose much shoes or jackets at the store.",
+        "pron": "may SİStır did not çuuz maç şuuz or CEkıts et dı stoor",
+        "tag": "Quantifier Ayrımı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'shoes' ve 'jackets' sayılabilen çoğul isimlerdir; sayılamayanlarla kullanılan 'much' burada yanlıştır."
+      },
+      {
+        "en": "My sister did not choose a shoes or jackets at the store.",
+        "pron": "may SİStır did not çuuz ı şuuz or CEkıts et dı stoor",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'a' tanımlığı tekil isimlerle kullanılır; çoğul isimlerle birlikte kullanılmaz."
+      },
+      {
+        "en": "My sister did not choose any shoes or jackets at the store.",
+        "pron": "may SİStır did not çuuz Eni şuuz or CEkıts et dı stoor",
+        "tag": "Quantifier (any)",
+        "tagClass": "kt-quantifier",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister did not choose any shoe or jacket at the store.",
+        "pron": "may SİStır did not çuuz Eni şuu or CEkıt et dı stoor",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sayılabilen isimler olumsuz cümlede 'any' ile kullanıldığında çoğul ('any shoes or jackets') yapılır."
+      }
+    ],
+    "expTR": "Olumsuz cümlelerde sayılabilen çoğul isimlerle 'hiç' anlamı vermek için 'any' kullanılır: 'any shoes or jackets'.",
+    "expEN": "Use 'any' with plural countable nouns in negative sentences to mean 'none at all': 'any shoes or jackets'.",
+    "expUA": "У заперечних реченнях зі злічуваними іменниками у множині вживається 'any': 'any shoes or jackets'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "TRICK",
+    "category": "Uncountables & Few/Little - Sayılamayan İsim (homework)",
+    "tr": "Öğrenci akşam yemeğinden önce biraz ev ödevi bitirdi.",
+    "ua": "У́чень викона́в тро́хи дома́шнього завда́ння пе́ред вече́рею.",
+    "uaPron": "Uçen vıkoNAV TROhı doMAŞnyoho zavDANnya PEred veÇEreyu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The student finished a few homework before dinner.",
+        "pron": "dı STUUdınt Fİnişt ı fyuu HOUMvörk biFOOR Dİnır",
+        "tag": "Quantifier Ayrımı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'homework' (ev ödevi) İngilizcede sayılamayan bir isimdir; 'a few' değil 'a little' almalıdır."
+      },
+      {
+        "en": "The student finished a little homework before dinner.",
+        "pron": "dı STUUdınt Fİnişt ı Lİtıl HOUMvörk biFOOR Dİnır",
+        "tag": "Uncountable (a little homework)",
+        "tagClass": "kt-trick",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The student finished a homeworks before dinner.",
+        "pron": "dı STUUdınt Fİnişt ı HOUMvörks biFOOR Dİnır",
+        "tag": "Sayılamayan İsim Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'homework' sayılamaz; ne 'a' tanımlığı ne de çoğul '-s' takısı ('homeworks') alır."
+      },
+      {
+        "en": "The student finished many homework before dinner.",
+        "pron": "dı STUUdınt Fİnişt MEni HOUMvörk biFOOR Dİnır",
+        "tag": "Quantifier Ayrımı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'many' sayılabilen çoğullarla kullanılır; sayılamayan 'homework' ile kullanılmaz."
+      },
+      {
+        "en": "The student finished a little homeworks before dinner.",
+        "pron": "dı STUUdınt Fİnişt ı Lİtıl HOUMvörks biFOOR Dİnır",
+        "tag": "Sayılamayan İsim Tuzağı",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sayılamayan 'homework' kelimesi genel kullanımda çoğul '-s' takısı almaz."
+      }
+    ],
+    "expTR": "'homework' (ev ödevi) sayılamayan bir isimdir; 'biraz, az miktarda' anlamı vermek için 'a little homework' kullanılır.",
+    "expEN": "'homework' is an uncountable noun; use 'a little homework' to mean a small amount.",
+    "expUA": "Слово 'homework' (домашнє завдання) є незлічуваним; для позначення невеликої кількості вживається 'a little homework'."
+  }
 ];
