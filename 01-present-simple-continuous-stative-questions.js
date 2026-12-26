@@ -1,9 +1,3 @@
-/* ==========================================================================
-   01-A1-B1 PRESENT SIMPLE vs. PRESENT CONTINUOUS & STATIVE VERBS
-   Dosya Adı: 01-present-simple-continuous-stative-questions.js
-   Bölüm: A1 Seviyesi (Sorular: 1 - 10)
-   ========================================================================== */
-
 const PSCS_QUESTION_BANK = [
   {
     "level": "A1",
@@ -6630,36 +6624,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 0,
     "options": [
       {
-        "en": "Once cyclists cross the mountain pass, they speed along a flat road all the way to the finish line.",
-        "pron": "vans SAYklists kros dı MAUNtın pes, dey spiid ıLONG ı flet roud ool dı vey tu dı Fİniş layn",
+        "en": "Once bike riders cross the mountain pass, they speed along a flat road all the way to the finish line.",
+        "pron": "vans bayk RAYdırz kros dı MAUNtın pes, dey spiid ıLONG ı flet roud ool dı vey tu dı Fİniş layn",
         "tag": "Present Simple",
         "tagClass": "kt-simple",
         "whyNotTR": ""
       },
       {
-        "en": "Once cyclists are crossing the mountain pass, they are speeding along a flat road all the way to the finish line.",
-        "pron": "vans SAYklists aar KROsing dı MAUNtın pes, dey aar SPİİding ıLONG ı flet roud ool dı vey tu dı Fİniş layn",
+        "en": "Once bike riders are crossing the mountain pass, they are speeding along a flat road all the way to the finish line.",
+        "pron": "vans bayk RAYdırz aar KROsing dı MAUNtın pes, dey aar SPİİding ıLONG ı flet roud ool dı vey tu dı Fİniş layn",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Yarış parkurunun genel işleyişini ve her yarışta tekrarlanan kuralı anlattığı için Şimdiki Zaman yerine Geniş Zaman kullanılır."
       },
       {
-        "en": "Once cyclists crosses the mountain pass, they speeds along a flat road all the way to the finish line.",
-        "pron": "vans SAYklists KROsız dı MAUNtın pes, dey spiidz ıLONG ı flet roud ool dı vey tu dı Fİniş layn",
+        "en": "Once bike riders crosses the mountain pass, they speeds along a flat road all the way to the finish line.",
+        "pron": "vans bayk RAYdırz KROsız dı MAUNtın pes, dey spiidz ıLONG ı flet roud ool dı vey tu dı Fİniş layn",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'cyclists' ve 'they' çoğul özneler olduğu için Geniş Zamanda fiillere '-s/-es' takısı eklenmez."
+        "whyNotTR": "'bike riders' ve 'they' çoğul özneler olduğu için Geniş Zamanda fiillere '-s/-es' takısı eklenmez."
       },
       {
-        "en": "Once cyclists crossing the mountain pass, they speeding along a flat road all the way to the finish line.",
-        "pron": "vans SAYklists KROsing dı MAUNtın pes, dey SPİİding ıLONG ı flet roud ool dı vey tu dı Fİniş layn",
+        "en": "Once bike riders crossing the mountain pass, they speeding along a flat road all the way to the finish line.",
+        "pron": "vans bayk RAYdırz KROsing dı MAUNtın pes, dey SPİİding ıLONG ı flet roud ool dı vey tu dı Fİniş layn",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Genel durumları anlatırken yardımcı fiilsiz '-ing' kullanılmaz ('cross ... speed')."
       },
       {
-        "en": "Once cyclists do cross the mountain pass, they are speed along a flat road all the way to the finish line.",
-        "pron": "vans SAYklists duu kros dı MAUNtın pes, dey aar spiid ıLONG ı flet roud ool dı vey tu dı Fİniş layn",
+        "en": "Once bike riders do cross the mountain pass, they are speed along a flat road all the way to the finish line.",
+        "pron": "vans bayk RAYdırz duu kros dı MAUNtın pes, dey aar spiid ıLONG ı flet roud ool dı vey tu dı Fİniş layn",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Geniş Zaman cümlelerinde fiillerin önüne 'do' veya 'are' yardımcı fiilleri getirilmez."
@@ -21379,35 +21373,35 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 1,
     "options": [
       {
-        "en": "Ayşe learns to drive a car with her father this month.",
+        "en": "Ayshe learns to drive a car with her father this month.",
         "pron": "ayŞE lörnz tu drayv ı kaar vid hör FAAdır dis manθ",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'this month' (bu ay) içinde bulunulan geçici bir süreci anlattığı için Şimdiki Zaman kullanılmalıdır."
       },
       {
-        "en": "Ayşe is learning to drive a car with her father this month.",
+        "en": "Ayshe is learning to drive a car with her father this month.",
         "pron": "ayŞE iz LÖRning tu drayv ı kaar vid hör FAAdır dis manθ",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "Ayşe learning to drive a car with her father this month.",
+        "en": "Ayshe learning to drive a car with her father this month.",
         "pron": "ayŞE LÖRning tu drayv ı kaar vid hör FAAdır dis manθ",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
       },
       {
-        "en": "Ayşe are learning to drive a car with her father this month.",
+        "en": "Ayshe are learning to drive a car with her father this month.",
         "pron": "ayŞE aar LÖRning tu drayv ı kaar vid hör FAAdır dis manθ",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Ayşe' tekil özne olduğu için 'are' yerine 'is' yardımcı fiili kullanılır."
+        "whyNotTR": "'Ayshe' tekil özne olduğu için 'are' yerine 'is' yardımcı fiili kullanılır."
       },
       {
-        "en": "Ayşe is learn to drive a car with her father this month.",
+        "en": "Ayshe is learn to drive a car with her father this month.",
         "pron": "ayŞE iz lörn tu drayv ı kaar vid hör FAAdır dis manθ",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
@@ -21869,35 +21863,35 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 1,
     "options": [
       {
-        "en": "Tarık does not drink any cold drinks this week because his tooth hurts.",
+        "en": "Tarik does not drink any cold drinks this week because his tooth hurts.",
         "pron": "taRIK daz nat dringk Eni kould dringks dis viik biKOZ hiz tuuθ hörts",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'this week' (bu hafta) geçici bir durumu anlattığı için Geniş Zaman yerine Şimdiki Zaman kullanılmalıdır."
       },
       {
-        "en": "Tarık is not drinking any cold drinks this week because his tooth hurts.",
+        "en": "Tarik is not drinking any cold drinks this week because his tooth hurts.",
         "pron": "taRIK iz nat DRİNGking Eni kould dringks dis viik biKOZ hiz tuuθ hörts",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "Tarık not drinking any cold drinks this week because his tooth hurts.",
+        "en": "Tarik not drinking any cold drinks this week because his tooth hurts.",
         "pron": "taRIK nat DRİNGking Eni kould dringks dis viik biKOZ hiz tuuθ hörts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
       },
       {
-        "en": "Tarık are not drinking any cold drinks this week because his tooth hurts.",
+        "en": "Tarik are not drinking any cold drinks this week because his tooth hurts.",
         "pron": "taRIK aar nat DRİNGking Eni kould dringks dis viik biKOZ hiz tuuθ hörts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Tarık' tekil özne olduğu için 'are' yerine 'is' yardımcı fiili kullanılır."
+        "whyNotTR": "'Tarik' tekil özne olduğu için 'are' yerine 'is' yardımcı fiili kullanılır."
       },
       {
-        "en": "Tarık is not drink any cold drinks this week because his tooth hurts.",
+        "en": "Tarik is not drink any cold drinks this week because his tooth hurts.",
         "pron": "taRIK iz nat dringk Eni kould dringks dis viik biKOZ hiz tuuθ hörts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
@@ -33237,39 +33231,39 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 3,
     "options": [
       {
-        "en": "What time are Caleb and his brother usually going cycling in the park on weekends?",
-        "pron": "vat taym aar KEYlıb end hiz BRAdır YUUjuıli GOUing SAYkling in dı paark on VİİKendz",
+        "en": "What time are Caleb and his brother usually riding their bikes in the park on weekends?",
+        "pron": "vat taym aar KEYlıb end hiz BRAdır YUUjuıli RAYding deır bayks in dı paark on VİİKendz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'usually' ve 'on weekends' düzenli hafta sonu rutinini sorduğu için Geniş Zaman kullanılmalıdır."
       },
       {
-        "en": "What time does Caleb and his brother usually go cycling in the park on weekends?",
-        "pron": "vat taym daz KEYlıb end hiz BRAdır YUUjuıli gou SAYkling in dı paark on VİİKendz",
+        "en": "What time does Caleb and his brother usually ride their bikes in the park on weekends?",
+        "pron": "vat taym daz KEYlıb end hiz BRAdır YUUjuıli rayd deır bayks in dı paark on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'Caleb and his brother' çoğul özne ('they') olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "What time Caleb and his brother usually go cycling in the park on weekends?",
-        "pron": "vat taym KEYlıb end hiz BRAdır YUUjuıli gou SAYkling in dı paark on VİİKendz",
+        "en": "What time Caleb and his brother usually ride their bikes in the park on weekends?",
+        "pron": "vat taym KEYlıb end hiz BRAdır YUUjuıli rayd deır bayks in dı paark on VİİKendz",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
         "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
       },
       {
-        "en": "What time do Caleb and his brother usually go cycling in the park on weekends?",
-        "pron": "vat taym duu KEYlıb end hiz BRAdır YUUjuıli gou SAYkling in dı paark on VİİKendz",
+        "en": "What time do Caleb and his brother usually ride their bikes in the park on weekends?",
+        "pron": "vat taym duu KEYlıb end hiz BRAdır YUUjuıli rayd deır bayks in dı paark on VİİKendz",
         "tag": "Present Simple",
         "tagClass": "kt-simple",
         "whyNotTR": ""
       },
       {
-        "en": "What time do Caleb and his brother usually goes cycling in the park on weekends?",
-        "pron": "vat taym duu KEYlıb end hiz BRAdır YUUjuıli gouz SAYkling in dı paark on VİİKendz",
+        "en": "What time do Caleb and his brother usually rides their bikes in the park on weekends?",
+        "pron": "vat taym duu KEYlıb end hiz BRAdır YUUjuıli raydz deır bayks in dı paark on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'do' yardımcı fiili varken ana fiil yalın kalır, '-es' takısı almaz (go)."
+        "whyNotTR": "Soru cümlesinde 'do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (ride)."
       }
     ],
     "expTR": "'On weekends' düzenli alışkanlıkları sorar; çoğul öznelerle Present Simple'da 'What time + do + çoğul özne + usually + yalın fiil?' kullanılır.",
@@ -36667,36 +36661,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 3,
     "options": [
       {
-        "en": "How long is it usually taking Julia to cycle from her new downtown apartment to the university campus?",
-        "pron": "hau long iz it YUUjuıli TEYking CUUlya tu SAYkıl fram hör nyuu DAUNtaun ıPAARTmınt tu dı yuunıVÖÖrsıti KEMpıs",
+        "en": "How long is it usually taking Julia to ride her bike from her new downtown apartment to the university campus?",
+        "pron": "hau long iz it YUUjuıli TEYking CUUlya tu rayd hör bayk fram hör nyuu DAUNtaun ıPAARTmınt tu dı yuunıVÖÖrsıti KEMpıs",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'usually' (genellikle) standart bir ulaşım süresini sorduğu için Geniş Zaman kullanılmalıdır."
       },
       {
-        "en": "How long do it usually take Julia to cycle from her new downtown apartment to the university campus?",
-        "pron": "hau long duu it YUUjuıli teyk CUUlya tu SAYkıl fram hör nyuu DAUNtaun ıPAARTmınt tu dı yuunıVÖÖrsıti KEMpıs",
+        "en": "How long do it usually take Julia to ride her bike from her new downtown apartment to the university campus?",
+        "pron": "hau long duu it YUUjuıli teyk CUUlya tu rayd hör bayk fram hör nyuu DAUNtaun ıPAARTmınt tu dı yuunıVÖÖrsıti KEMpıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'it' öznesiyle Geniş Zaman sorusu 'do' ile değil 'does' yardımcı fiiliyle kurulur."
       },
       {
-        "en": "How long does it usually takes Julia to cycle from her new downtown apartment to the university campus?",
-        "pron": "hau long daz it YUUjuıli teyks CUUlya tu SAYkıl fram hör nyuu DAUNtaun ıPAARTmınt tu dı yuunıVÖÖrsıti KEMpıs",
+        "en": "How long does it usually takes Julia to ride her bike from her new downtown apartment to the university campus?",
+        "pron": "hau long daz it YUUjuıli teyks CUUlya tu rayd hör bayk fram hör nyuu DAUNtaun ıPAARTmınt tu dı yuunıVÖÖrsıti KEMpıs",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Soru cümlesinde 'does' varken ana fiil yalın kalır, '-s' takısı almaz (take)."
       },
       {
-        "en": "How long does it usually take Julia to cycle from her new downtown apartment to the university campus?",
-        "pron": "hau long daz it YUUjuıli teyk CUUlya tu SAYkıl fram hör nyuu DAUNtaun ıPAARTmınt tu dı yuunıVÖÖrsıti KEMpıs",
+        "en": "How long does it usually take Julia to ride her bike from her new downtown apartment to the university campus?",
+        "pron": "hau long daz it YUUjuıli teyk CUUlya tu rayd hör bayk fram hör nyuu DAUNtaun ıPAARTmınt tu dı yuunıVÖÖrsıti KEMpıs",
         "tag": "Present Simple",
         "tagClass": "kt-simple",
         "whyNotTR": ""
       },
       {
-        "en": "How long it usually takes Julia to cycle from her new downtown apartment to the university campus?",
-        "pron": "hau long it YUUjuıli teyks CUUlya tu SAYkıl fram hör nyuu DAUNtaun ıPAARTmınt tu dı yuunıVÖÖrsıti KEMpıs",
+        "en": "How long it usually takes Julia to ride her bike from her new downtown apartment to the university campus?",
+        "pron": "hau long it YUUjuıli teyks CUUlya tu rayd hör bayk fram hör nyuu DAUNtaun ıPAARTmınt tu dı yuunıVÖÖrsıti KEMpıs",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
         "whyNotTR": "Doğrudan soru cümlelerinde 'it' öznesinden önce 'does' yardımcı fiili bulunmalıdır."
@@ -51748,5 +51742,17155 @@ const PSCS_QUESTION_BANK = [
     "expTR": "'Fit' kıyafetin bedene uymasını bildirirken Stative Verb'dür ve '-ing' almaz; tekil özneyle Present Simple'da '-s' alır ('still fits').",
     "expEN": "'Fit' is a stative verb when describing clothing size ('still fits') and never takes '-ing'.",
     "expUA": "'Fit' (підходити за розміром) — дієслово стану ('still fits'), яке не вживається із закінченням '-ing'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sevgi ve Beğeni (Stative Verb 'love')",
+    "tr": "Annem ve babam taze bitki çayını sever.",
+    "ua": "Мої́ батьки́ лю́блять сві́жий трав'яни́й чай.",
+    "uaPron": "moYİ batKI LYUblyat SVİjıy travyaNIY çay",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My parents are loving fresh herbal tea.",
+        "pron": "may PErınts aar LAving freş ÖRbıl tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'love' (sevmek) duygu ve beğeni bildiren bir durum fiilidir (Stative Verb); genel beğenilerde '-ing' almaz."
+      },
+      {
+        "en": "My parents loves fresh herbal tea.",
+        "pron": "may PErınts lavz freş ÖRbıl tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My parents' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (love)."
+      },
+      {
+        "en": "My parents love fresh herbal tea.",
+        "pron": "may PErınts lav freş ÖRbıl tii",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My parents are love fresh herbal tea.",
+        "pron": "may PErınts aar lav freş ÖRbıl tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do my parents love fresh herbal tea?",
+        "pron": "duu may PErınts lav freş ÖRbıl tii",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, beğeni bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Love' (sevmek) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da 'love' olarak kullanılır.",
+    "expEN": "'Love' is a stative verb; it does not take -ing and stays in its base form 'love' with plural subjects in the Present Simple.",
+    "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'love'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Where' Soru Kalıbı ve Alışveriş (Present Simple Wh-)",
+    "tr": "Yerel öğrenciler uygun fiyatlı ikinci el ders kitaplarını genellikle nereden alır?",
+    "ua": "Де місце́ві студе́нти зазвича́й купу́ють недорогі́ вжи́вані підру́чники?",
+    "uaPron": "de misTSEvi stuDENtı zazvıÇAY kuPUyut nedoroHİ VJIvanı pidRUÇnıkı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Where do local students usually buy affordable secondhand textbooks?",
+        "pron": "veer duu LOUkıl STYUUdınts YUUjuıli bay ıFOORdıbıl SEkındhend TEKSTbuks",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where are local students usually buying affordable secondhand textbooks?",
+        "pron": "veer aar LOUkıl STYUUdınts YUUjuıli BAYing ıFOORdıbıl SEkındhend TEKSTbuks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually' (genellikle) düzenli bir alışkanlığı sorduğu için Şimdiki Zaman yerine Geniş Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Where does local students usually buy affordable secondhand textbooks?",
+        "pron": "veer daz LOUkıl STYUUdınts YUUjuıli bay ıFOORdıbıl SEkındhend TEKSTbuks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'local students' çoğul özne ('they') olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where do local students usually buys affordable secondhand textbooks?",
+        "pron": "veer duu LOUkıl STYUUdınts YUUjuıli bayz ıFOORdıbıl SEkındhend TEKSTbuks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (buy)."
+      },
+      {
+        "en": "Where local students usually buy affordable secondhand textbooks?",
+        "pron": "veer LOUkıl STYUUdınts YUUjuıli bay ıFOORdıbıl SEkındhend TEKSTbuks",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "'Usually' sıklık zarfı düzenli alışkanlıkları ifade eder; çoğul öznelerle Geniş Zaman Wh- sorusu 'Where + do + özne + usually + yalın fiil?' ile kurulur.",
+    "expEN": "The frequency adverb 'usually' describes regular habits; form Present Simple Wh- questions with plural subjects using 'Where + do + subject + usually + base verb?'.",
+    "expUA": "Прислівник 'usually' описує регулярні звички; спеціальні питання в Present Simple у множині будуються за схемою 'Where + do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Nowadays' Değişen Eğilim ve 'Because' Bağlacı (Present Continuous)",
+    "tr": "Yakıt fiyatları hızla arttığı için günümüzde daha fazla şehir sakini işe bisikletle gidiyor.",
+    "ua": "У на́ші дні все бі́льше ме́шканців мі́ста ї́здять на робо́ту велосипе́дом, бо ці́ни на па́льне шви́дко зроста́ють.",
+    "uaPron": "u NAşi dni vse BİLşe MEŞkantsiv MİSta YİZdyat na roBOtu velosıPEdom, bo TSİnı na PALne ŞVIDko zrosTAyut",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "More city residents ride bicycles to work nowadays because fuel prices rise rapidly.",
+        "pron": "moor Sİti REzıdınts rayd BAYsıkılz tu vörk NAUıdeyz biKOZ FYUUıl PRAYsız rayz REpıdli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'nowadays' (günümüzde) ve içinde bulunulan dönemde gelişen değişimler Geniş Zaman yerine Şimdiki Zaman ('are riding ... are rising') ile anlatılır."
+      },
+      {
+        "en": "More city residents riding bicycles to work nowadays because fuel prices rising rapidly.",
+        "pron": "moor Sİti REzıdınts RAYding BAYsıkılz tu vörk NAUıdeyz biKOZ FYUUıl PRAYsız RAYzing REpıdli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiilleri eksik bırakılamaz."
+      },
+      {
+        "en": "More city residents is riding bicycles to work nowadays because fuel prices is rising rapidly.",
+        "pron": "moor Sİti REzıdınts iz RAYding BAYsıkılz tu vörk NAUıdeyz biKOZ FYUUıl PRAYsız iz RAYzing REpıdli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'More city residents' ve 'fuel prices' çoğul özneler olduğu için 'is' değil 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "More city residents are riding bicycles to work nowadays because fuel prices are rising rapidly.",
+        "pron": "moor Sİti REzıdınts aar RAYding BAYsıkılz tu vörk NAUıdeyz biKOZ FYUUıl PRAYsız aar RAYzing REpıdli",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "More city residents are ride bicycles to work nowadays because fuel prices are rise rapidly.",
+        "pron": "moor Sİti REzıdınts aar rayd BAYsıkılz tu vörk NAUıdeyz biKOZ FYUUıl PRAYsız aar rayz REpıdli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiillerinden sonra ana fiillere '-ing' eklenmelidir (riding / rising)."
+      }
+    ],
+    "expTR": "'Nowadays' (günümüzde) ile anlatılan güncel ve gelişmekte olan toplumsal değişimler Present Continuous ('are riding ... are rising') ile ifade edilir.",
+    "expEN": "Developing trends and current changes described with 'nowadays' use the Present Continuous ('are riding ... are rising').",
+    "expUA": "Актуальні тенденції та зміни, описані зі словом 'nowadays' (у наші дні), передаються через Present Continuous ('are riding ... are rising')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Olumsuz Bilgi Bildirme (Stative Verb 'know' Negative)",
+    "tr": "Onun telefon numarasını bilmiyorum.",
+    "ua": "Я не зна́ю його́ но́мер телефо́ну.",
+    "uaPron": "ya ne ZNAyu yoHO NOmer teleFOnu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I am not knowing his phone number.",
+        "pron": "ay em nat NOUing hiz foun NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz ve 'I am not knowing' denmez."
+      },
+      {
+        "en": "I do not know his phone number.",
+        "pron": "ay duu nat nou hiz foun NAMbır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I does not know his phone number.",
+        "pron": "ay daz nat nou hiz foun NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle olumsuz Geniş Zaman cümlelerinde 'does not' değil 'do not' kullanılır."
+      },
+      {
+        "en": "I not know his phone number.",
+        "pron": "ay nat nou hiz foun NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda fiili olumsuz yapmak için 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "I do not knows his phone number.",
+        "pron": "ay duu nat nouz hiz foun NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (know)."
+      }
+    ],
+    "expTR": "'Know' (bilmek) zihinsel bir durumu bildiren Stative Verb olduğu için -ing almaz; 'I' öznesiyle olumsuz hali 'I do not (don't) know' şeklindedir.",
+    "expEN": "'Know' is a stative verb expressing a mental state, so it never takes -ing; form the negative with 'I' using 'I do not (don't) know'.",
+    "expUA": "'Know' (знати) — дієслово стану без закінчення -ing; заперечна форма із займенником 'I' утворюється через 'I do not (don't) know'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Rutin ve Kafe Menüsü (Present Simple Negative)",
+    "tr": "Liman kafesi hafta içi günlerde sıcak çorba servis etmez.",
+    "ua": "Кафе́ в га́вані не подає́ гаря́чий суп у бу́дні дні.",
+    "uaPron": "kaFE v HAvani ne podaYE haRYAçıy sup u BUDni dni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The harbor cafe is not serving hot soup on weekdays.",
+        "pron": "dı HAARbır kaFEY iz nat SÖRving hat suup on VİİKdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on weekdays' (hafta içi günlerde) düzenli bir işletme kuralını bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılmalıdır."
+      },
+      {
+        "en": "The harbor cafe do not serve hot soup on weekdays.",
+        "pron": "dı HAARbır kaFEY duu nat sörv hat suup on VİİKdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The harbor cafe' tekil özne ('it') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "The harbor cafe does not serves hot soup on weekdays.",
+        "pron": "dı HAARbır kaFEY daz nat sörvz hat suup on VİİKdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (serve)."
+      },
+      {
+        "en": "The harbor cafe not serves hot soup on weekdays.",
+        "pron": "dı HAARbır kaFEY nat sörvz hat suup on VİİKdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "The harbor cafe does not serve hot soup on weekdays.",
+        "pron": "dı HAARbır kaFEY daz nat sörv hat suup on VİİKdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'On weekdays' (hafta içi günleri) düzenli tekrarlanan bir düzeni anlatır; tekil öznelerle Geniş Zaman olumsuz yapı 'does not + yalın fiil' ('does not serve') şeklindedir.",
+    "expEN": "'On weekdays' describes a regular weekly schedule; form Present Simple negatives with singular subjects using 'does not + base verb' ('does not serve').",
+    "expUA": "Вираз 'on weekdays' (у будні дні) описує регулярний графік; заперечення в Present Simple для однини утворюється через 'does not + початкове дієслово' ('does not serve')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Listen!' Ünlemi ve Anlık Eylem (Present Continuous)",
+    "tr": "Dinle! Birisi kapıyı çalıyor.",
+    "ua": "Послу́хай! Хтось сту́кає у две́рі.",
+    "uaPron": "posLUhay! htos STUkaye u DVEri",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Listen! Someone is knocking on the door.",
+        "pron": "Lİsın! SAMvan iz NAking on dı door",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Listen! Someone knocks on the door.",
+        "pron": "Lİsın! SAMvan naks on dı door",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Listen!' (Dinle!) ünlemi eylemin tam konuşma anında gerçekleştiğini gösterir; Geniş Zaman yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Listen! Someone knocking on the door.",
+        "pron": "Lİsın! SAMvan NAking on dı door",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Listen! Someone are knocking on the door.",
+        "pron": "Lİsın! SAMvan aar NAking on dı door",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Someone' belirsiz zamiri tekil kabul edildiği için 'are' yerine 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Listen! Is someone knocking on the door?",
+        "pron": "Lİsın! iz SAMvan NAking on dı door",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Listen!' (Dinle!) ünlemi konuşma anında gerçekleşen bir sesi/eylemi bildirir; 'Someone' tekil öznesiyle 'is knocking' (Present Continuous) kullanılır.",
+    "expEN": "The exclamation 'Listen!' indicates an action happening right now; use 'is knocking' (Present Continuous) with the singular subject 'Someone'.",
+    "expUA": "Вигук 'Listen!' (Послухай!) вказує на дію прямо зараз; із займенником однини 'Someone' вживається 'is knocking'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Çift Anlamlı Fiil Ayrımı (Stative vs. Dynamic 'think')",
+    "tr": "Müdürümüz bu sahil otelinin ideal olduğunu düşünüyor, bu yüzden orada oda ayırtmayı düşünüyoruz.",
+    "ua": "Наш ме́неджер вважа́є цей прибере́жний готе́ль ідеа́льним, тому́ ми ду́маємо про бронюва́ння номері́в там.",
+    "uaPron": "naş MEnejer vvaJAye tsey prıbeREJnıy hoTEL ideALnım, toMU mı DUmayemo pro bronyuVANnya noMEriv tam",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Our manager is thinking this coastal hotel is ideal, so we think about booking rooms there.",
+        "pron": "aur MEnıcır iz ΘİNking dis KOUstıl houTEL iz ayDİİl, sou vii θink ıBAUT BUking ruumz deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fikir/kanaat bildirirken 'think' durum fiilidir ('thinks', -ing almaz); bir plan üzerinde zihinsel olarak düşünürken ise eylem fiilidir ('are thinking about')."
+      },
+      {
+        "en": "Our manager think this coastal hotel is ideal, so we are thinking about booking rooms there.",
+        "pron": "aur MEnıcır θink dis KOUstıl houTEL iz ayDİİl, sou vii aar ΘİNking ıBAUT BUking ruumz deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our manager' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (thinks)."
+      },
+      {
+        "en": "Our manager thinks this coastal hotel is ideal, so we are thinking about booking rooms there.",
+        "pron": "aur MEnıcır θinks dis KOUstıl houTEL iz ayDİİl, sou vii aar ΘİNking ıBAUT BUking ruumz deır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our manager is thinks this coastal hotel is ideal, so we are think about booking rooms there.",
+        "pron": "aur MEnıcır iz θinks dis KOUstıl houTEL iz ayDİİl, sou vii aar θink ıBAUT BUking ruumz deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "İlk kısımda 'is' yardımcı fiili getirilmez ('thinks'), ikinci kısımda ise 'are' sonrasında '-ing' eklenmelidir ('are thinking')."
+      },
+      {
+        "en": "Our manager thinks this coastal hotel is ideal, so we thinking about booking rooms there.",
+        "pron": "aur MEnıcır θinks dis KOUstıl houTEL iz ayDİİl, sou vii ΘİNking ıBAUT BUking ruumz deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "İkinci cümlede Şimdiki Zaman kurulurken 'are' yardımcı fiili eksik bırakılamaz ('we are thinking')."
+      }
+    ],
+    "expTR": "'Think' fiili kanaat/görüş bildirirken Stative Verb olarak -ing almaz ('thinks'), bir plan üzerinde düşünme/değerlendirme sürecini anlatırken ise Present Continuous ('are thinking about') alır.",
+    "expEN": "'Think' is stative and never takes -ing when expressing an opinion ('thinks'), but takes the Present Continuous ('are thinking about') when considering a plan.",
+    "expUA": "Дієслово 'think' у значенні «вважати» є дієсловом стану без -ing ('thinks'), а в значенні «обмірковувати план» вживається в Present Continuous ('are thinking about')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Evet/Hayır Sorusu ve Sıklık İfadesi (Present Simple Yes/No)",
+    "tr": "İş arkadaşın şehir merkezindeki sanat müzesini ayda iki kez ziyaret eder mi?",
+    "ua": "Чи твій коле́га відві́дує художній музе́й у це́нтрі мі́ста дві́чі на мі́сяць?",
+    "uaPron": "çı tviy koLEha vidVİduye huDOJniy muZEY u TSENtri MİSta DVİçi na Mİsyats",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Is your coworker visiting the downtown art museum twice a month?",
+        "pron": "iz yor kouVÖRkır Vİzıting dı daunTAUN aart myuuZİım tvays ı manθ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'twice a month' (ayda iki kez) düzenli tekrarlanan bir sıklığı sorduğu için Şimdiki Zaman yerine Geniş Zaman sorusu kullanılmalıdır."
+      },
+      {
+        "en": "Does your coworker visit the downtown art museum twice a month?",
+        "pron": "daz yor kouVÖRkır Vİzit dı daunTAUN aart myuuZİım tvays ı manθ",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your coworker visit the downtown art museum twice a month?",
+        "pron": "duu yor kouVÖRkır Vİzit dı daunTAUN aart myuuZİım tvays ı manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your coworker' tekil özne ('he/she') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your coworker visits the downtown art museum twice a month?",
+        "pron": "daz yor kouVÖRkır Vİzits dı daunTAUN aart myuuZİım tvays ı manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (visit)."
+      },
+      {
+        "en": "Your coworker visits the downtown art museum twice a month?",
+        "pron": "yor kouVÖRkır Vİzits dı daunTAUN aart myuuZİım tvays ı manθ",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili yer almalıdır."
+      }
+    ],
+    "expTR": "'Twice a month' (ayda iki kez) düzenli rutini gösterir; tekil öznelerle Evet/Hayır sorusu 'Does + Özne + yalın fiil?' ('Does your coworker visit...?') ile sorulur.",
+    "expEN": "'Twice a month' indicates a regular routine; ask Yes/No questions with singular subjects using 'Does + Subject + base verb?' ('Does your coworker visit...?').",
+    "expUA": "Вираз 'twice a month' (двічі на місяць) позначає регулярність; загальні питання в однині утворюються за схемою 'Does + Підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Which' Nesne Sorusu ve Mutfak (Present Continuous Wh-)",
+    "tr": "Pastacı şef şu anda mutfakta hangi tatlıyı hazırlıyor?",
+    "ua": "Яки́й десе́рт конди́тер пря́мо за́раз готу́є на ку́хні?",
+    "uaPron": "yaKIY deSERT konDIter PRYAmo ZAraz hoTUye na KUHni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Which dessert does the pastry chef prepare in the kitchen right now?",
+        "pron": "viç diZÖRT daz dı PEYstri şef priPEIR in dı Kİçın rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anında süren eylemi sorduğu için Geniş Zaman ('does') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Which dessert the pastry chef is preparing in the kitchen right now?",
+        "pron": "viç diZÖRT dı PEYstri şef iz priPEIRing in dı Kİçın rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('the pastry chef') önce gelmelidir."
+      },
+      {
+        "en": "Which dessert are the pastry chef preparing in the kitchen right now?",
+        "pron": "viç diZÖRT aar dı PEYstri şef priPEIRing in dı Kİçın rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the pastry chef' tekil özne olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Which dessert is the pastry chef preparing in the kitchen right now?",
+        "pron": "viç diZÖRT iz dı PEYstri şef priPEIRing in dı Kİçın rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Which dessert is the pastry chef prepare in the kitchen right now?",
+        "pron": "viç diZÖRT iz dı PEYstri şef priPEIR in dı Kİçın rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (preparing)."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') hazırlanan şeyi sormak için 'Which + isim + is + tekil özne + V-ing?' ('Which dessert is the pastry chef preparing?') kalıbı kullanılır.",
+    "expEN": "To ask what is being made 'right now', use 'Which + noun + is + singular subject + V-ing?' ('Which dessert is the pastry chef preparing?').",
+    "expUA": "Щоб запитати, що саме готується прямо зараз ('right now'), вживається конструкція 'Which + іменник + is + підмет в однині + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Unless' Koşul Bağlacı ve Feribot Tarifesi (Present Simple)",
+    "tr": "Yoğun sis limanı kaplamadıkça akşam feribotu körfezi tarifeye uygun olarak geçer.",
+    "ua": "Вечі́рній поро́м перетина́є зато́ку за ро́зкладом, якщо́ густи́й тума́н не вкрива́є га́вань.",
+    "uaPron": "veÇİRniy poROM peretıNAye zaTOku za ROZkladom, yakŞÇO husTIY tuMAN ne vkrıVAye HAvan",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The evening ferry is crossing the bay on schedule unless heavy fog covers the harbor.",
+        "pron": "di İİVning FEri iz KROsing dı bey on SKEcuul anLES HEvi fag KAvırz dı HAARbır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on schedule' (tarifeye uygun) düzenli bir sefer kuralını anlattığı için Şimdiki Zaman yerine Geniş Zaman ('crosses') kullanılmalıdır."
+      },
+      {
+        "en": "The evening ferry cross the bay on schedule unless heavy fog cover the harbor.",
+        "pron": "di İİVning FEri kros dı bey on SKEcuul anLES HEvi fag KAvır dı HAARbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The evening ferry' ve 'heavy fog' tekil özneler ('it') olduğu için fiillere '-es/-s' takısı eklenmelidir (crosses / covers)."
+      },
+      {
+        "en": "The evening ferry crosses the bay on schedule unless heavy fog doesn't cover the harbor.",
+        "pron": "di İİVning FEri KROsız dı bey on SKEcuul anLES HEvi fag DAZınt KAvır dı HAARbır",
+        "tag": "Çift Olumsuzluk",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'unless' (-madıkça) zaten olumsuz anlam taşır; yan cümlede tekrar 'doesn't' kullanılmaz."
+      },
+      {
+        "en": "The evening ferry is crosses the bay on schedule unless heavy fog is covering the harbor.",
+        "pron": "di İİVning FEri iz KROsız dı bey on SKEcuul anLES HEvi fag iz KAvıring dı HAARbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu cümlede 'is' kullanılmaz ve genel kural bildiren 'unless' yan cümlesinde de Geniş Zaman ('covers') gerekir."
+      },
+      {
+        "en": "The evening ferry crosses the bay on schedule unless heavy fog covers the harbor.",
+        "pron": "di İİVning FEri KROsız dı bey on SKEcuul anLES HEvi fag KAvırz dı HAARbır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Düzenli sefer tarifeleri ve genel kurallar 'unless' (-madıkça) bağlacıyla birleştiğinde her iki tarafta da Present Simple ('crosses ... covers') kullanılır.",
+    "expEN": "When regular schedules and general rules are connected with 'unless', use the Present Simple in both clauses ('crosses ... covers').",
+    "expUA": "Коли регулярний розклад і загальні правила поєднуються сполучником 'unless' (якщо не), в обох частинах вживається Present Simple ('crosses ... covers')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Ulaşım Rutini (Present Simple Negative)",
+    "tr": "Yerel otobüs pazar günleri limana gitmez.",
+    "ua": "Місце́вий авто́бус не ї́здить до га́вані по неді́лях.",
+    "uaPron": "misTSEvıy avTObus ne YİZdıt do HAvani po neDİlyah",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The local bus is not going to the harbor on Sundays.",
+        "pron": "dı LOUkıl bas iz nat GOUing tu dı HAARbır on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Sundays' (pazar günleri) düzenli bir sefer programını bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılmalıdır."
+      },
+      {
+        "en": "The local bus does not go to the harbor on Sundays.",
+        "pron": "dı LOUkıl bas daz nat gou tu dı HAARbır on SANdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The local bus do not go to the harbor on Sundays.",
+        "pron": "dı LOUkıl bas duu nat gou tu dı HAARbır on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The local bus' tekil özne ('it') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "The local bus does not goes to the harbor on Sundays.",
+        "pron": "dı LOUkıl bas daz nat gouz tu dı HAARbır on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-es' takısı almaz (go)."
+      },
+      {
+        "en": "The local bus not goes to the harbor on Sundays.",
+        "pron": "dı LOUkıl bas nat gouz tu dı HAARbır on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'On Sundays' (pazar günleri) düzenli tekrarlanan bir tarifeyi gösterir; tekil öznelerle Geniş Zaman olumsuz yapı 'does not + yalın fiil' ('does not go') ile kurulur.",
+    "expEN": "'On Sundays' indicates a regular schedule; form Present Simple negatives with singular subjects using 'does not + base verb' ('does not go').",
+    "expUA": "Вираз 'on Sundays' (по неділях) вказує на регулярний розклад; заперечення в Present Simple для однини утворюється через 'does not + дієслово' ('does not go')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Değişiklik ve 'This week' (Present Continuous)",
+    "tr": "Yüzme takımımız kapalı havuz onarımda olduğu için bu hafta açık havuzda antrenman yapıyor.",
+    "ua": "На́ша кома́нда з пла́вання трену́ється у відкри́тому басе́йні цьо́го ти́жня, бо кри́тий басе́йн на ремо́нті.",
+    "uaPron": "NAşa koMANda z PLAvannya treNUyetsya u vidKRItomu baSEYni TSYOho TIJnya, bo KRItıy baSEYN na reMONti",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Our swim team practices in the outdoor pool this week because the indoor pool is under repair.",
+        "pron": "aur svim tiim PREKtısız in di AUTdoor puul dis viik biKOZ di İNdoor puul iz ANdır riPEIR",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this week' (bu hafta) yalnızca bu haftaya özgü geçici bir durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Our swim team practicing in the outdoor pool this week because the indoor pool is under repair.",
+        "pron": "aur svim tiim PREKtısing in di AUTdoor puul dis viik biKOZ di İNdoor puul iz ANdır riPEIR",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Our swim team are practice in the outdoor pool this week because the indoor pool is under repair.",
+        "pron": "aur svim tiim aar PREKtıs in di AUTdoor puul dis viik biKOZ di İNdoor puul iz ANdır riPEIR",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda yardımcı fiilden sonra ana fiil '-ing' almalıdır (practicing) ve tekil topluluk ismi 'is' alır."
+      },
+      {
+        "en": "Our swim team is practicing in the outdoor pool this week because the indoor pool is under repair.",
+        "pron": "aur svim tiim iz PREKtısing in di AUTdoor puul dis viik biKOZ di İNdoor puul iz ANdır riPEIR",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is our swim team practicing in the outdoor pool this week because the indoor pool is under repair?",
+        "pron": "iz aur svim tiim PREKtısing in di AUTdoor puul dis viik biKOZ di İNdoor puul iz ANdır riPEIR",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, geçici bir durumu bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "'This week' (bu hafta) ile ifade edilen geçici rutin değişikliklerinde tekil topluluk özneleriyle Present Continuous ('is practicing') kullanılır.",
+    "expEN": "For temporary routine changes described with 'this week', use the Present Continuous ('is practicing') with singular collective subjects.",
+    "expUA": "Для тимчасових змін у розкладі зі словами 'this week' вживається Present Continuous ('is practicing') для однини."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Çift Anlamlı Fiil Ayrımı (Stative vs. Dynamic 'taste')",
+    "tr": "Bu domates çorbası biraz tuzlu geliyor, bu yüzden şef şu an tenceredeki sosu tadıyor.",
+    "ua": "Цей тома́тний суп тро́хи солонува́тий на смак, тому́ шеф-ку́хар за́раз кушту́є со́ус у кастру́лі.",
+    "uaPron": "tsey toMATnıy sup TROhı solonuVAtıy na smak, toMU şef-KUhar ZAraz kuşTUye SOus u kastRUli",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "This tomato soup tastes a bit salty, so the chef is tasting the sauce in the pot right now.",
+        "pron": "dis tıMEYtou suup teysts ı bit SOOLti, sou dı şef iz TEYSting dı soos in dı pat rayt nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This tomato soup is tasting a bit salty, so the chef tastes the sauce in the pot right now.",
+        "pron": "dis tıMEYtou suup iz TEYSting ı bit SOOLti, sou dı şef teysts dı soos in dı pat rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bir yiyeceğin tadını bildirirken 'taste' durum fiilidir ('tastes', -ing almaz); tadına bakma eylemi yapılırken ise eylem fiilidir ('is tasting')."
+      },
+      {
+        "en": "This tomato soup taste a bit salty, so the chef is tasting the sauce in the pot right now.",
+        "pron": "dis tıMEYtou suup teyst ı bit SOOLti, sou dı şef iz TEYSting dı soos in dı pat rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'This tomato soup' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (tastes)."
+      },
+      {
+        "en": "This tomato soup tastes a bit salty, so the chef tasting the sauce in the pot right now.",
+        "pron": "dis tıMEYtou suup teysts ı bit SOOLti, sou dı şef TEYSting dı soos in dı pat rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "İkinci cümlede Şimdiki Zaman kurulurken 'is' yardımcı fiili eksik bırakılamaz ('is tasting')."
+      },
+      {
+        "en": "This tomato soup is tastes a bit salty, so the chef is taste the sauce in the pot right now.",
+        "pron": "dis tıMEYtou suup iz teysts ı bit SOOLti, sou dı şef iz teyst dı soos in dı pat rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "İlk kısımda 'is' yardımcı fiili getirilmez ('tastes'), ikinci kısımda ise 'is' sonrasında '-ing' eklenmelidir ('is tasting')."
+      }
+    ],
+    "expTR": "'Taste' fiili bir yiyeceğin tadını nitelerken Stative Verb olarak -ing almaz ('tastes'), birinin yemeğin tadına bakma eylemini anlatırken ise Present Continuous ('is tasting') alır.",
+    "expEN": "'Taste' is stative and takes no -ing when describing flavor ('tastes'), but takes the Present Continuous ('is tasting') for the active action of sampling food.",
+    "expUA": "Дієслово 'taste' у значенні «мати смак» є дієсловом стану без -ing ('tastes'), а в значенні «куштувати» вживається в Present Continuous ('is tasting')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Kafe Siparişi ve Evet/Hayır Sorusu (Present Continuous Yes/No)",
+    "tr": "Garson şu anda siparişlerimizi mi getiriyor?",
+    "ua": "Офіціа́нт пря́мо за́раз несе́ на́ші замо́влення?",
+    "uaPron": "ofitsiANt PRYAmo ZAraz neSE NAşi zaMOVlennya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does the waiter bring our orders right now?",
+        "pron": "daz dı VEYtır bring aur OORdırz rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anında süren bir eylemi sorduğu için Geniş Zaman ('Does') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "The waiter is bringing our orders right now?",
+        "pron": "dı VEYtır iz BRİNging aur OORdırz rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gramer kurallarına uygun soru cümlesi için 'Is' yardımcı fiili özneden ('the waiter') önce gelmelidir."
+      },
+      {
+        "en": "Are the waiter bringing our orders right now?",
+        "pron": "aar dı VEYtır BRİNging aur OORdırz rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the waiter' tekil özne olduğu için 'Are' yerine 'Is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is the waiter bring our orders right now?",
+        "pron": "iz dı VEYtır bring aur OORdırz rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Is' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (bringing)."
+      },
+      {
+        "en": "Is the waiter bringing our orders right now?",
+        "pron": "iz dı VEYtır BRİNging aur OORdırz rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') gerçekleşen bir eylemi tekil özneyle sorarken 'Is + tekil özne + V-ing?' ('Is the waiter bringing...?') kalıbı kullanılır.",
+    "expEN": "When asking about an action happening 'right now' with a singular subject, use 'Is + singular subject + V-ing?' ('Is the waiter bringing...?').",
+    "expUA": "Для загального питання про дію прямо зараз ('right now') з підметом в однині вживається схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ada Feribotu Tarifesi ve 'When' Sorusu (Present Simple Wh-)",
+    "tr": "Kuzey adasına giden sabah feribotu iskeleden ne zaman ayrılır?",
+    "ua": "Коли́ ра́нковий поро́м до півні́чного о́строва відча́лює від пі́рсу?",
+    "uaPron": "koLI RANkovıy poROM do pivNİÇnoho OStrova vidÇAlyuye vid PİRsu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "When is the morning ferry to the northern island leaving the pier?",
+        "pron": "ven iz dı MOORning FEri tu dı NOORdırn AYlınd Lİİving dı piır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit ulaşım tarifeleri ve düzenli kalkış saatleri sorulurken Şimdiki Zaman yerine Geniş Zaman (Present Simple) kullanılır."
+      },
+      {
+        "en": "When do the morning ferry to the northern island leave the pier?",
+        "pron": "ven duu dı MOORning FEri tu dı NOORdırn AYlınd liiv dı piır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the morning ferry' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "When does the morning ferry to the northern island leave the pier?",
+        "pron": "ven daz dı MOORning FEri tu dı NOORdırn AYlınd liiv dı piır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When does the morning ferry to the northern island leaves the pier?",
+        "pron": "ven daz dı MOORning FEri tu dı NOORdırn AYlınd liivz dı piır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (leave)."
+      },
+      {
+        "en": "When the morning ferry to the northern island leaves the pier?",
+        "pron": "ven dı MOORning FEri tu dı NOORdırn AYlınd liivz dı piır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Sabit feribot, tren ve uçak tarifeleri sorulurken Present Simple kullanılır: 'When + does + tekil özne + yalın fiil?'.",
+    "expEN": "Use the Present Simple when asking about fixed ferry, train, or flight schedules: 'When + does + singular subject + base verb?'.",
+    "expUA": "Для запитань про фіксований розклад транспорту вживається Present Simple: 'When + does + підмет в однині + початкове дієслово?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Havaalanı Akışı ve 'As soon as' Bağlacı (Present Simple)",
+    "tr": "Yolcular pasaport kontrolünden geçer geçmez doğrudan gümrüksüz mağazalara doğru yürürler.",
+    "ua": "Щойно пасажи́ри прохо́дять па́спортний контро́ль, вони́ пряму́ють до магази́нів дьюті-фрі.",
+    "uaPron": "ŞÇOYno pasaJIrı proHOdyat PASportnıy kontROL, voNI pryaMUyut do mahaZİniv dyuti-FRİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "As soon as passengers are passing through passport control, they are walking toward the duty-free shops.",
+        "pron": "ez suun ez PEsıncırz aar PEsing θruu PASport kınTROUL, dey aar VOOking toord dı DUUti-frii şaps",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Her uçuşta tekrarlanan genel yolcu akışını ve rutini anlattığı için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "As soon as passengers pass through passport control, they walk toward the duty-free shops.",
+        "pron": "ez suun ez PEsıncırz pes θruu PASport kınTROUL, dey vook toord dı DUUti-frii şaps",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "As soon as passengers passes through passport control, they walks toward the duty-free shops.",
+        "pron": "ez suun ez PEsıncırz PEsız θruu PASport kınTROUL, dey vooks toord dı DUUti-frii şaps",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'passengers' ve 'they' çoğul özneler ('they') olduğu için Geniş Zamanda fiillere '-es/-s' takısı eklenmez."
+      },
+      {
+        "en": "As soon as passengers passing through passport control, they walking toward the duty-free shops.",
+        "pron": "ez suun ez PEsıncırz PEsing θruu PASport kınTROUL, dey VOOking toord dı DUUti-frii şaps",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel alışkanlık ve süreçlerde yardımcı fiilsiz '-ing' kullanılmaz ('pass ... walk')."
+      },
+      {
+        "en": "As soon as passengers do pass through passport control, they are walk toward the duty-free shops.",
+        "pron": "ez suun ez PEsıncırz duu pes θruu PASport kınTROUL, dey aar vook toord dı DUUti-frii şaps",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu Geniş Zaman cümlelerinde fiillerin önüne 'do' veya 'are' yardımcı fiilleri getirilmez."
+      }
+    ],
+    "expTR": "'As soon as' (-ır -maz) bağlacıyla ifade edilen genel akış ve alışkanlıklarda hem yan cümle hem ana cümle Present Simple ('pass ... walk') ile kurulur.",
+    "expEN": "In general sequences and habits expressed with 'as soon as', use the Present Simple in both clauses ('pass ... walk').",
+    "expUA": "У загальних послідовностях і звичках зі сполучником 'as soon as' (щойно) в обох частинах вживається Present Simple ('pass ... walk')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Anlık İhtiyaç (Stative Verb 'need')",
+    "tr": "Şimdi küçük bir sırt çantasına ihtiyacım var.",
+    "ua": "Мені́ за́раз потрі́бен мале́нький рюкза́к.",
+    "uaPron": "meNİ ZAraz potRİben maLENkıy ryukZAK",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "I need a small backpack now.",
+        "pron": "ay niid ı smool BEKpek nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I am needing a small backpack now.",
+        "pron": "ay em Nİİding ı smool BEKpek nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); cümlede 'now' olsa bile '-ing' almaz ve 'I am needing' denmez."
+      },
+      {
+        "en": "I needs a small backpack now.",
+        "pron": "ay niidz ı smool BEKpek nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle Geniş Zamanda fiile '-s' takısı eklenmez (need)."
+      },
+      {
+        "en": "I am need a small backpack now.",
+        "pron": "ay em niid ı smool BEKpek nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'am' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do I need a small backpack now?",
+        "pron": "duu ay niid ı smool BEKpek nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, ihtiyaç bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve Present Simple ('I need') ile kullanılır.",
+    "expEN": "'Need' is a stative verb; even with 'now', it never takes -ing and uses the Present Simple ('I need').",
+    "expUA": "'Need' (потребувати) — дієслово стану; навіть зі словом 'now' воно не вживається із закінченням -ing ('I need')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Hava Durumu ve 'So' Bağlacı (Present Continuous Negative)",
+    "tr": "Şu anda kar yağmıyor, bu yüzden şehir parkında rahatça yürüyebiliriz.",
+    "ua": "За́раз сніг не йде, тому́ ми мо́жемо спокі́йно прогуля́тися в місько́му па́рку.",
+    "uaPron": "ZAraz snih ne yde, toMU mı MOjemo spoKİYno prohuLYAtısya v misKOmu PARku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "It does not snow right now, so we can walk comfortably in the city park.",
+        "pron": "it daz nat snou rayt nau, sou vii ken vook KAMfırtıbli in dı Sİti paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anındaki hava durumunu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('It is not snowing') kullanılmalıdır."
+      },
+      {
+        "en": "It not snowing right now, so we can walk comfortably in the city park.",
+        "pron": "it nat SNOUing rayt nau, sou vii ken vook KAMfırtıbli in dı Sİti paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('It is not snowing')."
+      },
+      {
+        "en": "It is not snow right now, so we can walk comfortably in the city park.",
+        "pron": "it iz nat snou rayt nau, sou vii ken vook KAMfırtıbli in dı Sİti paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (snowing)."
+      },
+      {
+        "en": "It is not snowing right now, so we can walk comfortably in the city park.",
+        "pron": "it iz nat SNOUing rayt nau, sou vii ken vook KAMfırtıbli in dı Sİti paark",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "It are not snowing right now, so we can walk comfortably in the city park.",
+        "pron": "it aar nat SNOUing rayt nau, sou vii ken vook KAMfırtıbli in dı Sİti paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'It' tekil öznesi ile 'are' değil 'is' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') gerçekleşmeyen hava olayları 'It is not (isn't) + V-ing' ('It is not snowing') kalıbıyla ifade edilir.",
+    "expEN": "Weather events not happening at the moment of speaking ('right now') are expressed with 'It is not (isn't) + V-ing' ('It is not snowing').",
+    "expUA": "Погодні явища, що не відбуваються в момент мовлення ('right now'), передаються через 'It is not (isn't) + V-ing' ('It is not snowing')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Always' ile Şikayet/Vurgu (Present Continuous 'always')",
+    "tr": "Oda arkadaşım sınav haftasında sürekli anahtarlarını mutfak masasında unutuyor ve kapıda kalıyor!",
+    "ua": "Мій сусі́д по кімна́ті під час екзаменаці́йного ти́жня пості́йно залиша́є ключі́ на ку́хонному столі́ й не мо́же зайти́!",
+    "uaPron": "miy suSİD po kimNAti pid ças ekzamenatSİYnoho TIJnya posTİYno zalıŞAye klyuÇİ na KUhonnomu stoLİ y ne MOje zayTI",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My roommate always leaves his keys on the kitchen table during exam week and gets locked out!",
+        "pron": "may RUUMmeyt OOLveyz liivz hiz kiiz on dı Kİçın TEYbıl DYUUring igZEM viik end gets lakt aut",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Konuşmacının rahatsızlığını veya şikâyetini vurgulayan 'sürekli ... yapıyor!' anlamında 'always' ile Present Continuous ('is always leaving') kullanılır."
+      },
+      {
+        "en": "My roommate always leaving his keys on the kitchen table during exam week and getting locked out!",
+        "pron": "may RUUMmeyt OOLveyz Lİİving hiz kiiz on dı Kİçın TEYbıl DYUUring igZEM viik end GEting lakt aut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('is always leaving')."
+      },
+      {
+        "en": "My roommate is always leaving his keys on the kitchen table during exam week and getting locked out!",
+        "pron": "may RUUMmeyt iz OOLveyz Lİİving hiz kiiz on dı Kİçın TEYbıl DYUUring igZEM viik end GEting lakt aut",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My roommate are always leaving his keys on the kitchen table during exam week and getting locked out!",
+        "pron": "may RUUMmeyt aar OOLveyz Lİİving hiz kiiz on dı Kİçın TEYbıl DYUUring igZEM viik end GEting lakt aut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My roommate' tekil özne olduğu için 'are' değil 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My roommate is always leave his keys on the kitchen table during exam week and get locked out!",
+        "pron": "may RUUMmeyt iz OOLveyz liiv hiz kiiz on dı Kİçın TEYbıl DYUUring igZEM viik end get lakt aut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiiller '-ing' almalıdır (leaving / getting)."
+      }
+    ],
+    "expTR": "Bir kişinin sık sık yaptığı ve konuşmacıyı rahatsız eden davranışları vurgulamak için 'always' ile Present Continuous ('is always leaving') kullanılır.",
+    "expEN": "Use the Present Continuous with 'always' ('is always leaving') to emphasize a repeated habit that annoys or frustrates the speaker.",
+    "expUA": "Для вираження роздратування через повторювану звичку вживається Present Continuous зі словом 'always' ('is always leaving')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Bilet Ücreti Sorusu (Stative Verb 'cost' Wh-)",
+    "tr": "Şehir sanat müzesi için bir öğrenci bileti ne kadara mal olur?",
+    "ua": "Скі́льки ко́штує студе́нтський квито́к до місько́го худо́жнього музе́ю?",
+    "uaPron": "SKİLkı KOştuye stuDENTskıy kvıTOK do misKOho huDOJnoho muZEyu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "How much is a student ticket for the city art museum costing?",
+        "pron": "hau maç iz ı STYUUdınt Tİkıt for dı Sİti aart myuuZİım KOSting",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cost' (fiyatı olmak / mal olmak) bir durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'is ... costing' şeklinde sorulmaz."
+      },
+      {
+        "en": "How much do a student ticket for the city art museum cost?",
+        "pron": "hau maç duu ı STYUUdınt Tİkıt for dı Sİti aart myuuZİım kost",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'a student ticket' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "How much does a student ticket for the city art museum costs?",
+        "pron": "hau maç daz ı STYUUdınt Tİkıt for dı Sİti aart myuuZİım kosts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (cost)."
+      },
+      {
+        "en": "How much a student ticket for the city art museum costs?",
+        "pron": "hau maç ı STYUUdınt Tİkıt for dı Sİti aart myuuZİım kosts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "How much does a student ticket for the city art museum cost?",
+        "pron": "hau maç daz ı STYUUdınt Tİkıt for dı Sİti aart myuuZİım kost",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Cost' (fiyatı olmak) bir durum fiilidir ve -ing almaz; tekil bir biletin ücreti 'How much does + tekil özne + cost?' kalıbıyla sorulur.",
+    "expEN": "'Cost' is a stative verb and never takes -ing; ask the price of a singular ticket using 'How much does + singular subject + cost?'.",
+    "expUA": "'Cost' (коштувати) — дієслово стану без закінчення -ing; ціна квитка запитується за схемою 'How much does + підмет в однині + cost?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Günlük Alışkanlık (Present Simple)",
+    "tr": "Spor salonundan sonra soğuk su içeriz.",
+    "ua": "Ми п'ємо́ холо́дну во́ду пі́сля спортза́лу.",
+    "uaPron": "mı pyeMO hoLODnu VOdu PİSlya sportZAlu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We drink cold water after the gym.",
+        "pron": "vii drink kould VOtır AFtır dı cim",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We are drinking cold water after the gym.",
+        "pron": "vii aar DRİNking kould VOtır AFtır dı cim",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli tekrarlanan alışkanlıklar için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "We drinks cold water after the gym.",
+        "pron": "vii drinks kould VOtır AFtır dı cim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (drink)."
+      },
+      {
+        "en": "We are drink cold water after the gym.",
+        "pron": "vii aar drink kould VOtır AFtır dı cim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile fiil arasına 'are' getirilmez."
+      },
+      {
+        "en": "Do we drink cold water after the gym?",
+        "pron": "duu vii drink kould VOtır AFtır dı cim",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, alışkanlık bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "Düzenli alışkanlıklar çoğul öznelerle yalın fiil ('We drink') kullanılarak Present Simple ile anlatılır.",
+    "expEN": "Regular habits with plural subjects use the base verb ('We drink') in the Present Simple.",
+    "expUA": "Регулярні звички з підметом у множині передаються початковою формою дієслова ('We drink') у Present Simple."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Tekil Özne ve İş (Present Simple)",
+    "tr": "Kız kardeşim küçük bir kafede çalışır.",
+    "ua": "Моя́ сестра́ працю́є в мале́нькому кафе́.",
+    "uaPron": "moYA sesTRA praTSYUye v maLENkomu kaFE",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My sister is working at a small cafe.",
+        "pron": "may SİStır iz VÖRking et ı smool kaFEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıcı iş ve meslek durumları Şimdiki Zaman yerine Geniş Zaman ('works') ile ifade edilir."
+      },
+      {
+        "en": "My sister work at a small cafe.",
+        "pron": "may SİStır vörk et ı smool kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (works)."
+      },
+      {
+        "en": "My sister works at a small cafe.",
+        "pron": "may SİStır vörks et ı smool kaFEY",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister is works at a small cafe.",
+        "pron": "may SİStır iz vörks et ı smool kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my sister work at a small cafe?",
+        "pron": "daz may SİStır vörk et ı smool kaFEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "Kalıcı iş ve yaşam durumları Present Simple ile anlatılır; tekil öznelerde fiile '-s' eklenir ('works').",
+    "expEN": "Permanent jobs and situations use the Present Simple; add '-s' to the verb for singular subjects ('works').",
+    "expUA": "Постійна робота описується в Present Simple; для однини до дієслова додається закінчення '-s' ('works')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Evet/Hayır Sorusu (Present Simple Yes/No)",
+    "tr": "Öğrenciler parkta kitap okur mu?",
+    "ua": "Чи студе́нти чита́ють кни́ги в па́рку?",
+    "uaPron": "çı stuDENtı çıTAyut KNIhı v PARku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Are students reading books in the park?",
+        "pron": "aar STYUUdınts Rİİding buks in dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel bir alışkanlık sorulduğu için Şimdiki Zaman yerine Geniş Zaman ('Do students read') kullanılır."
+      },
+      {
+        "en": "Does students read books in the park?",
+        "pron": "daz STYUUdınts riid buks in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'students' çoğul özne ('they') olduğu için soru başında 'Does' yerine 'Do' kullanılır."
+      },
+      {
+        "en": "Do students reads books in the park?",
+        "pron": "duu STYUUdınts riidz buks in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' almaz (read)."
+      },
+      {
+        "en": "Students read books in the park?",
+        "pron": "STYUUdınts riid buks in dı paark",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Do students read books in the park?",
+        "pron": "duu STYUUdınts riid buks in dı paark",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle genel alışkanlık soruları 'Do + Özne + yalın fiil?' ('Do students read...?') kalıbıyla kurulur.",
+    "expEN": "General habit questions with plural subjects use 'Do + Subject + base verb?' ('Do students read...?').",
+    "expUA": "Загальні питання про звички у множині утворюються за схемою 'Do + Підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Cümle (Present Simple Negative)",
+    "tr": "Otobüs şoförü İspanyolca konuşmaz.",
+    "ua": "Воді́й авто́буса не розмовля́є іспа́нською.",
+    "uaPron": "voDİY avTObusa ne rozmovLYAye isPANskoyu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The bus driver is not speaking Spanish.",
+        "pron": "dı bas DRAYvır iz nat SPİİking SPEniş",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yabancı dil bilme/konuşma gibi genel durumlar Şimdiki Zaman yerine Geniş Zaman ('does not speak') ile anlatılır."
+      },
+      {
+        "en": "The bus driver does not speak Spanish.",
+        "pron": "dı bas DRAYvır daz nat spiik SPEniş",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The bus driver do not speak Spanish.",
+        "pron": "dı bas DRAYvır duu nat spiik SPEniş",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The bus driver' tekil özne ('he/she') olduğu için 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "The bus driver does not speaks Spanish.",
+        "pron": "dı bas DRAYvır daz nat spiiks SPEniş",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' almaz (speak)."
+      },
+      {
+        "en": "The bus driver not speaks Spanish.",
+        "pron": "dı bas DRAYvır nat spiiks SPEniş",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle genel olumsuz durumlar 'does not + yalın fiil' ('does not speak') yapısıyla kurulur.",
+    "expEN": "General negative facts with singular subjects use 'does not + base verb' ('does not speak').",
+    "expUA": "Загальні заперечні факти для однини утворюються за допомогою 'does not + початкове дієслово' ('does not speak')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Onlar taze meyveyi nereden satın alır?",
+    "ua": "Де вони́ купу́ють сві́жі фру́кти?",
+    "uaPron": "de voNI kuPUyut SVİji FRUKtı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where are they buying fresh fruit?",
+        "pron": "veer aar dey BAYing freş fruut",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel alışveriş alışkanlığı sorulurken Şimdiki Zaman yerine Geniş Zaman ('Where do they buy') kullanılır."
+      },
+      {
+        "en": "Where does they buy fresh fruit?",
+        "pron": "veer daz dey bay freş fruut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'they' çoğul özne olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where they buy fresh fruit?",
+        "pron": "veer dey bay freş fruut",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Where do they buy fresh fruit?",
+        "pron": "veer duu dey bay freş fruut",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do they buys fresh fruit?",
+        "pron": "veer duu dey bayz freş fruut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do' yardımcı fiili varken ana fiil yalın kalır, '-s' almaz (buy)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle Geniş Zaman yer sorusu 'Where + do + özne + yalın fiil?' ('Where do they buy?') kalıbıyla sorulur.",
+    "expEN": "Form Present Simple location questions with plural subjects using 'Where + do + subject + base verb?' ('Where do they buy?').",
+    "expUA": "Питання про місце дії у Present Simple для множини будується за схемою 'Where + do + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Haftalık Rutin (Present Simple)",
+    "tr": "Arkadaşım pazar günleri futbol oynar.",
+    "ua": "Мій друг гра́є у футбо́л по неді́лях.",
+    "uaPron": "miy druh HRAye u futBOL po neDİlyah",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My friend is playing soccer on Sundays.",
+        "pron": "may frend iz PLEYing SAkır on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Sundays' (pazar günleri) düzenli tekrarlanan bir rutini bildirdiği için Geniş Zaman ('plays') kullanılır."
+      },
+      {
+        "en": "My friend play soccer on Sundays.",
+        "pron": "may frend pley SAkır on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friend' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (plays)."
+      },
+      {
+        "en": "My friend plays soccer on Sundays.",
+        "pron": "may frend pleyz SAkır on SANdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friend is plays soccer on Sundays.",
+        "pron": "may frend iz pleyz SAkır on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my friend play soccer on Sundays?",
+        "pron": "daz may frend pley SAkır on SANdeyz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'On Sundays' (pazar günleri) düzenli alışkanlıkları bildirir; tekil öznelerde fiile '-s' eklenir ('plays').",
+    "expEN": "'On Sundays' indicates a regular weekly habit; add '-s' to the verb for singular subjects ('plays').",
+    "expUA": "Вираз 'on Sundays' (по неділях) вказує на регулярну звичку; для однини до дієслова додається '-s' ('plays')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ulaşım Sorusu (Present Simple Yes/No)",
+    "tr": "O okula trenle mi gider?",
+    "ua": "Він ї́здить до шко́ли по́їздом?",
+    "uaPron": "vin YİZdıt do ŞKOlъ POyizdom",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does he take the train to school?",
+        "pron": "daz hii teyk dı treyn tu skuul",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is he taking the train to school?",
+        "pron": "iz hii TEYking dı treyn tu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Günlük ulaşım alışkanlığı sorulurken Şimdiki Zaman yerine Geniş Zaman ('Does he take') kullanılır."
+      },
+      {
+        "en": "Do he take the train to school?",
+        "pron": "duu hii teyk dı treyn tu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'he' tekil öznesi ile soru başında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does he takes the train to school?",
+        "pron": "daz hii teyks dı treyn tu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' almaz (take)."
+      },
+      {
+        "en": "He takes the train to school?",
+        "pron": "hii teyks dı treyn tu skuul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('he') günlük ulaşım alışkanlıkları 'Does + he + yalın fiil?' ('Does he take...?') yapısıyla sorulur.",
+    "expEN": "Ask about daily transport habits with 'he' using 'Does + he + base verb?' ('Does he take...?').",
+    "expUA": "Питання про щоденний транспорт для однини ('he') утворюється за схемою 'Does + he + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Sıklık Zarfı 'Often' (Present Simple)",
+    "tr": "Turistler şehir müzesini sık sık ziyaret eder.",
+    "ua": "Тури́сти ча́сто відві́дують міськи́й музе́й.",
+    "uaPron": "tuRIStı ÇASto vidVİduyut misKIY muZEY",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Tourists are often visiting the city museum.",
+        "pron": "TUUrists aar Ofın Vİzıting dı Sİti myuuZİım",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'often' (sık sık) genel bir tekrar sıklığını bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "Tourists often visits the city museum.",
+        "pron": "TUUrists Ofın Vİzits dı Sİti myuuZİım",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Tourists' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (visit)."
+      },
+      {
+        "en": "Tourists visit often the city museum.",
+        "pron": "TUUrists Vİzit Ofın dı Sİti myuuZİım",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'often' sıklık zarfı ana fiilden ('visit') önce gelmelidir."
+      },
+      {
+        "en": "Tourists are often visit the city museum.",
+        "pron": "TUUrists aar Ofın Vİzit dı Sİti myuuZİım",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' getirilmez."
+      },
+      {
+        "en": "Tourists often visit the city museum.",
+        "pron": "TUUrists Ofın Vİzit dı Sİti myuuZİım",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Often' (sık sık) sıklık zarfı Geniş Zamanda ana fiilden ('visit') önce gelir; çoğul öznelerde fiil yalın kalır.",
+    "expEN": "Place 'often' before the main verb ('visit') in the Present Simple; keep the base verb for plural subjects.",
+    "expUA": "Прислівник 'often' ставиться перед основним дієсловом ('visit') у Present Simple; для множини дієслово залишається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Tercih ve Alışkanlık (Present Simple Negative)",
+    "tr": "O baharatlı yemek yemez.",
+    "ua": "Вона́ не їсть го́стру ї́жу.",
+    "uaPron": "voNA ne yist HOStru Yİju",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "She is not eating spicy food.",
+        "pron": "şii iz nat İİting SPAYsi fuud",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel beslenme alışkanlıkları Şimdiki Zaman yerine Geniş Zaman ('does not eat') ile ifade edilir."
+      },
+      {
+        "en": "She does not eat spicy food.",
+        "pron": "şii daz nat iit SPAYsi fuud",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "She do not eat spicy food.",
+        "pron": "şii duu nat iit SPAYsi fuud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'She' tekil öznesi ile olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "She does not eats spicy food.",
+        "pron": "şii daz nat iits SPAYsi fuud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' almaz (eat)."
+      },
+      {
+        "en": "She not eats spicy food.",
+        "pron": "şii nat iits SPAYsi fuud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('She') genel olumsuz alışkanlıklar 'does not + yalın fiil' ('does not eat') ile anlatılır.",
+    "expEN": "General negative habits with singular subjects ('She') use 'does not + base verb' ('does not eat').",
+    "expUA": "Загальні заперечні звички для однини ('She') передаються через 'does not + початкове дієслово' ('does not eat')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Saat Sorusu (Present Simple Wh-)",
+    "tr": "Mağaza saat kaçta açılır?",
+    "ua": "О ко́трій годи́ні відчиня́ється магази́н?",
+    "uaPron": "o KOTriy hoDIni vidçıNYAyetsya mahaZIN",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What time is the store opening?",
+        "pron": "vat taym iz dı stoor OUpıning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli açılış-kapanış saatleri sorulurken Şimdiki Zaman yerine Geniş Zaman ('What time does ... open?') kullanılır."
+      },
+      {
+        "en": "What time do the store open?",
+        "pron": "vat taym duu dı stoor OUpın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the store' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What time the store opens?",
+        "pron": "vat taym dı stoor OUpınz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "What time does the store open?",
+        "pron": "vat taym daz dı stoor OUpın",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What time does the store opens?",
+        "pron": "vat taym daz dı stoor OUpınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' almaz (open)."
+      }
+    ],
+    "expTR": "Sabit açılış saatleri tekil öznelerle 'What time + does + özne + yalın fiil?' ('What time does the store open?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular opening hours with singular subjects using 'What time + does + subject + base verb?' ('What time does the store open?').",
+    "expUA": "Питання про регулярний час відкриття для однини ставиться за схемою 'What time + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Uçuş Rutini (Present Simple)",
+    "tr": "Pilot uçuş planını her gün kontrol eder.",
+    "ua": "Піло́т щодня́ перевіря́є план польо́ту.",
+    "uaPron": "piLOT şçoDNYA pereviRYAye plan poLYOtu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The pilot is checking the flight plan daily.",
+        "pron": "dı PAYlıt iz ÇEking dı flayt plen DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'daily' (her gün) düzenli bir iş rutinini bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "The pilot checks the flight plan daily.",
+        "pron": "dı PAYlıt çeks dı flayt plen DEYli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The pilot check the flight plan daily.",
+        "pron": "dı PAYlıt çek dı flayt plen DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The pilot' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (checks)."
+      },
+      {
+        "en": "The pilot is checks the flight plan daily.",
+        "pron": "dı PAYlıt iz çeks dı flayt plen DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the pilot check the flight plan daily?",
+        "pron": "daz dı PAYlıt çek dı flayt plen DEYli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, düzenli bir eylemi bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "'Daily' (her gün) düzenli tekrarlanan görevleri bildirir; tekil öznelerle Present Simple'da fiile '-s' eklenir ('checks').",
+    "expEN": "'Daily' indicates a regular duty; add '-s' to the verb for singular subjects in the Present Simple ('checks').",
+    "expUA": "Слово 'daily' (щодня) вказує на регулярний обов'язок; для однини до дієслова додається '-s' ('checks')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Spor Sorusu (Present Simple Yes/No)",
+    "tr": "Her gün havuzda yüzer misin?",
+    "ua": "Ти щодня́ пла́ваєш у басе́йні?",
+    "uaPron": "tı şçoDNYA PLAvayeş u baSEYni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are you swimming at the pool daily?",
+        "pron": "aar yuu SVİming et dı puul DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'daily' (her gün) düzenli bir spor alışkanlığını sorduğu için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "Does you swim at the pool daily?",
+        "pron": "daz yuu svim et dı puul DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "You swim at the pool daily?",
+        "pron": "yuu svim et dı puul DEYli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Do you swim at the pool daily?",
+        "pron": "duu yuu svim et dı puul DEYli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do you swims at the pool daily?",
+        "pron": "duu yuu svimz et dı puul DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (swim)."
+      }
+    ],
+    "expTR": "Düzenli spor alışkanlıkları 'you' öznesiyle 'Do + you + yalın fiil?' ('Do you swim...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular sports habits with 'you' using 'Do + you + base verb?' ('Do you swim...?').",
+    "expUA": "Питання про регулярні заняття спортом із 'you' утворюється за схемою 'Do + you + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Restoran Hizmeti (Present Simple)",
+    "tr": "Garson misafirlere sıcak ekmek getirir.",
+    "ua": "Офіціа́нт прино́сить те́плий хліб гостя́м.",
+    "uaPron": "ofitsiANt prıNOsıt TEPlıy hlib hosTYAM",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The waiter brings warm bread to guests.",
+        "pron": "dı VEYtır bringz voorm bred tu gests",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The waiter is bringing warm bread to guests.",
+        "pron": "dı VEYtır iz BRİNging voorm bred tu gests",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel servis düzeni Şimdiki Zaman yerine Geniş Zaman ('brings') ile ifade edilir."
+      },
+      {
+        "en": "The waiter bring warm bread to guests.",
+        "pron": "dı VEYtır bring voorm bred tu gests",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The waiter' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (brings)."
+      },
+      {
+        "en": "The waiter is brings warm bread to guests.",
+        "pron": "dı VEYtır iz bringz voorm bred tu gests",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the waiter bring warm bread to guests?",
+        "pron": "daz dı VEYtır bring voorm bred tu gests",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, genel servis düzenini anlatan olumlu bir cümledir."
+      }
+    ],
+    "expTR": "Genel işleyiş ve kurallar Present Simple ile anlatılır; tekil öznelerde fiile '-s' eklenir ('brings').",
+    "expEN": "General routines and service standards use the Present Simple; add '-s' for singular subjects ('brings').",
+    "expUA": "Загальні правила обслуговування описуються в Present Simple; для однини додається закінчення '-s' ('brings')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Ulaşım Kuralı (Present Simple Negative)",
+    "tr": "Trenler bu istasyonda durmaz.",
+    "ua": "По́їзди не зупиня́ються на цій ста́нції.",
+    "uaPron": "POyizdı ne zupıNYAyutsya na tsiy STANtsiyi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Trains are not stopping at this station.",
+        "pron": "treynz aar nat STAping et dis STEYşın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit ulaşım kuralları Şimdiki Zaman yerine Geniş Zaman ('do not stop') ile anlatılır."
+      },
+      {
+        "en": "Trains does not stop at this station.",
+        "pron": "treynz daz nat stap et dis STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Trains' çoğul özne ('they') olduğu için olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "Trains do not stops at this station.",
+        "pron": "treynz duu nat staps et dis STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (stop)."
+      },
+      {
+        "en": "Trains not stop at this station.",
+        "pron": "treynz nat stap et dis STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "Trains do not stop at this station.",
+        "pron": "treynz duu nat stap et dis STEYşın",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('Trains') genel olumsuz kurallar 'do not + yalın fiil' ('do not stop') yapısıyla ifade edilir.",
+    "expEN": "General negative rules with plural subjects ('Trains') use 'do not + base verb' ('do not stop').",
+    "expUA": "Загальні заперечні правила для множини ('Trains') виражаються через 'do not + початкове дієслово' ('do not stop')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Yardımlaşma ve 'Always' (Present Simple)",
+    "tr": "Erkek kardeşim küçük kız kardeşine her zaman yardım eder.",
+    "ua": "Мій брат завжди́ допомага́є моло́дшій сестрі́.",
+    "uaPron": "miy brat zavjDI dopomaHAye moLODşiy sesTRİ",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My brother is always helping his young sister.",
+        "pron": "may BRAdır iz OOLveyz HELping hiz yang SİStır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sürekli olumlu bir davranışı anlatırken Şimdiki Zaman yerine Geniş Zaman ('always helps') kullanılır."
+      },
+      {
+        "en": "My brother always help his young sister.",
+        "pron": "may BRAdır OOLveyz help hiz yang SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (helps)."
+      },
+      {
+        "en": "My brother always helps his young sister.",
+        "pron": "may BRAdır OOLveyz helps hiz yang SİStır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother helps always his young sister.",
+        "pron": "may BRAdır helps OOLveyz hiz yang SİStır",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'always' sıklık zarfı ana fiilden ('helps') önce gelmelidir."
+      },
+      {
+        "en": "My brother is always helps his young sister.",
+        "pron": "may BRAdır iz OOLveyz helps hiz yang SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Always' (her zaman) sıklık zarfı Geniş Zamanda ana fiilden ('helps') önce gelir; tekil öznelerde fiil '-s' alır.",
+    "expEN": "Place 'always' before the main verb ('helps') in the Present Simple; add '-s' for singular subjects.",
+    "expUA": "Прислівник 'always' ставиться перед основним дієсловом ('helps') у Present Simple; для однини додається '-s'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Otel ve 'Where' Sorusu (Present Simple Wh-)",
+    "tr": "Otel misafirleri çantalarını nereye bırakır?",
+    "ua": "Де го́сті готе́лю залиша́ють свої́ су́мки?",
+    "uaPron": "de HOSti hoTElyu zalıŞAyut svoYİ SUMkı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where are hotel guests leaving their bags?",
+        "pron": "veer aar houTEL gests Lİİving deır begz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel otel uygulaması sorulduğu için Şimdiki Zaman yerine Geniş Zaman ('Where do hotel guests leave') kullanılır."
+      },
+      {
+        "en": "Where do hotel guests leave their bags?",
+        "pron": "veer duu houTEL gests liiv deır begz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where does hotel guests leave their bags?",
+        "pron": "veer daz houTEL gests liiv deır begz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hotel guests' çoğul özne ('they') olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where do hotel guests leaves their bags?",
+        "pron": "veer duu houTEL gests liivz deır begz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do' yardımcı fiili varken ana fiil yalın kalır, '-s' almaz (leave)."
+      },
+      {
+        "en": "Where hotel guests leave their bags?",
+        "pron": "veer houTEL gests liiv deır begz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Çoğul öznelerle genel yer sorusu 'Where + do + özne + yalın fiil?' ('Where do hotel guests leave...?') kalıbıyla kurulur.",
+    "expEN": "Form general location questions with plural subjects using 'Where + do + subject + base verb?' ('Where do hotel guests leave...?').",
+    "expUA": "Питання про місце дії у множині будується за схемою 'Where + do + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Çalışma Alışkanlığı (Present Simple Negative)",
+    "tr": "Gürültülü kafelerde ders çalışmayız.",
+    "ua": "Ми не вчи́мося в галасли́вих кафе́.",
+    "uaPron": "mı ne VÇImosya v halasLIvıh kaFE",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "We are not studying in noisy cafes.",
+        "pron": "vii aar nat STAdiing in NOYzi kaFEYZ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel çalışma alışkanlıkları Şimdiki Zaman yerine Geniş Zaman ('do not study') ile anlatılır."
+      },
+      {
+        "en": "We does not study in noisy cafes.",
+        "pron": "vii daz nat STAdi in NOYzi kaFEYZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "We not study in noisy cafes.",
+        "pron": "vii nat STAdi in NOYzi kaFEYZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "We do not study in noisy cafes.",
+        "pron": "vii duu nat STAdi in NOYzi kaFEYZ",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We do not studies in noisy cafes.",
+        "pron": "vii duu nat STAdiz in NOYzi kaFEYZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır (study)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('We') olumsuz alışkanlıklar 'do not + yalın fiil' ('do not study') yapısıyla kurulur.",
+    "expEN": "Negative habits with plural subjects ('We') use 'do not + base verb' ('do not study').",
+    "expUA": "Заперечні звички з підметом у множині ('We') утворюються через 'do not + початкове дієслово' ('do not study')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Genel Doğa Gerçeği (Present Simple)",
+    "tr": "Kışın buraya soğuk yağmur yağar.",
+    "ua": "Взи́мку тут іде́ холо́дний дощ.",
+    "uaPron": "VZIMku tut iDE hoLODnıy doşç",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Cold rain falls here in the winter.",
+        "pron": "kould reyn foolz hiır in dı VİNtır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Cold rain is falling here in the winter.",
+        "pron": "kould reyn iz FOOling hiır in dı VİNtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'in the winter' (kışın) her yıl tekrarlanan mevsimsel bir gerçeği bildirdiği için Geniş Zaman ('falls') kullanılır."
+      },
+      {
+        "en": "Cold rain fall here in the winter.",
+        "pron": "kould reyn fool hiır in dı VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Cold rain' sayılamayan tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (falls)."
+      },
+      {
+        "en": "Cold rain is falls here in the winter.",
+        "pron": "kould reyn iz foolz hiır in dı VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does cold rain fall here in the winter?",
+        "pron": "daz kould reyn fool hiır in dı VİNtır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, genel iklim bilgisini anlatan olumlu bir cümledir."
+      }
+    ],
+    "expTR": "Her mevsim tekrarlanan iklim ve doğa olayları Present Simple ile anlatılır; sayılamayan tekil öznelerle fiil '-s' alır ('falls').",
+    "expEN": "Seasonal weather facts use the Present Simple; uncountable singular subjects take '-s' ('falls').",
+    "expUA": "Сезонні погодні явища описуються в Present Simple; для незлічуваного підмета в однині додається '-s' ('falls')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Uçuş Tarifesi ve 'When' Sorusu (Present Simple Wh-)",
+    "tr": "Akşam uçağı buraya ne zaman varır?",
+    "ua": "Коли́ сюди́ прибува́є вечі́рній рейс?",
+    "uaPron": "koLI syuDI prıbuVAye veÇİRniy reys",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "When is the evening flight arriving here?",
+        "pron": "ven iz di İİVning flayt ıRAYving hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit uçuş tarifeleri sorulurken Şimdiki Zaman yerine Geniş Zaman ('When does ... arrive?') kullanılır."
+      },
+      {
+        "en": "When do the evening flight arrive here?",
+        "pron": "ven duu di İİVning flayt ıRAYV hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the evening flight' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "When does the evening flight arrives here?",
+        "pron": "ven daz di İİVning flayt ıRAYVZ hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (arrive)."
+      },
+      {
+        "en": "When the evening flight arrives here?",
+        "pron": "ven di İİVning flayt ıRAYVZ hiır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "When does the evening flight arrive here?",
+        "pron": "ven daz di İİVning flayt ıRAYV hiır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Sabit uçuş ve ulaşım tarifeleri tekil öznelerle 'When + does + özne + yalın fiil?' ('When does the evening flight arrive here?') kalıbıyla sorulur.",
+    "expEN": "Ask about fixed flight schedules with singular subjects using 'When + does + subject + base verb?' ('When does the evening flight arrive here?').",
+    "expUA": "Питання про фіксований розклад рейсів в однині ставиться за схемою 'When + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Never' Sıklık Zarfı (Present Simple)",
+    "tr": "Öğle yemeğinde asla şekerli çay içmez.",
+    "ua": "Вона́ ніко́ли не п'є соло́дкий чай за обі́дом.",
+    "uaPron": "voNA niKOlI ne pye soLODkıy çay za oBİdom",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "She is never drinking sweet tea at lunch.",
+        "pron": "şii iz NEvır DRİNking sviit tii et lanç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' (asla) değişmeyen bir alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman ('never drinks') kullanılır."
+      },
+      {
+        "en": "She doesn't never drink sweet tea at lunch.",
+        "pron": "şii DAzınt NEvır drink sviit tii et lanç",
+        "tag": "Çift Olumsuzluk",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' zaten olumsuz anlam taşır; 'doesn't' ile birlikte çift olumsuzluk yapılmaz."
+      },
+      {
+        "en": "She never drinks sweet tea at lunch.",
+        "pron": "şii NEvır drinks sviit tii et lanç",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "She never drink sweet tea at lunch.",
+        "pron": "şii NEvır drink sviit tii et lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'She' tekil öznesi ile Geniş Zamanda fiile '-s' takısı eklenmelidir (drinks)."
+      },
+      {
+        "en": "She drinks never sweet tea at lunch.",
+        "pron": "şii drinks NEvır sviit tii et lanç",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' sıklık zarfı ana fiilden ('drinks') önce gelmelidir."
+      }
+    ],
+    "expTR": "'Never' (asla) kendi başına olumsuz anlam verir; 'doesn't' kullanılmadan ana fiilin önünde yer alır ve tekil özneyle fiil '-s' alır ('never drinks').",
+    "expEN": "'Never' carries a negative meaning on its own; place it before the main verb without 'doesn't' and add '-s' for singular subjects ('never drinks').",
+    "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення; ставиться перед дієсловом без 'doesn't', а для однини додається '-s' ('never drinks')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Koku ve Duyu Algısı (Stative Verb 'smell')",
+    "tr": "Bu çiçekler harika kokuyor.",
+    "ua": "Ці кві́ти чу́дово па́хнуть.",
+    "uaPron": "tsi KVİtı ÇUdovo PAHnut",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "These flowers are smelling wonderful.",
+        "pron": "diiz FLAUırz aar SMEling VANdırfıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'smell' fiili 'bir koku yaymak / kokmak' anlamında durum fiilidir (Stative Verb); '-ing' almaz ve 'are smelling' denmez."
+      },
+      {
+        "en": "These flowers smells wonderful.",
+        "pron": "diiz FLAUırz smelz VANdırfıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'These flowers' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (smell)."
+      },
+      {
+        "en": "These flowers smell wonderful.",
+        "pron": "diiz FLAUırz smel VANdırfıl",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "These flowers are smell wonderful.",
+        "pron": "diiz FLAUırz aar smel VANdırfıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do these flowers smell wonderful?",
+        "pron": "duu diiz FLAUırz smel VANdırfıl",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Smell' (kokmak) duyu niteliği bildiren bir Stative Verb olduğu için -ing almaz ve çoğul özneyle Present Simple'da 'smell' olarak kullanılır.",
+    "expEN": "'Smell' is a stative verb when describing how something smells, so it never takes -ing and stays in its base form 'smell' with plural subjects.",
+    "expUA": "'Smell' (пахнути) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'smell'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'How often' Sıklık Sorusu ve Kütüphane (Present Simple Wh-)",
+    "tr": "Üniversite öğrencileri vize sınavlarından önce kütüphaneden ne sıklıkla kitap ödünç alır?",
+    "ua": "Як ча́сто студе́нти університе́ту беру́ть кни́ги в бібліоте́ці пе́ред проміжни́ми і́спитами?",
+    "uaPron": "yak ÇASto stuDENtı universıTEtu beRUT KNIhı v biblioTEtsi PEred promijNImı İSpıtamı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "How often do college students borrow books from the library before midterm exams?",
+        "pron": "hau Ofın duu KAlic STYUUdınts BArou buks fram dı LAYbreri biFOOR MİDtörm igZEMZ",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How often are college students borrowing books from the library before midterm exams?",
+        "pron": "hau Ofın aar KAlic STYUUdınts BArouing buks fram dı LAYbreri biFOOR MİDtörm igZEMZ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'How often' (ne sıklıkla) düzenli tekrarlanan alışkanlıkların sıklığını sorduğu için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "How often does college students borrow books from the library before midterm exams?",
+        "pron": "hau Ofın daz KAlic STYUUdınts BArou buks fram dı LAYbreri biFOOR MİDtörm igZEMZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'college students' çoğul özne ('they') olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "How often do college students borrows books from the library before midterm exams?",
+        "pron": "hau Ofın duu KAlic STYUUdınts BArouz buks fram dı LAYbreri biFOOR MİDtörm igZEMZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (borrow)."
+      },
+      {
+        "en": "How often college students borrow books from the library before midterm exams?",
+        "pron": "hau Ofın KAlic STYUUdınts BArou buks fram dı LAYbreri biFOOR MİDtörm igZEMZ",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "'How often' (ne sıklıkla) soru kalıbı düzenli alışkanlıkların sıklığını ölçer; çoğul öznelerle 'How often + do + özne + yalın fiil?' yapısıyla sorulur.",
+    "expEN": "'How often' asks about the frequency of regular habits; with plural subjects, use 'How often + do + subject + base verb?'.",
+    "expUA": "Питальний зворот 'How often' (як часто) запитує про регулярність дій; у множині будується за схемою 'How often + do + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'This semester' Geçici Süreç ve 'Because' Bağlacı (Present Continuous)",
+    "tr": "Kuzey kampüsündeki ana laboratuvar yenilendiği için biyoloji öğrencileri bu dönem yeni binada ders görüyorlar.",
+    "ua": "Студе́нти-біо́логи цьо́го семе́стру навча́ються в ново́му ко́рпусі, оскі́льки головну́ лаборато́рію на півні́чному ка́мпусі оновлю́ють.",
+    "uaPron": "stuDENtı-biOlohı TSYOho seMEStru navÇAyutsya v noVOmu KORpusi, osKİLkı holovNU laboraTOriyu na pivNİÇnomu KAMpusi oNOVlyuyut",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Biology students take classes in the new building this semester because the main lab on the north campus is renovated.",
+        "pron": "bayAlıci STYUUdınts teyk KLEsız in dı nyuu BİLding dis sıMEStır biKOZ dı meyn leb on dı noorθ KEMpıs iz REnıveytıd",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this semester' (bu dönem) geçici bir eğitim düzenini anlattığı için Geniş Zaman yerine Şimdiki Zaman ('are taking') kullanılmalıdır."
+      },
+      {
+        "en": "Biology students taking classes in the new building this semester because the main lab on the north campus is being renovated.",
+        "pron": "bayAlıci STYUUdınts TEYking KLEsız in dı nyuu BİLding dis sıMEStır biKOZ dı meyn leb on dı noorθ KEMpıs iz Bİİing REnıveytıd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz ('are taking')."
+      },
+      {
+        "en": "Biology students is taking classes in the new building this semester because the main lab on the north campus is being renovated.",
+        "pron": "bayAlıci STYUUdınts iz TEYking KLEsız in dı nyuu BİLding dis sıMEStır biKOZ dı meyn leb on dı noorθ KEMpıs iz Bİİing REnıveytıd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Biology students' çoğul özne olduğu için 'is' değil 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Biology students are taking classes in the new building this semester because the main lab on the north campus is being renovated.",
+        "pron": "bayAlıci STYUUdınts aar TEYking KLEsız in dı nyuu BİLding dis sıMEStır biKOZ dı meyn leb on dı noorθ KEMpıs iz Bİİing REnıveytıd",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Biology students are take classes in the new building this semester because the main lab on the north campus is being renovated.",
+        "pron": "bayAlıci STYUUdınts aar teyk KLEsız in dı nyuu BİLding dis sıMEStır biKOZ dı meyn leb on dı noorθ KEMpıs iz Bİİing REnıveytıd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (taking)."
+      }
+    ],
+    "expTR": "'This semester' (bu dönem) gibi belirli ve geçici bir zaman dilimini kapsayan durumlarda Present Continuous ('are taking') kullanılır.",
+    "expEN": "Use the Present Continuous ('are taking') for temporary arrangements spanning a specific period like 'this semester'.",
+    "expUA": "Для тимчасових змін, що тривають певний період, як-от 'this semester' (цього семестру), вживається Present Continuous ('are taking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Evet/Hayır Sorusu ve Günlük Yaşam (Present Simple Yes/No)",
+    "tr": "Erkek kardeşin hafta sonları satranç oynar mı?",
+    "ua": "Чи твій брат гра́є в ша́хи на вихідни́х?",
+    "uaPron": "çı tviy brat HRAye v ŞAhı na vıhidNIH",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Is your brother playing chess on weekends?",
+        "pron": "iz yor BRAdır PLEYing çes on Vİİkendz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on weekends' (hafta sonları) düzenli bir hobiyi sorduğu için Şimdiki Zaman yerine Geniş Zaman sorusu ('Does your brother play') kullanılmalıdır."
+      },
+      {
+        "en": "Does your brother play chess on weekends?",
+        "pron": "daz yor BRAdır pley çes on Vİİkendz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your brother play chess on weekends?",
+        "pron": "duu yor BRAdır pley çes on Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your brother plays chess on weekends?",
+        "pron": "daz yor BRAdır pleyz çes on Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (play)."
+      },
+      {
+        "en": "Your brother plays chess on weekends?",
+        "pron": "yor BRAdır pleyz çes on Vİİkendz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "'On weekends' (hafta sonları) düzenli alışkanlıkları bildirir; tekil öznelerle soru 'Does + Özne + yalın fiil?' ('Does your brother play...?') ile sorulur.",
+    "expEN": "'On weekends' refers to regular habits; form questions with singular subjects using 'Does + Subject + base verb?' ('Does your brother play...?').",
+    "expUA": "Вираз 'on weekends' (на вихідних) вказує на регулярну звичку; питання в однині утворюється за схемою 'Does + Підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Olumsuz İnanç/Görüş (Stative Verb 'agree' Negative)",
+    "tr": "Takım kaptanımız bu yeni antrenman programına katılmıyor.",
+    "ua": "Наш капіта́н кома́нди не погоджується з цим нови́м гра́фіком тренува́нь.",
+    "uaPron": "naş kapiTAN koMANdı ne poHODjuyetsya z tsım noVIM HRAFikom trenuVAN",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Our team captain is not agreeing with this new training schedule.",
+        "pron": "aur tiim KEPtın iz nat ıGRİİing vid dis nyuu TREYning SKEcuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'agree' (aynı fikirde olmak / katılmak) bir durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'is not agreeing' denmez."
+      },
+      {
+        "en": "Our team captain do not agree with this new training schedule.",
+        "pron": "aur tiim KEPtın duu nat ıGRİİ vid dis nyuu TREYning SKEcuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our team captain' tekil özne ('he/she') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "Our team captain does not agrees with this new training schedule.",
+        "pron": "aur tiim KEPtın daz nat ıGRİİZ vid dis nyuu TREYning SKEcuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (agree)."
+      },
+      {
+        "en": "Our team captain not agrees with this new training schedule.",
+        "pron": "aur tiim KEPtın nat ıGRİİZ vid dis nyuu TREYning SKEcuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "Our team captain does not agree with this new training schedule.",
+        "pron": "aur tiim KEPtın daz nat ıGRİİ vid dis nyuu TREYning SKEcuul",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Agree' (katılmak / aynı fikirde olmak) bir durum fiilidir ve -ing almaz; tekil öznelerle olumsuz hali 'does not agree' şeklindedir.",
+    "expEN": "'Agree' is a stative verb and never takes -ing; form negatives for singular subjects using 'does not agree'.",
+    "expUA": "'Agree' (погоджуватися) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not agree'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tonight')",
+    "tr": "Bu akşam şehir merkezindeki yeni restoranda akşam yemeği yiyoruz.",
+    "ua": "Сього́дні вве́чері ми вече́ряємо в ново́му рестора́ні в це́нтрі мі́ста.",
+    "uaPron": "syoHODni VVEçeri mı veÇERyayemo v noVOmu restoRAni v TSENtri MİSta",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We are having dinner at the new downtown restaurant tonight.",
+        "pron": "vii aar HEving Dİnır et dı nyuu daunTAUN REStırant tıNAYT",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We have dinner at the new downtown restaurant tonight.",
+        "pron": "vii hev Dİnır et dı nyuu daunTAUN REStırant tıNAYT",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tonight' (bu akşam) için yapılmış kesinleşmiş kişisel planlarda Geniş Zaman yerine Şimdiki Zaman ('are having') kullanılır."
+      },
+      {
+        "en": "We having dinner at the new downtown restaurant tonight.",
+        "pron": "vii HEving Dİnır et dı nyuu daunTAUN REStırant tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "We is having dinner at the new downtown restaurant tonight.",
+        "pron": "vii iz HEving Dİnır et dı nyuu daunTAUN REStırant tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesiyle 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are we having dinner at the new downtown restaurant tonight?",
+        "pron": "aar vii HEving Dİnır et dı nyuu daunTAUN REStırant tıNAYT",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, akşam planını bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Have dinner' (akşam yemeği yemek) sahiplik değil eylem bildirdiği için -ing alabilir; 'tonight' (bu akşam) gibi kesin planlarda Present Continuous ('are having') kullanılır.",
+    "expEN": "'Have dinner' expresses an action rather than possession, so it takes -ing; use the Present Continuous ('are having') for fixed plans like 'tonight'.",
+    "expUA": "Вираз 'have dinner' (вечеряти) позначає дію, а не володіння, тому вживається з -ing; для планів на вечір ('tonight') використовується Present Continuous ('are having')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Çift Anlamlı Fiil Ayrımı (Stative vs. Dynamic 'feel')",
+    "tr": "Bu yün kazak oldukça yumuşak bir dokuya sahip, ama yolcu soğuk kabinde kendini biraz üşümüş hissediyor.",
+    "ua": "Цей вовняни́й све́тр ду́же м'яки́й на до́тик, але́ пасажи́р почува́ється тро́хи зме́рзлим у холо́дному сало́ні.",
+    "uaPron": "tsey vovnyaNIY SVEtr DUje myaKIY na DOtık, aLE pasaJIR poçuVAyetsya TROhı ZMERzlım u hoLODnomu saLOni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "This wool sweater is feeling quite soft, and the passenger feels a bit cold in the chilly cabin.",
+        "pron": "dis vuul SVEtır iz Fİİling kvayt soft, end dı PEsıncır fiilz ı bit kould in dı Çİli KEbın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bir nesnenin dokusunu tarif ederken 'feel' durum fiilidir ('feels', -ing almaz); bir kişinin o anki fiziksel hissini anlatırken ise 'is feeling' kullanılabilir."
+      },
+      {
+        "en": "This wool sweater feel quite soft, but the passenger is feeling a bit cold in the chilly cabin.",
+        "pron": "dis vuul SVEtır fiil kvayt soft, bat dı PEsıncır iz Fİİling ı bit kould in dı Çİli KEbın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'This wool sweater' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (feels)."
+      },
+      {
+        "en": "This wool sweater feels quite soft, but the passenger is feeling a bit cold in the chilly cabin.",
+        "pron": "dis vuul SVEtır fiilz kvayt soft, bat dı PEsıncır iz Fİİling ı bit kould in dı Çİli KEbın",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This wool sweater is feels quite soft, but the passenger is feel a bit cold in the chilly cabin.",
+        "pron": "dis vuul SVEtır iz fiilz kvayt soft, bat dı PEsıncır iz fiil ı bit kould in dı Çİli KEbın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "İlk kısımda 'is' yardımcı fiili getirilmez ('feels'), ikinci kısımda ise 'is' sonrasında '-ing' eklenmelidir ('is feeling')."
+      },
+      {
+        "en": "This wool sweater feels quite soft, but the passenger feeling a bit cold in the chilly cabin.",
+        "pron": "dis vuul SVEtır fiilz kvayt soft, bat dı PEsıncır Fİİling ı bit kould in dı Çİli KEbın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "İkinci cümlede Şimdiki Zaman kurulurken 'is' yardımcı fiili eksik bırakılamaz ('is feeling')."
+      }
+    ],
+    "expTR": "'Feel' fiili bir nesnenin dokusunu anlatırken Stative Verb olarak -ing almaz ('feels'), bir kişinin o anki bedensel/duygusal hissini anlatırken ise Present Continuous ('is feeling') ile kullanılabilir.",
+    "expEN": "'Feel' is stative and takes no -ing when describing a texture ('feels'), while it can take the Present Continuous ('is feeling') for a person's current physical sensation.",
+    "expUA": "Дієслово 'feel' для опису текстури предмета є дієсловом стану без -ing ('feels'), а для опису самопочуття людини вживається в Present Continuous ('is feeling')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Yardımlaşma ve 'Often' Sıklık Zarfı (Present Simple)",
+    "tr": "Deneyimli gönüllüler şehir merkezindeki toplum merkezinde yeni gelenlere sık sık yol gösterir.",
+    "ua": "Досві́дчені волонте́ри ча́сто допомага́ють но́воприбулим зорієнтува́тися в місько́му грома́дському це́нтрі.",
+    "uaPron": "dosVİDçeni volonTErı ÇASto dopomaHAyut noVOprıbulım zoriyentuVAtısya v misKOmu hroMADskomu TSENtri",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Experienced volunteers are often guiding newcomers at the downtown community center.",
+        "pron": "iksPİİRiyınst valınTİİRZ aar Ofın GAYding NYUUkamırz et dı daunTAUN kıMYUUnıti SENtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'often' (sık sık) düzenli tekrarlanan bir alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman (Present Simple) kullanılmalıdır."
+      },
+      {
+        "en": "Experienced volunteers often guides newcomers at the downtown community center.",
+        "pron": "iksPİİRiyınst valınTİİRZ Ofın gaydz NYUUkamırz et dı daunTAUN kıMYUUnıti SENtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Experienced volunteers' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez."
+      },
+      {
+        "en": "Experienced volunteers guide often newcomers at the downtown community center.",
+        "pron": "iksPİİRiyınst valınTİİRZ gayd Ofın NYUUkamırz et dı daunTAUN kıMYUUnıti SENtır",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'often' sıklık zarfı ana fiilden ('guide') hemen önce yer almalıdır."
+      },
+      {
+        "en": "Experienced volunteers are often guide newcomers at the downtown community center.",
+        "pron": "iksPİİRiyınst valınTİİRZ aar Ofın gayd NYUUkamırz et dı daunTAUN kıMYUUnıti SENtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Experienced volunteers often guide newcomers at the downtown community center.",
+        "pron": "iksPİİRiyınst valınTİİRZ Ofın gayd NYUUkamırz et dı daunTAUN kıMYUUnıti SENtır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Often' (sık sık) sıklık zarfı düzenli tekrarlanan eylemleri bildirir ve Geniş Zamanda ana fiilin ('guide') hemen önünde yer alır.",
+    "expEN": "The frequency adverb 'often' describes repeated actions and is placed directly before the main verb ('guide') in the Present Simple.",
+    "expUA": "Прислівник частотності 'often' (часто) описує регулярні дії і ставиться безпосередньо перед основним дієсловом ('guide') у Present Simple."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Where' Soru Kalıbı ve Seyahat (Present Continuous Wh-)",
+    "tr": "Turistler şu anda rehberleriyle birlikte hangi tarihi meydanda buluşuyorlar?",
+    "ua": "На які́й істори́чній пло́щі тури́сти пря́мо за́раз зустріча́ються зі свої́м гі́дом?",
+    "uaPron": "na yaKİY ıstoRIÇniy PLOşçi tuRIStı PRYAmo ZAraz zustriÇAyutsya zi svoYİM Hİdom",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "In which historic square do the tourists meet with their guide at the moment?",
+        "pron": "in viç hisTOrik skveır duu dı TUUrists miit vid deır gayd et dı MOUmınt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'at the moment' (şu anda) konuşma anında süren eylemi sorduğu için Geniş Zaman ('do') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "In which historic square are the tourists meeting with their guide at the moment?",
+        "pron": "in viç hisTOrik skveır aar dı TUUrists Mİİting vid deır gayd et dı MOUmınt",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "In which historic square the tourists are meeting with their guide at the moment?",
+        "pron": "in viç hisTOrik skveır dı TUUrists aar Mİİting vid deır gayd et dı MOUmınt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili özneden ('the tourists') önce gelmelidir."
+      },
+      {
+        "en": "In which historic square is the tourists meeting with their guide at the moment?",
+        "pron": "in viç hisTOrik skveır iz dı TUUrists Mİİting vid deır gayd et dı MOUmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the tourists' çoğul özne olduğu için 'is' değil 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "In which historic square are the tourists meet with their guide at the moment?",
+        "pron": "in viç hisTOrik skveır aar dı TUUrists miit vid deır gayd et dı MOUmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (meeting)."
+      }
+    ],
+    "expTR": "'At the moment' (şu anda) zaman zarfıyla çoğul özneler için Şimdiki Zaman sorusu 'In which + isim + are + çoğul özne + V-ing?' dizilimiyle kurulur.",
+    "expEN": "With 'at the moment' and plural subjects, form Present Continuous questions using 'In which + noun + are + plural subject + V-ing?'.",
+    "expUA": "Зі словами 'at the moment' для множини питання в Present Continuous утворюється за схемою 'In which + іменник + are + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'When' Bağlacı ve Sağlık/Spor Alışkanlığı (Present Simple)",
+    "tr": "Koşucular antrenmandan önce soğuk havada yeterince ısınmadıklarında kas ağrısı yaşarlar.",
+    "ua": "Коли́ бігуни́ недоста́тньо розмина́ються в холо́дну пого́ду пе́ред тренува́нням, вони́ відчува́ють бі́ль у м'я́зах.",
+    "uaPron": "koLI bihuNI nedosTATnyo rozmıNAyutsya v hoLODnu poHOdu PEred trenuVANnyam, voNI vidçuVAyut bil u MYAzah",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "When runners are not warming up properly in cold weather before training, they are experiencing muscle soreness.",
+        "pron": "ven RAnırz aar nat VOORming ap PRApırli in kould VEdır biFOOR TREYning, dey aar iksPİİRiyınsing MAsıl SOORnıs",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Her zaman geçerli olan bilimsel/sportif bir sebep-sonuç kuralı anlatıldığı için Şimdiki Zaman yerine Geniş Zaman kullanılmalıdır."
+      },
+      {
+        "en": "When runners does not warm up properly in cold weather before training, they experiences muscle soreness.",
+        "pron": "ven RAnırz daz nat voorm ap PRApırli in kould VEdır biFOOR TREYning, dey iksPİİRiyınsız MAsıl SOORnıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'runners' ve 'they' çoğul özneler olduğu için olumsuz yapıda 'do not' kullanılır ve 'experience' fiiline '-s' eklenmez."
+      },
+      {
+        "en": "When runners not warm up properly in cold weather before training, they experience muscle soreness.",
+        "pron": "ven RAnırz nat voorm ap PRApırli in kould VEdır biFOOR TREYning, dey iksPİİRiyıns MAsıl SOORnıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz yan cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "When runners do not warm up properly in cold weather before training, they experience muscle soreness.",
+        "pron": "ven RAnırz duu nat voorm ap PRApırli in kould VEdır biFOOR TREYning, dey iksPİİRiyıns MAsıl SOORnıs",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When runners do not warming up properly in cold weather before training, they experience muscle soreness.",
+        "pron": "ven RAnırz duu nat VOORming ap PRApırli in kould VEdır biFOOR TREYning, dey iksPİİRiyıns MAsıl SOORnıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil '-ing' almaz, yalın kalır ('warm up')."
+      }
+    ],
+    "expTR": "Genel doğrular ve değişmeyen sebep-sonuç ilişkileri 'When' bağlacıyla birleştirildiğinde hem yan cümle hem ana cümle Present Simple ('do not warm up ... experience') ile kurulur.",
+    "expEN": "When general truths and cause-and-effect rules are connected with 'when', use the Present Simple in both clauses ('do not warm up ... experience').",
+    "expUA": "Коли загальні факти та причинно-наслідкові зв'язки поєднуються сполучником 'when', в обох частинах вживається Present Simple ('do not warm up ... experience')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Hafta Sonu Hobisi (Present Simple)",
+    "tr": "Komşularımız her hafta sonu bahçede sebze yetiştirir.",
+    "ua": "На́ші сусі́ди щовихідни́х виро́щують о́вочі в саду́.",
+    "uaPron": "NAşi suSİdı şçovıhidNIH vıROşçuyut Ovoçi v saDU",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Our neighbors grow vegetables in the garden every weekend.",
+        "pron": "aur NEYbırz grou VECtıbılz in dı GAARdın EVri VİİKend",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our neighbors are growing vegetables in the garden every weekend.",
+        "pron": "aur NEYbırz aar GROUing VECtıbılz in dı GAARdın EVri VİİKend",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'every weekend' düzenli tekrarlanan bir alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "Our neighbors grows vegetables in the garden every weekend.",
+        "pron": "aur NEYbırz grouz VECtıbılz in dı GAARdın EVri VİİKend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our neighbors' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (grow)."
+      },
+      {
+        "en": "Our neighbors are grow vegetables in the garden every weekend.",
+        "pron": "aur NEYbırz aar grou VECtıbılz in dı GAARdın EVri VİİKend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do our neighbors grow vegetables in the garden every weekend?",
+        "pron": "duu aur NEYbırz grou VECtıbılz in dı GAARdın EVri VİİKend",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "Düzenli tekrarlanan hafta sonu uğraşları çoğul öznelerle yalın fiil ('grow') kullanılarak Present Simple ile anlatılır.",
+    "expEN": "Regular weekend routines with plural subjects use the base verb ('grow') in the Present Simple.",
+    "expUA": "Регулярні справи на вихідних з підметом у множині передаються початковою формою дієслова ('grow') у Present Simple."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Sabah Rutini (Present Simple)",
+    "tr": "Amcam hafta içi her sabah yerel gazeteyi okur.",
+    "ua": "Мій дя́дько щора́нку в бу́дні чита́є місце́ву газе́ту.",
+    "uaPron": "miy DYADko şçoRANku v BUDni çıTAye misTSEvu haZEtu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My uncle is reading the local newspaper every weekday morning.",
+        "pron": "may ANkıl iz Rİİding dı LOUkıl NYUUZpeypır EVri VİİKdey MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'every weekday morning' düzenli bir sabah rutinini bildirdiği için Şimdiki Zaman yerine Geniş Zaman ('reads') kullanılır."
+      },
+      {
+        "en": "My uncle read the local newspaper every weekday morning.",
+        "pron": "may ANkıl riid dı LOUkıl NYUUZpeypır EVri VİİKdey MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My uncle' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (reads)."
+      },
+      {
+        "en": "My uncle reads the local newspaper every weekday morning.",
+        "pron": "may ANkıl riidz dı LOUkıl NYUUZpeypır EVri VİİKdey MOORning",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My uncle is reads the local newspaper every weekday morning.",
+        "pron": "may ANkıl iz riidz dı LOUkıl NYUUZpeypır EVri VİİKdey MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my uncle read the local newspaper every weekday morning?",
+        "pron": "daz may ANkıl riid dı LOUkıl NYUUZpeypır EVri VİİKdey MOORning",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "Düzenli sabah alışkanlıkları Present Simple ile anlatılır; tekil öznelerde fiile '-s' eklenir ('reads').",
+    "expEN": "Regular morning habits use the Present Simple; add '-s' to the verb for singular subjects ('reads').",
+    "expUA": "Регулярні ранкові звички описуються в Present Simple; для однини до дієслова додається закінчення '-s' ('reads')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Pazar Sorusu (Present Simple Yes/No)",
+    "tr": "Çiftçiler kasaba pazarında taze bal satar mı?",
+    "ua": "Чи фе́рмери продаю́ть сві́жий мед на місько́му ри́нку?",
+    "uaPron": "çı FERmerı prodaYUT SVİjıy med na misKOmu RINku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Are farmers selling fresh honey at the town market?",
+        "pron": "aar FAARmırz SEling freş HAni et dı taun MAARkıt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel satış düzeni sorulduğu için Şimdiki Zaman yerine Geniş Zaman ('Do farmers sell') kullanılır."
+      },
+      {
+        "en": "Does farmers sell fresh honey at the town market?",
+        "pron": "daz FAARmırz sel freş HAni et dı taun MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'farmers' çoğul özne ('they') olduğu için soru başında 'Does' yerine 'Do' kullanılır."
+      },
+      {
+        "en": "Do farmers sells fresh honey at the town market?",
+        "pron": "duu FAARmırz selz freş HAni et dı taun MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' almaz (sell)."
+      },
+      {
+        "en": "Farmers sell fresh honey at the town market?",
+        "pron": "FAARmırz sel freş HAni et dı taun MAARkıt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Do farmers sell fresh honey at the town market?",
+        "pron": "duu FAARmırz sel freş HAni et dı taun MAARkıt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle genel sorular 'Do + Özne + yalın fiil?' ('Do farmers sell...?') kalıbıyla kurulur.",
+    "expEN": "General questions with plural subjects use 'Do + Subject + base verb?' ('Do farmers sell...?').",
+    "expUA": "Загальні питання у множині утворюються за схемою 'Do + Підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz İçecek Tercihi (Present Simple Negative)",
+    "tr": "Teyzem akşamları koyu kahve içmez.",
+    "ua": "Моя́ ті́тка не п'є міцну́ ка́ву вечора́ми.",
+    "uaPron": "moYA TİTka ne pye mitsNU KAvu veçoRAmı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My aunt is not drinking strong coffee in the evenings.",
+        "pron": "may ent iz nat DRİNGking strong KOfi in di İİVningz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel yeme-içme alışkanlıkları Şimdiki Zaman yerine Geniş Zaman ('does not drink') ile anlatılır."
+      },
+      {
+        "en": "My aunt does not drink strong coffee in the evenings.",
+        "pron": "may ent daz nat dringk strong KOfi in di İİVningz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My aunt do not drink strong coffee in the evenings.",
+        "pron": "may ent duu nat dringk strong KOfi in di İİVningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My aunt' tekil özne ('she') olduğu için 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My aunt does not drinks strong coffee in the evenings.",
+        "pron": "may ent daz nat dringks strong KOfi in di İİVningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' almaz (drink)."
+      },
+      {
+        "en": "My aunt not drinks strong coffee in the evenings.",
+        "pron": "may ent nat dringks strong KOfi in di İİVningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle genel olumsuz alışkanlıklar 'does not + yalın fiil' ('does not drink') yapısıyla kurulur.",
+    "expEN": "General negative habits with singular subjects use 'does not + base verb' ('does not drink').",
+    "expUA": "Загальні заперечні звички для однини утворюються за допомогою 'does not + початкове дієслово' ('does not drink')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Müzisyenler konserden önce nerede prova yapar?",
+    "ua": "Де музика́нти репети́рують пе́ред конце́ртом?",
+    "uaPron": "de muzıKANtı repeTIruyut PEred konTSERtom",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where are musicians practicing before a concert?",
+        "pron": "veer aar myuuZİşınz PREKtısing biFOOR ı KANsırt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel çalışma düzeni sorulurken Şimdiki Zaman yerine Geniş Zaman ('Where do musicians practice') kullanılır."
+      },
+      {
+        "en": "Where does musicians practice before a concert?",
+        "pron": "veer daz myuuZİşınz PREKtıs biFOOR ı KANsırt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'musicians' çoğul özne ('they') olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where musicians practice before a concert?",
+        "pron": "veer myuuZİşınz PREKtıs biFOOR ı KANsırt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Where do musicians practice before a concert?",
+        "pron": "veer duu myuuZİşınz PREKtıs biFOOR ı KANsırt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do musicians practices before a concert?",
+        "pron": "veer duu myuuZİşınz PREKtısız biFOOR ı KANsırt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do' yardımcı fiili varken ana fiil yalın kalır, '-s' almaz (practice)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle Geniş Zaman yer sorusu 'Where + do + özne + yalın fiil?' ('Where do musicians practice?') kalıbıyla sorulur.",
+    "expEN": "Form Present Simple location questions with plural subjects using 'Where + do + subject + base verb?' ('Where do musicians practice?').",
+    "expUA": "Питання про місце дії у Present Simple для множини будується за схемою 'Where + do + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Haftalık Doğa Etkinliği (Present Simple)",
+    "tr": "Büyükbabam cuma günleri göl kenarında balık tutar.",
+    "ua": "Мій діду́сь ло́вить ри́бу бі́ля о́зера по п'я́тницях.",
+    "uaPron": "miy diDUS LOvıt RIbu Bİlya Ozera po PYATnıtsyah",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My grandfather is fishing by the lake on Fridays.",
+        "pron": "may GRENDfaadır iz FİŞing bay dı leyk on FRAYdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Fridays' (cuma günleri) düzenli tekrarlanan bir rutini bildirdiği için Geniş Zaman ('fishes') kullanılır."
+      },
+      {
+        "en": "My grandfather fish by the lake on Fridays.",
+        "pron": "may GRENDfaadır fiş bay dı leyk on FRAYdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My grandfather' tekil özne ('he') olduğu için Geniş Zamanda '-sh' ile biten fiile '-es' takısı eklenmelidir (fishes)."
+      },
+      {
+        "en": "My grandfather fishes by the lake on Fridays.",
+        "pron": "may GRENDfaadır Fİşız bay dı leyk on FRAYdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My grandfather is fishes by the lake on Fridays.",
+        "pron": "may GRENDfaadır iz Fİşız bay dı leyk on FRAYdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my grandfather fish by the lake on Fridays?",
+        "pron": "daz may GRENDfaadır fiş bay dı leyk on FRAYdeyz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'On Fridays' (cuma günleri) düzenli alışkanlıkları bildirir; tekil öznelerde '-sh' ile biten fiile '-es' eklenir ('fishes').",
+    "expEN": "'On Fridays' indicates a regular weekly habit; add '-es' to verbs ending in '-sh' for singular subjects ('fishes').",
+    "expUA": "Вираз 'on Fridays' (по п'ятницях) вказує на регулярну звичку; для однини до дієслова на '-sh' додається '-es' ('fishes')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Günlük Teslimat Sorusu (Present Simple Yes/No)",
+    "tr": "Postacı mektupları öğleden önce mi teslim eder?",
+    "ua": "Чи листоно́ша доставля́є листи́ до обі́ду?",
+    "uaPron": "çı lıstoNOşa dostavLYAye lısTI do oBİdu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does the mailman deliver letters before noon?",
+        "pron": "daz dı MEYLmen diLİvır LEtırz biFOOR nuun",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the mailman delivering letters before noon?",
+        "pron": "iz dı MEYLmen diLİvıring LEtırz biFOOR nuun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Günlük çalışma düzeni sorulurken Şimdiki Zaman yerine Geniş Zaman ('Does the mailman deliver') kullanılır."
+      },
+      {
+        "en": "Do the mailman deliver letters before noon?",
+        "pron": "duu dı MEYLmen diLİvır LEtırz biFOOR nuun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the mailman' tekil özne ('he') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does the mailman delivers letters before noon?",
+        "pron": "daz dı MEYLmen diLİvırz LEtırz biFOOR nuun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (deliver)."
+      },
+      {
+        "en": "The mailman delivers letters before noon?",
+        "pron": "dı MEYLmen diLİvırz LEtırz biFOOR nuun",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('the mailman') günlük çalışma düzeni 'Does + özne + yalın fiil?' ('Does the mailman deliver...?') yapısıyla sorulur.",
+    "expEN": "Ask about daily work routines with singular subjects using 'Does + subject + base verb?' ('Does the mailman deliver...?').",
+    "expUA": "Питання про щоденну роботу для однини утворюється за схемою 'Does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Sıklık Zarfı 'Often' (Present Simple)",
+    "tr": "Çocuklar öğleden sonraları sık sık bahçede oynar.",
+    "ua": "Ді́ти ча́сто гра́ються у дворі́ пі́сля обі́ду.",
+    "uaPron": "Dİtı ÇASto HRAyutsya u dvoRİ PİSlya oBİdu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Children are often playing in the yard in the afternoons.",
+        "pron": "ÇİLdrın aar Ofın PLEYing in dı yaard in di efTıRNUUNZ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'often' (sık sık) düzenli tekrarlanan bir alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "Children often plays in the yard in the afternoons.",
+        "pron": "ÇİLdrın Ofın pleyz in dı yaard in di efTıRNUUNZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Children' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (play)."
+      },
+      {
+        "en": "Children play often in the yard in the afternoons.",
+        "pron": "ÇİLdrın pley Ofın in dı yaard in di efTıRNUUNZ",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'often' sıklık zarfı ana fiilden ('play') önce gelmelidir."
+      },
+      {
+        "en": "Children are often play in the yard in the afternoons.",
+        "pron": "ÇİLdrın aar Ofın pley in dı yaard in di efTıRNUUNZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' getirilmez."
+      },
+      {
+        "en": "Children often play in the yard in the afternoons.",
+        "pron": "ÇİLdrın Ofın pley in dı yaard in di efTıRNUUNZ",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Often' (sık sık) sıklık zarfı Geniş Zamanda ana fiilden ('play') önce gelir; çoğul öznelerde fiil yalın kalır.",
+    "expEN": "Place 'often' before the main verb ('play') in the Present Simple; keep the base verb for plural subjects.",
+    "expUA": "Прислівник 'often' ставиться перед основним дієсловом ('play') у Present Simple; для множини дієслово залишається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Ev Alışkanlığı (Present Simple Negative)",
+    "tr": "Erkek kardeşim geceleri televizyon izlemez.",
+    "ua": "Мій брат не ди́виться телеві́зор уночі́.",
+    "uaPron": "miy brat ne DIVıtsya teleVİzor unoÇİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My brother is not watching TV at night.",
+        "pron": "may BRAdır iz nat VAçing tii-vii et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel akşam alışkanlıkları Şimdiki Zaman yerine Geniş Zaman ('does not watch') ile ifade edilir."
+      },
+      {
+        "en": "My brother does not watch TV at night.",
+        "pron": "may BRAdır daz nat vaç tii-vii et nayt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother do not watch TV at night.",
+        "pron": "may BRAdır duu nat vaç tii-vii et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My brother does not watches TV at night.",
+        "pron": "may BRAdır daz nat VAçız tii-vii et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-es' almaz (watch)."
+      },
+      {
+        "en": "My brother not watches TV at night.",
+        "pron": "may BRAdır nat VAçız tii-vii et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('My brother') genel olumsuz alışkanlıklar 'does not + yalın fiil' ('does not watch') ile anlatılır.",
+    "expEN": "General negative habits with singular subjects ('My brother') use 'does not + base verb' ('does not watch').",
+    "expUA": "Загальні заперечні звички для однини ('My brother') передаються через 'does not + початкове дієслово' ('does not watch')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Saat Sorusu (Present Simple Wh-)",
+    "tr": "Kütüphane cumartesi günleri saat kaçta kapanır?",
+    "ua": "О ко́трій годи́ні зачиня́ється бібліоте́ка по субо́тах?",
+    "uaPron": "o KOTriy hoDİni zaçıNYAyetsya biblioTEka po suBOtah",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What time is the library closing on Saturdays?",
+        "pron": "vat taym iz dı LAYbreri KLOUzing on SEtırdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli kapanış saatleri sorulurken Şimdiki Zaman yerine Geniş Zaman ('What time does ... close?') kullanılır."
+      },
+      {
+        "en": "What time do the library close on Saturdays?",
+        "pron": "vat taym duu dı LAYbreri klouz on SEtırdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the library' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What time the library closes on Saturdays?",
+        "pron": "vat taym dı LAYbreri KLOUzız on SEtırdeyz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "What time does the library close on Saturdays?",
+        "pron": "vat taym daz dı LAYbreri klouz on SEtırdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What time does the library closes on Saturdays?",
+        "pron": "vat taym daz dı LAYbreri KLOUzız on SEtırdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' almaz (close)."
+      }
+    ],
+    "expTR": "Sabit kapanış saatleri tekil öznelerle 'What time + does + özne + yalın fiil?' ('What time does the library close...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular closing hours with singular subjects using 'What time + does + subject + base verb?'.",
+    "expUA": "Питання про регулярний час закриття для однини ставиться за схемою 'What time + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ev İşi ve Günlük Rutin (Present Simple)",
+    "tr": "Annem her gün çiçekleri sular.",
+    "ua": "Моя́ ма́ма щодня́ полива́є кві́ти.",
+    "uaPron": "moYA MAma şçoDNYA polıVAye KVİtı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My mother is watering the flowers every day.",
+        "pron": "may MAdır iz VOtıring dı FLAUırz EVri dey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'every day' (her gün) düzenli bir günlük rutini bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "My mother waters the flowers every day.",
+        "pron": "may MAdır VOtırz dı FLAUırz EVri dey",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My mother water the flowers every day.",
+        "pron": "may MAdır VOtır dı FLAUırz EVri dey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My mother' tekil özne ('she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (waters)."
+      },
+      {
+        "en": "My mother is waters the flowers every day.",
+        "pron": "may MAdır iz VOtırz dı FLAUırz EVri dey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my mother water the flowers every day?",
+        "pron": "daz may MAdır VOtır dı FLAUırz EVri dey",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, düzenli bir eylemi bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "'Every day' (her gün) düzenli tekrarlanan alışkanlıkları bildirir; tekil öznelerle Present Simple'da fiile '-s' eklenir ('waters').",
+    "expEN": "'Every day' indicates a regular habit; add '-s' to the verb for singular subjects in the Present Simple ('waters').",
+    "expUA": "Вираз 'every day' (щодня) вказує на регулярну звичку; для однини до дієслова додається '-s' ('waters')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Sabah Rutini Sorusu (Present Simple Yes/No)",
+    "tr": "Her sabah kahvaltı yapar mısın?",
+    "ua": "Ти щора́нку сні́даєш?",
+    "uaPron": "tı şçoRANku SNİdayeş",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are you eating breakfast every morning?",
+        "pron": "aar yuu İİting BREKfıst EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'every morning' (her sabah) düzenli bir günlük alışkanlığı sorduğu için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "Does you eat breakfast every morning?",
+        "pron": "daz yuu iit BREKfıst EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "You eat breakfast every morning?",
+        "pron": "yuu iit BREKfıst EVri MOORning",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Do you eat breakfast every morning?",
+        "pron": "duu yuu iit BREKfıst EVri MOORning",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do you eats breakfast every morning?",
+        "pron": "duu yuu iits BREKfıst EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (eat)."
+      }
+    ],
+    "expTR": "Düzenli sabah alışkanlıkları 'you' öznesiyle 'Do + you + yalın fiil?' ('Do you eat...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular morning habits with 'you' using 'Do + you + base verb?' ('Do you eat...?').",
+    "expUA": "Питання про регулярний сніданок із 'you' утворюється за схемою 'Do + you + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Günlük İş Rutini (Present Simple)",
+    "tr": "Fırıncı her sabah taze ekmek pişirir.",
+    "ua": "Пе́кар щора́нку пече́ сві́жий хліб.",
+    "uaPron": "PEkar şçoRANku peÇE SVİjıy hlib",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The baker bakes fresh bread every morning.",
+        "pron": "dı BEYkır beyks freş bred EVri MOORning",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The baker is baking fresh bread every morning.",
+        "pron": "dı BEYkır iz BEYking freş bred EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'every morning' (her sabah) düzenli bir meslek rutinini bildirdiği için Şimdiki Zaman yerine Geniş Zaman ('bakes') kullanılır."
+      },
+      {
+        "en": "The baker bake fresh bread every morning.",
+        "pron": "dı BEYkır beyk freş bred EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The baker' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (bakes)."
+      },
+      {
+        "en": "The baker is bakes fresh bread every morning.",
+        "pron": "dı BEYkır iz beyks freş bred EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the baker bake fresh bread every morning?",
+        "pron": "daz dı BEYkır beyk freş bred EVri MOORning",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, günlük bir işi anlatan olumlu bir cümledir."
+      }
+    ],
+    "expTR": "Düzenli meslek ve sabah rutinleri Present Simple ile anlatılır; tekil öznelerde fiile '-s' eklenir ('bakes').",
+    "expEN": "Regular work and morning routines use the Present Simple; add '-s' for singular subjects ('bakes').",
+    "expUA": "Регулярні ранкові обов'язки описуються в Present Simple; для однини додається закінчення '-s' ('bakes')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Hayvan Davranışı (Present Simple Negative)",
+    "tr": "Kediler yağmurda dışarı çıkmaz.",
+    "ua": "Коти́ не вихо́дять на ву́лицю в дощ.",
+    "uaPron": "koTI ne vıHOdyat na VUlitsyu v doşç",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Cats are not going outside in the rain.",
+        "pron": "kets aar nat GOUing autSAYD in dı reyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel alışkanlık ve davranışlar Şimdiki Zaman yerine Geniş Zaman ('do not go') ile anlatılır."
+      },
+      {
+        "en": "Cats does not go outside in the rain.",
+        "pron": "kets daz nat gou autSAYD in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Cats' çoğul özne ('they') olduğu için olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "Cats do not goes outside in the rain.",
+        "pron": "kets duu nat gouz autSAYD in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-es' takısı almaz (go)."
+      },
+      {
+        "en": "Cats not go outside in the rain.",
+        "pron": "kets nat gou autSAYD in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "Cats do not go outside in the rain.",
+        "pron": "kets duu nat gou autSAYD in dı reyn",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('Cats') genel olumsuz davranışlar 'do not + yalın fiil' ('do not go') yapısıyla ifade edilir.",
+    "expEN": "General negative habits with plural subjects ('Cats') use 'do not + base verb' ('do not go').",
+    "expUA": "Загальні заперечні звички для множини ('Cats') виражаються через 'do not + початкове дієслово' ('do not go')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Kişisel Bakım ve 'Always' (Present Simple)",
+    "tr": "Kız kardeşim yatmadan önce her zaman dişlerini fırçalar.",
+    "ua": "Моя́ сестра́ завжди́ чи́стить зу́би пе́ред сном.",
+    "uaPron": "moYA sesTRA zavjDI ÇIStıt ZUbı PEred snom",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My sister is always brushing her teeth before bed.",
+        "pron": "may SİStır iz OOLveyz BRAşing hör tiiθ biFOOR bed",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Her gün tekrarlanan düzenli bir alışkanlığı anlatırken Şimdiki Zaman yerine Geniş Zaman ('always brushes') kullanılır."
+      },
+      {
+        "en": "My sister always brush her teeth before bed.",
+        "pron": "may SİStır OOLveyz braş hör tiiθ biFOOR bed",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için Geniş Zamanda '-sh' ile biten fiile '-es' takısı eklenmelidir (brushes)."
+      },
+      {
+        "en": "My sister always brushes her teeth before bed.",
+        "pron": "may SİStır OOLveyz BRAşız hör tiiθ biFOOR bed",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister brushes always her teeth before bed.",
+        "pron": "may SİStır BRAşız OOLveyz hör tiiθ biFOOR bed",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'always' sıklık zarfı ana fiilden ('brushes') önce gelmelidir."
+      },
+      {
+        "en": "My sister is always brushes her teeth before bed.",
+        "pron": "may SİStır iz OOLveyz BRAşız hör tiiθ biFOOR bed",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Always' (her zaman) sıklık zarfı Geniş Zamanda ana fiilden ('brushes') önce gelir; tekil öznelerde '-sh' ile biten fiile '-es' eklenir.",
+    "expEN": "Place 'always' before the main verb ('brushes') in the Present Simple; add '-es' to verbs ending in '-sh' for singular subjects.",
+    "expUA": "Прислівник 'always' ставиться перед основним дієсловом ('brushes') у Present Simple; для однини до дієслова на '-sh' додається '-es'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Okul ve 'Where' Sorusu (Present Simple Wh-)",
+    "tr": "Öğrenciler öğle tatilinde nerede yemek yer?",
+    "ua": "Де студе́нти обі́дають під час пере́рви?",
+    "uaPron": "de stuDENtı oBİdayut pid ças peRERvı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where are students eating lunch during the break?",
+        "pron": "veer aar STYUUdınts İİting lanç DYUring dı breyk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel okul rutini sorulduğu için Şimdiki Zaman yerine Geniş Zaman ('Where do students eat') kullanılır."
+      },
+      {
+        "en": "Where do students eat lunch during the break?",
+        "pron": "veer duu STYUUdınts iit lanç DYUring dı breyk",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where does students eat lunch during the break?",
+        "pron": "veer daz STYUUdınts iit lanç DYUring dı breyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'students' çoğul özne ('they') olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where do students eats lunch during the break?",
+        "pron": "veer duu STYUUdınts iits lanç DYUring dı breyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (eat)."
+      },
+      {
+        "en": "Where students eat lunch during the break?",
+        "pron": "veer STYUUdınts iit lanç DYUring dı breyk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Çoğul öznelerle genel yer sorusu 'Where + do + özne + yalın fiil?' ('Where do students eat...?') kalıbıyla kurulur.",
+    "expEN": "Form general location questions with plural subjects using 'Where + do + subject + base verb?' ('Where do students eat...?').",
+    "expUA": "Питання про місце дії у множині будується за схемою 'Where + do + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Uyku Düzeni (Present Simple Negative)",
+    "tr": "Hafta içi geç saatlere kadar uyanık kalmayız.",
+    "ua": "Ми не засиджуємося допізна́ в бу́дні.",
+    "uaPron": "mı ne zaSIDjuyemosya dopizNA v BUDni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "We are not staying up late on weekdays.",
+        "pron": "vii aar nat STEYing ap leyt on VİİKdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on weekdays' (hafta içi) düzenli bir rutini bildirdiği için Şimdiki Zaman yerine Geniş Zaman ('do not stay up') kullanılır."
+      },
+      {
+        "en": "We does not stay up late on weekdays.",
+        "pron": "vii daz nat stey ap leyt on VİİKdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "We not stay up late on weekdays.",
+        "pron": "vii nat stey ap leyt on VİİKdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "We do not stay up late on weekdays.",
+        "pron": "vii duu nat stey ap leyt on VİİKdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We do not stays up late on weekdays.",
+        "pron": "vii duu nat steyz ap leyt on VİİKdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (stay)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('We') olumsuz rutinler 'do not + yalın fiil' ('do not stay up') yapısıyla kurulur.",
+    "expEN": "Negative routines with plural subjects ('We') use 'do not + base verb' ('do not stay up').",
+    "expUA": "Заперечні звички з підметом у множині ('We') утворюються через 'do not + початкове дієслово' ('do not stay up')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Genel Doğa Gerçeği (Present Simple)",
+    "tr": "Kuşlar soğuk kış aylarında güneye uçar.",
+    "ua": "Птахи́ летя́ть на пі́вдень у холо́дні зимо́ві мі́сяці.",
+    "uaPron": "ptaHI leTYAT na PİVden u hoLODni zıMOvi Mİsyatsi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Birds fly south in the cold winter months.",
+        "pron": "bördz flay sauθ in dı kould VİNtır manθs",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Birds are flying south in the cold winter months.",
+        "pron": "bördz aar FLAYing sauθ in dı kould VİNtır manθs",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'in the cold winter months' (soğuk kış aylarında) her yıl tekrarlanan mevsimsel bir doğa olayını bildirdiği için Geniş Zaman ('fly') kullanılır."
+      },
+      {
+        "en": "Birds flies south in the cold winter months.",
+        "pron": "bördz flayz sauθ in dı kould VİNtır manθs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Birds' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-es' takısı eklenmez (fly)."
+      },
+      {
+        "en": "Birds are fly south in the cold winter months.",
+        "pron": "bördz aar flay sauθ in dı kould VİNtır manθs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do birds fly south in the cold winter months?",
+        "pron": "duu bördz flay sauθ in dı kould VİNtır manθs",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, genel bir doğa gerçeğini anlatan olumlu cümledir."
+      }
+    ],
+    "expTR": "Her mevsim tekrarlanan doğa olayları Present Simple ile anlatılır; çoğul öznelerle fiil yalın halde kullanılır ('fly').",
+    "expEN": "Seasonal natural facts use the Present Simple; plural subjects take the base verb ('fly').",
+    "expUA": "Сезонні явища природи описуються в Present Simple; для множини дієслово вживається в початковій формі ('fly')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ulaşım Tarifesi ve 'When' Sorusu (Present Simple Wh-)",
+    "tr": "Okul otobüsü sabahları ne zaman gelir?",
+    "ua": "Коли́ вра́нці приїжджа́є шкільни́й авто́бус?",
+    "uaPron": "koLI VRANtsi prıyijdJAye şkilNIY avTObus",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "When is the school bus arriving in the morning?",
+        "pron": "ven iz dı skuul bas ıRAYving in dı MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit ulaşım saatleri sorulurken Şimdiki Zaman yerine Geniş Zaman ('When does ... arrive?') kullanılır."
+      },
+      {
+        "en": "When do the school bus arrive in the morning?",
+        "pron": "ven duu dı skuul bas ıRAYV in dı MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the school bus' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "When does the school bus arrives in the morning?",
+        "pron": "ven daz dı skuul bas ıRAYVZ in dı MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (arrive)."
+      },
+      {
+        "en": "When the school bus arrives in the morning?",
+        "pron": "ven dı skuul bas ıRAYVZ in dı MOORning",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "When does the school bus arrive in the morning?",
+        "pron": "ven daz dı skuul bas ıRAYV in dı MOORning",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Sabit servis ve ulaşım saatleri tekil öznelerle 'When + does + özne + yalın fiil?' ('When does the school bus arrive...?') kalıbıyla sorulur.",
+    "expEN": "Ask about fixed bus schedules with singular subjects using 'When + does + subject + base verb?' ('When does the school bus arrive...?').",
+    "expUA": "Питання про фіксований розклад автобуса в однині ставиться за схемою 'When + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Never' Sıklık Zarfı (Present Simple)",
+    "tr": "Komşumuz pazar günleri asla erken uyanmaz.",
+    "ua": "Мій сусі́д ніко́ли не прокида́ється ра́но по неді́лях.",
+    "uaPron": "miy suSİD niKOlı ne prokıDAyetsya RAno po neDİlyah",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My neighbor is never waking up early on Sundays.",
+        "pron": "may NEYbır iz NEvır VEYking ap ÖÖRli on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' (asla) ve 'on Sundays' (pazar günleri) kalıcı bir hafta sonu alışkanlığını bildirdiği için Geniş Zaman ('never wakes up') kullanılır."
+      },
+      {
+        "en": "My neighbor doesn't never wake up early on Sundays.",
+        "pron": "may NEYbır DAzınt NEvır veyk ap ÖÖRli on SANdeyz",
+        "tag": "Çift Olumsuzluk",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' zaten olumsuz anlam taşır; 'doesn't' ile birlikte çift olumsuzluk yapılmaz."
+      },
+      {
+        "en": "My neighbor never wakes up early on Sundays.",
+        "pron": "may NEYbır NEvır veyks ap ÖÖRli on SANdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My neighbor never wake up early on Sundays.",
+        "pron": "may NEYbır NEvır veyk ap ÖÖRli on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My neighbor' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (wakes up)."
+      },
+      {
+        "en": "My neighbor wakes up never early on Sundays.",
+        "pron": "may NEYbır veyks ap NEvır ÖÖRli on SANdeyz",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' sıklık zarfı ana fiilden ('wakes up') önce gelmelidir."
+      }
+    ],
+    "expTR": "'Never' (asla) kendi başına olumsuz anlam verir; 'doesn't' kullanılmadan ana fiilin önünde yer alır ve tekil özneyle fiil '-s' alır ('never wakes up').",
+    "expEN": "'Never' carries a negative meaning on its own; place it before the main verb without 'doesn't' and add '-s' for singular subjects ('never wakes up').",
+    "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення; ставиться перед дієсловом без 'doesn't', а для однини додається '-s' ('never wakes up')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Havaalanı İşleyişi (Present Simple)",
+    "tr": "Yolcular biletlerini kapıda gösterir.",
+    "ua": "Пасажи́ри пока́зують свої́ квитки́ бі́ля ви́ходу.",
+    "uaPron": "pasaJIrı poKAzuyut svoYİ kvıtKI Bİlya VIhodu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Passengers show their tickets at the gate.",
+        "pron": "PEsıncırz şou deır Tİkıts et dı geyt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Passengers are showing their tickets at the gate.",
+        "pron": "PEsıncırz aar ŞOUing deır Tİkıts et dı geyt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel biniş kuralı ve rutinler Şimdiki Zaman yerine Geniş Zaman ('show') ile anlatılır."
+      },
+      {
+        "en": "Passengers shows their tickets at the gate.",
+        "pron": "PEsıncırz şouz deır Tİkıts et dı geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Passengers' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (show)."
+      },
+      {
+        "en": "Passengers are show their tickets at the gate.",
+        "pron": "PEsıncırz aar şou deır Tİkıts et dı geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do passengers show their tickets at the gate?",
+        "pron": "duu PEsıncırz şou deır Tİkıts et dı geyt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, genel bir kuralı bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "Genel kurallar ve düzenli işlemler Present Simple ile anlatılır; çoğul öznelerde fiil yalın kalır ('show').",
+    "expEN": "General rules and regular procedures use the Present Simple; keep the base verb ('show') with plural subjects.",
+    "expUA": "Загальні правила та процедури описуються в Present Simple; для множини дієслово залишається в початковій формі ('show')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Alışkanlık (Present Simple Negative)",
+    "tr": "Kız kardeşim geç saatte kahve içmez.",
+    "ua": "Моя́ сестра́ не п'є ка́ву пі́зно.",
+    "uaPron": "moYA sesTRA ne pye KAvu PİZno",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My sister is not drinking coffee late.",
+        "pron": "may SİStır iz nat DRİNking KOfi leyt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel içecek alışkanlıkları Şimdiki Zaman yerine Geniş Zaman ('does not drink') ile ifade edilir."
+      },
+      {
+        "en": "My sister do not drink coffee late.",
+        "pron": "may SİStır duu nat drink KOfi leyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My sister does not drink coffee late.",
+        "pron": "may SİStır daz nat drink KOfi leyt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister does not drinks coffee late.",
+        "pron": "may SİStır daz nat drinks KOfi leyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (drink)."
+      },
+      {
+        "en": "My sister not drinks coffee late.",
+        "pron": "may SİStır nat drinks KOfi leyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('My sister') olumsuz alışkanlıklar 'does not + yalın fiil' ('does not drink') ile kurulur.",
+    "expEN": "Negative habits with singular subjects ('My sister') use 'does not + base verb' ('does not drink').",
+    "expUA": "Заперечні звички для однини ('My sister') утворюються через 'does not + початкове дієслово' ('does not drink')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Evet/Hayır Sorusu (Present Simple Yes/No)",
+    "tr": "Her gün parka yürüyerek mi gidersin?",
+    "ua": "Ти щодня́ хо́диш пі́шки до па́рку?",
+    "uaPron": "tı şçoDNYA HOdış PİŞkı do PARku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Are you walking to the park daily?",
+        "pron": "aar yuu VOOking tu dı paark DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'daily' (her gün) düzenli bir yürüyüş alışkanlığını sorduğu için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "Does you walk to the park daily?",
+        "pron": "daz yuu vook tu dı paark DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "Do you walks to the park daily?",
+        "pron": "duu yuu vooks tu dı paark DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (walk)."
+      },
+      {
+        "en": "You walk to the park daily?",
+        "pron": "yuu vook tu dı paark DEYli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Do you walk to the park daily?",
+        "pron": "duu yuu vook tu dı paark DEYli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Düzenli günlük hareketler 'you' öznesiyle 'Do + you + yalın fiil?' ('Do you walk...?') kalıbıyla sorulur.",
+    "expEN": "Ask about daily routines with 'you' using 'Do + you + base verb?' ('Do you walk...?').",
+    "expUA": "Питання про щоденні звички із 'you' будується за схемою 'Do + you + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Şoför otobüsü nereye park eder?",
+    "ua": "Де воді́й парку́є авто́бус?",
+    "uaPron": "de voDİY parKUye avTObus",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where is the driver parking the bus?",
+        "pron": "veer iz dı DRAYvır PAARking dı bas",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli park yeri sorulduğu için Şimdiki Zaman yerine Geniş Zaman ('Where does the driver park') kullanılır."
+      },
+      {
+        "en": "Where does the driver park the bus?",
+        "pron": "veer daz dı DRAYvır paark dı bas",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do the driver park the bus?",
+        "pron": "veer duu dı DRAYvır paark dı bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the driver' tekil özne ('he/she') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where does the driver parks the bus?",
+        "pron": "veer daz dı DRAYvır paarks dı bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (park)."
+      },
+      {
+        "en": "Where the driver parks the bus?",
+        "pron": "veer dı DRAYvır paarks dı bas",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Tekil öznelerle düzenli yer soruları 'Where + does + tekil özne + yalın fiil?' ('Where does the driver park...?') kalıbıyla kurulur.",
+    "expEN": "Form regular location questions with singular subjects using 'Where + does + singular subject + base verb?'.",
+    "expUA": "Питання про постійне місце дії в однині будується за схемою 'Where + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Sıklık Zarfı 'Usually' (Present Simple)",
+    "tr": "Biz genellikle evde akşam yemeği yeriz.",
+    "ua": "Ми зазвича́й вече́ряємо вдо́ма.",
+    "uaPron": "mı zazvıÇAY veÇERyayemo VDOma",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "We are usually eating dinner at home.",
+        "pron": "vii aar YUUjuıli İİting Dİnır et houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually' (genellikle) düzenli bir alışkanlık bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "We usually eats dinner at home.",
+        "pron": "vii YUUjuıli iits Dİnır et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (eat)."
+      },
+      {
+        "en": "We eat usually dinner at home.",
+        "pron": "vii iit YUUjuıli Dİnır et houm",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('eat') önce gelmelidir."
+      },
+      {
+        "en": "We usually eat dinner at home.",
+        "pron": "vii YUUjuıli iit Dİnır et houm",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We are usually eat dinner at home.",
+        "pron": "vii aar YUUjuıli iit Dİnır et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Usually' (genellikle) sıklık zarfı Geniş Zamanda ana fiilden ('eat') önce gelir ve çoğul öznelerle fiil yalın kalır.",
+    "expEN": "Place 'usually' before the main verb ('eat') in the Present Simple and keep the base verb for plural subjects.",
+    "expUA": "Прислівник 'usually' ставиться перед основним дієсловом ('eat') у Present Simple; для множини дієслово залишається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Seyahat Durumu (Present Simple Negative)",
+    "tr": "Turistler bu otelde kalmaz.",
+    "ua": "Тури́сти не зупиня́ються в цьо́му готе́лі.",
+    "uaPron": "tuRIStı ne zupıNYAyutsya v TSYOmu hoTEli",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Tourists do not stay at this hotel.",
+        "pron": "TUUrists duu nat stey et dis houTEL",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Tourists are not staying at this hotel.",
+        "pron": "TUUrists aar nat STEYing et dis houTEL",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel durumlar Şimdiki Zaman yerine Geniş Zaman ('do not stay') ile ifade edilir."
+      },
+      {
+        "en": "Tourists does not stay at this hotel.",
+        "pron": "TUUrists daz nat stey et dis houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Tourists' çoğul özne ('they') olduğu için olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "Tourists do not stays at this hotel.",
+        "pron": "TUUrists duu nat steyz et dis houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (stay)."
+      },
+      {
+        "en": "Tourists not stay at this hotel.",
+        "pron": "TUUrists nat stey et dis houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('Tourists') genel olumsuz durumlar 'do not + yalın fiil' ('do not stay') yapısıyla anlatılır.",
+    "expEN": "General negative facts with plural subjects ('Tourists') use 'do not + base verb' ('do not stay').",
+    "expUA": "Загальні заперечні факти для множини ('Tourists') передаються через 'do not + початкове дієслово' ('do not stay')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'What' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Öğrenciler dersten sonra ne yapar?",
+    "ua": "Що студе́нти ро́блять пі́сля уро́ку?",
+    "uaPron": "şço stuDENtı ROblyat PİSlya uROku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What are students doing after class?",
+        "pron": "vat aar STYUUdınts DUUing AFtır kles",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli ders sonrası rutinler sorulurken Şimdiki Zaman yerine Geniş Zaman ('What do students do') kullanılır."
+      },
+      {
+        "en": "What does students do after class?",
+        "pron": "vat daz STYUUdınts duu AFtır kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'students' çoğul özne ('they') olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What do students do after class?",
+        "pron": "vat duu STYUUdınts duu AFtır kles",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What students do after class?",
+        "pron": "vat STYUUdınts duu AFtır kles",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "What do students does after class?",
+        "pron": "vat duu STYUUdınts daz AFtır kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı fiil olan 'do' sonrasında ana fiil yalın kalır ('do')."
+      }
+    ],
+    "expTR": "Çoğul öznelerle düzenli etkinlikler sorulurken 'What + do + çoğul özne + yalın fiil?' ('What do students do...?') kalıbı kullanılır.",
+    "expEN": "Ask about regular activities with plural subjects using 'What + do + plural subject + base verb?' ('What do students do...?').",
+    "expUA": "Питання про регулярні заняття у множині будується за схемою 'What + do + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - İş Rutini (Present Simple)",
+    "tr": "O her gün ofise erken gelir.",
+    "ua": "Він щодня́ прихо́дить в о́фіс ра́но.",
+    "uaPron": "vin şçoDNYA prıHOdıt v Ofis RAno",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "He is coming to the office early daily.",
+        "pron": "hii iz KAming tu di Ofıs ÖRli DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'daily' (her gün) düzenli bir iş alışkanlığını bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "He come to the office early daily.",
+        "pron": "hii kam tu di Ofıs ÖRli DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'He' tekil öznesi ile Geniş Zamanda fiile '-s' takısı eklenmelidir (comes)."
+      },
+      {
+        "en": "He is comes to the office early daily.",
+        "pron": "hii iz kamz tu di Ofıs ÖRli DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does he come to the office early daily?",
+        "pron": "daz hii kam tu di Ofıs ÖRli DEYli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, günlük rutini bildiren olumlu düz cümledir."
+      },
+      {
+        "en": "He comes to the office early daily.",
+        "pron": "hii kamz tu di Ofıs ÖRli DEYli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Daily' (her gün) düzenli iş alışkanlıklarını bildirir; 'He' tekil öznesiyle fiil '-s' alır ('comes').",
+    "expEN": "'Daily' indicates a regular work routine; add '-s' to the verb with 'He' ('comes').",
+    "expUA": "Слово 'daily' (щодня) вказує на регулярний робочий графік; із займенником 'He' додається '-s' ('comes')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Yaşam Yeri Sorusu (Present Simple Yes/No)",
+    "tr": "Arkadaşın şehirde mi yaşar?",
+    "ua": "Твій друг живе́ в мі́сті?",
+    "uaPron": "tviy druh jıVE v MİSti",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Is your friend living in the city?",
+        "pron": "iz yor frend Lİving in dı Sİti",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıcı yaşam yerleri sorulurken Şimdiki Zaman yerine Geniş Zaman ('Does your friend live') kullanılır."
+      },
+      {
+        "en": "Does your friend live in the city?",
+        "pron": "daz yor frend liv in dı Sİti",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your friend live in the city?",
+        "pron": "duu yor frend liv in dı Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friend' tekil özne ('he/she') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your friend lives in the city?",
+        "pron": "daz yor frend livz in dı Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (live)."
+      },
+      {
+        "en": "Your friend lives in the city?",
+        "pron": "yor frend livz in dı Sİti",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Kalıcı ikamet yeri tekil öznelerle 'Does + tekil özne + yalın fiil?' ('Does your friend live...?') yapısıyla sorulur.",
+    "expEN": "Ask about permanent residence with singular subjects using 'Does + singular subject + base verb?'.",
+    "expUA": "Питання про постійне місце проживання в однині будується за схемою 'Does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Who' Özne Sorusu (Present Simple Wh-)",
+    "tr": "Bu küçük kafede kim çalışır?",
+    "ua": "Хто працю́є в цьо́му мале́нькому кафе́?",
+    "uaPron": "hto praTSYUye v TSYOmu maLENkomu kaFE",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Who is working at this small cafe?",
+        "pron": "huu iz VÖRking et dis smool kaFEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıcı çalışanı ve düzenli işi sorarken Şimdiki Zaman yerine Geniş Zaman ('Who works') kullanılır."
+      },
+      {
+        "en": "Who does work at this small cafe?",
+        "pron": "huu daz vörk et dis smool kaFEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Who' doğrudan özneyi sorduğunda 'do/does' yardımcı fiili kullanılmaz ve fiil '-s' alır (works)."
+      },
+      {
+        "en": "Who work at this small cafe?",
+        "pron": "huu vörk et dis smool kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneyi soran 'Who' sorularında fiil 3. tekil şahıs gibi çekimlenir ve '-s' alır (works)."
+      },
+      {
+        "en": "Who works at this small cafe?",
+        "pron": "huu vörks et dis smool kaFEY",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who is works at this small cafe?",
+        "pron": "huu iz vörks et dis smool kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman sorularında özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "Özneyi soran 'Who' sorularında 'do/does' kullanılmaz ve Geniş Zamanda fiile '-s' takısı eklenir ('Who works...?').",
+    "expEN": "In subject 'Who' questions, omit 'do/does' and add '-s' to the verb in the Present Simple ('Who works...?').",
+    "expUA": "У питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається, а до дієслова додається '-s' ('Who works...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ulaşım ve 'Usually' (Present Simple)",
+    "tr": "İşe genellikle metroyla giderim.",
+    "ua": "Я зазвича́й ї́жджу на робо́ту на метро́.",
+    "uaPron": "ya zazvıÇAY YİJdju na roBOtu na metRO",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I am usually taking the subway to work.",
+        "pron": "ay em YUUjuıli TEYking dı SABvey tu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually' (genellikle) düzenli bir ulaşım alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "I usually take the subway to work.",
+        "pron": "ay YUUjuıli teyk dı SABvey tu vörk",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I usually takes the subway to work.",
+        "pron": "ay YUUjuıli teyks dı SABvey tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle Geniş Zamanda fiile '-s' takısı eklenmez (take)."
+      },
+      {
+        "en": "I take usually the subway to work.",
+        "pron": "ay teyk YUUjuıli dı SABvey tu vörk",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('take') önce gelmelidir."
+      },
+      {
+        "en": "I am usually take the subway to work.",
+        "pron": "ay em YUUjuıli teyk dı SABvey tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'am' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Usually' (genellikle) sıklık zarfı Geniş Zamanda ana fiilden ('take') önce gelir ve 'I' öznesiyle fiil yalın kalır.",
+    "expEN": "Place 'usually' before the main verb ('take') in the Present Simple and keep the base verb with 'I'.",
+    "expUA": "Прислівник 'usually' ставиться перед основним дієсловом ('take') у Present Simple; із займенником 'I' дієслово вживається без закінчень."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Alışkanlık (Present Simple Negative)",
+    "tr": "O gece televizyon izlemez.",
+    "ua": "Вона́ не ди́виться телеві́зор уночі́.",
+    "uaPron": "voNA ne DIVıtsya teleVİzor unoÇİ",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "She is not watching TV at night.",
+        "pron": "şii iz nat VAçing tii-vii et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel akşam rutinleri Şimdiki Zaman yerine Geniş Zaman ('does not watch') ile ifade edilir."
+      },
+      {
+        "en": "She do not watch TV at night.",
+        "pron": "şii duu nat vaç tii-vii et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'She' tekil öznesi ile olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "She does not watches TV at night.",
+        "pron": "şii daz nat VAçız tii-vii et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-es' takısı almaz (watch)."
+      },
+      {
+        "en": "She does not watch TV at night.",
+        "pron": "şii daz nat vaç tii-vii et nayt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "She not watches TV at night.",
+        "pron": "şii nat VAçız tii-vii et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('She') genel olumsuz alışkanlıklar 'does not + yalın fiil' ('does not watch') yapısıyla kurulur.",
+    "expEN": "General negative habits with singular subjects ('She') use 'does not + base verb' ('does not watch').",
+    "expUA": "Загальні заперечні звички для однини ('She') утворюються через 'does not + початкове дієслово' ('does not watch')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Alışveriş Sorusu (Present Simple Yes/No)",
+    "tr": "Ekmeği bu mağazadan mı alırsın?",
+    "ua": "Ти купу́єш хліб у цьо́му магази́ні?",
+    "uaPron": "tı kuPUyeş hlib u TSYOmu mahaZİni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do you buy bread at this store?",
+        "pron": "duu yuu bay bred et dis stoor",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are you buying bread at this store?",
+        "pron": "aar yuu BAYing bred et dis stoor",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel alışveriş alışkanlığı sorulurken Şimdiki Zaman yerine Geniş Zaman ('Do you buy') kullanılır."
+      },
+      {
+        "en": "Does you buy bread at this store?",
+        "pron": "daz yuu bay bred et dis stoor",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "Do you buys bread at this store?",
+        "pron": "duu yuu bayz bred et dis stoor",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (buy)."
+      },
+      {
+        "en": "You buy bread at this store?",
+        "pron": "yuu bay bred et dis stoor",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Genel alışkanlıklar 'you' öznesiyle 'Do + you + yalın fiil?' ('Do you buy...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular habits with 'you' using 'Do + you + base verb?' ('Do you buy...?').",
+    "expUA": "Питання про регулярні звички із 'you' утворюється за схемою 'Do + you + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Mevsimsel Doğa Olayı (Present Simple)",
+    "tr": "İlkbaharda buraya çok yağmur yağar.",
+    "ua": "Навесні́ тут іде́ бага́то дощі́в.",
+    "uaPron": "navesNİ tut iDE baHAto doşÇİV",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "It is raining a lot here in spring.",
+        "pron": "it iz REYning ı lat hiır in spring",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'in spring' (ilkbaharda) her yıl tekrarlanan mevsimsel iklim bilgisini bildirdiği için Geniş Zaman ('rains') kullanılır."
+      },
+      {
+        "en": "It rain a lot here in spring.",
+        "pron": "it reyn ı lat hiır in spring",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'It' tekil öznesi ile Geniş Zamanda fiile '-s' takısı eklenmelidir (rains)."
+      },
+      {
+        "en": "It is rains a lot here in spring.",
+        "pron": "it iz reynz ı lat hiır in spring",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does it rain a lot here in spring?",
+        "pron": "daz it reyn ı lat hiır in spring",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, genel iklim durumunu bildiren olumlu düz cümledir."
+      },
+      {
+        "en": "It rains a lot here in spring.",
+        "pron": "it reynz ı lat hiır in spring",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Her mevsim tekrarlanan genel doğa olayları Present Simple ile anlatılır; 'It' öznesiyle fiil '-s' alır ('rains').",
+    "expEN": "Seasonal weather facts use the Present Simple; add '-s' to the verb with 'It' ('rains').",
+    "expUA": "Сезонні погодні явища описуються в Present Simple; із займенником 'It' додається '-s' ('rains')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Why' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Onlar neden o kapıda bekler?",
+    "ua": "Чому́ вони́ чека́ють бі́ля того́ ви́ходу?",
+    "uaPron": "çoMU voNI çeKAyut Bİlya toHO VIhodu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why are they waiting at that gate?",
+        "pron": "vay aar dey VEYting et det geyt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel bir kural veya rutin sorulurken Şimdiki Zaman yerine Geniş Zaman ('Why do they wait') kullanılır."
+      },
+      {
+        "en": "Why does they wait at that gate?",
+        "pron": "vay daz dey veyt et det geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'they' çoğul özne olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why do they wait at that gate?",
+        "pron": "vay duu dey veyt et det geyt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why they wait at that gate?",
+        "pron": "vay dey veyt et det geyt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Why do they waits at that gate?",
+        "pron": "vay duu dey veyts et det geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (wait)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle neden sorusu 'Why + do + özne + yalın fiil?' ('Why do they wait...?') kalıbıyla kurulur.",
+    "expEN": "Form 'Why' questions with plural subjects using 'Why + do + subject + base verb?' ('Why do they wait...?').",
+    "expUA": "Питання зі словом 'Why' у множині утворюється за схемою 'Why + do + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Yardımlaşma ve 'Often' (Present Simple)",
+    "tr": "O ağır çantalarda arkadaşlarına sık sık yardım eder.",
+    "ua": "Він ча́сто допомага́є дру́зям із важки́ми су́мками.",
+    "uaPron": "vin ÇASto dopomaHAye DRUzyam iz vajKImı SUMkamı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "He is often helping friends with heavy bags.",
+        "pron": "hii iz Ofın HELping frendz vid HEvi begz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'often' (sık sık) düzenli bir yardım alışkanlığını bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "He often helps friends with heavy bags.",
+        "pron": "hii Ofın helps frendz vid HEvi begz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "He often help friends with heavy bags.",
+        "pron": "hii Ofın help frendz vid HEvi begz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'He' tekil öznesi ile Geniş Zamanda fiile '-s' takısı eklenmelidir (helps)."
+      },
+      {
+        "en": "He helps often friends with heavy bags.",
+        "pron": "hii helps Ofın frendz vid HEvi begz",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'often' sıklık zarfı ana fiilden ('helps') önce gelmelidir."
+      },
+      {
+        "en": "He is often helps friends with heavy bags.",
+        "pron": "hii iz Ofın helps frendz vid HEvi begz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Often' (sık sık) sıklık zarfı Geniş Zamanda ana fiilden ('helps') önce gelir; 'He' öznesiyle fiil '-s' alır.",
+    "expEN": "Place 'often' before the main verb ('helps') in the Present Simple; add '-s' with 'He'.",
+    "expUA": "Прислівник 'often' ставиться перед основним дієсловом ('helps') у Present Simple; із займенником 'He' додається '-s'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Mevsim Alışkanlığı (Present Simple Negative)",
+    "tr": "Kışın pencereleri açmayız.",
+    "ua": "Ми не відчиня́ємо ві́кна взи́мку.",
+    "uaPron": "mı ne vidçıNYAyemo VİKna VZIMku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "We are not opening windows in winter.",
+        "pron": "vii aar nat OUpıning VİNdouz in VİNtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'in winter' (kışın) düzenli tekrarlanan genel bir davranışı bildirdiği için Geniş Zaman ('do not open') kullanılır."
+      },
+      {
+        "en": "We does not open windows in winter.",
+        "pron": "vii daz nat OUpın VİNdouz in VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "We not open windows in winter.",
+        "pron": "vii nat OUpın VİNdouz in VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "We do not open windows in winter.",
+        "pron": "vii duu nat OUpın VİNdouz in VİNtır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We do not opens windows in winter.",
+        "pron": "vii duu nat OUpınz VİNdouz in VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (open)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('We') genel olumsuz davranışlar 'do not + yalın fiil' ('do not open') yapısıyla anlatılır.",
+    "expEN": "General negative habits with plural subjects ('We') use 'do not + base verb' ('do not open').",
+    "expUA": "Загальні заперечні дії для множини ('We') передаються через 'do not + початкове дієслово' ('do not open')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Mağaza Rutini (Present Simple)",
+    "tr": "Kasiyer misafirlere fiş verir.",
+    "ua": "Каси́р дає́ чек гостя́м.",
+    "uaPron": "kaSIR daYE çek hosTYAM",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The cashier gives a receipt to guests.",
+        "pron": "dı keŞİİR givz ı riSİİT tu gests",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The cashier is giving a receipt to guests.",
+        "pron": "dı keŞİİR iz Gİving ı riSİİT tu gests",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel bir iş kuralı ve rutin Şimdiki Zaman yerine Geniş Zaman ('gives') ile ifade edilir."
+      },
+      {
+        "en": "The cashier give a receipt to guests.",
+        "pron": "dı keŞİİR giv ı riSİİT tu gests",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The cashier' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (gives)."
+      },
+      {
+        "en": "The cashier is gives a receipt to guests.",
+        "pron": "dı keŞİİR iz givz ı riSİİT tu gests",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the cashier give a receipt to guests?",
+        "pron": "daz dı keŞİİR giv ı riSİİT tu gests",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, genel bir işleyişi anlatan olumlu cümledir."
+      }
+    ],
+    "expTR": "Standart iş rutinleri Present Simple ile anlatılır; tekil öznelerde fiile '-s' eklenir ('gives').",
+    "expEN": "Standard work routines use the Present Simple; add '-s' to the verb for singular subjects ('gives').",
+    "expUA": "Стандартні робочі дії описуються в Present Simple; для однини до дієслова додається '-s' ('gives')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ofis Rutini Sorusu (Present Simple Yes/No)",
+    "tr": "O ofiste e-posta yazar mı?",
+    "ua": "Вона́ пи́ше електро́нні листи́ в о́фісі?",
+    "uaPron": "voNA PIşe elektRONni lısTI v Ofisi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Is she writing emails at the office?",
+        "pron": "iz şii RAYting İİmeylz et di Ofıs",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli ofis görevi sorulurken Şimdiki Zaman yerine Geniş Zaman ('Does she write') kullanılır."
+      },
+      {
+        "en": "Do she write emails at the office?",
+        "pron": "duu şii rayt İİmeylz et di Ofıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'she' tekil öznesi ile soru başında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does she writes emails at the office?",
+        "pron": "daz şii rayts İİmeylz et di Ofıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (write)."
+      },
+      {
+        "en": "She writes emails at the office?",
+        "pron": "şii rayts İİmeylz et di Ofıs",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Does she write emails at the office?",
+        "pron": "daz şii rayt İİmeylz et di Ofıs",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tekil öznelerle ('she') düzenli iş görevleri 'Does + she + yalın fiil?' ('Does she write...?') yapısıyla sorulur.",
+    "expEN": "Ask about regular work tasks with 'she' using 'Does + she + base verb?' ('Does she write...?').",
+    "expUA": "Питання про регулярні робочі обов'язки із займенником 'she' будується за схемою 'Does + she + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Seyahat ve 'Never' (Present Simple)",
+    "tr": "Onlar tatillerde asla otobüsle seyahat etmez.",
+    "ua": "Вони́ ніко́ли не подорожу́ють авто́бусом у свята́.",
+    "uaPron": "voNI niKOlI ne podoroJUyut avTObusom u svyaTA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "They are never traveling by bus on holidays.",
+        "pron": "dey aar NEvır TREvıling bay bas on HAlıdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' (asla) değişmeyen bir alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman ('never travel') kullanılır."
+      },
+      {
+        "en": "They don't never travel by bus on holidays.",
+        "pron": "dey dount NEvır TREvıl bay bas on HAlıdeyz",
+        "tag": "Çift Olumsuzluk",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' zaten olumsuz anlam taşır; 'don't' ile birlikte çift olumsuzluk yapılmaz."
+      },
+      {
+        "en": "They never travel by bus on holidays.",
+        "pron": "dey NEvır TREvıl bay bas on HAlıdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "They never travels by bus on holidays.",
+        "pron": "dey NEvır TREvılz bay bas on HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'They' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (travel)."
+      },
+      {
+        "en": "They travel never by bus on holidays.",
+        "pron": "dey TREvıl NEvır bay bas on HAlıdeyz",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' sıklık zarfı ana fiilden ('travel') önce gelmelidir."
+      }
+    ],
+    "expTR": "'Never' (asla) kendi başına olumsuz anlam verir; 'don't' kullanılmadan ana fiilin önünde yer alır ('never travel').",
+    "expEN": "'Never' carries a negative meaning on its own; place it directly before the main verb without 'don't' ('never travel').",
+    "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення; ставиться безпосередньо перед дієсловом без 'don't' ('never travel')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Günlük Spor Alışkanlığı (Present Simple)",
+    "tr": "Arkadaşlarım her gün parkta koşar.",
+    "ua": "Мої́ дру́зі щодня́ бі́гають у па́рку.",
+    "uaPron": "moYİ DRUzi şçoDNYA Bİhayut u PARku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My friends are running in the park daily.",
+        "pron": "may frendz aar RAning in dı paark DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'daily' (her gün) düzenli tekrarlanan bir alışkanlık bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "My friends run in the park daily.",
+        "pron": "may frendz ran in dı paark DEYli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friends runs in the park daily.",
+        "pron": "may frendz ranz in dı paark DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friends' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (run)."
+      },
+      {
+        "en": "My friends are run in the park daily.",
+        "pron": "may frendz aar ran in dı paark DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do my friends run in the park daily?",
+        "pron": "duu may frendz ran in dı paark DEYli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, düzenli bir alışkanlığı bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "'Daily' (her gün) düzenli spor alışkanlıklarını bildirir; çoğul öznelerde fiil yalın kalır ('run').",
+    "expEN": "'Daily' indicates a regular exercise habit; keep the base verb ('run') with plural subjects.",
+    "expUA": "Слово 'daily' (щодня) вказує на регулярну звичку; для множини дієслово залишається в початковій формі ('run')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz İçecek Tercihi (Present Simple Negative)",
+    "tr": "Erkek kardeşim soğuk süt içmez.",
+    "ua": "Мій брат не п'є холо́дне молоко́.",
+    "uaPron": "miy brat ne pye hoLODne moloKO",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My brother is not drinking cold milk.",
+        "pron": "may BRAdır iz nat DRİNking kould milk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel yeme-içme alışkanlıkları Şimdiki Zaman yerine Geniş Zaman ('does not drink') ile anlatılır."
+      },
+      {
+        "en": "My brother do not drink cold milk.",
+        "pron": "may BRAdır duu nat drink kould milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My brother does not drinks cold milk.",
+        "pron": "may BRAdır daz nat drinks kould milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (drink)."
+      },
+      {
+        "en": "My brother does not drink cold milk.",
+        "pron": "may BRAdır daz nat drink kould milk",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother not drinks cold milk.",
+        "pron": "may BRAdır nat drinks kould milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('My brother') olumsuz alışkanlıklar 'does not + yalın fiil' ('does not drink') yapısıyla kurulur.",
+    "expEN": "Negative habits with singular subjects ('My brother') use 'does not + base verb' ('does not drink').",
+    "expUA": "Заперечні звички для однини ('My brother') утворюються через 'does not + початкове дієслово' ('does not drink')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Konaklama Sorusu (Present Simple Yes/No)",
+    "tr": "Onlar şehir merkezindeki bir otelde mi kalır?",
+    "ua": "Вони́ зупиня́ються в готе́лі в це́нтрі мі́ста?",
+    "uaPron": "voNI zupıNYAyutsya v hoTEli v TSENtri MİSta",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do they stay at a downtown hotel?",
+        "pron": "duu dey stey et ı daunTAUN houTEL",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are they staying at a downtown hotel?",
+        "pron": "aar dey STEYing et ı daunTAUN houTEL",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel seyahat tercihi sorulduğu için Şimdiki Zaman yerine Geniş Zaman ('Do they stay') kullanılır."
+      },
+      {
+        "en": "Does they stay at a downtown hotel?",
+        "pron": "daz dey stey et ı daunTAUN houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'they' çoğul özne olduğu için soru başında 'Does' yerine 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do they stays at a downtown hotel?",
+        "pron": "duu dey steyz et ı daunTAUN houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (stay)."
+      },
+      {
+        "en": "They stay at a downtown hotel?",
+        "pron": "dey stey et ı daunTAUN houTEL",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('they') genel alışkanlık soruları 'Do + they + yalın fiil?' ('Do they stay...?') kalıbıyla sorulur.",
+    "expEN": "Ask about general habits with 'they' using 'Do + they + base verb?' ('Do they stay...?').",
+    "expUA": "Питання про загальні звички із займенником 'they' будується за схемою 'Do + they + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "O okuldan sonra nerede ders çalışır?",
+    "ua": "Де вона́ вчи́ться пі́сля шко́ли?",
+    "uaPron": "de voNA VÇITsya PİSlya ŞKOlъ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where is she studying after school?",
+        "pron": "veer iz şii STAdiing AFtır skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli ders çalışma yeri sorulurken Şimdiki Zaman yerine Geniş Zaman ('Where does she study') kullanılır."
+      },
+      {
+        "en": "Where do she study after school?",
+        "pron": "veer duu şii STAdi AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'she' tekil öznesi ile 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where does she studies after school?",
+        "pron": "veer daz şii STAdiz AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır (study)."
+      },
+      {
+        "en": "Where she studies after school?",
+        "pron": "veer şii STAdiz AFtır skuul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Where does she study after school?",
+        "pron": "veer daz şii STAdi AFtır skuul",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tekil öznelerle ('she') düzenli yer soruları 'Where + does + she + yalın fiil?' ('Where does she study...?') kalıbıyla kurulur.",
+    "expEN": "Form regular location questions with 'she' using 'Where + does + she + base verb?' ('Where does she study...?').",
+    "expUA": "Питання про регулярне місце занять із 'she' будується за схемою 'Where + does + she + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Trafik Kuralı ve 'Always' (Present Simple)",
+    "tr": "Şoför yaya geçidinde her zaman durur.",
+    "ua": "Воді́й завжди́ зупиня́ється на пішохі́дному перехо́ді.",
+    "uaPron": "voDİY zavjDI zupıNYAyetsya na pişoHİDnomu pereHOdi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The driver is always stopping at the crosswalk.",
+        "pron": "dı DRAYvır iz OOLveyz STAping et dı KROSvook",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Her zaman geçerli olan trafik davranışı Şimdiki Zaman yerine Geniş Zaman ('always stops') ile anlatılır."
+      },
+      {
+        "en": "The driver always stop at the crosswalk.",
+        "pron": "dı DRAYvır OOLveyz stap et dı KROSvook",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The driver' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (stops)."
+      },
+      {
+        "en": "The driver always stops at the crosswalk.",
+        "pron": "dı DRAYvır OOLveyz staps et dı KROSvook",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The driver stops always at the crosswalk.",
+        "pron": "dı DRAYvır staps OOLveyz et dı KROSvook",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'always' sıklık zarfı ana fiilden ('stops') önce gelmelidir."
+      },
+      {
+        "en": "The driver is always stops at the crosswalk.",
+        "pron": "dı DRAYvır iz OOLveyz staps et dı KROSvook",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Always' (her zaman) sıklık zarfı Geniş Zamanda ana fiilden ('stops') önce gelir; tekil öznelerde fiil '-s' alır.",
+    "expEN": "Place 'always' before the main verb ('stops') in the Present Simple; add '-s' for singular subjects.",
+    "expUA": "Прислівник 'always' ставиться перед основним дієсловом ('stops') у Present Simple; для однини додається '-s'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Ulaşım Alışkanlığı (Present Simple Negative)",
+    "tr": "İşe taksiyle gitmem.",
+    "ua": "Я не ї́жджу на робо́ту на таксі́.",
+    "uaPron": "ya ne YİJdju na roBOtu na takSİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I am not taking taxis to work.",
+        "pron": "ay em nat TEYking TEKsiz tu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel ulaşım alışkanlıkları Şimdiki Zaman yerine Geniş Zaman ('do not take') ile ifade edilir."
+      },
+      {
+        "en": "I do not take taxis to work.",
+        "pron": "ay duu nat teyk TEKsiz tu vörk",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I does not take taxis to work.",
+        "pron": "ay daz nat teyk TEKsiz tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "I not take taxis to work.",
+        "pron": "ay nat teyk TEKsiz tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "I do not takes taxis to work.",
+        "pron": "ay duu nat teyks TEKsiz tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (take)."
+      }
+    ],
+    "expTR": "'I' öznesiyle genel olumsuz alışkanlıklar 'I do not (don't) + yalın fiil' ('I do not take') yapısıyla kurulur.",
+    "expEN": "General negative habits with 'I' use 'I do not (don't) + base verb' ('I do not take').",
+    "expUA": "Загальні заперечні звички із займенником 'I' утворюються через 'I do not (don't) + початкове дієслово' ('I do not take')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Çalışma Günü Sorusu (Present Simple Yes/No)",
+    "tr": "Kafe pazar günleri açılır mı?",
+    "ua": "Кафе́ відчиня́ється по неді́лях?",
+    "uaPron": "kaFE vidçıNYAyetsya po neDİlyah",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Is the cafe opening on Sundays?",
+        "pron": "iz dı kaFEY OUpıning on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Sundays' (pazar günleri) düzenli çalışma takvimini sorduğu için Şimdiki Zaman yerine Geniş Zaman sorusu kullanılır."
+      },
+      {
+        "en": "Do the cafe open on Sundays?",
+        "pron": "duu dı kaFEY OUpın on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the cafe' tekil özne ('it') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does the cafe opens on Sundays?",
+        "pron": "daz dı kaFEY OUpınz on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (open)."
+      },
+      {
+        "en": "Does the cafe open on Sundays?",
+        "pron": "daz dı kaFEY OUpın on SANdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The cafe opens on Sundays?",
+        "pron": "dı kaFEY OUpınz on SANdeyz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('the cafe') düzenli çalışma günleri 'Does + tekil özne + yalın fiil?' ('Does the cafe open...?') yapısıyla sorulur.",
+    "expEN": "Ask about regular opening days with singular subjects using 'Does + singular subject + base verb?'.",
+    "expUA": "Питання про регулярні дні роботи в однині будується за схемою 'Does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'What' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Öğle yemeğinde ne yersin?",
+    "ua": "Що ти їси́ на обі́д?",
+    "uaPron": "şço tı yıSI na oBİD",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "What do you eat for lunch?",
+        "pron": "vat duu yuu iit for lanç",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What are you eating for lunch?",
+        "pron": "vat aar yuu İİting for lanç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel beslenme alışkanlığı sorulurken Şimdiki Zaman yerine Geniş Zaman ('What do you eat') kullanılır."
+      },
+      {
+        "en": "What does you eat for lunch?",
+        "pron": "vat daz yuu iit for lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'does' ile değil 'do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "What you eat for lunch?",
+        "pron": "vat yuu iit for lanç",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "What do you eats for lunch?",
+        "pron": "vat duu yuu iits for lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (eat)."
+      }
+    ],
+    "expTR": "Genel yemek alışkanlıkları 'you' öznesiyle 'What + do + you + yalın fiil?' ('What do you eat...?') kalıbıyla sorulur.",
+    "expEN": "Ask about general eating habits with 'you' using 'What + do + you + base verb?' ('What do you eat...?').",
+    "expUA": "Питання про звичайний раціон із 'you' будується за схемою 'What + do + you + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ulaşım ve 'Usually' (Present Simple)",
+    "tr": "Öğrenciler genellikle otobüs durağına yürür.",
+    "ua": "Студе́нти зазвича́й хо́дять пі́шки до авто́бусної зупи́нки.",
+    "uaPron": "stuDENtı zazvıÇAY HOdyat PİŞkı do avTObusnoyi zuPINkı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Students are usually walking to the bus stop.",
+        "pron": "STYUUdınts aar YUUjuıli VOOking tu dı bas stap",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually' (genellikle) düzenli bir ulaşım alışkanlığını bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "Students usually walks to the bus stop.",
+        "pron": "STYUUdınts YUUjuıli vooks tu dı bas stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Students' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (walk)."
+      },
+      {
+        "en": "Students walk usually to the bus stop.",
+        "pron": "STYUUdınts vook YUUjuıli tu dı bas stap",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('walk') önce gelmelidir."
+      },
+      {
+        "en": "Students are usually walk to the bus stop.",
+        "pron": "STYUUdınts aar YUUjuıli vook tu dı bas stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Students usually walk to the bus stop.",
+        "pron": "STYUUdınts YUUjuıli vook tu dı bas stap",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Usually' (genellikle) sıklık zarfı Geniş Zamanda ana fiilden ('walk') önce gelir ve çoğul öznelerle fiil yalın kalır.",
+    "expEN": "Place 'usually' before the main verb ('walk') in the Present Simple and keep the base verb with plural subjects.",
+    "expUA": "Прислівник 'usually' ставиться перед основним дієсловом ('walk') у Present Simple; для множини дієслово залишається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'How' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Arkadaşın işe nasıl gider?",
+    "ua": "Як твій друг добира́ється на робо́ту?",
+    "uaPron": "yak tviy druh dobıRAyetsya na roBOtu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How is your friend traveling to work?",
+        "pron": "hau iz yor frend TREvıling tu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli ulaşım şekli sorulurken Şimdiki Zaman yerine Geniş Zaman ('How does your friend travel') kullanılır."
+      },
+      {
+        "en": "How do your friend travel to work?",
+        "pron": "hau duu yor frend TREvıl tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friend' tekil özne ('he/she') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "How does your friend travel to work?",
+        "pron": "hau daz yor frend TREvıl tu vörk",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How does your friend travels to work?",
+        "pron": "hau daz yor frend TREvılz tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (travel)."
+      },
+      {
+        "en": "How your friend travels to work?",
+        "pron": "hau yor frend TREvılz tu vörk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Tekil öznelerle düzenli ulaşım şekli 'How + does + tekil özne + yalın fiil?' ('How does your friend travel...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular commuting methods with singular subjects using 'How + does + singular subject + base verb?'.",
+    "expUA": "Питання про звичайний спосіб дістатися на роботу в однині будується за схемою 'How + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ev Rutini (Present Simple)",
+    "tr": "Babam evde her gün kitap okur.",
+    "ua": "Мій та́то щодня́ чита́є кни́гу вдо́ма.",
+    "uaPron": "miy TAto şçoDNYA çıTAye KNIhu VDOma",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My father is reading a book at home.",
+        "pron": "may FAAdır iz Rİİding ı buk et houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli tekrarlanan günlük alışkanlıklar Şimdiki Zaman yerine Geniş Zaman ('reads') ile anlatılır."
+      },
+      {
+        "en": "My father reads a book at home.",
+        "pron": "may FAAdır riidz ı buk et houm",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My father read a book at home.",
+        "pron": "may FAAdır riid ı buk et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My father' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (reads)."
+      },
+      {
+        "en": "My father is reads a book at home.",
+        "pron": "may FAAdır iz riidz ı buk et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my father read a book at home?",
+        "pron": "daz may FAAdır riid ı buk et houm",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, günlük alışkanlığı bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "Düzenli alışkanlıklar Present Simple ile ifade edilir; tekil öznelerde fiile '-s' takısı eklenir ('reads').",
+    "expEN": "Regular habits use the Present Simple; add '-s' to the verb for singular subjects ('reads').",
+    "expUA": "Регулярні звички виражаються в Present Simple; для однини до дієслова додається закінчення '-s' ('reads')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ulaşım Sorusu (Present Simple Yes/No)",
+    "tr": "Onlar otobüs durağında mı bekler?",
+    "ua": "Вони́ чека́ють на авто́бусній зупи́нці?",
+    "uaPron": "voNI çeKAyut na avTObusniy zuPINtsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are they waiting at the bus stop?",
+        "pron": "aar dey VEYting et dı bas stap",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel buluşma veya bekleme alışkanlığı sorulurken Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "Does they wait at the bus stop?",
+        "pron": "daz dey veyt et dı bas stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'they' çoğul özne olduğu için soru başında 'Does' yerine 'Do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "They wait at the bus stop?",
+        "pron": "dey veyt et dı bas stap",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Do they wait at the bus stop?",
+        "pron": "duu dey veyt et dı bas stap",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do they waits at the bus stop?",
+        "pron": "duu dey veyts et dı bas stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (wait)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('they') genel durum soruları 'Do + they + yalın fiil?' ('Do they wait...?') kalıbıyla sorulur.",
+    "expEN": "Ask general questions with 'they' using 'Do + they + base verb?' ('Do they wait...?').",
+    "expUA": "Загальні питання із займенником 'they' утворюються за схемою 'Do + they + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Hafta Sonu Rutini (Present Simple Negative)",
+    "tr": "Öğrenci pazar günleri ders çalışmaz.",
+    "ua": "Студе́нт не вчи́ться по неді́лях.",
+    "uaPron": "stuDENT ne VÇITsya po neDİlyah",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The student does not study on Sundays.",
+        "pron": "dı STYUUdınt daz nat STAdi on SANdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The student is not studying on Sundays.",
+        "pron": "dı STYUUdınt iz nat STAdiing on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Sundays' (pazar günleri) düzenli bir rutini bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "The student do not study on Sundays.",
+        "pron": "dı STYUUdınt duu nat STAdi on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The student' tekil özne ('he/she') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "The student does not studies on Sundays.",
+        "pron": "dı STYUUdınt daz nat STAdiz on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır (study)."
+      },
+      {
+        "en": "The student not studies on Sundays.",
+        "pron": "dı STYUUdınt nat STAdiz on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('The student') olumsuz alışkanlıklar 'does not + yalın fiil' ('does not study') yapısıyla kurulur.",
+    "expEN": "Negative habits with singular subjects ('The student') use 'does not + base verb' ('does not study').",
+    "expUA": "Заперечні звички для однини ('The student') утворюються через 'does not + початкове дієслово' ('does not study')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Soğuk suyu nereden satın alırsın?",
+    "ua": "Де ти купу́єш холо́дну во́ду?",
+    "uaPron": "de tı kuPUyeş hoLODnu VOdu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where are you buying cold water?",
+        "pron": "veer aar yuu BAYing kould VOtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel alışveriş alışkanlığı sorulurken Şimdiki Zaman yerine Geniş Zaman ('Where do you buy') kullanılır."
+      },
+      {
+        "en": "Where does you buy cold water?",
+        "pron": "veer daz yuu bay kould VOtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'does' ile değil 'do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "Where you buy cold water?",
+        "pron": "veer yuu bay kould VOtır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Where do you buys cold water?",
+        "pron": "veer duu yuu bayz kould VOtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (buy)."
+      },
+      {
+        "en": "Where do you buy cold water?",
+        "pron": "veer duu yuu bay kould VOtır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Genel yer soruları 'you' öznesiyle 'Where + do + you + yalın fiil?' ('Where do you buy...?') kalıbıyla sorulur.",
+    "expEN": "Form general location questions with 'you' using 'Where + do + you + base verb?' ('Where do you buy...?').",
+    "expUA": "Питання про місце покупки із 'you' будується за схемою 'Where + do + you + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Sınıf Rutini (Present Simple)",
+    "tr": "Öğrenciler derste her gün not yazar.",
+    "ua": "Студе́нти щодня́ пи́шуть нота́тки на уро́ці.",
+    "uaPron": "stuDENtı şçoDNYA PIşut noTATkı na uROtsi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Students are writing notes in class daily.",
+        "pron": "STYUUdınts aar RAYting nouts in kles DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'daily' (her gün) düzenli tekrarlanan bir okul rutinini bildirdiği için Geniş Zaman ('write') kullanılır."
+      },
+      {
+        "en": "Students writes notes in class daily.",
+        "pron": "STYUUdınts rayts nouts in kles DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Students' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (write)."
+      },
+      {
+        "en": "Students write notes in class daily.",
+        "pron": "STYUUdınts rayt nouts in kles DEYli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Students are write notes in class daily.",
+        "pron": "STYUUdınts aar rayt nouts in kles DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do students write notes in class daily?",
+        "pron": "duu STYUUdınts rayt nouts in kles DEYli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, düzenli bir okul alışkanlığını anlatan olumlu cümledir."
+      }
+    ],
+    "expTR": "'Daily' (her gün) düzenli okul alışkanlıklarını bildirir; çoğul öznelerde fiil yalın kalır ('write').",
+    "expEN": "'Daily' indicates a regular class habit; keep the base verb ('write') with plural subjects.",
+    "expUA": "Слово 'daily' (щодня) вказує на регулярну навчальну звичку; для множини дієслово залишається в початковій формі ('write')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Tarife Sorusu (Present Simple Yes/No)",
+    "tr": "Tren saat sekizde mi kalkar?",
+    "ua": "По́їзд вируша́є о во́сьмій годи́ні?",
+    "uaPron": "POyizd vıruŞAye o VOSmiy hoDIni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Is the train leaving at eight?",
+        "pron": "iz dı treyn Lİİving et eyt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit tren tarifeleri sorulurken Şimdiki Zaman yerine Geniş Zaman ('Does the train leave') kullanılır."
+      },
+      {
+        "en": "Does the train leave at eight?",
+        "pron": "daz dı treyn liiv et eyt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do the train leave at eight?",
+        "pron": "duu dı treyn liiv et eyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the train' tekil özne ('it') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does the train leaves at eight?",
+        "pron": "daz dı treyn liivz et eyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (leave)."
+      },
+      {
+        "en": "The train leaves at eight?",
+        "pron": "dı treyn liivz et eyt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Sabit kalkış saatleri tekil öznelerle 'Does + tekil özne + yalın fiil?' ('Does the train leave...?') yapısıyla sorulur.",
+    "expEN": "Ask about fixed departure times with singular subjects using 'Does + singular subject + base verb?'.",
+    "expUA": "Питання про фіксований час відправлення в однині будується за схемою 'Does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Never' Sıklık Zarfı (Present Simple)",
+    "tr": "Havaalanına asla yürüyerek gitmeyiz.",
+    "ua": "Ми ніко́ли не хо́димо пі́шки до аеропо́рту.",
+    "uaPron": "mı niKOlI ne HOdımo PİŞkı do aeroPORtu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "We are never walking to the airport.",
+        "pron": "vii aar NEvır VOOking tu di EERport",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' (asla) değişmeyen bir alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman ('never walk') kullanılır."
+      },
+      {
+        "en": "We don't never walk to the airport.",
+        "pron": "vii dount NEvır vook tu di EERport",
+        "tag": "Çift Olumsuzluk",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' zaten olumsuz anlam taşır; 'don't' ile birlikte çift olumsuzluk yapılmaz."
+      },
+      {
+        "en": "We never walks to the airport.",
+        "pron": "vii NEvır vooks tu di EERport",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (walk)."
+      },
+      {
+        "en": "We never walk to the airport.",
+        "pron": "vii NEvır vook tu di EERport",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We walk never to the airport.",
+        "pron": "vii vook NEvır tu di EERport",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' sıklık zarfı ana fiilden ('walk') önce gelmelidir."
+      }
+    ],
+    "expTR": "'Never' (asla) kendi başına olumsuz anlam verir; 'don't' kullanılmadan ana fiilin önünde yer alır ('never walk').",
+    "expEN": "'Never' carries a negative meaning on its own; place it directly before the main verb without 'don't' ('never walk').",
+    "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення; ставиться безпосередньо перед дієсловом без 'don't' ('never walk')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'What' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Kız kardeşin gece ne okur?",
+    "ua": "Що твоя́ сестра́ чита́є вночі́?",
+    "uaPron": "şço tvoYA sesTRA çıTAye vnoÇİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "What does your sister read at night?",
+        "pron": "vat daz yor SİStır riid et nayt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What is your sister reading at night?",
+        "pron": "vat iz yor SİStır Rİİding et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli okuma alışkanlığı sorulurken Şimdiki Zaman yerine Geniş Zaman ('What does your sister read') kullanılır."
+      },
+      {
+        "en": "What do your sister read at night?",
+        "pron": "vat duu yor SİStır riid et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What does your sister reads at night?",
+        "pron": "vat daz yor SİStır riidz et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (read)."
+      },
+      {
+        "en": "What your sister reads at night?",
+        "pron": "vat yor SİStır riidz et nayt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Tekil öznelerle düzenli alışkanlıklar 'What + does + tekil özne + yalın fiil?' ('What does your sister read...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular habits with singular subjects using 'What + does + singular subject + base verb?'.",
+    "expUA": "Питання про регулярні звички в однині будується за схемою 'What + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Otel İşleyişi (Present Simple)",
+    "tr": "Otel saat yedide kapılarını açar.",
+    "ua": "Готе́ль відчиня́є свої́ две́рі о сьо́мій годи́ні.",
+    "uaPron": "hoTEL vidçıNYAye svoYİ DVEri o SYOmiy hoDIni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The hotel is opening its doors at seven.",
+        "pron": "dı houTEL iz OUpıning its doorz et SEvın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli açılış saatleri Şimdiki Zaman yerine Geniş Zaman ('opens') ile ifade edilir."
+      },
+      {
+        "en": "The hotel open its doors at seven.",
+        "pron": "dı houTEL OUpın its doorz et SEvın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The hotel' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (opens)."
+      },
+      {
+        "en": "The hotel is opens its doors at seven.",
+        "pron": "dı houTEL iz OUpınz its doorz et SEvın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the hotel open its doors at seven?",
+        "pron": "daz dı houTEL OUpın its doorz et SEvın",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, düzenli açılış saatini bildiren olumlu cümledir."
+      },
+      {
+        "en": "The hotel opens its doors at seven.",
+        "pron": "dı houTEL OUpınz its doorz et SEvın",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Sabit açılış saatleri Present Simple ile anlatılır; tekil öznelerde fiile '-s' eklenir ('opens').",
+    "expEN": "Fixed opening hours use the Present Simple; add '-s' to the verb for singular subjects ('opens').",
+    "expUA": "Фіксовані години відкриття описуються в Present Simple; для однини до дієслова додається '-s' ('opens')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Dil Bilgisi (Present Simple Negative)",
+    "tr": "Okulda Fransızca konuşmam.",
+    "ua": "Я не розмовля́ю францу́зькою в шко́лі.",
+    "uaPron": "ya ne rozmovLYAyu franTSUZkoyu v ŞKOli",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "I am not speaking French at school.",
+        "pron": "ay em nat SPİİking frenç et skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel dil konuşma durumları Şimdiki Zaman yerine Geniş Zaman ('do not speak') ile anlatılır."
+      },
+      {
+        "en": "I does not speak French at school.",
+        "pron": "ay daz nat spiik frenç et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "I do not speak French at school.",
+        "pron": "ay duu nat spiik frenç et skuul",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I not speak French at school.",
+        "pron": "ay nat spiik frenç et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "I do not speaks French at school.",
+        "pron": "ay duu nat spiiks frenç et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (speak)."
+      }
+    ],
+    "expTR": "'I' öznesiyle genel olumsuz durumlar 'I do not (don't) + yalın fiil' ('I do not speak') yapısıyla ifade edilir.",
+    "expEN": "General negative facts with 'I' use 'I do not (don't) + base verb' ('I do not speak').",
+    "expUA": "Загальні заперечні факти із займенником 'I' виражаються через 'I do not (don't) + початкове дієслово' ('I do not speak')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Havaalanı İşleyişi (Present Simple)",
+    "tr": "Uçak her gün saat onda kalkar.",
+    "ua": "Літа́к щодня́ виліта́є о деся́тій годи́ні.",
+    "uaPron": "liTAK şçoDNYA vıliTAye o deSYAtiy hoDIni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The plane is leaving at ten daily.",
+        "pron": "dı pleyn iz Lİİving et ten DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'daily' (her gün) sabit uçuş tarifesini bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "The plane leaves at ten daily.",
+        "pron": "dı pleyn liivz et ten DEYli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The plane leave at ten daily.",
+        "pron": "dı pleyn liiv et ten DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The plane' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (leaves)."
+      },
+      {
+        "en": "The plane is leaves at ten daily.",
+        "pron": "dı pleyn iz liivz et ten DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the plane leave at ten daily?",
+        "pron": "daz dı pleyn liiv et ten DEYli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, sabit uçuş saatini bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "Sabit uçuş saatleri ve günlük tarifeler Present Simple ile anlatılır; tekil öznelerde fiil '-s' alır ('leaves').",
+    "expEN": "Fixed flight times and daily schedules use the Present Simple; add '-s' to the verb for singular subjects ('leaves').",
+    "expUA": "Фіксований розклад рейсів описується в Present Simple; для однини до дієслова додається '-s' ('leaves')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Spor Alışkanlığı (Present Simple Negative)",
+    "tr": "Onlar soğuk havada dışarıda koşmaz.",
+    "ua": "Вони́ не бі́гають на ву́лиці в холо́дну пого́ду.",
+    "uaPron": "voNI ne Bİhayut na VUlitsi v hoLODnu poHOdu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "They are not running outside in cold weather.",
+        "pron": "dey aar nat RAning autSAYD in kould VEdır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel spor alışkanlıkları Şimdiki Zaman yerine Geniş Zaman ('do not run') ile ifade edilir."
+      },
+      {
+        "en": "They does not run outside in cold weather.",
+        "pron": "dey daz nat ran autSAYD in kould VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'They' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "They not run outside in cold weather.",
+        "pron": "dey nat ran autSAYD in kould VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "They do not run outside in cold weather.",
+        "pron": "dey duu nat ran autSAYD in kould VEdır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "They do not runs outside in cold weather.",
+        "pron": "dey duu nat ranz autSAYD in kould VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (run)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('They') olumsuz alışkanlıklar 'do not + yalın fiil' ('do not run') yapısıyla anlatılır.",
+    "expEN": "Negative habits with plural subjects ('They') use 'do not + base verb' ('do not run').",
+    "expUA": "Заперечні звички для множини ('They') виражаються через 'do not + початкове дієслово' ('do not run')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Kafe Sorusu (Present Simple Yes/No)",
+    "tr": "Bu kafe taze meyve suyu satar mı?",
+    "ua": "Чи це кафе́ продає́ сві́жий сік?",
+    "uaPron": "çı tse kaFE prodaYE SVİjıy sik",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does this cafe sell fresh juice?",
+        "pron": "daz dis kaFEY sel freş cuus",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is this cafe selling fresh juice?",
+        "pron": "iz dis kaFEY SEling freş cuus",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel menü ve satış düzeni sorulurken Şimdiki Zaman yerine Geniş Zaman ('Does this cafe sell') kullanılır."
+      },
+      {
+        "en": "Do this cafe sell fresh juice?",
+        "pron": "duu dis kaFEY sel freş cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this cafe' tekil özne ('it') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does this cafe sells fresh juice?",
+        "pron": "daz dis kaFEY selz freş cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (sell)."
+      },
+      {
+        "en": "This cafe sells fresh juice?",
+        "pron": "dis kaFEY selz freş cuus",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('this cafe') genel hizmet soruları 'Does + tekil özne + yalın fiil?' ('Does this cafe sell...?') yapısıyla sorulur.",
+    "expEN": "Ask general service questions with singular subjects using 'Does + singular subject + base verb?'.",
+    "expUA": "Загальні питання про асортимент в однині утворюються за схемою 'Does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Feribot yolcuları biletlerini nereden alır?",
+    "ua": "Де пасажи́ри поро́ма купу́ють квитки́?",
+    "uaPron": "de pasaJIrı poROma kuPUyut kvıtKI",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where are ferry passengers buying tickets?",
+        "pron": "veer aar FEri PEsıncırz BAYing Tİkıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel bilet satış noktası sorulurken Şimdiki Zaman yerine Geniş Zaman ('Where do ferry passengers buy') kullanılır."
+      },
+      {
+        "en": "Where does ferry passengers buy tickets?",
+        "pron": "veer daz FEri PEsıncırz bay Tİkıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'ferry passengers' çoğul özne ('they') olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where ferry passengers buy tickets?",
+        "pron": "veer FEri PEsıncırz bay Tİkıts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Where do ferry passengers buys tickets?",
+        "pron": "veer duu FEri PEsıncırz bayz Tİkıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (buy)."
+      },
+      {
+        "en": "Where do ferry passengers buy tickets?",
+        "pron": "veer duu FEri PEsıncırz bay Tİkıts",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle genel yer soruları 'Where + do + çoğul özne + yalın fiil?' ('Where do ferry passengers buy...?') kalıbıyla sorulur.",
+    "expEN": "Form general location questions with plural subjects using 'Where + do + plural subject + base verb?'.",
+    "expUA": "Питання про постійне місце покупки у множині будується за схемою 'Where + do + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Yardımlaşma ve 'Always' (Present Simple)",
+    "tr": "İyi arkadaşlar zor zamanlarda her zaman yardım eder.",
+    "ua": "До́брі дру́зі завжди́ допомага́ють у скру́тний час.",
+    "uaPron": "DOBri DRUzi zavjDI dopomaHAyut u SKRUTnıy ças",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Good friends are always helping in hard times.",
+        "pron": "gud frendz aar OOLveyz HELping in haard taymz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Her zaman geçerli olan genel bir doğru anlatılırken Şimdiki Zaman yerine Geniş Zaman ('always help') kullanılır."
+      },
+      {
+        "en": "Good friends always helps in hard times.",
+        "pron": "gud frendz OOLveyz helps in haard taymz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Good friends' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (help)."
+      },
+      {
+        "en": "Good friends always help in hard times.",
+        "pron": "gud frendz OOLveyz help in haard taymz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Good friends help always in hard times.",
+        "pron": "gud frendz help OOLveyz in haard taymz",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'always' sıklık zarfı ana fiilden ('help') önce gelmelidir."
+      },
+      {
+        "en": "Good friends are always help in hard times.",
+        "pron": "gud frendz aar OOLveyz help in haard taymz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Always' (her zaman) sıklık zarfı Geniş Zamanda ana fiilden ('help') önce gelir; çoğul öznelerle fiil yalın kalır.",
+    "expEN": "Place 'always' before the main verb ('help') in the Present Simple; keep the base verb with plural subjects.",
+    "expUA": "Прислівник 'always' ставиться перед основним дієсловом ('help') у Present Simple; для множини дієслово залишається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz İş Rutini (Present Simple Negative)",
+    "tr": "Pazar günleri ofiste çalışmam.",
+    "ua": "Я не працю́ю в о́фісі по неді́лях.",
+    "uaPron": "ya ne praTSYUyu v Ofisi po neDİlyah",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I am not working at the office on Sundays.",
+        "pron": "ay em nat VÖRking et di Ofıs on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Sundays' (pazar günleri) düzenli bir haftalık düzeni bildirdiği için Geniş Zaman ('do not work') kullanılır."
+      },
+      {
+        "en": "I do not work at the office on Sundays.",
+        "pron": "ay duu nat vörk et di Ofıs on SANdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I does not work at the office on Sundays.",
+        "pron": "ay daz nat vörk et di Ofıs on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "I not work at the office on Sundays.",
+        "pron": "ay nat vörk et di Ofıs on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "I do not works at the office on Sundays.",
+        "pron": "ay duu nat vörks et di Ofıs on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (work)."
+      }
+    ],
+    "expTR": "'I' öznesiyle düzenli olumsuz programlar 'I do not (don't) + yalın fiil' ('I do not work') yapısıyla kurulur.",
+    "expEN": "Regular negative schedules with 'I' use 'I do not (don't) + base verb' ('I do not work').",
+    "expUA": "Регулярний заперечний графік із займенником 'I' виражається через 'I do not (don't) + початкове дієслово' ('I do not work')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'What' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Erkek kardeşin kahvaltıda ne içer?",
+    "ua": "Що твій брат п'є на сніда́нок?",
+    "uaPron": "şço tviy brat pye na sniDAnok",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What is your brother drinking for breakfast?",
+        "pron": "vat iz yor BRAdır DRİNking for BREKfıst",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel kahvaltı alışkanlığı sorulurken Şimdiki Zaman yerine Geniş Zaman ('What does your brother drink') kullanılır."
+      },
+      {
+        "en": "What do your brother drink for breakfast?",
+        "pron": "vat duu yor BRAdır drink for BREKfıst",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What your brother drinks for breakfast?",
+        "pron": "vat yor BRAdır drinks for BREKfıst",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "What does your brother drink for breakfast?",
+        "pron": "vat daz yor BRAdır drink for BREKfıst",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What does your brother drinks for breakfast?",
+        "pron": "vat daz yor BRAdır drinks for BREKfıst",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (drink)."
+      }
+    ],
+    "expTR": "Tekil öznelerle genel beslenme soruları 'What + does + tekil özne + yalın fiil?' ('What does your brother drink...?') kalıbıyla sorulur.",
+    "expEN": "Ask about general breakfast habits with singular subjects using 'What + does + singular subject + base verb?'.",
+    "expUA": "Питання про звичайні напої на сніданок в однині будується за схемою 'What + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ulaşım Rutini (Present Simple)",
+    "tr": "O işe her gün araba sürer.",
+    "ua": "Ві́н щодня́ ї́здить на робо́ту маши́ною.",
+    "uaPron": "vin şçoDNYA YİZdıt na roBOtu maŞInoyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "He drives to work every day.",
+        "pron": "hii drayvz tu vörk EVri dey",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "He is driving to work every day.",
+        "pron": "hii iz DRAYving tu vörk EVri dey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'every day' (her gün) düzenli bir ulaşım alışkanlığını bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "He drive to work every day.",
+        "pron": "hii drayv tu vörk EVri dey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'He' tekil öznesi ile Geniş Zamanda fiile '-s' takısı eklenmelidir (drives)."
+      },
+      {
+        "en": "He is drives to work every day.",
+        "pron": "hii iz drayvz tu vörk EVri dey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does he drive to work every day?",
+        "pron": "daz hii drayv tu vörk EVri dey",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, düzenli ulaşım alışkanlığını bildiren olumlu cümledir."
+      }
+    ],
+    "expTR": "'Every day' (her gün) düzenli alışkanlıkları ifade eder; 'He' tekil öznesiyle fiil '-s' alır ('drives').",
+    "expEN": "'Every day' indicates a daily habit; add '-s' to the verb with 'He' ('drives').",
+    "expUA": "Вираз 'every day' (щодня) вказує на регулярну звичку; із займенником 'He' додається '-s' ('drives')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Kütüphane Sorusu (Present Simple Yes/No)",
+    "tr": "Öğrenciler kütüphanede sessizce mi konuşur?",
+    "ua": "Чи студе́нти ти́хо розмовля́ють у бібліоте́ці?",
+    "uaPron": "çı stuDENtı TIho rozmovLYAyut u biblioTEtsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Are students speaking quietly in the library?",
+        "pron": "aar STYUUdınts SPİİking KVAYıtli in dı LAYbreri",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel kütüphane kuralı ve davranışı sorulurken Şimdiki Zaman yerine Geniş Zaman ('Do students speak') kullanılır."
+      },
+      {
+        "en": "Does students speak quietly in the library?",
+        "pron": "daz STYUUdınts spiik KVAYıtli in dı LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'students' çoğul özne ('they') olduğu için soru başında 'Does' yerine 'Do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Do students speaks quietly in the library?",
+        "pron": "duu STYUUdınts spiiks KVAYıtli in dı LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (speak)."
+      },
+      {
+        "en": "Students speak quietly in the library?",
+        "pron": "STYUUdınts spiik KVAYıtli in dı LAYbreri",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Do students speak quietly in the library?",
+        "pron": "duu STYUUdınts spiik KVAYıtli in dı LAYbreri",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('students') genel davranış soruları 'Do + çoğul özne + yalın fiil?' ('Do students speak...?') kalıbıyla sorulur.",
+    "expEN": "Ask general behavior questions with plural subjects using 'Do + plural subject + base verb?'.",
+    "expUA": "Загальні питання про поведінку у множині утворюються за схемою 'Do + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'When' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Akşam treni istasyondan ne zaman ayrılır?",
+    "ua": "Коли́ вечі́рній по́їзд вируша́є зі ста́нції?",
+    "uaPron": "koLI veÇİRniy POyizd vıruŞAye zi STANtsiyi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "When is the evening train leaving the station?",
+        "pron": "ven iz di İİVning treyn Lİİving dı STEYşın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit tren tarifeleri sorulurken Şimdiki Zaman yerine Geniş Zaman ('When does ... leave?') kullanılır."
+      },
+      {
+        "en": "When do the evening train leave the station?",
+        "pron": "ven duu di İİVning treyn liiv dı STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the evening train' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "When does the evening train leave the station?",
+        "pron": "ven daz di İİVning treyn liiv dı STEYşın",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When does the evening train leaves the station?",
+        "pron": "ven daz di İİVning treyn liivz dı STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (leave)."
+      },
+      {
+        "en": "When the evening train leaves the station?",
+        "pron": "ven di İİVning treyn liivz dı STEYşın",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Sabit tren kalkış saatleri tekil öznelerle 'When + does + tekil özne + yalın fiil?' ('When does the evening train leave...?') kalıbıyla sorulur.",
+    "expEN": "Ask about fixed train departure times with singular subjects using 'When + does + singular subject + base verb?'.",
+    "expUA": "Питання про фіксований час відправлення поїзда в однині ставиться за схемою 'When + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Haftalık Spor Rutini (Present Simple)",
+    "tr": "Kuzenim cumartesileri tenis oynar.",
+    "ua": "Мій двою́рідний брат гра́є в те́ніс по субо́тах.",
+    "uaPron": "miy dvoYUrıdnıy brat HRAye v TEnis po suBOtah",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My cousin is playing tennis on Saturdays.",
+        "pron": "may KAzın iz PLEYing TEnıs on SEtırdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Saturdays' (cumartesileri) düzenli tekrarlanan bir rutini bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "My cousin plays tennis on Saturdays.",
+        "pron": "may KAzın pleyz TEnıs on SEtırdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousin play tennis on Saturdays.",
+        "pron": "may KAzın pley TEnıs on SEtırdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (plays)."
+      },
+      {
+        "en": "My cousin is plays tennis on Saturdays.",
+        "pron": "may KAzın iz pleyz TEnıs on SEtırdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my cousin play tennis on Saturdays?",
+        "pron": "daz may KAzın pley TEnıs on SEtırdeyz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, haftalık alışkanlığı bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "'On Saturdays' (cumartesileri) düzenli tekrarlanan alışkanlıkları bildirir; tekil öznelerde fiile '-s' eklenir ('plays').",
+    "expEN": "'On Saturdays' indicates a regular weekly habit; add '-s' to the verb for singular subjects ('plays').",
+    "expUA": "Вираз 'on Saturdays' (по суботах) вказує на регулярну звичку; для однини до дієслова додається '-s' ('plays')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - İş Yeri Sorusu (Present Simple Yes/No)",
+    "tr": "Mağazayı erken mi açarlar?",
+    "ua": "Вони́ відчиня́ють магази́н ра́но?",
+    "uaPron": "voNI vidçıNYAyut mahaZIN RAno",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are they opening the store early?",
+        "pron": "aar dey OUpıning dı stoor ÖRli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli açılış alışkanlığı sorulurken Şimdiki Zaman yerine Geniş Zaman ('Do they open') kullanılır."
+      },
+      {
+        "en": "Does they open the store early?",
+        "pron": "daz dey OUpın dı stoor ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'they' çoğul özne olduğu için soru başında 'Does' yerine 'Do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "They open the store early?",
+        "pron": "dey OUpın dı stoor ÖRli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Do they open the store early?",
+        "pron": "duu dey OUpın dı stoor ÖRli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do they opens the store early?",
+        "pron": "duu dey OUpınz dı stoor ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (open)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('they') düzenli çalışma düzeni 'Do + they + yalın fiil?' ('Do they open...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular opening routines with 'they' using 'Do + they + base verb?' ('Do they open...?').",
+    "expUA": "Питання про регулярний графік роботи із займенником 'they' утворюється за схемою 'Do + they + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Mutfak Alışkanlığı (Present Simple Negative)",
+    "tr": "Şef şeker kullanmaz.",
+    "ua": "Шеф-ку́хар не викори́стовує цу́кор.",
+    "uaPron": "şef-KUhar ne vıkoRIStovuye TSUkor",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The chef does not use sugar.",
+        "pron": "dı şef daz nat yuuz ŞUgır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The chef is not using sugar.",
+        "pron": "dı şef iz nat YUUzing ŞUgır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel tarif ve mutfak prensipleri Şimdiki Zaman yerine Geniş Zaman ('does not use') ile ifade edilir."
+      },
+      {
+        "en": "The chef do not use sugar.",
+        "pron": "dı şef duu nat yuuz ŞUgır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The chef' tekil özne ('he/she') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "The chef does not uses sugar.",
+        "pron": "dı şef daz nat YUUzız ŞUgır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (use)."
+      },
+      {
+        "en": "The chef not uses sugar.",
+        "pron": "dı şef nat YUUzız ŞUgır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('The chef') genel olumsuz kurallar 'does not + yalın fiil' ('does not use') yapısıyla anlatılır.",
+    "expEN": "General negative habits with singular subjects ('The chef') use 'does not + base verb' ('does not use').",
+    "expUA": "Загальні заперечні звички для однини ('The chef') передаються через 'does not + початкове дієслово' ('does not use')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Feribot nereye varır?",
+    "ua": "Куди́ прибува́є поро́м?",
+    "uaPron": "kuDI prıbuVAye poROM",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where is the ferry arriving?",
+        "pron": "veer iz dı FEri ıRAYving",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit ulaşım güzergâhı ve varış noktası sorulurken Şimdiki Zaman yerine Geniş Zaman ('Where does the ferry arrive') kullanılır."
+      },
+      {
+        "en": "Where do the ferry arrive?",
+        "pron": "veer duu dı FEri ıRAYV",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the ferry' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where does the ferry arrives?",
+        "pron": "veer daz dı FEri ıRAYVZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (arrive)."
+      },
+      {
+        "en": "Where the ferry arrives?",
+        "pron": "veer dı FEri ıRAYVZ",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Where does the ferry arrive?",
+        "pron": "veer daz dı FEri ıRAYV",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Sabit ulaşım rotaları tekil öznelerle 'Where + does + tekil özne + yalın fiil?' ('Where does the ferry arrive?') kalıbıyla sorulur.",
+    "expEN": "Ask about fixed transport routes with singular subjects using 'Where + does + singular subject + base verb?'.",
+    "expUA": "Питання про постійний маршрут транспорту в однині будується за схемою 'Where + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Sıklık Zarfı 'Always' (Present Simple)",
+    "tr": "Biletleri her zaman çevrimiçi satın alırız.",
+    "ua": "Ми завжди́ купу́ємо квитки́ онла́йн.",
+    "uaPron": "mı zavjDI kuPUyemo kvıtKI onLAYN",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "We are always buying tickets online.",
+        "pron": "vii aar OOLveyz BAYing Tİkıts ONlayn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'always' (her zaman) düzenli bir alışveriş alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "We always buys tickets online.",
+        "pron": "vii OOLveyz bayz Tİkıts ONlayn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (buy)."
+      },
+      {
+        "en": "We always buy tickets online.",
+        "pron": "vii OOLveyz bay Tİkıts ONlayn",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We buy always tickets online.",
+        "pron": "vii bay OOLveyz Tİkıts ONlayn",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'always' sıklık zarfı ana fiilden ('buy') önce gelmelidir."
+      },
+      {
+        "en": "We are always buy tickets online.",
+        "pron": "vii aar OOLveyz bay Tİkıts ONlayn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Always' (her zaman) sıklık zarfı Geniş Zamanda ana fiilden ('buy') önce gelir ve çoğul öznelerle fiil yalın kalır.",
+    "expEN": "Place 'always' before the main verb ('buy') in the Present Simple and keep the base verb for plural subjects.",
+    "expUA": "Прислівник 'always' ставиться перед основним дієсловом ('buy') у Present Simple; для множини дієслово залишається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ulaşım Sorusu (Present Simple Yes/No)",
+    "tr": "Kız kardeşin işe yürüyerek mi gider?",
+    "ua": "Твоя́ сестра́ хо́дить на робо́ту пі́шки?",
+    "uaPron": "tvoYA sesTRA HOdıt na roBOtu PİŞkı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Is your sister walking to work?",
+        "pron": "iz yor SİStır VOOking tu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Günlük ulaşım alışkanlığı sorulurken Şimdiki Zaman yerine Geniş Zaman ('Does your sister walk') kullanılır."
+      },
+      {
+        "en": "Does your sister walk to work?",
+        "pron": "daz yor SİStır vook tu vörk",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your sister walk to work?",
+        "pron": "duu yor SİStır vook tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your sister walks to work?",
+        "pron": "daz yor SİStır vooks tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (walk)."
+      },
+      {
+        "en": "Your sister walks to work?",
+        "pron": "yor SİStır vooks tu vörk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('your sister') günlük ulaşım alışkanlıkları 'Does + tekil özne + yalın fiil?' ('Does your sister walk...?') yapısıyla sorulur.",
+    "expEN": "Ask about daily commuting habits with singular subjects using 'Does + singular subject + base verb?'.",
+    "expUA": "Питання про щоденний спосіб дістатися на роботу в однині будується за схемою 'Does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Kültürel Alışkanlık (Present Simple)",
+    "tr": "Yerel halk her gün sıcak çay içer.",
+    "ua": "Місце́ві жи́телі щодня́ п'ють гаря́чий чай.",
+    "uaPron": "misTSEvi JIteli şçoDNYA pyut haRYAçıy çay",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Local people are drinking hot tea daily.",
+        "pron": "LOUkıl Pİİpıl aar DRİNking hat tii DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'daily' (her gün) düzenli tekrarlanan bir alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "Local people drinks hot tea daily.",
+        "pron": "LOUkıl Pİİpıl drinks hat tii DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Local people' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (drink)."
+      },
+      {
+        "en": "Local people are drink hot tea daily.",
+        "pron": "LOUkıl Pİİpıl aar drink hat tii DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Local people drink hot tea daily.",
+        "pron": "LOUkıl Pİİpıl drink hat tii DEYli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do local people drink hot tea daily?",
+        "pron": "duu LOUkıl Pİİpıl drink hat tii DEYli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, genel bir alışkanlığı bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "'People' çoğul bir isimdir ('they'); bu nedenle Geniş Zamanda fiil '-s' takısı almadan yalın kullanılır ('drink').",
+    "expEN": "'People' is a plural noun ('they'), so use the base verb without '-s' in the Present Simple ('drink').",
+    "expUA": "Іменник 'people' вживається у множині ('they'), тому дієслово в Present Simple залишається без закінчення '-s' ('drink')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Günlük Durum (Present Simple Negative)",
+    "tr": "O ağır çantalar taşımaz.",
+    "ua": "Він не но́сить важкі́ су́мки.",
+    "uaPron": "vin ne NOsıt vajKİ SUMkı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "He does not carry heavy bags.",
+        "pron": "hii daz nat KEri HEvi begz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "He is not carrying heavy bags.",
+        "pron": "hii iz nat KErİİing HEvi begz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel alışkanlıklar Şimdiki Zaman yerine Geniş Zaman ('does not carry') ile ifade edilir."
+      },
+      {
+        "en": "He do not carry heavy bags.",
+        "pron": "hii duu nat KEri HEvi begz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'He' tekil öznesi ile olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "He does not carries heavy bags.",
+        "pron": "hii daz nat KErİİz HEvi begz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-ies' takısı almaz (carry)."
+      },
+      {
+        "en": "He not carries heavy bags.",
+        "pron": "hii nat KErİİz HEvi begz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('He') olumsuz durumlar 'does not + yalın fiil' ('does not carry') yapısıyla kurulur.",
+    "expEN": "Negative habits with singular subjects ('He') use 'does not + base verb' ('does not carry').",
+    "expUA": "Заперечні дії для однини ('He') утворюються через 'does not + початкове дієслово' ('does not carry')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Saat Sorusu (Present Simple Wh-)",
+    "tr": "Ders saat kaçta başlar?",
+    "ua": "О ко́трій годи́ні почина́ється уро́к?",
+    "uaPron": "o KOTriy hoDIni poçıNAyetsya uROK",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What time is class starting?",
+        "pron": "vat taym iz kles STAARting",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit ders programları sorulurken Şimdiki Zaman yerine Geniş Zaman ('What time does class start') kullanılır."
+      },
+      {
+        "en": "What time do class start?",
+        "pron": "vat taym duu kles staart",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'class' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What time does class starts?",
+        "pron": "vat taym daz kles staarts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (start)."
+      },
+      {
+        "en": "What time class starts?",
+        "pron": "vat taym kles staarts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "What time does class start?",
+        "pron": "vat taym daz kles staart",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Sabit ders ve program saatleri tekil öznelerle 'What time + does + özne + yalın fiil?' ('What time does class start?') kalıbıyla sorulur.",
+    "expEN": "Ask about fixed class schedules with singular subjects using 'What time + does + subject + base verb?'.",
+    "expUA": "Питання про фіксований розклад занять в однині ставиться за схемою 'What time + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Never' Sıklık Zarfı (Present Simple)",
+    "tr": "Çocuklar burada asla yalnız yüzmez.",
+    "ua": "Ді́ти ніко́ли не пла́вають тут самі́.",
+    "uaPron": "Dİtı niKOlI ne PLAvayut tut saMİ",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Children are never swimming alone here.",
+        "pron": "ÇİLdrın aar NEvır SVİming ıLOUN hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' (asla) değişmeyen bir kuralı ve alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman ('never swim') kullanılır."
+      },
+      {
+        "en": "Children don't never swim alone here.",
+        "pron": "ÇİLdrın dount NEvır svim ıLOUN hiır",
+        "tag": "Çift Olumsuzluk",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' zaten olumsuz anlam taşır; 'don't' ile birlikte çift olumsuzluk yapılmaz."
+      },
+      {
+        "en": "Children never swim alone here.",
+        "pron": "ÇİLdrın NEvır svim ıLOUN hiır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Children never swims alone here.",
+        "pron": "ÇİLdrın NEvır svimz ıLOUN hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Children' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (swim)."
+      },
+      {
+        "en": "Children swim never alone here.",
+        "pron": "ÇİLdrın svim NEvır ıLOUN hiır",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' sıklık zarfı ana fiilden ('swim') önce gelmelidir."
+      }
+    ],
+    "expTR": "'Never' (asla) kendi başına olumsuz anlam verir; 'don't' kullanılmadan ana fiilin önünde yer alır ('never swim').",
+    "expEN": "'Never' carries a negative meaning on its own; place it directly before the main verb without 'don't' ('never swim').",
+    "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення; ставиться безпосередньо перед дієсловом без 'don't' ('never swim')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Günlük Rutin (Present Simple)",
+    "tr": "Kız kardeşim her gün akşam yemeği pişirir.",
+    "ua": "Моя́ сестра́ щодня́ готу́є вече́рю.",
+    "uaPron": "moYA sesTRA şçoDNYA hoTUye veÇEryu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My sister is cooking dinner daily.",
+        "pron": "may SİStır iz KUking Dİnır DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'daily' (her gün) düzenli tekrarlanan bir rutini bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "My sister cooks dinner daily.",
+        "pron": "may SİStır kuks Dİnır DEYli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister cook dinner daily.",
+        "pron": "may SİStır kuk Dİnır DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (cooks)."
+      },
+      {
+        "en": "My sister is cooks dinner daily.",
+        "pron": "may SİStır iz kuks Dİnır DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my sister cook dinner daily?",
+        "pron": "daz may SİStır kuk Dİnır DEYli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, günlük alışkanlığı bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "'Daily' (her gün) düzenli alışkanlıkları ifade eder; tekil öznelerde fiile '-s' takısı eklenir ('cooks').",
+    "expEN": "'Daily' indicates a regular habit; add '-s' to the verb for singular subjects ('cooks').",
+    "expUA": "Слово 'daily' (щодня) вказує на регулярну звичку; для однини до дієслова додається '-s' ('cooks')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ulaşım Sorusu (Present Simple Yes/No)",
+    "tr": "Onlar okula otobüsle mi gider?",
+    "ua": "Вони́ ї́здять до шко́ли авто́бусом?",
+    "uaPron": "voNI YİZdyat do ŞKOlъ avTObusom",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are they taking the bus to school?",
+        "pron": "aar dey TEYking dı bas tu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Günlük okul ulaşımı sorulurken Şimdiki Zaman yerine Geniş Zaman ('Do they take') kullanılır."
+      },
+      {
+        "en": "Does they take the bus to school?",
+        "pron": "daz dey teyk dı bas tu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'they' çoğul özne olduğu için soru başında 'Does' yerine 'Do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "They take the bus to school?",
+        "pron": "dey teyk dı bas tu skuul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Do they take the bus to school?",
+        "pron": "duu dey teyk dı bas tu skuul",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do they takes the bus to school?",
+        "pron": "duu dey teyks dı bas tu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (take)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('they') günlük ulaşım alışkanlıkları 'Do + they + yalın fiil?' ('Do they take...?') kalıbıyla sorulur.",
+    "expEN": "Ask about daily transport habits with 'they' using 'Do + they + base verb?' ('Do they take...?').",
+    "expUA": "Питання про щоденний транспорт із займенником 'they' будується за схемою 'Do + they + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Hafta Sonu Rutini (Present Simple Negative)",
+    "tr": "Kütüphane pazar günleri açılmaz.",
+    "ua": "Бібліоте́ка не відчиня́ється по неді́лях.",
+    "uaPron": "biblioTEka ne vidçıNYAyetsya po neDİlyah",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The library does not open on Sundays.",
+        "pron": "dı LAYbreri daz nat OUpın on SANdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The library is not opening on Sundays.",
+        "pron": "dı LAYbreri iz nat OUpıning on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Sundays' (pazar günleri) düzenli çalışma programını bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "The library do not open on Sundays.",
+        "pron": "dı LAYbreri duu nat OUpın on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The library' tekil özne ('it') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "The library does not opens on Sundays.",
+        "pron": "dı LAYbreri daz nat OUpınz on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (open)."
+      },
+      {
+        "en": "The library not opens on Sundays.",
+        "pron": "dı LAYbreri nat OUpınz on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('The library') düzenli çalışma takvimi 'does not + yalın fiil' ('does not open') yapısıyla anlatılır.",
+    "expEN": "Regular schedules with singular subjects ('The library') use 'does not + base verb' ('does not open').",
+    "expUA": "Регулярний графік роботи для однини ('The library') передається через 'does not + початкове дієслово' ('does not open')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Erkek kardeşin nerede çalışır?",
+    "ua": "Де працю́є твій брат?",
+    "uaPron": "de praTSYUye tviy brat",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where is your brother working?",
+        "pron": "veer iz yor BRAdır VÖRking",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıcı iş yeri sorulurken Şimdiki Zaman yerine Geniş Zaman ('Where does your brother work') kullanılır."
+      },
+      {
+        "en": "Where do your brother work?",
+        "pron": "veer duu yor BRAdır vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where does your brother works?",
+        "pron": "veer daz yor BRAdır vörks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (work)."
+      },
+      {
+        "en": "Where your brother works?",
+        "pron": "veer yor BRAdır vörks",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Where does your brother work?",
+        "pron": "veer daz yor BRAdır vörk",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Kalıcı iş yeri tekil öznelerle 'Where + does + tekil özne + yalın fiil?' ('Where does your brother work?') kalıbıyla sorulur.",
+    "expEN": "Ask about permanent workplaces with singular subjects using 'Where + does + singular subject + base verb?'.",
+    "expUA": "Питання про постійне місце роботи в однині будується за схемою 'Where + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Sıklık Zarfı 'Usually' (Present Simple)",
+    "tr": "Yolcular genellikle pencere kenarında oturur.",
+    "ua": "Пасажи́ри зазвича́й сидя́ть бі́ля вікна́.",
+    "uaPron": "pasaJIrı zazvıÇAY sıDYAT Bİlya vikNA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Passengers are usually sitting by the window.",
+        "pron": "PEsıncırz aar YUUjuıli Sİting bay dı VİNdou",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually' (genellikle) düzenli bir tercihi ve alışkanlığı bildirdiği için Geniş Zaman ('usually sit') kullanılır."
+      },
+      {
+        "en": "Passengers usually sits by the window.",
+        "pron": "PEsıncırz YUUjuıli sits bay dı VİNdou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Passengers' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (sit)."
+      },
+      {
+        "en": "Passengers usually sit by the window.",
+        "pron": "PEsıncırz YUUjuıli sit bay dı VİNdou",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Passengers sit usually by the window.",
+        "pron": "PEsıncırz sit YUUjuıli bay dı VİNdou",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('sit') önce gelmelidir."
+      },
+      {
+        "en": "Passengers are usually sit by the window.",
+        "pron": "PEsıncırz aar YUUjuıli sit bay dı VİNdou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Usually' (genellikle) sıklık zarfı Geniş Zamanda ana fiilden ('sit') önce gelir ve çoğul öznelerle fiil yalın kalır.",
+    "expEN": "Place 'usually' before the main verb ('sit') in the Present Simple and keep the base verb with plural subjects.",
+    "expUA": "Прислівник 'usually' ставиться перед основним дієсловом ('sit') у Present Simple; для множини дієслово залишається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Havaalanı Sorusu (Present Simple Yes/No)",
+    "tr": "Görevli pasaportları kapıda mı kontrol eder?",
+    "ua": "Працівни́к перевіря́є паспорти́ бі́ля ви́ходу?",
+    "uaPron": "pratsivNIK pereviRYAye pasporTI Bİlya VIhodu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Is the agent checking passports at the gate?",
+        "pron": "iz di EYcınt ÇEking PESpoorts et dı geyt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel havaalanı prosedürü sorulurken Şimdiki Zaman yerine Geniş Zaman ('Does the agent check') kullanılır."
+      },
+      {
+        "en": "Does the agent check passports at the gate?",
+        "pron": "daz di EYcınt çek PESpoorts et dı geyt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do the agent check passports at the gate?",
+        "pron": "duu di EYcınt çek PESpoorts et dı geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the agent' tekil özne ('he/she') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does the agent checks passports at the gate?",
+        "pron": "daz di EYcınt çeks PESpoorts et dı geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (check)."
+      },
+      {
+        "en": "The agent checks passports at the gate?",
+        "pron": "di EYcınt çeks PESpoorts et dı geyt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('the agent') genel görev soruları 'Does + tekil özne + yalın fiil?' ('Does the agent check...?') yapısıyla sorulur.",
+    "expEN": "Ask about regular duties with singular subjects using 'Does + singular subject + base verb?'.",
+    "expUA": "Питання про регулярні обов'язки в однині будується за схемою 'Does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Yardımlaşma ve 'Always' (Present Simple)",
+    "tr": "Tur rehberi ziyaretçilere her zaman yardım eder.",
+    "ua": "Гід завжди́ допомага́є відві́дувачам.",
+    "uaPron": "hid zavjDI dopomaHAye vidVİduvaçam",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "The tour guide is always helping visitors.",
+        "pron": "dı tuur gayd iz OOLveyz HELping Vİzitırz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'always' (her zaman) düzenli bir görev davranışını bildirdiği için Geniş Zaman ('always helps') kullanılır."
+      },
+      {
+        "en": "The tour guide always help visitors.",
+        "pron": "dı tuur gayd OOLveyz help Vİzitırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The tour guide' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (helps)."
+      },
+      {
+        "en": "The tour guide helps always visitors.",
+        "pron": "dı tuur gayd helps OOLveyz Vİzitırz",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'always' sıklık zarfı ana fiilden ('helps') önce gelmelidir."
+      },
+      {
+        "en": "The tour guide always helps visitors.",
+        "pron": "dı tuur gayd OOLveyz helps Vİzitırz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The tour guide is always helps visitors.",
+        "pron": "dı tuur gayd iz OOLveyz helps Vİzitırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Always' (her zaman) sıklık zarfı Geniş Zamanda ana fiilden ('helps') önce gelir; tekil öznelerde fiil '-s' alır.",
+    "expEN": "Place 'always' before the main verb ('helps') in the Present Simple; add '-s' for singular subjects.",
+    "expUA": "Прислівник 'always' ставиться перед основним дієсловом ('helps') у Present Simple; для однини додається '-s'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Restoran Durumu (Present Simple Negative)",
+    "tr": "Bu restoranda kredi kartı kullanmayız.",
+    "ua": "Ми не викори́стовуємо креди́тні ка́ртки в цьо́му рестора́ні.",
+    "uaPron": "mı ne vıkoRIStovuyemo kreDITni KARTkı v TSYOmu restoRAni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We do not use credit cards at this restaurant.",
+        "pron": "vii duu nat yuuz KREdıt kaardz et dis REStırant",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We are not using credit cards at this restaurant.",
+        "pron": "vii aar nat YUUzing KREdıt kaardz et dis REStırant",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel ödeme alışkanlıkları Şimdiki Zaman yerine Geniş Zaman ('do not use') ile ifade edilir."
+      },
+      {
+        "en": "We does not use credit cards at this restaurant.",
+        "pron": "vii daz nat yuuz KREdıt kaardz et dis REStırant",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "We not use credit cards at this restaurant.",
+        "pron": "vii nat yuuz KREdıt kaardz et dis REStırant",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "We do not uses credit cards at this restaurant.",
+        "pron": "vii duu nat YUUzız KREdıt kaardz et dis REStırant",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (use)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('We') genel olumsuz alışkanlıklar 'do not + yalın fiil' ('do not use') yapısıyla anlatılır.",
+    "expEN": "General negative habits with plural subjects ('We') use 'do not + base verb' ('do not use').",
+    "expUA": "Загальні заперечні звички для множини ('We') передаються через 'do not + початкове дієслово' ('do not use')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'What' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "O hafta sonları ne yapar?",
+    "ua": "Що вона́ ро́бить на вихідни́х?",
+    "uaPron": "şço voNA RObıt na vıhidNIH",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What is she doing on weekends?",
+        "pron": "vat iz şii DUUing on Vİİkendz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on weekends' (hafta sonları) düzenli etkinlikleri sorduğu için Şimdiki Zaman yerine Geniş Zaman ('What does she do') kullanılır."
+      },
+      {
+        "en": "What do she do on weekends?",
+        "pron": "vat duu şii duu on Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'she' tekil öznesi ile 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What does she does on weekends?",
+        "pron": "vat daz şii daz on Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır ('do')."
+      },
+      {
+        "en": "What she does on weekends?",
+        "pron": "vat şii daz on Vİİkendz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "What does she do on weekends?",
+        "pron": "vat daz şii duu on Vİİkendz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tekil öznelerle düzenli hafta sonu etkinlikleri 'What + does + she + yalın fiil?' ('What does she do...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular weekend activities with 'she' using 'What + does + she + base verb?' ('What does she do...?').",
+    "expUA": "Питання про регулярні заняття на вихідних із 'she' будується за схемою 'What + does + she + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Never' Sıklık Zarfı (Present Simple)",
+    "tr": "O uçağı asla kaçırmaz.",
+    "ua": "Він ніко́ли не спі́знюється на літа́к.",
+    "uaPron": "vin niKOlI ne SPİZnyuyetsya na liTAK",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "He is never missing his flight.",
+        "pron": "hii iz NEvır Mİsing hiz flayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' (asla) değişmeyen bir alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman ('never misses') kullanılır."
+      },
+      {
+        "en": "He doesn't never miss his flight.",
+        "pron": "hii DAzınt NEvır mis hiz flayt",
+        "tag": "Çift Olumsuzluk",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' zaten olumsuz anlam taşır; 'doesn't' ile birlikte çift olumsuzluk yapılmaz."
+      },
+      {
+        "en": "He never misses his flight.",
+        "pron": "hii NEvır Mİsız hiz flayt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "He never miss his flight.",
+        "pron": "hii NEvır mis hiz flayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'He' tekil öznesi ile Geniş Zamanda '-ss' ile biten fiillere '-es' takısı eklenmelidir (misses)."
+      },
+      {
+        "en": "He misses never his flight.",
+        "pron": "hii Mİsız NEvır hiz flayt",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' sıklık zarfı ana fiilden ('misses') önce gelmelidir."
+      }
+    ],
+    "expTR": "'Never' (asla) kendi başına olumsuz anlam verir; 'doesn't' kullanılmadan ana fiilin önünde yer alır ve tekil özneyle '-es' alır ('never misses').",
+    "expEN": "'Never' carries a negative meaning on its own; place it before the main verb without 'doesn't' and add '-es' for singular subjects ('never misses').",
+    "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення; ставиться перед дієсловом без 'doesn't', а для однини додається '-es' ('never misses')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Sabah Rutini (Present Simple)",
+    "tr": "Erkek kardeşim her gün sıcak çay içer.",
+    "ua": "Мій брат щодня́ п'є гаря́чий чай.",
+    "uaPron": "miy brat şçoDNYA pye haRYAçıy çay",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My brother is drinking hot tea daily.",
+        "pron": "may BRAdır iz DRİNking hat tii DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'daily' (her gün) düzenli tekrarlanan bir alışkanlık bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "My brother drinks hot tea daily.",
+        "pron": "may BRAdır drinks hat tii DEYli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother drink hot tea daily.",
+        "pron": "may BRAdır drink hat tii DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (drinks)."
+      },
+      {
+        "en": "My brother is drinks hot tea daily.",
+        "pron": "may BRAdır iz drinks hat tii DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my brother drink hot tea daily?",
+        "pron": "daz may BRAdır drink hat tii DEYli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, günlük alışkanlığı bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "'Daily' (her gün) düzenli tekrarlanan alışkanlıkları bildirir; tekil öznelerde fiile '-s' takısı eklenir ('drinks').",
+    "expEN": "'Daily' indicates a regular habit; add '-s' to the verb for singular subjects ('drinks').",
+    "expUA": "Слово 'daily' (щодня) вказує на регулярну звичку; для однини до дієслова додається '-s' ('drinks')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ulaşım Sorusu (Present Simple Yes/No)",
+    "tr": "Onlar havaalanına taksiyle mi gider?",
+    "ua": "Вони́ ї́дуть в аеропо́рт на таксі́?",
+    "uaPron": "voNI Yİdut v aeroPORT na takSİ",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are they taking a taxi to the airport?",
+        "pron": "aar dey TEYking ı TEKsi tu di EERport",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel ulaşım tercihi sorulurken Şimdiki Zaman yerine Geniş Zaman ('Do they take') kullanılır."
+      },
+      {
+        "en": "Does they take a taxi to the airport?",
+        "pron": "daz dey teyk ı TEKsi tu di EERport",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'they' çoğul özne olduğu için soru başında 'Does' yerine 'Do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "They take a taxi to the airport?",
+        "pron": "dey teyk ı TEKsi tu di EERport",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Do they take a taxi to the airport?",
+        "pron": "duu dey teyk ı TEKsi tu di EERport",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do they takes a taxi to the airport?",
+        "pron": "duu dey teyks ı TEKsi tu di EERport",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (take)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('they') genel ulaşım soruları 'Do + they + yalın fiil?' ('Do they take...?') kalıbıyla sorulur.",
+    "expEN": "Ask about general transport habits with 'they' using 'Do + they + base verb?' ('Do they take...?').",
+    "expUA": "Питання про звичайний транспорт із займенником 'they' будується за схемою 'Do + they + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Hafta Sonu Rutini (Present Simple Negative)",
+    "tr": "Spor salonu pazar günleri erken açılmaz.",
+    "ua": "Спортза́л не відчиня́ється ра́но по неді́лях.",
+    "uaPron": "sportZAL ne vidçıNYAyetsya RAno po neDİlyah",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The gym does not open early on Sundays.",
+        "pron": "dı cim daz nat OUpın ÖRli on SANdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The gym is not opening early on Sundays.",
+        "pron": "dı cim iz nat OUpıning ÖRli on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Sundays' (pazar günleri) düzenli çalışma saatlerini bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "The gym do not open early on Sundays.",
+        "pron": "dı cim duu nat OUpın ÖRli on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The gym' tekil özne ('it') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "The gym does not opens early on Sundays.",
+        "pron": "dı cim daz nat OUpınz ÖRli on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (open)."
+      },
+      {
+        "en": "The gym not opens early on Sundays.",
+        "pron": "dı cim nat OUpınz ÖRli on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('The gym') düzenli çalışma saatleri 'does not + yalın fiil' ('does not open') yapısıyla anlatılır.",
+    "expEN": "Regular opening hours with singular subjects ('The gym') use 'does not + base verb' ('does not open').",
+    "expUA": "Регулярний графік роботи для однини ('The gym') передається через 'does not + початкове дієслово' ('does not open')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Kız kardeşin öğle yemeğini nerede yer?",
+    "ua": "Де твоя́ сестра́ обі́дає?",
+    "uaPron": "de tvoYA sesTRA oBİdaye",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where is your sister eating lunch?",
+        "pron": "veer iz yor SİStır İİting lanç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli öğle yemeği yeri sorulurken Şimdiki Zaman yerine Geniş Zaman ('Where does your sister eat') kullanılır."
+      },
+      {
+        "en": "Where do your sister eat lunch?",
+        "pron": "veer duu yor SİStır iit lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where does your sister eats lunch?",
+        "pron": "veer daz yor SİStır iits lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (eat)."
+      },
+      {
+        "en": "Where your sister eats lunch?",
+        "pron": "veer yor SİStır iits lanç",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Where does your sister eat lunch?",
+        "pron": "veer daz yor SİStır iit lanç",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Düzenli yer soruları tekil öznelerle 'Where + does + tekil özne + yalın fiil?' ('Where does your sister eat...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular meal locations with singular subjects using 'Where + does + singular subject + base verb?'.",
+    "expUA": "Питання про звичайне місце обіду в однині будується за схемою 'Where + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Sıklık Zarfı 'Usually' (Present Simple)",
+    "tr": "Biz genellikle otobüs durağında buluşuruz.",
+    "ua": "Ми зазвича́й зустріча́ємося на авто́бусній зупи́нці.",
+    "uaPron": "mı zazvıÇAY zustriÇAyemosya na avTObusniy zuPINtsi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "We are usually meeting at the bus stop.",
+        "pron": "vii aar YUUjuıli Mİİting et dı bas stap",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually' (genellikle) düzenli bir buluşma alışkanlığını bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "We usually meets at the bus stop.",
+        "pron": "vii YUUjuıli miits et dı bas stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (meet)."
+      },
+      {
+        "en": "We usually meet at the bus stop.",
+        "pron": "vii YUUjuıli miit et dı bas stap",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We meet usually at the bus stop.",
+        "pron": "vii miit YUUjuıli et dı bas stap",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually' sıklık zarfı ana fiilden ('meet') önce gelmelidir."
+      },
+      {
+        "en": "We are usually meet at the bus stop.",
+        "pron": "vii aar YUUjuıli miit et dı bas stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Usually' (genellikle) sıklık zarfı Geniş Zamanda ana fiilden ('meet') önce gelir ve çoğul öznelerle fiil yalın kalır.",
+    "expEN": "Place 'usually' before the main verb ('meet') in the Present Simple and keep the base verb with plural subjects.",
+    "expUA": "Прислівник 'usually' ставиться перед основним дієсловом ('meet') у Present Simple; для множини дієслово залишається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Restoran Sorusu (Present Simple Yes/No)",
+    "tr": "Garson menüyü misafirlere mi verir?",
+    "ua": "Офіціа́нт дає́ меню́ гостя́м?",
+    "uaPron": "ofitsiANt daYE meNYU hosTYAM",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Is the waiter giving the menu to guests?",
+        "pron": "iz dı VEYtır Gİving dı MENyuu tu gests",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel servis düzeni sorulurken Şimdiki Zaman yerine Geniş Zaman ('Does the waiter give') kullanılır."
+      },
+      {
+        "en": "Does the waiter give the menu to guests?",
+        "pron": "daz dı VEYtır giv dı MENyuu tu gests",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do the waiter give the menu to guests?",
+        "pron": "duu dı VEYtır giv dı MENyuu tu gests",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the waiter' tekil özne ('he') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does the waiter gives the menu to guests?",
+        "pron": "daz dı VEYtır givz dı MENyuu tu gests",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (give)."
+      },
+      {
+        "en": "The waiter gives the menu to guests?",
+        "pron": "dı VEYtır givz dı MENyuu tu gests",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "Tekil öznelerle ('the waiter') genel servis görevleri 'Does + tekil özne + yalın fiil?' ('Does the waiter give...?') yapısıyla sorulur.",
+    "expEN": "Ask about regular service duties with singular subjects using 'Does + singular subject + base verb?'.",
+    "expUA": "Питання про регулярні обов'язки в однині будується за схемою 'Does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Günlük Rutin ve 'Always' (Present Simple)",
+    "tr": "Yolcular pasaportlarını her zaman yanlarında taşır.",
+    "ua": "Пасажи́ри завжди́ но́сять паспорти́ з собо́ю.",
+    "uaPron": "pasaJIrı zavjDI NOsyat pasporTI z soBOyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Passengers are always carrying their passports.",
+        "pron": "PEsıncırz aar OOLveyz KErİİing deır PESpoorts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'always' (her zaman) genel bir seyahat kuralını ve alışkanlığını bildirdiği için Geniş Zaman ('always carry') kullanılır."
+      },
+      {
+        "en": "Passengers always carries their passports.",
+        "pron": "PEsıncırz OOLveyz KErİİz deır PESpoorts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Passengers' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-ies' takısı eklenmez (carry)."
+      },
+      {
+        "en": "Passengers carry always their passports.",
+        "pron": "PEsıncırz KEri OOLveyz deır PESpoorts",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'always' sıklık zarfı ana fiilden ('carry') önce gelmelidir."
+      },
+      {
+        "en": "Passengers always carry their passports.",
+        "pron": "PEsıncırz OOLveyz KEri deır PESpoorts",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Passengers are always carry their passports.",
+        "pron": "PEsıncırz aar OOLveyz KEri deır PESpoorts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Always' (her zaman) sıklık zarfı Geniş Zamanda ana fiilden ('carry') önce gelir; çoğul öznelerde fiil yalın kalır.",
+    "expEN": "Place 'always' before the main verb ('carry') in the Present Simple; keep the base verb with plural subjects.",
+    "expUA": "Прислівник 'always' ставиться перед основним дієсловом ('carry') у Present Simple; для множини дієслово залишається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
+    "tr": "Pazar günleri otobüse binmeyiz.",
+    "ua": "Ми не ї́здимо авто́бусом по неді́лях.",
+    "uaPron": "mı ne YİZdımo avTObusom po neDİlyah",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We do not take the bus on Sundays.",
+        "pron": "vii duu nat teyk dı bas on SANdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We are not taking the bus on Sundays.",
+        "pron": "vii aar nat TEYking dı bas on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Sundays' (pazar günleri) düzenli bir alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman kullanılır."
+      },
+      {
+        "en": "We does not take the bus on Sundays.",
+        "pron": "vii daz nat teyk dı bas on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "We not take the bus on Sundays.",
+        "pron": "vii nat teyk dı bas on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "We do not takes the bus on Sundays.",
+        "pron": "vii duu nat teyks dı bas on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (take)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('We') olumsuz rutinler 'do not + yalın fiil' ('do not take') yapısıyla anlatılır.",
+    "expEN": "Negative routines with plural subjects ('We') use 'do not + base verb' ('do not take').",
+    "expUA": "Заперечні звички для множини ('We') передаються через 'do not + початкове дієслово' ('do not take')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'What' Soru Kalıbı (Present Simple Wh-)",
+    "tr": "Arkadaşın okuldan sonra ne okur?",
+    "ua": "Що твій друг чита́є пі́сля шко́ли?",
+    "uaPron": "şço tviy druh çıTAye PİSlya ŞKOlъ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What is your friend reading after school?",
+        "pron": "vat iz yor frend Rİİding AFtır skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzenli okuma alışkanlığı sorulurken Şimdiki Zaman yerine Geniş Zaman ('What does your friend read') kullanılır."
+      },
+      {
+        "en": "What do your friend read after school?",
+        "pron": "vat duu yor frend riid AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friend' tekil özne ('he/she') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What does your friend reads after school?",
+        "pron": "vat daz yor frend riidz AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (read)."
+      },
+      {
+        "en": "What your friend reads after school?",
+        "pron": "vat yor frend riidz AFtır skuul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "What does your friend read after school?",
+        "pron": "vat daz yor frend riid AFtır skuul",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tekil öznelerle düzenli okuma alışkanlığı 'What + does + tekil özne + yalın fiil?' ('What does your friend read...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular reading habits with singular subjects using 'What + does + singular subject + base verb?'.",
+    "expUA": "Питання про регулярне читання в однині будується за схемою 'What + does + підмет + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Never' Sıklık Zarfı (Present Simple)",
+    "tr": "O geceleri asla araba sürmez.",
+    "ua": "Ві́н ніко́ли не во́дить маши́ну вночі́.",
+    "uaPron": "vin niKOlI ne VOdıt maŞInu vnoÇİ",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "He is never driving a car at night.",
+        "pron": "hii iz NEvır DRAYving ı kaar et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' (asla) değişmeyen bir alışkanlığı bildirdiği için Şimdiki Zaman yerine Geniş Zaman ('never drives') kullanılır."
+      },
+      {
+        "en": "He doesn't never drive a car at night.",
+        "pron": "hii DAzınt NEvır drayv ı kaar et nayt",
+        "tag": "Çift Olumsuzluk",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' zaten olumsuz anlam taşır; 'doesn't' ile birlikte çift olumsuzluk yapılmaz."
+      },
+      {
+        "en": "He never drives a car at night.",
+        "pron": "hii NEvır drayvz ı kaar et nayt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "He never drive a car at night.",
+        "pron": "hii NEvır drayv ı kaar et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'He' tekil öznesi ile Geniş Zamanda fiile '-s' takısı eklenmelidir (drives)."
+      },
+      {
+        "en": "He drives never a car at night.",
+        "pron": "hii drayvz NEvır ı kaar et nayt",
+        "tag": "Söz Dizimi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'never' sıklık zarfı ana fiilden ('drives') önce gelmelidir."
+      }
+    ],
+    "expTR": "'Never' (asla) kendi başına olumsuz anlam verir; 'doesn't' kullanılmadan ana fiilin önünde yer alır ve tekil özneyle '-s' alır ('never drives').",
+    "expEN": "'Never' carries a negative meaning on its own; place it before the main verb without 'doesn't' and add '-s' for singular subjects ('never drives').",
+    "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення; ставиться перед дієсловом без 'doesn't', а для однини додається '-s' ('never drives')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Havaalanı (Present Continuous)",
+    "tr": "Bak! Uçak şu anda iniş yapıyor.",
+    "ua": "Подиви́сь! Літа́к за́раз приземля́ється.",
+    "uaPron": "podıVİS! liTAK ZAraz prızemLYAyetsya",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Look! The plane lands now.",
+        "pron": "luk! dı pleyn lendz nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Look!' (Bak!) ve 'now' (şu anda) tam konuşma anında süren bir eylemi gösterdiği için Geniş Zaman yerine Şimdiki Zaman kullanılır."
+      },
+      {
+        "en": "Look! The plane is landing now.",
+        "pron": "luk! dı pleyn iz LENding nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Look! The plane landing now.",
+        "pron": "luk! dı pleyn LENding nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Look! The plane are landing now.",
+        "pron": "luk! dı pleyn aar LENding nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The plane' tekil özne ('it') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Look! Is the plane landing now?",
+        "pron": "luk! iz dı pleyn LENding nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Look!' (Bak!) ünlemi ve 'now' zaman zarfı konuşma anında gerçekleşen eylemleri bildirir; tekil öznelerle 'is + V-ing' ('is landing') kullanılır.",
+    "expEN": "The exclamation 'Look!' and 'now' describe actions happening right at the moment of speaking; use 'is + V-ing' ('is landing') with singular subjects.",
+    "expUA": "Вигук 'Look!' і слово 'now' вказують на дію прямо зараз; для однини вживається 'is + V-ing' ('is landing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Spor ve Anlık Eylem (Present Continuous)",
+    "tr": "Arkadaşlarım şu anda parkta koşuyor.",
+    "ua": "Мої́ дру́зі за́раз бі́гають у па́рку.",
+    "uaPron": "moYİ DRUzi ZAraz Bİhayut u PARku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My friends run in the park now.",
+        "pron": "may frendz ran in dı paark nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are running') kullanılır."
+      },
+      {
+        "en": "My friends running in the park now.",
+        "pron": "may frendz RAning in dı paark nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My friends is running in the park now.",
+        "pron": "may frendz iz RAning in dı paark nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friends' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My friends are running in the park now.",
+        "pron": "may frendz aar RAning in dı paark nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friends are run in the park now.",
+        "pron": "may frendz aar ran in dı paark nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (running)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşen eylemler çoğul öznelerle 'are + V-ing' ('are running') yapısıyla ifade edilir.",
+    "expEN": "Actions happening right now with plural subjects use 'are + V-ing' ('are running').",
+    "expUA": "Дії, що відбуваються зараз ('now'), у множині виражаються через 'are + V-ing' ('are running')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Kafe ve Servis (Present Continuous)",
+    "tr": "Garson sıcak kahvemizi getiriyor.",
+    "ua": "Офіціа́нт несе́ на́шу гаря́чу ка́ву.",
+    "uaPron": "ofitsiANt neSE NAşu haRYAçu KAvu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The waiter is bringing our hot coffee.",
+        "pron": "dı VEYtır iz BRİNging aur hat KOfi",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The waiter brings our hot coffee.",
+        "pron": "dı VEYtır bringz aur hat KOfi",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "O an göz önünde gerçekleşen servis eylemi Geniş Zaman yerine Şimdiki Zaman ('is bringing') ile ifade edilir."
+      },
+      {
+        "en": "The waiter bringing our hot coffee.",
+        "pron": "dı VEYtır BRİNging aur hat KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The waiter are bringing our hot coffee.",
+        "pron": "dı VEYtır aar BRİNging aur hat KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The waiter' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is the waiter bringing our hot coffee?",
+        "pron": "iz dı VEYtır BRİNging aur hat KOfi",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'is + V-ing' ('is bringing') kalıbıyla anlatılır.",
+    "expEN": "Actions currently in progress with singular subjects use 'is + V-ing' ('is bringing').",
+    "expUA": "Дії, що тривають у момент мовлення, для однини передаються конструкцією 'is + V-ing' ('is bringing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
+    "tr": "Şu anda otobüsü mü bekliyorsun?",
+    "ua": "Ти за́раз чека́єш на авто́бус?",
+    "uaPron": "tı ZAraz çeKAyeş na avTObus",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Do you wait for the bus now?",
+        "pron": "duu yuu veyt for dı bas nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Do you wait') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "You are waiting for the bus now?",
+        "pron": "yuu aar VEYting for dı bas nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gramer kurallarına uygun soru cümlesi için 'Are' yardımcı fiili özneden ('you') önce gelmelidir."
+      },
+      {
+        "en": "Is you waiting for the bus now?",
+        "pron": "iz yuu VEYting for dı bas nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle 'Is' yerine 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are you wait for the bus now?",
+        "pron": "aar yuu veyt for dı bas nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (waiting)."
+      },
+      {
+        "en": "Are you waiting for the bus now?",
+        "pron": "aar yuu VEYting for dı bas nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir eylemi 'you' öznesiyle sorarken 'Are + you + V-ing?' ('Are you waiting...?') kalıbı kullanılır.",
+    "expEN": "Ask about an action happening right now with 'you' using 'Are + you + V-ing?' ('Are you waiting...?').",
+    "expUA": "Запитання про дію в момент мовлення із 'you' будується за схемою 'Are + you + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yardımlaşma (Present Continuous)",
+    "tr": "O çantalarda kız kardeşine yardım ediyor.",
+    "ua": "Вона́ допомага́є свої́й сестрі́ з су́мками.",
+    "uaPron": "voNA dopomaHAye svoYİY sesTRİ z SUMkamı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "She helps her sister with bags.",
+        "pron": "şii helps hör SİStır vid begz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda gerçekleşen yardım eylemi Geniş Zaman yerine Şimdiki Zaman ('is helping') ile ifade edilir."
+      },
+      {
+        "en": "She helping her sister with bags.",
+        "pron": "şii HELping hör SİStır vid begz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "She is helping her sister with bags.",
+        "pron": "şii iz HELping hör SİStır vid begz",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "She are helping her sister with bags.",
+        "pron": "şii aar HELping hör SİStır vid begz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'She' tekil öznesi ile 'are' yerine 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "She is help her sister with bags.",
+        "pron": "şii iz help hör SİStır vid begz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (helping)."
+      }
+    ],
+    "expTR": "Konuşma anında yapılan yardım eylemleri 'She is + V-ing' ('She is helping') yapısıyla anlatılır.",
+    "expEN": "Helping actions happening right now use 'She is + V-ing' ('She is helping').",
+    "expUA": "Дія, що відбувається зараз, передається конструкцією 'She is + V-ing' ('She is helping')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
+    "tr": "Şu anda televizyon izlemiyoruz.",
+    "ua": "Ми за́раз не ди́вимося телеві́зор.",
+    "uaPron": "mı ZAraz ne DIvımosya teleVİzor",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "We do not watch TV right now.",
+        "pron": "vii duu nat vaç tii-vii rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anını bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are not watching') kullanılır."
+      },
+      {
+        "en": "We are not watching TV right now.",
+        "pron": "vii aar nat VAçing tii-vii rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We not watching TV right now.",
+        "pron": "vii nat VAçing tii-vii rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz ('We are not watching')."
+      },
+      {
+        "en": "We is not watching TV right now.",
+        "pron": "vii iz nat VAçing tii-vii rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesiyle 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "We are not watch TV right now.",
+        "pron": "vii aar nat vaç tii-vii rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (watching)."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') yapılmayan eylemler çoğul öznelerle 'are not (aren't) + V-ing' ('are not watching') şeklinde kurulur.",
+    "expEN": "Actions not happening 'right now' with plural subjects use 'are not (aren't) + V-ing' ('are not watching').",
+    "expUA": "Дії, що не відбуваються прямо зараз ('right now'), у множині передаються через 'are not (aren't) + V-ing' ('are not watching')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Where' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Erkek kardeşin şu anda nereye gidiyor?",
+    "ua": "Куди́ за́раз іде́ твій брат?",
+    "uaPron": "kuDI ZAraz iDE tviy brat",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where does your brother go right now?",
+        "pron": "veer daz yor BRAdır gou rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anındaki hareketi sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Where is ... going') kullanılır."
+      },
+      {
+        "en": "Where your brother is going right now?",
+        "pron": "veer yor BRAdır iz GOUing rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('your brother') önce gelmelidir."
+      },
+      {
+        "en": "Where are your brother going right now?",
+        "pron": "veer aar yor BRAdır GOUing rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where is your brother going right now?",
+        "pron": "veer iz yor BRAdır GOUing rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where is your brother go right now?",
+        "pron": "veer iz yor BRAdır gou rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiil '-ing' almalıdır (going)."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') bir kişinin nereye gittiğini sorarken 'Where + is + tekil özne + V-ing?' ('Where is your brother going?') kalıbı kullanılır.",
+    "expEN": "Ask where a singular subject is going 'right now' using 'Where + is + singular subject + V-ing?' ('Where is your brother going?').",
+    "expUA": "Питання про напрямок руху прямо зараз ('right now') в однині будується за схемою 'Where + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Listen!' Ünlemi ve Anlık Eylem (Present Continuous)",
+    "tr": "Dinle! Birisi dışarıda müzik çalıyor.",
+    "ua": "Послу́хай! Хтось гра́є му́зику на ву́лиці.",
+    "uaPron": "posLUhay! htos HRAye MUzıku na VUlitsi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Listen! Someone is playing music outside.",
+        "pron": "Lİsın! SAMvan iz PLEYing MYUUzik autSAYD",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Listen! Someone plays music outside.",
+        "pron": "Lİsın! SAMvan pleyz MYUUzik autSAYD",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Listen!' (Dinle!) ünlemi o an duyulan canlı eylemi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('is playing') kullanılır."
+      },
+      {
+        "en": "Listen! Someone playing music outside.",
+        "pron": "Lİsın! SAMvan PLEYing MYUUzik autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Listen! Someone are playing music outside.",
+        "pron": "Lİsın! SAMvan aar PLEYing MYUUzik autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Someone' tekil zamir olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Listen! Is someone playing music outside?",
+        "pron": "Lİsın! iz SAMvan PLEYing MYUUzik autSAYD",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Listen!' (Dinle!) ünlemi konuşma anında süren bir eylemi bildirir; 'Someone' tekil öznesiyle 'is playing' (Present Continuous) kullanılır.",
+    "expEN": "The exclamation 'Listen!' signals an ongoing action right now; use 'is playing' (Present Continuous) with 'Someone'.",
+    "expUA": "Вигук 'Listen!' (Послухай!) вказує на дію прямо зараз; із займенником 'Someone' вживається 'is playing'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ulaşım ve Anlık Hareket (Present Continuous)",
+    "tr": "Şoför otobüs kapısını açıyor.",
+    "ua": "Воді́й відчиня́є две́рі авто́буса.",
+    "uaPron": "voDİY vidçıNYAye DVEri avTObusa",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The driver opens the bus door.",
+        "pron": "dı DRAYvır OUpınz dı bas door",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu an gerçekleşen hareket Geniş Zaman yerine Şimdiki Zaman ('is opening') ile ifade edilir."
+      },
+      {
+        "en": "The driver opening the bus door.",
+        "pron": "dı DRAYvır OUpıning dı bas door",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The driver are opening the bus door.",
+        "pron": "dı DRAYvır aar OUpıning dı bas door",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The driver' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "The driver is open the bus door.",
+        "pron": "dı DRAYvır iz OUpın dı bas door",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (opening)."
+      },
+      {
+        "en": "The driver is opening the bus door.",
+        "pron": "dı DRAYvır iz OUpıning dı bas door",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'is + V-ing' ('is opening') yapısıyla kurulur.",
+    "expEN": "Actions happening right now with singular subjects use 'is + V-ing' ('is opening').",
+    "expUA": "Дії, що тривають зараз, для однини утворюються за допомогою 'is + V-ing' ('is opening')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Why' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Onlar neden kapıya doğru koşuyorlar?",
+    "ua": "Чому́ вони́ біжа́ть до ви́ходу на поса́дку?",
+    "uaPron": "çoMU voNI biJAT do VIhodu na poSADku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why do they run to the gate?",
+        "pron": "vay duu dey ran tu dı geyt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu an göz önünde gerçekleşen koşma eyleminin nedeni sorulurken Geniş Zaman yerine Şimdiki Zaman ('Why are they running') kullanılır."
+      },
+      {
+        "en": "Why they are running to the gate?",
+        "pron": "vay dey aar RAning tu dı geyt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili özneden ('they') önce gelmelidir."
+      },
+      {
+        "en": "Why are they running to the gate?",
+        "pron": "vay aar dey RAning tu dı geyt",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why is they running to the gate?",
+        "pron": "vay iz dey RAning tu dı geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'they' çoğul özne olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why are they run to the gate?",
+        "pron": "vay aar dey ran tu dı geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (running)."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir eylemin nedenini çoğul özneyle sorarken 'Why + are + çoğul özne + V-ing?' ('Why are they running...?') kalıbı kullanılır.",
+    "expEN": "Ask why an action is happening right now with plural subjects using 'Why + are + plural subject + V-ing?'.",
+    "expUA": "Питання про причину дії прямо зараз у множині будується за схемою 'Why + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Kafe ve İçecek Hazırlama (Present Continuous)",
+    "tr": "Görevli sıcak kahve yapıyor.",
+    "ua": "Працівни́к готу́є гаря́чу ка́ву.",
+    "uaPron": "pratsivNIK hoTUye haRYAçu KAvu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The clerk makes hot coffee.",
+        "pron": "dı klörk meyks hat KOfi",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda yapılmakta olan eylem Geniş Zaman yerine Şimdiki Zaman ('is making') ile ifade edilir."
+      },
+      {
+        "en": "The clerk is making hot coffee.",
+        "pron": "dı klörk iz MEYking hat KOfi",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The clerk making hot coffee.",
+        "pron": "dı klörk MEYking hat KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The clerk are making hot coffee.",
+        "pron": "dı klörk aar MEYking hat KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The clerk' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "The clerk is make hot coffee.",
+        "pron": "dı klörk iz meyk hat KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (making)."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'is + V-ing' ('is making') yapısıyla anlatılır.",
+    "expEN": "Actions happening at the moment of speaking use 'is + V-ing' ('is making') with singular subjects.",
+    "expUA": "Дії, що тривають у момент мовлення, для однини виражаються конструкцією 'is + V-ing' ('is making')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Havaalanı ve Uçağa Biniş (Present Continuous)",
+    "tr": "Yolcular şimdi uçağa biniyor.",
+    "ua": "Пасажи́ри за́раз сіда́ють у літа́к.",
+    "uaPron": "pasaJIrı ZAraz siDAyut u liTAK",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Passengers board the plane now.",
+        "pron": "PEsıncırz boord dı pleyn nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şimdi) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are boarding') kullanılır."
+      },
+      {
+        "en": "Passengers boarding the plane now.",
+        "pron": "PEsıncırz BOORding dı pleyn nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Passengers is boarding the plane now.",
+        "pron": "PEsıncırz iz BOORding dı pleyn nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Passengers' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Passengers are boarding the plane now.",
+        "pron": "PEsıncırz aar BOORding dı pleyn nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Passengers are board the plane now.",
+        "pron": "PEsıncırz aar boord dı pleyn nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (boarding)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') süren eylemler çoğul öznelerle 'are + V-ing' ('are boarding') kalıbıyla ifade edilir.",
+    "expEN": "Actions in progress 'now' with plural subjects use 'are + V-ing' ('are boarding').",
+    "expUA": "Дії, що тривають зараз ('now'), у множині передаються через 'are + V-ing' ('are boarding')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Park ve Spor (Present Continuous)",
+    "tr": "Çocuklar parkta futbol oynuyor.",
+    "ua": "Ді́ти гра́ють у футбо́л у па́рку.",
+    "uaPron": "Dİtı HRAyut u futBOL u PARku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Children are playing soccer in the park.",
+        "pron": "ÇİLdrın aar PLEYing SAkır in dı paark",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Children play soccer in the park.",
+        "pron": "ÇİLdrın pley SAkır in dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "O an göz önünde devam eden oyun eylemi Geniş Zaman yerine Şimdiki Zaman ('are playing') ile anlatılır."
+      },
+      {
+        "en": "Children playing soccer in the park.",
+        "pron": "ÇİLdrın PLEYing SAkır in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Children is playing soccer in the park.",
+        "pron": "ÇİLdrın iz PLEYing SAkır in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Children' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are children playing soccer in the park?",
+        "pron": "aar ÇİLdrın PLEYing SAkır in dı paark",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ('Children') konuşma anında süren eylemler 'are + V-ing' ('are playing') yapısıyla kurulur.",
+    "expEN": "Actions happening right now with plural subjects ('Children') use 'are + V-ing' ('are playing').",
+    "expUA": "Дії, що відбуваються зараз, із підметом у множині ('Children') утворюються через 'are + V-ing' ('are playing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
+    "tr": "Şu anda İngilizce mi çalışıyorsun?",
+    "ua": "Ти пря́мо за́раз вчиш англі́йську?",
+    "uaPron": "tı PRYAmo ZAraz vçış anhLİYsku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Do you study English right now?",
+        "pron": "duu yuu STAdi İNGliş rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Do you study') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "You are studying English right now?",
+        "pron": "yuu aar STAdiing İNGliş rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gramer kurallarına uygun soru cümlesi için 'Are' yardımcı fiili özneden ('you') önce gelmelidir."
+      },
+      {
+        "en": "Is you studying English right now?",
+        "pron": "iz yuu STAdiing İNGliş rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle 'Is' yerine 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are you study English right now?",
+        "pron": "aar yuu STAdi İNGliş rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (studying)."
+      },
+      {
+        "en": "Are you studying English right now?",
+        "pron": "aar yuu STAdiing İNGliş rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') süren bir eylemi 'you' öznesiyle sorarken 'Are + you + V-ing?' ('Are you studying...?') kalıbı kullanılır.",
+    "expEN": "Ask about an action happening 'right now' with 'you' using 'Are + you + V-ing?' ('Are you studying...?').",
+    "expUA": "Запитання про дію прямо зараз ('right now') із 'you' будується за схемою 'Are + you + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Ulaşım Durumu (Present Continuous Negative)",
+    "tr": "Otobüs şimdi hareket etmiyor.",
+    "ua": "Авто́бус за́раз не ру́хається.",
+    "uaPron": "avTObus ZAraz ne RUhayetsya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The bus does not move now.",
+        "pron": "dı bas daz nat muuv nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şimdi) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is not moving') kullanılmalıdır."
+      },
+      {
+        "en": "The bus not moving now.",
+        "pron": "dı bas nat MUUving nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('is not moving')."
+      },
+      {
+        "en": "The bus is not moving now.",
+        "pron": "dı bas iz nat MUUving nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The bus are not moving now.",
+        "pron": "dı bas aar nat MUUving nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The bus' tekil özne ('it') olduğu için 'are' yerine 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "The bus is not move now.",
+        "pron": "dı bas iz nat muuv nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (moving)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşmeyen eylemler tekil öznelerle 'is not (isn't) + V-ing' ('is not moving') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'now' with singular subjects use 'is not (isn't) + V-ing' ('is not moving').",
+    "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not moving')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Misafirler şu anda ne yiyor?",
+    "ua": "Що го́сті за́раз їдя́ть?",
+    "uaPron": "şço HOSti ZAraz yiDYAT",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What do the guests eat now?",
+        "pron": "vat duu dı gests iit nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemi sorduğu için Geniş Zaman ('What do ... eat') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "What are the guests eating now?",
+        "pron": "vat aar dı gests İİting nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What the guests are eating now?",
+        "pron": "vat dı gests aar İİting nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili özneden ('the guests') önce gelmelidir."
+      },
+      {
+        "en": "What is the guests eating now?",
+        "pron": "vat iz dı gests İİting nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the guests' çoğul özne olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What are the guests eat now?",
+        "pron": "vat aar dı gests iit nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (eating)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') yapılan eylemi çoğul özneyle sorarken 'What + are + çoğul özne + V-ing?' ('What are the guests eating...?') kalıbı kullanılır.",
+    "expEN": "Ask what plural subjects are doing 'now' using 'What + are + plural subject + V-ing?' ('What are the guests eating...?').",
+    "expUA": "Питання про те, що роблять зараз ('now') у множині, будується за схемою 'What + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Feribot (Present Continuous)",
+    "tr": "Bak! Feribot limandan ayrılıyor.",
+    "ua": "Подиви́сь! Поро́м відча́лює від га́вані.",
+    "uaPron": "podıVİS! poROM vidÇAlyuye vid HAvani",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Look! The ferry leaves the harbor.",
+        "pron": "luk! dı FEri liivz dı HAARbır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Look!' (Bak!) ünlemi eylemin tam konuşma anında gerçekleştiğini gösterir; Geniş Zaman yerine Şimdiki Zaman ('is leaving') kullanılır."
+      },
+      {
+        "en": "Look! The ferry leaving the harbor.",
+        "pron": "luk! dı FEri Lİİving dı HAARbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Look! The ferry are leaving the harbor.",
+        "pron": "luk! dı FEri aar Lİİving dı HAARbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The ferry' tekil özne ('it') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Look! The ferry is leaving the harbor.",
+        "pron": "luk! dı FEri iz Lİİving dı HAARbır",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Look! Is the ferry leaving the harbor?",
+        "pron": "luk! iz dı FEri Lİİving dı HAARbır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Look!' (Bak!) ünlemi konuşma anında gerçekleşen hareketleri bildirir; tekil öznelerle 'is + V-ing' ('is leaving') kullanılır.",
+    "expEN": "The exclamation 'Look!' signals an action happening right now; use 'is + V-ing' ('is leaving') with singular subjects.",
+    "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для однини вживається 'is + V-ing' ('is leaving')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Arkadaşlık ve Yardımlaşma (Present Continuous)",
+    "tr": "Arkadaşım bana şimdi yardım ediyor.",
+    "ua": "Мій друг за́раз мені́ допомага́є.",
+    "uaPron": "miy druh ZAraz meNİ dopomaHAye",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My friend is helping me now.",
+        "pron": "may frend iz HELping mii nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friend helps me now.",
+        "pron": "may frend helps mii nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şimdi) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is helping') kullanılır."
+      },
+      {
+        "en": "My friend helping me now.",
+        "pron": "may frend HELping mii nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My friend are helping me now.",
+        "pron": "may frend aar HELping mii nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friend' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My friend is help me now.",
+        "pron": "may frend iz help mii nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (helping)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşen yardımlaşma eylemleri tekil öznelerle 'is + V-ing' ('is helping') yapısıyla anlatılır.",
+    "expEN": "Helping actions happening 'now' with singular subjects use 'is + V-ing' ('is helping').",
+    "expUA": "Дія, що відбувається зараз ('now'), для однини виражається конструкцією 'is + V-ing' ('is helping')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Hava Durumu (Present Continuous Negative)",
+    "tr": "Şu anda dışarıda kar yağmıyor.",
+    "ua": "За́раз на ву́лиці не йде сніг.",
+    "uaPron": "ZAraz na VUlitsi ne yde snih",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "It does not snow outside now.",
+        "pron": "it daz nat snou autSAYD nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki hava durumunu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is not snowing') kullanılmalıdır."
+      },
+      {
+        "en": "It not snowing outside now.",
+        "pron": "it nat SNOUing autSAYD nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('It is not snowing')."
+      },
+      {
+        "en": "It are not snowing outside now.",
+        "pron": "it aar nat SNOUing autSAYD nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'It' tekil öznesi ile 'are' değil 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "It is not snow outside now.",
+        "pron": "it iz nat snou autSAYD nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (snowing)."
+      },
+      {
+        "en": "It is not snowing outside now.",
+        "pron": "it iz nat SNOUing autSAYD nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşmeyen hava durumları 'It is not (isn't) + V-ing' ('It is not snowing') kalıbıyla ifade edilir.",
+    "expEN": "Weather not happening 'now' is expressed with 'It is not (isn't) + V-ing' ('It is not snowing').",
+    "expUA": "Погода, якої немає зараз ('now'), виражається за допомогою 'It is not (isn't) + V-ing' ('It is not snowing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Who' Nesne Sorusu (Present Continuous Wh-)",
+    "tr": "Kız kardeşin şu anda kimi arıyor?",
+    "ua": "Кому́ за́раз телефону́є твоя́ сестра́?",
+    "uaPron": "koMU ZAraz telefoNUye tvoYA sesTRA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Who does your sister call now?",
+        "pron": "huu daz yor SİStır kool nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren arama eylemini sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Who is ... calling') kullanılmalıdır."
+      },
+      {
+        "en": "Who your sister is calling now?",
+        "pron": "huu yor SİStır iz KOOling nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('your sister') önce gelmelidir."
+      },
+      {
+        "en": "Who is your sister calling now?",
+        "pron": "huu iz yor SİStır KOOling nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who are your sister calling now?",
+        "pron": "huu aar yor SİStır KOOling nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Who is your sister call now?",
+        "pron": "huu iz yor SİStır kool nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (calling)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') birinin kimi aradığını sorarken 'Who + is + tekil özne + V-ing?' ('Who is your sister calling...?') kalıbı kullanılır.",
+    "expEN": "Ask whom a singular subject is calling 'now' using 'Who + is + singular subject + V-ing?' ('Who is your sister calling...?').",
+    "expUA": "Питання про те, кому телефонують зараз ('now'), в однині будується за схемою 'Who + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ev Rutini ve Anlık Eylem (Present Continuous)",
+    "tr": "Annem şu anda mutfakta akşam yemeği pişiriyor.",
+    "ua": "Моя́ ма́ма за́раз готу́є вече́рю на ку́хні.",
+    "uaPron": "moYA MAma ZAraz hoTUye veÇEryu na KUHni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My mother cooks dinner in the kitchen now.",
+        "pron": "may MAdır kuks Dİnır in dı Kİçın nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is cooking') kullanılmalıdır."
+      },
+      {
+        "en": "My mother is cooking dinner in the kitchen now.",
+        "pron": "may MAdır iz KUking Dİnır in dı Kİçın nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My mother cooking dinner in the kitchen now.",
+        "pron": "may MAdır KUking Dİnır in dı Kİçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My mother are cooking dinner in the kitchen now.",
+        "pron": "may MAdır aar KUking Dİnır in dı Kİçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My mother' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My mother is cook dinner in the kitchen now.",
+        "pron": "may MAdır iz kuk Dİnır in dı Kİçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (cooking)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemler tekil öznelerle 'is + V-ing' ('is cooking') yapısıyla ifade edilir.",
+    "expEN": "Actions happening right now with singular subjects use 'is + V-ing' ('is cooking').",
+    "expUA": "Дії, що відбуваються зараз ('now'), для однини виражаються конструкцією 'is + V-ing' ('is cooking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Alışveriş ve Anlık Eylem (Present Continuous)",
+    "tr": "Kuzenim mağazada yeni ayakkabı alıyor.",
+    "ua": "Мій двою́рідний брат купу́є нове́ взуття́ в магази́ні.",
+    "uaPron": "miy dvoYUrıdnıy brat kuPUye noVE vzutTYA v mahaZİni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My cousin buys new shoes at the store.",
+        "pron": "may KAzın bayz nyuu şuuz et dı stoor",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu an gerçekleşen alışveriş eylemi Geniş Zaman yerine Şimdiki Zaman ('is buying') ile anlatılır."
+      },
+      {
+        "en": "My cousin buying new shoes at the store.",
+        "pron": "may KAzın BAYing nyuu şuuz et dı stoor",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My cousin are buying new shoes at the store.",
+        "pron": "may KAzın aar BAYing nyuu şuuz et dı stoor",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My cousin is buying new shoes at the store.",
+        "pron": "may KAzın iz BAYing nyuu şuuz et dı stoor",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is my cousin buying new shoes at the store?",
+        "pron": "iz may KAzın BAYing nyuu şuuz et dı stoor",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "Konuşma anında gerçekleşen eylemler tekil öznelerle 'is + V-ing' ('is buying') yapısıyla kurulur.",
+    "expEN": "Actions happening at the moment of speaking with singular subjects use 'is + V-ing' ('is buying').",
+    "expUA": "Дії, що відбуваються в момент мовлення, для однини утворюються за допомогою 'is + V-ing' ('is buying')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
+    "tr": "Onlar şu anda otelde kahvaltı mı yapıyor?",
+    "ua": "Вони́ за́раз сні́дають у готе́лі?",
+    "uaPron": "voNI ZAraz SNİdayut u hoTEli",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Are they eating breakfast at the hotel now?",
+        "pron": "aar dey İİting BREKfıst et dı houTEL nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do they eat breakfast at the hotel now?",
+        "pron": "duu dey iit BREKfıst et dı houTEL nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Do they eat') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "They are eating breakfast at the hotel now?",
+        "pron": "dey aar İİting BREKfıst et dı houTEL nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gramer kurallarına uygun soru cümlesi için 'Are' yardımcı fiili özneden ('they') önce gelmelidir."
+      },
+      {
+        "en": "Is they eating breakfast at the hotel now?",
+        "pron": "iz dey İİting BREKfıst et dı houTEL nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'they' çoğul özne olduğu için 'Is' yerine 'Are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are they eat breakfast at the hotel now?",
+        "pron": "aar dey iit BREKfıst et dı houTEL nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (eating)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemleri çoğul özneyle sorarken 'Are + they + V-ing?' ('Are they eating...?') kalıbı kullanılır.",
+    "expEN": "Ask about actions happening 'now' with 'they' using 'Are + they + V-ing?' ('Are they eating...?').",
+    "expUA": "Запитання про дію зараз ('now') із займенником 'they' будується за схемою 'Are + they + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
+    "tr": "Babam şu anda araba sürmüyor.",
+    "ua": "Мій та́то за́раз не веде́ маши́ну.",
+    "uaPron": "miy TAto ZAraz ne veDE maŞInu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My father does not drive a car now.",
+        "pron": "may FAAdır daz nat drayv ı kaar nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is not driving') kullanılmalıdır."
+      },
+      {
+        "en": "My father not driving a car now.",
+        "pron": "may FAAdır nat DRAYving ı kaar nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('is not driving')."
+      },
+      {
+        "en": "My father are not driving a car now.",
+        "pron": "may FAAdır aar nat DRAYving ı kaar nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My father' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My father is not drive a car now.",
+        "pron": "may FAAdır iz nat drayv ı kaar nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (driving)."
+      },
+      {
+        "en": "My father is not driving a car now.",
+        "pron": "may FAAdır iz nat DRAYving ı kaar nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşmeyen eylemler tekil öznelerle 'is not (isn't) + V-ing' ('is not driving') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'now' with singular subjects use 'is not (isn't) + V-ing' ('is not driving').",
+    "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not driving')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Erkek kardeşin şu anda masada ne yazıyor?",
+    "ua": "Що твій брат за́раз пи́ше за столо́м?",
+    "uaPron": "şço tviy brat ZAraz PIşe za stoLOM",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What does your brother write at the table now?",
+        "pron": "vat daz yor BRAdır rayt et dı TEYbıl nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki eylemi sorduğu için Geniş Zaman ('What does ... write') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "What your brother is writing at the table now?",
+        "pron": "vat yor BRAdır iz RAYting et dı TEYbıl nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('your brother') önce gelmelidir."
+      },
+      {
+        "en": "What is your brother writing at the table now?",
+        "pron": "vat iz yor BRAdır RAYting et dı TEYbıl nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What are your brother writing at the table now?",
+        "pron": "vat aar yor BRAdır RAYting et dı TEYbıl nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What is your brother write at the table now?",
+        "pron": "vat iz yor BRAdır rayt et dı TEYbıl nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (writing)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') yapılan eylemi tekil özneyle sorarken 'What + is + tekil özne + V-ing?' ('What is your brother writing...?') kalıbı kullanılır.",
+    "expEN": "Ask what a singular subject is writing 'now' using 'What + is + singular subject + V-ing?' ('What is your brother writing...?').",
+    "expUA": "Питання про те, що пишуть зараз ('now'), в однині будується за схемою 'What + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Spor (Present Continuous)",
+    "tr": "Bak! Köpek parkta hızlı koşuyor.",
+    "ua": "Подиви́сь! Соба́ка шви́дко бі́жить у па́рку.",
+    "uaPron": "podıVİS! soBAka ŞVIDko biJİT u PARku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Look! The dog runs fast in the park.",
+        "pron": "luk! dı dog ranz fest in dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Look!' (Bak!) ünlemi eylemin tam konuşma anında gerçekleştiğini gösterir; Geniş Zaman yerine Şimdiki Zaman ('is running') kullanılır."
+      },
+      {
+        "en": "Look! The dog is running fast in the park.",
+        "pron": "luk! dı dog iz RAning fest in dı paark",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Look! The dog running fast in the park.",
+        "pron": "luk! dı dog RAning fest in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Look! The dog are running fast in the park.",
+        "pron": "luk! dı dog aar RAning fest in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The dog' tekil özne ('it') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Look! Is the dog running fast in the park?",
+        "pron": "luk! iz dı dog RAning fest in dı paark",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Look!' (Bak!) ünlemi konuşma anında süren eylemleri bildirir; tekil öznelerle 'is + V-ing' ('is running') kullanılır.",
+    "expEN": "The exclamation 'Look!' signals an action happening right now; use 'is + V-ing' ('is running') with singular subjects.",
+    "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для однини вживається 'is + V-ing' ('is running')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Kafe ve İçecek (Present Continuous)",
+    "tr": "Şu anda kafede soğuk su içiyorum.",
+    "ua": "Я за́раз п'ю холо́дну во́ду в кафе́.",
+    "uaPron": "ya ZAraz pyu hoLODnu VOdu v kaFE",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "I drink cold water at the cafe now.",
+        "pron": "ay drink kould VOtır et dı kaFEY nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('am drinking') kullanılmalıdır."
+      },
+      {
+        "en": "I drinking cold water at the cafe now.",
+        "pron": "ay DRİNking kould VOtır et dı kaFEY nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'I' öznesiyle 'am' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "I is drinking cold water at the cafe now.",
+        "pron": "ay iz DRİNking kould VOtır et dı kaFEY nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle 'is' değil 'am' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "I am drinking cold water at the cafe now.",
+        "pron": "ay em DRİNking kould VOtır et dı kaFEY nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I am drink cold water at the cafe now.",
+        "pron": "ay em drink kould VOtır et dı kaFEY nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'am' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (drinking)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşen eylemler 'I' öznesiyle 'I am + V-ing' ('I am drinking') yapısıyla kurulur.",
+    "expEN": "Actions happening 'now' with 'I' use 'I am + V-ing' ('I am drinking').",
+    "expUA": "Дії, що відбуваються зараз ('now'), із займенником 'I' утворюються за допомогою 'I am + V-ing' ('I am drinking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Okul Durumu (Present Continuous Negative)",
+    "tr": "Öğrenciler bugün sınıfta konuşmuyor.",
+    "ua": "Студе́нти сього́дні не розмовля́ють у кла́сі.",
+    "uaPron": "stuDENtı syoHODni ne rozmovLYAyut u KLAsi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Students are not talking in class today.",
+        "pron": "STYUUdınts aar nat TOOking in kles tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Students do not talk in class today.",
+        "pron": "STYUUdınts duu nat took in kles tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici ve o anki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are not talking') kullanılır."
+      },
+      {
+        "en": "Students not talking in class today.",
+        "pron": "STYUUdınts nat TOOking in kles tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz ('are not talking')."
+      },
+      {
+        "en": "Students is not talking in class today.",
+        "pron": "STYUUdınts iz nat TOOking in kles tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Students' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Students are not talk in class today.",
+        "pron": "STYUUdınts aar nat took in kles tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (talking)."
+      }
+    ],
+    "expTR": "Bugüne ('today') özgü geçici durumlar çoğul öznelerle 'are not (aren't) + V-ing' ('are not talking') yapısıyla anlatılır.",
+    "expEN": "Temporary situations happening 'today' with plural subjects use 'are not (aren't) + V-ing' ('are not talking').",
+    "expUA": "Тимчасові ситуації сьогодні ('today') у множині виражаються через 'are not (aren't) + V-ing' ('are not talking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Where' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Yolcular şu anda nerede bekliyor?",
+    "ua": "Де пасажи́ри за́раз чека́ють?",
+    "uaPron": "de pasaJIrı ZAraz çeKAyut",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where do the passengers wait right now?",
+        "pron": "veer duu dı PEsıncırz veyt rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Where do ... wait') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Where the passengers are waiting right now?",
+        "pron": "veer dı PEsıncırz aar VEYting rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili özneden ('the passengers') önce gelmelidir."
+      },
+      {
+        "en": "Where is the passengers waiting right now?",
+        "pron": "veer iz dı PEsıncırz VEYting rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the passengers' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where are the passengers wait right now?",
+        "pron": "veer aar dı PEsıncırz veyt rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (waiting)."
+      },
+      {
+        "en": "Where are the passengers waiting right now?",
+        "pron": "veer aar dı PEsıncırz VEYting rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') çoğul bir öznenin nerede beklediğini sorarken 'Where + are + çoğul özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask where plural subjects are waiting 'right now' using 'Where + are + plural subject + V-ing?'.",
+    "expUA": "Питання про місце очікування прямо зараз ('right now') у множині будується за схемою 'Where + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tomorrow')",
+    "tr": "Yarın trenle seyahat ediyoruz.",
+    "ua": "Ми за́втра подорожу́ємо по́їздом.",
+    "uaPron": "mı ZAVtra podoroJUyemo POyizdom",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "We travel by train tomorrow.",
+        "pron": "vii TREvıl bay treyn tıMArou",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tomorrow' (yarın) için yapılmış kesinleşmiş kişisel seyahat planlarında Geniş Zaman yerine Şimdiki Zaman ('are traveling') kullanılır."
+      },
+      {
+        "en": "We traveling by train tomorrow.",
+        "pron": "vii TREvıling bay treyn tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "We are traveling by train tomorrow.",
+        "pron": "vii aar TREvıling bay treyn tıMArou",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We is traveling by train tomorrow.",
+        "pron": "vii iz TREvıling bay treyn tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are we traveling by train tomorrow?",
+        "pron": "aar vii TREvıling bay treyn tıMArou",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, yarınki planı bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Tomorrow' (yarın) gibi kesinleşmiş yakın gelecek planları çoğul öznelerle 'are + V-ing' ('are traveling') yapısıyla anlatılır.",
+    "expEN": "Fixed near-future plans like 'tomorrow' with plural subjects use 'are + V-ing' ('are traveling').",
+    "expUA": "Заздалегідь заплановані дії на завтра ('tomorrow') у множині виражаються через 'are + V-ing' ('are traveling')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Restoran ve Yemek (Present Continuous)",
+    "tr": "Şef mutfakta sıcak çorba pişiriyor.",
+    "ua": "Шеф-ку́хар готу́є гаря́чий суп на ку́хні.",
+    "uaPron": "şef-KUhar hoTUye haRYAçıy sup na KUHni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The chef cooks hot soup in the kitchen.",
+        "pron": "dı şef kuks hat suup in dı Kİçın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda yapılmakta olan pişirme eylemi Geniş Zaman yerine Şimdiki Zaman ('is cooking') ile ifade edilir."
+      },
+      {
+        "en": "The chef is cooking hot soup in the kitchen.",
+        "pron": "dı şef iz KUking hat suup in dı Kİçın",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The chef cooking hot soup in the kitchen.",
+        "pron": "dı şef KUking hat suup in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The chef are cooking hot soup in the kitchen.",
+        "pron": "dı şef aar KUking hat suup in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The chef' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "The chef is cook hot soup in the kitchen.",
+        "pron": "dı şef iz kuk hat suup in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (cooking)."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'is + V-ing' ('is cooking') yapısıyla kurulur.",
+    "expEN": "Actions happening right now with singular subjects use 'is + V-ing' ('is cooking').",
+    "expUA": "Дії, що тривають у момент мовлення, для однини утворюються за допомогою 'is + V-ing' ('is cooking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Otel ve Çıkış İşlemi (Present Continuous)",
+    "tr": "Misafirler şu anda otelden ayrılıyor.",
+    "ua": "Го́сті за́раз виїжджа́ють із готе́лю.",
+    "uaPron": "HOSti ZAraz vıyijdJAyut iz hoTElyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "The guests leave the hotel now.",
+        "pron": "dı gests liiv dı houTEL nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are leaving') kullanılır."
+      },
+      {
+        "en": "The guests leaving the hotel now.",
+        "pron": "dı gests Lİİving dı houTEL nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The guests is leaving the hotel now.",
+        "pron": "dı gests iz Lİİving dı houTEL nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The guests' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "The guests are leaving the hotel now.",
+        "pron": "dı gests aar Lİİving dı houTEL nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The guests are leave the hotel now.",
+        "pron": "dı gests aar liiv dı houTEL nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (leaving)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşen eylemler çoğul öznelerle 'are + V-ing' ('are leaving') yapısıyla ifade edilir.",
+    "expEN": "Actions happening 'now' with plural subjects use 'are + V-ing' ('are leaving').",
+    "expUA": "Дії, що відбуваються зараз ('now'), у множині виражаються через 'are + V-ing' ('are leaving')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
+    "tr": "Erkek kardeşin şu anda havuzda mı yüzüyor?",
+    "ua": "Твій брат за́раз пла́ває в басе́йні?",
+    "uaPron": "tviy brat ZAraz PLAvaye v baSEYni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is your brother swimming in the pool now?",
+        "pron": "iz yor BRAdır SVİming in dı puul nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your brother swim in the pool now?",
+        "pron": "daz yor BRAdır svim in dı puul nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Does ... swim') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Your brother is swimming in the pool now?",
+        "pron": "yor BRAdır iz SVİming in dı puul nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gramer kurallarına uygun soru cümlesi için 'Is' yardımcı fiili özneden ('your brother') önce gelmelidir."
+      },
+      {
+        "en": "Are your brother swimming in the pool now?",
+        "pron": "aar yor BRAdır SVİming in dı puul nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için 'Are' yerine 'Is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is your brother swim in the pool now?",
+        "pron": "iz yor BRAdır svim in dı puul nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (swimming)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemleri tekil özneyle sorarken 'Is + tekil özne + V-ing?' ('Is your brother swimming...?') kalıbı kullanılır.",
+    "expEN": "Ask about actions happening 'now' with singular subjects using 'Is + singular subject + V-ing?' ('Is your brother swimming...?').",
+    "expUA": "Запитання про дію зараз ('now') в однині будується за схемою 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
+    "tr": "Şu anda soğuk kahve içmiyorum.",
+    "ua": "Я за́раз не п'ю холо́дну ка́ву.",
+    "uaPron": "ya ZAraz ne pyu hoLODnu KAvu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "I do not drink cold coffee right now.",
+        "pron": "ay duu nat drink kould KOfi rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('am not drinking') kullanılmalıdır."
+      },
+      {
+        "en": "I not drinking cold coffee right now.",
+        "pron": "ay nat DRİNking kould KOfi rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'am' yardımcı fiili eksik bırakılamaz ('I am not drinking')."
+      },
+      {
+        "en": "I is not drinking cold coffee right now.",
+        "pron": "ay iz nat DRİNking kould KOfi rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle 'is' değil 'am' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "I am not drink cold coffee right now.",
+        "pron": "ay em nat drink kould KOfi rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'am not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (drinking)."
+      },
+      {
+        "en": "I am not drinking cold coffee right now.",
+        "pron": "ay em nat DRİNking kould KOfi rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') yapılmayan eylemler 'I' öznesiyle 'I am not + V-ing' ('I am not drinking') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'right now' with 'I' use 'I am not + V-ing' ('I am not drinking').",
+    "expUA": "Дії, що не відбуваються прямо зараз ('right now'), із займенником 'I' виражаються через 'I am not + V-ing' ('I am not drinking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Kız kardeşin şu anda çantasında ne arıyor?",
+    "ua": "Що твоя́ сестра́ за́раз шука́є у свої́й су́мці?",
+    "uaPron": "şço tvoYA sesTRA ZAraz şuKAye u svoYİY SUMtsi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What does your sister look for in her bag now?",
+        "pron": "vat daz yor SİStır luk for in hör beg nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren arama eylemini sorduğu için Geniş Zaman yerine Şimdiki Zaman ('What is ... looking for') kullanılmalıdır."
+      },
+      {
+        "en": "What your sister is looking for in her bag now?",
+        "pron": "vat yor SİStır iz LUKing for in hör beg nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('your sister') önce gelmelidir."
+      },
+      {
+        "en": "What is your sister looking for in her bag now?",
+        "pron": "vat iz yor SİStır LUKing for in hör beg nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What are your sister looking for in her bag now?",
+        "pron": "vat aar yor SİStır LUKing for in hör beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What is your sister look for in her bag now?",
+        "pron": "vat iz yor SİStır luk for in hör beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (looking)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') birinin ne aradığını sorarken 'What + is + tekil özne + looking for?' kalıbı kullanılır.",
+    "expEN": "Ask what a singular subject is looking for 'now' using 'What + is + singular subject + looking for?'.",
+    "expUA": "Питання про те, що шукають зараз ('now'), в однині будується за схемою 'What + is + підмет + looking for?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Ulaşım (Present Continuous)",
+    "tr": "Bak! Tren istasyona varıyor.",
+    "ua": "Подиви́сь! По́їзд прибува́є на ста́нцію.",
+    "uaPron": "podıVİS! POyizd prıbuVAye na STANtsiyu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Look! The train arrives at the station.",
+        "pron": "luk! dı treyn ıRAYVZ et dı STEYşın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Look!' (Bak!) ünlemi eylemin tam konuşma anında gerçekleştiğini gösterir; Geniş Zaman yerine Şimdiki Zaman ('is arriving') kullanılır."
+      },
+      {
+        "en": "Look! The train is arriving at the station.",
+        "pron": "luk! dı treyn iz ıRAYving et dı STEYşın",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Look! The train arriving at the station.",
+        "pron": "luk! dı treyn ıRAYving et dı STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Look! The train are arriving at the station.",
+        "pron": "luk! dı treyn aar ıRAYving et dı STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The train' tekil özne ('it') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Look! Is the train arriving at the station?",
+        "pron": "luk! iz dı treyn ıRAYving et dı STEYşın",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Look!' (Bak!) ünlemi konuşma anında süren eylemleri bildirir; tekil öznelerle 'is + V-ing' ('is arriving') kullanılır.",
+    "expEN": "The exclamation 'Look!' signals an action happening right now; use 'is + V-ing' ('is arriving') with singular subjects.",
+    "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для однини вживається 'is + V-ing' ('is arriving')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Arkadaşlık ve Buluşma (Present Continuous 'tonight')",
+    "tr": "Bu akşam arkadaşlarımızla kafede buluşuyoruz.",
+    "ua": "Сього́дні вве́чері ми зустріча́ємося з дру́зями в кафе́.",
+    "uaPron": "syoHODni VVEçeri mı zustriÇAyemosya z DRUzyamı v kaFE",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "We meet our friends at the cafe tonight.",
+        "pron": "vii miit aur frendz et dı kaFEY tıNAYT",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tonight' (bu akşam) için yapılmış kesinleşmiş kişisel buluşma planlarında Geniş Zaman yerine Şimdiki Zaman ('are meeting') kullanılır."
+      },
+      {
+        "en": "We meeting our friends at the cafe tonight.",
+        "pron": "vii Mİİting aur frendz et dı kaFEY tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "We is meeting our friends at the cafe tonight.",
+        "pron": "vii iz Mİİting aur frendz et dı kaFEY tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "We are meeting our friends at the cafe tonight.",
+        "pron": "vii aar Mİİting aur frendz et dı kaFEY tıNAYT",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are we meeting our friends at the cafe tonight?",
+        "pron": "aar vii Mİİting aur frendz et dı kaFEY tıNAYT",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, akşam buluşma planını bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "'Tonight' (bu akşam) gibi kesinleşmiş sosyal buluşma planları çoğul öznelerle 'are + V-ing' ('are meeting') yapısıyla anlatılır.",
+    "expEN": "Confirmed social plans for 'tonight' with plural subjects use 'are + V-ing' ('are meeting').",
+    "expUA": "Заздалегідь домовлені зустрічі на вечір ('tonight') у множині виражаються через 'are + V-ing' ('are meeting')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Durum (Present Continuous Negative)",
+    "tr": "O şu anda ofiste çalışmıyor.",
+    "ua": "Вона́ за́раз не працю́є в о́фісі.",
+    "uaPron": "voNA ZAraz ne praTSYUye v Ofisi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "She is not working at the office now.",
+        "pron": "şii iz nat VÖRking et di Ofıs nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "She does not work at the office now.",
+        "pron": "şii daz nat vörk et di Ofıs nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is not working') kullanılmalıdır."
+      },
+      {
+        "en": "She not working at the office now.",
+        "pron": "şii nat VÖRking et di Ofıs nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('is not working')."
+      },
+      {
+        "en": "She are not working at the office now.",
+        "pron": "şii aar nat VÖRking et di Ofıs nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'She' tekil öznesi ile 'are' değil 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "She is not work at the office now.",
+        "pron": "şii iz nat vörk et di Ofıs nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (working)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşmeyen eylemler tekil öznelerle 'is not (isn't) + V-ing' ('is not working') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'now' with singular subjects use 'is not (isn't) + V-ing' ('is not working').",
+    "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not working')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Where' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Arkadaşların şu anda nerede oturuyor?",
+    "ua": "Де твої́ дру́зі за́раз сидя́ть?",
+    "uaPron": "de tvoYİ DRUzi ZAraz sıDYAT",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where do your friends sit right now?",
+        "pron": "veer duu yor frendz sit rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Where do ... sit') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Where your friends are sitting right now?",
+        "pron": "veer yor frendz aar Sİting rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili özneden ('your friends') önce gelmelidir."
+      },
+      {
+        "en": "Where is your friends sitting right now?",
+        "pron": "veer iz yor frendz Sİting rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where are your friends sit right now?",
+        "pron": "veer aar yor frendz sit rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (sitting)."
+      },
+      {
+        "en": "Where are your friends sitting right now?",
+        "pron": "veer aar yor frendz Sİting rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') çoğul bir öznenin nerede oturduğunu sorarken 'Where + are + çoğul özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask where plural subjects are sitting 'right now' using 'Where + are + plural subject + V-ing?'.",
+    "expUA": "Питання про місце сидіння прямо зараз ('right now') у множині будується за схемою 'Where + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Listen!' Ünlemi ve Doğa (Present Continuous)",
+    "tr": "Dinle! Bahçede kuşlar şarkı söylüyor.",
+    "ua": "Послу́хай! Птахи́ співа́ють у саду́.",
+    "uaPron": "posLUhay! ptaHI spiVAyut u saDU",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Listen! Birds sing in the garden.",
+        "pron": "Lİsın! bördz sing in dı GAARdın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Listen!' (Dinle!) ünlemi o an duyulan canlı sesi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('are singing') kullanılır."
+      },
+      {
+        "en": "Listen! Birds singing in the garden.",
+        "pron": "Lİsın! bördz SİNGing in dı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Listen! Birds are singing in the garden.",
+        "pron": "Lİsın! bördz aar SİNGing in dı GAARdın",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Listen! Birds is singing in the garden.",
+        "pron": "Lİsın! bördz iz SİNGing in dı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Birds' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Listen! Are birds singing in the garden?",
+        "pron": "Lİsın! aar bördz SİNGing in dı GAARdın",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Listen!' (Dinle!) ünlemi konuşma anında süren eylemleri bildirir; çoğul öznelerle 'are + V-ing' ('are singing') kullanılır.",
+    "expEN": "The exclamation 'Listen!' signals an ongoing action right now; use 'are + V-ing' ('are singing') with plural subjects.",
+    "expUA": "Вигук 'Listen!' (Послухай!) вказує на дію прямо зараз; для множини вживається 'are + V-ing' ('are singing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Kütüphane ve Okuma (Present Continuous)",
+    "tr": "Öğrenciler şu anda kütüphanede sessizce okuyor.",
+    "ua": "Студе́нти за́раз ти́хо чита́ють у бібліоте́ці.",
+    "uaPron": "stuDENtı ZAraz TIho çıTAyut u biblioTEtsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Students read quietly in the library now.",
+        "pron": "STYUUdınts riid KVAYıtli in dı LAYbreri nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are reading') kullanılmalıdır."
+      },
+      {
+        "en": "Students are reading quietly in the library now.",
+        "pron": "STYUUdınts aar Rİİding KVAYıtli in dı LAYbreri nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Students reading quietly in the library now.",
+        "pron": "STYUUdınts Rİİding KVAYıtli in dı LAYbreri nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Students is reading quietly in the library now.",
+        "pron": "STYUUdınts iz Rİİding KVAYıtli in dı LAYbreri nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Students' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Students are read quietly in the library now.",
+        "pron": "STYUUdınts aar riid KVAYıtli in dı LAYbreri nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (reading)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') süren eylemler çoğul öznelerle 'are + V-ing' ('are reading') yapısıyla ifade edilir.",
+    "expEN": "Actions happening 'now' with plural subjects use 'are + V-ing' ('are reading').",
+    "expUA": "Дії, що тривають зараз ('now'), у множині виражаються через 'are + V-ing' ('are reading')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
+    "tr": "Kız kardeşin şu anda taze çay mı yapıyor?",
+    "ua": "Твоя́ сестра́ за́раз зава́рює сві́жий чай?",
+    "uaPron": "tvoYA sesTRA ZAraz zaVAryuye SVİjıy çay",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Does your sister make fresh tea now?",
+        "pron": "daz yor SİStır meyk freş tii nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Does ... make') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Your sister is making fresh tea now?",
+        "pron": "yor SİStır iz MEYking freş tii nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gramer kurallarına uygun soru cümlesi için 'Is' yardımcı fiili özneden ('your sister') önce gelmelidir."
+      },
+      {
+        "en": "Are your sister making fresh tea now?",
+        "pron": "aar yor SİStır MEYking freş tii nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için 'Are' yerine 'Is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is your sister making fresh tea now?",
+        "pron": "iz yor SİStır MEYking freş tii nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is your sister make fresh tea now?",
+        "pron": "iz yor SİStır meyk freş tii nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (making)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemleri tekil özneyle sorarken 'Is + tekil özne + V-ing?' ('Is your sister making...?') kalıbı kullanılır.",
+    "expEN": "Ask about actions happening 'now' with singular subjects using 'Is + singular subject + V-ing?' ('Is your sister making...?').",
+    "expUA": "Запитання про дію зараз ('now') в однині будується за схемою 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
+    "tr": "Erkek kardeşim şu anda müzik dinlemiyor.",
+    "ua": "Мій брат за́раз не слу́хає му́зику.",
+    "uaPron": "miy brat ZAraz ne SLUhaye MUzıku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My brother is not listening to music now.",
+        "pron": "may BRAdır iz nat Lİsınıng tu MYUUzik nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother does not listen to music now.",
+        "pron": "may BRAdır daz nat Lİsın tu MYUUzik nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is not listening') kullanılmalıdır."
+      },
+      {
+        "en": "My brother not listening to music now.",
+        "pron": "may BRAdır nat Lİsınıng tu MYUUzik nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('is not listening')."
+      },
+      {
+        "en": "My brother are not listening to music now.",
+        "pron": "may BRAdır aar nat Lİsınıng tu MYUUzik nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My brother is not listen to music now.",
+        "pron": "may BRAdır iz nat Lİsın tu MYUUzik nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (listening)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşmeyen eylemler tekil öznelerle 'is not (isn't) + V-ing' ('is not listening') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'now' with singular subjects use 'is not (isn't) + V-ing' ('is not listening').",
+    "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not listening')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Havaalanı (Present Continuous)",
+    "tr": "Bak! Turistler terminale doğru yürüyor.",
+    "ua": "Подиви́сь! Тури́сти йдуть до терміна́лу.",
+    "uaPron": "podıVİS! tuRIStı ydut do termiNAlu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Look! Tourists walk toward the terminal.",
+        "pron": "luk! TUUrists vook toord dı TÖÖRminıl",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Look!' (Bak!) ünlemi eylemin tam konuşma anında gerçekleştiğini gösterir; Geniş Zaman yerine Şimdiki Zaman ('are walking') kullanılır."
+      },
+      {
+        "en": "Look! Tourists walking toward the terminal.",
+        "pron": "luk! TUUrists VOOking toord dı TÖÖRminıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Look! Tourists is walking toward the terminal.",
+        "pron": "luk! TUUrists iz VOOking toord dı TÖÖRminıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Tourists' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Look! Are tourists walking toward the terminal?",
+        "pron": "luk! aar TUUrists VOOking toord dı TÖÖRminıl",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "Look! Tourists are walking toward the terminal.",
+        "pron": "luk! TUUrists aar VOOking toord dı TÖÖRminıl",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Look!' (Bak!) ünlemi konuşma anında süren eylemleri bildirir; çoğul öznelerle 'are + V-ing' ('are walking') kullanılır.",
+    "expEN": "The exclamation 'Look!' signals an action happening right now; use 'are + V-ing' ('are walking') with plural subjects.",
+    "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для множини вживається 'are + V-ing' ('are walking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Şu anda kafede ne içiyorsun?",
+    "ua": "Що ти за́раз п'єш у кафе́?",
+    "uaPron": "şço tı ZAraz pyeş u kaFE",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What do you drink at the cafe now?",
+        "pron": "vat duu yuu drink et dı kaFEY nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki eylemi sorduğu için Geniş Zaman ('What do you drink') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "What you are drinking at the cafe now?",
+        "pron": "vat yuu aar DRİNking et dı kaFEY nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili özneden ('you') önce gelmelidir."
+      },
+      {
+        "en": "What are you drinking at the cafe now?",
+        "pron": "vat aar yuu DRİNking et dı kaFEY nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What is you drinking at the cafe now?",
+        "pron": "vat iz yuu DRİNking et dı kaFEY nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What are you drink at the cafe now?",
+        "pron": "vat aar yuu drink et dı kaFEY nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (drinking)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') yapılan eylemi 'you' öznesiyle sorarken 'What + are + you + V-ing?' ('What are you drinking...?') kalıbı kullanılır.",
+    "expEN": "Ask what 'you' are doing 'now' using 'What + are + you + V-ing?' ('What are you drinking...?').",
+    "expUA": "Питання про те, що роблять зараз ('now') із займенником 'you', будується за схемою 'What + are + you + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Spor ve Egzersiz (Present Continuous)",
+    "tr": "Spor salonunda şimdi egzersiz yapıyoruz.",
+    "ua": "Ми за́раз трену́ємося в спортза́лі.",
+    "uaPron": "mı ZAraz treNUyemosya v sportZAli",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "We exercise at the gym right now.",
+        "pron": "vii EKşırsayz et dı cim rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are exercising') kullanılır."
+      },
+      {
+        "en": "We are exercising at the gym right now.",
+        "pron": "vii aar EKşırsayzing et dı cim rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We exercising at the gym right now.",
+        "pron": "vii EKşırsayzing et dı cim rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "We is exercising at the gym right now.",
+        "pron": "vii iz EKşırsayzing et dı cim rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are we exercising at the gym right now?",
+        "pron": "aar vii EKşırsayzing et dı cim rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') gerçekleşen eylemler çoğul öznelerle 'are + V-ing' ('are exercising') yapısıyla ifade edilir.",
+    "expEN": "Actions happening 'right now' with plural subjects use 'are + V-ing' ('are exercising').",
+    "expUA": "Дії, що відбуваються прямо зараз ('right now'), у множині виражаються через 'are + V-ing' ('are exercising')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Ulaşım Durumu (Present Continuous Negative)",
+    "tr": "Şu anda şehir merkezine gitmiyoruz.",
+    "ua": "Ми за́раз не ї́демо в це́нтр мі́ста.",
+    "uaPron": "mı ZAraz ne YIdemo v tsentr MİSta",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "We do not go downtown right now.",
+        "pron": "vii duu nat gou daunTAUN rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anındaki hareketi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are not going') kullanılmalıdır."
+      },
+      {
+        "en": "We not going downtown right now.",
+        "pron": "vii nat GOUing daunTAUN rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz ('We are not going')."
+      },
+      {
+        "en": "We is not going downtown right now.",
+        "pron": "vii iz nat GOUing daunTAUN rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "We are not going downtown right now.",
+        "pron": "vii aar nat GOUing daunTAUN rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We are not go downtown right now.",
+        "pron": "vii aar nat gou daunTAUN rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (going)."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') yapılmayan hareketler çoğul öznelerle 'are not (aren't) + V-ing' ('are not going') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'right now' with plural subjects use 'are not (aren't) + V-ing' ('are not going').",
+    "expUA": "Дії, що не відбуваються прямо зараз ('right now'), у множині виражаються через 'are not (aren't) + V-ing' ('are not going')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Who' Özne Sorusu (Present Continuous Wh-)",
+    "tr": "Şu anda resepsiyonda kim yardım ediyor?",
+    "ua": "Хто за́раз допомага́є на рецепції?",
+    "uaPron": "hto ZAraz dopomaHAye na reTSEPtsiyi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Who is helping at the reception now?",
+        "pron": "huu iz HELping et dı riSEPşın nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who helps at the reception now?",
+        "pron": "huu helps et dı riSEPşın nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki görevi sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Who is helping') kullanılmalıdır."
+      },
+      {
+        "en": "Who helping at the reception now?",
+        "pron": "huu HELping et dı riSEPşın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('Who is helping')."
+      },
+      {
+        "en": "Who are helping at the reception now?",
+        "pron": "huu aar HELping et dı riSEPşın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneyi soran 'Who' sorularında fiil tekil kabul edilir ve 'is' kullanılır."
+      },
+      {
+        "en": "Who is help at the reception now?",
+        "pron": "huu iz help et dı riSEPşın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (helping)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') bir işi kimin yaptığını sorarken 'Who + is + V-ing?' ('Who is helping...?') kalıbı kullanılır.",
+    "expEN": "Ask who is performing an action 'now' using 'Who + is + V-ing?' ('Who is helping...?').",
+    "expUA": "Питання про те, хто виконує дію зараз ('now'), будується за схемою 'Who + is + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tonight')",
+    "tr": "Arkadaşım bu akşam yeni bir film izliyor.",
+    "ua": "Мій друг сього́дні вве́чері ди́виться нови́й фі́льм.",
+    "uaPron": "miy druh syoHODni VVEçeri DIVıtsya noVIY film",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My friend watches a new movie tonight.",
+        "pron": "may frend VAçız ı nyuu MUUvi tıNAYT",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tonight' (bu akşam) için yapılmış kesinleşmiş kişisel planlarda Geniş Zaman yerine Şimdiki Zaman ('is watching') kullanılır."
+      },
+      {
+        "en": "My friend watching a new movie tonight.",
+        "pron": "may frend VAçing ı nyuu MUUvi tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My friend are watching a new movie tonight.",
+        "pron": "may frend aar VAçing ı nyuu MUUvi tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friend' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is my friend watching a new movie tonight?",
+        "pron": "iz may frend VAçing ı nyuu MUUvi tıNAYT",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, akşam planını bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "My friend is watching a new movie tonight.",
+        "pron": "may frend iz VAçing ı nyuu MUUvi tıNAYT",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Tonight' (bu akşam) gibi kesinleşmiş kişisel planlar tekil öznelerle 'is + V-ing' ('is watching') yapısıyla ifade edilir.",
+    "expEN": "Confirmed personal plans for 'tonight' with singular subjects use 'is + V-ing' ('is watching').",
+    "expUA": "Заплановані дії на вечір ('tonight') в однині виражаються через 'is + V-ing' ('is watching')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Otel ve Valiz Hazırlama (Present Continuous)",
+    "tr": "Yolcular şimdi çantalarını hazırlıyor.",
+    "ua": "Пасажи́ри за́раз паку́ють свої́ су́мки.",
+    "uaPron": "pasaJIrı ZAraz paKUyut svoYİ SUMkı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Passengers pack their bags now.",
+        "pron": "PEsıncırz pek deır begz nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şimdi) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are packing') kullanılmalıdır."
+      },
+      {
+        "en": "Passengers packing their bags now.",
+        "pron": "PEsıncırz PEking deır begz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Passengers are packing their bags now.",
+        "pron": "PEsıncırz aar PEking deır begz nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Passengers is packing their bags now.",
+        "pron": "PEsıncırz iz PEking deır begz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Passengers' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Passengers are pack their bags now.",
+        "pron": "PEsıncırz aar pek deır begz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (packing)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşen eylemler çoğul öznelerle 'are + V-ing' ('are packing') yapısıyla kurulur.",
+    "expEN": "Actions happening 'now' with plural subjects use 'are + V-ing' ('are packing').",
+    "expUA": "Дії, що відбуваються зараз ('now'), у множині утворюються за допомогою 'are + V-ing' ('are packing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Havaalanı ve Bekleme (Present Continuous)",
+    "tr": "Pilot şu anda uçuş haritasını kontrol ediyor.",
+    "ua": "Піло́т за́раз перевіря́є ка́рту польо́ту.",
+    "uaPron": "piLOT ZAraz pereviRYAye KARtu poLYOtu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The pilot checks the flight map now.",
+        "pron": "dı PAYlıt çeks dı flayt mep nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is checking') kullanılmalıdır."
+      },
+      {
+        "en": "The pilot is checking the flight map now.",
+        "pron": "dı PAYlıt iz ÇEking dı flayt mep nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The pilot checking the flight map now.",
+        "pron": "dı PAYlıt ÇEking dı flayt mep nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The pilot are checking the flight map now.",
+        "pron": "dı PAYlıt aar ÇEking dı flayt mep nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The pilot' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "The pilot is check the flight map now.",
+        "pron": "dı PAYlıt iz çek dı flayt mep nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (checking)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşen eylemler tekil öznelerle 'is + V-ing' ('is checking') yapısıyla kurulur.",
+    "expEN": "Actions happening 'now' with singular subjects use 'is + V-ing' ('is checking').",
+    "expUA": "Дії, що відбуваються зараз ('now'), для однини утворюються за допомогою 'is + V-ing' ('is checking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Spor ve Evet/Hayır Sorusu (Present Continuous Yes/No)",
+    "tr": "Arkadaşların şu anda parkta tenis mi oynuyor?",
+    "ua": "Твої́ дру́зі за́раз гра́ють у те́ніс у па́рку?",
+    "uaPron": "tvoYİ DRUzi ZAraz HRAyut u TEnis u PARku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Do your friends play tennis in the park now?",
+        "pron": "duu yor frendz pley TEnıs in dı paark nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Do ... play') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Your friends are playing tennis in the park now?",
+        "pron": "yor frendz aar PLEYing TEnıs in dı paark nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gramer kurallarına uygun soru cümlesi için 'Are' yardımcı fiili özneden ('your friends') önce gelmelidir."
+      },
+      {
+        "en": "Is your friends playing tennis in the park now?",
+        "pron": "iz yor frendz PLEYing TEnıs in dı paark nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için 'Is' yerine 'Are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are your friends playing tennis in the park now?",
+        "pron": "aar yor frendz PLEYing TEnıs in dı paark nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are your friends play tennis in the park now?",
+        "pron": "aar yor frendz pley TEnıs in dı paark nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (playing)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemleri çoğul özneyle sorarken 'Are + çoğul özne + V-ing?' ('Are your friends playing...?') kalıbı kullanılır.",
+    "expEN": "Ask about actions happening 'now' with plural subjects using 'Are + plural subject + V-ing?' ('Are your friends playing...?').",
+    "expUA": "Запитання про дію зараз ('now') у множині будується за схемою 'Are + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Kafe ve Olumsuz Eylem (Present Continuous Negative)",
+    "tr": "Garson şu anda masaları temizlemiyor.",
+    "ua": "Офіціа́нт за́раз не прибира́є столи́.",
+    "uaPron": "ofitsiANt ZAraz ne prıbıRAye stoLI",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The waiter is not cleaning the tables now.",
+        "pron": "dı VEYtır iz nat KLİİning dı TEYbılz nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The waiter does not clean the tables now.",
+        "pron": "dı VEYtır daz nat kliin dı TEYbılz nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is not cleaning') kullanılmalıdır."
+      },
+      {
+        "en": "The waiter not cleaning the tables now.",
+        "pron": "dı VEYtır nat KLİİning dı TEYbılz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('is not cleaning')."
+      },
+      {
+        "en": "The waiter are not cleaning the tables now.",
+        "pron": "dı VEYtır aar nat KLİİning dı TEYbılz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The waiter' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "The waiter is not clean the tables now.",
+        "pron": "dı VEYtır iz nat kliin dı TEYbılz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (cleaning)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşmeyen eylemler tekil öznelerle 'is not (isn't) + V-ing' ('is not cleaning') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'now' with singular subjects use 'is not (isn't) + V-ing' ('is not cleaning').",
+    "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not cleaning')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Ulaşım (Present Continuous)",
+    "tr": "Bak! Şehir otobüsü durağa yaklaşıyor.",
+    "ua": "Подиви́сь! Міськи́й авто́бус під'їжджа́є до зупи́нки.",
+    "uaPron": "podıVİS! misKIY avTObus pidyijdJAye do zuPINkı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Look! The city bus approaches the stop.",
+        "pron": "luk! dı Sİti bas ıPROUçız dı stap",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Look!' (Bak!) ünlemi eylemin tam konuşma anında gerçekleştiğini gösterir; Geniş Zaman yerine Şimdiki Zaman ('is approaching') kullanılır."
+      },
+      {
+        "en": "Look! The city bus approaching the stop.",
+        "pron": "luk! dı Sİti bas ıPROUçing dı stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Look! The city bus are approaching the stop.",
+        "pron": "luk! dı Sİti bas aar ıPROUçing dı stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The city bus' tekil özne ('it') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Look! Is the city bus approaching the stop?",
+        "pron": "luk! iz dı Sİti bas ıPROUçing dı stap",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "Look! The city bus is approaching the stop.",
+        "pron": "luk! dı Sİti bas iz ıPROUçing dı stap",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Look!' (Bak!) ünlemi konuşma anında süren hareketleri bildirir; tekil öznelerle 'is + V-ing' ('is approaching') kullanılır.",
+    "expEN": "The exclamation 'Look!' signals an action happening right now; use 'is + V-ing' ('is approaching') with singular subjects.",
+    "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для однини вживається 'is + V-ing' ('is approaching')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Arkadaşlık ve İletişim (Present Continuous)",
+    "tr": "Şu anda kuzenime mesaj yazıyorum.",
+    "ua": "Я за́раз пишу́ повідо́млення своє́му двою́рідному бра́тові.",
+    "uaPron": "ya ZAraz pıŞU poviDOMlennya svoYEmu dvoYUrıdnomu BRAtovi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "I text my cousin right now.",
+        "pron": "ay tekst may KAzın rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('am texting') kullanılmalıdır."
+      },
+      {
+        "en": "I texting my cousin right now.",
+        "pron": "ay TEKSting may KAzın rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'I' öznesiyle 'am' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "I am texting my cousin right now.",
+        "pron": "ay em TEKSting may KAzın rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I is texting my cousin right now.",
+        "pron": "ay iz TEKSting may KAzın rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle 'is' değil 'am' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "I am text my cousin right now.",
+        "pron": "ay em tekst may KAzın rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'am' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (texting)."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') gerçekleşen eylemler 'I' öznesiyle 'I am + V-ing' ('I am texting') yapısıyla kurulur.",
+    "expEN": "Actions happening 'right now' with 'I' use 'I am + V-ing' ('I am texting').",
+    "expUA": "Дії, що відбуваються прямо зараз ('right now'), із займенником 'I' утворюються за допомогою 'I am + V-ing' ('I am texting')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Where' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Turistler şu anda nereye yürüyor?",
+    "ua": "Куди́ за́раз іду́ть тури́сти?",
+    "uaPron": "kuDI ZAraz iDUT tuRIStı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where do the tourists walk now?",
+        "pron": "veer duu dı TUUrists vook nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Where do ... walk') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Where are the tourists walking now?",
+        "pron": "veer aar dı TUUrists VOOking nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where the tourists are walking now?",
+        "pron": "veer dı TUUrists aar VOOking nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili özneden ('the tourists') önce gelmelidir."
+      },
+      {
+        "en": "Where is the tourists walking now?",
+        "pron": "veer iz dı TUUrists VOOking nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the tourists' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where are the tourists walk now?",
+        "pron": "veer aar dı TUUrists vook nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (walking)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') çoğul bir öznenin nereye yürüdüğünü sorarken 'Where + are + çoğul özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask where plural subjects are walking 'now' using 'Where + are + plural subject + V-ing?'.",
+    "expUA": "Питання про напрямок руху зараз ('now') у множині будується за схемою 'Where + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tomorrow')",
+    "tr": "Yarın yeni bir spor salonuna katılıyorum.",
+    "ua": "Я за́втра запи́суюся до ново́го спортза́лу.",
+    "uaPron": "ya ZAVtra zaPIsuyusya do noVOho sportZAlu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "I join a new gym tomorrow.",
+        "pron": "ay coyn ı nyuu cim tıMArou",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tomorrow' (yarın) için yapılmış kesinleşmiş kişisel planlarda Geniş Zaman yerine Şimdiki Zaman ('am joining') kullanılır."
+      },
+      {
+        "en": "I joining a new gym tomorrow.",
+        "pron": "ay COYning ı nyuu cim tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'I' öznesiyle 'am' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "I is joining a new gym tomorrow.",
+        "pron": "ay iz COYning ı nyuu cim tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle 'is' değil 'am' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "I am joining a new gym tomorrow.",
+        "pron": "ay em COYning ı nyuu cim tıMArou",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Am I joining a new gym tomorrow?",
+        "pron": "em ay COYning ı nyuu cim tıMArou",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, yarınki planı bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Tomorrow' (yarın) gibi kesinleşmiş kişisel planlar 'I' öznesiyle 'I am + V-ing' ('I am joining') yapısıyla ifade edilir.",
+    "expEN": "Confirmed personal plans for 'tomorrow' with 'I' use 'I am + V-ing' ('I am joining').",
+    "expUA": "Заплановані дії на завтра ('tomorrow') із займенником 'I' виражаються через 'I am + V-ing' ('I am joining')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Restoran Durumu (Present Continuous Negative)",
+    "tr": "Şu anda öğle yemeği yemiyoruz.",
+    "ua": "Ми за́раз не обі́даємо.",
+    "uaPron": "mı ZAraz ne oBİdayemo",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We are not having lunch right now.",
+        "pron": "vii aar nat HEving lanç rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We do not have lunch right now.",
+        "pron": "vii duu nat hev lanç rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anını bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are not having') kullanılmalıdır."
+      },
+      {
+        "en": "We not having lunch right now.",
+        "pron": "vii nat HEving lanç rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz ('We are not having')."
+      },
+      {
+        "en": "We is not having lunch right now.",
+        "pron": "vii iz nat HEving lanç rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "We are not have lunch right now.",
+        "pron": "vii aar nat hev lanç rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (having)."
+      }
+    ],
+    "expTR": "'Have lunch' (öğle yemeği yemek) eylem bildirdiği için -ing alır; konuşma anında yapılmayan eylemler 'are not having' ile kurulur.",
+    "expEN": "'Have lunch' expresses an action and takes -ing; negative actions happening 'right now' use 'are not having'.",
+    "expUA": "Вираз 'have lunch' (обідати) позначає дію і приймає -ing; заперечення прямо зараз ('right now') утворюється через 'are not having'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Görevli şu anda gişede ne satıyor?",
+    "ua": "Що працівни́к за́раз продає́ в ка́сі?",
+    "uaPron": "şço pratsivNIK ZAraz prodaYE v KAsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What does the clerk sell at the counter now?",
+        "pron": "vat daz dı klörk sel et dı KAUNtır nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki eylemi sorduğu için Geniş Zaman ('What does ... sell') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "What the clerk is selling at the counter now?",
+        "pron": "vat dı klörk iz SEling et dı KAUNtır nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('the clerk') önce gelmelidir."
+      },
+      {
+        "en": "What are the clerk selling at the counter now?",
+        "pron": "vat aar dı klörk SEling et dı KAUNtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the clerk' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What is the clerk sell at the counter now?",
+        "pron": "vat iz dı klörk sel et dı KAUNtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (selling)."
+      },
+      {
+        "en": "What is the clerk selling at the counter now?",
+        "pron": "vat iz dı klörk SEling et dı KAUNtır nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('now') yapılan eylemi tekil özneyle sorarken 'What + is + tekil özne + V-ing?' ('What is the clerk selling...?') kalıbı kullanılır.",
+    "expEN": "Ask what a singular subject is selling 'now' using 'What + is + singular subject + V-ing?' ('What is the clerk selling...?').",
+    "expUA": "Питання про те, що продають зараз ('now'), в однині будується за схемою 'What + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Arkadaşlık ve Misafirlik (Present Continuous)",
+    "tr": "Kuzenlerimiz bugün bizimle kalıyor.",
+    "ua": "На́ші двою́рідні брати́ сього́дні зупиня́ються в нас.",
+    "uaPron": "NAşi dvoYUrıdni braTI syoHODni zupıNYAyutsya v nas",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Our cousins stay with us today.",
+        "pron": "aur KAzınz stey vid as tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir konaklama durumunu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are staying') kullanılmalıdır."
+      },
+      {
+        "en": "Our cousins staying with us today.",
+        "pron": "aur KAzınz STEYing vid as tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Our cousins are staying with us today.",
+        "pron": "aur KAzınz aar STEYing vid as tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our cousins is staying with us today.",
+        "pron": "aur KAzınz iz STEYing vid as tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our cousins' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are our cousins staying with us today?",
+        "pron": "aar aur KAzınz STEYing vid as tıDEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, bugünkü misafirliği bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Today' (bugün) gibi geçici konaklama durumları çoğul öznelerle 'are + V-ing' ('are staying') yapısıyla ifade edilir.",
+    "expEN": "Temporary stays like 'today' with plural subjects use 'are + V-ing' ('are staying').",
+    "expUA": "Тимчасове перебування сьогодні ('today') у множині виражається через 'are + V-ing' ('are staying')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Seyahat ve Hazırlık (Present Continuous)",
+    "tr": "Kız kardeşim şu anda çantasını hazırlıyor.",
+    "ua": "Моя́ сестра́ за́раз паку́є свою́ су́мку.",
+    "uaPron": "moYA sesTRA ZAraz paKUye svoYU SUMku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My sister is packing her bag now.",
+        "pron": "may SİStır iz PEking hör beg nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister packs her bag now.",
+        "pron": "may SİStır peks hör beg nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is packing') kullanılmalıdır."
+      },
+      {
+        "en": "My sister packing her bag now.",
+        "pron": "may SİStır PEking hör beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My sister are packing her bag now.",
+        "pron": "may SİStır aar PEking hör beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My sister is pack her bag now.",
+        "pron": "may SİStır iz pek hör beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (packing)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşen eylemler tekil öznelerle 'is + V-ing' ('is packing') yapısıyla kurulur.",
+    "expEN": "Actions happening 'now' with singular subjects use 'is + V-ing' ('is packing').",
+    "expUA": "Дії, що відбуваються зараз ('now'), для однини утворюються за допомогою 'is + V-ing' ('is packing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Restoran ve Evet/Hayır Sorusu (Present Continuous Yes/No)",
+    "tr": "Şu anda sıcak çorba mı yiyorsun?",
+    "ua": "Ти за́раз їси́ гаря́чий суп?",
+    "uaPron": "tı ZAraz yıSI haRYAçıy sup",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Do you eat hot soup now?",
+        "pron": "duu yuu iit hat suup nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Do you eat') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "You are eating hot soup now?",
+        "pron": "yuu aar İİting hat suup nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gramer kurallarına uygun soru cümlesi için 'Are' yardımcı fiili özneden ('you') önce gelmelidir."
+      },
+      {
+        "en": "Are you eating hot soup now?",
+        "pron": "aar yuu İİting hat suup nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is you eating hot soup now?",
+        "pron": "iz yuu İİting hat suup nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle 'Is' yerine 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are you eat hot soup now?",
+        "pron": "aar yuu iit hat suup nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (eating)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemleri 'you' öznesiyle sorarken 'Are + you + V-ing?' ('Are you eating...?') kalıbı kullanılır.",
+    "expEN": "Ask about actions happening 'now' with 'you' using 'Are + you + V-ing?' ('Are you eating...?').",
+    "expUA": "Запитання про дію зараз ('now') із займенником 'you' будується за схемою 'Are + you + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Spor ve Olumsuz Eylem (Present Continuous Negative)",
+    "tr": "Çocuklar bugün havuzda yüzmüyor.",
+    "ua": "Ді́ти сього́дні не пла́вають у басе́йні.",
+    "uaPron": "Dİtı syoHODni ne PLAvayut u baSEYni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The children do not swim today.",
+        "pron": "dı ÇİLdrın duu nat svim tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are not swimming') kullanılmalıdır."
+      },
+      {
+        "en": "The children not swimming today.",
+        "pron": "dı ÇİLdrın nat SVİming tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz ('are not swimming')."
+      },
+      {
+        "en": "The children is not swimming today.",
+        "pron": "dı ÇİLdrın iz nat SVİming tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The children' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "The children are not swim today.",
+        "pron": "dı ÇİLdrın aar nat svim tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (swimming)."
+      },
+      {
+        "en": "The children are not swimming today.",
+        "pron": "dı ÇİLdrın aar nat SVİming tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bugüne ('today') özgü gerçekleşmeyen eylemler çoğul öznelerle 'are not (aren't) + V-ing' ('are not swimming') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'today' with plural subjects use 'are not (aren't) + V-ing' ('are not swimming').",
+    "expUA": "Дії, що не відбуваються сьогодні ('today'), у множині виражаються через 'are not (aren't) + V-ing' ('are not swimming')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Where' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Otobüs şoförü şu anda nereye gidiyor?",
+    "ua": "Куди́ за́раз ї́де воді́й авто́буса?",
+    "uaPron": "kuDI ZAraz Yİde voDİY avTObusa",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where does the bus driver go now?",
+        "pron": "veer daz dı bas DRAYvır gou nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki yönü sorduğu için Geniş Zaman ('Where does ... go') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Where is the bus driver going now?",
+        "pron": "veer iz dı bas DRAYvır GOUing nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where the bus driver is going now?",
+        "pron": "veer dı bas DRAYvır iz GOUing nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('the bus driver') önce gelmelidir."
+      },
+      {
+        "en": "Where are the bus driver going now?",
+        "pron": "veer aar dı bas DRAYvır GOUing nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the bus driver' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where is the bus driver go now?",
+        "pron": "veer iz dı bas DRAYvır gou nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (going)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') tekil bir öznenin nereye gittiğini sorarken 'Where + is + tekil özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask where a singular subject is going 'now' using 'Where + is + singular subject + V-ing?'.",
+    "expUA": "Питання про напрямок руху зараз ('now') в однині будується за схемою 'Where + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Ulaşım (Present Continuous)",
+    "tr": "Bak! Büyük feribot varıyor.",
+    "ua": "Подиви́сь! Вели́кий поро́м прибува́є.",
+    "uaPron": "podıVİS! veLIkıy poROM prıbuVAye",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Look! The big ferry arrives.",
+        "pron": "luk! dı big FEri ıRAYVZ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Look!' (Bak!) ünlemi eylemin tam konuşma anında gerçekleştiğini gösterir; Geniş Zaman yerine Şimdiki Zaman ('is arriving') kullanılır."
+      },
+      {
+        "en": "Look! The big ferry arriving.",
+        "pron": "luk! dı big FEri ıRAYving",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Look! The big ferry are arriving.",
+        "pron": "luk! dı big FEri aar ıRAYving",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The big ferry' tekil özne ('it') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Look! The big ferry is arriving.",
+        "pron": "luk! dı big FEri iz ıRAYving",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Look! Is the big ferry arriving?",
+        "pron": "luk! iz dı big FEri ıRAYving",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Look!' (Bak!) ünlemi konuşma anında gerçekleşen hareketleri bildirir; tekil öznelerle 'is + V-ing' ('is arriving') kullanılır.",
+    "expEN": "The exclamation 'Look!' signals an action happening right now; use 'is + V-ing' ('is arriving') with singular subjects.",
+    "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для однини вживається 'is + V-ing' ('is arriving')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Arkadaşlık ve Yardımlaşma (Present Continuous)",
+    "tr": "Arkadaşlarım bugün bana yardım ediyor.",
+    "ua": "Мої́ дру́зі сього́дні мені́ допомага́ють.",
+    "uaPron": "moYİ DRUzi syoHODni meNİ dopomaHAyut",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My friends are helping me today.",
+        "pron": "may frendz aar HELping mii tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friends help me today.",
+        "pron": "may frendz help mii tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) içinde bulunulan güncel durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are helping') kullanılmalıdır."
+      },
+      {
+        "en": "My friends helping me today.",
+        "pron": "may frendz HELping mii tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My friends is helping me today.",
+        "pron": "may frendz iz HELping mii tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friends' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My friends are help me today.",
+        "pron": "may frendz aar help mii tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (helping)."
+      }
+    ],
+    "expTR": "'Today' (bugün) gibi güncel zaman ifadeleriyle süren eylemler çoğul öznelerde 'are + V-ing' ('are helping') yapısıyla anlatılır.",
+    "expEN": "Ongoing actions with current time expressions like 'today' use 'are + V-ing' ('are helping') for plural subjects.",
+    "expUA": "Тривалі дії з актуальними словами часу, як-от 'today', у множині виражаються через 'are + V-ing' ('are helping')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Annem ve babam şu anda ne izliyor?",
+    "ua": "Що за́раз ди́вляться мої́ батьки́?",
+    "uaPron": "şço ZAraz DIVlyatsya moYİ batKI",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What do my parents watch now?",
+        "pron": "vat duu may PErınts vaç nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki eylemi sorduğu için Geniş Zaman ('What do ... watch') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "What my parents are watching now?",
+        "pron": "vat may PErınts aar VAçing nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili özneden ('my parents') önce gelmelidir."
+      },
+      {
+        "en": "What are my parents watching now?",
+        "pron": "vat aar may PErınts VAçing nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What is my parents watching now?",
+        "pron": "vat iz may PErınts VAçing nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'my parents' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What are my parents watch now?",
+        "pron": "vat aar may PErınts vaç nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (watching)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') çoğul bir öznenin ne izlediğini sorarken 'What + are + çoğul özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask what plural subjects are watching 'now' using 'What + are + plural subject + V-ing?'.",
+    "expUA": "Питання про те, що дивляться зараз ('now') у множині, будується за схемою 'What + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Ev Durumu (Present Continuous Negative)",
+    "tr": "Şu anda evde çalışmıyorum.",
+    "ua": "Я за́раз не працю́ю вдо́ма.",
+    "uaPron": "ya ZAraz ne praTSYUyu VDOma",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "I do not work at home now.",
+        "pron": "ay duu nat vörk et houm nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('am not working') kullanılmalıdır."
+      },
+      {
+        "en": "I not working at home now.",
+        "pron": "ay nat VÖRking et houm nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'I' öznesiyle 'am' yardımcı fiili eksik bırakılamaz ('I am not working')."
+      },
+      {
+        "en": "I is not working at home now.",
+        "pron": "ay iz nat VÖRking et houm nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle 'is' değil 'am' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "I am not work at home now.",
+        "pron": "ay em nat vörk et houm nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'am not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (working)."
+      },
+      {
+        "en": "I am not working at home now.",
+        "pron": "ay em nat VÖRking et houm nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşmeyen eylemler 'I' öznesiyle 'I am not + V-ing' ('I am not working') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'now' with 'I' use 'I am not + V-ing' ('I am not working').",
+    "expUA": "Дії, що не відбуваються зараз ('now'), із займенником 'I' виражаються через 'I am not + V-ing' ('I am not working')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Listen!' Ünlemi ve Sınıf (Present Continuous)",
+    "tr": "Dinle! Öğrenciler sınıfta İngilizce konuşuyor.",
+    "ua": "Послу́хай! Студе́нти розмовля́ють англі́йською в кла́сі.",
+    "uaPron": "posLUhay! stuDENtı rozmovLYAyut anhLİYskoyu v KLAsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Listen! Students speak English in class.",
+        "pron": "Lİsın! STYUUdınts spiik İNGliş in kles",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Listen!' (Dinle!) ünlemi o an duyulan canlı konuşmayı gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('are speaking') kullanılır."
+      },
+      {
+        "en": "Listen! Students are speaking English in class.",
+        "pron": "Lİsın! STYUUdınts aar SPİİking İNGliş in kles",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Listen! Students speaking English in class.",
+        "pron": "Lİsın! STYUUdınts SPİİking İNGliş in kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Listen! Students is speaking English in class.",
+        "pron": "Lİsın! STYUUdınts iz SPİİking İNGliş in kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Students' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Listen! Are students speaking English in class?",
+        "pron": "Lİsın! aar STYUUdınts SPİİking İNGliş in kles",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Listen!' (Dinle!) ünlemi konuşma anında süren eylemleri bildirir; çoğul öznelerle 'are + V-ing' ('are speaking') kullanılır.",
+    "expEN": "The exclamation 'Listen!' signals an action happening right now; use 'are + V-ing' ('are speaking') with plural subjects.",
+    "expUA": "Вигук 'Listen!' (Послухай!) вказує на дію прямо зараз; для множини вживається 'are + V-ing' ('are speaking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tomorrow')",
+    "tr": "Kız kardeşim yarın Londra'ya uçuyor.",
+    "ua": "Моя́ сестра́ за́втра лети́ть до Ло́ндона.",
+    "uaPron": "moYA sesTRA ZAVtra leTIT do LONdona",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My sister flies to London tomorrow.",
+        "pron": "may SİStır flayz tu LANdın tıMArou",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tomorrow' (yarın) için yapılmış kesinleşmiş kişisel uçuş planlarında Geniş Zaman yerine Şimdiki Zaman ('is flying') kullanılır."
+      },
+      {
+        "en": "My sister flying to London tomorrow.",
+        "pron": "may SİStır FLAYing tu LANdın tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My sister are flying to London tomorrow.",
+        "pron": "may SİStır aar FLAYing tu LANdın tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My sister is flying to London tomorrow.",
+        "pron": "may SİStır iz FLAYing tu LANdın tıMArou",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is my sister flying to London tomorrow?",
+        "pron": "iz may SİStır FLAYing tu LANdın tıMArou",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, yarınki uçuş planını bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Tomorrow' (yarın) gibi kesinleşmiş yakın gelecek seyahat planları tekil öznelerle 'is + V-ing' ('is flying') yapısıyla anlatılır.",
+    "expEN": "Confirmed near-future travel plans like 'tomorrow' with singular subjects use 'is + V-ing' ('is flying').",
+    "expUA": "Заплановані подорожі на завтра ('tomorrow') в однині виражаються через 'is + V-ing' ('is flying')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Havaalanı ve Biniş Kartı (Present Continuous)",
+    "tr": "Görevli şu anda biletlerimizi kontrol ediyor.",
+    "ua": "Працівни́к за́раз перевіря́є на́ші квитки́.",
+    "uaPron": "pratsivNIK ZAraz pereviRYAye NAşi kvıtKI",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The agent checks our tickets now.",
+        "pron": "di EYcınt çeks aur Tİkıts nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is checking') kullanılmalıdır."
+      },
+      {
+        "en": "The agent is checking our tickets now.",
+        "pron": "di EYcınt iz ÇEking aur Tİkıts nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The agent checking our tickets now.",
+        "pron": "di EYcınt ÇEking aur Tİkıts nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The agent are checking our tickets now.",
+        "pron": "di EYcınt aar ÇEking aur Tİkıts nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The agent' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "The agent is check our tickets now.",
+        "pron": "di EYcınt iz çek aur Tİkıts nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (checking)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşen eylemler tekil öznelerle 'is + V-ing' ('is checking') yapısıyla kurulur.",
+    "expEN": "Actions happening 'now' with singular subjects use 'is + V-ing' ('is checking').",
+    "expUA": "Дії, що відбуваються зараз ('now'), для однини утворюються за допомогою 'is + V-ing' ('is checking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Spor ve Evet/Hayır Sorusu (Present Continuous Yes/No)",
+    "tr": "Şu anda parkta mı koşuyorsun?",
+    "ua": "Ти за́раз бі́гаєш у па́рку?",
+    "uaPron": "tı ZAraz Bİhayeş u PARku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Do you run in the park now?",
+        "pron": "duu yuu ran in dı paark nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Do you run') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "You are running in the park now?",
+        "pron": "yuu aar RAning in dı paark nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gramer kurallarına uygun soru cümlesi için 'Are' yardımcı fiili özneden ('you') önce gelmelidir."
+      },
+      {
+        "en": "Is you running in the park now?",
+        "pron": "iz yuu RAning in dı paark nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle 'Is' yerine 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are you running in the park now?",
+        "pron": "aar yuu RAning in dı paark nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are you run in the park now?",
+        "pron": "aar yuu ran in dı paark nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (running)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemleri 'you' öznesiyle sorarken 'Are + you + V-ing?' ('Are you running...?') kalıbı kullanılır.",
+    "expEN": "Ask about actions happening 'now' with 'you' using 'Are + you + V-ing?' ('Are you running...?').",
+    "expUA": "Запитання про дію зараз ('now') із займенником 'you' будується за схемою 'Are + you + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Kafe ve Olumsuz Eylem (Present Continuous Negative)",
+    "tr": "Şu anda sıcak çay içmiyorum.",
+    "ua": "Я за́раз не п'ю гаря́чий чай.",
+    "uaPron": "ya ZAraz ne pyu haRYAçıy çay",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "I am not drinking hot tea right now.",
+        "pron": "ay em nat DRİNking hat tii rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I do not drink hot tea right now.",
+        "pron": "ay duu nat drink hat tii rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('am not drinking') kullanılmalıdır."
+      },
+      {
+        "en": "I not drinking hot tea right now.",
+        "pron": "ay nat DRİNking hat tii rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'I' öznesiyle 'am' yardımcı fiili eksik bırakılamaz ('I am not drinking')."
+      },
+      {
+        "en": "I is not drinking hot tea right now.",
+        "pron": "ay iz nat DRİNking hat tii rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle 'is' değil 'am' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "I am not drink hot tea right now.",
+        "pron": "ay em nat drink hat tii rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'am not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (drinking)."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') yapılmayan eylemler 'I' öznesiyle 'I am not + V-ing' ('I am not drinking') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'right now' with 'I' use 'I am not + V-ing' ('I am not drinking').",
+    "expUA": "Дії, що не відбуваються прямо зараз ('right now'), із займенником 'I' виражаються через 'I am not + V-ing' ('I am not drinking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Erkek kardeşin şu anda mutfakta ne pişiriyor?",
+    "ua": "Що твій брат за́раз готу́є на ку́хні?",
+    "uaPron": "şço tviy brat ZAraz hoTUye na KUHni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What does your brother cook in the kitchen now?",
+        "pron": "vat daz yor BRAdır kuk in dı Kİçın nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki eylemi sorduğu için Geniş Zaman ('What does ... cook') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "What your brother is cooking in the kitchen now?",
+        "pron": "vat yor BRAdır iz KUking in dı Kİçın nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('your brother') önce gelmelidir."
+      },
+      {
+        "en": "What are your brother cooking in the kitchen now?",
+        "pron": "vat aar yor BRAdır KUking in dı Kİçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What is your brother cook in the kitchen now?",
+        "pron": "vat iz yor BRAdır kuk in dı Kİçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (cooking)."
+      },
+      {
+        "en": "What is your brother cooking in the kitchen now?",
+        "pron": "vat iz yor BRAdır KUking in dı Kİçın nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('now') yapılan eylemi tekil özneyle sorarken 'What + is + tekil özne + V-ing?' ('What is your brother cooking...?') kalıbı kullanılır.",
+    "expEN": "Ask what a singular subject is cooking 'now' using 'What + is + singular subject + V-ing?' ('What is your brother cooking...?').",
+    "expUA": "Питання про те, що готують зараз ('now'), в однині будується за схемою 'What + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Ulaşım (Present Continuous)",
+    "tr": "Bak! Hızlı tren köprüyü geçiyor.",
+    "ua": "Подиви́сь! Швидкісни́й по́їзд перетина́є міст.",
+    "uaPron": "podıVİS! şvıdkısNIY POyizd peretıNAye mist",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Look! The fast train crosses the bridge.",
+        "pron": "luk! dı fest treyn KROsız dı bric",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Look!' (Bak!) ünlemi eylemin tam konuşma anında gerçekleştiğini gösterir; Geniş Zaman yerine Şimdiki Zaman ('is crossing') kullanılır."
+      },
+      {
+        "en": "Look! The fast train crossing the bridge.",
+        "pron": "luk! dı fest treyn KROsing dı bric",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Look! The fast train is crossing the bridge.",
+        "pron": "luk! dı fest treyn iz KROsing dı bric",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Look! The fast train are crossing the bridge.",
+        "pron": "luk! dı fest treyn aar KROsing dı bric",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The fast train' tekil özne ('it') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Look! Is the fast train crossing the bridge?",
+        "pron": "luk! iz dı fest treyn KROsing dı bric",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Look!' (Bak!) ünlemi konuşma anında süren hareketleri bildirir; tekil öznelerle 'is + V-ing' ('is crossing') kullanılır.",
+    "expEN": "The exclamation 'Look!' signals an action happening right now; use 'is + V-ing' ('is crossing') with singular subjects.",
+    "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для однини вживається 'is + V-ing' ('is crossing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Arkadaşlık ve Paylaşım (Present Continuous)",
+    "tr": "Öğrenciler sınıfta notlarını paylaşıyor.",
+    "ua": "Студе́нти ді́ляться свої́ми нота́тками в кла́сі.",
+    "uaPron": "stuDENtı Dİlyatsya svoYİmı noTATkamı v KLAsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Students share their notes in class.",
+        "pron": "STYUUdınts şeır deır nouts in kles",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu an göz önünde gerçekleşen paylaşma eylemi Geniş Zaman yerine Şimdiki Zaman ('are sharing') ile anlatılır."
+      },
+      {
+        "en": "Students are sharing their notes in class.",
+        "pron": "STYUUdınts aar ŞEİring deır nouts in kles",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Students sharing their notes in class.",
+        "pron": "STYUUdınts ŞEİring deır nouts in kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Students is sharing their notes in class.",
+        "pron": "STYUUdınts iz ŞEİring deır nouts in kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Students' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are students sharing their notes in class?",
+        "pron": "aar STYUUdınts ŞEİring deır nouts in kles",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler çoğul öznelerle 'are + V-ing' ('are sharing') yapısıyla ifade edilir.",
+    "expEN": "Actions happening at the moment of speaking with plural subjects use 'are + V-ing' ('are sharing').",
+    "expUA": "Дії, що відбуваються в момент мовлення, у множині виражаються через 'are + V-ing' ('are sharing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz İletişim Durumu (Present Continuous Negative)",
+    "tr": "Arkadaşım şu anda telefonuna cevap vermiyor.",
+    "ua": "Мій друг за́раз не відповіда́є на телефо́н.",
+    "uaPron": "miy druh ZAraz ne vidpoviDAye na teleFON",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My friend does not answer his phone now.",
+        "pron": "may frend daz nat ENsır hiz foun nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is not answering') kullanılmalıdır."
+      },
+      {
+        "en": "My friend not answering his phone now.",
+        "pron": "may frend nat ENsıring hiz foun nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('is not answering')."
+      },
+      {
+        "en": "My friend are not answering his phone now.",
+        "pron": "may frend aar nat ENsıring hiz foun nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friend' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My friend is not answering his phone now.",
+        "pron": "may frend iz nat ENsıring hiz foun nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friend is not answer his phone now.",
+        "pron": "may frend iz nat ENsır hiz foun nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (answering)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşmeyen eylemler tekil öznelerle 'is not (isn't) + V-ing' ('is not answering') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'now' with singular subjects use 'is not (isn't) + V-ing' ('is not answering').",
+    "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not answering')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Where' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Kız kardeşin şu anda nerede oturuyor?",
+    "ua": "Де за́раз сиди́ть твоя́ сестра́?",
+    "uaPron": "de ZAraz sıDİT tvoYA sesTRA",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Where is your sister sitting right now?",
+        "pron": "veer iz yor SİStır Sİting rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where does your sister sit right now?",
+        "pron": "veer daz yor SİStır sit rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Where does ... sit') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Where your sister is sitting right now?",
+        "pron": "veer yor SİStır iz Sİting rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('your sister') önce gelmelidir."
+      },
+      {
+        "en": "Where are your sister sitting right now?",
+        "pron": "veer aar yor SİStır Sİting rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where is your sister sit right now?",
+        "pron": "veer iz yor SİStır sit rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (sitting)."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') tekil bir öznenin nerede oturduğunu sorarken 'Where + is + tekil özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask where a singular subject is sitting 'right now' using 'Where + is + singular subject + V-ing?'.",
+    "expUA": "Питання про місце сидіння прямо зараз ('right now') в однині будується за схемою 'Where + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tonight')",
+    "tr": "Bu akşam şehir merkezindeki otelde kalıyoruz.",
+    "ua": "Сього́дні вве́чері ми зупиня́ємося в готе́лі в це́нтрі мі́ста.",
+    "uaPron": "syoHODni VVEçeri mı zupıNYAyemosya v hoTEli v TSENtri MİSta",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "We stay at the downtown hotel tonight.",
+        "pron": "vii stey et dı daunTAUN houTEL tıNAYT",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tonight' (bu akşam) için yapılmış kesinleşmiş kişisel konaklama planlarında Geniş Zaman yerine Şimdiki Zaman ('are staying') kullanılır."
+      },
+      {
+        "en": "We staying at the downtown hotel tonight.",
+        "pron": "vii STEYing et dı daunTAUN houTEL tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "We is staying at the downtown hotel tonight.",
+        "pron": "vii iz STEYing et dı daunTAUN houTEL tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are we staying at the downtown hotel tonight?",
+        "pron": "aar vii STEYing et dı daunTAUN houTEL tıNAYT",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, akşam konaklama planını bildiren olumlu bir cümledir."
+      },
+      {
+        "en": "We are staying at the downtown hotel tonight.",
+        "pron": "vii aar STEYing et dı daunTAUN houTEL tıNAYT",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Tonight' (bu akşam) gibi kesinleşmiş yakın gelecek konaklama planları çoğul öznelerle 'are + V-ing' ('are staying') yapısıyla anlatılır.",
+    "expEN": "Confirmed near-future hotel plans like 'tonight' with plural subjects use 'are + V-ing' ('are staying').",
+    "expUA": "Заздалегідь заплановане проживання на вечір ('tonight') у множині виражається через 'are + V-ing' ('are staying')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Why' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Şoför şu anda neden yavaş sürüyor?",
+    "ua": "Чому́ воді́й за́раз ї́де пові́льно?",
+    "uaPron": "çoMU voDİY ZAraz Yİde poVİLno",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why does the driver drive slowly now?",
+        "pron": "vay daz dı DRAYvır drayv SLOUli nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemin nedenini sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Why is ... driving') kullanılmalıdır."
+      },
+      {
+        "en": "Why the driver is driving slowly now?",
+        "pron": "vay dı DRAYvır iz DRAYving SLOUli nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('the driver') önce gelmelidir."
+      },
+      {
+        "en": "Why is the driver driving slowly now?",
+        "pron": "vay iz dı DRAYvır DRAYving SLOUli nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why are the driver driving slowly now?",
+        "pron": "vay aar dı DRAYvır DRAYving SLOUli nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the driver' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why is the driver drive slowly now?",
+        "pron": "vay iz dı DRAYvır drayv SLOUli nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (driving)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşen bir durumun nedenini tekil özneyle sorarken 'Why + is + tekil özne + V-ing?' ('Why is the driver driving...?') kalıbı kullanılır.",
+    "expEN": "Ask why a singular subject is doing something 'now' using 'Why + is + singular subject + V-ing?' ('Why is the driver driving...?').",
+    "expUA": "Питання про причину дії прямо зараз ('now') в однині будується за схемою 'Why + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Kafe ve İçecek (Present Continuous)",
+    "tr": "Kuzenim şu anda taze portakal suyu içiyor.",
+    "ua": "Мій двою́рідний брат за́раз п'є сві́жий апельси́новий сік.",
+    "uaPron": "miy dvoYUrıdnıy brat ZAraz pye SVİjıy apelSInovıy sik",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My cousin is drinking fresh orange juice.",
+        "pron": "may KAzın iz DRİNking freş OOrınc cuus",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousin drinks fresh orange juice.",
+        "pron": "may KAzın drinks freş OOrınc cuus",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda süren bir eylem anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('is drinking') kullanılmalıdır."
+      },
+      {
+        "en": "My cousin drinking fresh orange juice.",
+        "pron": "may KAzın DRİNking freş OOrınc cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My cousin are drinking fresh orange juice.",
+        "pron": "may KAzın aar DRİNking freş OOrınc cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My cousin is drink fresh orange juice.",
+        "pron": "may KAzın iz drink freş OOrınc cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (drinking)."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'is + V-ing' ('is drinking') yapısıyla kurulur.",
+    "expEN": "Actions happening at the moment of speaking with singular subjects use 'is + V-ing' ('is drinking').",
+    "expUA": "Дії, що відбуваються в момент мовлення, для однини утворюються за допомогою 'is + V-ing' ('is drinking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
+    "tr": "Yolcular şu anda otobüse mi biniyor?",
+    "ua": "Пасажи́ри за́раз сіда́ють в авто́бус?",
+    "uaPron": "pasaJIrı ZAraz siDAyut v avTObus",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Do passengers get on the bus now?",
+        "pron": "duu PEsıncırz get on dı bas nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Do ... get on') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Passengers are getting on the bus now?",
+        "pron": "PEsıncırz aar GEting on dı bas nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gramer kurallarına uygun soru cümlesi için 'Are' yardımcı fiili özneden ('passengers') önce gelmelidir."
+      },
+      {
+        "en": "Are passengers getting on the bus now?",
+        "pron": "aar PEsıncırz GEting on dı bas nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is passengers getting on the bus now?",
+        "pron": "iz PEsıncırz GEting on dı bas nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'passengers' çoğul özne ('they') olduğu için 'Is' yerine 'Are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are passengers get on the bus now?",
+        "pron": "aar PEsıncırz get on dı bas nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (getting)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemleri çoğul özneyle sorarken 'Are + çoğul özne + V-ing?' ('Are passengers getting on...?') kalıbı kullanılır.",
+    "expEN": "Ask about actions happening 'now' with plural subjects using 'Are + plural subject + V-ing?' ('Are passengers getting on...?').",
+    "expUA": "Запитання про дію зараз ('now') у множині будується за схемою 'Are + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
+    "tr": "Kız kardeşim şu anda kitap okumuyor.",
+    "ua": "Моя́ сестра́ за́раз не чита́є кни́гу.",
+    "uaPron": "moYA sesTRA ZAraz ne çıTAye KNIhu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My sister does not read a book now.",
+        "pron": "may SİStır daz nat riid ı buk nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is not reading') kullanılmalıdır."
+      },
+      {
+        "en": "My sister not reading a book now.",
+        "pron": "may SİStır nat Rİİding ı buk nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('is not reading')."
+      },
+      {
+        "en": "My sister are not reading a book now.",
+        "pron": "may SİStır aar nat Rİİding ı buk nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My sister is not read a book now.",
+        "pron": "may SİStır iz nat riid ı buk nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (reading)."
+      },
+      {
+        "en": "My sister is not reading a book now.",
+        "pron": "may SİStır iz nat Rİİding ı buk nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşmeyen eylemler tekil öznelerle 'is not (isn't) + V-ing' ('is not reading') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'now' with singular subjects use 'is not (isn't) + V-ing' ('is not reading').",
+    "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not reading')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Havaalanı (Present Continuous)",
+    "tr": "Bak! Büyük uçak şimdi havalanıyor.",
+    "ua": "Подиви́сь! Вели́кий літа́к за́раз зліта́є.",
+    "uaPron": "podıVİS! veLIkıy liTAK ZAraz zliTAye",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Look! The big plane takes off now.",
+        "pron": "luk! dı big pleyn teyks of nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Look!' (Bak!) ve 'now' (şimdi) tam konuşma anındaki hareketi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('is taking off') kullanılır."
+      },
+      {
+        "en": "Look! The big plane is taking off now.",
+        "pron": "luk! dı big pleyn iz TEYking of nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Look! The big plane taking off now.",
+        "pron": "luk! dı big pleyn TEYking of nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Look! The big plane are taking off now.",
+        "pron": "luk! dı big pleyn aar TEYking of nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The big plane' tekil özne ('it') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Look! Is the big plane taking off now?",
+        "pron": "luk! iz dı big pleyn TEYking of nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Look!' (Bak!) ünlemi ve 'now' konuşma anında gerçekleşen eylemleri bildirir; tekil öznelerle 'is + V-ing' ('is taking off') kullanılır.",
+    "expEN": "The exclamation 'Look!' and 'now' signal an action happening right now; use 'is + V-ing' ('is taking off') with singular subjects.",
+    "expUA": "Вигук 'Look!' і слово 'now' вказують на дію прямо зараз; для однини вживається 'is + V-ing' ('is taking off')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Şu anda mağazadan ne satın alıyorsun?",
+    "ua": "Що ти за́раз купу́єш у магази́ні?",
+    "uaPron": "şço tı ZAraz kuPUyeş u mahaZİni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What do you buy at the store now?",
+        "pron": "vat duu yuu bay et dı stoor nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki alışverişi sorduğu için Geniş Zaman ('What do you buy') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "What you are buying at the store now?",
+        "pron": "vat yuu aar BAYing et dı stoor nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili özneden ('you') önce gelmelidir."
+      },
+      {
+        "en": "What is you buying at the store now?",
+        "pron": "vat iz yuu BAYing et dı stoor nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What are you buying at the store now?",
+        "pron": "vat aar yuu BAYing et dı stoor nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What are you buy at the store now?",
+        "pron": "vat aar yuu bay et dı stoor nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (buying)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') ne satın alındığını 'you' öznesiyle sorarken 'What + are + you + V-ing?' ('What are you buying...?') kalıbı kullanılır.",
+    "expEN": "Ask what 'you' are buying 'now' using 'What + are + you + V-ing?' ('What are you buying...?').",
+    "expUA": "Питання про покупку зараз ('now') із займенником 'you' будується за схемою 'What + are + you + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Spor ve Hazırlık (Present Continuous)",
+    "tr": "Takımımız şimdi sahada antrenman yapıyor.",
+    "ua": "На́ша кома́нда за́раз трену́ється на по́лі.",
+    "uaPron": "NAşa koMANda ZAraz treNUyetsya na POli",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Our team is training on the field now.",
+        "pron": "aur tiim iz TREYning on dı fiild nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our team trains on the field now.",
+        "pron": "aur tiim treynz on dı fiild nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şimdi) konuşma anında süren antrenmanı bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is training') kullanılmalıdır."
+      },
+      {
+        "en": "Our team training on the field now.",
+        "pron": "aur tiim TREYning on dı fiild nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Our team are training on the field now.",
+        "pron": "aur tiim aar TREYning on dı fiild nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Amerikan İngilizcesinde 'our team' tekil topluluk ismi ('it') sayıldığı için 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Our team is train on the field now.",
+        "pron": "aur tiim iz treyn on dı fiild nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (training)."
+      }
+    ],
+    "expTR": "Amerikan İngilizcesinde 'our team' tekil özne kabul edilir; konuşma anındaki eylem 'is + V-ing' ('is training') ile anlatılır.",
+    "expEN": "In American English, 'our team' takes a singular verb; use 'is + V-ing' ('is training') for actions happening 'now'.",
+    "expUA": "В американській англійській 'our team' вживається в однині; для дії зараз ('now') використовується 'is + V-ing' ('is training')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Restoran Durumu (Present Continuous Negative)",
+    "tr": "Misafirler şu anda tatlı yemiyor.",
+    "ua": "Го́сті за́раз не їдя́ть десе́рт.",
+    "uaPron": "HOSti ZAraz ne yiDYAT deSERT",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The guests do not eat dessert right now.",
+        "pron": "dı gests duu nat iit diZÖRT rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are not eating') kullanılmalıdır."
+      },
+      {
+        "en": "The guests not eating dessert right now.",
+        "pron": "dı gests nat İİting diZÖRT rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz ('are not eating')."
+      },
+      {
+        "en": "The guests are not eating dessert right now.",
+        "pron": "dı gests aar nat İİting diZÖRT rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The guests is not eating dessert right now.",
+        "pron": "dı gests iz nat İİting diZÖRT rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The guests' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "The guests are not eat dessert right now.",
+        "pron": "dı gests aar nat iit diZÖRT rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (eating)."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') yapılmayan eylemler çoğul öznelerle 'are not (aren't) + V-ing' ('are not eating') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'right now' with plural subjects use 'are not (aren't) + V-ing' ('are not eating').",
+    "expUA": "Дії, що не відбуваються прямо зараз ('right now'), у множині виражаються через 'are not (aren't) + V-ing' ('are not eating')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Where' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Kasiyer şu anda nerede duruyor?",
+    "ua": "Де за́раз стої́ть каси́р?",
+    "uaPron": "de ZAraz stoYİT kaSIR",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where does the cashier stand right now?",
+        "pron": "veer daz dı keŞİİR stend rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anındaki konumu sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Where is ... standing') kullanılmalıdır."
+      },
+      {
+        "en": "Where the cashier is standing right now?",
+        "pron": "veer dı keŞİİR iz STENding rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('the cashier') önce gelmelidir."
+      },
+      {
+        "en": "Where are the cashier standing right now?",
+        "pron": "veer aar dı keŞİİR STENding rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the cashier' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where is the cashier stand right now?",
+        "pron": "veer iz dı keŞİİR stend rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (standing)."
+      },
+      {
+        "en": "Where is the cashier standing right now?",
+        "pron": "veer iz dı keŞİİR STENding rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') tekil bir öznenin nerede durduğunu sorarken 'Where + is + tekil özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask where a singular subject is standing 'right now' using 'Where + is + singular subject + V-ing?'.",
+    "expUA": "Питання про місцезнаходження прямо зараз ('right now') в однині будується за схемою 'Where + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tomorrow')",
+    "tr": "Yarın yeni bir kafeyi ziyaret ediyoruz.",
+    "ua": "Ми за́втра відві́дуємо нове́ кафе́.",
+    "uaPron": "mı ZAVtra vidVİduyemo noVE kaFE",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "We visit a new cafe tomorrow.",
+        "pron": "vii Vİzit ı nyuu kaFEY tıMArou",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tomorrow' (yarın) için yapılmış kesinleşmiş kişisel planlarda Geniş Zaman yerine Şimdiki Zaman ('are visiting') kullanılır."
+      },
+      {
+        "en": "We are visiting a new cafe tomorrow.",
+        "pron": "vii aar Vİzıting ı nyuu kaFEY tıMArou",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We visiting a new cafe tomorrow.",
+        "pron": "vii Vİzıting ı nyuu kaFEY tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "We is visiting a new cafe tomorrow.",
+        "pron": "vii iz Vİzıting ı nyuu kaFEY tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are we visiting a new cafe tomorrow?",
+        "pron": "aar vii Vİzıting ı nyuu kaFEY tıMArou",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, yarınki planı bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "'Tomorrow' (yarın) gibi kesinleşmiş kişisel planlar çoğul öznelerle 'are + V-ing' ('are visiting') yapısıyla anlatılır.",
+    "expEN": "Confirmed personal plans for 'tomorrow' with plural subjects use 'are + V-ing' ('are visiting').",
+    "expUA": "Заздалегідь заплановані дії на завтра ('tomorrow') у множині виражаються через 'are + V-ing' ('are visiting')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Listen!' Ünlemi ve Müzik (Present Continuous)",
+    "tr": "Dinle! Kız kardeşim piyano çalıyor.",
+    "ua": "Послу́хай! Моя́ сестра́ гра́є на піані́но.",
+    "uaPron": "posLUhay! moYA sesTRA HRAye na piaNİno",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Listen! My sister plays the piano.",
+        "pron": "Lİsın! may SİStır pleyz dı piEnou",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Listen!' (Dinle!) ünlemi o an duyulan canlı müziği gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('is playing') kullanılır."
+      },
+      {
+        "en": "Listen! My sister playing the piano.",
+        "pron": "Lİsın! may SİStır PLEYing dı piEnou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Listen! My sister are playing the piano.",
+        "pron": "Lİsın! may SİStır aar PLEYing dı piEnou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Listen! My sister is playing the piano.",
+        "pron": "Lİsın! may SİStır iz PLEYing dı piEnou",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Listen! Is my sister playing the piano?",
+        "pron": "Lİsın! iz may SİStır PLEYing dı piEnou",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Listen!' (Dinle!) ünlemi konuşma anında süren eylemleri bildirir; tekil öznelerle 'is + V-ing' ('is playing') kullanılır.",
+    "expEN": "The exclamation 'Listen!' signals an action happening right now; use 'is + V-ing' ('is playing') with singular subjects.",
+    "expUA": "Вигук 'Listen!' (Послухай!) вказує на дію прямо зараз; для однини вживається 'is + V-ing' ('is playing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Havaalanı ve Bekleme (Present Continuous)",
+    "tr": "Pilot şu anda uçuş ekibiyle konuşuyor.",
+    "ua": "Піло́т за́раз розмовля́є з екіпа́жем.",
+    "uaPron": "piLOT ZAraz rozmovLYAye z ekiPAjem",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The pilot is talking with the crew now.",
+        "pron": "dı PAYlıt iz TOOking vid dı kruu nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The pilot talks with the crew now.",
+        "pron": "dı PAYlıt tooks vid dı kruu nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is talking') kullanılmalıdır."
+      },
+      {
+        "en": "The pilot talking with the crew now.",
+        "pron": "dı PAYlıt TOOking vid dı kruu nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The pilot are talking with the crew now.",
+        "pron": "dı PAYlıt aar TOOking vid dı kruu nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The pilot' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "The pilot is talk with the crew now.",
+        "pron": "dı PAYlıt iz took vid dı kruu nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (talking)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşen eylemler tekil öznelerle 'is + V-ing' ('is talking') yapısıyla kurulur.",
+    "expEN": "Actions happening 'now' with singular subjects use 'is + V-ing' ('is talking').",
+    "expUA": "Дії, що відбуваються зараз ('now'), для однини утворюються за допомогою 'is + V-ing' ('is talking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
+    "tr": "Şu anda otobüs biletlerini mi ödüyorsun?",
+    "ua": "Ти за́раз опла́чуєш квитки́ на авто́бус?",
+    "uaPron": "tı ZAraz opLAçuyeş kvıtKI na avTObus",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Do you pay for bus tickets now?",
+        "pron": "duu yuu pey for bas Tİkıts nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Do you pay') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "You are paying for bus tickets now?",
+        "pron": "yuu aar PEYing for bas Tİkıts nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gramer kurallarına uygun soru cümlesi için 'Are' yardımcı fiili özneden ('you') önce gelmelidir."
+      },
+      {
+        "en": "Are you paying for bus tickets now?",
+        "pron": "aar yuu PEYing for bas Tİkıts nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is you paying for bus tickets now?",
+        "pron": "iz yuu PEYing for bas Tİkıts nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle 'Is' yerine 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are you pay for bus tickets now?",
+        "pron": "aar yuu pey for bas Tİkıts nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (paying)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemleri 'you' öznesiyle sorarken 'Are + you + V-ing?' ('Are you paying...?') kalıbı kullanılır.",
+    "expEN": "Ask about actions happening 'now' with 'you' using 'Are + you + V-ing?' ('Are you paying...?').",
+    "expUA": "Запитання про дію зараз ('now') із займенником 'you' будується за схемою 'Are + you + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
+    "tr": "Erkek kardeşim şu anda akşam yemeği yemiyor.",
+    "ua": "Мій брат за́раз не вече́ряє.",
+    "uaPron": "miy brat ZAraz ne veÇERyaye",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My brother does not eat dinner now.",
+        "pron": "may BRAdır daz nat iit Dİnır nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is not eating') kullanılmalıdır."
+      },
+      {
+        "en": "My brother not eating dinner now.",
+        "pron": "may BRAdır nat İİting Dİnır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz ('is not eating')."
+      },
+      {
+        "en": "My brother are not eating dinner now.",
+        "pron": "may BRAdır aar nat İİting Dİnır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My brother is not eat dinner now.",
+        "pron": "may BRAdır iz nat iit Dİnır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (eating)."
+      },
+      {
+        "en": "My brother is not eating dinner now.",
+        "pron": "may BRAdır iz nat İİting Dİnır nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşmeyen eylemler tekil öznelerle 'is not (isn't) + V-ing' ('is not eating') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'now' with singular subjects use 'is not (isn't) + V-ing' ('is not eating').",
+    "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not eating')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Spor (Present Continuous)",
+    "tr": "Bak! Arkadaşlarım gölde yüzüyor.",
+    "ua": "Подиви́сь! Мої́ дру́зі пла́вають в о́зері.",
+    "uaPron": "podıVİS! moYİ DRUzi PLAvayut v Ozeri",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Look! My friends swim in the lake.",
+        "pron": "luk! may frendz svim in dı leyk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Look!' (Bak!) ünlemi eylemin tam konuşma anında gerçekleştiğini gösterir; Geniş Zaman yerine Şimdiki Zaman ('are swimming') kullanılır."
+      },
+      {
+        "en": "Look! My friends are swimming in the lake.",
+        "pron": "luk! may frendz aar SVİming in dı leyk",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Look! My friends swimming in the lake.",
+        "pron": "luk! may frendz SVİming in dı leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Look! My friends is swimming in the lake.",
+        "pron": "luk! may frendz iz SVİming in dı leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friends' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Look! Are my friends swimming in the lake?",
+        "pron": "luk! aar may frendz SVİming in dı leyk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Look!' (Bak!) ünlemi konuşma anında süren eylemleri bildirir; çoğul öznelerle 'are + V-ing' ('are swimming') kullanılır.",
+    "expEN": "The exclamation 'Look!' signals an action happening right now; use 'are + V-ing' ('are swimming') with plural subjects.",
+    "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для множини вживається 'are + V-ing' ('are swimming')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Şef şu anda masada ne kesiyor?",
+    "ua": "Що шеф-ку́хар за́раз рі́же на столі́?",
+    "uaPron": "şço şef-KUhar ZAraz Rİje na stoLİ",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What does the chef cut on the table now?",
+        "pron": "vat daz dı şef kat on dı TEYbıl nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki eylemi sorduğu için Geniş Zaman ('What does ... cut') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "What the chef is cutting on the table now?",
+        "pron": "vat dı şef iz KAting on dı TEYbıl nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili özneden ('the chef') önce gelmelidir."
+      },
+      {
+        "en": "What are the chef cutting on the table now?",
+        "pron": "vat aar dı şef KAting on dı TEYbıl nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the chef' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What is the chef cutting on the table now?",
+        "pron": "vat iz dı şef KAting on dı TEYbıl nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What is the chef cut on the table now?",
+        "pron": "vat iz dı şef kat on dı TEYbıl nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (cutting)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') yapılan eylemi tekil özneyle sorarken 'What + is + tekil özne + V-ing?' ('What is the chef cutting...?') kalıbı kullanılır.",
+    "expEN": "Ask what a singular subject is cutting 'now' using 'What + is + singular subject + V-ing?' ('What is the chef cutting...?').",
+    "expUA": "Питання про те, що ріжуть зараз ('now'), в однині будується за схемою 'What + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Arkadaşlık ve Yardımlaşma (Present Continuous)",
+    "tr": "Şu anda küçük kardeşime yardım ediyorum.",
+    "ua": "Я за́раз допомага́ю своє́му моло́дшому бра́тові.",
+    "uaPron": "ya ZAraz dopomaHAyu svoYEmu moLODşomu BRAtovi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "I am helping my young brother now.",
+        "pron": "ay em HELping may yang BRAdır nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I help my young brother now.",
+        "pron": "ay help may yang BRAdır nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında süren eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('am helping') kullanılmalıdır."
+      },
+      {
+        "en": "I helping my young brother now.",
+        "pron": "ay HELping may yang BRAdır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'I' öznesiyle 'am' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "I is helping my young brother now.",
+        "pron": "ay iz HELping may yang BRAdır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle 'is' değil 'am' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "I am help my young brother now.",
+        "pron": "ay em help may yang BRAdır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'am' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (helping)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşen eylemler 'I' öznesiyle 'I am + V-ing' ('I am helping') yapısıyla kurulur.",
+    "expEN": "Actions happening 'now' with 'I' use 'I am + V-ing' ('I am helping').",
+    "expUA": "Дії, що відбуваються зараз ('now'), із займенником 'I' утворюються за допомогою 'I am + V-ing' ('I am helping')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Ulaşım Durumu (Present Continuous Negative)",
+    "tr": "Turistler şu anda taksi beklemiyor.",
+    "ua": "Тури́сти за́раз не чека́ють на таксі́.",
+    "uaPron": "tuRIStı ZAraz ne çeKAyut na takSİ",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Tourists do not wait for a taxi now.",
+        "pron": "TUUrists duu nat veyt for ı TEKsi nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anındaki durumu bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('are not waiting') kullanılmalıdır."
+      },
+      {
+        "en": "Tourists not waiting for a taxi now.",
+        "pron": "TUUrists nat VEYting for ı TEKsi nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz ('are not waiting')."
+      },
+      {
+        "en": "Tourists are not waiting for a taxi now.",
+        "pron": "TUUrists aar nat VEYting for ı TEKsi nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Tourists is not waiting for a taxi now.",
+        "pron": "TUUrists iz nat VEYting for ı TEKsi nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Tourists' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Tourists are not wait for a taxi now.",
+        "pron": "TUUrists aar nat veyt for ı TEKsi nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (waiting)."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') gerçekleşmeyen eylemler çoğul öznelerle 'are not (aren't) + V-ing' ('are not waiting') yapısıyla kurulur.",
+    "expEN": "Actions not happening 'now' with plural subjects use 'are not (aren't) + V-ing' ('are not waiting').",
+    "expUA": "Дії, що не відбуваються зараз ('now'), у множині виражаються через 'are not (aren't) + V-ing' ('are not waiting')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Where' Soru Kalıbı (Present Continuous Wh-)",
+    "tr": "Şu anda kiminle yürüyorsun?",
+    "ua": "З ким ти за́раз гуля́єш?",
+    "uaPron": "z kım tı ZAraz huLYAyeş",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Who do you walk with right now?",
+        "pron": "huu duu yuu vook vid rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anını sorduğu için Geniş Zaman ('Who do you walk with') yerine Şimdiki Zaman kullanılmalıdır."
+      },
+      {
+        "en": "Who you are walking with right now?",
+        "pron": "huu yuu aar VOOking vid rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili özneden ('you') önce gelmelidir."
+      },
+      {
+        "en": "Who is you walking with right now?",
+        "pron": "huu iz yuu VOOking vid rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Who are you walk with right now?",
+        "pron": "huu aar yuu vook vid rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (walking)."
+      },
+      {
+        "en": "Who are you walking with right now?",
+        "pron": "huu aar yuu VOOking vid rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') birinin kiminle yürüdüğünü sorarken 'Who + are + you + V-ing + with?' kalıbı kullanılır.",
+    "expEN": "Ask whom 'you' are walking with 'right now' using 'Who + are + you + V-ing + with?'.",
+    "expUA": "Питання про те, з ким гуляють прямо зараз ('right now'), будується за схемою 'Who + are + you + V-ing + with?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tonight')",
+    "tr": "Bu akşam arkadaşlarımızla pizza yiyoruz.",
+    "ua": "Сього́дні вве́чері ми їмо́ пі́цу з дру́зями.",
+    "uaPron": "syoHODni VVEçeri mı yıMO Pİtsu z DRUzyamı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "We eat pizza with friends tonight.",
+        "pron": "vii iit Pİİtsı vid frendz tıNAYT",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tonight' (bu akşam) için yapılmış kesinleşmiş sosyal planlarda Geniş Zaman yerine Şimdiki Zaman ('are eating') kullanılır."
+      },
+      {
+        "en": "We are eating pizza with friends tonight.",
+        "pron": "vii aar İİting Pİİtsı vid frendz tıNAYT",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We eating pizza with friends tonight.",
+        "pron": "vii İİting Pİİtsı vid frendz tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "We is eating pizza with friends tonight.",
+        "pron": "vii iz İİting Pİİtsı vid frendz tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile 'is' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are we eating pizza with friends tonight?",
+        "pron": "aar vii İİting Pİİtsı vid frendz tıNAYT",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, akşam yemeği planını bildiren olumlu düz cümledir."
+      }
+    ],
+    "expTR": "'Tonight' (bu akşam) gibi kesinleşmiş sosyal yemek planları çoğul öznelerle 'are + V-ing' ('are eating') yapısıyla anlatılır.",
+    "expEN": "Confirmed social dinner plans for 'tonight' with plural subjects use 'are + V-ing' ('are eating').",
+    "expUA": "Заздалегідь запланована вечеря на сьогодні ('tonight') у множині виражається через 'are + V-ing' ('are eating')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - 'Listen!' Ünlemi ve Doğa (Present Continuous)",
+    "tr": "Dinle! Dışarıda şiddetli yağmur yağıyor.",
+    "ua": "Послу́хай! На ву́лиці йде си́льний дощ.",
+    "uaPron": "posLUhay! na VUlitsi yde SILnıy doşç",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Listen! It rains hard outside.",
+        "pron": "Lİsın! it reynz haard autSAYD",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Listen!' (Dinle!) ünlemi o an duyulan yağmur sesini gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('is raining') kullanılır."
+      },
+      {
+        "en": "Listen! It raining hard outside.",
+        "pron": "Lİsın! it REYning haard autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Listen! It are raining hard outside.",
+        "pron": "Lİsın! it aar REYning haard autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'It' tekil öznesi ile 'are' değil 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Listen! It is raining hard outside.",
+        "pron": "Lİsın! it iz REYning haard autSAYD",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Listen! Is it raining hard outside?",
+        "pron": "Lİsın! iz it REYning haard autSAYD",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Listen!' (Dinle!) ünlemi konuşma anında süren hava olaylarını bildirir; 'It' öznesiyle 'is + V-ing' ('is raining') kullanılır.",
+    "expEN": "The exclamation 'Listen!' signals weather happening right now; use 'is + V-ing' ('is raining') with 'It'.",
+    "expUA": "Вигук 'Listen!' (Послухай!) вказує на погоду прямо зараз; із займенником 'It' вживається 'is + V-ing' ('is raining')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel Bilgi (Stative Verb 'know')",
+    "tr": "Bu şehir merkezindeki tüm kafeleri biliyorum.",
+    "ua": "Я зна́ю всі кафе́ в цьо́му це́нтрі мі́ста.",
+    "uaPron": "ya ZNAyu vsi kaFE v TSYOmu TSENtri MİSta",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I am knowing all cafes downtown.",
+        "pron": "ay em NOUing ool kaFEYZ daunTAUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz ve 'I am knowing' denmez."
+      },
+      {
+        "en": "I know all cafes downtown.",
+        "pron": "ay nou ool kaFEYZ daunTAUN",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I knows all cafes downtown.",
+        "pron": "ay nouz ool kaFEYZ daunTAUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle Geniş Zamanda fiile '-s' takısı eklenmez (know)."
+      },
+      {
+        "en": "I am know all cafes downtown.",
+        "pron": "ay em nou ool kaFEYZ daunTAUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'am' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do I know all cafes downtown?",
+        "pron": "duu ay nou ool kaFEYZ daunTAUN",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, bilgi bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Know' (bilmek) bir durum fiilidir (Stative Verb); -ing almaz ve 'I' öznesiyle Present Simple'da 'I know' şeklinde kullanılır.",
+    "expEN": "'Know' is a stative verb; it never takes -ing and uses 'I know' in the Present Simple.",
+    "expUA": "'Know' (знати) — дієслово стану без закінчення -ing; із займенником 'I' вживається форма 'I know'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Anlık İstek (Stative Verb 'want')",
+    "tr": "Kız kardeşim şimdi sıcak çay istiyor.",
+    "ua": "Моя́ сестра́ за́раз хо́че гаря́чого ча́ю.",
+    "uaPron": "moYA sesTRA ZAraz HOçe haRYAçoho ÇAyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My sister is wanting hot tea now.",
+        "pron": "may SİStır iz VONting hat tii nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "My sister want hot tea now.",
+        "pron": "may SİStır vont hat tii nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (wants)."
+      },
+      {
+        "en": "My sister is wants hot tea now.",
+        "pron": "may SİStır iz vonts hat tii nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "My sister wants hot tea now.",
+        "pron": "may SİStır vonts hat tii nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does my sister want hot tea now?",
+        "pron": "daz may SİStır vont hat tii nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, istek bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Want' (istemek) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve tekil özneyle 'wants' olarak çekimlenir.",
+    "expEN": "'Want' is a stative verb; even with 'now', it never takes -ing and uses 'wants' for singular subjects.",
+    "expUA": "'Want' (хотіти) — дієслово стану; навіть зі словом 'now' воно не вживається з -ing і має форму 'wants' в однині."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İhtiyaç ve Soru (Stative Verb 'need' Yes/No)",
+    "tr": "Şimdi yeni bir bilete ihtiyacın var mı?",
+    "ua": "Тобі́ за́раз потрі́бен нови́й квито́к?",
+    "uaPron": "toBİ ZAraz potRİben noVIY kvıTOK",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do you need a new ticket now?",
+        "pron": "duu yuu niid ı nyuu Tİkıt nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are you needing a new ticket now?",
+        "pron": "aar yuu Nİİding ı nyuu Tİkıt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); 'now' olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Does you need a new ticket now?",
+        "pron": "daz yuu niid ı nyuu Tİkıt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "You need a new ticket now?",
+        "pron": "yuu niid ı nyuu Tİkıt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Are you need a new ticket now?",
+        "pron": "aar yuu niid ı nyuu Tİkıt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) durum fiilidir ve -ing almaz; şu anki ihtiyaçlar bile 'Do you need...?' kalıbıyla sorulur.",
+    "expEN": "'Need' is a stative verb and never takes -ing; even current needs are asked with 'Do you need...?'.",
+    "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing; питання навіть про теперішню потребу ставиться через 'Do you need...?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Olumsuz Beğeni (Stative Verb 'like' Negative)",
+    "tr": "Erkek kardeşim soğuk çorbayı sevmez.",
+    "ua": "Мій брат не лю́бить холо́дний суп.",
+    "uaPron": "miy brat ne LYUbıt hoLODnıy sup",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My brother is not liking cold soup.",
+        "pron": "may BRAdır iz nat LAYking kould suup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'like' (sevmek) bir durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'is not liking' denmez."
+      },
+      {
+        "en": "My brother do not like cold soup.",
+        "pron": "may BRAdır duu nat layk kould suup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My brother does not likes cold soup.",
+        "pron": "may BRAdır daz nat layks kould suup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (like)."
+      },
+      {
+        "en": "My brother not likes cold soup.",
+        "pron": "may BRAdır nat layks kould suup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "My brother does not like cold soup.",
+        "pron": "may BRAdır daz nat layk kould suup",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Like' (sevmek) bir durum fiilidir ve -ing almaz; tekil öznelerle olumsuz hali 'does not like' şeklindedir.",
+    "expEN": "'Like' is a stative verb and never takes -ing; form negatives for singular subjects using 'does not like'.",
+    "expUA": "'Like' (любити) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not like'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Sevgi (Stative Verb 'love')",
+    "tr": "Çocuklar taze meyve suyunu çok sever.",
+    "ua": "Ді́ти ду́же лю́блять сві́жий сік.",
+    "uaPron": "Dİtı DUje LYUblyat SVİjıy sik",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Children are loving fresh juice.",
+        "pron": "ÇİLdrın aar LAving freş cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'love' (sevmek) duygu bildiren bir durum fiilidir (Stative Verb); genel beğenilerde '-ing' almaz."
+      },
+      {
+        "en": "Children loves fresh juice.",
+        "pron": "ÇİLdrın lavz freş cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Children' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (love)."
+      },
+      {
+        "en": "Children love fresh juice.",
+        "pron": "ÇİLdrın lav freş cuus",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Children are love fresh juice.",
+        "pron": "ÇİLdrın aar lav freş cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do children love fresh juice?",
+        "pron": "duu ÇİLdrın lav freş cuus",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, beğeni bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Love' (sevmek) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da 'love' olarak kullanılır.",
+    "expEN": "'Love' is a stative verb; it never takes -ing and uses the base form 'love' with plural subjects.",
+    "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'love'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sahiplik (Stative Verb 'have')",
+    "tr": "Arkadaşımın yeni bir bisikleti var.",
+    "ua": "У мого́ дру́га є нови́й велосипе́д.",
+    "uaPron": "u moHO DRUha ye noVIY velosıPED",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My friend is having a new bike.",
+        "pron": "may frend iz HEving ı nyuu bayk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' fiili sahiplik bildirdiğinde durum fiilidir (Stative Verb); '-ing' almaz ve 'is having' denmez."
+      },
+      {
+        "en": "My friend has a new bike.",
+        "pron": "may frend hez ı nyuu bayk",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friend have a new bike.",
+        "pron": "may frend hev ı nyuu bayk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friend' tekil özne ('he/she') olduğu için Geniş Zamanda 'have' yerine 'has' kullanılmalıdır."
+      },
+      {
+        "en": "My friend is has a new bike.",
+        "pron": "may frend iz hez ı nyuu bayk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my friend have a new bike?",
+        "pron": "daz may frend hev ı nyuu bayk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, sahiplik bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Have' fiili sahiplik anlamında Stative Verb olarak çalışır ve -ing almaz; tekil öznelerle 'has' biçiminde çekimlenir.",
+    "expEN": "When expressing possession, 'have' acts as a stative verb without -ing; use 'has' for singular subjects.",
+    "expUA": "У значенні володіння дієслово 'have' є дієсловом стану без -ing; для однини вживається форма 'has'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Olumsuz Duygu (Stative Verb 'hate')",
+    "tr": "O gürültülü otobüslerden nefret eder.",
+    "ua": "Вона́ нена́видить галасли́ві авто́буси.",
+    "uaPron": "voNA neNAvıdıt halasLIvi avTObusı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "She is hating noisy buses.",
+        "pron": "şii iz HEYting NOYzi BAsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hate' (nefret etmek) duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "She hate noisy buses.",
+        "pron": "şii heyt NOYzi BAsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'She' tekil öznesi ile Geniş Zamanda fiile '-s' takısı eklenmelidir (hates)."
+      },
+      {
+        "en": "She is hates noisy buses.",
+        "pron": "şii iz heyts NOYzi BAsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "She hates noisy buses.",
+        "pron": "şii heyts NOYzi BAsız",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does she hate noisy buses?",
+        "pron": "daz şii heyt NOYzi BAsız",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, duygu bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Hate' (nefret etmek) bir durum fiilidir (Stative Verb); -ing almaz ve 'She' öznesiyle Present Simple'da 'hates' olarak kullanılır.",
+    "expEN": "'Hate' is a stative verb; it never takes -ing and uses 'hates' with 'She' in the Present Simple.",
+    "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із займенником 'She' вживається форма 'hates'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görsel Algı (Stative Verb 'see')",
+    "tr": "Şu anda limanda büyük feribotu görüyorum.",
+    "ua": "Я за́раз ба́чу вели́кий поро́м у га́вані.",
+    "uaPron": "ya ZAraz BAçu veLIkıy poROM u HAvani",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "I see the big ferry at the harbor.",
+        "pron": "ay sii dı big FEri et dı HAARbır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I am seeing the big ferry at the harbor.",
+        "pron": "ay em Sİİing dı big FEri et dı HAARbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'see' fiili gözle görmek anlamında durum fiilidir (Stative Verb); o an görülüyor olsa bile '-ing' almaz."
+      },
+      {
+        "en": "I sees the big ferry at the harbor.",
+        "pron": "ay siiz dı big FEri et dı HAARbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle Geniş Zamanda fiile '-s' takısı eklenmez (see)."
+      },
+      {
+        "en": "I am see the big ferry at the harbor.",
+        "pron": "ay em sii dı big FEri et dı HAARbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'am' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do I see the big ferry at the harbor?",
+        "pron": "duu ay sii dı big FEri et dı HAARbır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, algı bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'See' (görmek) algı bildiren bir Stative Verb olduğu için -ing almaz; şu anki görme durumunda bile 'I see' kullanılır.",
+    "expEN": "'See' is a perception stative verb and takes no -ing; use 'I see' even when seeing something right now.",
+    "expUA": "'See' (бачити) — дієслово сприйняття без закінчення -ing; навіть коли бачите щось зараз, вживається 'I see'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İşitsel Algı ve Olumsuz Yapı (Stative Verb 'hear' Negative)",
+    "tr": "Şu anda müziği duymuyoruz.",
+    "ua": "Ми за́раз не чу́ємо му́зику.",
+    "uaPron": "mı ZAraz ne ÇUyemo MUzıku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "We are not hearing the music now.",
+        "pron": "vii aar nat Hİİring dı MYUUzik nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hear' (duymak) algı bildiren bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "We does not hear the music now.",
+        "pron": "vii daz nat hiır dı MYUUzik nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "We not hear the music now.",
+        "pron": "vii nat hiır dı MYUUzik nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "We do not hears the music now.",
+        "pron": "vii duu nat hiırz dı MYUUzik nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (hear)."
+      },
+      {
+        "en": "We do not hear the music now.",
+        "pron": "vii duu nat hiır dı MYUUzik nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Hear' (duymak) işitsel bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve 'We do not hear' şeklinde kullanılır.",
+    "expEN": "'Hear' is an auditory stative verb; even with 'now', it never takes -ing and uses 'We do not hear'.",
+    "expUA": "'Hear' (чути) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'We do not hear'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - 'What' Soru Kalıbı (Stative Verb Wh-)",
+    "tr": "Şu anda kafede ne istiyorsun?",
+    "ua": "Що ти за́раз хо́чеш у кафе́?",
+    "uaPron": "şço tı ZAraz HOçeş u kaFE",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What are you wanting at the cafe now?",
+        "pron": "vat aar yuu VONting et dı kaFEY nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); 'now' olsa bile '-ing' almaz ve 'are you wanting' denmez."
+      },
+      {
+        "en": "What does you want at the cafe now?",
+        "pron": "vat daz yuu vont et dı kaFEY nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'does' ile değil 'do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "What do you want at the cafe now?",
+        "pron": "vat duu yuu vont et dı kaFEY nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What you want at the cafe now?",
+        "pron": "vat yuu vont et dı kaFEY nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "What are you want at the cafe now?",
+        "pron": "vat aar yuu vont et dı kaFEY nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'are' yardımcı fiili kullanılmaz."
+      }
+    ],
+    "expTR": "'Want' (istemek) bir durum fiilidir ve -ing almaz; şu anki istekler bile Present Simple ('What do you want...?') ile sorulur.",
+    "expEN": "'Want' is a stative verb and never takes -ing; even current wishes are asked in the Present Simple ('What do you want...?').",
+    "expUA": "'Want' (хотіти) — дієслово стану без закінчення -ing; навіть про теперішнє бажання запитують у Present Simple ('What do you want...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İstek Bildirme (Stative Verb 'want')",
+    "tr": "Yolcular şimdi soğuk su istiyor.",
+    "ua": "Пасажи́ри за́раз хо́чуть холо́дної води́.",
+    "uaPron": "pasaJIrı ZAraz HOçut hoLODnoyi voDI",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Passengers want cold water now.",
+        "pron": "PEsıncırz vont kould VOtır nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Passengers are wanting cold water now.",
+        "pron": "PEsıncırz aar VONting kould VOtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' takısı almaz."
+      },
+      {
+        "en": "Passengers wants cold water now.",
+        "pron": "PEsıncırz vonts kould VOtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Passengers' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (want)."
+      },
+      {
+        "en": "Passengers are want cold water now.",
+        "pron": "PEsıncırz aar vont kould VOtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do passengers want cold water now?",
+        "pron": "duu PEsıncırz vont kould VOtır nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, istek bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Want' (istemek) bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve çoğul özneyle yalın kullanılır ('want').",
+    "expEN": "'Want' is a stative verb; even with 'now', it never takes -ing and stays in its base form ('want') with plural subjects.",
+    "expUA": "'Want' (хотіти) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається без змін у множині ('want')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel Bilgi ve Soru (Stative Verb 'know' Yes/No)",
+    "tr": "Erkek kardeşin otobüs durağını biliyor mu?",
+    "ua": "Твій брат зна́є, де авто́бусна зупи́нка?",
+    "uaPron": "tviy brat ZNAye, de avTObusna zuPINka",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Is your brother knowing the bus stop?",
+        "pron": "iz yor BRAdır NOUing dı bas stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'Is ... knowing' şeklinde sorulmaz."
+      },
+      {
+        "en": "Do your brother know the bus stop?",
+        "pron": "duu yor BRAdır nou dı bas stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your brother know the bus stop?",
+        "pron": "daz yor BRAdır nou dı bas stap",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your brother knows the bus stop?",
+        "pron": "daz yor BRAdır nouz dı bas stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (know)."
+      },
+      {
+        "en": "Is your brother know the bus stop?",
+        "pron": "iz yor BRAdır nou dı bas stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Is' değil 'Does' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Know' (bilmek) bir durum fiilidir ve -ing almaz; tekil öznelerle soru 'Does + tekil özne + know?' kalıbıyla sorulur.",
+    "expEN": "'Know' is a stative verb and never takes -ing; form questions with singular subjects using 'Does + singular subject + know?'.",
+    "expUA": "'Know' (знати) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'Does + підмет + know?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Olumsuz İhtiyaç (Stative Verb 'need' Negative)",
+    "tr": "Şu anda büyük bir çantaya ihtiyacım yok.",
+    "ua": "Мені́ за́раз не потрі́бна вели́ка су́мка.",
+    "uaPron": "meNİ ZAraz ne potRİBna veLIka SUMka",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "I am not needing a big bag now.",
+        "pron": "ay em nat Nİİding ı big beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "I does not need a big bag now.",
+        "pron": "ay daz nat niid ı big beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "I not need a big bag now.",
+        "pron": "ay nat niid ı big beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "I do not needs a big bag now.",
+        "pron": "ay duu nat niidz ı big beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (need)."
+      },
+      {
+        "en": "I do not need a big bag now.",
+        "pron": "ay duu nat niid ı big beg nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve 'I do not need' şeklinde kullanılır.",
+    "expEN": "'Need' is a stative verb; even with 'now', it never takes -ing and uses 'I do not need'.",
+    "expUA": "'Need' (потребувати) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'I do not need'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sahiplik ve Çoğul Özne (Stative Verb 'have')",
+    "tr": "Öğrencilerin yeni kitapları var.",
+    "ua": "У студе́нтів є нові́ кни́ги.",
+    "uaPron": "u stuDENtiv ye noVİ KNIhı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Students are having new books.",
+        "pron": "STYUUdınts aar HEving nyuu buks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' fiili sahiplik bildirdiğinde durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "Students have new books.",
+        "pron": "STYUUdınts hev nyuu buks",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Students has new books.",
+        "pron": "STYUUdınts hez nyuu buks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Students' çoğul özne ('they') olduğu için Geniş Zamanda 'has' yerine 'have' kullanılmalıdır."
+      },
+      {
+        "en": "Students are have new books.",
+        "pron": "STYUUdınts aar hev nyuu buks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do students have new books?",
+        "pron": "duu STYUUdınts hev nyuu buks",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, sahiplik bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Have' fiili sahiplik anlamında Stative Verb olarak çalışır ve -ing almaz; çoğul öznelerle 'have' olarak kullanılır.",
+    "expEN": "When expressing possession, 'have' acts as a stative verb without -ing; use 'have' with plural subjects.",
+    "expUA": "У значенні володіння дієслово 'have' є дієсловом стану без -ing; із підметом у множині вживається форма 'have'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sevme ve Beğeni (Stative Verb 'like')",
+    "tr": "Kız kardeşim sıcak kahveyi sever.",
+    "ua": "Моя́ сестра́ лю́бить гаря́чу ка́ву.",
+    "uaPron": "moYA sesTRA LYUbıt haRYAçu KAvu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My sister is liking hot coffee.",
+        "pron": "may SİStır iz LAYking hat KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'like' (sevmek) beğeni bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My sister like hot coffee.",
+        "pron": "may SİStır layk hat KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (likes)."
+      },
+      {
+        "en": "My sister is likes hot coffee.",
+        "pron": "may SİStır iz layks hat KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "My sister likes hot coffee.",
+        "pron": "may SİStır layks hat KOfi",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does my sister like hot coffee?",
+        "pron": "daz may SİStır layk hat KOfi",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, beğeni bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Like' (sevmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'likes' olarak çekimlenir.",
+    "expEN": "'Like' is a stative verb; it never takes -ing and uses 'likes' with singular subjects in the Present Simple.",
+    "expUA": "'Like' (любити) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'likes'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görsel Algı ve Soru (Stative Verb 'see' Yes/No)",
+    "tr": "Şu anda küçük tekneyi görüyor musun?",
+    "ua": "Ти за́раз ба́чиш мале́нький чо́вен?",
+    "uaPron": "tı ZAraz BAçış maLENkıy ÇOven",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do you see the small boat now?",
+        "pron": "duu yuu sii dı smool bout nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are you seeing the small boat now?",
+        "pron": "aar yuu Sİİing dı smool bout nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'see' (görmek) algı bildiren bir durum fiilidir (Stative Verb); 'now' olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Does you see the small boat now?",
+        "pron": "daz yuu sii dı smool bout nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "You see the small boat now?",
+        "pron": "yuu sii dı smool bout nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Are you see the small boat now?",
+        "pron": "aar yuu sii dı smool bout nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'See' (görmek) görsel algı bildiren bir Stative Verb olduğu için -ing almaz; şu anki görme durumu bile 'Do you see...?' ile sorulur.",
+    "expEN": "'See' is a visual perception stative verb and takes no -ing; even seeing right now is asked with 'Do you see...?'.",
+    "expUA": "'See' (бачити) — дієслово сприйняття без закінчення -ing; питання про те, що ви бачите зараз, ставиться через 'Do you see...?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Olumsuz Duygu (Stative Verb 'hate')",
+    "tr": "Erkek kardeşim soğuk havalardan nefret eder.",
+    "ua": "Мій брат нена́видить холо́дну пого́ду.",
+    "uaPron": "miy brat neNAvıdıt hoLODnu poHOdu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My brother is hating cold weather.",
+        "pron": "may BRAdır iz HEYting kould VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hate' (nefret etmek) duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My brother hate cold weather.",
+        "pron": "may BRAdır heyt kould VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (hates)."
+      },
+      {
+        "en": "My brother hates cold weather.",
+        "pron": "may BRAdır heyts kould VEdır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother is hates cold weather.",
+        "pron": "may BRAdır iz heyts kould VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my brother hate cold weather?",
+        "pron": "daz may BRAdır heyt kould VEdır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, duygu bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Hate' (nefret etmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'hates' olarak çekimlenir.",
+    "expEN": "'Hate' is a stative verb; it never takes -ing and uses 'hates' for singular subjects in the Present Simple.",
+    "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'hates'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İşitsel Algı (Stative Verb 'hear')",
+    "tr": "Şu anda hızlı treni duyuyorum.",
+    "ua": "Я за́раз чу́ю швидкісни́й по́їзд.",
+    "uaPron": "ya ZAraz ÇUyu şvıdkısNIY POyizd",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "I am hearing the fast train now.",
+        "pron": "ay em Hİİring dı fest treyn nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hear' (duymak) işitsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "I hears the fast train now.",
+        "pron": "ay hiırz dı fest treyn nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle Geniş Zamanda fiile '-s' takısı eklenmez (hear)."
+      },
+      {
+        "en": "I am hear the fast train now.",
+        "pron": "ay em hiır dı fest treyn nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'am' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do I hear the fast train now?",
+        "pron": "duu ay hiır dı fest treyn nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, işitsel algı bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "I hear the fast train now.",
+        "pron": "ay hiır dı fest treyn nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Hear' (duymak) bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve 'I hear' şeklinde kullanılır.",
+    "expEN": "'Hear' is a stative verb; even with 'now', it never takes -ing and uses 'I hear'.",
+    "expUA": "'Hear' (чути) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'I hear'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Sevgi ve Çoğul Özne (Stative Verb 'love')",
+    "tr": "Turistler bu sakin sahil parkını çok sever.",
+    "ua": "Тури́сти ду́же лю́блять цей ти́хий прибере́жний па́рк.",
+    "uaPron": "tuRIStı DUje LYUblyat tsey TIhıy prıbeREJnıy park",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Tourists are loving this quiet beach park.",
+        "pron": "TUUrists aar LAving dis KVAYıt biiç paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'love' (sevmek) duygu bildiren bir durum fiilidir (Stative Verb); genel beğenilerde '-ing' almaz."
+      },
+      {
+        "en": "Tourists love this quiet beach park.",
+        "pron": "TUUrists lav dis KVAYıt biiç paark",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Tourists loves this quiet beach park.",
+        "pron": "TUUrists lavz dis KVAYıt biiç paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Tourists' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (love)."
+      },
+      {
+        "en": "Tourists are love this quiet beach park.",
+        "pron": "TUUrists aar lav dis KVAYıt biiç paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do tourists love this quiet beach park?",
+        "pron": "duu TUUrists lav dis KVAYıt biiç paark",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, beğeni bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Love' (sevmek) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da 'love' olarak kullanılır.",
+    "expEN": "'Love' is a stative verb; it never takes -ing and uses the base form 'love' with plural subjects.",
+    "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'love'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - 'What' Soru Kalıbı (Stative Verb 'need' Wh-)",
+    "tr": "Şu anda mutfakta neye ihtiyacın var?",
+    "ua": "Що тобі́ за́раз потрі́бно на ку́хні?",
+    "uaPron": "şço toBİ ZAraz potRİBno na KUHni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What are you needing in the kitchen now?",
+        "pron": "vat aar yuu Nİİding in dı Kİçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "What does you need in the kitchen now?",
+        "pron": "vat daz yuu niid in dı Kİçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'does' ile değil 'do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "What you need in the kitchen now?",
+        "pron": "vat yuu niid in dı Kİçın nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "What do you need in the kitchen now?",
+        "pron": "vat duu yuu niid in dı Kİçın nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What are you need in the kitchen now?",
+        "pron": "vat aar yuu niid in dı Kİçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'are' yardımcı fiili kullanılmaz."
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) bir durum fiilidir ve -ing almaz; şu anki ihtiyaçlar bile Present Simple ('What do you need...?') ile sorulur.",
+    "expEN": "'Need' is a stative verb and never takes -ing; even current needs are asked in the Present Simple ('What do you need...?').",
+    "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing; навіть про теперішню потребу запитують у Present Simple ('What do you need...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel Bilgi ve İsim (Stative Verb 'know')",
+    "tr": "Erkek kardeşim bu otelin adını biliyor.",
+    "ua": "Мій брат зна́є на́зву цьо́го готе́лю.",
+    "uaPron": "miy brat ZNAye NAzvu TSYOho hoTElyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My brother knows the name of this hotel.",
+        "pron": "may BRAdır nouz dı neym ov dis houTEL",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother is knowing the name of this hotel.",
+        "pron": "may BRAdır iz NOUing dı neym ov dis houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz ve 'is knowing' denmez."
+      },
+      {
+        "en": "My brother know the name of this hotel.",
+        "pron": "may BRAdır nou dı neym ov dis houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (knows)."
+      },
+      {
+        "en": "My brother is knows the name of this hotel.",
+        "pron": "may BRAdır iz nouz dı neym ov dis houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my brother know the name of this hotel?",
+        "pron": "daz may BRAdır nou dı neym ov dis houTEL",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, bilgi bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Know' (bilmek) zihinsel bir durumu ifade eden Stative Verb olduğu için -ing almaz ve tekil özneyle Present Simple'da 'knows' olarak çekimlenir.",
+    "expEN": "'Know' is a stative verb expressing a mental state, so it never takes -ing and uses 'knows' with singular subjects.",
+    "expUA": "'Know' (знати) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'knows'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Olumsuz İstek (Stative Verb 'want' Negative)",
+    "tr": "Şu anda soğuk kahve istemiyoruz.",
+    "ua": "Ми за́раз не хо́чемо холо́дної ка́ви.",
+    "uaPron": "mı ZAraz ne HOçemo hoLODnoyi KAvı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "We are not wanting cold coffee now.",
+        "pron": "vii aar nat VONting kould KOfi nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "We does not want cold coffee now.",
+        "pron": "vii daz nat vont kould KOfi nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "We do not want cold coffee now.",
+        "pron": "vii duu nat vont kould KOfi nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We not want cold coffee now.",
+        "pron": "vii nat vont kould KOfi nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "We do not wants cold coffee now.",
+        "pron": "vii duu nat vonts kould KOfi nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (want)."
+      }
+    ],
+    "expTR": "'Want' (istemek) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve çoğul özneyle 'We do not want' şeklinde kullanılır.",
+    "expEN": "'Want' is a stative verb; even with 'now', it never takes -ing and uses 'We do not want'.",
+    "expUA": "'Want' (хотіти) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'We do not want'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İhtiyaç Bildirme (Stative Verb 'need')",
+    "tr": "Şoförün şimdi yeni bir haritaya ihtiyacı var.",
+    "ua": "Воді́єві за́раз потрі́бна нова́ ка́рта.",
+    "uaPron": "voDİyevi ZAraz potRİBna noVA KARta",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The driver is needing a new map now.",
+        "pron": "dı DRAYvır iz Nİİding ı nyuu mep nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "The driver need a new map now.",
+        "pron": "dı DRAYvır niid ı nyuu mep nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The driver' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (needs)."
+      },
+      {
+        "en": "The driver is needs a new map now.",
+        "pron": "dı DRAYvır iz niidz ı nyuu mep nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the driver need a new map now?",
+        "pron": "daz dı DRAYvır niid ı nyuu mep nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, ihtiyaç bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "The driver needs a new map now.",
+        "pron": "dı DRAYvır niidz ı nyuu mep nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve tekil özneyle 'needs' olarak çekimlenir.",
+    "expEN": "'Need' is a stative verb; even with 'now', it never takes -ing and uses 'needs' for singular subjects.",
+    "expUA": "'Need' (потребувати) — дієслово стану; навіть зі словом 'now' воно не вживається з -ing і має форму 'needs' в однині."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sahiplik Sorusu (Stative Verb 'have' Yes/No)",
+    "tr": "Kız kardeşinin yeşil pasaportu var mı?",
+    "ua": "У твоє́ї сестри́ є зеле́ний па́спорт?",
+    "uaPron": "u tvoYEyi sesTRI ye zeLEnıy PASport",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Is your sister having a green passport?",
+        "pron": "iz yor SİStır HEving ı griin PESpoort",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' fiili sahiplik bildirdiğinde durum fiilidir (Stative Verb); '-ing' almaz ve 'Is ... having' şeklinde sorulmaz."
+      },
+      {
+        "en": "Does your sister have a green passport?",
+        "pron": "daz yor SİStır hev ı griin PESpoort",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your sister have a green passport?",
+        "pron": "duu yor SİStır hev ı griin PESpoort",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your sister has a green passport?",
+        "pron": "daz yor SİStır hez ı griin PESpoort",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, 'has' yerine 'have' kullanılır."
+      },
+      {
+        "en": "Is your sister have a green passport?",
+        "pron": "iz yor SİStır hev ı griin PESpoort",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Is' değil 'Does' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Have' sahiplik bildirdiğinde Stative Verb olarak çalışır ve -ing almaz; tekil öznelerle soru 'Does + tekil özne + have?' kalıbıyla sorulur.",
+    "expEN": "When expressing possession, 'have' is a stative verb without -ing; form questions with singular subjects using 'Does + singular subject + have?'.",
+    "expUA": "У значенні володіння 'have' є дієсловом стану без -ing; питання в однині ставиться за схемою 'Does + підмет + have?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Olumsuz Beğeni (Stative Verb 'like' Negative)",
+    "tr": "Yolcular uzun uçuş beklemelerini sevmez.",
+    "ua": "Пасажи́ри не лю́блять до́вгих очі́кувань ре́йсу.",
+    "uaPron": "pasaJIrı ne LYUblyat DOVhıh oÇİkuvan REYsu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Passengers are not liking long flight waits.",
+        "pron": "PEsıncırz aar nat LAYking long flayt veyts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'like' (sevmek) beğeni bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "Passengers does not like long flight waits.",
+        "pron": "PEsıncırz daz nat layk long flayt veyts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Passengers' çoğul özne ('they') olduğu için olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "Passengers not like long flight waits.",
+        "pron": "PEsıncırz nat layk long flayt veyts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "Passengers do not like long flight waits.",
+        "pron": "PEsıncırz duu nat layk long flayt veyts",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Passengers do not likes long flight waits.",
+        "pron": "PEsıncırz duu nat layks long flayt veyts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (like)."
+      }
+    ],
+    "expTR": "'Like' (sevmek) bir durum fiilidir ve -ing almaz; çoğul öznelerle olumsuz hali 'do not like' şeklindedir.",
+    "expEN": "'Like' is a stative verb and never takes -ing; form negatives for plural subjects using 'do not like'.",
+    "expUA": "'Like' (любити) — дієслово стану без закінчення -ing; заперечна форма для множини утворюється через 'do not like'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görsel Algı ve Tekil Özne (Stative Verb 'see')",
+    "tr": "Pilot şimdi havaalanı ışıklarını görüyor.",
+    "ua": "Піло́т за́раз ба́чить вогні́ аеропо́рту.",
+    "uaPron": "piLOT ZAraz BAçıt vohNİ aeroPORtu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The pilot sees the airport lights now.",
+        "pron": "dı PAYlıt siiz di EERport layts nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The pilot is seeing the airport lights now.",
+        "pron": "dı PAYlıt iz Sİİing di EERport layts nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'see' (görmek) algı bildiren bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "The pilot see the airport lights now.",
+        "pron": "dı PAYlıt sii di EERport layts nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The pilot' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (sees)."
+      },
+      {
+        "en": "The pilot is sees the airport lights now.",
+        "pron": "dı PAYlıt iz siiz di EERport layts nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the pilot see the airport lights now?",
+        "pron": "daz dı PAYlıt sii di EERport layts nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, algı bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'See' (görmek) görsel algı bildiren bir Stative Verb olduğu için -ing almaz ve tekil özneyle 'sees' olarak çekimlenir.",
+    "expEN": "'See' is a visual perception stative verb and takes no -ing; use 'sees' with singular subjects.",
+    "expUA": "'See' (бачити) — дієслово сприйняття без закінчення -ing; із підметом в однині вживається форма 'sees'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İşitsel Algı ve Soru (Stative Verb 'hear' Yes/No)",
+    "tr": "Şu anda tren sesini duyuyor musun?",
+    "ua": "Ти за́раз чу́єш звук по́їзда?",
+    "uaPron": "tı ZAraz ÇUyeş zvuk POyizda",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Are you hearing the train sound now?",
+        "pron": "aar yuu Hİİring dı treyn saund nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hear' (duymak) işitsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Does you hear the train sound now?",
+        "pron": "daz yuu hiır dı treyn saund nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "Do you hear the train sound now?",
+        "pron": "duu yuu hiır dı treyn saund nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "You hear the train sound now?",
+        "pron": "yuu hiır dı treyn saund nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Are you hear the train sound now?",
+        "pron": "aar yuu hiır dı treyn saund nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Hear' (duymak) işitsel algı bildiren bir Stative Verb olduğu için -ing almaz; şu anki duyma durumu bile 'Do you hear...?' ile sorulur.",
+    "expEN": "'Hear' is an auditory stative verb and takes no -ing; even hearing right now is asked with 'Do you hear...?'.",
+    "expUA": "'Hear' (чути) — дієслово сприйняття без закінчення -ing; питання про те, що ви чуєте зараз, ставиться через 'Do you hear...?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Olumsuz Duygu (Stative Verb 'hate')",
+    "tr": "Sabahları soğuk yağmurdan nefret ederim.",
+    "ua": "Я нена́виджу холо́дний дощ у ра́нкові годи́ни.",
+    "uaPron": "ya neNAvıdju hoLODnıy doşç u RANkovi hoDInı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "I am hating cold rain in mornings.",
+        "pron": "ay em HEYting kould reyn in MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hate' (nefret etmek) duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "I hates cold rain in mornings.",
+        "pron": "ay heyts kould reyn in MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle Geniş Zamanda fiile '-s' takısı eklenmez (hate)."
+      },
+      {
+        "en": "I am hate cold rain in mornings.",
+        "pron": "ay em heyt kould reyn in MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'am' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do I hate cold rain in mornings?",
+        "pron": "duu ay heyt kould reyn in MOORningz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, duygu bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "I hate cold rain in mornings.",
+        "pron": "ay heyt kould reyn in MOORningz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Hate' (nefret etmek) bir durum fiilidir (Stative Verb); -ing almaz ve 'I' öznesiyle Present Simple'da 'I hate' olarak kullanılır.",
+    "expEN": "'Hate' is a stative verb; it never takes -ing and uses 'I hate' in the Present Simple.",
+    "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із займенником 'I' вживається форма 'I hate'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Sevgi ve Tekil Özne (Stative Verb 'love')",
+    "tr": "Kuzenim taze sıcak ekmeği çok sever.",
+    "ua": "Мій двою́рідний брат ду́же лю́бить сві́жий те́плий хліб.",
+    "uaPron": "miy dvoYUrıdnıy brat DUje LYUbıt SVİjıy TEPlıy hlib",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My cousin is loving fresh warm bread.",
+        "pron": "may KAzın iz LAving freş voorm bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'love' (sevmek) beğeni bildiren bir durum fiilidir (Stative Verb); genel beğenilerde '-ing' almaz."
+      },
+      {
+        "en": "My cousin loves fresh warm bread.",
+        "pron": "may KAzın lavz freş voorm bred",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousin love fresh warm bread.",
+        "pron": "may KAzın lav freş voorm bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (loves)."
+      },
+      {
+        "en": "My cousin is loves fresh warm bread.",
+        "pron": "may KAzın iz lavz freş voorm bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my cousin love fresh warm bread?",
+        "pron": "daz may KAzın lav freş voorm bred",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, beğeni bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Love' (sevmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'loves' olarak çekimlenir.",
+    "expEN": "'Love' is a stative verb; it never takes -ing and uses 'loves' with singular subjects in the Present Simple.",
+    "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'loves'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - 'Who' Özne Sorusu (Stative Verb 'know' Wh-)",
+    "tr": "Havaalanı yolunu kim biliyor?",
+    "ua": "Хто зна́є доро́гу до аеропо́рту?",
+    "uaPron": "hto ZNAye doROhu do aeroPORtu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Who is knowing the airport road?",
+        "pron": "huu iz NOUing di EERport roud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz ve 'Who is knowing' denmez."
+      },
+      {
+        "en": "Who does know the airport road?",
+        "pron": "huu daz nou di EERport roud",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Who' özneyi sorduğunda 'do/does' yardımcı fiili kullanılmaz ve fiil '-s' alır (knows)."
+      },
+      {
+        "en": "Who know the airport road?",
+        "pron": "huu nou di EERport roud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneyi soran 'Who' sorularında fiil 3. tekil şahıs gibi çekimlenir ve '-s' alır (knows)."
+      },
+      {
+        "en": "Who knows the airport road?",
+        "pron": "huu nouz di EERport roud",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who is knows the airport road?",
+        "pron": "huu iz nouz di EERport roud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman sorularında özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Know' (bilmek) durum fiilidir ve -ing almaz; özneyi soran 'Who' sorularında 'do/does' kullanılmadan fiile '-s' eklenir ('Who knows...?').",
+    "expEN": "'Know' is a stative verb and never takes -ing; in subject 'Who' questions, omit 'do/does' and add '-s' ('Who knows...?').",
+    "expUA": "'Know' (знати) — дієслово стану без -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who knows...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İstek Bildirme (Stative Verb 'want')",
+    "tr": "Şimdi bir fincan sıcak çay istiyorum.",
+    "ua": "Я за́раз хо́чу ча́шку гаря́чого ча́ю.",
+    "uaPron": "ya ZAraz HOçu ÇAşku haRYAçoho ÇAyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "I want a cup of hot tea now.",
+        "pron": "ay vont ı kap ov hat tii nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I am wanting a cup of hot tea now.",
+        "pron": "ay em VONting ı kap ov hat tii nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' takısı almaz."
+      },
+      {
+        "en": "I wants a cup of hot tea now.",
+        "pron": "ay vonts ı kap ov hat tii nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle Geniş Zamanda fiile '-s' takısı eklenmez (want)."
+      },
+      {
+        "en": "I am want a cup of hot tea now.",
+        "pron": "ay em vont ı kap ov hat tii nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'am' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do I want a cup of hot tea now?",
+        "pron": "duu ay vont ı kap ov hat tii nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, istek bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Want' (istemek) bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve 'I want' olarak kullanılır.",
+    "expEN": "'Want' is a stative verb; even with 'now', it never takes -ing and uses 'I want'.",
+    "expUA": "'Want' (хотіти) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'I want'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İhtiyaç ve Çoğul Özne (Stative Verb 'need')",
+    "tr": "Turistlerin şimdi bir şehir haritasına ihtiyacı var.",
+    "ua": "Тури́стам за́раз потрі́бна ка́рта мі́ста.",
+    "uaPron": "tuRIStam ZAraz potRİBna KARta MİSta",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Tourists are needing a city map now.",
+        "pron": "TUUrists aar Nİİding ı Sİti mep nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Tourists needs a city map now.",
+        "pron": "TUUrists niidz ı Sİti mep nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Tourists' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (need)."
+      },
+      {
+        "en": "Tourists need a city map now.",
+        "pron": "TUUrists niid ı Sİti mep nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Tourists are need a city map now.",
+        "pron": "TUUrists aar niid ı Sİti mep nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do tourists need a city map now?",
+        "pron": "duu TUUrists niid ı Sİti mep nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, ihtiyaç bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve çoğul özneyle yalın kullanılır ('need').",
+    "expEN": "'Need' is a stative verb; even with 'now', it never takes -ing and uses the base form ('need') with plural subjects.",
+    "expUA": "'Need' (потребувати) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається без змін у множині ('need')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Olumsuz Bilgi (Stative Verb 'know' Negative)",
+    "tr": "Kız kardeşim yeni tren saatini bilmiyor.",
+    "ua": "Моя́ сестра́ не зна́є ново́го ро́зкладу по́їзда.",
+    "uaPron": "moYA sesTRA ne ZNAye noVOho ROZkladu POyizda",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My sister is not knowing the new train time.",
+        "pron": "may SİStır iz nat NOUing dı nyuu treyn taym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) zihinsel bir durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'is not knowing' denmez."
+      },
+      {
+        "en": "My sister do not know the new train time.",
+        "pron": "may SİStır duu nat nou dı nyuu treyn taym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "My sister does not knows the new train time.",
+        "pron": "may SİStır daz nat nouz dı nyuu treyn taym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (know)."
+      },
+      {
+        "en": "My sister not knows the new train time.",
+        "pron": "may SİStır nat nouz dı nyuu treyn taym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "My sister does not know the new train time.",
+        "pron": "may SİStır daz nat nou dı nyuu treyn taym",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Know' (bilmek) bir durum fiilidir ve -ing almaz; tekil öznelerle olumsuz hali 'does not know' şeklindedir.",
+    "expEN": "'Know' is a stative verb and never takes -ing; form negatives for singular subjects using 'does not know'.",
+    "expUA": "'Know' (знати) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not know'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sevme ve Soru (Stative Verb 'like' Yes/No)",
+    "tr": "Taze portakal suyunu sever misin?",
+    "ua": "Ти лю́биш сві́жий апельси́новий сік?",
+    "uaPron": "tı LYUbış SVİjıy apelSInovıy sik",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Are you liking fresh orange juice?",
+        "pron": "aar yuu LAYking freş OOrınc cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'like' (sevmek) beğeni bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'Are you liking' şeklinde sorulmaz."
+      },
+      {
+        "en": "Do you like fresh orange juice?",
+        "pron": "duu yuu layk freş OOrınc cuus",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does you like fresh orange juice?",
+        "pron": "daz yuu layk freş OOrınc cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "You like fresh orange juice?",
+        "pron": "yuu layk freş OOrınc cuus",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Are you like fresh orange juice?",
+        "pron": "aar yuu layk freş OOrınc cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Like' (sevmek) bir durum fiilidir ve -ing almaz; 'you' öznesiyle soru 'Do you like...?' şeklinde Present Simple ile sorulur.",
+    "expEN": "'Like' is a stative verb and never takes -ing; form questions with 'you' in the Present Simple ('Do you like...?').",
+    "expUA": "'Like' (любити) — дієслово стану без закінчення -ing; питання із займенником 'you' ставиться в Present Simple ('Do you like...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sahiplik ve Olumsuz Yapı (Stative Verb 'have' Negative)",
+    "tr": "Şu anda küçük bir çantam yok.",
+    "ua": "У ме́не за́раз нема́є мале́нької су́мки.",
+    "uaPron": "u MEne ZAraz neMAye maLENkoyi SUMkı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "I am not having a small bag now.",
+        "pron": "ay em nat HEving ı smool beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' fiili sahiplik bildirdiğinde durum fiilidir (Stative Verb); 'now' olsa bile '-ing' almaz."
+      },
+      {
+        "en": "I does not have a small bag now.",
+        "pron": "ay daz nat hev ı smool beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "I not have a small bag now.",
+        "pron": "ay nat hev ı smool beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "I do not have a small bag now.",
+        "pron": "ay duu nat hev ı smool beg nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I do not has a small bag now.",
+        "pron": "ay duu nat hez ı smool beg nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, 'has' yerine 'have' kullanılır."
+      }
+    ],
+    "expTR": "'Have' sahiplik bildirdiğinde Stative Verb olarak çalışır ve -ing almaz; olumsuz hali 'I do not have' şeklindedir.",
+    "expEN": "When expressing possession, 'have' is a stative verb without -ing; form the negative with 'I do not have'.",
+    "expUA": "У значенні володіння 'have' є дієсловом стану без -ing; заперечна форма утворюється через 'I do not have'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görsel Algı ve Olumsuz Yapı (Stative Verb 'see' Negative)",
+    "tr": "Şu anda otobüs durağını görmüyoruz.",
+    "ua": "Ми за́раз не ба́чимо авто́бусну зупи́нку.",
+    "uaPron": "mı ZAraz ne BAçımo avTObusnu zuPINku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We do not see the bus stop now.",
+        "pron": "vii duu nat sii dı bas stap nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We are not seeing the bus stop now.",
+        "pron": "vii aar nat Sİİing dı bas stap nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'see' (görmek) algı bildiren bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "We does not see the bus stop now.",
+        "pron": "vii daz nat sii dı bas stap nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "We not see the bus stop now.",
+        "pron": "vii nat sii dı bas stap nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "We do not sees the bus stop now.",
+        "pron": "vii duu nat siiz dı bas stap nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (see)."
+      }
+    ],
+    "expTR": "'See' (görmek) bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve 'We do not see' olarak kullanılır.",
+    "expEN": "'See' is a stative verb; even with 'now', it never takes -ing and uses 'We do not see'.",
+    "expUA": "'See' (бачити) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'We do not see'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Sevgi ve Soru (Stative Verb 'love' Yes/No)",
+    "tr": "Arkadaşların bu sahil kafesini çok sever mi?",
+    "ua": "Твої́ дру́зі лю́блять це прибере́жне кафе́?",
+    "uaPron": "tvoYİ DRUzi LYUblyat tse prıbeREJne kaFE",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Are your friends loving this beach cafe?",
+        "pron": "aar yor frendz LAving dis biiç kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'love' (sevmek) beğeni bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "Does your friends love this beach cafe?",
+        "pron": "daz yor frendz lav dis biiç kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için soru başında 'Does' yerine 'Do' kullanılmalıdır."
+      },
+      {
+        "en": "Do your friends love this beach cafe?",
+        "pron": "duu yor frendz lav dis biiç kaFEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your friends loves this beach cafe?",
+        "pron": "duu yor frendz lavz dis biiç kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (love)."
+      },
+      {
+        "en": "Your friends love this beach cafe?",
+        "pron": "yor frendz lav dis biiç kaFEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "'Love' (sevmek) bir durum fiilidir ve -ing almaz; çoğul öznelerle soru 'Do + çoğul özne + love?' kalıbıyla sorulur.",
+    "expEN": "'Love' is a stative verb and never takes -ing; form questions with plural subjects using 'Do + plural subject + love?'.",
+    "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; питання у множині ставиться за схемою 'Do + підмет + love?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İşitsel Algı ve Tekil Özne (Stative Verb 'hear')",
+    "tr": "Kız kardeşim şimdi deniz kuşlarını duyuyor.",
+    "ua": "Моя́ сестра́ за́раз чу́є морськи́х птахі́в.",
+    "uaPron": "moYA sesTRA ZAraz ÇUye morsKIH ptaHİV",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My sister is hearing the sea birds now.",
+        "pron": "may SİStır iz Hİİring dı sii bördz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hear' (duymak) işitsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "My sister hear the sea birds now.",
+        "pron": "may SİStır hiır dı sii bördz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (hears)."
+      },
+      {
+        "en": "My sister is hears the sea birds now.",
+        "pron": "may SİStır iz hiırz dı sii bördz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my sister hear the sea birds now?",
+        "pron": "daz may SİStır hiır dı sii bördz nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, algı bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "My sister hears the sea birds now.",
+        "pron": "may SİStır hiırz dı sii bördz nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Hear' (duymak) işitsel algı bildiren bir Stative Verb olduğu için -ing almaz ve tekil özneyle 'hears' olarak çekimlenir.",
+    "expEN": "'Hear' is an auditory stative verb and takes no -ing; use 'hears' with singular subjects.",
+    "expUA": "'Hear' (чути) — дієслово сприйняття без закінчення -ing; із підметом в однині вживається форма 'hears'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Olumsuz Duygu ve Çoğul Özne (Stative Verb 'hate')",
+    "tr": "Onlar yoğun şehir trafiğinden nefret eder.",
+    "ua": "Вони́ нена́видять інтенси́вний міськи́й тра́фік.",
+    "uaPron": "voNI neNAvıdyat intenSIVnıy misKIY TRAfik",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "They are hating heavy city traffic.",
+        "pron": "dey aar HEYting HEvi Sİti TREfik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hate' (nefret etmek) duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "They hate heavy city traffic.",
+        "pron": "dey heyt HEvi Sİti TREfik",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "They hates heavy city traffic.",
+        "pron": "dey heyts HEvi Sİti TREfik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'They' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (hate)."
+      },
+      {
+        "en": "They are hate heavy city traffic.",
+        "pron": "dey aar heyt HEvi Sİti TREfik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do they hate heavy city traffic?",
+        "pron": "duu dey heyt HEvi Sİti TREfik",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, duygu bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Hate' (nefret etmek) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da 'hate' olarak kullanılır.",
+    "expEN": "'Hate' is a stative verb; it never takes -ing and uses the base form 'hate' with plural subjects.",
+    "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'hate'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - 'What' Soru Kalıbı (Stative Verb 'want' Wh-)",
+    "tr": "Erkek kardeşin şimdi restoranda ne istiyor?",
+    "ua": "Що твій брат за́раз хо́че в рестора́ні?",
+    "uaPron": "şço tviy brat ZAraz HOçe v restoRAni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What is your brother wanting at the restaurant now?",
+        "pron": "vat iz yor BRAdır VONting et dı REStırant nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "What do your brother want at the restaurant now?",
+        "pron": "vat duu yor BRAdır vont et dı REStırant nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What does your brother wants at the restaurant now?",
+        "pron": "vat daz yor BRAdır vonts et dı REStırant nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (want)."
+      },
+      {
+        "en": "What does your brother want at the restaurant now?",
+        "pron": "vat daz yor BRAdır vont et dı REStırant nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What your brother wants at the restaurant now?",
+        "pron": "vat yor BRAdır vonts et dı REStırant nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "'Want' (istemek) bir durum fiilidir ve -ing almaz; tekil özneyle şu anki istek bile 'What does + özne + want?' kalıbıyla sorulur.",
+    "expEN": "'Want' is a stative verb and never takes -ing; even current wishes with singular subjects use 'What does + subject + want?'.",
+    "expUA": "'Want' (хотіти) — дієслово стану без закінчення -ing; навіть про теперішнє бажання в однині запитують за схемою 'What does + підмет + want?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel Bilgi ve Çoğul Özne (Stative Verb 'know')",
+    "tr": "Arkadaşlarım bu sakin parkı biliyor.",
+    "ua": "Мої́ дру́зі зна́ють цей ти́хий па́рк.",
+    "uaPron": "moYİ DRUzi ZNAyut tsey TIhıy park",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My friends know this quiet park.",
+        "pron": "may frendz nou dis KVAYıt paark",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friends are knowing this quiet park.",
+        "pron": "may frendz aar NOUing dis KVAYıt paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "My friends knows this quiet park.",
+        "pron": "may frendz nouz dis KVAYıt paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friends' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (know)."
+      },
+      {
+        "en": "My friends are know this quiet park.",
+        "pron": "may frendz aar nou dis KVAYıt paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do my friends know this quiet park?",
+        "pron": "duu may frendz nou dis KVAYıt paark",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, bilgi bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Know' (bilmek) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da yalın kullanılır ('know').",
+    "expEN": "'Know' is a stative verb; it never takes -ing and uses the base form ('know') with plural subjects in the Present Simple.",
+    "expUA": "'Know' (знати) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'know'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İstek Bildirme ve Tekil Özne (Stative Verb 'want')",
+    "tr": "O soğuk bir şişe su istiyor.",
+    "ua": "Вона́ хо́че холо́дну пля́шку води́.",
+    "uaPron": "voNA HOçe hoLODnu PLYAşku voDI",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "She is wanting a cold bottle of water.",
+        "pron": "şii iz VONting ı kould BAtıl ov VOtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); anlık isteklerde bile '-ing' takısı almaz."
+      },
+      {
+        "en": "She want a cold bottle of water.",
+        "pron": "şii vont ı kould BAtıl ov VOtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'She' tekil öznesi ile Geniş Zamanda fiile '-s' takısı eklenmelidir (wants)."
+      },
+      {
+        "en": "She wants a cold bottle of water.",
+        "pron": "şii vonts ı kould BAtıl ov VOtır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "She is wants a cold bottle of water.",
+        "pron": "şii iz vonts ı kould BAtıl ov VOtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does she want a cold bottle of water?",
+        "pron": "daz şii vont ı kould BAtıl ov VOtır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, istek bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Want' (istemek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'wants' olarak çekimlenir.",
+    "expEN": "'Want' is a stative verb; it never takes -ing and uses 'wants' with singular subjects in the Present Simple.",
+    "expUA": "'Want' (хотіти) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'wants'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İhtiyaç ve Soru (Stative Verb 'need' Yes/No)",
+    "tr": "Yolcuların şimdi biniş kartlarına ihtiyacı var mı?",
+    "ua": "Пасажи́рам за́раз потрі́бні посадко́ві тало́ни?",
+    "uaPron": "pasaJIram ZAraz potRİBni posadKOvi taLOnı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Are passengers needing their boarding passes now?",
+        "pron": "aar PEsıncırz Nİİding deır BOORding PEsız nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Does passengers need their boarding passes now?",
+        "pron": "daz PEsıncırz niid deır BOORding PEsız nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'passengers' çoğul özne ('they') olduğu için soru başında 'Does' yerine 'Do' kullanılmalıdır."
+      },
+      {
+        "en": "Passengers need their boarding passes now?",
+        "pron": "PEsıncırz niid deır BOORding PEsız nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Are passengers need their boarding passes now?",
+        "pron": "aar PEsıncırz niid deır BOORding PEsız nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do passengers need their boarding passes now?",
+        "pron": "duu PEsıncırz niid deır BOORding PEsız nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) durum fiilidir ve -ing almaz; çoğul öznelerle şu anki ihtiyaçlar bile 'Do + özne + need?' kalıbıyla sorulur.",
+    "expEN": "'Need' is a stative verb and never takes -ing; even current needs with plural subjects use 'Do + subject + need?'.",
+    "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing; питання у множині ставиться за схемою 'Do + підмет + need?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Olumsuz Beğeni (Stative Verb 'like' Negative)",
+    "tr": "Gürültülü şehir sokaklarını sevmeyiz.",
+    "ua": "Ми не лю́бимо галасли́ві міські́ ву́лиці.",
+    "uaPron": "mı ne LYUbımo halasLIvi misKİ VUlitsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "We are not liking noisy city streets.",
+        "pron": "vii aar nat LAYking NOYzi Sİti striits",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'like' (sevmek) beğeni bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "We do not like noisy city streets.",
+        "pron": "vii duu nat layk NOYzi Sİti striits",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We does not like noisy city streets.",
+        "pron": "vii daz nat layk NOYzi Sİti striits",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "We not like noisy city streets.",
+        "pron": "vii nat layk NOYzi Sİti striits",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "We do not likes noisy city streets.",
+        "pron": "vii duu nat layks NOYzi Sİti striits",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (like)."
+      }
+    ],
+    "expTR": "'Like' (sevmek) bir durum fiilidir ve -ing almaz; çoğul öznelerle olumsuz hali 'We do not like' şeklindedir.",
+    "expEN": "'Like' is a stative verb and never takes -ing; form negatives for plural subjects using 'We do not like'.",
+    "expUA": "'Like' (любити) — дієслово стану без закінчення -ing; заперечна форма для множини утворюється через 'We do not like'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Sevgi ve Tekil Özne (Stative Verb 'love')",
+    "tr": "Erkek kardeşim taze sıcak pizzayı çok sever.",
+    "ua": "Мій брат ду́же лю́бить сві́жу те́плу пі́цу.",
+    "uaPron": "miy brat DUje LYUbıt SVİju TEPlu Pİtsu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My brother is loving fresh warm pizza.",
+        "pron": "may BRAdır iz LAving freş voorm Pİİtsı",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'love' (sevmek) duygu bildiren bir durum fiilidir (Stative Verb); genel beğenilerde '-ing' almaz."
+      },
+      {
+        "en": "My brother love fresh warm pizza.",
+        "pron": "may BRAdır lav freş voorm Pİİtsı",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (loves)."
+      },
+      {
+        "en": "My brother is loves fresh warm pizza.",
+        "pron": "may BRAdır iz lavz freş voorm Pİİtsı",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "My brother loves fresh warm pizza.",
+        "pron": "may BRAdır lavz freş voorm Pİİtsı",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does my brother love fresh warm pizza?",
+        "pron": "daz may BRAdır lav freş voorm Pİİtsı",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, beğeni bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Love' (sevmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'loves' olarak çekimlenir.",
+    "expEN": "'Love' is a stative verb; it never takes -ing and uses 'loves' with singular subjects in the Present Simple.",
+    "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'loves'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sahiplik Sorusu (Stative Verb 'have' Yes/No)",
+    "tr": "Otelin yüzme havuzu var mı?",
+    "ua": "У готе́лі є басе́йн для пла́вання?",
+    "uaPron": "u hoTEli ye baSEYN dlya PLAvannya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does the hotel have a swimming pool?",
+        "pron": "daz dı houTEL hev ı SVİming puul",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the hotel having a swimming pool?",
+        "pron": "iz dı houTEL HEving ı SVİming puul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' fiili sahiplik bildirdiğinde durum fiilidir (Stative Verb); '-ing' almaz ve 'Is ... having' şeklinde sorulmaz."
+      },
+      {
+        "en": "Do the hotel have a swimming pool?",
+        "pron": "duu dı houTEL hev ı SVİming puul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the hotel' tekil özne ('it') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does the hotel has a swimming pool?",
+        "pron": "daz dı houTEL hez ı SVİming puul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, 'has' yerine 'have' kullanılır."
+      },
+      {
+        "en": "Is the hotel have a swimming pool?",
+        "pron": "iz dı houTEL hev ı SVİming puul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Is' değil 'Does' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Have' sahiplik bildirdiğinde Stative Verb olarak çalışır ve -ing almaz; tekil öznelerle soru 'Does + tekil özne + have?' kalıbıyla sorulur.",
+    "expEN": "When expressing possession, 'have' is a stative verb without -ing; form questions with singular subjects using 'Does + singular subject + have?'.",
+    "expUA": "У значенні володіння 'have' є дієсловом стану без -ing; питання в однині ставиться за схемою 'Does + підмет + have?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Olumsuz Duygu ve Çoğul Özne (Stative Verb 'hate')",
+    "tr": "Öğrenciler uzun sıkıcı ödevlerden nefret eder.",
+    "ua": "Студе́нти нена́видять до́вгі нудні́ дома́шні завда́ння.",
+    "uaPron": "stuDENtı neNAvıdyat DOVhi nudNİ doMAşni zavDANnya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Students are hating long boring homework.",
+        "pron": "STYUUdınts aar HEYting long BOOring HOUMvörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hate' (nefret etmek) duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "Students hates long boring homework.",
+        "pron": "STYUUdınts heyts long BOOring HOUMvörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Students' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (hate)."
+      },
+      {
+        "en": "Students hate long boring homework.",
+        "pron": "STYUUdınts heyt long BOOring HOUMvörk",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Students are hate long boring homework.",
+        "pron": "STYUUdınts aar heyt long BOOring HOUMvörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do students hate long boring homework?",
+        "pron": "duu STYUUdınts heyt long BOOring HOUMvörk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, duygu bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Hate' (nefret etmek) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da yalın kullanılır ('hate').",
+    "expEN": "'Hate' is a stative verb; it never takes -ing and uses the base form ('hate') with plural subjects in the Present Simple.",
+    "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'hate'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görsel Algı ve Soru (Stative Verb 'see' Yes/No)",
+    "tr": "Şimdi beyaz feribotu görüyor musun?",
+    "ua": "Ти за́раз ба́чиш бі́лий поро́м?",
+    "uaPron": "tı ZAraz BAçış Bİlıy poROM",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Are you seeing the white ferry now?",
+        "pron": "aar yuu Sİİing dı vayt FEri nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'see' (görmek) algı bildiren bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Does you see the white ferry now?",
+        "pron": "daz yuu sii dı vayt FEri nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "You see the white ferry now?",
+        "pron": "yuu sii dı vayt FEri nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Are you see the white ferry now?",
+        "pron": "aar yuu sii dı vayt FEri nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do you see the white ferry now?",
+        "pron": "duu yuu sii dı vayt FEri nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'See' (görmek) görsel algı bildiren bir Stative Verb olduğu için -ing almaz; şu anki görme durumu bile 'Do you see...?' ile sorulur.",
+    "expEN": "'See' is a visual perception stative verb and takes no -ing; even seeing right now is asked with 'Do you see...?'.",
+    "expUA": "'See' (бачити) — дієслово сприйняття без закінчення -ing; питання про те, що ви бачите зараз, ставиться через 'Do you see...?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İşitsel Algı ve Olumsuz Yapı (Stative Verb 'hear' Negative)",
+    "tr": "Kuzenim telefonu duymuyor.",
+    "ua": "Мій двою́рідний брат не чу́є телефо́н.",
+    "uaPron": "miy dvoYUrıdnıy brat ne ÇUye teleFON",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My cousin is not hearing the phone.",
+        "pron": "may KAzın iz nat Hİİring dı foun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hear' (duymak) işitsel bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "My cousin does not hear the phone.",
+        "pron": "may KAzın daz nat hiır dı foun",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousin do not hear the phone.",
+        "pron": "may KAzın duu nat hiır dı foun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "My cousin does not hears the phone.",
+        "pron": "may KAzın daz nat hiırz dı foun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (hear)."
+      },
+      {
+        "en": "My cousin not hears the phone.",
+        "pron": "may KAzın nat hiırz dı foun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Hear' (duymak) bir durum fiilidir ve -ing almaz; tekil öznelerle olumsuz hali 'does not hear' şeklindedir.",
+    "expEN": "'Hear' is a stative verb and never takes -ing; form negatives for singular subjects using 'does not hear'.",
+    "expUA": "'Hear' (чути) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not hear'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - 'Who' Özne Sorusu (Stative Verb 'want' Wh-)",
+    "tr": "Şu anda sıcak kahveyi kim istiyor?",
+    "ua": "Хто за́раз хо́че гаря́чої ка́ви?",
+    "uaPron": "hto ZAraz HOçe haRYAçoyi KAvı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Who is wanting hot coffee right now?",
+        "pron": "huu iz VONting hat KOfi rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); 'right now' olsa bile '-ing' takısı almaz."
+      },
+      {
+        "en": "Who does want hot coffee right now?",
+        "pron": "huu daz vont hat KOfi rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Who' özneyi sorduğunda 'do/does' yardımcı fiili kullanılmaz ve fiil '-s' alır (wants)."
+      },
+      {
+        "en": "Who want hot coffee right now?",
+        "pron": "huu vont hat KOfi rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneyi soran 'Who' sorularında fiil 3. tekil şahıs gibi çekimlenir ve '-s' alır (wants)."
+      },
+      {
+        "en": "Who wants hot coffee right now?",
+        "pron": "huu vonts hat KOfi rayt nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who is wants hot coffee right now?",
+        "pron": "huu iz vonts hat KOfi rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman sorularında özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Want' (istemek) durum fiilidir ve -ing almaz; özneyi soran 'Who' sorularında 'do/does' kullanılmadan fiile '-s' eklenir ('Who wants...?').",
+    "expEN": "'Want' is a stative verb and never takes -ing; in subject 'Who' questions, omit 'do/does' and add '-s' ('Who wants...?').",
+    "expUA": "'Want' (хотіти) — дієслово стану без закінчення -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who wants...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel Kavrama (Stative Verb 'understand')",
+    "tr": "Öğrenciler şimdi yeni dersi anlıyor.",
+    "ua": "Студе́нти за́раз розумі́ють нови́й уро́к.",
+    "uaPron": "stuDENtı ZAraz rozuMİyut noVIY uROK",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Students understand the new lesson now.",
+        "pron": "STYUUdınts andırSTEND dı nyuu LEsın nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Students are understanding the new lesson now.",
+        "pron": "STYUUdınts aar andırSTENding dı nyuu LEsın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'understand' (anlamak) zihinsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' takısı almaz."
+      },
+      {
+        "en": "Students understands the new lesson now.",
+        "pron": "STYUUdınts andırSTENDZ dı nyuu LEsın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Students' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (understand)."
+      },
+      {
+        "en": "Students are understand the new lesson now.",
+        "pron": "STYUUdınts aar andırSTEND dı nyuu LEsın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do students understand the new lesson now?",
+        "pron": "duu STYUUdınts andırSTEND dı nyuu LEsın nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, kavrama bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Understand' (anlamak) bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve çoğul özneyle yalın kullanılır ('understand').",
+    "expEN": "'Understand' is a stative verb; even with 'now', it never takes -ing and stays in its base form ('understand') with plural subjects.",
+    "expUA": "'Understand' (розуміти) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається без змін у множині ('understand')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Hafıza ve Hatırlama (Stative Verb 'remember')",
+    "tr": "Kız kardeşim telefon numaranı hatırlıyor.",
+    "ua": "Моя́ сестра́ пам'ята́є твій но́мер телефо́ну.",
+    "uaPron": "moYA sesTRA pamyaTAye tviy NOmer teleFOnu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My sister is remembering your phone number.",
+        "pron": "may SİStır iz riMEMbıring yor foun NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'remember' (hatırlamak) zihinsel bir durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'is remembering' denmez."
+      },
+      {
+        "en": "My sister remember your phone number.",
+        "pron": "may SİStır riMEMbır yor foun NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (remembers)."
+      },
+      {
+        "en": "My sister remembers your phone number.",
+        "pron": "may SİStır riMEMbırz yor foun NAMbır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister is remembers your phone number.",
+        "pron": "may SİStır iz riMEMbırz yor foun NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my sister remember your phone number?",
+        "pron": "daz may SİStır riMEMbır yor foun NAMbır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, hatırlama bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Remember' (hatırlamak) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'remembers' olarak çekimlenir.",
+    "expEN": "'Remember' is a stative verb; it never takes -ing and uses 'remembers' with singular subjects in the Present Simple.",
+    "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'remembers'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İstek Sorusu (Stative Verb 'want' Yes/No)",
+    "tr": "Şu anda soğuk su istiyor musun?",
+    "ua": "Ти за́раз хо́чеш холо́дної води́?",
+    "uaPron": "tı ZAraz HOçeş hoLODnoyi voDI",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Are you wanting cold water now?",
+        "pron": "aar yuu VONting kould VOtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Does you want cold water now?",
+        "pron": "daz yuu vont kould VOtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "You want cold water now?",
+        "pron": "yuu vont kould VOtır nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Are you want cold water now?",
+        "pron": "aar yuu vont kould VOtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do you want cold water now?",
+        "pron": "duu yuu vont kould VOtır nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Want' (istemek) durum fiilidir ve -ing almaz; şu anki istekler bile 'Do you want...?' kalıbıyla sorulur.",
+    "expEN": "'Want' is a stative verb and never takes -ing; even current wishes are asked with 'Do you want...?'.",
+    "expUA": "'Want' (хотіти) — дієслово стану без закінчення -ing; питання навіть про теперішнє бажання ставиться через 'Do you want...?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Olumsuz İhtiyaç (Stative Verb 'need' Negative)",
+    "tr": "Erkek kardeşimin yeni bir çantaya ihtiyacı yok.",
+    "ua": "Моє́му бра́тові не потрі́бна нова́ су́мка.",
+    "uaPron": "moYEmu BRAtovi ne potRİBna noVA SUMka",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My brother is not needing a new bag.",
+        "pron": "may BRAdır iz nat Nİİding ı nyuu beg",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "My brother does not need a new bag.",
+        "pron": "may BRAdır daz nat niid ı nyuu beg",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother do not need a new bag.",
+        "pron": "may BRAdır duu nat niid ı nyuu beg",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "My brother does not needs a new bag.",
+        "pron": "may BRAdır daz nat niidz ı nyuu beg",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (need)."
+      },
+      {
+        "en": "My brother not needs a new bag.",
+        "pron": "may BRAdır nat niidz ı nyuu beg",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) bir durum fiilidir ve -ing almaz; tekil öznelerle olumsuz hali 'does not need' şeklindedir.",
+    "expEN": "'Need' is a stative verb and never takes -ing; form negatives for singular subjects using 'does not need'.",
+    "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not need'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sahiplik ve Tekil Özne (Stative Verb 'have')",
+    "tr": "Büyükannemin bahçede küçük bir kedisi var.",
+    "ua": "У моє́ї бабу́сі є мале́нький кіт у саду́.",
+    "uaPron": "u moYEyi baBUsi ye maLENkıy kit u saDU",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My grandmother is having a small cat in the garden.",
+        "pron": "may GRENDmadır iz HEving ı smool ket in dı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' fiili sahiplik bildirdiğinde durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My grandmother have a small cat in the garden.",
+        "pron": "may GRENDmadır hev ı smool ket in dı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My grandmother' tekil özne ('she') olduğu için Geniş Zamanda 'have' yerine 'has' kullanılmalıdır."
+      },
+      {
+        "en": "My grandmother is has a small cat in the garden.",
+        "pron": "may GRENDmadır iz hez ı smool ket in dı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "My grandmother has a small cat in the garden.",
+        "pron": "may GRENDmadır hez ı smool ket in dı GAARdın",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does my grandmother have a small cat in the garden?",
+        "pron": "daz may GRENDmadır hev ı smool ket in dı GAARdın",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, sahiplik bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Have' fiili sahiplik anlamında Stative Verb olarak çalışır ve -ing almaz; tekil öznelerle 'has' biçiminde çekimlenir.",
+    "expEN": "When expressing possession, 'have' acts as a stative verb without -ing; use 'has' for singular subjects.",
+    "expUA": "У значенні володіння дієслово 'have' є дієсловом стану без -ing; для однини вживається форма 'has'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Beğeni ve Çoğul Özne (Stative Verb 'like')",
+    "tr": "Biz sabahları taze sıcak ekmeği severiz.",
+    "ua": "Ми лю́бимо сві́жий те́плий хліб у ра́нкові годи́ни.",
+    "uaPron": "mı LYUbımo SVİjıy TEPlıy hlib u RANkovi hoDInı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We like fresh warm bread in the mornings.",
+        "pron": "vii layk freş voorm bred in dı MOORningz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We are liking fresh warm bread in the mornings.",
+        "pron": "vii aar LAYking freş voorm bred in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'like' (sevmek) beğeni bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "We likes fresh warm bread in the mornings.",
+        "pron": "vii layks freş voorm bred in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul özne olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (like)."
+      },
+      {
+        "en": "We are like fresh warm bread in the mornings.",
+        "pron": "vii aar layk freş voorm bred in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do we like fresh warm bread in the mornings?",
+        "pron": "duu vii layk freş voorm bred in dı MOORningz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, beğeni bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Like' (sevmek) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da yalın kullanılır ('like').",
+    "expEN": "'Like' is a stative verb; it never takes -ing and uses the base form ('like') with plural subjects in the Present Simple.",
+    "expUA": "'Like' (любити) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'like'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görsel Algı ve Soru (Stative Verb 'see' Yes/No)",
+    "tr": "Şimdi kapıda otobüs şoförünü görüyor musun?",
+    "ua": "Ти за́раз ба́чиш воді́я авто́буса бі́ля двере́й?",
+    "uaPron": "tı ZAraz BAçış voDİya avTObusa Bİlya dveREY",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Are you seeing the bus driver at the door now?",
+        "pron": "aar yuu Sİİing dı bas DRAYvır et dı door nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'see' (görmek) algı bildiren bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Does you see the bus driver at the door now?",
+        "pron": "daz yuu sii dı bas DRAYvır et dı door nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "Do you see the bus driver at the door now?",
+        "pron": "duu yuu sii dı bas DRAYvır et dı door nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "You see the bus driver at the door now?",
+        "pron": "yuu sii dı bas DRAYvır et dı door nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Are you see the bus driver at the door now?",
+        "pron": "aar yuu sii dı bas DRAYvır et dı door nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'See' (görmek) görsel algı bildiren bir Stative Verb olduğu için -ing almaz; şu anki görme durumu bile 'Do you see...?' ile sorulur.",
+    "expEN": "'See' is a visual perception stative verb and takes no -ing; even seeing right now is asked with 'Do you see...?'.",
+    "expUA": "'See' (бачити) — дієслово сприйняття без закінчення -ing; питання про те, що ви бачите зараз, ставиться через 'Do you see...?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İşitsel Algı ve Olumsuz Yapı (Stative Verb 'hear' Negative)",
+    "tr": "Şu anda dışarıda kuşları duymuyorum.",
+    "ua": "Я за́раз не чу́ю птахі́в на ву́лиці.",
+    "uaPron": "ya ZAraz ne ÇUyu ptaHİV na VUlitsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "I am not hearing the birds outside now.",
+        "pron": "ay em nat Hİİring dı bördz autSAYD nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hear' (duymak) işitsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "I does not hear the birds outside now.",
+        "pron": "ay daz nat hiır dı bördz autSAYD nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "I not hear the birds outside now.",
+        "pron": "ay nat hiır dı bördz autSAYD nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "I do not hears the birds outside now.",
+        "pron": "ay duu nat hiırz dı bördz autSAYD nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (hear)."
+      },
+      {
+        "en": "I do not hear the birds outside now.",
+        "pron": "ay duu nat hiır dı bördz autSAYD nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Hear' (duymak) bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve 'I do not hear' şeklinde kullanılır.",
+    "expEN": "'Hear' is a stative verb; even with 'now', it never takes -ing and uses 'I do not hear'.",
+    "expUA": "'Hear' (чути) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'I do not hear'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Olumsuz Sevgi (Stative Verb 'love' Negative)",
+    "tr": "Kuzenim soğuk kış günlerini sevmez.",
+    "ua": "Мій двою́рідний брат не лю́бить холо́дні зимо́ві дні.",
+    "uaPron": "miy dvoYUrıdnıy brat ne LYUbıt hoLODni zıMOvi dni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My cousin is not loving cold winter days.",
+        "pron": "may KAzın iz nat LAving kould VİNtır deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'love' (sevmek) duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My cousin does not love cold winter days.",
+        "pron": "may KAzın daz nat lav kould VİNtır deyz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousin do not love cold winter days.",
+        "pron": "may KAzın duu nat lav kould VİNtır deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "My cousin does not loves cold winter days.",
+        "pron": "may KAzın daz nat lavz kould VİNtır deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (love)."
+      },
+      {
+        "en": "My cousin not loves cold winter days.",
+        "pron": "may KAzın nat lavz kould VİNtır deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Love' (sevmek) bir durum fiilidir ve -ing almaz; tekil öznelerle olumsuz hali 'does not love' şeklindedir.",
+    "expEN": "'Love' is a stative verb and never takes -ing; form negatives for singular subjects using 'does not love'.",
+    "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not love'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - 'What' Soru Kalıbı (Stative Verb 'like' Wh-)",
+    "tr": "Kız kardeşin bu kafede ne sever?",
+    "ua": "Що твоя́ сестра́ лю́бить у цьо́му кафе́?",
+    "uaPron": "şço tvoYA sesTRA LYUbıt u TSYOmu kaFE",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What is your sister liking at this cafe?",
+        "pron": "vat iz yor SİStır LAYking et dis kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'like' (sevmek) beğeni bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "What do your sister like at this cafe?",
+        "pron": "vat duu yor SİStır layk et dis kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What does your sister likes at this cafe?",
+        "pron": "vat daz yor SİStır layks et dis kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (like)."
+      },
+      {
+        "en": "What does your sister like at this cafe?",
+        "pron": "vat daz yor SİStır layk et dis kaFEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What your sister likes at this cafe?",
+        "pron": "vat yor SİStır layks et dis kaFEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "'Like' (sevmek) bir durum fiilidir ve -ing almaz; tekil özneyle beğeni soruları 'What does + özne + like?' kalıbıyla sorulur.",
+    "expEN": "'Like' is a stative verb and never takes -ing; ask about preferences with singular subjects using 'What does + subject + like?'.",
+    "expUA": "'Like' (любити) — дієслово стану без закінчення -ing; питання про вподобання в однині ставиться за схемою 'What does + підмет + like?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel Kavrama ve Tekil Özne (Stative Verb 'understand')",
+    "tr": "Erkek kardeşim şimdi bu İngilizce soruyu anlıyor.",
+    "ua": "Мій брат за́раз розумі́є це англі́йське пита́ння.",
+    "uaPron": "miy brat ZAraz rozuMİye tse anhLİYske pıTANnya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My brother understands this English question now.",
+        "pron": "may BRAdır andırSTENDZ dis İNGliş KVESçın nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother is understanding this English question now.",
+        "pron": "may BRAdır iz andırSTENding dis İNGliş KVESçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'understand' (anlamak) zihinsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' takısı almaz."
+      },
+      {
+        "en": "My brother understand this English question now.",
+        "pron": "may BRAdır andırSTEND dis İNGliş KVESçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (understands)."
+      },
+      {
+        "en": "My brother is understands this English question now.",
+        "pron": "may BRAdır iz andırSTENDZ dis İNGliş KVESçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my brother understand this English question now?",
+        "pron": "daz may BRAdır andırSTEND dis İNGliş KVESçın nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, kavrama bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Understand' (anlamak) bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve tekil özneyle 'understands' olarak çekimlenir.",
+    "expEN": "'Understand' is a stative verb; even with 'now', it never takes -ing and uses 'understands' with singular subjects.",
+    "expUA": "'Understand' (розуміти) — дієслово стану; навіть зі словом 'now' воно не вживається з -ing і має форму 'understands' в однині."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Hafıza ve Olumsuz Yapı (Stative Verb 'remember' Negative)",
+    "tr": "Şu anda küçük otelin adını hatırlamıyorum.",
+    "ua": "Я за́раз не пам'ята́ю на́зву мале́нького готе́лю.",
+    "uaPron": "ya ZAraz ne pamyaTAyu NAzvu maLENkoho hoTElyu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "I am not remembering the name of the small hotel now.",
+        "pron": "ay em nat riMEMbıring dı neym ov dı smool houTEL nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'remember' (hatırlamak) zihinsel bir durum fiilidir (Stative Verb); 'now' olsa bile '-ing' takısı almaz."
+      },
+      {
+        "en": "I does not remember the name of the small hotel now.",
+        "pron": "ay daz nat riMEMbır dı neym ov dı smool houTEL nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "I do not remember the name of the small hotel now.",
+        "pron": "ay duu nat riMEMbır dı neym ov dı smool houTEL nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I not remember the name of the small hotel now.",
+        "pron": "ay nat riMEMbır dı neym ov dı smool houTEL nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "I do not remembers the name of the small hotel now.",
+        "pron": "ay duu nat riMEMbırz dı neym ov dı smool houTEL nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (remember)."
+      }
+    ],
+    "expTR": "'Remember' (hatırlamak) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve olumsuz hali 'I do not remember' şeklindedir.",
+    "expEN": "'Remember' is a stative verb; even with 'now', it never takes -ing and uses 'I do not remember' in the negative.",
+    "expUA": "'Remember' (пам'ятати) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'I do not remember'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İstek Sorusu ve Tekil Özne (Stative Verb 'want' Yes/No)",
+    "tr": "Kız kardeşin şimdi sıcak çorba istiyor mu?",
+    "ua": "Твоя́ сестра́ за́раз хо́че гаря́чого су́пу?",
+    "uaPron": "tvoYA sesTRA ZAraz HOçe haRYAçoho SUpu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Is your sister wanting hot soup now?",
+        "pron": "iz yor SİStır VONting hat suup nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' takısı almaz."
+      },
+      {
+        "en": "Do your sister want hot soup now?",
+        "pron": "duu yor SİStır vont hat suup nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your sister wants hot soup now?",
+        "pron": "daz yor SİStır vonts hat suup nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (want)."
+      },
+      {
+        "en": "Is your sister want hot soup now?",
+        "pron": "iz yor SİStır vont hat suup nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Is' değil 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your sister want hot soup now?",
+        "pron": "daz yor SİStır vont hat suup nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Want' (istemek) bir durum fiilidir ve -ing almaz; tekil öznelerle şu anki istek bile 'Does + özne + want?' kalıbıyla sorulur.",
+    "expEN": "'Want' is a stative verb and never takes -ing; even current wishes with singular subjects use 'Does + subject + want?'.",
+    "expUA": "'Want' (хотіти) — дієслово стану без закінчення -ing; питання навіть про теперішнє бажання в однині ставиться через 'Does + підмет + want?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İhtiyaç Bildirme (Stative Verb 'need')",
+    "tr": "Şu anda temiz bir havluya ihtiyacım var.",
+    "ua": "Мені́ за́раз потрі́бен чи́стий рушни́к.",
+    "uaPron": "meNİ ZAraz potRİben ÇIStıy ruşNIK",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I am needing a clean towel now.",
+        "pron": "ay em Nİİding ı kliin TAUıl nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "I need a clean towel now.",
+        "pron": "ay niid ı kliin TAUıl nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I needs a clean towel now.",
+        "pron": "ay niidz ı kliin TAUıl nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle Geniş Zamanda fiile '-s' takısı eklenmez (need)."
+      },
+      {
+        "en": "I am need a clean towel now.",
+        "pron": "ay em niid ı kliin TAUıl nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'am' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do I need a clean towel now?",
+        "pron": "duu ay niid ı kliin TAUıl nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, ihtiyaç bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve 'I need' şeklinde kullanılır.",
+    "expEN": "'Need' is a stative verb; even with 'now', it never takes -ing and uses 'I need'.",
+    "expUA": "'Need' (потребувати) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'I need'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sahiplik ve Olumsuz Yapı (Stative Verb 'have' Negative)",
+    "tr": "Bu küçük kafenin bahçesi yok.",
+    "ua": "У цьо́го мале́нького кафе́ нема́є са́ду.",
+    "uaPron": "u TSYOho maLENkoho kaFE neMAye SAdu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "This small cafe is not having a garden.",
+        "pron": "dis smool kaFEY iz nat HEving ı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' fiili sahiplik bildirdiğinde durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "This small cafe do not have a garden.",
+        "pron": "dis smool kaFEY duu nat hev ı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'This small cafe' tekil özne ('it') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "This small cafe does not has a garden.",
+        "pron": "dis smool kaFEY daz nat hez ı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, 'has' yerine 'have' kullanılır."
+      },
+      {
+        "en": "This small cafe does not have a garden.",
+        "pron": "dis smool kaFEY daz nat hev ı GAARdın",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This small cafe not has a garden.",
+        "pron": "dis smool kaFEY nat hez ı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Have' sahiplik bildirdiğinde Stative Verb olarak çalışır ve -ing almaz; tekil öznelerle olumsuz hali 'does not have' şeklindedir.",
+    "expEN": "When expressing possession, 'have' is a stative verb without -ing; form negatives for singular subjects using 'does not have'.",
+    "expUA": "У значенні володіння 'have' є дієсловом стану без -ing; заперечна форма для однини утворюється через 'does not have'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görsel Algı ve Tekil Özne (Stative Verb 'see')",
+    "tr": "Turist rehberi şimdi uzaktaki adayı görüyor.",
+    "ua": "Гід за́раз ба́чить о́стрів удалині́.",
+    "uaPron": "hid ZAraz BAçıt OStriv udalınİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The tour guide sees the distant island now.",
+        "pron": "dı tuur gayd siiz dı DİStınt AYlınd nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The tour guide is seeing the distant island now.",
+        "pron": "dı tuur gayd iz Sİİing dı DİStınt AYlınd nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'see' (görmek) algı bildiren bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "The tour guide see the distant island now.",
+        "pron": "dı tuur gayd sii dı DİStınt AYlınd nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The tour guide' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (sees)."
+      },
+      {
+        "en": "The tour guide is sees the distant island now.",
+        "pron": "dı tuur gayd iz siiz dı DİStınt AYlınd nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the tour guide see the distant island now?",
+        "pron": "daz dı tuur gayd sii dı DİStınt AYlınd nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, algı bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'See' (görmek) görsel algı bildiren bir Stative Verb olduğu için -ing almaz ve tekil özneyle 'sees' olarak çekimlenir.",
+    "expEN": "'See' is a visual perception stative verb and takes no -ing; use 'sees' with singular subjects.",
+    "expUA": "'See' (бачити) — дієслово сприйняття без закінчення -ing; із підметом в однині вживається форма 'sees'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İşitsel Algı ve Çoğul Özne (Stative Verb 'hear')",
+    "tr": "Yolcular şimdi uçak anonsunu duyuyor.",
+    "ua": "Пасажи́ри за́раз чу́ють оголо́шення про рейс.",
+    "uaPron": "pasaJIrı ZAraz ÇUyut ohoLOşennya pro reys",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Passengers are hearing the flight announcement now.",
+        "pron": "PEsıncırz aar Hİİring dı flayt ıNAUNSmınt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hear' (duymak) işitsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Passengers hears the flight announcement now.",
+        "pron": "PEsıncırz hiırz dı flayt ıNAUNSmınt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Passengers' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (hear)."
+      },
+      {
+        "en": "Passengers hear the flight announcement now.",
+        "pron": "PEsıncırz hiır dı flayt ıNAUNSmınt nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Passengers are hear the flight announcement now.",
+        "pron": "PEsıncırz aar hiır dı flayt ıNAUNSmınt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do passengers hear the flight announcement now?",
+        "pron": "duu PEsıncırz hiır dı flayt ıNAUNSmınt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, algı bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Hear' (duymak) bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve çoğul özneyle yalın kullanılır ('hear').",
+    "expEN": "'Hear' is a stative verb; even with 'now', it never takes -ing and uses the base form ('hear') with plural subjects.",
+    "expUA": "'Hear' (чути) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається без змін у множині ('hear')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Olumsuz Duygu ve Soru (Stative Verb 'hate' Yes/No)",
+    "tr": "Erkek kardeşin geç kalan otobüslerden nefret eder mi?",
+    "ua": "Твій брат нена́видить авто́буси, які́ спі́знюються?",
+    "uaPron": "tviy brat neNAvıdıt avTObusı, yaKİ SPİZnyuyutsya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Is your brother hating late buses?",
+        "pron": "iz yor BRAdır HEYting leyt BAsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hate' (nefret etmek) duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "Do your brother hate late buses?",
+        "pron": "duu yor BRAdır heyt leyt BAsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your brother hates late buses?",
+        "pron": "daz yor BRAdır heyts leyt BAsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (hate)."
+      },
+      {
+        "en": "Is your brother hate late buses?",
+        "pron": "iz yor BRAdır heyt leyt BAsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Is' değil 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your brother hate late buses?",
+        "pron": "daz yor BRAdır heyt leyt BAsız",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Hate' (nefret etmek) bir durum fiilidir ve -ing almaz; tekil öznelerle soru 'Does + tekil özne + hate?' kalıbıyla sorulur.",
+    "expEN": "'Hate' is a stative verb and never takes -ing; form questions with singular subjects using 'Does + singular subject + hate?'.",
+    "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'Does + підмет + hate?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Sevgi ve Tekil Özne (Stative Verb 'love')",
+    "tr": "Kız kardeşim sabahları taze meyve salatasını çok sever.",
+    "ua": "Моя́ сестра́ ду́же лю́бить сві́жий фрукто́вий сала́т у ра́нкові годи́ни.",
+    "uaPron": "moYA sesTRA DUje LYUbıt SVİjıy frukTOvıy saLAT u RANkovi hoDInı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My sister is loving fresh fruit salad in the mornings.",
+        "pron": "may SİStır iz LAving freş fruut SElıd in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'love' (sevmek) duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My sister loves fresh fruit salad in the mornings.",
+        "pron": "may SİStır lavz freş fruut SElıd in dı MOORningz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister love fresh fruit salad in the mornings.",
+        "pron": "may SİStır lav freş fruut SElıd in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (loves)."
+      },
+      {
+        "en": "My sister is loves fresh fruit salad in the mornings.",
+        "pron": "may SİStır iz lavz freş fruut SElıd in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my sister love fresh fruit salad in the mornings?",
+        "pron": "daz may SİStır lav freş fruut SElıd in dı MOORningz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, beğeni bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Love' (sevmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'loves' olarak çekimlenir.",
+    "expEN": "'Love' is a stative verb; it never takes -ing and uses 'loves' with singular subjects in the Present Simple.",
+    "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'loves'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - 'Who' Özne Sorusu (Stative Verb 'understand' Wh-)",
+    "tr": "Bu yeni uçuş haritasını kim anlıyor?",
+    "ua": "Хто розумі́є цю нову́ ка́рту польо́ту?",
+    "uaPron": "hto rozuMİye tsyu noVU KARtu poLYOtu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Who is understanding this new flight map?",
+        "pron": "huu iz andırSTENding dis nyuu flayt mep",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'understand' (anlamak) zihinsel bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "Who does understand this new flight map?",
+        "pron": "huu daz andırSTEND dis nyuu flayt mep",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Who' özneyi sorduğunda 'do/does' yardımcı fiili kullanılmaz ve fiil '-s' alır (understands)."
+      },
+      {
+        "en": "Who understand this new flight map?",
+        "pron": "huu andırSTEND dis nyuu flayt mep",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneyi soran 'Who' sorularında fiil 3. tekil şahıs gibi çekimlenir ve '-s' alır (understands)."
+      },
+      {
+        "en": "Who understands this new flight map?",
+        "pron": "huu andırSTENDZ dis nyuu flayt mep",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who is understands this new flight map?",
+        "pron": "huu iz andırSTENDZ dis nyuu flayt mep",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman sorularında özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Understand' (anlamak) durum fiilidir ve -ing almaz; özneyi soran 'Who' sorularında 'do/does' kullanılmadan fiile '-s' eklenir ('Who understands...?').",
+    "expEN": "'Understand' is a stative verb and never takes -ing; in subject 'Who' questions, omit 'do/does' and add '-s' ('Who understands...?').",
+    "expUA": "'Understand' (розуміти) — дієслово стану без -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who understands...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel Kavrama ve Olumsuz Yapı (Stative Verb 'understand' Negative)",
+    "tr": "Şu anda bu uzun kelimeyi anlamıyorum.",
+    "ua": "Я за́раз не розумі́ю це до́вге сло́во.",
+    "uaPron": "ya ZAraz ne rozuMİyu tse DOVhe SLOvo",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I am not understanding this long word now.",
+        "pron": "ay em nat andırSTENding dis long vörd nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'understand' (anlamak) zihinsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "I do not understand this long word now.",
+        "pron": "ay duu nat andırSTEND dis long vörd nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I does not understand this long word now.",
+        "pron": "ay daz nat andırSTEND dis long vörd nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "I not understand this long word now.",
+        "pron": "ay nat andırSTEND dis long vörd nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "I do not understands this long word now.",
+        "pron": "ay duu nat andırSTENDZ dis long vörd nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (understand)."
+      }
+    ],
+    "expTR": "'Understand' (anlamak) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve 'I do not understand' şeklinde kullanılır.",
+    "expEN": "'Understand' is a stative verb; even with 'now', it never takes -ing and uses 'I do not understand'.",
+    "expUA": "'Understand' (розуміти) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'I do not understand'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Hafıza ve Soru (Stative Verb 'remember' Yes/No)",
+    "tr": "Öğretmen şimdi bizim adlarımızı hatırlıyor mu?",
+    "ua": "Вчи́тель за́раз пам'ята́є на́ші імена́?",
+    "uaPron": "VÇItel ZAraz pamyaTAye NAşi imeNA",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Is the teacher remembering our names now?",
+        "pron": "iz dı Tİİçır riMEMbıring aur neymz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'remember' (hatırlamak) zihinsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' takısı almaz."
+      },
+      {
+        "en": "Do the teacher remember our names now?",
+        "pron": "duu dı Tİİçır riMEMbır aur neymz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the teacher' tekil özne ('he/she') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does the teacher remembers our names now?",
+        "pron": "daz dı Tİİçır riMEMbırz aur neymz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (remember)."
+      },
+      {
+        "en": "Does the teacher remember our names now?",
+        "pron": "daz dı Tİİçır riMEMbır aur neymz nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the teacher remember our names now?",
+        "pron": "iz dı Tİİçır riMEMbır aur neymz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Is' değil 'Does' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Remember' (hatırlamak) bir durum fiilidir ve -ing almaz; tekil öznelerle soru 'Does + tekil özne + remember?' kalıbıyla sorulur.",
+    "expEN": "'Remember' is a stative verb and never takes -ing; form questions with singular subjects using 'Does + singular subject + remember?'.",
+    "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'Does + підмет + remember?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İstek Bildirme ve Çoğul Özne (Stative Verb 'want')",
+    "tr": "Çocuklar şimdi bahçede oynamak istiyor.",
+    "ua": "Ді́ти за́раз хо́чуть гра́тися в саду́.",
+    "uaPron": "Dİtı ZAraz HOçut HRAtısya v saDU",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The children want to play in the garden now.",
+        "pron": "dı ÇİLdrın vont tu pley in dı GAARdın nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The children are wanting to play in the garden now.",
+        "pron": "dı ÇİLdrın aar VONting tu pley in dı GAARdın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' takısı almaz."
+      },
+      {
+        "en": "The children wants to play in the garden now.",
+        "pron": "dı ÇİLdrın vonts tu pley in dı GAARdın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The children' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (want)."
+      },
+      {
+        "en": "The children are want to play in the garden now.",
+        "pron": "dı ÇİLdrın aar vont tu pley in dı GAARdın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do the children want to play in the garden now?",
+        "pron": "duu dı ÇİLdrın vont tu pley in dı GAARdın nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, istek bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Want' (istemek) bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve çoğul özneyle yalın kullanılır ('want').",
+    "expEN": "'Want' is a stative verb; even with 'now', it never takes -ing and uses the base form ('want') with plural subjects.",
+    "expUA": "'Want' (хотіти) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається без змін у множині ('want')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İhtiyaç ve Tekil Özne (Stative Verb 'need')",
+    "tr": "Doktorun şimdi temiz suya ihtiyacı var.",
+    "ua": "Лі́кареві за́раз потрі́бна чи́ста вода́.",
+    "uaPron": "Lİkarevi ZAraz potRİBna ÇISta voDA",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The doctor is needing clean water now.",
+        "pron": "dı DAKtır iz Nİİding kliin VOtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "The doctor need clean water now.",
+        "pron": "dı DAKtır niid kliin VOtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The doctor' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (needs)."
+      },
+      {
+        "en": "The doctor is needs clean water now.",
+        "pron": "dı DAKtır iz niidz kliin VOtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the doctor need clean water now?",
+        "pron": "daz dı DAKtır niid kliin VOtır nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, ihtiyaç bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "The doctor needs clean water now.",
+        "pron": "dı DAKtır niidz kliin VOtır nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve tekil özneyle 'needs' olarak çekimlenir.",
+    "expEN": "'Need' is a stative verb; even with 'now', it never takes -ing and uses 'needs' with singular subjects.",
+    "expUA": "'Need' (потребувати) — дієслово стану; навіть зі словом 'now' воно не вживається з -ing і має форму 'needs' в однині."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sahiplik ve Olumsuz Yapı (Stative Verb 'have' Negative)",
+    "tr": "Onların şu anda yeni bir arabası yok.",
+    "ua": "У них за́раз нема́є ново́ї маши́ни.",
+    "uaPron": "u nıh ZAraz neMAye noVOyi maŞInı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "They are not having a new car now.",
+        "pron": "dey aar nat HEving ı nyuu kaar nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' fiili sahiplik bildirdiğinde durum fiilidir (Stative Verb); 'now' olsa bile '-ing' almaz."
+      },
+      {
+        "en": "They does not have a new car now.",
+        "pron": "dey daz nat hev ı nyuu kaar nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'They' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "They do not have a new car now.",
+        "pron": "dey duu nat hev ı nyuu kaar nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "They not have a new car now.",
+        "pron": "dey nat hev ı nyuu kaar nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "They do not has a new car now.",
+        "pron": "dey duu nat hez ı nyuu kaar nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, 'has' yerine 'have' kullanılır."
+      }
+    ],
+    "expTR": "'Have' sahiplik bildirdiğinde Stative Verb olarak çalışır ve -ing almaz; çoğul öznelerle olumsuz hali 'do not have' şeklindedir.",
+    "expEN": "When expressing possession, 'have' is a stative verb without -ing; form negatives with plural subjects using 'do not have'.",
+    "expUA": "У значенні володіння 'have' є дієсловом стану без -ing; заперечна форма для множини утворюється через 'do not have'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Tercih Bildirme (Stative Verb 'prefer')",
+    "tr": "Babam sabahları sıcak çayı tercih eder.",
+    "ua": "Мій та́то вранці́ віддає́ перева́гу гаря́чому ча́ю.",
+    "uaPron": "miy TAto vranTSİ viddaYE pereVAhu haRYAçomu ÇAyu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My father is preferring hot tea in the mornings.",
+        "pron": "may FAAdır iz priFÖÖring hat tii in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'prefer' (tercih etmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "My father prefers hot tea in the mornings.",
+        "pron": "may FAAdır priFÖÖRZ hat tii in dı MOORningz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My father prefer hot tea in the mornings.",
+        "pron": "may FAAdır priFÖÖR hat tii in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My father' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (prefers)."
+      },
+      {
+        "en": "My father is prefers hot tea in the mornings.",
+        "pron": "may FAAdır iz priFÖÖRZ hat tii in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my father prefer hot tea in the mornings?",
+        "pron": "daz may FAAdır priFÖÖR hat tii in dı MOORningz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, tercih bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Prefer' (tercih etmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'prefers' olarak çekimlenir.",
+    "expEN": "'Prefer' is a stative verb; it never takes -ing and uses 'prefers' with singular subjects in the Present Simple.",
+    "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'prefers'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görsel Algı ve Olumsuz Yapı (Stative Verb 'see' Negative)",
+    "tr": "Kedi şu anda küçük kuşu görmüyor.",
+    "ua": "Кіт за́раз не ба́чить мале́нького пта́ха.",
+    "uaPron": "kit ZAraz ne BAçıt maLENkoho PTAha",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "The cat is not seeing the small bird now.",
+        "pron": "dı ket iz nat Sİİing dı smool börd nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'see' (görmek) algı bildiren bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "The cat do not see the small bird now.",
+        "pron": "dı ket duu nat sii dı smool börd nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The cat' tekil özne ('it') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "The cat does not sees the small bird now.",
+        "pron": "dı ket daz nat siiz dı smool börd nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (see)."
+      },
+      {
+        "en": "The cat does not see the small bird now.",
+        "pron": "dı ket daz nat sii dı smool börd nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The cat not sees the small bird now.",
+        "pron": "dı ket nat siiz dı smool börd nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'See' (görmek) bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve tekil özneyle 'does not see' olarak kullanılır.",
+    "expEN": "'See' is a stative verb; even with 'now', it never takes -ing and uses 'does not see' with singular subjects.",
+    "expUA": "'See' (бачити) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'does not see' в однині."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İşitsel Algı (Stative Verb 'hear')",
+    "tr": "Köpek kapıdaki ayak seslerini şimdi duyuyor.",
+    "ua": "Соба́ка за́раз чу́є кро́ки бі́ля двере́й.",
+    "uaPron": "soBAka ZAraz ÇUye KROkı Bİlya dveREY",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The dog hears the footsteps at the door now.",
+        "pron": "dı dog hiırz dı FUTsteps et dı door nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The dog is hearing the footsteps at the door now.",
+        "pron": "dı dog iz Hİİring dı FUTsteps et dı door nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hear' (duymak) işitsel algı bildiren bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "The dog hear the footsteps at the door now.",
+        "pron": "dı dog hiır dı FUTsteps et dı door nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The dog' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (hears)."
+      },
+      {
+        "en": "The dog is hears the footsteps at the door now.",
+        "pron": "dı dog iz hiırz dı FUTsteps et dı door nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the dog hear the footsteps at the door now?",
+        "pron": "daz dı dog hiır dı FUTsteps et dı door nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, algı bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Hear' (duymak) işitsel algı bildiren bir Stative Verb olduğu için -ing almaz ve tekil özneyle 'hears' olarak çekimlenir.",
+    "expEN": "'Hear' is an auditory stative verb and takes no -ing; use 'hears' with singular subjects.",
+    "expUA": "'Hear' (чути) — дієслово сприйняття без закінчення -ing; із підметом в однині вживається форма 'hears'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Sevgi ve Olumsuz Yapı (Stative Verb 'love' Negative)",
+    "tr": "Biz gürültülü büyük şehirleri sevmeyiz.",
+    "ua": "Ми не лю́бимо галасли́ві вели́кі міста́.",
+    "uaPron": "mı ne LYUbımo halasLIvi veLIki misTA",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "We are not loving noisy big cities.",
+        "pron": "vii aar nat LAving NOYzi big Sİtiz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'love' (sevmek) duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "We does not love noisy big cities.",
+        "pron": "vii daz nat lav NOYzi big Sİtiz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "We not love noisy big cities.",
+        "pron": "vii nat lav NOYzi big Sİtiz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "We do not loves noisy big cities.",
+        "pron": "vii duu nat lavz NOYzi big Sİtiz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (love)."
+      },
+      {
+        "en": "We do not love noisy big cities.",
+        "pron": "vii duu nat lav NOYzi big Sİtiz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Love' (sevmek) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul öznelerle olumsuz hali 'We do not love' şeklindedir.",
+    "expEN": "'Love' is a stative verb; it never takes -ing and uses 'We do not love' in the negative with plural subjects.",
+    "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; заперечна форма для множини утворюється через 'We do not love'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - 'Where' Soru Kalıbı (Stative Verb 'live' / 'know' Wh-)",
+    "tr": "Arkadaşların yeni okulun nerede olduğunu biliyor mu?",
+    "ua": "Твої́ дру́зі зна́ють, де знахо́диться нова́ шко́ла?",
+    "uaPron": "tvoYİ DRUzi ZNAyut, de znaHOdıtsya noVA ŞKOla",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Are your friends knowing where the new school is?",
+        "pron": "aar yor frendz NOUing veer dı nyuu skuul iz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) zihinsel bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "Does your friends know where the new school is?",
+        "pron": "daz yor frendz nou veer dı nyuu skuul iz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için soru başında 'Does' yerine 'Do' kullanılmalıdır."
+      },
+      {
+        "en": "Do your friends know where the new school is?",
+        "pron": "duu yor frendz nou veer dı nyuu skuul iz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your friends knows where the new school is?",
+        "pron": "duu yor frendz nouz veer dı nyuu skuul iz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (know)."
+      },
+      {
+        "en": "Your friends know where the new school is?",
+        "pron": "yor frendz nou veer dı nyuu skuul iz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "'Know' (bilmek) durum fiilidir ve -ing almaz; çoğul öznelerle soru 'Do + çoğul özne + know...?' kalıbıyla sorulur.",
+    "expEN": "'Know' is a stative verb and never takes -ing; form questions with plural subjects using 'Do + plural subject + know...?'.",
+    "expUA": "'Know' (знати) — дієслово стану без закінчення -ing; питання у множині ставиться за схемою 'Do + підмет + know...?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel İnanç (Stative Verb 'believe')",
+    "tr": "Arkadaşlarım bu güzel hikayeye inanıyor.",
+    "ua": "Мої́ дру́зі ві́рять у цю га́рну істо́рію.",
+    "uaPron": "moYİ DRUzi Vİryat u tsyu HARnu isTOriyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My friends believe this nice story.",
+        "pron": "may frendz biLİİV dis nays STOOri",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friends are believing this nice story.",
+        "pron": "may frendz aar biLİİving dis nays STOOri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) zihinsel bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "My friends believes this nice story.",
+        "pron": "may frendz biLİİVZ dis nays STOOri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friends' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (believe)."
+      },
+      {
+        "en": "My friends are believe this nice story.",
+        "pron": "may frendz aar biLİİV dis nays STOOri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do my friends believe this nice story?",
+        "pron": "duu may frendz biLİİV dis nays STOOri",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, inanç bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Believe' (inanmak) zihinsel bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da yalın kullanılır ('believe').",
+    "expEN": "'Believe' is a mental stative verb; it never takes -ing and uses the base form ('believe') with plural subjects in the Present Simple.",
+    "expUA": "'Believe' (вірити) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'believe'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Tercih ve Soru (Stative Verb 'prefer' Yes/No)",
+    "tr": "Sabahları sıcak çay mı yoksa kahve mi tercih edersin?",
+    "ua": "Ти вранці́ віддає́ш перева́гу гаря́чому ча́ю чи ка́ві?",
+    "uaPron": "tı vranTSİ viddaYEŞ pereVAhu haRYAçomu ÇAyu çı KAvi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Are you preferring hot tea or coffee in the mornings?",
+        "pron": "aar yuu priFÖÖring hat tii oor KOfi in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'prefer' (tercih etmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "Does you prefer hot tea or coffee in the mornings?",
+        "pron": "daz yuu priFÖÖR hat tii oor KOfi in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "Do you prefer hot tea or coffee in the mornings?",
+        "pron": "duu yuu priFÖÖR hat tii oor KOfi in dı MOORningz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "You prefer hot tea or coffee in the mornings?",
+        "pron": "yuu priFÖÖR hat tii oor KOfi in dı MOORningz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Are you prefer hot tea or coffee in the mornings?",
+        "pron": "aar yuu priFÖÖR hat tii oor KOfi in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Prefer' (tercih etmek) bir durum fiilidir (Stative Verb); -ing almaz ve 'you' öznesiyle Present Simple ('Do you prefer...?') ile sorulur.",
+    "expEN": "'Prefer' is a stative verb; it never takes -ing and forms questions with 'you' in the Present Simple ('Do you prefer...?').",
+    "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; питання із займенником 'you' ставиться в Present Simple ('Do you prefer...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Hafıza ve Çoğul Özne (Stative Verb 'remember')",
+    "tr": "Annem ve babam eski tatil otelini hatırlıyor.",
+    "ua": "Мої́ батьки́ пам'ята́ють стари́й куро́ртний готе́ль.",
+    "uaPron": "moYİ batKI pamyaTAyut staRIY kuRORTnıy hoTEL",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My parents are remembering the old vacation hotel.",
+        "pron": "may PErınts aar riMEMbıring di ould veyKEYşın houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'remember' (hatırlamak) zihinsel bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My parents remembers the old vacation hotel.",
+        "pron": "may PErınts riMEMbırz di ould veyKEYşın houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My parents' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (remember)."
+      },
+      {
+        "en": "My parents are remember the old vacation hotel.",
+        "pron": "may PErınts aar riMEMbır di ould veyKEYşın houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do my parents remember the old vacation hotel?",
+        "pron": "duu may PErınts riMEMbır di ould veyKEYşın houTEL",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, hatırlama bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "My parents remember the old vacation hotel.",
+        "pron": "may PErınts riMEMbır di ould veyKEYşın houTEL",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Remember' (hatırlamak) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da yalın kullanılır ('remember').",
+    "expEN": "'Remember' is a stative verb; it never takes -ing and uses the base form ('remember') with plural subjects in the Present Simple.",
+    "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'remember'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Olumsuz İstek ve Tekil Özne (Stative Verb 'want' Negative)",
+    "tr": "Küçük kız kardeşim şimdi soğuk süt istemiyor.",
+    "ua": "Моя́ моло́дша сестра́ за́раз не хо́че холо́дного молока́.",
+    "uaPron": "moYA moLODşa sesTRA ZAraz ne HOçe hoLODnoho moloKA",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My young sister is not wanting cold milk now.",
+        "pron": "may yang SİStır iz nat VONting kould milk nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "My young sister does not want cold milk now.",
+        "pron": "may yang SİStır daz nat vont kould milk nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My young sister do not want cold milk now.",
+        "pron": "may yang SİStır duu nat vont kould milk nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My young sister' tekil özne ('she') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "My young sister does not wants cold milk now.",
+        "pron": "may yang SİStır daz nat vonts kould milk nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (want)."
+      },
+      {
+        "en": "My young sister not wants cold milk now.",
+        "pron": "may yang SİStır nat vonts kould milk nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Want' (istemek) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve tekil özneyle 'does not want' şeklinde kullanılır.",
+    "expEN": "'Want' is a stative verb; even with 'now', it never takes -ing and uses 'does not want' with singular subjects.",
+    "expUA": "'Want' (хотіти) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'does not want' в однині."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İhtiyaç Sorusu ve Tekil Özne (Stative Verb 'need' Yes/No)",
+    "tr": "Erkek kardeşinin şimdi ekstra bir bilete ihtiyacı var mı?",
+    "ua": "Твоє́му бра́тові за́раз потрі́бен додатко́вий квито́к?",
+    "uaPron": "tvoYEmu BRAtovi ZAraz potRİben dodatKOvıy kvıTOK",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Is your brother needing an extra ticket now?",
+        "pron": "iz yor BRAdır Nİİding en EKstrı Tİkıt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Do your brother need an extra ticket now?",
+        "pron": "duu yor BRAdır niid en EKstrı Tİkıt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your brother needs an extra ticket now?",
+        "pron": "daz yor BRAdır niidz en EKstrı Tİkıt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (need)."
+      },
+      {
+        "en": "Does your brother need an extra ticket now?",
+        "pron": "daz yor BRAdır niid en EKstrı Tİkıt nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is your brother need an extra ticket now?",
+        "pron": "iz yor BRAdır niid en EKstrı Tİkıt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Is' değil 'Does' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) durum fiilidir ve -ing almaz; tekil öznelerle şu anki ihtiyaçlar bile 'Does + özne + need?' kalıbıyla sorulur.",
+    "expEN": "'Need' is a stative verb and never takes -ing; even current needs with singular subjects use 'Does + subject + need?'.",
+    "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing; питання навіть про теперішню потребу в однині ставиться через 'Does + підмет + need?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sahiplik ve Çoğul Özne (Stative Verb 'have')",
+    "tr": "Kuzenlerimin deniz kenarında küçük bir teknesi var.",
+    "ua": "У мої́х двою́рідних браті́в є мале́нький чо́вен бі́ля мо́ря.",
+    "uaPron": "u moYİH dvoYUrıdnıh braTİV ye maLENkıy ÇOven Bİlya MOrya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My cousins have a small boat by the sea.",
+        "pron": "may KAzınz hev ı smool bout bay dı sii",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousins are having a small boat by the sea.",
+        "pron": "may KAzınz aar HEving ı smool bout bay dı sii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' fiili sahiplik bildirdiğinde durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My cousins has a small boat by the sea.",
+        "pron": "may KAzınz hez ı smool bout bay dı sii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousins' çoğul özne ('they') olduğu için Geniş Zamanda 'has' yerine 'have' kullanılmalıdır."
+      },
+      {
+        "en": "My cousins are have a small boat by the sea.",
+        "pron": "may KAzınz aar hev ı smool bout bay dı sii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do my cousins have a small boat by the sea?",
+        "pron": "duu may KAzınz hev ı smool bout bay dı sii",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, sahiplik bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Have' fiili sahiplik anlamında Stative Verb olarak çalışır ve -ing almaz; çoğul öznelerle 'have' biçiminde kullanılır.",
+    "expEN": "When expressing possession, 'have' acts as a stative verb without -ing; use 'have' with plural subjects.",
+    "expUA": "У значенні володіння дієслово 'have' є дієсловом стану без -ing; із підметом у множині вживається форма 'have'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel Kavrama ve Soru (Stative Verb 'understand' Yes/No)",
+    "tr": "Şu anda bu kısa İngilizce kuralı anlıyor musun?",
+    "ua": "Ти за́раз розумі́єш це коро́тке англі́йське пра́вило?",
+    "uaPron": "tı ZAraz rozuMİyeş tse koROTke anhLİYske PRAvılo",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Are you understanding this short English rule now?",
+        "pron": "aar yuu andırSTENding dis şoort İNGliş ruul nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'understand' (anlamak) zihinsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Does you understand this short English rule now?",
+        "pron": "daz yuu andırSTEND dis şoort İNGliş ruul nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "Do you understand this short English rule now?",
+        "pron": "duu yuu andırSTEND dis şoort İNGliş ruul nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "You understand this short English rule now?",
+        "pron": "yuu andırSTEND dis şoort İNGliş ruul nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Are you understand this short English rule now?",
+        "pron": "aar yuu andırSTEND dis şoort İNGliş ruul nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Understand' (anlamak) bir durum fiilidir ve -ing almaz; şu anki anlama durumu bile 'Do you understand...?' kalıbıyla sorulur.",
+    "expEN": "'Understand' is a stative verb and never takes -ing; even current comprehension is asked with 'Do you understand...?'.",
+    "expUA": "'Understand' (розуміти) — дієслово стану без закінчення -ing; питання навіть про теперішнє розуміння ставиться через 'Do you understand...?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görsel Algı ve Çoğul Özne (Stative Verb 'see')",
+    "tr": "Turistler şu anda uzaktaki beyaz köprüyü görüyor.",
+    "ua": "Тури́сти за́раз ба́чать бі́лий міст удалині́.",
+    "uaPron": "tuRIStı ZAraz BAçat Bİlıy mist udalınİ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Tourists are seeing the white bridge in the distance now.",
+        "pron": "TUUrists aar Sİİing dı vayt bric in dı DİStıns nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'see' (görmek) algı bildiren bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Tourists sees the white bridge in the distance now.",
+        "pron": "TUUrists siiz dı vayt bric in dı DİStıns nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Tourists' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (see)."
+      },
+      {
+        "en": "Tourists are see the white bridge in the distance now.",
+        "pron": "TUUrists aar sii dı vayt bric in dı DİStıns nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do tourists see the white bridge in the distance now?",
+        "pron": "duu TUUrists sii dı vayt bric in dı DİStıns nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, algı bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "Tourists see the white bridge in the distance now.",
+        "pron": "TUUrists sii dı vayt bric in dı DİStıns nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'See' (görmek) görsel algı bildiren bir Stative Verb olduğu için -ing almaz ve çoğul özneyle Present Simple'da yalın kullanılır ('see').",
+    "expEN": "'See' is a visual perception stative verb and takes no -ing; use the base form ('see') with plural subjects.",
+    "expUA": "'See' (бачити) — дієслово сприйняття без закінчення -ing; із підметом у множині вживається форма 'see'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Olumsuz Duygu ve Tekil Özne (Stative Verb 'hate')",
+    "tr": "Kız kardeşim erken sabah otobüslerinden nefret eder.",
+    "ua": "Моя́ сестра́ нена́видить ра́нні ра́нкові авто́буси.",
+    "uaPron": "moYA sesTRA neNAvıdıt RANni RANkovi avTObusı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My sister is hating early morning buses.",
+        "pron": "may SİStır iz HEYting ÖRli MOORning BAsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hate' (nefret etmek) duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My sister hates early morning buses.",
+        "pron": "may SİStır heyts ÖRli MOORning BAsız",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister hate early morning buses.",
+        "pron": "may SİStır heyt ÖRli MOORning BAsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (hates)."
+      },
+      {
+        "en": "My sister is hates early morning buses.",
+        "pron": "may SİStır iz heyts ÖRli MOORning BAsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my sister hate early morning buses?",
+        "pron": "daz may SİStır heyt ÖRli MOORning BAsız",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, duygu bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Hate' (nefret etmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'hates' olarak çekimlenir.",
+    "expEN": "'Hate' is a stative verb; it never takes -ing and uses 'hates' with singular subjects in the Present Simple.",
+    "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'hates'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - 'Who' Özne Sorusu (Stative Verb 'remember' Wh-)",
+    "tr": "Otobüs şoförünün adını kim hatırlıyor?",
+    "ua": "Хто пам'ята́є ім'я́ воді́я авто́буса?",
+    "uaPron": "hto pamyaTAye imYA voDİya avTObusa",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Who is remembering the bus driver's name?",
+        "pron": "huu iz riMEMbıring dı bas DRAYvırz neym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'remember' (hatırlamak) zihinsel bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "Who does remember the bus driver's name?",
+        "pron": "huu daz riMEMbır dı bas DRAYvırz neym",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Who' özneyi sorduğunda 'do/does' yardımcı fiili kullanılmaz ve fiil '-s' alır (remembers)."
+      },
+      {
+        "en": "Who remember the bus driver's name?",
+        "pron": "huu riMEMbır dı bas DRAYvırz neym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneyi soran 'Who' sorularında fiil 3. tekil şahıs gibi çekimlenir ve '-s' alır (remembers)."
+      },
+      {
+        "en": "Who remembers the bus driver's name?",
+        "pron": "huu riMEMbırz dı bas DRAYvırz neym",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who is remembers the bus driver's name?",
+        "pron": "huu iz riMEMbırz dı bas DRAYvırz neym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman sorularında özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Remember' (hatırlamak) durum fiilidir ve -ing almaz; özneyi soran 'Who' sorularında 'do/does' kullanılmadan fiile '-s' eklenir ('Who remembers...?').",
+    "expEN": "'Remember' is a stative verb and never takes -ing; in subject 'Who' questions, omit 'do/does' and add '-s' ('Who remembers...?').",
+    "expUA": "'Remember' (пам'ятати) — дієслово стану без -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who remembers...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel Bilgi ve İnanç (Stative Verb 'believe')",
+    "tr": "Kız kardeşim bu ilginç habere inanıyor.",
+    "ua": "Моя́ сестра́ ві́рить у цю ціка́ву новину́.",
+    "uaPron": "moYA sesTRA Vİrıt u tsyu tsiKAvu novıNU",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My sister is believing this interesting news.",
+        "pron": "may SİStır iz biLİİving dis İNtrısting nyuuz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) zihinsel bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "My sister believes this interesting news.",
+        "pron": "may SİStır biLİİVZ dis İNtrısting nyuuz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister believe this interesting news.",
+        "pron": "may SİStır biLİİV dis İNtrısting nyuuz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (believes)."
+      },
+      {
+        "en": "My sister is believes this interesting news.",
+        "pron": "may SİStır iz biLİİVZ dis İNtrısting nyuuz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does my sister believe this interesting news?",
+        "pron": "daz may SİStır biLİİV dis İNtrısting nyuuz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, inanç bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Believe' (inanmak) zihinsel bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'believes' olarak çekimlenir.",
+    "expEN": "'Believe' is a mental stative verb; it never takes -ing and uses 'believes' with singular subjects in the Present Simple.",
+    "expUA": "'Believe' (вірити) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'believes'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Tercih ve Çoğul Özne (Stative Verb 'prefer')",
+    "tr": "Turistler sabahları sakin sahil yürüyüşlerini tercih eder.",
+    "ua": "Тури́сти вранці́ віддаю́ть перева́гу ти́хим прогу́лянкам бі́ля мо́ря.",
+    "uaPron": "tuRIStı vranTSİ viddaYUT pereVAhu TIhım proHUlyankam Bİlya MOrya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Tourists are preferring quiet beach walks in the mornings.",
+        "pron": "TUUrists aar priFÖÖring KVAYıt biiç vooks in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'prefer' (tercih etmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "Tourists prefers quiet beach walks in the mornings.",
+        "pron": "TUUrists priFÖÖRZ KVAYıt biiç vooks in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Tourists' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (prefer)."
+      },
+      {
+        "en": "Tourists are prefer quiet beach walks in the mornings.",
+        "pron": "TUUrists aar priFÖÖR KVAYıt biiç vooks in dı MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Tourists prefer quiet beach walks in the mornings.",
+        "pron": "TUUrists priFÖÖR KVAYıt biiç vooks in dı MOORningz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do tourists prefer quiet beach walks in the mornings?",
+        "pron": "duu TUUrists priFÖÖR KVAYıt biiç vooks in dı MOORningz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, tercih bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Prefer' (tercih etmek) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da yalın kullanılır ('prefer').",
+    "expEN": "'Prefer' is a stative verb; it never takes -ing and uses the base form ('prefer') with plural subjects in the Present Simple.",
+    "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'prefer'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Hafıza ve Olumsuz Yapı (Stative Verb 'remember' Negative)",
+    "tr": "Erkek kardeşim eski otobüs numarasını hatırlamıyor.",
+    "ua": "Мій брат не пам'ята́є стари́й но́мер авто́буса.",
+    "uaPron": "miy brat ne pamyaTAye staRIY NOmer avTObusa",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My brother does not remember the old bus number.",
+        "pron": "may BRAdır daz nat riMEMbır di ould bas NAMbır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother is not remembering the old bus number.",
+        "pron": "may BRAdır iz nat riMEMbıring di ould bas NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'remember' (hatırlamak) zihinsel bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "My brother do not remember the old bus number.",
+        "pron": "may BRAdır duu nat riMEMbır di ould bas NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "My brother does not remembers the old bus number.",
+        "pron": "may BRAdır daz nat riMEMbırz di ould bas NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (remember)."
+      },
+      {
+        "en": "My brother not remembers the old bus number.",
+        "pron": "may BRAdır nat riMEMbırz di ould bas NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Remember' (hatırlamak) bir durum fiilidir ve -ing almaz; tekil öznelerle olumsuz hali 'does not remember' şeklindedir.",
+    "expEN": "'Remember' is a stative verb and never takes -ing; form negatives for singular subjects using 'does not remember'.",
+    "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not remember'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel Kavrama ve Olumsuz Yapı (Stative Verb 'understand' Negative)",
+    "tr": "Öğrenciler bu hızlı duyuruyu anlamıyor.",
+    "ua": "Студе́нти не розумі́ють це шви́дке оголо́шення.",
+    "uaPron": "stuDENtı ne rozuMİyut tse ŞVIDke ohoLOşennya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Students are not understanding this fast announcement.",
+        "pron": "STYUUdınts aar nat andırSTENding dis fest ıNAUNSmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'understand' (anlamak) zihinsel bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "Students does not understand this fast announcement.",
+        "pron": "STYUUdınts daz nat andırSTEND dis fest ıNAUNSmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Students' çoğul özne ('they') olduğu için olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "Students not understand this fast announcement.",
+        "pron": "STYUUdınts nat andırSTEND dis fest ıNAUNSmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "Students do not understands this fast announcement.",
+        "pron": "STYUUdınts duu nat andırSTENDZ dis fest ıNAUNSmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (understand)."
+      },
+      {
+        "en": "Students do not understand this fast announcement.",
+        "pron": "STYUUdınts duu nat andırSTEND dis fest ıNAUNSmınt",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Understand' (anlamak) bir durum fiilidir ve -ing almaz; çoğul öznelerle olumsuz hali 'do not understand' şeklindedir.",
+    "expEN": "'Understand' is a stative verb and never takes -ing; form negatives for plural subjects using 'do not understand'.",
+    "expUA": "'Understand' (розуміти) — дієслово стану без закінчення -ing; заперечна форма для множини утворюється через 'do not understand'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sahiplik ve Soru (Stative Verb 'have' Yes/No)",
+    "tr": "Bu küçük havaalanının sıcak bir bekleme salonu var mı?",
+    "ua": "У цьо́го мале́нького аеропо́рту є те́плий зал очі́кування?",
+    "uaPron": "u TSYOho maLENkoho aeroPORtu ye TEPlıy zal oÇİkuvannya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Is this small airport having a warm waiting room?",
+        "pron": "iz dis smool EERport HEving ı voorm VEYting ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'have' fiili sahiplik bildirdiğinde durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "Do this small airport have a warm waiting room?",
+        "pron": "duu dis smool EERport hev ı voorm VEYting ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this small airport' tekil özne ('it') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does this small airport have a warm waiting room?",
+        "pron": "daz dis smool EERport hev ı voorm VEYting ruum",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does this small airport has a warm waiting room?",
+        "pron": "daz dis smool EERport hez ı voorm VEYting ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, 'has' yerine 'have' kullanılır."
+      },
+      {
+        "en": "Is this small airport have a warm waiting room?",
+        "pron": "iz dis smool EERport hev ı voorm VEYting ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Is' değil 'Does' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Have' sahiplik bildirdiğinde Stative Verb olarak çalışır ve -ing almaz; tekil öznelerle soru 'Does + tekil özne + have?' kalıbıyla sorulur.",
+    "expEN": "When expressing possession, 'have' is a stative verb without -ing; form questions with singular subjects using 'Does + singular subject + have?'.",
+    "expUA": "У значенні володіння 'have' є дієсловом стану без -ing; питання в однині ставиться за схемою 'Does + підмет + have?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İhtiyaç ve Olumsuz Yapı (Stative Verb 'need' Negative)",
+    "tr": "Şu anda yeni bir şemsiyeye ihtiyacımız yok.",
+    "ua": "Нам за́раз не потрі́бна нова́ парасо́лька.",
+    "uaPron": "nam ZAraz ne potRİBna noVA paraSOLka",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "We are not needing a new umbrella now.",
+        "pron": "vii aar nat Nİİding ı nyuu amBRElı nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "We do not need a new umbrella now.",
+        "pron": "vii duu nat niid ı nyuu amBRElı nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We does not need a new umbrella now.",
+        "pron": "vii daz nat niid ı nyuu amBRElı nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul öznesi ile olumsuz yapıda 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "We not need a new umbrella now.",
+        "pron": "vii nat niid ı nyuu amBRElı nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'do not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "We do not needs a new umbrella now.",
+        "pron": "vii duu nat niidz ı nyuu amBRElı nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (need)."
+      }
+    ],
+    "expTR": "'Need' (ihtiyaç duymak) bir durum fiilidir; konuşma anında ('now') bile -ing almaz ve çoğul özneyle 'We do not need' şeklinde kullanılır.",
+    "expEN": "'Need' is a stative verb; even with 'now', it never takes -ing and uses 'We do not need' with plural subjects.",
+    "expUA": "'Need' (потребувати) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'We do not need'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görsel Algı ve Tekil Özne (Stative Verb 'see')",
+    "tr": "Kuzenim şimdi göldeki beyaz kuğuyu görüyor.",
+    "ua": "Мій двою́рідний брат за́раз ба́чить бі́лого ле́бедя на о́зері.",
+    "uaPron": "miy dvoYUrıdnıy brat ZAraz BAçıt Bİloho LEbedya na Ozeri",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My cousin is seeing the white swan on the lake now.",
+        "pron": "may KAzın iz Sİİing dı vayt svon on dı leyk nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'see' (görmek) algı bildiren bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "My cousin see the white swan on the lake now.",
+        "pron": "may KAzın sii dı vayt svon on dı leyk nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (sees)."
+      },
+      {
+        "en": "My cousin is sees the white swan on the lake now.",
+        "pron": "may KAzın iz siiz dı vayt svon on dı leyk nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "My cousin sees the white swan on the lake now.",
+        "pron": "may KAzın siiz dı vayt svon on dı leyk nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does my cousin see the white swan on the lake now?",
+        "pron": "daz may KAzın sii dı vayt svon on dı leyk nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, algı bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'See' (görmek) görsel algı bildiren bir Stative Verb olduğu için -ing almaz ve tekil özneyle 'sees' olarak çekimlenir.",
+    "expEN": "'See' is a visual perception stative verb and takes no -ing; use 'sees' with singular subjects.",
+    "expUA": "'See' (бачити) — дієслово сприйняття без закінчення -ing; із підметом в однині вживається форма 'sees'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İşitsel Algı ve Soru (Stative Verb 'hear' Yes/No)",
+    "tr": "Şu anda bahçedeki yağmuru duyuyor musun?",
+    "ua": "Ти за́раз чу́єш дощ у саду́?",
+    "uaPron": "tı ZAraz ÇUyeş doşç u saDU",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do you hear the rain in the garden now?",
+        "pron": "duu yuu hiır dı reyn in dı GAARdın nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are you hearing the rain in the garden now?",
+        "pron": "aar yuu Hİİring dı reyn in dı GAARdın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hear' (duymak) işitsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Does you hear the rain in the garden now?",
+        "pron": "daz yuu hiır dı reyn in dı GAARdın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle Geniş Zaman sorusu 'Does' ile değil 'Do' yardımcı fiiliyle sorulur."
+      },
+      {
+        "en": "You hear the rain in the garden now?",
+        "pron": "yuu hiır dı reyn in dı GAARdın nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için cümle başında 'Do' yardımcı fiili bulunmalıdır."
+      },
+      {
+        "en": "Are you hear the rain in the garden now?",
+        "pron": "aar yuu hiır dı reyn in dı GAARdın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Hear' (duymak) işitsel algı bildiren bir Stative Verb olduğu için -ing almaz; şu anki duyma durumu bile 'Do you hear...?' ile sorulur.",
+    "expEN": "'Hear' is an auditory stative verb and takes no -ing; even hearing right now is asked with 'Do you hear...?'.",
+    "expUA": "'Hear' (чути) — дієслово сприйняття без закінчення -ing; питання про те, що ви чуєте зараз, ставиться через 'Do you hear...?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Güçlü Olumsuz Duygu (Stative Verb 'hate')",
+    "tr": "Şef kirli mutfak masalarından nefret eder.",
+    "ua": "Шеф-ку́хар нена́видить брудні́ ку́хонні столи́.",
+    "uaPron": "şef-KUhar neNAvıdıt brudNİ KUhunni stoLI",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The chef is hating dirty kitchen tables.",
+        "pron": "dı şef iz HEYting DÖRti Kİçın TEYbılz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hate' (nefret etmek) duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "The chef hate dirty kitchen tables.",
+        "pron": "dı şef heyt DÖRti Kİçın TEYbılz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The chef' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (hates)."
+      },
+      {
+        "en": "The chef is hates dirty kitchen tables.",
+        "pron": "dı şef iz heyts DÖRti Kİçın TEYbılz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the chef hate dirty kitchen tables?",
+        "pron": "daz dı şef heyt DÖRti Kİçın TEYbılz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, duygu bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "The chef hates dirty kitchen tables.",
+        "pron": "dı şef heyts DÖRti Kİçın TEYbılz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Hate' (nefret etmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'hates' olarak çekimlenir.",
+    "expEN": "'Hate' is a stative verb; it never takes -ing and uses 'hates' with singular subjects in the Present Simple.",
+    "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'hates'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - 'What' Soru Kalıbı (Stative Verb 'prefer' Wh-)",
+    "tr": "Yolcular uzun uçuşlarda neyi tercih eder?",
+    "ua": "Чому́ пасажи́ри віддаю́ть перева́гу під час до́вгих польо́тів?",
+    "uaPron": "çoMU pasaJIrı viddaYUT pereVAhu pid ças DOVhıh poLYOtiv",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What are passengers preferring on long flights?",
+        "pron": "vat aar PEsıncırz priFÖÖring on long flayts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'prefer' (tercih etmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "What does passengers prefer on long flights?",
+        "pron": "vat daz PEsıncırz priFÖÖR on long flayts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'passengers' çoğul özne ('they') olduğu için 'does' yerine 'do' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What do passengers prefer on long flights?",
+        "pron": "vat duu PEsıncırz priFÖÖR on long flayts",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What do passengers prefers on long flights?",
+        "pron": "vat duu PEsıncırz priFÖÖRZ on long flayts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (prefer)."
+      },
+      {
+        "en": "What passengers prefer on long flights?",
+        "pron": "vat PEsıncırz priFÖÖR on long flayts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'do' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "'Prefer' (tercih etmek) bir durum fiilidir ve -ing almaz; çoğul öznelerle tercih soruları 'What do + özne + prefer?' kalıbıyla sorulur.",
+    "expEN": "'Prefer' is a stative verb and never takes -ing; ask about preferences with plural subjects using 'What do + subject + prefer?'.",
+    "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; питання про вподобання у множині ставиться за схемою 'What do + підмет + prefer?'."
   }
 ];
