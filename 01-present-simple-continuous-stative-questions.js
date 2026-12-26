@@ -68892,5 +68892,1475 @@ const PSCS_QUESTION_BANK = [
     "expTR": "'Prefer' (tercih etmek) bir durum fiilidir ve -ing almaz; çoğul öznelerle tercih soruları 'What do + özne + prefer?' kalıbıyla sorulur.",
     "expEN": "'Prefer' is a stative verb and never takes -ing; ask about preferences with plural subjects using 'What do + subject + prefer?'.",
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; питання про вподобання у множині ставиться за схемою 'What do + підмет + prefer?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Aidiyet ve Sahiplik (Stative Verb 'belong to')",
+    "tr": "Resepsiyon masasındaki mavi sırt çantası yeni misafire ait.",
+    "ua": "Си́ній рюкза́к бі́ля сті́йки реєстра́ції нале́жить ново́му го́стю.",
+    "uaPron": "Sİniy ryukZAK Bİlya STİYkı reyestRAtsiyi naLEjıt noVOmu HOstyu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The blue backpack by the reception desk is belonging to the new guest.",
+        "pron": "dı bluu BEKpek bay dı riSEPşın desk iz biLONging tu dı nyuu gest",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'belong to' (ait olmak) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz ve 'is belonging' denmez."
+      },
+      {
+        "en": "The blue backpack by the reception desk belongs to the new guest.",
+        "pron": "dı bluu BEKpek bay dı riSEPşın desk biLONGZ tu dı nyuu gest",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The blue backpack by the reception desk belong to the new guest.",
+        "pron": "dı bluu BEKpek bay dı riSEPşın desk biLONG tu dı nyuu gest",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The blue backpack' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (belongs)."
+      },
+      {
+        "en": "The blue backpack by the reception desk is belongs to the new guest.",
+        "pron": "dı bluu BEKpek bay dı riSEPşın desk iz biLONGZ tu dı nyuu gest",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the blue backpack by the reception desk belong to the new guest?",
+        "pron": "daz dı bluu BEKpek bay dı riSEPşın desk biLONG tu dı nyuu gest",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, aidiyet bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Belong to' (ait olmak) sahiplik bildiren bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle 'belongs to' olarak çekimlenir.",
+    "expEN": "'Belong to' is a stative verb of possession; it never takes -ing and uses 'belongs to' with singular subjects.",
+    "expUA": "'Belong to' (належати) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'belongs to'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Fiyat ve Değer Ölçüsü (Stative Verb 'cost')",
+    "tr": "Havaalanına giden hızlı tren bileti yirmi dolar tutuyor.",
+    "ua": "Квито́к на швидкісни́й по́їзд до аеропо́рту ко́штує два́дцять до́ларів.",
+    "uaPron": "kvıTOK na şvıdkısNIY POyizd do aeroPORtu KOştuye DVADtsyat DOlariv",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "A ticket on the express train to the airport is costing twenty dollars.",
+        "pron": "ı Tİkıt on di ikSPRES treyn tu di EERport iz KOSting TVENti DAlırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cost' (fiyatı olmak / tutmak) bir durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'is costing' denmez."
+      },
+      {
+        "en": "A ticket on the express train to the airport cost twenty dollars.",
+        "pron": "ı Tİkıt on di ikSPRES treyn tu di EERport kost TVENti DAlırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'A ticket' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (costs)."
+      },
+      {
+        "en": "A ticket on the express train to the airport is costs twenty dollars.",
+        "pron": "ı Tİkıt on di ikSPRES treyn tu di EERport iz kosts TVENti DAlırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "A ticket on the express train to the airport costs twenty dollars.",
+        "pron": "ı Tİkıt on di ikSPRES treyn tu di EERport kosts TVENti DAlırz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does a ticket on the express train to the airport cost twenty dollars?",
+        "pron": "daz ı Tİkıt on di ikSPRES treyn tu di EERport kost TVENti DAlırz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, ücret bilgisini veren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Cost' (mal olmak / fiyatı olmak) ölçü ve değer bildiren bir Stative Verb olduğu için -ing almaz ve tekil özneyle 'costs' biçiminde çekimlenir.",
+    "expEN": "'Cost' is a stative verb of measurement and value; it never takes -ing and uses 'costs' with singular subjects.",
+    "expUA": "'Cost' (коштувати) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'costs'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İzlenim ve Görünüş (Stative Verb 'seem')",
+    "tr": "Yeni sınıf arkadaşımız bugün oldukça yorgun görünüyor.",
+    "ua": "Наш нови́й однокла́сник сього́дні вигляда́є до́сить вто́мленим.",
+    "uaPron": "naş noVIY odnoKLASnık syoHODni vıhlyaDAye DOsıt VTOMlenım",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Our new classmate seems quite tired today.",
+        "pron": "aur nyuu KLESmeyt siimz kvayt TAYırd tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our new classmate is seeming quite tired today.",
+        "pron": "aur nyuu KLESmeyt iz Sİİming kvayt TAYırd tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'seem' (görünmek) izlenim bildiren bir durum fiilidir (Stative Verb); 'today' olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Our new classmate seem quite tired today.",
+        "pron": "aur nyuu KLESmeyt siim kvayt TAYırd tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our new classmate' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (seems)."
+      },
+      {
+        "en": "Our new classmate is seems quite tired today.",
+        "pron": "aur nyuu KLESmeyt iz siimz kvayt TAYırd tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does our new classmate seem quite tired today?",
+        "pron": "daz aur nyuu KLESmeyt siim kvayt TAYırd tıDEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, izlenim bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Seem' (görünmek) bir durum fiilidir (Stative Verb); 'today' gibi geçici zaman zarflarıyla bile -ing almaz ve tekil özneyle 'seems' kullanılır.",
+    "expEN": "'Seem' is a stative verb; even with 'today', it never takes -ing and uses 'seems' with singular subjects.",
+    "expUA": "'Seem' (здаватися / виглядати) — дієслово стану; навіть зі словом 'today' воно не має закінчення -ing і вживається у формі 'seems'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Duyu ve Tat Niteliği (Stative Verb 'taste')",
+    "tr": "Bu ev yapımı domates çorbası gerçekten harika bir tada sahip.",
+    "ua": "Цей дома́шній тома́тний суп спра́вді чу́довий на смак.",
+    "uaPron": "tsey doMAşniy toMATnıy sup SPRAVdi ÇUdovıy na smak",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "This homemade tomato soup is tasting really delicious.",
+        "pron": "dis houmMEYD tıMEYtou suup iz TEYSting Rİİli diLİşıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'taste' fiili bir yiyeceğin tadının nasıl olduğunu belirtirken durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "This homemade tomato soup taste really delicious.",
+        "pron": "dis houmMEYD tıMEYtou suup teyst Rİİli diLİşıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'This homemade tomato soup' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (tastes)."
+      },
+      {
+        "en": "This homemade tomato soup is tastes really delicious.",
+        "pron": "dis houmMEYD tıMEYtou suup iz teysts Rİİli diLİşıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does this homemade tomato soup taste really delicious?",
+        "pron": "daz dis houmMEYD tıMEYtou suup teyst Rİİli diLİşıs",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, çorbanın tadını öven olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "This homemade tomato soup tastes really delicious.",
+        "pron": "dis houmMEYD tıMEYtou suup teysts Rİİli diLİşıs",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Taste' bir yiyeceğin sabit tat özelliğini anlatırken Stative Verb olarak çalışır, -ing almaz ve tekil özneyle 'tastes' şeklinde çekimlenir.",
+    "expEN": "When describing the flavor quality of food, 'taste' acts as a stative verb without -ing and uses 'tastes' for singular subjects.",
+    "expUA": "Коли 'taste' описує смакову властивість страви, воно є дієсловом стану без -ing і має форму 'tastes' в однині."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Koku Niteliği (Stative Verb 'smell')",
+    "tr": "Fırındaki taze tarçınlı çörekler şu anda nefis kokuyor.",
+    "ua": "Сві́жі бу́лочки з кори́цею в пека́рні за́раз чу́дово па́хнуть.",
+    "uaPron": "SVİji BUloçkı z koRItseyu v peKARni ZAraz ÇUdovo PAHnut",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The fresh cinnamon rolls in the bakery are smelling wonderful right now.",
+        "pron": "dı freş Sİnımın roulz in dı BEYkıri aar SMEling VANdırfıl rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'smell' bir nesnenin yaydığı kokuyu anlatırken durum fiilidir (Stative Verb); 'right now' olsa bile '-ing' almaz."
+      },
+      {
+        "en": "The fresh cinnamon rolls in the bakery smells wonderful right now.",
+        "pron": "dı freş Sİnımın roulz in dı BEYkıri smelz VANdırfıl rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The fresh cinnamon rolls' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (smell)."
+      },
+      {
+        "en": "The fresh cinnamon rolls in the bakery smell wonderful right now.",
+        "pron": "dı freş Sİnımın roulz in dı BEYkıri smel VANdırfıl rayt nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The fresh cinnamon rolls in the bakery are smell wonderful right now.",
+        "pron": "dı freş Sİnımın roulz in dı BEYkıri aar smel VANdırfıl rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do the fresh cinnamon rolls in the bakery smell wonderful right now?",
+        "pron": "duu dı freş Sİnımın roulz in dı BEYkıri smel VANdırfıl rayt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, koku niteliğini bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Smell' (kokmak) bir şeyin yaydığı kokuyu ifade ederken Stative Verb'dür; 'right now' olsa bile -ing almaz ve çoğul özneyle 'smell' kullanılır.",
+    "expEN": "'Smell' (to emit an odor) is a stative verb; even with 'right now', it never takes -ing and stays 'smell' for plural subjects.",
+    "expUA": "'Smell' (пахнути) є дієсловом стану; навіть зі словами 'right now' воно не має закінчення -ing і вживається у формі 'smell' у множині."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Fikir Birliği ve Olumsuz Yapı (Stative Verb 'agree' Negative)",
+    "tr": "Erkek kardeşim bu pahalı tatil planına katılmıyor.",
+    "ua": "Мій брат не погоджується з цим дороги́м пла́ном відпу́стки.",
+    "uaPron": "miy brat ne poHODjuyetsya z tsım doroHIM PLAnom vidPUSTkı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My brother is not agreeing with this expensive vacation plan.",
+        "pron": "may BRAdır iz nat ıGRİİing vid dis ikSPENsiv veyKEYşın plen",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'agree' (aynı fikirde olmak / katılmak) zihinsel bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My brother does not agree with this expensive vacation plan.",
+        "pron": "may BRAdır daz nat ıGRİİ vid dis ikSPENsiv veyKEYşın plen",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother do not agree with this expensive vacation plan.",
+        "pron": "may BRAdır duu nat ıGRİİ vid dis ikSPENsiv veyKEYşın plen",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "My brother does not agrees with this expensive vacation plan.",
+        "pron": "may BRAdır daz nat ıGRİİZ vid dis ikSPENsiv veyKEYşın plen",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (agree)."
+      },
+      {
+        "en": "My brother not agrees with this expensive vacation plan.",
+        "pron": "may BRAdır nat ıGRİİZ vid dis ikSPENsiv veyKEYşın plen",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Agree' (katılmak / aynı fikirde olmak) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle olumsuz hali 'does not agree' şeklindedir.",
+    "expEN": "'Agree' is a stative verb; it never takes -ing and uses 'does not agree' in the negative with singular subjects.",
+    "expUA": "'Agree' (погоджуватися) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not agree'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Anlam Sorgulama (Stative Verb 'mean' Wh-)",
+    "tr": "Kapıdaki bu kırmızı uyarı işareti ne anlama geliyor?",
+    "ua": "Що означа́є цей черво́ний попереджува́льний знак на две́рях?",
+    "uaPron": "şço oznaÇAye tsey çerVOnıy poperedjuVALnıy znak na DVEryah",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What is this red warning sign on the door meaning?",
+        "pron": "vat iz dis red VOORning sayn on dı door Mİİning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mean' (anlamına gelmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "What do this red warning sign on the door mean?",
+        "pron": "vat duu dis red VOORning sayn on dı door miin",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this red warning sign' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What does this red warning sign on the door means?",
+        "pron": "vat daz dis red VOORning sayn on dı door miinz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (mean)."
+      },
+      {
+        "en": "What does this red warning sign on the door mean?",
+        "pron": "vat daz dis red VOORning sayn on dı door miin",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What this red warning sign on the door means?",
+        "pron": "vat dis red VOORning sayn on dı door miinz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "'Mean' (anlamına gelmek) bir durum fiilidir (Stative Verb); -ing almaz ve anlam soruları 'What does + tekil özne + mean?' kalıbıyla sorulur.",
+    "expEN": "'Mean' is a stative verb; it never takes -ing and asks about meaning using 'What does + singular subject + mean?'.",
+    "expUA": "'Mean' (означати) — дієслово стану без закінчення -ing; питання про значення в однині ставиться за схемою 'What does + підмет + mean?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Mülkiyet ve Sahiplik (Stative Verb 'own')",
+    "tr": "Amcam ve yengem sahil yakınında küçük bir kitapçıya sahip.",
+    "ua": "Мій дя́дько та ті́тка володі́ють мале́нькою книга́рнею бі́ля берега.",
+    "uaPron": "miy DYADko ta TİTka voloDİyut maLENkoyu knıHARneyu Bİlya BEreha",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My uncle and aunt own a small bookstore near the coast.",
+        "pron": "may ANkıl end ent oun ı smool BUKstoor niır dı koust",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My uncle and aunt are owning a small bookstore near the coast.",
+        "pron": "may ANkıl end ent aar OUning ı smool BUKstoor niır dı koust",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'own' (sahip olmak) mülkiyet bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My uncle and aunt owns a small bookstore near the coast.",
+        "pron": "may ANkıl end ent ounz ı smool BUKstoor niır dı koust",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My uncle and aunt' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (own)."
+      },
+      {
+        "en": "My uncle and aunt are own a small bookstore near the coast.",
+        "pron": "may ANkıl end ent aar oun ı smool BUKstoor niır dı koust",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do my uncle and aunt own a small bookstore near the coast?",
+        "pron": "duu may ANkıl end ent oun ı smool BUKstoor niır dı koust",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, mülkiyet bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Own' (sahip olmak) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da yalın kullanılır ('own').",
+    "expEN": "'Own' is a stative verb of possession; it never takes -ing and uses the base form ('own') with plural subjects.",
+    "expUA": "'Own' (володіти) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'own'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görsel ve Zihinsel Tanıma (Stative Verb 'recognize')",
+    "tr": "Kuzenin eski lise öğretmenimizi hemen tanıyor mu?",
+    "ua": "Твій двою́рідний брат одра́зу впізнає́ на́шого коли́шнього шкільно́го вчи́теля?",
+    "uaPron": "tviy dvoYUrıdnıy brat odRAzu vpiznaYE NAşoho koLIşnyoho şkilNOho VÇItelya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Is your cousin recognizing our old high school teacher right away?",
+        "pron": "iz yor KAzın REkıgnayzing aur ould hay skuul Tİİçır rayt ıVEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'recognize' (tanımak) zihinsel bir durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'Is ... recognizing' denmez."
+      },
+      {
+        "en": "Do your cousin recognize our old high school teacher right away?",
+        "pron": "duu yor KAzın REkıgnayz aur ould hay skuul Tİİçır rayt ıVEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousin' tekil özne ('he/she') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your cousin recognizes our old high school teacher right away?",
+        "pron": "daz yor KAzın REkıgnayzız aur ould hay skuul Tİİçır rayt ıVEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (recognize)."
+      },
+      {
+        "en": "Is your cousin recognize our old high school teacher right away?",
+        "pron": "iz yor KAzın REkıgnayz aur ould hay skuul Tİİçır rayt ıVEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Is' değil 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your cousin recognize our old high school teacher right away?",
+        "pron": "daz yor KAzın REkıgnayz aur ould hay skuul Tİİçır rayt ıVEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Recognize' (tanımak) zihinsel bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle soru 'Does + özne + recognize?' kalıbıyla sorulur.",
+    "expEN": "'Recognize' is a mental stative verb; it never takes -ing and forms questions with singular subjects using 'Does + subject + recognize?'.",
+    "expUA": "'Recognize' (впізнавати) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'Does + підмет + recognize?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Önem Bildirme ve Olumsuz Yapı (Stative Verb 'matter' Negative)",
+    "tr": "Tren birkaç dakika geç kalkarsa bu hiç önemli değil.",
+    "ua": "Не ма́є зна́чення, якщо́ по́їзд виру́шить на кі́лька хвили́н пізні́ше.",
+    "uaPron": "ne MAye ZNAçennya, yakŞÇO POyizd VIruşıt na KİLka hvıLIN pizNİşe",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "It is not mattering if the train leaves a few minutes late.",
+        "pron": "it iz nat MEtıring if dı treyn liivz ı fyuu Mİnıts leyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'matter' (önemli olmak / fark etmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "It do not matter if the train leaves a few minutes late.",
+        "pron": "it duu nat MEtır if dı treyn liivz ı fyuu Mİnıts leyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'It' tekil öznesi ile olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "It does not matter if the train leaves a few minutes late.",
+        "pron": "it daz nat MEtır if dı treyn liivz ı fyuu Mİnıts leyt",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "It does not matters if the train leaves a few minutes late.",
+        "pron": "it daz nat MEtırz if dı treyn liivz ı fyuu Mİnıts leyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (matter)."
+      },
+      {
+        "en": "It not matters if the train leaves a few minutes late.",
+        "pron": "it nat MEtırz if dı treyn liivz ı fyuu Mİnıts leyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Matter' (önemli olmak) bir durum fiilidir (Stative Verb); -ing almaz ve 'It' öznesiyle olumsuz hali 'It does not matter' kalıbıyla kurulur.",
+    "expEN": "'Matter' is a stative verb; it never takes -ing and uses 'It does not matter' in the negative.",
+    "expUA": "'Matter' (мати значення) — дієслово стану без закінчення -ing; заперечна форма виражається конструкцією 'It does not matter'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Beden Uyumu (Stative Verb 'fit')",
+    "tr": "Bu kışlık mont şimdi erkek kardeşime tam oluyor.",
+    "ua": "Ця зимо́ва ку́ртка за́раз чу́дово пасу́є за ро́зміром моє́му бра́тові.",
+    "uaPron": "tsya zıMOva KURTka ZAraz ÇUdovo paSUye za ROZmirom moYEmu BRAtovi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "This winter coat is fitting my brother perfectly now.",
+        "pron": "dis VİNtır kout iz Fİting may BRAdır PÖRfiktli nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'fit' (beden olarak uymak / tam gelmek) bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' takısı almaz."
+      },
+      {
+        "en": "This winter coat fit my brother perfectly now.",
+        "pron": "dis VİNtır kout fit may BRAdır PÖRfiktli nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'This winter coat' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (fits)."
+      },
+      {
+        "en": "This winter coat fits my brother perfectly now.",
+        "pron": "dis VİNtır kout fits may BRAdır PÖRfiktli nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This winter coat is fits my brother perfectly now.",
+        "pron": "dis VİNtır kout iz fits may BRAdır PÖRfiktli nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does this winter coat fit my brother perfectly now?",
+        "pron": "daz dis VİNtır kout fit may BRAdır PÖRfiktli nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, kıyafetin beden uyumunu bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Fit' (tam gelmek / beden olarak uymak) fiziksel ölçü ve durum bildiren bir Stative Verb olduğu için -ing almaz ve tekil özneyle 'fits' olarak çekimlenir.",
+    "expEN": "'Fit' (to be the right size) is a stative verb; even with 'now', it never takes -ing and uses 'fits' with singular subjects.",
+    "expUA": "'Fit' (підходити за розміром) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'fits'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İçerik Bildirme (Stative Verb 'contain')",
+    "tr": "Bu şişedeki taze meyve suyu hiç ilave şeker içermiyor.",
+    "ua": "Сві́жий фрукто́вий сік у цій пля́шці не мі́стить додано́го цу́кру.",
+    "uaPron": "SVİjıy frukTOvıy sik u tsiy PLYAştsi ne MİStıt dodaNOho TSUkru",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The fresh fruit juice in this bottle does not contain any added sugar.",
+        "pron": "dı freş fruut cuus in dis BAtıl daz nat kınTEYN Eni Edıd ŞUgır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The fresh fruit juice in this bottle is not containing any added sugar.",
+        "pron": "dı freş fruut cuus in dis BAtıl iz nat kınTEYning Eni Edıd ŞUgır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'contain' (içermek / barındırmak) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "The fresh fruit juice in this bottle do not contain any added sugar.",
+        "pron": "dı freş fruut cuus in dis BAtıl duu nat kınTEYN Eni Edıd ŞUgır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The fresh fruit juice' sayılamayan tekil özne ('it') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "The fresh fruit juice in this bottle does not contains any added sugar.",
+        "pron": "dı freş fruut cuus in dis BAtıl daz nat kınTEYNZ Eni Edıd ŞUgır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (contain)."
+      },
+      {
+        "en": "The fresh fruit juice in this bottle not contains any added sugar.",
+        "pron": "dı freş fruut cuus in dis BAtıl nat kınTEYNZ Eni Edıd ŞUgır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Contain' (içermek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle olumsuz hali 'does not contain' kalıbıyla kurulur.",
+    "expEN": "'Contain' is a stative verb; it never takes -ing and uses 'does not contain' in the negative with singular subjects.",
+    "expUA": "'Contain' (містити) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not contain'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Farkına Varma (Stative Verb 'realize')",
+    "tr": "Yolcular şimdi yanlış peronda beklediklerini fark ediyor.",
+    "ua": "Пасажи́ри за́раз усвідо́млюють, що чека́ють не на тій платфо́рмі.",
+    "uaPron": "pasaJIrı ZAraz usviDOMlyuyut, şço çeKAyut ne na tiy platFORmi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Passengers are realizing that they are waiting on the wrong platform now.",
+        "pron": "PEsıncırz aar RİIlayzing det dey aar VEYting on dı rong PLETfoorm nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'realize' (fark etmek / kavramak) zihinsel bir durum fiilidir (Stative Verb); 'now' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Passengers realizes that they are waiting on the wrong platform now.",
+        "pron": "PEsıncırz RİIlayzız det dey aar VEYting on dı rong PLETfoorm nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Passengers' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (realize)."
+      },
+      {
+        "en": "Passengers are realize that they are waiting on the wrong platform now.",
+        "pron": "PEsıncırz aar RİIlayz det dey aar VEYting on dı rong PLETfoorm nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do passengers realize that they are waiting on the wrong platform now?",
+        "pron": "duu PEsıncırz RİIlayz det dey aar VEYting on dı rong PLETfoorm nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, farkındalık bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "Passengers realize that they are waiting on the wrong platform now.",
+        "pron": "PEsıncırz RİIlayz det dey aar VEYting on dı rong PLETfoorm nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Realize' (farkına varmak) zihinsel bir durum fiilidir (Stative Verb); konuşma anında ('now') bile -ing almaz ve çoğul özneyle yalın kullanılır ('realize').",
+    "expEN": "'Realize' is a mental stative verb; even with 'now', it never takes -ing and uses the base form ('realize') with plural subjects.",
+    "expUA": "'Realize' (усвідомлювати) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'realize' у множині."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Kulağa Gelme ve İzlenim (Stative Verb 'sound')",
+    "tr": "Hafta sonu dağ kulübesinde kalma fikrin kulağa harika geliyor.",
+    "ua": "Твоя́ іде́я зупини́тися в гірськи́й хати́ні на вихідні́ звучи́ть чу́дово.",
+    "uaPron": "tvoYA iDEya zupıNItısya v hirsKİY haTIni na vıhidNİ zvuÇIT ÇUdovo",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Your idea of staying in a mountain cabin on the weekend is sounding great.",
+        "pron": "yor ayDİı ov STEYing in ı MAUNtın KEbın on dı VİİKend iz SAUNding greyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sound' (kulağa ... gelmek) izlenim bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "Your idea of staying in a mountain cabin on the weekend sounds great.",
+        "pron": "yor ayDİı ov STEYing in ı MAUNtın KEbın on dı VİİKend saundz greyt",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your idea of staying in a mountain cabin on the weekend sound great.",
+        "pron": "yor ayDİı ov STEYing in ı MAUNtın KEbın on dı VİİKend saund greyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Your idea' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (sounds)."
+      },
+      {
+        "en": "Your idea of staying in a mountain cabin on the weekend is sounds great.",
+        "pron": "yor ayDİı ov STEYing in ı MAUNtın KEbın on dı VİİKend iz saundz greyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does your idea of staying in a mountain cabin on the weekend sound great?",
+        "pron": "daz yor ayDİı ov STEYing in ı MAUNtın KEbın on dı VİİKend saund greyt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, fikri onaylayan olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Sound' (kulağa ... gelmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'sounds' olarak çekimlenir.",
+    "expEN": "'Sound' (to seem when heard) is a stative verb; it never takes -ing and uses 'sounds' with singular subjects in the Present Simple.",
+    "expUA": "'Sound' (звучати / здаватися) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'sounds'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Kapsama ve Dahil Etme (Stative Verb 'include')",
+    "tr": "Otel oda fiyatı sabah açık büfe kahvaltıyı içeriyor mu?",
+    "ua": "Ціна́ готе́льного но́мера включа́є ра́нковий сніда́нок «шве́дський стіл»?",
+    "uaPron": "tsiNA hoTELnoho NOmera vklyuÇAye RANkovıy sniDAnok «ŞVEDskıy stil»",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Is the hotel room price including morning buffet breakfast?",
+        "pron": "iz dı houTEL ruum prays inKLUUding MOORning bıFEY BREKfıst",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'include' (içermek / dahil etmek) bir durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'Is ... including' şeklinde sorulmaz."
+      },
+      {
+        "en": "Do the hotel room price include morning buffet breakfast?",
+        "pron": "duu dı houTEL ruum prays inKLUUD MOORning bıFEY BREKfıst",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the hotel room price' tekil özne ('it') olduğu için soru başında 'Do' yerine 'Does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does the hotel room price includes morning buffet breakfast?",
+        "pron": "daz dı houTEL ruum prays inKLUUDZ MOORning bıFEY BREKfıst",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (include)."
+      },
+      {
+        "en": "Does the hotel room price include morning buffet breakfast?",
+        "pron": "daz dı houTEL ruum prays inKLUUD MOORning bıFEY BREKfıst",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the hotel room price include morning buffet breakfast?",
+        "pron": "iz dı houTEL ruum prays inKLUUD MOORning bıFEY BREKfıst",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Is' değil 'Does' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Include' (kapsamak / dahil etmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle soru 'Does + özne + include?' kalıbıyla sorulur.",
+    "expEN": "'Include' is a stative verb; it never takes -ing and forms questions with singular subjects using 'Does + subject + include?'.",
+    "expUA": "'Include' (включати) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'Does + підмет + include?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Ağırlık ve Ölçü (Stative Verb 'weigh')",
+    "tr": "Bu iki büyük bavul toplamda otuz kilodan fazla geliyor.",
+    "ua": "Ці дві вели́кі валі́зи ра́зом ва́жать бі́льше тридцяти́ кілогра́мів.",
+    "uaPron": "tsi dvi veLIki vaLİzı RAzom VAjat BİLşe trıdtsyaTI kilohRAmiv",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "These two large suitcases are weighing more than thirty kilos in total.",
+        "pron": "diiz tuu laarc SUUTkeysız aar VEYing moor den THÖRti Kİİlouz in TOUtıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'weigh' fiili bir nesnenin ağırlığını belirtirken durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "These two large suitcases weighs more than thirty kilos in total.",
+        "pron": "diiz tuu laarc SUUTkeysız veyz moor den THÖRti Kİİlouz in TOUtıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'These two large suitcases' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (weigh)."
+      },
+      {
+        "en": "These two large suitcases weigh more than thirty kilos in total.",
+        "pron": "diiz tuu laarc SUUTkeysız vey moor den THÖRti Kİİlouz in TOUtıl",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "These two large suitcases are weigh more than thirty kilos in total.",
+        "pron": "diiz tuu laarc SUUTkeysız aar vey moor den THÖRti Kİİlouz in TOUtıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do these two large suitcases weigh more than thirty kilos in total?",
+        "pron": "duu diiz tuu laarc SUUTkeysız vey moor den THÖRti Kİİlouz in TOUtıl",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, ağırlık ölçüsünü bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Weigh' (ağırlığında olmak) sabit ölçü bildiren bir Stative Verb'dür; -ing almaz ve çoğul özneyle Present Simple'da yalın kullanılır ('weigh').",
+    "expEN": "'Weigh' (to have a specific weight) is a stative verb; it never takes -ing and uses the base form ('weigh') with plural subjects.",
+    "expUA": "'Weigh' (важити) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'weigh'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Hak Etme ve Değer (Stative Verb 'deserve')",
+    "tr": "Takımımız bu yoğun antrenman haftasından sonra iyi bir dinlenmeyi hak ediyor.",
+    "ua": "На́ша кома́нда заслуго́вує на га́рний відпочи́нок пі́сля цьо́го напру́женого ти́жня тренува́нь.",
+    "uaPron": "NAşa koMANda zasluHOvuye na HARnıy vidpoÇInok PİSlya TSYOho naPRUjenoho TIJnya trenuVAN",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Our team deserves a good rest after this busy week of training.",
+        "pron": "aur tiim diZÖRVZ ı gud rest AFtır dis Bİzi viik ov TREYning",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our team is deserving a good rest after this busy week of training.",
+        "pron": "aur tiim iz diZÖRVing ı gud rest AFtır dis Bİzi viik ov TREYning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'deserve' (hak etmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "Our team deserve a good rest after this busy week of training.",
+        "pron": "aur tiim diZÖRV ı gud rest AFtır dis Bİzi viik ov TREYning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Amerikan İngilizcesinde 'Our team' tekil topluluk ismi ('it') olduğu için fiile '-s' takısı eklenmelidir (deserves)."
+      },
+      {
+        "en": "Our team is deserves a good rest after this busy week of training.",
+        "pron": "aur tiim iz diZÖRVZ ı gud rest AFtır dis Bİzi viik ov TREYning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does our team deserve a good rest after this busy week of training?",
+        "pron": "daz aur tiim diZÖRV ı gud rest AFtır dis Bİzi viik ov TREYning",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Deserve' (hak etmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil topluluk öznesi 'Our team' ile 'deserves' biçiminde çekimlenir.",
+    "expEN": "'Deserve' is a stative verb; it never takes -ing and uses 'deserves' with the singular collective noun 'Our team'.",
+    "expUA": "'Deserve' (заслуговувати) — дієслово стану без закінчення -ing; зі збірним іменником 'Our team' в однині вживається форма 'deserves'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Sakıncası Olmama ve Kibar Rica (Stative Verb 'mind' Negative)",
+    "tr": "Kuzenim pencereyi biraz açarsak hiç aldırmıyor.",
+    "ua": "Мій двою́рідний брат зо́всім не проти, якщо́ ми тро́хи відчи́нимо вікно́.",
+    "uaPron": "miy dvoYUrıdnıy brat ZOVsim ne PROtı, yakŞÇO mı TROhı vidÇInımo vikNO",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My cousin is not minding if we open the window a little.",
+        "pron": "may KAzın iz nat MAYNding if vii OUpın dı VİNdou ı Lİtıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'mind' (aldırmak / sakıncası olmak) bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My cousin do not mind if we open the window a little.",
+        "pron": "may KAzın duu nat maynd if vii OUpın dı VİNdou ı Lİtıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "My cousin does not minds if we open the window a little.",
+        "pron": "may KAzın daz nat mayndz if vii OUpın dı VİNdou ı Lİtıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (mind)."
+      },
+      {
+        "en": "My cousin not minds if we open the window a little.",
+        "pron": "may KAzın nat mayndz if vii OUpın dı VİNdou ı Lİtıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      },
+      {
+        "en": "My cousin does not mind if we open the window a little.",
+        "pron": "may KAzın daz nat maynd if vii OUpın dı VİNdou ı Lİtıl",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Mind' (aldırmak / rahatsız olmak) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle olumsuz hali 'does not mind' şeklindedir.",
+    "expEN": "'Mind' (to care or object) is a stative verb; it never takes -ing and uses 'does not mind' in the negative with singular subjects.",
+    "expUA": "'Mind' (заперечувати) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not mind'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Bağlı Olma Koşulu (Stative Verb 'depend on')",
+    "tr": "Yarınki tekne turumuz tamamen sabahki hava durumuna bağlı.",
+    "ua": "На́ша за́втрашня морська́ прогу́лянка по́вністю зале́жить від ра́нкової пого́ди.",
+    "uaPron": "NAşa ZAVtraşnya morsKA proHUlyanka POVnistyu zaLEjıt vid RANkovoyi poHOdı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Our boat tour tomorrow is depending completely on the morning weather.",
+        "pron": "aur bout tuur tıMArou iz diPENding kımPLİİTli on dı MOORning VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'depend on' (bağlı olmak) bir durum fiilidir (Stative Verb); gelecek zaman zarfı ('tomorrow') olsa bile '-ing' almaz."
+      },
+      {
+        "en": "Our boat tour tomorrow depends completely on the morning weather.",
+        "pron": "aur bout tuur tıMArou diPENDZ kımPLİİTli on dı MOORning VEdır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our boat tour tomorrow depend completely on the morning weather.",
+        "pron": "aur bout tuur tıMArou diPEND kımPLİİTli on dı MOORning VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our boat tour' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (depends)."
+      },
+      {
+        "en": "Our boat tour tomorrow is depends completely on the morning weather.",
+        "pron": "aur bout tuur tıMArou iz diPENDZ kımPLİİTli on dı MOORning VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does our boat tour tomorrow depend completely on the morning weather?",
+        "pron": "daz aur bout tuur tıMArou diPEND kımPLİİTli on dı MOORning VEdır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, koşul bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Depend on' (bağlı olmak) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'depends on' olarak çekimlenir.",
+    "expEN": "'Depend on' is a stative verb; it never takes -ing and uses 'depends on' with singular subjects in the Present Simple.",
+    "expUA": "'Depend on' (залежати від) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'depends on'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Borçlu Olma (Stative Verb 'owe')",
+    "tr": "Erkek kardeşime sinema biletleri için hâlâ on beş dolar borcum var.",
+    "ua": "Я все ще ви́нен своє́му бра́тові п'ятна́дцять до́ларів за квитки́ в кіно́.",
+    "uaPron": "ya vse şçe VInen svoYEmu BRAtovi pyatNADtsyat DOlariv za kvıtKI v kiNO",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "I am still owing my brother fifteen dollars for the movie tickets.",
+        "pron": "ay em stil OUing may BRAdır fifTİİN DAlırz for dı MUUvi Tİkıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'owe' (borçlu olmak) bir durum fiilidir (Stative Verb); 'still' kelimesi olsa bile '-ing' takısı almaz."
+      },
+      {
+        "en": "I still owes my brother fifteen dollars for the movie tickets.",
+        "pron": "ay stil ouz may BRAdır fifTİİN DAlırz for dı MUUvi Tİkıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle Geniş Zamanda fiile '-s' takısı eklenmez (owe)."
+      },
+      {
+        "en": "I am still owe my brother fifteen dollars for the movie tickets.",
+        "pron": "ay em stil ou may BRAdır fifTİİN DAlırz for dı MUUvi Tİkıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'am' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "I still owe my brother fifteen dollars for the movie tickets.",
+        "pron": "ay stil ou may BRAdır fifTİİN DAlırz for dı MUUvi Tİkıts",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do I still owe my brother fifteen dollars for the movie tickets?",
+        "pron": "duu ay stil ou may BRAdır fifTİİN DAlırz for dı MUUvi Tİkıts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, borç durumunu bildiren olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Owe' (borçlu olmak) bir durum fiilidir (Stative Verb); 'still' zarfıyla bile -ing almaz ve 'I still owe' şeklinde Present Simple ile kullanılır.",
+    "expEN": "'Owe' is a stative verb; even with 'still', it never takes -ing and uses 'I still owe' in the Present Simple.",
+    "expUA": "'Owe' (бути винним) — дієслово стану; навіть зі словом 'still' воно не має закінчення -ing і вживається у формі 'I still owe'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'appear')",
+    "tr": "Bu tarihi deniz feneri dışarıdan oldukça sağlam ve bakımlı görünüyor.",
+    "ua": "Цей істори́чний мая́к ззо́вні вигляда́є до́сить міцни́м і догля́нутим.",
+    "uaPron": "tsey istoRIÇnıy maYAK ZZOVni vıhlyaDAye DOsıt mitsNIM i dohLYAnutım",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "This historic lighthouse is appearing quite solid and well-kept from the outside.",
+        "pron": "dis hiSTOrik LAYThaus iz ıPİİring kvayt SAlid end vel-kept fram di autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'appear' (... görünmek / izlenimi vermek) durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'is appearing' denmez."
+      },
+      {
+        "en": "This historic lighthouse appears quite solid and well-kept from the outside.",
+        "pron": "dis hiSTOrik LAYThaus ıPİİRZ kvayt SAlid end vel-kept fram di autSAYD",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This historic lighthouse appear quite solid and well-kept from the outside.",
+        "pron": "dis hiSTOrik LAYThaus ıPİİR kvayt SAlid end vel-kept fram di autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'This historic lighthouse' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (appears)."
+      },
+      {
+        "en": "This historic lighthouse is appears quite solid and well-kept from the outside.",
+        "pron": "dis hiSTOrik LAYThaus iz ıPİİRZ kvayt SAlid end vel-kept fram di autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does this historic lighthouse appear quite solid and well-kept from the outside?",
+        "pron": "daz dis hiSTOrik LAYThaus ıPİİR kvayt SAlid end vel-kept fram di autSAYD",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, izlenim bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Appear' (görünmek / izlenimi vermek) durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'appears' olarak çekimlenir.",
+    "expEN": "'Appear' (to seem) is a stative verb; it never takes -ing and uses 'appears' with singular subjects in the Present Simple.",
+    "expUA": "'Appear' (виглядати / здаватися) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'appears'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Kişisel Görüş ve Düşünce (Stative Verb 'think')",
+    "tr": "Erkek kardeşim bu eski köy müzesinin bilet fiyatının çok adil olduğunu düşünüyor.",
+    "ua": "Мій брат вважа́є, що ціна́ квитка́ до цьо́го старо́го сільсько́го музе́ю ду́же справедли́ва.",
+    "uaPron": "miy brat vvaJAye, şço tsiNA kvıtKA do TSYOho staROho silsKOho muZEyu DUje spravedLIva",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My brother is thinking that the ticket price for this old village museum is very fair.",
+        "pron": "may BRAdır iz THİNking det dı Tİkıt prays for dis ould Vİlıc myuuZİım iz VEri feır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'think' fiili bir fikir veya kanaat belirtirken durum fiilidir (Stative Verb); '-ing' almaz ve 'is thinking' denmez."
+      },
+      {
+        "en": "My brother think that the ticket price for this old village museum is very fair.",
+        "pron": "may BRAdır thingk det dı Tİkıt prays for dis ould Vİlıc myuuZİım iz VEri feır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (thinks)."
+      },
+      {
+        "en": "My brother is thinks that the ticket price for this old village museum is very fair.",
+        "pron": "may BRAdır iz thingks det dı Tİkıt prays for dis ould Vİlıc myuuZİım iz VEri feır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "My brother thinks that the ticket price for this old village museum is very fair.",
+        "pron": "may BRAdır thingks det dı Tİkıt prays for dis ould Vİlıc myuuZİım iz VEri feır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does my brother think that the ticket price for this old village museum is very fair?",
+        "pron": "daz may BRAdır thingk det dı Tİkıt prays for dis ould Vİlıc myuuZİım iz VEri feır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, kişisel bir görüş bildiren olumlu cümledir."
+      }
+    ],
+    "expTR": "'Think' kişisel bir görüş veya fikir ('... olduğunu düşünmek') ifade ettiğinde Stative Verb'dür, -ing almaz ve tekil özneyle 'thinks' olarak kullanılır.",
+    "expEN": "When expressing an opinion, 'think' is a stative verb without -ing; use 'thinks' with singular subjects.",
+    "expUA": "Коли 'think' виражає думку чи переконання, воно є дієсловом стану без -ing і вживається у формі 'thinks' в однині."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Uygunluk ve Renk Uyumu (Stative Verb 'suit')",
+    "tr": "Bu koyu yeşil yün atkı kız kardeşime gerçekten çok yakışıyor.",
+    "ua": "Цей те́мно-зеле́ний вовня́ний шарф спра́вді ду́же пасу́є мої́й сестрі́.",
+    "uaPron": "tsey TEMno-zeLEnıy vovNYAnıy şarf SPRAVdi DUje paSUye moYİY sesTRİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "This dark green wool scarf suits my sister really well.",
+        "pron": "dis daark griin vul skaarf suuts may SİStır Rİİli vel",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This dark green wool scarf is suiting my sister really well.",
+        "pron": "dis daark griin vul skaarf iz SUUting may SİStır Rİİli vel",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'suit' (yakışmak / uygun düşmek) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "This dark green wool scarf suit my sister really well.",
+        "pron": "dis daark griin vul skaarf suut may SİStır Rİİli vel",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'This dark green wool scarf' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (suits)."
+      },
+      {
+        "en": "This dark green wool scarf is suits my sister really well.",
+        "pron": "dis daark griin vul skaarf iz suuts may SİStır Rİİli vel",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does this dark green wool scarf suit my sister really well?",
+        "pron": "daz dis daark griin vul skaarf suut may SİStır Rİİli vel",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, yakışma bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Suit' (yakışmak / uygun gelmek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'suits' olarak çekimlenir.",
+    "expEN": "'Suit' (to look good on someone) is a stative verb; it never takes -ing and uses 'suits' with singular subjects.",
+    "expUA": "'Suit' (пасувати / личити) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'suits'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Zihinsel Şüphe (Stative Verb 'doubt')",
+    "tr": "Akşam fırtınasından sonra feribotların zamanında kalkacağından şüphe ediyorum.",
+    "ua": "Я сумніва́юся, що поро́ми виру́шать вча́сно пі́сля вечі́рнього што́рму.",
+    "uaPron": "ya sumniVAyusya, şço poROmı VIruşat VÇASno PİSlya veÇİRnyoho ŞTORmu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "I am doubting that the ferries will leave on time after the evening storm.",
+        "pron": "ay em DAUting det dı FEriz vil liiv on taym AFtır di İİVning stoorm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doubt' (şüphe etmek) zihinsel bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "I doubts that the ferries will leave on time after the evening storm.",
+        "pron": "ay dauts det dı FEriz vil liiv on taym AFtır di İİVning stoorm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesiyle Geniş Zamanda fiile '-s' takısı eklenmez (doubt)."
+      },
+      {
+        "en": "I am doubt that the ferries will leave on time after the evening storm.",
+        "pron": "ay em daut det dı FEriz vil liiv on taym AFtır di İİVning stoorm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'am' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do I doubt that the ferries will leave on time after the evening storm?",
+        "pron": "duu ay daut det dı FEriz vil liiv on taym AFtır di İİVning stoorm",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, şüphe bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "I doubt that the ferries will leave on time after the evening storm.",
+        "pron": "ay daut det dı FEriz vil liiv on taym AFtır di İİVning stoorm",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Doubt' (şüphe duymak) zihinsel bir durum fiilidir (Stative Verb); -ing almaz ve 'I' öznesiyle Present Simple'da 'I doubt' şeklinde kullanılır.",
+    "expEN": "'Doubt' is a mental stative verb; it never takes -ing and uses 'I doubt' in the Present Simple.",
+    "expUA": "'Doubt' (сумніватися) — дієслово стану без закінчення -ing; із займенником 'I' вживається форма 'I doubt'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Arzu ve Dilek (Stative Verb 'wish')",
+    "tr": "Büyükannem ve büyükbabam yarınki üniversite sınavımda bana bol şans diliyor.",
+    "ua": "Мої́ бабу́ся й діду́сь бажа́ють мені́ у́спіхів на за́втрашньому університе́тському і́спиті.",
+    "uaPron": "moYİ baBUsya y diDUS baJAyut meNİ USpihiv na ZAVtraşnyomu universıTETskomu İSpıti",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My grandparents are wishing me good luck on my university exam tomorrow.",
+        "pron": "may GRENDperınts aar Vİşing mii gud lak on may yuunıVÖÖrsıti igZEM tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wish' (dilemek) duygu ve niyet bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "My grandparents wishes me good luck on my university exam tomorrow.",
+        "pron": "may GRENDperınts Vİşız mii gud lak on may yuunıVÖÖrsıti igZEM tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My grandparents' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-es' takısı eklenmez (wish)."
+      },
+      {
+        "en": "My grandparents wish me good luck on my university exam tomorrow.",
+        "pron": "may GRENDperınts viş mii gud lak on may yuunıVÖÖrsıti igZEM tıMArou",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My grandparents are wish me good luck on my university exam tomorrow.",
+        "pron": "may GRENDperınts aar viş mii gud lak on may yuunıVÖÖrsıti igZEM tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do my grandparents wish me good luck on my university exam tomorrow?",
+        "pron": "duu may GRENDperınts viş mii gud lak on may yuunıVÖÖrsıti igZEM tıMArou",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, iyi dilek bildiren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Wish' (dilemek) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da yalın kullanılır ('wish').",
+    "expEN": "'Wish' is a stative verb; it never takes -ing and uses the base form ('wish') with plural subjects in the Present Simple.",
+    "expUA": "'Wish' (бажати) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'wish'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İçerik ve Yapı (Stative Verb 'consist of')",
+    "tr": "Geleneksel köy kahvaltısı taze ekmek, peynir, zeytin ve baldan oluşur.",
+    "ua": "Традиці́йний сільськи́й сніда́нок склада́ється зі сві́жого хлі́ба, си́ру, оли́вок і ме́ду.",
+    "uaPron": "tradıTSİYnıy silsKIY sniDAnok sklaDAyetsya zi SVİjoho HLIba, SIru, oLIvok i MEdu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "A traditional village breakfast is consisting of fresh bread, cheese, olives, and honey.",
+        "pron": "ı trıDİşınıl Vİlıc BREKfıst iz kınSİSting ov freş bred, çiiz, Alivz, end HAni",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'consist of' (-den oluşmak) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "A traditional village breakfast consists of fresh bread, cheese, olives, and honey.",
+        "pron": "ı trıDİşınıl Vİlıc BREKfıst kınSİSTS ov freş bred, çiiz, Alivz, end HAni",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "A traditional village breakfast consist of fresh bread, cheese, olives, and honey.",
+        "pron": "ı trıDİşınıl Vİlıc BREKfıst kınSİST ov freş bred, çiiz, Alivz, end HAni",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'A traditional village breakfast' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (consists)."
+      },
+      {
+        "en": "A traditional village breakfast is consists of fresh bread, cheese, olives, and honey.",
+        "pron": "ı trıDİşınıl Vİlıc BREKfıst iz kınSİSTS ov freş bred, çiiz, Alivz, end HAni",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does a traditional village breakfast consist of fresh bread, cheese, olives, and honey?",
+        "pron": "daz ı trıDİşınıl Vİlıc BREKfıst kınSİST ov freş bred, çiiz, Alivz, end HAni",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, kahvaltı içeriğini açıklayan olumlu bir cümledir."
+      }
+    ],
+    "expTR": "'Consist of' (-den oluşmak) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'consists of' olarak çekimlenir.",
+    "expEN": "'Consist of' is a stative verb; it never takes -ing and uses 'consists of' with singular subjects in the Present Simple.",
+    "expUA": "'Consist of' (складатися з) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'consists of'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Hak Etme ve Soru (Stative Verb 'deserve' Yes/No)",
+    "tr": "Bu çalışkan öğrenciler dönem sonunda küçük bir ödül hak ediyor mu?",
+    "ua": "Ці ста́ранні студе́нти заслуго́вують на неве́личку нагоро́ду в кінці́ семе́стру?",
+    "uaPron": "tsi staRANni stuDENtı zasluHOvuyut na neVElıçku nahoROdu v kinTSİ seMEStru",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are these hardworking students deserving a small prize at the end of the term?",
+        "pron": "aar diiz haardVÖRking STYUUdınts diZÖRVing ı smool prayz et di end ov dı törm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'deserve' (hak etmek) bir durum fiilidir (Stative Verb); '-ing' takısı almaz ve 'Are ... deserving' şeklinde sorulmaz."
+      },
+      {
+        "en": "Does these hardworking students deserve a small prize at the end of the term?",
+        "pron": "daz diiz haardVÖRking STYUUdınts diZÖRV ı smool prayz et di end ov dı törm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'these hardworking students' çoğul özne ('they') olduğu için soru başında 'Does' yerine 'Do' kullanılmalıdır."
+      },
+      {
+        "en": "Do these hardworking students deserves a small prize at the end of the term?",
+        "pron": "duu diiz haardVÖRking STYUUdınts diZÖRVZ ı smool prayz et di end ov dı törm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (deserve)."
+      },
+      {
+        "en": "Do these hardworking students deserve a small prize at the end of the term?",
+        "pron": "duu diiz haardVÖRking STYUUdınts diZÖRV ı smool prayz et di end ov dı törm",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are these hardworking students deserve a small prize at the end of the term?",
+        "pron": "aar diiz haardVÖRking STYUUdınts diZÖRV ı smool prayz et di end ov dı törm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Deserve' (hak etmek) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul öznelerle soru 'Do + çoğul özne + deserve?' kalıbıyla sorulur.",
+    "expEN": "'Deserve' is a stative verb; it never takes -ing and forms questions with plural subjects using 'Do + plural subject + deserve?'.",
+    "expUA": "'Deserve' (заслуговувати) — дієслово стану без закінчення -ing; питання у множині ставиться за схемою 'Do + підмет + deserve?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Bedensel His ve Olumsuz Yapı (Stative Verb 'feel' Negative)",
+    "tr": "Kuzenim uzun gemi yolculuğundan sonra kendini pek iyi hissetmiyor.",
+    "ua": "Мій двою́рідний брат не ду́же до́бре почува́ється пі́сля до́вгої морсько́ї по́дорожі.",
+    "uaPron": "miy dvoYUrıdnıy brat ne DUje DOBre poçuVAyetsya PİSlya DOVhoyi morsKOyi POdoroji",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My cousin does not feel very well after the long boat trip.",
+        "pron": "may KAzın daz nat fiil VEri vel AFtır dı long bout trip",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousin is not feeling very well after the long boat trip.",
+        "pron": "may KAzın iz nat Fİİling VEri vel AFtır dı long bout trip",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'feel' (hissetmek) sağlık ve duygu durumu bildirirken durum fiili (Stative Verb) olarak '-ing' almadan kullanılır."
+      },
+      {
+        "en": "My cousin do not feel very well after the long boat trip.",
+        "pron": "may KAzın duu nat fiil VEri vel AFtır dı long bout trip",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "My cousin does not feels very well after the long boat trip.",
+        "pron": "may KAzın daz nat fiilz VEri vel AFtır dı long bout trip",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (feel)."
+      },
+      {
+        "en": "My cousin not feels very well after the long boat trip.",
+        "pron": "may KAzın nat fiilz VEri vel AFtır dı long bout trip",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Feel' (hissetmek) sağlık ve fiziksel durum bildirirken Stative Verb olarak çalışır; tekil özneyle olumsuz hali 'does not feel' şeklindedir.",
+    "expEN": "When expressing health or physical state, 'feel' acts as a stative verb; use 'does not feel' in the negative with singular subjects.",
+    "expUA": "Для опису самопочуття 'feel' вживається як дієслово стану; заперечна форма в однині утворюється через 'does not feel'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İzlenim ve Görünüş (Stative Verb 'look' + Sıfat)",
+    "tr": "Dağın tepesindeki eski taş kale gün batımında muhteşem görünüyor.",
+    "ua": "Стари́й кам'яни́й за́мок на верши́ні гори́ вигляда́є чу́дово на за́ході со́нця.",
+    "uaPron": "staRIY kamyaNIY ZAmok na verŞIni hoRI vıhlyaDAye ÇUdovo na ZAhodi SONtsya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The old stone castle on the hilltop is looking magnificent at sunset.",
+        "pron": "di ould stoun KEsıl on dı HİLtap iz LUKing megNİfısınt et SANset",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'look' (... görünmek) dış görünüş bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "The old stone castle on the hilltop look magnificent at sunset.",
+        "pron": "di ould stoun KEsıl on dı HİLtap luk megNİfısınt et SANset",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The old stone castle' tekil özne ('it') olduğu için Geniş Zamanda fiile '-s' takısı eklenmelidir (looks)."
+      },
+      {
+        "en": "The old stone castle on the hilltop is looks magnificent at sunset.",
+        "pron": "di ould stoun KEsıl on dı HİLtap iz luks megNİfısınt et SANset",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the old stone castle on the hilltop look magnificent at sunset?",
+        "pron": "daz di ould stoun KEsıl on dı HİLtap luk megNİfısınt et SANset",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, görünüş bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "The old stone castle on the hilltop looks magnificent at sunset.",
+        "pron": "di ould stoun KEsıl on dı HİLtap luks megNİfısınt et SANset",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Look' (görünmek) bir yapının veya kişinin görünüşünü anlatırken Stative Verb'dür, -ing almaz ve tekil özneyle 'looks' olarak çekimlenir.",
+    "expEN": "'Look' (to appear) is a stative verb when describing appearance; it never takes -ing and uses 'looks' with singular subjects.",
+    "expUA": "'Look' (виглядати) є дієсловом стану при описі вигляду; воно не має закінчення -ing і вживається у формі 'looks' в однині."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Mülkiyet ve 'Who' Özne Sorusu (Stative Verb 'own' Wh-)",
+    "tr": "Köşedeki o şirin ahşap çiçekçi dükkanının sahibi kim?",
+    "ua": "Хто володі́є тим за́тишним дерев'я́ним квітко́вим магази́ном на розі́?",
+    "uaPron": "hto voloDİye tım ZAtışnım derevYAnım kvitKOvım mahaZInom na roZİ",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Who is owning that cozy wooden flower shop on the corner?",
+        "pron": "huu iz OUning det KOUzi VUdın FLAUır şap on dı KOORnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'own' (sahip olmak) mülkiyet bildiren bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "Who does own that cozy wooden flower shop on the corner?",
+        "pron": "huu daz oun det KOUzi VUdın FLAUır şap on dı KOORnır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Who' özneyi sorduğunda 'do/does' yardımcı fiili kullanılmaz ve fiil '-s' alır (owns)."
+      },
+      {
+        "en": "Who owns that cozy wooden flower shop on the corner?",
+        "pron": "huu ounz det KOUzi VUdın FLAUır şap on dı KOORnır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who own that cozy wooden flower shop on the corner?",
+        "pron": "huu oun det KOUzi VUdın FLAUır şap on dı KOORnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneyi soran 'Who' sorularında fiil 3. tekil şahıs gibi çekimlenir ve '-s' alır (owns)."
+      },
+      {
+        "en": "Who is owns that cozy wooden flower shop on the corner?",
+        "pron": "huu iz ounz det KOUzi VUdın FLAUır şap on dı KOORnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman sorularında özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      }
+    ],
+    "expTR": "'Own' (sahip olmak) durum fiilidir ve -ing almaz; özneyi soran 'Who' sorularında 'do/does' kullanılmadan fiile '-s' eklenir ('Who owns...?').",
+    "expEN": "'Own' is a stative verb and never takes -ing; in subject 'Who' questions, omit 'do/does' and add '-s' ('Who owns...?').",
+    "expUA": "'Own' (володіти) — дієслово стану без -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who owns...?')."
   }
 ];
