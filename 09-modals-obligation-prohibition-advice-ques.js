@@ -734,11 +734,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'Where + should + subject + base verb' when asking for place recommendations.",
     "expUA": "Щоб попросити рекомендацію щодо місця, використовуйте структуру 'Where + should + підмет + V1'."
   },
-  /* ==========================================================================
-     PAKET 1 (SORULAR: 1 - 15 | A1: 5, A2: 5, B1: 5)
-     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
-     ========================================================================== */
-  // --- A1 SORULARI (1 - 5 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
   {
     "level": "A1",
     "sentenceType": "OBLIGATION",
@@ -984,7 +979,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'should + base verb' for friendly advice without 'to' or verb endings.",
     "expUA": "Для дружніх порад вживається 'should + початкова форма дієслова' без частки 'to'."
   },
-  // --- A2 SORULARI (6 - 10 | A1 + A2 Havuzu) ---
   {
     "level": "A2",
     "sentenceType": "OBLIGATION",
@@ -1230,7 +1224,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'shouldn't + base verb' to advise against doing something.",
     "expUA": "Щоб порадити чогось не робити, вживається 'shouldn't + початкова форма дієслова'."
   },
-  // --- B1 SORULARI (11 - 15 | A1 + A2 + B1 Havuzu) ---
   {
     "level": "B1",
     "sentenceType": "OBLIGATION",
@@ -1476,11 +1469,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "When asking for advice on a choice, use 'Which + noun + should + subject + base verb?'.",
     "expUA": "Коли запитуємо пораду щодо вибору, вживається структура 'Which + іменник + should + підмет + V1?'."
   },
-  /* ==========================================================================
-     PAKET 2 (SORULAR: 16 - 30 | A1: 5, A2: 5, B1: 5)
-     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
-     ========================================================================== */
-  // --- A1 SORULARI (16 - 20 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
   {
     "level": "A1",
     "sentenceType": "OBLIGATION",
@@ -1726,7 +1714,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'shouldn't + base verb' to advise someone not to do something.",
     "expUA": "Щоб порадити чогось не робити, вживається 'shouldn't + початкова форма дієслова'."
   },
-  // --- A2 SORULARI (21 - 25 | A1 + A2 Havuzu) ---
   {
     "level": "A2",
     "sentenceType": "OBLIGATION",
@@ -1972,7 +1959,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'should + base verb' to give friendly advice about weather and clothing.",
     "expUA": "Для дружніх порад щодо одягу та погоди вживається 'should + початкова форма дієслова'."
   },
-  // --- B1 SORULARI (26 - 30 | A1 + A2 + B1 Havuzu) ---
   {
     "level": "B1",
     "sentenceType": "OBLIGATION",
@@ -2218,11 +2204,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "In positive advice sentences, all verbs joined by 'and' after 'should' remain in their base form.",
     "expUA": "У порадах усі дієслова, з'єднані сполучником 'and' після 'should', вживаються в початковій формі."
   },
-  /* ==========================================================================
-     PAKET 3 (SORULAR: 31 - 45 | A1: 5, A2: 5, B1: 5)
-     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
-     ========================================================================== */
-  // --- A1 SORULARI (31 - 35 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
   {
     "level": "A1",
     "sentenceType": "OBLIGATION",
@@ -2468,7 +2449,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Even with third-person singular subjects, use 'should + base verb' without '-s' or 'to'.",
     "expUA": "Навіть із підметами 3-ї особи однини вживається 'should + початкова форма дієслова' без закінчення '-s'."
   },
-  // --- A2 SORULARI (36 - 40 | A1 + A2 Havuzu) ---
   {
     "level": "A2",
     "sentenceType": "OBLIGATION",
@@ -2714,7 +2694,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'What + noun + should + subject + base verb?' when asking for gift or choice advice.",
     "expUA": "Коли запитуємо пораду щодо вибору подарунка, вживається 'What + іменник + should + підмет + V1?'."
   },
-  // --- B1 SORULARI (41 - 45 | A1 + A2 + B1 Havuzu) ---
   {
     "level": "B1",
     "sentenceType": "OBLIGATION",
@@ -2960,11 +2939,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Both verbs joined by 'or' after 'shouldn't' stay in their base form ('waste or worry').",
     "expUA": "Обидва дієслова, поєднані сполучником 'or' після 'shouldn't', вживаються в початковій формі ('waste or worry')."
   },
-  /* ==========================================================================
-     PAKET 4 (SORULAR: 46 - 60 | A1: 5, A2: 5, B1: 5)
-     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
-     ========================================================================== */
-  // --- A1 SORULARI (46 - 50 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
   {
     "level": "A1",
     "sentenceType": "OBLIGATION",
@@ -3210,7 +3184,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "With third-person singular subjects, use 'shouldn't + base verb' without '-s' or 'to'.",
     "expUA": "З підметами 3-ї особи однини для негативної поради вживається 'shouldn't + V1' без закінчення '-s'."
   },
-  // --- A2 SORULARI (51 - 55 | A1 + A2 Havuzu) ---
   {
     "level": "A2",
     "sentenceType": "OBLIGATION",
@@ -3456,7 +3429,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Both verbs joined by 'and' after 'should' remain in their base form ('stay and rest').",
     "expUA": "Обидва дієслова, з'єднані сполучником 'and' після 'should', вживаються в початковій формі ('stay and rest')."
   },
-  // --- B1 SORULARI (56 - 60 | A1 + A2 + B1 Havuzu) ---
   {
     "level": "B1",
     "sentenceType": "OBLIGATION",
@@ -3702,11 +3674,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'How + should + subject + base verb?' when asking for guidance or advice on methods.",
     "expUA": "Коли запитуємо пораду щодо способу дій, вживається конструкція 'How + should + підмет + V1?'."
   },
-  /* ==========================================================================
-     PAKET 5 (SORULAR: 61 - 75 | A1: 5, A2: 5, B1: 5)
-     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
-     ========================================================================== */
-  // --- A1 SORULARI (61 - 65 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
   {
     "level": "A1",
     "sentenceType": "OBLIGATION",
@@ -3952,7 +3919,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'should + base verb' for healthy habit suggestions without 'to' or verb endings.",
     "expUA": "Для корисних порад вживається 'should + початкова форма дієслова' без частки 'to'."
   },
-  // --- A2 SORULARI (66 - 70 | A1 + A2 Havuzu) ---
   {
     "level": "A2",
     "sentenceType": "OBLIGATION",
@@ -4198,7 +4164,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'shouldn't + base verb' to advise against inappropriate actions.",
     "expUA": "Щоб порадити не робити чогось недоречного, вживається 'shouldn't + V1'."
   },
-  // --- B1 SORULARI (71 - 75 | A1 + A2 + B1 Havuzu) ---
   {
     "level": "B1",
     "sentenceType": "OBLIGATION",
@@ -4444,11 +4409,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "In positive teamwork advice, all verbs joined by 'and' after 'should' remain in their base form.",
     "expUA": "У позитивних порадах усі дієслова, з'єднані сполучником 'and' після 'should', вживаються в початковій формі."
   },
-  /* ==========================================================================
-     PAKET 6 (SORULAR: 76 - 90 | A1: 5, A2: 5, B1: 5)
-     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
-     ========================================================================== */
-  // --- A1 SORULARI (76 - 80 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
   {
     "level": "A1",
     "sentenceType": "OBLIGATION",
@@ -4694,7 +4654,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "With third-person singular subjects, use 'should + base verb' for advice without '-s' or 'to'.",
     "expUA": "З підметами 3-ї особи однини для поради вживається 'should + початкова форма дієслова' без закінчення '-s'."
   },
-  // --- A2 SORULARI (81 - 85 | A1 + A2 Havuzu) ---
   {
     "level": "A2",
     "sentenceType": "OBLIGATION",
@@ -4940,7 +4899,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'should + base verb' for suggestions with third-person singular subjects without verb endings.",
     "expUA": "Для порад із підметами 3-ї особи однини вживається 'should + початкова форма дієслова' без закінчень."
   },
-  // --- B1 SORULARI (86 - 90 | A1 + A2 + B1 Havuzu) ---
   {
     "level": "B1",
     "sentenceType": "OBLIGATION",
@@ -5186,11 +5144,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'shouldn't + base verb' for negative advice without 'to' or verb endings.",
     "expUA": "Для негативної поради вживається 'shouldn't + початкова форма дієслова' без частки 'to'."
   },
-  /* ==========================================================================
-     PAKET 7 (SORULAR: 91 - 105 | A1: 5, A2: 5, B1: 5)
-     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
-     ========================================================================== */
-  // --- A1 SORULARI (91 - 95 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
   {
     "level": "A1",
     "sentenceType": "OBLIGATION",
@@ -5436,7 +5389,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'shouldn't + base verb' to advise against certain habits.",
     "expUA": "Щоб порадити відмовитися від певної звички, вживається 'shouldn't + V1'."
   },
-  // --- A2 SORULARI (96 - 100 | A1 + A2 Havuzu) ---
   {
     "level": "A2",
     "sentenceType": "OBLIGATION",
@@ -5682,7 +5634,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'should + base verb' for positive learning advice without 'to' or verb endings.",
     "expUA": "Для корисних порад щодо навчання вживається 'should + початкова форма дієслова' без 'to'."
   },
-  // --- B1 SORULARI (101 - 105 | A1 + A2 + B1 Havuzu) ---
   {
     "level": "B1",
     "sentenceType": "OBLIGATION",
@@ -5928,11 +5879,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "In positive workplace advice, both verbs joined by 'and' after 'should' remain in their base form.",
     "expUA": "У корисних порадах обидва дієслова, з'єднані сполучником 'and' після 'should', вживаються в початковій формі."
   },
-  /* ==========================================================================
-     PAKET 8 (SORULAR: 106 - 120 | A1: 5, A2: 5, B1: 5)
-     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
-     ========================================================================== */
-  // --- A1 SORULARI (106 - 110 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
   {
     "level": "A1",
     "sentenceType": "OBLIGATION",
@@ -6178,7 +6124,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'should + base verb' for healthy daily suggestions without 'to' or verb endings.",
     "expUA": "Для корисних щоденних порад вживається 'should + початкова форма дієслова' без частки 'to'."
   },
-  // --- A2 SORULARI (111 - 115 | A1 + A2 Havuzu) ---
   {
     "level": "A2",
     "sentenceType": "OBLIGATION",
@@ -6424,7 +6369,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'shouldn't + base verb' to advise against exercising in bad weather.",
     "expUA": "Щоб порадити не тренуватися в негоду, вживається 'shouldn't + початкова форма дієслова'."
   },
-  // --- B1 SORULARI (116 - 120 | A1 + A2 + B1 Havuzu) ---
   {
     "level": "B1",
     "sentenceType": "OBLIGATION",
@@ -6670,11 +6614,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "In positive health advice, both verbs joined by 'and' after 'should' remain in their base form.",
     "expUA": "У корисних порадах щодо здоров'я обидва дієслова, з'єднані сполучником 'and' після 'should', вживаються у початковій формі."
   },
-  /* ==========================================================================
-     PAKET 9 (SORULAR: 121 - 135 | A1: 5, A2: 5, B1: 5)
-     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
-     ========================================================================== */
-  // --- A1 SORULARI (121 - 125 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
   {
     "level": "A1",
     "sentenceType": "OBLIGATION",
@@ -6920,7 +6859,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'should + base verb' for positive advice without 'to' or verb endings.",
     "expUA": "Для корисних порад вживається 'should + початкова форма дієслова' без частки 'to'."
   },
-  // --- A2 SORULARI (126 - 130 | A1 + A2 Havuzu) ---
   {
     "level": "A2",
     "sentenceType": "OBLIGATION",
@@ -7166,7 +7104,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'should + base verb' for positive preparation advice without 'to' or verb endings.",
     "expUA": "Для корисних порад щодо підготовки вживається 'should + початкова форма дієслова' без 'to'."
   },
-  // --- B1 SORULARI (131 - 135 | A1 + A2 + B1 Havuzu) ---
   {
     "level": "B1",
     "sentenceType": "OBLIGATION",
@@ -7412,11 +7349,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "In positive study advice, both verbs joined by 'and' after 'should' remain in their base form.",
     "expUA": "У корисних порадах щодо навчання обидва дієслова, з'єднані сполучником 'and' після 'should', вживаються у початковій формі."
   },
-  /* ==========================================================================
-     PAKET 10 (SORULAR: 136 - 150 | A1: 5, A2: 5, B1: 5)
-     Katı Kelime Havuzu Uyumlu • modals-obligation-prohibition-advice-questions.js
-     ========================================================================== */
-  // --- A1 SORULARI (136 - 140 | Maksimum 7 Kelime, Sadece A1 Havuzu) ---
   {
     "level": "A1",
     "sentenceType": "OBLIGATION",
@@ -7662,7 +7594,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'should + base verb' for friendly advice without 'to' or verb endings.",
     "expUA": "Для дружніх порад вживається 'should + початкова форма дієслова' без частки 'to'."
   },
-  // --- A2 SORULARI (141 - 145 | A1 + A2 Havuzu) ---
   {
     "level": "A2",
     "sentenceType": "OBLIGATION",
@@ -7908,7 +7839,6 @@ const MOPA_QUESTION_BANK = [
     "expEN": "Use 'shouldn't + base verb' to advise against overspending.",
     "expUA": "Щоб порадити не витрачати зайві гроші, вживається 'shouldn't + початкова форма дієслова'."
   },
-  // --- B1 SORULARI (146 - 150 | A1 + A2 + B1 Havuzu) ---
   {
     "level": "B1",
     "sentenceType": "OBLIGATION",
