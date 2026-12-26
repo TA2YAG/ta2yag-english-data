@@ -197,7 +197,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "Süren Geçmiş Zaman - Wh- Sebep Sorusu (Past Continuous Wh-)",
     "tr": "Yağmur başladığında parkta neden şemsiyesiz yürüyordun?",
     "ua": "Чому́ ти гуля́в у па́рку без парасо́льки, коли́ поча́вся дощ?",
@@ -344,7 +344,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "Süren Geçmiş Zaman - Feribot Yolculuğu (Past Continuous)",
     "tr": "Feribot limandan ayrılırken martılar gökyüzünde uçuyordu.",
     "ua": "Коли́ поро́м відча́лював від при́стані, ча́йки літа́ли в не́бі.",
@@ -491,7 +491,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "Süren Geçmiş Zaman - Olumsuz Cümle (Past Continuous Negative)",
     "tr": "Turistler yağmur yağarken dışarıda beklemiyorlardı.",
     "ua": "Тури́сти не чека́ли на ву́лиці, по́ки йшов дощ.",
@@ -1324,7 +1324,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "Geçmiş Zaman - Wh- Zaman Sorusu ve Tren Garı (Past Simple Wh-)",
     "tr": "Amcan dün gece tren istasyonuna ne zaman vardı?",
     "ua": "Коли́ твій дя́дько прибу́в на залізни́чний вокза́л мину́лої но́чі?",
@@ -2549,7 +2549,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "Süren Geçmiş Zaman - Wh- Zaman Sorusu ve Çalışma (Past Continuous When)",
     "tr": "Kardeşlerin dün gece ne zaman masa oyunları oynuyorlardı?",
     "ua": "Коли́ твої́ брати́ й се́стри гра́ли в насті́льні і́гри мину́лої но́чі?",
@@ -10144,7 +10144,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "Geçmiş Zaman - Kütüphane ve Wh- Zaman Sorusu (Past Simple Wh-)",
     "tr": "Sınıf arkadaşların geçen Salı akşamı çalışma grubu toplantısını ne zaman bitirdi?",
     "ua": "Коли́ твої́ однокла́сники закінчи́ли зустрі́ч навча́льної гру́пи мину́лого вівто́рка вве́чері?",
@@ -17396,7 +17396,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (When + Past Simple)",
     "tr": "Mert mutfakta akşam yemeği hazırlarken kapı zili aniden çaldı.",
     "ua": "Коли́ Мерт готува́в вече́рю на ку́хні, ра́птом задзвони́в дверни́й дзвіно́к.",
@@ -17445,7 +17445,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     "tr": "Yağmur yağmaya başladığında biz eski köprünün yakınında yürüyorduk.",
     "ua": "Коли́ поча́вся дощ, ми гуля́ли бі́ля старо́го мо́сту.",
@@ -17494,7 +17494,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Yolculuk ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Selin otobüsten indiğinde soğuk rüzgârda siyah şemsiyesini kaybetti.",
     "ua": "Коли́ Селі́н ви́йшла з авто́буса, вона́ загуби́ла свою́ чо́рну парасо́льку на холо́дному ві́трі.",
@@ -17543,7 +17543,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     "tr": "Emily oturma odasında kitap okurken erkek kardeşi satranç oynuyordu.",
     "ua": "По́ки Е́мілі чита́ла кни́гу у віта́льні, її́ брат грав у ша́хи.",
@@ -17592,7 +17592,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (When + Past Simple)",
     "tr": "Öğrenciler fen deneyini yaparken okul zili yüksek sesle çaldı.",
     "ua": "Коли́ у́чні проводи́ли науко́вий до́слід, го́лосно продзвені́в шкільни́й дзвіно́к.",
@@ -17641,7 +17641,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Gezi Sırasında Süren Eylem (When + Past Continuous)",
     "tr": "Büyükbabam müzeye vardığında rehber eski resimleri anlatıyordu.",
     "ua": "Коли́ мій діду́сь прибу́в до музе́ю, екскурсово́д розповіда́в про старі́ карти́ни.",
@@ -17690,7 +17690,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Hızlı Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Mavi vazo masadan düştüğünde cam parçaları halıya saçıldı.",
     "ua": "Коли́ си́ня ва́за впа́ла зі сто́лу, ула́мки скла розлеті́лися по ки́лиму.",
@@ -17739,7 +17739,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were you doing when...?)",
     "tr": "Dün gece elektrikler kesildiğinde sen oturma odasında ne yapıyordun?",
     "ua": "Що ти роби́в у віта́льні, коли́ мину́лої но́чі ви́мкнули сві́тло?",
@@ -17788,7 +17788,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü Sırasında Rastlantı (While + Past Simple)",
     "tr": "Kuzenin parkta koşarken eski lise öğretmeniyle karşılaştı.",
     "ua": "Коли́ твій двою́рідний брат бі́гав у па́рку, він зустрі́в свого́ коли́шнього шкільно́го вчи́теля.",
@@ -17837,7 +17837,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Kesinti Durumu (When + Past Continuous Negative)",
     "tr": "Halam bu sabah aradığında ben henüz kahvaltı yapmıyordum.",
     "ua": "Коли́ моя́ ті́тка зателефонува́ла цьо́го ра́нку, я ще не сні́дав.",
@@ -17886,7 +17886,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
     "tr": "Daniel bisikletini tamir ederken komşusu bahçe çitinin üzerinden ona seslendi.",
     "ua": "По́ки Даніе́ль ла́годив сві́й велосипе́д, його́ сусі́д погука́в його́ че́рез садо́вий парка́н.",
@@ -17935,7 +17935,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     "tr": "Postacı kapıyı çaldığında Clara mutfakta taze portakal suyu sıkıyordu.",
     "ua": "Коли́ листоно́ша посту́кав у две́рі, Кла́ра вича́влювала сві́жий апельси́новий сік на ку́хні.",
@@ -17984,7 +17984,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Soğuk rüzgâr pencereden içeri estiğinde masadaki kâğıtlar yere uçtu.",
     "ua": "Коли́ холо́дний ві́тер поду́в у вікно́, папе́ри зі сто́лу розлеті́лися по підло́зі.",
@@ -18033,7 +18033,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     "tr": "Annem arka bahçede gülleri budarken babam ahşap çiti boyuyordu.",
     "ua": "По́ки ма́ма обріза́ла троя́нди на за́дньому дворі́, та́то фарбува́в дерев'я́ний парка́н.",
@@ -18082,7 +18082,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kütüphane ve Kesinti (While + Past Simple)",
     "tr": "Öğrenciler kütüphanede sessizce ders çalışırken birinin telefonu çaldı.",
     "ua": "По́ки студе́нти ти́хо вчи́лися в бібліоте́ці, задзвони́в чийсь телефо́н.",
@@ -18131,7 +18131,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Biz limana vardığımızda balıkçılar taze balıkları kasalara yüklüyordu.",
     "ua": "Коли́ ми прибу́ли в га́вань, риба́лки ванта́жили сві́жу ри́бу в я́щики.",
@@ -18180,7 +18180,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Hızlı Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Noah mutfak kapısını açtığında küçük kedi hızla bahçeye koştu.",
     "ua": "Коли́ Но́а відчини́в ку́хонні две́рі, мале́нький кіт шви́дко ви́біг у сад.",
@@ -18229,7 +18229,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (Where were you going when...?)",
     "tr": "Bu sabah okul otobüsü bozulduğunda sen nereye gidiyordun?",
     "ua": "Куди́ ти ї́хав цьо́го ра́нку, коли́ злама́вся шкільни́й авто́бус?",
@@ -18278,7 +18278,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kumsal Gezisi Sırasında Rastlantı (While + Past Simple)",
     "tr": "Emily kumsalda yürürken eski bir cam şişenin içinde küçük bir not buldu.",
     "ua": "Коли́ Е́мілі гуля́ла по пля́жу, вона́ знайшла́ мале́ньку запи́ску в старі́й скляні́й пля́шці.",
@@ -18327,7 +18327,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Kesinti Durumu (When + Past Continuous Negative)",
     "tr": "Yağmur başladığında çocuklar arka bahçede futbol oynamıyorlardı.",
     "ua": "Коли́ поча́вся дощ, ді́ти не гра́ли у футбо́л на за́дньому дворі́.",
@@ -18376,7 +18376,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
     "tr": "Lucas ahşap bankı boyarken küçük bir sincap alet çantasının üzerine atladı.",
     "ua": "По́ки Лу́кас фарбува́в дерев'я́ну ла́вку, мале́нька бі́лка стрибну́ла на його́ я́щик з інструме́нтами.",
@@ -18425,7 +18425,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     "tr": "Mutfak telefonu çaldığında Olivia fırında elmalı kekler pişiriyordu.",
     "ua": "Коли́ задзвони́в ку́хонний телефо́н, Олі́вія пекла́ я́блучні ке́кси в духо́вці.",
@@ -18474,7 +18474,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Tren istasyonda durduğunda yolcular ağır bavullarını alıp dışarı çıktılar.",
     "ua": "Коли́ по́їзд зупини́вся на ста́нції, пасажи́ри взя́ли свої́ важкі́ валі́зи.",
@@ -18523,7 +18523,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     "tr": "Müzisyenler enstrümanlarını akort ederken misafirler yerlerini buluyordu.",
     "ua": "По́ки музика́нти настро́ювали свої́ інструме́нти, го́сті знахо́дили свої́ місця́.",
@@ -18572,7 +18572,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Nehir Kıyısı ve Rastlantı (While + Past Simple)",
     "tr": "Hannah nehir boyunca bisikletini sürerken suda beyaz bir kuğu gördü.",
     "ua": "По́ки Ха́нна ката́лася на велосипе́ді вздовж рі́чки, вона́ поба́чила бі́лого ле́бедя на воді́.",
@@ -18621,7 +18621,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Fırtına Anında Süren Eylem (When + Past Continuous)",
     "tr": "Fırtına başladığında deneyimli denizciler beyaz yelkenleri indiriyordu.",
     "ua": "Коли́ поча́вся шторм, до́свідчені моряки́ спуска́ли бі́лі вітри́ла.",
@@ -18670,7 +18670,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Sınıf İçi Nezaket ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Öğretmen sınıfa girdiğinde öğrenciler kibarca ayağa kalktılar.",
     "ua": "Коли́ вчи́тель увійшо́в до кла́су, у́чні вві́чливо вста́ли.",
@@ -18719,7 +18719,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Trafik Anı (Who was driving when...?)",
     "tr": "Trafik ışığı kırmızıya döndüğünde mavi minibüsü kim sürüyordu?",
     "ua": "Хто керува́в си́нім мікроавто́бусом, коли́ світлофо́р загорі́вся черво́ним?",
@@ -18768,7 +18768,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Mutfak Kazası ve Kesinti (While + Past Simple)",
     "tr": "Amcam cam sürahiyi yıkarken sürahi ıslak ellerinden kaydı.",
     "ua": "По́ки мій дя́дько мив скляни́й гле́чик, той ви́слизнув із його́ мо́крих рук.",
@@ -18817,7 +18817,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (When + Past Continuous Negative)",
     "tr": "Klasik müzik konseri başladığında kalabalık seyirci artık konuşmuyordu.",
     "ua": "Коли́ розпоча́вся конце́рт класи́чної му́зики, числе́нна пу́бліка вже не розмовля́ла.",
@@ -18866,7 +18866,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
     "tr": "Mert bahçede resim yaparken ince fırçası taş zemine düştü.",
     "ua": "По́ки Мерт малюва́в у саду́, його́ то́нкий пе́нзлик упа́в на ка́м'яну підло́гу.",
@@ -18915,7 +18915,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     "tr": "Kapı zili çaldığında büyükannem oturma odasında yün bir kazak örüyordu.",
     "ua": "Коли́ задзвони́в дверни́й дзвіно́к, моя́ бабу́ся в'яза́ла вовняни́й све́тр у віта́льні.",
@@ -18964,7 +18964,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Bilet gişesi açıldığında gezginler hemen iki tren bileti satın aldı.",
     "ua": "Коли́ відкри́лася квитко́ва ка́са, мандрі́вники одра́зу купи́ли два залізни́чні квитки́.",
@@ -19013,7 +19013,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     "tr": "Babam garajda bisikleti tamir ederken ben metal aletleri temizliyordum.",
     "ua": "По́ки та́то ла́годив велосипе́д у гаражі́, я чи́стив метале́ві інструме́нти.",
@@ -19062,7 +19062,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Doğa Yürüyüşü ve Rastlantı (While + Past Simple)",
     "tr": "Clara dağ patikasında yürürken kayaların yakınında küçük bir tilki gördü.",
     "ua": "По́ки Кла́ра йшла гірсько́ю сте́жкою, вона́ поба́чила мале́ньку лиси́цю бі́ля скель.",
@@ -19111,7 +19111,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Otobüs durağa vardığında yolcular yağmurun altında sabırla bekliyordu.",
     "ua": "Коли́ авто́бус прибу́в на зупи́нку, пасажи́ри терпля́че чека́ли під доще́м.",
@@ -19160,7 +19160,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Tenis maçı bittiğinde yorgun oyuncular hemen soğuk limonata içti.",
     "ua": "Коли́ те́нісний матч закінчи́вся, вто́млені гравці́ одра́зу ви́пили холо́дного лимона́ду.",
@@ -19209,7 +19209,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece telefon çaldığında kuzenlerin mutfakta ne pişiriyordu?",
     "ua": "Що готува́ли твої́ двою́рідні брати́ й се́стри на ку́хні, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -19258,7 +19258,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Sınıf İçi Etkinlik ve Kesinti (While + Past Simple)",
     "tr": "Öğrenciler sınıfta renkli haritalar çizerken okul müdürü içeri girdi.",
     "ua": "По́ки у́чні малюва́ли кольоро́ві ка́рти в кла́сі, дире́ктор шко́ли увійшо́в усере́дину.",
@@ -19307,7 +19307,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (When + Past Continuous Negative)",
     "tr": "Güneş tepelerin arkasından doğduğunda kampçılar artık çadırlarında uyumuyorlardı.",
     "ua": "Коли́ со́нце зійшло́ з-за па́горбів, тури́сти вже не спа́ли у своїх наме́тах.",
@@ -19356,7 +19356,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
     "tr": "Ethan balkonda kitap okurken beyaz bir güvercin ahşap korkuluğun üzerine kondu.",
     "ua": "По́ки І́тан чита́в кни́гу на балко́ні, бі́лий го́луб сів на дерев'я́ні пери́ла.",
@@ -19405,7 +19405,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     "tr": "Mutfak saati çaldığında Mia kahvaltı için taze mantarları doğruyordu.",
     "ua": "Коли́ задзвони́в ку́хонний го́динник, Мі́я наріза́ла сві́жі гриби́ на сніда́нок.",
@@ -19454,7 +19454,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Yağmur aniden durduğunda çocuklar renkli şemsiyelerini kapatıp dışarı koştular.",
     "ua": "Коли́ дощ ра́птом припини́вся, ді́ти скла́ли свої́ кольоро́ві парасо́льки й ви́бігли наву́лицю.",
@@ -19503,7 +19503,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     "tr": "Sophia masada eski kartpostalları düzenlerken Liam sıcak çay demliyordu.",
     "ua": "По́ки Софі́я впорядко́вувала старі́ листі́вки на столі́, Лі́ам зава́рював гаря́чий чай.",
@@ -19552,7 +19552,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Rastlantı (While + Past Simple)",
     "tr": "Noah çam ormanında yürürken taş köprünün yakınında eski bir pusula buldu.",
     "ua": "По́ки Но́а гуля́в у сосно́вому лі́сі, він знайшо́в ста́рий ко́мпас бі́ля ка́м'яного мо́сту.",
@@ -19601,7 +19601,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Emma fırına girdiğinde genç fırıncı sıcak tepsilere taze açmalar diziyordu.",
     "ua": "Коли́ Е́мма увійшла́ до пека́рні, молоди́й пе́кар виклада́в сві́жі бу́лочки на гаря́чі де́ка.",
@@ -19650,7 +19650,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Müzik durduğunda tüm dansçılar gülümsedi ve seyircilere el salladı.",
     "ua": "Коли́ му́зика зупини́лася, усі́ танцюри́сти усміхну́лися та помаха́ли глядача́м руко́ю.",
@@ -19699,7 +19699,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün akşam fırtına başladığında komşuların bahçede ne yapıyordu?",
     "ua": "Що роби́ли твої́ сусі́ди в саду́, коли́ вчо́ра вве́чері поча́вся шторм?",
@@ -19748,7 +19748,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (While + Past Simple)",
     "tr": "Leo ve köpeği parkta koşarken aniden sıcak yağmur yağmaya başladı.",
     "ua": "По́ки Ле́о та його́ соба́ка бі́гали в па́рку, ра́птом поча́вся те́плий дощ.",
@@ -19797,7 +19797,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (When + Past Continuous Negative)",
     "tr": "Akşam yemeği hazır olduğunda çocuklar artık bahçede bisiklet sürmüyorlardı.",
     "ua": "Коли́ вече́ря була́ гото́ва, ді́ти вже не ката́лися на велосипе́дах у саду́.",
@@ -19846,7 +19846,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
     "tr": "Liam mutfakta sıcak çorba karıştırırken tahta kaşık aniden ikiye ayrıldı.",
     "ua": "По́ки Лі́ам помі́шував гаря́чий суп на ку́хні, дерев'я́на ло́жка ра́птом розлама́лася навпі́л.",
@@ -19895,7 +19895,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     "tr": "Elektrikler kesildiğinde Sophia çalışma masasında el yazısı mektup yazıyordu.",
     "ua": "Коли́ ви́мкнули сві́тло, Софі́я писа́ла листа́ від руки́ за робо́чим столо́м.",
@@ -19944,7 +19944,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Fırtına bulutları dağıldığında güneş parladı ve kuşlar neşeyle öttü.",
     "ua": "Коли́ грозові́ хма́ри розсія́лися, зася́яло со́нце й весе́ло заспіва́ли птахи́.",
@@ -19993,7 +19993,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     "tr": "Ethan balkonda çiçekleri sularken Mia mutfak masasında meyve salatası hazırlıyordu.",
     "ua": "По́ки І́тан полива́в кві́ти на балко́ні, Мі́я готува́ла фрукто́вий сала́т на ку́хонному столі́.",
@@ -20042,7 +20042,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Rastlantı (While + Past Simple)",
     "tr": "Lucas ve Noah botanik bahçesinde yürürken eski tarih öğretmenleriyle karşılaştılar.",
     "ua": "По́ки Лу́кас і Но́а гуля́ли в ботані́чному саду́, вони́ зустрі́ли свого́ коли́шнього вчи́теля істо́рії.",
@@ -20091,7 +20091,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Emma sanat galerisine girdiğinde genç ressam büyük bir tuval üzerinde çalışıyordu.",
     "ua": "Коли́ Е́мма увійшла́ до худо́жньої галере́ї, молоди́й худо́жник працюва́в над вели́ким полотно́м.",
@@ -20140,7 +20140,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Mutfak fırını bip sesi çıkardığında Daniel fırın eldivenlerini takıp tepsiyi çıkardı.",
     "ua": "Коли́ духо́вка подала́ звукови́й сигна́л, Даніе́ль одягну́в ку́хонні рукави́ці та ви́йняв де́ко.",
@@ -20189,7 +20189,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (Where were... going when...?)",
     "tr": "Bu sabah kar yağmaya başladığında Olivia ve Chloe nereye yürüyorlardı?",
     "ua": "Куди́ йшли Олі́вія та Хло́я цьо́го ра́нку, коли́ поча́в па́дати сніг?",
@@ -20238,7 +20238,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kütüphane ve Rastlantı (While + Past Simple)",
     "tr": "Hannah eski tarih dergilerine bakarken sararmış bir el yazısı mektup buldu.",
     "ua": "По́ки Ха́нна перегляда́ла старі́ істори́чні журна́ли, вона́ знайшла́ пожо́вклого листа́, напи́саного від руки́.",
@@ -20287,7 +20287,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (When + Past Continuous Negative)",
     "tr": "Okul otobüsü köşeye ulaştığında öğrenciler artık durakta beklemiyorlardı.",
     "ua": "Коли́ шкільни́й авто́бус діста́вся ро́гу ву́лиці, у́чні вже не чека́ли на зупи́нці.",
@@ -20336,7 +20336,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (While + Past Simple)",
     "tr": "Daniel garajda eski bisikletini temizlerken arka tekerlek aniden yerinden çıktı.",
     "ua": "По́ки Даніе́ль чи́стив сві́й ста́рий велосипе́д у гаражі́, за́днє ко́лесо ра́птом відпа́ло.",
@@ -20385,7 +20385,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (When + Past Continuous)",
     "tr": "Kapı zili çaldığında Lucas oturma odasında büyük bir yapboz yapıyordu.",
     "ua": "Коли́ задзвони́в дверни́й дзвіно́к, Лу́кас склада́в вели́кий пазл у віта́льні.",
@@ -20434,7 +20434,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Garson sıcak kahveleri getirdiğinde misafirler gülümsedi ve ona teşekkür etti.",
     "ua": "Коли́ офіціа́нт прині́с гаря́чу ка́ву, го́сті усміхну́лися та подя́кували йому́.",
@@ -20483,7 +20483,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (While + Past Continuous)",
     "tr": "Chloe piyanoda yumuşak bir melodi çalarken Liam notaları dikkatle dinliyordu.",
     "ua": "По́ки Хло́я гра́ла ні́жну мело́дію на піані́но, Лі́ам ува́жно слу́хав но́ти.",
@@ -20532,7 +20532,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Sahil Yürüyüşü ve Rastlantı (While + Past Simple)",
     "tr": "Sophia ve Mia sahilde yürürken kumların arasında parlak mavi bir deniz kabuğu buldular.",
     "ua": "По́ки Софі́я та Мі́я гуля́ли по пля́жу, вони́ знайшли́ яскра́во-си́ню морську́ му́шлю в піску́.",
@@ -20581,7 +20581,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Ethan kütüphaneye girdiğinde yaşlı kütüphaneci yüksek raflara yeni kitaplar diziyordu.",
     "ua": "Коли́ І́тан увійшо́в до бібліоте́ки, лі́тній бібліоте́кар розставля́в нові́ книжки́ на висо́ких поли́цях.",
@@ -20630,7 +20630,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Mutfak kapısı açıldığında küçük köpek yavrusu heyecanla havladı ve sahibine koştu.",
     "ua": "Коли́ ку́хонні две́рі відчини́лися, мале́ньке цуценя́ ра́дісно зага́вкало й побі́гло до госпо́даря.",
@@ -20679,7 +20679,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece alarm çaldığında Noah ve Emma oturma odasında ne yapıyorlardı?",
     "ua": "Що роби́ли Но́а та Е́мма у віта́льні, коли́ мину́лої но́чі спрацюва́ла сигналіза́ція?",
@@ -20728,7 +20728,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (While + Past Simple)",
     "tr": "Hannah parkta bisiklet sürerken güneş gözlükleri çimlerin üzerine düştü.",
     "ua": "По́ки Ха́нна ката́лася на велосипе́ді в па́рку, її́ сонцезахисні́ окуля́ри впа́ли на траву́.",
@@ -20777,7 +20777,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (When + Past Continuous Negative)",
     "tr": "Mutfak ışığı söndüğünde Lucas artık çalışma masasında ders çalışmıyordu.",
     "ua": "Коли́ зга́сло сві́тло на ку́хні, Лу́кас вже не вчи́вся за робо́чим столо́м.",
@@ -20826,7 +20826,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Cümle Ortasında Bağlaç (Past Simple + while)",
     "tr": "Liam garajda eski bisikletini onarırken ağır ingiliz anahtarı beton zemine düştü.",
     "ua": "Важки́й га́йковий ключ упа́в на бето́нну підло́гу, по́ки Лі́ам ла́годив сві́й ста́рий велосипе́д у гаражі́.",
@@ -20875,7 +20875,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Cümle Ortasında Bağlaç (Past Continuous + when)",
     "tr": "Mutfak telefonu çaldığında Sophia kahvaltı için taze portakal suyu sıkıyordu.",
     "ua": "Софі́я вича́влювала сві́жий апельси́новий сік на сніда́нок, коли́ задзвони́в ку́хонний телефо́н.",
@@ -20924,7 +20924,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Müzik durduğunda tüm seyirciler ayağa kalktı ve genç piyanisti coşkuyla alkışladı.",
     "ua": "Усі́ глядачі́ вста́ли й гу́чно заплеска́ли молодо́му піані́стові, коли́ му́зика зупини́лася.",
@@ -20973,7 +20973,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Cümle Ortasında Bağlaç (Past Continuous + while)",
     "tr": "Emma oturma odasında eski fotoğrafları albüme yerleştirirken Noah sıcak çikolata yapıyordu.",
     "ua": "Но́а готува́в гаря́чий шокола́д, по́ки Е́мма розклада́ла старі́ фотогра́фії в альбо́м у віта́льні.",
@@ -21022,7 +21022,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Cümle Ortasında Bağlaç (Past Simple + while)",
     "tr": "Oliver ve Lucas sahil boyunca koşarken kumların üzerinde gümüş bir anahtar buldular.",
     "ua": "О́лівер і Лу́кас знайшли́ срі́бний ключ на піску́, по́ки бі́гли вздовж бе́рега.",
@@ -21071,7 +21071,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Mia ve Ava müzeye vardığında rehber antik heykelleri anlatıyordu.",
     "ua": "Коли́ Мі́я та А́ва прибу́ли до музе́ю, екскурсово́д розповіда́в про анти́чні статуї.",
@@ -21120,7 +21120,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Yağmur yağmaya başladığında kampçılar eşyalarını topladı ve hızlıca çadıra girdi.",
     "ua": "Тури́сти зібра́ли свої́ ре́чі й шви́дко зайшли́ в наме́т, коли́ поча́вся дощ.",
@@ -21169,7 +21169,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What was... doing when...?)",
     "tr": "Dün gece mutfak lambası titremeye başladığında Ethan masada ne okuyordu?",
     "ua": "Що І́тан чита́в за столо́м, коли́ мину́лої но́чі почала́ бли́мати ку́хонна ла́мпа?",
@@ -21218,7 +21218,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     "tr": "Chloe ve köpeği parkta yürürken gökyüzünde parlak bir gökkuşağı belirdi.",
     "ua": "Яскра́ва весе́лка з'яви́лася в не́бі, по́ки Хло́я та її́ соба́ка гуля́ли в па́рку.",
@@ -21267,7 +21267,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Mutfak fırını bip sesi çıkardığında Daniel artık hamur yoğurmuyordu.",
     "ua": "Даніе́ль вже не міси́в ті́сто, коли́ духо́вка подала́ звукови́й сигна́л.",
@@ -21316,7 +21316,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Oliver atölyede ahşap bir sandalye zımparalarken elektrik kesintisi yaşandı.",
     "ua": "Ста́лося ви́мкнення електроене́ргії, по́ки О́лівер шліфува́в дерев'я́ний стіле́ць у майсте́рні.",
@@ -21365,7 +21365,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Ava mutfakta taze sebze çorbasını karıştırıyordu.",
     "ua": "А́ва помі́шувала сві́жий овоче́вий суп на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -21414,7 +21414,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Hızlı tren istasyona ulaştığında yolcular biletlerini gösterdi ve vagona bindi.",
     "ua": "Коли́ швидкісни́й по́їзд прибу́в на ста́нцію, пасажи́ри показа́ли свої́ квитки́ й зайшли́ до ваго́на.",
@@ -21463,7 +21463,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Liam bahçe duvarını boyarken Chloe çiçek tarhındaki kuru yaprakları topluyordu.",
     "ua": "Хло́я збира́ла сухе́ ли́стя на клу́мбі, по́ки Лі́ам фарбува́в садо́ву стіну́.",
@@ -21512,7 +21512,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Rastlantı (Past Simple + while)",
     "tr": "Hannah ve Mia nehir kenarında yürürken eski bir taş köprünün altında ahşap bir sandal buldular.",
     "ua": "Ха́нна та Мі́я знайшли́ дерев'я́ний чо́вен під ста́рим ка́м'яним мо́стом, по́ки гуля́ли бі́ля рі́чки.",
@@ -21561,7 +21561,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Daniel stüdyoya girdiğinde genç müzisyenler yeni bir melodi kaydediyordu.",
     "ua": "Коли́ Даніе́ль увійшо́в до сту́дії, молоді́ музика́нти запи́сували нову́ мело́дію.",
@@ -21610,7 +21610,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Soğuk rüzgâr esmeye başladığında Ethan kalın ceketini giydi ve kapıyı kapattı.",
     "ua": "І́тан одягну́в товсту́ ку́ртку й зачини́в две́рі, коли́ поча́в ду́ти холо́дний ві́тер.",
@@ -21659,7 +21659,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (Where were... going when...?)",
     "tr": "Bu sabah yağmur yağmaya başladığında Lucas ve Noah nereye bisiklet sürüyorlardı?",
     "ua": "Куди́ ї́хали на велосипе́дах Лу́кас і Но́а цьо́го ра́нку, коли́ поча́вся дощ?",
@@ -21708,7 +21708,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kütüphane ve Rastlantı (Past Simple + while)",
     "tr": "Sophia eski coğrafya atlaslarına bakarken sayfaların arasında sararmış bir bilet buldu.",
     "ua": "Софі́я знайшла́ пожо́вклий квито́к між сторінка́ми, по́ки перегляда́ла старі́ географі́чні а́тласи.",
@@ -21757,7 +21757,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Hava karardığında çocuklar artık parktaki salıncaklarda sallanmıyorlardı.",
     "ua": "Ді́ти вже не гойда́лися на го́йдалках у па́рку, коли́ стемні́ло.",
@@ -21806,7 +21806,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Emma oturma odasında eski fotoğrafları albüme yerleştirirken telefon aniden çaldı.",
     "ua": "Телефо́н ра́птом задзвони́в, по́ки Е́мма розклада́ла старі́ фотогра́фії в альбо́м у віта́льні.",
@@ -21855,7 +21855,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Yağmur yağmaya başladığında Oliver ve Noah parktaki ahşap çardakta satranç oynuyorlardı.",
     "ua": "О́лівер і Но́а гра́ли в ша́хи в дерев'я́ній альта́нці в па́рку, коли́ поча́вся дощ.",
@@ -21904,7 +21904,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Mutfak fırını bip sesi çıkardığında Mia sıcak kurabiyeleri çıkardı ve soğumaya bıraktı.",
     "ua": "Коли́ духо́вка подала́ звукови́й сигна́л, Мі́я ви́йняла гаря́че пе́чиво й залиши́ла його́ охоло́нути.",
@@ -21953,7 +21953,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Ethan balkonda çiçekleri sularken Sophia mutfakta meyve suyu sıkıyordu.",
     "ua": "Софі́я вича́влювала фрукто́вий сік на ку́хні, по́ки І́тан полива́в кві́ти на балко́ні.",
@@ -22002,7 +22002,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Dağ Gezisi ve Rastlantı (Past Simple + while)",
     "tr": "Lucas ve Daniel dağ patikasında yürürken kayaların üzerinde parlak yeşil bir kertenkele gördüler.",
     "ua": "Лу́кас і Даніе́ль поба́чили яскра́во-зеле́ну я́щірку на ске́лях, по́ки йшли гірсько́ю сте́жкою.",
@@ -22051,7 +22051,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Ava ve Chloe botanik serasına girdiğinde yaşlı bahçıvan nadir orkideleri suluyordu.",
     "ua": "Коли́ А́ва та Хло́я увійшли́ до ботані́чної оранжере́ї, лі́тній садівни́к полива́в рі́дкісні орхіде́ї.",
@@ -22100,7 +22100,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Mutfak ışığı tekrar yandığında Liam ve Hannah rahat bir nefes aldı ve gülümsedi.",
     "ua": "Лі́ам і Ха́нна зітхну́ли з поле́гшенням та усміхну́лися, коли́ зно́ву ввімкну́лося ку́хонне сві́тло.",
@@ -22149,7 +22149,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece saat onda kapı çaldığında Olivia ve Mia salonda ne izliyorlardı?",
     "ua": "Що диви́лися Олі́вія та Мі́я у віта́льні, коли́ мину́лої но́чі о деся́тій задзвони́ли у две́рі?",
@@ -22198,7 +22198,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Liman Gezisi ve Kesinti (Past Simple + while)",
     "tr": "Ethan ve Daniel liman boyunca yürürken uzakta büyük beyaz bir yolcu gemisi gördüler.",
     "ua": "І́тан і Даніе́ль поба́чили вели́кий бі́лий пасажи́рський корабе́ль удалині́, по́ки гуля́ли вздовж га́вані.",
@@ -22247,7 +22247,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Otobüs durağa vardığında öğrenciler artık kaldırımda beklemiyordu.",
     "ua": "Студе́нти вже не чека́ли на тротуа́рі, коли́ авто́бус під'ї́хав до зупи́нки.",
@@ -22296,7 +22296,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Lucas atölyede ahşap bir sandalye boyarken fırçası yere düştü.",
     "ua": "Йо́го пе́нзель упа́в на підло́гу, по́ки Лу́кас фарбува́в дерев'я́ний стіле́ць у майсте́рні.",
@@ -22345,7 +22345,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Telefon çaldığında Mia mutfakta taze çilekleri yıkıyordu.",
     "ua": "Мі́я ми́ла сві́жу полуни́цю на ку́хні, коли́ задзвони́в телефо́н.",
@@ -22394,7 +22394,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Otobüs durağa vardığında yolcular kapıya doğru yürüdü ve içeri bindi.",
     "ua": "Коли́ авто́бус прибу́в на зупи́нку, пасажи́ри підійшли́ до двере́й і зайшли́ всере́дину.",
@@ -22443,7 +22443,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Ethan arka bahçede çimleri biçerken Chloe verandada kitap okuyordu.",
     "ua": "Хло́я чита́ла кни́гу на ґа́нку, по́ки І́тан коси́в газо́н на за́дньому дворі́.",
@@ -22492,7 +22492,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Rastlantı (Past Simple + while)",
     "tr": "Sophia ve Liam orman patikasında yürürken yaşlı bir meşe ağacının altında küçük bir kaplumbağa gördüler.",
     "ua": "Софі́я та Лі́ам поба́чили мале́ньку черепа́ху під стари́м ду́бом, по́ки йшли лісово́ю сте́жкою.",
@@ -22541,7 +22541,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Noah ve Emma kütüphaneye girdiğinde öğrenciler sessizce tarih notlarını inceliyordu.",
     "ua": "Коли́ Но́а та Е́мма увійшли́ до бібліоте́ки, у́чні ти́хо перегляда́ли конспе́кти з істо́рії.",
@@ -22590,7 +22590,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Soğuk yağmur yağmaya başladığında Oliver ve Hannah şemsiyelerini açtı ve kafeye girdi.",
     "ua": "О́лівер і Ха́нна розкри́ли свої́ парасо́льки й зайшли́ в кафе́, коли́ поча́вся холо́дний дощ.",
@@ -22639,7 +22639,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün akşam elektrik kesildiğinde Daniel ve Ava oturma odasında ne oynuyorlardı?",
     "ua": "У що гра́ли Даніе́ль та А́ва у віта́льні, коли́ мину́лого ве́чора ви́мкнули сві́тло?",
@@ -22688,7 +22688,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Mutfak Kazası ve Kesinti (Past Simple + while)",
     "tr": "Annem akşam yemeği hazırlarken küçük elma masadan kaydı ve sandalyenin altına düştü.",
     "ua": "Мале́ньке я́блуко зіслизну́ло зі сто́лу й упа́ло під стіле́ць, по́ки ма́ма готува́ла вече́рю.",
@@ -22737,7 +22737,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Ders zili çaldığında öğrenciler artık koridorda yüksek sesle konuşmuyorlardı.",
     "ua": "У́чні вже не розмовля́ли го́лосно в коридо́рі, коли́ продзвені́в дзвіно́к на уро́к.",
@@ -22786,7 +22786,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Ethan mutfakta taze sebze doğrarken keskin bıçak elinden kaydı.",
     "ua": "Го́стрий ніж ви́слизнув із його́ руки́, по́ки І́тан наріза́в сві́жі о́вочі на ку́хні.",
@@ -22835,7 +22835,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Elektrikler kesildiğinde Sophia çalışma odasında dizüstü bilgisayarında rapor yazıyordu.",
     "ua": "Софі́я писа́ла звіт на ноутбу́ці в кабіне́ті, коли́ ви́мкнули сві́тло.",
@@ -22884,7 +22884,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Feribot iskeleye yanaştığında yolcular çantalarını aldı ve kıyıya çıktı.",
     "ua": "Коли́ поро́м прича́лив до пі́рсу, пасажи́ри взя́ли свої́ су́мки й ви́йшли на бе́рег.",
@@ -22933,7 +22933,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Oliver bahçede gül fidanlarını sularken Ava verandada suluboya resim yapıyordu.",
     "ua": "А́ва малюва́ла акваре́ллю на ґа́нку, по́ки О́лівер полива́в кущі́ троя́нд у саду́.",
@@ -22982,7 +22982,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Dağ Yürüyüşü ve Rastlantı (Past Simple + while)",
     "tr": "Daniel ve Chloe tepeye tırmanırken kayalıkların arasında parlak beyaz bir şelale gördüler.",
     "ua": "Даніе́ль і Хло́я поба́чили яскра́во-бі́лий водоспа́д се́ред скель, по́ки підніма́лися на па́горб.",
@@ -23031,7 +23031,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Liam ve Hannah postaneye girdiğinde görevli memur büyük kolileri tartıyordu.",
     "ua": "Коли́ Лі́ам і Ха́нна увійшли́ на по́шту, чергови́й працівни́к зва́жував вели́кі поси́лки.",
@@ -23080,7 +23080,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Gösteri bittiğinde seyirciler ayağa kalktı ve sahneye kırmızı güller attı.",
     "ua": "Глядачі́ вста́ли й ки́нули черво́ні троя́нди на сце́ну, коли́ виста́ва закінчи́лася.",
@@ -23129,7 +23129,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece mutfak penceresi kırıldığında Noah ve Emma bahçede ne yapıyorlardı?",
     "ua": "Що роби́ли Но́а та Е́мма в саду́, коли́ мину́лої но́чі розби́лося ку́хонне вікно́?",
@@ -23178,7 +23178,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     "tr": "Mia ve köpeği göl kenarında yürürken küçük mavi bir top suya yuvarlandı.",
     "ua": "Мале́нький си́ній м'яч закоти́вся у во́ду, по́ки Мі́я та її́ соба́ка гуля́ли бі́ля о́зера.",
@@ -23227,7 +23227,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Güneş bulutların arkasından çıktığında turistler artık otobüs durağında beklemiyorlardı.",
     "ua": "Тури́сти вже не чека́ли на авто́бусній зупи́нці, коли́ со́нце ви́йшло з-за хмар.",
@@ -23276,7 +23276,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Liam atölyede ahşap bir rafı onarırken ağır çekiç elinden kaydı.",
     "ua": "Важки́й молото́к ви́слизнув із його́ руки́, по́ки Лі́ам ла́годив дерев'я́ну поли́цю у майсте́рні.",
@@ -23325,7 +23325,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Mutfak saati çaldığında Mia makarna için taze peynir rendeliyordu.",
     "ua": "Мі́я натира́ла сві́жий сир для па́сти, коли́ задзвони́в ку́хонний го́динник.",
@@ -23374,7 +23374,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Gece treni peronda durduğunda yolcular bavullarını aldı ve trenden indi.",
     "ua": "Коли́ нічни́й по́їзд зупини́вся на перо́ні, пасажи́ри взя́ли свої́ валі́зи й ви́йшли з ваго́на.",
@@ -23423,7 +23423,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Ava bahçe çitinin yanındaki çalıları budarken Ethan garaj yolunda arabayı yıkıyordu.",
     "ua": "І́тан мив маши́ну на під'їзні́й дорі́жці, по́ки А́ва підстрига́ла кущі́ бі́ля садо́вого парка́на.",
@@ -23472,7 +23472,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Bahçe İşi ve Rastlantı (Past Simple + while)",
     "tr": "Noah ve Chloe arka bahçede çiçek tarhını kazarken toprağın altında eski bir bakır para buldular.",
     "ua": "Но́а та Хло́я знайшли́ стару́ мі́дну моне́ту під земле́ю, по́ки копа́ли клу́мбу на за́дньому дворі́.",
@@ -23521,7 +23521,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Oliver sabah fırına girdiğinde genç fırıncı sıcak tepsileri fırından çıkarıyordu.",
     "ua": "Коли́ О́лівер увійшо́в до пека́рні вра́нці, молоди́й пе́кар вийма́в гаря́чі де́ка з пе́чі.",
@@ -23570,7 +23570,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Kar yağmaya başladığında Hannah sıcak tutan botlarını giydi ve heyecanla dışarı koştu.",
     "ua": "Ха́нна взу́ла те́плі чо́боти й ра́дісно ви́бігла наву́лицю, коли́ поча́в па́дати сніг.",
@@ -23619,7 +23619,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Yağmur yağmaya başladığında Lucas ve Sophia arka bahçede ne inşa ediyorlardı?",
     "ua": "Що будува́ли Лу́кас і Софі́я на за́дньому дворі́, коли́ поча́вся дощ?",
@@ -23668,7 +23668,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kamp Gecesi ve Kesinti (Past Simple + while)",
     "tr": "Emma ve Daniel tepede kamp yaparken gece gökyüzünden parlak bir kayan yıldız geçti.",
     "ua": "Яскра́ва па́даюча зі́рка пролеті́ла по нічно́му не́бу, по́ки Е́мма та Даніе́ль таборува́ли на па́горбі.",
@@ -23717,7 +23717,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Gece rüzgârı soğumaya başladığında kampçılar artık ateşin etrafında oturmuyorlardı.",
     "ua": "Тури́сти вже не сиді́ли навко́ло во́гнища, коли́ нічни́й ві́тер став холо́дним.",
@@ -23766,7 +23766,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Ethan mutfakta çay demlerken seramik kupa tezgahtan kaydı.",
     "ua": "Керамі́чний ку́холь зіслизну́в зі стільни́ці, по́ки І́тан зава́рював чай на ку́хні.",
@@ -23815,7 +23815,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Telefon çaldığında Ava pencere kenarındaki ev bitkilerini suluyordu.",
     "ua": "А́ва полива́ла кімна́тні росли́ни на підвіко́нні, коли́ задзвони́в телефо́н.",
@@ -23864,7 +23864,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Konser bittiğinde seyirciler ayağa kalktı ve yüksek sesle alkışladı.",
     "ua": "Коли́ конце́рт закінчи́вся, глядачі́ вста́ли й гу́чно заплеска́ли.",
@@ -23913,7 +23913,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Chloe defterine şarkı sözleri yazarken Lucas akustik gitarını akort ediyordu.",
     "ua": "Лу́кас настро́ював свою́ акусти́чну гіта́ру, по́ки Хло́я писа́ла слова́ пі́сні в зо́шиті.",
@@ -23962,7 +23962,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Sahil Yürüyüşü ve Rastlantı (Past Simple + while)",
     "tr": "Daniel ve Mia kıyı boyunca yürürken iskelenin yakınında eski bir pirinç pusula buldular.",
     "ua": "Даніе́ль і Мі́я знайшли́ ста́рий лату́нний ко́мпас бі́ля пі́рсу, по́ки гуля́ли вздовж узбере́жжя.",
@@ -24011,7 +24011,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Noah ve Sophia fırına girdiğinde fırıncı fırından taze ekmek çıkarıyordu.",
     "ua": "Коли́ Но́а та Софі́я увійшли́ до пека́рні, пе́кар вийма́в сві́жий хліб із пе́чі.",
@@ -24060,7 +24060,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Kar yağmaya başladığında Oliver sıcak paltosunu giydi ve aceleyle dışarı çıktı.",
     "ua": "О́лівер одягну́в те́пле пальто́ й поква́пився наву́лицю, коли́ поча́в па́дати сніг.",
@@ -24109,7 +24109,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece elektrik kesildiğinde Liam ve Emma bahçede ne yapıyorlardı?",
     "ua": "Що роби́ли Лі́ам та Е́мма в саду́, коли́ мину́лої но́чі ви́мкнули сві́тло?",
@@ -24158,7 +24158,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     "tr": "Hannah parkta kitap okurken küçük bir sincap ahşap bankın üzerine atladı.",
     "ua": "Мале́нька бі́лка стрибну́ла на дерев'я́ну ла́вку, по́ки Ха́нна чита́ла кни́гу в па́рку.",
@@ -24207,7 +24207,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Feribot nihayet geldiğinde turistler artık limanda beklemiyorlardı.",
     "ua": "Тури́сти вже не чека́ли в га́вані, коли́ поро́м наре́шті прибу́в.",
@@ -24256,7 +24256,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Sophia balkondaki bitkileri sularken seramik saksı ahşap raftan düştü.",
     "ua": "Керамі́чний горщик для кві́тів упа́в із дерев'я́ної поли́ці, по́ки Софі́я полива́ла росли́ни на балко́ні.",
@@ -24305,7 +24305,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Daniel mutfakta turta için taze elmaları dilimliyordu.",
     "ua": "Даніе́ль наріза́в сві́жі я́блука для пирога́ на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -24354,7 +24354,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Müze kapıları açıldığında ziyaretçiler içeri yürüdü ve biletlerini satın aldı.",
     "ua": "Коли́ две́рі музе́ю відчини́лися, відві́дувачі зайшли́ всере́дину й купи́ли квитки́.",
@@ -24403,7 +24403,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Noah meydanın fotoğraflarını çekerken Emma defterine eski binaları çiziyordu.",
     "ua": "Е́мма замальо́вувала старі́ буді́влі у свій блокно́т, по́ки Но́а фотографува́в пло́щу.",
@@ -24452,7 +24452,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Rastlantı (Past Simple + while)",
     "tr": "Ava ve Chloe ormanda yürüyüş yaparken bir çam ağacının altında boyalı ahşap bir kutu buldular.",
     "ua": "А́ва та Хло́я знайшли́ розмальо́вану дерев'я́ну скри́ньку під сосно́ю, по́ки гуля́ли в лі́сі.",
@@ -24501,7 +24501,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Ethan müzik odasına girdiğinde genç kemancı klasik bir eser çalışıyordu.",
     "ua": "Коли́ І́тан увійшо́в до музи́чної кімна́ти, молоди́й скрипа́ль репети́рував класи́чний твір.",
@@ -24550,7 +24550,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Şiddetli yağmur yağmaya başladığında Oliver şemsiyesini aldı ve istasyona doğru koştu.",
     "ua": "О́лівер узя́в свою́ парасо́льку й побі́г до ста́нції, коли́ поча́вся си́льний дощ.",
@@ -24599,7 +24599,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün öğleden sonra ışıklar söndüğünde Mia ve Hannah sanat stüdyosunda ne boyuyorlardı?",
     "ua": "Що малюва́ли Мі́я та Ха́нна в худо́жній сту́дії, коли́ вчо́ра пі́сля обі́ду зга́сло сві́тло?",
@@ -24648,7 +24648,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Bahçe Keyfi ve Kesinti (Past Simple + while)",
     "tr": "Liam elma ağacının altında otururken renkli bir kelebek açık kitabının üzerine kondu.",
     "ua": "Яскра́вий мете́лик сів на відкри́ту кни́гу Лі́ама, по́ки він сиді́в під я́блунею.",
@@ -24697,7 +24697,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Yağmur yağmaya başladığında kampçılar artık kamp ateşinin etrafında hikâye anlatmıyorlardı.",
     "ua": "Тури́сти вже не розповіда́ли істо́рії навко́ло ба́гаття, коли́ поча́вся дощ.",
@@ -24746,7 +24746,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Oliver atölyede eski bir saat mekanizmasını tamir ederken küçük yay masadan zıpladı.",
     "ua": "Мале́нька пружи́на зіско́чила зі сто́лу, по́ки О́лівер ла́годив ста́рий годиннико́вий механі́зм у майсте́рні.",
@@ -24795,7 +24795,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Mutfak alarmı çaldığında Chloe kahvaltı için taze yaban mersinli krepler pişiriyordu.",
     "ua": "Хло́я сма́жила сві́жі млинці́ з чорни́цею на сніда́нок, коли́ задзвони́в ку́хонний тайме́р.",
@@ -24844,7 +24844,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Bilet gişesi açıldığında turistler sıraya girdi ve feribot biletlerini aldı.",
     "ua": "Коли́ відкри́лася квитко́ва ка́са, тури́сти ста́ли в че́ргу й купи́ли квитки́ на поро́м.",
@@ -24893,7 +24893,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Daniel garajda eski bisikletini temizlerken Ava bahçede lavantaları suluyordu.",
     "ua": "А́ва полива́ла лава́нду в саду́, по́ки Даніе́ль чи́стив сві́й ста́рий велосипе́д у гаражі́.",
@@ -24942,7 +24942,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Tepe Yürüyüşü ve Rastlantı (Past Simple + while)",
     "tr": "Ethan ve Hannah taşlı tepede yürüyüş yaparken uçurumun kenarında nadir bir dağ çiçeği gördüler.",
     "ua": "І́тан і Ха́нна поба́чили рі́дкісну гірську́ кві́тку бі́ля кра́ю ске́лі, по́ки гуля́ли кам'яни́стим па́горбом.",
@@ -24991,7 +24991,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Lucas ve Mia kitapçıya girdiğinde yaşlı dükkân sahibi ahşap masaya yeni romanlar diziyordu.",
     "ua": "Коли́ Лу́кас і Мі́я увійшли́ до книга́рні, лі́тній вла́сник крамни́ці розклада́в нові́ рома́ни на дерев'я́ному столі́.",
@@ -25040,7 +25040,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Soğuk rüzgâr esmeye başladığında Sophia kalın atkısını taktı ve eve doğru yürüdü.",
     "ua": "Софі́я одягла́ те́плий шарф і пішла́ додо́му, коли́ поча́в ду́ти холо́дний ві́тер.",
@@ -25089,7 +25089,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün akşam telefon çaldığında Noah ve Emma yemek odasında ne pişiriyorlardı?",
     "ua": "Що готува́ли Но́а та Е́мма в їда́льні, коли́ вчо́ра вве́чері задзвони́в телефо́н?",
@@ -25138,7 +25138,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     "tr": "Liam parktaki bankta otururken küçük bir serçe ekmek kırıntılarının yanına kondu.",
     "ua": "Мале́нький горобе́ць сів бі́ля крихт хлі́ба, по́ки Лі́ам сиді́в на ла́вці в па́рку.",
@@ -25187,7 +25187,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Akşam yemeği servis edildiğinde misafirler artık verandada ayakta durmuyorlardı.",
     "ua": "Го́сті вже не стоя́ли на ґа́нку, коли́ пода́ли вече́рю.",
@@ -25236,7 +25236,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Noah garajda eski bir duvar saatini tamir ederken küçük metal bir vida yere düştü.",
     "ua": "Мале́нький метале́вий гвинт упа́в на підло́гу, по́ки Но́а ла́годив ста́рий насті́нний го́динник у гаражі́.",
@@ -25285,7 +25285,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Emma mutfakta akşam yemeği için taze fesleğen sosu hazırlıyordu.",
     "ua": "Е́мма готува́ла сві́жий бази́ліковий со́ус на вече́рю на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -25334,7 +25334,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Gece treni istasyona vardığında yolcular çantalarını aldı ve hızla çıkışa yöneldi.",
     "ua": "Коли́ нічни́й по́їзд прибу́в на ста́нцію, пасажи́ри взя́ли свої́ су́мки й шви́дко пішли́ до ви́ходу.",
@@ -25383,7 +25383,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Liam garajda ahşap rafı zımparalarken Mia masada renkli boyaları karıştırıyordu.",
     "ua": "Мі́я змі́шувала кольоро́ві фа́рби на столі́, по́ки Лі́ам шліфува́в дерев'я́ну поли́цю в гаражі́.",
@@ -25432,7 +25432,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Vadi Yürüyüşü ve Rastlantı (Past Simple + while)",
     "tr": "Sophia ve Oliver yeşil vadide yürüyüş yaparken dere kenarında parlayan beyaz bir taş buldular.",
     "ua": "Софі́я та О́лівер знайшли́ блиску́чий бі́лий ка́мінь бі́ля струмка́, по́ки гуля́ли зеле́ною доли́ною.",
@@ -25481,7 +25481,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Daniel ve Ava çiçekçiye girdiğinde genç çiçekçi renkli buketler hazırlıyordu.",
     "ua": "Коли́ Даніе́ль та А́ва увійшли́ до квітко́вої крамни́ці, молоди́й флори́ст склада́в яскра́ві буке́ти.",
@@ -25530,7 +25530,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Yağmur yağmaya başladığında Chloe mavi şemsiyesini açtı ve metro istasyonuna koştu.",
     "ua": "Хло́я розкри́ла свою́ си́ню парасо́льку й побі́гла до ста́нції метро́, коли́ поча́вся дощ.",
@@ -25579,7 +25579,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece saat dokuzda elektrikler kesildiğinde Ethan ve Lucas çalışma odasında ne yapıyorlardı?",
     "ua": "Що роби́ли І́тан і Лу́кас у кабіне́ті, коли́ мину́лої но́чі о дев'я́тій ви́мкнули сві́тло?",
@@ -25628,7 +25628,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     "tr": "Hannah bahçedeki hamakta uzanırken turuncu bir kedi duvarın üzerinden sessizce atladı.",
     "ua": "Руди́й кіт ти́хо перестри́бнув че́рез стіну́, по́ки Ха́нна лежа́ла в гамаку́ в саду́.",
@@ -25677,7 +25677,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Kütüphane zili çaldığında öğrenciler artık okuma masalarında not almıyorlardı.",
     "ua": "У́чні вже не роби́ли нота́тки за чита́льними стола́ми, коли́ продзвені́в дзвіно́к у бібліоте́ці.",
@@ -25726,7 +25726,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Liam ahşap bir kitaplık monte ederken küçük pirinç bir çivi halının üzerine düştü.",
     "ua": "Мале́нький лату́нний цвях упа́в на ки́лим, по́ки Лі́ам збира́в дерев'я́ну книжко́ву поли́цю.",
@@ -25775,7 +25775,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Mutfak telefonu çaldığında Ava çorba için taze otları doğruyordu.",
     "ua": "А́ва наріза́ла сві́жу зе́лень для су́пу, коли́ задзвони́в ку́хонний телефо́н.",
@@ -25824,7 +25824,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Feribot limana vardığında gezginler sırt çantalarını aldı ve kıyıya yürüdü.",
     "ua": "Коли́ поро́м прибу́в до га́вані, мандрі́вники взя́ли свої́ рюкзаки́ й пішли́ на бе́рег.",
@@ -25873,7 +25873,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Emma nehrin fotoğraflarını çekerken Noah eski taş köprüyü çiziyordu.",
     "ua": "Но́а замальо́вував ста́рий ка́м'яний міст, по́ки Е́мма фотографува́ла рі́чку.",
@@ -25922,7 +25922,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Rastlantı (Past Simple + while)",
     "tr": "Lucas ve Chloe ormanda yürüyüş yaparken şelalenin yakınında eski gümüş bir madalyon buldular.",
     "ua": "Лу́кас і Хло́я знайшли́ ста́рий срі́бний медальйо́н бі́ля водоспа́ду, по́ки гуля́ли в лі́сі.",
@@ -25971,7 +25971,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Mia ve Daniel seramik atölyesine girdiğinde genç sanatçı kilden bir vazo şekillendiriyordu.",
     "ua": "Коли́ Мі́я та Даніе́ль увійшли́ до гонча́рної майсте́рні, молоди́й мите́ць ліпи́в гли́няну ва́зу.",
@@ -26020,7 +26020,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Yağmur yağmaya başladığında Oliver su geçirmez ceketini giydi ve otobüs durağına koştu.",
     "ua": "О́лівер одягну́в водонепрони́кну ку́ртку й побі́г до авто́бусної зупи́нки, коли́ поча́вся дощ.",
@@ -26069,7 +26069,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece elektrikler kesildiğinde Sophia ve Hannah mutfakta ne hazırlıyorlardı?",
     "ua": "Що готува́ли Софі́я та Ха́нна на ку́хні, коли́ мину́лої но́чі ви́мкнули сві́тло?",
@@ -26118,7 +26118,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Göl Kenarı ve Kesinti (Past Simple + while)",
     "tr": "Ethan sakin göl kenarında balık tutarken parlak mavi bir yusufçuk hasır şapkasının üzerine kondu.",
     "ua": "Яскра́во-си́ня ба́бка сі́ла на солом'яни́й капелю́х І́тана, по́ки він риба́лив бі́ля спокі́йного о́зера.",
@@ -26167,7 +26167,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Uçağa biniş anonsu başladığında yolcular artık biniş kapısında beklemiyorlardı.",
     "ua": "Пасажи́ри вже не чека́ли бі́ля ви́ходу на поса́дку, коли́ розпоча́лося оголо́шення про поса́дку.",
@@ -26216,7 +26216,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Lucas garajda eski bir bisiklet zincirini yağlarken el feneri masadan yuvarlandı.",
     "ua": "Ліхта́рик скоти́вся зі сто́лу, по́ки Лу́кас зма́щував ланцю́г ста́рого велосипе́да в гаражі́.",
@@ -26265,7 +26265,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Mia mutfakta akşam yemeği için taze havuçları rendeliyordu.",
     "ua": "Мі́я натира́ла сві́жу мо́ркву на вече́рю на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -26314,7 +26314,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Akşam treni peronda durduğunda yolcular bavullarını aldı ve hızla çıkışa yöneldi.",
     "ua": "Коли́ вечі́рній по́їзд зупини́вся на перо́ні, пасажи́ри взя́ли свої́ валі́зи й шви́дко пішли́ до ви́ходу.",
@@ -26363,7 +26363,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Oliver bahçe kapısını boyarken Hannah verandadaki ahşap masayı siliyordu.",
     "ua": "Ха́нна витира́ла дерев'я́ний стіл на ґа́нку, по́ки О́лівер фарбува́в садо́ву хві́ртку.",
@@ -26412,7 +26412,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kumsal Gezisi ve Rastlantı (Past Simple + while)",
     "tr": "Liam ve Emma kumsalda yürürken kayaların arasında eski bir deniz feneri haritası buldular.",
     "ua": "Лі́ам та Е́мма знайшли́ стару́ ка́рту маяка́ се́ред скель, по́ки гуля́ли по пля́жу.",
@@ -26461,7 +26461,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Noah ve Chloe gözlemevine girdiğinde genç astronom büyük teleskobu ayarlıyordu.",
     "ua": "Коли́ Но́а та Хло́я увійшли́ до обсервато́рії, молоди́й астроно́м налашто́вував вели́кий телеско́п.",
@@ -26510,7 +26510,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Soğuk yağmur yağmaya başladığında Ava kapüşonunu taktı ve kütüphaneye doğru koştu.",
     "ua": "А́ва наки́нула капюшо́н і побі́гла до бібліоте́ки, коли́ поча́вся холо́дний дощ.",
@@ -26559,7 +26559,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece alarm çaldığında Daniel ve Sophia garajda ne tamir ediyorlardı?",
     "ua": "Що ла́годили Даніе́ль і Софі́я в гаражі́, коли́ мину́лої но́чі спрацюва́ла сигналіза́ція?",
@@ -26608,7 +26608,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     "tr": "Ethan göl kenarındaki ahşap iskelede otururken beyaz bir martı yakındaki direğe kondu.",
     "ua": "Бі́ла ча́йка сі́ла на сусі́дній стовп, по́ки І́тан сиді́в на дерев'я́ному пі́рсі бі́ля о́зера.",
@@ -26657,7 +26657,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Müzik başladığında dansçılar artık sahne arkasında prova yapmıyorlardı.",
     "ua": "Танцюри́сти вже не репети́рували за лашту́нками, коли́ загра́ла му́зика.",
@@ -26706,7 +26706,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem (Past Simple + while)",
     "tr": "Sophia mutfakta bulaşıkları yıkarken cam sürahi ıslak ellerinden kaydı.",
     "ua": "Скляни́й гле́чик ви́слизнув із її́ мо́крих рук, по́ки Софі́я ми́ла по́суд на ку́хні.",
@@ -26755,7 +26755,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Liam odasında yeni bir gitar akoru çalışıyordu.",
     "ua": "Лі́ам відпрацьо́вував нови́й гіта́рний ако́рд у свої́й кімна́ті, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -26804,7 +26804,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Ekspres otobüs terminale vardığında yolcular bagajlarını aldı ve dışarı adım attı.",
     "ua": "Коли́ експре́с-авто́бус прибу́в на автовокза́л, пасажи́ри взя́ли сві́й бага́ж і ви́йшли назо́вні.",
@@ -26853,7 +26853,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Oliver yemek masasını silerken Hannah cam vazoya taze laleler yerleştiriyordu.",
     "ua": "Ха́нна ста́вила сві́жі тюльпа́ни у скляну́ ва́зу, по́ки О́лівер витира́в обі́дній стіл.",
@@ -26902,7 +26902,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Rastlantı (Past Simple + while)",
     "tr": "Mia ve Noah orman patikası boyunca yürürken yassı bir taşın altında eski pirinç bir anahtar buldular.",
     "ua": "Мі́я та Но́а знайшли́ ста́рий лату́нний ключ під пласки́м ка́менем, по́ки йшли лісово́ю сте́жкою.",
@@ -26951,7 +26951,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Emma ve Lucas fırına girdiğinde genç fırıncı metal tepsilere sıcak kruvasanlar diziyordu.",
     "ua": "Коли́ Е́мма та Лу́кас увійшли́ до пека́рні, молоди́й пе́кар виклада́в те́плі круаса́ни на метале́ві де́ка.",
@@ -27000,7 +27000,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiil (Past Simple + when)",
     "tr": "Kar yağmaya başladığında kız kardeşim siyah ceketini giydi ve hızlıca mağazaya yürüdü.",
     "ua": "Моя́ сестра́ одягну́ла чо́рну ку́ртку й шви́дко пішла́ до магази́ну, коли́ поча́вся сніг.",
@@ -27049,7 +27049,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün öğleden sonra ışıklar söndüğünde Ava ve Chloe kütüphanede ne okuyorlardı?",
     "ua": "Що чита́ли А́ва та Хло́я в бібліоте́ці, коли́ вчо́ра пі́сля обі́ду зга́сло сві́тло?",
@@ -27098,7 +27098,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Kesinti (Past Simple + while)",
     "tr": "Ethan ahşap bankta otururken parlak sarı bir kelebek açık defterinin üzerine kondu.",
     "ua": "Яскра́во-жо́втий мете́лик сів на відкри́тий зо́шит І́тана, по́ки він сиді́в на дерев'я́ній ла́вці.",
@@ -27147,7 +27147,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Gece treni nihayet geldiğinde yolcular artık peronda beklemiyorlardı.",
     "ua": "Пасажи́ри вже не чека́ли на перо́ні, коли́ нічни́й по́їзд наре́шті прибу́в.",
@@ -27196,7 +27196,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Liam atölyede eski bir ahşap çerçeveyi onarırken ince cam levha aniden kırıldı.",
     "ua": "Тонка́ скляна́ пласти́на ра́птом розби́лася, по́ки Лі́ам ла́годив стару́ дерев'я́ну ра́му в майсте́рні.",
@@ -27245,7 +27245,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Bahçeden yüksek bir ses duyduğunda Olivia oturma odasında arkadaşlarına mektup yazıyordu.",
     "ua": "Олі́вія писа́ла листи́ свої́м дру́зям у віта́льні, коли́ почу́ла гу́чний звук із са́ду.",
@@ -27294,7 +27294,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Müzik mağazası açıldığında Ethan içeri girdi ve yeni bir klasik gitar satın aldı.",
     "ua": "Коли́ музи́чна крамни́ця відкри́лася, І́тан зайшо́в усере́дину й купи́в нову́ класи́чну гіта́ру.",
@@ -27343,7 +27343,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Daniel akşam yemeği için masayı kurarken Sophia fırında sıcak ekmek pişiriyordu.",
     "ua": "Софі́я пекла́ те́плий хліб у духо́вці, по́ки Даніе́ль накрива́в на стіл до вече́рі.",
@@ -27392,7 +27392,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kumsal Gezisi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ava ve Mia kumsalda yürürken renkli deniz kabuklarının yanında eski gümüş bir yüzük buldular.",
     "ua": "А́ва та Мі́я знайшли́ стару́ срі́бну ка́блучку бі́ля кольоро́вих му́шель, по́ки гуля́ли по пля́жу.",
@@ -27441,7 +27441,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Noah ve Chloe müzeye girdiğinde yaşlı rehber ziyaretçilere antik sikkeleri gösteriyordu.",
     "ua": "Коли́ Но́а та Хло́я увійшли́ до музе́ю, лі́тній екскурсово́д пока́зував відві́дувачам анти́чні моне́ти.",
@@ -27490,7 +27490,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Soğuk rüzgâr esmeye başladığında Emma kalın yün şalını taktı ve eve koştu.",
     "ua": "Е́мма одягла́ те́плу вовняну́ шаль і побі́гла додо́му, коли́ поча́в ду́ти холо́дний ві́тер.",
@@ -27539,7 +27539,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece telefon çaldığında Oliver ve Hannah çalışma odasında ne çiziyorlardı?",
     "ua": "Що малюва́ли О́лівер і Ха́нна в кабіне́ті, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -27588,7 +27588,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Nehir Kenarı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Lucas nehir boyunca yürürken berrak suyun içinde gümüş renkli bir balık gördü.",
     "ua": "Лу́кас поба́чив срібля́сту ри́бину в прозо́рій воді́, по́ки йшов вздовж рі́чки.",
@@ -27637,7 +27637,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Güneş bulutların arkasından çıktığında çocuklar artık verandada oturmuyorlardı.",
     "ua": "Ді́ти вже не сиді́ли на ґа́нку, коли́ со́нце ви́йшло з-за хмар.",
@@ -27686,7 +27686,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Daniel kalabalık tren istasyonunda biletini ararken deri cüzdanını kaybetti.",
     "ua": "Даніе́ль загуби́в сві́й шкіряни́й гамане́ць, по́ки шука́в квито́к на перепо́вненому залізни́чному вокза́лі.",
@@ -27735,7 +27735,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Postacı ön kapıyı çaldığında Sophia oturma odasında eski bir roman okuyordu.",
     "ua": "Софі́я чита́ла ста́рий рома́н у віта́льні, коли́ листоно́ша посту́кав у пере́дні две́рі.",
@@ -27784,7 +27784,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Kitap fuarı kapılarını açtığında ziyaretçiler içeri girdi ve sevdikleri yazarlarla tanıştı.",
     "ua": "Коли́ книжко́вий я́рмарок відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й познайо́милися з улю́бленими пи́сьменниками.",
@@ -27833,7 +27833,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Ethan arka bahçede çalıları budarken Mia verandada limonata hazırlıyordu.",
     "ua": "Мі́я готува́ла лимона́д на ґа́нку, по́ки І́тан підстрига́в кущі́ на за́дньому дворі́.",
@@ -27882,7 +27882,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Lucas ve Noah botanik parkında yürürken eski bir çeşmenin yanında gümüş bir kol saati buldular.",
     "ua": "Лу́кас і Но́а знайшли́ срі́бний нару́чний го́динник бі́ля старо́го фонта́ну, по́ки гуля́ли в ботані́чному па́рку.",
@@ -27931,7 +27931,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Emma ve Chloe pastaneye girdiğinde genç pasta şefi çikolatalı bir pastayı süslüyordu.",
     "ua": "Коли́ Е́мма та Хло́я увійшли́ до конди́терської, молоди́й конди́тер прикраша́в шокола́дний торт.",
@@ -27980,7 +27980,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Yağmur yağmaya başladığında Oliver şemsiyesini aldı ve metro girişine doğru koştu.",
     "ua": "О́лівер узя́в свою́ парасо́льку й побі́г до вхо́ду в метро́, коли́ поча́вся дощ.",
@@ -28029,7 +28029,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece telefon çaldığında Ava ve Hannah mutfakta ne pişiriyorlardı?",
     "ua": "Що готува́ли А́ва та Ха́нна на ку́хні, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -28078,7 +28078,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Çayır Yürüyüşü ve Kesinti (Past Simple + while)",
     "tr": "Liam çiçekli çayırda yürürken küçük bir tavşan çalılıkların arasına hızla atladı.",
     "ua": "Мале́нький кро́лик шви́дко стрибну́в у кущі́, по́ки Лі́ам гуля́в квіту́чою лу́кою.",
@@ -28127,7 +28127,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Güneş tepelerin arkasından doğduğunda kampçılar artık çadırların yanında ateş yakmıyorlardı.",
     "ua": "Тури́сти вже не розпа́лювали бага́ття бі́ля наме́тів, коли́ со́нце зійшло́ з-за па́горбів.",
@@ -28176,7 +28176,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Noah mutfakta sıcak çorbayı karıştırırken cam tuzluk tezgahtan kayıp yere kırıldı.",
     "ua": "Скляна́ сільни́чка зіслизну́ла зі стільни́ці й розби́лася на підло́зі, по́ки Но́а помі́шував гаря́чий суп на ку́хні.",
@@ -28225,7 +28225,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Emma çalışma masasında doğum günü davetiyeleri yazıyordu.",
     "ua": "Е́мма писа́ла запро́шення на день наро́дження за робо́чим столо́м, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -28274,7 +28274,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Sanat galerisi kapılarını açtığında ziyaretçiler içeri girdi ve ünlü tabloları gördü.",
     "ua": "Коли́ худо́жня галере́я відчини́ла свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили відо́мі карти́ни.",
@@ -28323,7 +28323,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Liam garajda ahşap bir rafı boyarken Chloe bahçede çiçekleri suluyordu.",
     "ua": "Хло́я полива́ла кві́ти в саду́, по́ки Лі́ам фарбува́в дерев'я́ну поли́цю в гаражі́.",
@@ -28372,7 +28372,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Oliver ve Hannah çam ormanında yürürken eski bir kulübenin yakınında demir bir fener buldular.",
     "ua": "О́лівер і Ха́нна знайшли́ залі́зний ліхта́р бі́ля старо́ї хати́нки, по́ки гуля́ли в сосно́вому лі́сі.",
@@ -28421,7 +28421,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Ethan ve Mia antika dükkânına girdiğinde yaşlı saatçi eski bir duvar saatini tamir ediyordu.",
     "ua": "Коли́ І́тан і Мі́я увійшли́ до антиква́рної крамни́ці, лі́тній годинника́р ла́годив ста́рий насті́нний го́динник.",
@@ -28470,7 +28470,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Soğuk yağmur yağmaya başladığında Ava kalın yağmurluğunu giydi ve otobüs durağına koştu.",
     "ua": "А́ва одягла́ товсти́й дощови́к і побі́гла до авто́бусної зупи́нки, коли́ поча́вся холо́дний дощ.",
@@ -28519,7 +28519,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece telefon çaldığında Lucas ve Daniel oturma odasında ne inşa ediyorlardı?",
     "ua": "Що будува́ли Лу́кас і Даніе́ль у віта́льні, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -28568,7 +28568,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Bahçe İşi ve Kesinti (Past Simple + while)",
     "tr": "Sophia bahçede kitap okurken küçük bir kirpi çalıların arasından sessizce çıktı.",
     "ua": "Мале́нький їжа́к ти́хо ви́йшов із кущі́в, по́ки Софі́я чита́ла кни́гу в саду́.",
@@ -28617,7 +28617,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Anne babam eve döndüğünde çocuklar artık bahçede top oynamıyordu.",
     "ua": "Ді́ти вже не гра́лися в м'яч у саду́, коли́ мої́ батьки́ поверну́лися додо́му.",
@@ -28666,7 +28666,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Oliver garajda ahşap bir rafı zımparalarken el feneri masadan kayıp kırıldı.",
     "ua": "Ліхта́рик зіслизну́в зі сто́лу й розби́вся, по́ки О́лівер шліфува́в дерев'я́ну поли́цю в гаражі́.",
@@ -28715,7 +28715,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Telefon çaldığında Chloe mutfakta taze domates sosunu karıştırıyordu.",
     "ua": "Хло́я помі́шувала сві́жий тома́тний со́ус на ку́хні, коли́ задзвони́в телефо́н.",
@@ -28764,7 +28764,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Kitapçı sabah kapılarını açtığında öğrenciler içeri girdi ve yeni sözlükler satın aldı.",
     "ua": "Коли́ книга́рня відчини́ла свої́ две́рі вра́нці, студе́нти зайшли́ всере́дину й купи́ли нові́ словники́.",
@@ -28813,7 +28813,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Daniel garaj yolunda arabayı yıkarken Hannah bahçedeki kırmızı gülleri suluyordu.",
     "ua": "Ха́нна полива́ла черво́ні троя́нди в саду́, по́ки Даніе́ль мив маши́ну на під'їзні́й дорі́жці.",
@@ -28862,7 +28862,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Tepe Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ethan ve Liam taşlı tepede yürürken büyük bir kayanın arkasında eski bir metal kutu buldular.",
     "ua": "І́тан і Лі́ам знайшли́ стару́ метале́ву скри́ньку за вели́ким ка́менем, по́ки йшли кам'яни́стим па́горбом.",
@@ -28911,7 +28911,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Ava ve Noah müzik atölyesine girdiğinde yaşlı usta ahşap bir kemanı cilalıyordu.",
     "ua": "Коли́ А́ва та Но́а увійшли́ до музи́чної майсте́рні, лі́тній ма́йстер полірува́в дерев'я́ну скри́пку.",
@@ -28960,7 +28960,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Kar yağmaya başladığında Mia kalın eldivenlerini taktı ve arkadaşlarıyla buluşmak için dışarı koştu.",
     "ua": "Мі́я одягла́ те́плі рукави́чки й ви́бігла наву́лицю, щоб зустрі́тися з дру́зями, коли́ поча́в па́дати сніг.",
@@ -29009,7 +29009,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece telefon çaldığında Emma ve Sophia oturma odasında ne okuyorlardı?",
     "ua": "Що чита́ли Е́мма та Софі́я у віта́льні, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -29058,7 +29058,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Göl Kenarı ve Kesinti (Past Simple + while)",
     "tr": "Lucas göl kenarında otururken beyaz bir kuğu sazlıkların arasından sessizce yüzdü.",
     "ua": "Бі́лий ле́бідь ти́хо ви́плив із очере́ту, по́ки Лу́кас сиді́в бі́ля о́зера.",
@@ -29107,7 +29107,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Ders zili çaldığında öğrenciler artık okul bahçesinde koşmuyorlardı.",
     "ua": "У́чні вже не бі́гали на шкільно́му подві́р'ї, коли́ продзвені́в дзвіно́к на уро́к.",
@@ -29156,7 +29156,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Daniel atölyede eski bir duvar saatini tamir ederken cam kapak masadan kayıp kırıldı.",
     "ua": "Скляна́ кри́шка зіслизну́ла зі сто́лу й розби́лася, по́ки Даніе́ль ла́годив ста́рий насті́нний го́динник у майсте́рні.",
@@ -29205,7 +29205,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Telefon çaldığında Mia mutfakta taze sebze çorbası için havuç doğruyordu.",
     "ua": "Мі́я наріза́ла мо́ркву для сві́жого овоче́вого су́пу на ку́хні, коли́ задзвони́в телефо́н.",
@@ -29254,7 +29254,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Fırın sabah kapılarını açtığında müşteriler içeri girdi ve taze ekmekler satın aldı.",
     "ua": "Коли́ пека́рня відчини́ла свої́ две́рі вра́нці, покупці́ зайшли́ всере́дину й купи́ли сві́жий хліб.",
@@ -29303,7 +29303,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Liam arka bahçede çimleri biçerken Sophia verandada taze limonata hazırlıyordu.",
     "ua": "Софі́я готува́ла сві́жий лимона́д на ґа́нку, по́ки Лі́ам коси́в газо́н на за́дньому дворі́.",
@@ -29352,7 +29352,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Noah ve Chloe çam ormanında yürürken yosunlu bir taşın yanında eski gümüş bir pusula buldular.",
     "ua": "Но́а та Хло́я знайшли́ ста́рий срі́бний ко́мпас бі́ля мохови́того ка́меня, по́ки гуля́ли в сосно́вому лі́сі.",
@@ -29401,7 +29401,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Ava ve Lucas seramik atölyesine girdiğinde yaşlı usta kilden bir kâse şekillendiriyordu.",
     "ua": "Коли́ А́ва та Лу́кас увійшли́ до гонча́рної майсте́рні, лі́тній ма́йстер ліпи́в гли́няну ми́ску.",
@@ -29450,7 +29450,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Soğuk yağmur yağmaya başladığında Ethan kalın ceketini giydi ve tren istasyonuna koştu.",
     "ua": "І́тан одягну́в товсту́ ку́ртку й побі́г до залізни́чного вокза́лу, коли́ поча́вся холо́дний дощ.",
@@ -29499,7 +29499,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece telefon çaldığında Hannah ve Emma çalışma odasında ne yazıyorlardı?",
     "ua": "Що писа́ли Ха́нна та Е́мма в кабіне́ті, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -29548,7 +29548,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Göl Kenarı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Oliver göl kenarındaki bankta otururken beyaz bir martı suyun üzerinden alçaktan uçtu.",
     "ua": "Бі́ла ча́йка ни́зько пролеті́ла над водо́ю, по́ки О́лівер сиді́в на ла́вці бі́ля о́зера.",
@@ -29597,7 +29597,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Güneş bulutların arkasından çıktığında turistler artık iskelede beklemiyorlardı.",
     "ua": "Тури́сти вже не чека́ли на пі́рсі, коли́ со́нце ви́йшло з-за хмар.",
@@ -29646,7 +29646,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ethan bahçede eski bir ahşap merdiveni onarırken basamaklardan biri aniden kırıldı.",
     "ua": "Одна́ зі сходи́нок ра́птом злама́лася, по́ки І́тан ла́годив стару́ дерев'я́ну драби́ну на подві́р'ї.",
@@ -29695,7 +29695,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Telefon çaldığında Mia mutfakta tart için taze şeftalileri soyuyordu.",
     "ua": "Мі́я чи́стила сві́жі пе́рсики для пирога́ на ку́хні, коли́ задзвони́в телефо́н.",
@@ -29744,7 +29744,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "El sanatları pazarı sabah açıldığında ziyaretçiler içeri girdi ve el yapımı seramikler satın aldı.",
     "ua": "Коли́ я́рмарок реме́сел відкри́вся вра́нці, відві́дувачі зайшли́ всере́дину й купи́ли кера́міку ручно́ї робо́ти.",
@@ -29793,7 +29793,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Lucas bahçedeki ayçiçeklerini sularken Chloe verandada ahşap bir kuş evi boyuyordu.",
     "ua": "Хло́я фарбува́ла дерев'я́ну шпакі́вню на ґа́нку, по́ки Лу́кас полива́в со́няшники в саду́.",
@@ -29842,7 +29842,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Nehir Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Sophia ve Noah nehir patikası boyunca yürürken devrilmiş bir ağacın yanında oyma ahşap bir düdük buldular.",
     "ua": "Софі́я та Но́а знайшли́ різьбле́ний дерев'я́ний свисто́к бі́ля пова́леного де́рева, по́ки йшли сте́жкою вздовж рі́чки.",
@@ -29891,7 +29891,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Daniel ve Ava cam üfleme atölyesine girdiğinde genç zanaatkâr mavi cam bir vazo şekillendiriyordu.",
     "ua": "Коли́ Даніе́ль та А́ва увійшли́ до склоду́вної майсте́рні, молоди́й ремі́сник формува́в си́ню скляну́ ва́зу.",
@@ -29940,7 +29940,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Soğuk yağmur yağmaya başladığında Hannah su geçirmez botlarını giydi ve otobüs durağına doğru koştu.",
     "ua": "Ха́нна взу́ла водонепрони́кні чо́боти й побі́гла до авто́бусної зупи́нки, коли́ поча́вся холо́дний дощ.",
@@ -29989,7 +29989,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece telefon çaldığında Oliver ve Liam garajda ne inşa ediyorlardı?",
     "ua": "Що будува́ли О́лівер і Лі́ам у гаражі́, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -30038,7 +30038,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Dere Kenarı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Emma ahşap köprünün üzerinde otururken parlak mavi bir yalıçapkını derenin üzerinden alçaktan uçtu.",
     "ua": "Яскра́во-си́ній риба́лочка ни́зько пролетів над струмко́м, по́ки Е́мма сиді́ла на дерев'я́ному мосту́.",
@@ -30087,7 +30087,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Güneş dağların üzerinden doğduğunda yürüyüşçüler artık şelalenin yanında dinlenmiyorlardı.",
     "ua": "Мандрі́вники вже не відпочива́ли бі́ля водоспа́ду, коли́ со́нце зійшло́ над гора́ми.",
@@ -30136,7 +30136,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Liam garajda eski bir duvar rafını onarırken ince ahşap çıta aniden kırıldı.",
     "ua": "Тонка́ дерев'я́на пла́нка ра́птом злама́лася, по́ки Лі́ам ла́годив стару́ насті́нну поли́цю в гаражі́.",
@@ -30185,7 +30185,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Chloe mutfakta pasta için taze çilekleri dilimliyordu.",
     "ua": "Хло́я наріза́ла сві́жу полуни́цю для то́рта на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -30234,7 +30234,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Botanik bahçesi kapılarını açtığında ziyaretçiler içeri girdi ve nadir orkideleri gördü.",
     "ua": "Коли́ ботані́чний сад відчини́в свої́ воро́та, відві́дувачі зайшли́ всере́дину й поба́чили рі́дкісні орхіде́ї.",
@@ -30283,7 +30283,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Noah ahşap bahçe çitini boyarken Emma çiçek tarhına sarı laleler dikiyordu.",
     "ua": "Е́мма саджа́ла жо́вті тюльпа́ни на клу́мбі, по́ки Но́а фарбува́в дерев'я́ний садо́вий парка́н.",
@@ -30332,7 +30332,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Lucas ve Mia orman patikası boyunca yürürken yassı bir taşın altında eski bronz bir anahtar buldular.",
     "ua": "Лу́кас і Мі́я знайшли́ ста́рий бро́нзовий ключ під пласки́м ка́менем, по́ки йшли лісово́ю сте́жкою.",
@@ -30381,7 +30381,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Oliver ve Hannah çömlek atölyesine girdiğinde genç sanatçı kilden bir sürahi şekillendiriyordu.",
     "ua": "Коли́ О́лівер і Ха́нна увійшли́ до гонча́рної сту́дії, молоди́й мите́ць ліпи́в гли́няний гле́чик.",
@@ -30430,7 +30430,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Soğuk yağmur yağmaya başladığında Daniel sıcak paltosunu giydi ve otobüs durağına koştu.",
     "ua": "Даніе́ль одягну́в те́пле пальто́ й побі́г до авто́бусної зупи́нки, коли́ поча́вся холо́дний дощ.",
@@ -30479,7 +30479,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece ışıklar söndüğünde Ethan ve Ava arka bahçede ne inşa ediyorlardı?",
     "ua": "Що будува́ли І́тан та А́ва на за́дньому дворі́, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -30528,7 +30528,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Bahçe Keyfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Sophia bahçede kitap okurken parlak mavi bir kelebek çiçeklerin üzerinden sessizce uçtu.",
     "ua": "Яскра́во-си́ній мете́лик ти́хо пролетів над кві́тами, по́ки Софі́я чита́ла кни́гу в саду́.",
@@ -30577,7 +30577,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Güneş tepelerin üzerinden doğduğunda yürüyüşçüler artık ahşap köprünün yanında dinlenmiyorlardı.",
     "ua": "Мандрі́вники вже не відпочива́ли бі́ля дерев'я́ного мосту́, коли́ со́нце зійшло́ над па́горбами.",
@@ -30626,7 +30626,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Noah arka bahçede ahşap bir kuş evini tamir ederken ince bir ağaç dalı aniden kırıldı.",
     "ua": "Тонка́ гі́лка де́рева ра́птом злама́лася, по́ки Но́а ла́годив дерев'я́ну шпакі́вню на за́дньому дворі́.",
@@ -30675,7 +30675,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Telefon çaldığında Ava mutfakta buzlu çay için taze limonları dilimliyordu.",
     "ua": "А́ва наріза́ла сві́жі лимо́ни для холо́дного ча́ю на ку́хні, коли́ задзвони́в телефо́н.",
@@ -30724,7 +30724,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Akvaryum kapılarını açtığında ziyaretçiler içeri girdi ve dev deniz kaplumbağalarını gördü.",
     "ua": "Коли́ аква́ріум відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили веле́тенських морськи́х черепа́х.",
@@ -30773,7 +30773,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Liam taze otları sularken Mia balkonda küçük bir seramik saksı boyuyordu.",
     "ua": "Мі́я фарбува́ла мале́нький керамі́чний го́рщик на балко́ні, по́ки Лі́ам полива́в сві́жу зе́лень.",
@@ -30822,7 +30822,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Oliver ve Hannah ormanda yürüyüş yaparken yosunlu bir kayanın yanında eski pirinç bir pusula buldular.",
     "ua": "О́лівер і Ха́нна знайшли́ ста́рий лату́нний ко́мпас бі́ля мохови́тої ске́лі, по́ки гуля́ли в лі́сі.",
@@ -30871,7 +30871,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Ethan ve Chloe cam atölyesine girdiğinde genç sanatçı yeşil cam bir kâse şekillendiriyordu.",
     "ua": "Коли́ І́тан і Хло́я увійшли́ до скляно́ї сту́дії, молоди́й мите́ць формува́в зеле́ну скляну́ ми́ску.",
@@ -30920,7 +30920,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Soğuk yağmur yağmaya başladığında Sophia kalın yün paltosunu giydi ve otobüs durağına doğru koştu.",
     "ua": "Софі́я одягла́ те́пле вовняне́ пальто́ й побі́гла до авто́бусної зупи́нки, коли́ поча́вся холо́дний дощ.",
@@ -30969,7 +30969,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün akşam telefonum çaldığında ev arkadaşların mutfakta ne pişiriyordu?",
     "ua": "Що готува́ли твої́ сусі́ди по кімна́ті на ку́хні, коли́ вчо́ра вве́чері задзвони́в мій телефо́н?",
@@ -31018,7 +31018,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Parkta Yürüyüş ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Erkek kardeşim parkta yürürken siyah kedi ağaca hızlıca tırmandı ve bize baktı.",
     "ua": "Чо́рний кіт шви́дко ви́ліз на де́рево й подиви́вся на нас, по́ки мій брат гуля́в у па́рку.",
@@ -31067,7 +31067,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Güneş bulutların arkasından çıktığında turistler artık feribot iskelesinde beklemiyorlardı.",
     "ua": "Тури́сти вже не чека́ли на поро́мному пі́рсі, коли́ со́нце ви́йшло з-за хмар.",
@@ -31116,7 +31116,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Lucas atölyede eski bir ahşap çerçeveyi tamir ederken ince bir çıta aniden kırıldı.",
     "ua": "Тонка́ пла́нка ра́птом злама́лася, по́ки Лу́кас ла́годив стару́ дерев'я́ну ра́му в майсте́рні.",
@@ -31165,7 +31165,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Hannah mutfakta tart için taze elmaları soyuyordu.",
     "ua": "Ха́нна чи́стила сві́жі я́блука для пирога́ на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -31214,7 +31214,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Antika pazarı sabah açıldığında ziyaretçiler içeri girdi ve eski cep saatleri satın aldı.",
     "ua": "Коли́ антиква́рний ри́нок відкри́вся вра́нці, відві́дувачі зайшли́ всере́дину й купи́ли старі́ кишенько́ві годи́нники.",
@@ -31263,7 +31263,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Daniel bahçedeki gül fidanlarını sularken Sophia verandada ahşap bir fener boyuyordu.",
     "ua": "Софі́я фарбува́ла дерев'я́ний ліхта́р на ґа́нку, по́ки Даніе́ль полива́в кущі́ троя́нд у саду́.",
@@ -31312,7 +31312,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Vadi Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Emma ve Noah nehir vadisi boyunca yürürken yosunlu bir kayanın yanında eski gümüş bir yüzük buldular.",
     "ua": "Е́мма та Но́а знайшли́ стару́ срі́бну ка́блучку бі́ля мохови́тої ске́лі, по́ки йшли річково́ю доли́ною.",
@@ -31361,7 +31361,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Ethan ve Mia cam atölyesine girdiğinde genç zanaatkâr yeşil cam bir sürahi şekillendiriyordu.",
     "ua": "Коли́ І́тан і Мі́я увійшли́ до скляно́ї майсте́рні, молоди́й ремі́сник формува́в зеле́ний скляни́й гле́чик.",
@@ -31410,7 +31410,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Sınıf bittiğinde öğrenciler kitaplarını çantalarına koydu ve hızlıca okulu terk etti.",
     "ua": "Коли́ уро́к закінчи́вся, студе́нти покла́ли свої́ кни́ги в су́мки й шви́дко ви́йшли зі шко́ли.",
@@ -31459,7 +31459,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece ışıklar söndüğünde Chloe ve Ava çalışma odasında ne inşa ediyorlardı?",
     "ua": "Що будува́ли Хло́я та А́ва в кабіне́ті, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -31508,7 +31508,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Veranda Keyfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Liam verandada kitap okurken parlak sarı bir kanarya bahçe duvarının üzerinden sessizce uçtu.",
     "ua": "Яскра́во-жо́вта кана́рка ти́хо перелеті́ла че́рез садо́ву стіну́, по́ки Лі́ам чита́в кни́гу на ґа́нку.",
@@ -31557,7 +31557,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Şoför geldiğinde turistler artık otelin önünde dinlenmiyordu.",
     "ua": "Тури́сти вже не відпочива́ли пе́ред готе́лем, коли́ приї́хав воді́й.",
@@ -31606,7 +31606,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Daniel garajda eski bir ahşap dolabı tamir ederken ince bir çıta aniden kırıldı.",
     "ua": "Тонка́ пла́нка ра́птом злама́лася, по́ки Даніе́ль ла́годив стару́ дерев'я́ну ша́фу в гаражі́.",
@@ -31655,7 +31655,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Sophia mutfakta turta için taze armutları soyuyordu.",
     "ua": "Софі́я чи́стила сві́жі гру́ші для пирога́ на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -31704,7 +31704,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Doğa tarihi müzesi kapılarını açtığında ziyaretçiler içeri girdi ve dev dinozor iskeletlerini gördü.",
     "ua": "Коли́ музе́й приро́дничої істо́рії відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили веле́тенські скеле́ти диноза́врів.",
@@ -31753,7 +31753,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Oliver bahçedeki kırmızı gülleri sularken Mia verandada ahşap bir sandık boyuyordu.",
     "ua": "Мі́я фарбува́ла дерев'я́ну скри́ню на ґа́нку, по́ки О́лівер полива́в черво́ні троя́нди в саду́.",
@@ -31802,7 +31802,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Liam ve Hannah çam ormanında yürüyüş yaparken yosunlu bir kayanın yanında eski pirinç bir anahtar buldular.",
     "ua": "Лі́ам і Ха́нна знайшли́ ста́рий лату́нний ключ бі́ля мохови́тої ске́лі, по́ки гуля́ли в сосно́вому лі́сі.",
@@ -31851,7 +31851,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Noah ve Emma seramik stüdyosuna girdiğinde genç sanatçı kilden bir lamba şekillendiriyordu.",
     "ua": "Коли́ Но́а та Е́мма увійшли́ до керамі́чної сту́дії, молоди́й мите́ць ліпи́в гли́няну ла́мпу.",
@@ -31900,7 +31900,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Soğuk yağmur yağmaya başladığında Ethan kalın paltosunu giydi ve metro istasyonuna doğru koştu.",
     "ua": "І́тан одягну́в те́пле пальто́ й побі́г до ста́нції метро́, коли́ поча́вся холо́дний дощ.",
@@ -31949,7 +31949,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece ışıklar söndüğünde Lucas ve Ava atölyede ne inşa ediyorlardı?",
     "ua": "Що будува́ли Лу́кас та А́ва в майсте́рні, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -31998,7 +31998,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Veranda Keyfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Chloe verandada kitap okurken parlak mavi bir alakarga bahçe çitinin üzerinden sessizce uçtu.",
     "ua": "Яскра́во-си́ня со́йка ти́хо перелеті́ла че́рез садо́вий парка́н, по́ки Хло́я чита́ла кни́гу на ґа́нку.",
@@ -32047,7 +32047,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Güneş tepelerin üzerinden doğduğunda gezginler artık eski ahşap kulübenin yanında dinlenmiyorlardı.",
     "ua": "Мандрі́вники вже не відпочива́ли бі́ля старо́ї дерев'я́ної хати́нки, коли́ со́нце зійшло́ над па́горбами.",
@@ -32096,7 +32096,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ethan atölyede eski bir ahşap tezgâhı onarırken ince bir çıta aniden kırıldı.",
     "ua": "Тонка́ дерев'я́на пла́нка ра́птом злама́лася, по́ки І́тан ла́годив ста́рий дерев'я́ний верста́т у майсте́рні.",
@@ -32145,7 +32145,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Mia mutfakta reçel için taze kayısıları doğruyordu.",
     "ua": "Мі́я наріза́ла сві́жі абрико́си для варе́ння на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -32194,7 +32194,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Yeni restoran kapılarını açtığında misafirler içeri girdi ve büyük bahçeyi gördü.",
     "ua": "Коли́ нови́й рестора́н відчини́в свої́ две́рі, го́сті зайшли́ всере́дину й поба́чили вели́кий сад.",
@@ -32243,7 +32243,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Liam bahçedeki lavanta çalılarını sularken Ava verandada ahşap bir posta kutusu boyuyordu.",
     "ua": "А́ва фарбува́ла дерев'я́ну пошто́ву скри́ньку на ґа́нку, по́ки Лі́ам полива́в кущі́ лава́нди в саду́.",
@@ -32292,7 +32292,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Daniel ve Sophia meşe ormanında yürüyüş yaparken yosunlu bir taşın yanında eski bakır bir pusula buldular.",
     "ua": "Даніе́ль і Софі́я знайшли́ ста́рий мі́дний ко́мпас бі́ля мохови́того ка́меня, по́ки гуля́ли в дубо́вому лі́сі.",
@@ -32341,7 +32341,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Noah ve Chloe çömlek atölyesine girdiğinde genç sanatçı kilden bir çaydanlık şekillendiriyordu.",
     "ua": "Коли́ Но́а та Хло́я увійшли́ до гонча́рної майсте́рні, молоди́й мите́ць ліпи́в гли́няний ча́йник.",
@@ -32390,7 +32390,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece ışıklar söndüğünde Emma ve Hannah atölyede ne boyuyorlardı?",
     "ua": "Що малюва́ли Е́мма та Ха́нна в майсте́рні, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -32439,7 +32439,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Veranda Keyfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Lucas verandada kitap okurken parlak turuncu bir saka kuşu bahçe duvarının üzerinden sessizce uçtu.",
     "ua": "Яскра́во-помара́нчевий щи́глик ти́хо перелеті́в че́рез садо́ву стіну́, по́ки Лу́кас чита́в кни́гу на ґа́нку.",
@@ -32488,7 +32488,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Güneş tepelerin üzerinden doğduğunda kampçılar artık dere kenarındaki taşların üzerinde oturmuyorlardı.",
     "ua": "Тури́сти вже не сиді́ли на ка́менях бі́ля струмка́, коли́ со́нце зійшло́ над па́горбами.",
@@ -32537,7 +32537,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Lucas nehir kıyısında balık tutarken oltasıyla büyük gümüş bir alabalık yakaladı.",
     "ua": "Лу́кас упійма́в вели́ку срібля́сту форе́ль ву́дкою, по́ки риба́лив на бе́резі рі́чки.",
@@ -32586,7 +32586,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Ava mutfakta kek için taze yaban mersinlerini yıkıyordu.",
     "ua": "А́ва ми́ла сві́жу чорни́цю для кексу на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -32635,7 +32635,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Sanat malzemeleri dükkânı sabah açıldığında öğrenciler içeri girdi ve yeni suluboya fırçaları satın aldı.",
     "ua": "Коли́ крамни́ця худо́жніх това́рів відкри́лася вра́нці, студе́нти зайшли́ всере́дину й купи́ли нові́ пе́нзлі для акваре́лі.",
@@ -32684,7 +32684,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Noah garaj yolunda bisikletini temizlerken Mia verandada suluboya resim yapıyordu.",
     "ua": "Мі́я малюва́ла акваре́ллю на ґа́нку, по́ки Но́а чи́стив сві́й велосипе́д на під'їзні́й дорі́жці.",
@@ -32733,7 +32733,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Sahil Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ethan ve Chloe sahil boyunca yürürken kayaların arasında eski pirinç bir teleskop buldular.",
     "ua": "І́тан і Хло́я знайшли́ ста́рий лату́нний телеско́п се́ред скель, по́ки гуля́ли вздовж узбере́жжя.",
@@ -32782,7 +32782,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Oliver ve Hannah fırına girdiğinde genç fırıncı sıcak tepsilere tarçınlı çörekler diziyordu.",
     "ua": "Коли́ О́лівер і Ха́нна увійшли́ до пека́рні, молоди́й пе́кар виклада́в бу́лочки з кори́цею на те́плі де́ка.",
@@ -32831,7 +32831,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Soğuk rüzgâr esmeye başladığında Sophia kalın yün paltosunu giydi ve tren istasyonuna koştu.",
     "ua": "Софі́я одягла́ те́пле вовняне́ пальто́ й побі́гла до залізни́чного вокза́лу, коли́ поча́в ду́ти холо́дний ві́тер.",
@@ -32880,7 +32880,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece telefon çaldığında Daniel ve Liam çalışma odasında ne yazıyorlardı?",
     "ua": "Що писа́ли Даніе́ль і Лі́ам у кабіне́ті, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -32929,7 +32929,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Bahçe Keyfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Emma bahçedeki bankta otururken parlak mavi bir kırlangıç çatıların üzerinden hızla uçtu.",
     "ua": "Яскра́во-си́ня ла́стівка шви́дко пролеті́ла над даха́ми, по́ки Е́мма сиді́ла на садо́вій ла́вці.",
@@ -32978,7 +32978,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Güneş dağların üzerinden doğduğunda gezginler artık kamp ateşinin yanında oturmuyorlardı.",
     "ua": "Мандрі́вники вже не сиді́ли бі́ля ба́гаття, коли́ со́нце зійшло́ над гора́ми.",
@@ -33027,7 +33027,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Oliver atölyede eski bir ahşap sandalyeyi zımparalarken ince bir çıta aniden kırıldı.",
     "ua": "Тонка́ дерев'я́на пла́нка ра́птом злама́лася, по́ки О́лівер шліфува́в ста́рий дерев'я́ний стіле́ць у майсте́рні.",
@@ -33076,7 +33076,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Kapı zili çaldığında Mia mutfakta tart için taze erikleri dilimliyordu.",
     "ua": "Мі́я наріза́ла сві́жі сли́ви для пирога́ на ку́хні, коли́ задзвони́в дверни́й дзвіно́к.",
@@ -33125,7 +33125,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Havacılık müzesi kapılarını açtığında ziyaretçiler içeri girdi ve eski uçakları gördü.",
     "ua": "Коли́ музе́й авіа́ції відчини́в свої́ две́рі, відві́дувачі зайшли́ всере́дину й поба́чили старі́ літаки́.",
@@ -33174,7 +33174,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Ethan bahçedeki ortancaları sularken Sophia verandada ahşap bir saksı kutusu boyuyordu.",
     "ua": "Софі́я фарбува́ла дерев'я́ний я́щик для кві́тів на ґа́нку, по́ки І́тан полива́в горте́нзії в саду́.",
@@ -33223,7 +33223,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Orman Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Noah ve Chloe çam ormanında yürüyüş yaparken yosunlu bir kayanın yanında eski pirinç bir pusula buldular.",
     "ua": "Но́а та Хло́я знайшли́ ста́рий лату́нний ко́мпас бі́ля мохови́тої ске́лі, по́ки гуля́ли в сосно́вому лі́сі.",
@@ -33272,7 +33272,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Ava ve Lucas seramik atölyesine girdiğinde genç sanatçı kilden bir vazo şekillendiriyordu.",
     "ua": "Коли́ А́ва та Лу́кас увійшли́ до керамі́чної майсте́рні, молоди́й мите́ць ліпи́в гли́няну ва́зу.",
@@ -33321,7 +33321,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Uçak indiğinde amcam pasaportunu aldı ve havaalanında bizi buldu.",
     "ua": "Коли́ літа́к приземли́вся, мій дя́дько взяв свій па́спорт і знайшо́в нас в аеропорту́.",
@@ -33370,7 +33370,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece eve döndüğümde kuzenlerin oturma odasında ne izliyordu?",
     "ua": "Що диви́лися твої́ двою́рідні брати́ у віта́льні, коли́ я поверну́вся додо́му вчо́ра вночі́?",
@@ -33419,7 +33419,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kafe Ziyareti ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Teyzem kafede çay içerken garson bize sıcak bir elmalı kek getirdi.",
     "ua": "Офіціа́нт прині́с нам те́плий я́блучний пирі́г, по́ки моя́ ті́тка пила́ чай у кафе́.",
@@ -33468,7 +33468,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Öğretmen sınıfa girdiğinde öğrenciler artık birbirleriyle sohbet etmiyordu.",
     "ua": "Студе́нти вже не бала́кали між собо́ю, коли́ вчи́тель зайшо́в до кла́су.",
@@ -33517,7 +33517,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Komşum evinde müzik dinlerken telefonum çaldı ve kapı açıldı.",
     "ua": "Мій телефо́н задзвони́в, і две́рі відчини́лися, по́ки сусі́д слу́хав му́зику вдо́ма.",
@@ -33566,7 +33566,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Mutfak saati çaldığında Mia fırın tepsisine taze kurabiyeler diziyordu.",
     "ua": "Мі́я виклада́ла сві́же пе́чиво на де́ко, коли́ задзвони́в ку́хонний тайме́р.",
@@ -33615,7 +33615,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Kitapçı sabah kapılarını açtığında müşteriler içeri girdi ve en sevdikleri kitapları seçti.",
     "ua": "Коли́ книга́рня відчини́ла свої́ две́рі вра́нці, покупці́ зайшли́ всере́дину й обра́ли улю́блені кни́ги.",
@@ -33664,7 +33664,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Daniel garajda eski bisikletini onarırken Ava mutfakta taze portakal suyu sıkıyordu.",
     "ua": "А́ва вича́влювала сві́жий апельси́новий сік на ку́хні, по́ки Даніе́ль ла́годив сві́й ста́рий велосипе́д у гаражі́.",
@@ -33713,7 +33713,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kumsal Gezisi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ethan ve Sophia kumsalda yürürken kayaların arasında gümüş renkli bir deniz kabuğu buldular.",
     "ua": "І́тан і Софі́я знайшли́ срібля́сту му́шлю се́ред скель, по́ки гуля́ли по пля́жу.",
@@ -33762,7 +33762,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Yağmur yağmaya başladığında Oliver şemsiyesini aldı ve kütüphaneye doğru araba sürdü.",
     "ua": "О́лівер узя́в свою́ парасо́льку й пої́хав маши́ною до бібліоте́ки, коли́ поча́вся дощ.",
@@ -33811,7 +33811,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece telefon çaldığında Emma ve Hannah oturma odasında ne tartışıyorlardı?",
     "ua": "Що обгово́рювали Е́мма та Ха́нна у віта́льні, коли́ мину́лої но́чі задзвони́в телефо́н?",
@@ -33860,7 +33860,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Park Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Liam parktaki bankta otururken küçük bir sincap cevizlerin yanına sessizce geldi.",
     "ua": "Мале́нька бі́лка ти́хо підійшла́ до горі́хів, по́ки Лі́ам сиді́в на ла́вці в па́рку.",
@@ -33909,7 +33909,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Müzik başladığında şarkıcılar artık sahne arkasında su içmiyorlardı.",
     "ua": "Співаки́ вже не пили́ во́ду за лашту́нками, коли́ загра́ла му́зика.",
@@ -33958,7 +33958,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Kesintiye Uğrayan Eylem ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Noah atölyede eski bir duvar saatini tamir ederken ince cam kapak aniden kırıldı.",
     "ua": "Тонка́ скляна́ кри́шка ра́птом розби́лася, по́ки Но́а ла́годив ста́рий насті́нний го́динник у майсте́рні.",
@@ -34007,7 +34007,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Anlık Olay Sırasında Süren Eylem (Past Continuous + when)",
     "tr": "Telefon çaldığında Sophia mutfakta akşam yemeği için taze elmalı turta pişiriyordu.",
     "ua": "Софі́я пекла́ сві́жий я́блучний пирі́г на вече́рю на ку́хні, коли́ задзвони́в телефо́н.",
@@ -34056,7 +34056,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Bilim müzesi sabah kapılarını açtığında ziyaretçiler içeri girdi ve hatıra biletleri satın aldı.",
     "ua": "Коли́ музе́й нау́ки відчини́в свої́ две́рі вра́нці, відві́дувачі зайшли́ всере́дину й купи́ли сувені́рні квитки́.",
@@ -34105,7 +34105,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Eşzamanlı Eylemler (Past Continuous + while)",
     "tr": "Liam bahçedeki ayçiçeklerini sularken Ava verandada ahşap bir sandalyeyi boyuyordu.",
     "ua": "А́ва фарбува́ла дерев'я́ний стіле́ць на ґа́нку, по́ки Лі́ам полива́в со́няшники в саду́.",
@@ -34154,7 +34154,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Vadi Yürüyüşü ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ethan ve Chloe yeşil vadide yürüyüş yaparken küçük bir mağaranın yanında eski pirinç bir fener buldular.",
     "ua": "І́тан і Хло́я знайшли́ ста́рий лату́нний ліхта́р бі́ля мале́нької пече́ри, по́ки гуля́ли зеле́ною доли́ною.",
@@ -34203,7 +34203,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Varış Anında Süren Eylem (When + Past Continuous)",
     "tr": "Lucas ve Mia ahşap oymacılığı atölyesine girdiğinde yaşlı zanaatkâr ıhlamur ağacından bir baykuş oyuyordu.",
     "ua": "Коли́ Лу́кас і Мі́я увійшли́ до майсте́рні різьбле́ння по де́реву, лі́тній ма́йстер виріза́в дерев'я́ну сову́.",
@@ -34252,7 +34252,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (Past Simple + when)",
     "tr": "Akşam yemeği bittiğinde arkadaşım hesabı ödedi ve benimle metroya yürüdü.",
     "ua": "Коли́ вече́ря закінчи́лася, мій друг заплати́в за раху́нок і пішо́в зі мно́ю до метро́.",
@@ -34301,7 +34301,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Soru Formu ve Kesinti (What were... doing when...?)",
     "tr": "Dün gece ışıklar söndüğünde Hannah ve Oliver çalışma odasında ne okuyorlardı?",
     "ua": "Що чита́ли Ха́нна та О́лівер у кабіне́ті, коли́ мину́лої но́чі зга́сло сві́тло?",
@@ -34350,7 +34350,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Geçmiş Zaman - İskele Keyfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Emma ahşap iskelede otururken parlak mavi bir yalıçapkını nehrin üzerinden sessizce uçtu.",
     "ua": "Яскра́во-си́ній риба́лочка ти́хо пролетів над рі́чкою, по́ки Е́мма сиді́ла на дерев'я́ному пі́рсі.",
@@ -34399,7 +34399,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "A2 Süren Geçmiş Zaman - Olumsuz Durum Değişimi (Past Continuous Negative + when)",
     "tr": "Güneş zirvelerin üzerinden doğduğunda yürüyüşçüler artık dağ deresinin yanında dinlenmiyorlardı.",
     "ua": "Мандрі́вники вже не відпочива́ли бі́ля гірсько́го струмка́, коли́ со́нце зійшло́ над верши́нами.",
@@ -34448,7 +34448,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ani Hava Değişimi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Daniel açık pencerenin yanında üç aylık mali raporu incelerken sert bir rüzgâr tüm belgeleri masadan uçurdu.",
     "ua": "Си́льний пори́в ві́тру здув усі́ докуме́нти зі сто́лу, по́ки Даніе́ль перегляда́в кварта́льний фіна́нсовий звіт бі́ля відчи́неного вікна́.",
@@ -34497,7 +34497,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - İş Ortamında Kesinti (Past Continuous + when)",
     "tr": "Projektör ekranı aniden karardığında Sophia yönetim kuruluna yeni pazarlama stratejisini sunuyordu.",
     "ua": "Софі́я презентува́ла нову́ марке́тингову страте́гію ра́ді директорі́в, коли́ екра́н прое́ктора ра́птом згас.",
@@ -34546,7 +34546,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Araştırma gemisi gizli resife çarpar çarpmaz mürettebat sahil güvenliğe acil durum sinyali gönderdi.",
     "ua": "Щойно дослі́дницьке су́дно натра́пило на прихо́ваний риф, екіпа́ж надісла́в сигна́л ли́ха берегові́й охоро́ні.",
@@ -34595,7 +34595,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Teknisyenler sunucu odasındaki kabloları kontrol ederken mühendisler güvenlik kayıtlarını analiz ediyordu.",
     "ua": "По́ки те́хніки перевіря́ли ка́белі в се́рверній кімна́ті, інжене́ри аналізува́ли журна́ли безпе́ки.",
@@ -34644,7 +34644,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Kesinti ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Gazeteci tanıkla röportaj yaparken kimliği belirsiz bir kişi gizlice dosyadan önemli bir sayfayı yırttı.",
     "ua": "Невідо́ма осо́ба тає́мно ви́рвала важли́ву сторі́нку з па́пки, по́ки журналі́ст бра́в інтерв'ю́ у сві́дка.",
@@ -34693,7 +34693,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam feribot limandan ayrılırken yoğun bir sis tabakası tüm körfezi kapladı.",
     "ua": "Са́ме в той моме́нт, коли́ поро́м відходи́в від га́вані, густи́й тума́н накри́в усю́ зато́ку.",
@@ -34742,7 +34742,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Gece boyunca sıcaklık sıfırın altına düştüğünde eski su borusu patladı ve bodrum katını su bastı.",
     "ua": "Коли́ температу́ра вночі́ впа́ла ни́жче нуля́, стара́ водопрові́дна труба́ ло́пнула й затопи́ла підва́л.",
@@ -34791,7 +34791,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Zaman İlişkisi (Why were... doing when...?)",
     "tr": "Gece yarısı uçuş iptal edildiğinde yolcular neden hâlâ biniş kapısının dışında bekliyorlardı?",
     "ua": "Чому́ пасажи́ри все ще чека́ли бі́ля ви́ходу на поса́дку, коли́ опі́вночі скасува́ли рейс?",
@@ -34840,7 +34840,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Denizcilik Bağlamı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Denizciler halatları bağlarken ağır ahşap sandık ıslak güvertede kayıp korkuluğa çarptı.",
     "ua": "Важки́й дерев'я́ний я́щик ковзну́в по мо́крій па́лубі й уда́рився об пору́ччя, по́ки моряки́ закрі́плювали кана́ти.",
@@ -34889,7 +34889,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Kayıp dağcılar sonunda ana kampa geri döndüğünde kurtarma ekibi artık kuzey vadisini aramıyordu.",
     "ua": "Рятува́льна кома́нда вже не обшу́кувала півні́чну доли́ну, коли́ зни́клі альпіні́сти наре́шті поверну́лися до базо́вого та́бору.",
@@ -34938,7 +34938,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Laboratuvar İncelemesi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Lucas laboratuvarda antik çömleği incelerken kil yüzey boyunca ince bir çatlak aniden yayıldı.",
     "ua": "То́нка трі́щина ра́птом поши́рилася гли́няною пове́рхнею, по́ки Лу́кас досліджував анти́чну кера́міку в лаборато́рії.",
@@ -34987,7 +34987,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Ofis Ortamında Kesinti (Past Continuous + when)",
     "tr": "Yangın alarmı aniden çaldığında Chloe ofisinde yıllık bütçe taslağını hazırlıyordu.",
     "ua": "Хло́я склада́ла проє́кт річно́го бюдже́ту у своє́му кабіне́ті, коли́ ра́птом спрацюва́ла поже́жна сигналіза́ція.",
@@ -35036,7 +35036,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Kurtarma helikopteri buzlu sırta iner inmez sağlık görevlileri yaralı kayakçıyı içeri aldı ve hastaneye uçtu.",
     "ua": "Щойно рятува́льний геліко́птер приземли́вся на крижани́й хребе́т, параме́дики забра́ли пора́неного ли́жника на борт і полеті́ли до ліка́рні.",
@@ -35085,7 +35085,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Araştırmacılar buzulun yakınında su örnekleri toplarken fotoğrafçılar eriyen buz oluşumlarını belgeliyordu.",
     "ua": "По́ки дослі́дники збира́ли зразки́ води́ бі́ля льодовика́, фото́графи документува́ли крижані́ утво́рення, що та́нули.",
@@ -35134,7 +35134,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sualtı Keşfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip deniz tabanının haritasını çıkarırken deneyimli bir dalgıç batık ahşap gövdenin altında aşınmış pirinç bir pusula buldu.",
     "ua": "Досві́дчений дайве́р знайшо́в пошко́джений коро́зією лату́нний ко́мпас під зато́нулим дерев'я́ним ко́рпусом, по́ки кома́нда картографува́ла морське́ дно.",
@@ -35183,7 +35183,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam yük gemisi dar kanala yaklaşırken şiddetli bir fırtına kaptanı demir atmaya zorladı.",
     "ua": "Са́ме в той моме́нт, коли́ ванта́жне су́дно наближа́лося до вузько́го кана́лу, си́льний шторм зму́сив капіта́на ки́нути я́кір.",
@@ -35232,7 +35232,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Ağır çelik kiriş aşırı basınç altında büküldüğünde inşaat işçileri tüneli derhal tahliye etti.",
     "ua": "Коли́ важка́ стале́ва ба́лка зігну́лася під надмі́рним ти́ском, будіве́льники нега́йно евакуюва́лися з туне́лю.",
@@ -35281,7 +35281,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli yağmur başladığında mahalle sakinleri neden hâlâ eski köprüyü boyuyorlardı?",
     "ua": "Чому́ місце́ві жи́телі все ще фа́рбували стари́й міст, коли́ поча́вся си́льний дощ?",
@@ -35330,7 +35330,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Denizcilik Bağlamı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Balıkçılar ağır ağlarını çekerken ani bir dalga ahşap kürekleri denize süpürdü.",
     "ua": "Рапто́ва хви́ля змила́ дерев'я́ні ве́сла за борт, по́ки риба́лки витя́гували свої́ важкі́ сі́ті.",
@@ -35379,7 +35379,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "İnternet bağlantısı sonunda geri geldiğinde iş arkadaşlarım artık proje takvimini kontrol etmiyordu.",
     "ua": "Мої́ коле́ги вже не перевіря́ли гра́фік проє́кту, коли́ інтерне́т-з'є́днання наре́шті поверну́лося.",
@@ -35428,7 +35428,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ani İklim Değişimi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip kutup istasyonundaki verileri kaydederken yüzeydeki ince su tabakası şiddetli rüzgârda aniden dondu.",
     "ua": "То́нкий шар води́ на пове́рхні ра́птом заме́рз на си́льному ві́трі, по́ки кома́нда запи́сувала да́ні на полярній ста́нції.",
@@ -35477,7 +35477,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Laboratuvar Ortamında Kesinti (Past Continuous + when)",
     "tr": "Şiddetli yıldırım yakındaki elektrik direğine çarptığında Oliver yeni kimyasal formülü test ediyordu.",
     "ua": "О́лівер тестува́в нову́ хімі́чну фо́рмулу, коли́ си́льна бли́скавка вда́рила в сусі́дній електри́чний стовп.",
@@ -35526,7 +35526,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Sahil güvenlik ekibi sürüklenen tekneyi yakalar yakalamaz denizcileri güverteye aldı ve limana geri getirdi.",
     "ua": "Щойно берегова́ охоро́на перехопи́ла дрейфу́ючий чо́вен, вона́ забра́ла морякі́в на борт і поверну́ла їх до га́вані.",
@@ -35575,7 +35575,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar yeni köprünün maketini incelerken mühendisler rüzgâr tüneli verilerini hesaplıyordu.",
     "ua": "По́ки архіте́ктори огляда́ли маке́т ново́го мо́сту, інжене́ри обчи́слювали да́ні аеродинамі́чної труби́.",
@@ -35624,7 +35624,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ofis Olayı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Yöneticim ofiste müşterilere tavsiye verirken biri siyah sırt çantamı çaldı.",
     "ua": "Хтось укра́в мій чо́рний рюкза́к, по́ки мій ме́неджер дава́в пора́ди кліє́нтам в о́фісі.",
@@ -35673,7 +35673,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif uçağı buz pistine inerken şiddetli bir yan rüzgâr pilotu tekrar yükselmeye zorladı.",
     "ua": "Са́ме в той моме́нт, коли́ розві́дувальний літа́к сіда́в на крижану́ сму́гу, си́льний бічни́й ві́тер зму́сив піло́та зно́ву набра́ти висоту́.",
@@ -35722,7 +35722,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Ahşap iskele fırtınalı suların altına battığında kıyı kasabası sakinleri acil yardım çağrısında bulundu.",
     "ua": "Коли́ дерев'я́ний пірс пішо́в під бу́рхливу во́ду, ме́шканці прибере́жного місте́чка ви́кликали екстрену допомо́гу.",
@@ -35771,7 +35771,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Ana vinç kablosu aniden koptuğunda işçiler neden hâlâ ağır çelik kirişi kaldırıyorlardı?",
     "ua": "Чому́ робі́тники все ще підійма́ли важку́ стале́ву ба́лку, коли́ ра́птом обірва́вся головни́й трос кра́на?",
@@ -35820,7 +35820,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Denizcilik Bağlamı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Mürettebat can yeleklerini dağıtırken şiddetli bir dalga can simidini korkulukların üzerinden denize fırlattı.",
     "ua": "Поту́жна хви́ля переки́нула рятува́льний круг че́рез пору́ччя в мо́ре, по́ки екіпа́ж роздава́в рятува́льні жиле́ти.",
@@ -35869,7 +35869,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Son gece treni istasyondan ayrıldığında bakım görevlileri artık rayları kontrol etmiyordu.",
     "ua": "Працівники́ техні́чної слу́жби вже не перевіря́ли ко́лії, коли́ оста́нній нічни́й по́їзд виру́шив зі ста́нції.",
@@ -35918,7 +35918,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Seramik Atölyesi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Zanaatkâr kiln fırınının sıcaklığını kontrol ederken üst raftaki süslü porselen vazo kayıp kırıldı.",
     "ua": "Декорати́вна порцеля́нова ва́за на ве́рхній поли́ці зіслизну́ла й розби́лася, по́ки майсте́р перевіря́в температу́ру пе́чі.",
@@ -35967,7 +35967,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Basın Odası ve Kesinti (Past Continuous + when)",
     "tr": "Editör ofisinin kapısını aniden çaldığında gazeteci son dakika haber makalesini düzenliyordu.",
     "ua": "Журналі́ст редагува́в терміно́ву статтю́, коли́ реда́ктор ра́птом посту́кав у две́рі кабіне́ту.",
@@ -36016,7 +36016,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Kurye şifreli paketi teslim eder etmez yönetici zarfı yırttı ve gizli sözleşmeyi okudu.",
     "ua": "Щойно кур'є́р доста́вив зашифро́ваний паку́нок, дире́ктор розірва́в конве́рт і прочита́в тає́мний контра́кт.",
@@ -36065,7 +36065,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Gökbilimciler uzak galaksiden gelen radyo sinyallerini izlerken yazılımcılar veri işleme algoritmasını güncelliyordu.",
     "ua": "По́ки астроно́ми відсте́жували радіосигна́ли з дале́кої гала́ктики, програмі́сти оновлюва́ли алгори́тм обро́бки да́них.",
@@ -36114,7 +36114,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ev Yaşamı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip oturma odasını temizlerken ev arkadaşım sandalyenin altında kayıp bir kredi kartı buldu.",
     "ua": "Мій сусі́д по кімна́ті знайшо́в загу́блену креди́тну ка́ртку під стільце́м, по́ки кома́нда прибира́ла віта́льню.",
@@ -36163,7 +36163,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam hızlı tren dağ tüneline girerken ani bir toprak kayması arka taraftaki demiryolunu kapattı.",
     "ua": "Са́ме в той моме́нт, коли́ шви́дкісний по́їзд в'їжджа́в у гірськи́й туне́ль, рапто́вий зсув ґру́нту перекри́в ко́лію поза́ду.",
@@ -36212,7 +36212,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Eski ahşap köprü yoğun sel suları altında çöktüğünde yerel yetkililer tüm nehir geçişlerini kapattı.",
     "ua": "Коли́ стари́й дерев'я́ний міст обвали́вся під си́льною по́вінню, місце́ва вла́да закри́ла всі перепра́ви че́рез рі́чку.",
@@ -36261,7 +36261,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli dolu fırtınası başladığında çiftçiler neden hâlâ yamaçtaki olgun üzümleri topluyorlardı?",
     "ua": "Чому́ фе́рмери все ще збира́ли сти́глий виногра́д на схи́лі па́горба, коли́ поча́вся си́льний град?",
@@ -36310,7 +36310,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Taşınma Bağlamı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "İş arkadaşlarım ofis masasını taşırken gevşek bir kutu aşağı yuvarlandı ve çantayı kesti.",
     "ua": "Незакрі́плена коро́бка скоти́лася вниз і розрі́зала су́мку, по́ки мої́ коле́ги пересува́ли о́фісний стіл.",
@@ -36359,7 +36359,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Gece feribotu sonunda limana vardığında gümrük memurları artık araçları kontrol etmiyordu.",
     "ua": "Ми́тники вже не перевіря́ли автомобі́лі, коли́ нічни́й поро́м наре́шті прибу́в до га́вані.",
@@ -36408,7 +36408,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ev Bakımı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Komşum eski duvarı temizlerken büyük bir çatlak mutfak penceresini aniden ikiye ayırdı.",
     "ua": "Вели́ка трі́щина ра́птом розколо́ла кухо́нне вікно́, по́ки мій сусі́д чи́стив стару́ сті́ну.",
@@ -36457,7 +36457,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Galeri Ortamı ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ağır pirinç kanca aniden yerinden çıktığında küratör restore edilmiş yağlı boya tabloyu galeri duvarına asıyordu.",
     "ua": "Кура́тор ві́шав відреставро́вану карти́ну олі́йними фа́рбами на сті́ну галере́ї, коли́ важки́й лату́нний гачо́к ра́птом підда́вся.",
@@ -36506,7 +36506,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Büyükelçilik acil telgrafı alır almaz diplomat şifreli bir yanıt yazdı ve derhal gönderdi.",
     "ua": "Щойно посо́льство отри́мало терміно́ву телегра́му, диплома́т написа́в зашифро́вану ві́дповідь і нега́йно надісла́в її́.",
@@ -36555,7 +36555,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Deniz biyologları mercan resifinin sıcaklığını ölçerken dalgıçlar nadir deniz canlılarını filme alıyordu.",
     "ua": "По́ки морські́ біо́логи вимі́рювали температу́ру кора́лового ри́фу, да́йвери зніма́ли на ка́меру рі́дкісних морськи́х істо́т.",
@@ -36604,7 +36604,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Tarih Araştırması ve Düzensiz Fiil (Past Simple + while)",
     "tr": "İşçiler ot bürümüş tarlayı temizlerken yerel bir tarihçi eski yel değirmeninin altında paslanmış demir bir sandık kazıp çıkardı.",
     "ua": "Місце́вий істо́рик ви́копав заіржа́вілу залі́зну скри́ню під стари́м вітряко́м, по́ки робі́тники розчища́ли заро́сле по́ле.",
@@ -36653,7 +36653,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam sıcak hava balonu sisli vadinin üzerine yükselirken rüzgâr yönündeki ani bir değişim onu çam ormanına doğru itti.",
     "ua": "Са́ме в той моме́нт, коли́ пові́тряна ку́ля підійма́лася над тума́нною доли́ною, рапто́ва змі́на на́прямку ві́тру штовхну́ла її́ до сосно́вого лі́су.",
@@ -36702,7 +36702,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Şiddetli fırtına dağ sırtını vurduğunda çobanlar sürülerini taş barınağın içine sakladı.",
     "ua": "Коли́ си́льна гроза́ накри́ла гірськи́й хребе́т, пастухи́ схова́ли свою́ ота́ру всере́дині ка́м'яного укриття́.",
@@ -36751,7 +36751,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Gece geç saatlerde şiddetli yağmur yağdığında gönüllüler neden hâlâ nehir kıyısını güçlendiriyorlardı?",
     "ua": "Чому́ волонте́ри все ще змі́цнювали бе́рег рі́чки, коли́ пі́зно вночі́ пішо́в си́льний дощ?",
@@ -36800,7 +36800,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Deniz Feneri ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Deniz feneri bekçisi radarı kontrol ederken ani bir rüzgâr hamlesi cam feneri korkuluktan uçurdu ve taşların üzerinde kırdı.",
     "ua": "Рапто́вий пори́в ві́тру здув скляни́й ліхта́р із пору́ччя й розби́в його́ об камі́ння, по́ки догляда́ч маяка́ перевіря́в рада́р.",
@@ -36849,7 +36849,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Denizaltı sonunda yüzeye geri döndüğünde kurtarma dalgıçları artık batık mağarayı aramıyordu.",
     "ua": "Рятува́льні да́йвери вже не обшу́кували зато́плену пече́ру, коли́ підво́дний чо́вен наре́шті поверну́вся на пове́рхню.",
@@ -36898,7 +36898,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Tamir İşi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Tamirci bisikleti onarırken ağır ahşap kapı rüzgârda aniden sallandı ve arabaya çarptı.",
     "ua": "Важкі́ дерев'я́ні две́рі ра́птом гойдну́лися на ві́трі й уда́рили в маши́ну, по́ки меха́нік ла́годив велосипе́д.",
@@ -36947,7 +36947,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Bilgi İşlem ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ana sunucu aniden bağlantısını kaybettiğinde sistem yöneticisi yedekleme protokolünü yapılandırıyordu.",
     "ua": "Систе́мний адміністра́тор налашто́вував протоко́л резервува́ння, коли́ головни́й се́рвер ра́птом втра́тив з'єдна́ння.",
@@ -36996,7 +36996,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Bakan yabancı heyetle konuşur konuşmaz hukuk ekibi yeni ticaret anlaşmasını hazırladı ve kopyalarını gönderdi.",
     "ua": "Щойно міні́стр поговори́в з інозе́мною делега́цією, юриди́чна кома́нда скла́ла нову́ торгове́льну уго́ду й надісла́ла ко́пії.",
@@ -37045,7 +37045,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Müzisyenler akustik salonda yaylı çalgıların akordunu yaparken ses mühendisleri sahne mikrofonlarını test ediyordu.",
     "ua": "По́ки музика́нти настро́ювали стру́нні інструме́нти в акусти́чному за́лі, звукоінжене́ри тестува́ли сце́нічні мікрофо́ни.",
@@ -37094,7 +37094,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sokak Olayı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Polis memuru trafiği kontrol ederken nazik bir müşteri şiddetli yağmurda koşan köpeğimi yakaladı.",
     "ua": "До́брий кліє́нт спійма́в мого́ соба́ку, що біг під си́льним доще́м, по́ки поліце́йський перевіря́в рух.",
@@ -37143,7 +37143,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam araştırma denizaltısı derin sualtı kanyonuna inerken güçlü bir akıntı aracı doğuya doğru itti.",
     "ua": "Са́ме в той моме́нт, коли́ дослі́дницький батиска́ф спуска́вся в глибо́кий підво́дний каньйо́н, си́льна те́чія штовхну́ла апара́т на схід.",
@@ -37192,7 +37192,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Ağır kargo kapısı dondurucu soğukta sıkıştığında depo görevlileri manuel serbest bırakma vanasını açtı.",
     "ua": "Коли́ важкі́ ванта́жні две́рі закли́нило на лю́тому моро́зі, працівники́ скла́ду відкри́ли кла́пан ручно́го розблокува́ння.",
@@ -37241,7 +37241,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Nehir seviyesi hızla yükseldiğinde işçiler neden hâlâ alçak köprünün altındaki iskeleyi söküyorlardı?",
     "ua": "Чому́ робі́тники все ще демонтува́ли риштува́ння під низьки́м мо́стом, коли́ рі́вень води́ в рі́чці стрі́мко підня́вся?",
@@ -37290,7 +37290,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sera Araştırması ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Botanikçiler nadir dağ bitkilerini incelerken büyük bir dolu tanesi cam sera çatısına çarptı ve iki paneli kırdı.",
     "ua": "Вели́ка гра́дина вда́рила в скляни́й дах тепли́ці й розби́ла дві пане́лі, по́ки бота́ніки досліджували рі́дкісні гірські́ росли́ни.",
@@ -37339,7 +37339,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Son kargo uçağı pistten ayrıldığında yer ekibi artık yakıt tanklarını doldurmuyordu.",
     "ua": "Назе́мна кома́нда вже не заправля́ла па́ливні ба́ки, коли́ оста́нній ванта́жний літа́к злетів зі злі́тної сму́ги.",
@@ -37388,7 +37388,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Tersane Çalışması ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Mühendisler gemi gövdesini incelerken ağır çelik zincir gerginlik altında aniden koptu ve ahşap iskeleye çarptı.",
     "ua": "Важки́й стале́вий ланцю́г ра́птом розірва́вся під напру́гою і вда́рився об дерев'я́ний прича́л, по́ки інжене́ри огляда́ли ко́рпус су́дна.",
@@ -37437,7 +37437,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Kontrol Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Yedek jeneratör aniden devreye girdiğinde baş operatör enerji şebekesi tüketimini izliyordu.",
     "ua": "Головни́й опера́тор відсте́жував спожива́ння електромере́жі, коли́ резервний генера́тор ра́птом увімкну́вся.",
@@ -37486,7 +37486,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Savcı yeni delilleri görür görmez hâkim duruşmaya ara verdi ve duruşma salonundan ayrıldı.",
     "ua": "Щойно прокуро́р поба́чив нові́ до́кази, суддя́ оголоси́в пере́рву й ви́йшов із за́ли су́ду.",
@@ -37535,7 +37535,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Cerrahlar hassas ameliyatı gerçekleştirirken hemşireler hastanın yaşamsal belirtilerini yakından takip ediyordu.",
     "ua": "По́ки хіру́рги проводи́ли скла́дну опера́цію, медсе́стри пи́льно сте́жили за життє́вими пока́зниками паціє́нта.",
@@ -37584,7 +37584,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Vahşi Yaşam Gözlemi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Araştırmacılar kurak ovada sürüleri gözlemlerken çevik bir çita yüksek otların arasından fırladı ve genç bir ceylanı yakaladı.",
     "ua": "Спри́тний гепа́рд ви́стрибнув із висо́кої трави́ й упійма́в молоду́ газе́ль, по́ки дослі́дники спостеріга́ли за ста́дами на посу́шливій рівни́ні.",
@@ -37633,7 +37633,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif helikopteri karlı zirveye yaklaşırken yoğun bir tipi görüş mesafesini neredeyse sıfıra indirdi.",
     "ua": "Са́ме в той моме́нт, коли́ розві́дувальний геліко́птер наближа́вся до засні́женої верши́ни, си́льна хуртови́на зни́зила ви́димість майже до нуля́.",
@@ -37682,7 +37682,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiil (When + Past Simple)",
     "tr": "Ana su vanası aşırı basınç altında sızdırdığında fabrika teknisyenleri üretim hattını derhal durdurdu.",
     "ua": "Коли́ головни́й водяни́й кла́пан поті́к під надмі́рним ти́ском, заво́дські те́хніки нега́йно зупини́ли виробни́чу лі́нію.",
@@ -37731,7 +37731,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Alarm zili aniden çaldığında kütüphane görevlileri neden hâlâ nadir kitapları bodrum katına taşıyorlardı?",
     "ua": "Чому́ бібліоте́карі все ще переноси́ли рі́дкісні кни́ги до підва́лу, коли́ ра́птом задзвони́в триво́жний дзвіно́к?",
@@ -37780,7 +37780,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Kütüphane Arşivi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Araştırmacı ortaçağ parşömenini incelerken açık pencereden esen ani bir rüzgâr notları masadan uçurdu ve yere saçtı.",
     "ua": "Рапто́вий пори́в ві́тру з відчи́неного вікна́ здув нота́тки зі сто́лу й розки́дав їх по підло́зі, по́ки дослі́дник вивча́в середньові́чний перга́мент.",
@@ -37829,7 +37829,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Gece yarısı ekspres treni sonunda istasyona vardığında peron görevlileri artık buzlu rayları temizlemiyordu.",
     "ua": "Працівники́ перо́ну вже не очи́щували обмерзлі́ ко́лії, коли́ опі́вночі експре́с-по́їзд наре́шті прибу́в на ста́нцію.",
@@ -37878,7 +37878,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Volkanik Gözlem ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Jeologlar krater kenarından gaz örnekleri toplarken yer sarsıldı ve vahşi keçiler dağ yamacından hızla kaçtı.",
     "ua": "Земля́ затремті́ла, а ди́кі ко́зи стрі́мко втекли́ зі схи́лу гори́, по́ки гео́логи збира́ли зразки́ га́зу бі́ля кра́ю кра́тера.",
@@ -37927,7 +37927,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tıbbi Araştırma ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Hastalar aniden uyandığında başhekim klinik deneyin son bulgularını gözden geçiriyordu.",
     "ua": "Головни́й лі́кар перегляда́в оста́нні результа́ти кліні́чного випро́бування, коли́ паціє́нти ра́птом проки́нулися.",
@@ -37976,7 +37976,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Mimar belediye başkanıyla buluşur buluşmaz yeni kültür merkezinin taslağını çizdi ve ekibe öncülük etti.",
     "ua": "Щойно архіте́ктор зустрівся з ме́ром, він накре́слив план ново́го культу́рного це́нтру й очо́лив кома́нду.",
@@ -38025,7 +38025,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Editörler belgeselin son sahnelerini kurgularken besteciler fon müziğini kaydediyordu.",
     "ua": "По́ки монтаже́ри монтува́ли фіна́льні сце́ни документа́льного фі́льму, компози́тори запи́сували фо́нову му́зику.",
@@ -38074,7 +38074,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Tarih Arşivi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip eski kale mahzenini incelerken genç bir tarihçi taş duvarın arkasında gizli bir merdiven buldu.",
     "ua": "Молоди́й істо́рик знайшо́в тає́мні схо́ди за ка́м'яною стіно́ю, по́ки кома́нда огляда́ла підземе́лля старо́го за́мку.",
@@ -38123,7 +38123,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif balonu buzul platosunun üzerinden geçerken dondurucu bir fırtına görüş mesafesini aniden kapattı.",
     "ua": "Са́ме в той моме́нт, коли́ розві́дувальна ку́ля проліта́ла над льодовико́вим плато́, крижани́й шторм ра́птом закри́в ви́димість.",
@@ -38172,7 +38172,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Yoğun duman kontrol odasına yayıldığında teknisyenler koruyucu maskelerini taktı ve acil durum uyarısı gönderdi.",
     "ua": "Коли́ густи́й дим поши́рився в диспетче́рській, те́хніки одягли́ захисні́ ма́ски й надісла́ли аварі́йне спові́щення.",
@@ -38221,7 +38221,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına başladığında mürettebat neden hâlâ ağır kargo konteynerlerini güverteye yüklüyordu?",
     "ua": "Чому́ екіпа́ж все ще заванта́жував важкі́ ванта́жні конте́йнери на па́лубу, коли́ поча́вся си́льний шторм?",
@@ -38270,7 +38270,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Seramik Sergisi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Küratör yeni sergiyi tanıtırken dikkatsiz bir ziyaretçi el yapımı vazoyu seçti ama onu yanlışlıkla mermer zeminde kırdı.",
     "ua": "Необа́чний відві́дувач обра́в ва́зу ручно́ї робо́ти, але́ випадко́во розби́в її́ на мармуро́вій підло́зі, по́ки кура́тор представля́в нову́ ви́ставку.",
@@ -38319,7 +38319,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Kayıp dağcı sonunda köye geri döndüğünde arama kurtarma gönüllüleri artık orman patikalarını taramıyordu.",
     "ua": "Волонте́ри пошуко́во-рятува́льної слу́жби вже не прочі́сували лісові́ сте́жки, коли́ зни́клий альпіні́ст наре́шті поверну́вся до села́.",
@@ -38368,7 +38368,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Köprü Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Mühendisler asma köprünün kablolarını incelerken şiddetli bir rüzgâr ahşap platformu aniden eğdi ve koruyucu bariyeri kırdı.",
     "ua": "Си́льний ві́тер ра́птом нахили́в дерев'я́ну платфо́рму й злама́в захисни́й бар'є́р, по́ки інжене́ри огляда́ли тро́си підвісно́го мо́сту.",
@@ -38417,7 +38417,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Astronomi Gözlemi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Güçlü bir güneş patlaması uydu iletişimini aniden bozduğunda baş gökbilimci yeni kuyrukluyıldızın yörüngesini kaydediyordu.",
     "ua": "Головни́й астроно́м запи́сував орбі́ту ново́ї коме́ти, коли́ поту́жний со́нячний спа́лах ра́птом пору́шив супу́тниковий зв'язо́к.",
@@ -38466,7 +38466,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Gümrük müfettişi gizli bölmeyi bulur bulmaz memurlar eski haritaları çıkardı ve merkeze geri götürdü.",
     "ua": "Щойно ми́тний інспе́ктор знайшо́в тає́мне відді́лення, офіце́ри діста́ли старови́нні ма́пи й відвезли́ їх до шта́бу.",
@@ -38515,7 +38515,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Kimyagerler yüksek basınç odasında yeni alaşımı test ederken teknisyenler sıcaklık göstergelerini kaydediyordu.",
     "ua": "По́ки хі́міки випробо́вували нови́й сплав у ка́мері висо́кого ти́ску, те́хніки запи́сували пока́зники температу́ри.",
@@ -38564,7 +38564,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Mağara Araştırması ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip yeraltı nehrinin haritasını çıkarırken deneyimli bir mağaracı sarkıtların arkasında dar bir geçit buldu.",
     "ua": "Досві́дчений спелео́лог знайшо́в вузьки́й прохі́д за сталакти́тами, по́ки кома́нда картографува́ла підзе́мну рі́чку.",
@@ -38613,7 +38613,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam yolcu kalabalık otobüse binerken sert bir rüzgâr kapıyı caddeye doğru çekti.",
     "ua": "Са́ме в той моме́нт, коли́ пасажи́р заходи́в у перепо́внений авто́бус, си́льний ві́тер потягну́в две́рі в бік ву́лиці.",
@@ -38662,7 +38662,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Mutfaktaki su borusu patladığında anne babam ana suyu kapattı ve komşuya mesaj yazdı.",
     "ua": "Коли́ водопрові́дна труба́ на ку́хні ло́пнула, мої́ батьки́ перекри́ли воду́ й написа́ли повідо́млення сусі́дові.",
@@ -38711,7 +38711,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına kıyıya vurduğunda denizciler neden hâlâ ağır yelkenleri direğe bağlıyorlardı?",
     "ua": "Чому́ моряки́ все ще прив'я́зували важкі́ вітри́ла до що́гли, коли́ си́льний шторм накри́в узбере́жжя?",
@@ -38760,7 +38760,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Küratör yeni galeriyi açarken dikkatsiz bir gazeteci antik parayı tuttu ama onu yanlışlıkla mermer tezgâhta düşürdü.",
     "ua": "Необа́чний журналі́ст узя́в старода́вню моне́ту, але́ випадко́во впусти́в її́ на мармуро́ву вітри́ну, по́ки кура́тор відкрива́в нову́ галере́ю.",
@@ -38809,7 +38809,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Gece feribotu sonunda iskeleye yanaştığında liman işçileri artık ağır konteynerleri boşaltmıyordu.",
     "ua": "Порто́ві робі́тники вже не розванта́жували важкі́ конте́йнери, коли́ нічни́й поро́м наре́шті прича́лив до пі́рса.",
@@ -38858,7 +38858,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Tiyatro Sahnesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Işık teknisyenleri sahne spotlarını ayarlarken ahşap dekor paneli aniden devrildi ve vitray pencereyi kırdı.",
     "ua": "Дерев'я́на декора́ція ра́птом упа́ла й розби́ла вітра́жне вікно́, по́ки освітлювачі налашто́вували сце́нічні проже́ктори.",
@@ -38907,7 +38907,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - İş Ortamı ve Ani Olay (Past Continuous + when)",
     "tr": "Sert bir rüzgâr dışarıdaki büyük şemsiyeyi devirdiğinde patronum proje raporunu kontrol ediyordu.",
     "ua": "Мій бос перевіря́в звіт про проє́кт, коли́ си́льний ві́тер повали́в вели́ку парасо́льку на ву́лиці.",
@@ -38956,7 +38956,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Müzayede görevlisi son çekiç darbesini vurur vurmaz koleksiyoncu çeki imzaladı ve nadir tabloyu evine götürdü.",
     "ua": "Щойно аукціоні́ст уда́рив молотко́м воста́ннє, колекціоне́р підписа́в чек і забра́в рі́дкісну карти́ну додо́му.",
@@ -39005,7 +39005,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Tamirciler yeni araba motorunu test ederken iş arkadaşlarım fabrikanın garajını temizliyordu.",
     "ua": "По́ки меха́ніки тестува́ли нови́й двигу́н автомобі́ля, мої́ коле́ги прибира́ли гара́ж на фа́бриці.",
@@ -39054,7 +39054,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Dağ Keşfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Keşif ekibi sarp dağ geçidinin haritasını çıkarırken tecrübeli bir rehber şelalenin arkasında gizli bir sığınak buldu.",
     "ua": "Досві́дчений провідни́к знайшо́в тає́мний приту́лок за водоспа́дом, по́ки експеди́ція картографува́ла стрімки́й гірськи́й перева́л.",
@@ -39103,7 +39103,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif aracı krater vadisinden geçerken şiddetli bir toz fırtınası güneş panellerini kapladı.",
     "ua": "Са́ме в той моме́нт, коли́ марсохі́д перетина́в кра́терну доли́ну, си́льна пилова́ бу́ря вкри́ла со́нячні пане́лі.",
@@ -39152,7 +39152,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Ana su borusu dondurucu soğukta patladığında bakım ekibi vanayı kapattı ve bodrum katını süpürdü.",
     "ua": "Коли́ головна́ водопрові́дна труба́ ло́пнула на лю́тому моро́зі, ремо́нтна брига́да перекри́ла кла́пан і підмела́ підва́л.",
@@ -39201,7 +39201,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Yangın alarmı aniden çaldığında arşivciler neden hâlâ tarihi parşömenleri kasaya kilitliyorlardı?",
     "ua": "Чому́ архіва́ріуси все ще замика́ли істори́чні перга́менти в сейфі, коли́ ра́птом спрацюва́ла поже́жна сигналіза́ція?",
@@ -39250,7 +39250,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Kütüphane Restorasyonu ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Restoratörler deri ciltli kitapları onarırken dikkatsiz bir asistan mürekkep şişesini devirdi ve eski sayfaları lekeledi.",
     "ua": "Необа́чний асисте́нт переки́нув пля́шечку з чорни́лом і забрудни́в да́вні сторі́нки, по́ки реставра́тори ла́годили кни́ги в шкіряні́й паліту́рці.",
@@ -39299,7 +39299,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Gece treni sonunda istasyondan ayrıldığında temizlik görevlileri artık bekleme salonunu süpürmüyordu.",
     "ua": "Прибира́льники вже не підміта́ли за́лу очі́кування, коли́ нічни́й по́їзд наре́шті виру́шив зі ста́нції.",
@@ -39348,7 +39348,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Seramik Fırını ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Teknisyenler seramik fırınının basıncını ölçerken dar bir çatlak tuğla duvarda aniden büyüdü ve cam kapağı kırdı.",
     "ua": "Вузька́ трі́щина ра́птом розши́рилася в цегля́ній стіні́ й розби́ла скляну́ кри́шку, по́ки те́хніки вимі́рювали тиск у пе́чі.",
@@ -39397,7 +39397,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Havacılık Kontrolü ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Şiddetli bir yan rüzgâr radar kulesini aniden salladığında baş kontrolör yaklaşan kargo uçaklarını yönlendiriyordu.",
     "ua": "Головни́й диспе́тчер скеро́вував ванта́жні літаки́, що наближа́лися, коли́ си́льний бічни́й ві́тер ра́птом похитну́в ра́діолокаційну ве́жу.",
@@ -39446,7 +39446,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Yönetici gizli mektubu okur okumaz onu yaktı ve külleri bahçedeki taşın altına gömdü.",
     "ua": "Щойно дире́ктор прочита́в тає́мний лист, він спали́в його́ й закопа́в по́піл під ка́менем у саду́.",
@@ -39495,7 +39495,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Ev arkadaşlarım oturma odasının duvarını boyarken komşularım bahçe çitini tamir ediyordu.",
     "ua": "По́ки мої́ сусі́ди по кімна́ті фа́рбували сті́ну у віта́льні, мої́ сусі́ди ла́годили парка́н у саду́.",
@@ -39544,7 +39544,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Spor Salonu ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Öğrenciler spor salonunu temizlerken takım arkadaşım koşu pistinin yakınında gümüş bir saat buldu.",
     "ua": "Мій това́риш по кома́нді знайшо́в срі́бний годи́нник бі́ля бігово́ї дорі́жки, по́ки студе́нти прибира́ли спортза́л.",
@@ -39593,7 +39593,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif gemisi buzlu boğazdan geçerken sürüklenen büyük bir buzdağı rotayı aniden kapattı.",
     "ua": "Са́ме в той моме́нт, коли́ дослі́дницьке су́дно проходи́ло крижано́ю прото́кою, вели́кий дре́йфуючий а́йсберг ра́птом перекри́в курс.",
@@ -39642,7 +39642,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Eski depo çatısı yoğun kar altında çöktüğünde görevliler elektrik şalterini kapattı ve itfaiyeyi aradı.",
     "ua": "Коли́ дах старо́го скла́ду обвали́вся під си́льним сні́гом, працівники́ ви́мкнули руби́льник і ви́кликали поже́жників.",
@@ -39691,7 +39691,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına limanı vurduğunda işçiler neden hâlâ ağır ahşap kasaları gemiye yüklüyorlardı?",
     "ua": "Чому́ робі́тники все ще ванта́жили важкі́ дерев'я́ні я́щики на су́дно, коли́ си́льний шторм накри́в га́вань?",
@@ -39740,7 +39740,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Botanik Bahçesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Bahçıvanlar nadir orkideleri sularken ani bir rüzgâr hamlesi cam saksıyı sehpadan uçurdu ve taş zeminde kırdı.",
     "ua": "Рапто́вий пори́в ві́тру здув скляни́й го́рщик зі сто́лика й розби́в його́ об ка́м'яну підло́гу, по́ки садівники́ полива́ли рі́дкісні орхіде́ї.",
@@ -39789,7 +39789,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Kayıp keşif ekibi sonunda ana kampa geri döndüğünde arama uçakları artık buzul bölgesini taramıyordu.",
     "ua": "Пошуко́ві літаки́ вже не обсте́жували льодовико́вий райо́н, коли́ зни́кла експеди́ція наре́шті поверну́лася до базо́вого та́бору.",
@@ -39838,7 +39838,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Tersane Testi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Mühendisler geminin dümen sistemini test ederken kalın çelik kablo aniden koptu ve kontrol konsoluna çarptı.",
     "ua": "То́встий стале́вий трос ра́птом розірва́вся і вда́рився об пуль́т керува́ння, по́ки інжене́ри тестува́ли рульову́ систе́му су́дна.",
@@ -39887,7 +39887,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Enerji Santrali ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Yedek soğutma pompası aniden arızalandığında baş mühendis reaktör basınç seviyelerini izliyordu.",
     "ua": "Головни́й інжене́р відсте́жував рі́вні ти́ску в реа́кторі, коли́ резервний охоло́джувальний насо́с ра́птом ви́йшов із ла́ду.",
@@ -39936,7 +39936,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Müfettiş gizli kasayı açar açmaz dosya klasörlerini aldı ve arabasıyla merkeze doğru yola çıktı.",
     "ua": "Щойно інспе́ктор відчини́в тає́мний сейф, він забра́в па́пки з докуме́нтами й пої́хав до шта́бу.",
@@ -39985,7 +39985,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Biyokimyagerler yeni aşı bileşenlerini analiz ederken laboratuvar teknisyenleri steril tüpleri etiketliyordu.",
     "ua": "По́ки біохі́міки аналізува́ли нові́ компоне́нти вакци́ни, лабора́нти маркува́ли стери́льні пробі́рки.",
@@ -40034,7 +40034,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sualtı Arkeolojisi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip batık ticaret gemisini filme alırken deneyimli bir dalgıç mercanların arasında eski altın bir madalyon buldu.",
     "ua": "Досві́дчений дайве́р знайшо́в старода́вній золоти́й медальйо́н се́ред кора́лів, по́ки кома́нда зніма́ла зато́нуле торгове́льне су́дно.",
@@ -40083,7 +40083,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam hızlı tren asma köprüden geçerken şiddetli bir yan rüzgâr vagonları hafifçe salladı.",
     "ua": "Са́ме в той моме́нт, коли́ шви́дкісний по́їзд перетина́в підвісни́й міст, си́льний бічни́й ві́тер зле́гка похитну́в ваго́ни.",
@@ -40132,7 +40132,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava dalgası liman sularını dondurduğunda gemi kaptanları demir attı ve mürettebata kalın ceketler dağıttı.",
     "ua": "Коли́ хви́ля хо́лоду заморо́зила во́ди га́вані, капіта́ни су́ден ки́нули я́кір і розда́ли екіпа́жу те́плі ку́ртки.",
@@ -40181,7 +40181,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Yoğun sis vadiyi kapladığında dağcılar neden hâlâ buzlu kayalığa tırmanıyorlardı?",
     "ua": "Чому́ альпіні́сти все ще підійма́лися крижано́ю ске́лею, коли́ густи́й тума́н огорну́в доли́ну?",
@@ -40230,7 +40230,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Müze Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Restoratörler bronz heykeli parlatırken dikkatsiz bir çırak cam şişeyi tuttu ama onu taş tezgahta düşürüp kırdı.",
     "ua": "Необа́чний у́чень узя́в скляну́ пля́шку, але́ впусти́в і розби́в її́ на ка́м'яному столі́, по́ки реставра́тори полірува́ли бро́нзову ста́тую.",
@@ -40279,7 +40279,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Gece postası sonunda kasabaya ulaştığında memurlar artık mühürlü mektupları ayırmıyordu.",
     "ua": "Пошто́ві працівники́ вже не сортува́ли запеча́тані листи́, коли́ нічна́ по́шта наре́шті прибула́ до місте́чка.",
@@ -40328,7 +40328,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Havacılık Testi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Mühendisler rüzgâr tünelinde yeni kanat prototipini test ederken güçlü bir hava akımı alüminyum paneli aniden eğdi ve ölçüm kablolarını kopardı.",
     "ua": "Поту́жний поті́к пові́тря ра́птом зігну́в алюмі́нієву пане́ль і розірва́в вимі́рювальні ка́белі, по́ки інжене́ри тестува́ли но́вий прототи́п крила́ в аеродинамі́чній трубі́.",
@@ -40377,7 +40377,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Oşinografi Araştırması ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Derin deniz sondası aniden sinyalini kaybettiğinde baş oşinograf okyanus tabanı haritasını inceliyordu.",
     "ua": "Головни́й океано́граф вивча́в ка́рту океані́чного дна, коли́ глибоково́дний зонд ра́птом втра́тив сигна́л.",
@@ -40426,7 +40426,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Dedektif şifreli günlüğü bulur bulmaz önemli sayfaların fotoğrafını çekti ve kanıtları laboratuvara gönderdi.",
     "ua": "Щойно детекти́в знайшо́в зашифро́ваний щоде́нник, він сфотографува́в ключові́ сторі́нки й надісла́в до́кази до лаборато́рії.",
@@ -40475,7 +40475,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Ev arkadaşlarım mutfak zeminini temizlerken arkadaşlarım oturma odasında kahve yapıyordu.",
     "ua": "По́ки мої́ сусі́ди по кімна́ті прибира́ли підло́гу на ку́хні, дру́зі роби́ли ка́ву у віта́льні.",
@@ -40524,7 +40524,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Yağmur Ormanı Keşfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip yoğun yağmur ormanında nadir orkide türlerini ararken deneyimli bir botanikçi dev bir ağacın kovuğunda eski bronz bir usturlap buldu.",
     "ua": "Досві́дчений бота́нік знайшо́в старода́вню бро́нзову астроля́бію в дуплі́ веле́тенського де́рева, по́ки кома́нда шука́ла рі́дкісні ви́ди орхіде́й у густо́му тропі́чному лі́сі.",
@@ -40573,7 +40573,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam yolcu büyük mağazadan çıkarken sert bir rüzgâr ağır kapıyı aniden kapattı.",
     "ua": "Са́ме в той моме́нт, коли́ кліє́нт вихо́див із вели́кого магази́ну, си́льний ві́тер ра́птом зачини́в важкі́ две́рі.",
@@ -40622,7 +40622,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava dalgası dağ geçidindeki su depolarını dondurduğunda teknisyenler ana vanayı kapattı ve merkeze acil bir mesaj yazdı.",
     "ua": "Коли́ хви́ля хо́лоду заморо́зила резервуа́ри для води́ на гірсько́му перева́лі, те́хніки перекри́ли головни́й кла́пан і написа́ли терміно́ве повідо́млення до шта́бу.",
@@ -40671,7 +40671,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli kum fırtınası başladığında araştırmacılar neden hâlâ çöl bölgesinde güneş panellerini kuruyorlardı?",
     "ua": "Чому́ дослі́дники все ще встановлювали со́нячні пане́лі в пусте́льному райо́ні, коли́ почала́ся си́льна піща́на бу́ря?",
@@ -40720,7 +40720,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Tarih Arşivi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Arşivciler eski haritaları sınıflandırırken dikkatsiz bir stajyer nadir parşömeni tuttu ama onu yanlışlıkla yırtıp masaya düşürdü.",
     "ua": "Необа́чний стаже́р узя́в рі́дкісний перга́мент, але́ випадко́во надірва́в його́ й упусти́в на стіл, по́ки архіва́ріуси класифікува́ли старі́ ма́пи.",
@@ -40769,7 +40769,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Yönetici sonunda ofise geri döndüğünde iş arkadaşlarım artık e-postalarını kontrol etmiyordu.",
     "ua": "Мої́ коле́ги вже не перевіря́ли свої́ еме́йли, коли́ ме́неджер наре́шті поверну́вся в о́фіс.",
@@ -40818,7 +40818,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Köprü Mühendisliği ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Mühendisler kemer köprünün çelik halatlarını kontrol ederken şiddetli bir rüzgâr ahşap iskeleyi aniden eğdi ve güvenlik kablolarını kopardı.",
     "ua": "Си́льний ві́тер ра́птом зігну́в дерев'я́не риштува́ння й розірва́в страхува́льні тро́си, по́ки інжене́ри перевіря́ли стале́ві ка́белі а́ркового мо́сту.",
@@ -40867,7 +40867,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Sismoloji Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Güçlü bir artçı sarsıntı araştırma istasyonunu aniden salladığında baş sismolog fay hattı verilerini analiz ediyordu.",
     "ua": "Головни́й сейсмо́лог аналізува́в да́ні лі́нії розло́му, коли́ си́льний а́фтершок ра́птом похитну́в дослі́дницьку ста́нцію.",
@@ -40916,7 +40916,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Müfettiş gizli kasayı bulur bulmaz kilitli kutuları aldı ve kanıtları merkeze geri götürdü.",
     "ua": "Щойно інспе́ктор знайшо́в тає́мний сейф, він забра́в замкне́ні скри́ньки й відві́з до́кази до шта́бу.",
@@ -40965,7 +40965,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Anne babam yatak odasının duvarlarını boyarken kuzenlerim bahçedeki kırık sandalyeleri tamir ediyordu.",
     "ua": "По́ки мої́ батьки́ фа́рбували сті́ни у спа́льні, мої́ двою́рідні брати́ ла́годили зламані стільці́ в саду́.",
@@ -41014,7 +41014,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Dağ Keşfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip yüksek platoda nadir kuş türlerini gözlemlerken deneyimli bir rehber eski taş harabelerin yanında oymalı gümüş bir kâse buldu.",
     "ua": "Досві́дчений провідни́к знайшо́в різьбле́ну срі́бну ча́шу бі́ля стари́х ка́м'яних руї́н, по́ки кома́нда спостеріга́ла за рі́дкісними вида́ми пта́хів на висо́кому плато́.",
@@ -41063,7 +41063,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam kurtarma gemisi kayalık limana yaklaşırken güçlü bir dip akıntısı tekneyi iskeleden uzaklaştırdı.",
     "ua": "Са́ме в той моме́нт, коли́ рятува́льне су́дно наближа́лося до скеля́стої га́вані, си́льна підво́дна те́чія віднесла́ корабе́ль від прича́лу.",
@@ -41112,7 +41112,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava dalgası göl yüzeyini dondurduğunda balıkçılar teknelerini kıyıya çekti ve kulübelerinde ateş yaktı.",
     "ua": "Коли́ хви́ля хо́лоду заморо́зила пове́рхню о́зера, риба́лки ви́тягли свої́ човни́ на бе́рег і розпали́ли вого́нь у хати́ні.",
@@ -41161,7 +41161,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına dağ geçidini vurduğunda teknisyenler neden hâlâ yüksek radyo direğini onarıyorlardı?",
     "ua": "Чому́ те́хніки все ще ла́годили висо́ку радіощо́глу, коли́ си́льний шторм накри́в гірськи́й перева́л?",
@@ -41210,7 +41210,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Kütüphane Arşivi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Araştırmacılar eski harita koleksiyonunu incelerken dikkatsiz bir asistan cam büyüteci tuttu ama onu mermer zeminde düşürüp kırdı.",
     "ua": "Необа́чний асисте́нт узя́в скляну́ лу́пу, але́ впусти́в і розби́в її́ на мармуро́вій підло́зі, по́ки дослі́дники вивча́ли стару́ коле́кцію карт.",
@@ -41259,7 +41259,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Kayıp denizaltı sonunda limana geri döndüğünde kurtarma gemileri artık derin körfezi taramıyordu.",
     "ua": "Рятува́льні су́дна вже не обсте́жували глибо́ку зато́ку, коли́ зни́клий підво́дний чо́вен наре́шті поверну́вся до га́вані.",
@@ -41308,7 +41308,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Tersane Montajı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Mühendisler gemi güvertesindeki vinç kolunu kontrol ederken kalın çelik halat aniden koptu ve sinyal kulesine çarptı.",
     "ua": "То́встий стале́вий трос ра́птом розірва́вся і вда́рився об сигна́льну ве́жу, по́ки інжене́ри перевіря́ли стрі́лу кра́на на па́лубі су́дна.",
@@ -41357,7 +41357,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Astronomi Gözlemevi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Yedek güç kaynağı aniden devre dışı kaldığında baş astronom uzak galaksi kümesinin spektrumunu ölçüyordu.",
     "ua": "Головни́й астроно́м вимі́рював спектр дале́кого скупчення гала́ктик, коли́ резервне джерело́ жи́влення ра́птом ви́мкнулося.",
@@ -41406,7 +41406,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Erkek kardeşim daireye girer girmez çantayı açtı ve doğum günü hediyesini masaya getirdi.",
     "ua": "Щойно мій брат зайшо́в до кварти́ри, він розстебну́в су́мку й прині́с подару́нок на день наро́дження на стіл.",
@@ -41455,7 +41455,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar yeni müzenin cam kubbesini tasarlarken mühendisler rüzgâr direnci simülasyonlarını çalıştırıyordu.",
     "ua": "По́ки архіте́ктори проєктува́ли скляни́й ку́пол ново́го музе́ю, інжене́ри запуска́ли симуля́ції вітрово́го о́пору.",
@@ -41504,7 +41504,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Buzul Araştırması ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip kutup buzulundan buz çekirdeği örnekleri çıkarırken deneyimli bir buzulbilimci derin bir yarıkta donmuş ahşap bir kızak buldu.",
     "ua": "Досві́дчений гляціо́лог знайшо́в вме́рзлі дерев'я́ні са́ни в глибо́кій трі́щині, по́ки кома́нда брала́ зразки́ льо́ду з полярного льодовика́.",
@@ -41553,7 +41553,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif uçağı kutup pistine yaklaşırken ani bir tipi görüş mesafesini aniden sıfıra indirdi.",
     "ua": "Са́ме в той моме́нт, коли́ розві́дувальний літа́к наближа́вся до полярної сму́ги, рапто́ва хуртови́на миттє́во зни́зила ви́димість до нуля́.",
@@ -41602,7 +41602,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Aşırı soğuk dağ geçidindeki yakıt borularını dondurduğunda teknisyenler ana jeneratörü kapattı ve kulübede soba yaktı.",
     "ua": "Коли́ лю́тий моро́з заморо́зив па́ливні тру́би на гірсько́му перева́лі, те́хніки ви́мкнули головни́й генера́тор і розтопи́ли піч у хати́ні.",
@@ -41651,7 +41651,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına kıyı şeridini vurduğunda işçiler neden hâlâ deniz fenerinin kırık camını değiştiriyorlardı?",
     "ua": "Чому́ робі́тники все ще міня́ли розби́те скло на маяку́, коли́ си́льний шторм накри́в узбере́жжя?",
@@ -41700,7 +41700,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Seramik Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Restoratörler antik mozaikleri parlatırken dikkatsiz bir ziyaretçi kristal sürahiyi tuttu ama onu mermer zeminde düşürüp kırdı.",
     "ua": "Необа́чний відві́дувач узя́в криштале́вий гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли старода́вні моза́їки.",
@@ -41749,7 +41749,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Küçük köpek sonunda bahçeye geri döndüğünde komşularım artık kayıp köpeği aramıyordu.",
     "ua": "Мої́ сусі́ди вже не шука́ли загу́бленого соба́ку, коли́ мале́ньке цуценя́ наре́шті поверну́лося у двір.",
@@ -41798,7 +41798,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Dökümhane Testi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Metalürji uzmanları dökümhanede titanyum alaşımını test ederken parlak bir kıvılcım aniden dışarı sıçradı ve koruyucu perdeyi yaktı.",
     "ua": "Яскра́ва і́скра ра́птом ви́летіла назо́вні й пропали́ла захисну́ заві́су, по́ки металу́рги тестува́ли тита́новий сплав у лива́рному це́ху.",
@@ -41847,7 +41847,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Haritacılık Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ani bir elektrik kesintisi tüm bilgisayarları kapattığında baş haritacı kıyı seyir haritalarını güncelliyordu.",
     "ua": "Головни́й карто́граф оновлював берегові́ навігаці́йні ка́рти, коли́ рапто́ве ви́мкнення електроене́ргії ви́мкнуло всі комп'ю́тери.",
@@ -41896,7 +41896,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Dalgıçlar batık bronz çanı bulur bulmaz ona bir kaldırma torbası bağladı ve onu araştırma teknesine çıkardı.",
     "ua": "Щойно да́йвери знайшли́ зато́нулий бро́нзовий дзвін, вони́ прив'яза́ли до ньо́го підйо́мний мішо́к і підня́ли його́ на дослі́дницький чо́вен.",
@@ -41945,7 +41945,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Botanikçiler nadir alpin yosunlarını kataloglarken ekolojistler sırt boyunca toprak nem seviyelerini ölçüyordu.",
     "ua": "По́ки бота́ніки каталогізува́ли рі́дкісні альпі́йські мохи́, еко́логи вимі́рювали рі́вні во́логості ґру́нту вздовж хребта́.",
@@ -41994,7 +41994,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Orman Araştırması ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip sık ormanlık arazide ölçüm yaparken tecrübeli bir izci oyuk bir sedir gövdesinin içinde oymalı fildişi bir pusula buldu.",
     "ua": "Досві́дчений слідопи́т знайшо́в різьбле́ний ко́мпас зі слоно́вої кі́стки всере́дині порожни́стого сто́вбура ке́дра, по́ки кома́нда обсте́жувала густи́й лісови́й маси́в.",
@@ -42043,7 +42043,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam ikmal gemisi dar fiyorda girerken ani bir çığ dev kayaları büyük bir gürültüyle suya düşürdü.",
     "ua": "Са́ме в той моме́нт, коли́ су́дно постача́ння входи́ло у вузьки́й фіо́рд, рапто́ва лави́на ски́нула величе́зні валуни́ з гуркотом у во́ду.",
@@ -42092,7 +42092,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Ağır demir kapı fırtına dalgası altında büküldüğünde liman ekibi sel bariyerlerini kapattı ve uyarı çanını çaldı.",
     "ua": "Коли́ важкі́ залі́зні воро́та зігну́лися під натиском штормово́ї хви́лі, порто́ва брига́да закри́ла протипаводко́ві бар'є́ри й вда́рила у триво́жний дзвін.",
@@ -42141,7 +42141,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli dolu fırtınası vadiyi vurduğunda mühendisler neden hâlâ kuledeki çelik bağlantıları kaynaklıyorlardı?",
     "ua": "Чому́ інжене́ри все ще зва́рювали стале́ві з'є́днання на ве́жі, коли́ си́льний град накри́в доли́ну?",
@@ -42190,7 +42190,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Meteoroloji Laboratuvarı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Meteorologlar cihazları kalibre ederken dikkatsiz bir stajyer hassas cam barometreyi tuttu ama ayağı kayıp onu fayans zeminde kırdı.",
     "ua": "Необа́чний стаже́р трима́в крихки́й скляни́й баро́метр, але́ послизну́вся й розби́в його́ на ка́хельній підло́зі, по́ки метеоро́логи калібрува́ли при́лади.",
@@ -42239,7 +42239,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Antrenör sonunda spor salonuna geri döndüğünde takım arkadaşlarım artık yağmurda antrenman yapmıyordu.",
     "ua": "Мої́ това́риші по кома́нді вже не тренува́лися під доще́м, коли́ тре́нер наре́шті поверну́вся до спортза́лу.",
@@ -42288,7 +42288,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Tersane Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Teknisyenler kuru havuzdaki pervane kanatlarını incelerken ağır çelik vinç kancası rüzgârda aniden sallandı ve iskele korkuluğuna çarptı.",
     "ua": "Важки́й стале́вий гак кра́на ра́птом гойдну́вся на ві́трі й уда́рив по пору́ччю пі́рса, по́ки те́хніки огляда́ли ло́паті гвинта́ в сухо́му до́ці.",
@@ -42337,7 +42337,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Jeotermal Santral ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ana basınç valfi aniden yerinden çıktığında baş mühendis yeraltı buhar akışını izliyordu.",
     "ua": "Головни́й інжене́р відсте́жував підзе́мний поті́к па́ри, коли́ головни́й кла́пан ти́ску ра́птом підда́вся.",
@@ -42386,7 +42386,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Kurtarma ekibi sinyali alır almaz tıbbi malzemeleri aldı ve helikopterle dağ geçidine uçtu.",
     "ua": "Щойно рятува́льна кома́нда отри́мала сигна́л, вона́ взяла́ меди́чне споря́дження й полеті́ла геліко́птером до гірсько́го перева́лу.",
@@ -42435,7 +42435,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Gökbilimciler güneş tutulmasını filtreli merceklerle gözlemlerken teknisyenler radyo teleskop verilerini kaydediyordu.",
     "ua": "По́ки астроно́ми спостеріга́ли за со́нячним зате́мненням че́рез фільтро́вані лі́нзи, те́хніки запи́сували да́ні радіотелеско́па.",
@@ -42484,7 +42484,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ev Yaşamı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Annem mutfakta akşam yemeği pişirirken kız kardeşim ceketin cebinde eski gümüş bir anahtar buldu.",
     "ua": "Моя́ сестра́ знайшла́ ста́рий срі́бний ключ у ки́шені ку́ртки, по́ки ма́ма готува́ла вече́рю на ку́хні.",
@@ -42533,7 +42533,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif konvoyu kanyon geçidine girerken şiddetli bir kaya düşmesi arka taraftaki dar yolu kapattı.",
     "ua": "Са́ме в той моме́нт, коли́ розві́дувальна коло́на в'їжджа́ла в каньйо́нний прохі́д, си́льний каменепа́д перекри́в вузьку́ доро́гу поза́ду.",
@@ -42582,7 +42582,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Yüksek basınçlı buhar borusu patladığında teknisyenler ana vanayı kapattı ve kontrol merkezine acil rapor gönderdi.",
     "ua": "Коли́ паропрові́д висо́кого ти́ску ло́пнув, те́хніки перекри́ли головни́й кла́пан і надісла́ли терміно́вий звіт до диспетче́рської.",
@@ -42631,7 +42631,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına kıyı şeridini vurduğunda işçiler neden hâlâ ahşap iskele direklerini güçlendiriyorlardı?",
     "ua": "Чому́ робі́тники все ще змі́цнювали дерев'я́ні па́лі пі́рса, коли́ си́льний шторм накри́в узбере́жжя?",
@@ -42680,7 +42680,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Cam Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Ustalar vitray panelleri yerleştirirken dikkatsiz bir çırak süslü cam feneri tuttu ama taş basamaklarda düşürüp kırdı.",
     "ua": "Необа́чний у́чень трима́в декорати́вний скляни́й ліхта́р, але́ впусти́в і розби́в його́ на ка́м'яних схо́дах, по́ки майстри́ встановлювали вітра́жні пане́лі.",
@@ -42729,7 +42729,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Kayıp keşif uçağı sonunda üsse geri döndüğünde kurtarma ekipleri artık karlı vadiyi taramıyordu.",
     "ua": "Рятува́льні кома́нди вже не обсте́жували засні́жену доли́ну, коли́ зни́клий розві́дувальний літа́к наре́шті поверну́вся на ба́зу.",
@@ -42778,7 +42778,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Köprü İnşaatı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Mühendisler asma köprünün ana halatlarını gererken kalın çelik çubuk aniden eğildi ve ölçüm cihazına çarptı.",
     "ua": "То́встий стале́вий стри́жень ра́птом зігну́вся і вда́рився об вимі́рювальний при́лад, по́ки інжене́ри натя́гували головні́ тро́си підвісно́го мо́сту.",
@@ -42827,7 +42827,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - İş Ortamı ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ofiste alarm aniden çaldığında iş arkadaşım dizüstü bilgisayarında haftalık programı okuyordu.",
     "ua": "Моя́ коле́га чита́ла тижне́вий гра́фік на ноутбу́ці, коли́ в о́фісі ра́птом спрацюва́в сигна́л.",
@@ -42876,7 +42876,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Arşivci gizli mahzeni açar açmaz deri ciltli günlükleri aldı ve inceleme odasına geri götürdü.",
     "ua": "Щойно архіва́ріус відчини́в тає́мний склеп, він узя́в щоде́нники в шкіряні́й паліту́рці й відні́с їх до кімна́ти о́гляду.",
@@ -42925,7 +42925,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar tarihi tiyatronun akustik panellerini incelerken ses mühendisleri salonun yankı süresini ölçüyordu.",
     "ua": "По́ки архіте́ктори огляда́ли акусти́чні пане́лі істори́чного теа́тру, звукоінжене́ри вимі́рювали час ревербера́ції за́лу.",
@@ -42974,7 +42974,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sualtı Keşfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip mercan resifinin haritasını çıkarırken deneyimli bir dalgıç batık ahşap teknenin yanında oymalı taş bir çapa buldu.",
     "ua": "Досві́дчений дайве́р знайшо́в різьбле́ний ка́м'яний я́кір бі́ля зато́нулого дерев'я́ного чо́вна, по́ки кома́нда картографува́ла кора́ловий риф.",
@@ -43023,7 +43023,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif treni buzlu viyadükten geçerken şiddetli bir tipi görüş mesafesini aniden kapattı.",
     "ua": "Са́ме в той моме́нт, коли́ розві́дувальний по́їзд проходи́в крижани́м віаду́ком, си́льна хуртови́на ра́птом закри́ла ви́димість.",
@@ -43072,7 +43072,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava dalgası göl kıyısındaki su borularını dondurduğunda görevliler ana vanayı kapattı ve kulübede şömine yaktı.",
     "ua": "Коли́ хви́ля хо́лоду заморо́зила водопрові́дні тру́би бі́ля о́зера, працівники́ перекри́ли головни́й кла́пан і розпали́ли камі́н у хати́ні.",
@@ -43121,7 +43121,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına limanı vurduğunda işçiler neden hâlâ rıhtımdaki çelik vinç kolunu sabitliyorlardı?",
     "ua": "Чому́ робі́тники все ще закрі́плювали стале́ву стрі́лу кра́на на прича́лі, коли́ си́льний шторм накри́в га́вань?",
@@ -43170,7 +43170,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Porselen Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Ustalar el boyaması vazoları sırlarken dikkatsiz bir çırak ince porselen kâseyi tuttu ama mermer tezgahta düşürüp kırdı.",
     "ua": "Необа́чний у́чень трима́в то́нку порцеля́нову ча́шу, але́ впусти́в і розби́в її́ на мармуро́вому столі́, по́ки майстри́ глазурува́ли розпи́сні ва́зи.",
@@ -43219,7 +43219,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Kayıp keşif gemisi sonunda körfeze geri döndüğünde sahil güvenlik botları artık kayalık adaları taramıyordu.",
     "ua": "Катери́ берегово́ї охоро́ни вже не обсте́жували скеля́сті острови́, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до зато́ки.",
@@ -43268,7 +43268,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Günlük Hava Olayı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Arkadaşlarım otobüs durağında beklerken sert bir rüzgâr şemsiyemi aniden eğdi ve alışveriş çantamı yırttı.",
     "ua": "Си́льний ві́тер ра́птом зігну́в мою́ парасо́льку й порва́в су́мку для поку́пок, по́ки дру́зі чека́ли на зупи́нці.",
@@ -43317,7 +43317,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Volkanoloji İstasyonu ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ana sensör kulesi aniden çöktüğünde baş volkanolog kraterdeki gaz emisyonlarını izliyordu.",
     "ua": "Головни́й вулкано́лог відсте́жував ви́киди га́зів у кра́тері, коли́ головна́ ве́жа з да́тчиками ра́птом піддала́ся.",
@@ -43366,7 +43366,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Babam arabanın kapısını açar açmaz poşetleri aldı ve mutfağa geri götürdü.",
     "ua": "Щойно та́то відімкну́в две́рі маши́ни, він узя́в паке́ти й зані́с їх наза́д на ку́хню.",
@@ -43415,7 +43415,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Jeologlar volkanik kaya örneklerini incelerken kimyagerler krater gölünün asitlik seviyelerini ölçüyordu.",
     "ua": "По́ки гео́логи досліджували зразки́ вулкані́чних порід, хі́міки вимі́рювали рі́вні кисло́тності кра́терного о́зера.",
@@ -43464,7 +43464,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sualtı Mağarası ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip sualtı mağarasının haritasını çıkarırken deneyimli bir dalgıç batık taş sunağın altında oymalı bronz bir pusula buldu.",
     "ua": "Досві́дчений дайве́р знайшо́в різьбле́ний бро́нзовий ко́мпас під зато́пленим ка́м'яним вівтаре́м, по́ки кома́нда картографува́ла підво́дну пече́ру.",
@@ -43513,7 +43513,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif gemisi dar buz kanalından geçerken şiddetli bir akıntı tekneyi sığ kayalıklara doğru itti.",
     "ua": "Са́ме в той моме́нт, коли́ дослі́дницьке су́дно проходи́ло вузьки́м крижани́м кана́лом, си́льна те́чія штовхну́ла корабе́ль до мілково́дних скель.",
@@ -43562,7 +43562,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava dalgası yüksek dağ gölünü dondurduğunda araştırmacılar dış istasyonu kapattı ve kulübede ateş yaktı.",
     "ua": "Коли́ хви́ля хо́лоду заморо́зила високогі́рне о́зеро, дослі́дники закри́ли зо́внішню ста́нцію й розпали́ли вого́нь у хати́ні.",
@@ -43611,7 +43611,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli tipi dağ geçidini vurduğunda teknisyenler neden hâlâ meteoroloji istasyonunun antenini sabitliyorlardı?",
     "ua": "Чому́ те́хніки все ще закрі́плювали анте́ну метеорологі́чної ста́нції, коли́ си́льна хуртови́на накри́ла гірськи́й перева́л?",
@@ -43660,7 +43660,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Restoran Olayı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Misafirler akşam yemeği sipariş ederken yorgun bir garson cam su şişesini tuttu ama yerde düşürüp kırdı.",
     "ua": "Вто́млений офіціа́нт трима́в скляну́ пля́шку води́, але́ впусти́в і розби́в її́ на підло́зі, по́ки го́сті замовля́ли вече́рю.",
@@ -43709,7 +43709,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Kayıp keşif ekibi sonunda ana kampa geri döndüğünde kurtarma helikopterleri artık doğu buzulunu taramıyordu.",
     "ua": "Рятува́льні геліко́птери вже не обсте́жували схі́дний льодови́к, коли́ зни́кла експеди́ція наре́шті поверну́лася до базо́вого та́бору.",
@@ -43758,7 +43758,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Saat Kulesi Onarımı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Saat ustaları tarihi kule mekanizmasını yağlarken ağır bronz sarkaç aniden yerinden kurtuldu ve vitray kadranı kırdı.",
     "ua": "Важки́й бро́нзовий ма́ятник ра́птом зірва́вся і розби́в вітра́жний цифербла́т, по́ки годинникарі́ зма́щували істори́чний механі́зм ве́жі.",
@@ -43807,7 +43807,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Güneş Gözlemevi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ana soğutma ünitesi aniden arızalandığında baş astrofizikçi güneş lekelerinin manyetik alanını inceliyordu.",
     "ua": "Головни́й астрофі́зик вивча́в магні́тне по́ле со́нячних плям, коли́ головни́й бло́к охоло́дження ра́птом ви́йшов із ла́ду.",
@@ -43856,7 +43856,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Müzeci gizli bölmeyi açar açmaz gümüş sikkeleri aldı ve onları kilitli kasaya geri götürdü.",
     "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бні моне́ти й відні́с їх наза́д до замкне́ного се́йфа.",
@@ -43905,7 +43905,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Deniz biyologları derin deniz mercanlarını filme alırken oşinograflar su altı akıntılarının hızını ölçüyordu.",
     "ua": "По́ки морські́ біо́логи зніма́ли на ка́меру глибоково́дні кора́ли, океано́графи вимі́рювали шви́дкість підво́дних те́чій.",
@@ -43954,7 +43954,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Buzul Mağarası Keşfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip buzul mağarasının duvarlarını haritalarken deneyimli bir kaşif kristal buz tabakasının altında eski demir bir balta buldu.",
     "ua": "Досві́дчений дослідник знайшо́в старода́вню залі́зну соки́ру під ша́ром криштале́вого льо́ду, по́ки кома́нда картографува́ла сті́ни льодовико́вої пече́ри.",
@@ -44003,7 +44003,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif gemisi dar buz koyundan çıkarken şiddetli bir fırtına dalgası tekneyi kayalık kıyıya doğru itti.",
     "ua": "Са́ме в той моме́нт, коли́ дослі́дницьке су́дно вихо́дило з вузько́ї крижано́ї бу́хти, си́льна штормова́ хви́ля штовхну́ла корабе́ль до скеля́стого бе́рега.",
@@ -44052,7 +44052,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava dalgası vadi nehrini dondurduğunda köylüler su değirmenini kapattı ve meydanda büyük bir ateş yaktı.",
     "ua": "Коли́ хви́ля хо́лоду заморо́зила доли́нну рі́чку, селя́ни зупини́ли водяни́й млин і розпали́ли вели́ке во́гнище на пло́щі.",
@@ -44101,7 +44101,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli yağmur mahalleyi vurduğunda komşular neden hâlâ bahçe kapısını boyuyorlardı?",
     "ua": "Чому́ сусі́ди все ще фа́рбували садо́ві воро́та, коли́ си́льний дощ накри́в райо́н?",
@@ -44150,7 +44150,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Seramik Sergisi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Restoratörler antik mozaik panelleri parlatırken dikkatsiz bir asistan cam amforayı tuttu ama mermer zeminde düşürüp kırdı.",
     "ua": "Необа́чний асисте́нт трима́в скляну́ а́мфору, але́ впусти́в і розби́в її́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли старода́вні моза́їчні пане́лі.",
@@ -44199,7 +44199,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Yolcu sonunda otobüs durağına döndüğünde şoförler artık caddede beklemiyordu.",
     "ua": "Воді́ї вже не чека́ли на ву́лиці, коли́ пасажи́р наре́шті поверну́вся на автобу́сну зупи́нку.",
@@ -44248,7 +44248,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ev Olayı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Anne babam kanepede dinlenirken sert bir rüzgâr yatak odasının penceresini aniden savurarak açtı ve lambayı kırdı.",
     "ua": "Си́льний ві́тер ра́птом розчахну́в вікно́ у спа́льні й розби́в ла́мпу, по́ки мої́ батьки́ відпочива́ли на дива́ні.",
@@ -44297,7 +44297,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Demiryolu Sinyal Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ana elektrik trafosu aniden yandığında baş hareket memuru gece yük trenlerinin rotasını izliyordu.",
     "ua": "Головни́й диспе́тчер ру́ху відсте́жував маршру́ти нічни́х ванта́жних по́їздів, коли́ головни́й силовий трансформа́тор ра́птом згорі́в.",
@@ -44346,7 +44346,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Yönetici ofis kapısını açar açmaz yeni sözleşmeyi aldı ve onu toplantı odasına getirdi.",
     "ua": "Щойно ме́неджер відчини́в две́рі о́фісу, він узя́в нови́й контра́кт і прині́с його́ до перегові́рної кімна́ти.",
@@ -44395,7 +44395,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Paleontologlar kireçtaşı kayasındaki fosil izlerini temizlerken teknisyenler buluntuların üç boyutlu taramasını yapıyordu.",
     "ua": "По́ки палеонто́логи очи́щували відби́тки скам'яні́лостей у вапняко́вій поро́ді, те́хніки проводи́ли триви́мірне сканува́ння знахі́док.",
@@ -44444,7 +44444,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Kıyı Keşfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip gelgit mağarasının duvarlarını haritalarken deneyimli bir kaşif kum taşının altında oymalı bakır bir mühür buldu.",
     "ua": "Досві́дчений дослідник знайшо́в різьбле́ну мі́дну печа́тку під пісковико́м, по́ки кома́нда картографува́ла сті́ни припли́вної пече́ри.",
@@ -44493,7 +44493,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam kanal teknesi taş havuz kapısından geçerken ani bir su yükselmesi tekneyi ahşap iskeleye doğru itti.",
     "ua": "Са́ме в той моме́нт, коли́ кана́льне су́дно проходи́ло че́рез ка́м'яний шлюз, рапто́вий підйо́м води́ штовхну́в корабе́ль до дерев'я́ного прича́лу.",
@@ -44542,7 +44542,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava dalgası liman kanalını dondurduğunda görevliler deniz fenerinin jeneratörünü kapattı ve kulübede gaz lambası yaktı.",
     "ua": "Коли́ хви́ля хо́лоду заморо́зила порто́вий кана́л, працівники́ ви́мкнули генера́тор маяка́ й запали́ли га́сову ла́мпу в хати́ні.",
@@ -44591,7 +44591,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına vadideki köye vurduğunda işçiler neden hâlâ tarihi taş köprünün kemerini onarıyorlardı?",
     "ua": "Чому́ робі́тники все ще ла́годили а́рку істори́чного ка́м'яного мо́сту, коли́ си́льний шторм накри́в село́ в доли́ні?",
@@ -44640,7 +44640,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Denizcilik Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Restoratörler tarihi ahşap gemi maketini cilalarken dikkatsiz bir asistan cam kum saatini tuttu ama taş zeminde düşürüp kırdı.",
     "ua": "Необа́чний асисте́нт трима́в скляни́й піскови́й годи́нник, але́ впусти́в і розби́в його́ на ка́м'яній підло́зі, по́ки реставра́тори лакува́ли істори́чну дерев'я́ну моде́ль корабля́.",
@@ -44689,7 +44689,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Kayıp keşif teknesi sonunda limana geri döndüğünde sahil güvenlik uçakları artık açık okyanusu taramıyordu.",
     "ua": "Літаки́ берегово́ї охоро́ни вже не обсте́жували відкри́тий океа́н, коли́ зни́клий дослі́дницький ка́тер наре́шті поверну́вся до га́вані.",
@@ -44738,7 +44738,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Teleskop Kubbesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Teknisyenler gözlemevi kubbesinin motorlarını yağlarken şiddetli bir rüzgâr çelik sürgüyü aniden savurdu ve mercek kapağını kırdı.",
     "ua": "Си́льний ві́тер ра́птом розчахну́в стале́ву засу́вку й розби́в кри́шку лі́нзи, по́ки те́хніки зма́щували двигуни́ ку́пола обсервато́рії.",
@@ -44787,7 +44787,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Deniz Trafik Kontrolü ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Yedek radar ekranı aniden kapandığında baş liman kontrolörü boğazdan geçen petrol tankerlerini izliyordu.",
     "ua": "Головни́й порто́вий диспе́тчер відсте́жував на́фтові та́нкери, що проходи́ли че́рез прото́ку, коли́ резервний екра́н рада́ра ра́птом ви́мкнувся.",
@@ -44836,7 +44836,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Müzeci gizli bölmeyi açar açmaz oymalı fildişi kutuyu aldı ve onu iklim kontrollü odaya geri götürdü.",
     "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в різьбле́ну скри́ньку зі слоно́вої кі́стки й відні́с її́ наза́д до кімна́ти з клі́мат-контро́лем.",
@@ -44885,7 +44885,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar tarihi katedralin taş kemerlerini incelerken teknisyenler kubbenin yapısal gerilimini ölçüyordu.",
     "ua": "По́ки архіте́ктори огляда́ли ка́м'яні а́рки істори́чного собо́ру, те́хніки вимі́рювали констру́кційне напру́ження ку́пола.",
@@ -44934,7 +44934,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Kanyon Keşfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip kızıl kaya kanyonunun duvarlarını haritalarken deneyimli bir jeolog aşınmış bir çıkıntının altında oymalı taş bir tablet buldu.",
     "ua": "Досві́дчений гео́лог знайшо́в різьбле́ну ка́м'яну табли́чку під ви́вітреним ви́ступом, по́ки кома́нда картографува́ла сті́ни каньйо́ну з черво́ного ка́меню.",
@@ -44983,7 +44983,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam ikmal teknesi dar kıyı kanalından geçerken şiddetli bir fırtına dalgası gemiyi kum sığlığına doğru itti.",
     "ua": "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м берегови́м кана́лом, си́льна штормова́ хви́ля штовхну́ла корабе́ль до піща́ної мілини́.",
@@ -45032,7 +45032,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava dalgası kasaba çeşmesini dondurduğunda görevliler ana su vanasını kapattı ve nöbet kulübesinde soba yaktı.",
     "ua": "Коли́ хви́ля хо́лоду заморо́зила містечко́вий фонта́н, працівники́ перекри́ли головни́й водяни́й кла́пан і розтопи́ли піч у сторожові́й бу́дці.",
@@ -45081,7 +45081,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ rıhtımdaki ahşap iskele kalaslarını değiştiriyorlardı?",
     "ua": "Чому́ робі́тники все ще міня́ли дерев'я́ні до́шки пі́рса на прича́лі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -45130,7 +45130,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Seramik Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Ustalar el yapımı porselen tabakları boyarken dikkatsiz bir çırak cam sürahiyi tuttu ama taş zeminde düşürüp kırdı.",
     "ua": "Необа́чний у́чень трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на ка́м'яній підло́зі, по́ки майстри́ розпи́сували порцеля́нові тарі́лки ручно́ї робо́ти.",
@@ -45179,7 +45179,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Kayıp keşif uçağı sonunda havaalanına geri döndüğünde kurtarma helikopterleri artık batı dağlarını taramıyordu.",
     "ua": "Рятува́льні геліко́птери вже не обсте́жували за́хідні го́ри, коли́ зни́клий розві́дувальний літа́к наре́шті поверну́вся в аеропо́рт.",
@@ -45228,7 +45228,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Seramik Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Zanaatkârlar kil fırınının bacasını temizlerken şiddetli bir rüzgâr demir kapağı aniden savurdu ve vitray pencereyi kırdı.",
     "ua": "Си́льний ві́тер ра́птом розчахну́в залі́зну заслі́нку й розби́в вітра́жне вікно́, по́ки майстри́ чи́стили дима́р гонча́рної пе́чі.",
@@ -45277,7 +45277,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Hava Trafik Kontrolü ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Yedek iletişim ekranı aniden karardığında baş kontrolör kuzey koridorundaki kargo uçuşlarını yönlendiriyordu.",
     "ua": "Головни́й диспе́тчер скеро́вував ванта́жні ре́йси в півні́чному коридо́рі, коли́ резервний екра́н зв'язку́ ра́птом згас.",
@@ -45326,7 +45326,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Müzeci gizli bölmeyi açar açmaz bronz usturlabı aldı ve onu restorasyon atölyesine geri götürdü.",
     "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в бро́нзову астроля́бію й відні́с її́ наза́д до реставраці́йної майсте́рні.",
@@ -45375,7 +45375,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Botanikçiler yüksek dağ çayırındaki nadir bitkileri kataloglarken meteorologlar rüzgâr hızını ve nem oranını kaydediyordu.",
     "ua": "По́ки бота́ніки каталогізува́ли рі́дкісні росли́ни на високогі́рному лу́зі, метеоро́логи запи́сували шви́дкість ві́тру та рі́вень во́логості.",
@@ -45424,7 +45424,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Volkanik Vadi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip bazalt kanyonunun duvarlarını haritalarken deneyimli bir jeolog lav taşının altında oymalı obsidiyen bir ayna buldu.",
     "ua": "Досві́дчений гео́лог знайшо́в різьбле́не обсидіа́нове дзе́ркало під ла́вовим ка́менем, по́ки кома́нда картографува́ла сті́ни база́льтового каньйо́ну.",
@@ -45473,7 +45473,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif botu dar mercan geçidinden geçerken şiddetli bir dip dalgası tekneyi sığ lagüne doğru itti.",
     "ua": "Са́ме в той моме́нт, коли́ розві́дувальний ка́тер проходи́в вузьки́м кора́ловим прохо́дом, си́льна до́нна хви́ля штовхну́ла чо́вен до мілково́дної лагу́ни.",
@@ -45522,7 +45522,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava dalgası köy kuyusunu dondurduğunda sakinler ana su pompasını kapattı ve toplantı salonunda ateş yaktı.",
     "ua": "Коли́ хви́ля хо́лоду заморо́зила сільськи́й коло́дязь, ме́шканці ви́мкнули головни́й водяни́й насо́с і розпали́ли вого́нь у за́лі збо́рів.",
@@ -45571,7 +45571,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına kıyı şeridini vurduğunda işçiler neden hâlâ tarihi taş deniz fenerinin kulesini sıvalıyorlardı?",
     "ua": "Чому́ робі́тники все ще тинькува́ли ве́жу істори́чного ка́м'яного маяка́, коли́ си́льний шторм накри́в узбере́жжя?",
@@ -45620,7 +45620,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Arkeoloji Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Restoratörler tarihi seramik karoları temizlerken dikkatsiz bir asistan cam yağ kandilini tuttu ama mermer zeminde düşürüp kırdı.",
     "ua": "Необа́чний асисте́нт трима́в скляну́ олі́йну ла́мпу, але́ впусти́в і розби́в її́ на мармуро́вій підло́зі, по́ки реставра́тори очи́щували істори́чні керамі́чні ка́хлі.",
@@ -45669,7 +45669,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Antrenör sonunda spor salonuna döndüğünde takım arkadaşlarım artık koşu pistinde koşmuyordu.",
     "ua": "Мої́ това́риші по кома́нді вже не бі́гали на бігові́й дорі́жці, коли́ тре́нер наре́шті поверну́вся до спортза́лу.",
@@ -45718,7 +45718,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Köprü Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Mühendisler kemer köprünün çelik bağlantılarını kontrol ederken şiddetli bir rüzgâr ahşap korkuluğu aniden eğdi ve ölçüm kablolarını kopardı.",
     "ua": "Си́льний ві́тер ра́птом зігну́в дерев'я́не пору́ччя й розірва́в вимі́рювальні ка́белі, по́ки інжене́ри перевіря́ли стале́ві з'є́днання а́ркового мо́сту.",
@@ -45767,7 +45767,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Sismoloji Gözlemevi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Güçlü bir yer sarsıntısı laboratuvar binasını aniden salladığında baş sismolog derin fay hattı kayıtlarını analiz ediyordu.",
     "ua": "Головни́й сейсмо́лог аналізува́в за́писи глибо́кої лі́нії розло́му, коли́ си́льний підзе́мний по́штовх ра́птом похитну́в буді́влю лаборато́рії.",
@@ -45816,7 +45816,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Komşum arabasını park eder etmez alışveriş poşetlerini aldı ve onları mutfağa getirdi.",
     "ua": "Щойно мій сусі́д припаркува́в маши́ну, він узя́в су́мки з поку́пками й прині́с їх на ку́хню.",
@@ -45865,7 +45865,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Restoratörler tarihi sarayın tavan süslemelerini onarırken fotoğrafçılar mermer sütunlardaki kabartmaları belgeliyordu.",
     "ua": "По́ки реставра́тори відновлювали стельові́ оздо́блення істори́чного пала́цу, фото́графи документува́ли барельє́фи на мармуро́вих коло́нах.",
@@ -45914,7 +45914,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Buzul Vadisi Keşfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip buzul vadisinin yamacını haritalarken deneyimli bir rehber eski taş yığınının altında oymalı fildişi bir düdük buldu.",
     "ua": "Досві́дчений провідни́к знайшо́в різьбле́ний свисто́к зі слоно́вої кі́стки під стари́м ка́м'яним на́сипом, по́ки кома́нда картографува́ла схил льодовико́вої доли́ни.",
@@ -45963,7 +45963,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam keşif gemisi dar buz boğazından geçerken şiddetli bir gelgit akıntısı tekneyi kayalık burna doğru itti.",
     "ua": "Са́ме в той моме́нт, коли́ дослі́дницьке су́дно проходи́ло вузько́ю крижано́ю прото́кою, си́льна припли́вна те́чія штовхну́ла корабе́ль до скеля́стого ми́су.",
@@ -46012,7 +46012,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava bahçe borusunu dondurduğunda anne babam ana suyu kapattı ve oturma odasında ateş yaktı.",
     "ua": "Коли́ холо́дна пого́да заморо́зила садо́ву трубу́, мої́ батьки́ перекри́ли воду́ й розпали́ли вого́нь у віта́льні.",
@@ -46061,7 +46061,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Büyük fırtına şehri vurduğunda gençler neden hâlâ parkta bisikletlerini tamir ediyorlardı?",
     "ua": "Чому́ мо́лодь усе ще ла́годила свої́ велосипе́ди в па́рку, коли́ си́льний шторм накри́в мі́сто?",
@@ -46110,7 +46110,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Seramik Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Restoratörler tarihi çini panelleri parlatırken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     "ua": "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні ка́хельні пане́лі.",
@@ -46159,7 +46159,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Yönetici sonunda mağazaya geri döndüğünde müşteriler artık kasa sırasında beklemiyordu.",
     "ua": "Кліє́нти вже не чека́ли в че́рзі, коли́ ме́неджер наре́шті поверну́вся до магази́ну.",
@@ -46208,7 +46208,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Teleskop Kulesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Teknisyenler gözlemevi kubbesinin dişlilerini yağlarken şiddetli bir rüzgâr demir kapağı aniden savurdu ve cam paneli kırdı.",
     "ua": "Си́льний ві́тер ра́птом розчахну́в залі́зний люк і розби́в скляну́ пане́ль, по́ки те́хніки зма́щували шесте́рні ку́пола обсервато́рії.",
@@ -46257,7 +46257,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Liman Kontrol Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Yedek telsiz sistemi aniden devre dışı kaldığında baş liman görevlisi yoğun siste yanaşan yük gemilerini yönlendiriyordu.",
     "ua": "Головни́й порто́вий диспе́тчер скеро́вував ванта́жні су́дна, що прича́лювали в густо́му тума́ні, коли́ резервна радіосисте́ма ра́птом ви́мкнулася.",
@@ -46306,7 +46306,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Erkek kardeşim bavulunu açar açmaz temiz kıyafetlerini aldı ve onları yatak odasına götürdü.",
     "ua": "Щойно мій брат відчини́в валі́зу, він узя́в чи́стий о́дяг і відні́с його́ до спа́льні.",
@@ -46355,7 +46355,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar tarihi kütüphanenin ahşap kubbesini incelerken mühendisler tavan kirişlerinin yük kapasitesini hesaplıyordu.",
     "ua": "По́ки архіте́ктори огляда́ли дерев'я́ний ку́пол істори́чної бібліоте́ки, інжене́ри обчи́слювали несу́чу зда́тність стельови́х ба́лок.",
@@ -46404,7 +46404,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Seyahat Olayı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ben istasyonda bilet için ödeme yaparken nazik bir şoför arka koltuğun altında kayıp cüzdanımı buldu.",
     "ua": "До́брий воді́й знайшо́в мій загу́блений гамане́ць під за́днім сиді́нням, по́ки я опла́чував квито́к на ста́нції.",
@@ -46453,7 +46453,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam iş arkadaşım kalabalık otoyolu geçerken büyük bir araba küçük çantasını hafifçe itti.",
     "ua": "Са́ме в той моме́нт, коли́ мій коле́га перехо́див жва́ве шосе́, вели́ка маши́на штовхну́ла його́ мале́ньку су́мку.",
@@ -46502,7 +46502,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava dalgası kasaba göletini dondurduğunda görevliler değirmen çarkını kapattı ve nöbet kulübesinde ateş yaktı.",
     "ua": "Коли́ хви́ля хо́лоду заморо́зила містечко́вий ставо́к, працівники́ зупини́ли млинове́ ко́лесо й розпали́ли вого́нь у сторожові́й бу́дці.",
@@ -46551,7 +46551,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki ahşap iskele direklerini onarıyorlardı?",
     "ua": "Чому́ робі́тники все ще ла́годили дерев'я́ні па́лі пі́рса на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -46600,7 +46600,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ev Kazası ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Anne babam mutfak masasını temizlerken küçük kardeşim sıcak çay bardağını tuttu ama yerde düşürüp kırdı.",
     "ua": "Мій моло́дший брат трима́в гаря́чу ча́шку ча́ю, але́ впусти́в і розби́в її́ на підло́зі, по́ки батьки́ прибира́ли кухо́нний стіл.",
@@ -46649,7 +46649,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Yönetici sonunda toplantı odasına döndüğünde iş arkadaşlarım artık yeni projeyi tartışmıyordu.",
     "ua": "Мої́ коле́ги вже не обгово́рювали нови́й проє́кт, коли́ ме́неджер наре́шті поверну́вся до перегові́рної кімна́ти.",
@@ -46698,7 +46698,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Liman Vinci ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Teknisyenler rıhtımdaki kargo vincinin dişlilerini yağlarken şiddetli bir rüzgâr demir kapağı aniden savurdu ve cam kontrol kabinini kırdı.",
     "ua": "Си́льний ві́тер ра́птом розчахну́в залі́зний люк і розби́в скляну́ кабі́ну керува́ння, по́ки те́хніки зма́щували шесте́рні ванта́жного кра́на на прича́лі.",
@@ -46747,7 +46747,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Sinyal İstasyonu ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Yedek güç ünitesi aniden devre dışı kaldığında baş sinyal görevlisi dağ geçidinden geçen gece trenlerini izliyordu.",
     "ua": "Головни́й диспе́тчер сигналіза́ції відсте́жував нічні́ по́їзди, що проходи́ли че́рез гірськи́й перева́л, коли́ резервний бло́к жи́влення ра́птом ви́мкнувся.",
@@ -46796,7 +46796,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Hemşire küçük odayı açar açmaz temiz ilacı aldı ve onu hastanın annesine getirdi.",
     "ua": "Щойно медсестра́ відчини́ла мале́ньку кімна́ту, вона́ взяла́ лі́ки й принесла́ їх ма́мі паціє́нта.",
@@ -46845,7 +46845,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar tarihi kalenin taş burçlarını incelerken mühendisler sur duvarlarının nem oranını ölçüyordu.",
     "ua": "По́ки архіте́ктори огляда́ли ка́м'яні бастіо́ни істори́чної форте́ці, інжене́ри вимі́рювали рі́вень во́логості кріпосни́х стін.",
@@ -46894,7 +46894,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Spor Merkezi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Antrenör ailelerle konuşurken genç bir öğrenci yüzme havuzunun yakınında yepyeni bir saat buldu.",
     "ua": "Молоди́й студе́нт знайшо́в нови́й годи́нник бі́ля басе́йну, по́ки тре́нер розмовля́в із батька́ми.",
@@ -46943,7 +46943,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam kız kardeşim uzun köprüden geçerken sert bir rüzgâr bisikletini kaldırıma doğru itti.",
     "ua": "Са́ме в той моме́нт, коли́ моя́ сестра́ перехо́дила до́вгий міст, си́льний ві́тер штовхну́в її́ велосипе́д до ву́лиці.",
@@ -46992,7 +46992,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk hava dışarıdaki suyu dondurduğunda babam mutfak kapısını kapattı ve oturma odasında ateş yaktı.",
     "ua": "Коли́ холо́дна пого́да заморо́зила во́ду надво́рі, та́то зачини́в две́рі ку́хні й розпали́в вого́нь у віта́льні.",
@@ -47041,7 +47041,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına kıyı limanını vurduğunda işçiler neden hâlâ dalgakıranın üzerindeki demir zincirleri sabitliyorlardı?",
     "ua": "Чому́ робі́тники все ще закрі́плювали залі́зні ланцюги́ на хвилері́зі, коли́ си́льний шторм накри́в прибере́жну га́вань?",
@@ -47090,7 +47090,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Seramik Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Restoratörler tarihi mozaik sütunları parlatırken dikkatsiz bir asistan cam kâseyi tuttu ama mermer zeminde düşürüp kırdı.",
     "ua": "Необа́чний асисте́нт трима́в скляну́ ча́шу, але́ впусти́в і розби́в її́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні моза́їчні коло́ни.",
@@ -47139,7 +47139,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Yolcu sonunda havaalanına geri döndüğünde turistler artık hediyelik eşya aramıyordu.",
     "ua": "Тури́сти вже не шука́ли подару́нки, коли́ пасажи́р наре́шті поверну́вся до аеропо́рту.",
@@ -47188,7 +47188,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Köprü Mühendisliği ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Teknisyenler asma köprünün çelik makaralarını yağlarken şiddetli bir rüzgâr demir kapağı aniden savurdu ve cam kontrol panelini kırdı.",
     "ua": "Си́льний ві́тер ра́птом розчахну́в залі́зний люк і розби́в скляну́ пане́ль керува́ння, по́ки те́хніки зма́щували стале́ві шкі́ви підвісно́го мо́сту.",
@@ -47237,7 +47237,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Demiryolu Kontrol Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Yedek elektrik sistemi aniden devre dışı kaldığında baş hareket memuru dağ tünelinden geçen gece yük trenlerini izliyordu.",
     "ua": "Головни́й диспе́тчер ру́ху відсте́жував нічні́ ванта́жні по́їзди, що проходи́ли че́рез гірськи́й туне́ль, коли́ резервна систе́ма жи́влення ра́птом ви́мкнулася.",
@@ -47286,7 +47286,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Önceki kiracı daireyi açar açmaz yeni anahtarlarını aldı ve onları masaya getirdi.",
     "ua": "Щойно мій друг відчини́в кварти́ру, він узя́в свої́ нові́ ключі́ й прині́с їх на стіл.",
@@ -47335,7 +47335,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar tarihi manastırın taş kemerlerini incelerken mühendisler avlu duvarlarının nem oranını ölçüyordu.",
     "ua": "По́ки архіте́ктори огляда́ли ка́м'яні а́рки істори́чного монастиря́, інжене́ри вимі́рювали рі́вень во́логості стін подві́р'я.",
@@ -47384,7 +47384,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ev Yaşamı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Annem oturma odasında televizyon izlerken kız kardeşim sandalyenin altında kayıp anahtarlarını buldu.",
     "ua": "Моя́ сестра́ знайшла́ свої́ загу́блені ключі́ під стільце́м, по́ки ма́ма диви́лася телеві́зор у віта́льні.",
@@ -47433,7 +47433,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam ikmal gemisi dar buz kanalından geçerken şiddetli bir dip akıntısı tekneyi kayalık resife doğru itti.",
     "ua": "Са́ме в той моме́нт, коли́ су́дно постача́ння проходи́ло вузьки́м крижани́м кана́лом, си́льна підво́дна те́чія штовхну́ла корабе́ль до скеля́стого ри́фу.",
@@ -47482,7 +47482,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Arkeoloji Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Restoratörler tarihi mermer kabartmaları temizlerken dikkatsiz bir asistan cam iksir şişesini tuttu ama mermer zeminde düşürüp kırdı.",
     "ua": "Необа́чний асисте́нт трима́в скляни́й флако́н для елікси́ру, але́ впусти́в і розби́в його́ на ка́м'яній підло́зі, по́ки реставра́тори очи́щували істори́чні мармуро́ві барельє́фи.",
@@ -47531,7 +47531,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Hangar Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Teknisyenler test hangarında uçağın iniş takımlarını kontrol ederken şiddetli bir fırtına yan kapıyı aniden savurdu ve cam göstergeleri kırdı.",
     "ua": "Си́льний шторм ра́птом розчахну́в бічні́ две́рі й розби́в скляні́ індика́тори, по́ки те́хніки перевіря́ли шасі́ літака́ у випро́бувальному анга́рі.",
@@ -47580,7 +47580,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Jeotermal Santral ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Yedek soğutma pompası aniden devre dışı kaldığında baş mühendis derin kuyulardaki buhar basıncını izliyordu.",
     "ua": "Головни́й інжене́р відсте́жував тиск па́ри в глибо́ких свердлови́нах, коли́ резервний охоло́джувальний насо́с ра́птом ви́мкнувся.",
@@ -47629,7 +47629,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Müzeci gizli bölmeyi açar açmaz oymalı kehribar kolyeyi aldı ve onu koruma kasasına geri götürdü.",
     "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в різьбле́не буршти́нове нами́сто й відні́с його́ наза́д до захисно́го се́йфа.",
@@ -47678,7 +47678,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar tarihi su kemerinin taş ayaklarını incelerken mühendisler nehir yatağındaki akıntı hızını ölçüyordu.",
     "ua": "По́ки архіте́ктори огляда́ли ка́м'яні опо́ри істори́чного акведу́ка, інжене́ри вимі́рювали шви́дкість те́чії в ру́слі рі́чки.",
@@ -47727,7 +47727,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Restoran Olayı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ailem restoranda yemek sipariş ederken garson masanın altında küçük bir cüzdan buldu.",
     "ua": "Офіціа́нт знайшо́в мале́нький гамане́ць під столо́м, по́ки моя́ сім'я́ замовля́ла ї́жу в рестора́ні.",
@@ -47776,7 +47776,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk rüzgâr nehir suyunu dondurduğunda komşular bahçe kapısını kapattı ve evde ateş yaktı.",
     "ua": "Коли́ холо́дний ві́тер заморо́зив річкову́ во́ду, сусі́ди зачини́ли садо́ву хві́ртку й розпали́ли вого́нь удо́ма.",
@@ -47825,7 +47825,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına sokağımızı vurduğunda tamirciler neden hâlâ bahçedeki eski arabayı onarıyordu?",
     "ua": "Чому́ меха́ніки все ще ла́годили стару́ маши́ну на подві́р'ї, коли́ си́льний шторм накри́в на́шу ву́лицю?",
@@ -47874,7 +47874,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Müze Atölyesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Restoratörler tarihi seramik vazoları parlatırken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     "ua": "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори полірува́ли істори́чні керамі́чні ва́зи.",
@@ -47923,7 +47923,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Olumsuz Durum ve Düzensiz Fiil (Past Continuous Negative + when)",
     "tr": "Kayıp keşif gemisi sonunda limana geri döndüğünde kurtarma helikopterleri artık güney koyunu taramıyordu.",
     "ua": "Рятува́льні геліко́птери вже не обсте́жували півде́нну бу́хту, коли́ зни́кле дослі́дницьке су́дно наре́шті поверну́лося до га́вані.",
@@ -47972,7 +47972,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Tersane Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Teknisyenler kuru havuzdaki dümen dişlilerini yağlarken şiddetli bir rüzgâr demir ambar kapağını aniden savurdu ve cam kontrol kabinini kırdı.",
     "ua": "Си́льний ві́тер ра́птом розчахну́в залі́зну кри́шку трю́му й розби́в скляну́ кабі́ну керува́ння, по́ки те́хніки зма́щували шесте́рні стерна́ в сухо́му до́ці.",
@@ -48021,7 +48021,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Havacılık Kontrol Merkezi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Yedek radar sistemi aniden devre dışı kaldığında baş uçuş kontrolörü kuzey koridorundaki kargo uçaklarını yönlendiriyordu.",
     "ua": "Головни́й авіадиспе́тчер скеро́вував ванта́жні літаки́ в півні́чному коридо́рі, коли́ резервна рада́рна систе́ма ра́птом ви́мкнулася.",
@@ -48070,7 +48070,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Müzeci gizli bölmeyi açar açmaz gümüş pusulayı aldı ve onu koruma kasasına geri götürdü.",
     "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний ко́мпас і відні́с його́ наза́д до захисно́го се́йфа.",
@@ -48119,7 +48119,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar tarihi katedralin vitray pencerelerini incelerken mühendisler taş sütunların nem oranını ölçüyordu.",
     "ua": "По́ки архіте́ктори огляда́ли вітра́жні ві́кна істори́чного собо́ру, інжене́ри вимі́рювали рі́вень во́логості ка́м'яних коло́н.",
@@ -48168,7 +48168,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Park Olayı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Çocuklar parkta oyun oynarken arkadaşım büyük kapının yakınında siyah bir sırt çantası buldu.",
     "ua": "Мій друг знайшо́в чо́рний рюкза́к бі́ля вели́ких две́рей, по́ки ді́ти гра́лися в гру в па́рку.",
@@ -48217,7 +48217,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Sebep-Sonuç ve Düzensiz Fiiller (When + Past Simple)",
     "tr": "Soğuk gece banyo borusunu dondurduğunda teyzem ön kapıyı kapattı ve sıcak bir ateş yaktı.",
     "ua": "Коли́ холо́дна ніч заморо́зила трубу́ у ва́нній, моя́ ті́тка зачини́ла вхідні́ две́рі й розпали́ла те́плий вого́нь.",
@@ -48266,7 +48266,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Botanik Serası ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Bahçıvanlar tropikal seradaki sulama borularını kontrol ederken şiddetli bir fırtına tavan kapağını aniden savurdu ve cam panelleri kırdı.",
     "ua": "Си́льний шторм ра́птом розчахну́в дахови́й люк і розби́в скляні́ пане́лі, по́ки садівники́ перевіря́ли полива́льні тру́би в тропі́чній оранжере́ї.",
@@ -48315,7 +48315,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - İş Ortamı ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "İnternet aniden kesildiğinde iş arkadaşım yeni proje raporunu kontrol ediyordu.",
     "ua": "Мій коле́га перевіря́в нови́й звіт про проє́кт, коли́ інтерне́т ра́птом зник.",
@@ -48364,7 +48364,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Müzeci gizli bölmeyi açar açmaz oymalı yeşim heykelciği aldı ve onu koruma kasasına geri götürdü.",
     "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в різьбле́ну нефри́тову фігу́рку й відні́с її́ наза́д до захисно́го се́йфа.",
@@ -48413,7 +48413,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar tarihi rasathanenin taş kubbesini incelerken mühendisler gözlem kulesinin titreşim seviyesini ölçüyordu.",
     "ua": "По́ки архіте́ктори огляда́ли ка́м'яний ку́пол істори́чної обсервато́рії, інжене́ри вимі́рювали рі́вень вібра́ції оглядово́ї ве́жі.",
@@ -48462,7 +48462,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Aile Yolculuğu ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Kuzenim arabada müzik dinlerken babam ceketinin içinde eski bir mektup buldu.",
     "ua": "Та́то знайшо́в стари́й лист у сво́їй ку́ртці, по́ки мій двою́рідний брат слу́хав му́зику в маши́ні.",
@@ -48511,7 +48511,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Fener Kulesi Bakımı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Teknisyenler deniz fenerinin döner mercek düzeneğini yağlarken şiddetli bir fırtına fırtına kepengini aniden savurdu ve cam muhafazayı kırdı.",
     "ua": "Си́льний шторм ра́птом розчахну́в штормову́ віко́нницю й розби́в скляни́й кожу́х, по́ки те́хніки зма́щували оберто́вий механі́зм лі́нзи маяка́.",
@@ -48560,7 +48560,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Buzkıran Filosu ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Yedek uydu alıcısı aniden devre dışı kaldığında baş seyrüsefer subayı kutup kanalından geçen buzkıran konvoyunu yönlendiriyordu.",
     "ua": "Головни́й штурма́н скеро́вував карава́н кригола́мів, що проходи́в полярним кана́лом, коли́ резервний супу́тниковий прийма́ч ра́птом ви́мкнувся.",
@@ -48609,7 +48609,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar tarihi kalenin taş kemerlerini incelerken mühendisler kule duvarlarının nem oranını ölçüyordu.",
     "ua": "По́ки архіте́ктори огляда́ли ка́м'яні а́рки істори́чного за́мку, інжене́ри вимі́рювали рі́вень во́логості стін ве́жі.",
@@ -48658,7 +48658,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Alışveriş Olayı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Müşteriler mağazada sırada beklerken kasiyer kapının yakınında mavi bir şemsiye buldu.",
     "ua": "Каси́р знайшо́в си́ню парасо́льку бі́ля две́рей, по́ки кліє́нти чека́ли в че́рзі в магази́ні.",
@@ -48707,7 +48707,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Teleskop Gözlemevi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Mühendisler radyo teleskobunun hidrolik dişlilerini yağlarken şiddetli bir rüzgâr çelik kapıyı aniden savurdu ve cam kontrol panelini kırdı.",
     "ua": "Си́льний ві́тер ра́птом розчахну́в стале́ві две́рі й розби́в скляну́ пане́ль керува́ння, по́ки інжене́ри зма́щували гідравлі́чні шесте́рні радіотелеско́па.",
@@ -48756,7 +48756,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Ofis Toplantısı ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ofisteki büyük ekran aniden kapandığında patronum yeni haftalık programı açıklıyordu.",
     "ua": "Мій бос пояснюва́в нови́й тижне́вий гра́фік, коли́ вели́кий екра́н в о́фісі ра́птом ви́мкнувся.",
@@ -48805,7 +48805,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "İş arkadaşım ofis kapısını açar açmaz basılı raporu aldı ve onu patrona götürdü.",
     "ua": "Щойно мій коле́га відчини́в две́рі о́фісу, він узя́в звіт і відні́с його́ бо́су.",
@@ -48854,7 +48854,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar tarihi tapınağın mermer sütunlarını incelerken mühendisler taş temelin nem oranını ölçüyordu.",
     "ua": "По́ки архіте́ктори огляда́ли мармуро́ві коло́ни істори́чного хра́му, інжене́ри вимі́рювали рі́вень во́логості ка́м'яного фунда́менту.",
@@ -48903,7 +48903,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Kütüphane Olayı ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Öğrenciler kütüphanede ders çalışırken öğretmen masanın altında yeni bir kitap buldu.",
     "ua": "Вчи́тель знайшо́в нову́ кни́гу під столо́м, по́ки студе́нти вчи́лися в бібліоте́ці.",
@@ -48952,7 +48952,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Günlük Hava Olayı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Komşum bahçede bisikletini tamir ederken sert bir rüzgâr şemsiyemi aniden eğdi ve çantamı yırttı.",
     "ua": "Си́льний ві́тер ра́птом зігну́в мою́ парасо́льку й порва́в мою́ су́мку, по́ки сусі́д ла́годив велосипе́д у саду́.",
@@ -49001,7 +49001,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Jeoloji İstasyonu ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ana basınç sensörü aniden sinyalini kaybettiğinde baş jeolog yeraltı mağara sisteminin haritasını inceliyordu.",
     "ua": "Головни́й гео́лог вивча́в ка́рту підзе́мної систе́ми пече́р, коли́ головни́й да́тчик ти́ску ра́птом втра́тив сигна́л.",
@@ -49050,7 +49050,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Müfettiş gizli kasayı bulur bulmaz şifreli defteri aldı ve onu adli tıp laboratuvarına gönderdi.",
     "ua": "Щойно інспе́ктор знайшо́в тає́мний сейф, він узя́в зашифро́ваний записни́к і надісла́в його́ до криміналісти́чної лаборато́рії.",
@@ -49099,7 +49099,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Babam dışarıda arabayı yıkarken kız kardeşim mutfakta kahvaltı hazırlıyordu.",
     "ua": "По́ки та́то мив маши́ну надво́рі, моя́ сестра́ готува́ла сніда́нок на ку́хні.",
@@ -49148,7 +49148,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Yağmur Ormanı Keşfi ve Düzensiz Fiil (Past Simple + while)",
     "tr": "Ekip yoğun yağmur ormanında nadir eğrelti otlarını incelerken deneyimli bir botanikçi dev bir ağacın köklerinin altında oymalı taş bir tılsım buldu.",
     "ua": "Досві́дчений бота́нік знайшо́в різьбле́ний ка́м'яний амуле́т під корі́нням веле́тенського де́рева, по́ки кома́нда вивча́ла рі́дкісні па́пороті в густо́му тропі́чному лі́сі.",
@@ -49197,7 +49197,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Tam Anında Süren Eylem (Just as + Past Continuous)",
     "tr": "Tam kargo uçağı dağlık havaalanına yaklaşırken şiddetli bir dolu fırtınası görüş mesafesini aniden kapattı.",
     "ua": "Са́ме в той моме́нт, коли́ ванта́жний літа́к наближа́вся до гірсько́го аеропо́рту, си́льний град ра́птом закри́в ви́димість.",
@@ -49246,7 +49246,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Şiddetli fırtına kıyı şeridini vurduğunda işçiler neden hâlâ deniz duvarındaki çelik kapakları kaynaklıyorlardı?",
     "ua": "Чому́ робі́тники все ще зва́рювали стале́ві засу́вки на морські́й стіні́, коли́ си́льний шторм накри́в узбере́жжя?",
@@ -49295,7 +49295,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Tarih Müzesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Restoratörler tarihi mozaik panelleri temizlerken dikkatsiz bir asistan cam sürahiyi tuttu ama mermer zeminde düşürüp kırdı.",
     "ua": "Необа́чний асисте́нт трима́в скляни́й гле́чик, але́ впусти́в і розби́в його́ на мармуро́вій підло́зі, по́ки реставра́тори очи́щували істори́чні моза́їчні пане́лі.",
@@ -49344,7 +49344,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Teleskop Kulesi ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Teknisyenler rasathanenin ayna düzeneğini kalibre ederken şiddetli bir rüzgâr demir kepengi aniden savurdu ve cam kontrol panelini kırdı.",
     "ua": "Си́льний ві́тер ра́птом розчахну́в залі́зну віко́нницю й розби́в скляну́ пане́ль керува́ння, по́ки те́хніки калібрува́ли дзерка́льний механі́зм обсервато́рії.",
@@ -49393,7 +49393,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Kutup Araştırma Üssü ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ana radyo vericisi aniden sinyalini kaybettiğinde baş meteorolog kutup fırtınasının hareket rotasını haritalıyordu.",
     "ua": "Головни́й метеоро́лог наноси́в на ка́рту маршру́т полярного шторму, коли́ головни́й радіопередава́ч ра́птом втра́тив сигна́л.",
@@ -49442,7 +49442,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Müzeci gizli bölmeyi açar açmaz gümüş pusulayı aldı ve onu restorasyon laboratuvarına gönderdi.",
     "ua": "Щойно кура́тор відчини́в тає́мне відді́лення, він узя́в срі́бний ко́мпас і надісла́в його́ до реставраці́йної лаборато́рії.",
@@ -49491,7 +49491,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Paralel Süreçler (While + Past Continuous)",
     "tr": "Mimarlar tarihi kütüphanenin taş kemerlerini incelerken mühendisler okuma salonunun nem oranını ölçüyordu.",
     "ua": "По́ки архіте́ктори огляда́ли ка́м'яні а́рки істори́чної бібліоте́ки, інжене́ри вимі́рювали рі́вень во́логості чита́льної за́ли.",
@@ -49540,7 +49540,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Soru Formu ve Düzensiz Fiil (Why were... doing when...?)",
     "tr": "Ani fırtına stadyumu vurduğunda takım arkadaşların neden hâlâ açık sahada koşuyordu?",
     "ua": "Чому́ твої́ това́риші по кома́нді все ще бі́гали на відкри́тому по́лі, коли́ рапто́вий шторм накри́в стадіо́н?",
@@ -49589,7 +49589,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Fener Kulesi Onarımı ve Düzensiz Fiiller (Past Simple + while)",
     "tr": "Teknisyenler kıyı fenerinin döner lens motorunu yağlarken şiddetli bir fırtına demir kepengi aniden savurdu ve cam koruma kapağını kırdı.",
     "ua": "Си́льний шторм ра́птом розчахну́в залі́зну віко́нницю й розби́в скляни́й захисни́й кожу́х, по́ки те́хніки зма́щували двигу́н оберто́вої лі́нзи берегово́го маяка́.",
@@ -49638,7 +49638,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_CONT",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Süren Geçmiş Zaman - Kutup Gözlemevi ve Düzensiz Fiil (Past Continuous + when)",
     "tr": "Ana uydu vericisi aniden sinyalini kaybettiğinde baş astronom kutup ufkundaki kuyruklu yıldızın yörüngesini izliyordu.",
     "ua": "Головни́й астроно́м відсте́жував орбі́ту коме́ти над полярним горизо́нтом, коли́ головни́й супу́тниковий передава́ч ра́птом втра́тив сигна́л.",
@@ -49687,7 +49687,7 @@ const PSPC_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PAST_SIMPLE",
+    "sentenceType": "WHEN_WHILE",
     "category": "B1 Geçmiş Zaman - Ardışık Olaylar ve Düzensiz Fiiller (As soon as + Past Simple)",
     "tr": "Kız kardeşim sırt çantasını açar açmaz yeni şemsiyesini aldı ve onu anneme götürdü.",
     "ua": "Щойно моя́ сестра́ відчини́ла рюкза́к, вона́ взяла́ нову́ парасо́льку й віднесла́ її́ ма́мі.",
