@@ -1,4 +1,4 @@
-﻿const WR_QUESTION_BANK = [
+const WR_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -148,7 +148,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Feribot ve Hava Durumu",
     "tr": "Keşke yağmur dursa da feribot güvertesinde manzaranın tadını çıkarabilsek.",
     "ua": "Якби́ ті́льки дощ припини́вся, щоб ми могли́ насоло́дитися краєви́дом на па́лубі поро́ма.",
@@ -393,7 +393,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Dostluk Sohbetleri",
     "tr": "Keşke yakın arkadaşım biz birlikte kahve içerken sürekli telefonuna bakmasa.",
     "ua": "Якби́ мій бли́зький друг не диви́вся пості́йно в телефо́н, коли́ ми ра́зом п'ємо́ ка́ву.",
@@ -589,7 +589,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (Wh- Question: When) - Yolculuk Bekleyişi",
     "tr": "Havaalanındaki rötarlı uçuşumuzun ne zaman kalkmasını diliyorsun?",
     "ua": "Коли́ б ти хоті́в, щоб наш затри́маний рейс наре́шті ви́летів з аеропо́рту?",
@@ -734,9 +734,6 @@
     "expEN": "To ask how someone wishes a present situation were different, use 'How do you wish + Subject + were?' ('were different').",
     "expUA": "Щоб запитати, як би хтось хотів змінити теперішню ситуацію, використовується 'How do you wish + Підмет + were?' ('were different')."
   },
-  // ========================================================================
-  // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PAKET 1 (SORULAR: 01 - 05 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -982,9 +979,6 @@
     "expEN": "To wish for a different present living situation, use 'wishes + Subject + V2' ('lived').",
     "expUA": "Щоб висловити бажання змінити теперішнє місце проживання, вживається 'wishes + Підмет + V2' ('lived')."
   },
-  // ========================================================================
-  // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PAKET 2 (SORULAR: 06 - 10 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -1230,9 +1224,6 @@
     "expEN": "To wish for a different current workplace, use 'wishes + Subject + V2' ('worked').",
     "expUA": "Щоб висловити бажання працювати в іншому місці зараз, вживається 'wishes + Підмет + V2' ('worked')."
   },
-  // ========================================================================
-  // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PAKET 3 (SORULAR: 11 - 15 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -1478,9 +1469,6 @@
     "expEN": "To wish for something that is not happening today, use the V2 form 'saw' ('she saw').",
     "expUA": "Щоб висловити бажання щодо події сьогодні, вживається форма V2 'saw' ('she saw')."
   },
-  // ========================================================================
-  // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PAKET 4 (SORULAR: 16 - 20 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -1726,9 +1714,6 @@
     "expEN": "To wish for a different daily routine, use 'You wish + you + V2' ('walked').",
     "expUA": "Щоб висловити бажання змінити щоденну рутину, вживається 'You wish + you + V2' ('walked')."
   },
-  // ========================================================================
-  // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PAKET 5 (SORULAR: 21 - 25 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -1974,9 +1959,6 @@
     "expEN": "For a present possibility or ability wish, use 'could' followed by the base verb ('could open').",
     "expUA": "Для вираження теперішньої можливості після 'could' вживається початкова форма дієслова ('could open')."
   },
-  // ========================================================================
-  // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PAKET 6 (SORULAR: 26 - 30 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -2222,9 +2204,6 @@
     "expEN": "To wish for the ability to call right now, use 'I wish + could + V1' ('could call').",
     "expUA": "Щоб висловити бажання мати змогу зателефонувати зараз, вживається 'I wish + could + V1' ('could call')."
   },
-  // ========================================================================
-  // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PAKET 7 (SORULAR: 31 - 35 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -2470,9 +2449,6 @@
     "expEN": "To wish for a different present feeling, use 'wishes + Subject + V2' ('loved').",
     "expUA": "Щоб висловити бажання змінити теперішнє почуття, вживається 'wishes + Підмет + V2' ('loved')."
   },
-  // ========================================================================
-  // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PAKET 8 (SORULAR: 36 - 40 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -2718,9 +2694,6 @@
     "expEN": "To wish for a different present living situation, use 'You wish + you + V2' ('lived').",
     "expUA": "Щоб висловити бажання змінити теперішнє житло, вживається 'You wish + you + V2' ('lived')."
   },
-  // ========================================================================
-  // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PAKET 9 (SORULAR: 41 - 45 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -2966,9 +2939,6 @@
     "expEN": "To wish to be on the bus right now, use 'They wish + they + were' ('were on the bus').",
     "expUA": "Щоб висловити бажання бути в автобусі зараз, використовується 'They wish + they + were'."
   },
-  // ========================================================================
-  // 1. BÖLÜM: A1 SEVİYESİ SORULARI — PAKET 10 (SORULAR: 46 - 50 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -3214,9 +3184,6 @@
     "expEN": "To wish for a present action that is not happening today, use the V2 form 'drank' ('she drank').",
     "expUA": "Щоб висловити бажання щодо дії сьогодні, вживається форма V2 'drank' ('she drank')."
   },
-  // ========================================================================
-  // 2. BÖLÜM: A2 SEVİYESİ SORULARI — PAKET 1 (SORULAR: 01 - 05 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -3317,7 +3284,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Hava Durumu ve İstasyon",
     "tr": "Keşke yağmur dursa da tren istasyonuna yürüyebilsek.",
     "ua": "Якби́ ті́льки дощ припини́вся, щоб ми могли́ дійти́ пі́шки до залізни́чного вокза́лу.",
@@ -3462,9 +3429,6 @@
     "expEN": "To wish to be in a different place right now, use 'I wish + Subject + were' ('I were at the cafe').",
     "expUA": "Щоб висловити бажання бути в іншому місці зараз, використовується 'I wish + Підмет + were'."
   },
-  // ========================================================================
-  // 2. BÖLÜM: A2 SEVİYESİ SORULARI — PAKET 2 (SORULAR: 06 - 10 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -3565,7 +3529,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Trafik ve Yağmur",
     "tr": "Keşke şoför yağmurda hızlı araba kullanmasa!",
     "ua": "Якби́ ті́льки воді́й не ї́хав так шви́дко під доще́м!",
@@ -3710,9 +3674,6 @@
     "expEN": "To wish for a different physical feeling right now, use the V2 form 'felt' ('I wish I felt').",
     "expUA": "Щоб висловити бажання почуватися інакше зараз, вживається форма V2 'felt' ('I wish I felt')."
   },
-  // ========================================================================
-  // 2. BÖLÜM: A2 SEVİYESİ SORULARI — PAKET 3 (SORULAR: 11 - 15 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -3813,7 +3774,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Sınıf ve Dakiklik İsteği",
     "tr": "Keşke bugün herkes derse zamanında gelse.",
     "ua": "Якби́ сього́дні всі прихо́дили на уро́к вча́сно.",
@@ -3958,9 +3919,6 @@
     "expEN": "To wish for the present ability to travel, use 'wish + Subject + could + V1' ('could travel').",
     "expUA": "Щоб висловити бажання мати змогу подорожувати зараз, вживається 'wish + Підмет + could + V1' ('could travel')."
   },
-  // ========================================================================
-  // 2. BÖLÜM: A2 SEVİYESİ SORULARI — PAKET 4 (SORULAR: 16 - 20 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -4061,7 +4019,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Kar Yağışı ve Alışveriş Merkezi",
     "tr": "Keşke kar yağışı dursa da alışveriş merkezine arabayla gidebilsek!",
     "ua": "Якби́ ті́льки сніг припини́вся, щоб ми могли́ пої́хати маши́ною до торго́вого це́нтру!",
@@ -4206,9 +4164,6 @@
     "expEN": "To wish to be in a different place right now, use 'wishes + Subject + were' ('he were in his garden').",
     "expUA": "Щоб висловити бажання бути в іншому місці зараз, використовується 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 2. BÖLÜM: A2 SEVİYESİ SORULARI — PAKET 5 (SORULAR: 21 - 25 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -4309,7 +4264,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Sinema ve İletişim Alışkanlığı",
     "tr": "Keşke kuzenim film sırasında mesajlaşmasa!",
     "ua": "Якби́ ті́льки мій двою́рідний брат не писа́в повідомле́ння під час фі́льму!",
@@ -4454,9 +4409,6 @@
     "expEN": "To wish for the present ability to swim, use 'I wish + could + V1' ('could swim').",
     "expUA": "Щоб висловити бажання вміти плавати зараз, вживається 'I wish + could + V1' ('could swim')."
   },
-  // ========================================================================
-  // 2. BÖLÜM: A2 SEVİYESİ SORULARI — PAKET 6 (SORULAR: 26 - 30 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -4557,7 +4509,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Ev Arkadaşı ve Müzik Alışkanlığı",
     "tr": "Keşke ev arkadaşım her akşam oturma odasında müzik çalmasa!",
     "ua": "Якби́ ті́льки мій сусі́д по кімна́ті не вмика́в му́зику у віта́льні щове́чора!",
@@ -4702,9 +4654,6 @@
     "expEN": "To wish for time you do not currently have, use 'wishes + Subject + had'.",
     "expUA": "Щоб висловити бажання мати час зараз, вживається 'wishes + Підмет + had'."
   },
-  // ========================================================================
-  // 2. BÖLÜM: A2 SEVİYESİ SORULARI — PAKET 7 (SORULAR: 31 - 35 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -4805,7 +4754,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Ofis ve İletişim Alışkanlığı",
     "tr": "Keşke teyzem tatilde ofisini aramasa!",
     "ua": "Якби́ ті́льки моя́ ті́тка не телефонува́ла до свого́ о́фісу під час відпу́стки!",
@@ -4950,9 +4899,6 @@
     "expEN": "To wish for information you do not currently know, use the V2 form 'knew' ('they knew').",
     "expUA": "Щоб висловити бажання знати якусь інформацію зараз, вживається форма V2 'knew' ('they knew')."
   },
-  // ========================================================================
-  // 2. BÖLÜM: A2 SEVİYESİ SORULARI — PAKET 8 (SORULAR: 36 - 40 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -5053,7 +4999,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Sinema Salonu Görgü Kuralları",
     "tr": "Keşke turistler film sırasında sinema salonunda konuşmasalar!",
     "ua": "Якби́ ті́льки тури́сти не розмовля́ли в кінотеа́трі під час фі́льму!",
@@ -5198,9 +5144,6 @@
     "expEN": "To wish for the present ability to visit family, use 'I wish + could + V1' ('could visit').",
     "expUA": "Щоб висловити бажання мати змогу відвідати батьків зараз, вживається 'I wish + could + V1' ('could visit')."
   },
-  // ========================================================================
-  // 2. BÖLÜM: A2 SEVİYESİ SORULARI — PAKET 9 (SORULAR: 41 - 45 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -5301,7 +5244,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Yatak Odası Düzeni",
     "tr": "Keşke çocuk ayakkabılarını yatağın üstüne koymasa!",
     "ua": "Якби́ ті́льки дити́на не кла́ла своє́ взуття́ на лі́жко!",
@@ -5446,9 +5389,6 @@
     "expEN": "To wish for an idea you do not currently have, use 'I wish + I + had'.",
     "expUA": "Щоб висловити бажання мати ідею зараз, вживається 'I wish + I + had'."
   },
-  // ========================================================================
-  // 2. BÖLÜM: A2 SEVİYESİ SORULARI — PAKET 10 (SORULAR: 46 - 50 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -5549,7 +5489,7 @@
   },
   {
     "level": "A2",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Yatak Odası Düzeni",
     "tr": "Keşke erkek kardeşim kıyafetlerini yatak odasındaki sandalyenin üstüne bırakmasa!",
     "ua": "Якби́ ті́льки мій брат не залиша́в сві́й о́дяг на стільці́ в спа́льні!",
@@ -5694,9 +5634,6 @@
     "expEN": "To wish to be in a different place right now, use 'We wish + we + were' ('were at the hotel').",
     "expUA": "Щоб висловити бажання бути в іншому місці зараз, використовується 'We wish + we + were' ('were at the hotel')."
   },
-  // ========================================================================
-  // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PAKET 1 (SORULAR: 01 - 05 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -5797,7 +5734,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Şehir Merkezi ve Gürültü",
     "tr": "Keşke şehir merkezindeki kalabalık akşamları bu kadar gürültü yapmasa!",
     "ua": "Якби́ ті́льки на́товп у це́нтрі мі́ста не створював сті́льки шу́му вве́чері!",
@@ -5942,9 +5879,6 @@
     "expEN": "To wish to be in a different place right now, use 'I wish + Subject + were' ('I were at the stadium').",
     "expUA": "Щоб висловити бажання бути в іншому місці зараз, використовується 'I wish + Підмет + were' ('I were at the stadium')."
   },
-  // ========================================================================
-  // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PAKET 2 (SORULAR: 06 - 10 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -6045,7 +5979,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Sıra Bekleme ve Şikâyet",
     "tr": "Keşke kuyruktaki müşteri her kural hakkında şikâyet etmese!",
     "ua": "Якби́ ті́льки кліє́нт у че́рзі не ска́ржився на ко́жне пра́вило!",
@@ -6190,9 +6124,6 @@
     "expEN": "Use 'wishes + Subject + had' with singular subjects to wish for experience you do not currently have.",
     "expUA": "Щоб висловити бажання мати більше досвіду зараз, вживається 'wishes + Підмет + had'."
   },
-  // ========================================================================
-  // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PAKET 3 (SORULAR: 11 - 15 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -6293,7 +6224,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Onarım ve Bekleyiş",
     "tr": "Keşke tamirci bugün bisikleti onarsa!",
     "ua": "Якби́ ті́льки меха́нік полаго́див велосипе́д сього́дні!",
@@ -6438,9 +6369,6 @@
     "expEN": "To wish for the present ability to trust something, use 'wish + Subject + could + V1' ('could trust').",
     "expUA": "Щоб висловити бажання мати змогу довіряти чомусь зараз, вживається 'wish + Підмет + could + V1' ('could trust')."
   },
-  // ========================================================================
-  // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PAKET 4 (SORULAR: 16 - 20 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -6541,7 +6469,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Otoyol ve Trafik Güvenliği",
     "tr": "Keşke otoyoldaki sürücüler yağmurlu havalarda hızlarını artırmasalar!",
     "ua": "Якби́ ті́льки водії́ на шосе́ не збільшували шви́дкість у дощову́ пого́ду!",
@@ -6686,9 +6614,6 @@
     "expEN": "Use 'wish + Subject + had' to wish for more energy right now.",
     "expUA": "Щоб висловити бажання мати більше енергії зараз, вживається 'wish + Підмет + had'."
   },
-  // ========================================================================
-  // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PAKET 5 (SORULAR: 21 - 25 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -6789,7 +6714,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Şirket ve Maaş Ödemesi",
     "tr": "Keşke şirket bugün maaşımızı geciktirmese!",
     "ua": "Якби́ ті́льки компа́нія не затри́мувала на́шу зарпла́ту сього́дні!",
@@ -6934,9 +6859,6 @@
     "expEN": "To wish for the present ability to support others, use 'wish + Subject + could + V1' ('could support').",
     "expUA": "Щоб висловити бажання мати змогу підтримати інших зараз, вживається 'wish + Підмет + could + V1' ('could support')."
   },
-  // ========================================================================
-  // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PAKET 6 (SORULAR: 26 - 30 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -7037,7 +6959,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Toplantı ve Endişe",
     "tr": "Keşke partnerim her toplantıda sonuç hakkında bu kadar endişelenmese!",
     "ua": "Якби́ ті́льки мій партне́р не хвилюва́вся так си́льно про результа́т на ко́жній зу́стрічі!",
@@ -7182,9 +7104,6 @@
     "expEN": "To wish for the present ability to recognize something, use 'I wish + could + V1' ('could recognize').",
     "expUA": "Щоб висловити бажання мати змогу розпізнати причину помилки зараз, вживається 'I wish + could + V1' ('could recognize')."
   },
-  // ========================================================================
-  // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PAKET 7 (SORULAR: 31 - 35 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -7285,7 +7204,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Şirket ve Kurallar",
     "tr": "Keşke iş arkadaşım şirketteki kuralları ihlal etmese (bozmasa)!",
     "ua": "Якби́ ті́льки мій коле́га не пору́шував пра́вила в компа́нії!",
@@ -7430,9 +7349,6 @@
     "expEN": "Use 'wish + Subject + had' to wish for silence in the neighborhood right now.",
     "expUA": "Щоб висловити бажання мати тишу в районі зараз, вживається 'wish + Підмет + had'."
   },
-  // ========================================================================
-  // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PAKET 8 (SORULAR: 36 - 40 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -7533,7 +7449,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Toplantı ve İletişim",
     "tr": "Keşke patronum her toplantıda önerilerimize karşı çıkmasa (katılmamazlık etmese)!",
     "ua": "Якби́ ті́льки мій бос не запере́чував про́ти на́ших пропози́цій на ко́жній зу́стрічі!",
@@ -7678,9 +7594,6 @@
     "expEN": "To wish for the present ability to find something, use 'I wish + could + V1' ('could find').",
     "expUA": "Щоб висловити бажання мати змогу знайти щось зараз, вживається 'I wish + could + V1' ('could find')."
   },
-  // ========================================================================
-  // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PAKET 9 (SORULAR: 41 - 45 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -7781,7 +7694,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Stadyum ve Maç Atmosferi",
     "tr": "Keşke stadyumdaki kalabalık maç sırasında bu kadar gürültü yapmasa!",
     "ua": "Якби́ ті́льки на́товп на стадіо́ні не створював сті́льки шу́му під час гри!",
@@ -7926,9 +7839,6 @@
     "expEN": "Use 'wish + Subject + had' to wish for more time right now.",
     "expUA": "Щоб висловити бажання мати більше часу зараз, вживається 'wish + Підмет + had'."
   },
-  // ========================================================================
-  // 3. BÖLÜM: B1 SEVİYESİ SORULARI — PAKET 10 (SORULAR: 46 - 50 / B1 TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -8029,7 +7939,7 @@
   },
   {
     "level": "B1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Ofis Ortamı ve Şikâyet",
     "tr": "Keşke iş arkadaşım ofiste her gün bu kadar şikâyet etmese!",
     "ua": "Якби́ ті́льки мій коле́га не ска́ржився так си́льно в о́фісі щодня́!",
@@ -8174,12 +8084,9 @@
     "expEN": "To wish to be at a different workplace right now, use 'I wish + Subject + were' ('I were at the new factory').",
     "expUA": "Щоб висловити бажання бути на іншій роботі зараз, використовується 'I wish + Підмет + were' ('I were at the new factory')."
   },
-  // ========================================================================
-  // EK BÖLÜM: A1 ANNOYANCE & CHANGE — PAKET 1 (SORULAR: 01 - 05 / HEDEF: 20)
-  // ========================================================================
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Ev ve Oda Düzeni",
     "tr": "Keşke odasını temizlese.",
     "ua": "Якби́ він прибра́в свою́ кімна́ту.",
@@ -8228,7 +8135,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Ev ve Günlük İstek",
     "tr": "Keşke pencereyi açsa.",
     "ua": "Якби́ вона́ відчини́ла вікно́.",
@@ -8277,7 +8184,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Okul ve Sınıf",
     "tr": "Keşke sınıfta dinleseler.",
     "ua": "Якби́ ті́льки вони́ слу́хали в кла́сі.",
@@ -8326,7 +8233,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Telefon ve İletişim",
     "tr": "Keşke bugün beni arasan.",
     "ua": "Якби́ ти подзвони́в мені́ сього́дні.",
@@ -8375,7 +8282,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + wouldn't V1) - Yiyecek ve İçecek",
     "tr": "Keşke kahvemi içmese!",
     "ua": "Якби́ він не пив мою́ ка́ву!",
@@ -8422,12 +8329,9 @@
     "expEN": "When wishing for someone else ('he') to stop drinking your coffee, use 'I wish + Subject + wouldn't + V1' ('wouldn't drink').",
     "expUA": "Коли ми хочемо, щоб хтось інший ('he') перестав пити вашу каву, вживається 'I wish + Підмет + wouldn't + V1' ('wouldn't drink')."
   },
-  // ========================================================================
-  // EK BÖLÜM: A1 ANNOYANCE & CHANGE — PAKET 2 (SORULAR: 06 - 10 / HEDEF: 20)
-  // ========================================================================
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Aile ve Yardım İsteği",
     "tr": "Keşke erkek kardeşim bana yardım etse.",
     "ua": "Якби́ мій брат допомі́г мені́.",
@@ -8476,7 +8380,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Evcil Hayvan ve Ses",
     "tr": "Keşke köpek yüksek sesle havlamasa!",
     "ua": "Якби́ ті́льки соба́ка не га́вкав го́лосно!",
@@ -8525,7 +8429,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Ev ve Günlük İstek",
     "tr": "Keşke kapıyı kapatsan.",
     "ua": "Якби́ ти зачини́в две́рі.",
@@ -8574,7 +8478,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + wouldn't V1) - Ev ve Alışkanlıklar",
     "tr": "Keşke yatakta yemek yemeseler!",
     "ua": "Якби́ вони́ не ї́ли в лі́жку!",
@@ -8623,7 +8527,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Okuma ve Çalışma",
     "tr": "Keşke bu kitabı okusa.",
     "ua": "Якби́ ті́льки він прочита́в цю кни́гу.",
@@ -8670,12 +8574,9 @@
     "expEN": "When wishing for someone else ('he') to read this book, use 'If only + Subject + would + V1' ('would read').",
     "expUA": "Коли ми хочемо, щоб хтось інший ('he') прочитав цю книгу, вживається 'If only + Підмет + would + V1' ('would read')."
   },
-  // ========================================================================
-  // EK BÖLÜM: A1 ANNOYANCE & CHANGE — PAKET 3 (SORULAR: 11 - 15 / HEDEF: 20)
-  // ========================================================================
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Alışveriş ve Aile",
     "tr": "Keşke annem bu şapkayı satın alsa.",
     "ua": "Якби́ моя́ ма́ма купи́ла цей капелю́х.",
@@ -8724,7 +8625,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Sınıf ve Ses Düzeni",
     "tr": "Keşke bugün yüksek sesle konuşmasalar!",
     "ua": "Якби́ ті́льки вони́ не говори́ли го́лосно сього́дні!",
@@ -8773,7 +8674,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Mesaj ve İletişim",
     "tr": "Keşke bana yazsa.",
     "ua": "Якби́ вона́ написа́ла мені́.",
@@ -8822,7 +8723,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + wouldn't V1) - Sokak ve Yürüyüş",
     "tr": "Keşke bu kadar hızlı yürümesen!",
     "ua": "Якби́ ти не йшов так шви́дко!",
@@ -8871,7 +8772,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Müzik ve Eğlence",
     "tr": "Keşke bu şarkıyı söylese.",
     "ua": "Якби́ ті́льки вона́ заспіва́ла цю пі́сню.",
@@ -8918,12 +8819,9 @@
     "expEN": "When wishing for someone else ('she') to sing this song, use 'If only + Subject + would + V1' ('would sing').",
     "expUA": "Коли ми хочемо, щоб хтось інший ('she') заспівав цю пісню, вживається 'If only + Підмет + would + V1' ('would sing')."
   },
-  // ========================================================================
-  // EK BÖLÜM: A1 ANNOYANCE & CHANGE — PAKET 4 (SORULAR: 16 - 20 / TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Arkadaşlık ve Zaman",
     "tr": "Keşke arkadaşım erken gelse.",
     "ua": "Якби́ мій друг прийшо́в ра́но.",
@@ -8972,7 +8870,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + wouldn't V1) - Evcil Hayvan ve Ev",
     "tr": "Keşke kedi burada uyumasaydı (uyumasa)!",
     "ua": "Якби́ ті́льки кіт не спав тут!",
@@ -9021,7 +8919,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + would V1) - Temizlik ve Günlük İstek",
     "tr": "Keşke ellerini yıkasan.",
     "ua": "Якби́ ти поми́в руки́.",
@@ -9070,7 +8968,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (I wish + wouldn't V1) - Ev ve Televizyon",
     "tr": "Keşke şimdi televizyon izlemese!",
     "ua": "Якби́ він не диви́вся телеві́зор за́раз!",
@@ -9119,7 +9017,7 @@
   },
   {
     "level": "A1",
-       "sentenceType": "ANNOYANCE",
+    "sentenceType": "ANNOYANCE",
     "category": "Annoyance & Change (If only + would V1) - Duygular ve İletişim",
     "tr": "Keşke bana gülümsese.",
     "ua": "Якби́ ті́льки вона́ посміхну́лася мені́.",
@@ -9166,9 +9064,6 @@
     "expEN": "When wishing for someone else ('she') to smile at you, use 'If only + Subject + would + V1' ('would smile').",
     "expUA": "Коли ми хочемо, щоб хтось інший ('she') посміхнувся нам, вживається 'If only + Підмет + would + V1' ('would smile')."
   },
-  // ========================================================================
-  // EK BÖLÜM: A1 PAST REGRETS — PAKET 1 (SORULAR: 01 - 05 / HEDEF: 20)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -9414,9 +9309,6 @@
     "expEN": "To express regret about not studying in the past ('yesterday'), use 'wish + Subject + had + V3' ('had studied').",
     "expUA": "Для вираження жалю про те, що ви не вчилися в минулому ('yesterday'), вживається 'wish + Підмет + had + V3' ('had studied')."
   },
-  // ========================================================================
-  // EK BÖLÜM: A1 PAST REGRETS — PAKET 2 (SORULAR: 06 - 10 / HEDEF: 20)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -9662,9 +9554,6 @@
     "expEN": "To express regret about watching TV yesterday, use 'wish + Subject + hadn't + V3' ('hadn't watched').",
     "expUA": "Для вираження жалю про перегляд телевізора вчора вживається 'wish + Підмет + hadn't + V3' ('hadn't watched')."
   },
-  // ========================================================================
-  // EK BÖLÜM: A1 PAST REGRETS — PAKET 3 (SORULAR: 11 - 15 / HEDEF: 20)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -9910,9 +9799,6 @@
     "expEN": "To express regret about not listening in class in the past, use 'wish + Subject + had + V3' ('had listened').",
     "expUA": "Для вираження жалю про те, що вони не слухали в класі в минулому, вживається 'wish + Підмет + had + V3' ('had listened')."
   },
-  // ========================================================================
-  // EK BÖLÜM: A1 PAST REGRETS — PAKET 4 (SORULAR: 16 - 20 / TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -10158,9 +10044,6 @@
     "expEN": "To express regret about sleeping here yesterday, use 'wish + Subject + hadn't + V3' ('hadn't slept').",
     "expUA": "Для вираження жалю про те, що ми спали тут вчора, вживається 'wish + Підмет + hadn't + V3' ('hadn't slept')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 1 (SORULAR: 51 - 55 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -10406,9 +10289,6 @@
     "expEN": "Use 'If only + Subject + were' to express a strong present wish about someone's location.",
     "expUA": "Щоб висловити сильне теперішнє бажання щодо місця перебування людей, вживається 'If only + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 2 (SORULAR: 56 - 60 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -10654,9 +10534,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('liked') to express a present wish about what someone or an animal likes.",
     "expUA": "Щоб висловити теперішнє бажання щодо вподобань, вживається 'wishes + Підмет + V2' ('liked')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 3 (SORULAR: 61 - 65 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -10951,9 +10828,6 @@
     "expEN": "Use 'I wish it were...' to wish for a different time of day now, followed by 'so + Subject + could + V1' ('so we could sleep') for the desired result.",
     "expUA": "Щоб висловити бажання про інший час доби зараз, вживається 'I wish it were...', а бажана можливість приєднується через 'so + Підмет + could + V1'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 4 (SORULAR: 66 - 70 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -11199,9 +11073,6 @@
     "expEN": "Use 'If only + Subject + V2' ('wrote') to express a strong present wish about writing a book now.",
     "expUA": "Щоб висловити сильне теперішнє бажання написати книгу зараз, вживається 'If only + Підмет + V2' ('wrote')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 5 (SORULAR: 71 - 75 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -11447,9 +11318,6 @@
     "expEN": "Use 'If only + Subject + V2' ('played') to express a playful present wish about playing in the park every day.",
     "expUA": "Щоб висловити радісне теперішнє бажання гратися в парку щодня, вживається 'If only + Підмет + V2' ('played')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 6 (SORULAR: 76 - 80 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -11695,9 +11563,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('ate') to express a present wish about eating apples today.",
     "expUA": "Щоб висловити теперішнє бажання поїсти яблук сьогодні, вживається 'wishes + Підмет + V2' ('ate')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 7 (SORULAR: 81 - 85 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -11943,9 +11808,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('liked') to express a cute present wish about the dog liking cats.",
     "expUA": "Щоб висловити миле теперішнє бажання, щоб собака любив котів, вживається 'wishes + Підмет + V2' ('liked')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 8 (SORULAR: 86 - 90 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -12191,9 +12053,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('saw') to express a playful present wish about seeing the cat.",
     "expUA": "Щоб висловити миле теперішнє бажання побачити кота, вживається 'wishes + Підмет + V2' ('saw')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 9 (SORULAR: 91 - 95 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -12439,9 +12298,6 @@
     "expEN": "Use 'wish + Subject + were' to express a cozy present wish about being at home right now.",
     "expUA": "Щоб висловити затишне бажання бути вдома зараз, вживається 'wish + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 10 (SORULAR: 96 - 100 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -12687,9 +12543,6 @@
     "expEN": "Use 'wish + Subject + V2' ('lived') to express a present wish about living in a house.",
     "expUA": "Щоб висловити теперішнє бажання жити в будинку, вживається 'wish + Підмет + V2' ('lived')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 11 (SORULAR: 101 - 105 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -12935,9 +12788,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('cooked') to express a warm present wish about cooking every day.",
     "expUA": "Щоб висловити теперішнє бажання готувати щодня, вживається 'wishes + Підмет + V2' ('cooked')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 12 (SORULAR: 106 - 110 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -13183,9 +13033,6 @@
     "expEN": "Use 'wishes + Subject + had' with singular subjects to wish for owning a car right now.",
     "expUA": "Щоб висловити теперішнє бажання мати машину, в однині вживається 'wishes + Підмет + had'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 13 (SORULAR: 111 - 115 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -13431,9 +13278,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('watched') with singular subjects to wish for watching TV right now.",
     "expUA": "Щоб висловити бажання дивитися телевізор зараз, в однині вживається 'wishes + Підмет + V2' ('watched')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 14 (SORULAR: 116 - 120 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -13679,9 +13523,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('played') with singular subjects to wish for playing every day.",
     "expUA": "Щоб висловити радісне бажання гратися щодня, в однині вживається 'wishes + Підмет + V2' ('played')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 15 (SORULAR: 121 - 125 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -13927,9 +13768,6 @@
     "expEN": "Use 'wishes + Subject + had' with singular subjects to wish for owning a phone right now.",
     "expUA": "Щоб висловити теперішнє бажання мати телефон, в однині вживається 'wishes + Підмет + had'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 16 (SORULAR: 126 - 130 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -14175,9 +14013,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('read') with singular subjects to wish for reading books right now.",
     "expUA": "Щоб висловити бажання читати книги зараз, в однині вживається 'wishes + Підмет + V2' ('read')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 17 (SORULAR: 131 - 135 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -14423,9 +14258,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('read') with singular subjects to wish for reading a book right now.",
     "expUA": "Щоб висловити бажання почитати книгу зараз, в однині вживається 'wishes + Підмет + V2' ('read')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 18 (SORULAR: 136 - 140 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -14671,9 +14503,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('cooked') with singular subjects to wish for cooking breakfast right now.",
     "expUA": "Щоб висловити бажання приготувати сніданок зараз, в однині вживається 'wishes + Підмет + V2' ('cooked')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 19 (SORULAR: 141 - 145 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -14919,9 +14748,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('cleaned') with singular subjects to wish for cleaning his room right now.",
     "expUA": "Щоб висловити бажання прибрати свою кімнату зараз, в однині вживається 'wishes + Підмет + V2' ('cleaned')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 20 (SORULAR: 146 - 150 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -15167,9 +14993,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('played') with singular subjects to wish for playing games today.",
     "expUA": "Щоб висловити бажання пограти в ігри сьогодні, в однині вживається 'wishes + Підмет + V2' ('played')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 21 (SORULAR: 151 - 155 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -15415,9 +15238,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('read', pronounced 'red') with singular subjects to wish for reading books right now.",
     "expUA": "Щоб висловити бажання почитати книги зараз, в однині вживається 'wishes + Підмет + V2' ('read')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES PAKET 22 (SORULAR: 156 - 160 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -15663,9 +15483,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('slept') with singular subjects to wish for sleeping all day.",
     "expUA": "Щоб висловити бажання спати цілий день, в однині вживається 'wishes + Підмет + V2' ('slept')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PRESENT WISHES KAPANIŞ PAKETİ 23 (SORULAR: 161 - 167 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PRESENT_WISH",
@@ -16009,9 +15826,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('swam') with singular subjects to wish for swimming every summer.",
     "expUA": "Щоб висловити бажання плавати щоліта, в однині вживається 'wishes + Підмет + V2' ('swam')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 1 (SORULAR: 21 - 25 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -16257,9 +16071,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had watched') with singular subjects to express a past regret about missing a game.",
     "expUA": "Щоб висловити жаль про пропущену гру в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had watched')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 2 (SORULAR: 26 - 30 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -16505,9 +16316,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had taken') with singular subjects to wish for having taken the coast road.",
     "expUA": "Щоб висловити жаль про те, що не поїхали береговою дорогою, вживається 'wishes + Підмет + had + V3' ('had taken')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 3 (SORULAR: 31 - 35 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -16753,9 +16561,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had washed') with singular subjects to express a past regret about washing fruit.",
     "expUA": "Щоб висловити жаль про те, що не помили фрукти в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had washed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 4 (SORULAR: 36 - 40 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -17001,9 +16806,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had planted') with singular subjects to wish for having planted more flowers.",
     "expUA": "Щоб висловити жаль про те, що не посадили більше квітів у минулому, вживається 'wishes + Підмет + had + V3' ('had planted')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 5 (SORULAR: 41 - 45 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -17249,9 +17051,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had met') with singular subjects to wish for having met early.",
     "expUA": "Щоб висловити жаль про те, що не зібралися рано в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had met')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 6 (SORULAR: 46 - 50 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -17497,9 +17296,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had painted') with singular subjects to wish for having painted the door.",
     "expUA": "Щоб висловити жаль про те, що не пофарбували двері в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had painted')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 7 (SORULAR: 51 - 55 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -17745,9 +17541,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had ridden') with singular subjects to express a past regret about riding his bike.",
     "expUA": "Щоб висловити жаль про те, що не покатався на велосипеді в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had ridden')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 8 (SORULAR: 56 - 60 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -17993,9 +17786,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had read', pronounced 'hed red') with singular subjects to wish for having read that book.",
     "expUA": "Щоб висловити жаль про те, що не прочитали ту книгу в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had read')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 9 (SORULAR: 61 - 65 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -18241,9 +18031,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had drunk') with singular subjects to wish for having drunk that warm tea.",
     "expUA": "Щоб висловити жаль про те, що не випили той теплий чай у минулому, в однині вживається 'wishes + Підмет + had + V3' ('had drunk')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 10 (SORULAR: 66 - 70 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -18489,9 +18276,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had worn') with singular subjects to wish for having worn blue shoes.",
     "expUA": "Щоб висловити жаль про те, що не взули сині туфлі в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 11 (SORULAR: 71 - 75 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -18737,9 +18521,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had joined') with singular subjects to wish for having joined the club.",
     "expUA": "Щоб висловити жаль про те, що не приєдналися до клубу в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had joined')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 12 (SORULAR: 76 - 80 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -18985,9 +18766,6 @@
     "expEN": "Use 'wished + Subject + had + V3' ('had shown') to express a past regret about not showing maps.",
     "expUA": "Щоб висловити жаль про те, що не показали мапи в минулому, вживається 'wished + Підмет + had + V3' ('had shown')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 13 (SORULAR: 81 - 85 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -19233,9 +19011,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had chosen') with singular subjects to wish for having chosen the cake.",
     "expUA": "Щоб висловити милий жаль про те, що не обрали той торт у минулому, в однині вживається 'wishes + Підмет + had + V3' ('had chosen')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 14 (SORULAR: 86 - 90 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -19481,9 +19256,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had kept') with singular subjects to wish for having kept the ticket.",
     "expUA": "Щоб висловити жаль про те, що не зберегли квиток у минулому, в однині вживається 'wishes + Підмет + had + V3' ('had kept')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 15 (SORULAR: 91 - 95 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -19729,9 +19501,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had learned') with singular subjects to wish for having learned to swim.",
     "expUA": "Щоб висловити жаль про те, що не навчилися плавати в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had learned')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 16 (SORULAR: 96 - 100 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -19977,9 +19746,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had worn') with singular subjects to wish for having worn that hat.",
     "expUA": "Щоб висловити веселий жаль про те, що не одягнули той капелюх у минулому, в однині вживається 'wishes + Підмет + had + V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 17 (SORULAR: 101 - 105 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -20225,9 +19991,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had eaten') with singular subjects to wish for having eaten fresh fruit.",
     "expUA": "Щоб висловити жаль про те, що не з'їли свіжі фрукти в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had eaten')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 18 (SORULAR: 106 - 110 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -20473,9 +20236,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had run') with singular subjects to wish for having run fast.",
     "expUA": "Щоб висловити жаль про те, що не бігли швидко в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had run')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 19 (SORULAR: 111 - 115 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -20721,9 +20481,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had seen') with singular subjects to wish for having seen the show.",
     "expUA": "Щоб висловити жаль про те, що не побачили шоу в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had seen')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 20 (SORULAR: 116 - 120 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -20969,9 +20726,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had kept') with singular subjects to wish for having kept the map.",
     "expUA": "Щоб висловити жаль про те, що не зберегли мапу в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had kept')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 21 (SORULAR: 121 - 125 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -21217,9 +20971,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had joined') with singular subjects to wish for having joined the dance.",
     "expUA": "Щоб висловити радісний жаль про те, що не приєдналися до танцю в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had joined')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 22 (SORULAR: 126 - 130 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -21465,9 +21216,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had brought') with singular subjects to wish for having brought apple juice.",
     "expUA": "Щоб висловити жаль про те, що не взяли яблучний сік у минулому, в однині вживається 'wishes + Підмет + had + V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 23 (SORULAR: 131 - 135 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -21713,9 +21461,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had read', pronounced 'hed red') with singular subjects to wish for having read the note.",
     "expUA": "Щоб висловити милий жаль про те, що не прочитали записку в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had read')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 24 (SORULAR: 136 - 140 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -21961,9 +21706,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had saved') with singular subjects to wish for having saved a seat.",
     "expUA": "Щоб висловити жаль про те, що не зайняли місце в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had saved')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 25 (SORULAR: 141 - 145 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -22209,9 +21951,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had drawn') with singular subjects to wish for having drawn a cat.",
     "expUA": "Щоб висловити милий жаль про те, що не намалювали кота в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had drawn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 26 (SORULAR: 146 - 150 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -22457,9 +22196,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had found') with singular subjects to wish for having found her ring.",
     "expUA": "Щоб висловити жаль про те, що не знайшли каблучку в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had found')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 27 (SORULAR: 151 - 155 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -22705,9 +22441,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had kept') with singular subjects to wish for having kept the coin.",
     "expUA": "Щоб висловити жаль про те, що не зберегли монету в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had kept')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS PAKET 28 (SORULAR: 156 - 160 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -22953,9 +22686,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had kept') with singular subjects to wish for having kept the photo.",
     "expUA": "Щоб висловити жаль про те, що не зберегли фото в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had kept')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 PAST REGRETS FİNAL PAKETİ 29 (SORULAR: 161 - 167 / 167)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "PAST_REGRET",
@@ -23299,9 +23029,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had called') with singular subjects to express a warm past regret about calling her aunt.",
     "expUA": "Щоб висловити теплий жаль про те, що не подзвонили тітці в минулому, в однині вживається 'wishes + Підмет + had + V3' ('had called')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 1 (SORULAR: 21 - 25 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -23547,9 +23274,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would sing') with singular subjects to wish that the birds would sing happily.",
     "expUA": "Щоб висловити бажання, щоб птахи весело заспівали, в однині вживається 'wishes + Підмет + would + V1' ('would sing')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 2 (SORULAR: 26 - 30 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -23795,9 +23519,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would start') with singular subjects to wish that the music would start soon.",
     "expUA": "Щоб висловити бажання, щоб музика скоро почалася, в однині вживається 'wishes + Підмет + would + V1' ('would start')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 3 (SORULAR: 31 - 35 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -24043,9 +23764,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would come') with singular subjects to wish that the train would come soon.",
     "expUA": "Щоб висловити бажання, щоб поїзд скоро приїхав, в однині вживається 'wishes + Підмет + would + V1' ('would come')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 4 (SORULAR: 36 - 40 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -24291,9 +24009,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would arrive') with singular subjects to wish that her friends would arrive soon.",
     "expUA": "Щоб висловити бажання, щоб друзі скоро прийшли на свято, в однині вживається 'wishes + Підмет + would + V1' ('would arrive')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 5 (SORULAR: 41 - 45 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -24539,9 +24254,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would shine') with singular subjects to wish that the stars would shine bright.",
     "expUA": "Щоб висловити бажання, щоб зірки світили яскраво, в однині вживається 'wishes + Підмет + would + V1' ('would shine')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 6 (SORULAR: 46 - 50 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -24787,9 +24499,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would rise') with singular subjects to wish that the moon would rise soon.",
     "expUA": "Щоб висловити бажання, щоб місяць скоро зійшов на небі, в однині вживається 'wishes + Підмет + would + V1' ('would rise')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 7 (SORULAR: 51 - 55 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -25035,9 +24744,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would hop') with singular subjects for a sweet wish that her bunny would hop around.",
     "expUA": "Для милого побажання, щоб кролик пострибав навколо, в однині вживається 'wishes + Підмет + would + V1' ('would hop')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 8 (SORULAR: 56 - 60 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -25283,9 +24989,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would come out') with singular subjects to wish that the sun would come out.",
     "expUA": "Щоб висловити бажання, щоб вийшло сонечко, в однині вживається 'wishes + Підмет + would + V1' ('would come out')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 9 (SORULAR: 61 - 65 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -25531,9 +25234,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would cool down') with singular subjects to wish that the tea would cool down.",
     "expUA": "Щоб висловити бажання, щоб чай швидше охолов, в однині вживається 'wishes + Підмет + would + V1' ('would cool down')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 10 (SORULAR: 66 - 70 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -25779,9 +25479,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would pop up') with singular subjects to wish that the toast would pop up.",
     "expUA": "Щоб висловити бажання, щоб тост скоро вистрибнув із тостера, в однині вживається 'wishes + Підмет + would + V1' ('would pop up')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 11 (SORULAR: 71 - 75 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -26027,9 +25724,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would blow') with singular subjects to wish that the breeze would blow soon.",
     "expUA": "Щоб висловити бажання, щоб легкий вітерець скоро подув, в однині вживається 'wishes + Підмет + would + V1' ('would blow')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 12 (SORULAR: 76 - 80 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -26275,9 +25969,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would swim') with singular subjects for a sweet wish that her fish would swim soon.",
     "expUA": "Для милого побажання, щоб рибка скоро попливла в акваріумі, в однині вживається 'wishes + Підмет + would + V1' ('would swim')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 13 (SORULAR: 81 - 85 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -26523,9 +26214,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would play') with singular subjects to wish that the band would play soon.",
     "expUA": "Щоб висловити бажання, щоб музичний гурт скоро заграв, в однині вживається 'wishes + Підмет + would + V1' ('would play')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 14 (SORULAR: 86 - 90 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -26771,9 +26459,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would fly') with singular subjects to wish that his kite would fly high.",
     "expUA": "Щоб висловити бажання, щоб повітряний змій злетів високо, в однині вживається 'wishes + Підмет + would + V1' ('would fly')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 15 (SORULAR: 91 - 95 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -27019,9 +26704,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would stop') with singular subjects to wish that the bus would stop soon.",
     "expUA": "Щоб висловити бажання, щоб автобус скоро зупинився, в однині вживається 'wishes + Підмет + would + V1' ('would stop')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 16 (SORULAR: 96 - 100 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -27267,9 +26949,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would cool') with singular subjects to wish that the pudding would cool soon.",
     "expUA": "Щоб висловити бажання, щоб пудинг скоро охолов, в однині вживається 'wishes + Підмет + would + V1' ('would cool')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 17 (SORULAR: 101 - 105 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -27515,9 +27194,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would warm up') with singular subjects to wish that the milk would warm up.",
     "expUA": "Щоб висловити бажання, щоб молоко скоро нагрілося для какао, в однині вживається 'wishes + Підмет + would + V1' ('would warm up')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 18 (SORULAR: 106 - 110 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -27763,9 +27439,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would melt') with singular subjects to wish that the ice cream would melt.",
     "expUA": "Щоб висловити бажання, щоб морозиво трохи підтануло, в однині вживається 'wishes + Підмет + would + V1' ('would melt')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 19 (SORULAR: 111 - 115 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -28011,9 +27684,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would ring') with singular subjects to wish that the bells would ring soon.",
     "expUA": "Щоб висловити бажання, щоб дзвони скоро задзвеніли, в однині вживається 'wishes + Підмет + would + V1' ('would ring')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 20 (SORULAR: 116 - 120 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -28259,9 +27929,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would fall') with singular subjects to wish that the snow would fall soon.",
     "expUA": "Щоб висловити бажання, щоб сніг скоро пішов, в однині вживається 'wishes + Підмет + would + V1' ('would fall')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 21 (SORULAR: 121 - 125 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -28507,9 +28174,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would cool down') with singular subjects to wish that the juice would cool down.",
     "expUA": "Щоб висловити бажання, щоб сік швидше охолов, в однині вживається 'wishes + Підмет + would + V1' ('would cool down')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 22 (SORULAR: 126 - 130 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -28755,9 +28419,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would come') with singular subjects to wish that the ice cream would come.",
     "expUA": "Щоб висловити бажання, щоб морозиво скоро принесли до столу, в однині вживається 'wishes + Підмет + would + V1' ('would come')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 23 (SORULAR: 131 - 135 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -29003,9 +28664,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would bake') with singular subjects to wish that the cookies would bake soon.",
     "expUA": "Щоб висловити бажання, щоб печиво скоро спеклося, в однині вживається 'wishes + Підмет + would + V1' ('would bake')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 24 (SORULAR: 136 - 140 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -29251,9 +28909,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would turn red') with singular subjects to wish that the apples would turn red.",
     "expUA": "Щоб висловити бажання, щоб яблука скоро почервоніли на сонці, в однині вживається 'wishes + Підмет + would + V1' ('would turn red')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 25 (SORULAR: 141 - 145 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -29499,9 +29154,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would dry') with singular subjects to wish that the glue would dry soon.",
     "expUA": "Щоб висловити бажання, щоб клей скоро висох для виробу, в однині вживається 'wishes + Підмет + would + V1' ('would dry')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 26 (SORULAR: 146 - 150 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -29747,9 +29399,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would cook') with singular subjects to wish that the soup would cook soon.",
     "expUA": "Щоб висловити бажання, щоб овочевий суп скоро зварився, в однині вживається 'wishes + Підмет + would + V1' ('would cook')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 27 (SORULAR: 151 - 155 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -29995,9 +29644,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would leave') with singular subjects to wish that the train would leave soon.",
     "expUA": "Щоб висловити бажання, щоб поїзд скоро вирушив у подорож, в однині вживається 'wishes + Підмет + would + V1' ('would leave')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE PAKET 28 (SORULAR: 156 - 160 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -30243,9 +29889,6 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would come') with singular subjects to wish that her friend would come soon.",
     "expUA": "Щоб висловити бажання, щоб подруга скоро прийшла на зустріч, в однині вживається 'wishes + Підмет + would + V1' ('would come')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A1 ANNOYANCE & CHANGE FİNAL PAKETİ 29 (SORULAR: 161 - 166 / 166)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "ANNOYANCE",
@@ -30540,9 +30183,6 @@
     "expEN": "Use 'wish + Subject + would + V1' ('would boil') with plural subjects to wish for the soup to boil quickly.",
     "expUA": "Щоб висловити бажання, щоб суп швидше закипів, у множині вживається 'wish + Підмет + would + V1' ('would boil')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 1 (SORULAR: 1 - 5 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -30788,9 +30428,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the weekend were much longer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб вихідні тривали довше, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 2 (SORULAR: 6 - 10 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -31036,9 +30673,6 @@
     "expEN": "Use 'wishes + Subject + could + V1' ('could skate') with singular subjects to express a present wish about skating ability.",
     "expUA": "Щоб висловити теперішнє бажання вміти кататися на ковзанах, в однині вживається 'wishes + Підмет + could + V1' ('could skate')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 3 (SORULAR: 11 - 15 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -31284,9 +30918,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that his bedroom were much bigger.",
     "expUA": "Щоб висловити теперішнє бажання, щоб спальня була більшою, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 4 (SORULAR: 16 - 20 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -31532,9 +31163,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the river were much calmer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб річка була спокійнішою для каное, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 5 (SORULAR: 21 - 25 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -31780,9 +31408,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the bakery were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб пекарня була набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 6 (SORULAR: 26 - 30 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -32028,9 +31653,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the park were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб парк був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 7 (SORULAR: 31 - 35 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -32276,9 +31898,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the library were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб бібліотека була набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 8 (SORULAR: 36 - 40 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -32524,9 +32143,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that her garden were more colorful.",
     "expUA": "Щоб висловити теперішнє бажання, щоб її сад був яскравішим зараз, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 9 (SORULAR: 41 - 45 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -32772,9 +32388,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the beach were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб пляж був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 10 (SORULAR: 46 - 50 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -33020,9 +32633,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the café were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб кафе було набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 11 (SORULAR: 51 - 55 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -33268,9 +32878,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the market were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб ринок був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 12 (SORULAR: 56 - 60 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -33516,9 +33123,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the lake were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб озеро було набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 13 (SORULAR: 61 - 65 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -33764,9 +33368,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the dog park were closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб парк для собак був ближче зараз, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 14 (SORULAR: 66 - 70 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -34012,9 +33613,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the trail were much flatter.",
     "expUA": "Щоб висловити теперішнє бажання, щоб стежка була набагато рівнішою, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 15 (SORULAR: 71 - 75 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -34260,9 +33858,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the museum were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб музей був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 16 (SORULAR: 76 - 80 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -34508,9 +34103,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the harbor were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб гавань була набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 17 (SORULAR: 81 - 85 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -34756,9 +34348,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the pond were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб ставок був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 18 (SORULAR: 86 - 90 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -35004,9 +34593,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the waterfall were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб водоспад був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 19 (SORULAR: 91 - 95 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -35252,9 +34838,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the swing were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб гойдалка була набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 20 (SORULAR: 96 - 100 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -35500,9 +35083,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the station were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб станція була набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 21 (SORULAR: 101 - 105 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -35748,9 +35328,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the pool were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб басейн був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 22 (SORULAR: 106 - 110 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -35996,9 +35573,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the tea shop were closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб чайна крамниця була ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 23 (SORULAR: 111 - 115 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -36244,9 +35818,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the rink were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб ковзанка була набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 24 (SORULAR: 116 - 120 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -36492,9 +36063,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the pier were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб пристань була набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 25 (SORULAR: 121 - 125 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -36740,9 +36308,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the orchard were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб фруктовий сад був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 26 (SORULAR: 126 - 130 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -36988,9 +36553,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the bakery were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб пекарня була набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 27 (SORULAR: 131 - 135 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -37236,9 +36798,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the zoo were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб зоопарк був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 28 (SORULAR: 136 - 140 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -37484,9 +37043,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the lighthouse were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб маяк був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 29 (SORULAR: 141 - 145 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -37732,9 +37288,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the beach were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб пляж був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 30 (SORULAR: 146 - 150 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -37980,9 +37533,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the observatory were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб обсерваторія була набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 31 (SORULAR: 151 - 155 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -38228,9 +37778,6 @@
     "expEN": "Use 'wishes + Subject + were' with singular subjects to express a present wish that the botanical garden were much closer.",
     "expUA": "Щоб висловити теперішнє бажання, щоб ботанічний сад був набагато ближче, в однині вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 32 (SORULAR: 156 - 160 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -38476,9 +38023,6 @@
     "expEN": "Use 'wish + Subject + were' with plural subjects to express a present wish that their yard were sunnier right now.",
     "expUA": "Щоб висловити теперішнє бажання, щоб їхній двір був сонячнішим зараз, у множині вживається 'wish + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PRESENT WISHES PAKET 33 (SON 7 SORU: 161 - 167 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PRESENT_WISH",
@@ -38822,9 +38366,6 @@
     "expEN": "Use 'wishes + Subject + Simple Past' ('had') with singular subjects to express a present wish to have a studio right now.",
     "expUA": "Щоб висловити теперішнє бажання мати власну студію зараз, в однині вживається 'wishes + Підмет + Simple Past' ('had')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 1 (SORULAR: 1 - 5 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -39070,9 +38611,6 @@
     "expEN": "Use 'I wish I had + V3' ('had woken up') to express a past regret about not waking up earlier this morning.",
     "expUA": "Щоб висловити жаль про минуле (що не прокинувся раніше), вживається 'I wish I had + V3' ('had woken up')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 2 (SORULAR: 6 - 10 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -39318,9 +38856,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had practiced') with singular subjects to express a past regret about not practicing guitar chords.",
     "expUA": "Щоб висловити жаль про минуле (що не повчив гітарні акорди), в однині вживається 'wishes + Підмет + had + V3' ('had practiced')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 3 (SORULAR: 11 - 15 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -39566,9 +39101,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had worn') with singular subjects to express a past regret about not wearing sneakers.",
     "expUA": "Щоб висловити жаль про минуле (що не взув кросівки), в однині вживається 'wishes + Підмет + had + V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 4 (SORULAR: 16 - 20 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -39814,9 +39346,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had exercised') with singular subjects to express a past regret about not exercising earlier.",
     "expUA": "Щоб висловити жаль про минуле (що не потренувався раніше), в однині вживається 'wishes + Підмет + had + V3' ('had exercised')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 5 (SORULAR: 21 - 25 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -40062,9 +39591,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had counted') with singular subjects to express a past regret about not counting boxes.",
     "expUA": "Щоб висловити жаль про минуле (що не порахувала коробки), в однині вживається 'wishes + Підмет + had + V3' ('had counted')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 6 (SORULAR: 26 - 30 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -40310,9 +39836,6 @@
     "expEN": "Use 'wish + Subject + had been + adjective' ('had been warmer') to express a past regret about being cold earlier.",
     "expUA": "Щоб висловити жаль про минуле (що змерзли раніше), у множині вживається 'wish + Підмет + had been + прикметник' ('had been warmer')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 7 (SORULAR: 31 - 35 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -40558,9 +40081,6 @@
     "expEN": "Use 'wishes + Subject + hadn't been + adjective' ('hadn't been so wet') to express a past regret about getting soaked.",
     "expUA": "Щоб висловити жаль про минуле (що так сильно змок під дощем), в однині вживається 'wishes + Підмет + hadn't been + прикметник' ('hadn't been so wet')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 8 (SORULAR: 36 - 40 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -40806,9 +40326,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had dried') with plural subjects to express a past regret about not drying coats earlier.",
     "expUA": "Щоб висловити жаль про минуле (що не висушили пальта раніше), у множині вживається 'wish + Підмет + had + V3' ('had dried')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 9 (SORULAR: 41 - 45 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -41054,9 +40571,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had chosen') with singular subjects to express a past regret about not choosing boots.",
     "expUA": "Щоб висловити жаль про минуле (що не обрала чоботи), в однині вживається 'wishes + Підмет + had + V3' ('had chosen')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 10 (SORULAR: 46 - 50 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -41302,9 +40816,6 @@
     "expEN": "Use 'If only + Subject + hadn't + V3' ('hadn't forgotten') to express a strong past regret about forgetting a raincoat.",
     "expUA": "Щоб висловити сильний жаль про минуле (що забув дощовик вдома), вживається 'If only + Підмет + hadn't + V3' ('hadn't forgotten')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 11 (SORULAR: 51 - 55 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -41550,9 +41061,6 @@
     "expEN": "Use 'wishes + they + had + V3' ('had worn') with 'Someone' (grammatically singular) to express a past regret about not wearing a hat.",
     "expUA": "Щоб висловити жаль про минуле (що не одягнув капелюх), із займенником 'Someone' (однина) вживається 'wishes + they + had + V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 12 (SORULAR: 56 - 60 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -41798,9 +41306,6 @@
     "expEN": "Use 'wish + Subject + hadn't + V3' ('hadn't left') with plural subjects to express a past regret about leaving scarves behind.",
     "expUA": "Щоб висловити жаль про минуле (що залишили шарфи), у множині вживається 'wish + Підмет + hadn't + V3' ('hadn't left')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 13 (SORULAR: 61 - 65 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -42046,9 +41551,6 @@
     "expEN": "Use 'wishes + they + had + V3' ('had packed') with 'Everybody' (grammatically singular) to express a past regret about not packing sweaters.",
     "expUA": "Щоб висловити жаль про минуле (що не спакували светри), із займенником 'Everybody' (однина) вживається 'wishes + they + had + V3' ('had packed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 14 (SORULAR: 66 - 70 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -42294,9 +41796,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had brought') with plural subjects to express a past regret about not bringing umbrellas.",
     "expUA": "Щоб висловити жаль про минуле (що не взяли парасольки), у множині вживається 'wish + Підмет + had + V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 15 (SORULAR: 71 - 75 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -42542,9 +42041,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had worn') with plural subjects to express a past regret about not wearing coats.",
     "expUA": "Щоб висловити жаль про минуле (що не одягнули пальта), у множині вживається 'wish + Підмет + had + V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 16 (SORULAR: 76 - 80 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -42790,9 +42286,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had chosen') with plural subjects to express a past regret about not choosing sweaters.",
     "expUA": "Щоб висловити жаль про минуле (що не обрали светри), у множині вживається 'wish + Підмет + had + V3' ('had chosen')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 17 (SORULAR: 81 - 85 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -43038,9 +42531,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had dried') with singular subjects to express a past regret about not drying socks.",
     "expUA": "Щоб висловити жаль про минуле (що не висушив шкарпетки), в однині вживається 'wishes + Підмет + had + V3' ('had dried')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 18 (SORULAR: 86 - 90 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -43286,9 +42776,6 @@
     "expEN": "Use 'If only + Subject + hadn't + V3' ('hadn't forgotten') to express a strong past regret about forgetting a scarf.",
     "expUA": "Щоб висловити сильний жаль про минуле (що забула шарф вдома), вживається 'If only + Підмет + hadn't + V3' ('hadn't forgotten')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 19 (SORULAR: 91 - 95 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -43534,9 +43021,6 @@
     "expEN": "Use 'wish + Subject + had been + adjective' ('had been warmer') with plural subjects to express a past regret about the weather.",
     "expUA": "Щоб висловити жаль про минуле (що погода не була теплішою), у множині вживається 'wish + Підмет + had been + прикметник' ('had been warmer')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 20 (SORULAR: 96 - 100 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -43782,9 +43266,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had worn') with plural subjects to express a past regret about not wearing gloves.",
     "expUA": "Щоб висловити жаль про минуле (що не одягли рукавички), у множині вживається 'wish + Підмет + had + V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 21 (SORULAR: 101 - 105 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -44030,9 +43511,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had brought') with plural subjects to express a past regret about not bringing coats.",
     "expUA": "Щоб висловити жаль про минуле (що не взяли пальта), у множині вживається 'wish + Підмет + had + V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 22 (SORULAR: 106 - 110 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -44278,9 +43756,6 @@
     "expEN": "Use 'wishes + Subject + had + V3' ('had dried') with singular subjects to express a past regret about not drying wet hair.",
     "expUA": "Щоб висловити жаль про минуле (що не висушила волосся перед виходом), в однині вживається 'wishes + Підмет + had + V3' ('had dried')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 23 (SORULAR: 111 - 115 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -44526,9 +44001,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had packed') with plural subjects to express a past regret about not packing jackets.",
     "expUA": "Щоб висловити жаль про минуле (що не спакували куртки), у множині вживається 'wish + Підмет + had + V3' ('had packed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 24 (SORULAR: 116 - 120 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -44774,9 +44246,6 @@
     "expEN": "Use 'If only + Subject + hadn't + V3' ('hadn't forgotten') to express a strong past regret about forgetting hats at home.",
     "expUA": "Щоб висловити сильний жаль про минуле (що забули капелюхи вдома), вживається 'If only + Підмет + hadn't + V3' ('hadn't forgotten')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 25 (SORULAR: 121 - 125 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -45022,9 +44491,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had worn') with plural subjects to express a past regret about not wearing scarves.",
     "expUA": "Щоб висловити жаль про минуле (що не одягнули шарфи), у множині вживається 'wish + Підмет + had + V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 26 (SORULAR: 126 - 130 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -45270,9 +44736,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had brought') with plural subjects to express a past regret about not bringing umbrellas.",
     "expUA": "Щоб висловити жаль про минуле (що не взяли парасольки), у множині вживається 'wish + Підмет + had + V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 27 (SORULAR: 131 - 135 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -45518,9 +44981,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had dried') with plural subjects to express a past regret about not drying jackets earlier.",
     "expUA": "Щоб висловити жаль про минуле (що не висушили куртки раніше), у множині вживається 'wish + Підмет + had + V3' ('had dried')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 28 (SORULAR: 136 - 140 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -45766,9 +45226,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had packed') with plural subjects to express a past regret about not packing coats.",
     "expUA": "Щоб висловити жаль про минуле (що не спакували пальта в поїздку), у множині вживається 'wish + Підмет + had + V3' ('had packed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 29 (SORULAR: 141 - 145 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -46014,9 +45471,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had worn') with plural subjects to express a past regret about not wearing sweaters.",
     "expUA": "Щоб висловити жаль про минуле (що не одягнули светри), у множині вживається 'wish + Підмет + had + V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 30 (SORULAR: 146 - 150 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -46262,9 +45716,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had chosen') with plural subjects to express a past regret about not choosing jackets.",
     "expUA": "Щоб висловити жаль про минуле (що не обрали куртки), у множині вживається 'wish + Підмет + had + V3' ('had chosen')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 31 (SORULAR: 151 - 155 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -46510,9 +45961,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had brought') with plural subjects to express a past regret about not bringing umbrellas.",
     "expUA": "Щоб висловити жаль про минуле (що не взяли парасольки в дорогу), у множині вживається 'wish + Підмет + had + V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 32 (SORULAR: 156 - 160 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -46758,9 +46206,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had packed') with plural subjects to express a past regret about not packing sweaters.",
     "expUA": "Щоб висловити жаль про минуле (що не спакували светри), у множині вживається 'wish + Підмет + had + V3' ('had packed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS PAKET 33 (SORULAR: 161 - 165 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -47006,9 +46451,6 @@
     "expEN": "Use 'wish + Subject + had + V3' ('had dried') with plural subjects to express a past regret about not drying jackets earlier.",
     "expUA": "Щоб висловити жаль про минуле (що не висушили куртки раніше), у множині вживається 'wish + Підмет + had + V3' ('had dried')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 PAST REGRETS FİNAL PAKETİ (SORULAR: 166 - 167 / 167)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "PAST_REGRET",
@@ -47107,9 +46549,6 @@
     "expEN": "Use 'If only + Subject + had + V3' ('had reserved') to express a strong past regret about passengers not reserving seats.",
     "expUA": "Щоб висловити сильний жаль про минуле (що пасажири не забронювали місця), вживається 'If only + Підмет + had + V3' ('had reserved')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 1 (SORULAR: 1 - 3 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -47257,9 +46696,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would stop') to express a strong wish for the rain to stop.",
     "expUA": "Щоб висловити сильне бажання, щоб дощ припинився, вживається 'If only + Підмет + would + V1' ('would stop')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 2 (SORULAR: 4 - 8 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -47505,9 +46941,6 @@
     "expEN": "Use 'wish + Subject + would + V1' ('would wear') when wishing someone else would choose to wear boots.",
     "expUA": "Щоб висловити побажання, щоб хтось інший взув чоботи, вживається 'wish + Підмет + would + V1' ('would wear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 3 (SORULAR: 9 - 13 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -47753,9 +47186,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would bring') to wish someone else would bring an umbrella.",
     "expUA": "Щоб висловити бажання, щоб хтось інший взяв парасольку, вживається 'If only + Підмет + would + V1' ('would bring')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 4 (SORULAR: 14 - 18 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -48001,9 +47431,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would dry') to express impatience and wish for a wet jacket to dry.",
     "expUA": "Щоб висловити нетерпіння та бажання, щоб мокра куртка висохла, вживається 'If only + Підмет + would + V1' ('would dry')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 5 (SORULAR: 19 - 23 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -48249,9 +47676,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would take') to wish someone else would take a jacket.",
     "expUA": "Щоб висловити бажання, щоб хтось інший взяв куртку, вживається 'If only + Підмет + would + V1' ('would take')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 6 (SORULAR: 24 - 28 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -48497,9 +47921,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would clear') to express a strong wish for the sky to clear up.",
     "expUA": "Щоб висловити сильне бажання, щоб небо прояснилося, вживається 'If only + Підмет + would + V1' ('would clear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 7 (SORULAR: 29 - 33 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -48745,9 +48166,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would stop') to express a strong wish for the cold wind to stop.",
     "expUA": "Щоб висловити сильне бажання, щоб холодний вітер вщух, вживається 'If only + Підмет + would + V1' ('would stop')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 8 (SORULAR: 34 - 38 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -48993,9 +48411,6 @@
     "expEN": "Use 'wish + Subject + would + V1' ('would wear') when wishing someone else would choose to wear gloves.",
     "expUA": "Щоб висловити побажання, щоб хтось інший одягнув рукавички, вживається 'wish + Підмет + would + V1' ('would wear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 9 (SORULAR: 39 - 43 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -49241,9 +48656,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would pack') to wish someone else would pack a coat.",
     "expUA": "Щоб висловити бажання, щоб хтось інший спакував пальто, вживається 'If only + Підмет + would + V1' ('would pack')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 10 (SORULAR: 44 - 48 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -49489,9 +48901,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would shine') to express a strong wish for the sun to shine soon.",
     "expUA": "Щоб висловити сильне бажання, щоб сонце швидше вийшло, вживається 'If only + Підмет + would + V1' ('would shine')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 11 (SORULAR: 49 - 53 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -49737,9 +49146,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would stop') to express a strong wish for the snow to stop soon.",
     "expUA": "Щоб висловити сильне бажання, щоб сніг швидше припинився, вживається 'If only + Підмет + would + V1' ('would stop')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 12 (SORULAR: 54 - 58 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -49985,9 +49391,6 @@
     "expEN": "Use 'wish + Subject + would + V1' ('would wear') when wishing someone else would choose to wear boots.",
     "expUA": "Щоб висловити побажання, щоб хтось інший взув чоботи, вживається 'wish + Підмет + would + V1' ('would wear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 13 (SORULAR: 59 - 63 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -50233,9 +49636,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would clear') to express a strong wish for the fog to clear soon.",
     "expUA": "Щоб висловити сильне бажання, щоб туман швидше розвіявся, вживається 'If only + Підмет + would + V1' ('would clear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 14 (SORULAR: 64 - 68 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -50481,9 +49881,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would zip') to wish someone else would zip up their coat.",
     "expUA": "Щоб висловити бажання, щоб хтось інший застебнув пальто, вживається 'If only + Підмет + would + V1' ('would zip')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 15 (SORULAR: 69 - 73 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -50729,9 +50126,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would change') to wish someone else would change their wet socks.",
     "expUA": "Щоб висловити бажання, щоб хтось інший перевдягнув мокрі шкарпетки, вживається 'If only + Підмет + would + V1' ('would change')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 16 (SORULAR: 74 - 78 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -50977,9 +50371,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would button') to wish someone else would button up their coat.",
     "expUA": "Щоб висловити бажання, щоб хтось інший застебнув пальто, вживається 'If only + Підмет + would + V1' ('would button')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 17 (SORULAR: 79 - 83 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -51225,9 +50616,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would wear') to wish someone else would wear a scarf.",
     "expUA": "Щоб висловити бажання, щоб хтось інший одягнув шарф, вживається 'If only + Підмет + would + V1' ('would wear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 18 (SORULAR: 84 - 88 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -51473,9 +50861,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would grab') to wish someone else would grab a hat before going out.",
     "expUA": "Щоб висловити бажання, щоб хтось інший прихопив шапку, вживається 'If only + Підмет + would + V1' ('would grab')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 19 (SORULAR: 89 - 93 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -51721,9 +51106,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would put on') to wish someone else would put on their boots.",
     "expUA": "Щоб висловити бажання, щоб хтось інший взув чоботи, вживається 'If only + Підмет + would + V1' ('would put on')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 20 (SORULAR: 94 - 98 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -51969,9 +51351,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would warm up') to express a strong wish for the weather to warm up.",
     "expUA": "Щоб висловити сильне бажання, щоб погода потеплішала, вживається 'If only + Підмет + would + V1' ('would warm up')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 21 (SORULAR: 99 - 103 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -52217,9 +51596,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would pass') to express a strong wish for the clouds to pass soon.",
     "expUA": "Щоб висловити сильне бажання, щоб хмари швидше розійшлися, вживається 'If only + Підмет + would + V1' ('would pass')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 22 (SORULAR: 104 - 108 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -52465,9 +51841,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would keep on') to wish someone else would keep their mittens on.",
     "expUA": "Щоб висловити бажання, щоб хтось інший не знімав рукавиці, вживається 'If only + Підмет + would + V1' ('would keep on')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 23 (SORULAR: 109 - 113 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -52713,9 +52086,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would zip') to wish someone else would zip up their jacket.",
     "expUA": "Щоб висловити бажання, щоб хтось інший застебнув куртку, вживається 'If only + Підмет + would + V1' ('would zip')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 24 (SORULAR: 114 - 118 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -52961,9 +52331,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would wear') to wish someone else would wear a raincoat.",
     "expUA": "Щоб висловити бажання, щоб хтось інший одягнув дощовик, вживається 'If only + Підмет + would + V1' ('would wear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 25 (SORULAR: 119 - 123 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -53209,9 +52576,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would bring') to wish someone else would bring an umbrella.",
     "expUA": "Щоб висловити бажання, щоб хтось інший взяв із собою парасольку, вживається 'If only + Підмет + would + V1' ('would bring')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 26 (SORULAR: 124 - 128 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -53457,9 +52821,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would stop') to express a strong wish for the rain to stop soon.",
     "expUA": "Щоб висловити сильне бажання, щоб дощ швидше припинився, вживається 'If only + Підмет + would + V1' ('would stop')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 27 (SORULAR: 129 - 133 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -53705,9 +53066,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would wear') to wish someone else would put on a warm sweater.",
     "expUA": "Щоб висловити бажання, щоб хтось інший одягнув светр, вживається 'If only + Підмет + would + V1' ('would wear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 28 (SORULAR: 134 - 138 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -53953,9 +53311,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would calm down') to express a strong wish for the wind to calm down.",
     "expUA": "Щоб висловити сильне бажання, щоб вітер вщух, вживається 'If only + Підмет + would + V1' ('would calm down')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 29 (SORULAR: 139 - 143 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -54201,9 +53556,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would bring') to wish someone else would bring their scarf.",
     "expUA": "Щоб висловити бажання, щоб хтось інший взяв свій шарф, вживається 'If only + Підмет + would + V1' ('would bring')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 30 (SORULAR: 144 - 148 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -54449,9 +53801,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would wear') to wish someone else would wear warm gloves.",
     "expUA": "Щоб висловити бажання, щоб хтось інший одягнув теплі рукавички, вживається 'If only + Підмет + would + V1' ('would wear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 31 (SORULAR: 149 - 153 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -54697,9 +54046,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would shine') to express a strong wish for the sun to shine soon.",
     "expUA": "Щоб висловити сильне бажання, щоб сонце швидше засяяло, вживається 'If only + Підмет + would + V1' ('would shine')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 32 (SORULAR: 154 - 158 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -54945,9 +54291,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would wear') to wish someone else would wear warm boots in cold weather.",
     "expUA": "Щоб висловити бажання, щоб хтось інший взув теплі чоботи в холодну погоду, вживається 'If only + Підмет + would + V1' ('would wear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE PAKET 33 (SORULAR: 159 - 163 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -55193,9 +54536,6 @@
     "expEN": "Use 'If only + Subject + would + V1' ('would melt') to express a strong wish for the snow to melt soon.",
     "expUA": "Щоб висловити сильне бажання, щоб сніг швидше розтанув, вживається 'If only + Підмет + would + V1' ('would melt')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — A2 ANNOYANCE & CHANGE FİNAL PAKETİ (SORULAR: 164 - 166 / 166)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "ANNOYANCE",
@@ -55343,12 +54683,9 @@
     "expEN": "Use 'wishes + Subject + would + V1' ('would cheer up') when wishing others would lift their spirits and cheer up.",
     "expUA": "Щоб висловити побажання, щоб інші підбадьорилися, вживається 'wishes + Підмет + would + V1' ('would cheer up')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST ABILITY & OPPORTUNITIES PAKET 1 (SORULAR: 1 - 5 / 128)
-  // ========================================================================
   {
     "level": "B1",
-     "sentenceType": "PAST_REGRET",
+    "sentenceType": "PAST_REGRET",
     "category": "Past Ability & Opportunities (wish + could have V3) - Alışveriş ve Para Yönetimi",
     "tr": "Keşke o indirimli biletleri alabilseydim.",
     "ua": "Шкода́, що я не зміг купи́ти квитки́.",
@@ -55397,7 +54734,7 @@
   },
   {
     "level": "B1",
-     "sentenceType": "PAST_REGRET",
+    "sentenceType": "PAST_REGRET",
     "category": "Past Ability & Opportunities (If only + could have V3) - Seyahat ve Yön Bulma",
     "tr": "Keşke o treni yakalayabilseydik!",
     "ua": "Якби́ ж ми змогли́ всти́гнути на по́тяг!",
@@ -55446,7 +54783,7 @@
   },
   {
     "level": "B1",
-     "sentenceType": "PAST_REGRET",
+    "sentenceType": "PAST_REGRET",
     "category": "Past Ability & Opportunities (wishes + could have V3) - Sosyal İlişkiler ve İletişim",
     "tr": "Bize yardım edebilmiş olmayı diliyor.",
     "ua": "Він шкоду́є, що не зміг нам допомогти́.",
@@ -55495,7 +54832,7 @@
   },
   {
     "level": "B1",
-     "sentenceType": "PAST_REGRET",
+    "sentenceType": "PAST_REGRET",
     "category": "Past Ability & Opportunities (wish + could have V3) - Ev Hayatı ve Günlük Aksilikler",
     "tr": "Keşke onu kendimiz tamir edebilseydik.",
     "ua": "Шкода́, що ми не змогли́ полаго́дити це.",
@@ -55544,7 +54881,7 @@
   },
   {
     "level": "B1",
-     "sentenceType": "PAST_REGRET",
+    "sentenceType": "PAST_REGRET",
     "category": "Past Ability & Opportunities (If only + could have V3) - Hava Durumu ve Kıyafet Seçimi",
     "tr": "Keşke o gün bot giyebilseydi!",
     "ua": "Якби́ ж він зміг взу́ти чо́боти!",
@@ -55591,9 +54928,6 @@
     "expEN": "Use 'If only + Subject + could have + V3' ('could have worn') to express regret that someone could not wear boots in the past.",
     "expUA": "Щоб висловити жаль, що хтось не зміг взути чоботи в минулому, вживається 'If only + Підмет + could have + V3' ('could have worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 1 (SORULAR: 24 - 28 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -55839,9 +55173,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('carried') to wish for a present action or condition that is not true right now.",
     "expUA": "Щоб висловити бажання щодо дії в теперішньому часі, вживається 'wishes + Підмет + V2' ('carried')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 2 (SORULAR: 29 - 33 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -56087,9 +55418,6 @@
     "expEN": "Use 'wish + Subject + V2' ('preferred') to express a present wish about current preferences.",
     "expUA": "Щоб висловити теперішнє бажання щодо вподобань зараз, вживається 'wish + Підмет + V2' ('preferred')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 3 (SORULAR: 34 - 38 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -56335,9 +55663,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('wore') to express a present wish about what someone is wearing right now.",
     "expUA": "Щоб висловити теперішнє бажання щодо одягу зараз, вживається 'wishes + Підмет + V2' ('wore')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 4 (SORULAR: 39 - 43 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -56583,9 +55908,6 @@
     "expEN": "Use 'wishes + Subject + had' to express a present wish about having something right now.",
     "expUA": "Щоб висловити теперішнє бажання мати щось зараз, вживається 'wishes + Підмет + had'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 5 (SORULAR: 44 - 48 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -56831,9 +56153,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('owned') to express a present wish about owning something right now.",
     "expUA": "Щоб висловити теперішнє бажання мати куртку зараз, вживається 'wishes + Підмет + V2' ('owned')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 6 (SORULAR: 49 - 53 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -57079,9 +56398,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('held') to express a present wish about holding something right now.",
     "expUA": "Щоб висловити теперішнє бажання тримати парасольку зараз, вживається 'wishes + Підмет + V2' ('held')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 7 (SORULAR: 54 - 58 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -57327,9 +56643,6 @@
     "expEN": "Use 'wishes + Subject + could + V1' ('could find') to wish for the present ability to find something right now.",
     "expUA": "Щоб висловити бажання мати змогу знайти щось зараз, вживається 'wishes + Підмет + could + V1' ('could find')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 8 (SORULAR: 59 - 63 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -57575,9 +56888,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('carried') to express a present wish about carrying a backpack right now.",
     "expUA": "Щоб висловити теперішнє бажання носити рюкзак зараз, вживається 'wishes + Підмет + V2' ('carried')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 9 (SORULAR: 64 - 68 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -57823,9 +57133,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('wore') to express a present wish about wearing rain jackets right now.",
     "expUA": "Щоб висловити теперішнє бажання носити дощові куртки зараз, вживається 'wishes + Підмет + V2' ('wore')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 10 (SORULAR: 69 - 73 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -58071,9 +57378,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('wore') to express a present wish about wearing warm shoes right now.",
     "expUA": "Щоб висловити теперішнє бажання носити тепле взуття зараз, вживається 'wishes + Підмет + V2' ('wore')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 11 (SORULAR: 74 - 78 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -58319,9 +57623,6 @@
     "expEN": "Use 'wishes + Subject + could + V1' ('could find') to wish for the present ability to find umbrellas right now.",
     "expUA": "Щоб висловити бажання мати змогу знайти парасольки зараз, вживається 'wishes + Підмет + could + V1' ('could find')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 12 (SORULAR: 79 - 83 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -58567,9 +57868,6 @@
     "expEN": "Use 'wishes + Subject + had' to express a present wish about having new shoes right now.",
     "expUA": "Щоб висловити теперішнє бажання мати нове взуття зараз, вживається 'wishes + Підмет + had'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 13 (SORULAR: 84 - 88 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -58815,9 +58113,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('carried') to express a present wish about carrying an umbrella right now.",
     "expUA": "Щоб висловити теперішнє бажання носити парасольку зараз, вживається 'wishes + Підмет + V2' ('carried')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 14 (SORULAR: 89 - 93 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -59063,9 +58358,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('wore') to express a present wish about wearing warm clothes right now.",
     "expUA": "Щоб висловити теперішнє бажання носити теплий одяг зараз, вживається 'wishes + Підмет + V2' ('wore')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 15 (SORULAR: 94 - 98 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -59311,9 +58603,6 @@
     "expEN": "Use 'wishes + Subject + could + V1' ('could find') to wish for the present ability to find hats right now.",
     "expUA": "Щоб висловити бажання мати змогу знайти капелюхи зараз, вживається 'wishes + Підмет + could + V1' ('could find')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 16 (SORULAR: 99 - 103 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -59559,9 +58848,6 @@
     "expEN": "Use 'wishes + Subject + could + V1' ('could find') to wish for the present ability to find jackets right now.",
     "expUA": "Щоб висловити бажання мати змогу знайти куртки зараз, вживається 'wishes + Підмет + could + V1' ('could find')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 17 (SORULAR: 104 - 108 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -59807,9 +59093,6 @@
     "expEN": "Use 'wishes + Subject + had' to express a present wish about having big umbrellas right now.",
     "expUA": "Щоб висловити теперішнє бажання мати великі парасольки зараз, вживається 'wishes + Підмет + had'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 18 (SORULAR: 109 - 113 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -60055,9 +59338,6 @@
     "expEN": "Use 'wishes + Subject + had' to express a present wish about having warm jackets right now.",
     "expUA": "Щоб висловити теперішнє бажання мати теплі куртки зараз, вживається 'wishes + Підмет + had'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 19 (SORULAR: 114 - 118 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -60303,9 +59583,6 @@
     "expEN": "Use 'wishes + Subject + could + V1' ('could try') to wish for the present ability to try jackets right now.",
     "expUA": "Щоб висловити бажання мати змогу приміряти куртки зараз, вживається 'wishes + Підмет + could + V1' ('could try')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 20 (SORULAR: 119 - 123 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -60551,9 +59828,6 @@
     "expEN": "Use 'wishes + Subject + had' to express a present wish about having rain jackets right now.",
     "expUA": "Щоб висловити теперішнє бажання мати дощові куртки зараз, вживається 'wishes + Підмет + had'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 21 (SORULAR: 124 - 128 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -60799,9 +60073,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('carried') to express a present wish about carrying umbrellas right now.",
     "expUA": "Щоб висловити теперішнє бажання носити парасольки зараз, вживається 'wishes + Підмет + V2' ('carried')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 22 (SORULAR: 129 - 133 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -61047,9 +60318,6 @@
     "expEN": "Use 'wish + Subject + had' to express a present wish about having sunglasses right now.",
     "expUA": "Щоб висловити теперішнє бажання мати сонячні окуляри зараз, вживається 'wish + Підмет + had'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 23 (SORULAR: 134 - 138 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -61295,9 +60563,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('wore') to express a present wish about wearing warm boots right now.",
     "expUA": "Щоб висловити теперішнє бажання носити теплі чоботи зараз, вживається 'wishes + Підмет + V2' ('wore')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 24 (SORULAR: 139 - 143 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -61543,9 +60808,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('packed') to express a present wish about packing sweaters right now.",
     "expUA": "Щоб висловити теперішнє бажання покласти светри зараз, вживається 'wishes + Підмет + V2' ('packed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 25 (SORULAR: 144 - 148 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -61791,9 +61053,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('wore') to express a present wish about wearing warm gloves right now.",
     "expUA": "Щоб висловити теперішнє бажання носити теплі рукавички зараз, вживається 'wishes + Підмет + V2' ('wore')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 26 (SORULAR: 149 - 153 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -62039,9 +61298,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('wore') to express a present wish about wearing scarves right now.",
     "expUA": "Щоб висловити теперішнє бажання носити шарфи зараз, вживається 'wishes + Підмет + V2' ('wore')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 27 (SORULAR: 154 - 158 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -62287,9 +61543,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('wore') to express a present wish about wearing light clothes right now.",
     "expUA": "Щоб висловити теперішнє бажання носити легкий одяг зараз, вживається 'wishes + Підмет + V2' ('wore')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES PAKET 28 (SORULAR: 159 - 163 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -62535,9 +61788,6 @@
     "expEN": "Use 'wishes + Subject + V2' ('brought') to express a present wish about having brought extra socks right now.",
     "expUA": "Щоб висловити теперішнє бажання мати запасні шкарпетки зараз, вживається 'wishes + Підмет + V2' ('brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PRESENT WISHES KAPANIŞ PAKETİ (SORULAR: 164 - 167 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PRESENT_WISH",
@@ -62734,9 +61984,6 @@
     "expEN": "Use 'wishes + Subject + were' to express a present wish about feeling warmer outdoors right now.",
     "expUA": "Щоб висловити теперішнє бажання почуватися тепліше на вулиці зараз, вживається 'wishes + Підмет + were'."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 6 (SORULAR: 26 - 30 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -62982,9 +62229,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had packed') to express a regret about not packing boots earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не спакував чоботи раніше, вживається 'wishes + Підмет + had V3' ('had packed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 7 (SORULAR: 31 - 35 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -63230,9 +62474,6 @@
     "expEN": "Use 'wish + Subject + had V3' ('had worn') to express a regret about not wearing jackets earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не одягли куртки раніше, вживається 'wish + Підмет + had V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 8 (SORULAR: 36 - 40 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -63478,9 +62719,6 @@
     "expEN": "Use 'wishes + Subject + hadn't V3' ('hadn't forgotten') to express a regret about forgetting umbrellas earlier.",
     "expUA": "Щоб висловити жаль щодо того, що забув парасольки раніше, вживається 'wishes + Підмет + hadn't V3' ('hadn't forgotten')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 9 (SORULAR: 41 - 45 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -63726,9 +62964,6 @@
     "expEN": "Use 'wish + Subject + had V3' ('had worn') to express a regret about not wearing boots earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не взули чоботи раніше, вживається 'wish + Підмет + had V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 10 (SORULAR: 46 - 50 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -63974,9 +63209,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had brought') to express a regret about not bringing coats earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не взяв пальта раніше, вживається 'wishes + Підмет + had V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 11 (SORULAR: 51 - 55 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -64222,9 +63454,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had packed') to express a regret about not packing gloves earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не спакував рукавички раніше, вживається 'wishes + Підмет + had V3' ('had packed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 12 (SORULAR: 56 - 60 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -64470,9 +63699,6 @@
     "expEN": "Use 'wishes + Subject + hadn't V3' ('hadn't worn') to express a regret about wearing sneakers earlier.",
     "expUA": "Щоб висловити жаль щодо того, що взув кросівки раніше, вживається 'wishes + Підмет + hadn't V3' ('hadn't worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 13 (SORULAR: 61 - 65 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -64718,9 +63944,6 @@
     "expEN": "Use 'wish + Subject + had V3' ('had brought') to express a regret about not bringing sweaters earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не взяли светри раніше, вживається 'wish + Підмет + had V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 14 (SORULAR: 66 - 70 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -64966,9 +64189,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had packed') to express a regret about not packing jackets earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не спакував куртки раніше, вживається 'wishes + Підмет + had V3' ('had packed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 15 (SORULAR: 71 - 75 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -65214,9 +64434,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had worn') to express a regret about not wearing hats earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не одягнув шапки раніше, вживається 'wishes + Підмет + had V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 16 (SORULAR: 76 - 80 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -65462,9 +64679,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had worn') to express a regret about not wearing gloves earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не одягнув рукавички раніше, вживається 'wishes + Підмет + had V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 17 (SORULAR: 81 - 85 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -65710,9 +64924,6 @@
     "expEN": "Use 'wish + Subject + had V3' ('had packed') to express a regret about not packing coats earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не спакували пальта раніше, вживається 'wish + Підмет + had V3' ('had packed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 18 (SORULAR: 86 - 90 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -65958,9 +65169,6 @@
     "expEN": "Use 'wishes + Subject + hadn't V3' ('hadn't worn') to express a regret about wearing sandals earlier.",
     "expUA": "Щоб висловити жаль щодо того, що взула сандалі раніше, вживається 'wishes + Підмет + hadn't V3' ('hadn't worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 19 (SORULAR: 91 - 95 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -66206,9 +65414,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had worn') to express a regret about not wearing boots earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не взув чоботи раніше, вживається 'wishes + Підмет + had V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 20 (SORULAR: 96 - 100 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -66454,9 +65659,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had brought') to express a regret about not bringing scarves earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не принесла шарфи раніше, вживається 'wishes + Підмет + had V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 21 (SORULAR: 101 - 105 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -66702,9 +65904,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had brought') to express a regret about not bringing sweaters earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не взяв светри раніше, вживається 'wishes + Підмет + had V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 22 (SORULAR: 106 - 110 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -66950,9 +66149,6 @@
     "expEN": "Use 'wish + Subject + had V3' ('had packed') to express a regret about not packing umbrellas earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не спакували парасольки раніше, вживається 'wish + Підмет + had V3' ('had packed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 23 (SORULAR: 111 - 115 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -67198,9 +66394,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had worn') to express a regret about not wearing jackets earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не одягнув куртки раніше, вживається 'wishes + Підмет + had V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 24 (SORULAR: 116 - 120 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -67446,9 +66639,6 @@
     "expEN": "Use 'wishes + Subject + hadn't V3' ('hadn't forgotten') to express a regret about forgetting raincoats earlier.",
     "expUA": "Щоб висловити жаль щодо того, що забув плащі раніше, вживається 'wishes + Підмет + hadn't V3' ('hadn't forgotten')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 25 (SORULAR: 121 - 125 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -67694,9 +66884,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had brought') to express a regret about not bringing scarves earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не приніс шарфи раніше, вживається 'wishes + Підмет + had V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 26 (SORULAR: 126 - 130 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -67942,9 +67129,6 @@
     "expEN": "Use 'wish + Subject + hadn't V3' ('hadn't worn') to express a regret about wearing sandals earlier.",
     "expUA": "Щоб висловити жаль щодо того, що взули сандалі раніше, вживається 'wish + Підмет + hadn't V3' ('hadn't worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 27 (SORULAR: 131 - 135 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -68190,9 +67374,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had worn') to express a regret about not wearing coats earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не одягнув пальта раніше, вживається 'wishes + Підмет + had V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 28 (SORULAR: 136 - 140 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -68438,9 +67619,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had brought') to express a regret about not bringing coats earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не принесла пальта раніше, вживається 'wishes + Підмет + had V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 29 (SORULAR: 141 - 145 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -68686,9 +67864,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had packed') to express a regret about not packing gloves earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не спакував рукавички раніше, вживається 'wishes + Підмет + had V3' ('had packed')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 30 (SORULAR: 146 - 150 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -68934,9 +68109,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had worn') to express a regret about not wearing sweaters earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не одягнув светри раніше, вживається 'wishes + Підмет + had V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 32 (SORULAR: 156 - 160 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -69182,9 +68354,6 @@
     "expEN": "Use 'wishes + Subject + had V3' ('had worn') to express a regret about not wearing boots earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не взув чоботи раніше, вживається 'wishes + Підмет + had V3' ('had worn')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS PAKET 33 (SORULAR: 161 - 165 / 167)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -69430,10 +68599,6 @@
     "expEN": "Use 'wish + Subject + had V3' ('had brought') to express a regret about not bringing warm coats earlier.",
     "expUA": "Щоб висловити жаль щодо того, що не взяли теплі пальта раніше, вживається 'wish + Підмет + had V3' ('had brought')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 PAST REGRETS FİNAL (166-167 / 167) &
-  // B1 ANNOYANCE & CHANGE PAKET 3 (SORULAR: 13 - 15 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "PAST_REGRET",
@@ -69679,9 +68844,6 @@
     "expEN": "Use 'wish + Different Subject + would V1' ('would stop') to express impatience for the weather to change.",
     "expUA": "Щоб висловити нетерпіння та бажання, щоб погода змінилася, вживається 'wish + Інший підмет + would V1' ('would stop')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 4 (SORULAR: 16 - 20 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -69927,9 +69089,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would melt') to express impatience for snow to clear away.",
     "expUA": "Щоб висловити нетерпіння та бажання, щоб сніг швидше розтанув, вживається 'If only + Інший підмет + would V1' ('would melt')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 5 (SORULAR: 21 - 25 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -70175,9 +69334,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would stop') to wish for a strong wind to calm down.",
     "expUA": "Щоб висловити бажання, щоб сильний вітер вщух, вживається 'If only + Інший підмет + would V1' ('would stop')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 6 (SORULAR: 26 - 30 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -70423,9 +69579,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would clear') to express impatience for thick fog to lift.",
     "expUA": "Щоб висловити нетерпіння та бажання, щоб густий туман розвіявся, вживається 'If only + Інший підмет + would V1' ('would clear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 7 (SORULAR: 31 - 35 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -70671,9 +69824,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would pass') to wish for gloomy clouds to move away.",
     "expUA": "Щоб висловити бажання, щоб похмурі хмари розійшлися, вживається 'If only + Інший підмет + would V1' ('would pass')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 8 (SORULAR: 36 - 40 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -70919,9 +70069,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would end') to wish for persistent cold rain to stop.",
     "expUA": "Щоб висловити бажання, щоб затяжний холодний дощ закінчився, вживається 'If only + Інший підмет + would V1' ('would end')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 9 (SORULAR: 41 - 45 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -71167,9 +70314,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would shine') to wish for cloudy weather to brighten up.",
     "expUA": "Щоб висловити бажання, щоб похмура погода прояснилася, вживається 'If only + Інший підмет + would V1' ('would shine')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 10 (SORULAR: 46 - 50 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -71415,9 +70559,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would calm') to wish for a gusty evening wind to settle down.",
     "expUA": "Щоб висловити бажання, щоб поривчастий вечірній вітер заспокоївся, вживається 'If only + Інший підмет + would V1' ('would calm')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 11 (SORULAR: 51 - 55 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -71663,9 +70804,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would warm') to wish for cold winter weather to get milder.",
     "expUA": "Щоб висловити бажання, щоб холодна зимова погода потеплішала, вживається 'If only + Інший підмет + would V1' ('would warm')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 12 (SORULAR: 56 - 60 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -71911,9 +71049,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would lift') to wish for dense fog to rise and clear.",
     "expUA": "Щоб висловити бажання, щоб густий туман піднявся і розсіявся, вживається 'If only + Інший підмет + would V1' ('would lift')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 13 (SORULAR: 61 - 65 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -72159,9 +71294,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would stop') to wish for a lingering spring shower to end.",
     "expUA": "Щоб висловити бажання, щоб затяжний весняний дощ припинився, вживається 'If only + Інший підмет + would V1' ('would stop')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 14 (SORULAR: 66 - 70 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -72407,9 +71539,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would clear') to wish for dark storm clouds to break up.",
     "expUA": "Щоб висловити бажання, щоб темні хмари розсіялися, вживається 'If only + Інший підмет + would V1' ('would clear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 15 (SORULAR: 71 - 75 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -72655,9 +71784,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would end') to wish for a heavy storm to finally pass.",
     "expUA": "Щоб висловити бажання, щоб сильний шторм нарешті закінчився, вживається 'If only + Інший підмет + would V1' ('would end')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 16 (SORULAR: 76 - 80 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -72903,9 +72029,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would clear') to wish for an overcast sky to brighten up.",
     "expUA": "Щоб висловити бажання, щоб похмуре небо нарешті прояснилося, вживається 'If only + Інший підмет + would V1' ('would clear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 17 (SORULAR: 81 - 85 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -73151,9 +72274,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would calm') to wish for a chilly wind to die down.",
     "expUA": "Щоб висловити бажання, щоб холодний вітер нарешті вщух, вживається 'If only + Інший підмет + would V1' ('would calm')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 18 (SORULAR: 86 - 90 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -73399,9 +72519,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would stop') to wish for a chilly rain to finally stop.",
     "expUA": "Щоб висловити бажання, щоб прохолодний дощ нарешті припинився, вживається 'If only + Інший підмет + would V1' ('would stop')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 19 (SORULAR: 91 - 95 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -73647,9 +72764,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would stop') to wish for a freezing wind to finally stop blowing.",
     "expUA": "Щоб висловити бажання, щоб крижаний вітер нарешті вщух, вживається 'If only + Інший підмет + would V1' ('would stop')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 20 (SORULAR: 96 - 100 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -73895,9 +73009,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would warm') to wish for a chilly spring morning to warm up.",
     "expUA": "Щоб висловити бажання, щоб прохолодний весняний ранок потеплішав, вживається 'If only + Інший підмет + would V1' ('would warm')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 21 (SORULAR: 101 - 105 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -74143,9 +73254,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would melt') to wish for a thin layer of snow to melt away.",
     "expUA": "Щоб висловити бажання, щоб тонкий сніг нарешті розтанув, вживається 'If only + Інший підмет + would V1' ('would melt')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 22 (SORULAR: 106 - 110 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -74391,9 +73499,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would pass') to wish for a heavy downpour to finally move on.",
     "expUA": "Щоб висловити бажання, щоб сильний дощ нарешті минув, вживається 'If only + Інший підмет + would V1' ('would pass')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 23 (SORULAR: 111 - 115 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -74639,9 +73744,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would cool') to wish for a gentle breeze to refresh a warm afternoon.",
     "expUA": "Щоб висловити бажання, щоб легкий вітерець освіжив теплий день, вживається 'If only + Інший підмет + would V1' ('would cool')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 24 (SORULAR: 116 - 120 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -74887,9 +73989,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would lift') to wish for a chilly coastal fog to clear away.",
     "expUA": "Щоб висловити бажання, щоб прохолодний туман нарешті піднявся, вживається 'If only + Інший підмет + would V1' ('would lift')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 26 (SORULAR: 126 - 130 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -75135,9 +74234,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would ease') to wish for a cold downpour to let up.",
     "expUA": "Щоб висловити бажання, щоб холодний дощ трохи вщух, вживається 'If only + Інший підмет + would V1' ('would ease')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 27 (SORULAR: 131 - 135 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -75383,9 +74479,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would brighten') to wish for a gloomy sky to clear and brighten.",
     "expUA": "Щоб висловити бажання, щоб похмуре небо нарешті прояснилося, вживається 'If only + Інший підмет + would V1' ('would brighten')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 28 (SORULAR: 136 - 140 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -75631,9 +74724,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would fade') to wish for a chilly wind to gradually die down.",
     "expUA": "Щоб висловити бажання, щоб прохолодний вітер поступово вщух, вживається 'If only + Інший підмет + would V1' ('would fade')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 29 (SORULAR: 141 - 145 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -75879,9 +74969,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would appear') to wish for the sun to come out from behind the clouds.",
     "expUA": "Щоб висловити бажання, щоб тепле сонце нарешті з'явилося з-за хмар, вживається 'If only + Інший підмет + would V1' ('would appear')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 30 (SORULAR: 146 - 150 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -76127,9 +75214,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would cool') to wish for a spring breeze to cool down the warm air.",
     "expUA": "Щоб висловити бажання, щоб весняний вітерець приніс трохи прохолоди, вживається 'If only + Інший підмет + would V1' ('would cool')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 31 (SORULAR: 151 - 155 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -76375,9 +75459,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would thin') to wish for a thick morning fog to thin out.",
     "expUA": "Щоб висловити бажання, щоб ранковий туман трохи розсіявся, вживається 'If only + Інший підмет + would V1' ('would thin')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 32 (SORULAR: 156 - 160 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
@@ -76623,9 +75704,6 @@
     "expEN": "Use 'If only + Different Subject + would V1' ('would rise') to wish for dense fog to lift and reveal the view.",
     "expUA": "Щоб висловити бажання, щоб густий туман нарешті піднявся і відкрив краєвид, вживається 'If only + Інший підмет + would V1' ('would rise')."
   },
-  // ========================================================================
-  // 1.500 HEDEFİ — B1 ANNOYANCE & CHANGE PAKET 33 (SON 6 SORU: 161 - 166 / 166)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "ANNOYANCE",
