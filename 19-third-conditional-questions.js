@@ -1,7 +1,4 @@
 const TC_QUESTION_BANK = [
-  // ========================================================================
-  // 1. BÖLÜM: B1 SEVİYESİ SORULARI (1 - 6)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REGRET",
@@ -296,9 +293,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because 'last weekend' refers to the past, form the Wh- question in Third Conditional: 'What would you have done if you had seen...?'.",
     "expUA": "Оскільки 'last weekend' вказує на минуле, питання будується у Third Conditional: 'What would you have done if you had seen...?'."
   },
-  // ========================================================================
-  // 2. BÖLÜM: B2 SEVİYESİ SORULARI (7 - 12)
-  // ========================================================================
   {
     "level": "B2",
     "sentenceType": "POSSIBILITY",
@@ -593,9 +587,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because 'last summer' is in the past, use 'Where + would + subject + have + V3 (gone) + if there hadn't been...?'.",
     "expUA": "Оскільки 'last summer' стосується минулого, використовуйте 'Where + would + підмет + have + V3 (gone) + if there hadn't been...?'."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 1 (SORULAR: 01 - 05 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REGRET",
@@ -841,9 +832,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Use 'might have + V3' ('might have finished') in the main clause to express a possible past outcome that did not occur.",
     "expUA": "Для вираження можливої події в минулому, яка так і не відбулася, у головному реченні вживається 'might have + V3' ('might have finished')."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 2 (SORULAR: 06 - 10 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REGRET",
@@ -1089,9 +1077,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because the event happened 'yesterday', use the Third Conditional ('had given / would have received') rather than the Second Conditional.",
     "expUA": "Оскільки подія відбулася вчора ('yesterday'), замість Second Conditional вживайте Third Conditional ('had given / would have received')."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 3 (SORULAR: 11 - 15 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "POSSIBILITY",
@@ -1337,9 +1322,6 @@ const TC_QUESTION_BANK = [
     "expEN": "In past unreal location questions, follow the order 'Where + would + Subject + have + V3 + if + Subject + had + V3?'.",
     "expUA": "У спеціальних питаннях про місце в нереальному минулому дотримуйтеся порядку слів 'Where + would + Підмет + have + V3 + if + Підмет + had + V3?'."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 4 (SORULAR: 16 - 20 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REGRET",
@@ -1585,9 +1567,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because the event happened 'yesterday', use the Third Conditional ('had read / would have trusted') rather than the Second Conditional.",
     "expUA": "Оскільки подія відбулася вчора ('yesterday'), замість Second Conditional вживайте Third Conditional ('had read / would have trusted')."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 5 (SORULAR: 21 - 25 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "POSSIBILITY",
@@ -1833,9 +1812,6 @@ const TC_QUESTION_BANK = [
     "expEN": "In past unreal choice questions, follow the order 'Which + Noun + would + Subject + have + V3 + if + Subject + hadn't + V3?'.",
     "expUA": "У спеціальних питаннях про вибір у нереальному минулому дотримуйтеся порядку слів 'Which + Іменник + would + Підмет + have + V3 + if + Підмет + hadn't + V3?'."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 6 (SORULAR: 26 - 30 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REGRET",
@@ -2081,9 +2057,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because the event took place in the past ('before the holiday'), use the Third Conditional ('had saved / would have bought') instead of the Second Conditional.",
     "expUA": "Оскільки подія відбулася в минулому ('before the holiday'), замість Second Conditional вживайте Third Conditional ('had saved / would have bought')."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 7 (SORULAR: 31 - 35 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "POSSIBILITY",
@@ -2329,9 +2302,6 @@ const TC_QUESTION_BANK = [
     "expEN": "In past unreal questions asking about feelings or states, follow the order 'How + would + Subject + have + V3 + if + Subject + had + V3?'.",
     "expUA": "У спеціальних питаннях про почуття чи стан у нереальному минулому дотримуйтеся порядку слів 'How + would + Підмет + have + V3 + if + Підмет + had + V3?'."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 8 (SORULAR: 36 - 40 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REGRET",
@@ -2577,9 +2547,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because the event happened 'yesterday', use the Third Conditional ('had fixed / would have rested') rather than the Second Conditional.",
     "expUA": "Оскільки подія відбулася вчора ('yesterday'), замість Second Conditional вживайте Third Conditional ('had fixed / would have rested')."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 9 (SORULAR: 41 - 45 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REGRET",
@@ -2825,9 +2792,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because the event happened in the past, use the Third Conditional ('had held / would have cleaned') rather than the Second Conditional.",
     "expUA": "Оскільки подія відбулася в минулому, замість Second Conditional вживайте Third Conditional ('had held / would have cleaned')."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 10 (SORULAR: 46 - 50 / B1 TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "POSSIBILITY",
@@ -3073,9 +3037,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because the event happened in the past, use the Third Conditional ('had recognized / would have explained') rather than the Second Conditional.",
     "expUA": "Оскільки подія відбулася в минулому, замість Second Conditional вживайте Third Conditional ('had recognized / would have explained')."
   },
-  // ========================================================================
-  // B2 SEVİYESİ SORULAR — PAKET 1 (SORULAR: 01 - 05 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B2",
     "sentenceType": "REGRET",
@@ -3321,9 +3282,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Use 'might have + V3' ('might have adopted') in the main clause to express a past possibility that did not occur.",
     "expUA": "Для вираження можливої дії в минулому, яка так і не відбулася, у головному реченні вживається 'might have + V3' ('might have adopted')."
   },
-  // ========================================================================
-  // B2 SEVİYESİ SORULAR — PAKET 2 (SORULAR: 06 - 10 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B2",
     "sentenceType": "REGRET",
@@ -3569,9 +3527,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because the event took place in the past ('before Friday'), use the Third Conditional ('had submitted / would have approved') instead of the Second Conditional.",
     "expUA": "Оскільки подія відбулася в минулому ('before Friday'), замість Second Conditional вживайте Third Conditional ('had submitted / would have approved')."
   },
-  // ========================================================================
-  // B2 SEVİYESİ SORULAR — PAKET 3 (SORULAR: 11 - 15 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B2",
     "sentenceType": "POSSIBILITY",
@@ -3817,9 +3772,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because the event happened in the past, use the Third Conditional ('had overcome / would have secured') and remember that the past participle of 'overcome' is 'overcome'.",
     "expUA": "Оскільки подія відбулася в минулому, вживайте Third Conditional ('had overcome / would have secured') і пам'ятайте, що третя форма дієслова 'overcome' — 'overcome'."
   },
-  // ========================================================================
-  // B2 SEVİYESİ SORULAR — PAKET 4 (SORULAR: 16 - 20 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B2",
     "sentenceType": "REGRET",
@@ -4065,9 +4017,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Use 'might have + V3' ('might have corrected') in the main clause to express a past possibility that did not occur.",
     "expUA": "Для вираження можливої дії в минулому, яка так і не відбулася, у головному реченні вживається 'might have + V3' ('might have corrected')."
   },
-  // ========================================================================
-  // B2 SEVİYESİ SORULAR — PAKET 5 (SORULAR: 21 - 25 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B2",
     "sentenceType": "REGRET",
@@ -4313,9 +4262,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because the event took place in the past ('before publishing the article'), use the Third Conditional ('had verified / would have prevented') instead of the Second Conditional.",
     "expUA": "Оскільки подія відбулася в минулому ('before publishing the article'), замість Second Conditional вживайте Third Conditional ('had verified / would have prevented')."
   },
-  // ========================================================================
-  // B2 SEVİYESİ SORULAR — PAKET 6 (SORULAR: 26 - 30 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B2",
     "sentenceType": "REGRET",
@@ -4561,9 +4507,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because the event happened in the past ('last week / last night'), use the Third Conditional ('had purchased / would have sat') rather than the Second Conditional.",
     "expUA": "Оскільки подія відбулася в минулому ('last week / last night'), замість Second Conditional вживайте Third Conditional ('had purchased / would have sat')."
   },
-  // ========================================================================
-  // B2 SEVİYESİ SORULAR — PAKET 7 (SORULAR: 31 - 35 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B2",
     "sentenceType": "REGRET",
@@ -4809,9 +4752,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Use 'might have + V3' ('might have found') in the main clause to express a past possibility that did not occur.",
     "expUA": "Для вираження можливої дії в минулому, яка так і не відбулася, у головному реченні вживається 'might have + V3' ('might have found')."
   },
-  // ========================================================================
-  // B2 SEVİYESİ SORULAR — PAKET 8 (SORULAR: 36 - 40 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B2",
     "sentenceType": "REGRET",
@@ -5057,9 +4997,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Use 'might have + V3' ('might have found') in the main clause to express a past possibility that did not occur.",
     "expUA": "Для вираження можливої дії в минулому, яка так і не відбулася, у головному реченні вживається 'might have + V3' ('might have found')."
   },
-  // ========================================================================
-  // B2 SEVİYESİ SORULAR — PAKET 9 (SORULAR: 41 - 45 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B2",
     "sentenceType": "REGRET",
@@ -5305,9 +5242,6 @@ const TC_QUESTION_BANK = [
     "expEN": "Because the event happened in the past ('last weekend'), use the Third Conditional ('had checked / wouldn't have packed') rather than the Second Conditional.",
     "expUA": "Оскільки подія відбулася минулими вихідними ('last weekend'), замість Second Conditional вживайте Third Conditional ('had checked / wouldn't have packed')."
   },
-  // ========================================================================
-  // B2 SEVİYESİ SORULAR — PAKET 10 (SORULAR: 46 - 50 / B2 TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "B2",
     "sentenceType": "REGRET",
