@@ -49,7 +49,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних рішень та пропозицій допомоги в момент мовлення вживається 'will + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Karar (Instant Decision)",
     "tr": "Menüdeki bu taze portakal suyu harika görünüyor; bir bardak sipariş edeceğim.",
@@ -147,7 +147,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для обіцянок і запевнень заперечна форма майбутнього часу утворюється за допомогою 'won't (will not) + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin Wh- Sorusu (Prediction Wh-)",
     "tr": "Sence maçtan sonra arkadaşlarımız nerede buluşacaklar?",
@@ -196,7 +196,7 @@ const FF_QUESTION_BANK = [
     "expUA": "З виразами особистої думки та прогнозу, як-от 'I think / Do you think', використовується 'will + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin (Evidence-based Prediction)",
     "tr": "Gökyüzündeki şu kara bulutlara bak! Yakında yağmur yağacak.",
@@ -245,7 +245,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів, заснованих на видимих або наявних доказах, вживається 'am/is/are going to + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Önceden Düşünülmüş Niyet (Prior Intention)",
     "tr": "Kardeşim bu yaz İspanya'da yeni bir sahil kasabası keşfetmeyi planlıyor (keşfedecek).",
@@ -294,7 +294,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для намірів і цілей, вирішених до моменту мовлення, вживається 'be going to + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet (Negative Intention)",
     "tr": "Biz bu hafta sonu şehir dışına araba sürmeyeceğiz; evde dinleneceğiz.",
@@ -343,7 +343,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечення з 'be going to' утворюється за допомогою 'am not / isn't / aren't going to + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu (Intention Wh-)",
     "tr": "Arkadaşın spor salonundan sonra ne pişirecek?",
@@ -392,7 +392,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'be going to' будуються за схемою: 'Питальне слово + am/is/are + Підмет + going to + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Yolculuk Planı (Fixed Plan)",
     "tr": "Yarın sabah Ankara'ya ilk uçakla uçuyoruz; biletlerimiz hazır.",
@@ -539,7 +539,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для скасованих або чітко узгоджених заперечних планів на майбутнє вживається 'am not / isn't / aren't + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Misafir Planı (Fixed Arrangement)",
     "tr": "Kuzenim bu cuma akşamı havaalanından bizim eve geliyor.",
@@ -686,7 +686,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про офіційний розклад транспорту, використовуємо 'What time + does/do + підмет + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Olumsuz Resmi Program (Negative Schedule)",
     "tr": "Yarın müzedeki özel sergi saat ondan önce açılmıyor.",
@@ -784,7 +784,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запланованих за офіційним календарем подій (курсів, іспитів, концертів) вживається Present Simple (starts)."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım ve 'Because' Bağlacı (Instant Offer)",
     "tr": "Bavulun çok ağır olduğu için taksi durağına kadar onu senin için ben taşıyacağım.",
@@ -833,7 +833,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних пропозицій допомоги в момент мовлення вживається 'will + V1' ('I will carry')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'So' Bağlacı (Evidence & Intention)",
     "tr": "Gökyüzünde kara bulutlar toplanıyor, bu yüzden yürüyüşten önce yanımıza şemsiye alacağız.",
@@ -882,7 +882,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після сполучника 'so' для наміру, заснованого на видимих доказах, вживається 'am/is/are going to + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'When' Bağlacı (Timetable)",
     "tr": "Sabah feribotu limandan saat sekizde kalktığında ilk durağa yarım saat içinde ulaşır.",
@@ -931,7 +931,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні розклади поромів, поїздів і автобусів передаються через Present Simple ('leaves ... arrives') зі сполучником 'when'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'Because' Bağlacı (Negative Intention)",
     "tr": "Yarın yağmur yağacağı için arkadaşlarımız açık hava spor sahasında futbol oynamayacaklar.",
@@ -980,7 +980,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для намірів, від яких вирішили відмовитися заздалегідь, у множині вживається 'aren't going to + V1' ('aren't going to play')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Uçak pistte durduğunda sence yolcular bagajlarını hangi kapıdan teslim alacaklar?",
@@ -1029,7 +1029,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення за допомогою 'do you think' після підрядного речення з 'when', вживається 'will + V1' ('will collect')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Yeni şehre vardığınızda otelinize yerleştikten sonra ilk olarak nereyi keşfedeceksiniz?",
@@ -1078,7 +1078,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про плани подорожі зі сполучником 'after', вживається схема 'Where + are + you + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın sabahki uçağa binmeden önce havaalanı kafesinde kiminle kahvaltı yapıyorsun?",
@@ -1127,7 +1127,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлені зустрічі чи сніданок перед рейсом зі сполучником 'before' вживається Present Continuous ('Who are you having ... with?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Önceden Düşünülmüş Niyet ve 'Because' Bağlacı (Prior Intention)",
     "tr": "Daniel düzenli yüzmeye başlamak istediği için bu hafta sonu yeni bir spor çantası satın alacak.",
@@ -1176,7 +1176,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь обдуманих особистих намірів, причина яких пояснюється через 'because', вживається 'is going to + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Pasaport kontrolünden geçtikten sonra yolcular uçak kapısının önünde sıraya giriyorlar.",
@@ -1225,7 +1225,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для чітко визначених етапів подорожі зі сполучником 'after' вживається Present Continuous ('are lining up')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Güneş çok parlak ve sıcak, bu yüzden kız kardeşim şapkası olmadan sahilde yürümeyecek.",
@@ -1274,7 +1274,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру на основі видимих умов в однині вживається 'isn't going to + V1' ('isn't going to walk')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Olumsuz Resmi Tarife ve 'Before' Bağlacı (Negative Timetable)",
     "tr": "Havaalanı servis otobüsü sabah saat beşten önce terminalden hareket etmiyor.",
@@ -1323,7 +1323,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечення офіційного розкладу шатлів чи автобусів в однині вживається 'doesn't + V1' ('doesn't leave')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'If' Bağlacı (Prediction Wh-)",
     "tr": "Şiddetli rüzgâr devam ederse sence uçuşumuz neden gecikecek?",
@@ -1372,7 +1372,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про прогноз на майбутнє за допомогою 'why do you think' у реченні з 'if', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Arkadaşların hafta sonu yeni şehri gezdiklerinde hangi müzeyi ziyaret edecekler?",
@@ -1421,7 +1421,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри під час екскурсії зі сполучником 'when', вживається схема 'Which museum + are + your friends + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'After' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın sabahki antrenmanı bitirdikten sonra antrenörünle nerede buluşuyorsun?",
@@ -1470,7 +1470,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлені зустрічі зі сполучником 'after' вживається Present Continuous ('Where are you meeting ...?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'When' Bağlacı (Timetable Wh-)",
     "tr": "Hızlı tren sahil istasyonuna vardığında peronda ne kadar süre bekliyor?",
@@ -1519,7 +1519,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість стоянки за офіційним розкладом поїздів зі сполучником 'when', вживається схема 'How long + does + підмет в однині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'When' Bağlacı (Instant Offer)",
     "tr": "Yol arkadaşın havaalanında biletini bulamadığında ona danışma masasında yardım edeceksin.",
@@ -1568,7 +1568,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для спонтанної пропозиції допомоги в несподіваній ситуації зі сполучником 'when' вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Kaldırım taşları tamamen ıslak ve kaygan olduğu için koşucular parkta düşecekler.",
@@ -1617,7 +1617,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих доказів, пояснених через 'because', вживається 'are going to + V1' ('are going to fall')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'Because' Bağlacı (Negative Arrangement)",
     "tr": "Yolcu uçağı teknik kontrol nedeniyle rötar yaptığı için şoförümüz bu akşam otele erken dönmüyor.",
@@ -1666,7 +1666,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених змін у розкладі на сьогоднішній вечір ('tonight') зі сполучником 'because' вживається 'isn't + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Konser bittikten sonra sence izleyiciler şehir merkezine nasıl dönecekler?",
@@ -1715,7 +1715,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення за допомогою 'how do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'Because' Bağlacı (Intention Wh-)",
     "tr": "Kardeşin maraton yarışına katılmak istediği için bu ay ne tür bir egzersiz yapacak?",
@@ -1764,7 +1764,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри на майбутнє, причина яких пояснюється через 'because', вживається 'What kind of ... + is + підмет + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'When' Bağlacı (Fixed Plan Wh-)",
     "tr": "Meslektaşların yarın akşam Roma'ya vardıklarında hangi otelde kalıyorlar?",
@@ -1813,7 +1813,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про заброньоване проживання в готелі зі сполучником 'when' вживається Present Continuous ('Which hotel are your colleagues staying at?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Gece uçuşu indikten sonra terminalden şehir merkezine giden ilk metro saat kaçta kalkıyor?",
@@ -1862,7 +1862,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відправлення першого потяга метро за розкладом зі сполучником 'after', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'So' Bağlacı (Instant Offer)",
     "tr": "Garson sıcak kahveyi masaya döktü, bu yüzden hemen temiz peçete getireceğim.",
@@ -1911,7 +1911,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для миттєвих рішень у момент мовлення як реакції на раптову ситуацію зі сполучником 'so' вживається 'will + V1' ('I will bring')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Mutfak fırınından yoğun duman çıktığı için şefin yeni keki yanacak.",
@@ -1960,7 +1960,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих доказів у теперішньому, пояснених через 'because', вживається 'is going to + V1' ('is going to burn')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'Before' Bağlacı (Fixed Arrangement)",
     "tr": "Akşam yemeği için deniz kenarındaki restorana gitmeden önce çiçekçiden taze çiçek alıyoruz.",
@@ -2009,7 +2009,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для чітких особистих планів, поєднаних сполучником 'before', вживається Present Continuous ('are picking up')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'After' Bağlacı (Timetable)",
     "tr": "Müzik festivali bittikten sonra son şehir içi otobüs meydandan gece on ikide kalkıyor.",
@@ -2058,7 +2058,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний розклад відправлення автобусів передається через Present Simple ('ends ... departs') в обох частинах зі сполучником 'after'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'As' Bağlacı (Negative Arrangement)",
     "tr": "Şehir stadyumunda bakım çalışmaları yapıldığı için takımımız bu pazar orada antrenman yapmıyor.",
@@ -2107,7 +2107,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених скасувань тренувань на 'this Sunday' (цієї неділі) зі сполучником 'as' вживається 'isn't + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'So' Bağlacı (Intention Wh-)",
     "tr": "Mutfak dolapları çok eskidi, bu yüzden ebeveynlerin gelecek ay evi nasıl yenileyecekler?",
@@ -2156,7 +2156,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри ремонту зі сполучником 'so', вживається схема 'How + are + підмет у множині + going to + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Because' Bağlacı (Fixed Plan Wh-)",
     "tr": "Müşterilerle önemli bir toplantısı olduğu için müdürümüz yarın sabah Berlin'e hangi uçakla uçuyor?",
@@ -2205,7 +2205,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про заброньовані авіарейси зі сполучником 'because' вживається Present Continuous ('which flight is our manager taking')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Kütüphane akşam saat sekizde kapanmadan önce bilgi masası saat kaçta hizmet vermeyi durduruyor?",
@@ -2254,7 +2254,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про години роботи сервісної стійки за розкладом зі сполучником 'before', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Karar ve 'If' Bağlacı (Instant Decision)",
     "tr": "Bilet gişesinde uzun bir sıra görürsek biletlerimizi telefonumuzdan çevrimiçi alacağız.",
@@ -2303,7 +2303,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для миттєвого рішення, викликаного умовою з 'if', вживається 'will + V1' ('we will buy')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Önceden Düşünülmüş Niyet ve 'Because' Bağlacı (Prior Intention)",
     "tr": "Gezi rehberi bu sakin sahil kasabasını önerdiği için arkadaşlarımız yazın orada kamp yapacaklar.",
@@ -2352,7 +2352,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь вирішених намірів літнього кемпінгу, пояснених через 'because', вживається 'are going to + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Uçağımız piste indikten sonra kuzenim bizi geliş terminalinde karşılıyor.",
@@ -2401,7 +2401,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених домовленостей про зустріч в аеропорту зі сполучником 'after' вживається Present Continuous ('is meeting')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Spor çantasının fermuarı bozuk, bu yüzden atlet bu akşamki koşuya o çantayı götürmeyecek.",
@@ -2450,7 +2450,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру, заснованого на наявному факті, в однині вживається 'isn't going to + V1' ('isn't going to take')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'Before' Bağlacı (Intention Wh-)",
     "tr": "Yarın sabah dağ yürüyüşüne başlamadan önce sırt çantana hangi malzemeleri koyacaksın?",
@@ -2499,7 +2499,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри підготовки перед походом зі сполучником 'before', вживається схема 'Which supplies + are + you + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'After' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın akşamki tiyatro oyunundan sonra arkadaşlarınla hangi kafede oturuyorsunuz?",
@@ -2548,7 +2548,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлені зустрічі в кафе після вистави зі сполучником 'after' вживається Present Continuous ('Which cafe are you sitting at?')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Akşam treni son durağa varmadan önce bilet kontrolü saat kaçta başlıyor?",
@@ -2597,7 +2597,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час перевірки квитків за офіційним розкладом поїзда зі сполучником 'before', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Niyet ve 'Because' Bağlacı (Evidence & Intention)",
     "tr": "Açık tenis kortu artık tamamen kuruduğu için Clara ve antrenörü antrenman seanslarına başlayacaklar.",
@@ -2646,7 +2646,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для намірів, викликаних видимими умовами в теперішньому, зі сполучником 'because' вживається 'are going to + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'When' Bağlacı (Timetable)",
     "tr": "Bölgesel tren sınır kasabasına vardığında pasaport kontrolü için on beş dakika duruyor.",
@@ -2695,7 +2695,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний розклад поїздів і тривалість зупинок на кордоні передаються через Present Simple ('reaches ... stops') зі сполучником 'when'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Yemek katındaki oturma alanı tamamen dolu, bu yüzden Emily öğle yemeğini orada yemeyecek.",
@@ -2744,7 +2744,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру на основі наявних обставин в однині вживається 'isn't going to + V1' ('isn't going to eat')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'If' Bağlacı (Prediction Wh-)",
     "tr": "Akşam feribotu yoğun sis nedeniyle iptal edilirse sence yolcular anakaraya nasıl ulaşacaklar?",
@@ -2793,7 +2793,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'how do you think' у реченні з 'if', вживається 'will + V1' ('will reach')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonra Viyana uçuşuna binmeden önce ebeveynlerin hangi kapıdan ayrılıyorlar?",
@@ -2842,7 +2842,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про підтверджений виліт батьків зі сполучником 'before' вживається Present Continuous ('Which gate are your parents leaving from?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Tiyatro gösterisi bittikten sonra son havaalanı ekspres otobüsü merkez meydandan saat kaçta kalkıyor?",
@@ -2891,7 +2891,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відправлення останнього експрес-автобуса за розкладом зі сполучником 'after', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'When' Bağlacı (Instant Offer)",
     "tr": "Eski şehirde haritanı kaybettiğinde telefonumdan sana doğru yolu göstereceğim.",
@@ -2940,7 +2940,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для миттєвої пропозиції допомоги в ситуації зі сполучником 'when' вживається 'will + V1' ('I will show')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'So' Bağlacı (Evidence-based Prediction)",
     "tr": "Şu an trafik bayağı yoğun, bu yüzden havaalanı otobüsü terminale biraz geç varacak.",
@@ -2989,7 +2989,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для прогнозу на основі видимих заторів на дорозі в однині вживається 'is going to + V1' ('is going to arrive')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Müzik dersimiz bittikten sonra arkadaşlarımla meydandaki kafede birer kahve içiyoruz.",
@@ -3038,7 +3038,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовлених зустрічей із друзями зі сполучником 'after' вживається Present Continuous ('are grabbing')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Sıcak hava dalgası hafta sonu kıyıya ulaştığında sence turistler en çok hangi plaja gidecekler?",
@@ -3087,7 +3087,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which beach do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Sabah uçağı indikten sonra gümrük ve bagaj teslim bölümü kaç dakika içinde açılıyor?",
@@ -3136,7 +3136,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відкриття зони видачі багажу за розкладом аеропорту зі сполучником 'after', вживається схема 'In how many minutes + does + підмет в однині + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'When' Bağlacı (Timetable)",
     "tr": "Sinema salonunda fragmanlar bittiğinde ana film tam saat dokuzda başlıyor.",
@@ -3185,7 +3185,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний розклад кіносеансів передається через Present Simple ('finish ... starts') зі сполучником 'when'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar ve 'If' Bağlacı (Negative Instant Decision)",
     "tr": "Kiralık bisikletlerin lastikleri inikse onları almayacağız; sahil boyunca yürümeyi tercih edeceğiz.",
@@ -3234,7 +3234,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних миттєвих рішень, прийнятих на місці через умову з 'if', вживається 'won't + V1' ('won't take')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Yeni eczane mahallede açıldığında sence en çok hangi ürünleri satacak?",
@@ -3283,7 +3283,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which products do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'Before' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu kamp gezisine çıkmadan önce süpermarketten neler satın alacaksınız?",
@@ -3332,7 +3332,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри покупок перед поїздкою зі сполучником 'before', вживається схема 'What + are + you + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'After' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki yüzme yarışından sonra spor kulübü üyeleri nerede kutlama yapıyorlar?",
@@ -3381,7 +3381,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлене святкування після змагань зі сполучником 'after' вживається Present Continuous ('Where are ... celebrating?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'When' Bağlacı (Instant Offer)",
     "tr": "Yol arkadaşının telefon şarjı uçakta bittiğinde ona kendi taşınabilir şarj cihazını vereceksin.",
@@ -3430,7 +3430,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для спонтанної пропозиції допомоги в ситуації зі сполучником 'when' вживається 'will + V1' ('you will lend')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Gece feribotu biletleri tamamen tükendi, bu yüzden yolcular bu akşam adaya geçmeyecekler.",
@@ -3479,7 +3479,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру на основі наявних обставин у множині вживається 'aren't going to + V1' ('aren't going to cross')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'Because' Bağlacı (Negative Arrangement)",
     "tr": "Spor salonu eğitmeni yarın şehir dışındaki bir seminere katıldığı için sabah yoga dersi vermiyor.",
@@ -3528,7 +3528,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених скасувань занять на завтра зі сполучником 'because' вживається 'isn't + V-ing' ('isn't teaching')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Yeni sahil parkı gelecek ay açıldıktan sonra sence aileler hafta sonları orada ne yapacaklar?",
@@ -3577,7 +3577,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'what do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'When' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonra tren garına vardığınızda bagajlarınızı kime teslim ediyorsunuz?",
@@ -3626,7 +3626,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену передачу багажу на вокзалі зі сполучником 'when' вживається Present Continuous ('Who are you handing ... over to?')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Akşam feribotu limandan ayrılmadan önce araç yükleme rampası saat kaçta kapanıyor?",
@@ -3675,7 +3675,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття рампи за розкладом порома зі сполучником 'before', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Kitapçıdaki imza günü bittikten sonra arkadaşlarımızla köşedeki pastanede buluşuyoruz.",
@@ -3724,7 +3724,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовлених зустрічей із друзями зі сполучником 'after' вживається Present Continuous ('are meeting')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam treni dağ kasabasından ayrılmadan önce istasyon kafesi tam saat yedide kapanıyor.",
@@ -3773,7 +3773,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний графік закриття вокзального кафе передається через Present Simple ('departs ... closes') зі сполучником 'before'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar ve 'Because' Bağlacı (Negative Instant Decision)",
     "tr": "Müzik salonundaki ses sistemi bozuk olduğu için bugün prova yapmayacağız; yarın sabah tekrar deneyeceğiz.",
@@ -3822,7 +3822,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних спонтанних рішень, прийнятих на місці через проблему зі сполучником 'because', вживається 'won't + V1' ('won't rehearse')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Akşam yemeğini bitirdikten sonra misafirlerin bahçede ne tür bir oyun oynayacaklar?",
@@ -3871,7 +3871,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри вечірніх розваг зі сполучником 'after', вживається схема 'What kind of game + are + підмет у множині + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın akşamki konsere gitmeden önce sınıf arkadaşların hangi restoranda akşam yemeği yiyorlar?",
@@ -3920,7 +3920,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену вечерю перед концертом зі сполучником 'before' вживається Present Continuous ('Which restaurant are your classmates having dinner at?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'When' Bağlacı (Timetable Wh-)",
     "tr": "Sabah banliyö treni merkez gara vardığında peron kapıları saat kaçta açılıyor?",
@@ -3969,7 +3969,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відкриття виходів на платформу за розкладом у множині зі сполучником 'when', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'If' Bağlacı (Instant Offer)",
     "tr": "Eski şehir sokaklarında yolunu kaybedersen sana canlı konumumu hemen göndereceğim.",
@@ -4018,7 +4018,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для миттєвої пропозиції допомоги в несподіваній ситуації зі сполучником 'if' вживається 'will + V1' ('I will send')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Bilet kuyruğu terminal kapısının dışına kadar uzandığı için yolcular sabah feribotunu kaçıracaklar.",
@@ -4067,7 +4067,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих доказів у теперішньому, пояснених через 'because', вживається 'are going to + V1' ('are going to miss')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Sahil yolundaki sabah koşumuzu bitirdikten sonra arkadaşlarımızla liman kafesinde kahve içiyoruz.",
@@ -4116,7 +4116,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовлених зустрічей із друзями зі сполучником 'after' вживається Present Continuous ('are grabbing')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'Because' Bağlacı (Negative Intention)",
     "tr": "Sırt çantası oldukça ağır olduğu için Clara öğleden sonra eski kaleye yürümeyecek.",
@@ -4165,7 +4165,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних намірів щодо прогулянки, причина яких пояснюється через 'because', в однині вживається 'isn't going to + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Yolcular pasaport kontrolünden geçtiğinde sence valizlerini hangi bagaj bandından teslim alacaklar?",
@@ -4214,7 +4214,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which baggage belt do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Yeni şehirdeki otelinize yerleştikten sonra akşam yemeği için nerede yerel lezzetler deneyeceksiniz?",
@@ -4263,7 +4263,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри скуштувати місцеву кухню зі сполучником 'after', вживається схема 'Where + are + you + going to + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın sabahki hızlı trene binmeden önce istasyon kafesinde kiminle kahve içiyorsun?",
@@ -4312,7 +4312,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на каву перед поїздом зі сполучником 'before' вживається Present Continuous ('Who are you having coffee with?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Sanat müzesi akşam saat altıda kapanmadan önce sesli rehber masası saat kaçta kapanıyor?",
@@ -4361,7 +4361,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття стійки аудіогідів за графіком музею зі сполучником 'before', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Gökyüzünde kalın kara bulutlar hızla yaklaştığı için açık hava konseri erken bitecek.",
@@ -4410,7 +4410,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих погодних доказів, пояснених через 'because', вживається 'is going to + V1' ('is going to end')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Bisiklet kaskını evde unuttuğu için Lucas bu akşamki sahil turuna katılmayacak.",
@@ -4459,7 +4459,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру на основі наявної ситуації в однині вживається 'isn't going to + V1' ('isn't going to join')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'As' Bağlacı (Negative Arrangement)",
     "tr": "Mutfak şefi yarın yeni menü hazırladığı için restoranımız öğle yemeği servisi yapmıyor.",
@@ -4508,7 +4508,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених скасувань обслуговування на завтра зі сполучником 'as' вживається 'isn't + V-ing' ('isn't serving')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Maçın hakemi son düdüğü çaldıktan sonra sence taraftarlar stadyumdan ne kadar hızlı ayrılacaklar?",
@@ -4557,7 +4557,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'how fast do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu botanik parkını ziyaret ettiğinizde hangi nadir çiçekleri fotoğraflayacaksınız?",
@@ -4606,7 +4606,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри сфотографувати квіти під час прогулянки зі сполучником 'when', вживається схема 'Which rare flowers + are + you + going to + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki uçuşuna check-in yapmadan önce yol arkadaşınla hangi kapıda buluşuyorsun?",
@@ -4655,7 +4655,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч в аеропорту перед реєстрацією зі сполучником 'before' вживається Present Continuous ('Which gate are you meeting ... at?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'When' Bağlacı (Timetable Wh-)",
     "tr": "Sabah banliyö treni liman istasyonuna vardığında bilet kontrol makineleri saat kaçta açılıyor?",
@@ -4704,7 +4704,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час увімкнення автоматів перевірки квитків за розкладом у множині зі сполучником 'when', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'So' Bağlacı (Evidence-based Prediction)",
     "tr": "Mutfak tezgahındaki buz küpleri hızla eriyor, bu yüzden soğuk içecekler yakında ısınacak.",
@@ -4753,7 +4753,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для прогнозу на основі видимих доказів у множині вживається 'are going to + V1' ('are going to get')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Akşam yemeğinden sonra arkadaşlarımızla limandaki açık hava sinemasında bir film izliyoruz.",
@@ -4802,7 +4802,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовлених планів перегляду фільму зі сполучником 'after' вживається Present Continuous ('are watching')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Sabah feribotu adadan ayrılmadan önce bilet gişesi seferden on dakika önce kapanıyor.",
@@ -4851,7 +4851,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний розклад порома та роботи каси передається через Present Simple ('leaves ... closes') зі сполучником 'before'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Hızlı feribot adaya ulaştığında sence ziyaretçiler ilk olarak hangi tarihi yapıyı gezecekler?",
@@ -4900,7 +4900,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which historic building do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'After' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki uçak yolculuğundan sonra otel lobisinde kiminle buluşuyorsunuz?",
@@ -4949,7 +4949,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у лобі готелю після рейсу зі сполучником 'after' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Akşam treni merkez istasyondan hareket etmeden önce bilet kontrol görevlileri kapıları saat kaçta kapatıyor?",
@@ -4998,7 +4998,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття виходів на посадку за розкладом у множині зі сполучником 'before', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Sabah yüzme antrenmanını bitirdikten sonra sporcular kulüp restoranında birlikte kahvaltı yapıyorlar.",
@@ -5047,7 +5047,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовленого спільного сніданку зі сполучником 'after' вживається Present Continuous ('are having')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Gece uçuşu kalktıktan sonra sence kabin ekibi yolculara sıcak içecekleri ne zaman servis edecek?",
@@ -5096,7 +5096,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'when do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu dağ kulübesine yerleştikten sonra yürüyüşçüler ilk olarak hangi patikayı keşfedecekler?",
@@ -5145,7 +5145,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри дослідження маршруту зі сполучником 'after', вживається схема 'Which trail + are + підмет у множині + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın sabahki feribot yolculuğundan önce arkadaşların liman meydanında kiminle buluşuyorlar?",
@@ -5194,7 +5194,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на портовій площі перед рейсом зі сполучником 'before' вживається Present Continuous ('Who are your friends meeting...?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'When' Bağlacı (Timetable Wh-)",
     "tr": "Sabah şehirlerarası otobüs merkezi terminale vardığında peron görevlileri bagaj kapaklarını saat kaçta açıyor?",
@@ -5243,7 +5243,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відкриття багажних відсіків за розкладом термінала у множині зі сполучником 'when', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'When' Bağlacı (Instant Offer)",
     "tr": "Müşteri havaalanındaki bilet makinesinde hata mesajı aldığında ona hemen yardım edeceksin.",
@@ -5292,7 +5292,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для спонтанної пропозиції допомоги в ситуації зі сполучником 'when' вживається 'will + V1' ('you will help')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Koşu ayakkabısının bağcığı çözüldüğü için atlet parkurda tökezleyecek.",
@@ -5341,7 +5341,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих доказів у теперішньому, пояснених через 'because', вживається 'is going to + V1' ('is going to trip')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava tiyatrosu gösterisi bittikten sonra sence izleyiciler en çok hangi kafeye gidecekler?",
@@ -5390,7 +5390,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which cafe do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu sahil kasabasına ulaştığınızda deniz kenarında hangi su sporunu deneyeceksiniz?",
@@ -5439,7 +5439,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри спробувати водний вид спорту зі сполучником 'when', вживається схема 'Which water sport + are + you + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki trene binmeden önce istasyon meydanında kiminle öğle yemeği yiyorsun?",
@@ -5488,7 +5488,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлений обід перед поїздом зі сполучником 'before' вживається Present Continuous ('Who are you having lunch with?')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Sabah otobüsü geldikten sonra öğretmenler okul kapısını saat kaçta açıyor?",
@@ -5537,7 +5537,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відкриття школи за розкладом у множині зі сполучником 'after', вживається 'What time + do + підмет + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Akşam yemeğinden sonra komşularımızla limandaki açık hava sahnesinde caz konseri dinliyoruz.",
@@ -5586,7 +5586,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовлених планів відвідування концерту зі сполучником 'after' вживається Present Continuous ('are attending')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Sabah hızlı treni başkentten ayrılmadan önce peron bilgi ekranları yolculuk numarasını gösteriyor.",
@@ -5635,7 +5635,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний розклад поїздів і робота табло на платформі передаються через Present Simple ('departs ... display') зі сполучником 'before'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Yemek festivali meydanda başladığında sence ziyaretçiler ilk olarak hangi standı deneyecekler?",
@@ -5684,7 +5684,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which stall do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu dağ kulübesinde kahvaltı yaptıktan sonra hangi göle doğru yürüyeceksiniz?",
@@ -5733,7 +5733,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри прогулянки до озера зі сполучником 'after', вживається схема 'Which lake + are + you + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki uçuşuna binmeden önce terminal kafesinde kiminle buluşuyorsun?",
@@ -5782,7 +5782,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у кафе термінала перед рейсом зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Akşam filmi bittikten sonra garsonlar kafeyi saat kaçta kapatıyor?",
@@ -5831,7 +5831,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття кафе за розкладом у множині зі сполучником 'after', вживається 'What time + do + підмет + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'If' Bağlacı (Instant Offer)",
     "tr": "Müşteri havaalanı danışma bankosunda biniş kartını yazdıramazsa görevli ona yedek bir kopya basacak.",
@@ -5880,7 +5880,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для миттєвої пропозиції допомоги в несподіваній ситуації зі сполучником 'if' вживається 'will + V1' ('the clerk will print')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Akşam yemeği festivali bittikten sonra sence ziyaretçiler sahil meydanından nasıl ayrılacaklar?",
@@ -5929,7 +5929,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'how do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki müze turuna başlamadan önce giriş salonunda kiminle buluşuyorsun?",
@@ -5978,7 +5978,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у музеї перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Gece şehirlerarası otobüsü ana terminalden ayrılmadan önce peron görevlileri biletleri kontrol ediyor.",
@@ -6027,7 +6027,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення автобусів і процедури на терміналі передаються через Present Simple ('leaves ... check') зі сполучником 'before'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar ve 'Because' Bağlacı (Negative Instant Decision)",
     "tr": "Çömlek atölyesindeki tüm çalışma tezgâhları dolu olduğu için bugün kil şekillendirmeyeceğiz; yarın sabah geleceğiz.",
@@ -6076,7 +6076,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних спонтанних рішень, прийнятих на місці через причину зі сполучником 'because', вживається 'won't + V1' ('won't shape')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu fotoğraf yürüyüşünü bitirdikten sonra çektiğiniz manzara fotoğraflarını nerede sergileyeceksiniz?",
@@ -6125,7 +6125,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри виставити фотографії після прогулянки зі сполучником 'after', вживається схема 'Where + are + you + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki deniz uçağına binmeden önce iskele kafesinde kiminle sohbet ediyorsun?",
@@ -6174,7 +6174,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у кафе на пірсі перед польотом зі сполучником 'before' вживається Present Continuous ('Who are you chatting with?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Akşam şehirlerarası otobüsü ana terminale vardıktan sonra bilet ofisi görevlileri gişeleri saat kaçta kapatıyor?",
@@ -6223,7 +6223,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття касових віконець за розкладом термінала у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'As' Bağlacı (Negative Arrangement)",
     "tr": "Müzik okulu salonunda yarın piyano yarışması düzenlendiği için koro ekibimiz orada prova yapmıyor.",
@@ -6272,7 +6272,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених скасувань репетицій на завтра зі сполучником 'as' вживається 'isn't + V-ing' ('isn't rehearsing')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Yeni sahil müzesi gelecek ay kapılarını açtığında sence ziyaretçiler ilk olarak hangi sergi salonunu gezecekler?",
@@ -6321,7 +6321,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which exhibition hall do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu orman yürüyüşünü tamamladıktan sonra kamp ateşinin yanında ne pişireceksiniz?",
@@ -6370,7 +6370,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри приготування їжі після походу зі сполучником 'after', вживається схема 'What + are + you + going to + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki ekspres trene binmeden önce istasyon restoranında kiminle öğle yemeği yiyorsun?",
@@ -6419,7 +6419,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлений обід у вокзальному ресторані перед поїздом зі сполучником 'before' вживається Present Continuous ('Who are you having lunch with?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Gece feribotu adaya yanaştıktan sonra liman görevlileri yolcu çıkış kapılarını saat kaçta kapatıyor?",
@@ -6468,7 +6468,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття вихідних воріт для пасажирів за розкладом порту у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki kitap okuma kulübüne katılmadan önce kütüphane bahçesinde kiminle buluşuyorsun?",
@@ -6517,7 +6517,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у саду бібліотеки перед клубом зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'If' Bağlacı (Instant Offer)",
     "tr": "Müşteri fırın kasasında temassız kartını okutamazsa kasiyer ödemeyi hemen nakit olarak alacak.",
@@ -6566,7 +6566,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для миттєвого рішення у відповідь на несподівану ситуацію зі сполучником 'if' вживається 'will + V1' ('will accept')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Müzik provasını tamamladıktan sonra grup üyeleri sahil restoranında birlikte akşam yemeği yiyorlar.",
@@ -6615,7 +6615,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовленої спільної вечері зі сполучником 'after' вживається Present Continuous ('are having')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava caz festivali bittikten sonra sence izleyiciler liman meydanından nasıl dönecekler?",
@@ -6664,7 +6664,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'how do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki resim sergisine gitmeden önce müze kafesinde kiminle kahve içiyorsun?",
@@ -6713,7 +6713,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на каву в музейному кафе перед виставкою зі сполучником 'before' вживається Present Continuous ('Who are you having coffee with?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Akşam banliyö treni son istasyona vardıktan sonra peron görevlileri bilet gişelerini saat kaçta kapatıyor?",
@@ -6762,7 +6762,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття квиткових кас за розкладом вокзалу у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'So' Bağlacı (Evidence-based Prediction)",
     "tr": "Mutfak penceresinin dışındaki termometre sıfırın altını gösteriyor, bu yüzden bahçe yolundaki su birikintileri donacak.",
@@ -6811,7 +6811,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для прогнозу на основі видимих доказів у теперішньому в множині вживається 'are going to + V1' ('are going to freeze')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam şehirlerarası treni sınır istasyonundan hareket etmeden önce pasaport memurları kimlikleri kontrol ediyor.",
@@ -6860,7 +6860,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення поїздів і процедури на станції передаються через Present Simple ('leaves ... check') зі сполучником 'before'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava kitap fuarı meydanda sona erdikten sonra sence ziyaretçiler en çok hangi kafeye gidecekler?",
@@ -6909,7 +6909,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which cafe do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki denizaltı müzesi turuna katılmadan önce liman kafesinde kiminle buluşuyorsun?",
@@ -6958,7 +6958,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у портовому кафе перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Kalın fırtına bulutları güneşi tamamen kapattığı için hava sıcaklığı hızla düşecek.",
@@ -7007,7 +7007,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих погодних ознак, пояснених через 'because', вживається 'is going to + V1' ('is going to drop')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Sahil otelinden çıkış işlemlerini tamamladıktan sonra gezginler eski limana taksiyle gidiyorlar.",
@@ -7056,7 +7056,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь узгоджених поїздок на таксі зі сполучником 'after' вживається Present Continuous ('are taking')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Dağ patikası çok dik ve kayalık, bu yüzden kız kardeşim yeni beyaz spor ayakkabılarını giymeyecek.",
@@ -7105,7 +7105,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру через умови маршруту в однині вживається 'isn't going to + V1' ('isn't going to wear')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'Because' Bağlacı (Negative Arrangement)",
     "tr": "Şehir orkestrası ana salonda prova yaptığı için tiyatro kulübü yarın öğleden sonra orada çalışmıyor.",
@@ -7154,7 +7154,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених скасувань репетиції на завтрашній день зі сполучником 'because' вживається 'isn't + V-ing' ('isn't rehearsing')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'Before' Bağlacı (Intention Wh-)",
     "tr": "Prag'a giden gece trenine binmeden önce istasyon fırınından hangi atıştırmalıkları satın alacaksın?",
@@ -7203,7 +7203,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри купити перекуси перед поїздом зі сполучником 'before', вживається схема 'What snacks + are + you + going to + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'After' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın sabah parktaki yoga dersinden sonra köşedeki kafede kiminle kahvaltı yapıyorsun?",
@@ -7252,7 +7252,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлений сніданок у кафе після заняття з йоги зі сполучником 'after' вживається Present Continuous ('Who are you having breakfast with?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Akşam kıyı feribotu ana limandan hareket etmeden önce mürettebat biniş köprüsünü saat kaçta kaldırıyor?",
@@ -7301,7 +7301,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час підняття посадкового містка за розкладом порома у множині зі сполучником 'before', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam bölgesel treni dağ kasabasından ayrılmadan önce peron görevlileri bekleme odası kapılarını kilitliyor.",
@@ -7350,7 +7350,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення поїздів і графік закриття вокзалу передаються через Present Simple ('departs ... lock') зі сполучником 'before'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki denizaltı turuna katılmadan önce liman meydanında kiminle buluşuyorsun?",
@@ -7399,7 +7399,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на портовій площі перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'When' Bağlacı (Timetable Wh-)",
     "tr": "Sabah şehirlerarası treni sınır istasyonuna vardığında gümrük görevlileri kontrol gişelerini saat kaçta açıyor?",
@@ -7448,7 +7448,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відкриття контрольних віконець за розкладом прикордонної станції у множині зі сполучником 'when', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam kıyı feribotu anakaradan ayrılmadan önce liman güvenlik görevlileri araç geçiş kapılarını kapatıyor.",
@@ -7497,7 +7497,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення порома та графік закриття воріт порту передаються через Present Simple ('leaves ... close') зі сполучником 'before'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava yemek pazarı meydanda kapandıktan sonra sence ziyaretçiler sahil yoluna nasıl dönecekler?",
@@ -7546,7 +7546,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'how do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu sahil parkına ulaştığınızda deniz kenarında hangi spor etkinliklerine katılacaksınız?",
@@ -7595,7 +7595,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри взяти участь у спортивних заходах зі сполучником 'when', вживається схема 'Which sports activities + are + you + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın filmden önce kafede kiminle kahve içiyorsun?",
@@ -7644,7 +7644,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на каву зі сполучником 'before' вживається Present Continuous."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Akşam kıyı feribotu anakaraya yanaştıktan sonra gümrük görevlileri kontrol kapılarını saat kaçta kapatıyor?",
@@ -7693,7 +7693,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття контрольних воріт за розкладом порту у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam şehirlerarası treni merkez istasyondan kalkmadan önce peron görevlileri bilet kontrol turnikelerini kapatıyor.",
@@ -7742,7 +7742,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення поїздів і графік закриття турнікетів передаються через Present Simple ('leaves ... close') зі сполучником 'before'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava sokak sanatları festivali meydanda bittikten sonra sence ziyaretçiler akşam yemeği için nereye gidecekler?",
@@ -7791,7 +7791,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'where do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu dağ yaylasına ulaştığınızda manzara noktasında hangi fotoğrafları çekeceksiniz?",
@@ -7840,7 +7840,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри зробити фотографії на оглядовому майданчику зі сполучником 'when', вживається схема 'Which photos + are + you + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki botanik bahçesi turuna katılmadan önce giriş kapısında kiminle buluşuyorsun?",
@@ -7889,7 +7889,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч біля вхідних воріт перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Akşam kıyı feribotu ada iskelesine yanaştıktan sonra liman görevlileri bilet gişelerini saat kaçta kapatıyor?",
@@ -7938,7 +7938,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття квиткових кас за розкладом порту у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam şehirlerarası treni merkez istasyondan kalkmadan önce peron görevlileri bekleme salonu ışıklarını kapatıyor.",
@@ -7987,7 +7987,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення поїздів і графік закриття вокзалу передаються через Present Simple ('departs ... turn off') зі сполучником 'before'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava çiçek festivali meydanda sona erdikten sonra sence ziyaretçiler en çok hangi bahçeyi gezecekler?",
@@ -8036,7 +8036,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which garden do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu dağ kulübesine ulaştığınızda bahçe ocağında hangi yemekleri pişireceksiniz?",
@@ -8085,7 +8085,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри приготування страв зі сполучником 'when', вживається схема 'Which dishes + are + you + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğle yemeğinden önce parkta kiminle yürüyorsun?",
@@ -8134,7 +8134,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену прогулянку в парку зі сполучником 'before' вживається Present Continuous."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki yelken yarışını izlemeden önce yat limanı kafesinde kiminle buluşuyorsun?",
@@ -8183,7 +8183,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у кафе яхт-клубу перед регатою зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Gece şehirlerarası otobüsü merkez terminale vardıktan sonra peron görevlileri danışma gişelerini saat kaçta kapatıyor?",
@@ -8232,7 +8232,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття інформаційних віконець за розкладом термінала у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava el sanatları pazarı meydanda sona erdikten sonra sence ziyaretçiler en çok hangi sokağı gezecekler?",
@@ -8281,7 +8281,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which street do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu dağ şelalesine ulaştığınızda seyir terasında hangi hatıra eşyalarını satın alacaksınız?",
@@ -8330,7 +8330,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри купити сувеніри біля водоспаду зі сполучником 'when', вживається схема 'Which souvenirs + are + you + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki deniz feneri turuna katılmadan önce liman kafesinde kiminle kahvaltı yapıyorsun?",
@@ -8379,7 +8379,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлений сніданок у портовому кафе перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you having breakfast with?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu botanik parkına ulaştığınızda sera bahçesinde hangi tropikal bitkileri fotoğraflayacaksınız?",
@@ -8428,7 +8428,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри сфотографувати тропічні рослини зі сполучником 'when', вживається схема 'Which tropical plants + are + you + going to + V1?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki tarih müzesi turuna katılmadan önce müze bahçesinde kiminle kahve içiyorsun?",
@@ -8477,7 +8477,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на каву в саду музею перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you having coffee with?')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Gece hızlı treni merkez istasyona vardıktan sonra peron görevlileri danışma bankolarını saat kaçta kapatıyor?",
@@ -52723,7 +52723,7 @@ const FF_QUESTION_BANK = [
     "expEN": "Use Present Continuous ('Who is he meeting...?') for fixed station meetups paired with 'before' and 'that'.",
     "expUA": "Для запитань про домовлену зустріч біля вокзалу перед клінікою вживається Present Continuous."
   },
-{
+  {
     "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
@@ -53213,7 +53213,7 @@ const FF_QUESTION_BANK = [
     "expEN": "Use 'will + V1' ('will buy') for spontaneous buying decisions made on the spot in a shop or bakery.",
     "expUA": "Для спонтанних рішень про покупку, прийнятих на місці в магазині чи пекарні, вживається 'will + V1' ('will buy')."
   },
-{
+  {
     "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
@@ -53703,2944 +53703,151 @@ const FF_QUESTION_BANK = [
     "expEN": "Use 'How much + will + subject + cost?' to ask how much items will cost at the checkout.",
     "expUA": "Щоб запитати, скільки коштуватимуть покупки на касі, вживається конструкція 'How much + will + підмет + cost?'."
   },
-{
-    level: "A1",
-    sentenceType: "WILL",
-    category: "will - Anlık Yardım Teklifi (Instant Offer)",
-    tr: "Çok susamış görünüyorsun! Sana bir bardak soğuk su getireceğim.",
-    ua: "Ти вигляда́єш ду́же спра́глим! Я принесу́ тобі́ скля́нку холо́дної води́.",
-    uaPron: "tı vıhlyaDAyeş DUje SPRAHlım! ya prıneSU toBİ SKLYANku hoLODnoyi voDI",
-    correctIndex: 0,
-    options: [
-      {
-        en: "You look very thirsty! I will bring you a glass of cold water.",
-        pron: "yuu luk VEri ΘÖRSti! ay vil bring yuu ı glas ov kould VOtır",
-        tag: "will (Anlık Teklif)",
-        tagClass: "kt-will",
-        whyNotTR: ""
-      },
-      {
-        en: "You look very thirsty! I am going to bring you a glass of cold water.",
-        pron: "yuu luk VEri ΘÖRSti! ay em GOUing tu bring yuu ı glas ov kould VOtır",
-        tag: "Bağlam Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "Karşımızdaki kişinin susadığını konuşma anında fark edip o an ikram teklif ettiğimiz için 'be going to' yerine 'will' kullanılır."
-      },
-      {
-        en: "You look very thirsty! I will to bring you a glass of cold water.",
-        pron: "yuu luk VEri ΘÖRSti! ay vil tu bring yuu ı glas ov kould VOtır",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
-      },
-      {
-        en: "You look very thirsty! I will bringing you a glass of cold water.",
-        pron: "yuu luk VEri ΘÖRSti! ay vil BRİNging yuu ı glas ov kould VOtır",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('bring') kullanılır."
-      },
-      {
-        en: "You look very thirsty! I bring you a glass of cold water.",
-        pron: "yuu luk VEri ΘÖRSti! ay bring yuu ı glas ov kould VOtır",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "Geniş Zaman ('bring') genel alışkanlıkları anlatır; o anki ikram kararı için gelecek zaman ('will bring') gereklidir."
-      }
-    ],
-    expTR: "Konuşma anında fark edilen bir ihtiyaca karşı hemen yapılan ikram ve yardım tekliflerinde 'will + V1' ('I will bring') kullanılır.",
-    expEN: "Use 'will + V1' ('I will bring') for spontaneous offers of help or refreshment made at the moment of speaking.",
-    expUA: "Для спонтанних пропозицій допомоги чи частування в момент мовлення вживається конструкція 'will + V1' ('I will bring')."
-  },
   {
-    level: "A1",
-    sentenceType: "WILL",
-    category: "will - Olumsuz Söz ve Güvence (Negative Promise)",
-    tr: "Üzülme, yarın senin doğum gününü unutmayacağım.",
-    ua: "Не суму́й, я не забу́ду про твій день наро́дження за́втра.",
-    uaPron: "ne suMUY, ya ne zaBUdu pro tviy den naRODjennya ZAVtra",
-    correctIndex: 1,
-    options: [
-      {
-        en: "Don't be sad, I am not forgetting your birthday tomorrow.",
-        pron: "dount bii sed, ay em nat forGEting yor BÖRΘdey tıMOrou",
-        tag: "Bağlam Hatası",
-        tagClass: "kt-trap",
-        whyNotTR": "Birine söz verirken ve güvence sağlarken Present Continuous değil 'will / won't' yapısı kullanılır."
-      },
-      {
-        en: "Don't be sad, I won't forget your birthday tomorrow.",
-        pron: "dount bii sed, ay vount forGET yor BÖRΘdey tıMOrou",
-        tag: "will (Söz / Güvence)",
-        tagClass: "kt-will",
-        whyNotTR: ""
-      },
-      {
-        en: "Don't be sad, I won't to forget your birthday tomorrow.",
-        pron: "dount bii sed, ay vount tu forGET yor BÖRΘdey tıMOrou",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'won't' (will not) yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        en: "Don't be sad, I don't forget your birthday tomorrow.",
-        pron: "dount bii sed, ay dount forGET yor BÖRΘdey tıMOrou",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "'tomorrow' (yarın) gelecek zaman bildirdiği ve söz verildiği için Geniş Zaman ('don't forget') yerine 'won't forget' gerekir."
-      },
-      {
-        en: "Don't be sad, I won't forgetting your birthday tomorrow.",
-        pron: "dount bii sed, ay vount forGEting yor BÖRΘdey tıMOrou",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'won't' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('forget') kalır."
-      }
-    ],
-    expTR: "Birine söz verirken ve güvence sağlarken olumsuz gelecek zaman 'won't (will not) + V1' ('won't forget') ile kurulur.",
-    expEN: "When making a negative promise or reassuring someone, use 'won't (will not) + V1' ('won't forget').",
-    expUA: "Для заперечної обіцянки та запевнення використовується конструкція 'won't (will not) + V1' ('won't forget')."
-  },
-  {
-    level: "A1",
-    sentenceType: "WILL",
-    category: "will - Nazik Rica Yes/No Sorusu (Polite Request)",
-    tr": "Lütfen masadaki tuzu bana uzatacak mısın?",
-    ua: "Будь ла́ска, передаси́ мені́ сіль зі сто́лу?",
-    uaPron: "bud LASka, peredaSI meNİ sil zi STOlu",
-    correctIndex: 2,
-    options: [
-      {
-        en: "Are you passing me the salt on the table, please?",
-        pron: "aar yuu PEsing mii dı soolt on dı TEYbıl, pliiz",
-        tag: "Bağlam Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "Yemekte birinden o anda nazikçe bir şey uzatmasını rica ederken Present Continuous yerine 'Will you...?' kullanılır."
-      },
-      {
-        en: "Will you to pass me the salt on the table, please?",
-        pron: "vil yuu tu pes mii dı soolt on dı TEYbıl, pliiz",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
-      },
-      {
-        en: "Will you pass me the salt on the table, please?",
-        pron: "vil yuu pes mii dı soolt on dı TEYbıl, pliiz",
-        tag: "will (Nazik Rica)",
-        tagClass: "kt-will",
-        whyNotTR: ""
-      },
-      {
-        en: "Do you pass me the salt on the table, please?",
-        pron: "duu yuu pes mii dı soolt on dı TEYbıl, pliiz",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "Geniş Zaman ('Do you pass') genel alışkanlıkları sorar; o anki rica için 'Will you pass' gereklidir."
-      },
-      {
-        en: "Will you passing me the salt on the table, please?",
-        pron: "vil yuu PEsing mii dı soolt on dı TEYbıl, pliiz",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('pass') kullanılır."
-      }
-    ],
-    expTR: "Karşımızdaki kişiden o anda nazikçe bir şey yapmasını istemek için 'Will + özne + V1?' ('Will you pass?') kalıbı kullanılır.",
-    expEN: "Use 'Will + subject + V1?' ('Will you pass?') to make a polite request right at the moment of speaking.",
-    expUA: "Щоб ввічливо попросити когось про щось у момент мовлення, вживається питальна форма 'Will + підмет + V1?'."
-  },
-  {
-    level: "A1",
-    sentenceType: "WILL",
-    category: "will - Tahmin Olumsuz Soru (Negative Prediction Question)",
-    tr: "Kız kardeşin pazar günü bizimle plaja gelmeyecek mi?",
-    ua: "Хіба́ твоя́ сестра́ не пі́де з на́ми на пляж у неді́лю?",
-    uaPron: "hiBA tvoYA sestRA ne Pİde z NAmi na plyaj u neDİlyu",
-    correctIndex: 3,
-    options: [
-      {
-        en: "Doesn't your sister come with us to the beach on Sunday?",
-        pron: "DAzınt yor SİStır kam vid as tu dı biiç on SANdey",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR": "Gelecek pazar günü için beklenti sorulurken Geniş Zaman ('Doesn't') yerine 'Won't' kullanılır."
-      },
-      {
-        en: "Won't your sister to come with us to the beach on Sunday?",
-        pron: "vount yor SİStır tu kam vid as tu dı biiç on SANdey",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Won't' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        en: "Your sister won't come with us to the beach on Sunday?",
-        pron: "yor SİStır vount kam vid as tu dı biiç on SANdey",
-        tag: "Soru Hali",
-        tagClass: "kt-trap",
-        whyNotTR: "Kurallı olumsuz soru cümlesinde 'Won't' yardımcı fiili özneden ('your sister') önce yer almalıdır."
-      },
-      {
-        en: "Won't your sister come with us to the beach on Sunday?",
-        pron: "vount yor SİStır kam vid as tu dı biiç on SANdey",
-        tag: "will (Tahmin / Beklenti)",
-        tagClass: "kt-will",
-        whyNotTR: ""
-      },
-      {
-        en: "Won't your sister coming with us to the beach on Sunday?",
-        pron: "vount yor SİStır KAming vid as tu dı biiç on SANdey",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'Won't' yardımcı fiilinden sonra ana fiil '-ing' almaz, yalın halde ('come') kalır."
-      }
-    ],
-    expTR": "Geleceğe yönelik beklenti veya şaşkınlık içeren olumsuz sorular 'Won't + özne + V1?' ('Won't your sister come?') sırasıyla sorulur.",
-    expEN: "Form negative future questions showing expectation or surprise with 'Won't + subject + V1?' ('Won't your sister come?').",
-    expUA: "Заперечні питання про майбутнє, що виражають очікування чи здивування, будуються за схемою 'Won't + підмет + V1?'."
-  },
-  {
-    level: "A1",
-    sentenceType: "WILL",
-    category: "will - Anlık Karar What Sorusu (Instant Decision Wh-)",
-    tr: "Pastalar harika görünüyor! Tatlı olarak ne seçeceksin?",
-    ua: "Тістечка́ вигляда́ють чу́дово! Що ти ви́береш на десе́рт?",
-    uaPron: "tisteçKA vıhlyaDAyut çuDOvo! şço tı VIbereş na deSERT",
-    correctIndex: 4,
-    options: [
-      {
-        en: "The cakes look amazing! What do you choose for dessert?",
-        pron: "dı keyks luk ıMEYzing! vat duu yuu çuuz for diZÖRT",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR: "Pastanede vitrine bakarken verilen anlık seçim kararını sormak için Geniş Zaman ('do you choose') kullanılmaz."
-      },
-      {
-        en: "The cakes look amazing! What you will choose for dessert?",
-        pron: "dı keyks luk ıMEYzing! vat yuu vil çuuz for diZÖRT",
-        tag: "Soru Hali",
-        tagClass: "kt-trap",
-        whyNotTR: "Soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce gelmelidir."
-      },
-      {
-        en: "The cakes look amazing! What will you to choose for dessert?",
-        pron: "dı keyks luk ıMEYzing! vat vil yuu tu çuuz for diZÖRT",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
-      },
-      {
-        en: "The cakes look amazing! What will you choosing for dessert?",
-        pron: "dı keyks luk ıMEYzing! vat vil yuu ÇUUzing for diZÖRT",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('choose') kalır."
-      },
-      {
-        en: "The cakes look amazing! What will you choose for dessert?",
-        pron: "dı keyks luk ıMEYzing! vat vil yuu çuuz for diZÖRT",
-        tag: "will (Anlık Karar)",
-        tagClass: "kt-will",
-        whyNotTR: ""
-      }
-    ],
-    expTR: "Kafe veya pastanede ürünlere bakarken o anki seçim kararını sorarken 'What + will + özne + V1?' ('What will you choose?') kullanılır.",
-    expEN: "Use 'What + will + subject + V1?' ('What will you choose?') when asking someone for their instant choice at a cafe or bakery.",
-    expUA: "Коли запитуємо про миттєвий вибір у кафе чи кондитерській, вживається схема 'What + will + підмет + V1?'."
-  },
-  {
-    level: "A1",
-    sentenceType: "WILL",
-    category: "will - Kişisel Tahmin When Sorusu (Prediction Wh-)",
-    tr: "Sence bugün güneş ne zaman açacak?",
-    ua: "Як ти ду́маєш, коли́ сього́дні ви́гляне со́нце?",
-    uaPron: "yak tı DUmayeş, koLI syoHODni VIhlyane SONtse",
-    correctIndex: 0,
-    options: [
-      {
-        en: "When do you think the sun will come out today?",
-        pron: "ven duu yuu tink dı san vil kam aut tıDEY",
-        tag: "will (Tahmin)",
-        tagClass: "kt-will",
-        whyNotTR: ""
-      },
-      {
-        en: "When do you think will the sun come out today?",
-        pron: "ven duu yuu tink vil dı san kam aut tıDEY",
-        tag: "Soru Hali",
-        tagClass: "kt-trap",
-        whyNotTR": "'When do you think' kalıbından sonra gelen yan cümle düz cümle sırasıyla ('the sun will come out') kurulur."
-      },
-      {
-        en: "When do you think the sun comes out today?",
-        pron: "ven duu yuu tink dı san kamz aut tıDEY",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR": "'do you think' (sence) ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman yerine 'will come out' kullanılır."
-      },
-      {
-        en: "When do you think the sun will to come out today?",
-        pron: "ven duu yuu tink dı san vil tu kam aut tıDEY",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        en: "When do you think the sun will coming out today?",
-        pron: "ven duu yuu tink dı san vil KAming aut tıDEY",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('come') kalır."
-      }
-    ],
-    expTR": "'When do you think' (sence ne zaman) kalıbıyla kişisel bir zaman tahmini sorarken devamında 'özne + will + V1' ('the sun will come out') kullanılır.",
-    expEN: "When asking for a personal time prediction with 'When do you think', follow it with 'subject + will + V1'.",
-    expUA: "Коли запитуємо про особисте припущення щодо часу за допомогою 'When do you think', далі вживається 'підмет + will + V1'."
-  },
-  {
-    level: "A1",
-    sentenceType: "WILL",
-    category: "will - Kişisel Tahmin Where Sorusu (Prediction Wh-)",
-    tr: "Sence arkadaşlarımız bu hafta sonu nereye gidecekler?",
-    ua: "Як ти ду́маєш, куди́ на́ші дру́зі піду́ть на цих вихідни́х?",
-    uaPron: "yak tı DUmayeş, kuDI NAşi DRUzi piDUT na tsıh vıhidNIH",
-    correctIndex: 1,
-    options: [
-      {
-        en: "Where do you think will our friends go this weekend?",
-        pron: "veer duu yuu tink vil aur frendz gou dis VİİKend",
-        tag: "Soru Hali",
-        tagClass: "kt-trap",
-        whyNotTR": "'Where do you think' kalıbından sonra gelen cümlede 'will' özneden sonra ('our friends will go') yer almalıdır."
-      },
-      {
-        en: "Where do you think our friends will go this weekend?",
-        pron: "veer duu yuu tink aur frendz vil gou dis VİİKend",
-        tag: "will (Tahmin)",
-        tagClass: "kt-will",
-        whyNotTR: ""
-      },
-      {
-        en: "Where do you think our friends go this weekend?",
-        pron: "veer duu yuu tink aur frendz gou dis VİİKend",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR": "'do you think' ile hafta sonu hakkında kişisel tahmin sorulurken Geniş Zaman yerine 'will go' kullanılır."
-      },
-      {
-        en: "Where do you think our friends will to go this weekend?",
-        pron: "veer duu yuu tink aur frendz vil tu gou dis VİİKend",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        en: "Where do you think our friends will going this weekend?",
-        pron: "veer duu yuu tink aur frendz vil GOUing dis VİİKend",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('go') kalır."
-      }
-    ],
-    expTR": "'Where do you think' (sence nereye/nerede) ifadesiyle kişisel görüş ve tahmin sorarken 'özne + will + V1' ('our friends will go') kullanılır.",
-    expEN: "Use 'subject + will + V1' ('our friends will go') after 'Where do you think' when asking for a personal prediction.",
-    expUA: "Після 'Where do you think' (як ти думаєш, куди) для вираження припущення вживається 'підмет + will + V1'."
-  },
-  {
-    level: "A1",
-    sentenceType: "WILL",
-    category: "will - Kişisel Tahmin Who Sorusu (Prediction Wh-)",
-    tr: "Sence partide ilk şarkıyı kim söyleyecek?",
-    ua: "Як ти ду́маєш, хто заспіва́є пе́ршу пі́сню на вечі́рці?",
-    uaPron: "yak tı DUmayeş, hto zaspiVAye PERşu PİSnyu na veÇİRtsi",
-    correctIndex: 2,
-    options: [
-      {
-        en: "Who do you think sings the first song at the party?",
-        pron: "huu duu yuu tink singz dı förşt song et dı PAARti",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR": "'do you think' ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman ('sings') yerine 'will sing' kullanılır."
-      },
-      {
-        en: "Who do you think is singing the first song at the party?",
-        pron: "huu duu yuu tink iz SİNging dı förşt song et dı PAARti",
-        tag: "Bağlam Hatası",
-        tagClass: "kt-trap",
-        whyNotTR": "Kesinleşmiş bir programdan değil, kişisel bir tahmin ve beklentiden söz edildiği için Present Continuous yerine 'will sing' seçilir."
-      },
-      {
-        en: "Who do you think will sing the first song at the party?",
-        pron: "huu duu yuu tink vil sing dı förşt song et dı PAARti",
-        tag: "will (Tahmin)",
-        tagClass: "kt-will",
-        whyNotTR: ""
-      },
-      {
-        en: "Who do you think will to sing the first song at the party?",
-        pron: "huu duu yuu tink vil tu sing dı förşt song et dı PAARti",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        en: "Who do you think will singing the first song at the party?",
-        pron: "huu duu yuu tink vil SİNging dı förşt song et dı PAARti",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('sing') kalır."
-      }
-    ],
-    expTR": "Bir etkinlikte kimin ne yapacağını tahmin ederken 'Who do you think + will + V1?' ('Who do you think will sing?') kalıbı kullanılır.",
-    expEN: "When predicting who will perform an action in the future, use 'Who do you think + will + V1?' ('Who do you think will sing?').",
-    expUA: "Для припущення, хто виконає дію в майбутньому, вживається конструкція 'Who do you think + will + V1?'."
-  },
-  {
-    level: "A1",
-    sentenceType: "WILL",
-    category: "will - Kişisel Tahmin Why Sorusu (Prediction Wh-)",
-    tr: "Sence Anna istasyona neden taksiyle gidecek?",
-    ua: "Як ти ду́маєш, чому́ А́нна пої́де на ста́нцію на таксі́?",
-    uaPron: "yak tı DUmayeş, çoMU ANna poYİde na STANtsiyu na takSİ",
-    correctIndex: 3,
-    options: [
-      {
-        en: "Why do you think will Anna take a taxi to the station?",
-        pron: "vay duu yuu tink vil Ena teyk ı TEKsi tu dı STEYşın",
-        tag: "Soru Hali",
-        tagClass: "kt-trap",
-        whyNotTR": "'Why do you think' kalıbından sonra gelen cümlede 'will' özneden sonra ('Anna will take') yer almalıdır."
-      },
-      {
-        en: "Why do you think Anna takes a taxi to the station?",
-        pron: "vay duu yuu tink Ena teyks ı TEKsi tu dı STEYşın",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR": "'do you think' ile kişisel bir tahmin sorulurken Geniş Zaman ('takes') yerine 'will take' kullanılır."
-      },
-      {
-        en: "Why do you think Anna will to take a taxi to the station?",
-        pron: "vay duu yuu tink Ena vil tu teyk ı TEKsi tu dı STEYşın",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        en: "Why do you think Anna will take a taxi to the station?",
-        pron: "vay duu yuu tink Ena vil teyk ı TEKsi tu dı STEYşın",
-        tag: "will (Tahmin)",
-        tagClass: "kt-will",
-        whyNotTR: ""
-      },
-      {
-        en: "Why do you think Anna will taking a taxi to the station?",
-        pron: "vay duu yuu tink Ena vil TEYking ı TEKsi tu dı STEYşın",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('take') kalır."
-      }
-    ],
-    expTR": "'Why do you think' (sence neden) ifadesiyle geleceğe dair bir sebep tahmini sorarken 'özne + will + V1' ('Anna will take') kullanılır.",
-    expEN: "Use 'subject + will + V1' ('Anna will take') after 'Why do you think' when asking for a future prediction.",
-    expUA: "Після 'Why do you think' (як ти думаєш, чому) для вираження припущення вживається 'підмет + will + V1' ('Anna will take')."
-  },
-  {
-    level: "A1",
-    sentenceType: "WILL",
-    category: "will - Kişisel Tahmin How Sorusu (Prediction Wh-)",
-    tr: "Sence yarın köye nasıl seyahat edecekler?",
-    ua: "Як ти ду́маєш, як вони́ подорожува́тимуть до села́ за́втра?",
-    uaPron: "yak tı DUmayeş, yak voNI podorojuVAtımut do seLA ZAVtra",
-    correctIndex: 4,
-    options: [
-      {
-        en: "How do you think will they travel to the village tomorrow?",
-        pron: "hau duu yuu tink vil dey TREvıl tu dı Vİlıc tıMOrou",
-        tag: "Soru Hali",
-        tagClass: "kt-trap",
-        whyNotTR": "'How do you think' kalıbından sonra gelen cümlede 'will' özneden sonra ('they will travel') yer almalıdır."
-      },
-      {
-        en: "How do you think they travel to the village tomorrow?",
-        pron: "hau duu yuu tink dey TREvıl tu dı Vİlıc tıMOrou",
-        tag: "Zaman Hatası",
-        tagClass: "kt-trap",
-        whyNotTR": "'do you think' ve 'tomorrow' ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman ('travel') yerine 'will travel' kullanılır."
-      },
-      {
-        en: "How do you think they will to travel to the village tomorrow?",
-        pron: "hau duu yuu tink dey vil tu TREvıl tu dı Vİlıc tıMOrou",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        en: "How do you think they will traveling to the village tomorrow?",
-        pron: "hau duu yuu tink dey vil TREvıling tu dı Vİlıc tıMOrou",
-        tag: "Hatalı Kalıp",
-        tagClass: "kt-trap",
-        whyNotTR: "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('travel') kalır."
-      },
-      {
-        en: "How do you think they will travel to the village tomorrow?",
-        pron: "hau duu yuu tink dey vil TREvıl tu dı Vİlıc tıMOrou",
-        tag: "will (Tahmin)",
-        tagClass: "kt-will",
-        whyNotTR: ""
-      }
-    ],
-    expTR": "'How do you think' (sence nasıl) ifadesiyle geleceğe dair kişisel görüş sorarken 'özne + will + V1' ('they will travel') kullanılır.",
-    expEN: "Use 'subject + will + V1' ('they will travel') after 'How do you think' when asking for a personal future prediction.",
-    expUA: "Після 'How do you think' (як ти думаєш, як) для вираження особистого припущення вживається 'підмет + will + V1'."
-  },
-{
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Önceden Planlanmış Niyet (Prior Intention)",
-    "tr": "Bu yaz büyükannemi ve büyükbabamı köyde ziyaret edeceğim; planım hazır.",
-    "ua": "Цьо́го лі́та я збира́юся відві́дати дідуся́ й бабу́сю в селі́; мій план гото́вий.",
-    "uaPron": "TSYOho Lİta ya zbıRAyusya vidVİdatı diduSYA y baBUsyu v seLİ; miy plan hoTOvıy",
-    "correctIndex": 0,
-    "options": [
-      {
-        "en": "I am going to visit my grandparents in the village this summer; my plan is ready.",
-        "pron": "ay em GOUing tu Vİzit may GRENDpeırınts in dı Vİlıc dis SAmır; may plen iz REdi",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "I will visit my grandparents in the village this summer; my plan is ready.",
-        "pron": "ay vil Vİzit may GRENDpeırınts in dı Vİlıc dis SAmır; may plen iz REdi",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Önceden düşünülmüş ve hazırlanmış bir tatil niyeti olduğu için anlık karar bildiren 'will' yerine 'am going to' kullanılır."
-      },
-      {
-        "en": "I going to visit my grandparents in the village this summer; my plan is ready.",
-        "pron": "ay GOUing tu Vİzit may GRENDpeırınts in dı Vİlıc dis SAmır; may plen iz REdi",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'be going to' kalıbında 'I' öznesine uygun 'am' yardımcı fiili eksik bırakılamaz."
-      },
-      {
-        "en": "I am going to visiting my grandparents in the village this summer; my plan is ready.",
-        "pron": "ay em GOUing tu Vİziting may GRENDpeırınts in dı Vİlıc dis SAmır; may plen iz REdi",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'am going to' kalıbından sonra gelen ana fiil '-ing' almaz, yalın halde ('visit') kalır."
-      },
-      {
-        "en": "I visit my grandparents in the village this summer; my plan is ready.",
-        "pron": "ay Vİzit may GRENDpeırınts in dı Vİlıc dis SAmır; may plen iz REdi",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Kişisel yaz tatili niyetleri için resmi tarife zamanı olan Geniş Zaman ('visit') kullanılmaz."
-      }
-    ],
-    "expTR": "Konuşma anından önce düşünülmüş ve kararlaştırılmış kişisel plan ve niyetler için 'am/is/are going to + V1' kullanılır.",
-    "expEN": "Use 'am/is/are going to + V1' for personal intentions and plans decided before the moment of speaking.",
-    "expUA": "Для особистих намірів і планів, прийнятих до моменту мовлення, вживається конструкція 'am/is/are going to + V1'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Kanıtlı Tahmin (Evidence-based Prediction)",
-    "tr": "Şu küçük çocuğa bak! Çok hızlı koşuyor ve düşecek.",
-    "ua": "Подиви́сь на то́го мале́нького хло́пчика! Він біжи́ть ду́же шви́дко і впаде́.",
-    "uaPron": "podıVİS na TOho maLENkoho HLOPçıka! vin biJIT DUje ŞVIDko i vpaDE",
-    "correctIndex": 1,
-    "options": [
-      {
-        "en": "Look at that little boy! He is running very fast and he will fall.",
-        "pron": "luk et det Lİtıl boy! hii iz RAning VEri fest end hii vil fool",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Çocuğun çok hızlı koşması gözle görülür somut bir kanıt olduğu için tahmin yaparken 'will' yerine 'is going to' kullanılmalıdır."
-      },
-      {
-        "en": "Look at that little boy! He is running very fast and he is going to fall.",
-        "pron": "luk et det Lİtıl boy! hii iz RAning VEri fest end hii iz GOUing tu fool",
-        "tag": "be going to (Kanıt)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Look at that little boy! He is running very fast and he going to fall.",
-        "pron": "luk et det Lİtıl boy! hii iz RAning VEri fest end hii GOUing tu fool",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'be going to' kalıbında 'he' öznesine uygun 'is' yardımcı fiili eksik bırakılamaz."
-      },
-      {
-        "en": "Look at that little boy! He is running very fast and he is going to falling.",
-        "pron": "luk et det Lİtıl boy! hii iz RAning VEri fest end hii iz GOUing tu FOOling",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'is going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('fall') kullanılır."
-      },
-      {
-        "en": "Look at that little boy! He is running very fast and he falls.",
-        "pron": "luk et det Lİtıl boy! hii iz RAning VEri fest end hii foolz",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Şu an gözle görülen bir belirtiye dayalı yakın gelecek tahmini için Geniş Zaman ('falls') kullanılmaz."
-      }
-    ],
-    "expTR": "'Look at...!' gibi ifadelerle şu an gözle görülen somut kanıtlara dayalı tahminlerde 'am/is/are going to + V1' kullanılır.",
-    "expEN": "Use 'am/is/are going to + V1' for predictions based on visible present evidence, often introduced with 'Look at...!'.",
-    "expUA": "Для прогнозів, заснованих на видимих доказах у теперішньому часі, вживається 'am/is/are going to + V1'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Olumsuz Niyet (Negative Intention)",
-    "tr": "Çok yorgunum, bu yüzden bu akşam televizyon izlemeyeceğim; erken uyuyacağım.",
-    "ua": "Я ду́же вто́млений, тому́ не збира́юся диви́тися телеві́зор сього́дні вве́чері; я ля́жу спа́ти ра́но.",
-    "uaPron": "ya DUje VTOMlenıy, toMU ne zbıRAyusya dıVItısya teleVİzor syoHODni VVEçeri; ya LYAju SPAtı RAno",
-    "correctIndex": 2,
-    "options": [
-      {
-        "en": "I am very tired, so I won't watch TV tonight; I will sleep early.",
-        "pron": "ay em VEri TAYırd, sou ay vount vaç tii-vii tıNAYT; ay vil sliip ÖRli",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Mevcut yorgunluk durumuna göre önceden karar verilmiş dinlenme niyeti olduğu için 'am not going to watch' yapısı tercih edilir."
-      },
-      {
-        "en": "I am very tired, so I not going to watch TV tonight; I am going to sleep early.",
-        "pron": "ay em VEri TAYırd, sou ay nat GOUing tu vaç tii-vii tıNAYT; ay em GOUing tu sliip ÖRli",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'I' öznesiyle olumsuz cümle kurarken 'am' yardımcı fiili ('I am not going to') unutulamaz."
-      },
-      {
-        "en": "I am very tired, so I am not going to watch TV tonight; I am going to sleep early.",
-        "pron": "ay em VEri TAYırd, sou ay em nat GOUing tu vaç tii-vii tıNAYT; ay em GOUing tu sliip ÖRli",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "I am very tired, so I am not going to watching TV tonight; I am going to sleep early.",
-        "pron": "ay em VEri TAYırd, sou ay em nat GOUing tu VAçing tii-vii tıNAYT; ay em GOUing tu sliip ÖRli",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('watch') kalır."
-      },
-      {
-        "en": "I am very tired, so I don't watch TV tonight; I sleep early.",
-        "pron": "ay em VEri TAYırd, sou ay dount vaç tii-vii tıNAYT; ay sliip ÖRli",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'tonight' (bu akşam) tek seferlik bir akşam niyetidir; genel alışkanlık bildiren Geniş Zaman kullanılmaz."
-      }
-    ],
-    "expTR": "'be going to' yapısının olumsuzu 'am not / isn't / aren't going to + V1' şeklinde kurulur.",
-    "expEN": "Form negative sentences with 'be going to' using 'am not / isn't / aren't going to + V1'.",
-    "expUA": "Заперечна форма конструкції 'be going to' утворюється за допомогою 'am not / isn't / aren't going to + V1'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Olumsuz Kanıtlı Tahmin (Negative Evidence Prediction)",
-    "tr": "Gökyüzü masmavi ve açık; bugün yağmur yağmayacak.",
-    "ua": "Не́бо яскра́во-блаки́тне та чи́сте; сього́дні дощу́ не бу́де.",
-    "uaPron": "NEbo yasKRAvo-blaKITne ta ÇISte; syoHODni doşÇU ne BUde",
-    "correctIndex": 3,
-    "options": [
-      {
-        "en": "The sky is bright blue and clear; it won't rain today.",
-        "pron": "dı skay iz brayt bluu end kliır; it vount reyn tıDEY",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Masmavi ve açık gökyüzü gözle görülür fiziksel bir kanıt sunduğu için tahmin yaparken 'won't' yerine 'isn't going to' kullanılır."
-      },
-      {
-        "en": "The sky is bright blue and clear; it not going to rain today.",
-        "pron": "dı skay iz brayt bluu end kliır; it nat GOUing tu reyn tıDEY",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Olumsuz cümlede 'it' öznesinden sonra 'isn't' yardımcı fiili eksik bırakılamaz."
-      },
-      {
-        "en": "The sky is bright blue and clear; it isn't going to raining today.",
-        "pron": "dı skay iz brayt bluu end kliır; it İzınt GOUing tu REYning tıDEY",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'isn't going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('rain') kalır."
-      },
-      {
-        "en": "The sky is bright blue and clear; it isn't going to rain today.",
-        "pron": "dı skay iz brayt bluu end kliır; it İzınt GOUing tu reyn tıDEY",
-        "tag": "be going to (Kanıt)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "The sky is bright blue and clear; it doesn't rain today.",
-        "pron": "dı skay iz brayt bluu end kliır; it DAzınt reyn tıDEY",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Şu anki gökyüzü görüntüsüne dayalı günlük hava tahmini için Geniş Zaman ('doesn't rain') kullanılmaz."
-      }
-    ],
-    "expTR": "Mevcut hava veya çevre kanıtlarına dayanarak bir olayın gerçekleşmeyeceğini tahmin ederken 'isn't / aren't going to + V1' kullanılır.",
-    "expEN": "Use 'isn't / aren't going to + V1' when predicting that something will not happen based on visible present evidence.",
-    "expUA": "Для прогнозу про те, що подія не відбудеться на основі видимих доказів, вживається 'isn't / aren't going to + V1'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Niyet Yes/No Sorusu (Intention Yes/No)",
-    "tr": "Bu öğleden sonra üniversite kütüphanesinde mi ders çalışacaksın?",
-    "ua": "Ти збира́єшся вчи́тися в університе́тській бібліоте́ці сього́дні пі́сля обі́ду?",
-    "uaPron": "tı zbıRAyeşsya VÇItısya v universıTETskiy biblioTEtsi syoHODni PİSlya oBİdu",
-    "correctIndex": 4,
-    "options": [
-      {
-        "en": "Will you study in the university library this afternoon?",
-        "pron": "vil yuu STAdi in dı yuunıVÖRşıti LAYbreri dis aftırNUUN",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Birinin öğleden sonra için önceden planladığı ders çalışma niyetini sorarken 'Will you' yerine 'Are you going to' kalıbı kullanılır."
-      },
-      {
-        "en": "Is you going to study in the university library this afternoon?",
-        "pron": "iz yuu GOUing tu STAdi in dı yuunıVÖRşıti LAYbreri dis aftırNUUN",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'you' öznesi ile 'Is' değil 'Are' yardımcı fiili kullanılmalıdır."
-      },
-      {
-        "en": "Do you going to study in the university library this afternoon?",
-        "pron": "duu yuu GOUing tu STAdi in dı yuunıVÖRşıti LAYbreri dis aftırNUUN",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' sorularında 'Do' değil 'Am / Is / Are' yardımcı fiilleri kullanılır."
-      },
-      {
-        "en": "Are you going study in the university library this afternoon?",
-        "pron": "aar yuu GOUing STAdi in dı yuunıVÖRşıti LAYbreri dis aftırNUUN",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Are you going to' kalıbındaki 'to' edatı eksik bırakılamaz."
-      },
-      {
-        "en": "Are you going to study in the university library this afternoon?",
-        "pron": "aar yuu GOUing tu STAdi in dı yuunıVÖRşıti LAYbreri dis aftırNUUN",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      }
-    ],
-    "expTR": "Birinin niyetini ve planını sormak için Evet/Hayır soruları 'Am/Is/Are + özne + going to + V1?' sırasıyla kurulur.",
-    "expEN": "Form Yes/No questions about someone's plans or intentions using 'Am/Is/Are + subject + going to + V1?'.",
-    "expUA": "Загальні питання про наміри та плани будуються за схемою 'Am/Is/Are + підмет + going to + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Olumsuz Niyet Sorusu (Negative Intention Question)",
-    "tr": "Erkek kardeşin yarın yeni spor ayakkabılarını giymeyecek mi?",
-    "ua": "Хіба́ твій брат не збира́ється взу́ти свої́ нові́ кросі́вки за́втра?",
-    "uaPron": "hiBA tviy brat ne zbıRAyetsya VZUtı svoYİ noVİ kroSİVkı ZAVtra",
-    "correctIndex": 0,
-    "options": [
-      {
-        "en": "Isn't your brother going to wear his new sneakers tomorrow?",
-        "pron": "İzınt yor BRAdır GOUing tu veır hiz nyuu SNİİkırz tıMOrou",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Aren't your brother going to wear his new sneakers tomorrow?",
-        "pron": "aarnt yor BRAdır GOUing tu veır hiz nyuu SNİİkırz tıMOrou",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'your brother' tekil özne ('he') olduğu için 'Aren't' yerine 'Isn't' yardımcı fiili kullanılmalıdır."
-      },
-      {
-        "en": "Doesn't your brother going to wear his new sneakers tomorrow?",
-        "pron": "DAzınt yor BRAdır GOUing tu veır hiz nyuu SNİİkırz tıMOrou",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' sorularında 'Doesn't' değil 'Isn't' yardımcı fiili kullanılır."
-      },
-      {
-        "en": "Your brother isn't going to wear his new sneakers tomorrow?",
-        "pron": "yor BRAdır İzınt GOUing tu veır hiz nyuu SNİİkırz tıMOrou",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'Isn't' yardımcı fiili özneden ('your brother') önce yer almalıdır."
-      },
-      {
-        "en": "Doesn't your brother wear his new sneakers tomorrow?",
-        "pron": "DAzınt yor BRAdır veır hiz nyuu SNİİkırz tıMOrou",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'tomorrow' (yarın) için önceden düşünülmüş giyinme niyeti sorulurken Geniş Zaman kullanılmaz."
-      }
-    ],
-    "expTR": "'be going to' ile olumsuz sorular 'Isn't / Aren't + özne + going to + V1?' sırasıyla kurulur.",
-    "expEN": "Form negative questions with 'be going to' using 'Isn't / Aren't + subject + going to + V1?'.",
-    "expUA": "Заперечні питання з конструкцією 'be going to' будуються за схемою 'Isn't / Aren't + підмет + going to + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Niyet What Sorusu (Intention Wh-)",
-    "tr": "Bu hafta sonu evinde ne pişireceksin?",
-    "ua": "Що ти збира́єшся приготува́ти вдо́ма на цих вихідни́х?",
-    "uaPron": "şço tı zbıRAyeşsya prıhotuVAtı VDOma na tsıh vıhidNIH",
-    "correctIndex": 1,
-    "options": [
-      {
-        "en": "What will you cook at home this weekend?",
-        "pron": "vat vil yuu kuk et houm dis VİİKend",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Hafta sonu için önceden düşünülmüş yemek planı ve niyeti sorulurken 'will' yerine 'are you going to' kalıbı kullanılır."
-      },
-      {
-        "en": "What are you going to cook at home this weekend?",
-        "pron": "vat aar yuu GOUing tu kuk et houm dis VİİKend",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "What you are going to cook at home this weekend?",
-        "pron": "vat yuu aar GOUing tu kuk et houm dis VİİKend",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce gelmelidir."
-      },
-      {
-        "en": "What do you going to cook at home this weekend?",
-        "pron": "vat duu yuu GOUing tu kuk et houm dis VİİKend",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' sorularında 'do' değil 'are' yardımcı fiili kullanılır."
-      },
-      {
-        "en": "What are you going to cooking at home this weekend?",
-        "pron": "vat aar yuu GOUing tu KUking et houm dis VİİKend",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('cook') kalır."
-      }
-    ],
-    "expTR": "Birinin hafta sonu veya gelecek günler için niyetini sorarken 'What + am/is/are + özne + going to + V1?' kullanılır.",
-    "expEN": "Use 'What + am/is/are + subject + going to + V1?' when asking about someone's plans or intentions.",
-    "expUA": "Коли запитуємо про плани чи наміри на вихідні, використовується схема 'What + am/is/are + підмет + going to + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Niyet Where Sorusu (Intention Wh-)",
-    "tr": "Ebeveynlerin gelecek ay tatilde nerede kalacaklar?",
-    "ua": "Де твої́ батьки́ збира́ються зупини́тися у відпу́стці насту́пного мі́сяця?",
-    "uaPron": "de tvoYİ batKI zbıRAyutsya zupıNItısya u vidPUSTtsi naSTUPnoho Mİsyatsya",
-    "correctIndex": 2,
-    "options": [
-      {
-        "en": "Where will your parents stay on holiday next month?",
-        "pron": "veer vil yor PEırınts stey on HAlıdey nekst manθ",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Gelecek ayki tatil için önceden düşünülmüş konaklama niyeti sorulurken 'will' yerine 'are ... going to' kalıbı kullanılır."
-      },
-      {
-        "en": "Where your parents are going to stay on holiday next month?",
-        "pron": "veer yor PEırınts aar GOUing tu stey on HAlıdey nekst manθ",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili 'your parents' öznesinden önce yer almalıdır."
-      },
-      {
-        "en": "Where are your parents going to stay on holiday next month?",
-        "pron": "veer aar yor PEırınts GOUing tu stey on HAlıdey nekst manθ",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Where is your parents going to stay on holiday next month?",
-        "pron": "veer iz yor PEırınts GOUing tu stey on HAlıdey nekst manθ",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'your parents' çoğul özne olduğu için 'is' yerine 'are' yardımcı fiili kullanılır."
-      },
-      {
-        "en": "Where are your parents going to staying on holiday next month?",
-        "pron": "veer aar yor PEırınts GOUing tu STEYing on HAlıdey nekst manθ",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('stay') kalır."
-      }
-    ],
-    "expTR": "Çoğul öznelerle mekan ve plan sorarken 'Where + are + çoğul özne + going to + V1?' ('Where are your parents going to stay?') kalıbı kullanılır.",
-    "expEN": "When asking about planned locations with plural subjects, use 'Where + are + plural subject + going to + V1?'.",
-    "expUA": "Для запитань про заплановане місце з підметом у множині вживається схема 'Where + are + підмет + going to + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Niyet When Sorusu (Intention Wh-)",
-    "tr": "Arkadaşın yeni arabasını ne zaman satın alacak?",
-    "ua": "Коли́ твій друг збира́ється купи́ти свою́ нову́ маши́ну?",
-    "uaPron": "koLI tviy druh zbıRAyetsya kuPItı svoYU noVU maŞInu",
-    "correctIndex": 3,
-    "options": [
-      {
-        "en": "When will your friend buy his new car?",
-        "pron": "ven vil yor frend bay hiz nyuu kaar",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Önceden niyet edilmiş ve planlanmış bir satın alma zamanı sorulurken 'will' yerine 'is ... going to' kalıbı kullanılır."
-      },
-      {
-        "en": "When your friend is going to buy his new car?",
-        "pron": "ven yor frend iz GOUing tu bay hiz nyuu kaar",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili 'your friend' öznesinden önce gelmelidir."
-      },
-      {
-        "en": "When are your friend going to buy his new car?",
-        "pron": "ven aar yor frend GOUing tu bay hiz nyuu kaar",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'your friend' tekil özne olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
-      },
-      {
-        "en": "When is your friend going to buy his new car?",
-        "pron": "ven iz yor frend GOUing tu bay hiz nyuu kaar",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "When does your friend going to buy his new car?",
-        "pron": "ven daz yor frend GOUing tu bay hiz nyuu kaar",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' sorularında 'does' değil 'is' yardımcı fiili kullanılır."
-      }
-    ],
-    "expTR": "Planlanmış bir eylemin zamanını sorarken 'When + is/are + özne + going to + V1?' ('When is your friend going to buy?') kalıbı kullanılır.",
-    "expEN": "Use 'When + is/are + subject + going to + V1?' ('When is your friend going to buy?') to ask about the planned time of an intention.",
-    "expUA": "Щоб запитати про запланований час дії, вживається схема 'When + is/are + підмет + going to + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Niyet Why Sorusu (Intention Wh-)",
-    "tr": "Yarın sabah neden erken uyanacaksın?",
-    "ua": "Чому́ ти збира́єшся проки́нутися ра́но за́втра вра́нці?",
-    "uaPron": "çoMU tı zbıRAyeşsya proKInutısya RAno ZAVtra VRANtsi",
-    "correctIndex": 4,
-    "options": [
-      {
-        "en": "Why will you wake up early tomorrow morning?",
-        "pron": "vay vil yuu veyk ap ÖRli tıMOrou MOORning",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Yarın sabah için önceden verilmiş bir uyanma niyeti ve planının sebebi sorulurken 'are you going to' kalıbı kullanılır."
-      },
-      {
-        "en": "Why you are going to wake up early tomorrow morning?",
-        "pron": "vay yuu aar GOUing tu veyk ap ÖRli tıMOrou MOORning",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce gelmelidir."
-      },
-      {
-        "en": "Why do you going to wake up early tomorrow morning?",
-        "pron": "vay duu yuu GOUing tu veyk ap ÖRli tıMOrou MOORning",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' sorularında 'do' değil 'are' yardımcı fiili kullanılır."
-      },
-      {
-        "en": "Why are you going to waking up early tomorrow morning?",
-        "pron": "vay aar yuu GOUing tu VEYking ap ÖRli tıMOrou MOORning",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('wake up') kalır."
-      },
-      {
-        "en": "Why are you going to wake up early tomorrow morning?",
-        "pron": "vay aar yuu GOUing tu veyk ap ÖRli tıMOrou MOORning",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      }
-    ],
-    "expTR": "Bir kişinin gelecek planının veya niyetinin nedenini sorarken 'Why + am/is/are + özne + going to + V1?' ('Why are you going to wake up?') kullanılır.",
-    "expEN": "Use 'Why + am/is/are + subject + going to + V1?' ('Why are you going to wake up?') when asking for the reason behind a future intention.",
-    "expUA": "Коли запитуємо про причину майбутнього наміру, вживається конструкція 'Why + am/is/are + підмет + going to + V1?'."
-  },
-{
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Önceden Planlanmış Niyet (Prior Intention)",
-    "tr": "Bu hafta sonu yatak odamın duvarlarını açık maviye boyayacağım; boyayı dün aldım.",
-    "ua": "Ци́ми вихідни́ми я збира́юся пофарбува́ти сті́ни моє́ї спа́льні в блаки́тний ко́лір; я купи́в фа́рбу вчо́ра.",
-    "uaPron": "TSImı vıhidNImı ya zbıRAyusya pofarbuVAtı STİnı moYEyi SPALni v blaKITnıy KOlir; ya kuPIV FARbu VÇOra",
-    "correctIndex": 0,
-    "options": [
-      {
-        "en": "I am going to paint my bedroom walls light blue this weekend; I bought the paint yesterday.",
-        "pron": "ay em GOUing tu peynt may BEDruum voolz layt bluu dis VİİKend; ay boot dı peynt YEStırdey",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "I will paint my bedroom walls light blue this weekend; I bought the paint yesterday.",
-        "pron": "ay vil peynt may BEDruum voolz layt bluu dis VİİKend; ay boot dı peynt YEStırdey",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Boya dün alınmış ve önceden karar verilmiş bir niyet olduğu için anlık karar bildiren 'will' yerine 'am going to' kullanılır."
-      },
-      {
-        "en": "I going to paint my bedroom walls light blue this weekend; I bought the paint yesterday.",
-        "pron": "ay GOUing tu peynt may BEDruum voolz layt bluu dis VİİKend; ay boot dı peynt YEStırdey",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'be going to' yapısında 'I' öznesine uygun 'am' yardımcı fiili eksik bırakılamaz."
-      },
-      {
-        "en": "I am going to painting my bedroom walls light blue this weekend; I bought the paint yesterday.",
-        "pron": "ay em GOUing tu PEYNting may BEDruum voolz layt bluu dis VİİKend; ay boot dı peynt YEStırdey",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'am going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('paint') kullanılır."
-      },
-      {
-        "en": "I paint my bedroom walls light blue this weekend; I bought the paint yesterday.",
-        "pron": "ay peynt may BEDruum voolz layt bluu dis VİİKend; ay boot dı peynt YEStırdey",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Kişisel hafta sonu niyetleri için resmi tarife zamanı olan Geniş Zaman ('paint') kullanılmaz."
-      }
-    ],
-    "expTR": "Konuşma anından önce hazırlığı yapılmış ve kararlaştırılmış niyetler için 'am/is/are going to + V1' kullanılır.",
-    "expEN": "Use 'am/is/are going to + V1' for prior intentions and plans already prepared before speaking.",
-    "expUA": "Для намірів і планів, підготовлених до моменту мовлення, вживається 'am/is/are going to + V1'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Kanıtlı Tahmin (Evidence-based Prediction)",
-    "tr": "Şu uykulu bebeğe bak! Gözlerini kapatıyor ve yakında uyuyacak.",
-    "ua": "Подиви́сь на це со́нне немовля́! Воно́ заплю́щує о́чі і ско́ро засне́.",
-    "uaPron": "podıVİS na tse SONne nemovLYA! voNO zapLYUşçuye Oçi i SKOro zasNE",
-    "correctIndex": 1,
-    "options": [
-      {
-        "en": "Look at that sleepy baby! She is closing her eyes and she will sleep soon.",
-        "pron": "luk et det SLİİpi BEYbi! şii iz KLOUzing hör ayz end şii vil sliip suun",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Bebeğin gözlerini kapatması şu an gözle görülür bir kanıt olduğu için tahmin yaparken 'will' yerine 'is going to' kullanılmalıdır."
-      },
-      {
-        "en": "Look at that sleepy baby! She is closing her eyes and she is going to sleep soon.",
-        "pron": "luk et det SLİİpi BEYbi! şii iz KLOUzing hör ayz end şii iz GOUing tu sliip suun",
-        "tag": "be going to (Kanıt)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Look at that sleepy baby! She is closing her eyes and she going to sleep soon.",
-        "pron": "luk et det SLİİpi BEYbi! şii iz KLOUzing hör ayz end şii GOUing tu sliip suun",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'be going to' kalıbında 'she' öznesine uygun 'is' yardımcı fiili unutulmuştur."
-      },
-      {
-        "en": "Look at that sleepy baby! She is closing her eyes and she is going to sleeping soon.",
-        "pron": "luk et det SLİİpi BEYbi! şii iz KLOUzing hör ayz end şii iz GOUing tu SLİİping suun",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'is going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('sleep') kalır."
-      },
-      {
-        "en": "Look at that sleepy baby! She is closing her eyes and she sleeps soon.",
-        "pron": "luk et det SLİİpi BEYbi! şii iz KLOUzing hör ayz end şii sliips suun",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "O anki fiziksel belirtiye dayalı yakın gelecek tahmini için Geniş Zaman ('sleeps') kullanılmaz."
-      }
-    ],
-    "expTR": "Şu an gözle görülen fiziksel belirtilere (gözlerini kapatması) dayalı tahminlerde 'am/is/are going to + V1' kullanılır.",
-    "expEN": "Use 'am/is/are going to + V1' for predictions based on visible present signs.",
-    "expUA": "Для прогнозів, заснованих на видимих ознаках у теперішньому часі, вживається 'am/is/are going to + V1'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Olumsuz Niyet (Negative Intention)",
-    "tr": "Eski telefonum hâlâ iyi çalışıyor, bu yüzden bu yıl yeni bir telefon almayacağım.",
-    "ua": "Мій стари́й телефо́н до́сі до́бре працю́є, тому́ я не збира́юся купува́ти нови́й телефо́н цьо́го ро́ку.",
-    "uaPron": "miy staRIY teleFON DOsi DOBre praTSYUye, toMU ya ne zbıRAyusya kupuVAtı noVIY teleFON TSYOho ROku",
-    "correctIndex": 2,
-    "options": [
-      {
-        "en": "My old phone still works well, so I won't buy a new phone this year.",
-        "pron": "may ould foun stil vörks vel, sou ay vount bay ı nyuu foun dis yiır",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Mevcut duruma göre önceden verilmiş bir satın almama niyeti söz konusu olduğu için 'am not going to buy' yapısı tercih edilir."
-      },
-      {
-        "en": "My old phone still works well, so I not going to buy a new phone this year.",
-        "pron": "may ould foun stil vörks vel, sou ay nat GOUing tu bay ı nyuu foun dis yiır",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'I' öznesiyle olumsuz cümle kurarken 'am' yardımcı fiili ('I am not going to') eksik bırakılamaz."
-      },
-      {
-        "en": "My old phone still works well, so I am not going to buy a new phone this year.",
-        "pron": "may ould foun stil vörks vel, sou ay em nat GOUing tu bay ı nyuu foun dis yiır",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "My old phone still works well, so I am not going to buying a new phone this year.",
-        "pron": "may ould foun stil vörks vel, sou ay em nat GOUing tu BAYing ı nyuu foun dis yiır",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('buy') kalır."
-      },
-      {
-        "en": "My old phone still works well, so I don't buy a new phone this year.",
-        "pron": "may ould foun stil vörks vel, sou ay dount bay ı nyuu foun dis yiır",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'this year' (bu yıl) özel bir gelecek planıdır; genel alışkanlık bildiren Geniş Zaman kullanılmaz."
-      }
-    ],
-    "expTR": "Önceden kararlaştırılmış olumsuz niyetleri anlatmak için 'am not / isn't / aren't going to + V1' kalıbı kullanılır.",
-    "expEN": "Use 'am not / isn't / aren't going to + V1' to express pre-decided negative intentions.",
-    "expUA": "Для вираження заздалегідь прийнятих заперечних намірів вживається 'am not / isn't / aren't going to + V1'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Olumsuz Kanıtlı Tahmin (Negative Evidence Prediction)",
-    "tr": "Skora bak! Bizim takım dört gol geride ve bu maçı kazanmayacak.",
-    "ua": "Подиви́сь на раху́нок! На́ша кома́нда програє́ чоти́ри го́ли і не ви́грає цей матч.",
-    "uaPron": "podıVİS na raHUnok! NAşa koMANda prohraYE çoTIrı HOlı i ne VIhraye tsey maç",
-    "correctIndex": 3,
-    "options": [
-      {
-        "en": "Look at the score! Our team is four goals behind and they won't win this match.",
-        "pron": "luk et dı skoor! aur tiim iz foor goulz biHAYND end dey vount vin dis meç",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Skor tabelası gözle görülür somut bir kanıt sunduğu için tahmin yaparken 'won't' yerine 'aren't going to' kullanılır."
-      },
-      {
-        "en": "Look at the score! Our team is four goals behind and they not going to win this match.",
-        "pron": "luk et dı skoor! aur tiim iz foor goulz biHAYND end dey nat GOUing tu vin dis meç",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Olumsuz cümlede 'they' öznesinden sonra 'aren't' yardımcı fiili eksik bırakılamaz."
-      },
-      {
-        "en": "Look at the score! Our team is four goals behind and they aren't going to winning this match.",
-        "pron": "luk et dı skoor! aur tiim iz foor goulz biHAYND end dey aarnt GOUing tu Vİning dis meç",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'aren't going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('win') kalır."
-      },
-      {
-        "en": "Look at the score! Our team is four goals behind and they aren't going to win this match.",
-        "pron": "luk et dı skoor! aur tiim iz foor goulz biHAYND end dey aarnt GOUing tu vin dis meç",
-        "tag": "be going to (Kanıt)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Look at the score! Our team is four goals behind and they don't win this match.",
-        "pron": "luk et dı skoor! aur tiim iz foor goulz biHAYND end dey dount vin dis meç",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Mevcut maç skoruna dayalı yakın gelecek tahmini için Geniş Zaman ('don't win') kullanılmaz."
-      }
-    ],
-    "expTR": "Mevcut skora veya somut duruma bakarak bir sonucun gerçekleşmeyeceğini tahmin ederken 'isn't / aren't going to + V1' kullanılır.",
-    "expEN": "Use 'isn't / aren't going to + V1' when predicting a negative outcome based on present evidence like a scoreboard.",
-    "expUA": "Для прогнозу негативного результату на основі наявних фактів (рахунку в грі) вживається 'isn't / aren't going to + V1'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Niyet Yes/No Sorusu (Intention Yes/No)",
-    "tr": "Pazar günü öğleden sonra pikniğimiz için taze sandviçler mi hazırlayacaksın?",
-    "ua": "Ти збира́єшся приготува́ти сві́жі са́ндвічі для на́шого пікніка́ в неді́лю пі́сля обі́ду?",
-    "uaPron": "tı zbıRAyeşsya prıhotuVAtı SVİji SANDviçi dlya NAşoho pikniKA v neDİlyu PİSlya oBİdu",
-    "correctIndex": 4,
-    "options": [
-      {
-        "en": "Will you make fresh sandwiches for our picnic on Sunday afternoon?",
-        "pron": "vil yuu meyk freş SENDviçız for aur PİKnık on SANdey aftırNUUN",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Pazar pikniği için önceden planlanan yemek hazırlığı niyetini sorarken 'Will you' yerine 'Are you going to' kalıbı kullanılır."
-      },
-      {
-        "en": "Do you going to make fresh sandwiches for our picnic on Sunday afternoon?",
-        "pron": "duu yuu GOUing tu meyk freş SENDviçız for aur PİKnık on SANdey aftırNUUN",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' sorularında 'Do' değil 'Am / Is / Are' yardımcı fiilleri kullanılır."
-      },
-      {
-        "en": "Are you going make fresh sandwiches for our picnic on Sunday afternoon?",
-        "pron": "aar yuu GOUing meyk freş SENDviçız for aur PİKnık on SANdey aftırNUUN",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Are you going to' kalıbındaki 'to' edatı eksik bırakılamaz."
-      },
-      {
-        "en": "Is you going to make fresh sandwiches for our picnic on Sunday afternoon?",
-        "pron": "iz yuu GOUing tu meyk freş SENDviçız for aur PİKnık on SANdey aftırNUUN",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'you' öznesi ile 'Is' değil 'Are' yardımcı fiili kullanılmalıdır."
-      },
-      {
-        "en": "Are you going to make fresh sandwiches for our picnic on Sunday afternoon?",
-        "pron": "aar yuu GOUing tu meyk freş SENDviçız for aur PİKnık on SANdey aftırNUUN",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      }
-    ],
-    "expTR": "Birinin planını ve niyetini sormak için Evet/Hayır soruları 'Am/Is/Are + özne + going to + V1?' sırasıyla kurulur.",
-    "expEN": "Form Yes/No questions about someone's intentions using 'Am/Is/Are + subject + going to + V1?'.",
-    "expUA": "Загальні питання про наміри та плани будуються за схемою 'Am/Is/Are + підмет + going to + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Olumsuz Niyet Sorusu (Negative Intention Question)",
-    "tr": "Arkadaşların bu hafta sonu şehir müzesini ziyaret etmeyecekler mi?",
-    "ua": "Хіба́ твої́ дру́зі не збира́ються відві́дати міськи́й музе́й на цих вихідни́х?",
-    "uaPron": "hiBA tvoYİ DRUzi ne zbıRAyutsya vidVİdatı misKIY muZEY na tsıh vıhidNIH",
-    "correctIndex": 0,
-    "options": [
-      {
-        "en": "Aren't your friends going to visit the city museum this weekend?",
-        "pron": "aarnt yor frendz GOUing tu Vİzit dı Sİti myuuZİİım dis VİİKend",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Isn't your friends going to visit the city museum this weekend?",
-        "pron": "İzınt yor frendz GOUing tu Vİzit dı Sİti myuuZİİım dis VİİKend",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için 'Isn't' yerine 'Aren't' yardımcı fiili kullanılmalıdır."
-      },
-      {
-        "en": "Don't your friends going to visit the city museum this weekend?",
-        "pron": "dount yor frendz GOUing tu Vİzit dı Sİti myuuZİİım dis VİİKend",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' sorularında 'Don't' değil 'Aren't' yardımcı fiili kullanılır."
-      },
-      {
-        "en": "Your friends aren't going to visit the city museum this weekend?",
-        "pron": "yor frendz aarnt GOUing tu Vİzit dı Sİti myuuZİİım dis VİİKend",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'Aren't' yardımcı fiili özneden ('your friends') önce yer almalıdır."
-      },
-      {
-        "en": "Don't your friends visit the city museum this weekend?",
-        "pron": "dount yor frendz Vİzit dı Sİti myuuZİİım dis VİİKend",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'this weekend' (bu hafta sonu) için planlanan gezi niyeti sorulurken Geniş Zaman kullanılmaz."
-      }
-    ],
-    "expTR": "Çoğul öznelerle 'be going to' olumsuz soruları 'Aren't + çoğul özne + going to + V1?' sırasıyla kurulur.",
-    "expEN": "Form negative questions with 'be going to' and plural subjects using 'Aren't + plural subject + going to + V1?'.",
-    "expUA": "Заперечні питання з 'be going to' та підметом у множині будуються за схемою 'Aren't + підмет + going to + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Niyet What Sorusu (Intention Wh-)",
-    "tr": "Yarın akşam doğum günü partisinde ne giyeceksin?",
-    "ua": "Що ти збира́єшся одягну́ти на вечі́рку до дня наро́дження за́втра вве́чері?",
-    "uaPron": "şço tı zbıRAyeşsya odyahNUtı na veÇİRku do dnya naRODjennya ZAVtra VVEçeri",
-    "correctIndex": 1,
-    "options": [
-      {
-        "en": "What will you wear to the birthday party tomorrow evening?",
-        "pron": "vat vil yuu veır tu dı BÖRΘdey PAARti tıMOrou İİVning",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Yarın akşamki parti için önceden düşünülmüş kıyafet seçimini sorarken 'will' yerine 'are you going to' kalıbı kullanılır."
-      },
-      {
-        "en": "What are you going to wear to the birthday party tomorrow evening?",
-        "pron": "vat aar yuu GOUing tu veır tu dı BÖRΘdey PAARti tıMOrou İİVning",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "What you are going to wear to the birthday party tomorrow evening?",
-        "pron": "vat yuu aar GOUing tu veır tu dı BÖRΘdey PAARti tıMOrou İİVning",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce gelmelidir."
-      },
-      {
-        "en": "What do you going to wear to the birthday party tomorrow evening?",
-        "pron": "vat duu yuu GOUing tu veır tu dı BÖRΘdey PAARti tıMOrou İİVning",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' sorularında 'do' değil 'are' yardımcı fiili kullanılır."
-      },
-      {
-        "en": "What are you going to wearing to the birthday party tomorrow evening?",
-        "pron": "vat aar yuu GOUing tu VEIring tu dı BÖRΘdey PAARti tıMOrou İİVning",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('wear') kalır."
-      }
-    ],
-    "expTR": "Bir etkinlik öncesi kıyafet veya hazırlık niyetini sorarken 'What + am/is/are + özne + going to + V1?' kullanılır.",
-    "expEN": "Use 'What + am/is/are + subject + going to + V1?' when asking about someone's outfit or preparation plans.",
-    "expUA": "Коли запитуємо про вибір одягу чи наміри перед подією, вживається схема 'What + am/is/are + підмет + going to + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Niyet Where Sorusu (Intention Wh-)",
-    "tr": "Kız kardeşin gelecek sonbaharda nerede İngilizce okuyacak?",
-    "ua": "Де твоя́ сестра́ збира́ється вивча́ти англі́йську мо́ву насту́пної о́сені?",
-    "uaPron": "de tvoYA sestRA zbıRAyetsya vıvÇAtı anhLİYsku MOvu naSTUPnoyi Oseni",
-    "correctIndex": 2,
-    "options": [
-      {
-        "en": "Where will your sister study English next autumn?",
-        "pron": "veer vil yor SİStır STAdi İNGliş nekst OOtım",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Gelecek sonbahar için düşünülmüş eğitim hedefi ve niyeti sorulurken 'will' yerine 'is ... going to' kalıbı kullanılır."
-      },
-      {
-        "en": "Where your sister is going to study English next autumn?",
-        "pron": "veer yor SİStır iz GOUing tu STAdi İNGliş nekst OOtım",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili 'your sister' öznesinden önce yer almalıdır."
-      },
-      {
-        "en": "Where is your sister going to study English next autumn?",
-        "pron": "veer iz yor SİStır GOUing tu STAdi İNGliş nekst OOtım",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Where are your sister going to study English next autumn?",
-        "pron": "veer aar yor SİStır GOUing tu STAdi İNGliş nekst OOtım",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'your sister' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılır."
-      },
-      {
-        "en": "Where does your sister going to study English next autumn?",
-        "pron": "veer daz yor SİStır GOUing tu STAdi İNGliş nekst OOtım",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' sorularında 'does' değil 'is' yardımcı fiili kullanılır."
-      }
-    ],
-    "expTR": "Tekil öznelerle gelecek eğitim veya yerleşim niyetini sorarken 'Where + is + tekil özne + going to + V1?' ('Where is your sister going to study?') kalıbı kullanılır.",
-    "expEN": "When asking about planned study or living locations with singular subjects, use 'Where + is + singular subject + going to + V1?'.",
-    "expUA": "Для запитань про заплановане місце навчання з підметом в однині вживається схема 'Where + is + підмет + going to + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Niyet When Sorusu (Intention Wh-)",
-    "tr": "Arka bahçeyi ne zaman temizleyeceğiz?",
-    "ua": "Коли́ ми збира́ємося прибра́ти за́дній двір?",
-    "uaPron": "koLI mı zbıRAyemosya prıbRAtı ZADniy dvir",
-    "correctIndex": 3,
-    "options": [
-      {
-        "en": "When will we clean the back garden?",
-        "pron": "ven vil vii kliin dı bek GAARdın",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Önceden kararlaştırılmış bir ev/bahçe işinin planlanan zamanı sorulurken 'are we going to' kalıbı kullanılır."
-      },
-      {
-        "en": "When we are going to clean the back garden?",
-        "pron": "ven vii aar GOUing tu kliin dı bek GAARdın",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'are' yardımcı fiili 'we' öznesinden önce gelmelidir."
-      },
-      {
-        "en": "When do we going to clean the back garden?",
-        "pron": "ven duu vii GOUing tu kliin dı bek GAARdın",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' sorularında 'do' değil 'are' yardımcı fiili kullanılır."
-      },
-      {
-        "en": "When are we going to clean the back garden?",
-        "pron": "ven aar vii GOUing tu kliin dı bek GAARdın",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      },
-      {
-        "en": "When are we going to cleaning the back garden?",
-        "pron": "ven aar vii GOUing tu KLİİning dı bek GAARdın",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('clean') kalır."
-      }
-    ],
-    "expTR": "Yapılması planlanan bir işin zamanını sorarken 'When + am/is/are + özne + going to + V1?' ('When are we going to clean?') kalıbı kullanılır.",
-    "expEN": "Use 'When + am/is/are + subject + going to + V1?' ('When are we going to clean?') to ask when a planned task will happen.",
-    "expUA": "Щоб запитати, коли відбудеться запланована справа, вживається схема 'When + am/is/are + підмет + going to + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "GOING_TO",
-    "category": "be going to - Niyet Why Sorusu (Intention Wh-)",
-    "tr": "Liam eski bisikletini neden satacak?",
-    "ua": "Чому́ Лі́ам збира́ється прода́ти свій стари́й велосипе́д?",
-    "uaPron": "çoMU Lİam zbıRAyetsya proDAtı sviy staRIY velosıPED",
-    "correctIndex": 4,
-    "options": [
-      {
-        "en": "Why will Liam sell his old bicycle?",
-        "pron": "vay vil Lİİım sel hiz ould BAYsıkıl",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Liam'ın önceden karar verdiği satış niyetinin sebebini sorarken 'is Liam going to' kalıbı kullanılır."
-      },
-      {
-        "en": "Why Liam is going to sell his old bicycle?",
-        "pron": "vay Lİİım iz GOUing tu sel hiz ould BAYsıkıl",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'is' yardımcı fiili 'Liam' öznesinden önce gelmelidir."
-      },
-      {
-        "en": "Why does Liam going to sell his old bicycle?",
-        "pron": "vay daz Lİİım GOUing tu sel hiz ould BAYsıkıl",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' sorularında 'does' değil 'is' yardımcı fiili kullanılır."
-      },
-      {
-        "en": "Why is Liam going to selling his old bicycle?",
-        "pron": "vay iz Lİİım GOUing tu SEling hiz ould BAYsıkıl",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'going to' kalıbından sonra ana fiil '-ing' almaz, yalın halde ('sell') kalır."
-      },
-      {
-        "en": "Why is Liam going to sell his old bicycle?",
-        "pron": "vay iz Lİİım GOUing tu sel hiz ould BAYsıkıl",
-        "tag": "be going to (Niyet)",
-        "tagClass": "kt-goingto",
-        "whyNotTR": ""
-      }
-    ],
-    "expTR": "Bir kişinin önceden aldığı kararın nedenini sorarken 'Why + is/are + özne + going to + V1?' ('Why is Liam going to sell?') kullanılır.",
-    "expEN": "Use 'Why + is/are + subject + going to + V1?' ('Why is Liam going to sell?') to ask for the reason behind someone's prior decision.",
-    "expUA": "Коли запитуємо про причину заздалегідь прийнятого рішення, вживається конструкція 'Why + is/are + підмет + going to + V1?'."
-  },
-{
     "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
-    "tr": "Telefonum çalıyor ve ellerim ıslak; onu senin yerine ben açacağım.",
-    "ua": "Мій телефо́н дзво́нить, а у ме́не мо́крі ру́ки; я відпові́м за те́бе.",
-    "uaPron": "miy teleFON dzVOnıt, a u MEne MOkri RUkı; ya vidpoVİM za TEbe",
+    "tr": "Çok susamış görünüyorsun! Sana bir bardak soğuk su getireceğim.",
+    "ua": "Ти вигляда́єш ду́же спра́глим! Я принесу́ тобі́ скля́нку холо́дної води́.",
+    "uaPron": "tı vıhlyaDAyeş DUje SPRAHlım! ya prıneSU toBİ SKLYANku hoLODnoyi voDI",
     "correctIndex": 0,
     "options": [
       {
-        "en": "The phone is ringing and my hands are wet; I will answer it for you.",
-        "pron": "dı foun iz RİNging end may hendz aar vet; ay vil ENsır it for yuu",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "The phone is ringing and my hands are wet; I am going to answer it for you.",
-        "pron": "dı foun iz RİNging end may hendz aar vet; ay em GOUing tu ENsır it for yuu",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Telefonun çaldığını konuşma anında fark edip o an yardım teklif ettiğimiz için 'be going to' değil 'will' kullanılır."
-      },
-      {
-        "en": "The phone is ringing and my hands are wet; I will to answer it for you.",
-        "pron": "dı foun iz RİNging end may hendz aar vet; ay vil tu ENsır it for yuu",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
-      },
-      {
-        "en": "The phone is ringing and my hands are wet; I will answering it for you.",
-        "pron": "dı foun iz RİNging end may hendz aar vet; ay vil ENsıring it for yuu",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('answer') kullanılır."
-      },
-      {
-        "en": "The phone is ringing and my hands are wet; I answer it for you.",
-        "pron": "dı foun iz RİNging end may hendz aar vet; ay ENsır it for yuu",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman ('answer') genel alışkanlıkları anlatır; o anki karar için gelecek zaman ('will answer') gereklidir."
-      }
-    ],
-    "expTR": "Telefon çalması veya kapı vurulması gibi konuşma anında ortaya çıkan durumlara anında tepki verirken 'will + V1' ('I will answer') kullanılır.",
-    "expEN": "Use 'will + V1' ('I will answer') when reacting spontaneously to something happening at the moment of speaking, like a ringing phone.",
-    "expUA": "Для миттєвої реакції на подію в момент мовлення, наприклад телефонний дзвінок, вживається 'will + V1' ('I will answer')."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Olumsuz Anlık Karar (Negative Instant Decision)",
-    "tr": "Bu ceket mağazada çok pahalı; onu bugün satın almayacağım.",
-    "ua": "Ця ку́ртка ду́же дорога́ в магази́ні; я не купува́тиму її сього́дні.",
-    "uaPron": "tsya KURTka DUje doroHA v mahaZIni; ya ne kupuVAtımu yiYİ syoHODni",
-    "correctIndex": 1,
-    "options": [
-      {
-        "en": "This jacket is very expensive in the shop; I am not buying it today.",
-        "pron": "dis CEkıt iz VEri iksPENsiv in dı şap; ay em nat BAYing it tıDEY",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Mağazada fiyat etiketini görüp o anda vazgeçme kararı verildiği için Present Continuous yerine 'won't + V1' kullanılır."
-      },
-      {
-        "en": "This jacket is very expensive in the shop; I won't buy it today.",
-        "pron": "dis CEkıt iz VEri iksPENsiv in dı şap; ay vount bay it tıDEY",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "This jacket is very expensive in the shop; I won't to buy it today.",
-        "pron": "dis CEkıt iz VEri iksPENsiv in dı şap; ay vount tu bay it tıDEY",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'won't' (will not) yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "This jacket is very expensive in the shop; I don't buy it today.",
-        "pron": "dis CEkıt iz VEri iksPENsiv in dı şap; ay dount bay it tıDEY",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Alışveriş sırasında o an verilen karar için genel alışkanlık bildiren Geniş Zaman ('don't buy') yerine 'won't buy' gerekir."
-      },
-      {
-        "en": "This jacket is very expensive in the shop; I won't buying it today.",
-        "pron": "dis CEkıt iz VEri iksPENsiv in dı şap; ay vount BAYing it tıDEY",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'won't' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('buy') kalır."
-      }
-    ],
-    "expTR": "Mağazada fiyatı görüp o anda bir şeyi almamaya karar verirken olumsuz gelecek zaman 'won't + V1' ('won't buy') ile kurulur.",
-    "expEN": "When deciding on the spot not to buy something after seeing the price, use 'won't + V1' ('won't buy').",
-    "expUA": "Коли ви на місці вирішуєте не купувати річ, побачивши ціну, вживається 'won't + V1' ('won't buy')."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Yardım Ricası Yes/No Sorusu (Polite Request)",
-    "tr": "Lütfen bu kısa e-postayı benim için kontrol edecek misin?",
-    "ua": "Будь ла́ска, ти переві́риш цей коро́ткий електро́нний лист для ме́не?",
-    "uaPron": "bud LASka, tı pereVİrış tsey koROTkiy elektRONnıy lıst dlya MEne",
-    "correctIndex": 2,
-    "options": [
-      {
-        "en": "Are you checking this short email for me, please?",
-        "pron": "aar yuu ÇEking dis şoort İİmeyl for mii, pliiz",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Birinden o anda nazikçe yardım rica ederken önceden ayarlanmış plan bildiren Present Continuous yerine 'Will you...?' kullanılır."
-      },
-      {
-        "en": "Will you to check this short email for me, please?",
-        "pron": "vil yuu tu çek dis şoort İİmeyl for mii, pliiz",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
-      },
-      {
-        "en": "Will you check this short email for me, please?",
-        "pron": "vil yuu çek dis şoort İİmeyl for mii, pliiz",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Do you check this short email for me, please?",
-        "pron": "duu yuu çek dis şoort İİmeyl for mii, pliiz",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman ('Do you check') düzenli alışkanlıkları sorar; o anki rica için 'Will you check' gereklidir."
-      },
-      {
-        "en": "Will you checking this short email for me, please?",
-        "pron": "vil yuu ÇEking dis şoort İİmeyl for mii, pliiz",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('check') kullanılır."
-      }
-    ],
-    "expTR": "Bir arkadaşımızdan veya iş arkadaşımızdan o anda küçük bir yardım rica ederken 'Will + özne + V1?' ('Will you check?') kalıbı kullanılır.",
-    "expEN": "Use 'Will + subject + V1?' ('Will you check?') to politely ask someone for a quick favor at the moment of speaking.",
-    "expUA": "Щоб ввічливо попросити когось про швидку допомогу в момент мовлення, вживається питальна форма 'Will + підмет + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Tahmin Olumsuz Soru (Negative Prediction Question)",
-    "tr": "Baban yarın akşam havaalanından seni almayacak mı?",
-    "ua": "Хіба́ твій та́то не забере́ те́бе з аеропо́рту за́втра вве́чері?",
-    "uaPron": "hiBA tviy TAto ne zabeRE teBE z aeroPORtu ZAVtra VVEçeri",
-    "correctIndex": 3,
-    "options": [
-      {
-        "en": "Doesn't your dad pick you up from the airport tomorrow evening?",
-        "pron": "DAzınt yor ded pik yuu ap fram di ERport tıMOrou İİVning",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'tomorrow evening' (yarın akşam) gelecek zaman bildirdiği için Geniş Zaman ('Doesn't') yerine 'Won't' kullanılır."
-      },
-      {
-        "en": "Won't your dad to pick you up from the airport tomorrow evening?",
-        "pron": "vount yor ded tu pik yuu ap fram di ERport tıMOrou İİVning",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Won't' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Your dad won't pick you up from the airport tomorrow evening?",
-        "pron": "yor ded vount pik yuu ap fram di ERport tıMOrou İİVning",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'Won't' yardımcı fiili özneden ('your dad') önce yer almalıdır."
-      },
-      {
-        "en": "Won't your dad pick you up from the airport tomorrow evening?",
-        "pron": "vount yor ded pik yuu ap fram di ERport tıMOrou İİVning",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Won't your dad picking you up from the airport tomorrow evening?",
-        "pron": "vount yor ded Pİking yuu ap fram di ERport tıMOrou İİVning",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil '-ing' almaz, yalın halde ('pick') kalır."
-      }
-    ],
-    "expTR": "Geleceğe dair şaşkınlık veya beklenti bildiren olumsuz sorular 'Won't + özne + V1?' ('Won't your dad pick you up?') sırasıyla sorulur.",
-    "expEN": "Form negative future questions showing surprise or expectation with 'Won't + subject + V1?' ('Won't your dad pick you up?').",
-    "expUA": "Заперечні питання про майбутнє, що виражають здивування чи очікування, будуються за схемою 'Won't + підмет + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Anlık Karar What Sorusu (Instant Decision Wh-)",
-    "tr": "Büyükannenin doğum günü için mağazadan ne alacaksın?",
-    "ua": "Що ти ку́пиш у магази́ні на день наро́дження бабу́сі?",
-    "uaPron": "şço tı KUpış u mahaZIni na den naRODjennya baBUsi",
-    "correctIndex": 4,
-    "options": [
-      {
-        "en": "What do you buy at the store for your grandmother's birthday?",
-        "pron": "vat duu yuu bay et dı stoor for yor GRENDmadırz BÖRΘdey",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Mağazada hediye bakarken verilen anlık seçim kararını sormak için Geniş Zaman ('do you buy') kullanılmaz."
-      },
-      {
-        "en": "What you will buy at the store for your grandmother's birthday?",
-        "pron": "vat yuu vil bay et dı stoor for yor GRENDmadırz BÖRΘdey",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce gelmelidir."
-      },
-      {
-        "en": "What will you to buy at the store for your grandmother's birthday?",
-        "pron": "vat vil yuu tu bay et dı stoor for yor GRENDmadırz BÖRΘdey",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
-      },
-      {
-        "en": "What will you buying at the store for your grandmother's birthday?",
-        "pron": "vat vil yuu BAYing et dı stoor for yor GRENDmadırz BÖRΘdey",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('buy') kalır."
-      },
-      {
-        "en": "What will you buy at the store for your grandmother's birthday?",
-        "pron": "vat vil yuu bay et dı stoor for yor GRENDmadırz BÖRΘdey",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      }
-    ],
-    "expTR": "Mağazada ürünlere bakarken karşımızdaki kişinin o anki satın alma kararını sorarken 'What + will + özne + V1?' ('What will you buy?') kullanılır.",
-    "expEN": "Use 'What + will + subject + V1?' ('What will you buy?') when asking someone about their instant purchase decision in a store.",
-    "expUA": "Коли запитуємо про миттєве рішення щодо покупки в магазині, вживається схема 'What + will + підмет + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin When Sorusu (Prediction Wh-)",
-    "tr": "Sence misafirlerimiz akşam yemeğine ne zaman gelecekler?",
-    "ua": "Як ти ду́маєш, коли́ на́ші го́сті при́йдуть на вече́рю?",
-    "uaPron": "yak tı DUmayeş, koLI NAşi HOSti PRIYdut na veÇEryu",
-    "correctIndex": 0,
-    "options": [
-      {
-        "en": "When do you think our guests will arrive for dinner?",
-        "pron": "ven duu yuu tink aur gests vil ıRAYV for Dİnır",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "When do you think will our guests arrive for dinner?",
-        "pron": "ven duu yuu tink vil aur gests ıRAYV for Dİnır",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'When do you think' kalıbından sonra gelen yan cümle düz cümle sırasıyla ('our guests will arrive') kurulur."
-      },
-      {
-        "en": "When do you think our guests arrive for dinner?",
-        "pron": "ven duu yuu tink aur gests ıRAYV for Dİnır",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' (sence) ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman yerine 'will arrive' kullanılır."
-      },
-      {
-        "en": "When do you think our guests will to arrive for dinner?",
-        "pron": "ven duu yuu tink aur gests vil tu ıRAYV for Dİnır",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "When do you think our guests will arriving for dinner?",
-        "pron": "ven duu yuu tink aur gests vil ıRAYving for Dİnır",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('arrive') kalır."
-      }
-    ],
-    "expTR": "'When do you think' (sence ne zaman) kalıbıyla kişisel bir zaman tahmini sorarken devamında 'özne + will + V1' ('our guests will arrive') kullanılır.",
-    "expEN": "When asking for a personal time prediction with 'When do you think', follow it with 'subject + will + V1'.",
-    "expUA": "Коли запитуємо про особисте припущення щодо часу за допомогою 'When do you think', далі вживається 'підмет + will + V1'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin Where Sorusu (Prediction Wh-)",
-    "tr": "Sence Leo yeni sırt çantasını nerede bulacak?",
-    "ua": "Як ти ду́маєш, де Ле́о зна́йде свій нови́й рюкза́к?",
-    "uaPron": "yak tı DUmayeş, de LEo ZNAYde sviy noVIY ryukZAK",
-    "correctIndex": 1,
-    "options": [
-      {
-        "en": "Where do you think will Leo find his new backpack?",
-        "pron": "veer duu yuu tink vil Lİİou faynd hiz nyuu BEKpek",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Where do you think' kalıbından sonra gelen cümlede 'will' özneden sonra ('Leo will find') yer almalıdır."
-      },
-      {
-        "en": "Where do you think Leo will find his new backpack?",
-        "pron": "veer duu yuu tink Lİİou vil faynd hiz nyuu BEKpek",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Where do you think Leo finds his new backpack?",
-        "pron": "veer duu yuu tink Lİİou fayndz hiz nyuu BEKpek",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman ('finds') yerine 'will find' kullanılır."
-      },
-      {
-        "en": "Where do you think Leo will to find his new backpack?",
-        "pron": "veer duu yuu tink Lİİou vil tu faynd hiz nyuu BEKpek",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Where do you think Leo will finding his new backpack?",
-        "pron": "veer duu yuu tink Lİİou vil FAYNding hiz nyuu BEKpek",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('find') kalır."
-      }
-    ],
-    "expTR": "'Where do you think' (sence nerede) ifadesiyle kişisel görüş ve tahmin sorarken 'özne + will + V1' ('Leo will find') kullanılır.",
-    "expEN": "Use 'subject + will + V1' ('Leo will find') after 'Where do you think' when asking for a personal prediction.",
-    "expUA": "Після 'Where do you think' (як ти думаєш, де) для вираження припущення вживається 'підмет + will + V1' ('Leo will find')."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin Who Sorusu (Prediction Wh-)",
-    "tr": "Sence yarın çocukları okuldan kim alacak?",
-    "ua": "Як ти ду́маєш, хто забере́ діте́й зі шко́ли за́втра?",
-    "uaPron": "yak tı DUmayeş, hto zabeRE diTEY zi ŞKOlı ZAVtra",
-    "correctIndex": 2,
-    "options": [
-      {
-        "en": "Who do you think picks up the children from school tomorrow?",
-        "pron": "huu duu yuu tink piks ap dı ÇİLdrın fram skuul tıMOrou",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' ve 'tomorrow' ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman ('picks up') yerine 'will pick up' kullanılır."
-      },
-      {
-        "en": "Who do you think is picking up the children from school tomorrow?",
-        "pron": "huu duu yuu tink iz Pİking ap dı ÇİLdrın fram skuul tıMOrou",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Kesinleşmiş bir programdan değil, kişisel tahmin ve beklentiden söz edildiği için Present Continuous yerine 'will pick up' seçilir."
-      },
-      {
-        "en": "Who do you think will pick up the children from school tomorrow?",
-        "pron": "huu duu yuu tink vil pik ap dı ÇİLdrın fram skuul tıMOrou",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Who do you think will to pick up the children from school tomorrow?",
-        "pron": "huu duu yuu tink vil tu pik ap dı ÇİLdrın fram skuul tıMOrou",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Who do you think will picking up the children from school tomorrow?",
-        "pron": "huu duu yuu tink vil Pİking ap dı ÇİLdrın fram skuul tıMOrou",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('pick') kalır."
-      }
-    ],
-    "expTR": "Bir işi yarın kimin yapacağını tahmin ederken 'Who do you think + will + V1?' ('Who do you think will pick up?') kalıbı kullanılır.",
-    "expEN": "When predicting who will perform an action tomorrow, use 'Who do you think + will + V1?' ('Who do you think will pick up?').",
-    "expUA": "Для припущення, хто виконає дію завтра, вживається конструкція 'Who do you think + will + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin Why Sorusu (Prediction Wh-)",
-    "tr": "Sence Max bugün spor salonuna neden erken gidecek?",
-    "ua": "Як ти ду́маєш, чому́ Макс пі́де до спортза́лу ра́но сього́дні?",
-    "uaPron": "yak tı DUmayeş, çoMU maks Pİde do sportZAlu RAno syoHODni",
-    "correctIndex": 3,
-    "options": [
-      {
-        "en": "Why do you think will Max go to the gym early today?",
-        "pron": "vay duu yuu tink vil meks gou tu dı cim ÖRli tıDEY",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Why do you think' kalıbından sonra gelen cümlede 'will' özneden sonra ('Max will go') yer almalıdır."
-      },
-      {
-        "en": "Why do you think Max goes to the gym early today?",
-        "pron": "vay duu yuu tink meks gouz tu dı cim ÖRli tıDEY",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' ile kişisel bir tahmin sorulurken Geniş Zaman ('goes') yerine 'will go' kullanılır."
-      },
-      {
-        "en": "Why do you think Max will to go to the gym early today?",
-        "pron": "vay duu yuu tink meks vil tu gou tu dı cim ÖRli tıDEY",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Why do you think Max will go to the gym early today?",
-        "pron": "vay duu yuu tink meks vil gou tu dı cim ÖRli tıDEY",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Why do you think Max will going to the gym early today?",
-        "pron": "vay duu yuu tink meks vil GOUing tu dı cim ÖRli tıDEY",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('go') kalır."
-      }
-    ],
-    "expTR": "'Why do you think' (sence neden) ifadesiyle geleceğe dair bir sebep tahmini sorarken 'özne + will + V1' ('Max will go') kullanılır.",
-    "expEN": "Use 'subject + will + V1' ('Max will go') after 'Why do you think' when asking for a future prediction.",
-    "expUA": "Після 'Why do you think' (як ти думаєш, чому) для вираження припущення вживається 'підмет + will + V1' ('Max will go')."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin How Sorusu (Prediction Wh-)",
-    "tr": "Sence turistler bu yağmurda otele nasıl dönecekler?",
-    "ua": "Як ти ду́маєш, як тури́сти пове́рнуться до готе́лю в цей дощ?",
-    "uaPron": "yak tı DUmayeş, yak tuRIStı poVERnutsya do hoTElyu v tsey doşç",
-    "correctIndex": 4,
-    "options": [
-      {
-        "en": "How do you think will the tourists return to the hotel in this rain?",
-        "pron": "hau duu yuu tink vil dı TUUrısts riTÖRN tu dı houTEL in dis reyn",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'How do you think' kalıbından sonra gelen cümlede 'will' özneden sonra ('the tourists will return') yer almalıdır."
-      },
-      {
-        "en": "How do you think the tourists return to the hotel in this rain?",
-        "pron": "hau duu yuu tink dı TUUrısts riTÖRN tu dı houTEL in dis reyn",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman ('return') yerine 'will return' kullanılır."
-      },
-      {
-        "en": "How do you think the tourists will to return to the hotel in this rain?",
-        "pron": "hau duu yuu tink dı TUUrısts vil tu riTÖRN tu dı houTEL in dis reyn",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "How do you think the tourists will returning to the hotel in this rain?",
-        "pron": "hau duu yuu tink dı TUUrısts vil riTÖRning tu dı houTEL in dis reyn",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('return') kalır."
-      },
-      {
-        "en": "How do you think the tourists will return to the hotel in this rain?",
-        "pron": "hau duu yuu tink dı TUUrısts vil riTÖRN tu dı houTEL in dis reyn",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      }
-    ],
-    "expTR": "'How do you think' (sence nasıl) ifadesiyle geleceğe dair kişisel görüş sorarken 'özne + will + V1' ('the tourists will return') kullanılır.",
-    "expEN": "Use 'subject + will + V1' ('the tourists will return') after 'How do you think' when asking for a personal future prediction.",
-    "expUA": "Після 'How do you think' (як ти думаєш, як) для вираження особистого припущення вживається 'підмет + will + V1'."
-  },
-{
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Anlık Yardım Teklifi (Instant Offer)",
-    "tr": "Poşetlerin çok ağır görünüyor! Kapıyı senin için açacağım.",
-    "ua": "Твої́ паке́ти вигляда́ють ду́же важки́ми! Я відчиню́ две́рі для те́бе.",
-    "uaPron": "tvoYİ paKEtı vıhlyaDAyut DUje vajKImı! ya vidçıNYU DVEri dlya TEbe",
-    "correctIndex": 0,
-    "options": [
-      {
-        "en": "Your bags look very heavy! I will open the door for you.",
-        "pron": "yor begz luk VEri HEvi! ay vil OUpın dı door for yuu",
+        "en": "You look very thirsty! I will bring you a glass of cold water.",
+        "pron": "yuu luk VEri ΘÖRSti! ay vil bring yuu ı glas ov kould VOtır",
         "tag": "will (Anlık Teklif)",
         "tagClass": "kt-will",
         "whyNotTR": ""
       },
       {
-        "en": "Your bags look very heavy! I am going to open the door for you.",
-        "pron": "yor begz luk VEri HEvi! ay em GOUing tu OUpın dı door for yuu",
+        "en": "You look very thirsty! I am going to bring you a glass of cold water.",
+        "pron": "yuu luk VEri ΘÖRSti! ay em GOUing tu bring yuu ı glas ov kould VOtır",
         "tag": "Bağlam Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Poşetlerin ağır olduğunu konuşma anında görüp o an yardım teklif ettiğimiz için 'be going to' değil 'will' kullanılır."
+        "whyNotTR": "Karşımızdaki kişinin susadığını konuşma anında fark edip o an ikram teklif ettiğimiz için 'be going to' değil 'will' kullanılır."
       },
       {
-        "en": "Your bags look very heavy! I will to open the door for you.",
-        "pron": "yor begz luk VEri HEvi! ay vil tu OUpın dı door for yuu",
+        "en": "You look very thirsty! I will to bring you a glass of cold water.",
+        "pron": "yuu luk VEri ΘÖRSti! ay vil tu bring yuu ı glas ov kould VOtır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
       },
       {
-        "en": "Your bags look very heavy! I will opening the door for you.",
-        "pron": "yor begz luk VEri HEvi! ay vil OUpıning dı door for yuu",
+        "en": "You look very thirsty! I will bringing you a glass of cold water.",
+        "pron": "yuu luk VEri ΘÖRSti! ay vil BRİNging yuu ı glas ov kould VOtır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('open') kullanılır."
+        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('bring') kullanılır."
       },
       {
-        "en": "Your bags look very heavy! I open the door for you.",
-        "pron": "yor begz luk VEri HEvi! ay OUpın dı door for yuu",
+        "en": "You look very thirsty! I bring you a glass of cold water.",
+        "pron": "yuu luk VEri ΘÖRSti! ay bring yuu ı glas ov kould VOtır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman ('open') genel alışkanlıkları anlatır; o anki yardım teklifi için gelecek zaman ('will open') gereklidir."
+        "whyNotTR": "Geniş Zaman ('bring') genel alışkanlıkları anlatır; o anki ikram kararı için gelecek zaman ('will bring') gereklidir."
       }
     ],
-    "expTR": "Konuşma anında fark edilen bir duruma karşı hemen sunulan yardım tekliflerinde 'will + V1' ('I will open') kullanılır.",
-    "expEN": "Use 'will + V1' ('I will open') for spontaneous offers of help made right at the moment of speaking.",
-    "expUA": "Для спонтанних пропозицій допомоги в момент мовлення вживається конструкція 'will + V1' ('I will open')."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Olumsuz Anlık Karar (Negative Instant Decision)",
-    "tr": "Bu kahve çok sıcak; onu şimdi içmeyeceğim.",
-    "ua": "Ця ка́ва ду́же гаря́ча; я не пи́тиму її за́раз.",
-    "uaPron": "tsya KAva DUje haRYAça; ya ne PItımu yiYİ ZAraz",
-    "correctIndex": 1,
-    "options": [
-      {
-        "en": "This coffee is very hot; I am not drinking it now.",
-        "pron": "dis KAfi iz VEri hat; ay em nat DRİNking it nau",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Kahvenin sıcak olduğunu fark edip o anda beklemeye karar verdiğimiz için Present Continuous yerine 'won't + V1' kullanılır."
-      },
-      {
-        "en": "This coffee is very hot; I won't drink it now.",
-        "pron": "dis KAfi iz VEri hat; ay vount drink it nau",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "This coffee is very hot; I won't to drink it now.",
-        "pron": "dis KAfi iz VEri hat; ay vount tu drink it nau",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'won't' (will not) yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "This coffee is very hot; I don't drink it now.",
-        "pron": "dis KAfi iz VEri hat; ay dount drink it nau",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "O anki duruma göre verilen gelecek karar için genel alışkanlık bildiren Geniş Zaman ('don't drink') yerine 'won't drink' gerekir."
-      },
-      {
-        "en": "This coffee is very hot; I won't drinking it now.",
-        "pron": "dis KAfi iz VEri hat; ay vount DRİNking it nau",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'won't' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('drink') kalır."
-      }
-    ],
-    "expTR": "Konuşma anında bir durumu fark edip o anda verilen olumsuz kararlarda 'won't (will not) + V1' ('won't drink') kullanılır.",
-    "expEN": "Use 'won't (will not) + V1' ('won't drink') for negative decisions made spontaneously at the moment of speaking.",
-    "expUA": "Для заперечних рішень, прийнятих спонтанно в момент мовлення, вживається 'won't (will not) + V1' ('won't drink')."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Yardım Ricası Yes/No Sorusu (Polite Request)",
-    "tr": "Lütfen masanın üzerindeki lambayı yakacak mısın?",
-    "ua": "Будь ла́ска, ти уві́мкнеш ла́мпу на столі́?",
-    "uaPron": "bud LASka, tı uVİMkneş LAMpu na stoLİ",
-    "correctIndex": 2,
-    "options": [
-      {
-        "en": "Are you turning on the lamp on the table, please?",
-        "pron": "aar yuu TÖRning on dı lemp on dı TEYbıl, pliiz",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Birinden o anda nazikçe bir şey yapmasını rica ederken Present Continuous yerine 'Will you...?' kalıbı kullanılır."
-      },
-      {
-        "en": "Will you to turn on the lamp on the table, please?",
-        "pron": "vil yuu tu törn on dı lemp on dı TEYbıl, pliiz",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
-      },
-      {
-        "en": "Will you turn on the lamp on the table, please?",
-        "pron": "vil yuu törn on dı lemp on dı TEYbıl, pliiz",
-        "tag": "will (Nazik Rica)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Do you turn on the lamp on the table, please?",
-        "pron": "duu yuu törn on dı lemp on dı TEYbıl, pliiz",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman ('Do you turn on') genel alışkanlıkları sorar; o anki rica için 'Will you turn on' gereklidir."
-      },
-      {
-        "en": "Will you turning on the lamp on the table, please?",
-        "pron": "vil yuu TÖRning on dı lemp on dı TEYbıl, pliiz",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('turn') kullanılır."
-      }
-    ],
-    "expTR": "Birinden o anda nazikçe bir şey yapmasını istemek için 'Will + özne + V1?' ('Will you turn on?') soru kalıbı kullanılır.",
-    "expEN": "Use 'Will + subject + V1?' ('Will you turn on?') to politely ask someone to do something right now.",
-    "expUA": "Щоб ввічливо попросити когось зробити щось прямо зараз, вживається питальна форма 'Will + підмет + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Tahmin Olumsuz Soru (Negative Prediction Question)",
-    "tr": "Ben yarın sabah futbol maçında oynamayacak mı?",
-    "ua": "Хіба́ Бен не гра́тиме у футбо́льному ма́тчі за́втра вра́нці?",
-    "uaPron": "hiBA ben ne HRAtıme u futBOLnomu MATçi ZAVtra VRANtsi",
-    "correctIndex": 3,
-    "options": [
-      {
-        "en": "Doesn't Ben play in the football match tomorrow morning?",
-        "pron": "DAzınt ben pley in dı FUTbool meç tıMOrou MOORning",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'tomorrow morning' (yarın sabah) gelecek zaman bildirdiği için Geniş Zaman ('Doesn't') yerine 'Won't' kullanılır."
-      },
-      {
-        "en": "Won't Ben to play in the football match tomorrow morning?",
-        "pron": "vount ben tu pley in dı FUTbool meç tıMOrou MOORning",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Won't' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Ben won't play in the football match tomorrow morning?",
-        "pron": "ben vount pley in dı FUTbool meç tıMOrou MOORning",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'Won't' yardımcı fiili özneden ('Ben') önce yer almalıdır."
-      },
-      {
-        "en": "Won't Ben play in the football match tomorrow morning?",
-        "pron": "vount ben pley in dı FUTbool meç tıMOrou MOORning",
-        "tag": "will (Tahmin / Beklenti)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Won't Ben playing in the football match tomorrow morning?",
-        "pron": "vount ben PLEYing in dı FUTbool meç tıMOrou MOORning",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil '-ing' almaz, yalın halde ('play') kalır."
-      }
-    ],
-    "expTR": "Geleceğe dair şaşkınlık veya beklenti bildiren olumsuz sorular 'Won't + özne + V1?' ('Won't Ben play?') sırasıyla sorulur.",
-    "expEN": "Form negative future questions showing surprise or expectation with 'Won't + subject + V1?' ('Won't Ben play?').",
-    "expUA": "Заперечні питання про майбутнє, що виражають здивування або очікування, будуються за схемою 'Won't + підмет + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Anlık Karar What Sorusu (Instant Decision Wh-)",
-    "tr": "Bu akşam televizyonda ne izleyeceksin?",
-    "ua": "Що ти диви́тимешся по телеві́зору сього́дні вве́чері?",
-    "uaPron": "şço tı dıVItımeşsya po teleVİzoru syoHODni VVEçeri",
-    "correctIndex": 4,
-    "options": [
-      {
-        "en": "What do you watch on TV tonight?",
-        "pron": "vat duu yuu vaç on tii-vii tıNAYT",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'tonight' (bu akşam) için o anki izleme kararını sormak için genel alışkanlık bildiren Geniş Zaman ('do you watch') kullanılmaz."
-      },
-      {
-        "en": "What you will watch on TV tonight?",
-        "pron": "vat yuu vil vaç on tii-vii tıNAYT",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce gelmelidir."
-      },
-      {
-        "en": "What will you to watch on TV tonight?",
-        "pron": "vat vil yuu tu vaç on tii-vii tıNAYT",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
-      },
-      {
-        "en": "What will you watching on TV tonight?",
-        "pron": "vat vil yuu VAçing on tii-vii tıNAYT",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('watch') kalır."
-      },
-      {
-        "en": "What will you watch on TV tonight?",
-        "pron": "vat vil yuu vaç on tii-vii tıNAYT",
-        "tag": "will (Anlık Karar)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      }
-    ],
-    "expTR": "Karşımızdaki kişinin o anki tercihini sorarken 'What + will + özne + V1?' ('What will you watch?') soru kalıbı kullanılır.",
-    "expEN": "Use 'What + will + subject + V1?' ('What will you watch?') when asking someone about their choice right now.",
-    "expUA": "Коли запитуємо про вибір співрозмовника в момент мовлення, вживається схема 'What + will + підмет + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin When Sorusu (Prediction Wh-)",
-    "tr": "Sence dersimiz bugün ne zaman bitecek?",
-    "ua": "Як ти ду́маєш, коли́ сього́дні закі́нчиться наш уро́к?",
-    "uaPron": "yak tı DUmayeş, koLI syoHODni zaKİNçıtsya naş uROK",
-    "correctIndex": 0,
-    "options": [
-      {
-        "en": "When do you think our lesson will end today?",
-        "pron": "ven duu yuu tink aur LEsın vil end tıDEY",
-        "tag": "will (Tahmin)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "When do you think will our lesson end today?",
-        "pron": "ven duu yuu tink vil aur LEsın end tıDEY",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'When do you think' kalıbından sonra gelen yan cümle düz cümle sırasıyla ('our lesson will end') kurulur."
-      },
-      {
-        "en": "When do you think our lesson ends today?",
-        "pron": "ven duu yuu tink aur LEsın endz tıDEY",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' (sence) ile kişisel bir tahmin sorulurken Geniş Zaman ('ends') yerine 'will end' kullanılır."
-      },
-      {
-        "en": "When do you think our lesson will to end today?",
-        "pron": "ven duu yuu tink aur LEsın vil tu end tıDEY",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "When do you think our lesson will ending today?",
-        "pron": "ven duu yuu tink aur LEsın vil ENding tıDEY",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('end') kalır."
-      }
-    ],
-    "expTR": "'When do you think' (sence ne zaman) kalıbıyla kişisel bir zaman tahmini sorarken devamında 'özne + will + V1' ('our lesson will end') kullanılır.",
-    "expEN": "When asking for a personal time prediction with 'When do you think', follow it with 'subject + will + V1'.",
-    "expUA": "Коли запитуємо про особисте припущення щодо часу за допомогою 'When do you think', далі вживається 'підмет + will + V1'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin Where Sorusu (Prediction Wh-)",
-    "tr": "Sence kedimiz bahçede nerede uyuyacak?",
-    "ua": "Як ти ду́маєш, де наш кіт спа́тиме в саду́?",
-    "uaPron": "yak tı DUmayeş, de naş kit SPAtıme v saDU",
-    "correctIndex": 1,
-    "options": [
-      {
-        "en": "Where do you think will our cat sleep in the garden?",
-        "pron": "veer duu yuu tink vil aur ket sliip in dı GAARdın",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Where do you think' kalıbından sonra gelen cümlede 'will' özneden sonra ('our cat will sleep') yer almalıdır."
-      },
-      {
-        "en": "Where do you think our cat will sleep in the garden?",
-        "pron": "veer duu yuu tink aur ket vil sliip in dı GAARdın",
-        "tag": "will (Tahmin)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Where do you think our cat sleeps in the garden?",
-        "pron": "veer duu yuu tink aur ket sliips in dı GAARdın",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman ('sleeps') yerine 'will sleep' kullanılır."
-      },
-      {
-        "en": "Where do you think our cat will to sleep in the garden?",
-        "pron": "veer duu yuu tink aur ket vil tu sliip in dı GAARdın",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Where do you think our cat will sleeping in the garden?",
-        "pron": "veer duu yuu tink aur ket vil SLİİping in dı GAARdın",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('sleep') kalır."
-      }
-    ],
-    "expTR": "'Where do you think' (sence nerede) ifadesiyle kişisel tahmin sorarken 'özne + will + V1' ('our cat will sleep') kullanılır.",
-    "expEN": "Use 'subject + will + V1' ('our cat will sleep') after 'Where do you think' when asking for a personal prediction.",
-    "expUA": "Після 'Where do you think' (як ти думаєш, де) для вираження припущення вживається 'підмет + will + V1' ('our cat will sleep')."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin Who Sorusu (Prediction Wh-)",
-    "tr": "Sence bu akşam mutfakta akşam yemeğini kim pişirecek?",
-    "ua": "Як ти ду́маєш, хто приготу́є вече́рю на ку́хні сього́дні вве́чері?",
-    "uaPron": "yak tı DUmayeş, hto prıhoTUye veÇEryu na KUHni syoHODni VVEçeri",
-    "correctIndex": 2,
-    "options": [
-      {
-        "en": "Who do you think cooks dinner in the kitchen tonight?",
-        "pron": "huu duu yuu tink kuks Dİnır in dı Kİçın tıNAYT",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' ve 'tonight' ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman ('cooks') yerine 'will cook' kullanılır."
-      },
-      {
-        "en": "Who do you think is cooking dinner in the kitchen tonight?",
-        "pron": "huu duu yuu tink iz KUking Dİnır in dı Kİçın tıNAYT",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Kesinleşmiş bir programdan değil, kişisel tahmin ve beklentiden söz edildiği için Present Continuous yerine 'will cook' seçilir."
-      },
-      {
-        "en": "Who do you think will cook dinner in the kitchen tonight?",
-        "pron": "huu duu yuu tink vil kuk Dİnır in dı Kİçın tıNAYT",
-        "tag": "will (Tahmin)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Who do you think will to cook dinner in the kitchen tonight?",
-        "pron": "huu duu yuu tink vil tu kuk Dİnır in dı Kİçın tıNAYT",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Who do you think will cooking dinner in the kitchen tonight?",
-        "pron": "huu duu yuu tink vil KUking Dİnır in dı Kİçın tıNAYT",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('cook') kalır."
-      }
-    ],
-    "expTR": "Bir işi kimin yapacağını tahmin ederken 'Who do you think + will + V1?' ('Who do you think will cook?') kalıbı kullanılır.",
-    "expEN": "When predicting who will do an action in the future, use 'Who do you think + will + V1?' ('Who do you think will cook?').",
-    "expUA": "Для припущення, хто виконає дію в майбутньому, вживається конструкція 'Who do you think + will + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin Why Sorusu (Prediction Wh-)",
-    "tr": "Sence Emma yarın yeni bir şapka neden alacak?",
-    "ua": "Як ти ду́маєш, чому́ Е́мма ку́пить нови́й капелю́х за́втра?",
-    "uaPron": "yak tı DUmayeş, çoMU EMma KUpıt noVIY kapeLYUH ZAVtra",
-    "correctIndex": 3,
-    "options": [
-      {
-        "en": "Why do you think will Emma buy a new hat tomorrow?",
-        "pron": "vay duu yuu tink vil EMa bay ı nyuu het tıMOrou",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Why do you think' kalıbından sonra gelen cümlede 'will' özneden sonra ('Emma will buy') yer almalıdır."
-      },
-      {
-        "en": "Why do you think Emma buys a new hat tomorrow?",
-        "pron": "vay duu yuu tink EMa bayz ı nyuu het tıMOrou",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' ve 'tomorrow' ile kişisel bir tahmin sorulurken Geniş Zaman ('buys') yerine 'will buy' kullanılır."
-      },
-      {
-        "en": "Why do you think Emma will to buy a new hat tomorrow?",
-        "pron": "vay duu yuu tink EMa vil tu bay ı nyuu het tıMOrou",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Why do you think Emma will buy a new hat tomorrow?",
-        "pron": "vay duu yuu tink EMa vil bay ı nyuu het tıMOrou",
-        "tag": "will (Tahmin)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Why do you think Emma will buying a new hat tomorrow?",
-        "pron": "vay duu yuu tink EMa vil BAYing ı nyuu het tıMOrou",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('buy') kalır."
-      }
-    ],
-    "expTR": "'Why do you think' (sence neden) ifadesiyle geleceğe dair bir sebep tahmini sorarken 'özne + will + V1' ('Emma will buy') kullanılır.",
-    "expEN": "Use 'subject + will + V1' ('Emma will buy') after 'Why do you think' when asking for a future prediction.",
-    "expUA": "Після 'Why do you think' (як ти думаєш, чому) для вираження припущення вживається 'підмет + will + V1' ('Emma will buy')."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Tahmin How Long Sorusu (Prediction Wh-)",
-    "tr": "Bahçedeki yürüyüşümüz ne kadar sürecek?",
-    "ua": "Скі́льки ча́су трива́тиме на́ша прогу́лянка в саду́?",
-    "uaPron": "SKİLke ÇAsu trıVAtıme NAşa proHUlyanka v saDU",
-    "correctIndex": 4,
-    "options": [
-      {
-        "en": "How long our walk in the garden will take?",
-        "pron": "hau long aur vook in dı GAARdın vil teyk",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'will' yardımcı fiili özneden ('our walk in the garden') önce gelmelidir."
-      },
-      {
-        "en": "How long is our walk in the garden taking?",
-        "pron": "hau long iz aur vook in dı GAARdın TEYking",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Bir yürüyüşün tahmini süresini sorarken Present Continuous yerine 'will + V1' ('will ... take') kullanılır."
-      },
-      {
-        "en": "How long will our walk in the garden to take?",
-        "pron": "hau long vil aur vook in dı GAARdın tu teyk",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
-      },
-      {
-        "en": "How long will our walk in the garden takes?",
-        "pron": "hau long vil aur vook in dı GAARdın teyks",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiili varken ana fiile '-s' takısı eklenmez, yalın kalır (take)."
-      },
-      {
-        "en": "How long will our walk in the garden take?",
-        "pron": "hau long vil aur vook in dı GAARdın teyk",
-        "tag": "will (Tahmin)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      }
-    ],
-    "expTR": "Bir etkinliğin veya yürüyüşün tahmini süresini sorarken 'How long + will + özne + take?' kalıbı kullanılır.",
-    "expEN": "Use 'How long + will + subject + take?' to ask about the expected duration of a walk or activity.",
-    "expUA": "Щоб запитати про очікувану тривалість прогулянки чи заняття, вживається схема 'How long + will + підмет + take?'."
-  },
-{
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Anlık Yardım Teklifi (Instant Offer)",
-    "tr": "Bu çanta senin için çok büyük; küçük kutuyu ben taşıyacağım.",
-    "ua": "Ця су́мка завели́ка для те́бе; я понесу́ мале́ньку коро́бку.",
-    "uaPron": "tsya SUMka zaveLIka dlya TEbe; ya poneSU maLENku koROBku",
-    "correctIndex": 0,
-    "options": [
-      {
-        "en": "This bag is too big for you; I will carry the small box.",
-        "pron": "dis beg iz tuu big for yuu; ay vil KEri dı smool baks",
-        "tag": "will (Anlık Teklif)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "This bag is too big for you; I am going to carry the small box.",
-        "pron": "dis beg iz tuu big for yuu; ay em GOUing tu KEri dı smool baks",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Çantanın büyük olduğunu konuşma anında fark edip o an yardım teklif ettiğimiz için 'be going to' değil 'will' kullanılır."
-      },
-      {
-        "en": "This bag is too big for you; I will to carry the small box.",
-        "pron": "dis beg iz tuu big for yuu; ay vil tu KEri dı smool baks",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
-      },
-      {
-        "en": "This bag is too big for you; I will carrying the small box.",
-        "pron": "dis beg iz tuu big for yuu; ay vil KEri-ing dı smool baks",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('carry') kullanılır."
-      },
-      {
-        "en": "This bag is too big for you; I carry the small box.",
-        "pron": "dis beg iz tuu big for yuu; ay KEri dı smool baks",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman ('carry') genel alışkanlıkları anlatır; o anki yardım teklifi için gelecek zaman ('will carry') gereklidir."
-      }
-    ],
-    "expTR": "Konuşma anında fark edilen bir duruma karşı hemen yapılan yardım tekliflerinde 'will + V1' ('I will carry') kullanılır.",
-    "expEN": "Use 'will + V1' ('I will carry') for spontaneous offers of help made right at the moment of speaking.",
-    "expUA": "Для спонтанних пропозицій допомоги в момент мовлення вживається конструкція 'will + V1' ('I will carry')."
+    "expTR": "Konuşma anında fark edilen bir ihtiyaca karşı hemen yapılan ikram ve yardım tekliflerinde 'will + V1' ('I will bring') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will bring') for spontaneous offers of help or refreshment made at the moment of speaking.",
+    "expUA": "Для спонтанних пропозицій допомоги чи частування в момент мовлення вживається конструкція 'will + V1' ('I will bring')."
   },
   {
     "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Söz ve Güvence (Negative Promise)",
-    "tr": "Söz veriyorum, okul kütüphanesinde yüksek sesle konuşmayacağım.",
-    "ua": "Я обіця́ю, що не розмовля́тиму го́лосно у шкільні́й бібліоте́ці.",
-    "uaPron": "ya obiTSYAyu, şço ne rozmovLYAtımu HOlosno u şkilNİY biblioTEtsi",
+    "tr": "Üzülme, yarın senin doğum gününü unutmayacağım.",
+    "ua": "Не суму́й, я не забу́ду про твій день наро́дження за́втра.",
+    "uaPron": "ne suMUY, ya ne zaBUdu pro tviy den naRODjennya ZAVtra",
     "correctIndex": 1,
     "options": [
       {
-        "en": "I promise I am not talking loudly in the school library.",
-        "pron": "ay PRAmıs ay em nat TOking LAUDli in dı skuul LAYbreri",
+        "en": "Don't be sad, I am not forgetting your birthday tomorrow.",
+        "pron": "dount bii sed, ay em nat forGEting yor BÖRΘdey tıMOrou",
         "tag": "Bağlam Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Söz verme ve güvence cümlelerinde Present Continuous değil 'will / won't' yapısı kullanılır."
+        "whyNotTR": "Birine söz verirken ve güvence sağlarken Present Continuous değil 'will / won't' yapısı kullanılır."
       },
       {
-        "en": "I promise I won't talk loudly in the school library.",
-        "pron": "ay PRAmıs ay vount took LAUDli in dı skuul LAYbreri",
+        "en": "Don't be sad, I won't forget your birthday tomorrow.",
+        "pron": "dount bii sed, ay vount forGET yor BÖRΘdey tıMOrou",
         "tag": "will (Söz / Güvence)",
         "tagClass": "kt-will",
         "whyNotTR": ""
       },
       {
-        "en": "I promise I won't to talk loudly in the school library.",
-        "pron": "ay PRAmıs ay vount tu took LAUDli in dı skuul LAYbreri",
+        "en": "Don't be sad, I won't to forget your birthday tomorrow.",
+        "pron": "dount bii sed, ay vount tu forGET yor BÖRΘdey tıMOrou",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'won't' (will not) yardımcı fiilinden sonra 'to' edatı kullanılmaz."
       },
       {
-        "en": "I promise I don't talk loudly in the school library.",
-        "pron": "ay PRAmıs ay dount took LAUDli in dı skuul LAYbreri",
+        "en": "Don't be sad, I don't forget your birthday tomorrow.",
+        "pron": "dount bii sed, ay dount forGET yor BÖRΘdey tıMOrou",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'I promise' ile geleceğe yönelik söz verilirken Geniş Zaman ('don't talk') yerine 'won't talk' gerekir."
+        "whyNotTR": "'tomorrow' (yarın) gelecek zaman bildirdiği ve söz verildiği için Geniş Zaman ('don't forget') yerine 'won't forget' gerekir."
       },
       {
-        "en": "I promise I won't talking loudly in the school library.",
-        "pron": "ay PRAmıs ay vount TOking LAUDli in dı skuul LAYbreri",
+        "en": "Don't be sad, I won't forgetting your birthday tomorrow.",
+        "pron": "dount bii sed, ay vount forGEting yor BÖRΘdey tıMOrou",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'won't' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('talk') kalır."
+        "whyNotTR": "'won't' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('forget') kalır."
       }
     ],
-    "expTR": "'I promise' (söz veriyorum) ifadesiyle verilen olumsuz sözlerde 'won't (will not) + V1' ('won't talk') kullanılır.",
-    "expEN": "Use 'won't (will not) + V1' ('won't talk') for negative promises introduced with 'I promise'.",
-    "expUA": "Для заперечних обіцянок зі словом 'I promise' вживається конструкція 'won't (will not) + V1' ('won't talk')."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Nazik Rica Yes/No Sorusu (Polite Request)",
-    "tr": "Lütfen masanın üzerindeki mavi defteri bana verecek misin?",
-    "ua": "Будь ла́ска, ти даси́ мені́ си́ній зо́шит зі сто́лу?",
-    "uaPron": "bud LASka, tı daSI meNİ SIniy ZOşıt zi STOlu",
-    "correctIndex": 2,
-    "options": [
-      {
-        "en": "Are you giving me the blue notebook on the table, please?",
-        "pron": "aar yuu Gİving mii dı bluu NOUTbuk on dı TEYbıl, pliiz",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Birinden o anda nazikçe bir eşya istemek için Present Continuous yerine 'Will you...?' kalıbı kullanılır."
-      },
-      {
-        "en": "Will you to give me the blue notebook on the table, please?",
-        "pron": "vil yuu tu giv mii dı bluu NOUTbuk on dı TEYbıl, pliiz",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
-      },
-      {
-        "en": "Will you give me the blue notebook on the table, please?",
-        "pron": "vil yuu giv mii dı bluu NOUTbuk on dı TEYbıl, pliiz",
-        "tag": "will (Nazik Rica)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Do you give me the blue notebook on the table, please?",
-        "pron": "duu yuu giv mii dı bluu NOUTbuk on dı TEYbıl, pliiz",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman ('Do you give') genel alışkanlıkları sorar; o anki rica için 'Will you give' gereklidir."
-      },
-      {
-        "en": "Will you giving me the blue notebook on the table, please?",
-        "pron": "vil yuu Gİving mii dı bluu NOUTbuk on dı TEYbıl, pliiz",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('give') kullanılır."
-      }
-    ],
-    "expTR": "Birinden o anda nazikçe bir şey yapmasını veya vermesini rica etmek için 'Will + özne + V1?' ('Will you give?') kullanılır.",
-    "expEN": "Use 'Will + subject + V1?' ('Will you give?') to politely ask someone for something right at the moment of speaking.",
-    "expUA": "Щоб ввічливо попросити когось про щось у момент мовлення, вживається питальна форма 'Will + підмет + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Tahmin Olumsuz Soru (Negative Prediction Question)",
-    "tr": "Büyükbaban yarın öğleden sonra bahçede çiçekleri sulamayacak mı?",
-    "ua": "Хіба́ твій діду́сь не полива́тиме кві́ти в саду́ за́втра пі́сля обі́ду?",
-    "uaPron": "hiBA tviy diDUS ne polıVAtıme KVİtı v saDU ZAVtra PİSlya oBİdu",
-    "correctIndex": 3,
-    "options": [
-      {
-        "en": "Doesn't your grandfather water the flowers in the garden tomorrow afternoon?",
-        "pron": "DAzınt yor GRENDfadır VOtır dı FLAUırz in dı GAARdın tıMOrou aftırNUUN",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'tomorrow afternoon' (yarın öğleden sonra) gelecek zaman bildirdiği için Geniş Zaman ('Doesn't') yerine 'Won't' kullanılır."
-      },
-      {
-        "en": "Won't your grandfather to water the flowers in the garden tomorrow afternoon?",
-        "pron": "vount yor GRENDfadır tu VOtır dı FLAUırz in dı GAARdın tıMOrou aftırNUUN",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Won't' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Your grandfather won't water the flowers in the garden tomorrow afternoon?",
-        "pron": "yor GRENDfadır vount VOtır dı FLAUırz in dı GAARdın tıMOrou aftırNUUN",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'Won't' yardımcı fiili özneden ('your grandfather') önce yer almalıdır."
-      },
-      {
-        "en": "Won't your grandfather water the flowers in the garden tomorrow afternoon?",
-        "pron": "vount yor GRENDfadır VOtır dı FLAUırz in dı GAARdın tıMOrou aftırNUUN",
-        "tag": "will (Tahmin / Beklenti)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Won't your grandfather watering the flowers in the garden tomorrow afternoon?",
-        "pron": "vount yor GRENDfadır VOtıring dı FLAUırz in dı GAARdın tıMOrou aftırNUUN",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil '-ing' almaz, yalın halde ('water') kalır."
-      }
-    ],
-    "expTR": "Geleceğe dair şaşkınlık veya beklenti bildiren olumsuz sorular 'Won't + özne + V1?' ('Won't your grandfather water?') sırasıyla kurulur.",
-    "expEN": "Form negative future questions showing surprise or expectation with 'Won't + subject + V1?'.",
-    "expUA": "Заперечні питання про майбутнє, що виражають здивування або очікування, будуються за схемою 'Won't + підмет + V1?'."
+    "expTR": "Birine söz verirken ve güvence sağlarken olumsuz gelecek zaman 'won't (will not) + V1' ('won't forget') ile kurulur.",
+    "expEN": "When making a negative promise or reassuring someone, use 'won't (will not) + V1' ('won't forget').",
+    "expUA": "Для заперечної обіцянки та запевнення використовується конструкція 'won't (will not) + V1' ('won't forget')."
   },
   {
     "level": "A1",
     "sentenceType": "WILL",
     "category": "will - Anlık Karar What Sorusu (Instant Decision Wh-)",
-    "tr": "Bu akşam yemekten sonra tatlı olarak ne yiyeceksin?",
-    "ua": "Що ти ї́стимеш на десе́рт пі́сля вече́рі сього́дні вве́чері?",
-    "uaPron": "şço tı YİStımeş na deSERT PİSlya veÇEri syoHODni VVEçeri",
+    "tr": "Pastalar harika görünüyor! Tatlı olarak ne seçeceksin?",
+    "ua": "Тістечка́ вигляда́ють чу́дово! Що ти ви́береш на десе́рт?",
+    "uaPron": "tisteçKA vıhlyaDAyut çuDOvo! şço tı VIbereş na deSERT",
     "correctIndex": 4,
     "options": [
       {
-        "en": "What do you eat for dessert after dinner tonight?",
-        "pron": "vat duu yuu iit for diZÖRT AFtır Dİnır tıNAYT",
+        "en": "The cakes look amazing! What do you choose for dessert?",
+        "pron": "dı keyks luk ıMEYzing! vat duu yuu çuuz for diZÖRT",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'tonight' (bu akşam) için o anki tatlı seçimini sormak için genel alışkanlık bildiren Geniş Zaman ('do you eat') kullanılmaz."
+        "whyNotTR": "Pastanede vitrine bakarken verilen anlık seçim kararını sormak için Geniş Zaman ('do you choose') kullanılmaz."
       },
       {
-        "en": "What you will eat for dessert after dinner tonight?",
-        "pron": "vat yuu vil iit for diZÖRT AFtır Dİnır tıNAYT",
+        "en": "The cakes look amazing! What you will choose for dessert?",
+        "pron": "dı keyks luk ıMEYzing! vat yuu vil çuuz for diZÖRT",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
         "whyNotTR": "Soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce gelmelidir."
       },
       {
-        "en": "What will you to eat for dessert after dinner tonight?",
-        "pron": "vat vil yuu tu iit for diZÖRT AFtır Dİnır tıNAYT",
+        "en": "The cakes look amazing! What will you to choose for dessert?",
+        "pron": "dı keyks luk ıMEYzing! vat vil yuu tu çuuz for diZÖRT",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'will' yardımcı fiilinden sonra gelen ana fiilin önüne 'to' edatı getirilmez."
       },
       {
-        "en": "What will you eating for dessert after dinner tonight?",
-        "pron": "vat vil yuu İİting for diZÖRT AFtır Dİnır tıNAYT",
+        "en": "The cakes look amazing! What will you choosing for dessert?",
+        "pron": "dı keyks luk ıMEYzing! vat vil yuu ÇUUzing for diZÖRT",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('eat') kalır."
+        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('choose') kalır."
       },
       {
-        "en": "What will you eat for dessert after dinner tonight?",
-        "pron": "vat vil yuu iit for diZÖRT AFtır Dİnır tıNAYT",
+        "en": "The cakes look amazing! What will you choose for dessert?",
+        "pron": "dı keyks luk ıMEYzing! vat vil yuu çuuz for diZÖRT",
         "tag": "will (Anlık Karar)",
         "tagClass": "kt-will",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Karşımızdaki kişinin o anki yiyecek veya içecek seçimini sorarken 'What + will + özne + V1?' ('What will you eat?') kullanılır.",
-    "expEN": "Use 'What + will + subject + V1?' ('What will you eat?') when asking someone about their instant food choice.",
-    "expUA": "Коли запитуємо про миттєвий вибір страви чи десерту, вживається схема 'What + will + підмет + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin When Sorusu (Prediction Wh-)",
-    "tr": "Sence caddedeki yeni kitapçı ne zaman açılacak?",
-    "ua": "Як ти ду́маєш, коли́ відкри́ється нова́ кни́гарня на ву́лиці?",
-    "uaPron": "yak tı DUmayeş, koLI vidKRIyetsya noVA KNIharnya na VUlıtsi",
-    "correctIndex": 0,
-    "options": [
-      {
-        "en": "When do you think the new bookstore will open on the street?",
-        "pron": "ven duu yuu tink dı nyuu BUKstoor vil OUpın on dı striit",
-        "tag": "will (Tahmin)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "When do you think will the new bookstore open on the street?",
-        "pron": "ven duu yuu tink vil dı nyuu BUKstoor OUpın on dı striit",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'When do you think' kalıbından sonra gelen yan cümle düz cümle sırasıyla ('the new bookstore will open') kurulur."
-      },
-      {
-        "en": "When do you think the new bookstore opens on the street?",
-        "pron": "ven duu yuu tink dı nyuu BUKstoor OUpınz on dı striit",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' (sence) ile kişisel bir tahmin sorulurken Geniş Zaman ('opens') yerine 'will open' kullanılır."
-      },
-      {
-        "en": "When do you think the new bookstore will to open on the street?",
-        "pron": "ven duu yuu tink dı nyuu BUKstoor vil tu OUpın on dı striit",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "When do you think the new bookstore will opening on the street?",
-        "pron": "ven duu yuu tink dı nyuu BUKstoor vil OUpıning on dı striit",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('open') kalır."
-      }
-    ],
-    "expTR": "'When do you think' (sence ne zaman) kalıbıyla kişisel bir zaman tahmini sorarken devamında 'özne + will + V1' ('the new bookstore will open') kullanılır.",
-    "expEN": "When asking for a personal time prediction with 'When do you think', follow it with 'subject + will + V1'.",
-    "expUA": "Коли запитуємо про особисте припущення щодо часу за допомогою 'When do you think', далі вживається 'підмет + will + V1'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin Where Sorusu (Prediction Wh-)",
-    "tr": "Sence bu hafta sonu arkadaşlarımızla nerede buluşacağız?",
-    "ua": "Як ти ду́маєш, де ми зустрі́немося з на́шими дру́зями на цих вихідни́х?",
-    "uaPron": "yak tı DUmayeş, de mı zustRİnemosya z NAşımı DRUzyamı na tsıh vıhidNIH",
-    "correctIndex": 1,
-    "options": [
-      {
-        "en": "Where do you think will we meet our friends this weekend?",
-        "pron": "veer duu yuu tink vil vii miit aur frendz dis VİİKend",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Where do you think' kalıbından sonra gelen cümlede 'will' özneden sonra ('we will meet') yer almalıdır."
-      },
-      {
-        "en": "Where do you think we will meet our friends this weekend?",
-        "pron": "veer duu yuu tink vii vil miit aur frendz dis VİİKend",
-        "tag": "will (Tahmin)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Where do you think we meet our friends this weekend?",
-        "pron": "veer duu yuu tink vii miit aur frendz dis VİİKend",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman ('meet') yerine 'will meet' kullanılır."
-      },
-      {
-        "en": "Where do you think we will to meet our friends this weekend?",
-        "pron": "veer duu yuu tink vii vil tu miit aur frendz dis VİİKend",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Where do you think we will meeting our friends this weekend?",
-        "pron": "veer duu yuu tink vii vil Mİİting aur frendz dis VİİKend",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('meet') kalır."
-      }
-    ],
-    "expTR": "'Where do you think' (sence nerede) ifadesiyle kişisel görüş ve tahmin sorarken 'özne + will + V1' ('we will meet') kullanılır.",
-    "expEN": "Use 'subject + will + V1' ('we will meet') after 'Where do you think' when asking for a personal prediction.",
-    "expUA": "Після 'Where do you think' (як ти думаєш, де) для вираження припущення вживається 'підмет + will + V1' ('we will meet')."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin Who Sorusu (Prediction Wh-)",
-    "tr": "Sence yarın sabah sınıfta kapıyı kim açacak?",
-    "ua": "Як ти ду́маєш, хто відчи́нить две́рі в кла́сі за́втра вра́нці?",
-    "uaPron": "yak tı DUmayeş, hto vidÇInıt DVEri v KLAsi ZAVtra VRANtsi",
-    "correctIndex": 2,
-    "options": [
-      {
-        "en": "Who do you think opens the door in class tomorrow morning?",
-        "pron": "huu duu yuu tink OUpınz dı door in kles tıMOrou MOORning",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' ve 'tomorrow morning' ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman ('opens') yerine 'will open' kullanılır."
-      },
-      {
-        "en": "Who do you think is opening the door in class tomorrow morning?",
-        "pron": "huu duu yuu tink iz OUpıning dı door in kles tıMOrou MOORning",
-        "tag": "Bağlam Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "Kesinleşmiş bir programdan değil, kişisel tahmin ve beklentiden söz edildiği için Present Continuous yerine 'will open' seçilir."
-      },
-      {
-        "en": "Who do you think will open the door in class tomorrow morning?",
-        "pron": "huu duu yuu tink vil OUpın dı door in kles tıMOrou MOORning",
-        "tag": "will (Tahmin)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Who do you think will to open the door in class tomorrow morning?",
-        "pron": "huu duu yuu tink vil tu OUpın dı door in kles tıMOrou MOORning",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Who do you think will opening the door in class tomorrow morning?",
-        "pron": "huu duu yuu tink vil OUpıning dı door in kles tıMOrou MOORning",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('open') kalır."
-      }
-    ],
-    "expTR": "Bir işi yarın kimin yapacağını tahmin ederken 'Who do you think + will + V1?' ('Who do you think will open?') kalıbı kullanılır.",
-    "expEN": "When predicting who will perform an action tomorrow, use 'Who do you think + will + V1?' ('Who do you think will open?').",
-    "expUA": "Для припущення, хто виконає дію завтра, вживається конструкція 'Who do you think + will + V1?'."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin Why Sorusu (Prediction Wh-)",
-    "tr": "Sence Mia bugün neden erken uyuyacak?",
-    "ua": "Як ти ду́маєш, чому́ Мі́а спа́тиме ра́но сього́дні?",
-    "uaPron": "yak tı DUmayeş, çoMU Mİa SPAtıme RAno syoHODni",
-    "correctIndex": 3,
-    "options": [
-      {
-        "en": "Why do you think will Mia sleep early today?",
-        "pron": "vay duu yuu tink vil Mİİa sliip ÖRli tıDEY",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'Why do you think' kalıbından sonra gelen cümlede 'will' özneden sonra ('Mia will sleep') yer almalıdır."
-      },
-      {
-        "en": "Why do you think Mia sleeps early today?",
-        "pron": "vay duu yuu tink Mİİa sliips ÖRli tıDEY",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' ile kişisel bir tahmin sorulurken Geniş Zaman ('sleeps') yerine 'will sleep' kullanılır."
-      },
-      {
-        "en": "Why do you think Mia will to sleep early today?",
-        "pron": "vay duu yuu tink Mİİa vil tu sliip ÖRli tıDEY",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "Why do you think Mia will sleep early today?",
-        "pron": "vay duu yuu tink Mİİa vil sliip ÖRli tıDEY",
-        "tag": "will (Tahmin)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      },
-      {
-        "en": "Why do you think Mia will sleeping early today?",
-        "pron": "vay duu yuu tink Mİİa vil SLİİping ÖRli tıDEY",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('sleep') kalır."
-      }
-    ],
-    "expTR": "'Why do you think' (sence neden) ifadesiyle geleceğe dair bir sebep tahmini sorarken 'özne + will + V1' ('Mia will sleep') kullanılır.",
-    "expEN": "Use 'subject + will + V1' ('Mia will sleep') after 'Why do you think' when asking for a future prediction.",
-    "expUA": "Після 'Why do you think' (як ти думаєш, чому) для вираження припущення вживається 'підмет + will + V1' ('Mia will sleep')."
-  },
-  {
-    "level": "A1",
-    "sentenceType": "WILL",
-    "category": "will - Kişisel Tahmin How Sorusu (Prediction Wh-)",
-    "tr": "Sence yeni komşumuz bu ağır masayı yukarı nasıl taşıyacak?",
-    "ua": "Як ти ду́маєш, як наш нови́й сусі́д занесе́ цей важки́й стіл наго́ру?",
-    "uaPron": "yak tı DUmayeş, yak naş noVIY suSİD zaneSE tsey vajKIY stil naHOru",
-    "correctIndex": 4,
-    "options": [
-      {
-        "en": "How do you think will our new neighbor carry this heavy table upstairs?",
-        "pron": "hau duu yuu tink vil aur nyuu NEYbır KEri dis HEvi TEYbıl apSTEIRZ",
-        "tag": "Soru Hali",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'How do you think' kalıbından sonra gelen cümlede 'will' özneden sonra ('our new neighbor will carry') yer almalıdır."
-      },
-      {
-        "en": "How do you think our new neighbor carries this heavy table upstairs?",
-        "pron": "hau duu yuu tink aur nyuu NEYbır KEriz dis HEvi TEYbıl apSTEIRZ",
-        "tag": "Zaman Hatası",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'do you think' ile geleceğe yönelik kişisel bir tahmin sorulurken Geniş Zaman ('carries') yerine 'will carry' kullanılır."
-      },
-      {
-        "en": "How do you think our new neighbor will to carry this heavy table upstairs?",
-        "pron": "hau duu yuu tink aur nyuu NEYbır vil tu KEri dis HEvi TEYbıl apSTEIRZ",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz."
-      },
-      {
-        "en": "How do you think our new neighbor will carrying this heavy table upstairs?",
-        "pron": "hau duu yuu tink aur nyuu NEYbır vil KEri-ing dis HEvi TEYbıl apSTEIRZ",
-        "tag": "Hatalı Kalıp",
-        "tagClass": "kt-trap",
-        "whyNotTR": "'will' yardımcı fiilinden sonra fiil '-ing' almaz, yalın halde ('carry') kalır."
-      },
-      {
-        "en": "How do you think our new neighbor will carry this heavy table upstairs?",
-        "pron": "hau duu yuu tink aur nyuu NEYbır vil KEri dis HEvi TEYbıl apSTEIRZ",
-        "tag": "will (Tahmin)",
-        "tagClass": "kt-will",
-        "whyNotTR": ""
-      }
-    ],
-    "expTR": "'How do you think' (sence nasıl) ifadesiyle geleceğe dair kişisel görüş sorarken 'özne + will + V1' ('our new neighbor will carry') kullanılır.",
-    "expEN": "Use 'subject + will + V1' ('our new neighbor will carry') after 'How do you think' when asking for a personal future prediction.",
-    "expUA": "Після 'How do you think' (як ти думаєш, як) для вираження особистого припущення вживається 'підмет + will + V1'."
-  },
+    "expTR": "Kafe veya pastanede ürünlere bakarken o anki seçim kararını sorarken 'What + will + özne + V1?' ('What will you choose?') kullanılır.",
+    "expEN": "Use 'What + will + subject + V1?' ('What will you choose?') when asking someone for their instant choice at a cafe or bakery.",
+    "expUA": "Коли запитуємо про миттєвий вибір у кафе чи кондитерській, вживається схема 'What + will + підмет + V1?'."
+  }
 ];
