@@ -734,11 +734,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Even in Wh- questions, non-defining clauses for buildings and things use ', which ... ,' (never 'that').",
     "expUA": "Навіть у спеціальних питаннях описові підрядні речення для будівель і предметів вживаються з ', which ... ,' (ніколи 'that')."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A1 — Paket 1 (Sorular: 1 - 5 / 50)
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PEOPLE_THINGS",
@@ -1180,11 +1175,6 @@ const RC_QUESTION_BANK = [
     "expEN": "In Wh- questions about a person, use 'who + verb' ('who speaks') to define the subject.",
     "expUA": "У спеціальних питаннях про людину для уточнення підмета вживається 'who + дієслово' ('who speaks')."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A1 — Paket 3 (Sorular: 11 - 15 / 50)
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PLACES_TIME",
@@ -1381,11 +1371,6 @@ const RC_QUESTION_BANK = [
     "expEN": "When adding extra information about a known person between commas (Non-Defining), 'that' is forbidden; always use 'who'.",
     "expUA": "Додаючи додаткову інформацію про відому людину між комами (Non-Defining), вживайте лише 'who' ('that' заборонено)."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A1 — Paket 4 (Sorular: 16 - 20 / 50)
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PEOPLE_THINGS",
@@ -1582,11 +1567,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'where' when an action happens inside a place ('cook'), rather than bare 'which'.",
     "expUA": "Коли дія відбувається всередині певного місця ('cook'), вживається 'where', а не 'which' без прийменника."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A1 — Paket 5 (Sorular: 21 - 25 / 50)
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "NON_DEFINING",
@@ -1783,11 +1763,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'who' (or 'that') as the subject when defining people, without repeating a pronoun like 'he' or 'she'.",
     "expUA": "Для означення людей у ролі підмета вживається 'who' (або 'that') без повторення займенника 'he/she'."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A1 — Paket 6 (Sorular: 26 - 30 / 50)
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PLACES_TIME",
@@ -1984,11 +1959,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'when' to define time expressions like 'evening', and never add a redundant 'then' at the end.",
     "expUA": "Для означення часових понять, таких як 'evening', вживається 'when', без зайвого 'then' у кінці."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A1 — Paket 7 (Sorular: 31 - 35 / 50)
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PEOPLE_THINGS",
@@ -2430,11 +2400,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'that' or 'which' to define pens and objects, and do not leave a redundant 'it' at the end.",
     "expUA": "Для означення ручки та предметів вживається 'that' або 'which', без зайвого займенника 'it' у кінці."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A1 — Paket 9 (Sorular: 41 - 45 / 50)
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PLACES_TIME",
@@ -2631,11 +2596,6 @@ const RC_QUESTION_BANK = [
     "expEN": "When adding extra information about a known vehicle or object between commas (Non-Defining), 'that' is forbidden; always use 'which'.",
     "expUA": "Додаючи додаткову інформацію про відомий транспорт або предмет між комами (Non-Defining), вживайте лише 'which' ('that' заборонено)."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A1 — Paket 10 (Sorular: 46 - 50 / 50) — A1 TAMAMLANDI
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PEOPLE_THINGS",
@@ -2832,11 +2792,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'where' when an action happens inside a place ('walk'), rather than bare 'which'.",
     "expUA": "Коли дія відбувається всередині певного місця ('walk'), вживається 'where', а не 'which' без прийменника."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A2 — Paket 1 (Sorular: 1 - 5 / 50)
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "NON_DEFINING",
@@ -3033,11 +2988,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'who' (or 'that') as the subject when defining people, without repeating a pronoun like 'he' or 'she'.",
     "expUA": "Для означення людей у ролі підмета вживається 'who' (або 'that') без повторення займенника 'he/she'."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A2 — Paket 2 (Sorular: 6 - 10 / 50)
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PLACES_TIME",
@@ -3234,11 +3184,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'whose + noun' ('whose water') to indicate possession; do not confuse it with 'who's' (who is).",
     "expUA": "Для вираження приналежності вживається 'whose + іменник' ('whose water'); не плутайте з 'who's' (who is)."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A2 — Paket 3 (Sorular: 11 - 15 / 50)
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PEOPLE_THINGS",
@@ -3680,11 +3625,6 @@ const RC_QUESTION_BANK = [
     "expEN": "In Wh- questions about a person, use 'who + verb' ('who gave') to define the subject.",
     "expUA": "У спеціальних питаннях про людину для уточнення підмета вживається 'who + дієслово' ('who gave')."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A2 — Paket 5 (Sorular: 21 - 25 / 50)
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PLACES_TIME",
@@ -3881,11 +3821,6 @@ const RC_QUESTION_BANK = [
     "expEN": "When adding extra information about a place between commas followed directly by a verb ('has'), use 'which' (never 'that' or 'where').",
     "expUA": "Додаючи додаткову інформацію про місце між комами (коли одразу йде дієслово 'has'), вживайте 'which' (а не 'that' чи 'where')."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A2 — Paket 6 (Sorular: 26 - 30 / 50)
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PEOPLE_THINGS",
@@ -4082,11 +4017,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'where' when an action happens inside a place ('watched'), rather than bare 'which'.",
     "expUA": "Коли дія відбувається всередині певного місця ('watched'), вживається 'where', а не 'which' без прийменника."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A2 — Paket 7 (Sorular: 31 - 35 / 50)
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "NON_DEFINING",
@@ -4283,11 +4213,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'who' (or 'that') as the subject when defining people, without repeating a pronoun like 'he' or 'she'.",
     "expUA": "Для означення людей у ролі підмета вживається 'who' (або 'that') без повторення займенника 'he/she'."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A2 — Paket 8 (Sorular: 36 - 40 / 50)
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PLACES_TIME",
@@ -4484,11 +4409,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'when' to define time expressions like 'weekend', and never add a redundant 'then' at the end.",
     "expUA": "Для означення часових понять, таких як 'weekend', вживається 'when', без зайвого 'then' у кінці."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: A2 — Paket 9 (Sorular: 41 - 45 / 50)
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PEOPLE_THINGS",
@@ -4930,11 +4850,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'that' or 'which' to define clothes and objects, and never leave a redundant 'them' inside the clause.",
     "expUA": "Для означення одягу та предметів вживається 'that' або 'which', без зайвого займенника 'them' усередині."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: B1 — Paket 1 (Sorular: 1 - 5 / 50)
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PLACES_TIME",
@@ -5131,11 +5046,6 @@ const RC_QUESTION_BANK = [
     "expEN": "When adding extra information about a known object between commas (Non-Defining), 'that' is forbidden; always use 'which'.",
     "expUA": "Додаючи додаткову інформацію про відомий предмет між комами (Non-Defining), вживайте лише 'which' ('that' заборонено)."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: B1 — Paket 2 (Sorular: 6 - 10 / 50)
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PEOPLE_THINGS",
@@ -5332,11 +5242,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'where' when an action happens inside a place ('had dinner'), rather than bare 'which'.",
     "expUA": "Коли дія відбувається всередині певного місця ('had dinner'), вживається 'where', а не 'which' без прийменника."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: B1 — Paket 3 (Sorular: 11 - 15 / 50)
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "NON_DEFINING",
@@ -5533,11 +5438,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'who' (or 'that') as the subject when defining people, without repeating a pronoun like 'he' or 'she'.",
     "expUA": "Для означення людей у ролі підмета вживається 'who' (або 'that') без повторення займенника 'he/she'."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: B1 — Paket 4 (Sorular: 16 - 20 / 50)
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PLACES_TIME",
@@ -5734,11 +5634,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'whose + noun' ('whose car') to indicate possession; do not confuse it with 'who's' (who is / who has).",
     "expUA": "Для вираження приналежності вживається 'whose + іменник' ('whose car'); не плутайте з 'who's' (who is / who has)."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: B1 — Paket 5 (Sorular: 21 - 25 / 50)
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PEOPLE_THINGS",
@@ -6180,11 +6075,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'that' or 'which' as the subject to define objects like 'umbrella', and never leave a redundant 'it' inside the clause.",
     "expUA": "Для означення предметів, таких як 'umbrella', у ролі підмета вживається 'that' або 'which', без зайвого займенника 'it' усередині."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: B1 — Paket 7 (Sorular: 31 - 35 / 50)
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PLACES_TIME",
@@ -6381,11 +6271,6 @@ const RC_QUESTION_BANK = [
     "expEN": "When adding extra information about a known company or place between commas followed directly by a verb ('opened'), use 'which' (never 'that' or 'where').",
     "expUA": "Додаючи додаткову інформацію про відому компанію між комами (коли одразу йде дієслово 'opened'), вживайте 'which' (а не 'that' чи 'where')."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: B1 — Paket 8 (Sorular: 36 - 40 / 50)
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PEOPLE_THINGS",
@@ -6582,11 +6467,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'where' when an action happens inside a place ('exercise'), rather than bare 'which'.",
     "expUA": "Коли дія відбувається всередині певного місця ('exercise'), вживається 'where', а не 'which' без прийменника."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: B1 — Paket 9 (Sorular: 41 - 45 / 50)
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "NON_DEFINING",
@@ -6783,11 +6663,6 @@ const RC_QUESTION_BANK = [
     "expEN": "Use 'who' (or 'that') as the subject when defining people, without repeating a pronoun like 'he' or 'she'.",
     "expUA": "Для означення людей у ролі підмета вживається 'who' (або 'that') без повторення займенника 'he/she'."
   },
-  /* ==========================================================================
-     15-A1-B1 DEFINING & NON-DEFINING RELATIVE CLAUSES (SIFAT CÜMLECİKLERİ)
-     Dosya Adı: relative-clauses-questions.js
-     Bölüm: B1 — Paket 10 (Sorular: 46 - 50 / 50) — B1 VE TÜM BANKA TAMAMLANDI
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PLACES_TIME",
