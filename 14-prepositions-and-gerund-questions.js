@@ -1,4 +1,4 @@
- const PG_QUESTION_BANK = [
+const PG_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "ADJ_PREP",
@@ -734,9 +734,6 @@
     "expEN": "In 'succeed in + V-ing', use the preposition 'in' followed by the -ing form (succeed in learning).",
     "expUA": "У конструкції 'succeed in + V-ing' (досягти успіху в чомусь) після прийменника 'in' вживається форма -ing (succeed in learning)."
   },
-  /* ==========================================================================
-     A1 — PAKET 1 (SORULAR: 1 - 5 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "TIME_PREP",
@@ -1178,9 +1175,6 @@
     "expEN": "In 'write about + V-ing', the verb after 'about' must take the -ing form (studying).",
     "expUA": "У виразі 'write about + V-ing' після прийменника 'about' дієслово має закінчення -ing (studying)."
   },
-  /* ==========================================================================
-     A1 — PAKET 3 (SORULAR: 11 - 15 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "TIME_PREP",
@@ -1377,9 +1371,6 @@
     "expEN": "In 'without + V-ing', the verb after 'without' always takes the -ing form (without sitting).",
     "expUA": "У конструкції 'without + V-ing' дієслово після 'without' завжди має закінчення -ing (without sitting)."
   },
-  /* ==========================================================================
-     A1 — PAKET 4 (SORULAR: 16 - 20 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "TIME_PREP",
@@ -1576,9 +1567,6 @@
     "expEN": "In 'speak about + V-ing', the verb after 'about' must take the -ing form (walking).",
     "expUA": "У виразі 'speak about + V-ing' після прийменника 'about' дієслово має закінчення -ing (walking)."
   },
-  /* ==========================================================================
-     A1 — PAKET 5 (SORULAR: 21 - 25 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "TIME_PREP",
@@ -1775,9 +1763,6 @@
     "expEN": "When a verb immediately follows the preposition 'before', it must take the -ing form (before walking).",
     "expUA": "Якщо дієслово стоїть одразу після прийменника 'before', воно обов'язково приймає закінчення -ing (before walking)."
   },
-  /* ==========================================================================
-     A1 — PAKET 6 (SORULAR: 26 - 30 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "VERB_PREP",
@@ -1974,9 +1959,6 @@
     "expEN": "When a verb immediately follows 'before', it must take the -ing form (before eating).",
     "expUA": "Дієслово одразу після прийменника 'before' обов'язково приймає закінчення -ing (before eating)."
   },
-  /* ==========================================================================
-     A1 — PAKET 7 (SORULAR: 31 - 35 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "TIME_PREP",
@@ -2418,9 +2400,6 @@
     "expEN": "In 'without + V-ing', the verb after 'without' always takes the -ing form (without waiting).",
     "expUA": "У конструкції 'without + V-ing' дієслово після 'without' завжди має закінчення -ing (without waiting)."
   },
-  /* ==========================================================================
-     A1 — PAKET 9 (SORULAR: 41 - 45 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "VERB_PREP",
@@ -2617,9 +2596,6 @@
     "expEN": "A verb following the preposition 'after' takes the -ing form (after eating lunch).",
     "expUA": "Дієслово після прийменника 'after' приймає закінчення -ing (after eating lunch)."
   },
-  /* ==========================================================================
-     A1 — PAKET 10 (SORULAR: 46 - 50 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "TIME_PREP",
@@ -2816,9 +2792,6 @@
     "expEN": "In 'speak about + V-ing', the verb after 'about' must take the -ing form (buying).",
     "expUA": "У виразі 'speak about + V-ing' після прийменника 'about' дієслово має закінчення -ing (buying)."
   },
-  /* ==========================================================================
-     A2 — PAKET 1 (SORULAR: 1 - 5 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "TIME_PREP",
@@ -3015,9 +2988,6 @@
     "expEN": "When a verb immediately follows the preposition 'after', it must take the -ing form (after running).",
     "expUA": "Якщо дієслово стоїть одразу після прийменника 'after', воно обов'язково приймає закінчення -ing (after running)."
   },
-  /* ==========================================================================
-     A2 — PAKET 2 (SORULAR: 6 - 10 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "VERB_PREP",
@@ -3214,9 +3184,6 @@
     "expEN": "When a verb immediately follows 'before', it must take the -ing form (before cooking dinner).",
     "expUA": "Дієслово одразу після прийменника 'before' обов'язково приймає закінчення -ing (before cooking dinner)."
   },
-  /* ==========================================================================
-     A2 — PAKET 3 (SORULAR: 11 - 15 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "ADJ_PREP",
@@ -3658,9 +3625,6 @@
     "expEN": "In 'without + V-ing', the verb after 'without' always takes the -ing form (without buying).",
     "expUA": "У конструкції 'without + V-ing' дієслово після 'without' завжди має закінчення -ing (without buying)."
   },
-  /* ==========================================================================
-     A2 — PAKET 5 (SORULAR: 21 - 25 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "TIME_PREP",
@@ -3857,9 +3821,6 @@
     "expEN": "When a verb immediately follows the preposition 'after', it takes the -ing form (after exercising).",
     "expUA": "Якщо дієслово стоїть одразу після прийменника 'after', воно приймає закінчення -ing (after exercising)."
   },
-  /* ==========================================================================
-     A2 — PAKET 6 (SORULAR: 26 - 30 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "TIME_PREP",
@@ -4056,9 +4017,6 @@
     "expEN": "In 'talk about + V-ing', the verb following 'about' must take the -ing form (visiting).",
     "expUA": "У виразі 'talk about + V-ing' після прийменника 'about' дієслово має закінчення -ing (visiting)."
   },
-  /* ==========================================================================
-     A2 — PAKET 7 (SORULAR: 31 - 35 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "TIME_PREP",
@@ -4255,9 +4213,6 @@
     "expEN": "In the adjective + preposition structure 'interested in', the verb following 'in' must take the -ing form (traveling).",
     "expUA": "У конструкції 'interested in' (цікавитися чимось) дієслово після прийменника 'in' завжди приймає закінчення -ing (traveling)."
   },
-  /* ==========================================================================
-     A2 — PAKET 8 (SORULAR: 36 - 40 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "VERB_PREP",
@@ -4454,9 +4409,6 @@
     "expEN": "In 'without + V-ing', the verb after 'without' always takes the -ing form (without packing).",
     "expUA": "У конструкції 'without + V-ing' дієслово після 'without' завжди має закінчення -ing (without packing)."
   },
-  /* ==========================================================================
-     A2 — PAKET 9 (SORULAR: 41 - 45 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "ADJ_PREP",
@@ -4898,9 +4850,6 @@
     "expEN": "When a verb immediately follows 'before', it must take the -ing form (before putting).",
     "expUA": "Дієслово одразу після прийменника 'before' обов'язково приймає закінчення -ing (before putting)."
   },
-  /* ==========================================================================
-     B1 — PAKET 1 (SORULAR: 1 - 5 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "TIME_PREP",
@@ -5097,9 +5046,6 @@
     "expEN": "When a verb immediately follows the preposition 'after', it takes the -ing form (after buying).",
     "expUA": "Якщо дієслово стоїть одразу після прийменника 'after', воно приймає закінчення -ing (after buying)."
   },
-  /* ==========================================================================
-     B1 — PAKET 2 (SORULAR: 6 - 10 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "TIME_PREP",
@@ -5296,9 +5242,6 @@
     "expEN": "In 'talk about + V-ing', the verb following 'about' must take the -ing form (visiting).",
     "expUA": "У виразі 'talk about + V-ing' після прийменника 'about' дієслово має закінчення -ing (visiting)."
   },
-  /* ==========================================================================
-     B1 — PAKET 3 (SORULAR: 11 - 15 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "TIME_PREP",
@@ -5495,9 +5438,6 @@
     "expEN": "In the adjective + preposition structure 'good at', the verb following 'at' must take the -ing form (driving).",
     "expUA": "У конструкції 'good at' (добре вміти щось) дієслово після прийменника 'at' завжди приймає закінчення -ing (driving)."
   },
-  /* ==========================================================================
-     B1 — PAKET 4 (SORULAR: 16 - 20 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "VERB_PREP",
@@ -5694,9 +5634,6 @@
     "expEN": "In 'without + V-ing', the verb after 'without' always takes the -ing form (without paying).",
     "expUA": "У конструкції 'without + V-ing' дієслово після 'without' завжди має закінчення -ing (without paying)."
   },
-  /* ==========================================================================
-     B1 — PAKET 5 (SORULAR: 21 - 25 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "VERB_PREP",
@@ -6138,9 +6075,6 @@
     "expEN": "In 'ask about + V-ing', the verb following 'about' must take the -ing form (paying).",
     "expUA": "У виразі 'ask about + V-ing' після прийменника 'about' дієслово має закінчення -ing (paying)."
   },
-  /* ==========================================================================
-     B1 — PAKET 7 (SORULAR: 31 - 35 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "TIME_PREP",
@@ -6337,9 +6271,6 @@
     "expEN": "In 'afraid of + V-ing', use the preposition 'of' followed by a gerund (-ing): 'afraid of driving'.",
     "expUA": "У конструкції 'afraid of + V-ing' вживається прийменник 'of' і дієслово із закінченням -ing (afraid of driving)."
   },
-  /* ==========================================================================
-     B1 — PAKET 8 (SORULAR: 36 - 40 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "TIME_PREP",
@@ -6536,9 +6467,6 @@
     "expEN": "When a verb immediately follows the preposition 'after', it takes the -ing form (after checking).",
     "expUA": "Якщо дієслово стоїть одразу після прийменника 'after', воно приймає закінчення -ing (after checking)."
   },
-  /* ==========================================================================
-     B1 — PAKET 9 (SORULAR: 41 - 45 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "ADJ_PREP",
@@ -6735,9 +6663,6 @@
     "expEN": "In 'look forward to', the word 'to' is a preposition, so the verb that follows must be a gerund (-ing): 'to building'.",
     "expUA": "У виразі 'look forward to' слово 'to' є прийменником, тому дієслово після нього має закінчення -ing (to building)."
   },
-  /* ==========================================================================
-     B1 — PAKET 10 (SORULAR: 46 - 50 / 50) — prepositions-gerund-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "ADJ_PREP",
