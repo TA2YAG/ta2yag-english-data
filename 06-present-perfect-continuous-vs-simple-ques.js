@@ -1,5 +1,4 @@
 const PPCS_QUESTION_BANK = [
-  /* ==================== A1 SEVİYESİ (6 SORU - TEMEL SÜREÇ & SONUÇ GİRİŞ) ==================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -294,7 +293,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many...?' questions ask about completed quantity and therefore require the Present Perfect Simple ('have/has + V3').",
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому використовується Present Perfect Simple ('have/has + V3')."
   },
-  /* ==================== A2 SEVİYESİ (7 SORU - GÜNLÜK HAYAT & WH- SORULARI) ==================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -638,7 +636,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "Negative Present Perfect Continuous sentences follow the structure 'have / has + not + been + V-ing'.",
     "expUA": "Заперечні речення у Present Perfect Continuous будуються за схемою 'have / has + not + been + V-ing'."
   },
-  /* ==================== B1 SEVİYESİ (7 SORU - İNCE AYRIMLAR & WH- SORULARI) ==================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
@@ -982,9 +979,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "Use Continuous for duration ('for two hours'), but use Perfect Simple ('has run') for completed distance or quantity ('twenty kilometers').",
     "expUA": "Для тривалості ('for two hours') вживається Continuous, а для завершеної відстані чи кількості ('twenty kilometers') — Perfect Simple ('has run')."
   },
-  /* ==========================================================================
-     A1 PART 2 (SORULAR: 7 - 11) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -1230,9 +1224,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "Ongoing physical actions paired with 'since + starting time' are formed with 'have/has been + V-ing'.",
     "expUA": "Тривалі активні дії зі словом 'since + початковий час' утворюються за формулою 'have/has been + V-ing'."
   },
-  /* ==========================================================================
-     A1 PART 3 (SORULAR: 12 - 16) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -1478,9 +1469,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "Ongoing physical actions paired with 'since + starting time' use 'has been + V-ing' for singular subjects.",
     "expUA": "Тривалі активні дії зі словом 'since + початковий час' в однині утворюються за формулою 'has been + V-ing'."
   },
-  /* ==========================================================================
-     A1 PART 4 (SORULAR: 17 - 26) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -1971,9 +1959,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed quantity ('six cheese sandwiches') is stated, focus on the result using 'has + V3 (made)'.",
     "expUA": "Коли вказано точну завершену кількість ('six cheese sandwiches'), акцент робиться на результаті, тому вживається 'has + V3 (made)'."
   },
-  /* ==========================================================================
-     A1 PART 5 (SORULAR: 27 - 36) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -2464,9 +2449,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('three broken chairs') is stated, focus on the result using 'has + V3 (fixed)'.",
     "expUA": "Коли вказано точну завершену кількість ('three broken chairs'), акцент робиться на результаті, тому вживається 'has + V3 (fixed)'."
   },
-  /* ==========================================================================
-     A1 PART 6 (SORULAR: 37 - 46) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -2957,9 +2939,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('eight photos') is stated, focus on the result using 'has + V3 (taken)'.",
     "expUA": "Коли вказано точну завершену кількість ('eight photos'), акцент робиться на результаті, тому вживається 'has + V3 (taken)'."
   },
-  /* ==========================================================================
-     A1 PART 7 (SORULAR: 47 - 56) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -3450,9 +3429,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('six large boxes') is stated, focus on the result using 'has + V3 (delivered)'.",
     "expUA": "Коли вказано точну завершену кількість ('six large boxes'), акцент робиться на результаті, тому вживається 'has + V3 (delivered)'."
   },
-  /* ==========================================================================
-     A1 PART 8 (SORULAR: 57 - 66) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -3943,9 +3919,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('two bedrooms') is stated, focus on the result using 'has + V3 (painted)'.",
     "expUA": "Коли вказано точну завершену кількість ('two bedrooms'), акцент робиться на результаті, тому вживається 'has + V3 (painted)'."
   },
-  /* ==========================================================================
-     A1 PART 9 (SORULAR: 67 - 76) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -4436,9 +4409,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('seven bottles of apple juice') is stated, focus on the result using 'has + V3 (placed)'.",
     "expUA": "Коли вказано точну завершену кількість ('seven bottles of apple juice'), акцент робиться на результаті, тому вживається 'has + V3 (placed)'."
   },
-  /* ==========================================================================
-     A1 PART 10 (SORULAR: 77 - 86) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -4929,9 +4899,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine white cups') is stated, focus on the result using 'has + V3 (washed)'.",
     "expUA": "Коли вказано точну завершену кількість ('nine white cups'), акцент робиться на результаті, тому вживається 'has + V3 (washed)'."
   },
-  /* ==========================================================================
-     A1 PART 11 (SORULAR: 87 - 96) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -5422,9 +5389,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('eight young pine trees') is stated, focus on the result using 'have + V3 (planted)'.",
     "expUA": "Коли вказано точну завершену кількість ('eight young pine trees'), акцент робиться на результаті, тому вживається 'have + V3 (planted)'."
   },
-  /* ==========================================================================
-     A1 PART 12 (SORULAR: 97 - 106) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -5915,9 +5879,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('six fresh eggs') is stated, focus on the result using 'has + V3 (boiled)'.",
     "expUA": "Коли вказано точну завершену кількість ('six fresh eggs'), акцент робиться на результаті, тому вживається 'has + V3 (boiled)'."
   },
-  /* ==========================================================================
-     A1 PART 13 (SORULAR: 107 - 116) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -6408,9 +6369,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine passports') is stated, focus on the result using 'has + V3 (checked)'.",
     "expUA": "Коли вказано точну завершену кількість ('nine passports'), акцент робиться на результаті, тому вживається 'has + V3 (checked)'."
   },
-  /* ==========================================================================
-     A1 PART 14 (SORULAR: 117 - 126) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -6901,9 +6859,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('eight glass cups') is stated, focus on the result using 'has put' (V3 of 'put').",
     "expUA": "Коли вказано точну завершену кількість ('eight glass cups'), акцент робиться на результаті, тому вживається третя форма дієслова 'has put'."
   },
-  /* ==========================================================================
-     A1 PART 15 (SORULAR: 127 - 136) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -7394,9 +7349,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine picture books') is stated, focus on the result using 'has lent' (V3 of 'lend').",
     "expUA": "Коли вказано точну завершену кількість ('nine picture books'), акцент робиться на результаті, тому вживається третя форма дієслова 'has lent'."
   },
-  /* ==========================================================================
-     A1 PART 16 (SORULAR: 137 - 146) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -7887,9 +7839,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('six express train tickets') is stated, focus on the result using 'has + V3 (printed)'.",
     "expUA": "Коли вказано точну завершену кількість ('six express train tickets'), акцент робиться на результаті, тому вживається 'has + V3 (printed)'."
   },
-  /* ==========================================================================
-     A1 PART 17 (SORULAR: 147 - 156) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -8380,9 +8329,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('eight clean white towels') is stated, focus on the result using 'has given' (V3 of 'give').",
     "expUA": "Коли вказано точну завершену кількість ('eight clean white towels'), акцент робиться на результаті, тому вживається третя форма дієслова 'has given'."
   },
-  /* ==========================================================================
-     A1 PART 18 (SORULAR: 157 - 166) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -8873,9 +8819,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine hot toasts') is stated, focus on the result using 'has sold' (V3 of 'sell').",
     "expUA": "Коли вказано точну завершену кількість ('nine hot toasts'), акцент робиться на результаті, тому вживається третя форма дієслова 'has sold'."
   },
-  /* ==========================================================================
-     A1 PART 19 (SORULAR: 167 - 176) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -8935,36 +8878,36 @@ const PPCS_QUESTION_BANK = [
     "correctIndex": 4,
     "options": [
       {
-        "en": "Arthur and his cousin have been belonging to the city bike club since last winter.",
-        "pron": "AARθır end hiz KAzın hev biin biLONging tu dı Sİti bayk klab sins lest VİNtır",
+        "en": "Arthur and his cousin have been belonging to the city cycling club since last winter.",
+        "pron": "AARθır end hiz KAzın hev biin biLONging tu dı Sİti SAYkling klab sins lest VİNtır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'belong to' (ait olmak / üye olmak) bir durum fiilidir; cümlede 'since last winter' olsa bile '-ing' takısı almaz."
       },
       {
-        "en": "Arthur and his cousin are belonging to the city bike club since last winter.",
-        "pron": "AARθır end hiz KAzın aar biLONging tu dı Sİti bayk klab sins lest VİNtır",
+        "en": "Arthur and his cousin are belonging to the city cycling club since last winter.",
+        "pron": "AARθır end hiz KAzın aar biLONging tu dı Sİti SAYkling klab sins lest VİNtır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: Hem 'since last winter' ile Şimdiki Zaman kullanılmaz hem de 'belong' fiiline '-ing' eklenmez."
       },
       {
-        "en": "Arthur and his cousin has belonged to the city bike club since last winter.",
-        "pron": "AARθır end hiz KAzın hez biLONGD tu dı Sİti bayk klab sins lest VİNtır",
+        "en": "Arthur and his cousin has belonged to the city cycling club since last winter.",
+        "pron": "AARθır end hiz KAzın hez biLONGD tu dı Sİti SAYkling klab sins lest VİNtır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Arthur and his cousin' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "Arthur and his cousin belong to the city bike club since last winter.",
-        "pron": "AARθır end hiz KAzın biLONG tu dı Sİti bayk klab sins lest VİNtır",
+        "en": "Arthur and his cousin belong to the city cycling club since last winter.",
+        "pron": "AARθır end hiz KAzın biLONG tu dı Sİti SAYkling klab sins lest VİNtır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişten bugüne uzanan üyelik süresi ('since last winter') Geniş Zamanla ('belong') değil, Present Perfect ('have belonged') ile anlatılır."
       },
       {
-        "en": "Arthur and his cousin have belonged to the city bike club since last winter.",
-        "pron": "AARθır end hiz KAzın hev biLONGD tu dı Sİti bayk klab sins lest VİNtır",
+        "en": "Arthur and his cousin have belonged to the city cycling club since last winter.",
+        "pron": "AARθır end hiz KAzın hev biLONGD tu dı Sİti SAYkling klab sins lest VİNtır",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
@@ -9366,9 +9309,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('eight light tennis rackets') is stated, focus on the result using 'has sold' (V3 of 'sell').",
     "expUA": "Коли вказано точну завершену кількість ('eight light tennis rackets'), акцент робиться на результаті, тому вживається третя форма дієслова 'has sold'."
   },
-  /* ==========================================================================
-     A1 PART 20 (SORULAR: 177 - 186) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -9859,9 +9799,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine cold water bottles') is stated, focus on the result using 'has given' (V3 of 'give').",
     "expUA": "Коли вказано точну завершену кількість ('nine cold water bottles'), акцент робиться на результаті, тому вживається третя форма дієслова 'has given'."
   },
-  /* ==========================================================================
-     A1 PART 21 (SORULAR: 187 - 196) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -10352,9 +10289,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine new history books') is stated, focus on the result using 'has stamped' (V3 of 'stamp').",
     "expUA": "Коли вказано точну завершену кількість ('nine new history books'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
-  /* ==========================================================================
-     A1 PART 22 (SORULAR: 197 - 206) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -10845,9 +10779,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine lined notebooks') is stated, focus on the result using 'has sold' (V3 of 'sell').",
     "expUA": "Коли вказано точну завершену кількість ('nine lined notebooks'), акцент робиться на результаті, тому вживається третя форма дієслова 'has sold'."
   },
-  /* ==========================================================================
-     A1 PART 23 (SORULAR: 207 - 216) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -11338,9 +11269,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine short letters') is stated, focus on the result using 'has sent' (V3 of 'send').",
     "expUA": "Коли вказано точну завершену кількість ('nine short letters'), акцент робиться на результаті, тому вживається третя форма дієслова 'has sent'."
   },
-  /* ==========================================================================
-     A1 PART 24 (SORULAR: 217 - 226) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -11442,46 +11370,46 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Wh- Sorusu - Otobüs Durağında Bekleme Süresi (Perfect Continuous Wh-)",
-    "tr": "İki kız parkın önündeki durakta ne zamandır sabah otobüsünü bekliyor?",
-    "ua": "Як до́вго дві дівчи́нки чека́ють на ра́нковий авто́бус на зупи́нці бі́ля па́рку?",
-    "uaPron": "yak DOVho dvi divÇINkı çeKAyut na RANkovıy avTObus na zuPINtsi Bİlya PARku",
+    "category": "Wh- Sorusu - Göl Kenarında Balık Tutma Süresi (Perfect Continuous Wh-)",
+    "tr": "İki genç öğrenci ahşap iskelede ne zamandır küçük gümüş balıkları izliyor?",
+    "ua": "Як до́вго дво́є молоди́х у́чнів спостеріга́ють за мале́нькими срі́бними ри́бками на дерев'я́ній при́стані?",
+    "uaPron": "yak DOVho DVOye moloDIH UÇniv sposteriHAyut za maLENkımı SRİBnımı RIBkamı na derevYAniy PRIStani",
     "correctIndex": 0,
     "options": [
       {
-        "en": "How long have the two girls been waiting for the morning bus at the park stop?",
-        "pron": "hau long hev dı tuu görlz biin VEYting for dı MOORning bas et dı paark stap",
+        "en": "How long have the two young students been watching the small silver fish on the wooden pier?",
+        "pron": "hau long hev dı tuu yang STUUdınts biin VAçing dı smool SİLvır fiş on dı VUdın piır",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "How long are the two girls waiting for the morning bus at the park stop?",
-        "pron": "hau long aar dı tuu görlz VEYting for dı MOORning bas et dı paark stap",
+        "en": "How long are the two young students watching the small silver fish on the wooden pier?",
+        "pron": "hau long aar dı tuu yang STUUdınts VAçing dı smool SİLvır fiş on dı VUdın piır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'are ... waiting' değil 'have ... been waiting' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'are ... watching' değil 'have ... been watching' kullanılır."
       },
       {
-        "en": "How long have the two girls waiting for the morning bus at the park stop?",
-        "pron": "hau long hev dı tuu görlz VEYting for dı MOORning bas et dı paark stap",
+        "en": "How long have the two young students watching the small silver fish on the wooden pier?",
+        "pron": "hau long hev dı tuu yang STUUdınts VAçing dı smool SİLvır fiş on dı VUdın piır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('have the two girls been waiting')."
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('have the two young students been watching')."
       },
       {
-        "en": "How long has the two girls been waiting for the morning bus at the park stop?",
-        "pron": "hau long hez dı tuu görlz biin VEYting for dı MOORning bas et dı paark stap",
+        "en": "How long has the two young students been watching the small silver fish on the wooden pier?",
+        "pron": "hau long hez dı tuu yang STUUdınts biin VAçing dı smool SİLvır fiş on dı VUdın piır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the two girls' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the two young students' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "How many have the two girls waited for the morning bus at the park stop?",
-        "pron": "hau MEni hev dı tuu görlz VEYtıd for dı MOORning bas et dı paark stap",
+        "en": "How many have the two young students watched the small silver fish on the wooden pier?",
+        "pron": "hau MEni hev dı tuu yang STUUdınts vaçt dı smool SİLvır fiş on dı VUdın piır",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: Bekleme süresini sormak için 'How many' (Kaç tane) değil 'How long' (Ne kadar süredir) kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: İzleme süresini sormak için 'How many' (Kaç tane) değil 'How long' (Ne kadar süredir) kullanılır."
       }
     ],
     "expTR": "'How long...?' sorusu devam eden bir eylemin süresini ölçer ve çoğul öznelerde 'How long + have + özne + been + V-ing?' kalıbıyla kurulur.",
@@ -11831,9 +11759,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine bottles of cold cherry juice') is stated, focus on the result using 'has sold' (V3 of 'sell').",
     "expUA": "Коли вказано точну завершену кількість ('nine bottles of cold cherry juice'), акцент робиться на результаті, тому вживається третя форма дієслова 'has sold'."
   },
-  /* ==========================================================================
-     A1 PART 25 (SORULAR: 227 - 236) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -12324,9 +12249,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('eight boxes of colored pencils') is stated, focus on the result using 'has packed' (V3 of 'pack').",
     "expUA": "Коли вказано точну завершену кількість ('eight boxes of colored pencils'), акцент робиться на результаті, тому вживається третя форма дієслова 'has packed'."
   },
-  /* ==========================================================================
-     A1 PART 26 (SORULAR: 237 - 246) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -12575,46 +12497,46 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Fırında Ekmek Satın Alma Miktarı (Perfect Simple Wh-)",
-    "tr": "Teyzen bu sabah mahalle fırınından kaç tane sıcak ekmek aldı?",
-    "ua": "Скі́льки те́плих бу́лочок твоя́ ті́тка купи́ла в сусі́дній пека́рні сього́дні вра́нці?",
-    "uaPron": "SKİLkı TEPlıh BUloçok tvoYA TİTka kuPIla v suSİDniy peKARni syoHODni VRANtsi",
+    "category": "Wh- Sorusu - Meyve Pazarında Armut Satın Alma Miktarı (Perfect Simple Wh-)",
+    "tr": "Amcan bugün köşedeki pazardan kaç tane tatlı yeşil armut satın aldı?",
+    "ua": "Скі́льки соло́дких зеле́них груш твій дя́дько купи́в на ри́нку на розі́ сього́дні?",
+    "uaPron": "SKİLkı soLODkıh zeLEnıh hruş tviy DYADko kuPIV na RINku na roZİ syoHODni",
     "correctIndex": 2,
     "options": [
       {
-        "en": "How many warm bread rolls has your aunt been buying at the neighborhood bakery this morning?",
-        "pron": "hau MEni voorm bred roulz hez yor aant biin BAYing et dı NEYbırhud BEYkıri dis MOORning",
+        "en": "How many sweet green pears has your uncle been buying at the corner market today?",
+        "pron": "hau MEni sviit griin peerz hez yor ANkıl biin BAYing et dı KOORnır MAARkıt tıDEY",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many...?' (Kaç tane?) sorusu bitmiş miktarı ölçtüğü için Continuous yerine Perfect Simple ('has your aunt bought') kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many...?' (Kaç tane?) sorusu bitmiş miktarı ölçtüğü için Continuous yerine Perfect Simple ('has your uncle bought') kullanılır."
       },
       {
-        "en": "How long warm bread rolls has your aunt bought at the neighborhood bakery this morning?",
-        "pron": "hau long voorm bred roulz hez yor aant boot et dı NEYbırhud BEYkıri dis MOORning",
+        "en": "How long sweet green pears has your uncle bought at the corner market today?",
+        "pron": "hau long sviit griin peerz hez yor ANkıl boot et dı KOORnır MAARkıt tıDEY",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Sayılabilir miktar ('warm bread rolls') sorulurken 'How long' değil 'How many' kullanılır."
+        "whyNotTR": "Sayılabilir miktar ('sweet green pears') sorulurken 'How long' değil 'How many' kullanılır."
       },
       {
-        "en": "How many warm bread rolls has your aunt bought at the neighborhood bakery this morning?",
-        "pron": "hau MEni voorm bred roulz hez yor aant boot et dı NEYbırhud BEYkıri dis MOORning",
+        "en": "How many sweet green pears has your uncle bought at the corner market today?",
+        "pron": "hau MEni sviit griin peerz hez yor ANkıl boot et dı KOORnır MAARkıt tıDEY",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many warm bread rolls your aunt has bought at the neighborhood bakery this morning?",
-        "pron": "hau MEni voorm bred roulz yor aant hez boot et dı NEYbırhud BEYkıri dis MOORning",
+        "en": "How many sweet green pears your uncle has bought at the corner market today?",
+        "pron": "hau MEni sviit griin peerz yor ANkıl hez boot et dı KOORnır MAARkıt tıDEY",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('your aunt') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('your uncle') önce gelmelidir."
       },
       {
-        "en": "How many warm bread rolls have your aunt bought at the neighborhood bakery this morning?",
-        "pron": "hau MEni voorm bred roulz hev yor aant boot et dı NEYbırhud BEYkıri dis MOORning",
+        "en": "How many sweet green pears have your uncle bought at the corner market today?",
+        "pron": "hau MEni sviit griin peerz hev yor ANkıl boot et dı KOORnır MAARkıt tıDEY",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your aunt' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your uncle' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
       }
     ],
     "expTR": "'How many...?' (Kaç tane?) sorularında tamamlanmış miktar sorulduğu için tekil öznelerde 'How many + isim + has + özne + V3?' kalıbı kullanılır.",
@@ -12624,51 +12546,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Süren Eylem - Ev Önünde Araba Yıkama (Perfect Continuous)",
-    "tr": "Kız kardeşim otuz dakikadır evin önünde kırmızı arabasını yıkıyor.",
-    "ua": "Моя́ сестра́ ми́є свою́ черво́ну маши́ну бі́ля буди́нку вже три́дцять хвили́н.",
-    "uaPron": "moYA sesTRA MIye svoYU çerVOnu maŞInu Bİlya buDINku vje TRIDtsyat hvıLIN",
+    "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
+    "tr": "Büyükannem otuz dakikadır güneşli ön bahçedeki sarı laleleri suluyor.",
+    "ua": "Моя́ бабу́ся полива́є жо́вті тюльпа́ни в со́нячному паліса́днику вже три́дцять хвили́н.",
+    "uaPron": "moYA baBUsya polıVAye JOVti tyulPAnı v SOnyaçnomu paliSADnıku vje TRIDtsyat hvıLIN",
     "correctIndex": 0,
     "options": [
       {
-        "en": "My sister has been washing her red car in front of the house for thirty minutes.",
-        "pron": "may SİStır hez biin VAşing hör red kaar in frant ov dı haus for TÖRti Mİnıts",
+        "en": "My grandmother has been watering the yellow tulips in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hez biin VOtıring dı YElou TUUlıps in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "My sister is washing her red car in front of the house for thirty minutes.",
-        "pron": "may SİStır iz VAşing hör red kaar in frant ov dı haus for TÖRti Mİnıts",
+        "en": "My grandmother is watering the yellow tulips in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır iz VOtıring dı YElou TUUlıps in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) süre ifadesi varken 'is washing' değil 'has been washing' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) süre ifadesi varken 'is watering' değil 'has been watering' kullanılır."
       },
       {
-        "en": "My sister has washing her red car in front of the house for thirty minutes.",
-        "pron": "may SİStır hez VAşing hör red kaar in frant ov dı haus for TÖRti Mİnıts",
+        "en": "My grandmother has watering the yellow tulips in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hez VOtıring dı YElou TUUlıps in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına 'been' eklenmelidir."
       },
       {
-        "en": "My sister have been washing her red car in front of the house for thirty minutes.",
-        "pron": "may SİStır hev biin VAşing hör red kaar in frant ov dı haus for TÖRti Mİnıts",
+        "en": "My grandmother have been watering the yellow tulips in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hev biin VOtıring dı YElou TUUlıps in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My sister' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My grandmother' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "My sister has washed her red car in front of the house for thirty minutes.",
-        "pron": "may SİStır hez vaşt hör red kaar in frant ov dı haus for TÖRti Mİnıts",
+        "en": "My grandmother has watered the yellow tulips in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hez VOtırd dı YElou TUUlıps in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Zıt Yapı Çeldiricisi: Halen dışarıda devam eden yıkama sürecini vurgularken Perfect Continuous ('has been washing') tercih edilir."
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Halen bahçede devam eden sulama sürecini vurgularken Perfect Continuous ('has been watering') tercih edilir."
       }
     ],
-    "expTR": "Geçmişte başlayıp hala devam eden yıkama sürecini ('for thirty minutes') anlatırken tekil öznelerle 'has been + V-ing' kullanılır.",
-    "expEN": "Use 'has been + V-ing' with singular subjects to emphasize the ongoing duration ('for thirty minutes') of washing.",
-    "expUA": "Для підкреслення тривалості миття ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
+    "expTR": "Geçmişte başlayıp hala devam eden sulama sürecini ('for thirty minutes') anlatırken tekil öznelerle 'has been + V-ing' kullanılır.",
+    "expEN": "Use 'has been + V-ing' with singular subjects to emphasize the ongoing duration ('for thirty minutes') of watering.",
+    "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
     "level": "A1",
@@ -12817,9 +12739,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine clean blue towels') is stated, focus on the result using 'has given' (V3 of 'give').",
     "expUA": "Коли вказано точну завершену кількість ('nine clean blue towels'), акцент робиться на результаті, тому вживається третя форма дієслова 'has given'."
   },
-  /* ==========================================================================
-     A1 PART 27 (SORULAR: 247 - 256) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -13310,9 +13229,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('eight new geography atlases') is stated, focus on the result using 'has given' (V3 of 'give').",
     "expUA": "Коли вказано точну завершену кількість ('eight new geography atlases'), акцент робиться на результаті, тому вживається третя форма дієслова 'has given'."
   },
-  /* ==========================================================================
-     A1 PART 28 (SORULAR: 257 - 266) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -13366,42 +13282,42 @@ const PPCS_QUESTION_BANK = [
     "level": "A1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
-    "tr": "Owen ve kız kardeşi geçen sonbahardan beri yerel bisiklet kulübüne üyeler (aitler).",
-    "ua": "О́уен і його́ сестра́ нале́жать до місце́вого велоклу́бу з мину́лої о́сені.",
-    "uaPron": "Ouen i yoHO sesTRA naLEjat do misTSEvoho veloKLUbu z mıNUloyi Oseni",
+    "tr": "Owen ve kuzeni geçen kıştan beri şehir bisiklet kulübüne üyeler (aitler).",
+    "ua": "О́уен і його́ двою́рідний брат нале́жать до місько́го велоклу́бу з мину́лої зими́.",
+    "uaPron": "Ouen i yoHO dvoYURidnıy brat naLEjat do misKOho veloKLUbu z mıNUloyi zıMI",
     "correctIndex": 4,
     "options": [
       {
-        "en": "Owen and his sister have been belonging to the local bike club since last autumn.",
-        "pron": "OUın end hiz SİStır hev biin biLONging tu dı LOUkıl bayk klab sins lest OOtım",
+        "en": "Owen and his cousin have been belonging to the city cycling club since last winter.",
+        "pron": "OUın end hiz KAzın hev biin biLONging tu dı Sİti SAYkling klab sins lest VİNtır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Durum Fiili Tuzağı: 'belong to' (ait olmak / üye olmak) bir durum fiilidir; cümlede 'since last autumn' olsa bile '-ing' takısı almaz."
+        "whyNotTR": "Durum Fiili Tuzağı: 'belong to' (ait olmak / üye olmak) bir durum fiilidir; cümlede 'since last winter' olsa bile '-ing' takısı almaz."
       },
       {
-        "en": "Owen and his sister are belonging to the local bike club since last autumn.",
-        "pron": "OUın end hiz SİStır aar biLONging tu dı LOUkıl bayk klab sins lest OOtım",
+        "en": "Owen and his cousin are belonging to the city cycling club since last winter.",
+        "pron": "OUın end hiz KAzın aar biLONging tu dı Sİti SAYkling klab sins lest VİNtır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: Hem 'since last autumn' ile Şimdiki Zaman kullanılmaz hem de 'belong' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: Hem 'since last winter' ile Şimdiki Zaman kullanılmaz hem de 'belong' fiiline '-ing' eklenmez."
       },
       {
-        "en": "Owen and his sister has belonged to the local bike club since last autumn.",
-        "pron": "OUın end hiz SİStır hez biLONGD tu dı LOUkıl bayk klab sins lest OOtım",
+        "en": "Owen and his cousin has belonged to the city cycling club since last winter.",
+        "pron": "OUın end hiz KAzın hez biLONGD tu dı Sİti SAYkling klab sins lest VİNtır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Owen and his sister' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Owen and his cousin' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "Owen and his sister belong to the local bike club since last autumn.",
-        "pron": "OUın end hiz SİStır biLONG tu dı LOUkıl bayk klab sins lest OOtım",
+        "en": "Owen and his cousin belong to the city cycling club since last winter.",
+        "pron": "OUın end hiz KAzın biLONG tu dı Sİti SAYkling klab sins lest VİNtır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişten bugüne uzanan üyelik süresi ('since last autumn') Geniş Zamanla ('belong') değil, Present Perfect ('have belonged') ile anlatılır."
+        "whyNotTR": "Geçmişten bugüne uzanan üyelik süresi ('since last winter') Geniş Zamanla ('belong') değil, Present Perfect ('have belonged') ile anlatılır."
       },
       {
-        "en": "Owen and his sister have belonged to the local bike club since last autumn.",
-        "pron": "OUın end hiz SİStır hev biLONGD tu dı LOUkıl bayk klab sins lest OOtım",
+        "en": "Owen and his cousin have belonged to the city cycling club since last winter.",
+        "pron": "OUın end hiz KAzın hev biLONGD tu dı Sİti SAYkling klab sins lest VİNtır",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
@@ -13803,9 +13719,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine small boxes') is stated, focus on the result using 'has weighed' (V3 of 'weigh').",
     "expUA": "Коли вказано точну завершену кількість ('nine small boxes'), акцент робиться на результаті, тому вживається третя форма дієслова 'has weighed'."
   },
-  /* ==========================================================================
-     A1 PART 29 (SORULAR: 267 - 276) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -13907,46 +13820,46 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Wh- Sorusu - Okul Bahçesinde Oyun Süresi (Perfect Continuous Wh-)",
-    "tr": "İki çocuk okul bahçesinde ne zamandır futbol oynuyor?",
-    "ua": "Як до́вго дво́є хло́пців гра́ють у футбо́л на шкільно́му подві́р'ї?",
-    "uaPron": "yak DOVho DVOye HLOPtsiv HRAyut u futBOL na şkilNOmu podVİRyi",
+    "category": "Wh- Sorusu - Göl Kenarında Kuş Gözlemi Süresi (Perfect Continuous Wh-)",
+    "tr": "İki genç öğrenci taş kulede ne zamandır beyaz pelikanları izliyor?",
+    "ua": "Як до́вго дво́є молоди́х у́чнів спостеріга́ють за бі́лими пеліка́нами на ка́м'яній ве́жі?",
+    "uaPron": "yak DOVho DVOye moloDIH UÇniv sposteriHAyut za Bİlımı peliKAnamı na KAMyaniy VEji",
     "correctIndex": 1,
     "options": [
       {
-        "en": "How long are the two boys playing football in the school yard?",
-        "pron": "hau long aar dı tuu boyz PLEYing FUTbool in dı skuul yaard",
+        "en": "How long are the two young students watching the white pelicans on the stone tower?",
+        "pron": "hau long aar dı tuu yang STUUdınts VAçing dı vayt PElıkınz on dı stoun TAUır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'are ... playing' değil 'have ... been playing' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'are ... watching' değil 'have ... been watching' kullanılır."
       },
       {
-        "en": "How long have the two boys been playing football in the school yard?",
-        "pron": "hau long hev dı tuu boyz biin PLEYing FUTbool in dı skuul yaard",
+        "en": "How long have the two young students been watching the white pelicans on the stone tower?",
+        "pron": "hau long hev dı tuu yang STUUdınts biin VAçing dı vayt PElıkınz on dı stoun TAUır",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "How long have the two boys playing football in the school yard?",
-        "pron": "hau long hev dı tuu boyz PLEYing FUTbool in dı skuul yaard",
+        "en": "How long have the two young students watching the white pelicans on the stone tower?",
+        "pron": "hau long hev dı tuu yang STUUdınts VAçing dı vayt PElıkınz on dı stoun TAUır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('have the two boys been playing')."
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('have the two young students been watching')."
       },
       {
-        "en": "How long has the two boys been playing football in the school yard?",
-        "pron": "hau long hez dı tuu boyz biin PLEYing FUTbool in dı skuul yaard",
+        "en": "How long has the two young students been watching the white pelicans on the stone tower?",
+        "pron": "hau long hez dı tuu yang STUUdınts biin VAçing dı vayt PElıkınz on dı stoun TAUır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the two boys' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the two young students' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "How many have the two boys played football in the school yard?",
-        "pron": "hau MEni hev dı tuu boyz pleyd FUTbool in dı skuul yaard",
+        "en": "How many have the two young students watched the white pelicans on the stone tower?",
+        "pron": "hau MEni hev dı tuu yang STUUdınts vaçt dı vayt PElıkınz on dı stoun TAUır",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: Oyun süresini sormak için 'How many' (Kaç tane) değil 'How long' (Ne kadar süredir) kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: İzleme süresini sormak için 'How many' (Kaç tane) değil 'How long' (Ne kadar süredir) kullanılır."
       }
     ],
     "expTR": "'How long...?' sorusu devam eden bir eylemin süresini ölçer ve çoğul öznelerde 'How long + have + özne + been + V-ing?' kalıbıyla kurulur.",
@@ -14005,51 +13918,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Süren Eylem - Sınıfta Resim Çizme (Perfect Continuous)",
-    "tr": "Çocuklar saat ondan beri sınıfta renkli resimler çiziyorlar.",
-    "ua": "Ді́ти малю́ють кольоро́ві карти́нки в кла́сі з деся́тої годи́ни.",
-    "uaPron": "Dİtı maLYUyut kolyoROvi karTINKı v KLAsi z deSYAtoyi hoDInı",
+    "category": "Süren Eylem - Spor Salonunda İp Atlama Antrenmanı (Perfect Continuous)",
+    "tr": "Genç sporcular saat dörtten beri kapalı salonda sarı iplerle atlıyorlar.",
+    "ua": "Молоді́ спортсме́ни стриба́ють на жо́втих скака́лках у кри́тому за́лі з четве́ртої годи́ни.",
+    "uaPron": "moloDİ sportsMEnı strıBAyut na JOVtıh skaKALkah u KRItomu ZAli z çetVERtoyi hoDInı",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The children are drawing colorful pictures in the classroom since ten o'clock.",
-        "pron": "dı ÇİLdrın aar DROOing KAlırfıl PİKçırz in dı KLESruum sins ten ıKLAK",
+        "en": "The young athletes are jumping with yellow ropes in the indoor hall since four o'clock.",
+        "pron": "dı yang Eθliits aar CAMping vid YElou roups in di İNdoor hool sins foor ıKLAK",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since ten o'clock' (saat ondan beri) başlangıç noktası verildiğinde 'are drawing' değil 'have been drawing' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since four o'clock' (saat dörtten beri) başlangıç noktası verildiğinde 'are jumping' değil 'have been jumping' kullanılır."
       },
       {
-        "en": "The children have drawing colorful pictures in the classroom since ten o'clock.",
-        "pron": "dı ÇİLdrın hev DROOing KAlırfıl PİKçırz in dı KLESruum sins ten ıKLAK",
+        "en": "The young athletes have jumping with yellow ropes in the indoor hall since four o'clock.",
+        "pron": "dı yang Eθliits hev CAMping vid YElou roups in di İNdoor hool sins foor ıKLAK",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına 'been' eklenmelidir."
       },
       {
-        "en": "The children have been drawing colorful pictures in the classroom since ten o'clock.",
-        "pron": "dı ÇİLdrın hev biin DROOing KAlırfıl PİKçırz in dı KLESruum sins ten ıKLAK",
+        "en": "The young athletes have been jumping with yellow ropes in the indoor hall since four o'clock.",
+        "pron": "dı yang Eθliits hev biin CAMping vid YElou roups in di İNdoor hool sins foor ıKLAK",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "The children has been drawing colorful pictures in the classroom since ten o'clock.",
-        "pron": "dı ÇİLdrın hez biin DROOing KAlırfıl PİKçırz in dı KLESruum sins ten ıKLAK",
+        "en": "The young athletes has been jumping with yellow ropes in the indoor hall since four o'clock.",
+        "pron": "dı yang Eθliits hez biin CAMping vid YElou roups in di İNdoor hool sins foor ıKLAK",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The children' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The young athletes' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "The children have drawn colorful pictures in the classroom since ten o'clock.",
-        "pron": "dı ÇİLdrın hev droon KAlırfıl PİKçırz in dı KLESruum sins ten ıKLAK",
+        "en": "The young athletes have jumped with yellow ropes in the indoor hall since four o'clock.",
+        "pron": "dı yang Eθliits hev campt vid YElou roups in di İNdoor hool sins foor ıKLAK",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Zıt Yapı Çeldiricisi: Halen sınıfta süren çizim sürecini vurgularken Perfect Continuous ('have been drawing') tercih edilir."
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Halen salonda süren antrenman sürecini vurgularken Perfect Continuous ('have been jumping') tercih edilir."
       }
     ],
-    "expTR": "'Since + başlangıç zamanı' ('since ten o'clock') ile geçmişte başlayıp konuşma anında da süren eylemler çoğul öznelerde 'have been + V-ing' ile kurulur.",
-    "expEN": "Ongoing actions paired with 'since + starting time' ('since ten o'clock') use 'have been + V-ing' with plural subjects.",
-    "expUA": "Тривалі дії зі словом 'since + початковий час' ('since ten o'clock') у множині утворюються за формулою 'have been + V-ing'."
+    "expTR": "'Since + başlangıç zamanı' ('since four o'clock') ile geçmişte başlayıp konuşma anında da süren eylemler çoğul öznelerde 'have been + V-ing' ile kurulur.",
+    "expEN": "Ongoing actions paired with 'since + starting time' ('since four o'clock') use 'have been + V-ing' with plural subjects.",
+    "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
     "level": "A1",
@@ -14103,51 +14016,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Süren Eylem - Evde Balkon Temizliği (Perfect Continuous)",
-    "tr": "Babam kırk dakikadır küçük balkonu temizliyor.",
-    "ua": "Мій та́то прибира́є мале́нький балко́н вже со́рок хвили́н.",
-    "uaPron": "miy TAto prıbıRAye maLENkıy balKON vje SOrok hvıLIN",
+    "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
+    "tr": "Büyükannem otuz dakikadır güneşli arka bahçedeki beyaz papatyaları suluyor.",
+    "ua": "Моя́ бабу́ся полива́є бі́лі рома́шки на со́нячному за́дньому дворі́ вже три́дцять хвили́н.",
+    "uaPron": "moYA baBUsya polıVAye Bİli roMAşkı na SOnyaçnomu ZADnyomu dvoRİ vje TRIDtsyat hvıLIN",
     "correctIndex": 4,
     "options": [
       {
-        "en": "My father is cleaning the small balcony for forty minutes.",
-        "pron": "may FAadır iz KLİİning dı smool BELkıni for FOORti Mİnıts",
+        "en": "My grandmother is watering the white daisies in the sunny backyard for thirty minutes.",
+        "pron": "may GRENDmadır iz VOtıring dı vayt DEYziz in dı SAni BEKyaard for TÖRti Mİnıts",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) süre ifadesi varken 'is cleaning' değil 'has been cleaning' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) süre ifadesi varken 'is watering' değil 'has been watering' kullanılır."
       },
       {
-        "en": "My father has cleaning the small balcony for forty minutes.",
-        "pron": "may FAadır hez KLİİning dı smool BELkıni for FOORti Mİnıts",
+        "en": "My grandmother has watering the white daisies in the sunny backyard for thirty minutes.",
+        "pron": "may GRENDmadır hez VOtıring dı vayt DEYziz in dı SAni BEKyaard for TÖRti Mİnıts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına 'been' eklenmelidir."
       },
       {
-        "en": "My father have been cleaning the small balcony for forty minutes.",
-        "pron": "may FAadır hev biin KLİİning dı smool BELkıni for FOORti Mİnıts",
+        "en": "My grandmother have been watering the white daisies in the sunny backyard for thirty minutes.",
+        "pron": "may GRENDmadır hev biin VOtıring dı vayt DEYziz in dı SAni BEKyaard for TÖRti Mİnıts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My father' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My grandmother' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "My father has cleaned the small balcony for forty minutes.",
-        "pron": "may FAadır hez kliind dı smool BELkıni for FOORti Mİnıts",
+        "en": "My grandmother has watered the white daisies in the sunny backyard for thirty minutes.",
+        "pron": "may GRENDmadır hez VOtırd dı vayt DEYziz in dı SAni BEKyaard for TÖRti Mİnıts",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Zıt Yapı Çeldiricisi: Halen balkonda devam eden temizlik sürecini vurgularken Perfect Continuous ('has been cleaning') tercih edilir."
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Halen bahçede devam eden sulama sürecini vurgularken Perfect Continuous ('has been watering') tercih edilir."
       },
       {
-        "en": "My father has been cleaning the small balcony for forty minutes.",
-        "pron": "may FAadır hez biin KLİİning dı smool BELkıni for FOORti Mİnıts",
+        "en": "My grandmother has been watering the white daisies in the sunny backyard for thirty minutes.",
+        "pron": "may GRENDmadır hez biin VOtıring dı vayt DEYziz in dı SAni BEKyaard for TÖRti Mİnıts",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Geçmişte başlayıp hala devam eden temizlik sürecini ('for forty minutes') anlatırken tekil öznelerle 'has been + V-ing' kullanılır.",
-    "expEN": "Use 'has been + V-ing' with singular subjects to emphasize the ongoing duration ('for forty minutes') of cleaning.",
-    "expUA": "Для підкреслення тривалості прибирання ('for forty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
+    "expTR": "Geçmişte başlayıp hala devam eden sulama sürecini ('for thirty minutes') anlatırken tekil öznelerle 'has been + V-ing' kullanılır.",
+    "expEN": "Use 'has been + V-ing' with singular subjects to emphasize the ongoing duration ('for thirty minutes') of watering.",
+    "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
     "level": "A1",
@@ -14250,55 +14163,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Tamamlanmış Miktar - Ofiste Rapor Yazdırma (Perfect Simple)",
-    "tr": "Ofis çalışanı bugün sabah masasında on iki aylık rapor yazdırdı.",
-    "ua": "О́фісний праці́вник сього́дні вра́нці роздрукува́в двана́дцять щомі́сячних зві́тів за свої́м столо́м.",
-    "uaPron": "Ofisnıy pratsivNIK syoHODni VRANtsi rozdrukuVAV dvaNADtsyat şçoMİsyaçnıh ZVİtiv za svoYİM stoLOM",
+    "category": "Tamamlanmış Miktar - Kütüphanede Kitap Damgalama (Perfect Simple)",
+    "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni masal kitabına mühür bastı.",
+    "ua": "Бібліоте́кар сього́дні вра́нці поста́вив печа́тку на де́в'ять нови́х кни́жок казо́к за свої́м столо́м.",
+    "uaPron": "biblioTEkar syoHODni VRANtsi poSTAvıv peÇATku na DEvyat noVIH KNIjok kaZOK za svoYİM stoLOM",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The office worker has been printing twelve monthly reports at his desk this morning.",
-        "pron": "di OOfıs VÖRkır hez biin PRİNting tvelv MANΘli riPOORTS et hiz desk dis MOORning",
+        "en": "The library clerk has been stamping nine new storybooks at her desk this morning.",
+        "pron": "dı LAYbreri klörk hez biin STEMping nayn nyuu STOOribuks et hör desk dis MOORning",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'twelve monthly reports' (on iki aylık rapor) tamamlanmış net bir adet belirttiği için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'nine new storybooks' (dokuz yeni masal kitabı) tamamlanmış net bir adet belirttiği için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "The office worker have printed twelve monthly reports at his desk this morning.",
-        "pron": "di OOfıs VÖRkır hev PRİNtıd tvelv MANΘli riPOORTS et hiz desk dis MOORning",
+        "en": "The library clerk have stamped nine new storybooks at her desk this morning.",
+        "pron": "dı LAYbreri klörk hev stempt nayn nyuu STOOribuks et hör desk dis MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The office worker' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The library clerk' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The office worker has printed twelve monthly reports at his desk this morning.",
-        "pron": "di OOfıs VÖRkır hez PRİNtıd tvelv MANΘli riPOORTS et hiz desk dis MOORning",
+        "en": "The library clerk has stamped nine new storybooks at her desk this morning.",
+        "pron": "dı LAYbreri klörk hez stempt nayn nyuu STOOribuks et hör desk dis MOORning",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "The office worker is printing twelve monthly reports at his desk this morning.",
-        "pron": "di OOfıs VÖRkır iz PRİNting tvelv MANΘli riPOORTS et hiz desk dis MOORning",
+        "en": "The library clerk is stamping nine new storybooks at her desk this morning.",
+        "pron": "dı LAYbreri klörk iz STEMping nayn nyuu STOOribuks et hör desk dis MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: Yazdırma tamamlanmış ve net bir adet ('on iki rapor') ortaya çıkmış olduğu için Şimdiki Zaman kullanılmaz."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Mühürleme tamamlanmış ve net bir adet ('dokuz yeni masal kitabı') ortaya çıkmış olduğu için Şimdiki Zaman kullanılmaz."
       },
       {
-        "en": "The office worker has print twelve monthly reports at his desk this morning.",
-        "pron": "di OOfıs VÖRkır hez print tvelv MANΘli riPOORTS et hiz desk dis MOORning",
+        "en": "The library clerk has stamp nine new storybooks at her desk this morning.",
+        "pron": "dı LAYbreri klörk hez stemp nayn nyuu STOOribuks et hör desk dis MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('print') değil 3. hali ('printed') gelmelidir."
+        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('stamp') değil 3. hali ('stamped') gelmelidir."
       }
     ],
-    "expTR": "Tamamlanmış net bir adet ('twelve monthly reports') bildirildiğinde eylemin sonucu vurgulanır ve 'print' fiilinin 3. hali olan 'has printed' kullanılır.",
-    "expEN": "When an exact completed number ('twelve monthly reports') is stated, focus on the result using 'has printed' (V3 of 'print').",
-    "expUA": "Коли вказано точну завершену кількість ('twelve monthly reports'), акцент робиться на результаті, тому вживається третя форма дієслова 'has printed'."
+    "expTR": "Tamamlanmış net bir adet ('nine new storybooks') bildirildiğinde eylemin sonucu vurgulanır ve 'stamp' fiilinin 3. hali olan 'has stamped' kullanılır.",
+    "expEN": "When an exact completed number ('nine new storybooks') is stated, focus on the result using 'has stamped' (V3 of 'stamp').",
+    "expUA": "Коли вказано точну завершену кількість ('nine new storybooks'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
-  /* ==========================================================================
-     A1 PART 30 (SORULAR: 277 - 286) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -14400,46 +14310,46 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Wh- Sorusu - Bahçe Çitini Boyama Süresi (Perfect Continuous Wh-)",
-    "tr": "Komşular bahçedeki eski ahşap çiti ne zamandır boyuyor?",
-    "ua": "Як до́вго сусі́ди фа́рбують ста́рий дерев'я́ний парка́н у саду́?",
-    "uaPron": "yak DOVho suSİdı FARbuyut STArıy derevYAnıy parKAN u saDU",
+    "category": "Wh- Sorusu - Göl Kenarında Balık İzleme Süresi (Perfect Continuous Wh-)",
+    "tr": "İki genç öğrenci taş iskelede ne zamandır küçük gümüş balıkları izliyor?",
+    "ua": "Як до́вго дво́є молоди́х у́чнів спостеріга́ють за мале́нькими срі́бними ри́бками на ка́м'яній при́стані?",
+    "uaPron": "yak DOVho DVOye moloDIH UÇniv sposteriHAyut za maLENkımı SRİBnımı RIBkamı na KAMyaniy PRIStani",
     "correctIndex": 0,
     "options": [
       {
-        "en": "How long have the neighbors been painting the old wooden fence in the garden?",
-        "pron": "hau long hev dı NEYbırz biin PEYNting di ould VUdın fens in dı GAARdın",
+        "en": "How long have the two young students been watching the small silver fish on the stone pier?",
+        "pron": "hau long hev dı tuu yang STUUdınts biin VAçing dı smool SİLvır fiş on dı stoun piır",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "How long are the neighbors painting the old wooden fence in the garden?",
-        "pron": "hau long aar dı NEYbırz PEYNting di ould VUdın fens in dı GAARdın",
+        "en": "How long are the two young students watching the small silver fish on the stone pier?",
+        "pron": "hau long aar dı tuu yang STUUdınts VAçing dı smool SİLvır fiş on dı stoun piır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'are ... painting' değil 'have ... been painting' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'are ... watching' değil 'have ... been watching' kullanılır."
       },
       {
-        "en": "How long have the neighbors painting the old wooden fence in the garden?",
-        "pron": "hau long hev dı NEYbırz PEYNting di ould VUdın fens in dı GAARdın",
+        "en": "How long have the two young students watching the small silver fish on the stone pier?",
+        "pron": "hau long hev dı tuu yang STUUdınts VAçing dı smool SİLvır fiş on dı stoun piır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('have the neighbors been painting')."
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('have the two young students been watching')."
       },
       {
-        "en": "How long has the neighbors been painting the old wooden fence in the garden?",
-        "pron": "hau long hez dı NEYbırz biin PEYNting di ould VUdın fens in dı GAARdın",
+        "en": "How long has the two young students been watching the small silver fish on the stone pier?",
+        "pron": "hau long hez dı tuu yang STUUdınts biin VAçing dı smool SİLvır fiş on dı stoun piır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the neighbors' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the two young students' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "How many have the neighbors painted the old wooden fence in the garden?",
-        "pron": "hau MEni hev dı NEYbırz PEYNtıd di ould VUdın fens in dı GAARdın",
+        "en": "How many have the two young students watched the small silver fish on the stone pier?",
+        "pron": "hau MEni hev dı tuu yang STUUdınts vaçt dı smool SİLvır fiş on dı stoun piır",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: Boyama süresini sormak için 'How many' (Kaç tane) değil 'How long' (Ne kadar süredir) kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: İzleme süresini sormak için 'How many' (Kaç tane) değil 'How long' (Ne kadar süredir) kullanılır."
       }
     ],
     "expTR": "'How long...?' sorusu devam eden bir eylemin süresini ölçer ve çoğul öznelerde 'How long + have + özne + been + V-ing?' kalıbıyla kurulur.",
@@ -14596,51 +14506,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Süren Eylem - Mutfakta Çorba Pişirme (Perfect Continuous)",
-    "tr": "Annem yirmi dakikadır mutfakta sıcak domates çorbası pişiriyor.",
-    "ua": "Моя́ ма́ма ва́рить те́плий тома́тний суп на ку́хні вже два́дцять хвили́н.",
-    "uaPron": "moYA MAma VArıt TEPlıy toMATnıy sup na KUHni vje DVADtsyat hvıLIN",
+    "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
+    "tr": "Büyükannem otuz dakikadır güneşli ön bahçedeki beyaz zambakları suluyor.",
+    "ua": "Моя́ бабу́ся полива́є бі́лі лі́лії в со́нячному паліса́днику вже три́дцять хвили́н.",
+    "uaPron": "moYA baBUsya polıVAye Bİli Lİliyi v SOnyaçnomu paliSADnıku vje TRIDtsyat hvıLIN",
     "correctIndex": 4,
     "options": [
       {
-        "en": "My mother is cooking hot tomato soup in the kitchen for twenty minutes.",
-        "pron": "may MAdır iz KUking hat tıMEYtou suup in dı Kİçın for TVENti Mİnıts",
+        "en": "My grandmother is watering the white lilies in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır iz VOtıring dı vayt Lİliiz in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for twenty minutes' (yirmi dakikadır) süre ifadesi varken 'is cooking' değil 'has been cooking' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) süre ifadesi varken 'is watering' değil 'has been watering' kullanılır."
       },
       {
-        "en": "My mother has cooking hot tomato soup in the kitchen for twenty minutes.",
-        "pron": "may MAdır hez KUking hat tıMEYtou suup in dı Kİçın for TVENti Mİnıts",
+        "en": "My grandmother has watering the white lilies in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hez VOtıring dı vayt Lİliiz in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına 'been' eklenmelidir."
       },
       {
-        "en": "My mother have been cooking hot tomato soup in the kitchen for twenty minutes.",
-        "pron": "may MAdır hev biin KUking hat tıMEYtou suup in dı Kİçın for TVENti Mİnıts",
+        "en": "My grandmother have been watering the white lilies in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hev biin VOtıring dı vayt Lİliiz in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My mother' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My grandmother' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "My mother has cooked hot tomato soup in the kitchen for twenty minutes.",
-        "pron": "may MAdır hez kukt hat tıMEYtou suup in dı Kİçın for TVENti Mİnıts",
+        "en": "My grandmother has watered the white lilies in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hez VOtırd dı vayt Lİliiz in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Zıt Yapı Çeldiricisi: Halen mutfakta devam eden pişirme sürecini vurgularken Perfect Continuous ('has been cooking') tercih edilir."
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Halen bahçede devam eden sulama sürecini vurgularken Perfect Continuous ('has been watering') tercih edilir."
       },
       {
-        "en": "My mother has been cooking hot tomato soup in the kitchen for twenty minutes.",
-        "pron": "may MAdır hez biin KUking hat tıMEYtou suup in dı Kİçın for TVENti Mİnıts",
+        "en": "My grandmother has been watering the white lilies in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hez biin VOtıring dı vayt Lİliiz in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Geçmişte başlayıp hala devam eden pişirme sürecini ('for twenty minutes') anlatırken tekil öznelerle 'has been + V-ing' kullanılır.",
-    "expEN": "Use 'has been + V-ing' with singular subjects to emphasize the ongoing duration ('for twenty minutes') of cooking.",
-    "expUA": "Для підкреслення тривалості приготування ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
+    "expTR": "Geçmişte başlayıp hala devam eden sulama sürecini ('for thirty minutes') anlatırken tekil öznelerle 'has been + V-ing' kullanılır.",
+    "expEN": "Use 'has been + V-ing' with singular subjects to emphasize the ongoing duration ('for thirty minutes') of watering.",
+    "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
     "level": "A1",
@@ -14789,9 +14699,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine new science magazines') is stated, focus on the result using 'has stamped' (V3 of 'stamp').",
     "expUA": "Коли вказано точну завершену кількість ('nine new science magazines'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
-  /* ==========================================================================
-     A1 PART 31 (SORULAR: 287 - 296) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -15282,9 +15189,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine small brown parcels') is stated, focus on the result using 'has weighed' (V3 of 'weigh').",
     "expUA": "Коли вказано точну завершену кількість ('nine small brown parcels'), акцент робиться на результаті, тому вживається третя форма дієслова 'has weighed'."
   },
-  /* ==========================================================================
-     A1 PART 32 (SORULAR: 297 - 306) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -15435,51 +15339,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Tamamlanmış Miktar - Deftere Hikaye Yazma (Perfect Simple)",
-    "tr": "Erkek kardeşim bugün öğleden sonra defterine beş kısa hikaye yazdı.",
-    "ua": "Мій брат написа́в п'ять коро́тких оповіда́нь у своє́му зо́шиті сього́дні пі́сля обі́ду.",
-    "uaPron": "miy brat napıSAV pyat koROtkıh opoviDAN u svoYEmu ZOşıti syoHODni PİSlya oBİdu",
+    "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
+    "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu sıcak tarçınlı çörek paketledi.",
+    "ua": "Працівни́к пека́рні сього́дні вра́нці запакува́в чоти́ри коро́бки те́плих бу́лочок із кори́цею для покупці́в.",
+    "uaPron": "pratsivNIK peKARni syoHODni VRANtsi zapakuVAV çoTIrı koRObkı TEPlıh BUloçok iz koRItseyu dlya pokupTSİV",
     "correctIndex": 3,
     "options": [
       {
-        "en": "My brother has been writing five short stories in his notebook this afternoon.",
-        "pron": "may BRAdır hez biin RAYting fayv şoort STOOriz in hiz NOUTbuk dis eftırNUUN",
+        "en": "The bakery worker has been packing four boxes of warm cinnamon rolls for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hez biin PEking foor BAKsız ov voorm Sİnımın roulz for KAStımırz dis MOORning",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'five short stories' (beş kısa hikaye) tamamlanmış net bir adet belirttiği için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'four boxes of warm cinnamon rolls' (dört kutu sıcak tarçınlı çörek) tamamlanmış net bir adet belirttiği için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "My brother have written five short stories in his notebook this afternoon.",
-        "pron": "may BRAdır hev Rİtın fayv şoort STOOriz in hiz NOUTbuk dis eftırNUUN",
+        "en": "The bakery worker have packed four boxes of warm cinnamon rolls for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hev pekt foor BAKsız ov voorm Sİnımın roulz for KAStımırz dis MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My brother' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The bakery worker' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "My brother is writing five short stories in his notebook this afternoon.",
-        "pron": "may BRAdır iz RAYting fayv şoort STOOriz in hiz NOUTbuk dis eftırNUUN",
+        "en": "The bakery worker is packing four boxes of warm cinnamon rolls for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır iz PEking foor BAKsız ov voorm Sİnımın roulz for KAStımırz dis MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: Yazma tamamlanmış ve net bir adet ('beş kısa hikaye') ortaya çıkmış olduğu için Şimdiki Zaman kullanılmaz."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Paketleme tamamlanmış ve net bir adet ('dört kutu çörek') ortaya çıkmış olduğu için Şimdiki Zaman kullanılmaz."
       },
       {
-        "en": "My brother has written five short stories in his notebook this afternoon.",
-        "pron": "may BRAdır hez Rİtın fayv şoort STOOriz in hiz NOUTbuk dis eftırNUUN",
+        "en": "The bakery worker has packed four boxes of warm cinnamon rolls for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hez pekt foor BAKsız ov voorm Sİnımın roulz for KAStımırz dis MOORning",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "My brother has write five short stories in his notebook this afternoon.",
-        "pron": "may BRAdır hez rayt fayv şoort STOOriz in hiz NOUTbuk dis eftırNUUN",
+        "en": "The bakery worker has pack four boxes of warm cinnamon rolls for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hez pek foor BAKsız ov voorm Sİnımın roulz for KAStımırz dis MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('write') değil 3. hali ('written') gelmelidir."
+        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('pack') değil 3. hali ('packed') gelmelidir."
       }
     ],
-    "expTR": "Tamamlanmış net bir adet ('five short stories') bildirildiğinde eylemin sonucu vurgulanır ve 'has + V3 (written)' kullanılır.",
-    "expEN": "When an exact completed number ('five short stories') is stated, focus on the result using 'has + V3 (written)'.",
-    "expUA": "Коли вказано точну завершену кількість ('five short stories'), акцент робиться на результаті, тому вживається 'has + V3 (written)'."
+    "expTR": "Tamamlanmış net bir adet ('four boxes of warm cinnamon rolls') bildirildiğinde eylemin sonucu vurgulanır ve 'has + V3 (packed)' kullanılır.",
+    "expEN": "When an exact completed number ('four boxes of warm cinnamon rolls') is stated, focus on the result using 'has + V3 (packed)'.",
+    "expUA": "Коли вказано точну завершену кількість ('four boxes of warm cinnamon rolls'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
     "level": "A1",
@@ -15775,9 +15679,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine new picture dictionaries') is stated, focus on the result using 'has stamped' (V3 of 'stamp').",
     "expUA": "Коли вказано точну завершену кількість ('nine new picture dictionaries'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
-  /* ==========================================================================
-     A1 PART 33 (SORULAR: 307 - 316) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -16173,46 +16074,46 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Wh- Sorusu - Evde Yapboz Yapma Süresi (Perfect Continuous Wh-)",
-    "tr": "İki küçük çocuk oturma odasında ne zamandır yapboz yapıyor?",
-    "ua": "Як до́вго дво́є мале́ньких діте́й склада́ють па́зли у віта́льні?",
-    "uaPron": "yak DOVho DVOye maLENkıh diTEY sklaDAyut PAzlı u viTALni",
+    "category": "Wh- Sorusu - Nehir Kenarında Eskiz Çizimi Süresi (Perfect Continuous Wh-)",
+    "tr": "İki genç ressam nehir kenarında ne zamandır eski taş değirmeni çiziyor?",
+    "ua": "Як до́вго дво́є молоди́х худо́жників малю́ють стари́й ка́м'яний млин бі́ля рі́чки?",
+    "uaPron": "yak DOVho DVOye moloDIH huDOJnıkiv maLYUyut staRIY KAMyanıy mlın Bİlya RİÇkı",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How long are the two little kids doing a puzzle in the living room?",
-        "pron": "hau long aar dı tuu Lİtıl kidz DUUing ı PAzıl in dı Lİving ruum",
+        "en": "How long are the two young painters sketching the old stone mill by the river?",
+        "pron": "hau long aar dı tuu yang PEYNtırz SKEçing di ould stoun mil bay dı Rİvır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'are ... doing' değil 'have ... been doing' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'are ... sketching' değil 'have ... been sketching' kullanılır."
       },
       {
-        "en": "How long have the two little kids doing a puzzle in the living room?",
-        "pron": "hau long hev dı tuu Lİtıl kidz DUUing ı PAzıl in dı Lİving ruum",
+        "en": "How long have the two young painters sketching the old stone mill by the river?",
+        "pron": "hau long hev dı tuu yang PEYNtırz SKEçing di ould stoun mil bay dı Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('have the two little kids been doing')."
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('have the two young painters been sketching')."
       },
       {
-        "en": "How long has the two little kids been doing a puzzle in the living room?",
-        "pron": "hau long hez dı tuu Lİtıl kidz biin DUUing ı PAzıl in dı Lİving ruum",
+        "en": "How long has the two young painters been sketching the old stone mill by the river?",
+        "pron": "hau long hez dı tuu yang PEYNtırz biin SKEçing di ould stoun mil bay dı Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the two little kids' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the two young painters' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "How long have the two little kids been doing a puzzle in the living room?",
-        "pron": "hau long hev dı tuu Lİtıl kidz biin DUUing ı PAzıl in dı Lİving ruum",
+        "en": "How long have the two young painters been sketching the old stone mill by the river?",
+        "pron": "hau long hev dı tuu yang PEYNtırz biin SKEçing di ould stoun mil bay dı Rİvır",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "How many have the two little kids done a puzzle in the living room?",
-        "pron": "hau MEni hev dı tuu Lİtıl kidz dan ı PAzıl in dı Lİving ruum",
+        "en": "How many have the two young painters sketched the old stone mill by the river?",
+        "pron": "hau MEni hev dı tuu yang PEYNtırz skeçt di ould stoun mil bay dı Rİvır",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: Yapboz yapma süresini sormak için 'How many' (Kaç tane) değil 'How long' (Ne kadar süredir) kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: Çizim süresini sormak için 'How many' (Kaç tane) değil 'How long' (Ne kadar süredir) kullanılır."
       }
     ],
     "expTR": "'How long...?' sorusu devam eden bir eylemin süresini ölçer ve çoğul öznelerde 'How long + have + özne + been + V-ing?' kalıbıyla kurulur.",
@@ -16268,9 +16169,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine new animal encyclopedias') is stated, focus on the result using 'has stamped' (V3 of 'stamp').",
     "expUA": "Коли вказано точну завершену кількість ('nine new animal encyclopedias'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
-  /* ==========================================================================
-     A1 PART 34 (SORULAR: 317 - 326) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -16761,9 +16659,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine new world maps') is stated, focus on the result using 'has stamped' (V3 of 'stamp').",
     "expUA": "Коли вказано точну завершену кількість ('nine new world maps'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
-  /* ==========================================================================
-     A1 PART 35 (SORULAR: 327 - 336) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -16914,51 +16809,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Tamamlanmış Miktar - Restoranda İçecek Servisi (Perfect Simple)",
-    "tr": "Garson bugün sabah misafirler için altı bardak soğuk su getirdi.",
-    "ua": "Офіціа́нт прині́с шість скля́нок холо́дної води́ для госте́й сього́дні вра́нці.",
-    "uaPron": "ofitsiANT prıNİS şist SKLYAnok hoLODnoyi voDI dlya hosTEY syoHODni VRANtsi",
+    "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
+    "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu sıcak elmalı çörek paketledi.",
+    "ua": "Працівни́к пека́рні сього́дні вра́нці запакува́в чоти́ри коро́бки те́плих я́блучних бу́лочок для покупці́в.",
+    "uaPron": "pratsivNIK peKARni syoHODni VRANtsi zapakuVAV çoTIrı koRObkı TEPlıh YAbluçnıh BUloçok dlya pokupTSİV",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The waiter has been bringing six glasses of cold water for the guests this morning.",
-        "pron": "dı VEYtır hez biin BRİNging siks GLESız ov kould VOOtır for dı gests dis MOORning",
+        "en": "The bakery worker has been packing four boxes of warm apple buns for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hez biin PEking foor BAKsız ov voorm Epıl banz for KAStımırz dis MOORning",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'six glasses of cold water' (altı bardak soğuk su) tamamlanmış net bir adet belirttiği için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'four boxes of warm apple buns' (dört kutu sıcak elmalı çörek) tamamlanmış net bir adet belirttiği için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "The waiter have brought six glasses of cold water for the guests this morning.",
-        "pron": "dı VEYtır hev broot siks GLESız ov kould VOOtır for dı gests dis MOORning",
+        "en": "The bakery worker have packed four boxes of warm apple buns for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hev pekt foor BAKsız ov voorm Epıl banz for KAStımırz dis MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The waiter' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The bakery worker' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The waiter is bringing six glasses of cold water for the guests this morning.",
-        "pron": "dı VEYtır iz BRİNging siks GLESız ov kould VOOtır for dı gests dis MOORning",
+        "en": "The bakery worker is packing four boxes of warm apple buns for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır iz PEking foor BAKsız ov voorm Epıl banz for KAStımırz dis MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: Getirme tamamlanmış ve net bir adet ('altı bardak su') ortaya çıkmış olduğu için Şimdiki Zaman kullanılmaz."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Paketleme tamamlanmış ve net bir adet ('dört kutu çörek') ortaya çıkmış olduğu için Şimdiki Zaman kullanılmaz."
       },
       {
-        "en": "The waiter has brought six glasses of cold water for the guests this morning.",
-        "pron": "dı VEYtır hez broot siks GLESız ov kould VOOtır for dı gests dis MOORning",
+        "en": "The bakery worker has packed four boxes of warm apple buns for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hez pekt foor BAKsız ov voorm Epıl banz for KAStımırz dis MOORning",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "The waiter has bring six glasses of cold water for the guests this morning.",
-        "pron": "dı VEYtır hez bring siks GLESız ov kould VOOtır for dı gests dis MOORning",
+        "en": "The bakery worker has pack four boxes of warm apple buns for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hez pek foor BAKsız ov voorm Epıl banz for KAStımırz dis MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('bring') değil 3. hali ('brought') gelmelidir."
+        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('pack') değil 3. hali ('packed') gelmelidir."
       }
     ],
-    "expTR": "Tamamlanmış net bir adet ('six glasses of cold water') bildirildiğinde eylemin sonucu vurgulanır ve 'has + V3 (brought)' kullanılır.",
-    "expEN": "When an exact completed number ('six glasses of cold water') is stated, focus on the result using 'has + V3 (brought)'.",
-    "expUA": "Коли вказано точну завершену кількість ('six glasses of cold water'), акцент робиться на результаті, тому вживається 'has + V3 (brought)'."
+    "expTR": "Tamamlanmış net bir adet ('four boxes of warm apple buns') bildirildiğinde eylemin sonucu vurgulanır ve 'has + V3 (packed)' kullanılır.",
+    "expEN": "When an exact completed number ('four boxes of warm apple buns') is stated, focus on the result using 'has + V3 (packed)'.",
+    "expUA": "Коли вказано точну завершену кількість ('four boxes of warm apple buns'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
     "level": "A1",
@@ -17061,51 +16956,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Süren Eylem - Parkta Köpekle Oyun (Perfect Continuous)",
-    "tr": "Köpeğimiz on beş dakikadır parkta sarı topun peşinden koşuyor.",
-    "ua": "Наш соба́ка бі́гає за жо́втим м'я́чем у па́рку вже п'ятна́дцять хвили́н.",
-    "uaPron": "naş soBAka Bİhaye za JOVtım myaÇEM u PARku vje pyatNADtsyat hvıLIN",
+    "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
+    "tr": "Büyükannem otuz dakikadır güneşli ön bahçedeki beyaz papatyaları suluyor.",
+    "ua": "Моя́ бабу́ся полива́є бі́лі рома́шки в со́нячному паліса́днику вже три́дцять хвили́н.",
+    "uaPron": "moYA baBUsya polıVAye Bİli roMAşkı v SOnyaçnomu paliSADnıku vje TRIDtsyat hvıLIN",
     "correctIndex": 4,
     "options": [
       {
-        "en": "Our dog is chasing the yellow ball in the park for fifteen minutes.",
-        "pron": "auır dog iz ÇEYsing dı YElou bool in dı paark for fifTİİN Mİnıts",
+        "en": "My grandmother is watering the white daisies in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır iz VOtıring dı vayt DEYziz in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for fifteen minutes' (on beş dakikadır) süre ifadesi varken 'is chasing' değil 'has been chasing' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) süre ifadesi varken 'is watering' değil 'has been watering' kullanılır."
       },
       {
-        "en": "Our dog has chasing the yellow ball in the park for fifteen minutes.",
-        "pron": "auır dog hez ÇEYsing dı YElou bool in dı paark for fifTİİN Mİnıts",
+        "en": "My grandmother has watering the white daisies in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hez VOtıring dı vayt DEYziz in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına 'been' eklenmelidir."
       },
       {
-        "en": "Our dog have been chasing the yellow ball in the park for fifteen minutes.",
-        "pron": "auır dog hev biin ÇEYsing dı YElou bool in dı paark for fifTİİN Mİnıts",
+        "en": "My grandmother have been watering the white daisies in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hev biin VOtıring dı vayt DEYziz in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Our dog' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My grandmother' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "Our dog has chased the yellow ball in the park for fifteen minutes.",
-        "pron": "auır dog hez çeyst dı YElou bool in dı paark for fifTİİN Mİnıts",
+        "en": "My grandmother has watered the white daisies in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hez VOtırd dı vayt DEYziz in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Zıt Yapı Çeldiricisi: Halen parkta devam eden koşma sürecini vurgularken Perfect Continuous ('has been chasing') tercih edilir."
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Halen bahçede devam eden sulama sürecini vurgularken Perfect Continuous ('has been watering') tercih edilir."
       },
       {
-        "en": "Our dog has been chasing the yellow ball in the park for fifteen minutes.",
-        "pron": "auır dog hez biin ÇEYsing dı YElou bool in dı paark for fifTİİN Mİnıts",
+        "en": "My grandmother has been watering the white daisies in the sunny front yard for thirty minutes.",
+        "pron": "may GRENDmadır hez biin VOtıring dı vayt DEYziz in dı SAni frant yaard for TÖRti Mİnıts",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Geçmişte başlayıp hala devam eden koşma sürecini ('for fifteen minutes') anlatırken tekil öznelerle 'has been + V-ing' kullanılır.",
-    "expEN": "Use 'has been + V-ing' with singular subjects to emphasize the ongoing duration ('for fifteen minutes') of chasing.",
-    "expUA": "Для підкреслення тривалості бігу ('for fifteen minutes'), що триває досі, в однині вживається 'has been + V-ing'."
+    "expTR": "Geçmişte başlayıp hala devam eden sulama sürecini ('for thirty minutes') anlatırken tekil öznelerle 'has been + V-ing' kullanılır.",
+    "expEN": "Use 'has been + V-ing' with singular subjects to emphasize the ongoing duration ('for thirty minutes') of watering.",
+    "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
     "level": "A1",
@@ -17159,46 +17054,46 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Wh- Sorusu - Kafede Kahve İçme Süresi (Perfect Continuous Wh-)",
-    "tr": "Arkadaşların köşedeki kafede ne zamandır sıcak kahve içiyor?",
-    "ua": "Як до́вго твої́ дру́зі п'ють гаря́чу ка́ву в кафе́ на розі́?",
-    "uaPron": "yak DOVho tvoYİ DRUzi pyut haRYAçu KAvu v kaFE na roZİ",
+    "category": "Wh- Sorusu - Nehir Kenarında Eskiz Çizimi Süresi (Perfect Continuous Wh-)",
+    "tr": "İki genç ressam nehir kenarında ne zamandır eski taş kuleyi çiziyor?",
+    "ua": "Як до́вго дво́є молоди́х худо́жників малю́ють стару́ ка́м'яну ве́жу бі́ля рі́чки?",
+    "uaPron": "yak DOVho DVOye moloDIH huDOJnıkiv maLYUyut staRU KAMyanu VEju Bİlya RİÇkı",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How long are your friends drinking hot coffee at the corner cafe?",
-        "pron": "hau long aar yor frendz DRİNking hat KOfi et dı KOORnır keFEY",
+        "en": "How long are the two young painters sketching the old stone tower by the river?",
+        "pron": "hau long aar dı tuu yang PEYNtırz SKEçing di ould stoun TAUır bay dı Rİvır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'are ... drinking' değil 'have ... been drinking' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'are ... sketching' değil 'have ... been sketching' kullanılır."
       },
       {
-        "en": "How long have your friends drinking hot coffee at the corner cafe?",
-        "pron": "hau long hev yor frendz DRİNking hat KOfi et dı KOORnır keFEY",
+        "en": "How long have the two young painters sketching the old stone tower by the river?",
+        "pron": "hau long hev dı tuu yang PEYNtırz SKEçing di ould stoun TAUır bay dı Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('have your friends been drinking')."
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('have the two young painters been sketching')."
       },
       {
-        "en": "How long has your friends been drinking hot coffee at the corner cafe?",
-        "pron": "hau long hez yor frendz biin DRİNking hat KOfi et dı KOORnır keFEY",
+        "en": "How long has the two young painters been sketching the old stone tower by the river?",
+        "pron": "hau long hez dı tuu yang PEYNtırz biin SKEçing di ould stoun TAUır bay dı Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your friends' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the two young painters' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "How long have your friends been drinking hot coffee at the corner cafe?",
-        "pron": "hau long hev yor frendz biin DRİNking hat KOfi et dı KOORnır keFEY",
+        "en": "How long have the two young painters been sketching the old stone tower by the river?",
+        "pron": "hau long hev dı tuu yang PEYNtırz biin SKEçing di ould stoun TAUır bay dı Rİvır",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "How many have your friends drunk hot coffee at the corner cafe?",
-        "pron": "hau MEni hev yor frendz drank hat KOfi et dı KOORnır keFEY",
+        "en": "How many have the two young painters sketched the old stone tower by the river?",
+        "pron": "hau MEni hev dı tuu yang PEYNtırz skeçt di ould stoun TAUır bay dı Rİvır",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: Oturma/içme süresini sormak için 'How many' (Kaç tane) değil 'How long' (Ne kadar süredir) kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: Çizim süresini sormak için 'How many' (Kaç tane) değil 'How long' (Ne kadar süredir) kullanılır."
       }
     ],
     "expTR": "'How long...?' sorusu devam eden bir eylemin süresini ölçer ve çoğul öznelerde 'How long + have + özne + been + V-ing?' kalıbıyla kurulur.",
@@ -17254,9 +17149,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine new wall calendars') is stated, focus on the result using 'has stamped' (V3 of 'stamp').",
     "expUA": "Коли вказано точну завершену кількість ('nine new wall calendars'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
-  /* ==========================================================================
-     A1 PART 36 (SORULAR: 337 - 346) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -17407,51 +17299,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Tamamlanmış Miktar - Okul Sonrası Kelime Öğrenme (Perfect Simple)",
-    "tr": "Kızım bugün okuldan sonra sekiz yeni İngilizce kelime öğrendi.",
-    "ua": "Моя́ до́нька ви́вчила ві́сім нови́х англі́йських слів пі́сля шко́ли сього́дні.",
-    "uaPron": "moYA DONka VIvçıla Vİsim noVIH anHLİYskıh sliv PİSlya ŞKOlı syoHODni",
+    "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
+    "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu sıcak tarçınlı rulo paketledi.",
+    "ua": "Працівни́к пека́рні сього́дні вра́нці запакува́в чоти́ри коро́бки те́плих руле́тів із кори́цею для покупці́в.",
+    "uaPron": "pratsivNIK peKARni syoHODni VRANtsi zapakuVAV çoTIrı koRObkı TEPlıh ruLEtiv iz koRItseyu dlya pokupTSİV",
     "correctIndex": 3,
     "options": [
       {
-        "en": "My daughter has been learning eight new English words after school today.",
-        "pron": "may DOOtır hez biin LÖRning eyt nyuu İNggliş vördz EFtır skuul tıDEY",
+        "en": "The bakery worker has been packing four boxes of warm cinnamon rolls for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hez biin PEking foor BAKsız ov voorm Sİnımın roulz for KAStımırz dis MOORning",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'eight new English words' (sekiz yeni İngilizce kelime) tamamlanmış net bir adet belirttiği için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'four boxes of warm cinnamon rolls' (dört kutu sıcak tarçınlı rulo) tamamlanmış net bir adet belirttiği için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "My daughter have learned eight new English words after school today.",
-        "pron": "may DOOtır hev lörnd eyt nyuu İNggliş vördz EFtır skuul tıDEY",
+        "en": "The bakery worker have packed four boxes of warm cinnamon rolls for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hev pekt foor BAKsız ov voorm Sİnımın roulz for KAStımırz dis MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My daughter' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The bakery worker' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "My daughter is learning eight new English words after school today.",
-        "pron": "may DOOtır iz LÖRning eyt nyuu İNggliş vördz EFtır skuul tıDEY",
+        "en": "The bakery worker is packing four boxes of warm cinnamon rolls for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır iz PEking foor BAKsız ov voorm Sİnımın roulz for KAStımırz dis MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: Öğrenme tamamlanmış ve net bir adet ('sekiz yeni kelime') ortaya çıkmış olduğu için Şimdiki Zaman kullanılmaz."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Paketleme tamamlanmış ve net bir adet ('dört kutu tarçınlı rulo') ortaya çıkmış olduğu için Şimdiki Zaman kullanılmaz."
       },
       {
-        "en": "My daughter has learned eight new English words after school today.",
-        "pron": "may DOOtır hez lörnd eyt nyuu İNggliş vördz EFtır skuul tıDEY",
+        "en": "The bakery worker has packed four boxes of warm cinnamon rolls for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hez pekt foor BAKsız ov voorm Sİnımın roulz for KAStımırz dis MOORning",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "My daughter has learn eight new English words after school today.",
-        "pron": "may DOOtır hez lörn eyt nyuu İNggliş vördz EFtır skuul tıDEY",
+        "en": "The bakery worker has pack four boxes of warm cinnamon rolls for customers this morning.",
+        "pron": "dı BEYkıri VÖRkır hez pek foor BAKsız ov voorm Sİnımın roulz for KAStımırz dis MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('learn') değil 3. hali ('learned') gelmelidir."
+        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('pack') değil 3. hali ('packed') gelmelidir."
       }
     ],
-    "expTR": "Tamamlanmış net bir adet ('eight new English words') bildirildiğinde eylemin sonucu vurgulanır ve 'has + V3 (learned)' kullanılır.",
-    "expEN": "When an exact completed number ('eight new English words') is stated, focus on the result using 'has + V3 (learned)'.",
-    "expUA": "Коли вказано точну завершену кількість ('eight new English words'), акцент робиться на результаті, тому вживається 'has + V3 (learned)'."
+    "expTR": "Tamamlanmış net bir adet ('four boxes of warm cinnamon rolls') bildirildiğinde eylemin sonucu vurgulanır ve 'has + V3 (packed)' kullanılır.",
+    "expEN": "When an exact completed number ('four boxes of warm cinnamon rolls') is stated, focus on the result using 'has + V3 (packed)'.",
+    "expUA": "Коли вказано точну завершену кількість ('four boxes of warm cinnamon rolls'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
     "level": "A1",
@@ -17747,9 +17639,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('nine new reading journals') is stated, focus on the result using 'has stamped' (V3 of 'stamp').",
     "expUA": "Коли вказано точну завершену кількість ('nine new reading journals'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
-  /* ==========================================================================
-     A1 PART 37 (SORULAR: 347 - 350 — FİNAL PAKETİ) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A1",
     "sentenceType": "PERFECT_CONT",
@@ -17946,9 +17835,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "When an exact completed number ('five boxes of warm chocolate buns') is stated, focus on the result using 'has + V3 (packed)'.",
     "expUA": "Коли вказано точну завершену кількість ('five boxes of warm chocolate buns'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
-  /* ==========================================================================
-     A2 PART 1 (SORULAR: 1 - 10) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -18439,9 +18325,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and always uses Present Perfect Simple ('has/have + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('has/have + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 2 (SORULAR: 11 - 20) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -18932,9 +18815,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and always uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 3 (SORULAR: 21 - 30) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -19425,9 +19305,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and always uses Present Perfect Simple ('has/have + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('has/have + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 4 (SORULAR: 31 - 40) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -19918,9 +19795,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and always uses Present Perfect Simple ('has/have + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('has/have + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 5 (SORULAR: 41 - 50) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -20411,9 +20285,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and always uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 6 (SORULAR: 51 - 60) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -20858,55 +20729,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Lunapark Ziyareti (Perfect Simple 'How many times')",
-    "tr": "Anne baban bu yıl büyük lunaparka kaç kez gitti?",
-    "ua": "Скі́льки разі́в твої́ батьки́ відві́дали вели́кий парк розва́г цьо́го ро́ку?",
-    "uaPron": "SKİLkı raZİV tvoYİ batKI vidVİdalı veLIkıy park rozVAH TSOho ROku",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Akvaryum Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Çocuklar bu yaz şehir akvaryumunu kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в ді́ти відві́дали міськи́й аква́ріум цьо́го лі́та?",
+    "uaPron": "SKİLkı raZİV Dİtı vidVİdalı misKIY akVArium TSOho Lİta",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your parents been visiting the big funfair this year?",
-        "pron": "hau MEni taymz hev yor PErınts biin Vİzıting dı big FANfeer dis yiır",
+        "en": "How many times have the children been visiting the city aquarium this summer?",
+        "pron": "hau MEni taymz hev dı ÇİLdrın biin Vİzıting dı Sİti ıKVEriım dis SAmır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your parents visited the big funfair this year?",
-        "pron": "hau long hev yor PErınts Vİzıtıd dı big FANfeer dis yiır",
+        "en": "How long have the children visited the city aquarium this summer?",
+        "pron": "hau long hev dı ÇİLdrın Vİzıtıd dı Sİti ıKVEriım dis SAmır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your parents have visited the big funfair this year?",
-        "pron": "hau MEni taymz yor PErınts hev Vİzıtıd dı big FANfeer dis yiır",
+        "en": "How many times the children have visited the city aquarium this summer?",
+        "pron": "hau MEni taymz dı ÇİLdrın hev Vİzıtıd dı Sİti ıKVEriım dis SAmır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your parents') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('the children') önce gelmelidir."
       },
       {
-        "en": "How many times have your parents visited the big funfair this year?",
-        "pron": "hau MEni taymz hev yor PErınts Vİzıtıd dı big FANfeer dis yiır",
+        "en": "How many times have the children visited the city aquarium this summer?",
+        "pron": "hau MEni taymz hev dı ÇİLdrın Vİzıtıd dı Sİti ıKVEriım dis SAmır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your parents visited the big funfair this year?",
-        "pron": "hau MEni taymz hez yor PErınts Vİzıtıd dı big FANfeer dis yiır",
+        "en": "How many times has the children visited the city aquarium this summer?",
+        "pron": "hau MEni taymz hez dı ÇİLdrın Vİzıtıd dı Sİti ıKVEriım dis SAmır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your parents' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the children' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için her zaman Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and always uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 7 (SORULAR: 61 - 70) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -21397,9 +21265,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and always uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 8 (SORULAR: 71 - 80) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -21890,9 +21755,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and always uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 9 (SORULAR: 81 - 90) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -22142,45 +22004,45 @@ const PPCS_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
-    "tr": "Bu mavi bisiklet 2021 yılından beri kuzenime ait.",
-    "ua": "Цей си́ній велосипе́д нале́жить моє́му двою́рідному бра́тові з дві ти́сячі два́дцять пе́ршого ро́ку.",
-    "uaPron": "tsey Sİniy velosıPED naLEjıt moYEmu dvoYURidnomu BRAtovi z dvi TIsyaçi DVADtsyat PERşoho ROku",
+    "tr": "Bu antika gümüş cep saati 1968 yılından beri büyükbabama ait.",
+    "ua": "Цей антиква́рний срі́бний кишенько́вий годи́нник нале́жить моє́му дідусе́ві з ти́сяча дев'ятсо́т шістдеся́т восьмого ро́ку.",
+    "uaPron": "tsey antıkVARnıy SRİBnıy kışenKOvıy hoDINnık naLEjıt moYEmu diduSEvi z TIsyaça devyatSOT şistdeSYAT VOSmoho ROku",
     "correctIndex": 0,
     "options": [
       {
-        "en": "This blue bike has belonged to my cousin since 2021.",
-        "pron": "dis bluu bayk hez biLONGD tu may KAzın sins TVENti TVENti van",
+        "en": "This antique silver pocket watch has belonged to my grandfather since 1968.",
+        "pron": "dis enTİİK SİLvır PAkıt vaç hez biLONGD tu may GRENDfaadır sins naynTİİN siksti eyt",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "This blue bike has been belonging to my cousin since 2021.",
-        "pron": "dis bluu bayk hez biin biLONging tu may KAzın sins TVENti TVENti van",
+        "en": "This antique silver pocket watch has been belonging to my grandfather since 1968.",
+        "pron": "dis enTİİK SİLvır PAkıt vaç hez biin biLONging tu may GRENDfaadır sins naynTİİN siksti eyt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Durum Fiili Tuzağı: 'belong to' (ait olmak) bir durum fiilidir; cümlede 'since 2021' olsa bile '-ing' takısı almaz."
+        "whyNotTR": "Durum Fiili Tuzağı: 'belong to' (ait olmak) bir durum fiilidir; cümlede 'since 1968' olsa bile '-ing' takısı almaz."
       },
       {
-        "en": "This blue bike is belonging to my cousin since 2021.",
-        "pron": "dis bluu bayk iz biLONging tu may KAzın sins TVENti TVENti van",
+        "en": "This antique silver pocket watch is belonging to my grandfather since 1968.",
+        "pron": "dis enTİİK SİLvır PAkıt vaç iz biLONging tu may GRENDfaadır sins naynTİİN siksti eyt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since 2021' ile Şimdiki Zaman kullanılmaz ve 'belong' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since 1968' ile Şimdiki Zaman kullanılmaz ve 'belong' fiiline '-ing' eklenmez."
       },
       {
-        "en": "This blue bike have belonged to my cousin since 2021.",
-        "pron": "dis bluu bayk hev biLONGD tu may KAzın sins TVENti TVENti van",
+        "en": "This antique silver pocket watch have belonged to my grandfather since 1968.",
+        "pron": "dis enTİİK SİLvır PAkıt vaç hev biLONGD tu may GRENDfaadır sins naynTİİN siksti eyt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This blue bike' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This antique silver pocket watch' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "This blue bike belongs to my cousin since 2021.",
-        "pron": "dis bluu bayk biLONGZ tu may KAzın sins TVENti TVENti van",
+        "en": "This antique silver pocket watch belongs to my grandfather since 1968.",
+        "pron": "dis enTİİK SİLvır PAkıt vaç biLONGZ tu may GRENDfaadır sins naynTİİN siksti eyt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişten bugüne uzanan sahiplik süresi ('since 2021') Geniş Zamanla ('belongs') değil, Present Perfect ('has belonged') ile kurulur."
+        "whyNotTR": "Geçmişten bugüne uzanan sahiplik süresi ('since 1968') Geniş Zamanla ('belongs') değil, Present Perfect ('has belonged') ile kurulur."
       }
     ],
     "expTR": "'Belong to' durum fiili olduğu için '-ing' almaz; 'since' ile geçmişten bugüne süren aidiyet tekil öznelerde 'has + V3 (belonged)' ile kurulur.",
@@ -22239,51 +22101,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Tamamlanmış İş ve Miktar - Restoranda Yeni Tarif Denemesi (Perfect Simple)",
-    "tr": "Şef bu hafta restoranda dört yeni pasta tarifi denedi.",
-    "ua": "Шеф-ку́хар спро́бував чоти́ри нові́ реце́пти торті́в у рестора́ні цьо́го ти́жня.",
-    "uaPron": "şef-KUhar SPRObuvav çoTIrı noVİ reTSEPtı torTİV u restoRAni TSOho TIJnya",
+    "category": "Tamamlanmış İş ve Miktar - Cam Atölyesi Üretimi (Perfect Simple)",
+    "tr": "Yetenekli cam ustası bu hafta atölyede altı renkli cam vazo yaptı.",
+    "ua": "Таланови́тий склоду́в цьо́го ти́жня зроби́в шість кольоро́вих скляни́х ваз у майсте́рні.",
+    "uaPron": "talanoVItıy skloDUV TSOho TIJnya zroBIV şist kolyoROvıh sklyaNIH vaz u maySTERni",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The chef has been trying four new cake recipes at the restaurant this week.",
-        "pron": "dı şef hez biin TRAYing foor nyuu keyk REsıpiz et dı REStırant dis viik",
+        "en": "The skilled glassmaker has been making six colorful glass vases in the workshop this week.",
+        "pron": "dı skild GLESmeykır hez biin MEYking siks KAlırfıl gles VEYzız in dı VÖRKşap dis viik",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'four new cake recipes' (dört yeni pasta tarifi) tamamlanmış net bir sayı belirttiği için Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'six colorful glass vases' (altı renkli cam vazo) tamamlanmış net bir sayı belirttiği için Perfect Simple kullanılır."
       },
       {
-        "en": "The chef has tried four new cake recipes at the restaurant this week.",
-        "pron": "dı şef hez trayd foor nyuu keyk REsıpiz et dı REStırant dis viik",
+        "en": "The skilled glassmaker has made six colorful glass vases in the workshop this week.",
+        "pron": "dı skild GLESmeykır hez meyd siks KAlırfıl gles VEYzız in dı VÖRKşap dis viik",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "The chef have tried four new cake recipes at the restaurant this week.",
-        "pron": "dı şef hev trayd foor nyuu keyk REsıpiz et dı REStırant dis viik",
+        "en": "The skilled glassmaker have made six colorful glass vases in the workshop this week.",
+        "pron": "dı skild GLESmeykır hev meyd siks KAlırfıl gles VEYzız in dı VÖRKşap dis viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The chef' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The skilled glassmaker' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The chef is trying four new cake recipes at the restaurant this week.",
-        "pron": "dı şef iz TRAYing foor nyuu keyk REsıpiz et dı REStırant dis viik",
+        "en": "The skilled glassmaker is making six colorful glass vases in the workshop this week.",
+        "pron": "dı skild GLESmeykır iz MEYking siks KAlırfıl gles VEYzız in dı VÖRKşap dis viik",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' içinde tamamlanmış dört ayrı denemeyi bildirirken Şimdiki Zaman kullanılmaz."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' içinde tamamlanmış altı ayrı ürünü bildirirken Şimdiki Zaman kullanılmaz."
       },
       {
-        "en": "The chef has try four new cake recipes at the restaurant this week.",
-        "pron": "dı şef hez tray foor nyuu keyk REsıpiz et dı REStırant dis viik",
+        "en": "The skilled glassmaker has make six colorful glass vases in the workshop this week.",
+        "pron": "dı skild GLESmeykır hez meyk siks KAlırfıl gles VEYzız in dı VÖRKşap dis viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('try') değil 3. hali ('tried') gelmelidir."
+        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('make') değil 3. hali ('made') gelmelidir."
       }
     ],
-    "expTR": "Henüz bitmemiş bir zaman dilimi ('this week') içinde tamamlanan net sayıdaki işler ('four new cake recipes') için 'has + V3 (tried)' kullanılır.",
-    "expEN": "For a specific completed count ('four new cake recipes') within an unfinished period ('this week'), use 'has + V3 (tried)'.",
-    "expUA": "Для конкретної завершеної кількості ('four new cake recipes') у межах незавершеного періоду ('this week') вживається 'has + V3 (tried)'."
+    "expTR": "Henüz bitmemiş bir zaman dilimi ('this week') içinde tamamlanan net sayıda ürün ('six colorful glass vases') için 'has + V3 (made)' kullanılır.",
+    "expEN": "For a specific completed count ('six colorful glass vases') within an unfinished period ('this week'), use 'has + V3 (made)'.",
+    "expUA": "Для конкретної завершеної кількості ('six colorful glass vases') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
     "level": "A2",
@@ -22337,55 +22199,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Sinema Ziyareti (Perfect Simple 'How many times')",
-    "tr": "Arkadaşların bu ay sinemada kaç kez film izledi?",
-    "ua": "Скі́льки разі́в твої́ дру́зі диви́лися фільм у кінотеа́трі цьо́го мі́сяця?",
-    "uaPron": "SKİLkı raZİV tvoYİ DRUzi dıVIlisya film u kinoteATri TSOho Mİsyatsya",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Denizcilik Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Kuzenlerin bu yıl denizcilik müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ двою́рідні брати́ відві́дали морськи́й музе́й цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ dvoYURidni braTI vidVİdalı morSKIY muZEY TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your friends been watching a movie at the cinema this month?",
-        "pron": "hau MEni taymz hev yor frendz biin VAçing ı MUUvi et dı Sİnımı dis manθ",
+        "en": "How many times have your cousins been visiting the maritime museum this year?",
+        "pron": "hau MEni taymz hev yor KAzınz biin Vİzıting dı MErıtaym myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your friends watched a movie at the cinema this month?",
-        "pron": "hau long hev yor frendz vaçt ı MUUvi et dı Sİnımı dis manθ",
+        "en": "How long have your cousins visited the maritime museum this year?",
+        "pron": "hau long hev yor KAzınz Vİzıtıd dı MErıtaym myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your friends have watched a movie at the cinema this month?",
-        "pron": "hau MEni taymz yor frendz hev vaçt ı MUUvi et dı Sİnımı dis manθ",
+        "en": "How many times your cousins have visited the maritime museum this year?",
+        "pron": "hau MEni taymz yor KAzınz hev Vİzıtıd dı MErıtaym myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your friends') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your cousins') önce gelmelidir."
       },
       {
-        "en": "How many times have your friends watched a movie at the cinema this month?",
-        "pron": "hau MEni taymz hev yor frendz vaçt ı MUUvi et dı Sİnımı dis manθ",
+        "en": "How many times have your cousins visited the maritime museum this year?",
+        "pron": "hau MEni taymz hev yor KAzınz Vİzıtıd dı MErıtaym myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your friends watched a movie at the cinema this month?",
-        "pron": "hau MEni taymz hez yor frendz vaçt ı MUUvi et dı Sİnımı dis manθ",
+        "en": "How many times has your cousins visited the maritime museum this year?",
+        "pron": "hau MEni taymz hez yor KAzınz Vİzıtıd dı MErıtaym myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your friends' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your cousins' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için her zaman Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and always uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 10 (SORULAR: 91 - 100) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -22830,55 +22689,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Yüzme Havuzu Ziyareti (Perfect Simple 'How many times')",
-    "tr": "Erkek kardeşlerin bu yaz yüzme havuzuna kaç kez gitti?",
-    "ua": "Скі́льки разі́в твої́ брати́ ходи́ли в басе́йн цьо́го лі́та?",
-    "uaPron": "SKİLkı raZİV tvoYİ braTI hoDİlı v baSEYN TSOho Lİta",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Demiryolu Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl demiryolu müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали залізни́чний музе́й цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı zalizNIÇnıy muZEY TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your brothers been going to the swimming pool this summer?",
-        "pron": "hau MEni taymz hev yor BRAdırz biin GOUing tu dı SVİming puul dis SAmır",
+        "en": "How many times have your classmates been visiting the railway museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı REYLvey myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your brothers gone to the swimming pool this summer?",
-        "pron": "hau long hev yor BRAdırz gon tu dı SVİming puul dis SAmır",
+        "en": "How long have your classmates visited the railway museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı REYLvey myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your brothers have gone to the swimming pool this summer?",
-        "pron": "hau MEni taymz yor BRAdırz hev gon tu dı SVİming puul dis SAmır",
+        "en": "How many times your classmates have visited the railway museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı REYLvey myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your brothers') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your brothers gone to the swimming pool this summer?",
-        "pron": "hau MEni taymz hev yor BRAdırz gon tu dı SVİming puul dis SAmır",
+        "en": "How many times have your classmates visited the railway museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı REYLvey myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your brothers gone to the swimming pool this summer?",
-        "pron": "hau MEni taymz hez yor BRAdırz gon tu dı SVİming puul dis SAmır",
+        "en": "How many times has your classmates visited the railway museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı REYLvey myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your brothers' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 11 (SORULAR: 101 - 110) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -23029,51 +22885,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Okunan Sayfa Miktarı (Perfect Simple Wh-)",
-    "tr": "Maya sabah kahvaltısından beri kitabın kaç sayfasını okudu?",
-    "ua": "Скі́льки сторіно́к кни́ги Ма́я прочита́ла пі́сля сніда́нку?",
-    "uaPron": "SKİLkı storiNOK KNIhı MAya proçıTAla PİSlya sniDANku",
+    "category": "Wh- Sorusu - Okunan Coğrafya Dergisi Miktarı (Perfect Simple Wh-)",
+    "tr": "Caleb sabah kahvaltısından beri kaç tane coğrafya makalesi okudu?",
+    "ua": "Скі́льки географі́чних стате́й Ка́леб прочита́в пі́сля сніда́нку?",
+    "uaPron": "SKİLkı heohraFİÇnıh staTEY KAleb proçıTAV PİSlya sniDANku",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How many pages of the book has Maya been reading since breakfast?",
-        "pron": "hau MEni PEYcız ov dı buk hez MAya biin Rİİding sins BREKfıst",
+        "en": "How many geography articles has Caleb been reading since breakfast?",
+        "pron": "hau MEni ciAGrıfi AARtıkılz hez KEYlıb biin Rİİding sins BREKfıst",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many pages...?' (Kaç sayfa?) sorusu tamamlanmış adedi sorduğu için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many geography articles...?' (Kaç coğrafya makalesi?) sorusu tamamlanmış adedi sorduğu için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long pages of the book has Maya read since breakfast?",
-        "pron": "hau long PEYcız ov dı buk hez MAya red sins BREKfıst",
+        "en": "How long geography articles has Caleb read since breakfast?",
+        "pron": "hau long ciAGrıfi AARtıkılz hez KEYlıb red sins BREKfıst",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Sayılabilir miktar ('pages') sorulurken 'How long' değil 'How many' kullanılır."
+        "whyNotTR": "Sayılabilir miktar ('geography articles') sorulurken 'How long' değil 'How many' kullanılır."
       },
       {
-        "en": "How many pages of the book Maya has read since breakfast?",
-        "pron": "hau MEni PEYcız ov dı buk MAya hez red sins BREKfıst",
+        "en": "How many geography articles Caleb has read since breakfast?",
+        "pron": "hau MEni ciAGrıfi AARtıkılz KEYlıb hez red sins BREKfıst",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Maya') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Caleb') önce gelmelidir."
       },
       {
-        "en": "How many pages of the book have Maya read since breakfast?",
-        "pron": "hau MEni PEYcız ov dı buk hev MAya red sins BREKfıst",
+        "en": "How many geography articles have Caleb read since breakfast?",
+        "pron": "hau MEni ciAGrıfi AARtıkılz hev KEYlıb red sins BREKfıst",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Maya' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Caleb' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many pages of the book has Maya read since breakfast?",
-        "pron": "hau MEni PEYcız ov dı buk hez MAya red sins BREKfıst",
+        "en": "How many geography articles has Caleb read since breakfast?",
+        "pron": "hau MEni ciAGrıfi AARtıkılz hez KEYlıb red sins BREKfıst",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Cümlede 'since breakfast' geçse bile soru 'How many pages...?' (Kaç sayfa?) ile tamamlanmış miktarı sorduğunda 'has + özne + V3 (read)' kullanılır.",
-    "expEN": "Even with 'since breakfast', when asking 'How many pages...?' for completed quantity, use 'has + subject + V3 (read)'.",
-    "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many pages...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
+    "expTR": "Cümlede 'since breakfast' geçse bile soru 'How many geography articles...?' (Kaç makale?) ile tamamlanmış miktarı sorduğunda 'has + özne + V3 (read)' kullanılır.",
+    "expEN": "Even with 'since breakfast', when asking 'How many geography articles...?' for completed quantity, use 'has + subject + V3 (read)'.",
+    "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many geography articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
     "level": "A2",
@@ -23128,45 +22984,45 @@ const PPCS_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
-    "tr": "Bu kırmızı sırt çantası 2019 yılından beri kız kardeşime ait.",
-    "ua": "Цей черво́ний рюкза́к нале́жить мої́й сестрі́ з дві ти́сячі дев'ятна́дцятого ро́ку.",
-    "uaPron": "tsey çerVOnıy ryukZAK naLEjıt moYİY sesTRİ z dvi TIsyaçi devyatNADtsyatoho ROku",
+    "tr": "Bu antika pirinç dürbün 1974 yılından beri büyükbabama ait.",
+    "ua": "Цей антиква́рний лату́нний біно́кль нале́жить моє́му дідусе́ві з ти́сяча дев'ятсо́т сімдеся́т четве́ртого ро́ку.",
+    "uaPron": "tsey antıkVARnıy laTUNnıy biNOKL naLEjıt moYEmu diduSEvi z TIsyaça devyatSOT simdeSYAT çetVERtoho ROku",
     "correctIndex": 0,
     "options": [
       {
-        "en": "This red backpack has belonged to my sister since 2019.",
-        "pron": "dis red BEKpek hez biLONGD tu may SİStır sins TVENti naynTİİN",
+        "en": "This antique brass binoculars case has belonged to my grandfather since 1974.",
+        "pron": "dis enTİİK bres bıNAkyulırz keys hez biLONGD tu may GRENDfaadır sins naynTİİN sevınti foor",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "This red backpack has been belonging to my sister since 2019.",
-        "pron": "dis red BEKpek hez biin biLONging tu may SİStır sins TVENti naynTİİN",
+        "en": "This antique brass binoculars case has been belonging to my grandfather since 1974.",
+        "pron": "dis enTİİK bres bıNAkyulırz keys hez biin biLONging tu may GRENDfaadır sins naynTİİN sevınti foor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Durum Fiili Tuzağı: 'belong to' (ait olmak) bir durum fiilidir; cümlede 'since 2019' olsa bile '-ing' takısı almaz."
+        "whyNotTR": "Durum Fiili Tuzağı: 'belong to' (ait olmak) bir durum fiilidir; cümlede 'since 1974' olsa bile '-ing' takısı almaz."
       },
       {
-        "en": "This red backpack is belonging to my sister since 2019.",
-        "pron": "dis red BEKpek iz biLONging tu may SİStır sins TVENti naynTİİN",
+        "en": "This antique brass binoculars case is belonging to my grandfather since 1974.",
+        "pron": "dis enTİİK bres bıNAkyulırz keys iz biLONging tu may GRENDfaadır sins naynTİİN sevınti foor",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since 2019' ile Şimdiki Zaman kullanılmaz ve 'belong' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since 1974' ile Şimdiki Zaman kullanılmaz ve 'belong' fiiline '-ing' eklenmez."
       },
       {
-        "en": "This red backpack have belonged to my sister since 2019.",
-        "pron": "dis red BEKpek hev biLONGD tu may SİStır sins TVENti naynTİİN",
+        "en": "This antique brass binoculars case have belonged to my grandfather since 1974.",
+        "pron": "dis enTİİK bres bıNAkyulırz keys hev biLONGD tu may GRENDfaadır sins naynTİİN sevınti foor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This red backpack' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This antique brass binoculars case' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "This red backpack belongs to my sister since 2019.",
-        "pron": "dis red BEKpek biLONGZ tu may SİStır sins TVENti naynTİİN",
+        "en": "This antique brass binoculars case belongs to my grandfather since 1974.",
+        "pron": "dis enTİİK bres bıNAkyulırz keys biLONGZ tu may GRENDfaadır sins naynTİİN sevınti foor",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geçmişten bugüne uzanan sahiplik süresi ('since 2019') Geniş Zamanla ('belongs') değil, Present Perfect ('has belonged') ile kurulur."
+        "whyNotTR": "Geçmişten bugüne uzanan sahiplik süresi ('since 1974') Geniş Zamanla ('belongs') değil, Present Perfect ('has belonged') ile kurulur."
       }
     ],
     "expTR": "'Belong to' durum fiili olduğu için '-ing' almaz; 'since' ile geçmişten bugüne süren aidiyet tekil öznelerde 'has + V3 (belonged)' ile kurulur.",
@@ -23274,46 +23130,46 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
-    "category": "Olumsuz Süreç - Son Zamanlarda Kahve İçmeme (Negative Perfect Continuous)",
-    "tr": "Kuzenim doktorunun tavsiyesi yüzünden son zamanlarda kahve içmiyor.",
-    "ua": "Мій двою́рідний брат оста́ннім ча́сом не п'є ка́ву че́рез пора́ду свого́ лі́каря.",
-    "uaPron": "miy dvoYURidnıy brat oSTANnim ÇAsom ne pye KAvu ÇErez poRAdu svoHO Lİkarya",
+    "category": "Olumsuz Süreç - Son Zamanlarda Gece Geç Saatlere Kadar Çalışma (Negative Perfect Continuous)",
+    "tr": "Ağabeyim doktorunun tavsiyesi yüzünden son zamanlarda gece geç saatlere kadar ders çalışmıyor.",
+    "ua": "Мій ста́рший брат оста́ннім ча́сом не вчи́ться допі́зна че́рез пора́ду свого́ лі́каря.",
+    "uaPron": "miy STARşıy brat oSTANnim ÇAsom ne VÇITsya doPİZna ÇErez poRAdu svoHO Lİkarya",
     "correctIndex": 2,
     "options": [
       {
-        "en": "My cousin isn't drinking coffee lately because of his doctor's advice.",
-        "pron": "may KAzın İzınt DRİNking KOfi LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
+        "en": "My older brother isn't studying late at night lately because of his doctor's advice.",
+        "pron": "may OULdır BRAdır İzınt STAdiing leyt et nayt LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'lately' (son zamanlarda) zarfı geçmişten bugüne süren bir durumu anlattığı için 'isn't drinking' değil 'hasn't been drinking' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'lately' (son zamanlarda) zarfı geçmişten bugüne süren bir durumu anlattığı için 'isn't studying' değil 'hasn't been studying' kullanılır."
       },
       {
-        "en": "My cousin hasn't drinking coffee lately because of his doctor's advice.",
-        "pron": "may KAzın HEzınt DRİNking KOfi LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
+        "en": "My older brother hasn't studying late at night lately because of his doctor's advice.",
+        "pron": "may OULdır BRAdır HEzınt STAdiing leyt et nayt LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına 'been' eklenmelidir."
       },
       {
-        "en": "My cousin hasn't been drinking coffee lately because of his doctor's advice.",
-        "pron": "may KAzın HEzınt biin DRİNking KOfi LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
+        "en": "My older brother hasn't been studying late at night lately because of his doctor's advice.",
+        "pron": "may OULdır BRAdır HEzınt biin STAdiing leyt et nayt LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "My cousin haven't been drinking coffee lately because of his doctor's advice.",
-        "pron": "may KAzın HEvınt biin DRİNking KOfi LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
+        "en": "My older brother haven't been studying late at night lately because of his doctor's advice.",
+        "pron": "may OULdır BRAdır HEvınt biin STAdiing leyt et nayt LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My cousin' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My older brother' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
       },
       {
-        "en": "My cousin hasn't drunk coffee lately because of his doctor's advice.",
-        "pron": "may KAzın HEzınt drank KOfi LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
+        "en": "My older brother hasn't studied late at night lately because of his doctor's advice.",
+        "pron": "may OULdır BRAdır HEzınt STAdiid leyt et nayt LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Zıt Yapı Çeldiricisi: Son günlerde devam eden geçici alışkanlık değişikliğini vurgularken Continuous ('hasn't been drinking') daha doğaldır."
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Son günlerde devam eden geçici alışkanlık değişikliğini vurgularken Continuous ('hasn't been studying') daha doğaldır."
       }
     ],
     "expTR": "'Lately' veya 'recently' (son zamanlarda) ile birlikte son günlerde devam eden geçici durumları anlatırken 'hasn't/haven't been + V-ing' kullanılır.",
@@ -23323,55 +23179,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Restorandan Sipariş (Perfect Simple 'How many times')",
-    "tr": "Anne baban bu ay o İtalyan restoranından kaç kez akşam yemeği sipariş etti?",
-    "ua": "Скі́льки разі́в твої́ батьки́ замовля́ли вече́рю з то́го італі́йського рестора́ну цьо́го мі́сяця?",
-    "uaPron": "SKİLkı raZİV tvoYİ batKI zamovLYAlı veÇEryu z TOho itaLİYskoho restoRAnu TSOho Mİsyatsya",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Havacılık Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl havacılık müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й авіа́ції цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY aviAtsiyi TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your parents been ordering dinner from that Italian restaurant this month?",
-        "pron": "hau MEni taymz hev yor PErınts biin OORdıring Dİnır from det iTELyın REStırant dis manθ",
+        "en": "How many times have your classmates been visiting the aviation museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting di eyviEYşın myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your parents ordered dinner from that Italian restaurant this month?",
-        "pron": "hau long hev yor PErınts OORdırd Dİnır from det iTELyın REStırant dis manθ",
+        "en": "How long have your classmates visited the aviation museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd di eyviEYşın myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your parents have ordered dinner from that Italian restaurant this month?",
-        "pron": "hau MEni taymz yor PErınts hev OORdırd Dİnır from det iTELyın REStırant dis manθ",
+        "en": "How many times your classmates have visited the aviation museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd di eyviEYşın myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your parents') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your parents ordered dinner from that Italian restaurant this month?",
-        "pron": "hau MEni taymz hev yor PErınts OORdırd Dİnır from det iTELyın REStırant dis manθ",
+        "en": "How many times have your classmates visited the aviation museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd di eyviEYşın myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your parents ordered dinner from that Italian restaurant this month?",
-        "pron": "hau MEni taymz hez yor PErınts OORdırd Dİnır from det iTELyın REStırant dis manθ",
+        "en": "How many times has your classmates visited the aviation museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd di eyviEYşın myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your parents' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 12 (SORULAR: 111 - 120) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -23816,55 +23669,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Restoranda Yemek (Perfect Simple 'How many times')",
-    "tr": "Komşuların bu yıl o yeni restoranda kaç kez yemek yedi?",
-    "ua": "Скі́льки разі́в твої́ сусі́ди ї́ли в то́му ново́му рестора́ні цьо́го ро́ку?",
-    "uaPron": "SKİLkı raZİV tvoYİ suSİdı Yİlı v TOmu noVOmu restoRAni TSOho ROku",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Teknoloji Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl teknoloji müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й техноло́гій цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY tehnoLOhıy TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your neighbors been eating at that new restaurant this year?",
-        "pron": "hau MEni taymz hev yor NEYbırz biin İİting et det nyuu REStırant dis yiır",
+        "en": "How many times have your classmates been visiting the technology museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı tekNAlıci myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your neighbors eaten at that new restaurant this year?",
-        "pron": "hau long hev yor NEYbırz İİtın et det nyuu REStırant dis yiır",
+        "en": "How long have your classmates visited the technology museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı tekNAlıci myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your neighbors have eaten at that new restaurant this year?",
-        "pron": "hau MEni taymz yor NEYbırz hev İİtın et det nyuu REStırant dis yiır",
+        "en": "How many times your classmates have visited the technology museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı tekNAlıci myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your neighbors') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your neighbors eaten at that new restaurant this year?",
-        "pron": "hau MEni taymz hev yor NEYbırz İİtın et det nyuu REStırant dis yiır",
+        "en": "How many times have your classmates visited the technology museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı tekNAlıci myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your neighbors eaten at that new restaurant this year?",
-        "pron": "hau MEni taymz hez yor NEYbırz İİtın et det nyuu REStırant dis yiır",
+        "en": "How many times has your classmates visited the technology museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı tekNAlıci myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your neighbors' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 13 (SORULAR: 121 - 130) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -24114,42 +23964,42 @@ const PPCS_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
-    "tr": "Bu eski altın saat 1964 yılından beri büyükbabama ait.",
-    "ua": "Цей ста́рий золоти́й годи́нник нале́жить моє́му дідусе́ві з ти́сяча дев'ятсо́т шістдеся́т четве́ртого ро́ку.",
-    "uaPron": "tsey STArıy zoloTIY hoDINnık naLEjıt moYEmu diduSEvi z TIsyaça devyatSOT şistdeSYAT çetVERtoho ROku",
+    "tr": "Bu antika bronz güneş saati 1964 yılından beri büyükbabama ait.",
+    "ua": "Цей антиква́рний бро́нзовий со́нячний годи́нник нале́жить моє́му дідусе́ві з ти́сяча дев'ятсо́т шістдеся́т четве́ртого ро́ку.",
+    "uaPron": "tsey antıkVARnıy BRONzovıy SOnyaçnıy hoDINnık naLEjıt moYEmu diduSEvi z TIsyaça devyatSOT şistdeSYAT çetVERtoho ROku",
     "correctIndex": 0,
     "options": [
       {
-        "en": "This old gold watch has belonged to my grandfather since 1964.",
-        "pron": "dis ould gould vaç hez biLONGD tu may GRENDfaadır sins naynTİİN siksti foor",
+        "en": "This antique bronze sundial has belonged to my grandfather since 1964.",
+        "pron": "dis enTİİK branz SANdayıl hez biLONGD tu may GRENDfaadır sins naynTİİN siksti foor",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "This old gold watch has been belonging to my grandfather since 1964.",
-        "pron": "dis ould gould vaç hez biin biLONging tu may GRENDfaadır sins naynTİİN siksti foor",
+        "en": "This antique bronze sundial has been belonging to my grandfather since 1964.",
+        "pron": "dis enTİİK branz SANdayıl hez biin biLONging tu may GRENDfaadır sins naynTİİN siksti foor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'belong to' (ait olmak) bir durum fiilidir; cümlede 'since 1964' olsa bile '-ing' takısı almaz."
       },
       {
-        "en": "This old gold watch is belonging to my grandfather since 1964.",
-        "pron": "dis ould gould vaç iz biLONging tu may GRENDfaadır sins naynTİİN siksti foor",
+        "en": "This antique bronze sundial is belonging to my grandfather since 1964.",
+        "pron": "dis enTİİK branz SANdayıl iz biLONging tu may GRENDfaadır sins naynTİİN siksti foor",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since 1964' ile Şimdiki Zaman kullanılmaz ve 'belong' fiiline '-ing' eklenmez."
       },
       {
-        "en": "This old gold watch have belonged to my grandfather since 1964.",
-        "pron": "dis ould gould vaç hev biLONGD tu may GRENDfaadır sins naynTİİN siksti foor",
+        "en": "This antique bronze sundial have belonged to my grandfather since 1964.",
+        "pron": "dis enTİİK branz SANdayıl hev biLONGD tu may GRENDfaadır sins naynTİİN siksti foor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This old gold watch' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This antique bronze sundial' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "This old gold watch belongs to my grandfather since 1964.",
-        "pron": "dis ould gould vaç biLONGZ tu may GRENDfaadır sins naynTİİN siksti foor",
+        "en": "This antique bronze sundial belongs to my grandfather since 1964.",
+        "pron": "dis enTİİK branz SANdayıl biLONGZ tu may GRENDfaadır sins naynTİİN siksti foor",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişten bugüne uzanan sahiplik süresi ('since 1964') Geniş Zamanla ('belongs') değil, Present Perfect ('has belonged') ile kurulur."
@@ -24309,55 +24159,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Tenis Oynama (Perfect Simple 'How many times')",
-    "tr": "Arkadaşların bu yıl parkta kaç kez tenis oynadı?",
-    "ua": "Скі́льки разі́в твої́ дру́зі гра́ли в те́ніс у па́рку цьо́го ро́ку?",
-    "uaPron": "SKİLkı raZİV tvoYİ DRUzi HRAly v TEnis u PARku TSOho ROku",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Botanik Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl botanik müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали ботані́чний музе́й цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı botaNİÇnıy muZEY TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your friends been playing tennis at the park this year?",
-        "pron": "hau MEni taymz hev yor frendz biin PLEYing TEnıs et dı paark dis yiır",
+        "en": "How many times have your classmates been visiting the botanical museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı bıTEnıkıl myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your friends played tennis at the park this year?",
-        "pron": "hau long hev yor frendz pleyd TEnıs et dı paark dis yiır",
+        "en": "How long have your classmates visited the botanical museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı bıTEnıkıl myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your friends have played tennis at the park this year?",
-        "pron": "hau MEni taymz yor frendz hev pleyd TEnıs et dı paark dis yiır",
+        "en": "How many times your classmates have visited the botanical museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı bıTEnıkıl myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your friends') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your friends played tennis at the park this year?",
-        "pron": "hau MEni taymz hev yor frendz pleyd TEnıs et dı paark dis yiır",
+        "en": "How many times have your classmates visited the botanical museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı bıTEnıkıl myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your friends played tennis at the park this year?",
-        "pron": "hau MEni taymz hez yor frendz pleyd TEnıs et dı paark dis yiır",
+        "en": "How many times has your classmates visited the botanical museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı bıTEnıkıl myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your friends' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 14 (SORULAR: 131 - 140) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -24508,51 +24355,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Hazırlanan Sandviç Miktarı (Perfect Simple Wh-)",
-    "tr": "Tom sabah kahvaltısından beri kaç tane sandviç yaptı?",
-    "ua": "Скі́льки бутербро́дів Том зроби́в пі́сля сніда́нку?",
-    "uaPron": "SKİLkı buterBROdiv tom zroBIV PİSlya sniDANku",
+    "category": "Wh- Sorusu - Okunan Mimarlık Dergisi Miktarı (Perfect Simple Wh-)",
+    "tr": "Noah sabah kahvaltısından beri kaç tane mimarlık makalesi okudu?",
+    "ua": "Скі́льки архітекту́рних стате́й Но́й прочита́в пі́сля сніда́нку?",
+    "uaPron": "SKİLkı arhitekTURnıh staTEY noy proçıTAV PİSlya sniDANku",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How many sandwiches has Tom been making since breakfast?",
-        "pron": "hau MEni SENDviçız hez tam biin MEYking sins BREKfıst",
+        "en": "How many architecture articles has Noah been reading since breakfast?",
+        "pron": "hau MEni AARkıtekçır AARtıkılz hez NOUa biin Rİİding sins BREKfıst",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many sandwiches...?' (Kaç sandviç?) sorusu tamamlanmış adedi sorduğu için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many architecture articles...?' (Kaç mimarlık makalesi?) sorusu tamamlanmış adedi sorduğu için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long sandwiches has Tom made since breakfast?",
-        "pron": "hau long SENDviçız hez tam meyd sins BREKfıst",
+        "en": "How long architecture articles has Noah read since breakfast?",
+        "pron": "hau long AARkıtekçır AARtıkılz hez NOUa red sins BREKfıst",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Sayılabilir miktar ('sandwiches') sorulurken 'How long' değil 'How many' kullanılır."
+        "whyNotTR": "Sayılabilir miktar ('architecture articles') sorulurken 'How long' değil 'How many' kullanılır."
       },
       {
-        "en": "How many sandwiches Tom has made since breakfast?",
-        "pron": "hau MEni SENDviçız tam hez meyd sins BREKfıst",
+        "en": "How many architecture articles Noah has read since breakfast?",
+        "pron": "hau MEni AARkıtekçır AARtıkılz NOUa hez red sins BREKfıst",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Tom') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Noah') önce gelmelidir."
       },
       {
-        "en": "How many sandwiches have Tom made since breakfast?",
-        "pron": "hau MEni SENDviçız hev tam meyd sins BREKfıst",
+        "en": "How many architecture articles have Noah read since breakfast?",
+        "pron": "hau MEni AARkıtekçır AARtıkılz hev NOUa red sins BREKfıst",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Tom' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Noah' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many sandwiches has Tom made since breakfast?",
-        "pron": "hau MEni SENDviçız hez tam meyd sins BREKfıst",
+        "en": "How many architecture articles has Noah read since breakfast?",
+        "pron": "hau MEni AARkıtekçır AARtıkılz hez NOUa red sins BREKfıst",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Cümlede 'since breakfast' geçse bile soru 'How many sandwiches...?' (Kaç sandviç?) ile tamamlanmış miktarı sorduğunda 'has + özne + V3 (made)' kullanılır.",
-    "expEN": "Even with 'since breakfast', when asking 'How many sandwiches...?' for completed quantity, use 'has + subject + V3 (made)'.",
-    "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many sandwiches...?' стосується завершеної кількості, вживається 'has + підмет + V3 (made)'."
+    "expTR": "Cümlede 'since breakfast' geçse bile soru 'How many architecture articles...?' (Kaç makale?) ile tamamlanmış miktarı sorduğunda 'has + özne + V3 (read)' kullanılır.",
+    "expEN": "Even with 'since breakfast', when asking 'How many architecture articles...?' for completed quantity, use 'has + subject + V3 (read)'.",
+    "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many architecture articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
     "level": "A2",
@@ -24802,55 +24649,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Sahile Seyahat (Perfect Simple 'How many times')",
-    "tr": "Anne baban bu yıl sahile kaç kez seyahat etti?",
-    "ua": "Скі́льки разі́в твої́ батьки́ ї́здили на узбере́жжя цьо́го ро́ку?",
-    "uaPron": "SKİLkı raZİV tvoYİ batKI Yİzdılı na uzbeREjjya TSOho ROku",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Jeoloji Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl jeoloji müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали геологі́чний музе́й цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı heoloHİÇnıy muZEY TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your parents been traveling to the coast this year?",
-        "pron": "hau MEni taymz hev yor PErınts biin TREvıling tu dı koust dis yiır",
+        "en": "How many times have your classmates been visiting the geology museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı ciAlıci myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your parents traveled to the coast this year?",
-        "pron": "hau long hev yor PErınts TREvıld tu dı koust dis yiır",
+        "en": "How long have your classmates visited the geology museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı ciAlıci myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your parents have traveled to the coast this year?",
-        "pron": "hau MEni taymz yor PErınts hev TREvıld tu dı koust dis yiır",
+        "en": "How many times your classmates have visited the geology museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı ciAlıci myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your parents') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your parents traveled to the coast this year?",
-        "pron": "hau MEni taymz hev yor PErınts TREvıld tu dı koust dis yiır",
+        "en": "How many times have your classmates visited the geology museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı ciAlıci myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your parents traveled to the coast this year?",
-        "pron": "hau MEni taymz hez yor PErınts TREvıld tu dı koust dis yiır",
+        "en": "How many times has your classmates visited the geology museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı ciAlıci myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your parents' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 15 (SORULAR: 141 - 150) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -25295,55 +25139,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Futbol Maçı İzleme (Perfect Simple 'How many times')",
-    "tr": "Kuzenlerin bu yıl stadyumda kaç kez futbol maçı izledi?",
-    "ua": "Скі́льки разі́в твої́ двою́рідні брати́ диви́лися футбо́льний матч на стадіо́ні цьо́го ро́ку?",
-    "uaPron": "SKİLkı raZİV tvoYİ dvoYURidni braTI dıVIlisya futBOLnıy matç na stadiOni TSOho ROku",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Bilim Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl bilim müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали науко́вий музе́й цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı nauKOvıy muZEY TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your cousins been watching a football match at the stadium this year?",
-        "pron": "hau MEni taymz hev yor KAzınz biin VAçing ı FUTbool meç et dı STEYdiım dis yiır",
+        "en": "How many times have your classmates been visiting the science museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı SAYıns myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your cousins watched a football match at the stadium this year?",
-        "pron": "hau long hev yor KAzınz vaçt ı FUTbool meç et dı STEYdiım dis yiır",
+        "en": "How long have your classmates visited the science museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı SAYıns myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your cousins have watched a football match at the stadium this year?",
-        "pron": "hau MEni taymz yor KAzınz hev vaçt ı FUTbool meç et dı STEYdiım dis yiır",
+        "en": "How many times your classmates have visited the science museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı SAYıns myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your cousins') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your cousins watched a football match at the stadium this year?",
-        "pron": "hau MEni taymz hev yor KAzınz vaçt ı FUTbool meç et dı STEYdiım dis yiır",
+        "en": "How many times have your classmates visited the science museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı SAYıns myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your cousins watched a football match at the stadium this year?",
-        "pron": "hau MEni taymz hez yor KAzınz vaçt ı FUTbool meç et dı STEYdiım dis yiır",
+        "en": "How many times has your classmates visited the science museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı SAYıns myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your cousins' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 16 (SORULAR: 151 - 160) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -25445,46 +25286,46 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
-    "category": "Wh- Sorusu - Yeni İşte Çalışma Süresi (Perfect Continuous Wh-)",
-    "tr": "Komşunun oğlu ne zamandır köşedeki kafede çalışıyor?",
-    "ua": "Як до́вго син твого́ сусі́да працю́є в кафе́ на розі́?",
-    "uaPron": "yak DOVho sın tvoHO suSİda praTSYUye v kaFE na roZİ",
+    "category": "Wh- Sorusu - Kültür Merkezinde Piyano Dersi Süresi (Perfect Continuous Wh-)",
+    "tr": "Küçük kuzenin kültür merkezinde ne zamandır piyano dersi alıyor?",
+    "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки гри на піані́но в культу́рному це́нтрі?",
+    "uaPron": "yak DOVho tviy moLODşıy dvoYURidnıy brat beRE uROkı hrı na piaNİno v kulTURnomu TSENtri",
     "correctIndex": 0,
     "options": [
       {
-        "en": "How long has your neighbor's son been working at the corner cafe?",
-        "pron": "hau long hez yor NEYbırz san biin VÖRking et dı KOORnır keFEY",
+        "en": "How long has your younger cousin been taking piano lessons at the cultural center?",
+        "pron": "hau long hez yor YANGgır KAzın biin TEYking piEnou LEsınz et dı KALçırıl SENtır",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "How long is your neighbor's son working at the corner cafe?",
-        "pron": "hau long iz yor NEYbırz san VÖRking et dı KOORnır keFEY",
+        "en": "How long is your younger cousin taking piano lessons at the cultural center?",
+        "pron": "hau long iz yor YANGgır KAzın TEYking piEnou LEsınz et dı KALçırıl SENtır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'is ... working' değil 'has ... been working' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) soru kalıbıyla birlikte 'is ... taking' değil 'has ... been taking' kullanılır."
       },
       {
-        "en": "How long has your neighbor's son working at the corner cafe?",
-        "pron": "hau long hez yor NEYbırz san VÖRking et dı KOORnır keFEY",
+        "en": "How long has your younger cousin taking piano lessons at the cultural center?",
+        "pron": "hau long hez yor YANGgır KAzın TEYking piEnou LEsınz et dı KALçırıl SENtır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('has your neighbor's son been working')."
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Yapıda 'been' kelimesi unutulmuştur ('has your younger cousin been taking')."
       },
       {
-        "en": "How long have your neighbor's son been working at the corner cafe?",
-        "pron": "hau long hev yor NEYbırz san biin VÖRking et dı KOORnır keFEY",
+        "en": "How long have your younger cousin been taking piano lessons at the cultural center?",
+        "pron": "hau long hev yor YANGgır KAzın biin TEYking piEnou LEsınz et dı KALçırıl SENtır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your neighbor's son' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your younger cousin' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many has your neighbor's son worked at the corner cafe?",
-        "pron": "hau MEni hez yor NEYbırz san vörkt et dı KOORnır keFEY",
+        "en": "How many has your younger cousin taken piano lessons at the cultural center?",
+        "pron": "hau MEni hez yor YANGgır KAzın TEYkın piEnou LEsınz et dı KALçırıl SENtır",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: Çalışma süresini sormak için 'How many' değil 'How long' (Ne kadar süredir) kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: Eğitim süresini sormak için 'How many' değil 'How long' (Ne kadar süredir) kullanılır."
       }
     ],
     "expTR": "'How long...?' sorusu devam eden bir eylemin süresini ölçer ve tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbıyla kurulur.",
@@ -25788,55 +25629,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Kamp Yapma (Perfect Simple 'How many times')",
-    "tr": "Arkadaşların bu yıl dağlarda kaç kez kamp yaptı?",
-    "ua": "Скі́льки разі́в твої́ дру́зі ходи́ли в похі́д у го́ри цьо́го ро́ку?",
-    "uaPron": "SKİLkı raZİV tvoYİ DRUzi hoDİlı v poHİD u HOry TSOho ROku",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Etnografya Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl etnografya müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали етнографі́чний музе́й цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı etnohraFİÇnıy muZEY TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your friends been camping in the mountains this year?",
-        "pron": "hau MEni taymz hev yor frendz biin KEMping in dı MAUNtınz dis yiır",
+        "en": "How many times have your classmates been visiting the ethnographic museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting di eθnıGREfik myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your friends camped in the mountains this year?",
-        "pron": "hau long hev yor frendz kempt in dı MAUNtınz dis yiır",
+        "en": "How long have your classmates visited the ethnographic museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd di eθnıGREfik myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your friends have camped in the mountains this year?",
-        "pron": "hau MEni taymz yor frendz hev kempt in dı MAUNtınz dis yiır",
+        "en": "How many times your classmates have visited the ethnographic museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd di eθnıGREfik myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your friends') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your friends camped in the mountains this year?",
-        "pron": "hau MEni taymz hev yor frendz kempt in dı MAUNtınz dis yiır",
+        "en": "How many times have your classmates visited the ethnographic museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd di eθnıGREfik myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your friends camped in the mountains this year?",
-        "pron": "hau MEni taymz hez yor frendz kempt in dı MAUNtınz dis yiır",
+        "en": "How many times has your classmates visited the ethnographic museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd di eθnıGREfik myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your friends' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 17 (SORULAR: 161 - 170) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -26183,51 +26021,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Tamamlanmış İş ve Miktar - Pastanede Doğum Günü Pastası Yapımı (Perfect Simple)",
-    "tr": "Güler yüzlü fırıncı bu hafta dükkanda beş doğum günü pastası yaptı.",
-    "ua": "Приві́тний пе́кар цьо́го ти́жня зроби́в п'ять імени́нних то́ртів у пека́рні.",
-    "uaPron": "prıVİTniy PEkar TSOho TIJnya zroBIV pyat imeNİNnıh TORtiv u peKARni",
+    "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi Üretimi (Perfect Simple)",
+    "tr": "Yetenekli marangoz bu hafta atölyede altı sağlam meşe sandık yaptı.",
+    "ua": "Таланови́тий сто́ляр цьо́го ти́жня зроби́в шість міцни́х дубо́вих скринь у майсте́рні.",
+    "uaPron": "talanoVItıy STOlyar TSOho TIJnya zroBIV şist mitsNIH duBOvıh skrın u maySTERni",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The friendly baker has been making five birthday cakes at the shop this week.",
-        "pron": "dı FRENDli BEYkır hez biin MEYking fayv BÖRΘdey keyks et dı şap dis viik",
+        "en": "The skilled carpenter has been making six oak chests this week.",
+        "pron": "dı skild KAARpıntır hez biin MEYking siks ouk çests dis viik",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'five birthday cakes' (beş doğum günü pastası) tamamlanmış net bir sayı belirttiği için Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'six sturdy oak chests' (altı sağlam meşe sandık) tamamlanmış net bir sayı belirttiği için Perfect Simple kullanılır."
       },
       {
-        "en": "The friendly baker has made five birthday cakes at the shop this week.",
-        "pron": "dı FRENDli BEYkır hez meyd fayv BÖRΘdey keyks et dı şap dis viik",
+        "en": "The skilled carpenter has made six sturdy oak chests in the workshop this week.",
+        "pron": "dı skild KAARpıntır hez meyd siks STÖRdi ouk çests in dı VÖRKşap dis viik",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "The friendly baker have made five birthday cakes at the shop this week.",
-        "pron": "dı FRENDli BEYkır hev meyd fayv BÖRΘdey keyks et dı şap dis viik",
+        "en": "The skilled carpenter have made six sturdy oak chests in the workshop this week.",
+        "pron": "dı skild KAARpıntır hev meyd siks STÖRdi ouk çests in dı VÖRKşap dis viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The friendly baker' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The skilled carpenter' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The friendly baker is making five birthday cakes at the shop this week.",
-        "pron": "dı FRENDli BEYkır iz MEYking fayv BÖRΘdey keyks et dı şap dis viik",
+        "en": "The skilled carpenter is making six sturdy oak chests in the workshop this week.",
+        "pron": "dı skild KAARpıntır iz MEYking siks STÖRdi ouk çests in dı VÖRKşap dis viik",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' içinde tamamlanmış beş ayrı pastayı bildirirken Şimdiki Zaman kullanılmaz."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' içinde tamamlanmış altı ayrı ürünü bildirirken Şimdiki Zaman kullanılmaz."
       },
       {
-        "en": "The friendly baker has make five birthday cakes at the shop this week.",
-        "pron": "dı FRENDli BEYkır hez meyk fayv BÖRΘdey keyks et dı şap dis viik",
+        "en": "The skilled carpenter has make six sturdy oak chests in the workshop this week.",
+        "pron": "dı skild KAARpıntır hez meyk siks STÖRdi ouk çests in dı VÖRKşap dis viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('make') değil 3. hali ('made') gelmelidir."
       }
     ],
-    "expTR": "Henüz bitmemiş bir zaman dilimi ('this week') içinde tamamlanan net sayıda ürün ('five birthday cakes') için 'has + V3 (made)' kullanılır.",
-    "expEN": "For a specific completed count ('five birthday cakes') within an unfinished period ('this week'), use 'has + V3 (made)'.",
-    "expUA": "Для конкретної завершеної кількості ('five birthday cakes') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
+    "expTR": "Henüz bitmemiş bir zaman dilimi ('this week') içinde tamamlanan net sayıda ürün ('six sturdy oak chests') için 'has + V3 (made)' kullanılır.",
+    "expEN": "For a specific completed count ('six sturdy oak chests') within an unfinished period ('this week'), use 'has + V3 (made)'.",
+    "expUA": "Для конкретної завершеної кількості ('six sturdy oak chests') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
     "level": "A2",
@@ -26281,55 +26119,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Park Yürüyüşü (Perfect Simple 'How many times')",
-    "tr": "Arkadaşların bu hafta şehir parkına kaç kez yürüdü?",
-    "ua": "Скі́льки разі́в твої́ дру́зі ходи́ли пі́шки до місько́го па́рку цьо́го ти́жня?",
-    "uaPron": "SKİLkı raZİV tvoYİ DRUzi hoDİlı Pİşki do misKOho PARku TSOho TIJnya",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Havacılık Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl havacılık tarihi müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й істо́рії авіа́ції цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY isTOriyi aviAtsiyi TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your friends been walking to the city park this week?",
-        "pron": "hau MEni taymz hev yor frendz biin VOOking tu dı Sİti paark dis viik",
+        "en": "How many times have your classmates been visiting the aviation museum?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting di eyviEYşın myuuZİİım",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your friends walked to the city park this week?",
-        "pron": "hau long hev yor frendz vookt tu dı Sİti paark dis viik",
+        "en": "How long have your classmates visited the aviation history museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd di eyviEYşın HİStıri myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your friends have walked to the city park this week?",
-        "pron": "hau MEni taymz yor frendz hev vookt tu dı Sİti paark dis viik",
+        "en": "How many times your classmates have visited the aviation history museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd di eyviEYşın HİStıri myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your friends') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your friends walked to the city park this week?",
-        "pron": "hau MEni taymz hev yor frendz vookt tu dı Sİti paark dis viik",
+        "en": "How many times have your classmates visited the aviation history museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd di eyviEYşın HİStıri myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your friends walked to the city park this week?",
-        "pron": "hau MEni taymz hez yor frendz vookt tu dı Sİti paark dis viik",
+        "en": "How many times has your classmates visited the aviation history museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd di eyviEYşın HİStıri myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your friends' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 18 (SORULAR: 171 - 180) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -26774,43 +26609,43 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Sanat Galerisi Ziyareti (Perfect Simple 'How many times')",
-    "tr": "Sınıf arkadaşların bu yıl modern sanat galerisini kaç kez ziyaret etti?",
-    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали галере́ю суча́сного мисте́цтва цьо́го ро́ку?",
-    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı haleREyu suÇASnoho mısTETstva TSOho ROku",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Denizcilik Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl denizcilik tarihi müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й істо́рії морепла́вства цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY isTOriyi morePLAVstva TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your classmates been visiting the modern art gallery this year?",
-        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı MAdırn aart GElıri dis yiır",
+        "en": "How many times have your classmates been visiting the maritime museum?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı MErıtaym myuuZİİım",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your classmates visited the modern art gallery this year?",
-        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı MAdırn aart GElıri dis yiır",
+        "en": "How long have your classmates visited the maritime history museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı MErıtaym HİStıri myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your classmates have visited the modern art gallery this year?",
-        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı MAdırn aart GElıri dis yiır",
+        "en": "How many times your classmates have visited the maritime history museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı MErıtaym HİStıri myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
         "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your classmates visited the modern art gallery this year?",
-        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı MAdırn aart GElıri dis yiır",
+        "en": "How many times have your classmates visited the maritime history museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı MErıtaym HİStıri myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your classmates visited the modern art gallery this year?",
-        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı MAdırn aart GElıri dis yiır",
+        "en": "How many times has your classmates visited the maritime history museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı MErıtaym HİStıri myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
@@ -26820,9 +26655,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 19 (SORULAR: 181 - 190) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -27218,46 +27050,46 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
-    "category": "Olumsuz Süreç - Son Zamanlarda Şekerli İçecek İçmeme (Negative Perfect Continuous)",
-    "tr": "Kız kardeşim diş hekiminin tavsiyesi yüzünden son zamanlarda şekerli gazoz içmiyor.",
-    "ua": "Моя́ сестра́ оста́ннім ча́сом не п'є соло́дку газова́ну во́ду че́рез пора́ду стомато́лога.",
-    "uaPron": "moYA sesTRA oSTANnim ÇAsom ne pye soLODku haZOvanu VOdu ÇErez poRAdu stomatoLOha",
+    "category": "Olumsuz Süreç - Son Zamanlarda Gece Geç Saatlere Kadar Oyun Oynama (Negative Perfect Continuous)",
+    "tr": "Ağabeyim göz doktorunun tavsiyesi yüzünden son zamanlarda gece geç saatlere kadar video oyunları oynamıyor.",
+    "ua": "Мій ста́рший брат оста́ннім ча́сом не гра́є у відеоі́гри допі́зна че́рез пора́ду окулі́ста.",
+    "uaPron": "miy STARşıy brat oSTANnim ÇAsom ne HRAye u videoİhrı doPİZna ÇErez poRAdu okuLİsta",
     "correctIndex": 2,
     "options": [
       {
-        "en": "My sister isn't drinking sweet soda lately because of her dentist's advice.",
-        "pron": "may SİStır İzınt DRİNking sviit SOUdı LEYTli biKAZ ov hör DENtists ıdVAYS",
+        "en": "My older brother isn't playing video games late at night lately because of his eye doctor's advice.",
+        "pron": "may OULdır BRAdır İzınt PLEYing Vİdiou geymz leyt et nayt LEYTli biKAZ ov hiz ay DAKtırz ıdVAYS",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'lately' (son zamanlarda) zarfı geçmişten bugüne süren bir durumu anlattığı için 'isn't drinking' değil 'hasn't been drinking' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'lately' (son zamanlarda) zarfı geçmişten bugüne süren bir durumu anlattığı için 'isn't playing' değil 'hasn't been playing' kullanılır."
       },
       {
-        "en": "My sister hasn't drinking sweet soda lately because of her dentist's advice.",
-        "pron": "may SİStır HEzınt DRİNking sviit SOUdı LEYTli biKAZ ov hör DENtists ıdVAYS",
+        "en": "My older brother hasn't playing video games late at night lately because of his eye doctor's advice.",
+        "pron": "may OULdır BRAdır HEzınt PLEYing Vİdiou geymz leyt et nayt LEYTli biKAZ ov hiz ay DAKtırz ıdVAYS",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına 'been' eklenmelidir."
       },
       {
-        "en": "My sister hasn't been drinking sweet soda lately because of her dentist's advice.",
-        "pron": "may SİStır HEzınt biin DRİNking sviit SOUdı LEYTli biKAZ ov hör DENtists ıdVAYS",
+        "en": "My older brother hasn't been playing video games late at night lately because of his eye doctor's advice.",
+        "pron": "may OULdır BRAdır HEzınt biin PLEYing Vİdiou geymz leyt et nayt LEYTli biKAZ ov hiz ay DAKtırz ıdVAYS",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "My sister haven't been drinking sweet soda lately because of her dentist's advice.",
-        "pron": "may SİStır HEvınt biin DRİNking sviit SOUdı LEYTli biKAZ ov hör DENtists ıdVAYS",
+        "en": "My older brother haven't been playing video games late at night lately because of his eye doctor's advice.",
+        "pron": "may OULdır BRAdır HEvınt biin PLEYing Vİdiou geymz leyt et nayt LEYTli biKAZ ov hiz ay DAKtırz ıdVAYS",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My sister' tekil özne ('she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My older brother' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
       },
       {
-        "en": "My sister hasn't drunk sweet soda lately because of her dentist's advice.",
-        "pron": "may SİStır HEzınt drank sviit SOUdı LEYTli biKAZ ov hör DENtists ıdVAYS",
+        "en": "My older brother hasn't played video games late at night lately because of his eye doctor's advice.",
+        "pron": "may OULdır BRAdır HEzınt pleyd Vİdiou geymz leyt et nayt LEYTli biKAZ ov hiz ay DAKtırz ıdVAYS",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Zıt Yapı Çeldiricisi: Son günlerde devam eden geçici alışkanlık değişikliğini vurgularken Continuous ('hasn't been drinking') daha doğaldır."
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Son günlerde devam eden geçici alışkanlık değişikliğini vurgularken Continuous ('hasn't been playing') daha doğaldır."
       }
     ],
     "expTR": "'Lately' veya 'recently' (son zamanlarda) ile birlikte son günlerde devam eden geçici durumları anlatırken 'hasn't/haven't been + V-ing' kullanılır.",
@@ -27267,55 +27099,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Bisikletle Okula Gitme (Perfect Simple 'How many times')",
-    "tr": "Çocuklar bu ay okula kaç kez bisikletle gitti?",
-    "ua": "Скі́льки разі́в ді́ти ї́здили до шко́ли велосипе́дом цьо́го мі́сяця?",
-    "uaPron": "SKİLkı raZİV Dİtı Yİzdılı do ŞKOlı velosıPEdom TSOho Mİsyatsya",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Doğa Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl doğa tarihi müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й природозна́вства цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY prırodoZNAVstva TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have the children been riding their bikes to school this month?",
-        "pron": "hau MEni taymz hev dı ÇİLdrın biin RAYding deer bayks tu skuul dis manθ",
+        "en": "How many times have your classmates been visiting the nature museum?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı NEYçır myuuZİİım",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have the children ridden their bikes to school this month?",
-        "pron": "hau long hev dı ÇİLdrın Rİdın deer bayks tu skuul dis manθ",
+        "en": "How long have your classmates visited the natural history museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı NEçrıl HİStıri myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times the children have ridden their bikes to school this month?",
-        "pron": "hau MEni taymz dı ÇİLdrın hev Rİdın deer bayks tu skuul dis manθ",
+        "en": "How many times your classmates have visited the natural history museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı NEçrıl HİStıri myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('the children') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have the children ridden their bikes to school this month?",
-        "pron": "hau MEni taymz hev dı ÇİLdrın Rİdın deer bayks tu skuul dis manθ",
+        "en": "How many times have your classmates visited the natural history museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı NEçrıl HİStıri myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has the children ridden their bikes to school this month?",
-        "pron": "hau MEni taymz hez dı ÇİLdrın Rİdın deer bayks tu skuul dis manθ",
+        "en": "How many times has your classmates visited the natural history museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı NEçrıl HİStıri myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the children' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 20 (SORULAR: 191 - 200) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -27662,51 +27491,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Tamamlanmış İş ve Miktar - Bahçede Fide Dikimi (Perfect Simple)",
-    "tr": "Komşum bu hafta bahçesine sekiz küçük domates fidesi dikti.",
-    "ua": "Моя́ сусі́дка посади́ла ві́сім мале́ньких са́джанців помідо́рів у своє́му саду́ цьо́го ти́жня.",
-    "uaPron": "moYA suSİDka posaDIla Vİsim maLENkıh SADjantsiv pomiDOriv u svoYEmu saDU TSOho TIJnya",
+    "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi Üretimi (Perfect Simple)",
+    "tr": "Yetenekli marangoz bu hafta atölyede altı sağlam meşe tabure yaptı.",
+    "ua": "Таланови́тий сто́ляр цьо́го ти́жня зроби́в шість міцни́х дубо́вих табуре́тів у майсте́рні.",
+    "uaPron": "talanoVItıy STOlyar TSOho TIJnya zroBIV şist mitsNIH duBOvıh tabuREtiv u maySTERni",
     "correctIndex": 1,
     "options": [
       {
-        "en": "My neighbor has been planting eight small tomato plants in her garden this week.",
-        "pron": "may NEYbır hez biin PLENting eyt smool tıMEYtou plents in hör GAARdın dis viik",
+        "en": "The skilled carpenter has been making six oak stools this week.",
+        "pron": "dı skild KAARpıntır hez biin MEYking siks ouk stuulz dis viik",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'eight small tomato plants' (sekiz küçük domates fidesi) tamamlanmış net bir sayı belirttiği için Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'six sturdy oak stools' (altı sağlam meşe tabure) tamamlanmış net bir sayı belirttiği için Perfect Simple kullanılır."
       },
       {
-        "en": "My neighbor has planted eight small tomato plants in her garden this week.",
-        "pron": "may NEYbır hez PLENtıd eyt smool tıMEYtou plents in hör GAARdın dis viik",
+        "en": "The skilled carpenter has made six sturdy oak stools in the workshop this week.",
+        "pron": "dı skild KAARpıntır hez meyd siks STÖRdi ouk stuulz in dı VÖRKşap dis viik",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "My neighbor have planted eight small tomato plants in her garden this week.",
-        "pron": "may NEYbır hev PLENtıd eyt smool tıMEYtou plents in hör GAARdın dis viik",
+        "en": "The skilled carpenter have made six sturdy oak stools in the workshop this week.",
+        "pron": "dı skild KAARpıntır hev meyd siks STÖRdi ouk stuulz in dı VÖRKşap dis viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My neighbor' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The skilled carpenter' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "My neighbor is planting eight small tomato plants in her garden this week.",
-        "pron": "may NEYbır iz PLENting eyt smool tıMEYtou plents in hör GAARdın dis viik",
+        "en": "The skilled carpenter is making six sturdy oak stools in the workshop this week.",
+        "pron": "dı skild KAARpıntır iz MEYking siks STÖRdi ouk stuulz in dı VÖRKşap dis viik",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' içinde tamamlanmış sekiz ayrı dikimi bildirirken Şimdiki Zaman kullanılmaz."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' içinde tamamlanmış altı ayrı ürünü bildirirken Şimdiki Zaman kullanılmaz."
       },
       {
-        "en": "My neighbor has plant eight small tomato plants in her garden this week.",
-        "pron": "may NEYbır hez plent eyt smool tıMEYtou plents in hör GAARdın dis viik",
+        "en": "The skilled carpenter has make six sturdy oak stools in the workshop this week.",
+        "pron": "dı skild KAARpıntır hez meyk siks STÖRdi ouk stuulz in dı VÖRKşap dis viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('plant') değil 3. hali ('planted') gelmelidir."
+        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('make') değil 3. hali ('made') gelmelidir."
       }
     ],
-    "expTR": "Henüz bitmemiş bir zaman dilimi ('this week') içinde tamamlanan net sayıda iş ('eight small tomato plants') için 'has + V3 (planted)' kullanılır.",
-    "expEN": "For a specific completed count ('eight small tomato plants') within an unfinished period ('this week'), use 'has + V3 (planted)'.",
-    "expUA": "Для конкретної завершеної кількості ('eight small tomato plants') у межах незавершеного періоду ('this week') вживається 'has + V3 (planted)'."
+    "expTR": "Henüz bitmemiş bir zaman dilimi ('this week') içinde tamamlanan net sayıda ürün ('six sturdy oak stools') için 'has + V3 (made)' kullanılır.",
+    "expEN": "For a specific completed count ('six sturdy oak stools') within an unfinished period ('this week'), use 'has + V3 (made)'.",
+    "expUA": "Для конкретної завершеної кількості ('six sturdy oak stools') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
     "level": "A2",
@@ -27760,55 +27589,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Göle Araba Sürme (Perfect Simple 'How many times')",
-    "tr": "Amcaların bu yaz göle kaç kez arabayla gitti?",
-    "ua": "Скі́льки разі́в твої́ дя́дьки ї́здили маши́ною до о́зера цьо́го лі́та?",
-    "uaPron": "SKİLkı raZİV tvoYİ DYADkı Yİzdılı maŞInoyu do Ozera TSOho Lİta",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Bilim Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl bilim tarihi müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й істо́рії нау́ки цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY isTOriyi naUkı TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your uncles been driving to the lake this summer?",
-        "pron": "hau MEni taymz hev yor ANkılz biin DRAYving tu dı leyk dis SAmır",
+        "en": "How many times have your classmates been visiting the science museum?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı SAYıns myuuZİİım",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your uncles driven to the lake this summer?",
-        "pron": "hau long hev yor ANkılz DRİvın tu dı leyk dis SAmır",
+        "en": "How long have your classmates visited the science history museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı SAYıns HİStıri myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your uncles have driven to the lake this summer?",
-        "pron": "hau MEni taymz yor ANkılz hev DRİvın tu dı leyk dis SAmır",
+        "en": "How many times your classmates have visited the science history museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı SAYıns HİStıri myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your uncles') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your uncles driven to the lake this summer?",
-        "pron": "hau MEni taymz hev yor ANkılz DRİvın tu dı leyk dis SAmır",
+        "en": "How many times have your classmates visited the science history museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı SAYıns HİStıri myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your uncles driven to the lake this summer?",
-        "pron": "hau MEni taymz hez yor ANkılz DRİvın tu dı leyk dis SAmır",
+        "en": "How many times has your classmates visited the science history museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı SAYıns HİStıri myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your uncles' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 21 (SORULAR: 201 - 210) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -28155,51 +27981,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Tamamlanmış İş ve Miktar - Ödev Defteri Kontrolü (Perfect Simple)",
-    "tr": "Öğretmenimiz bu hafta masasında on iki İngilizce ödev defterini kontrol etti.",
-    "ua": "На́ша вчи́телька переві́рила двана́дцять зо́шитів із дома́шнім завда́нням з англі́йської за свої́м столо́м цьо́го ти́жня.",
-    "uaPron": "NAşa VÇItelka pereVİrıla dvaNADtsyat ZOşıtiv iz doMAŞnim zavDANnyam z anHLİYskoyi za svoYİM stoLOM TSOho TIJnya",
+    "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi Üretimi (Perfect Simple)",
+    "tr": "Yetenekli marangoz bu hafta atölyede altı sağlam meşe bank yaptı.",
+    "ua": "Таланови́тий сто́ляр цьо́го ти́жня зроби́в шість міцни́х дубо́вих ла́вок у майсте́рні.",
+    "uaPron": "talanoVItıy STOlyar TSOho TIJnya zroBIV şist mitsNIH duBOvıh LAvok u maySTERni",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Our teacher has been checking twelve English homework notebooks at her desk this week.",
-        "pron": "auır Tİİçır hez biin ÇEking tvelv İNggliş HOUMvörk NOUTbuks et hör desk dis viik",
+        "en": "The skilled carpenter has been making six oak benches this week.",
+        "pron": "dı skild KAARpıntır hez biin MEYking siks ouk BENçız dis viik",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'twelve English homework notebooks' (on iki İngilizce ödev defteri) tamamlanmış net bir sayı belirttiği için Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'six sturdy oak benches' (altı sağlam meşe bank) tamamlanmış net bir sayı belirttiği için Perfect Simple kullanılır."
       },
       {
-        "en": "Our teacher has checked twelve English homework notebooks at her desk this week.",
-        "pron": "auır Tİİçır hez çekt tvelv İNggliş HOUMvörk NOUTbuks et hör desk dis viik",
+        "en": "The skilled carpenter has made six sturdy oak benches in the workshop this week.",
+        "pron": "dı skild KAARpıntır hez meyd siks STÖRdi ouk BENçız in dı VÖRKşap dis viik",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "Our teacher have checked twelve English homework notebooks at her desk this week.",
-        "pron": "auır Tİİçır hev çekt tvelv İNggliş HOUMvörk NOUTbuks et hör desk dis viik",
+        "en": "The skilled carpenter have made six sturdy oak benches in the workshop this week.",
+        "pron": "dı skild KAARpıntır hev meyd siks STÖRdi ouk BENçız in dı VÖRKşap dis viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Our teacher' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The skilled carpenter' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "Our teacher is checking twelve English homework notebooks at her desk this week.",
-        "pron": "auır Tİİçır iz ÇEking tvelv İNggliş HOUMvörk NOUTbuks et hör desk dis viik",
+        "en": "The skilled carpenter is making six sturdy oak benches in the workshop this week.",
+        "pron": "dı skild KAARpıntır iz MEYking siks STÖRdi ouk BENçız in dı VÖRKşap dis viik",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' içinde tamamlanmış on iki defter kontrolünü bildirirken Şimdiki Zaman kullanılmaz."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' içinde tamamlanmış altı ayrı ürünü bildirirken Şimdiki Zaman kullanılmaz."
       },
       {
-        "en": "Our teacher has check twelve English homework notebooks at her desk this week.",
-        "pron": "auır Tİİçır hez çek tvelv İNggliş HOUMvörk NOUTbuks et hör desk dis viik",
+        "en": "The skilled carpenter has make six sturdy oak benches in the workshop this week.",
+        "pron": "dı skild KAARpıntır hez meyk siks STÖRdi ouk BENçız in dı VÖRKşap dis viik",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('check') değil 3. hali ('checked') gelmelidir."
+        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('make') değil 3. hali ('made') gelmelidir."
       }
     ],
-    "expTR": "Henüz bitmemiş bir zaman dilimi ('this week') içinde tamamlanan net sayıdaki işler ('twelve English homework notebooks') için 'has + V3 (checked)' kullanılır.",
-    "expEN": "For a specific completed count ('twelve English homework notebooks') within an unfinished period ('this week'), use 'has + V3 (checked)'.",
-    "expUA": "Для конкретної завершеної кількості ('twelve English homework notebooks') у межах незавершеного періоду ('this week') вживається 'has + V3 (checked)'."
+    "expTR": "Henüz bitmemiş bir zaman dilimi ('this week') içinde tamamlanan net sayıda ürün ('six sturdy oak benches') için 'has + V3 (made)' kullanılır.",
+    "expEN": "For a specific completed count ('six sturdy oak benches') within an unfinished period ('this week'), use 'has + V3 (made)'.",
+    "expUA": "Для конкретної завершеної кількості ('six sturdy oak benches') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
     "level": "A2",
@@ -28253,55 +28079,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Mutfak Temizliği (Perfect Simple 'How many times')",
-    "tr": "Ev arkadaşların bu ay ortak mutfağı kaç kez temizledi?",
-    "ua": "Скі́льки разі́в твої́ сусі́ди по кімна́ті прибира́ли спі́льну ку́хню цьо́го мі́сяця?",
-    "uaPron": "SKİLkı raZİV tvoYİ suSİdı po kimNAti prıbıRAlı SPİLnu KUHnyu TSOho Mİsyatsya",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Etnografya Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl etnografya tarihi müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й істо́рії етногра́фії цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY isTOriyi etnoHRAfiyi TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your roommates been cleaning the shared kitchen this month?",
-        "pron": "hau MEni taymz hev yor RUUMmeyts biin KLİİning dı şeerd Kİçın dis manθ",
+        "en": "How many times have your classmates been visiting the ethnography museum?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting di eθNAgrıfi myuuZİİım",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your roommates cleaned the shared kitchen this month?",
-        "pron": "hau long hev yor RUUMmeyts kliind dı şeerd Kİçın dis manθ",
+        "en": "How long have your classmates visited the ethnography history museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd di eθNAgrıfi HİStıri myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your roommates have cleaned the shared kitchen this month?",
-        "pron": "hau MEni taymz yor RUUMmeyts hev kliind dı şeerd Kİçın dis manθ",
+        "en": "How many times your classmates have visited the ethnography history museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd di eθNAgrıfi HİStıri myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your roommates') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your roommates cleaned the shared kitchen this month?",
-        "pron": "hau MEni taymz hev yor RUUMmeyts kliind dı şeerd Kİçın dis manθ",
+        "en": "How many times have your classmates visited the ethnography history museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd di eθNAgrıfi HİStıri myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your roommates cleaned the shared kitchen this month?",
-        "pron": "hau MEni taymz hez yor RUUMmeyts kliind dı şeerd Kİçın dis manθ",
+        "en": "How many times has your classmates visited the ethnography history museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd di eθNAgrıfi HİStıri myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your roommates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 22 (SORULAR: 211 - 220) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -28551,42 +28374,42 @@ const PPCS_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
-    "tr": "Bu eski ahşap gitar 1954 yılından beri büyükbabama ait.",
-    "ua": "Ця стара́ дерев'я́на гіта́ра нале́жить моє́му дідусе́ві з ти́сяча дев'ятсо́т п'ятдеся́т четве́ртого ро́ку.",
-    "uaPron": "tsya staRA derevYAna hiTAra naLEjıt moYEmu diduSEvi z TIsyaça devyatSOT pyatdeSYAT çetVERtoho ROku",
+    "tr": "Bu antika pirinç sekstant 1954 yılından beri büyükbabama ait.",
+    "ua": "Цей антиква́рний лату́нний секста́нт нале́жить моє́му дідусе́ві з ти́сяча дев'ятсо́т п'ятдеся́т четве́ртого ро́ку.",
+    "uaPron": "tsey antıkVARnıy laTUNnıy sekSTANT naLEjıt moYEmu diduSEvi z TIsyaça devyatSOT pyatdeSYAT çetVERtoho ROku",
     "correctIndex": 0,
     "options": [
       {
-        "en": "This old wooden guitar has belonged to my grandfather since 1954.",
-        "pron": "dis ould VUdın giTAAR hez biLONGD tu may GRENDfaadır sins naynTİİN fifti foor",
+        "en": "This antique brass sextant has belonged to my grandfather since 1954.",
+        "pron": "dis enTİİK bres SEKStınt hez biLONGD tu may GRENDfaadır sins naynTİİN fifti foor",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "This old wooden guitar has been belonging to my grandfather since 1954.",
-        "pron": "dis ould VUdın giTAAR hez biin biLONging tu may GRENDfaadır sins naynTİİN fifti foor",
+        "en": "This antique brass sextant has been belonging to him since 1954.",
+        "pron": "dis enTİİK bres SEKStınt hez biin biLONging tu him sins naynTİİN fifti foor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'belong to' (ait olmak) bir durum fiilidir; cümlede 'since 1954' olsa bile '-ing' takısı almaz."
       },
       {
-        "en": "This old wooden guitar is belonging to my grandfather since 1954.",
-        "pron": "dis ould VUdın giTAAR iz biLONging tu may GRENDfaadır sins naynTİİN fifti foor",
+        "en": "This antique brass sextant is belonging to my grandfather since 1954.",
+        "pron": "dis enTİİK bres SEKStınt iz biLONging tu may GRENDfaadır sins naynTİİN fifti foor",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since 1954' ile Şimdiki Zaman kullanılmaz ve 'belong' fiiline '-ing' eklenmez."
       },
       {
-        "en": "This old wooden guitar have belonged to my grandfather since 1954.",
-        "pron": "dis ould VUdın giTAAR hev biLONGD tu may GRENDfaadır sins naynTİİN fifti foor",
+        "en": "This antique brass sextant have belonged to my grandfather since 1954.",
+        "pron": "dis enTİİK bres SEKStınt hev biLONGD tu may GRENDfaadır sins naynTİİN fifti foor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This old wooden guitar' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This antique brass sextant' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "This old wooden guitar belongs to my grandfather since 1954.",
-        "pron": "dis ould VUdın giTAAR biLONGZ tu may GRENDfaadır sins naynTİİN fifti foor",
+        "en": "This antique brass sextant belongs to my grandfather since 1954.",
+        "pron": "dis enTİİK bres SEKStınt biLONGZ tu may GRENDfaadır sins naynTİİN fifti foor",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geçmişten bugüne uzanan sahiplik süresi ('since 1954') Geniş Zamanla ('belongs') değil, Present Perfect ('has belonged') ile kurulur."
@@ -28606,36 +28429,36 @@ const PPCS_QUESTION_BANK = [
     "correctIndex": 4,
     "options": [
       {
-        "en": "Why is your hair so messy? Are you riding your bike along the windy coastal path?",
-        "pron": "vay iz yor heer sou MEsi aar yuu RAYding yor bayk ıLONG dı VİNdi KOUstıl peθ",
+        "en": "Why is your hair so messy? Are you cycling along the coastal path?",
+        "pron": "vay iz yor heer sou MEsi aar yuu SAYkling ıLONG dı KOUstıl peθ",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: Kişi şu an eve girmiş karşımızda duruyor; dağınık saçları az önce bitmiş bisiklet sürüşünü gösterirken 'Have you been riding your bike' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Kişi şu an eve girmiş karşımızda duruyor; dağınık saçları az önce bitmiş bisiklet sürüşünü gösterirken 'Have you been cycling' kullanılır."
       },
       {
-        "en": "Why is your hair so messy? Have you riding your bike along the windy coastal path?",
-        "pron": "vay iz yor heer sou MEsi hev yuu RAYding yor bayk ıLONG dı VİNdi KOUstıl peθ",
+        "en": "Why is your hair so messy? Have you cycling along the coastal path?",
+        "pron": "vay iz yor heer sou MEsi hev yuu SAYkling ıLONG dı KOUstıl peθ",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına 'been' getirilmelidir."
       },
       {
-        "en": "Why is your hair so messy? Has you been riding your bike along the windy coastal path?",
-        "pron": "vay iz yor heer sou MEsi hez yuu biin RAYding yor bayk ıLONG dı VİNdi KOUstıl peθ",
+        "en": "Why is your hair so messy? Has you been cycling along the coastal path?",
+        "pron": "vay iz yor heer sou MEsi hez yuu biin SAYkling ıLONG dı KOUstıl peθ",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
       },
       {
-        "en": "Why is your hair so messy? Have you ridden your bike along the windy coastal path?",
-        "pron": "vay iz yor heer sou MEsi hev yuu Rİdın yor bayk ıLONG dı VİNdi KOUstıl peθ",
+        "en": "Why is your hair so messy? Have you cycled along the coastal path?",
+        "pron": "vay iz yor heer sou MEsi hev yuu SAYkıld ıLONG dı KOUstıl peθ",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Zıt Yapı Çeldiricisi: Dağınık saç belirtisinin arkasındaki az önce sürmüş hareketli aktiviteyi sorarken Continuous ('Have you been riding your bike') kullanılır."
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Dağınık saç belirtisinin arkasındaki az önce sürmüş hareketli aktiviteyi sorarken Continuous ('Have you been cycling') kullanılır."
       },
       {
-        "en": "Why is your hair so messy? Have you been riding your bike along the windy coastal path?",
-        "pron": "vay iz yor heer sou MEsi hev yuu biin RAYding yor bayk ıLONG dı VİNdi KOUstıl peθ",
+        "en": "Why is your hair so messy? Have you been cycling along the windy coastal path?",
+        "pron": "vay iz yor heer sou MEsi hev yuu biin SAYkling ıLONG dı VİNdi KOUstıl peθ",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
@@ -28697,46 +28520,46 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
-    "category": "Olumsuz Süreç - Son Zamanlarda Gece Tuzlu Atıştırmalık Yememe (Negative Perfect Continuous)",
-    "tr": "Babam doktorunun tavsiyesi yüzünden son zamanlarda geceleri tuzlu atıştırmalıklar yemiyor.",
-    "ua": "Мій та́то оста́ннім ча́сом не їсть соло́ні заку́ски вночі́ че́рез пора́ду лі́каря.",
-    "uaPron": "miy TAto oSTANnim ÇAsom ne yist soLOni zaKUSkı vnoÇİ ÇErez poRAdu Lİkarya",
+    "category": "Olumsuz Süreç - Son Zamanlarda Gece Geç Saatlere Kadar Bilgisayar Oyunu Oynama (Negative Perfect Continuous)",
+    "tr": "Ağabeyim göz doktorunun tavsiyesi yüzünden son zamanlarda gece geç saatlere kadar bilgisayar oyunları oynamıyor.",
+    "ua": "Мій ста́рший брат оста́ннім ча́сом не гра́є в комп'ю́терні і́гри допі́зна че́рез пора́ду окулі́ста.",
+    "uaPron": "miy STARşıy brat oSTANnim ÇAsom ne HRAye v komPYUterni İhrı doPİZna ÇErez poRAdu okuLİsta",
     "correctIndex": 2,
     "options": [
       {
-        "en": "My father isn't eating salty snacks at night lately because of his doctor's advice.",
-        "pron": "may FAadır İzınt İİting SOOLti sneks et nayt LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
+        "en": "My older brother isn't playing computer games late at night lately because of his eye doctor's advice.",
+        "pron": "may OULdır BRAdır İzınt PLEYing kımPYUUtır geymz leyt et nayt LEYTli biKAZ ov hiz ay DAKtırz ıdVAYS",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'lately' (son zamanlarda) zarfı geçmişten bugüne süren bir durumu anlattığı için 'isn't eating' değil 'hasn't been eating' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'lately' (son zamanlarda) zarfı geçmişten bugüne süren bir durumu anlattığı için 'isn't playing' değil 'hasn't been playing' kullanılır."
       },
       {
-        "en": "My father hasn't eating salty snacks at night lately because of his doctor's advice.",
-        "pron": "may FAadır HEzınt İİting SOOLti sneks et nayt LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
+        "en": "My older brother hasn't playing computer games late at night lately because of his eye doctor's advice.",
+        "pron": "may OULdır BRAdır HEzınt PLEYing kımPYUUtır geymz leyt et nayt LEYTli biKAZ ov hiz ay DAKtırz ıdVAYS",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına 'been' eklenmelidir."
       },
       {
-        "en": "My father hasn't been eating salty snacks at night lately because of his doctor's advice.",
-        "pron": "may FAadır HEzınt biin İİting SOOLti sneks et nayt LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
+        "en": "My older brother hasn't been playing computer games late at night lately because of his eye doctor's advice.",
+        "pron": "may OULdır BRAdır HEzınt biin PLEYing kımPYUUtır geymz leyt et nayt LEYTli biKAZ ov hiz ay DAKtırz ıdVAYS",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "My father haven't been eating salty snacks at night lately because of his doctor's advice.",
-        "pron": "may FAadır HEvınt biin İİting SOOLti sneks et nayt LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
+        "en": "My older brother haven't been playing computer games late at night lately because of his eye doctor's advice.",
+        "pron": "may OULdır BRAdır HEvınt biin PLEYing kımPYUUtır geymz leyt et nayt LEYTli biKAZ ov hiz ay DAKtırz ıdVAYS",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My father' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My older brother' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
       },
       {
-        "en": "My father hasn't eaten salty snacks at night lately because of his doctor's advice.",
-        "pron": "may FAadır HEzınt İİtın SOOLti sneks et nayt LEYTli biKAZ ov hiz DAKtırz ıdVAYS",
+        "en": "My older brother hasn't played computer games late at night lately because of his eye doctor's advice.",
+        "pron": "may OULdır BRAdır HEzınt pleyd kımPYUUtır geymz leyt et nayt LEYTli biKAZ ov hiz ay DAKtırz ıdVAYS",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Zıt Yapı Çeldiricisi: Son günlerde devam eden geçici alışkanlık değişikliğini vurgularken Continuous ('hasn't been eating') daha doğaldır."
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Son günlerde devam eden geçici alışkanlık değişikliğini vurgularken Continuous ('hasn't been playing') daha doğaldır."
       }
     ],
     "expTR": "'Lately' veya 'recently' (son zamanlarda) ile birlikte son günlerde devam eden geçici durumları anlatırken 'hasn't/haven't been + V-ing' kullanılır.",
@@ -28746,55 +28569,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Çizgi Film İzleme (Perfect Simple 'How many times')",
-    "tr": "Çocuklar bu hafta o komik çizgi filmi kaç kez izledi?",
-    "ua": "Скі́льки разі́в хло́пці диви́лися той смішни́й мультфі́льм цьо́го ти́жня?",
-    "uaPron": "SKİLkı raZİV HLOPtsi dıVIlisya toy smişNIY multFİLM TSOho TIJnya",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Doğa Bilimleri Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl doğa bilimleri müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й приро́дничих нау́к цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY prıRODniçıh naUK TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have the boys been watching that funny cartoon this week?",
-        "pron": "hau MEni taymz hev dı boyz biin VAçing det FAni kaarTUUN dis viik",
+        "en": "How many times have your classmates been visiting the science museum?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı SAYıns myuuZİİım",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have the boys watched that funny cartoon this week?",
-        "pron": "hau long hev dı boyz vaçt det FAni kaarTUUN dis viik",
+        "en": "How long have your classmates visited the natural science museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı NEçrıl SAYıns myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times the boys have watched that funny cartoon this week?",
-        "pron": "hau MEni taymz dı boyz hev vaçt det FAni kaarTUUN dis viik",
+        "en": "How many times your classmates have visited the natural science museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı NEçrıl SAYıns myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('the boys') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have the boys watched that funny cartoon this week?",
-        "pron": "hau MEni taymz hev dı boyz vaçt det FAni kaarTUUN dis viik",
+        "en": "How many times have your classmates visited the natural science museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı NEçrıl SAYıns myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has the boys watched that funny cartoon this week?",
-        "pron": "hau MEni taymz hez dı boyz vaçt det FAni kaarTUUN dis viik",
+        "en": "How many times has your classmates visited the natural science museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı NEçrıl SAYıns myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the boys' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 24 (SORULAR: 231 - 240) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -29239,55 +29059,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Sabah Metrosu Kullanımı (Perfect Simple 'How many times')",
-    "tr": "İş arkadaşların bu hafta sabah metrosuna kaç kez bindi?",
-    "ua": "Скі́льки разі́в твої́ коле́ги ї́здили ра́нковим метро́ цьо́го ти́жня?",
-    "uaPron": "SKİLkı raZİV tvoYİ koLEhı Yİzdılı RANkovım meTRO TSOho TIJnya",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Ulaşım Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl ulaşım müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й тра́нспорту цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY TRANsportu TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your colleagues been taking the morning subway this week?",
-        "pron": "hau MEni taymz hev yor KAliigz biin TEYking dı MOORning SABvey dis viik",
+        "en": "How many times have your classmates been visiting the transport museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı TRENSpoort myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your colleagues taken the morning subway this week?",
-        "pron": "hau long hev yor KAliigz TEYkın dı MOORning SABvey dis viik",
+        "en": "How long have your classmates visited the transport museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı TRENSpoort myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your colleagues have taken the morning subway this week?",
-        "pron": "hau MEni taymz yor KAliigz hev TEYkın dı MOORning SABvey dis viik",
+        "en": "How many times your classmates have visited the transport museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı TRENSpoort myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your colleagues') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your colleagues taken the morning subway this week?",
-        "pron": "hau MEni taymz hev yor KAliigz TEYkın dı MOORning SABvey dis viik",
+        "en": "How many times have your classmates visited the transport museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı TRENSpoort myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your colleagues taken the morning subway this week?",
-        "pron": "hau MEni taymz hez yor KAliigz TEYkın dı MOORning SABvey dis viik",
+        "en": "How many times has your classmates visited the transport museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı TRENSpoort myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your colleagues' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 25 (SORULAR: 241 - 250) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -29732,55 +29549,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Semt Pazarı Ziyareti (Perfect Simple 'How many times')",
-    "tr": "Teyzelerin bu ay yerel semt pazarına kaç kez gitti?",
-    "ua": "Скі́льки разі́в твої́ тітки́ відві́дали місце́вий ву́личний ри́нок цьо́го мі́сяця?",
-    "uaPron": "SKİLkı raZİV tvoYİ titKI vidVİdalı misTSEvıy VUlıçnıy RInok TSOho Mİsyatsya",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Tekstil Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl tekstil müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й тексти́лю цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY tekSTIlyu TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your aunts been visiting the local street market this month?",
-        "pron": "hau MEni taymz hev yor aants biin Vİzıting dı LOUkıl striit MAARkıt dis manθ",
+        "en": "How many times have your classmates been visiting the textile museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı TEKstayl myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your aunts visited the local street market this month?",
-        "pron": "hau long hev yor aants Vİzıtıd dı LOUkıl striit MAARkıt dis manθ",
+        "en": "How long have your classmates visited the textile museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı TEKstayl myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your aunts have visited the local street market this month?",
-        "pron": "hau MEni taymz yor aants hev Vİzıtıd dı LOUkıl striit MAARkıt dis manθ",
+        "en": "How many times your classmates have visited the textile museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı TEKstayl myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your aunts') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your aunts visited the local street market this month?",
-        "pron": "hau MEni taymz hev yor aants Vİzıtıd dı LOUkıl striit MAARkıt dis manθ",
+        "en": "How many times have your classmates visited the textile museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı TEKstayl myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your aunts visited the local street market this month?",
-        "pron": "hau MEni taymz hez yor aants Vİzıtıd dı LOUkıl striit MAARkıt dis manθ",
+        "en": "How many times has your classmates visited the textile museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı TEKstayl myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your aunts' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 26 (SORULAR: 251 - 260) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -30225,55 +30039,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Pizza Siparişi (Perfect Simple 'How many times')",
-    "tr": "Komşuların bu ay kaç kez pizza sipariş etti?",
-    "ua": "Скі́льки разі́в твої́ сусі́ди замовля́ли пі́цу цьо́го мі́сяця?",
-    "uaPron": "SKİLkı raZİV tvoYİ suSİdı zamovLYAlı Pİtsu TSOho Mİsyatsya",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Seramik Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl seramik müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й кера́міки цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY keRAmikı TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your neighbors been ordering pizza this month?",
-        "pron": "hau MEni taymz hev yor NEYbırz biin OORdıring Pİİtsı dis manθ",
+        "en": "How many times have your classmates been visiting the ceramics museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı sıREmiks myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your neighbors ordered pizza this month?",
-        "pron": "hau long hev yor NEYbırz OORdırd Pİİtsı dis manθ",
+        "en": "How long have your classmates visited the ceramics museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı sıREmiks myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your neighbors have ordered pizza this month?",
-        "pron": "hau MEni taymz yor NEYbırz hev OORdırd Pİİtsı dis manθ",
+        "en": "How many times your classmates have visited the ceramics museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı sıREmiks myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your neighbors') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your neighbors ordered pizza this month?",
-        "pron": "hau MEni taymz hev yor NEYbırz OORdırd Pİİtsı dis manθ",
+        "en": "How many times have your classmates visited the ceramics museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı sıREmiks myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your neighbors ordered pizza this month?",
-        "pron": "hau MEni taymz hez yor NEYbırz OORdırd Pİİtsı dis manθ",
+        "en": "How many times has your classmates visited the ceramics museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı sıREmiks myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your neighbors' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 27 (SORULAR: 261 - 270) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -30572,42 +30383,42 @@ const PPCS_QUESTION_BANK = [
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Çamurlu Dizler ve Bahçede Yabani Ot Temizliği (Perfect Continuous)",
-    "tr": "Pantolonunun dizleri neden çamurla kaplı? Yağmurdan sonra sebze bahçesindeki yabani otları mı temizliyordun?",
-    "ua": "Чому́ колі́на твої́х штані́в у бру́ді? Ти поло́в бур'яни́ на горо́ді пі́сля дощу́?",
-    "uaPron": "çoMU koLİna tvoYİH ştaNİV u BRUdi tı poLOV buryaNI na hoROdi PİSlya doşÇU",
+    "tr": "Pantolonunun dizleri neden çamurla kaplı? Yağmurdan sonra sebze tarhındaki yabani otları mı temizliyordun?",
+    "ua": "Чому́ колі́на твої́х штані́в у бру́ді? Ти поло́в бур'яни́ на овоче́вій гря́дці пі́сля дощу́?",
+    "uaPron": "çoMU koLİna tvoYİH ştaNİV u BRUdi tı poLOV buryaNI na ovoÇEviy HRYADtsi PİSlya doşÇU",
     "correctIndex": 4,
     "options": [
       {
-        "en": "Why are the knees of your trousers covered in mud? Are you weeding the vegetable garden after the rain?",
-        "pron": "vay aar dı niiz ov yor TRAUzırz KAvırd in mad aar yuu Vİİding dı VECtıbıl GAARdın EFtır dı reyn",
+        "en": "Why are the knees of your trousers covered in mud? Are you weeding the vegetable patch after the rain?",
+        "pron": "vay aar dı niiz ov yor TRAUzırz KAvırd in mad aar yuu Vİİding dı VECtıbıl peç EFtır dı reyn",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman Tuzağı: Kişi şu an eve girmiş duruyor; çamurlu dizleri az önce bitmiş ot temizleme sürecini gösterirken 'Have you been weeding' kullanılır."
       },
       {
-        "en": "Why are the knees of your trousers covered in mud? Have you weeding the vegetable garden after the rain?",
-        "pron": "vay aar dı niiz ov yor TRAUzırz KAvırd in mad hev yuu Vİİding dı VECtıbıl GAARdın EFtır dı reyn",
+        "en": "Why are the knees of your trousers covered in mud? Have you weeding the vegetable patch after the rain?",
+        "pron": "vay aar dı niiz ov yor TRAUzırz KAvırd in mad hev yuu Vİİding dı VECtıbıl peç EFtır dı reyn",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına 'been' getirilmelidir."
       },
       {
-        "en": "Why are the knees of your trousers covered in mud? Has you been weeding the vegetable garden after the rain?",
-        "pron": "vay aar dı niiz ov yor TRAUzırz KAvırd in mad hez yuu biin Vİİding dı VECtıbıl GAARdın EFtır dı reyn",
+        "en": "Why are the knees of your trousers covered in mud? Has you been weeding the vegetable patch after the rain?",
+        "pron": "vay aar dı niiz ov yor TRAUzırz KAvırd in mad hez yuu biin Vİİding dı VECtıbıl peç EFtır dı reyn",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
       },
       {
-        "en": "Why are the knees of your trousers covered in mud? Have you weeded the vegetable garden after the rain?",
-        "pron": "vay aar dı niiz ov yor TRAUzırz KAvırd in mad hev yuu Vİİdıd dı VECtıbıl GAARdın EFtır dı reyn",
+        "en": "Why are the knees of your trousers covered in mud? Have you weeded the vegetable patch after the rain?",
+        "pron": "vay aar dı niiz ov yor TRAUzırz KAvırd in mad hev yuu Vİİdıd dı VECtıbıl peç EFtır dı reyn",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
         "whyNotTR": "Zıt Yapı Çeldiricisi: Çamurlu diz belirtisinin arkasındaki az önce sürmüş hareketli aktiviteyi sorarken Continuous ('Have you been weeding') kullanılır."
       },
       {
-        "en": "Why are the knees of your trousers covered in mud? Have you been weeding the vegetable garden after the rain?",
-        "pron": "vay aar dı niiz ov yor TRAUzırz KAvırd in mad hev yuu biin Vİİding dı VECtıbıl GAARdın EFtır dı reyn",
+        "en": "Why are the knees of your trousers covered in mud? Have you been weeding the vegetable patch after the rain?",
+        "pron": "vay aar dı niiz ov yor TRAUzırz KAvırd in mad hev yuu biin Vİİding dı VECtıbıl peç EFtır dı reyn",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
@@ -30764,9 +30575,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 28 (SORULAR: 271 - 280) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -31257,9 +31065,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 29 (SORULAR: 281 - 290) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -31704,55 +31509,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Aile Ziyareti (Perfect Simple 'How many times')",
-    "tr": "Kuzenlerin bu yıl büyükanne ve büyükbabalarını kaç kez ziyaret etti?",
-    "ua": "Скі́льки разі́в твої́ двою́рідні брати́ відві́дали дідуся́ й бабу́сю цьо́го ро́ку?",
-    "uaPron": "SKİLkı raZİV tvoYİ dvoYURidni braTI vidVİdalı diduSYA y baBUsyu TSOho ROku",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Saatçilik Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Sınıf arkadaşların bu yıl saatçilik müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ однокла́сники відві́дали музе́й годинника́рства цьо́го ро́ку?",
+    "uaPron": "SKİLkı raZİV tvoYİ odnoKLASnıkı vidVİdalı muZEY hodınnıKARstva TSOho ROku",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your cousins been visiting their grandparents this year?",
-        "pron": "hau MEni taymz hev yor KAzınz biin Vİzıting deer GRENDperınts dis yiır",
+        "en": "How many times have your classmates been visiting the clockmaking museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts biin Vİzıting dı KLAKmeyking myuuZİİım dis yiır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your cousins visited their grandparents this year?",
-        "pron": "hau long hev yor KAzınz Vİzıtıd deer GRENDperınts dis yiır",
+        "en": "How long have your classmates visited the clockmaking museum this year?",
+        "pron": "hau long hev yor KLESmeyts Vİzıtıd dı KLAKmeyking myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your cousins have visited their grandparents this year?",
-        "pron": "hau MEni taymz yor KAzınz hev Vİzıtıd deer GRENDperınts dis yiır",
+        "en": "How many times your classmates have visited the clockmaking museum this year?",
+        "pron": "hau MEni taymz yor KLESmeyts hev Vİzıtıd dı KLAKmeyking myuuZİİım dis yiır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your cousins') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your classmates') önce gelmelidir."
       },
       {
-        "en": "How many times have your cousins visited their grandparents this year?",
-        "pron": "hau MEni taymz hev yor KAzınz Vİzıtıd deer GRENDperınts dis yiır",
+        "en": "How many times have your classmates visited the clockmaking museum this year?",
+        "pron": "hau MEni taymz hev yor KLESmeyts Vİzıtıd dı KLAKmeyking myuuZİİım dis yiır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your cousins visited their grandparents this year?",
-        "pron": "hau MEni taymz hez yor KAzınz Vİzıtıd deer GRENDperınts dis yiır",
+        "en": "How many times has your classmates visited the clockmaking museum this year?",
+        "pron": "hau MEni taymz hez yor KLESmeyts Vİzıtıd dı KLAKmeyking myuuZİİım dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your cousins' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       }
     ],
     "expTR": "'How many times...?' (Kaç kez?) sorusu eylemin tamamlanma sayısını sorduğu için Present Perfect Simple ('have/has + özne + V3') ile kurulur.",
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 30 (SORULAR: 291 - 300) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -32243,9 +32045,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 31 (SORULAR: 301 - 310) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -32736,9 +32535,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 32 (SORULAR: 311 - 320) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -33229,9 +33025,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 33 (SORULAR: 321 - 330) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -33722,9 +33515,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 34 (SORULAR: 331 - 340) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -34169,43 +33959,43 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tekrar Sayısı ve Akvaryum Ziyareti (Perfect Simple 'How many times')",
-    "tr": "Komşuların bu yaz şehir akvaryumunu kaç kez ziyaret etti?",
-    "ua": "Скі́льки разі́в твої́ сусі́ди відві́дали міськи́й аква́ріум цьо́го лі́та?",
-    "uaPron": "SKİLkı raZİV tvoYİ suSİdı vidVİdalı misKIY akVArium TSOho Lİta",
+    "category": "Wh- Sorusu - Tekrar Sayısı ve Denizcilik Müzesi Ziyareti (Perfect Simple 'How many times')",
+    "tr": "Komşuların bu yaz tarihi denizcilik müzesini kaç kez ziyaret etti?",
+    "ua": "Скі́льки разі́в твої́ сусі́ди відві́дали істори́чний морськи́й музе́й цьо́го лі́та?",
+    "uaPron": "SKİLkı raZİV tvoYİ suSİdı vidVİdalı ıstoRIÇnıy morSKIY muZEY TSOho Lİta",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How many times have your neighbors been visiting the city aquarium this summer?",
-        "pron": "hau MEni taymz hev yor NEYbırz biin Vİzıting dı Sİti ıKVEriım dis SAmır",
+        "en": "How many times have your neighbors been visiting the historic maritime museum this summer?",
+        "pron": "hau MEni taymz hev yor NEYbırz biin Vİzıting dı hiSTOrık MErıtaym myuuZİİım dis SAmır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many times...?' (Kaç kez?) sorusu tekrar sayısını ölçtüğü için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long have your neighbors visited the city aquarium this summer?",
-        "pron": "hau long hev yor NEYbırz Vİzıtıd dı Sİti ıKVEriım dis SAmır",
+        "en": "How long have your neighbors visited the historic maritime museum this summer?",
+        "pron": "hau long hev yor NEYbırz Vİzıtıd dı hiSTOrık MErıtaym myuuZİİım dis SAmır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Eylemin kaç kez tekrarlandığını sorarken 'How long' (Ne kadar süredir) değil 'How many times' (Kaç kez) kullanılır."
       },
       {
-        "en": "How many times your neighbors have visited the city aquarium this summer?",
-        "pron": "hau MEni taymz yor NEYbırz hev Vİzıtıd dı Sİti ıKVEriım dis SAmır",
+        "en": "How many times your neighbors have visited the historic maritime museum this summer?",
+        "pron": "hau MEni taymz yor NEYbırz hev Vİzıtıd dı hiSTOrık MErıtaym myuuZİİım dis SAmır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
         "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your neighbors') önce gelmelidir."
       },
       {
-        "en": "How many times have your neighbors visited the city aquarium this summer?",
-        "pron": "hau MEni taymz hev yor NEYbırz Vİzıtıd dı Sİti ıKVEriım dis SAmır",
+        "en": "How many times have your neighbors visited the historic maritime museum this summer?",
+        "pron": "hau MEni taymz hev yor NEYbırz Vİzıtıd dı hiSTOrık MErıtaym myuuZİİım dis SAmır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "How many times has your neighbors visited the city aquarium this summer?",
-        "pron": "hau MEni taymz hez yor NEYbırz Vİzıtıd dı Sİti ıKVEriım dis SAmır",
+        "en": "How many times has your neighbors visited the historic maritime museum this summer?",
+        "pron": "hau MEni taymz hez yor NEYbırz Vİzıtıd dı hiSTOrık MErıtaym myuuZİİım dis SAmır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your neighbors' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
@@ -34215,9 +34005,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     A2 PART 35 (SORULAR: 341 - 350) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "A2",
     "sentenceType": "PERFECT_CONT",
@@ -34708,58 +34495,55 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'How many times...?' asks about the number of completed occurrences and uses Present Perfect Simple ('have/has + subject + V3').",
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
-  /* ==========================================================================
-     B1 PART 1 (SORULAR: 1 - 10) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
- {
-  "level": "B1",
-  "sentenceType": "PERFECT_CONT",
-  "category": "Süren Günlük Süreç - Müşteri Destek Ekibi ve Uygulama Güncellemesi (Perfect Continuous)",
-  "tr": "Destek ekibi, geçen hafta yeni mobil uygulamayı yayınladığından beri müşteri mesajlarını kontrol ediyor.",
-  "ua": "Кома́нда підтри́мки перевіря́є повідо́млення кліє́нтів з того́ ча́су, як мину́лого ти́жня запу́стила нови́й мобі́льний застосу́нок.",
-  "uaPron": "koMANda pidTRIMkı pereviRYAye poviDOMlennya kliYENtiv z toHO ÇAsu yak mıNUloho TIJnya zapusTIla noVIY moBİLniy zastoSUnok",
-  "correctIndex": 1,
-  "options": [
-    {
-      "en": "The support team is checking customer messages since they launched the new app last week.",
-      "pron": "dı sıPOORT tiim iz ÇEking KAstımır MEsıcız sins dey loonçt dı nyuu ep lest viik",
-      "tag": "Zaman Hatası",
-      "tagClass": "kt-trap",
-      "whyNotTR": "Şimdiki Zaman Tuzağı: Geçmişteki bir başlangıçtan ('since they launched') bugüne kesintisiz süren eylemler Şimdiki Zamanla ('is checking') değil, Present Perfect Continuous ile kurulur."
-    },
-    {
-      "en": "The support team has been checking customer messages since they launched the new app last week.",
-      "pron": "dı sıPOORT tiim hez biin ÇEking KAstımır MEsıcız sins dey loonçt dı nyuu ep lest viik",
-      "tag": "Continuous (Süren Eylem)",
-      "tagClass": "kt-pcont",
-      "whyNotTR": ""
-    },
-    {
-      "en": "The support team has checking customer messages since they launched the new app last week.",
-      "pron": "dı sıPOORT tiim hez ÇEking KAstımır MEsıcız sins dey loonçt dı nyuu ep lest viik",
-      "tag": "Hatalı Kalıp",
-      "tagClass": "kt-trap",
-      "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' fiili arasına mutlaka 'been' getirilmelidir."
-    },
-    {
-      "en": "The support team have been checking customer messages since they launched the new app last week.",
-      "pron": "dı sıPOORT tiim hev biin ÇEking KAstımır MEsıcız sins dey loonçt dı nyuu ep lest viik",
-      "tag": "Hatalı Kalıp",
-      "tagClass": "kt-trap",
-      "whyNotTR": "Özne-Yüklem Uyumu Hatası: 'The support team' tekil bir topluluk ismi olarak kullanıldığı için 'have' yerine 'has' tercih edilir."
-    },
-    {
-      "en": "The support team checked customer messages since they launched the new app last week.",
-      "pron": "dı sıPOORT tiim çekt KAstımır MEsıcız sins dey loonçt dı nyuu ep lest viik",
-      "tag": "Zaman Hatası",
-      "tagClass": "kt-trap",
-      "whyNotTR": "Simple Past Tuzağı: 'since + Simple Past' yan cümlesi eylemin başlangıcını verir; ana cümlede halen devam eden kontrol süreci 'has been checking' olmalıdır."
-    }
-  ],
-  "expTR": "'Since + Simple Past' ('since they launched') ile başlayan ve halen devam eden iş süreçleri tekil öznelerde 'has been + V-ing' ile ifade edilir.",
-  "expEN": "Ongoing work processes starting from a 'since + Simple Past' clause ('since they launched') use 'has been + V-ing' for singular subjects.",
-  "expUA": "Тривалі робочі процеси, що почалися з моменту 'since + Simple Past' ('since they launched') і тривають досі, для однини передаються через 'has been + V-ing'."
-},
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Süren Akademik Süreç - Arkeoloji Kazısı ve Veri Analizi (Perfect Continuous)",
+    "tr": "Araştırma ekibi, antik liman kalıntılarında yeni bir mozaik taban keşfettiğinden beri toprak örneklerini analiz ediyor.",
+    "ua": "Дослі́дницька гру́па аналізу́є зразки́ ґру́нту з того́ ча́су, як вияви́ла нову́ мозаї́чну підло́гу в руї́нах анти́чної га́вані.",
+    "uaPron": "dosLİDnıtska HRUpa analiZUye zrazKI HRUNtu z toHO ÇAsu yak VIyavıla noVU mozaYİÇnu pidLOhu v ruYİnah anTIÇnoyi HAvani",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The research team is analyzing soil samples since they discovered a new mosaic floor in the ancient harbor ruins.",
+        "pron": "dı riSÖRÇ tiim iz Enılayzing soyl SEmpılz sins dey disKAvırd ı nyuu mouZEYık floor in di EYNşınt HAARbır RUUınz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Geçmişteki bir keşiften ('since they discovered') bugüne kesintisiz süren eylemler Şimdiki Zamanla ('is analyzing') değil, Present Perfect Continuous ile kurulur."
+      },
+      {
+        "en": "The research team has been analyzing soil samples since they discovered a new mosaic floor in the ancient harbor ruins.",
+        "pron": "dı riSÖRÇ tiim hez biin Enılayzing soyl SEmpılz sins dey disKAvırd ı nyuu mouZEYık floor in di EYNşınt HAARbır RUUınz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The research team has analyzing soil samples since they discovered a new mosaic floor in the ancient harbor ruins.",
+        "pron": "dı riSÖRÇ tiim hez Enılayzing soyl SEmpılz sins dey disKAvırd ı nyuu mouZEYık floor in di EYNşınt HAARbır RUUınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' fiili arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "The research team have been analyzing soil samples since they discovered a new mosaic floor in the ancient harbor ruins.",
+        "pron": "dı riSÖRÇ tiim hev biin Enılayzing soyl SEmpılz sins dey disKAvırd ı nyuu mouZEYık floor in di EYNşınt HAARbır RUUınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne-Yüklem Uyumu Hatası: 'The research team' tekil bir topluluk ismi olarak kullanıldığı için 'have' yerine 'has' tercih edilir."
+      },
+      {
+        "en": "The research team analyzed soil samples since they discovered a new mosaic floor in the ancient harbor ruins.",
+        "pron": "dı riSÖRÇ tiim Enılayzd soyl SEmpılz sins dey disKAvırd ı nyuu mouZEYık floor in di EYNşınt HAARbır RUUınz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Simple Past Tuzağı: 'since + Simple Past' yan cümlesi eylemin başlangıcını verir; ana cümlede halen devam eden analiz süreci 'has been analyzing' olmalıdır."
+      }
+    ],
+    "expTR": "'Since + Simple Past' ('since they discovered') ile başlayan ve halen devam eden bilimsel araştırma süreçleri 'has/have been + V-ing' ile ifade edilir.",
+    "expEN": "Ongoing research processes starting from a 'since + Simple Past' clause ('since they discovered') use 'has/have been + V-ing'.",
+    "expUA": "Тривалі дослідницькі процеси, що почалися з моменту 'since + Simple Past' ('since they discovered') і тривають досі, передаються через 'has/have been + V-ing'."
+  },
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
@@ -35058,50 +34842,50 @@ const PPCS_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Başarı ve Miktar - Yazılım Geliştirme Projesi (Perfect Simple)",
-    "tr": "Kıdemli yazılım geliştiricisi, müşteri geri bildirimlerini inceledikten sonra bu hafta dört yeni uygulama güncellemesi yayınladı.",
-    "ua": "Ста́рший розро́бник програ́много забезпе́чення ви́пустив чоти́ри нові́ оно́влення застосу́нку цьо́го ти́жня пі́сля ана́лізу ві́дгуків кліє́нтів.",
-    "uaPron": "STARşıy rozROBnik proHRAMnoho zabezPEçennya VIpustıv çoTIrı noVİ oNOVlennya zastoSUNku TSOho TIJnya PİSlya aNAlizu VİDhukiv kliYENtiv",
+    "tr": "Kıdemli yazılım geliştiricisi, müşteri geri bildirimlerini inceledikten sonra bu hafta dört kritik güvenlik yaması yayınladı.",
+    "ua": "Ста́рший розро́бник програ́много забезпе́чення ви́пустив чоти́ри крити́чні па́тчі безпе́ки цьо́го ти́жня пі́сля ана́лізу ві́дгуків кліє́нтів.",
+    "uaPron": "STARşıy rozROBnik proHRAMnoho zabezPEçennya VIpustıv çoTIrı krıTIÇni PATçi bezPEkı TSOho TIJnya PİSlya aNAlizu VİDhukiv kliYENtiv",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The senior software developer has been releasing four new app updates this week after reviewing client feedback.",
-        "pron": "dı Sİİnyır SOOFTveer diVElıpır hez biin riLİİsing foor nyuu ep APdeyts dis viik EFtır riVYUUing KLAYınt FİİDbek",
+        "en": "The senior software developer has been releasing four critical security patches this week after reviewing client feedback.",
+        "pron": "dı Sİİnyır SOOFTveer diVElıpır hez biin riLİİsing foor KRİtıkıl siKYUUrıti PEçız dis viik EFtır riVYUUing KLAYınt FİİDbek",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'four new app updates' (dört yeni uygulama güncellemesi) tamamlanmış somut sayıyı bildirdiği için Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'four critical security patches' (dört kritik güvenlik yaması) tamamlanmış somut sayıyı bildirdiği için Perfect Simple kullanılır."
       },
       {
-        "en": "The senior software developer has released four new app updates this week after reviewing client feedback.",
-        "pron": "dı Sİİnyır SOOFTveer diVElıpır hez riLİİst foor nyuu ep APdeyts dis viik EFtır riVYUUing KLAYınt FİİDbek",
+        "en": "The senior software developer has released four critical security patches this week after reviewing client feedback.",
+        "pron": "dı Sİİnyır SOOFTveer diVElıpır hez riLİİst foor KRİtıkıl siKYUUrıti PEçız dis viik EFtır riVYUUing KLAYınt FİİDbek",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "The senior software developer have released four new app updates this week after reviewing client feedback.",
-        "pron": "dı Sİİnyır SOOFTveer diVElıpır hev riLİİst foor nyuu ep APdeyts dis viik EFtır riVYUUing KLAYınt FİİDbek",
+        "en": "The senior software developer have released four critical security patches this week after reviewing client feedback.",
+        "pron": "dı Sİİnyır SOOFTveer diVElıpır hev riLİİst foor KRİtıkıl siKYUUrıti PEçız dis viik EFtır riVYUUing KLAYınt FİİDbek",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The senior software developer' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The senior software developer is releasing four new app updates this week after reviewing client feedback.",
-        "pron": "dı Sİİnyır SOOFTveer diVElıpır iz riLİİsing foor nyuu ep APdeyts dis viik EFtır riVYUUing KLAYınt FİİDbek",
+        "en": "The senior software developer is releasing four critical security patches this week after reviewing client feedback.",
+        "pron": "dı Sİİnyır SOOFTveer diVElıpır iz riLİİsing foor KRİtıkıl siKYUUrıti PEçız dis viik EFtır riVYUUing KLAYınt FİİDbek",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' içinde tamamlanıp yayınlanmış dört ayrı güncellemeyi ifade ederken Şimdiki Zaman kullanılmaz."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' içinde tamamlanıp yayınlanmış dört ayrı yamayı ifade ederken Şimdiki Zaman kullanılmaz."
       },
       {
-        "en": "The senior software developer has release four new app updates this week after reviewing client feedback.",
-        "pron": "dı Sİİnyır SOOFTveer diVElıpır hez riLİİS foor nyuu ep APdeyts dis viik EFtır riVYUUing KLAYınt FİİDbek",
+        "en": "The senior software developer has release four critical security patches this week after reviewing client feedback.",
+        "pron": "dı Sİİnyır SOOFTveer diVElıpır hez riLİİS foor KRİtıkıl siKYUUrıti PEçız dis viik EFtır riVYUUing KLAYınt FİİDbek",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('release') değil 3. hali ('released') kullanılmalıdır."
       }
     ],
-    "expTR": "Henüz bitmemiş bir zaman dilimi ('this week') içinde tamamlanan net sayıdaki çıktılar ('four new app updates') 'has + V3 (released)' ile ifade edilir.",
-    "expEN": "A specific count of completed outputs ('four new app updates') within an unfinished period ('this week') uses 'has + V3 (released)'.",
-    "expUA": "Конкретна кількість завершених результатів ('four new app updates') у межах незавершеного періоду ('this week') передається через 'has + V3 (released)'."
+    "expTR": "Henüz bitmemiş bir zaman dilimi ('this week') içinde tamamlanan net sayıdaki çıktılar ('four critical security patches') 'has + V3 (released)' ile ifade edilir.",
+    "expEN": "A specific count of completed outputs ('four critical security patches') within an unfinished period ('this week') uses 'has + V3 (released)'.",
+    "expUA": "Конкретна кількість завершених результатів ('four critical security patches') у межах незавершеного періоду ('this week') передається через 'has + V3 (released)'."
   },
   {
     "level": "B1",
@@ -35201,57 +34985,54 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Owe' is a stative verb and cannot take '-ing'; financial obligations continuing from a 'since' clause use 'has/have owed'.",
     "expUA": "'Owe' є дієсловом стану і не приймає '-ing'; фінансові зобов'язання, що тривають від моменту 'since' дотепер, передаються через 'has/have owed'."
   },
-  /* ==========================================================================
-     B1 PART 2 (SORULAR: 11 - 20) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Süren Günlük Süreç - Ev Tadilatında Duvar Boyama (Perfect Continuous)",
-    "tr": "Boyacılar, tavandaki su hasarını fark ettiklerinden beri oturma odasının duvarlarını dikkatle boyuyorlar.",
-    "ua": "Маляри́ обере́жно фа́рбують сті́ни віта́льні з того́ ча́су, як помі́тили пошко́дження від води́ на сте́лі.",
-    "uaPron": "malyaRI obeREJno FARbuyut STİnı viTALni z toHO ÇAsu yak poMİtılı poŞKODjennya vid voDI na STEli",
+    "category": "Süren Teknik Süreç - Restorasyon Atölyesinde Fresk Onarımı (Perfect Continuous)",
+    "tr": "Sanat restoratörleri, eski katedralin kubbesindeki nem hasarını tespit ettiklerinden beri duvar fresklerini dikkatle temizliyorlar.",
+    "ua": "Реставра́тори мисте́цтва рете́льно очи́щують насті́нні фре́ски з того́ ча́су, як вияви́ли пошко́дження від воло́ги на ку́полі старо́го собо́ру.",
+    "uaPron": "restavRAtorı mısTETstva reTELno oÇIşçuyut nasTİNni FRESkı z toHO ÇAsu yak VIyavılı poŞKODjennya vid voLOhı na KUpoli staROho soBOru",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The house painters are carefully painting the living room walls since they noticed water damage on the ceiling.",
-        "pron": "dı haus PEYNtırz aar KEERfıli PEYNting dı Lİving ruum voolz sins dey NOUtıst VOOtır DEmıc on dı Sİİling",
+        "en": "The art restorers are carefully cleaning the wall frescoes since they detected moisture damage on the dome.",
+        "pron": "di aart riSTOOrırz aar KEERfıli KLİİning dı vool FRESkouz sins dey diTEKtıd MOYSçır DEmıc on dı doum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since they noticed' (fark ettiklerinden beri) ifadesi geçmişten bugüne süren eylemi gösterdiği için 'are ... painting' değil 'have been ... painting' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since they detected' (tespit ettiklerinden beri) ifadesi geçmişten bugüne süren eylemi gösterdiği için 'are ... cleaning' değil 'have been ... cleaning' kullanılır."
       },
       {
-        "en": "The house painters have been carefully painting the living room walls since they noticed water damage on the ceiling.",
-        "pron": "dı haus PEYNtırz hev biin KEERfıli PEYNting dı Lİving ruum voolz sins dey NOUtıst VOOtır DEmıc on dı Sİİling",
+        "en": "The art restorers have been carefully cleaning the wall frescoes since they detected moisture damage on the dome.",
+        "pron": "di aart riSTOOrırz hev biin KEERfıli KLİİning dı vool FRESkouz sins dey diTEKtıd MOYSçır DEmıc on dı doum",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "The house painters have carefully painting the living room walls since they noticed water damage on the ceiling.",
-        "pron": "dı haus PEYNtırz hev KEERfıli PEYNting dı Lİving ruum voolz sins dey NOUtıst VOOtır DEmıc on dı Sİİling",
+        "en": "The art restorers have carefully cleaning the wall frescoes since they detected moisture damage on the dome.",
+        "pron": "di aart riSTOOrırz hev KEERfıli KLİİning dı vool FRESkouz sins dey diTEKtıd MOYSçır DEmıc on dı doum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' fiili arasına mutlaka 'been' getirilmelidir."
       },
       {
-        "en": "The house painters has been carefully painting the living room walls since they noticed water damage on the ceiling.",
-        "pron": "dı haus PEYNtırz hez biin KEERfıli PEYNting dı Lİving ruum voolz sins dey NOUtıst VOOtır DEmıc on dı Sİİling",
+        "en": "The art restorers has been carefully cleaning the wall frescoes since they detected moisture damage on the dome.",
+        "pron": "di aart riSTOOrırz hez biin KEERfıli KLİİning dı vool FRESkouz sins dey diTEKtıd MOYSçır DEmıc on dı doum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The house painters' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The art restorers' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "The house painters carefully painted the living room walls since they noticed water damage on the ceiling.",
-        "pron": "dı haus PEYNtırz KEERfıli PEYNtıd dı Lİving ruum voolz sins dey NOUtıst VOOtır DEmıc on dı Sİİling",
+        "en": "The art restorers carefully cleaned the wall frescoes since they detected moisture damage on the dome.",
+        "pron": "di aart riSTOOrırz KEERfıli kliind dı vool FRESkouz sins dey diTEKtıd MOYSçır DEmıc on dı doum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Simple Past Tuzağı: 'since + Simple Past' yan cümlesi başlangıç anını verir; ana cümlede halen devam eden boyama süreci 'have been carefully painting' olmalıdır."
+        "whyNotTR": "Simple Past Tuzağı: 'since + Simple Past' yan cümlesi başlangıç anını verir; ana cümlede halen devam eden temizlik süreci 'have been carefully cleaning' olmalıdır."
       }
     ],
-    "expTR": "'Since + Simple Past' ('since they noticed') yan cümlesiyle başlayan ve halen devam eden boyama/onarım süreçleri 'have/has been + V-ing' ile kurulur.",
-    "expEN": "Painting or repair processes beginning from a 'since + Simple Past' clause ('since they noticed') and still continuing use 'have/has been + V-ing'.",
-    "expUA": "Процеси фарбування чи ремонту, що почалися з моменту 'since + Simple Past' ('since they noticed') і тривають дотепер, передаються через 'have/has been + V-ing'."
+    "expTR": "'Since + Simple Past' ('since they detected') yan cümlesiyle başlayan ve halen devam eden titiz onarım süreçleri 'have/has been + V-ing' ile kurulur.",
+    "expEN": "Careful restoration processes beginning from a 'since + Simple Past' clause ('since they detected') and still continuing use 'have/has been + V-ing'.",
+    "expUA": "Ретельні реставраційні процеси, що почалися з моменту 'since + Simple Past' ('since they detected') і тривають дотепер, передаються через 'have/has been + V-ing'."
   },
   {
     "level": "B1",
@@ -35649,42 +35430,42 @@ const PPCS_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - İçerik ve Kapsam Bildirme (Stative Verb 'contain' + since clause)",
-    "tr": "Bu çevrimiçi kütüphane, üniversite geçen baharda eski ders kitaplarını taradığından beri binlerce faydalı e-kitap içeriyor.",
-    "ua": "Ця онла́йн-бібліоте́ка мі́стить ти́сячі кори́сних електро́нних книг з того́ ча́су, як коле́дж відсканува́в ста́рі підру́чники мину́лої весни́.",
-    "uaPron": "tsya onLAYN-biblioTEka MİStıt TIsyaçi koRISnıh elekTRONnıh knıh z toHO ÇAsu yak koLEDJ vidskanuVAV staRİ pidRUÇnıkı mıNUloyi vesNI",
+    "tr": "Bu dijital arşiv, üniversite kütüphanesi geçen baharda eski el yazmalarını taradığından beri binlerce nadir harita içeriyor.",
+    "ua": "Цей цифрові́й архі́в мі́стить ти́сячі рі́дкісних карт з того́ ча́су, як університе́тська бібліоте́ка відсканува́ла да́вні руко́писи мину́лої весни́.",
+    "uaPron": "tsey tsıfroVIY arHİV MİStıt TIsyaçi RİDkisnıh kart z toHO ÇAsu yak univerSIvetska biblioTEka vidskanuVAla DAVni ruKOpısı mıNUloyi vesNI",
     "correctIndex": 3,
     "options": [
       {
-        "en": "This online library has been containing thousands of useful ebooks since the college scanned the old textbooks.",
-        "pron": "dis ANlayn LAYbreri hez biin kınTEYning ΘAUzındz ov YUUSfıl İİbuks sins dı KAlıc skend di ould TEKSTbuks",
+        "en": "This digital archive has been containing thousands of rare maps since the university library scanned the old manuscripts.",
+        "pron": "dis Dİcıtıl AARkayv hez biin kınTEYning ΘAUzındz ov reer meps sins dı yuunıVÖRşıti LAYbreri skend di ould MENyıskripts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'contain' (içermek) kapsam bildiren bir durum fiilidir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "This online library is containing thousands of useful ebooks since the college scanned the old textbooks.",
-        "pron": "dis ANlayn LAYbreri iz kınTEYning ΘAUzındz ov YUUSfıl İİbuks sins dı KAlıc skend di ould TEKSTbuks",
+        "en": "This digital archive is containing thousands of rare maps since the university library scanned the old manuscripts.",
+        "pron": "dis Dİcıtıl AARkayv iz kınTEYning ΘAUzındz ov reer meps sins dı yuunıVÖRşıti LAYbreri skend di ould MENyıskripts",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... scanned' ile Şimdiki Zaman kullanılmaz ve 'contain' fiiline '-ing' eklenmez."
       },
       {
-        "en": "This online library have contained thousands of useful ebooks since the college scanned the old textbooks.",
-        "pron": "dis ANlayn LAYbreri hev kınTEYND ΘAUzındz ov YUUSfıl İİbuks sins dı KAlıc skend di ould TEKSTbuks",
+        "en": "This digital archive have contained thousands of rare maps since the university library scanned the old manuscripts.",
+        "pron": "dis Dİcıtıl AARkayv hev kınTEYND ΘAUzındz ov reer meps sins dı yuunıVÖRşıti LAYbreri skend di ould MENyıskripts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This online library' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This digital archive' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "This online library has contained thousands of useful ebooks since the college scanned the old textbooks.",
-        "pron": "dis ANlayn LAYbreri hez kınTEYND ΘAUzındz ov YUUSfıl İİbuks sins dı KAlıc skend di ould TEKSTbuks",
+        "en": "This digital archive has contained thousands of rare maps since the university library scanned the old manuscripts.",
+        "pron": "dis Dİcıtıl AARkayv hez kınTEYND ΘAUzındz ov reer meps sins dı yuunıVÖRşıti LAYbreri skend di ould MENyıskripts",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "This online library contains thousands of useful ebooks since the college scanned the old textbooks.",
-        "pron": "dis ANlayn LAYbreri kınTEYNZ ΘAUzındz ov YUUSfıl İİbuks sins dı KAlıc skend di ould TEKSTbuks",
+        "en": "This digital archive contains thousands of rare maps since the university library scanned the old manuscripts.",
+        "pron": "dis Dİcıtıl AARkayv kınTEYNZ ΘAUzındz ov reer meps sins dı yuunıVÖRşıti LAYbreri skend di ould MENyıskripts",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki tarama işleminden ('since ... scanned') bugüne süren içerik durumu Present Perfect ('has contained') gerektirir."
@@ -35694,9 +35475,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Contain' is a stative verb and cannot take '-ing'; scope continuing from a 'since + Simple Past' clause uses 'has/have contained'.",
     "expUA": "'Contain' є дієсловом стану і не приймає '-ing'; зміст, що зберігається від моменту 'since + Simple Past' дотепер, передається через 'has/have contained'."
   },
-  /* ==========================================================================
-     B1 PART 3 (SORULAR: 21 - 30) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -36187,9 +35965,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Depend on' is a stative verb and cannot take '-ing'; reliance continuing from a 'since + Simple Past' clause uses 'has/have depended on'.",
     "expUA": "'Depend on' є дієсловом стану і не приймає '-ing'; залежність, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have depended on'."
   },
-  /* ==========================================================================
-     B1 PART 4 (SORULAR: 31 - 40) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -36438,51 +36213,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Kalıcı İş Hayatı - Tasarım Stüdyosunda Görev (Permanent Career State)",
-    "tr": "Grafik tasarımcı, daha iyi iş teklifleri almasına rağmen üniversiteyi bitirdiğinden beri bu tasarım stüdyosunda çalıştı.",
-    "ua": "Графі́чний диза́йнер пропрацюва́ла в ці́й сту́дії диза́йну з моме́нту закінче́ння університе́ту, незважа́ючи на кра́щі пропози́ції робо́ти.",
-    "uaPron": "hraFİÇnıy dıZAYner propratsyuVAla v TSİY STUdiyi dıZAYnu z moMENtu zakinÇENnya universıTEtu nezvaJAyuçı na KRAşçi propoZItsiyi roBOtı",
+    "category": "Kalıcı Akademik Kariyer - Denizcilik Enstitüsünde Görev (Permanent Career State)",
+    "tr": "Kıdemli harita uzmanı, uluslararası teknoloji şirketlerinden cazip teklifler almasına rağmen doktorasını tamamladığından beri bu denizcilik enstitüsünde çalıştı.",
+    "ua": "Ста́рший карто́граф пропрацюва́в у цьо́му морсько́му інститу́ті з моме́нту захи́сту дисерта́ції, незважа́ючи на ви́гідні пропози́ції від міжнаро́дних технологі́чних компа́ній.",
+    "uaPron": "STARşıy karTOhraf propratsyuVAV u TSOmu morSKOmu instıTUti z moMENtu ZAhıstu dıserTAtsiyi nezvaJAyuçı na VIhidni propoZItsiyi vid mijnarODnıh tehnoloHİÇnıh komPAniy",
     "correctIndex": 0,
     "options": [
       {
-        "en": "The graphic designer has worked at this design studio since finishing university despite getting better job offers.",
-        "pron": "dı GREfik diZAYnır hez vörkt et dis diZAYN STUUdiou sins Fİnişing yuunıVÖRşıti disPAYT GEting BEtır cab OOfırz",
+        "en": "The senior cartographer has worked at this maritime institute since completing her doctorate despite receiving lucrative offers.",
+        "pron": "dı Sİİnyır kaarTAGrıfır hez vörkt et dis MErıtaym İNstıtuut sins kımPLİİting hör DAKtırıt disPAYT riSİİving LUUkrıtiv OOfırz",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "The graphic designer has been working at this design studio since finishing university despite getting better job offers.",
-        "pron": "dı GREfik diZAYnır hez biin VÖRking et dis diZAYN STUUdiou sins Fİnişing yuunıVÖRşıti disPAYT GEting BEtır cab OOfırz",
+        "en": "The senior cartographer has been working at this maritime institute since completing her doctorate despite receiving lucrative offers.",
+        "pron": "dı Sİİnyır kaarTAGrıfır hez biin VÖRking et dis MErıtaym İNstıtuut sins kımPLİİting hör DAKtırıt disPAYT riSİİving LUUkrıtiv OOfırz",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Kalıcı vs. Geçici Durum Farkı: 'since finishing university' (üniversiteyi bitirdiğinden beri) gibi uzun vadeli, kalıcı kariyer bağlılıkları Present Perfect Simple ('has worked') ile kurulur."
+        "whyNotTR": "Kalıcı vs. Geçici Durum Farkı: 'since completing her doctorate' (doktorasını tamamladığından beri) gibi uzun vadeli, kalıcı kariyer bağlılıkları Present Perfect Simple ('has worked') ile kurulur."
       },
       {
-        "en": "The graphic designer have worked at this design studio since finishing university despite getting better job offers.",
-        "pron": "dı GREfik diZAYnır hev vörkt et dis diZAYN STUUdiou sins Fİnişing yuunıVÖRşıti disPAYT GEting BEtır cab OOfırz",
+        "en": "The senior cartographer have worked at this maritime institute since completing her doctorate despite receiving lucrative offers.",
+        "pron": "dı Sİİnyır kaarTAGrıfır hev vörkt et dis MErıtaym İNstıtuut sins kımPLİİting hör DAKtırıt disPAYT riSİİving LUUkrıtiv OOfırz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The graphic designer' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The senior cartographer' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The graphic designer is working at this design studio since finishing university despite getting better job offers.",
-        "pron": "dı GREfik diZAYnır iz VÖRking et dis diZAYN STUUdiou sins Fİnişing yuunıVÖRşıti disPAYT GEting BEtır cab OOfırz",
+        "en": "The senior cartographer is working at this maritime institute since completing her doctorate despite receiving lucrative offers.",
+        "pron": "dı Sİİnyır kaarTAGrıfır iz VÖRking et dis MErıtaym İNstıtuut sins kımPLİİting hör DAKtırıt disPAYT riSİİving LUUkrıtiv OOfırz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since finishing university' geçmişten bugüne uzanan süreyi bildirdiği için Şimdiki Zamanla kullanılmaz."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since completing her doctorate' geçmişten bugüne uzanan süreyi bildirdiği için Şimdiki Zamanla kullanılmaz."
       },
       {
-        "en": "The graphic designer has work at this design studio since finishing university despite getting better job offers.",
-        "pron": "dı GREfik diZAYnır hez vörk et dis diZAYN STUUdiou sins Fİnişing yuunıVÖRşıti disPAYT GEting BEtır cab OOfırz",
+        "en": "The senior cartographer has work at this maritime institute since completing her doctorate despite receiving lucrative offers.",
+        "pron": "dı Sİİnyır kaarTAGrıfır hez vörk et dis MErıtaym İNstıtuut sins kımPLİİting hör DAKtırıt disPAYT riSİİving LUUkrıtiv OOfırz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('work') değil 3. hali ('worked') kullanılmalıdır."
       }
     ],
-    "expTR": "'Since finishing university' (üniversiteyi bitirdiğinden beri) gibi kalıcı ve uzun vadeli iş hayatı süreçlerinde 'work' fiili Present Perfect Simple ('has worked') ile tercih edilir.",
-    "expEN": "Long-term, permanent career commitments such as 'since finishing university' favor Present Perfect Simple ('has worked').",
-    "expUA": "Довгострокові постійні кар'єрні зобов'язання на кшталт 'since finishing university' передаються через Present Perfect Simple ('has worked')."
+    "expTR": "'Since completing her doctorate' (doktorasını tamamladığından beri) gibi kalıcı ve uzun vadeli kurumsal bağlılıklarda 'work' fiili Present Perfect Simple ('has worked') ile tercih edilir.",
+    "expEN": "Long-term, permanent career commitments such as 'since completing her doctorate' favor Present Perfect Simple ('has worked').",
+    "expUA": "Довгострокові постійні кар'єрні зобов'язання на кшталт 'since completing her doctorate' передаються через Present Perfect Simple ('has worked')."
   },
   {
     "level": "B1",
@@ -36680,9 +36455,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Include' is a stative verb and cannot take '-ing'; scope continuing from a 'since + Simple Past' clause uses 'has/have included'.",
     "expUA": "'Include' є дієсловом стану і не приймає '-ing'; зміст, що зберігається від моменту 'since + Simple Past' дотепер, передається через 'has/have included'."
   },
-  /* ==========================================================================
-     B1 PART 5 (SORULAR: 41 - 50) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -36833,51 +36605,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Tamamlanan Müşteri Anketi Miktarı (Perfect Simple Wh-)",
-    "tr": "Takım lideri, yeni proje sonbaharda başladığından beri kaç tane müşteri anketi tamamladı?",
-    "ua": "Скі́льки опи́тувань кліє́нтів заверші́в керівни́к кома́нди з того́ ча́су, як восени́ розпоча́вся нови́й проє́кт?",
-    "uaPron": "SKİLkı oPItuvan kliYENtiv zaverŞIV kerivNIK koMANDı z toHO ÇAsu yak voseNI rozpoÇAVsya noVIY proYEKT",
+    "category": "Wh- Sorusu - Tamamlanan Saha Araştırması Miktarı (Perfect Simple Wh-)",
+    "tr": "Saha koordinatörü, sonbahar kazı sezonu açıldığından beri kaç tane arkeolojik yüzey araştırması tamamladı?",
+    "ua": "Скі́льки археологі́чних дослі́джень прове́в польови́й координа́тор з того́ ча́су, як відкри́вся осі́нній сезо́н розко́пок?",
+    "uaPron": "SKİLkı arheoloHİÇnıh dosLİDjen proVEV polyoVIY koordiNAtor z toHO ÇAsu yak vidKRIVsya oSİNniy seZON rozKOpok",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How many customer surveys has the team leader been completing since the new project started in autumn?",
-        "pron": "hau MEni KAstımır SÖRveyz hez dı tiim Lİİdır biin kımPLİİting sins dı nyuu PRAdcekt STAARtıd in OOtım",
+        "en": "How many archaeological surveys has the field coordinator been completing since the autumn excavation season opened?",
+        "pron": "hau MEni aarkiıLAcıkıl SÖRveyz hez dı fiild kouOORdıneytır biin kımPLİİting sins di OOtım ekskıVEYşın Sİİzın OUpınd",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many customer surveys...?' (Kaç müşteri anketi?) tamamlanmış çalışma sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many archaeological surveys...?' (Kaç yüzey araştırması?) tamamlanmış çalışma sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long customer surveys has the team leader completed since the new project started in autumn?",
-        "pron": "hau long KAstımır SÖRveyz hez dı tiim Lİİdır kımPLİİtıd sins dı nyuu PRAdcekt STAARtıd in OOtım",
+        "en": "How long archaeological surveys has the field coordinator completed since the autumn excavation season opened?",
+        "pron": "hau long aarkiıLAcıkıl SÖRveyz hez dı fiild kouOORdıneytır kımPLİİtıd sins di OOtım ekskıVEYşın Sİİzın OUpınd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Sayılabilir anket adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
+        "whyNotTR": "Sayılabilir araştırma adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
       },
       {
-        "en": "How many customer surveys the team leader has completed since the new project started in autumn?",
-        "pron": "hau MEni KAstımır SÖRveyz dı tiim Lİİdır hez kımPLİİtıd sins dı nyuu PRAdcekt STAARtıd in OOtım",
+        "en": "How many archaeological surveys the field coordinator has completed since the autumn excavation season opened?",
+        "pron": "hau MEni aarkiıLAcıkıl SÖRveyz dı fiild kouOORdıneytır hez kımPLİİtıd sins di OOtım ekskıVEYşın Sİİzın OUpınd",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the team leader') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the field coordinator') önce gelmelidir."
       },
       {
-        "en": "How many customer surveys have the team leader completed since the new project started in autumn?",
-        "pron": "hau MEni KAstımır SÖRveyz hev dı tiim Lİİdır kımPLİİtıd sins dı nyuu PRAdcekt STAARtıd in OOtım",
+        "en": "How many archaeological surveys have the field coordinator completed since the autumn excavation season opened?",
+        "pron": "hau MEni aarkiıLAcıkıl SÖRveyz hev dı fiild kouOORdıneytır kımPLİİtıd sins di OOtım ekskıVEYşın Sİİzın OUpınd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the team leader' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the field coordinator' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many customer surveys has the team leader completed since the new project started in autumn?",
-        "pron": "hau MEni KAstımır SÖRveyz hez dı tiim Lİİdır kımPLİİtıd sins dı nyuu PRAdcekt STAARtıd in OOtım",
+        "en": "How many archaeological surveys has the field coordinator completed since the autumn excavation season opened?",
+        "pron": "hau MEni aarkiıLAcıkıl SÖRveyz hez dı fiild kouOORdıneytır kımPLİİtıd sins di OOtım ekskıVEYşın Sİİzın OUpınd",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "'Since the new project started in autumn' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış iş adedini sorduğu için 'has + özne + V3 (completed)' kullanılır.",
-    "expEN": "Even with 'since the new project started in autumn', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (completed)'.",
-    "expUA": "Навіть із підрядним реченням 'since the new project started in autumn', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (completed)'."
+    "expTR": "'Since the autumn excavation season opened' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış iş adedini sorduğu için 'has + özne + V3 (completed)' kullanılır.",
+    "expEN": "Even with 'since the autumn excavation season opened', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (completed)'.",
+    "expUA": "Навіть із підрядним реченням 'since the autumn excavation season opened', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (completed)'."
   },
   {
     "level": "B1",
@@ -37127,147 +36899,144 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Durum Fiili - Mülkiyet ve Sahiplik Bildirme (Stative Verb 'possess' + since clause)",
-    "tr": "Yerel müzik kulübü, emekli bir öğretmen onu bağışladığından beri bu klasik piyanoya sahip.",
-    "ua": "Місце́вий музи́чний клуб володі́є цим класи́чним піані́но з того́ ча́су, як учи́тель на пе́нсії подарува́в його́.",
-    "uaPron": "misTSEvıy muZIÇnıy klub voloDİye tsım klaSIÇnım piaNİno z toHO ÇAsu yak uÇItel na PENsiyi podaruVAV yoHO",
+    "category": "Durum Fiili - Miras ve Mülkiyet Bildirme (Stative Verb 'possess' + since clause)",
+    "tr": "Denizcilik mirası vakfı, özel bir koleksiyoner onu müzeye miras bıraktığından beri bu on altıncı yüzyıl usturlabına sahip.",
+    "ua": "Фонд морсько́ї спа́дщини володі́є ціє́ю астроля́бією шістна́дцятого столі́ття з того́ ча́су, як прива́тний колекціоне́р запові́в її́ музе́ю.",
+    "uaPron": "fond morSKOyi SPADşçını voloDİye tsiYEyu astroLYAbiyeyu şistNADtsyatoho stoLİTtya z toHO ÇAsu yak prıVATnıy kolektsioNER zapoVİV yiYİ muZEyu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The local music club has been possessing this classic piano since a retired teacher donated it.",
-        "pron": "dı LOUkıl MYUUzik klab hez biin pıZEsing dis KLESık piEnou sins ı riTAYırd Tİİçır DOUneytıd it",
+        "en": "The maritime heritage trust has been possessing this sixteenth-century astrolabe since a private collector bequeathed it.",
+        "pron": "dı MErıtaym HErıtıc trast hez biin pıZEsing dis siksTİİNΘ-SENçəri EStrıleyb sins ı PRAYvıt kıLEKtır biKVİİΘT it",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'possess' (sahip olmak) mülkiyet bildiren bir durum fiilidir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "The local music club is possessing this classic piano since a retired teacher donated it.",
-        "pron": "dı LOUkıl MYUUzik klab iz pıZEsing dis KLESık piEnou sins ı riTAYırd Tİİçır DOUneytıd it",
+        "en": "The maritime heritage trust is possessing this sixteenth-century astrolabe since a private collector bequeathed it.",
+        "pron": "dı MErıtaym HErıtıc trast iz pıZEsing dis siksTİİNΘ-SENçəri EStrıleyb sins ı PRAYvıt kıLEKtır biKVİİΘT it",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... donated' ile Şimdiki Zaman kullanılmaz ve 'possess' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... bequeathed' ile Şimdiki Zaman kullanılmaz ve 'possess' fiiline '-ing' eklenmez."
       },
       {
-        "en": "The local music club have possessed this classic piano since a retired teacher donated it.",
-        "pron": "dı LOUkıl MYUUzik klab hev pıZEST dis KLESık piEnou sins ı riTAYırd Tİİçır DOUneytıd it",
+        "en": "The maritime heritage trust have possessed this sixteenth-century astrolabe since a private collector bequeathed it.",
+        "pron": "dı MErıtaym HErıtıc trast hev pıZEST dis siksTİİNΘ-SENçəri EStrıleyb sins ı PRAYvıt kıLEKtır biKVİİΘT it",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The local music club' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The maritime heritage trust' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The local music club has possessed this classic piano since a retired teacher donated it.",
-        "pron": "dı LOUkıl MYUUzik klab hez pıZEST dis KLESık piEnou sins ı riTAYırd Tİİçır DOUneytıd it",
+        "en": "The maritime heritage trust has possessed this sixteenth-century astrolabe since a private collector bequeathed it.",
+        "pron": "dı MErıtaym HErıtıc trast hez pıZEST dis siksTİİNΘ-SENçəri EStrıleyb sins ı PRAYvıt kıLEKtır biKVİİΘT it",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "The local music club possesses this classic piano since a retired teacher donated it.",
-        "pron": "dı LOUkıl MYUUzik klab pıZEsız dis KLESık piEnou sins ı riTAYırd Tİİçır DOUneytıd it",
+        "en": "The maritime heritage trust possesses this sixteenth-century astrolabe since a private collector bequeathed it.",
+        "pron": "dı MErıtaym HErıtıc trast pıZEsız dis siksTİİNΘ-SENçəri EStrıleyb sins ı PRAYvıt kıLEKtır biKVİİΘT it",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki bağış işleminden ('since ... donated') bugüne süren mülkiyet Present Perfect ('has possessed') gerektirir."
+        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki miras işleminden ('since ... bequeathed') bugüne süren mülkiyet Present Perfect ('has possessed') gerektirir."
       }
     ],
     "expTR": "'Possess' (sahip olmak) durum fiili olduğu için '-ing' almaz; 'since + Simple Past' ile geçmişten bugüne süren sahiplik 'has/have possessed' ile anlatılır.",
     "expEN": "'Possess' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have possessed'.",
     "expUA": "'Possess' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have possessed'."
   },
-  /* ==========================================================================
-     B1 PART 6 (SORULAR: 51 - 60) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Süren Günlük Süreç - Hastanede Hasta Takibi (Perfect Continuous)",
-    "tr": "Doktorlar, ateş dün gece düştüğünden beri hastanın vücut ısısını yakından takip ediyorlar.",
-    "ua": "Лікарі́ пи́льно сте́жать за температу́рою паціє́нта з того́ ча́су, як ми́нулої но́чі спала́ гаря́чка.",
-    "uaPron": "likaRİ PILno STEjat za temperaTUroyu patsiYENta z toHO ÇAsu yak mıNUloyi NOçi spaLA haRYAçka",
+    "category": "Süren Bilimsel Süreç - Hidroloji İstasyonunda Yer Altı Suyu İzleme (Perfect Continuous)",
+    "tr": "Hidrologlar, bölgedeki mevsimlik yağışlar belirgin biçimde azaldığından beri yer altı suyu seviyelerini yakından izliyorlar.",
+    "ua": "Гідро́логи пи́льно сте́жать за рі́внем ґрунто́вих вод з того́ ча́су, як сезо́нні о́пади в регіо́ні помі́тно зменши́лися.",
+    "uaPron": "hidROlohı PILno STEjat za RİVnem hrunTOvıh vod z toHO ÇAsu yak seZONni Opadı v rehiOni poMİTno ZMENşılısya",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The doctors are closely checking the patient's temperature since the fever dropped last night.",
-        "pron": "dı DAKtırz aar KLOUSli ÇEking dı PEYşınts TEMprıçır sins dı Fİİvır drapt lest nayt",
+        "en": "The hydrologists are closely monitoring groundwater levels since seasonal rainfall decreased noticeably in the region.",
+        "pron": "dı hayDRAlıcists aar KLOUSli MAnıtıring GRAUNDvootır LEvılz sins Sİİzınıl REYNfool diKRİİST NOUtısıbli in dı Rİİcın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since ... dropped' (düştüğünden beri) geçmişten bugüne uzanan süreci gösterdiği için 'are ... checking' yerine 'have been ... checking' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since ... decreased' (azaldığından beri) geçmişten bugüne uzanan süreci gösterdiği için 'are ... monitoring' yerine 'have been ... monitoring' kullanılır."
       },
       {
-        "en": "The doctors have been closely checking the patient's temperature since the fever dropped last night.",
-        "pron": "dı DAKtırz hev biin KLOUSli ÇEking dı PEYşınts TEMprıçır sins dı Fİİvır drapt lest nayt",
+        "en": "The hydrologists have been closely monitoring groundwater levels since seasonal rainfall decreased noticeably in the region.",
+        "pron": "dı hayDRAlıcists hev biin KLOUSli MAnıtıring GRAUNDvootır LEvılz sins Sİİzınıl REYNfool diKRİİST NOUtısıbli in dı Rİİcın",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "The doctors have closely checking the patient's temperature since the fever dropped last night.",
-        "pron": "dı DAKtırz hev KLOUSli ÇEking dı PEYşınts TEMprıçır sins dı Fİİvır drapt lest nayt",
+        "en": "The hydrologists have closely monitoring groundwater levels since seasonal rainfall decreased noticeably in the region.",
+        "pron": "dı hayDRAlıcists hev KLOUSli MAnıtıring GRAUNDvootır LEvılz sins Sİİzınıl REYNfool diKRİİST NOUtısıbli in dı Rİİcın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' fiili arasına mutlaka 'been' getirilmelidir."
       },
       {
-        "en": "The doctors has been closely checking the patient's temperature since the fever dropped last night.",
-        "pron": "dı DAKtırz hez biin KLOUSli ÇEking dı PEYşınts TEMprıçır sins dı Fİİvır drapt lest nayt",
+        "en": "The hydrologists has been closely monitoring groundwater levels since seasonal rainfall decreased noticeably in the region.",
+        "pron": "dı hayDRAlıcists hez biin KLOUSli MAnıtıring GRAUNDvootır LEvılz sins Sİİzınıl REYNfool diKRİİST NOUtısıbli in dı Rİİcın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The doctors' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The hydrologists' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "The doctors closely checked the patient's temperature since the fever dropped last night.",
-        "pron": "dı DAKtırz KLOUSli çekt dı PEYşınts TEMprıçır sins dı Fİİvır drapt lest nayt",
+        "en": "The hydrologists closely monitored groundwater levels since seasonal rainfall decreased noticeably in the region.",
+        "pron": "dı hayDRAlıcists KLOUSli MAnıtırd GRAUNDvootır LEvılz sins Sİİzınıl REYNfool diKRİİST NOUtısıbli in dı Rİİcın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Simple Past Tuzağı: 'since + Simple Past' yan cümlesi başlangıç noktasını verir; halen devam eden takip süreci 'have been closely checking' olmalıdır."
+        "whyNotTR": "Simple Past Tuzağı: 'since + Simple Past' yan cümlesi başlangıç noktasını verir; halen devam eden izleme süreci 'have been closely monitoring' olmalıdır."
       }
     ],
-    "expTR": "'Since + Simple Past' ('since ... dropped') ile başlayan ve halen süren takip süreçleri çoğul öznelerde 'have been + V-ing' ile kurulur.",
-    "expEN": "Ongoing monitoring processes starting from a 'since + Simple Past' clause ('since ... dropped') use 'have been + V-ing' for plural subjects.",
-    "expUA": "Тривалі спостереження, що почалися з моменту 'since + Simple Past' ('since ... dropped'), для множини передаються через 'have been + V-ing'."
+    "expTR": "'Since + Simple Past' ('since ... decreased') ile başlayan ve halen süren bilimsel izleme süreçleri çoğul öznelerde 'have been + V-ing' ile kurulur.",
+    "expEN": "Ongoing scientific monitoring processes starting from a 'since + Simple Past' clause ('since ... decreased') use 'have been + V-ing' for plural subjects.",
+    "expUA": "Тривалі наукові спостереження, що почалися з моменту 'since + Simple Past' ('since ... decreased'), для множини передаються через 'have been + V-ing'."
   },
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Durum Fiili - Önem ve Takdir Bildirme (Stative Verb 'recognize' + since clause)",
-    "tr": "Okul yönetimi, öğrenciler geçen yaz festivalde sahne aldığından beri müzik kulübünün değerini kabul ediyor.",
-    "ua": "Шкільна́ ра́да визнає́ ці́нність музи́чного клу́бу з того́ ча́су, як учні́ ви́ступили на фестива́лі ми́нулого лі́та.",
-    "uaPron": "şkilNA RAda vıznaYE TSİNnist muZIÇnoho KLUbu z toHO ÇAsu yak uçNİ VIstupılı na festıVAli mıNUloho Lİta",
+    "category": "Durum Fiili - Tarihsel Önem ve Takdir Bildirme (Stative Verb 'recognize' + since clause)",
+    "tr": "Tarih kurumu, arkeologlar geçen yaz taş temeli ortaya çıkardığından beri antik su kemerinin kültürel önemini kabul ediyor.",
+    "ua": "Істори́чне товари́ство визнає́ культу́рну ці́нність анти́чного акведу́ка з того́ ча́су, як архео́логи відкопа́ли ка́м'яний фунда́мент мину́лого лі́та.",
+    "uaPron": "ıstoRIÇne tovaRIStvo vıznaYE kulTURnu TSİNnist anTIÇnoho akveDUka z toHO ÇAsu yak arheOlohı vidkoPAlı KAMyanıy funDAment mıNUloho Lİta",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The school board has been recognizing the value of the music club since the students performed at the festival.",
-        "pron": "dı skuul boord hez biin REkıgnayzing dı VELyuu ov dı MYUUzik klab sins dı STUUdınts pırFOORMD et dı FEStıvıl",
+        "en": "The historical society has been recognizing the cultural value of the ancient aqueduct since archaeologists uncovered the foundation.",
+        "pron": "dı hiSTOrıkıl sıSAYıti hez biin REkıgnayzing dı KALçırıl VELyuu ov di EYNşınt Ekvıdakt sins aarkiAlıcists anKAvırd dı faunDEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'recognize' (kabul etmek / farkında olmak) zihinsel tutum bildiren bir durum fiilidir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "The school board is recognizing the value of the music club since the students performed at the festival.",
-        "pron": "dı skuul boord iz REkıgnayzing dı VELyuu ov dı MYUUzik klab sins dı STUUdınts pırFOORMD et dı FEStıvıl",
+        "en": "The historical society is recognizing the cultural value of the ancient aqueduct since archaeologists uncovered the foundation.",
+        "pron": "dı hiSTOrıkıl sıSAYıti iz REkıgnayzing dı KALçırıl VELyuu ov di EYNşınt Ekvıdakt sins aarkiAlıcists anKAvırd dı faunDEYşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... performed' ile Şimdiki Zaman kullanılmaz ve 'recognize' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... uncovered' ile Şimdiki Zaman kullanılmaz ve 'recognize' fiiline '-ing' eklenmez."
       },
       {
-        "en": "The school board have recognized the value of the music club since the students performed at the festival.",
-        "pron": "dı skuul boord hev REkıgnayzd dı VELyuu ov dı MYUUzik klab sins dı STUUdınts pırFOORMD et dı FEStıvıl",
+        "en": "The historical society have recognized the cultural value of the ancient aqueduct since archaeologists uncovered the foundation.",
+        "pron": "dı hiSTOrıkıl sıSAYıti hev REkıgnayzd dı KALçırıl VELyuu ov di EYNşınt Ekvıdakt sins aarkiAlıcists anKAvırd dı faunDEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The school board' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The historical society' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The school board has recognized the value of the music club since the students performed at the festival.",
-        "pron": "dı skuul boord hez REkıgnayzd dı VELyuu ov dı MYUUzik klab sins dı STUUdınts pırFOORMD et dı FEStıvıl",
+        "en": "The historical society has recognized the cultural value of the ancient aqueduct since archaeologists uncovered the foundation.",
+        "pron": "dı hiSTOrıkıl sıSAYıti hez REkıgnayzd dı KALçırıl VELyuu ov di EYNşınt Ekvıdakt sins aarkiAlıcists anKAvırd dı faunDEYşın",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "The school board recognizes the value of the music club since the students performed at the festival.",
-        "pron": "dı skuul boord REkıgnayzız dı VELyuu ov dı MYUUzik klab sins dı STUUdınts pırFOORMD et dı FEStıvıl",
+        "en": "The historical society recognizes the cultural value of the ancient aqueduct since archaeologists uncovered the foundation.",
+        "pron": "dı hiSTOrıkıl sıSAYıti REkıgnayzız dı KALçırıl VELyuu ov di EYNşınt Ekvıdakt sins aarkiAlıcists anKAvırd dı faunDEYşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki etkinlikten ('since ... performed') bugüne süren kabul durumu Present Perfect ('has recognized') gerektirir."
+        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki keşiften ('since ... uncovered') bugüne süren kabul durumu Present Perfect ('has recognized') gerektirir."
       }
     ],
     "expTR": "'Recognize' (kabul etmek / takdir etmek) durum fiili olduğu için '-ing' almaz; 'since + Simple Past' ile geçmişten bugüne süren durum 'has/have recognized' ile anlatılır.",
@@ -37620,55 +37389,52 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Durum Fiili - İçerik ve Kapsam Bildirme (Stative Verb 'contain' + since clause)",
-    "tr": "Bu çevrimiçi klasör, kardeşim geçen yaz tüm aile fotoğraflarını yüklediğinden beri yüzlerce anı içeriyor.",
-    "ua": "Ця онла́йн-па́пка мі́стить со́тні спо́гадів з того́ ча́су, як мій брат заванта́жив усі́ сіме́йні фотогра́фії ми́нулого лі́та.",
-    "uaPron": "tsya onLAYN-PAPka MİStıt SOTni SPOhadiv z toHO ÇAsu yak miy brat zavanTAjıv uSİ siMEYni fotoHRAfiyi mıNUloho Lİta",
+    "category": "Durum Fiili - Arşiv İçeriği ve Kapsam Bildirme (Stative Verb 'contain' + since clause)",
+    "tr": "Bölge denizcilik arşivi, liman idaresi tarihi kayıtları devrettiğinden beri binlerce orijinal seyir defteri içeriyor.",
+    "ua": "Регіона́льний морськи́й архі́в мі́стить ти́сячі оригіна́льних суднови́х журна́лів з того́ ча́су, як порто́ва адміністра́ція передала́ істори́чні за́писи.",
+    "uaPron": "rehioNALnıy morSKIY arHİV MİStıt TIsyaçi orıhiNALnıh sudnoVIH jurNAliv z toHO ÇAsu yak porTOva adminisTRAtsiya peredaLA ıstoRIÇni ZApısı",
     "correctIndex": 3,
     "options": [
       {
-        "en": "This online folder has been containing hundreds of family photos since my brother uploaded them last summer.",
-        "pron": "dis ANlayn FOULdır hez biin kınTEYning HANdrıdz ov FEmıli FOUtouz sins may BRAdır apLOUdıd dem lest SAmır",
+        "en": "The regional maritime archive has been containing thousands of original logbooks since the port authority transferred the records.",
+        "pron": "dı Rİİcınıl MErıtaym AARkayv hez biin kınTEYning ΘAUzındz ov ıRİcınıl LOGbuks sins dı poort ooΘOrıti trensFÖRD dı REkırdz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'contain' (içermek) kapsam bildiren bir durum fiilidir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "This online folder is containing hundreds of family photos since my brother uploaded them last summer.",
-        "pron": "dis ANlayn FOULdır iz kınTEYning HANdrıdz ov FEmıli FOUtouz sins may BRAdır apLOUdıd dem lest SAmır",
+        "en": "The regional maritime archive is containing thousands of original logbooks since the port authority transferred the records.",
+        "pron": "dı Rİİcınıl MErıtaym AARkayv iz kınTEYning ΘAUzındz ov ıRİcınıl LOGbuks sins dı poort ooΘOrıti trensFÖRD dı REkırdz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... uploaded' ile Şimdiki Zaman kullanılmaz ve 'contain' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... transferred' ile Şimdiki Zaman kullanılmaz ve 'contain' fiiline '-ing' eklenmez."
       },
       {
-        "en": "This online folder have contained hundreds of family photos since my brother uploaded them last summer.",
-        "pron": "dis ANlayn FOULdır hev kınTEYND HANdrıdz ov FEmıli FOUtouz sins may BRAdır apLOUdıd dem lest SAmır",
+        "en": "The regional maritime archive have contained thousands of original logbooks since the port authority transferred the records.",
+        "pron": "dı Rİİcınıl MErıtaym AARkayv hev kınTEYND ΘAUzındz ov ıRİcınıl LOGbuks sins dı poort ooΘOrıti trensFÖRD dı REkırdz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This online folder' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The regional maritime archive' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "This online folder has contained hundreds of family photos since my brother uploaded them last summer.",
-        "pron": "dis ANlayn FOULdır hez kınTEYND HANdrıdz ov FEmıli FOUtouz sins may BRAdır apLOUdıd dem lest SAmır",
+        "en": "The regional maritime archive has contained thousands of original logbooks since the port authority transferred the records.",
+        "pron": "dı Rİİcınıl MErıtaym AARkayv hez kınTEYND ΘAUzındz ov ıRİcınıl LOGbuks sins dı poort ooΘOrıti trensFÖRD dı REkırdz",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "This online folder contains hundreds of family photos since my brother uploaded them last summer.",
-        "pron": "dis ANlayn FOULdır kınTEYNZ HANdrıdz ov FEmıli FOUtouz sins may BRAdır apLOUdıd dem lest SAmır",
+        "en": "The regional maritime archive contains thousands of original logbooks since the port authority transferred the records.",
+        "pron": "dı Rİİcınıl MErıtaym AARkayv kınTEYNZ ΘAUzındz ov ıRİcınıl LOGbuks sins dı poort ooΘOrıti trensFÖRD dı REkırdz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki yükleme işleminden ('since ... uploaded') bugüne süren içerik durumu Present Perfect ('has contained') gerektirir."
+        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki devir işleminden ('since ... transferred') bugüne süren içerik durumu Present Perfect ('has contained') gerektirir."
       }
     ],
     "expTR": "'Contain' (içermek) bir durum fiilidir ve '-ing' almaz; 'since + Simple Past' ile geçmişten bugüne süren kapsam 'has/have contained' ile anlatılır.",
     "expEN": "'Contain' is a stative verb and cannot take '-ing'; scope continuing from a 'since + Simple Past' clause uses 'has/have contained'.",
     "expUA": "'Contain' є дієсловом стану і не приймає '-ing'; зміст, що зберігається від моменту 'since + Simple Past' дотепер, передається через 'has/have contained'."
   },
-  /* ==========================================================================
-     B1 PART 7 (SORULAR: 61 - 70) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -37868,43 +37634,43 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Geçici Çalışma Düzeni - Kütüphane Tadilatı Sırasında Geçici Görev (Temporary Continuous)",
-    "tr": "Baş kütüphaneci, ana okuma salonu boyanırken son dört haftadır geçici olarak kuzey kanadında çalışıyor.",
-    "ua": "Головни́й бібліоте́кар тимчасо́во працю́є в півні́чному крилі́ оста́нні чоти́ри ти́жні, по́ки фа́рбують головни́й чита́льний зал.",
-    "uaPron": "holovNIY biblioTEkar tımçaSOvo praTSYUye v pivNİÇnomu krıLİ oSTANni çoTIrı TIJni POkı farBUyut holovNIY çıTALnıy zal",
+    "category": "Geçici Çalışma Düzeni - Kütüphane Restorasyonu Sırasında Geçici Görev (Temporary Continuous)",
+    "tr": "Baş kütüphaneci, tarihi ana okuma salonunun tavan freskleri onarılırken son dört haftadır geçici olarak kuzey kanadında çalışıyor.",
+    "ua": "Головни́й бібліоте́кар тимчасо́во працю́є в півні́чному крилі́ оста́нні чоти́ри ти́жні, по́ки реставру́ють стельові́ фре́ски істори́чного чита́льного за́лу.",
+    "uaPron": "holovNIY biblioTEkar tımçaSOvo praTSYUye v pivNİÇnomu krıLİ oSTANni çoTIrı TIJni POkı restavRUyut stelyoVİ FRESkı ıstoRIÇnoho çıTALnoho ZAlu",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The head librarian is working temporarily in the north wing for the past four weeks while the main reading room is painted.",
-        "pron": "dı hed layBREriın iz VÖRking tempıRErıli in dı noorθ ving for dı pest foor viiks vayl dı meyn Rİİding ruum iz PEYNtıd",
+        "en": "The head librarian is working temporarily in the north wing for the past four weeks while the ceiling frescoes are restored.",
+        "pron": "dı hed layBREriın iz VÖRking tempıRErıli in dı noorθ ving for dı pest foor viiks vayl dı Sİİling FRESkouz aar riSTOORD",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman Tuzağı: 'for the past four weeks' (son dört haftadır) geçmişten bugüne uzanan süreyi bildirdiği için 'is working' değil 'has been working' kullanılır."
       },
       {
-        "en": "The head librarian has working temporarily in the north wing for the past four weeks while the main reading room is painted.",
-        "pron": "dı hed layBREriın hez VÖRking tempıRErıli in dı noorθ ving for dı pest foor viiks vayl dı meyn Rİİding ruum iz PEYNtıd",
+        "en": "The head librarian has working temporarily in the north wing for the past four weeks while the ceiling frescoes are restored.",
+        "pron": "dı hed layBREriın hez VÖRking tempıRErıli in dı noorθ ving for dı pest foor viiks vayl dı Sİİling FRESkouz aar riSTOORD",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' getirilmelidir."
       },
       {
-        "en": "The head librarian has been working temporarily in the north wing for the past four weeks while the main reading room is painted.",
-        "pron": "dı hed layBREriın hez biin VÖRking tempıRErıli in dı noorθ ving for dı pest foor viiks vayl dı meyn Rİİding ruum iz PEYNtıd",
+        "en": "The head librarian has been working temporarily in the north wing for the past four weeks while the ceiling frescoes are restored.",
+        "pron": "dı hed layBREriın hez biin VÖRking tempıRErıli in dı noorθ ving for dı pest foor viiks vayl dı Sİİling FRESkouz aar riSTOORD",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "The head librarian have been working temporarily in the north wing for the past four weeks while the main reading room is painted.",
-        "pron": "dı hed layBREriın hev biin VÖRking tempıRErıli in dı noorθ ving for dı pest foor viiks vayl dı meyn Rİİding ruum iz PEYNtıd",
+        "en": "The head librarian have been working temporarily in the north wing for the past four weeks while the ceiling frescoes are restored.",
+        "pron": "dı hed layBREriın hev biin VÖRking tempıRErıli in dı noorθ ving for dı pest foor viiks vayl dı Sİİling FRESkouz aar riSTOORD",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The head librarian' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The head librarian has worked temporarily in the north wing for the past four weeks while the main reading room is painted.",
-        "pron": "dı hed layBREriın hez vörkt tempıRErıli in dı noorθ ving for dı pest foor viiks vayl dı meyn Rİİding ruum iz PEYNtıd",
+        "en": "The head librarian has worked temporarily in the north wing for the past four weeks while the ceiling frescoes are restored.",
+        "pron": "dı hed layBREriın hez vörkt tempıRErıli in dı noorθ ving for dı pest foor viiks vayl dı Sİİling FRESkouz aar riSTOORD",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
         "whyNotTR": "Kalıcı vs. Geçici Durum Farkı: 'temporarily' (geçici olarak) ile vurgulanan kısa süreli çalışma düzeninde Continuous ('has been working') tercih edilir."
@@ -38159,9 +37925,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 8 (SORULAR: 71 - 80) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -38607,54 +38370,51 @@ const PPCS_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Sahiplik Bildirme (Stative Verb 'possess' + since clause)",
-    "tr": "Şehir müzesi, yerel bir aile onu bağışladığından beri bu eski ahşap saate sahip.",
-    "ua": "Міськи́й музе́й володі́є цим стари́м дерев'я́ним годи́нником з того́ ча́су, як місце́ва роди́на подарува́ла його́.",
-    "uaPron": "misKIY muZEY voloDİye tsım staRİM derevYAnım hoDINnıkom z toHO ÇAsu yak misTSEva roDIna podaruVAla yoHO",
+    "tr": "Bilim tarihi müzesi, kraliyet akademisi eski gözlemevi ekipmanlarını devrettiğinden beri bu on yedinci yüzyıl pirinç sekstantına sahip.",
+    "ua": "Музе́й істо́рії нау́ки володі́є цим лату́нним секста́нтом сімна́дцятого столі́ття з того́ ча́су, як королі́вська акаде́мія передала́ старови́нне обла́днання обсервато́рії.",
+    "uaPron": "muZEY isTOriyi naUkı voloDİye tsım laTUNnım sekSTANtom simNADtsyatoho stoLİTtya z toHO ÇAsu yak koroLİVska akaDEmiya peredaLA staroVINne obLADnannya observatoRIyi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The city museum has been possessing this old wooden clock since a local family donated it.",
-        "pron": "dı Sİti myuuZİİım hez biin pıZEsing dis ould VUdın klak sins ı LOUkıl FEmıli DOUneytıd it",
+        "en": "The science history museum has been possessing this seventeenth-century brass sextant since the royal academy transferred the equipment.",
+        "pron": "dı SAYıns HİStri myuuZİİım hez biin pıZEsing dis sevınTİİNΘ-SENçəri bres SEKstınt sins dı ROYıl ıKEdımi trensFÖRD di iKVİPmınt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'possess' (sahip olmak) mülkiyet bildiren bir durum fiilidir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "The city museum is possessing this old wooden clock since a local family donated it.",
-        "pron": "dı Sİti myuuZİİım iz pıZEsing dis ould VUdın klak sins ı LOUkıl FEmıli DOUneytıd it",
+        "en": "The science history museum is possessing this seventeenth-century brass sextant since the royal academy transferred the equipment.",
+        "pron": "dı SAYıns HİStri myuuZİİım iz pıZEsing dis sevınTİİNΘ-SENçəri bres SEKstınt sins dı ROYıl ıKEdımi trensFÖRD di iKVİPmınt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... donated' ile Şimdiki Zaman kullanılmaz ve 'possess' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... transferred' ile Şimdiki Zaman kullanılmaz ve 'possess' fiiline '-ing' eklenmez."
       },
       {
-        "en": "The city museum have possessed this old wooden clock since a local family donated it.",
-        "pron": "dı Sİti myuuZİİım hev pıZEST dis ould VUdın klak sins ı LOUkıl FEmıli DOUneytıd it",
+        "en": "The science history museum have possessed this seventeenth-century brass sextant since the royal academy transferred the equipment.",
+        "pron": "dı SAYıns HİStri myuuZİİım hev pıZEST dis sevınTİİNΘ-SENçəri bres SEKstınt sins dı ROYıl ıKEdımi trensFÖRD di iKVİPmınt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The city museum' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The science history museum' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The city museum has possessed this old wooden clock since a local family donated it.",
-        "pron": "dı Sİti myuuZİİım hez pıZEST dis ould VUdın klak sins ı LOUkıl FEmıli DOUneytıd it",
+        "en": "The science history museum has possessed this seventeenth-century brass sextant since the royal academy transferred the equipment.",
+        "pron": "dı SAYıns HİStri myuuZİİım hez pıZEST dis sevınTİİNΘ-SENçəri bres SEKstınt sins dı ROYıl ıKEdımi trensFÖRD di iKVİPmınt",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "The city museum possesses this old wooden clock since a local family donated it.",
-        "pron": "dı Sİti myuuZİİım pıZEsız dis ould VUdın klak sins ı LOUkıl FEmıli DOUneytıd it",
+        "en": "The science history museum possesses this seventeenth-century brass sextant since the royal academy transferred the equipment.",
+        "pron": "dı SAYıns HİStri myuuZİİım pıZEsız dis sevınTİİNΘ-SENçəri bres SEKstınt sins dı ROYıl ıKEdımi trensFÖRD di iKVİPmınt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki bağış işleminden ('since ... donated') bugüne süren mülkiyet Present Perfect ('has possessed') gerektirir."
+        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki devir işleminden ('since ... transferred') bugüne süren mülkiyet Present Perfect ('has possessed') gerektirir."
       }
     ],
     "expTR": "'Possess' (sahip olmak) durum fiili olduğu için '-ing' almaz; 'since + Simple Past' ile geçmişten bugüne süren sahiplik 'has/have possessed' ile anlatılır.",
     "expEN": "'Possess' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have possessed'.",
     "expUA": "'Possess' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have possessed'."
   },
-  /* ==========================================================================
-     B1 PART 9 (SORULAR: 81 - 90) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -38952,100 +38712,100 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Görünen İz ve Sorgulama - Mutfakta Un ve Pasta Yapımı (Perfect Continuous)",
-    "tr": "Mutfak önlüğün neden beyaz unla kaplı? Sabahki teslimattan beri doğum günü pastaları mı pişiriyordun?",
-    "ua": "Чому́ твій ку́хонний фарту́х у бі́лому бо́рошні? Ти пе́кла імени́нні то́рти з ра́нкової доста́вки?",
-    "uaPron": "çoMU tviy KUhonnıy farTUH u Bİlomu BOroşni tı peKLA imeNİNni TORtı z RANkovoyi doSTAVkı",
+    "category": "Görünen İz ve Sorgulama - Ciltleme Atölyesinde Altın Varak ve Tutkal (Perfect Continuous)",
+    "tr": "Atölye önlüğün neden koyu amber rengi kitap tutkalıyla kaplı? Sabahki teslimattan beri nadir deri ciltli el yazmalarını mı onarıyordun?",
+    "ua": "Чому́ твій робо́чий фарту́х у те́мно-буршти́новому книжко́вому кле́ї? Ти реставрува́в рі́дкісні руко́писи в шкіряні́й паліту́рці з ра́нкової доста́вки?",
+    "uaPron": "çoMU tviy roBOçıy farTUH u TEMno-burŞTInovomu knıjKOvomu KLEyi tı restavruVAV RİDkisni ruKOpısı v şkiryaNİY paliTURtsi z RANkovoyi doSTAVkı",
     "correctIndex": 4,
     "options": [
       {
-        "en": "Why is your kitchen apron covered in white flour? Are you baking birthday cakes since the morning delivery?",
-        "pron": "vay iz yor Kİçın EYprın KAvırd in vayt FLAUır aar yuu BEYking BÖRΘdey keyks sins dı MOORning diLİvıri",
+        "en": "Why is your bindery apron covered in dark amber book glue? Are you restoring rare leather-bound manuscripts since the morning delivery?",
+        "pron": "vay iz yor BAYNdıri EYprın KAvırd in daark EMbır buk gluu aar yuu riSTOOring reer LEdır-baund MENyıskripts sins dı MOORning diLİvıri",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since the morning delivery' (sabahki teslimattan beri) süre ifadesi olduğu için 'Are you baking' yerine 'Have you been baking' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since the morning delivery' (sabahki teslimattan beri) süre ifadesi olduğu için 'Are you restoring' yerine 'Have you been restoring' kullanılır."
       },
       {
-        "en": "Why is your kitchen apron covered in white flour? Have you baking birthday cakes since the morning delivery?",
-        "pron": "vay iz yor Kİçın EYprın KAvırd in vayt FLAUır hev yuu BEYking BÖRΘdey keyks sins dı MOORning diLİvıri",
+        "en": "Why is your bindery apron covered in dark amber book glue? Have you restoring rare leather-bound manuscripts since the morning delivery?",
+        "pron": "vay iz yor BAYNdıri EYprın KAvırd in daark EMbır buk gluu hev yuu riSTOOring reer LEdır-baund MENyıskripts sins dı MOORning diLİvıri",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına 'been' eklenmelidir."
       },
       {
-        "en": "Why is your kitchen apron covered in white flour? Has you been baking birthday cakes since the morning delivery?",
-        "pron": "vay iz yor Kİçın EYprın KAvırd in vayt FLAUır hez yuu biin BEYking BÖRΘdey keyks sins dı MOORning diLİvıri",
+        "en": "Why is your bindery apron covered in dark amber book glue? Has you been restoring rare leather-bound manuscripts since the morning delivery?",
+        "pron": "vay iz yor BAYNdıri EYprın KAvırd in daark EMbır buk gluu hez yuu biin riSTOOring reer LEdır-baund MENyıskripts sins dı MOORning diLİvıri",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
       },
       {
-        "en": "Why is your kitchen apron covered in white flour? Have you baked birthday cakes since the morning delivery?",
-        "pron": "vay iz yor Kİçın EYprın KAvırd in vayt FLAUır hev yuu beykt BÖRΘdey keyks sins dı MOORning diLİvıri",
+        "en": "Why is your bindery apron covered in dark amber book glue? Have you restored rare leather-bound manuscripts since the morning delivery?",
+        "pron": "vay iz yor BAYNdıri EYprın KAvırd in daark EMbır buk gluu hev yuu riSTOORD reer LEdır-baund MENyıskripts sins dı MOORning diLİvıri",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Zıt Yapı Çeldiricisi: Önlükteki un izinin sebebini süregelen yoğun mutfak çalışmasıyla açıklarken Continuous ('Have you been baking') kullanılır."
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Önlükteki tutkal izinin sebebini süregelen yoğun atölye çalışmasıyla açıklarken Continuous ('Have you been restoring') kullanılır."
       },
       {
-        "en": "Why is your kitchen apron covered in white flour? Have you been baking birthday cakes since the morning delivery?",
-        "pron": "vay iz yor Kİçın EYprın KAvırd in vayt FLAUır hev yuu biin BEYking BÖRΘdey keyks sins dı MOORning diLİvıri",
+        "en": "Why is your bindery apron covered in dark amber book glue? Have you been restoring rare leather-bound manuscripts since the morning delivery?",
+        "pron": "vay iz yor BAYNdıri EYprın KAvırd in daark EMbır buk gluu hev yuu biin riSTOOring reer LEdır-baund MENyıskripts sins dı MOORning diLİvıri",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Hem gözle görülen fiziksel kanıt ('covered in white flour') hem de 'since the morning delivery' süreci birleştiğinde 'Have you been + V-ing?' kullanılır.",
-    "expEN": "Combining visible physical evidence ('covered in white flour') with a 'since' duration requires 'Have you been + V-ing?'.",
-    "expUA": "Поєднання видимого фізичного сліду ('covered in white flour') і тривалості з 'since' потребує 'Have you been + V-ing?'."
+    "expTR": "Hem gözle görülen fiziksel kanıt ('covered in dark amber book glue') hem de 'since the morning delivery' süreci birleştiğinde 'Have you been + V-ing?' kullanılır.",
+    "expEN": "Combining visible physical evidence ('covered in dark amber book glue') with a 'since' duration requires 'Have you been + V-ing?'.",
+    "expUA": "Поєднання видимого фізичного сліду ('covered in dark amber book glue') і тривалості з 'since' потребує 'Have you been + V-ing?'."
   },
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Tamamlanmış Başarı ve Miktar - Tasarım Ofisinde Modelleme (Perfect Simple)",
-    "tr": "Grafik tasarımcı, ölçümleri tamamladıktan sonra bu ay dört yeni binanın üç boyutlu modelini oluşturdu.",
-    "ua": "Графі́чний диза́йнер створи́ла триви́мірні моде́лі чотирьо́х нови́х буді́вель цьо́го мі́сяця пі́сля заверше́ння вимі́рювань.",
-    "uaPron": "hraFİÇnıy dıZAYner stvoRIla trıVİmirni moDEli çotırYOH noVIH buDİvel TSOho Mİsyatsya PİSlya zaVERşennya vıMİryuvan",
+    "category": "Tamamlanmış Başarı ve Miktar - Arkeoloji Laboratuvarı Veri Modellemesi (Perfect Simple)",
+    "tr": "Dijital arkeolog, lazer tarama ölçümlerini tamamladıktan sonra bu ay dört batık antik geminin üç boyutlu modelini oluşturdu.",
+    "ua": "Цифрові́й архео́лог створи́в триви́мірні моде́лі чотирьо́х зато́нулих анти́чних кораблі́в цьо́го мі́сяця пі́сля заверше́ння ла́зерного сканува́ння.",
+    "uaPron": "tsıfroVIY arheOloh stvoRIV trıVİmirni moDEli çotırYOH zaTOnulıh anTIÇnıh korabLİV TSOho Mİsyatsya PİSlya zaVERşennya LAzernoho skanuVANnya",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The graphic designer has been creating three-dimensional models of four new buildings this month after taking measurements.",
-        "pron": "dı GREfik diZAYnır hez biin kriEYting θrii-dıMENşınıl MAdılz ov foor nyuu BİLDingz dis manθ EFtır TEYking MEjırmınts",
+        "en": "The digital archaeologist has been creating three-dimensional models of four sunken ships this month after laser scanning.",
+        "pron": "dı Dİcıtıl aarkiAlıcist hez biin kriEYting θrii-dıMENşınıl MAdılz ov foor SANkın şips dis manθ EFtır LEYzır SKEning",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'four new buildings' (dört yeni binanın modeli) tamamlanmış net sayıyı bildirdiği için Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'four sunken ships' (dört batık geminin modeli) tamamlanmış net sayıyı bildirdiği için Perfect Simple kullanılır."
       },
       {
-        "en": "The graphic designer has created three-dimensional models of four new buildings this month after taking measurements.",
-        "pron": "dı GREfik diZAYnır hez kriEYtıd θrii-dıMENşınıl MAdılz ov foor nyuu BİLDingz dis manθ EFtır TEYking MEjırmınts",
+        "en": "The digital archaeologist has created three-dimensional models of four sunken ships this month after laser scanning.",
+        "pron": "dı Dİcıtıl aarkiAlıcist hez kriEYtıd θrii-dıMENşınıl MAdılz ov foor SANkın şips dis manθ EFtır LEYzır SKEning",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "The graphic designer have created three-dimensional models of four new buildings this month after taking measurements.",
-        "pron": "dı GREfik diZAYnır hev kriEYtıd θrii-dıMENşınıl MAdılz ov foor nyuu BİLDingz dis manθ EFtır TEYking MEjırmınts",
+        "en": "The digital archaeologist have created three-dimensional models of four sunken ships this month after laser scanning.",
+        "pron": "dı Dİcıtıl aarkiAlıcist hev kriEYtıd θrii-dıMENşınıl MAdılz ov foor SANkın şips dis manθ EFtır LEYzır SKEning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The graphic designer' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The digital archaeologist' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The graphic designer is creating three-dimensional models of four new buildings this month after taking measurements.",
-        "pron": "dı GREfik diZAYnır iz kriEYting θrii-dıMENşınıl MAdılz ov foor nyuu BİLDingz dis manθ EFtır TEYking MEjırmınts",
+        "en": "The digital archaeologist is creating three-dimensional models of four sunken ships this month after laser scanning.",
+        "pron": "dı Dİcıtıl aarkiAlıcist iz kriEYting θrii-dıMENşınıl MAdılz ov foor SANkın şips dis manθ EFtır LEYzır SKEning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman Tuzağı: 'this month' içinde tamamlanmış dört ayrı modeli ifade ederken Şimdiki Zaman kullanılmaz."
       },
       {
-        "en": "The graphic designer has create three-dimensional models of four new buildings this month after taking measurements.",
-        "pron": "dı GREfik diZAYnır hez kriEYT θrii-dıMENşınıl MAdılz ov foor nyuu BİLDingz dis manθ EFtır TEYking MEjırmınts",
+        "en": "The digital archaeologist has create three-dimensional models of four sunken ships this month after laser scanning.",
+        "pron": "dı Dİcıtıl aarkiAlıcist hez kriEYT θrii-dıMENşınıl MAdılz ov foor SANkın şips dis manθ EFtır LEYzır SKEning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('create') değil 3. hali ('created') kullanılmalıdır."
       }
     ],
-    "expTR": "Henüz bitmemiş bir zaman dilimi ('this month') içinde tamamlanan net sayıdaki modeller ('four new buildings') 'has + V3 (created)' ile ifade edilir.",
-    "expEN": "A specific count of completed models ('four new buildings') within an unfinished period ('this month') uses 'has + V3 (created)'.",
-    "expUA": "Конкретна кількість завершених моделей ('four new buildings') у межах незавершеного періоду ('this month') передається через 'has + V3 (created)'."
+    "expTR": "Henüz bitmemiş bir zaman dilimi ('this month') içinde tamamlanan net sayıdaki modeller ('four sunken ships') 'has + V3 (created)' ile ifade edilir.",
+    "expEN": "A specific count of completed models ('four sunken ships') within an unfinished period ('this month') uses 'has + V3 (created)'.",
+    "expUA": "Конкретна кількість завершених моделей ('four sunken ships') у межах незавершеного періоду ('this month') передається через 'has + V3 (created)'."
   },
   {
     "level": "B1",
@@ -39099,43 +38859,43 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Durum Fiili - Mülkiyet Bildirme (Stative Verb 'own' + since clause)",
-    "tr": "Yerel yelken kulübü, eski sahibi emekli olduğundan beri bu klasik ahşap tekneye sahip.",
-    "ua": "Місце́вий вітри́льний клуб володі́є цим класи́чним дерев'я́ним чо́вном з того́ ча́су, як коли́шній вла́сник ви́йшов на пе́нсію.",
-    "uaPron": "misTSEvıy viTRİLniy klub voloDİye tsım klaSIÇnım derevYAnım ÇOVnom z toHO ÇAsu yak koLIŞniy VLASnık VIYşov na PENsiyu",
+    "category": "Durum Fiili - Mülkiyet ve Koleksiyon Bildirme (Stative Verb 'own' + since clause)",
+    "tr": "Şehir denizcilik vakfı, yerel tersane aile şirketi emekli olduğundan beri bu tarihi ahşap yelkenli tekneye sahip.",
+    "ua": "Міськи́й морськи́й фонд володі́є цим істори́чним дерев'я́ним вітри́льником з того́ ча́су, як місце́ва сіме́йна ве́рф припини́ла робо́ту.",
+    "uaPron": "misKIY morSKIY fond voloDİye tsım ıstoRIÇnım derevYAnım viTRİLnikom z toHO ÇAsu yak misTSEva siMEYna verf prıpıNIla roBOtu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The local sailing club has been owning this classic wooden boat since the former owner retired.",
-        "pron": "dı LOUkıl SEYling klab hez biin OUning dis KLESık VUdın bout sins dı FOORmır OUnır riTAYIRD",
+        "en": "The city maritime trust has been owning this historic wooden sailboat since the local family shipyard retired.",
+        "pron": "dı Sİti MErıtaym trast hez biin OUning dis hiSTOrık VUdın SEYLbout sins dı LOUkıl FEmıli ŞİPyaard riTAYIRD",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'own' (sahip olmak) mülkiyet bildiren bir durum fiilidir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "The local sailing club is owning this classic wooden boat since the former owner retired.",
-        "pron": "dı LOUkıl SEYling klab iz OUning dis KLESık VUdın bout sins dı FOORmır OUnır riTAYIRD",
+        "en": "The city maritime trust is owning this historic wooden sailboat since the local family shipyard retired.",
+        "pron": "dı Sİti MErıtaym trast iz OUning dis hiSTOrık VUdın SEYLbout sins dı LOUkıl FEmıli ŞİPyaard riTAYIRD",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... retired' ile Şimdiki Zaman kullanılmaz ve 'own' fiiline '-ing' eklenmez."
       },
       {
-        "en": "The local sailing club have owned this classic wooden boat since the former owner retired.",
-        "pron": "dı LOUkıl SEYling klab hev ound dis KLESık VUdın bout sins dı FOORmır OUnır riTAYIRD",
+        "en": "The city maritime trust have owned this historic wooden sailboat since the local family shipyard retired.",
+        "pron": "dı Sİti MErıtaym trast hev ound dis hiSTOrık VUdın SEYLbout sins dı LOUkıl FEmıli ŞİPyaard riTAYIRD",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The local sailing club' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The city maritime trust' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The local sailing club has owned this classic wooden boat since the former owner retired.",
-        "pron": "dı LOUkıl SEYling klab hez ound dis KLESık VUdın bout sins dı FOORmır OUnır riTAYIRD",
+        "en": "The city maritime trust has owned this historic wooden sailboat since the local family shipyard retired.",
+        "pron": "dı Sİti MErıtaym trast hez ound dis hiSTOrık VUdın SEYLbout sins dı LOUkıl FEmıli ŞİPyaard riTAYIRD",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "The local sailing club owns this classic wooden boat since the former owner retired.",
-        "pron": "dı LOUkıl SEYling klab ounz dis KLESık VUdın bout sins dı FOORmır OUnır riTAYIRD",
+        "en": "The city maritime trust owns this historic wooden sailboat since the local family shipyard retired.",
+        "pron": "dı Sİti MErıtaym trast ounz dis hiSTOrık VUdın SEYLbout sins dı LOUkıl FEmıli ŞİPyaard riTAYIRD",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki devir anından ('since ... retired') bugüne süren mülkiyet Present Perfect ('has owned') gerektirir."
@@ -39145,9 +38905,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 10 (SORULAR: 91 - 100) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -39249,100 +39006,100 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Wh- Sorusu - Tamirhanede Motor Kontrolü (Perfect Continuous Wh-)",
-    "tr": "Tamirciler garajdaki eski otobüsün motor parçalarını ne zamandır kontrol ediyorlar?",
-    "ua": "Як до́вго меха́ніки перевіря́ють дета́лі двигуна́ старо́го авто́буса в майсте́рні?",
-    "uaPron": "yak DOVho meHAnikı pereviRYAyut deTAli dvıhuNA staROho avTObusa v maySTERni",
+    "category": "Wh- Sorusu - Enerji İletim Hattında Trafo Bakımı (Perfect Continuous Wh-)",
+    "tr": "Elektrik teknisyenleri dağ geçidindeki yüksek gerilim trafolarını ne zamandır denetliyorlar?",
+    "ua": "Як до́вго електроте́хніки перевіря́ють високово́льтні трансформа́тори на гірсько́му перева́лі?",
+    "uaPron": "yak DOVho elektroTEHnikı pereviRYAyut vısokoVOLTni transforMAtorı na hirsKOmu pereVAli",
     "correctIndex": 0,
     "options": [
       {
-        "en": "How long have the mechanics been checking the engine parts of the old bus at the garage?",
-        "pron": "hau long hev dı mıKEnıks biin ÇEking di ENcın paarts ov di ould bas et dı gıRAAC",
+        "en": "How long have the electrical technicians been inspecting the high-voltage transformers on the mountain pass?",
+        "pron": "hau long hev di iLEKtrıkıl tekNİşınz biin inSPEKting dı hay-VOULtıc trensFOORmırz on dı MAUNtın pes",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "How long are the mechanics checking the engine parts of the old bus at the garage?",
-        "pron": "hau long aar dı mıKEnıks ÇEking di ENcın paarts ov di ould bas et dı gıRAAC",
+        "en": "How long are the electrical technicians inspecting the high-voltage transformers on the mountain pass?",
+        "pron": "hau long aar di iLEKtrıkıl tekNİşınz inSPEKting dı hay-VOULtıc trensFOORmırz on dı MAUNtın pes",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) sorusu süregelen kontrol çalışmasını sorduğu için 'are ... checking' yerine 'have ... been checking' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) sorusu süregelen denetim çalışmasını sorduğu için 'are ... inspecting' yerine 'have ... been inspecting' kullanılır."
       },
       {
-        "en": "How long have the mechanics checking the engine parts of the old bus at the garage?",
-        "pron": "hau long hev dı mıKEnıks ÇEking di ENcın paarts ov di ould bas et dı gıRAAC",
+        "en": "How long have the electrical technicians inspecting the high-voltage transformers on the mountain pass?",
+        "pron": "hau long hev di iLEKtrıkıl tekNİşınz inSPEKting dı hay-VOULtıc trensFOORmırz on dı MAUNtın pes",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Soru yapısında özneden sonra '-ing' fiilinden önce 'been' kelimesi unutulmuştur."
       },
       {
-        "en": "How long has the mechanics been checking the engine parts of the old bus at the garage?",
-        "pron": "hau long hez dı mıKEnıks biin ÇEking di ENcın paarts ov di ould bas et dı gıRAAC",
+        "en": "How long has the electrical technicians been inspecting the high-voltage transformers on the mountain pass?",
+        "pron": "hau long hez di iLEKtrıkıl tekNİşınz biin inSPEKting dı hay-VOULtıc trensFOORmırz on dı MAUNtın pes",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the mechanics' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the electrical technicians' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "How many have the mechanics checked the engine parts of the old bus at the garage?",
-        "pron": "hau MEni hev dı mıKEnıks çekt di ENcın paarts ov di ould bas et dı gıRAAC",
+        "en": "How many have the electrical technicians inspected the high-voltage transformers on the mountain pass?",
+        "pron": "hau MEni hev di iLEKtrıkıl tekNİşınz inSPEKtıd dı hay-VOULtıc trensFOORmırz on dı MAUNtın pes",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: Devam eden tamir çalışmasının süresini sormak için 'How many' değil 'How long' kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: Devam eden teknik çalışmanın süresini sormak için 'How many' değil 'How long' kullanılır."
       }
     ],
-    "expTR": "Halen devam eden bir kontrol sürecinin süresini sormak için çoğul öznelerde 'How long + have + özne + been + V-ing?' yapısı kullanılır.",
-    "expEN": "To ask about the ongoing duration of an inspection with a plural subject, use 'How long + have + subject + been + V-ing?'.",
-    "expUA": "Щоб запитати про тривалість поточної перевірки з підметом у множині, вживається 'How long + have + підмет + been + V-ing?'."
+    "expTR": "Halen devam eden bir teknik denetim sürecinin süresini sormak için çoğul öznelerde 'How long + have + özne + been + V-ing?' yapısı kullanılır.",
+    "expEN": "To ask about the ongoing duration of a technical inspection with a plural subject, use 'How long + have + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість поточної технічної перевірки з підметом у множині, вживається 'How long + have + підмет + been + V-ing?'."
   },
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Yayımlanan Gezi Rehberi Miktarı (Perfect Simple Wh-)",
-    "tr": "Dergi editörü, yaz programı mart ayında başladığından beri kaç tane gezi rehberi yayımladı?",
-    "ua": "Скі́льки путівникі́в опублікува́в реда́ктор журна́лу з того́ ча́су, як у бе́резні розпочала́ся лі́тня програ́ма?",
-    "uaPron": "SKİLkı putivnıKİV opublikuVAV reDAktor jurNAlu z toHO ÇAsu yak u BErezni rozpoçaLAsya LİTnya proHRAma",
+    "category": "Wh- Sorusu - Yayımlanan Arkeoloji Monografisi Miktarı (Perfect Simple Wh-)",
+    "tr": "Kazı başkanı, müze araştırma programı mart ayında başladığından beri kaç tane kazı monografisi yayımladı?",
+    "ua": "Скі́льки моногра́фій про розко́пки опублікува́в керівни́к експеди́ції з того́ ча́су, як у бе́резні розпочала́ся музе́йна дослі́дницька програ́ма?",
+    "uaPron": "SKİLkı monoHRAfiy pro rozKOPkı opublikuVAV kerivNIK ekspeDItsiyi z toHO ÇAsu yak u BErezni rozpoçaLAsya muZEYna dosLİDnıtska proHRAma",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How many travel guides has the magazine editor been publishing since the summer program began in March?",
-        "pron": "hau MEni TREvıl gaydz hez dı megıZİİN Edıtır biin PABlişing sins dı SAmır PROUgrem biGEN in maarç",
+        "en": "How many excavation monographs has the expedition director been publishing since the research program began in March?",
+        "pron": "hau MEni ekskıVEYşın MAnıgrefs hez di ekspıDİşın diREKtır biin PABlişing sins dı riSÖRÇ PROUgrem biGEN in maarç",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many travel guides...?' (Kaç gezi rehberi?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many excavation monographs...?' (Kaç kazı monografisi?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long travel guides has the magazine editor published since the summer program began in March?",
-        "pron": "hau long TREvıl gaydz hez dı megıZİİN Edıtır PABlişt sins dı SAmır PROUgrem biGEN in maarç",
+        "en": "How long excavation monographs has the expedition director published since the research program began in March?",
+        "pron": "hau long ekskıVEYşın MAnıgrefs hez di ekspıDİşın diREKtır PABlişt sins dı riSÖRÇ PROUgrem biGEN in maarç",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Sayılabilir yayın adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
       },
       {
-        "en": "How many travel guides the magazine editor has published since the summer program began in March?",
-        "pron": "hau MEni TREvıl gaydz dı megıZİİN Edıtır hez PABlişt sins dı SAmır PROUgrem biGEN in maarç",
+        "en": "How many excavation monographs the expedition director has published since the research program began in March?",
+        "pron": "hau MEni ekskıVEYşın MAnıgrefs di ekspıDİşın diREKtır hez PABlişt sins dı riSÖRÇ PROUgrem biGEN in maarç",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the magazine editor') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the expedition director') önce gelmelidir."
       },
       {
-        "en": "How many travel guides have the magazine editor published since the summer program began in March?",
-        "pron": "hau MEni TREvıl gaydz hev dı megıZİİN Edıtır PABlişt sins dı SAmır PROUgrem biGEN in maarç",
+        "en": "How many excavation monographs have the expedition director published since the research program began in March?",
+        "pron": "hau MEni ekskıVEYşın MAnıgrefs hev di ekspıDİşın diREKtır PABlişt sins dı riSÖRÇ PROUgrem biGEN in maarç",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the magazine editor' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the expedition director' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many travel guides has the magazine editor published since the summer program began in March?",
-        "pron": "hau MEni TREvıl gaydz hez dı megıZİİN Edıtır PABlişt sins dı SAmır PROUgrem biGEN in maarç",
+        "en": "How many excavation monographs has the expedition director published since the research program began in March?",
+        "pron": "hau MEni ekskıVEYşın MAnıgrefs hez di ekspıDİşın diREKtır PABlişt sins dı riSÖRÇ PROUgrem biGEN in maarç",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "'Since the summer program began...' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
-    "expEN": "Even with 'since the summer program began...', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
-    "expUA": "Навіть із підрядним реченням 'since the summer program began...', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
+    "expTR": "'Since the research program began...' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
+    "expEN": "Even with 'since the research program began...', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
+    "expUA": "Навіть із підрядним реченням 'since the research program began...', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
   },
   {
     "level": "B1",
@@ -39638,9 +39395,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Possess' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have possessed'.",
     "expUA": "'Possess' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have possessed'."
   },
-  /* ==========================================================================
-     B1 PART 11 (SORULAR: 101 - 110) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -40131,9 +39885,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Belong to' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have belonged to'.",
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have belonged to'."
   },
-  /* ==========================================================================
-     B1 PART 12 (SORULAR: 111 - 120) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -40235,51 +39986,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Wh- Sorusu - Tren İstasyonunda Otomatik Kapı Testi (Perfect Continuous Wh-)",
-    "tr": "Teknisyenler tren istasyonundaki otomatik kapıları ne zamandır test ediyorlar?",
-    "ua": "Як до́вго те́хніки тесту́ють автомати́чні две́рі на залізни́чній ста́нції?",
-    "uaPron": "yak DOVho TEHnikı tesTUyut avtomaTIÇni DVEri na zalizNIÇniy STANtsiyi",
+    "category": "Wh- Sorusu - Demiryolu Sinyalizasyon Sisteminde Bakım Süresi (Perfect Continuous Wh-)",
+    "tr": "Sinyalizasyon teknisyenleri dağ tüneli boyunca uzanan otomatik ray sensörlerini ne zamandır test ediyorlar?",
+    "ua": "Як до́вго те́хніки сигналіза́ції тесту́ють автомати́чні ре́йкові да́тчики вздовж гірсько́го туне́лю?",
+    "uaPron": "yak DOVho TEHnikı sıhnaliZAtsiyi tesTUyut avtomaTIÇni REYkovi DATçıkı vzdovj hirsKOho tuNElyu",
     "correctIndex": 0,
     "options": [
       {
-        "en": "How long have the technicians been testing the automatic doors at the train station?",
-        "pron": "hau long hev dı tekNİşınz biin TESting di ootıMEtik doorz et dı treyn STEYşın",
+        "en": "How long have the signaling technicians been testing the automated rail sensors along the mountain tunnel?",
+        "pron": "hau long hev dı SİGnıling tekNİşınz biin TESting di OOtımeytıd reyl SENsırz ıLONG dı MAUNtın TAnıl",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "How long are the technicians testing the automatic doors at the train station?",
-        "pron": "hau long aar dı tekNİşınz TESting di ootıMEtik doorz et dı treyn STEYşın",
+        "en": "How long are the signaling technicians testing the automated rail sensors along the mountain tunnel?",
+        "pron": "hau long aar dı SİGnıling tekNİşınz TESting di OOtımeytıd reyl SENsırz ıLONG dı MAUNtın TAnıl",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) sorusu süregelen test çalışmasını sorduğu için 'are ... testing' yerine 'have ... been testing' kullanılır."
       },
       {
-        "en": "How long have the technicians testing the automatic doors at the train station?",
-        "pron": "hau long hev dı tekNİşınz TESting di ootıMEtik doorz et dı treyn STEYşın",
+        "en": "How long have the signaling technicians testing the automated rail sensors along the mountain tunnel?",
+        "pron": "hau long hev dı SİGnıling tekNİşınz TESting di OOtımeytıd reyl SENsırz ıLONG dı MAUNtın TAnıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Soru yapısında özneden sonra '-ing' fiilinden önce 'been' kelimesi unutulmuştur."
       },
       {
-        "en": "How long has the technicians been testing the automatic doors at the train station?",
-        "pron": "hau long hez dı tekNİşınz biin TESting di ootıMEtik doorz et dı treyn STEYşın",
+        "en": "How long has the signaling technicians been testing the automated rail sensors along the mountain tunnel?",
+        "pron": "hau long hez dı SİGnıling tekNİşınz biin TESting di OOtımeytıd reyl SENsırz ıLONG dı MAUNtın TAnıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the technicians' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the signaling technicians' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "How many have the technicians tested the automatic doors at the train station?",
-        "pron": "hau MEni hev dı tekNİşınz TEStıd di ootıMEtik doorz et dı treyn STEYşın",
+        "en": "How many have the signaling technicians tested the automated rail sensors along the mountain tunnel?",
+        "pron": "hau MEni hev dı SİGnıling tekNİşınz TEStıd di OOtımeytıd reyl SENsırz ıLONG dı MAUNtın TAnıl",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: Devam eden çalışmanın süresini sormak için 'How many' değil 'How long' kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: Devam eden teknik çalışmanın süresini sormak için 'How many' değil 'How long' kullanılır."
       }
     ],
-    "expTR": "Halen devam eden bir test sürecinin süresini sormak için çoğul öznelerde 'How long + have + özne + been + V-ing?' yapısı kullanılır.",
-    "expEN": "To ask about the ongoing duration of a test with a plural subject, use 'How long + have + subject + been + V-ing?'.",
-    "expUA": "Щоб запитати про тривалість поточного тестування з підметом у множині, вживається 'How long + have + підмет + been + V-ing?'."
+    "expTR": "Halen devam eden bir teknik denetim sürecinin süresini sormak için çoğul öznelerde 'How long + have + özne + been + V-ing?' yapısı kullanılır.",
+    "expEN": "To ask about the ongoing duration of a technical test with a plural subject, use 'How long + have + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість поточного технічного тестування з підметом у множині, вживається 'How long + have + підмет + been + V-ing?'."
   },
   {
     "level": "B1",
@@ -40624,9 +40375,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 13 (SORULAR: 121 - 130) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -40728,51 +40476,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Wh- Sorusu - Şehir Köprüsünde Güvenlik Denetimi (Perfect Continuous Wh-)",
-    "tr": "Mühendisler şehir köprüsünün güvenlik halatlarını ne zamandır inceliyorlar?",
-    "ua": "Як до́вго інжене́ри перевіря́ють захисні́ тро́си місько́го мо́сту?",
-    "uaPron": "yak DOVho injeNErı pereviRYAyut zahısNİ TROsı misKOho MOStu",
+    "category": "Wh- Sorusu - Yenilenebilir Enerji Sahasında Rüzgar Türbini Kanat Denetimi (Perfect Continuous Wh-)",
+    "tr": "Havacılık teknisyenleri açık deniz rüzgar türbinlerinin karbon fiber kanatlarını ne zamandır ultrasonla denetliyorlar?",
+    "ua": "Як до́вго авіаці́йні те́хніки перевіря́ють ультразву́ком вуглепла́стикові ло́паті морськи́х вітрови́х турбі́н?",
+    "uaPron": "yak DOVho aviaTSİYni TEHnikı pereviRYAyut ultraZVUkom vuhlePLAstıkovi LOpati morSKIH vitroVIH turBİN",
     "correctIndex": 0,
     "options": [
       {
-        "en": "How long have the engineers been inspecting the safety cables of the city bridge?",
-        "pron": "hau long hev di encıNİİRZ biin inSPEKting dı SEYFti KEYbılz ov dı Sİti bric",
+        "en": "How long have the aerospace technicians been inspecting the carbon-fiber blades of the offshore wind turbines?",
+        "pron": "hau long hev di Erouspeys tekNİşınz biin inSPEKting dı KAARbın-FAYbır bleydz ov di OOFşoor vind TÖRbınz",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "How long are the engineers inspecting the safety cables of the city bridge?",
-        "pron": "hau long aar di encıNİİRZ inSPEKting dı SEYFti KEYbılz ov dı Sİti bric",
+        "en": "How long are the aerospace technicians inspecting the carbon-fiber blades of the offshore wind turbines?",
+        "pron": "hau long aar di Erouspeys tekNİşınz inSPEKting dı KAARbın-FAYbır bleydz ov di OOFşoor vind TÖRbınz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) sorusu süregelen denetim çalışmasını sorduğu için 'are ... inspecting' yerine 'have ... been inspecting' kullanılır."
       },
       {
-        "en": "How long have the engineers inspecting the safety cables of the city bridge?",
-        "pron": "hau long hev di encıNİİRZ inSPEKting dı SEYFti KEYbılz ov dı Sİti bric",
+        "en": "How long have the aerospace technicians inspecting the carbon-fiber blades of the offshore wind turbines?",
+        "pron": "hau long hev di Erouspeys tekNİşınz inSPEKting dı KAARbın-FAYbır bleydz ov di OOFşoor vind TÖRbınz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Soru yapısında özneden sonra '-ing' fiilinden önce 'been' kelimesi unutulmuştur."
       },
       {
-        "en": "How long has the engineers been inspecting the safety cables of the city bridge?",
-        "pron": "hau long hez di encıNİİRZ biin inSPEKting dı SEYFti KEYbılz ov dı Sİti bric",
+        "en": "How long has the aerospace technicians been inspecting the carbon-fiber blades of the offshore wind turbines?",
+        "pron": "hau long hez di Erouspeys tekNİşınz biin inSPEKting dı KAARbın-FAYbır bleydz ov di OOFşoor vind TÖRbınz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the engineers' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the aerospace technicians' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "How many have the engineers inspected the safety cables of the city bridge?",
-        "pron": "hau MEni hev di encıNİİRZ inSPEKtıd dı SEYFti KEYbılz ov dı Sİti bric",
+        "en": "How many have the aerospace technicians inspected the carbon-fiber blades of the offshore wind turbines?",
+        "pron": "hau MEni hev di Erouspeys tekNİşınz inSPEKtıd dı KAARbın-FAYbır bleydz ov di OOFşoor vind TÖRbınz",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: Devam eden çalışmanın süresini sormak için 'How many' değil 'How long' kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: Devam eden teknik çalışmanın süresini sormak için 'How many' değil 'How long' kullanılır."
       }
     ],
-    "expTR": "Halen devam eden bir denetim sürecinin süresini sormak için çoğul öznelerde 'How long + have + özne + been + V-ing?' yapısı kullanılır.",
-    "expEN": "To ask about the ongoing duration of an inspection with a plural subject, use 'How long + have + subject + been + V-ing?'.",
-    "expUA": "Щоб запитати про тривалість поточної перевірки з підметом у множині, вживається 'How long + have + підмет + been + V-ing?'."
+    "expTR": "Halen devam eden bir teknik denetim sürecinin süresini sormak için çoğul öznelerde 'How long + have + özne + been + V-ing?' yapısı kullanılır.",
+    "expEN": "To ask about the ongoing duration of a technical inspection with a plural subject, use 'How long + have + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість поточної технічної перевірки з підметом у множині, вживається 'How long + have + підмет + been + V-ing?'."
   },
   {
     "level": "B1",
@@ -40875,43 +40623,43 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Kalıcı Yaşam Süreci - Küçük Kıyı Kasabasında Yaşam (Permanent State 'all his life')",
-    "tr": "Emekli öğretmen, büyük şehir okullarından cazip teklifler almasına rağmen hayatı boyunca bu sakin kıyı kasabasında yaşadı.",
-    "ua": "Учи́тель на пе́нсії прожи́в у цьо́му ти́хому прибере́жному місте́чку все своє́ життя́, незважа́ючи на ви́гідні пропози́ції від вели́ких міськи́х шкіл.",
-    "uaPron": "uÇItel na PENsiyi proJIV u TSOmu TIhomu prıbeREJnomu misTEÇku vse svoYE jıtTYA nezvaJAyuçı na VIhidni propoZItsiyi vid veLIkıh misKIH şkil",
+    "category": "Kalıcı Yaşam Süreci - Eski Kıyı Balıkçı Kasabasında Yaşam (Permanent State 'all his life')",
+    "tr": "Emekli tekne yapımcısı, modern yat tersanelerinden cazip yöneticilik teklifleri almasına rağmen hayatı boyunca bu tarihi koy kasabasında yaşadı.",
+    "ua": "Відставни́й майсте́р човні́в прожи́в у цьо́му істори́чному місте́чку бі́ля зато́ки все своє́ життя́, незважа́ючи на ви́гідні пропози́ції від суча́сних я́хтових ве́рфей.",
+    "uaPron": "vidstavNIY MAYster çovNİV proJIV u TSOmu ıstoRIÇnomu misTEÇku Bİlya zaTOkı vse svoYE jıtTYA nezvaJAyuçı na VIhidni propoZItsiyi vid suÇASnıh YAHtovıh VERfey",
     "correctIndex": 0,
     "options": [
       {
-        "en": "The retired teacher has lived in this quiet coastal town all his life despite receiving offers from big city schools.",
-        "pron": "dı riTAYırd Tİİçır hez livd in dis KVAYıt KOUstıl taun ool hiz layf disPAYT riSİİving OOfırz from big Sİti skuulz",
+        "en": "The retired boatbuilder has lived in this historic cove town all his life despite receiving offers from modern shipyards.",
+        "pron": "dı riTAYırd BOUTbildır hez livd in dis hiSTOrık kouv taun ool hiz layf disPAYT riSİİving OOfırz from MAdırn ŞİPyaardz",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "The retired teacher has been living in this quiet coastal town all his life despite receiving offers from big city schools.",
-        "pron": "dı riTAYırd Tİİçır hez biin Lİving in dis KVAYıt KOUstıl taun ool hiz layf disPAYT riSİİving OOfırz from big Sİti skuulz",
+        "en": "The retired boatbuilder has been living in this historic cove town all his life despite receiving offers from modern shipyards.",
+        "pron": "dı riTAYırd BOUTbildır hez biin Lİving in dis hiSTOrık kouv taun ool hiz layf disPAYT riSİİving OOfırz from MAdırn ŞİPyaardz",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Kalıcı vs. Geçici Durum Farkı: 'all his life' (hayatı boyunca) gibi kalıcı ve yerleşik yaşam süreleri Present Perfect Simple ('has lived') ile kurulur."
       },
       {
-        "en": "The retired teacher have lived in this quiet coastal town all his life despite receiving offers from big city schools.",
-        "pron": "dı riTAYırd Tİİçır hev livd in dis KVAYıt KOUstıl taun ool hiz layf disPAYT riSİİving OOfırz from big Sİti skuulz",
+        "en": "The retired boatbuilder have lived in this historic cove town all his life despite receiving offers from modern shipyards.",
+        "pron": "dı riTAYırd BOUTbildır hev livd in dis hiSTOrık kouv taun ool hiz layf disPAYT riSİİving OOfırz from MAdırn ŞİPyaardz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The retired teacher' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The retired boatbuilder' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The retired teacher is living in this quiet coastal town all his life despite receiving offers from big city schools.",
-        "pron": "dı riTAYırd Tİİçır iz Lİving in dis KVAYıt KOUstıl taun ool hiz layf disPAYT riSİİving OOfırz from big Sİti skuulz",
+        "en": "The retired boatbuilder is living in this historic cove town all his life despite receiving offers from modern shipyards.",
+        "pron": "dı riTAYırd BOUTbildır iz Lİving in dis hiSTOrık kouv taun ool hiz layf disPAYT riSİİving OOfırz from MAdırn ŞİPyaardz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman Tuzağı: 'all his life' (tüm hayatı boyunca) geçmişten bugüne uzanan süreyi bildirdiği için Şimdiki Zamanla kullanılmaz."
       },
       {
-        "en": "The retired teacher has live in this quiet coastal town all his life despite receiving offers from big city schools.",
-        "pron": "dı riTAYırd Tİİçır hez liv in dis KVAYıt KOUstıl taun ool hiz layf disPAYT riSİİving OOfırz from big Sİti skuulz",
+        "en": "The retired boatbuilder has live in this historic cove town all his life despite receiving offers from modern shipyards.",
+        "pron": "dı riTAYırd BOUTbildır hez liv in dis hiSTOrık kouv taun ool hiz layf disPAYT riSİİving OOfırz from MAdırn ŞİPyaardz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('live') değil 3. hali ('lived') kullanılmalıdır."
@@ -41072,54 +40820,51 @@ const PPCS_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Sahiplik Bildirme (Stative Verb 'own' + since clause)",
-    "tr": "Şehir sanat müzesi, yerel bir aile geçen sonbaharda bağışladığından beri bu ünlü yağlı boya tabloya sahip.",
-    "ua": "Міськи́й худо́жній музе́й володі́є ціє́ю відо́мою карти́ною олі́йними фа́рбами з того́ ча́су, як місце́ва роди́на подарува́ла її́ мину́лої о́сені.",
-    "uaPron": "misKIY huDOJniy muZEY voloDİye tsiYEyu viDOmoyu karTInoyu oLİYnımı FARbamı z toHO ÇAsu yak misTSEva roDIna podaruVAla yiYİ mıNUloyi Oseni",
+    "tr": "Bölge denizcilik müzesi, eski kıyı feneri idaresi arşivi geçen sonbaharda devrettiğinden beri bu on sekizinci yüzyıl pirinç dürbüne sahip.",
+    "ua": "Регіона́льний морськи́й музе́й володі́є ціє́ю лату́нною підзо́рною трубо́ю вісімна́дцятого столі́ття з того́ ча́су, як стара́ маяко́ва слу́жба передала́ архі́в мину́лої о́сені.",
+    "uaPron": "rehioNALnıy morSKIY muZEY voloDİye tsiYEyu laTUNnoyu pidZORnoyu truBOyu visimNADtsyatoho stoLİTtya z toHO ÇAsu yak staRA mayaKOva SLUJba peredaLA arHİV mıNUloyi Oseni",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The city art museum has been owning this famous oil painting since a local family donated it last autumn.",
-        "pron": "dı Sİti aart myuuZİİım hez biin OUning dis FEYmıs oyl PEYNting sins ı LOUkıl FEmıli DOUneytıd it lest OOtım",
+        "en": "The regional maritime museum has been owning this eighteenth-century brass spyglass since the lighthouse service transferred the archive.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hez biin OUning dis eyTİİNΘ-SENçəri bres SPAYgles sins dı LAYThaus SÖRvis trensFÖRD di AARkayv",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'own' (sahip olmak) mülkiyet bildiren bir durum fiilidir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "The city art museum is owning this famous oil painting since a local family donated it last autumn.",
-        "pron": "dı Sİti aart myuuZİİım iz OUning dis FEYmıs oyl PEYNting sins ı LOUkıl FEmıli DOUneytıd it lest OOtım",
+        "en": "The regional maritime museum is owning this eighteenth-century brass spyglass since the lighthouse service transferred the archive.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım iz OUning dis eyTİİNΘ-SENçəri bres SPAYgles sins dı LAYThaus SÖRvis trensFÖRD di AARkayv",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... donated' ile Şimdiki Zaman kullanılmaz ve 'own' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... transferred' ile Şimdiki Zaman kullanılmaz ve 'own' fiiline '-ing' eklenmez."
       },
       {
-        "en": "The city art museum have owned this famous oil painting since a local family donated it last autumn.",
-        "pron": "dı Sİti aart myuuZİİım hev ound dis FEYmıs oyl PEYNting sins ı LOUkıl FEmıli DOUneytıd it lest OOtım",
+        "en": "The regional maritime museum have owned this eighteenth-century brass spyglass since the lighthouse service transferred the archive.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hev ound dis eyTİİNΘ-SENçəri bres SPAYgles sins dı LAYThaus SÖRvis trensFÖRD di AARkayv",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The city art museum' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The regional maritime museum' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The city art museum has owned this famous oil painting since a local family donated it last autumn.",
-        "pron": "dı Sİti aart myuuZİİım hez ound dis FEYmıs oyl PEYNting sins ı LOUkıl FEmıli DOUneytıd it lest OOtım",
+        "en": "The regional maritime museum has owned this eighteenth-century brass spyglass since the lighthouse service transferred the archive.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hez ound dis eyTİİNΘ-SENçəri bres SPAYgles sins dı LAYThaus SÖRvis trensFÖRD di AARkayv",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "The city art museum owns this famous oil painting since a local family donated it last autumn.",
-        "pron": "dı Sİti aart myuuZİİım ounz dis FEYmıs oyl PEYNting sins ı LOUkıl FEmıli DOUneytıd it lest OOtım",
+        "en": "The regional maritime museum owns this eighteenth-century brass spyglass since the lighthouse service transferred the archive.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım ounz dis eyTİİNΘ-SENçəri bres SPAYgles sins dı LAYThaus SÖRvis trensFÖRD di AARkayv",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki bağış işleminden ('since ... donated') bugüne süren mülkiyet Present Perfect ('has owned') gerektirir."
+        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki devir işleminden ('since ... transferred') bugüne süren mülkiyet Present Perfect ('has owned') gerektirir."
       }
     ],
     "expTR": "'Own' (sahip olmak) durum fiili olduğu için '-ing' almaz; 'since + Simple Past' ile geçmişten bugüne süren sahiplik 'has/have owned' ile anlatılır.",
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 14 (SORULAR: 131 - 140) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -41172,46 +40917,46 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Durum Fiili - Enerji Bağımlılığı ve Günlük Yaşam (Stative Verb 'depend on' + since clause)",
-    "tr": "Küçük dağ köyü, bir kış fırtınası elektrik hattına zarar verdiğinden beri elektrik için güneş panellerine bağlı.",
-    "ua": "Мале́ гірське́ село́ зале́жить від со́нячних пане́лей для електропостача́ння з того́ ча́су, як зимо́ва бу́ря пошко́дила лі́нію електропереда́ч.",
-    "uaPron": "maLE hirsKE seLO zaLEjıt vid SOnyaçnıh paNEley dlya elektropostaÇANnya z toHO ÇAsu yak zıMOva BUrya poŞKOdıla Lİniyu elektropereDAÇ",
+    "category": "Durum Fiili - Enerji Bağımlılığı ve Altyapı Durumu (Stative Verb 'depend on' + since clause)",
+    "tr": "Yüksek irtifa meteoroloji istasyonu, kış çığı ana iletim hattını kopardığından beri elektrik için dikey rüzgar türbinlerine bağlı.",
+    "ua": "Високогі́рна метеорологі́чна ста́нція зале́жить від вертика́льних вітрови́х турбі́н для електропостача́ння з того́ ча́су, як зимо́ва лави́на обірва́ла головну́ лі́нію переда́ч.",
+    "uaPron": "vısokoHİRna meteoroloHİÇna STANtsiya zaLEjıt vid vertıKALnıh vitroVIH turBİN dlya elektropostaÇANnya z toHO ÇAsu yak zıMOva laVIna obirVAla holovNU Lİniyu pereDAÇ",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The small mountain village has been depending on solar panels for electricity since a winter storm damaged the power line.",
-        "pron": "dı smool MAUNtın Vİlıc hez biin diPENding on SOUlır PEnılz for ilekTRİsıti sins ı VİNtır stoorm DEmıcd dı PAUır layn",
+        "en": "The high-altitude weather station has been depending on vertical wind turbines for electricity since an avalanche severed the power line.",
+        "pron": "dı hay-ELtituud VEdır STEYşın hez biin diPENding on VÖRtıkıl vind TÖRbınz for ilekTRİsıti sins en Evılenç SEvırd dı PAUır layn",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'depend on' (bağlı olmak) durum bildiren bir fiildir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "The small mountain village is depending on solar panels for electricity since a winter storm damaged the power line.",
-        "pron": "dı smool MAUNtın Vİlıc iz diPENding on SOUlır PEnılz for ilekTRİsıti sins ı VİNtır stoorm DEmıcd dı PAUır layn",
+        "en": "The high-altitude weather station is depending on vertical wind turbines for electricity since an avalanche severed the power line.",
+        "pron": "dı hay-ELtituud VEdır STEYşın iz diPENding on VÖRtıkıl vind TÖRbınz for ilekTRİsıti sins en Evılenç SEvırd dı PAUır layn",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... damaged' ile Şimdiki Zaman kullanılmaz ve 'depend' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... severed' ile Şimdiki Zaman kullanılmaz ve 'depend' fiiline '-ing' eklenmez."
       },
       {
-        "en": "The small mountain village have depended on solar panels for electricity since a winter storm damaged the power line.",
-        "pron": "dı smool MAUNtın Vİlıc hev diPENdıd on SOUlır PEnılz for ilekTRİsıti sins ı VİNtır stoorm DEmıcd dı PAUır layn",
+        "en": "The high-altitude weather station have depended on vertical wind turbines for electricity since an avalanche severed the power line.",
+        "pron": "dı hay-ELtituud VEdır STEYşın hev diPENdıd on VÖRtıkıl vind TÖRbınz for ilekTRİsıti sins en Evılenç SEvırd dı PAUır layn",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The small mountain village' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The high-altitude weather station' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The small mountain village has depended on solar panels for electricity since a winter storm damaged the power line.",
-        "pron": "dı smool MAUNtın Vİlıc hez diPENdıd on SOUlır PEnılz for ilekTRİsıti sins ı VİNtır stoorm DEmıcd dı PAUır layn",
+        "en": "The high-altitude weather station has depended on vertical wind turbines for electricity since an avalanche severed the power line.",
+        "pron": "dı hay-ELtituud VEdır STEYşın hez diPENdıd on VÖRtıkıl vind TÖRbınz for ilekTRİsıti sins en Evılenç SEvırd dı PAUır layn",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "The small mountain village depends on solar panels for electricity since a winter storm damaged the power line.",
-        "pron": "dı smool MAUNtın Vİlıc diPENDZ on SOUlır PEnılz for ilekTRİsıti sins ı VİNtır stoorm DEmıcd dı PAUır layn",
+        "en": "The high-altitude weather station depends on vertical wind turbines for electricity since an avalanche severed the power line.",
+        "pron": "dı hay-ELtituud VEdır STEYşın diPENDZ on VÖRtıkıl vind TÖRbınz for ilekTRİsıti sins en Evılenç SEvırd dı PAUır layn",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki fırtına olayından ('since ... damaged') bugüne süren bağımlılık durumu Present Perfect ('has depended') gerektirir."
+        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki çığ olayından ('since ... severed') bugüne süren bağımlılık durumu Present Perfect ('has depended') gerektirir."
       }
     ],
     "expTR": "'Depend on' (bağlı olmak) durum fiili olduğu için '-ing' almaz; 'since + Simple Past' ile geçmişten bugüne süren bağımlılık 'has/have depended on' ile anlatılır.",
@@ -41270,51 +41015,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Dijitalleştirilen Kitap Miktarı (Perfect Simple Wh-)",
-    "tr": "Kütüphane yöneticisi, okuma programı haziranda başladığından beri kaç tane klasik romanı dijitalleştirdi?",
-    "ua": "Скі́льки класи́чних рома́нів оцифрува́в керівни́к бібліоте́ки з того́ ча́су, як у че́рвні розпочала́ся програ́ма чита́ння?",
-    "uaPron": "SKİLkı klaSIÇnıh roMAniv otsıfruVAV kerivNIK biblioTEkı z toHO ÇAsu yak u ÇERVni rozpoçaLAsya proHRAma çıTANnya",
+    "category": "Wh- Sorusu - Dijitalleştirilen El Yazması Miktarı (Perfect Simple Wh-)",
+    "tr": "Baş arşivci, koruma hibesi haziranda başladığından beri kaç tane orta çağ tezhipli el yazmasını dijitalleştirdi?",
+    "ua": "Скі́льки середньові́чних ілюміно́ваних руко́писів оцифрува́в головни́й архіва́ріус з того́ ча́су, як у че́рвні розпоча́вся грант на збере́ження?",
+    "uaPron": "SKİLkı serednyoVİÇnıh ilyumiNOvanıh ruKOpısiv otsıfruVAV holovNIY arhiVArius z toHO ÇAsu yak u ÇERVni rozpoÇAVsya hrant na zbeREjennya",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How many classic novels has the library manager been digitizing since the reading program began in June?",
-        "pron": "hau MEni KLESık NAvılz hez dı LAYbreri MEnıcır biin Dİcıtayzing sins dı Rİİding PROUgrem biGEN in cuun",
+        "en": "How many illuminated manuscripts has the chief archivist been digitizing since the preservation grant began in June?",
+        "pron": "hau MEni iLUUmıneytıd MENyıskripts hez dı çiif AARKıvist biin Dİcıtayzing sins dı prezırVEYşın grent biGEN in cuun",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many classic novels...?' (Kaç klasik roman?) tamamlanmış dijitalleştirme sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many illuminated manuscripts...?' (Kaç tezhipli el yazması?) tamamlanmış dijitalleştirme sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long classic novels has the library manager digitized since the reading program began in June?",
-        "pron": "hau long KLESık NAvılz hez dı LAYbreri MEnıcır Dİcıtayzd sins dı Rİİding PROUgrem biGEN in cuun",
+        "en": "How long illuminated manuscripts has the chief archivist digitized since the preservation grant began in June?",
+        "pron": "hau long iLUUmıneytıd MENyıskripts hez dı çiif AARKıvist Dİcıtayzd sins dı prezırVEYşın grent biGEN in cuun",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Sayılabilir kitap adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
+        "whyNotTR": "Sayılabilir belge adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
       },
       {
-        "en": "How many classic novels the library manager has digitized since the reading program began in June?",
-        "pron": "hau MEni KLESık NAvılz dı LAYbreri MEnıcır hez Dİcıtayzd sins dı Rİİding PROUgrem biGEN in cuun",
+        "en": "How many illuminated manuscripts the chief archivist has digitized since the preservation grant began in June?",
+        "pron": "hau MEni iLUUmıneytıd MENyıskripts dı çiif AARKıvist hez Dİcıtayzd sins dı prezırVEYşın grent biGEN in cuun",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the library manager') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the chief archivist') önce gelmelidir."
       },
       {
-        "en": "How many classic novels have the library manager digitized since the reading program began in June?",
-        "pron": "hau MEni KLESık NAvılz hev dı LAYbreri MEnıcır Dİcıtayzd sins dı Rİİding PROUgrem biGEN in cuun",
+        "en": "How many illuminated manuscripts have the chief archivist digitized since the preservation grant began in June?",
+        "pron": "hau MEni iLUUmıneytıd MENyıskripts hev dı çiif AARKıvist Dİcıtayzd sins dı prezırVEYşın grent biGEN in cuun",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the library manager' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the chief archivist' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many classic novels has the library manager digitized since the reading program began in June?",
-        "pron": "hau MEni KLESık NAvılz hez dı LAYbreri MEnıcır Dİcıtayzd sins dı Rİİding PROUgrem biGEN in cuun",
+        "en": "How many illuminated manuscripts has the chief archivist digitized since the preservation grant began in June?",
+        "pron": "hau MEni iLUUmıneytıd MENyıskripts hez dı çiif AARKıvist Dİcıtayzd sins dı prezırVEYşın grent biGEN in cuun",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "'Since the reading program began...' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış kitap adedini sorduğu için 'has + özne + V3 (digitized)' kullanılır.",
-    "expEN": "Even with 'since the reading program began...', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (digitized)'.",
-    "expUA": "Навіть із підрядним реченням 'since the reading program began...', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (digitized)'."
+    "expTR": "'Since the preservation grant began...' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış belge adedini sorduğu için 'has + özne + V3 (digitized)' kullanılır.",
+    "expEN": "Even with 'since the preservation grant began...', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (digitized)'.",
+    "expUA": "Навіть із підрядним реченням 'since the preservation grant began...', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (digitized)'."
   },
   {
     "level": "B1",
@@ -41368,43 +41113,43 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Kalıcı Yaşam Süreci - Orman Köyünde Yaşam (Permanent State 'all his life')",
-    "tr": "Emekli marangoz, şehirdeki firmalardan cazip teklifler almasına rağmen hayatı boyunca bu sakin orman köyünde yaşadı.",
-    "ua": "Сто́ляр на пе́нсії прожи́в у цьо́му ти́хому лісово́му селі́ все своє́ життя́, незважа́ючи на ви́гідні пропози́ції від міськи́х фірм.",
-    "uaPron": "STOlyar na PENsiyi proJIV u TSOmu TIhomu lisoVOmu seLİ vse svoYE jıtTYA nezvaJAyuçı na VIhidni propoZItsiyi vid misKIH firm",
+    "category": "Kalıcı Yaşam Süreci - Kireçtaşı Ocağı Köyünde Yaşam (Permanent State 'all his life')",
+    "tr": "Emekli taş ustası, büyük şehir inşaat firmalarından cazip danışmanlık teklifleri almasına rağmen hayatı boyunca bu kireçtaşı ocağı köyünde yaşadı.",
+    "ua": "Відставни́й каменя́р прожи́в у цьо́му селі́ бі́ля вапняко́вого кар'є́ру все своє́ життя́, незважа́ючи на ви́гідні пропози́ції від вели́ких міськи́х будіве́льних фірм.",
+    "uaPron": "vidstavNIY kamenYAR proJIV u TSOmu seLİ Bİlya vapnyaKOvoho karYEru vse svoYE jıtTYA nezvaJAyuçı na VIhidni propoZItsiyi vid veLIkıh misKIH budiVELnıh firm",
     "correctIndex": 0,
     "options": [
       {
-        "en": "The retired carpenter has lived in this quiet forest village all his life despite receiving offers from city firms.",
-        "pron": "dı riTAYırd KAARpıntır hez livd in dis KVAYıt FOOrıst Vİlıc ool hiz layf disPAYT riSİİving OOfırz from Sİti förmz",
+        "en": "The retired stonemason has lived in this limestone quarry village all his life despite receiving offers from city firms.",
+        "pron": "dı riTAYırd STOUNmeysın hez livd in dis LAYMstoun KVOOri Vİlıc ool hiz layf disPAYT riSİİving OOfırz from Sİti förmz",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "The retired carpenter has been living in this quiet forest village all his life despite receiving offers from city firms.",
-        "pron": "dı riTAYırd KAARpıntır hez biin Lİving in dis KVAYıt FOOrıst Vİlıc ool hiz layf disPAYT riSİİving OOfırz from Sİti förmz",
+        "en": "The retired stonemason has been living in this limestone quarry village all his life despite receiving offers from city firms.",
+        "pron": "dı riTAYırd STOUNmeysın hez biin Lİving in dis LAYMstoun KVOOri Vİlıc ool hiz layf disPAYT riSİİving OOfırz from Sİti förmz",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Kalıcı vs. Geçici Durum Farkı: 'all his life' (hayatı boyunca) gibi kalıcı ve yerleşik yaşam süreleri Present Perfect Simple ('has lived') ile kurulur."
       },
       {
-        "en": "The retired carpenter have lived in this quiet forest village all his life despite receiving offers from city firms.",
-        "pron": "dı riTAYırd KAARpıntır hev livd in dis KVAYıt FOOrıst Vİlıc ool hiz layf disPAYT riSİİving OOfırz from Sİti förmz",
+        "en": "The retired stonemason have lived in this limestone quarry village all his life despite receiving offers from city firms.",
+        "pron": "dı riTAYırd STOUNmeysın hev livd in dis LAYMstoun KVOOri Vİlıc ool hiz layf disPAYT riSİİving OOfırz from Sİti förmz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The retired carpenter' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The retired stonemason' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The retired carpenter is living in this quiet forest village all his life despite receiving offers from city firms.",
-        "pron": "dı riTAYırd KAARpıntır iz Lİving in dis KVAYıt FOOrıst Vİlıc ool hiz layf disPAYT riSİİving OOfırz from Sİti förmz",
+        "en": "The retired stonemason is living in this limestone quarry village all his life despite receiving offers from city firms.",
+        "pron": "dı riTAYırd STOUNmeysın iz Lİving in dis LAYMstoun KVOOri Vİlıc ool hiz layf disPAYT riSİİving OOfırz from Sİti förmz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman Tuzağı: 'all his life' (tüm hayatı boyunca) geçmişten bugüne uzanan süreyi bildirdiği için Şimdiki Zamanla kullanılmaz."
       },
       {
-        "en": "The retired carpenter has live in this quiet forest village all his life despite receiving offers from city firms.",
-        "pron": "dı riTAYırd KAARpıntır hez liv in dis KVAYıt FOOrıst Vİlıc ool hiz layf disPAYT riSİİving OOfırz from Sİti förmz",
+        "en": "The retired stonemason has live in this limestone quarry village all his life despite receiving offers from city firms.",
+        "pron": "dı riTAYırd STOUNmeysın hez liv in dis LAYMstoun KVOOri Vİlıc ool hiz layf disPAYT riSİİving OOfırz from Sİti förmz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('live') değil 3. hali ('lived') kullanılmalıdır."
@@ -41610,9 +41355,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Possess' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have possessed'.",
     "expUA": "'Possess' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have possessed'."
   },
-  /* ==========================================================================
-     B1 PART 15 (SORULAR: 141 - 150) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -41714,51 +41456,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Wh- Sorusu - Ofis Binasında Asansör Bakımı (Perfect Continuous Wh-)",
-    "tr": "Bakım görevlileri yüksek ofis binasındaki asansör kablolarını ne zamandır kontrol ediyorlar?",
-    "ua": "Як до́вго праці́вники обслуго́вування перевіря́ють тро́си лі́фта у висо́кій о́фісній буді́влі?",
-    "uaPron": "yak DOVho pratsivNIkı obsluHOvuvannya pereviRYAyut TROsı LİFta u vıSOkiy Ofisniy buDİVli",
+    "category": "Wh- Sorusu - Hidroelektrik Barajında Türbin Kontrolü (Perfect Continuous Wh-)",
+    "tr": "Mekanik teknisyenleri dağ barajındaki hidroelektrik türbin şaftlarını ne zamandır ultrasonla denetliyorlar?",
+    "ua": "Як до́вго меха́ніки перевіря́ють ультразву́ком ва́ли гідроелектри́чних турбі́н на гірські́й гре́блі?",
+    "uaPron": "yak DOVho meHAnikı pereviRYAyut ultraZVUkom VAly hidroelekTRIÇnıh turBİN na hirsKİY HREbli",
     "correctIndex": 0,
     "options": [
       {
-        "en": "How long have the maintenance workers been inspecting the elevator cables in the tall office building?",
-        "pron": "hau long hev dı MEYntınıns VÖRkırz biin inSPEKting di ELıveytır KEYbılz in dı tool OOfıs BİLDing",
+        "en": "How long have the mechanical technicians been inspecting the hydroelectric turbine shafts at the mountain dam?",
+        "pron": "hau long hev dı mıKEnıkıl tekNİşınz biin inSPEKting dı haydrouiLEKtrik TÖRbın şefts et dı MAUNtın dem",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "How long are the maintenance workers inspecting the elevator cables in the tall office building?",
-        "pron": "hau long aar dı MEYntınıns VÖRkırz inSPEKting di ELıveytır KEYbılz in dı tool OOfıs BİLDing",
+        "en": "How long are the mechanical technicians inspecting the hydroelectric turbine shafts at the mountain dam?",
+        "pron": "hau long aar dı mıKEnıkıl tekNİşınz inSPEKting dı haydrouiLEKtrik TÖRbın şefts et dı MAUNtın dem",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) sorusu süregelen kontrol çalışmasını sorduğu için 'are ... inspecting' yerine 'have ... been inspecting' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne zamandır?) sorusu süregelen denetim çalışmasını sorduğu için 'are ... inspecting' yerine 'have ... been inspecting' kullanılır."
       },
       {
-        "en": "How long have the maintenance workers inspecting the elevator cables in the tall office building?",
-        "pron": "hau long hev dı MEYntınıns VÖRkırz inSPEKting di ELıveytır KEYbılz in dı tool OOfıs BİLDing",
+        "en": "How long have the mechanical technicians inspecting the hydroelectric turbine shafts at the mountain dam?",
+        "pron": "hau long hev dı mıKEnıkıl tekNİşınz inSPEKting dı haydrouiLEKtrik TÖRbın şefts et dı MAUNtın dem",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Soru yapısında özneden sonra '-ing' fiilinden önce 'been' kelimesi unutulmuştur."
       },
       {
-        "en": "How long has the maintenance workers been inspecting the elevator cables in the tall office building?",
-        "pron": "hau long hez dı MEYntınıns VÖRkırz biin inSPEKting di ELıveytır KEYbılz in dı tool OOfıs BİLDing",
+        "en": "How long has the mechanical technicians been inspecting the hydroelectric turbine shafts at the mountain dam?",
+        "pron": "hau long hez dı mıKEnıkıl tekNİşınz biin inSPEKting dı haydrouiLEKtrik TÖRbın şefts et dı MAUNtın dem",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the maintenance workers' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the mechanical technicians' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "How many have the maintenance workers inspected the elevator cables in the tall office building?",
-        "pron": "hau MEni hev dı MEYntınıns VÖRkırz inSPEKtıd di ELıveytır KEYbılz in dı tool OOfıs BİLDing",
+        "en": "How many have the mechanical technicians inspected the hydroelectric turbine shafts at the mountain dam?",
+        "pron": "hau MEni hev dı mıKEnıkıl tekNİşınz inSPEKtıd dı haydrouiLEKtrik TÖRbın şefts et dı MAUNtın dem",
         "tag": "Zıt Yapı (Simple)",
         "tagClass": "kt-psimple",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: Devam eden bakım çalışmasının süresini sormak için 'How many' değil 'How long' kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: Devam eden teknik çalışmanın süresini sormak için 'How many' değil 'How long' kullanılır."
       }
     ],
-    "expTR": "Halen devam eden bir bakım/kontrol sürecinin süresini sormak için çoğul öznelerde 'How long + have + özne + been + V-ing?' yapısı kullanılır.",
-    "expEN": "To ask about the ongoing duration of a maintenance inspection with a plural subject, use 'How long + have + subject + been + V-ing?'.",
-    "expUA": "Щоб запитати про тривалість поточного огляду з підметом у множині, вживається 'How long + have + підмет + been + V-ing?'."
+    "expTR": "Halen devam eden bir teknik denetim sürecinin süresini sormak için çoğul öznelerde 'How long + have + özne + been + V-ing?' yapısı kullanılır.",
+    "expEN": "To ask about the ongoing duration of a technical inspection with a plural subject, use 'How long + have + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість поточної технічної перевірки з підметом у множині, вживається 'How long + have + підмет + been + V-ing?'."
   },
   {
     "level": "B1",
@@ -42103,106 +41845,103 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 16 (SORULAR: 151 - 160) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
-    "category": "Süren Günlük Süreç - Parkta Nehir Suyu Takibi (Perfect Continuous)",
-    "tr": "Park görevlileri, geçen ay şiddetli yağmur vadiyi suyla doldurduğundan beri nehir suyu kalitesini yakından takip ediyorlar.",
-    "ua": "Праці́вники па́рку пи́льно сте́жать за я́кістю річково́ї води́ з того́ ча́су, як мину́лого мі́сяця си́льний дощ затопи́в доли́ну.",
-    "uaPron": "pratsivNIkı PARku PILno STEjat za YAkistyu riçkoVOyi voDI z toHO ÇAsu yak mıNUloho Mİsyatsya SILnıy doşç zatoPIV doLInu",
+    "category": "Süren Bilimsel Süreç - Volkanoloji İstasyonunda Gaz Emisyonu İzleme (Perfect Continuous)",
+    "tr": "Jeokimyacılar, geçen ay ana krater ağzında yeni bir buhar yarığı açıldığından beri volkanik gaz emisyonlarını yakından izliyorlar.",
+    "ua": "Геохі́міки пи́льно сте́жать за ви́кидами вулкані́чних га́зів з того́ ча́су, як мину́лого мі́сяця на кра́ї головно́го кра́тера утвори́лася нова́ парова́ трі́щина.",
+    "uaPron": "heoHİmıkı PILno STEjat za VIkıdamı vulkaNİÇnıh HAziv z toHO ÇAsu yak mıNUloho Mİsyatsya na KRAyi holovNOho KRAtera utvoRIlasya noVA paroVA TRİŞçına",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The park rangers are closely monitoring river water quality since heavy rain flooded the valley last month.",
-        "pron": "dı paark REYNcırz aar KLOUSli MAnıtıring Rİvır VOOtır KVAlıti sins HEvi reyn FLAdıd dı VEli lest manθ",
+        "en": "The geochemists are closely monitoring volcanic gas emissions since a new steam vent opened on the crater rim last month.",
+        "pron": "dı ciiouKEmists aar KLOUSli MAnıtıring valKEnık ges iMİşınz sins ı nyuu stiim vent OUpınd on dı KREYtır rim lest manθ",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since ... flooded' (suyla doldurduğundan beri) geçmişten bugüne uzanan süreci gösterdiği için 'are ... monitoring' yerine 'have been ... monitoring' kullanılır."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since ... opened' (açıldığından beri) geçmişten bugüne uzanan süreci gösterdiği için 'are ... monitoring' yerine 'have been ... monitoring' kullanılır."
       },
       {
-        "en": "The park rangers have been closely monitoring river water quality since heavy rain flooded the valley last month.",
-        "pron": "dı paark REYNcırz hev biin KLOUSli MAnıtıring Rİvır VOOtır KVAlıti sins HEvi reyn FLAdıd dı VEli lest manθ",
+        "en": "The geochemists have been closely monitoring volcanic gas emissions since a new steam vent opened on the crater rim last month.",
+        "pron": "dı ciiouKEmists hev biin KLOUSli MAnıtıring valKEnık ges iMİşınz sins ı nyuu stiim vent OUpınd on dı KREYtır rim lest manθ",
         "tag": "Continuous (Süren Eylem)",
         "tagClass": "kt-pcont",
         "whyNotTR": ""
       },
       {
-        "en": "The park rangers have closely monitoring river water quality since heavy rain flooded the valley last month.",
-        "pron": "dı paark REYNcırz hev KLOUSli MAnıtıring Rİvır VOOtır KVAlıti sins HEvi reyn FLAdıd dı VEli lest manθ",
+        "en": "The geochemists have closely monitoring volcanic gas emissions since a new steam vent opened on the crater rim last month.",
+        "pron": "dı ciiouKEmists hev KLOUSli MAnıtıring valKEnık ges iMİşınz sins ı nyuu stiim vent OUpınd on dı KREYtır rim lest manθ",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' fiili arasına mutlaka 'been' getirilmelidir."
       },
       {
-        "en": "The park rangers has been closely monitoring river water quality since heavy rain flooded the valley last month.",
-        "pron": "dı paark REYNcırz hez biin KLOUSli MAnıtıring Rİvır VOOtır KVAlıti sins HEvi reyn FLAdıd dı VEli lest manθ",
+        "en": "The geochemists has been closely monitoring volcanic gas emissions since a new steam vent opened on the crater rim last month.",
+        "pron": "dı ciiouKEmists hez biin KLOUSli MAnıtıring valKEnık ges iMİşınz sins ı nyuu stiim vent OUpınd on dı KREYtır rim lest manθ",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The park rangers' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The geochemists' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
       },
       {
-        "en": "The park rangers closely monitored river water quality since heavy rain flooded the valley last month.",
-        "pron": "dı paark REYNcırz KLOUSli MAnıtırd Rİvır VOOtır KVAlıti sins HEvi reyn FLAdıd dı VEli lest manθ",
+        "en": "The geochemists closely monitored volcanic gas emissions since a new steam vent opened on the crater rim last month.",
+        "pron": "dı ciiouKEmists KLOUSli MAnıtırd valKEnık ges iMİşınz sins ı nyuu stiim vent OUpınd on dı KREYtır rim lest manθ",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Simple Past Tuzağı: 'since + Simple Past' yan cümlesi başlangıç noktasını verir; halen devam eden takip süreci 'have been closely monitoring' olmalıdır."
+        "whyNotTR": "Simple Past Tuzağı: 'since + Simple Past' yan cümlesi başlangıç noktasını verir; halen devam eden izleme süreci 'have been closely monitoring' olmalıdır."
       }
     ],
-    "expTR": "'Since + Simple Past' ('since ... flooded') ile başlayan ve halen süren takip süreçleri çoğul öznelerde 'have been + V-ing' ile kurulur.",
-    "expEN": "Ongoing monitoring processes starting from a 'since + Simple Past' clause ('since ... flooded') use 'have been + V-ing' for plural subjects.",
-    "expUA": "Тривалі спостереження, що почалися з моменту 'since + Simple Past' ('since ... flooded'), для множини передаються через 'have been + V-ing'."
+    "expTR": "'Since + Simple Past' ('since ... opened') ile başlayan ve halen süren bilimsel izleme süreçleri çoğul öznelerde 'have been + V-ing' ile kurulur.",
+    "expEN": "Ongoing scientific monitoring processes starting from a 'since + Simple Past' clause ('since ... opened') use 'have been + V-ing' for plural subjects.",
+    "expUA": "Тривалі наукові спостереження, що почалися з моменту 'since + Simple Past' ('since ... opened'), для множини передаються через 'have been + V-ing'."
   },
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Uygunluk ve Standart Karşılama Bildirme (State Compliance + since clause)",
-    "tr": "Bağımsız sağlık denetçileri, yeni su filtreleri geçen sonbaharda yenilendiğinden beri bu şehir yüzme havuzunun güvenlik standartlarını karşıladığını onaylıyor.",
-    "ua": "Незале́жні саніта́рні інспе́ктори підтверджу́ють, що цей міськи́й басе́йн відповіда́є станда́ртам безпе́ки з того́ ча́су, як мину́лої о́сені онови́ли нові́ водяні́ фі́льтри.",
-    "uaPron": "nezaLEJni saniTARni insPEKtorı pidTVERdjuyut şço tsey misKIY baSEYN vidpoviDAye stanDARtam bezPEkı z toHO ÇAsu yak mıNUloyi Oseni onoVIlI noVİ vodyaNİ FİLtrı",
+    "tr": "Bağımsız su kalitesi denetçileri, ters ozmoz membranları geçen sonbaharda yenilendiğinden beri bu güneş enerjili tuzdan arındırma tesisinin saflık standartlarını karşıladığını onaylıyor.",
+    "ua": "Незале́жні інспе́ктори я́кості води́ підтверджу́ють, що ця со́нячна опрі́снювальна ста́нція відповіда́є станда́ртам чистоти́ з того́ ча́су, як мину́лої о́сені онови́ли мембра́ни зворо́тного о́смосу.",
+    "uaPron": "nezaLEJni insPEKtorı YAkoSti voDI pidTVERdjuyut şço tsya SOnyaçna opRİSnyuvalna STANtsiya vidpoviDAye stanDARtam çıstoTI z toHO ÇAsu yak mıNUloyi Oseni onoVIlI memBRAnı zvoROTnoho OSmosu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "This city swimming pool has been meeting safety standards since the new water filters were upgraded last autumn.",
-        "pron": "dis Sİti SVİming puul hez biin Mİİting SEYFti STENdırdz sins dı nyuu VOOtır FİLtırz vör APgreydıd lest OOtım",
+        "en": "This solar desalination facility has been meeting purity standards since the reverse osmosis membranes were upgraded last autumn.",
+        "pron": "dis SOUlır diiselıNEYşın fıSİlıti hez biin Mİİting PYUUrıti STENdırdz sins dı riVÖRS azMOUsis MEMbreynz vör APgreydıd lest OOtım",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Kullanımı Tuzağı: Burada 'meet standards' (standartları karşılamak / uygunluk durumunu sürdürmek) kalıcı uygunluk durumu bildirdiği için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "This city swimming pool is meeting safety standards since the new water filters were upgraded last autumn.",
-        "pron": "dis Sİti SVİming puul iz Mİİting SEYFti STENdırdz sins dı nyuu VOOtır FİLtırz vör APgreydıd lest OOtım",
+        "en": "This solar desalination facility is meeting purity standards since the reverse osmosis membranes were upgraded last autumn.",
+        "pron": "dis SOUlır diiselıNEYşın fıSİlıti iz Mİİting PYUUrıti STENdırdz sins dı riVÖRS azMOUsis MEMbreynz vör APgreydıd lest OOtım",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman Tuzağı: 'since ... were upgraded' ile Şimdiki Zaman kullanılmaz; geçmişten bugüne süren uygunluk durumu Present Perfect gerektirir."
       },
       {
-        "en": "This city swimming pool have met safety standards since the new water filters were upgraded last autumn.",
-        "pron": "dis Sİti SVİming puul hev met SEYFti STENdırdz sins dı nyuu VOOtır FİLtırz vör APgreydıd lest OOtım",
+        "en": "This solar desalination facility have met purity standards since the reverse osmosis membranes were upgraded last autumn.",
+        "pron": "dis SOUlır diiselıNEYşın fıSİlıti hev met PYUUrıti STENdırdz sins dı riVÖRS azMOUsis MEMbreynz vör APgreydıd lest OOtım",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This city swimming pool' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This solar desalination facility' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "This city swimming pool has met safety standards since the new water filters were upgraded last autumn.",
-        "pron": "dis Sİti SVİming puul hez met SEYFti STENdırdz sins dı nyuu VOOtır FİLtırz vör APgreydıd lest OOtım",
+        "en": "This solar desalination facility has met purity standards since the reverse osmosis membranes were upgraded last autumn.",
+        "pron": "dis SOUlır diiselıNEYşın fıSİlıti hez met PYUUrıti STENdırdz sins dı riVÖRS azMOUsis MEMbreynz vör APgreydıd lest OOtım",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "This city swimming pool meets safety standards since the new water filters were upgraded last autumn.",
-        "pron": "dis Sİti SVİming puul miits SEYFti STENdırdz sins dı nyuu VOOtır FİLtırz vör APgreydıd lest OOtım",
+        "en": "This solar desalination facility meets purity standards since the reverse osmosis membranes were upgraded last autumn.",
+        "pron": "dis SOUlır diiselıNEYşın fıSİlıti miits PYUUrıti STENdırdz sins dı riVÖRS azMOUsis MEMbreynz vör APgreydıd lest OOtım",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki yenilemeden ('since ... were upgraded') bugüne süren standart uygunluğu Present Perfect ('has met') gerektirir."
+        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki yenilemeden ('since ... were upgraded') bugüne süren mevzuat uygunluğu Present Perfect ('has met') gerektirir."
       }
     ],
-    "expTR": "Geçmişteki bir yenilemeden ('since ... were upgraded') bugüne dek kesintisiz sağlanan standart uygunluğu 'has/have met' ile kurulur.",
-    "expEN": "Continuous compliance with safety standards starting from a 'since + Simple Past' clause uses 'has/have met'.",
-    "expUA": "Постійна відповідність стандартам безпеки з моменту 'since + Simple Past' дотепер передається через 'has/have met'."
+    "expTR": "Geçmişteki bir teknik yenilemeden ('since ... were upgraded') bugüne dek kesintisiz sağlanan standart uygunluğu 'has/have met' ile kurulur.",
+    "expEN": "Continuous compliance with purity standards starting from a 'since + Simple Past' clause uses 'has/have met'.",
+    "expUA": "Постійна відповідність стандартам чистоти з моменту 'since + Simple Past' дотепер передається через 'has/have met'."
   },
   {
     "level": "B1",
@@ -42596,9 +42335,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 17 (SORULAR: 161 - 170) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -42749,51 +42485,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Yayımlanan Bütçe Raporu Miktarı (Perfect Simple Wh-)",
-    "tr": "Proje yöneticisi, yeni proje eylülde başladığından beri kaç tane haftalık bütçe raporu yayımladı?",
-    "ua": "Скі́льки щотижне́вих бюдже́тних зві́тів опублікува́в керівни́к проє́кту з того́ ча́су, як у ве́ресні розпоча́вся нови́й проє́кт?",
-    "uaPron": "SKİLkı şçotıjNEvıh byudJETnıh ZVİtiv opublikuVAV kerivNIK proYEKtu z toHO ÇAsu yak u VEresni rozpoÇAVsya noVIY proYEKT",
+    "category": "Wh- Sorusu - Yayımlanan Arkeobotanik Raporu Miktarı (Perfect Simple Wh-)",
+    "tr": "Baş arkeobotanikçi, neolitik yerleşim kazısı eylülde başladığından beri kaç tane antik polen analizi raporu yayımladı?",
+    "ua": "Скі́льки зві́тів про ана́ліз да́внього пилку́ опублікува́в головни́й археобота́нік з того́ ча́су, як у ве́ресні почали́ся розко́пки неоліти́чного посе́лення?",
+    "uaPron": "SKİLkı ZVİtiv pro aNAliz DAVnoho pılKU opublikuVAV holovNIY arheoboTAnik z toHO ÇAsu yak u VEresni poçaLIsya rozKOPkı neoliTIÇnoho poSElennya",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How many weekly budget reports has the project manager been publishing since the new project began in September?",
-        "pron": "hau MEni Vİİkli BAcıt riPOORTS hez dı PRAdcekt MEnıcır biin PABlişing sins dı nyuu PRAdcekt biGEN in sepTEMbır",
+        "en": "How many pollen analysis reports has the chief archaeobotanist been publishing since the Neolithic excavation began in September?",
+        "pron": "hau MEni PAlın ıNElısıs riPOORTS hez dı çiif aarkiiouBAtınıst biin PABlişing sins dı niiıLİθik ekskıVEYşın biGEN in sepTEMbır",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many weekly budget reports...?' (Kaç haftalık bütçe raporu?) tamamlanmış rapor sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many pollen analysis reports...?' (Kaç polen analizi raporu?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long weekly budget reports has the project manager published since the new project began in September?",
-        "pron": "hau long Vİİkli BAcıt riPOORTS hez dı PRAdcekt MEnıcır PABlişt sins dı nyuu PRAdcekt biGEN in sepTEMbır",
+        "en": "How long pollen analysis reports has the chief archaeobotanist published since the Neolithic excavation began in September?",
+        "pron": "hau long PAlın ıNElısıs riPOORTS hez dı çiif aarkiiouBAtınıst PABlişt sins dı niiıLİθik ekskıVEYşın biGEN in sepTEMbır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Sayılabilir rapor adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
       },
       {
-        "en": "How many weekly budget reports the project manager has published since the new project began in September?",
-        "pron": "hau MEni Vİİkli BAcıt riPOORTS dı PRAdcekt MEnıcır hez PABlişt sins dı nyuu PRAdcekt biGEN in sepTEMbır",
+        "en": "How many pollen analysis reports the chief archaeobotanist has published since the Neolithic excavation began in September?",
+        "pron": "hau MEni PAlın ıNElısıs riPOORTS dı çiif aarkiiouBAtınıst hez PABlişt sins dı niiıLİθik ekskıVEYşın biGEN in sepTEMbır",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the project manager') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the chief archaeobotanist') önce gelmelidir."
       },
       {
-        "en": "How many weekly budget reports have the project manager published since the new project began in September?",
-        "pron": "hau MEni Vİİkli BAcıt riPOORTS hev dı PRAdcekt MEnıcır PABlişt sins dı nyuu PRAdcekt biGEN in sepTEMbır",
+        "en": "How many pollen analysis reports have the chief archaeobotanist published since the Neolithic excavation began in September?",
+        "pron": "hau MEni PAlın ıNElısıs riPOORTS hev dı çiif aarkiiouBAtınıst PABlişt sins dı niiıLİθik ekskıVEYşın biGEN in sepTEMbır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the project manager' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the chief archaeobotanist' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many weekly budget reports has the project manager published since the new project began in September?",
-        "pron": "hau MEni Vİİkli BAcıt riPOORTS hez dı PRAdcekt MEnıcır PABlişt sins dı nyuu PRAdcekt biGEN in sepTEMbır",
+        "en": "How many pollen analysis reports has the chief archaeobotanist published since the Neolithic excavation began in September?",
+        "pron": "hau MEni PAlın ıNElısıs riPOORTS hez dı çiif aarkiiouBAtınıst PABlişt sins dı niiıLİθik ekskıVEYşın biGEN in sepTEMbır",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "'Since the new project began...' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış rapor adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
-    "expEN": "Even with 'since the new project began...', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
-    "expUA": "Навіть із підрядним реченням 'since the new project began...', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
+    "expTR": "'Since the Neolithic excavation began...' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
+    "expEN": "Even with 'since the Neolithic excavation began...', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
+    "expUA": "Навіть із підрядним реченням 'since the Neolithic excavation began...', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
   },
   {
     "level": "B1",
@@ -43044,42 +42780,42 @@ const PPCS_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Sahiplik Bildirme (Stative Verb 'own' + since clause)",
-    "tr": "Kasaba tarih müzesi, yerel spor kulübü geçen sonbaharda devrettiğinden beri bu eski klasik bisiklete sahip.",
-    "ua": "Міськи́й істори́чний музе́й володі́є цим ста́рим класи́чним велосипе́дом з того́ ча́су, як місце́вий спорти́вний клуб переда́в його́ мину́лої о́сені.",
-    "uaPron": "misKIY ıstoRIÇnıy muZEY voloDİye tsım staRİM klaSIÇnım velosıPEdom z toHO ÇAsu yak misTSEvıy sporTIVnıy klub pereDAV yoHO mıNUloyi Oseni",
+    "tr": "Bölge denizcilik müzesi, tarihi kurtarma birliği eski istasyonu geçen sonbaharda devrettiğinden beri bu on dokuzuncu yüzyıl ahşap cankurtaran filikasına sahip.",
+    "ua": "Регіона́льний морськи́й музе́й володі́є ціє́ю дерев'я́ною рятува́льною шлю́пкою дев'ятна́дцятого столі́ття з того́ ча́су, як рятува́льна слу́жба передала́ ста́ру ста́нцію мину́лої о́сені.",
+    "uaPron": "rehioNALnıy morSKIY muZEY voloDİye tsiYEyu derevYAnoyu ryatuVALnoyu ŞLYUPkoyu devyatNADtsyatoho stoLİTtya z toHO ÇAsu yak ryatuVALna SLUJba peredaLA STAru STANtsiyu mıNUloyi Oseni",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The town history museum has been owning this classic old bicycle since the local sports club transferred it.",
-        "pron": "dı taun HİStri myuuZİİım hez biin OUning dis KLESık ould BAYsıkıl sins dı LOUkıl spoorts klab trensFÖRD it",
+        "en": "The regional maritime museum has been owning this nineteenth-century wooden lifeboat since the rescue service transferred the station.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hez biin OUning dis naynTİİNΘ-SENçəri VUdın LAYFbout sins dı RESkyuu SÖRvis trensFÖRD dı STEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'own' (sahip olmak) mülkiyet bildiren bir durum fiilidir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "The town history museum is owning this classic old bicycle since the local sports club transferred it.",
-        "pron": "dı taun HİStri myuuZİİım iz OUning dis KLESık ould BAYsıkıl sins dı LOUkıl spoorts klab trensFÖRD it",
+        "en": "The regional maritime museum is owning this nineteenth-century wooden lifeboat since the rescue service transferred the station.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım iz OUning dis naynTİİNΘ-SENçəri VUdın LAYFbout sins dı RESkyuu SÖRvis trensFÖRD dı STEYşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... transferred' ile Şimdiki Zaman kullanılmaz ve 'own' fiiline '-ing' eklenmez."
       },
       {
-        "en": "The town history museum have owned this classic old bicycle since the local sports club transferred it.",
-        "pron": "dı taun HİStri myuuZİİım hev ound dis KLESık ould BAYsıkıl sins dı LOUkıl spoorts klab trensFÖRD it",
+        "en": "The regional maritime museum have owned this nineteenth-century wooden lifeboat since the rescue service transferred the station.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hev ound dis naynTİİNΘ-SENçəri VUdın LAYFbout sins dı RESkyuu SÖRvis trensFÖRD dı STEYşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The town history museum' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The regional maritime museum' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The town history museum has owned this classic old bicycle since the local sports club transferred it.",
-        "pron": "dı taun HİStri myuuZİİım hez ound dis KLESık ould BAYsıkıl sins dı LOUkıl spoorts klab trensFÖRD it",
+        "en": "The regional maritime museum has owned this nineteenth-century wooden lifeboat since the rescue service transferred the station.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hez ound dis naynTİİNΘ-SENçəri VUdın LAYFbout sins dı RESkyuu SÖRvis trensFÖRD dı STEYşın",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "The town history museum owns this classic old bicycle since the local sports club transferred it.",
-        "pron": "dı taun HİStri myuuZİİım ounz dis KLESık ould BAYsıkıl sins dı LOUkıl spoorts klab trensFÖRD it",
+        "en": "The regional maritime museum owns this nineteenth-century wooden lifeboat since the rescue service transferred the station.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım ounz dis naynTİİNΘ-SENçəri VUdın LAYFbout sins dı RESkyuu SÖRvis trensFÖRD dı STEYşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki devir işleminden ('since ... transferred') bugüne süren mülkiyet Present Perfect ('has owned') gerektirir."
@@ -43089,9 +42825,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 18 (SORULAR: 171 - 180) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -43438,51 +43171,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Tamamlanmış Başarı ve Miktar - Bina Güvenlik Sistemi Kurulumu (Perfect Simple)",
-    "tr": "Teknisyen, bina girişlerini kontrol ettikten sonra bu ay dört yeni güvenlik kamerası kurdu.",
-    "ua": "Те́хнік встанови́в чоти́ри нові́ ка́мери відеоспостере́ження цьо́го мі́сяця пі́сля переві́рки вхо́дів до буді́влі.",
-    "uaPron": "TEHnik vstanoVIV çoTIrı noVİ KAmeRı videospostereJENnya TSOho Mİsyatsya PİSlya pereVİRkı VHOdiv do buDİVli",
+    "category": "Tamamlanmış Başarı ve Miktar - Kutup Araştırma Ekipmanı Üretimi (Perfect Simple)",
+    "tr": "Kutup mühendisi, soğuk hava dayanıklılık testlerini inceledikten sonra bu ay dört otonom buzul kalınlığı ölçüm istasyonu kurdu.",
+    "ua": "Поля́рний інжене́р встанови́в чоти́ри автоно́мні ста́нції вимі́рювання товщини́ льо́ду цьо́го мі́сяця пі́сля ана́лізу морозості́йких випро́бувань.",
+    "uaPron": "poLYARnıy injeNER vstanoVIV çoTIrı avtoNOMni STANtsiyi vıMİryuvannya tovşçıNI LYOdu TSOho Mİsyatsya PİSlya aNAlizu morozoSTİYkıh vıPRObuvan",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The technician has been installing four new security cameras this month after checking the building entrances.",
-        "pron": "dı tekNİşın hez biin inSTOOling foor nyuu siKYUUrıti KEmırız dis manθ EFtır ÇEking dı BİLDing ENtrınsız",
+        "en": "The polar engineer has been deploying four autonomous ice-thickness monitoring stations this month after reviewing cold tests.",
+        "pron": "dı POUlır encıNİİR hez biin diPLOYing foor ooTAnımıs ays-ΘİKnıs MAnıtıring STEYşınz dis manθ EFtır riVYUUing kould tests",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'four new security cameras' (dört yeni güvenlik kamerası) tamamlanmış net sayıyı bildirdiği için Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'four autonomous ice-thickness monitoring stations' (dört otonom buzul kalınlığı ölçüm istasyonu) tamamlanmış net sayıyı bildirdiği için Perfect Simple kullanılır."
       },
       {
-        "en": "The technician has installed four new security cameras this month after checking the building entrances.",
-        "pron": "dı tekNİşın hez inSTOOLD foor nyuu siKYUUrıti KEmırız dis manθ EFtır ÇEking dı BİLDing ENtrınsız",
+        "en": "The polar engineer has deployed four autonomous ice-thickness monitoring stations this month after reviewing cold tests.",
+        "pron": "dı POUlır encıNİİR hez diPLOYD foor ooTAnımıs ays-ΘİKnıs MAnıtıring STEYşınz dis manθ EFtır riVYUUing kould tests",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "The technician have installed four new security cameras this month after checking the building entrances.",
-        "pron": "dı tekNİşın hev inSTOOLD foor nyuu siKYUUrıti KEmırız dis manθ EFtır ÇEking dı BİLDing ENtrınsız",
+        "en": "The polar engineer have deployed four autonomous ice-thickness monitoring stations this month after reviewing cold tests.",
+        "pron": "dı POUlır encıNİİR hev diPLOYD foor ooTAnımıs ays-ΘİKnıs MAnıtıring STEYşınz dis manθ EFtır riVYUUing kould tests",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The technician' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The polar engineer' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The technician is installing four new security cameras this month after checking the building entrances.",
-        "pron": "dı tekNİşın iz inSTOOling foor nyuu siKYUUrıti KEmırız dis manθ EFtır ÇEking dı BİLDing ENtrınsız",
+        "en": "The polar engineer is deploying four autonomous ice-thickness monitoring stations this month after reviewing cold tests.",
+        "pron": "dı POUlır encıNİİR iz diPLOYing foor ooTAnımıs ays-ΘİKnıs MAnıtıring STEYşınz dis manθ EFtır riVYUUing kould tests",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this month' içinde tamamlanmış dört ayrı kurulumu ifade ederken Şimdiki Zaman kullanılmaz."
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this month' içinde tamamlanmış dört ayrı istasyonu ifade ederken Şimdiki Zaman kullanılmaz."
       },
       {
-        "en": "The technician has install four new security cameras this month after checking the building entrances.",
-        "pron": "dı tekNİşın hez inSTOOL foor nyuu siKYUUrıti KEmırız dis manθ EFtır ÇEking dı BİLDing ENtrınsız",
+        "en": "The polar engineer has deploy four autonomous ice-thickness monitoring stations this month after reviewing cold tests.",
+        "pron": "dı POUlır encıNİİR hez diPLOY foor ooTAnımıs ays-ΘİKnıs MAnıtıring STEYşınz dis manθ EFtır riVYUUing kould tests",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('install') değil 3. hali ('installed') kullanılmalıdır."
+        "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('deploy') değil 3. hali ('deployed') kullanılmalıdır."
       }
     ],
-    "expTR": "Henüz bitmemiş bir zaman dilimi ('this month') içinde tamamlanan net sayıdaki cihazlar ('four new security cameras') 'has + V3 (installed)' ile ifade edilir.",
-    "expEN": "A specific count of completed installations ('four new security cameras') within an unfinished period ('this month') uses 'has + V3 (installed)'.",
-    "expUA": "Конкретна кількість встановлених камер ('four new security cameras') у межах незавершеного періоду ('this month') передається через 'has + V3 (installed)'."
+    "expTR": "Henüz bitmemiş bir zaman dilimi ('this month') içinde tamamlanan net sayıdaki istasyonlar ('four autonomous ice-thickness monitoring stations') 'has + V3 (deployed)' ile ifade edilir.",
+    "expEN": "A specific count of completed stations ('four autonomous ice-thickness monitoring stations') within an unfinished period ('this month') uses 'has + V3 (deployed)'.",
+    "expUA": "Конкретна кількість розгорнутих станцій ('four autonomous ice-thickness monitoring stations') у межах незавершеного періоду ('this month') передається через 'has + V3 (deployed)'."
   },
   {
     "level": "B1",
@@ -43582,9 +43315,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 19 (SORULAR: 181 - 190) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -43735,51 +43465,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Yayımlanan Müşteri Raporu Miktarı (Perfect Simple Wh-)",
-    "tr": "Mağaza müdürü, sonbahar indirim etkinliği başladığından beri kaç tane müşteri geri bildirim raporu yayımladı?",
-    "ua": "Скі́льки зві́тів із ві́дгуками кліє́нтів опублікува́в керу́ючий магази́ном з того́ ча́су, як почала́ся осі́ння акція розпро́дажу?",
-    "uaPron": "SKİLkı ZVİtiv iz VİDhukamı kliYENtiv opublikuVAV keRUyuçıy mahaZInom z toHO ÇAsu yak poçaLAsya oSİNnya AKtsiya rozPROdaju",
+    "category": "Wh- Sorusu - Yayımlanan Arkeometri Raporu Miktarı (Perfect Simple Wh-)",
+    "tr": "Baş arkeometrik uzmanı, tunç çağı höyük kazısı kasımda başladığından beri kaç tane metal izotop analizi raporu yayımladı?",
+    "ua": "Скі́льки зві́тів про ізото́пний ана́ліз мета́лів опублікува́в головни́й спеціалі́ст з археоме́трії з того́ ча́су, як у листопа́ді почали́ся розко́пки курга́ну бро́нзової доби́?",
+    "uaPron": "SKİLkı ZVİtiv pro izoTOPnıy aNAliz meTAliv opublikuVAV holovNIY spetsiaLİST z arheoMETriyi z toHO ÇAsu yak u lıstoPAdi poçaLIsya rozKOPkı kurHAnu BRONzovoyi doBI",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How many customer feedback reports has the store manager been publishing since the autumn sales event began?",
-        "pron": "hau MEni KAstımır FİİDbek riPOORTS hez dı stoor MEnıcır biin PABlişing sins di OOtım seylz iVENT biGEN",
+        "en": "How many metal isotope reports has the chief archaeometrist been publishing since the Bronze Age mound excavation began?",
+        "pron": "hau MEni MEtıl AYsıtoup riPOORTS hez dı çiif aarkiiAMıtrist biin PABlişing sins dı branz eyc maund ekskıVEYşın biGEN",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many customer feedback reports...?' (Kaç müşteri geri bildirim raporu?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many metal isotope reports...?' (Kaç metal izotop raporu?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long customer feedback reports has the store manager published since the autumn sales event began?",
-        "pron": "hau long KAstımır FİİDbek riPOORTS hez dı stoor MEnıcır PABlişt sins di OOtım seylz iVENT biGEN",
+        "en": "How long metal isotope reports has the chief archaeometrist published since the Bronze Age mound excavation began?",
+        "pron": "hau long MEtıl AYsıtoup riPOORTS hez dı çiif aarkiiAMıtrist PABlişt sins dı branz eyc maund ekskıVEYşın biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Sayılabilir rapor adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
       },
       {
-        "en": "How many customer feedback reports the store manager has published since the autumn sales event began?",
-        "pron": "hau MEni KAstımır FİİDbek riPOORTS dı stoor MEnıcır hez PABlişt sins di OOtım seylz iVENT biGEN",
+        "en": "How many metal isotope reports the chief archaeometrist has published since the Bronze Age mound excavation began?",
+        "pron": "hau MEni MEtıl AYsıtoup riPOORTS dı çiif aarkiiAMıtrist hez PABlişt sins dı branz eyc maund ekskıVEYşın biGEN",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the store manager') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the chief archaeometrist') önce gelmelidir."
       },
       {
-        "en": "How many customer feedback reports have the store manager published since the autumn sales event began?",
-        "pron": "hau MEni KAstımır FİİDbek riPOORTS hev dı stoor MEnıcır PABlişt sins di OOtım seylz iVENT biGEN",
+        "en": "How many metal isotope reports have the chief archaeometrist published since the Bronze Age mound excavation began?",
+        "pron": "hau MEni MEtıl AYsıtoup riPOORTS hev dı çiif aarkiiAMıtrist PABlişt sins dı branz eyc maund ekskıVEYşın biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the store manager' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the chief archaeometrist' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many customer feedback reports has the store manager published since the autumn sales event began?",
-        "pron": "hau MEni KAstımır FİİDbek riPOORTS hez dı stoor MEnıcır PABlişt sins di OOtım seylz iVENT biGEN",
+        "en": "How many metal isotope reports has the chief archaeometrist published since the Bronze Age mound excavation began?",
+        "pron": "hau MEni MEtıl AYsıtoup riPOORTS hez dı çiif aarkiiAMıtrist PABlişt sins dı branz eyc maund ekskıVEYşın biGEN",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "'Since the autumn sales event began' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
-    "expEN": "Even with 'since the autumn sales event began', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
-    "expUA": "Навіть із підрядним реченням 'since the autumn sales event began', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
+    "expTR": "'Since the Bronze Age mound excavation began' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
+    "expEN": "Even with 'since the Bronze Age mound excavation began', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
+    "expUA": "Навіть із підрядним реченням 'since the Bronze Age mound excavation began', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
   },
   {
     "level": "B1",
@@ -44075,9 +43805,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 20 (SORULAR: 191 - 200) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -44131,50 +43858,50 @@ const PPCS_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Uygunluk ve Standart Karşılama Bildirme (State Compliance + since clause)",
-    "tr": "Bağımsız sağlık denetçileri, yeni fırınlar geçen sonbaharda kurulduğundan beri bu mahalle restoranının hijyen kurallarını karşıladığını onaylıyor.",
-    "ua": "Незале́жні саніта́рні інспе́ктори підтверджу́ють, що цей райо́нний рестора́н відповіда́є гігієні́чним пра́вилам з того́ ча́су, як мину́лої о́сені встанови́ли нові́ пе́чі.",
-    "uaPron": "nezaLEJni saniTARni insPEKtorı pidTVERdjuyut şço tsey raYONnıy restoRAN vidpoviDAye hihiyeNİÇnım PRAvılam z toHO ÇAsu yak mıNUloyi Oseni vstanoVIlI noVİ PEçi",
+    "tr": "Bağımsız deniz güvenliği denetçileri, uydu tabanlı çarpışma önleme sistemleri geçen sonbaharda kurulduğundan beri bu kutup ikmal gemisinin uluslararası seyir kurallarını karşıladığını onaylıyor.",
+    "ua": "Незале́жні морські́ інспе́ктори безпе́ки підтверджу́ють, що це поля́рне су́дно постача́ння відповіда́є міжнаро́дним пра́вилам суднопла́вства з того́ ча́су, як мину́лої о́сені встанови́ли супу́тникові систе́ми запобіга́ння зі́ткненням.",
+    "uaPron": "nezaLEJni morSKİ insPEKtorı bezPEkı pidTVERdjuyut şço tse poLYARne SUDno postaÇANnya vidpoviDAye mijnarODnım PRAvılam sudnoPLAVstva z toHO ÇAsu yak mıNUloyi Oseni vstanoVIlI suPUTnıkovi sısTEmı zapobiHANnya ZİTknennyam",
     "correctIndex": 3,
     "options": [
       {
-        "en": "This neighborhood restaurant has been meeting strict hygiene standards since new ovens were installed last autumn.",
-        "pron": "dis NEYbırhud REStırant hez biin Mİİting strikt HAYciin STENdırdz sins nyuu Avınz vör inSTOOLD lest OOtım",
+        "en": "This polar supply ship has been meeting international maritime regulations since satellite collision systems were installed last autumn.",
+        "pron": "dis POUlır sıPLAY şip hez biin Mİİting intırNEşınıl MErıtaym regyıLEYşınz sins SEtılayt kıLİjın SİStımz vör inSTOOLD lest OOtım",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Durum Kullanımı Tuzağı: Burada 'meet standards' (standartları karşılamak / uygunluk durumunu sürdürmek) kalıcı uygunluk durumu bildirdiği için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Durum Kullanımı Tuzağı: Burada 'meet regulations' (kuralları karşılamak / uygunluk durumunu sürdürmek) kalıcı uygunluk durumu bildirdiği için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "This neighborhood restaurant is meeting strict hygiene standards since new ovens were installed last autumn.",
-        "pron": "dis NEYbırhud REStırant iz Mİİting strikt HAYciin STENdırdz sins nyuu Avınz vör inSTOOLD lest OOtım",
+        "en": "This polar supply ship is meeting international maritime regulations since satellite collision systems were installed last autumn.",
+        "pron": "dis POUlır sıPLAY şip iz Mİİting intırNEşınıl MErıtaym regyıLEYşınz sins SEtılayt kıLİjın SİStımz vör inSTOOLD lest OOtım",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman Tuzağı: 'since ... were installed' ile Şimdiki Zaman kullanılmaz; geçmişten bugüne süren uygunluk durumu Present Perfect gerektirir."
       },
       {
-        "en": "This neighborhood restaurant have met strict hygiene standards since new ovens were installed last autumn.",
-        "pron": "dis NEYbırhud REStırant hev met strikt HAYciin STENdırdz sins nyuu Avınz vör inSTOOLD lest OOtım",
+        "en": "This polar supply ship have met international maritime regulations since satellite collision systems were installed last autumn.",
+        "pron": "dis POUlır sıPLAY şip hev met intırNEşınıl MErıtaym regyıLEYşınz sins SEtılayt kıLİjın SİStımz vör inSTOOLD lest OOtım",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This neighborhood restaurant' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'This polar supply ship' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "This neighborhood restaurant has met strict hygiene standards since new ovens were installed last autumn.",
-        "pron": "dis NEYbırhud REStırant hez met strikt HAYciin STENdırdz sins nyuu Avınz vör inSTOOLD lest OOtım",
+        "en": "This polar supply ship has met international maritime regulations since satellite collision systems were installed last autumn.",
+        "pron": "dis POUlır sıPLAY şip hez met intırNEşınıl MErıtaym regyıLEYşınz sins SEtılayt kıLİjın SİStımz vör inSTOOLD lest OOtım",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "This neighborhood restaurant meets strict hygiene standards since new ovens were installed last autumn.",
-        "pron": "dis NEYbırhud REStırant miits strikt HAYciin STENdırdz sins nyuu Avınz vör inSTOOLD lest OOtım",
+        "en": "This polar supply ship meets international maritime regulations since satellite collision systems were installed last autumn.",
+        "pron": "dis POUlır sıPLAY şip miits intırNEşınıl MErıtaym regyıLEYşınz sins SEtılayt kıLİjın SİStımz vör inSTOOLD lest OOtım",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki kurulumdan ('since ... were installed') bugüne süren mevzuat uygunluğu Present Perfect ('has met') gerektirir."
       }
     ],
-    "expTR": "Geçmişteki bir kurulumdan ('since ... were installed') bugüne dek kesintisiz sağlanan standart uygunluğu 'has/have met' ile kurulur.",
-    "expEN": "Continuous compliance with hygiene standards starting from a 'since + Simple Past' clause uses 'has/have met'.",
-    "expUA": "Постійна відповідність гігієнічним стандартам з моменту 'since + Simple Past' дотепер передається через 'has/have met'."
+    "expTR": "Geçmişteki bir teknik donanım kurulumundan ('since ... were installed') bugüne dek kesintisiz sağlanan standart uygunluğu 'has/have met' ile kurulur.",
+    "expEN": "Continuous compliance with maritime regulations starting from a 'since + Simple Past' clause uses 'has/have met'.",
+    "expUA": "Постійна відповідність правилам судноплавства з моменту 'since + Simple Past' дотепер передається через 'has/have met'."
   },
   {
     "level": "B1",
@@ -44228,51 +43955,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Yayımlanan Gezi Blogu Yazısı Miktarı (Perfect Simple Wh-)",
-    "tr": "Genç yazar, Avrupa seyahati başladığından beri kaç tane gezi blogu yazısı yayımladı?",
-    "ua": "Скі́льки дописі́в у тре́вел-бло́зі опублікува́ла молода́ а́вторка з того́ ча́су, як почала́ся її́ європе́йська по́дорож?",
-    "uaPron": "SKİLkı DOpısiv u TREvel-BLOzi opublikuVAla moloDA AVtorka z toHO ÇAsu yak poçaLAsya yiYİ yevroPEYska POdoroj",
+    "category": "Wh- Sorusu - Yayımlanan Paleontoloji Raporu Miktarı (Perfect Simple Wh-)",
+    "tr": "Baş paleontolog, kireçtaşı vadisi kazısı aralıkta başladığından beri kaç tane fosil tortul katman raporu yayımladı?",
+    "ua": "Скі́льки зві́тів про викопні́ осадо́ві шари́ опублікува́в головни́й палеонто́лог з того́ ча́су, як у гру́дні почали́ся розко́пки вапняко́вої доли́ни?",
+    "uaPron": "SKİLkı ZVİtiv pro vıkopNİ osaDOvi şaRI opublikuVAV holovNIY paleonTOloh z toHO ÇAsu yak u HRUDni poçaLIsya rozKOPkı vapnyaKOvoyi doLInı",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How many travel blog posts has the young writer been publishing since her European trip began?",
-        "pron": "hau MEni TREvıl blag pousts hez dı yang RAYtır biin PABlişing sins hör yuırıPİİın trip biGEN",
+        "en": "How many fossil sediment reports has the chief paleontologist been publishing since the limestone valley excavation began?",
+        "pron": "hau MEni FAsıl SEdımınt riPOORTS hez dı çiif peyliınTAlıcist biin PABlişing sins dı LAYMstoun VEli ekskıVEYşın biGEN",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many travel blog posts...?' (Kaç gezi blogu yazısı?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many fossil sediment reports...?' (Kaç fosil tortul raporu?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long travel blog posts has the young writer published since her European trip began?",
-        "pron": "hau long TREvıl blag pousts hez dı yang RAYtır PABlişt sins hör yuırıPİİın trip biGEN",
+        "en": "How long fossil sediment reports has the chief paleontologist published since the limestone valley excavation began?",
+        "pron": "hau long FAsıl SEdımınt riPOORTS hez dı çiif peyliınTAlıcist PABlişt sins dı LAYMstoun VEli ekskıVEYşın biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Sayılabilir yazı adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
+        "whyNotTR": "Sayılabilir rapor adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
       },
       {
-        "en": "How many travel blog posts the young writer has published since her European trip began?",
-        "pron": "hau MEni TREvıl blag pousts dı yang RAYtır hez PABlişt sins hör yuırıPİİın trip biGEN",
+        "en": "How many fossil sediment reports the chief paleontologist has published since the limestone valley excavation began?",
+        "pron": "hau MEni FAsıl SEdımınt riPOORTS dı çiif peyliınTAlıcist hez PABlişt sins dı LAYMstoun VEli ekskıVEYşın biGEN",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the young writer') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the chief paleontologist') önce gelmelidir."
       },
       {
-        "en": "How many travel blog posts have the young writer published since her European trip began?",
-        "pron": "hau MEni TREvıl blag pousts hev dı yang RAYtır PABlişt sins hör yuırıPİİın trip biGEN",
+        "en": "How many fossil sediment reports have the chief paleontologist published since the limestone valley excavation began?",
+        "pron": "hau MEni FAsıl SEdımınt riPOORTS hev dı çiif peyliınTAlıcist PABlişt sins dı LAYMstoun VEli ekskıVEYşın biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the young writer' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the chief paleontologist' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many travel blog posts has the young writer published since her European trip began?",
-        "pron": "hau MEni TREvıl blag pousts hez dı yang RAYtır PABlişt sins hör yuırıPİİın trip biGEN",
+        "en": "How many fossil sediment reports has the chief paleontologist published since the limestone valley excavation began?",
+        "pron": "hau MEni FAsıl SEdımınt riPOORTS hez dı çiif peyliınTAlıcist PABlişt sins dı LAYMstoun VEli ekskıVEYşın biGEN",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "'Since her European trip began' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
-    "expEN": "Even with 'since her European trip began', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
-    "expUA": "Навіть із підрядним реченням 'since her European trip began', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
+    "expTR": "'Since the limestone valley excavation began' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
+    "expEN": "Even with 'since the limestone valley excavation began', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
+    "expUA": "Навіть із підрядним реченням 'since the limestone valley excavation began', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
   },
   {
     "level": "B1",
@@ -44568,9 +44295,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 21 (SORULAR: 201 - 210) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -45016,54 +44740,51 @@ const PPCS_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Sahiplik Bildirme (Stative Verb 'own' + since clause)",
-    "tr": "Mahalle kültür merkezi, yerel kafe geçen sonbaharda kapandığından beri bu eski ahşap masaya sahip.",
-    "ua": "Ра́йонний центр володі́є цим стари́м дерев'я́ним столо́м з того́ ча́су, як місце́ве кафе́ закри́лося мину́лої о́сені.",
-    "uaPron": "raYONnıy tsentr voloDİye tsım staRİM derevYAnım stoLOM z toHO ÇAsu yak misTSEve kaFE zaKRIlosya mıNUloyi Oseni",
+    "tr": "Bölge denizcilik müzesi, tarihi tersane koleksiyonunu geçen sonbaharda devrettiğinden beri bu on sekizinci yüzyıl oymalı ahşap gemi baş figürüne sahip.",
+    "ua": "Регіона́льний морськи́й музе́й володі́є ціє́ю різьблено́ю дерев'я́ною носово́ю фігу́рою вісімна́дцятого столі́ття з того́ ча́су, як істори́чна ве́рф передала́ свою́ коле́кцію мину́лої о́сені.",
+    "uaPron": "rehioNALnıy morSKIY muZEY voloDİye tsiYEyu rizbLEnoyu derevYAnoyu nosoVOyu fiHUroyu visimNADtsyatoho stoLİTtya z toHO ÇAsu yak ıstoRIÇna verf peredaLA svoYU koLEKtsiyu mıNUloyi Oseni",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The neighborhood center has been owning this old wooden table since the local cafe closed last autumn.",
-        "pron": "dı NEYbırhud SENtır hez biin OUning dis ould VUdın TEYbıl sins dı LOUkıl keFEY klouzd lest OOtım",
+        "en": "The regional maritime museum has been owning this eighteenth-century carved wooden figurehead since the historic shipyard transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hez biin OUning dis eyTİİNΘ-SENçəri kaarvd VUdın FİGyırhed sins dı hiSTOrık ŞİPyaard trensFÖRD its kıLEKşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'own' (sahip olmak) mülkiyet bildiren bir durum fiilidir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "The neighborhood center is owning this old wooden table since the local cafe closed last autumn.",
-        "pron": "dı NEYbırhud SENtır iz OUning dis ould VUdın TEYbıl sins dı LOUkıl keFEY klouzd lest OOtım",
+        "en": "The regional maritime museum is owning this eighteenth-century carved wooden figurehead since the historic shipyard transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım iz OUning dis eyTİİNΘ-SENçəri kaarvd VUdın FİGyırhed sins dı hiSTOrık ŞİPyaard trensFÖRD its kıLEKşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... closed' ile Şimdiki Zaman kullanılmaz ve 'own' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... transferred' ile Şimdiki Zaman kullanılmaz ve 'own' fiiline '-ing' eklenmez."
       },
       {
-        "en": "The neighborhood center have owned this old wooden table since the local cafe closed last autumn.",
-        "pron": "dı NEYbırhud SENtır hev ound dis ould VUdın TEYbıl sins dı LOUkıl keFEY klouzd lest OOtım",
+        "en": "The regional maritime museum have owned this eighteenth-century carved wooden figurehead since the historic shipyard transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hev ound dis eyTİİNΘ-SENçəri kaarvd VUdın FİGyırhed sins dı hiSTOrık ŞİPyaard trensFÖRD its kıLEKşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The neighborhood center' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The regional maritime museum' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The neighborhood center has owned this old wooden table since the local cafe closed last autumn.",
-        "pron": "dı NEYbırhud SENtır hez ound dis ould VUdın TEYbıl sins dı LOUkıl keFEY klouzd lest OOtım",
+        "en": "The regional maritime museum has owned this eighteenth-century carved wooden figurehead since the historic shipyard transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hez ound dis eyTİİNΘ-SENçəri kaarvd VUdın FİGyırhed sins dı hiSTOrık ŞİPyaard trensFÖRD its kıLEKşın",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "The neighborhood center owns this old wooden table since the local cafe closed last autumn.",
-        "pron": "dı NEYbırhud SENtır ounz dis ould VUdın TEYbıl sins dı LOUkıl keFEY klouzd lest OOtım",
+        "en": "The regional maritime museum owns this eighteenth-century carved wooden figurehead since the historic shipyard transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım ounz dis eyTİİNΘ-SENçəri kaarvd VUdın FİGyırhed sins dı hiSTOrık ŞİPyaard trensFÖRD its kıLEKşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki kapanıştan ('since ... closed') bugüne süren mülkiyet Present Perfect ('has owned') gerektirir."
+        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki devir işleminden ('since ... transferred') bugüne süren mülkiyet Present Perfect ('has owned') gerektirir."
       }
     ],
     "expTR": "'Own' (sahip olmak) durum fiili olduğu için '-ing' almaz; 'since + Simple Past' ile geçmişten bugüne süren sahiplik 'has/have owned' ile anlatılır.",
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 22 (SORULAR: 211 - 220) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -45214,51 +44935,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Yayımlanan Yemek Videosu Miktarı (Perfect Simple Wh-)",
-    "tr": "Genç şef, çevrimiçi kanalı ocakta başladığından beri kaç tane yemek tarifi videosu yayımladı?",
-    "ua": "Скі́льки відеореце́птів опублікува́в молоди́й ку́хар з того́ ча́су, як у сі́чні запрацюва́в його́ онла́йн-кана́л?",
-    "uaPron": "SKİLkı videoreTSEPtv opublikuVAV moloDIY KUhar z toHO ÇAsu yak u SİÇni zapratsyuVAV yoHO onLAYN-kaNAL",
+    "category": "Wh- Sorusu - Yayımlanan Arkeozooloji Raporu Miktarı (Perfect Simple Wh-)",
+    "tr": "Baş arkeozoolog, antik liman yerleşimi kazısı ocakta başladığından beri kaç tane hayvan kemiği analizi raporu yayımladı?",
+    "ua": "Скі́льки зві́тів про ана́ліз кісто́к твари́н опублікува́в головни́й археозоо́лог з того́ ча́су, як у сі́чні почали́ся розко́пки анти́чного порто́вого посе́лення?",
+    "uaPron": "SKİLkı ZVİtiv pro aNAliz kisTOK tvaRIN opublikuVAV holovNIY arheozoOloh z toHO ÇAsu yak u SİÇni poçaLIsya rozKOPkı anTIÇnoho porTOvoho poSElennya",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How many cooking videos has the young chef been publishing since his online channel began in January?",
-        "pron": "hau MEni KUking Vİdiouz hez dı yang şef biin PABlişing sins hiz ANlayn ÇEnıl biGEN in CENyuueri",
+        "en": "How many faunal bone reports has the chief archaeozoologist been publishing since the ancient harbor excavation began?",
+        "pron": "hau MEni FOOnıl boun riPOORTS hez dı çiif aarkiiouzouAlıcist biin PABlişing sins di EYNşınt HAARbır ekskıVEYşın biGEN",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many cooking videos...?' (Kaç yemek videosu?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many faunal bone reports...?' (Kaç hayvan kemiği analizi raporu?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long cooking videos has the young chef published since his online channel began in January?",
-        "pron": "hau long KUking Vİdiouz hez dı yang şef PABlişt sins hiz ANlayn ÇEnıl biGEN in CENyuueri",
+        "en": "How long faunal bone reports has the chief archaeozoologist published since the ancient harbor excavation began?",
+        "pron": "hau long FOOnıl boun riPOORTS hez dı çiif aarkiiouzouAlıcist PABlişt sins di EYNşınt HAARbır ekskıVEYşın biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Sayılabilir video adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
+        "whyNotTR": "Sayılabilir rapor adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
       },
       {
-        "en": "How many cooking videos the young chef has published since his online channel began in January?",
-        "pron": "hau MEni KUking Vİdiouz dı yang şef hez PABlişt sins hiz ANlayn ÇEnıl biGEN in CENyuueri",
+        "en": "How many faunal bone reports the chief archaeozoologist has published since the ancient harbor excavation began?",
+        "pron": "hau MEni FOOnıl boun riPOORTS dı çiif aarkiiouzouAlıcist hez PABlişt sins di EYNşınt HAARbır ekskıVEYşın biGEN",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the young chef') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the chief archaeozoologist') önce gelmelidir."
       },
       {
-        "en": "How many cooking videos have the young chef published since his online channel began in January?",
-        "pron": "hau MEni KUking Vİdiouz hev dı yang şef PABlişt sins hiz ANlayn ÇEnıl biGEN in CENyuueri",
+        "en": "How many faunal bone reports have the chief archaeozoologist published since the ancient harbor excavation began?",
+        "pron": "hau MEni FOOnıl boun riPOORTS hev dı çiif aarkiiouzouAlıcist PABlişt sins di EYNşınt HAARbır ekskıVEYşın biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the young chef' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the chief archaeozoologist' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many cooking videos has the young chef published since his online channel began in January?",
-        "pron": "hau MEni KUking Vİdiouz hez dı yang şef PABlişt sins hiz ANlayn ÇEnıl biGEN in CENyuueri",
+        "en": "How many faunal bone reports has the chief archaeozoologist published since the ancient harbor excavation began?",
+        "pron": "hau MEni FOOnıl boun riPOORTS hez dı çiif aarkiiouzouAlıcist PABlişt sins di EYNşınt HAARbır ekskıVEYşın biGEN",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "'Since his online channel began...' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış video adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
-    "expEN": "Even with 'since his online channel began...', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
-    "expUA": "Навіть із підрядним реченням 'since his online channel began...', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
+    "expTR": "'Since the ancient harbor excavation began' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
+    "expEN": "Even with 'since the ancient harbor excavation began', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
+    "expUA": "Навіть із підрядним реченням 'since the ancient harbor excavation began', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
   },
   {
     "level": "B1",
@@ -45554,9 +45275,6 @@ const PPCS_QUESTION_BANK = [
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 23 (SORULAR: 221 - 230) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -45707,51 +45425,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Yayımlanan Sağlık Makalesi Miktarı (Perfect Simple Wh-)",
-    "tr": "Sağlık koçu, spor programı şubatta başladığından beri kaç tane faydalı makale yayımladı?",
-    "ua": "Скі́льки кори́сних стате́й опублікува́ла тре́нерка зі здо́ров'я з того́ ча́су, як у лю́тому розпочала́ся фі́тнес-програ́ма?",
-    "uaPron": "SKİLkı koRISnıh staTEY opublikuVAla TREnerka zi zdoROVya z toHO ÇAsu yak u LYUtomu rozpoçaLAsya FİTnes-proHRAma",
+    "category": "Wh- Sorusu - Yayımlanan Spektroskopi Analizi Raporu Miktarı (Perfect Simple Wh-)",
+    "tr": "Baş konservasyon kimyageri, antik duvar resmi projesi şubatta başladığından beri kaç tane mineral pigment analizi raporu yayımladı?",
+    "ua": "Скі́льки зві́тів про ана́ліз мінера́льних пігме́нтів опублікува́в головни́й хі́мік-реставра́тор з того́ ча́су, як у лю́тому розпоча́вся проє́кт дослідже́ння анти́чних фре́сок?",
+    "uaPron": "SKİLkı ZVİtiv pro aNAliz mineRALnıh pihMENtiv opublikuVAV holovNIY Hİmik-restavRAtor z toHO ÇAsu yak u LYUtomu rozpoÇAVsya proYEKT dosLİDjennya anTIÇnıh FRESok",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How many helpful articles has the health coach been publishing since the fitness program began in February?",
-        "pron": "hau MEni HELPfıl AARtıkılz hez dı helθ kouç biin PABlişing sins dı FİTnıs PROUgrem biGEN in FEBriuueri",
+        "en": "How many mineral pigment reports has the chief conservation chemist been publishing since the ancient fresco project began?",
+        "pron": "hau MEni Mİnırıl PİGmınt riPOORTS hez dı çiif kansırVEYşın KEmist biin PABlişing sins di EYNşınt FRESkou PRAdcekt biGEN",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many helpful articles...?' (Kaç faydalı makale?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many mineral pigment reports...?' (Kaç mineral pigment raporu?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long helpful articles has the health coach published since the fitness program began in February?",
-        "pron": "hau long HELPfıl AARtıkılz hez dı helθ kouç PABlişt sins dı FİTnıs PROUgrem biGEN in FEBriuueri",
+        "en": "How long mineral pigment reports has the chief conservation chemist published since the ancient fresco project began?",
+        "pron": "hau long Mİnırıl PİGmınt riPOORTS hez dı çiif kansırVEYşın KEmist PABlişt sins di EYNşınt FRESkou PRAdcekt biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Sayılabilir makale adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
+        "whyNotTR": "Sayılabilir rapor adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
       },
       {
-        "en": "How many helpful articles the health coach has published since the fitness program began in February?",
-        "pron": "hau MEni HELPfıl AARtıkılz dı helθ kouç hez PABlişt sins dı FİTnıs PROUgrem biGEN in FEBriuueri",
+        "en": "How many mineral pigment reports the chief conservation chemist has published since the ancient fresco project began?",
+        "pron": "hau MEni Mİnırıl PİGmınt riPOORTS dı çiif kansırVEYşın KEmist hez PABlişt sins di EYNşınt FRESkou PRAdcekt biGEN",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the health coach') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the chief conservation chemist') önce gelmelidir."
       },
       {
-        "en": "How many helpful articles have the health coach published since the fitness program began in February?",
-        "pron": "hau MEni HELPfıl AARtıkılz hev dı helθ kouç PABlişt sins dı FİTnıs PROUgrem biGEN in FEBriuueri",
+        "en": "How many mineral pigment reports have the chief conservation chemist published since the ancient fresco project began?",
+        "pron": "hau MEni Mİnırıl PİGmınt riPOORTS hev dı çiif kansırVEYşın KEmist PABlişt sins di EYNşınt FRESkou PRAdcekt biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the health coach' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the chief conservation chemist' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many helpful articles has the health coach published since the fitness program began in February?",
-        "pron": "hau MEni HELPfıl AARtıkılz hez dı helθ kouç PABlişt sins dı FİTnıs PROUgrem biGEN in FEBriuueri",
+        "en": "How many mineral pigment reports has the chief conservation chemist published since the ancient fresco project began?",
+        "pron": "hau MEni Mİnırıl PİGmınt riPOORTS hez dı çiif kansırVEYşın KEmist PABlişt sins di EYNşınt FRESkou PRAdcekt biGEN",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "'Since the fitness program began...' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
-    "expEN": "Even with 'since the fitness program began...', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
-    "expUA": "Навіть із підрядним реченням 'since the fitness program began...', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
+    "expTR": "'Since the ancient fresco project began' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
+    "expEN": "Even with 'since the ancient fresco project began', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
+    "expUA": "Навіть із підрядним реченням 'since the ancient fresco project began', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
   },
   {
     "level": "B1",
@@ -45805,43 +45523,43 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Kalıcı Yaşam Süreci - Sakin Sahil Köyünde Yaşam (Permanent State 'all her life')",
-    "tr": "Emekli fırıncı, büyük şehir fırınlarından cazip teklifler almasına rağmen hayatı boyunca bu sakin sahil köyünde yaşadı.",
-    "ua": "Пе́карка на пе́нсії прожила́ в цьо́му ти́хому прибере́жному селі́ все своє́ життя́, незважа́ючи на ви́гідні пропози́ції від вели́ких міськи́х пека́рень.",
-    "uaPron": "PEkarka na PENsiyi projıLA v TSOmu TIhomu prıbeREJnomu seLİ vse svoYE jıtTYA nezvaJAyuçı na VIhidni propoZItsiyi vid veLIkıh misKIH peKAren",
+    "category": "Kalıcı Yaşam Süreci - Eski Kıyı Tersanesi Koyunda Yaşam (Permanent State 'all her life')",
+    "tr": "Emekli gemi marangozu, büyük uluslararası yat tersanelerinden cazip danışmanlık teklifleri almasına rağmen hayatı boyunca bu eski fiyort köyünde yaşadı.",
+    "ua": "Відставна́ суднобуді́вна тесля́рка прожила́ в цьо́му старови́нному селі́ бі́ля фьо́рду все своє́ життя́, незважа́ючи на ви́гідні пропози́ції від вели́ких міжнаро́дних я́хтових ве́рфей.",
+    "uaPron": "vidstavNA sudnobuDİVna tesLYARka projıLA v TSOmu staroVINnomu seLİ Bİlya FYORdu vse svoYE jıtTYA nezvaJAyuçı na VIhidni propoZItsiyi vid veLIkıh mijnarODnıh YAHtovıh VERfey",
     "correctIndex": 0,
     "options": [
       {
-        "en": "The retired baker has lived in this quiet seaside village all her life despite receiving offers from big city bakeries.",
-        "pron": "dı riTAYırd BEYkır hez livd in dis KVAYıt Sİİsayd Vİlıc ool hör layf disPAYT riSİİving OOfırz from big Sİti BEYkıriz",
+        "en": "The retired shipwright has lived in this ancient fjord village all her life despite receiving offers from international shipyards.",
+        "pron": "dı riTAYırd ŞİPrayt hez livd in dis EYNşınt fyoord Vİlıc ool hör layf disPAYT riSİİving OOfırz from intırNEşınıl ŞİPyaardz",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       },
       {
-        "en": "The retired baker has been living in this quiet seaside village all her life despite receiving offers from big city bakeries.",
-        "pron": "dı riTAYırd BEYkır hez biin Lİving in dis KVAYıt Sİİsayd Vİlıc ool hör layf disPAYT riSİİving OOfırz from big Sİti BEYkıriz",
+        "en": "The retired shipwright has been living in this ancient fjord village all her life despite receiving offers from international shipyards.",
+        "pron": "dı riTAYırd ŞİPrayt hez biin Lİving in dis EYNşınt fyoord Vİlıc ool hör layf disPAYT riSİİving OOfırz from intırNEşınıl ŞİPyaardz",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
         "whyNotTR": "Kalıcı vs. Geçici Durum Farkı: 'all her life' (hayatı boyunca) gibi kalıcı ve yerleşik yaşam süreleri Present Perfect Simple ('has lived') ile kurulur."
       },
       {
-        "en": "The retired baker have lived in this quiet seaside village all her life despite receiving offers from big city bakeries.",
-        "pron": "dı riTAYırd BEYkır hev livd in dis KVAYıt Sİİsayd Vİlıc ool hör layf disPAYT riSİİving OOfırz from big Sİti BEYkıriz",
+        "en": "The retired shipwright have lived in this ancient fjord village all her life despite receiving offers from international shipyards.",
+        "pron": "dı riTAYırd ŞİPrayt hev livd in dis EYNşınt fyoord Vİlıc ool hör layf disPAYT riSİİving OOfırz from intırNEşınıl ŞİPyaardz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The retired baker' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The retired shipwright' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The retired baker is living in this quiet seaside village all her life despite receiving offers from big city bakeries.",
-        "pron": "dı riTAYırd BEYkır iz Lİving in dis KVAYıt Sİİsayd Vİlıc ool hör layf disPAYT riSİİving OOfırz from big Sİti BEYkıriz",
+        "en": "The retired shipwright is living in this ancient fjord village all her life despite receiving offers from international shipyards.",
+        "pron": "dı riTAYırd ŞİPrayt iz Lİving in dis EYNşınt fyoord Vİlıc ool hör layf disPAYT riSİİving OOfırz from intırNEşınıl ŞİPyaardz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman Tuzağı: 'all her life' (tüm hayatı boyunca) geçmişten bugüne uzanan süreyi bildirdiği için Şimdiki Zamanla kullanılmaz."
       },
       {
-        "en": "The retired baker has live in this quiet seaside village all her life despite receiving offers from big city bakeries.",
-        "pron": "dı riTAYırd BEYkır hez liv in dis KVAYıt Sİİsayd Vİlıc ool hör layf disPAYT riSİİving OOfırz from big Sİti BEYkıriz",
+        "en": "The retired shipwright has live in this ancient fjord village all her life despite receiving offers from international shipyards.",
+        "pron": "dı riTAYırd ŞİPrayt hez liv in dis EYNşınt fyoord Vİlıc ool hör layf disPAYT riSİİving OOfırz from intırNEşınıl ŞİPyaardz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('live') değil 3. hali ('lived') kullanılmalıdır."
@@ -46002,54 +45720,51 @@ const PPCS_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Sahiplik Bildirme (Stative Verb 'own' + since clause)",
-    "tr": "Kasaba spor kulübü, yerel okul onu geçen sonbaharda verdiğinden beri bu sarı minibüse sahip.",
-    "ua": "Міськи́й спорти́вний клуб володі́є цим жо́втим мікроавто́бусом з того́ ча́су, як місце́ва шко́ла передала́ його́ мину́лої о́сені.",
-    "uaPron": "misKIY sporTIVnıy klub voloDİye tsım JOVtım mikroavTObusom z toHO ÇAsu yak misTSEva ŞKOla peredaLA yoHO mıNUloyi Oseni",
+    "tr": "Bölge denizcilik müzesi, tarihi kraliyet rasathanesi koleksiyonunu geçen sonbaharda devrettiğinden beri bu on sekizinci yüzyıl pirinç deniz kronometresine sahip.",
+    "ua": "Регіона́льний морськи́й музе́й володі́є цим лату́нним морськи́м хроно́метром вісімна́дцятого столі́ття з того́ ча́су, як істори́чна королі́вська обсервато́рія передала́ свою́ коле́кцію мину́лої о́сені.",
+    "uaPron": "rehioNALnıy morSKIY muZEY voloDİye tsım laTUNnım morSKIM hroNOmetrom visimNADtsyatoho stoLİTtya z toHO ÇAsu yak ıstoRIÇna koroLİVska observatoRIya peredaLA svoYU koLEKtsiyu mıNUloyi Oseni",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The town sports club has been owning this yellow minibus since the local school gave it away last autumn.",
-        "pron": "dı taun spoorts klab hez biin OUning dis YElou Mİnibas sins dı LOUkıl skuul geyv it ıVEY lest OOtım",
+        "en": "The regional maritime museum has been owning this eighteenth-century brass marine chronometer since the royal observatory transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hez biin OUning dis eyTİİNΘ-SENçəri bres mıRİİN krıNAmıtır sins dı ROYıl ıbZÖRvıtoori trensFÖRD its kıLEKşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'own' (sahip olmak) mülkiyet bildiren bir durum fiilidir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "The town sports club is owning this yellow minibus since the local school gave it away last autumn.",
-        "pron": "dı taun spoorts klab iz OUning dis YElou Mİnibas sins dı LOUkıl skuul geyv it ıVEY lest OOtım",
+        "en": "The regional maritime museum is owning this eighteenth-century brass marine chronometer since the royal observatory transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım iz OUning dis eyTİİNΘ-SENçəri bres mıRİİN krıNAmıtır sins dı ROYıl ıbZÖRvıtoori trensFÖRD its kıLEKşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... gave' ile Şimdiki Zaman kullanılmaz ve 'own' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... transferred' ile Şimdiki Zaman kullanılmaz ve 'own' fiiline '-ing' eklenmez."
       },
       {
-        "en": "The town sports club have owned this yellow minibus since the local school gave it away last autumn.",
-        "pron": "dı taun spoorts klab hev ound dis YElou Mİnibas sins dı LOUkıl skuul geyv it ıVEY lest OOtım",
+        "en": "The regional maritime museum have owned this eighteenth-century brass marine chronometer since the royal observatory transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hev ound dis eyTİİNΘ-SENçəri bres mıRİİN krıNAmıtır sins dı ROYıl ıbZÖRvıtoori trensFÖRD its kıLEKşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The town sports club' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The regional maritime museum' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The town sports club has owned this yellow minibus since the local school gave it away last autumn.",
-        "pron": "dı taun spoorts klab hez ound dis YElou Mİnibas sins dı LOUkıl skuul geyv it ıVEY lest OOtım",
+        "en": "The regional maritime museum has owned this eighteenth-century brass marine chronometer since the royal observatory transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hez ound dis eyTİİNΘ-SENçəri bres mıRİİN krıNAmıtır sins dı ROYıl ıbZÖRvıtoori trensFÖRD its kıLEKşın",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "The town sports club owns this yellow minibus since the local school gave it away last autumn.",
-        "pron": "dı taun spoorts klab ounz dis YElou Mİnibas sins dı LOUkıl skuul geyv it ıVEY lest OOtım",
+        "en": "The regional maritime museum owns this eighteenth-century brass marine chronometer since the royal observatory transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım ounz dis eyTİİNΘ-SENçəri bres mıRİİN krıNAmıtır sins dı ROYıl ıbZÖRvıtoori trensFÖRD its kıLEKşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki devir işleminden ('since ... gave') bugüne süren mülkiyet Present Perfect ('has owned') gerektirir."
+        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki devir işleminden ('since ... transferred') bugüne süren mülkiyet Present Perfect ('has owned') gerektirir."
       }
     ],
     "expTR": "'Own' (sahip olmak) durum fiili olduğu için '-ing' almaz; 'since + Simple Past' ile geçmişten bugüne süren sahiplik 'has/have owned' ile anlatılır.",
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
   },
-  /* ==========================================================================
-     B1 PART 24 (SORULAR: 231 - 240) — 06-present-perfect-continuous-vs-simple-questions.js
-     ========================================================================== */
   {
     "level": "B1",
     "sentenceType": "PERFECT_CONT",
@@ -46200,51 +45915,51 @@ const PPCS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
-    "category": "Wh- Sorusu - Yayımlanan Fotoğraf Hikayesi Miktarı (Perfect Simple Wh-)",
-    "tr": "Genç gazeteci, yaz festivali martta başladığından beri kaç tane fotoğraf hikayesi yayımladı?",
-    "ua": "Скі́льки фотоісто́рій опублікува́в молоди́й журналі́ст з того́ ча́су, як у бе́резні розпоча́вся лі́тній фестива́ль?",
-    "uaPron": "SKİLkı fotoisTOriy opublikuVAV moloDIY jurnaLİST z toHO ÇAsu yak u BErezni rozpoÇAVsya LİTniy festıVAL",
+    "category": "Wh- Sorusu - Yayımlanan Arkeokimya Analiz Raporu Miktarı (Perfect Simple Wh-)",
+    "tr": "Baş arkeokimyager, orta çağ seramik fırını kazısı martta başladığından beri kaç tane sır bileşimi analizi raporu yayımladı?",
+    "ua": "Скі́льки зві́тів про ана́ліз скла́ду глазу́рі опублікува́в головни́й археохі́мік з того́ ча́су, як у бе́резні почали́ся розко́пки середньові́чної гонча́рної пе́чі?",
+    "uaPron": "SKİLkı ZVİtiv pro aNAliz SKLAdu hlaZUri opublikuVAV holovNIY arheoHİmik z toHO ÇAsu yak u BErezni poçaLIsya rozKOPkı serednyoVİÇnoyi honÇARnoyi PEçi",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How many photo stories has the young journalist been publishing since the summer festival began in March?",
-        "pron": "hau MEni FOUtou STOOriz hez dı yang CÖRnılist biin PABlişing sins dı SAmır FEStıvıl biGEN in maarç",
+        "en": "How many ceramic glaze reports has the chief archaeochemist been publishing since the medieval kiln excavation began?",
+        "pron": "hau MEni sıREmik gleyz riPOORTS hez dı çiif aarkiiouKEmist biin PABlişing sins dı medİİvıl kiln ekskıVEYşın biGEN",
         "tag": "Zıt Yapı (Continuous)",
         "tagClass": "kt-pcont",
-        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many photo stories...?' (Kaç fotoğraf hikayesi?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
+        "whyNotTR": "Süreç vs. Miktar Tuzağı: 'How many ceramic glaze reports...?' (Kaç seramik sır raporu?) tamamlanmış yayın sayısını sorduğu için Continuous yerine Perfect Simple kullanılır."
       },
       {
-        "en": "How long photo stories has the young journalist published since the summer festival began in March?",
-        "pron": "hau long FOUtou STOOriz hez dı yang CÖRnılist PABlişt sins dı SAmır FEStıvıl biGEN in maarç",
+        "en": "How long ceramic glaze reports has the chief archaeochemist published since the medieval kiln excavation began?",
+        "pron": "hau long sıREmik gleyz riPOORTS hez dı çiif aarkiiouKEmist PABlişt sins dı medİİvıl kiln ekskıVEYşın biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Sayılabilir hikaye adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
+        "whyNotTR": "Sayılabilir rapor adedini sorarken 'How long' (Ne kadar süredir) değil 'How many' (Kaç tane) kullanılır."
       },
       {
-        "en": "How many photo stories the young journalist has published since the summer festival began in March?",
-        "pron": "hau MEni FOUtou STOOriz dı yang CÖRnılist hez PABlişt sins dı SAmır FEStıvıl biGEN in maarç",
+        "en": "How many ceramic glaze reports the chief archaeochemist has published since the medieval kiln excavation began?",
+        "pron": "hau MEni sıREmik gleyz riPOORTS dı çiif aarkiiouKEmist hez PABlişt sins dı medİİvıl kiln ekskıVEYşın biGEN",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
-        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the young journalist') önce gelmelidir."
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('the chief archaeochemist') önce gelmelidir."
       },
       {
-        "en": "How many photo stories have the young journalist published since the summer festival began in March?",
-        "pron": "hau MEni FOUtou STOOriz hev dı yang CÖRnılist PABlişt sins dı SAmır FEStıvıl biGEN in maarç",
+        "en": "How many ceramic glaze reports have the chief archaeochemist published since the medieval kiln excavation began?",
+        "pron": "hau MEni sıREmik gleyz riPOORTS hev dı çiif aarkiiouKEmist PABlişt sins dı medİİvıl kiln ekskıVEYşın biGEN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the young journalist' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'the chief archaeochemist' tekil özne ('he/she') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "How many photo stories has the young journalist published since the summer festival began in March?",
-        "pron": "hau MEni FOUtou STOOriz hez dı yang CÖRnılist PABlişt sins dı SAmır FEStıvıl biGEN in maarç",
+        "en": "How many ceramic glaze reports has the chief archaeochemist published since the medieval kiln excavation began?",
+        "pron": "hau MEni sıREmik gleyz riPOORTS hez dı çiif aarkiiouKEmist PABlişt sins dı medİİvıl kiln ekskıVEYşın biGEN",
         "tag": "Simple & Stative",
         "tagClass": "kt-psimple",
         "whyNotTR": ""
       }
     ],
-    "expTR": "'Since the summer festival began...' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
-    "expEN": "Even with 'since the summer festival began...', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
-    "expUA": "Навіть із підрядним реченням 'since the summer festival began...', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
+    "expTR": "'Since the medieval kiln excavation began' yan cümlesi bulunsa bile 'How many + çoğul isim' sorusu tamamlanmış yayın adedini sorduğu için 'has + özne + V3 (published)' kullanılır.",
+    "expEN": "Even with 'since the medieval kiln excavation began', 'How many + plural noun' asks for a completed count and uses 'has + subject + V3 (published)'.",
+    "expUA": "Навіть із підрядним реченням 'since the medieval kiln excavation began', питання 'How many + іменник у множині' стосується завершеної кількості й потребує 'has + підмет + V3 (published)'."
   },
   {
     "level": "B1",
@@ -46495,45 +46210,45 @@ const PPCS_QUESTION_BANK = [
     "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Sahiplik Bildirme (Stative Verb 'own' + since clause)",
-    "tr": "Köy kütüphanesi, eski tren istasyonu geçen sonbaharda kapandığından beri bu büyük duvar saatine sahip.",
-    "ua": "Сільська́ бібліоте́ка володі́є цим вели́ким насті́нним годи́нником з того́ ча́су, як стара́ залізни́чна ста́нція закри́лася мину́лої о́сені.",
-    "uaPron": "silsKA biblioTEka voloDİye tsım veLIkım nasTİNnım hoDINnıkom z toHO ÇAsu yak staRA zalizNIÇna STANtsiya zaKRIlasya mıNUloyi Oseni",
+    "tr": "Bölge denizcilik müzesi, tarihi seyrüsefer okulu koleksiyonunu geçen sonbaharda devrettiğinden beri bu on sekizinci yüzyıl pirinç oktantına sahip.",
+    "ua": "Регіона́льний морськи́й музе́й володі́є цим лату́нним окта́нтом вісімна́дцятого столі́ття з того́ ча́су, як істори́чна навігаці́йна шко́ла передала́ свою́ коле́кцію мину́лої о́сені.",
+    "uaPron": "rehioNALnıy morSKIY muZEY voloDİye tsım laTUNnım okTANtom visimNADtsyatoho stoLİTtya z toHO ÇAsu yak ıstoRIÇna navihaTSİYna ŞKOla peredaLA svoYU koLEKtsiyu mıNUloyi Oseni",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The village library has been owning this big wall clock since the old train station closed last autumn.",
-        "pron": "dı Vİlıc LAYbreri hez biin OUning dis big vool klak sins di ould treyn STEYşın klouzd lest OOtım",
+        "en": "The regional maritime museum has been owning this eighteenth-century brass octant since the historic navigation school transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hez biin OUning dis eyTİİNΘ-SENçəri bres AKtınt sins dı hiSTOrık nevıGEYşın skuul trensFÖRD its kıLEKşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Durum Fiili Tuzağı: 'own' (sahip olmak) mülkiyet bildiren bir durum fiilidir; 'since' yan cümlesi olsa bile '-ing' almaz."
       },
       {
-        "en": "The village library is owning this big wall clock since the old train station closed last autumn.",
-        "pron": "dı Vİlıc LAYbreri iz OUning dis big vool klak sins di ould treyn STEYşın klouzd lest OOtım",
+        "en": "The regional maritime museum is owning this eighteenth-century brass octant since the historic navigation school transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım iz OUning dis eyTİİNΘ-SENçəri bres AKtınt sins dı hiSTOrık nevıGEYşın skuul trensFÖRD its kıLEKşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... closed' ile Şimdiki Zaman kullanılmaz ve 'own' fiiline '-ing' eklenmez."
+        "whyNotTR": "Şimdiki Zaman ve Durum Fiili Tuzağı: 'since ... transferred' ile Şimdiki Zaman kullanılmaz ve 'own' fiiline '-ing' eklenmez."
       },
       {
-        "en": "The village library have owned this big wall clock since the old train station closed last autumn.",
-        "pron": "dı Vİlıc LAYbreri hev ound dis big vool klak sins di ould treyn STEYşın klouzd lest OOtım",
+        "en": "The regional maritime museum have owned this eighteenth-century brass octant since the historic navigation school transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hev ound dis eyTİİNΘ-SENçəri bres AKtınt sins dı hiSTOrık nevıGEYşın skuul trensFÖRD its kıLEKşın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The village library' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'The regional maritime museum' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
       },
       {
-        "en": "The village library has owned this big wall clock since the old train station closed last autumn.",
-        "pron": "dı Vİlıc LAYbreri hez ound dis big vool klak sins di ould treyn STEYşın klouzd lest OOtım",
+        "en": "The regional maritime museum has owned this eighteenth-century brass octant since the historic navigation school transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım hez ound dis eyTİİNΘ-SENçəri bres AKtınt sins dı hiSTOrık nevıGEYşın skuul trensFÖRD its kıLEKşın",
         "tag": "Simple & Stative",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "The village library owns this big wall clock since the old train station closed last autumn.",
-        "pron": "dı Vİlıc LAYbreri ounz dis big vool klak sins di ould treyn STEYşın klouzd lest OOtım",
+        "en": "The regional maritime museum owns this eighteenth-century brass octant since the historic navigation school transferred its collection.",
+        "pron": "dı Rİİcınıl MErıtaym myuuZİİım ounz dis eyTİİNΘ-SENçəri bres AKtınt sins dı hiSTOrık nevıGEYşın skuul trensFÖRD its kıLEKşın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki kapanıştan ('since ... closed') bugüne süren mülkiyet Present Perfect ('has owned') gerektirir."
+        "whyNotTR": "Geniş Zaman Tuzağı: Geçmişteki devir işleminden ('since ... transferred') bugüne süren mülkiyet Present Perfect ('has owned') gerektirir."
       }
     ],
     "expTR": "'Own' (sahip olmak) durum fiili olduğu için '-ing' almaz; 'since + Simple Past' ile geçmişten bugüne süren sahiplik 'has/have owned' ile anlatılır.",
